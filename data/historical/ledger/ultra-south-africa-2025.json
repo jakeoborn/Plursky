@@ -1,23 +1,22 @@
 {
   "id": "ultra-south-africa-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "samusicnews.co.za",
-    "url": "https://www.samusicnews.co.za/entertainment/full-lineup-for-10th-anniversary-edition-of-ultra-2025/",
-    "title": "Full lineup for 10th anniversary edition of ULTRA 2025",
-    "publisher": "SA Music News Magazine",
-    "published": "2025-02-12",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "75fdf5f4b6e8197bf85ebd27d51c06270b7dfcc8ec52687954cb15ee937bd92e",
-    "bytes": 2383
+    "site": "festtimetable.com",
+    "url": "https://festtimetable.com/en-GB/events/ultra-southafrica-johannesburg-2025/day-1",
+    "title": "Ultra South Africa 2025‧Johannesburg｜Day 1 Timetable－Sat, 10 May",
+    "publisher": "FestTimetable (festtimetable.com listing, transcribed from the official timetable image)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "49734565b1fe40775b04b475c6cbfb325a735175153ac3dcdf798a4dabff6dd6",
+    "bytes": 16905
   },
   "printed": {
     "days": {
-      "1": "Saturday, May 10, 2025"
+      "1": "Sat, 10 May"
     }
   },
   "datesFrom": {
@@ -29,16 +28,17 @@
     "evidence": "https://dkexpressions.co.za/ultra-south-africa-2025-review/",
     "published": "2025-05-13"
   },
-  "note": "The lineup as announced on 12 February 2025 for Cape Town and Johannesburg; the article names acts per stage but ends its lists with \"and more\", and later changes are not shown. An act named both as support and on a Johannesburg stage is listed once, on that stage.",
+  "note": "Johannesburg edition (Expo Centre, Nasrec). No Clashfinder for 2025 (list search shows only 2018 and 2026); Humble had no page. The event page says it was updated 7 May 2025 and cites the official timetable image. 41 sets on 4 stages (ULTRA MAIN STAGE, RESISTANCE, THE GROOVE ROOM, CLUBHOUSE), matching the event page count; the four closing sets (Martin Garrix, Mind Against, KABZA DE SMALL, JEVAN BINDER) are printed with start only, dated May 11, and keep day 1.",
   "verified": {
-    "billings": 34,
-    "inSourceText": true
+    "billings": 41,
+    "inSourceText": true,
+    "sets": 41
   },
   "stageOrder": [
-    "Main Stage",
-    "RESISTANCE Stage",
-    "The Clubhouse",
-    "The Groove Room"
+    "ULTRA MAIN STAGE",
+    "RESISTANCE",
+    "THE GROOVE ROOM",
+    "CLUBHOUSE"
   ],
   "dropped": []
 }

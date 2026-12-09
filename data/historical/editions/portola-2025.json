@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,123 +18,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "portola-2025:pier-stage",
+   "name": "Pier Stage"
+  },
+  {
+   "id": "portola-2025:crane-stage",
+   "name": "Crane Stage"
+  },
+  {
+   "id": "portola-2025:warehouse",
+   "name": "Warehouse"
+  },
+  {
+   "id": "portola-2025:ship-tent",
+   "name": "Ship Tent"
+  },
+  {
+   "id": "portola-2025:despacio",
+   "name": "Despacio"
+  }
+ ],
  "artists": [
   {
-   "id": "portola-2025:lcd-soundsystem",
-   "name": "LCD Soundsystem",
-   "key": "lcd-soundsystem",
+   "id": "portola-2025:loukeman",
+   "name": "Loukeman",
+   "key": "loukeman",
    "performers": [
-    "lcd-soundsystem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:haai",
-   "name": "HAAi",
-   "key": "haai",
-   "performers": [
-    "haai"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:christina-aguilera",
-   "name": "Christina Aguilera",
-   "key": "christina-aguilera",
-   "performers": [
-    "christina-aguilera"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:caribou",
-   "name": "Caribou",
-   "key": "caribou",
-   "performers": [
-    "caribou"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:confidence-man",
-   "name": "Confidence Man",
-   "key": "confidence-man",
-   "performers": [
-    "confidence-man"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
-   "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:1tbsp",
-   "name": "1tbsp",
-   "key": "1tbsp",
-   "performers": [
-    "1tbsp"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:the-dare",
-   "name": "The Dare",
-   "key": "the-dare",
-   "performers": [
-    "the-dare"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:magdalena-bay",
-   "name": "Magdalena Bay",
-   "key": "magdalena-bay",
-   "performers": [
-    "magdalena-bay"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "loukeman"
    ]
   },
   {
@@ -143,128 +55,22 @@
    "key": "arc-de-soleil",
    "performers": [
     "arc-de-soleil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "portola-2025:oppidan",
-   "name": "Oppidan",
-   "key": "oppidan",
+   "id": "portola-2025:confidence-man",
+   "name": "Confidence Man",
+   "key": "confidence-man",
    "performers": [
-    "oppidan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "confidence-man"
    ]
   },
   {
-   "id": "portola-2025:yousuke-yukimatsu-u-uk-uk1mat-u",
-   "name": "Yousuke Yukimatsu (¥ØU$UK€ ¥UK1MAT$U)",
-   "key": "yousuke-yukimatsu-u-uk-uk1mat-u",
+   "id": "portola-2025:magdalena-bay",
+   "name": "Magdalena Bay",
+   "key": "magdalena-bay",
    "performers": [
-    "yousuke-yukimatsu-u-uk-uk1mat-u"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:loukeman",
-   "name": "Loukeman",
-   "key": "loukeman",
-   "performers": [
-    "loukeman"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:salute",
-   "name": "salute",
-   "key": "salute",
-   "performers": [
-    "salute"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:neil-frances",
-   "name": "NEIL FRANCES",
-   "key": "neil-frances",
-   "performers": [
-    "neil-frances"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:kelly-lee-owens",
-   "name": "Kelly Lee Owens",
-   "key": "kelly-lee-owens",
-   "performers": [
-    "kelly-lee-owens"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:the-chemical-brothers",
-   "name": "The Chemical Brothers",
-   "key": "the-chemical-brothers",
-   "performers": [
-    "the-chemical-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:villager",
-   "name": "Villager",
-   "key": "villager",
-   "performers": [
-    "villager"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:x-club",
-   "name": "X CLUB.",
-   "key": "x-club",
-   "performers": [
-    "x-club"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "magdalena-bay"
    ]
   },
   {
@@ -273,102 +79,30 @@
    "key": "bob-moses",
    "performers": [
     "bob-moses"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "portola-2025:jazzy",
-   "name": "Jazzy",
-   "key": "jazzy",
+   "id": "portola-2025:christina-aguilera",
+   "name": "Christina Aguilera",
+   "key": "christina-aguilera",
    "performers": [
-    "jazzy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "christina-aguilera"
    ]
   },
   {
-   "id": "portola-2025:kilimanjaro",
-   "name": "KILIMANJARO",
-   "key": "kilimanjaro",
+   "id": "portola-2025:lcd-soundsystem",
+   "name": "LCD Soundsystem",
+   "key": "lcd-soundsystem",
    "performers": [
-    "kilimanjaro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "lcd-soundsystem"
    ]
   },
   {
-   "id": "portola-2025:the-hellp",
-   "name": "The Hellp",
-   "key": "the-hellp",
+   "id": "portola-2025:1tbsp",
+   "name": "1tbsp",
+   "key": "1tbsp",
    "performers": [
-    "the-hellp"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:marie-davidson",
-   "name": "Marie Davidson",
-   "key": "marie-davidson",
-   "performers": [
-    "marie-davidson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:prospa",
-   "name": "Prospa",
-   "key": "prospa",
-   "performers": [
-    "prospa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:kettama",
-   "name": "KETTAMA",
-   "key": "kettama",
-   "performers": [
-    "kettama"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:nate-sib",
-   "name": "Nate Sib",
-   "key": "nate-sib",
-   "performers": [
-    "nate-sib"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "1tbsp"
    ]
   },
   {
@@ -377,37 +111,6 @@
    "key": "ski-aggu",
    "performers": [
     "ski-aggu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:dabeull",
-   "name": "Dabeull",
-   "key": "dabeull",
-   "performers": [
-    "dabeull"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:bad-juuju",
-   "name": "Bad Juuju",
-   "key": "bad-juuju",
-   "performers": [
-    "bad-juuju"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -416,11 +119,136 @@
    "key": "kumo-99",
    "performers": [
     "kumo-99"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "portola-2025:the-hellp",
+   "name": "The Hellp",
+   "key": "the-hellp",
+   "performers": [
+    "the-hellp"
+   ]
+  },
+  {
+   "id": "portola-2025:oppidan",
+   "name": "Oppidan",
+   "key": "oppidan",
+   "performers": [
+    "oppidan"
+   ]
+  },
+  {
+   "id": "portola-2025:dabeull-live-band",
+   "name": "Dabeull (Live Band)",
+   "key": "dabeull-live-band",
+   "performers": [
+    "dabeull-live-band"
+   ]
+  },
+  {
+   "id": "portola-2025:caribou",
+   "name": "Caribou",
+   "key": "caribou",
+   "performers": [
+    "caribou"
+   ]
+  },
+  {
+   "id": "portola-2025:maddy-maia",
+   "name": "Maddy Maia",
+   "key": "maddy-maia",
+   "performers": [
+    "maddy-maia"
+   ]
+  },
+  {
+   "id": "portola-2025:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ]
+  },
+  {
+   "id": "portola-2025:marie-davidson",
+   "name": "Marie Davidson",
+   "key": "marie-davidson",
+   "performers": [
+    "marie-davidson"
+   ]
+  },
+  {
+   "id": "portola-2025:x-club",
+   "name": "X Club.",
+   "key": "x-club",
+   "performers": [
+    "x-club"
+   ]
+  },
+  {
+   "id": "portola-2025:haa",
+   "name": "Haa!",
+   "key": "haa",
+   "performers": [
+    "haa"
+   ]
+  },
+  {
+   "id": "portola-2025:prospa-b2b-kettama",
+   "name": "Prospa b2b Kettama",
+   "key": "prospa-b2b-kettama",
+   "performers": [
+    "prospa",
+    "kettama"
+   ]
+  },
+  {
+   "id": "portola-2025:u-uk-uk1mat-u",
+   "name": "¥ØU$UK€ ¥UK1MAT$U",
+   "key": "u-uk-uk1mat-u",
+   "performers": [
+    "u-uk-uk1mat-u"
+   ]
+  },
+  {
+   "id": "portola-2025:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "portola-2025:anti-up",
+   "name": "Anti Up",
+   "key": "anti-up",
+   "performers": [
+    "anti-up"
+   ]
+  },
+  {
+   "id": "portola-2025:the-chemical-brothers-dj-set",
+   "name": "The Chemical Brothers (DJ Set)",
+   "key": "the-chemical-brothers-dj-set",
+   "performers": [
+    "the-chemical-brothers-dj-set"
+   ]
+  },
+  {
+   "id": "portola-2025:bad-juuju",
+   "name": "Bad Juuju",
+   "key": "bad-juuju",
+   "performers": [
+    "bad-juuju"
+   ]
+  },
+  {
+   "id": "portola-2025:jazzy-b2b-kilimanjaro",
+   "name": "Jazzy b2b Kilimanjaro",
+   "key": "jazzy-b2b-kilimanjaro",
+   "performers": [
+    "jazzy",
+    "kilimanjaro"
    ]
   },
   {
@@ -429,271 +257,54 @@
    "key": "zack-fox",
    "performers": [
     "zack-fox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "portola-2025:mau-p",
-   "name": "MAU P",
-   "key": "mau-p",
+   "id": "portola-2025:neil-frances-presents-club-nf",
+   "name": "Neil Frances presents Club NF",
+   "key": "neil-frances-presents-club-nf",
    "performers": [
-    "mau-p"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "neil-frances-presents-club-nf"
    ]
   },
   {
-   "id": "portola-2025:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
+   "id": "portola-2025:the-dare",
+   "name": "The Dare",
+   "key": "the-dare",
    "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "the-dare"
    ]
   },
   {
-   "id": "portola-2025:chris-lorenzo",
-   "name": "Chris Lorenzo",
-   "key": "chris-lorenzo",
+   "id": "portola-2025:salute-presents-true-vision",
+   "name": "Salute presents True Vision",
+   "key": "salute-presents-true-vision",
    "performers": [
-    "chris-lorenzo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "salute-presents-true-vision"
    ]
   },
   {
-   "id": "portola-2025:dom-dolla",
-   "name": "Dom Dolla",
-   "key": "dom-dolla",
+   "id": "portola-2025:kelly-lee-owens",
+   "name": "Kelly Lee Owens",
+   "key": "kelly-lee-owens",
    "performers": [
-    "dom-dolla"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kelly-lee-owens"
    ]
   },
   {
-   "id": "portola-2025:brutalismus-3000",
-   "name": "Brutalismus 3000",
-   "key": "brutalismus-3000",
+   "id": "portola-2025:despacio",
+   "name": "Despacio",
+   "key": "despacio",
    "performers": [
-    "brutalismus-3000"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:peggy-gou",
-   "name": "Peggy Gou",
-   "key": "peggy-gou",
-   "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:blawan",
-   "name": "Blawan",
-   "key": "blawan",
-   "performers": [
-    "blawan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:blood-orange",
-   "name": "Blood Orange",
-   "key": "blood-orange",
-   "performers": [
-    "blood-orange"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:swimming-paul",
-   "name": "Swimming Paul",
-   "key": "swimming-paul",
-   "performers": [
-    "swimming-paul"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:ki-ki",
-   "name": "KI/KI",
-   "key": "ki-ki",
-   "performers": [
-    "ki-ki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:rico-nasty",
-   "name": "Rico Nasty",
-   "key": "rico-nasty",
-   "performers": [
-    "rico-nasty"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:arca",
-   "name": "Arca",
-   "key": "arca",
-   "performers": [
-    "arca"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:hamdi",
-   "name": "Hamdi",
-   "key": "hamdi",
-   "performers": [
-    "hamdi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:chris-stussy",
-   "name": "Chris Stussy",
-   "key": "chris-stussy",
-   "performers": [
-    "chris-stussy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:ravyn-lenae",
-   "name": "Ravyn Lenae",
-   "key": "ravyn-lenae",
-   "performers": [
-    "ravyn-lenae"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:horse-meat-disco",
-   "name": "Horse Meat Disco",
-   "key": "horse-meat-disco",
-   "performers": [
-    "horse-meat-disco"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:the-prodigy",
-   "name": "The Prodigy",
-   "key": "the-prodigy",
-   "performers": [
-    "the-prodigy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "despacio"
    ]
   },
   {
    "id": "portola-2025:skiis",
-   "name": "Skiis",
+   "name": "SKIIS",
    "key": "skiis",
    "performers": [
     "skiis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:shee",
-   "name": "SHEE",
-   "key": "shee",
-   "performers": [
-    "shee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:moby",
-   "name": "Moby",
-   "key": "moby",
-   "performers": [
-    "moby"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -702,37 +313,6 @@
    "key": "haute-and-freddy",
    "performers": [
     "haute-and-freddy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:underworld",
-   "name": "Underworld",
-   "key": "underworld",
-   "performers": [
-    "underworld"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:the-rapture",
-   "name": "The Rapture",
-   "key": "the-rapture",
-   "performers": [
-    "the-rapture"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -741,37 +321,14 @@
    "key": "kreayshawn",
    "performers": [
     "kreayshawn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "portola-2025:boy-harsher",
-   "name": "Boy Harsher",
-   "key": "boy-harsher",
+   "id": "portola-2025:ravyn-lenae",
+   "name": "Ravyn Lenae",
+   "key": "ravyn-lenae",
    "performers": [
-    "boy-harsher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:nick-leon",
-   "name": "Nick León",
-   "key": "nick-leon",
-   "performers": [
-    "nick-leon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ravyn-lenae"
    ]
   },
   {
@@ -780,102 +337,38 @@
    "key": "maribou-state",
    "performers": [
     "maribou-state"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "portola-2025:noga-erez",
-   "name": "Noga Erez",
-   "key": "noga-erez",
+   "id": "portola-2025:the-rapture",
+   "name": "The Rapture",
+   "key": "the-rapture",
    "performers": [
-    "noga-erez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-rapture"
    ]
   },
   {
-   "id": "portola-2025:2manydjs",
-   "name": "2manydjs",
-   "key": "2manydjs",
+   "id": "portola-2025:underworld",
+   "name": "Underworld",
+   "key": "underworld",
    "performers": [
-    "2manydjs"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "underworld"
    ]
   },
   {
-   "id": "portola-2025:erol-alkan",
-   "name": "Erol Alkan",
-   "key": "erol-alkan",
+   "id": "portola-2025:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
    "performers": [
-    "erol-alkan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dom-dolla"
    ]
   },
   {
-   "id": "portola-2025:the-blessed-madonna",
-   "name": "The Blessed Madonna",
-   "key": "the-blessed-madonna",
+   "id": "portola-2025:shee",
+   "name": "shee",
+   "key": "shee",
    "performers": [
-    "the-blessed-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:tiga",
-   "name": "Tiga",
-   "key": "tiga",
-   "performers": [
-    "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:malugi",
-   "name": "Malugi",
-   "key": "malugi",
-   "performers": [
-    "malugi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "portola-2025:dj-gigola",
-   "name": "DJ Gigola",
-   "key": "dj-gigola",
-   "performers": [
-    "dj-gigola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "shee"
    ]
   },
   {
@@ -884,11 +377,136 @@
    "key": "bolis-pupul",
    "performers": [
     "bolis-pupul"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "portola-2025:swimming-paul",
+   "name": "Swimming Paul",
+   "key": "swimming-paul",
+   "performers": [
+    "swimming-paul"
+   ]
+  },
+  {
+   "id": "portola-2025:noga-erez",
+   "name": "Noga Erez",
+   "key": "noga-erez",
+   "performers": [
+    "noga-erez"
+   ]
+  },
+  {
+   "id": "portola-2025:rico-nasty",
+   "name": "Rico Nasty",
+   "key": "rico-nasty",
+   "performers": [
+    "rico-nasty"
+   ]
+  },
+  {
+   "id": "portola-2025:blood-orange",
+   "name": "Blood Orange",
+   "key": "blood-orange",
+   "performers": [
+    "blood-orange"
+   ]
+  },
+  {
+   "id": "portola-2025:moby",
+   "name": "Moby",
+   "key": "moby",
+   "performers": [
+    "moby"
+   ]
+  },
+  {
+   "id": "portola-2025:the-prodigy",
+   "name": "The Prodigy",
+   "key": "the-prodigy",
+   "performers": [
+    "the-prodigy"
+   ]
+  },
+  {
+   "id": "portola-2025:nick-leon",
+   "name": "Nick León",
+   "key": "nick-leon",
+   "performers": [
+    "nick-leon"
+   ]
+  },
+  {
+   "id": "portola-2025:horse-meat-disco",
+   "name": "Horse Meat Disco",
+   "key": "horse-meat-disco",
+   "performers": [
+    "horse-meat-disco"
+   ]
+  },
+  {
+   "id": "portola-2025:the-blessed-madonna-b2b-tiga",
+   "name": "The Blessed Madonna b2b Tiga",
+   "key": "the-blessed-madonna-b2b-tiga",
+   "performers": [
+    "the-blessed-madonna",
+    "tiga"
+   ]
+  },
+  {
+   "id": "portola-2025:2manydjs-b2b-erol-alkan",
+   "name": "2manydjs b2b Erol Alkan",
+   "key": "2manydjs-b2b-erol-alkan",
+   "performers": [
+    "2manydjs",
+    "erol-alkan"
+   ]
+  },
+  {
+   "id": "portola-2025:kiki",
+   "name": "Kiki",
+   "key": "kiki",
+   "performers": [
+    "kiki"
+   ]
+  },
+  {
+   "id": "portola-2025:chris-stussy",
+   "name": "Chris Stussy",
+   "key": "chris-stussy",
+   "performers": [
+    "chris-stussy"
+   ]
+  },
+  {
+   "id": "portola-2025:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ]
+  },
+  {
+   "id": "portola-2025:dj-gigola",
+   "name": "DJ Gigola",
+   "key": "dj-gigola",
+   "performers": [
+    "dj-gigola"
+   ]
+  },
+  {
+   "id": "portola-2025:malugi",
+   "name": "Malugi",
+   "key": "malugi",
+   "performers": [
+    "malugi"
+   ]
+  },
+  {
+   "id": "portola-2025:blawan",
+   "name": "Blawan",
+   "key": "blawan",
+   "performers": [
+    "blawan"
    ]
   },
   {
@@ -897,36 +515,577 @@
    "key": "dylan-brady",
    "performers": [
     "dylan-brady"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "portola-2025:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ]
+  },
+  {
+   "id": "portola-2025:boy-harsher",
+   "name": "Boy Harsher",
+   "key": "boy-harsher",
+   "performers": [
+    "boy-harsher"
+   ]
+  },
+  {
+   "id": "portola-2025:brutalismus-3000",
+   "name": "Brutalismus 3000",
+   "key": "brutalismus-3000",
+   "performers": [
+    "brutalismus-3000"
+   ]
+  },
+  {
+   "id": "portola-2025:arca",
+   "name": "Arca",
+   "key": "arca",
+   "performers": [
+    "arca"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "portola-2025:d1:pier-stage:1340:loukeman",
+   "artistId": "portola-2025:loukeman",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "13:40",
+   "end": "14:30"
+  },
+  {
+   "id": "portola-2025:d1:pier-stage:1440:arc-de-soleil",
+   "artistId": "portola-2025:arc-de-soleil",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "14:40",
+   "end": "15:30"
+  },
+  {
+   "id": "portola-2025:d1:pier-stage:1540:confidence-man",
+   "artistId": "portola-2025:confidence-man",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "15:40",
+   "end": "16:30"
+  },
+  {
+   "id": "portola-2025:d1:pier-stage:1640:magdalena-bay",
+   "artistId": "portola-2025:magdalena-bay",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "16:40",
+   "end": "17:30"
+  },
+  {
+   "id": "portola-2025:d1:pier-stage:1740:bob-moses",
+   "artistId": "portola-2025:bob-moses",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "portola-2025:d1:pier-stage:1910:christina-aguilera",
+   "artistId": "portola-2025:christina-aguilera",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "19:10",
+   "end": "19:50"
+  },
+  {
+   "id": "portola-2025:d1:pier-stage:2030:lcd-soundsystem",
+   "artistId": "portola-2025:lcd-soundsystem",
+   "day": 1,
+   "stageId": "portola-2025:pier-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1330:1tbsp",
+   "artistId": "portola-2025:1tbsp",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "13:30",
+   "end": "14:25"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1440:ski-aggu",
+   "artistId": "portola-2025:ski-aggu",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "14:40",
+   "end": "15:00"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1515:kumo-99",
+   "artistId": "portola-2025:kumo-99",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1600:the-hellp",
+   "artistId": "portola-2025:the-hellp",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1645:oppidan",
+   "artistId": "portola-2025:oppidan",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "16:45",
+   "end": "17:35"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1805:dabeull-live-band",
+   "artistId": "portola-2025:dabeull-live-band",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "18:05",
+   "end": "19:05"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:1945:caribou",
+   "artistId": "portola-2025:caribou",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:2055:maddy-maia",
+   "artistId": "portola-2025:maddy-maia",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "20:55",
+   "end": "21:45"
+  },
+  {
+   "id": "portola-2025:d1:crane-stage:2155:mau-p",
+   "artistId": "portola-2025:mau-p",
+   "day": 1,
+   "stageId": "portola-2025:crane-stage",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:1330:marie-davidson",
+   "artistId": "portola-2025:marie-davidson",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:1430:x-club",
+   "artistId": "portola-2025:x-club",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:1530:haa",
+   "artistId": "portola-2025:haa",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:1630:prospa-b2b-kettama",
+   "artistId": "portola-2025:prospa-b2b-kettama",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:1745:u-uk-uk1mat-u",
+   "artistId": "portola-2025:u-uk-uk1mat-u",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:1900:duke-dumont",
+   "artistId": "portola-2025:duke-dumont",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:2015:anti-up",
+   "artistId": "portola-2025:anti-up",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "portola-2025:d1:warehouse:2130:the-chemical-brothers-dj-set",
+   "artistId": "portola-2025:the-chemical-brothers-dj-set",
+   "day": 1,
+   "stageId": "portola-2025:warehouse",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:1330:bad-juuju",
+   "artistId": "portola-2025:bad-juuju",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "13:30",
+   "end": "14:40"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:1440:jazzy-b2b-kilimanjaro",
+   "artistId": "portola-2025:jazzy-b2b-kilimanjaro",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "14:40",
+   "end": "16:10"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:1610:zack-fox",
+   "artistId": "portola-2025:zack-fox",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:1730:neil-frances-presents-club-nf",
+   "artistId": "portola-2025:neil-frances-presents-club-nf",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:1900:the-dare",
+   "artistId": "portola-2025:the-dare",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "19:00",
+   "end": "19:50"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:2020:salute-presents-true-vision",
+   "artistId": "portola-2025:salute-presents-true-vision",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "portola-2025:d1:ship-tent:2145:kelly-lee-owens",
+   "artistId": "portola-2025:kelly-lee-owens",
+   "day": 1,
+   "stageId": "portola-2025:ship-tent",
+   "start": "21:45",
+   "end": "22:35"
+  },
+  {
+   "id": "portola-2025:d1:despacio:1515:despacio",
+   "artistId": "portola-2025:despacio",
+   "day": 1,
+   "stageId": "portola-2025:despacio",
+   "start": "15:15",
+   "end": "22:15"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1330:skiis",
+   "artistId": "portola-2025:skiis",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1425:haute-and-freddy",
+   "artistId": "portola-2025:haute-and-freddy",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "14:25",
+   "end": "14:55"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1505:kreayshawn",
+   "artistId": "portola-2025:kreayshawn",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "15:05",
+   "end": "15:35"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1545:ravyn-lenae",
+   "artistId": "portola-2025:ravyn-lenae",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "15:45",
+   "end": "16:35"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1645:maribou-state",
+   "artistId": "portola-2025:maribou-state",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "16:45",
+   "end": "17:35"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1745:the-rapture",
+   "artistId": "portola-2025:the-rapture",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "17:45",
+   "end": "18:35"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:1905:underworld",
+   "artistId": "portola-2025:underworld",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "portola-2025:d2:pier-stage:2045:dom-dolla",
+   "artistId": "portola-2025:dom-dolla",
+   "day": 2,
+   "stageId": "portola-2025:pier-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:1330:shee",
+   "artistId": "portola-2025:shee",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "13:30",
+   "end": "14:25"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:1425:bolis-pupul",
+   "artistId": "portola-2025:bolis-pupul",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "14:25",
+   "end": "15:20"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:1520:swimming-paul",
+   "artistId": "portola-2025:swimming-paul",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "15:20",
+   "end": "16:15"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:1635:noga-erez",
+   "artistId": "portola-2025:noga-erez",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "16:35",
+   "end": "17:15"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:1735:rico-nasty",
+   "artistId": "portola-2025:rico-nasty",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "17:35",
+   "end": "18:15"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:1845:blood-orange",
+   "artistId": "portola-2025:blood-orange",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:2015:moby",
+   "artistId": "portola-2025:moby",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "portola-2025:d2:crane-stage:2145:the-prodigy",
+   "artistId": "portola-2025:the-prodigy",
+   "day": 2,
+   "stageId": "portola-2025:crane-stage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:1330:nick-leon",
+   "artistId": "portola-2025:nick-leon",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:1430:horse-meat-disco",
+   "artistId": "portola-2025:horse-meat-disco",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "14:30",
+   "end": "15:45"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:1545:the-blessed-madonna-b2b-tiga",
+   "artistId": "portola-2025:the-blessed-madonna-b2b-tiga",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "15:45",
+   "end": "17:15"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:1715:2manydjs-b2b-erol-alkan",
+   "artistId": "portola-2025:2manydjs-b2b-erol-alkan",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "17:15",
+   "end": "18:45"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:1845:kiki",
+   "artistId": "portola-2025:kiki",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:2000:chris-stussy",
+   "artistId": "portola-2025:chris-stussy",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "portola-2025:d2:warehouse:2130:peggy-gou",
+   "artistId": "portola-2025:peggy-gou",
+   "day": 2,
+   "stageId": "portola-2025:warehouse",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:1330:dj-gigola",
+   "artistId": "portola-2025:dj-gigola",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:1430:malugi",
+   "artistId": "portola-2025:malugi",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:1530:blawan",
+   "artistId": "portola-2025:blawan",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:1630:dylan-brady",
+   "artistId": "portola-2025:dylan-brady",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:1730:hamdi",
+   "artistId": "portola-2025:hamdi",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:1855:boy-harsher",
+   "artistId": "portola-2025:boy-harsher",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "18:55",
+   "end": "19:45"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:2010:brutalismus-3000",
+   "artistId": "portola-2025:brutalismus-3000",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "portola-2025:d2:ship-tent:2135:arca",
+   "artistId": "portola-2025:arca",
+   "day": 2,
+   "stageId": "portola-2025:ship-tent",
+   "start": "21:35",
+   "end": "22:35"
+  },
+  {
+   "id": "portola-2025:d2:despacio:1515:despacio",
+   "artistId": "portola-2025:despacio",
+   "day": 2,
+   "stageId": "portola-2025:despacio",
+   "start": "15:15",
+   "end": "22:15"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/portola-2025",
-   "title": "Portola 2025 Lineup - Sep 20 - 21, 2025",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/portolafest2025/",
+   "title": "Portola Festival 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-09-20",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "895fa55229e4ed46d193724a59eca38adab05f9de4c93d6abffe06582782392d",
-   "bytes": 1094
+   "sha256": "a214f838318e6cb36ff08f8abc64a5c03bbff2493420fe769902b849fcd93457",
+   "bytes": 4753
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/portola-2025",
-    "fetchedAt": "2026-12-02",
-    "sha256": "895fa55229e4ed46d193724a59eca38adab05f9de4c93d6abffe06582782392d"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/portolafest2025/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "a214f838318e6cb36ff08f8abc64a5c03bbff2493420fe769902b849fcd93457"
    }
   ]
  }

@@ -1,26 +1,28 @@
 {
   "id": "lollapalooza-brasil-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "g1.globo.com",
-    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2025/noticia/2025/03/21/lollapalooza-2025-horarios-dos-shows-do-festival-e-line-up-completo.ghtml",
-    "title": "Lollapalooza 2025: horários dos shows do festival e line-up completo",
-    "publisher": "g1",
-    "published": "2025-03-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollabr/",
+    "title": "Lollapalooza Brasil 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-02-04",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "9aadbdafcd511b9ea823fbc60937893ff93c041cd96fd6bfbb19bab8a287b6f2",
-    "bytes": 4380
+    "sha256": "bf26c4c50ea70073899afa9ad3de848e50e4cdbbdc225e0d8d9f9589f8a76247",
+    "bytes": 4848
   },
   "printed": {
-    "days": {
-      "1": "Sexta-feira (28)",
-      "2": "Sábado (29)",
-      "3": "Domingo (30)"
-    }
+    "title": "Lollapalooza Brasil 2025",
+    "days": [
+      "28/3/2025",
+      "29/3/2025",
+      "30/3/2025"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,16 +33,17 @@
     "evidence": "https://www.poder360.com.br/poder-cultura/lollapalooza-reuniu-240-mil-pessoas-em-3-dias-em-sao-paulo/",
     "published": "2025-04-01"
   },
-  "note": "g1's day-by-day schedule by stage as published on 21 March 2025, a week before the festival (set times not kept). It already shows White Denim in the Friday slot of Fontaines D.C., who cancelled. The Friday Samsung Galaxy opening slot, printed only as the winner of a radio contest with no act named, is left out.",
+  "note": "71 sets on 4 stages (Bud, Samsung, Alternativo, Perry´s) over all 3 days; edited the day official times were announced; days printed as 28/3/2025 etc.; Friday had rain delays per CNN Brasil, not reflected.",
   "verified": {
     "billings": 71,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 71
   },
   "stageOrder": [
-    "Palco Budweiser",
-    "Palco Samsung Galaxy",
-    "Palco Mike’s Ice",
-    "Palco Perry’s by Fiat"
+    "Bud",
+    "Samsung",
+    "Alternativo",
+    "Perry´s"
   ],
   "dropped": []
 }

@@ -4,9 +4,8 @@
  "name": "Groove Cruise Miami 2025",
  "year": 2025,
  "timezone": "America/New_York",
- "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "rolloverHour": 10,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -27,257 +26,139 @@
    "day": 4,
    "date": "2025-01-26",
    "label": "Sunday"
-  },
-  {
-   "day": 5,
-   "date": "2025-01-27",
-   "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "groove-cruise-2025:aquatheater-deck-6",
+   "name": "AQUATHEATER DECK 6"
+  },
+  {
+   "id": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "name": "AMBER THEATER DECK 4 &5"
+  },
+  {
+   "id": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "name": "STUDIO B - ICE RINK DECK 4"
+  },
+  {
+   "id": "groove-cruise-2025:pool-deck-15",
+   "name": "POOL DECK 15"
+  },
+  {
+   "id": "groove-cruise-2025:royal-promenade-deck-5",
+   "name": "ROYAL PROMENADE DECK 5"
+  },
+  {
+   "id": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "name": "DAZZELS DECK 8&9"
+  },
+  {
+   "id": "groove-cruise-2025:blaze-deck-4",
+   "name": "BLAZE DECK 4"
+  },
+  {
+   "id": "groove-cruise-2025:comedy-live-deck-4",
+   "name": "COMEDY LIVE DECK 4"
+  },
+  {
+   "id": "groove-cruise-2025:fuel-deck-15",
+   "name": "FUEL DECK 15"
+  },
+  {
+   "id": "groove-cruise-2025:casino-deck-4",
+   "name": "CASINO DECK 4"
+  },
+  {
+   "id": "groove-cruise-2025:living-room-deck-15",
+   "name": "LIVING ROOM DECK 15"
+  },
+  {
+   "id": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "name": "SOLARIUM AFTERHOURS DECK 15"
+  },
+  {
+   "id": "groove-cruise-2025:central-park-deck-8",
+   "name": "CENTRAL PARK DECK 8"
+  },
+  {
+   "id": "groove-cruise-2025:terminal",
+   "name": "TERMINAL"
+  },
+  {
+   "id": "groove-cruise-2025:nellie-s-beach-rising-tides-stage-1",
+   "name": "NELLIE'S BEACH RISING TIDES STAGE 1"
+  },
+  {
+   "id": "groove-cruise-2025:adrenaline-beach-embark-stage",
+   "name": "ADRENALINE BEACH EMBARK STAGE"
+  }
+ ],
  "artists": [
   {
-   "id": "groove-cruise-2025:eric-prydz",
-   "name": "Eric Prydz",
-   "key": "eric-prydz",
+   "id": "groove-cruise-2025:ksofresko",
+   "name": "KSOFRESKO",
+   "key": "ksofresko",
    "performers": [
-    "eric-prydz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:james-hype",
-   "name": "James Hype",
-   "key": "james-hype",
-   "performers": [
-    "james-hype"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:meduza",
-   "name": "MEDUZA",
-   "key": "meduza",
-   "performers": [
-    "meduza"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
-   "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
-   "performers": [
-    "seven-lions"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:anabel-englund",
-   "name": "Anabel Englund",
-   "key": "anabel-englund",
-   "performers": [
-    "anabel-englund"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:bunt",
-   "name": "BUNT.",
-   "key": "bunt",
-   "performers": [
-    "bunt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:cheyenne-giles",
-   "name": "Cheyenne Giles",
-   "key": "cheyenne-giles",
-   "performers": [
-    "cheyenne-giles"
-   ],
-   "appearances": []
+    "ksofresko"
+   ]
   },
   {
    "id": "groove-cruise-2025:cristoph",
-   "name": "Cristoph",
+   "name": "CRISTOPH",
    "key": "cristoph",
    "performers": [
     "cristoph"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2025:ida-engberg",
-   "name": "Ida Engberg",
-   "key": "ida-engberg",
+   "id": "groove-cruise-2025:eric-prydz-sunset-set",
+   "name": "ERIC PRYDZ (SUNSET SET)",
+   "key": "eric-prydz-sunset-set",
    "performers": [
-    "ida-engberg"
-   ],
-   "appearances": []
+    "eric-prydz-sunset-set"
+   ]
   },
   {
-   "id": "groove-cruise-2025:james-kennedy",
-   "name": "James Kennedy",
-   "key": "james-kennedy",
+   "id": "groove-cruise-2025:james-hype-b2b-meduza-sail-away-set",
+   "name": "JAMES HYPE B2B MEDUZA (SAIL AWAY SET)",
+   "key": "james-hype-b2b-meduza-sail-away-set",
    "performers": [
-    "james-kennedy"
-   ],
-   "appearances": []
+    "james-hype",
+    "meduza-sail-away-set"
+   ]
   },
   {
    "id": "groove-cruise-2025:jeremy-olander",
-   "name": "Jeremy Olander",
+   "name": "JEREMY OLANDER",
    "key": "jeremy-olander",
    "performers": [
     "jeremy-olander"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2025:kream",
-   "name": "Kream",
-   "key": "kream",
+   "id": "groove-cruise-2025:adam-scott-eurodance-classic",
+   "name": "ADAM SCOTT (EURODANCE CLASSIC)",
+   "key": "adam-scott-eurodance-classic",
    "performers": [
-    "kream"
-   ],
-   "appearances": []
+    "adam-scott-eurodance-classic"
+   ]
   },
   {
-   "id": "groove-cruise-2025:layton-giordani",
-   "name": "Layton Giordani",
-   "key": "layton-giordani",
+   "id": "groove-cruise-2025:markus-schulz-open-to-close",
+   "name": "MARKUS SCHULZ (OPEN TO CLOSE)",
+   "key": "markus-schulz-open-to-close",
    "performers": [
-    "layton-giordani"
-   ],
-   "appearances": []
+    "markus-schulz-open-to-close"
+   ]
   },
   {
-   "id": "groove-cruise-2025:maddix",
-   "name": "Maddix",
-   "key": "maddix",
+   "id": "groove-cruise-2025:max-low",
+   "name": "MAX LOW",
+   "key": "max-low",
    "performers": [
-    "maddix"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:matt-sassari",
-   "name": "Matt Sassari",
-   "key": "matt-sassari",
-   "performers": [
-    "matt-sassari"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:odd-mob",
-   "name": "Odd Mob",
-   "key": "odd-mob",
-   "performers": [
-    "odd-mob"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:tita-lau",
-   "name": "Tita Lau",
-   "key": "tita-lau",
-   "performers": [
-    "tita-lau"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:yotto",
-   "name": "YOTTO",
-   "key": "yotto",
-   "performers": [
-    "yotto"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:aimmia",
-   "name": "AIMMIA",
-   "key": "aimmia",
-   "performers": [
-    "aimmia"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:alleycvt",
-   "name": "ALLEYCVT",
-   "key": "alleycvt",
-   "performers": [
-    "alleycvt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:annicka",
-   "name": "Annicka",
-   "key": "annicka",
-   "performers": [
-    "annicka"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:dj-ruckus",
-   "name": "DJ Ruckus",
-   "key": "dj-ruckus",
-   "performers": [
-    "dj-ruckus"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:far-out",
-   "name": "Far Out",
-   "key": "far-out",
-   "performers": [
-    "far-out"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:gudfella",
-   "name": "GUDFELLA",
-   "key": "gudfella",
-   "performers": [
-    "gudfella"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:it-s-murph",
-   "name": "it’s murph",
-   "key": "it-s-murph",
-   "performers": [
-    "it-s-murph"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:pretty-pink",
-   "name": "Pretty Pink",
-   "key": "pretty-pink",
-   "performers": [
-    "pretty-pink"
-   ],
-   "appearances": []
+    "max-low"
+   ]
   },
   {
    "id": "groove-cruise-2025:r3wire",
@@ -285,8 +166,63 @@
    "key": "r3wire",
    "performers": [
     "r3wire"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tita-lau",
+   "name": "TITA LAU",
+   "key": "tita-lau",
+   "performers": [
+    "tita-lau"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:james-hype",
+   "name": "JAMES HYPE",
+   "key": "james-hype",
+   "performers": [
+    "james-hype"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:stereohype-b2b2b",
+   "name": "STEREOHYPE B2B2B",
+   "key": "stereohype-b2b2b",
+   "performers": [
+    "stereohype-b2b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:david-raven",
+   "name": "DAVID RAVEN",
+   "key": "david-raven",
+   "performers": [
+    "david-raven"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:shannon-williams",
+   "name": "SHANNON WILLIAMS",
+   "key": "shannon-williams",
+   "performers": [
+    "shannon-williams"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:keith-christopher",
+   "name": "KEITH CHRISTOPHER",
+   "key": "keith-christopher",
+   "performers": [
+    "keith-christopher"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dancetronaunts",
+   "name": "DANCETRONAUNTS",
+   "key": "dancetronaunts",
+   "performers": [
+    "dancetronaunts"
+   ]
   },
   {
    "id": "groove-cruise-2025:telykast",
@@ -294,107 +230,225 @@
    "key": "telykast",
    "performers": [
     "telykast"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:twinsick",
-   "name": "TWINSICK",
-   "key": "twinsick",
-   "performers": [
-    "twinsick"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:vavo",
-   "name": "Vavo",
-   "key": "vavo",
-   "performers": [
-    "vavo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:gene-farris",
-   "name": "Gene Farris",
-   "key": "gene-farris",
-   "performers": [
-    "gene-farris"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:markus-schulz",
-   "name": "Markus Schulz",
-   "key": "markus-schulz",
-   "performers": [
-    "markus-schulz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:roger-sanchez",
-   "name": "Roger Sanchez",
-   "key": "roger-sanchez",
-   "performers": [
-    "roger-sanchez"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:blastoyz",
-   "name": "Blastoyz",
-   "key": "blastoyz",
-   "performers": [
-    "blastoyz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:amidy",
-   "name": "AMIDY",
-   "key": "amidy",
-   "performers": [
-    "amidy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:anthony-attalla",
-   "name": "Anthony Attalla",
-   "key": "anthony-attalla",
-   "performers": [
-    "anthony-attalla"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "groove-cruise-2025:casmalia",
-   "name": "Casmalia",
+   "name": "CASMALIA",
    "key": "casmalia",
    "performers": [
     "casmalia"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2025:crystal-skies",
-   "name": "Crystal Skies",
-   "key": "crystal-skies",
+   "id": "groove-cruise-2025:drums-of-the-sun",
+   "name": "DRUMS OF THE SUN",
+   "key": "drums-of-the-sun",
    "performers": [
-    "crystal-skies"
-   ],
-   "appearances": []
+    "drums-of-the-sun"
+   ]
   },
   {
-   "id": "groove-cruise-2025:dada-life",
-   "name": "Dada Life",
-   "key": "dada-life",
+   "id": "groove-cruise-2025:cj-durage",
+   "name": "CJ DURAGE",
+   "key": "cj-durage",
    "performers": [
-    "dada-life"
-   ],
-   "appearances": []
+    "cj-durage"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:vintage-72",
+   "name": "VINTAGE 72",
+   "key": "vintage-72",
+   "performers": [
+    "vintage-72"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:grube-and-hovsepian",
+   "name": "GRUBE & HOVSEPIAN",
+   "key": "grube-and-hovsepian",
+   "performers": [
+    "grube-and-hovsepian"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:h3r",
+   "name": "H3RØ",
+   "key": "h3r",
+   "performers": [
+    "h3r"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:svnf8",
+   "name": "SVNF8",
+   "key": "svnf8",
+   "performers": [
+    "svnf8"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:snugs",
+   "name": "SNUGS",
+   "key": "snugs",
+   "performers": [
+    "snugs"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:sarah-de-warren",
+   "name": "SARAH DE WARREN",
+   "key": "sarah-de-warren",
+   "performers": [
+    "sarah-de-warren"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dose",
+   "name": "DOSE",
+   "key": "dose",
+   "performers": [
+    "dose"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:scooter-and-lavelle",
+   "name": "SCOOTER & LAVELLE",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:skilah",
+   "name": "SKILAH",
+   "key": "skilah",
+   "performers": [
+    "skilah"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:cheyenne-giles",
+   "name": "CHEYENNE GILES",
+   "key": "cheyenne-giles",
+   "performers": [
+    "cheyenne-giles"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:matt-sassari",
+   "name": "MATT SASSARI",
+   "key": "matt-sassari",
+   "performers": [
+    "matt-sassari"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:eve-b2b-trashley",
+   "name": "EVE B2B TRASHLEY",
+   "key": "eve-b2b-trashley",
+   "performers": [
+    "eve",
+    "trashley"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:jen-blackburn",
+   "name": "JEN BLACKBURN",
+   "key": "jen-blackburn",
+   "performers": [
+    "jen-blackburn"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:jdisko",
+   "name": "JDISKO",
+   "key": "jdisko",
+   "performers": [
+    "jdisko"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tee-so",
+   "name": "TEE SO",
+   "key": "tee-so",
+   "performers": [
+    "tee-so"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:buck-rodgers",
+   "name": "BUCK RODGERS",
+   "key": "buck-rodgers",
+   "performers": [
+    "buck-rodgers"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nate-wyatt",
+   "name": "NATE WYATT",
+   "key": "nate-wyatt",
+   "performers": [
+    "nate-wyatt"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dj-ruckus",
+   "name": "DJ RUCKUS",
+   "key": "dj-ruckus",
+   "performers": [
+    "dj-ruckus"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:louis-d",
+   "name": "LOUIS D",
+   "key": "louis-d",
+   "performers": [
+    "louis-d"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:sebastian-morxx",
+   "name": "SEBASTIAN MORXX",
+   "key": "sebastian-morxx",
+   "performers": [
+    "sebastian-morxx"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:moska",
+   "name": "MOSKA",
+   "key": "moska",
+   "performers": [
+    "moska"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:solaria",
+   "name": "SOLÄRIA",
+   "key": "solaria",
+   "performers": [
+    "solaria"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dubyes",
+   "name": "DUBYES",
+   "key": "dubyes",
+   "performers": [
+    "dubyes"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nikita-page-b2b-voyajer",
+   "name": "NIKITA PAGE B2B VOYAJER",
+   "key": "nikita-page-b2b-voyajer",
+   "performers": [
+    "nikita-page",
+    "voyajer"
+   ]
   },
   {
    "id": "groove-cruise-2025:deepfake",
@@ -402,132 +456,4595 @@
    "key": "deepfake",
    "performers": [
     "deepfake"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2025:gem-and-tauri",
-   "name": "Gem & Tauri",
-   "key": "gem-and-tauri",
+   "id": "groove-cruise-2025:deeper-purpose",
+   "name": "DEEPER PURPOSE",
+   "key": "deeper-purpose",
    "performers": [
-    "gem-and-tauri"
-   ],
-   "appearances": []
+    "deeper-purpose"
+   ]
   },
   {
-   "id": "groove-cruise-2025:joshwa",
-   "name": "Joshwa",
-   "key": "joshwa",
+   "id": "groove-cruise-2025:brian-g",
+   "name": "BRIAN G",
+   "key": "brian-g",
    "performers": [
-    "joshwa"
-   ],
-   "appearances": []
+    "brian-g"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:years-of-war",
+   "name": "YEARS OF WAR",
+   "key": "years-of-war",
+   "performers": [
+    "years-of-war"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:amidy",
+   "name": "AMIDY",
+   "key": "amidy",
+   "performers": [
+    "amidy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:li-y-jane",
+   "name": "LIƵƵY JANE",
+   "key": "li-y-jane",
+   "performers": [
+    "li-y-jane"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:crystal-skies",
+   "name": "CRYSTAL SKIES",
+   "key": "crystal-skies",
+   "performers": [
+    "crystal-skies"
+   ]
   },
   {
    "id": "groove-cruise-2025:luci",
-   "name": "Luci",
+   "name": "LUCI",
    "key": "luci",
    "performers": [
     "luci"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2025:max-low",
-   "name": "Max Low",
-   "key": "max-low",
+   "id": "groove-cruise-2025:mitis-throwback-set",
+   "name": "MITIS (THROWBACK SET)",
+   "key": "mitis-throwback-set",
    "performers": [
-    "max-low"
-   ],
-   "appearances": []
+    "mitis-throwback-set"
+   ]
   },
   {
-   "id": "groove-cruise-2025:mitis",
-   "name": "MitiS",
-   "key": "mitis",
+   "id": "groove-cruise-2025:alleycvt",
+   "name": "ALLEYCVT",
+   "key": "alleycvt",
    "performers": [
-    "mitis"
-   ],
-   "appearances": []
+    "alleycvt"
+   ]
   },
   {
-   "id": "groove-cruise-2025:ranger-trucco",
-   "name": "Ranger Trucco",
-   "key": "ranger-trucco",
+   "id": "groove-cruise-2025:surprise-b2b2b",
+   "name": "SURPRISE B2B2B",
+   "key": "surprise-b2b2b",
    "performers": [
-    "ranger-trucco"
-   ],
-   "appearances": []
+    "surprise-b2b2b"
+   ]
   },
   {
-   "id": "groove-cruise-2025:trivecta",
-   "name": "Trivecta",
-   "key": "trivecta",
+   "id": "groove-cruise-2025:dave-neven",
+   "name": "DAVE NEVEN",
+   "key": "dave-neven",
    "performers": [
-    "trivecta"
-   ],
-   "appearances": []
+    "dave-neven"
+   ]
   },
   {
-   "id": "groove-cruise-2025:rjan-nilsen",
-   "name": "Ørjan Nilsen",
-   "key": "rjan-nilsen",
+   "id": "groove-cruise-2025:trance-jesus",
+   "name": "TRANCE JESUS",
+   "key": "trance-jesus",
    "performers": [
-    "rjan-nilsen"
-   ],
-   "appearances": []
+    "trance-jesus"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:luccio",
+   "name": "LUCCIO",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:bryan-lubliner",
+   "name": "BRYAN LUBLINER",
+   "key": "bryan-lubliner",
+   "performers": [
+    "bryan-lubliner"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:doc-brown-classic",
+   "name": "DOC BROWN (CLASSIC)",
+   "key": "doc-brown-classic",
+   "performers": [
+    "doc-brown-classic"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:basura-boy",
+   "name": "BASURA BOYƵ",
+   "key": "basura-boy",
+   "performers": [
+    "basura-boy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dj-dave",
+   "name": "DJ DAVE",
+   "key": "dj-dave",
+   "performers": [
+    "dj-dave"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:daniel-navas",
+   "name": "DANIEL NAVAS",
+   "key": "daniel-navas",
+   "performers": [
+    "daniel-navas"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:flametonguemusic",
+   "name": "FLAMETONGUEMUSIC",
+   "key": "flametonguemusic",
+   "performers": [
+    "flametonguemusic"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:madlon",
+   "name": "MADLON",
+   "key": "madlon",
+   "performers": [
+    "madlon"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:welcome-downtempo-dj",
+   "name": "WELCOME DOWNTEMPO DJ",
+   "key": "welcome-downtempo-dj",
+   "performers": [
+    "welcome-downtempo-dj"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:house-lounge",
+   "name": "HOUSE LOUNGE",
+   "key": "house-lounge",
+   "performers": [
+    "house-lounge"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:spiritual-house",
+   "name": "SPIRITUAL HOUSE",
+   "key": "spiritual-house",
+   "performers": [
+    "spiritual-house"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:downtempo-deep-house",
+   "name": "DOWNTEMPO DEEP HOUSE",
+   "key": "downtempo-deep-house",
+   "performers": [
+    "downtempo-deep-house"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:alley-kay",
+   "name": "ALLEY KAY",
+   "key": "alley-kay",
+   "performers": [
+    "alley-kay"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:layton-giordani",
+   "name": "LAYTON GIORDANI",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:medu-a-techno-set",
+   "name": "MEDUƵA (TECHNO SET)",
+   "key": "medu-a-techno-set",
+   "performers": [
+    "medu-a-techno-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:roger-sanche",
+   "name": "ROGER SANCHEƵ",
+   "key": "roger-sanche",
+   "performers": [
+    "roger-sanche"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dj-darion-dj-shifta",
+   "name": "DJ DARION - DJ SHIFTA",
+   "key": "dj-darion-dj-shifta",
+   "performers": [
+    "dj-darion-dj-shifta"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:u-u-ralph-mas",
+   "name": "ƵUƵU - RALPH MAS",
+   "key": "u-u-ralph-mas",
+   "performers": [
+    "u-u-ralph-mas"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:di-y-high-orbit",
+   "name": "DIƵƵY - HIGH ORBIT",
+   "key": "di-y-high-orbit",
+   "performers": [
+    "di-y-high-orbit"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dan-gray-nototo",
+   "name": "DAN GRAY - NOTOTO",
+   "key": "dan-gray-nototo",
+   "performers": [
+    "dan-gray-nototo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ravn-en",
+   "name": "RAVNƵEN",
+   "key": "ravn-en",
+   "performers": [
+    "ravn-en"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:cicale",
+   "name": "CICALE",
+   "key": "cicale",
+   "performers": [
+    "cicale"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:danny-detrose",
+   "name": "DANNY DETROSE",
+   "key": "danny-detrose",
+   "performers": [
+    "danny-detrose"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:orjan-nilsen",
+   "name": "ORJAN NILSEN",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ]
   },
   {
    "id": "groove-cruise-2025:mark-sixma",
-   "name": "Mark Sixma",
+   "name": "MARK SIXMA",
    "key": "mark-sixma",
    "performers": [
     "mark-sixma"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2025:nilsix",
-   "name": "Nilsix",
-   "key": "nilsix",
-   "performers": [
-    "nilsix"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "groove-cruise-2025:adam-scott",
-   "name": "Adam Scott",
+   "name": "ADAM SCOTT",
    "key": "adam-scott",
    "performers": [
     "adam-scott"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:special-guest-b2b",
+   "name": "SPECIAL GUEST B2B",
+   "key": "special-guest-b2b",
+   "performers": [
+    "special-guest-b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:surprise-guest-classic-trance",
+   "name": "SURPRISE GUEST (CLASSIC TRANCE)",
+   "key": "surprise-guest-classic-trance",
+   "performers": [
+    "surprise-guest-classic-trance"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:robert-nickson",
+   "name": "ROBERT NICKSON",
+   "key": "robert-nickson",
+   "performers": [
+    "robert-nickson"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:kristen-knight",
+   "name": "KRISTEN KNIGHT",
+   "key": "kristen-knight",
+   "performers": [
+    "kristen-knight"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:roger-sanche-extended-set",
+   "name": "ROGER SANCHEƵ (EXTENDED SET)",
+   "key": "roger-sanche-extended-set",
+   "performers": [
+    "roger-sanche-extended-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:aimmia",
+   "name": "AIMMIA",
+   "key": "aimmia",
+   "performers": [
+    "aimmia"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:annicka",
+   "name": "ANNICKA",
+   "key": "annicka",
+   "performers": [
+    "annicka"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:anabel-englund",
+   "name": "ANABEL ENGLUND",
+   "key": "anabel-englund",
+   "performers": [
+    "anabel-englund"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:joshwa",
+   "name": "JOSHWA",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ranger-trucco",
+   "name": "RANGER TRUCCO",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:b2b2b2b2b2b",
+   "name": "B2B2B2B2B2B",
+   "key": "b2b2b2b2b2b",
+   "performers": [
+    "b2b2b2b2b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:crusher-camp",
+   "name": "CRUSHER CAMP",
+   "key": "crusher-camp",
+   "performers": [
+    "crusher-camp"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:fresh-powder",
+   "name": "FRESH POWDER",
+   "key": "fresh-powder",
+   "performers": [
+    "fresh-powder"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:it-s-murph",
+   "name": "IT'S MURPH",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:twinsick",
+   "name": "TWINSICK",
+   "key": "twinsick",
+   "performers": [
+    "twinsick"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:scotty-boy",
+   "name": "SCOTTY BOY",
+   "key": "scotty-boy",
+   "performers": [
+    "scotty-boy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tim-clark",
+   "name": "TIM CLARK",
+   "key": "tim-clark",
+   "performers": [
+    "tim-clark"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:markus-schul-adina-butar-and-sarah-de-warren",
+   "name": "MARKUS SCHULƵ ADINA BUTAR & SARAH DE WARREN",
+   "key": "markus-schul-adina-butar-and-sarah-de-warren",
+   "performers": [
+    "markus-schul-adina-butar-and-sarah-de-warren"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:daxton",
+   "name": "DAXTON",
+   "key": "daxton",
+   "performers": [
+    "daxton"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nikita-page-taylors-version",
+   "name": "NIKITA PAGE (TAYLORS VERSION)",
+   "key": "nikita-page-taylors-version",
+   "performers": [
+    "nikita-page-taylors-version"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dose-disco-set",
+   "name": "DOSE (DISCO SET)",
+   "key": "dose-disco-set",
+   "performers": [
+    "dose-disco-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:trance-jesus-classic-sermon",
+   "name": "TRANCE JESUS (CLASSIC SERMON)",
+   "key": "trance-jesus-classic-sermon",
+   "performers": [
+    "trance-jesus-classic-sermon"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:the-brothers-grimm-taking-back-emo",
+   "name": "THE BROTHERS GRIMM (TAKING BACK EMO)",
+   "key": "the-brothers-grimm-taking-back-emo",
+   "performers": [
+    "the-brothers-grimm-taking-back-emo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:keith-christopher-house-classic",
+   "name": "KEITH CHRISTOPHER (HOUSE CLASSIC)",
+   "key": "keith-christopher-house-classic",
+   "performers": [
+    "keith-christopher-house-classic"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:smooth-sailing-captains-soiree-scooter-and-lavelle",
+   "name": "SMOOTH SAILING CAPTAINS SOIREE SCOOTER & LAVELLE",
+   "key": "smooth-sailing-captains-soiree-scooter-and-lavelle",
+   "performers": [
+    "smooth-sailing-captains-soiree-scooter-and-lavelle"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:k3ss",
+   "name": "K3SS",
+   "key": "k3ss",
+   "performers": [
+    "k3ss"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:gem-and-tauri",
+   "name": "GEM & TAURI",
+   "key": "gem-and-tauri",
+   "performers": [
+    "gem-and-tauri"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:mitis",
+   "name": "MITIS",
+   "key": "mitis",
+   "performers": [
+    "mitis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:trivecta",
+   "name": "TRIVECTA",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:reborn-b2b2b2b",
+   "name": "REBORN B2B2B2B",
+   "key": "reborn-b2b2b2b",
+   "performers": [
+    "reborn-b2b2b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:crspy",
+   "name": "CRSPY",
+   "key": "crspy",
+   "performers": [
+    "crspy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ca-tek",
+   "name": "CAƵƵTEK",
+   "key": "ca-tek",
+   "performers": [
+    "ca-tek"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:essential-freaks",
+   "name": "ESSENTIAL FREAKS",
+   "key": "essential-freaks",
+   "performers": [
+    "essential-freaks"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:romeo",
+   "name": "ROMEO",
+   "key": "romeo",
+   "performers": [
+    "romeo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:22-weeks",
+   "name": "22 WEEKS",
+   "key": "22-weeks",
+   "performers": [
+    "22-weeks"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:levelle-durpree",
+   "name": "LEVELLE DURPREE",
+   "key": "levelle-durpree",
+   "performers": [
+    "levelle-durpree"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:doc-brown",
+   "name": "DOC BROWN",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:bryan-lublinger",
+   "name": "BRYAN LUBLINGER",
+   "key": "bryan-lublinger",
+   "performers": [
+    "bryan-lublinger"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:vintage-73-bump-and-grind-set",
+   "name": "VINTAGE 73 (BUMP & GRIND SET)",
+   "key": "vintage-73-bump-and-grind-set",
+   "performers": [
+    "vintage-73-bump-and-grind-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:scooter",
+   "name": "SCOOTER",
+   "key": "scooter",
+   "performers": [
+    "scooter"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:yiota",
+   "name": "YIOTA",
+   "key": "yiota",
+   "performers": [
+    "yiota"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:pathfynder",
+   "name": "PATHFYNDER",
+   "key": "pathfynder",
+   "performers": [
+    "pathfynder"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:rico-and-miella-bass-house-set",
+   "name": "RICO & MIELLA (BASS HOUSE SET)",
+   "key": "rico-and-miella-bass-house-set",
+   "performers": [
+    "rico-and-miella-bass-house-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ms-behave",
+   "name": "MS, BEHAVE",
+   "key": "ms-behave",
+   "performers": [
+    "ms-behave"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dimibo",
+   "name": "DIMIBO",
+   "key": "dimibo",
+   "performers": [
+    "dimibo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:max-low-no-pants-party-throwback-set",
+   "name": "MAX LOW (NO PANTS PARTY THROWBACK SET)",
+   "key": "max-low-no-pants-party-throwback-set",
+   "performers": [
+    "max-low-no-pants-party-throwback-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:final-boss",
+   "name": "FINAL BOSS",
+   "key": "final-boss",
+   "performers": [
+    "final-boss"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:helios-and-solara",
+   "name": "HELIOS & SOLARA",
+   "key": "helios-and-solara",
+   "performers": [
+    "helios-and-solara"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:kyliente",
+   "name": "KYLIENTE",
+   "key": "kyliente",
+   "performers": [
+    "kyliente"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:celestials-dreamers",
+   "name": "CELESTIALS DREAMERS",
+   "key": "celestials-dreamers",
+   "performers": [
+    "celestials-dreamers"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:arya-arya",
+   "name": "ARyA ARyA",
+   "key": "arya-arya",
+   "performers": [
+    "arya-arya"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:the-blackburns",
+   "name": "THE BLACKBURNS",
+   "key": "the-blackburns",
+   "performers": [
+    "the-blackburns"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:kelulu",
+   "name": "KELULU",
+   "key": "kelulu",
+   "performers": [
+    "kelulu"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:derek-vo",
+   "name": "DEREK VO",
+   "key": "derek-vo",
+   "performers": [
+    "derek-vo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:johnnie-ireland",
+   "name": "JOHNNIE IRELAND",
+   "key": "johnnie-ireland",
+   "performers": [
+    "johnnie-ireland"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:groove-trooper",
+   "name": "GROOVE TROOPER",
+   "key": "groove-trooper",
+   "performers": [
+    "groove-trooper"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:khalon",
+   "name": "KHALON",
+   "key": "khalon",
+   "performers": [
+    "khalon"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:shrugs",
+   "name": "SHRUGS",
+   "key": "shrugs",
+   "performers": [
+    "shrugs"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:sound-healing",
+   "name": "SOUND HEALING",
+   "key": "sound-healing",
+   "performers": [
+    "sound-healing"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:afro-organic",
+   "name": "AFRO ORGANIC",
+   "key": "afro-organic",
+   "performers": [
+    "afro-organic"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:world-house-w-shibari-performance",
+   "name": "WORLD HOUSE W/ SHIBARI PERFORMANCE",
+   "key": "world-house-w-shibari-performance",
+   "performers": [
+    "world-house-w-shibari-performance"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:organic-house",
+   "name": "ORGANIC HOUSE",
+   "key": "organic-house",
+   "performers": [
+    "organic-house"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:glow-in-the-dark-spirtual-house",
+   "name": "GLOW IN THE DARK SPIRTUAL HOUSE",
+   "key": "glow-in-the-dark-spirtual-house",
+   "performers": [
+    "glow-in-the-dark-spirtual-house"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:house-music",
+   "name": "HOUSE MUSIC",
+   "key": "house-music",
+   "performers": [
+    "house-music"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:anthony-attalla",
+   "name": "ANTHONY ATTALLA",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:susie-otto-dj-gtl",
+   "name": "SUSIE OTTO - DJ GTL",
+   "key": "susie-otto-dj-gtl",
+   "performers": [
+    "susie-otto-dj-gtl"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:kasalina-see-you-in-maui",
+   "name": "KASALINA - SEE YOU IN MAUI",
+   "key": "kasalina-see-you-in-maui",
+   "performers": [
+    "kasalina-see-you-in-maui"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:jcru-disco-dave",
+   "name": "JCRUƵ - DISCO DAVE",
+   "key": "jcru-disco-dave",
+   "performers": [
+    "jcru-disco-dave"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:bonbon-just-lav",
+   "name": "BONBONƵ - JUST LAV",
+   "key": "bonbon-just-lav",
+   "performers": [
+    "bonbon-just-lav"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ms-behave-b2b-snugs",
+   "name": "MS. BEHAVE B2B SNUGS",
+   "key": "ms-behave-b2b-snugs",
+   "performers": [
+    "ms-behave",
+    "snugs"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:amidy-b2b-crystal-skies",
+   "name": "AMIDY B2B CRYSTAL SKIES",
+   "key": "amidy-b2b-crystal-skies",
+   "performers": [
+    "amidy",
+    "crystal-skies"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:seven-lions-throwback-set",
+   "name": "SEVEN LIONS (THROWBACK SET)",
+   "key": "seven-lions-throwback-set",
+   "performers": [
+    "seven-lions-throwback-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:blastoyz",
+   "name": "BLASTOYZ",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:pretty-pink",
+   "name": "PRETTY PINK",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:yotto",
+   "name": "YOTTO",
+   "key": "yotto",
+   "performers": [
+    "yotto"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:maddix",
+   "name": "MADDIX",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dancetronauts",
+   "name": "DANCETRONAUTS",
+   "key": "dancetronauts",
+   "performers": [
+    "dancetronauts"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:gritney",
+   "name": "GRITNEY",
+   "key": "gritney",
+   "performers": [
+    "gritney"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ida-engberg",
+   "name": "IDA ENGBERG",
+   "key": "ida-engberg",
+   "performers": [
+    "ida-engberg"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nicole-moudaber",
+   "name": "NICOLE MOUDABER",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ambedo",
+   "name": "AMBEDO",
+   "key": "ambedo",
+   "performers": [
+    "ambedo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:romeo-and-friends",
+   "name": "ROMEO & FRIENDS",
+   "key": "romeo-and-friends",
+   "performers": [
+    "romeo-and-friends"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:odd-mob",
+   "name": "ODD MOB",
+   "key": "odd-mob",
+   "performers": [
+    "odd-mob"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:kream",
+   "name": "KREAM",
+   "key": "kream",
+   "performers": [
+    "kream"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:gudfella",
+   "name": "GUDFELLA",
+   "key": "gudfella",
+   "performers": [
+    "gudfella"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:jevelyn",
+   "name": "JEVELYN",
+   "key": "jevelyn",
+   "performers": [
+    "jevelyn"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:research-and-development",
+   "name": "RESEARCH & DEVELOPMENT",
+   "key": "research-and-development",
+   "performers": [
+    "research-and-development"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:raquelevate-festival-anthems",
+   "name": "RAQUELEVATE (FESTIVAL ANTHEMS)",
+   "key": "raquelevate-festival-anthems",
+   "performers": [
+    "raquelevate-festival-anthems"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:factore",
+   "name": "FACTORE",
+   "key": "factore",
+   "performers": [
+    "factore"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:licous",
+   "name": "LICOUS",
+   "key": "licous",
+   "performers": [
+    "licous"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:alley-kay-dnb-set",
+   "name": "ALLEY KAY (DNB SET)",
+   "key": "alley-kay-dnb-set",
+   "performers": [
+    "alley-kay-dnb-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nicolette",
+   "name": "NICOLETTE",
+   "key": "nicolette",
+   "performers": [
+    "nicolette"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:andy-rui",
+   "name": "ANDY RUIƵ",
+   "key": "andy-rui",
+   "performers": [
+    "andy-rui"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dj-malone",
+   "name": "DJ MALONE",
+   "key": "dj-malone",
+   "performers": [
+    "dj-malone"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ollie-sanders",
+   "name": "OLLIE SANDERS",
+   "key": "ollie-sanders",
+   "performers": [
+    "ollie-sanders"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:daxon-sunrise-set",
+   "name": "DAXON (SUNRISE SET)",
+   "key": "daxon-sunrise-set",
+   "performers": [
+    "daxon-sunrise-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:vavo",
+   "name": "VAVO",
+   "key": "vavo",
+   "performers": [
+    "vavo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:the-brothers-grimm",
+   "name": "THE BROTHERS GRIMM",
+   "key": "the-brothers-grimm",
+   "performers": [
+    "the-brothers-grimm"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nikita-page",
+   "name": "NIKITA PAGE",
+   "key": "nikita-page",
+   "performers": [
+    "nikita-page"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:madison-orange",
+   "name": "MADISON ORANGE",
+   "key": "madison-orange",
+   "performers": [
+    "madison-orange"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:brookie",
+   "name": "BROOKIE",
+   "key": "brookie",
+   "performers": [
+    "brookie"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nicky-genesis",
+   "name": "NICKY GENESIS",
+   "key": "nicky-genesis",
+   "performers": [
+    "nicky-genesis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:james-and-jules",
+   "name": "JAMES & JULES",
+   "key": "james-and-jules",
+   "performers": [
+    "james-and-jules"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:special-b2b",
+   "name": "SPECIAL B2B",
+   "key": "special-b2b",
+   "performers": [
+    "special-b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tequila-or-water",
+   "name": "TEQUILA OR WATER",
+   "key": "tequila-or-water",
+   "performers": [
+    "tequila-or-water"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:palmer",
+   "name": "PALMER",
+   "key": "palmer",
+   "performers": [
+    "palmer"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:kliente",
+   "name": "KLIENTE",
+   "key": "kliente",
+   "performers": [
+    "kliente"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ciclade",
+   "name": "CICLADE",
+   "key": "ciclade",
+   "performers": [
+    "ciclade"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ak-davis",
+   "name": "ƵAK DAVIS",
+   "key": "ak-davis",
+   "performers": [
+    "ak-davis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:rockee",
+   "name": "ROCKEE",
+   "key": "rockee",
+   "performers": [
+    "rockee"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:crucial-b",
+   "name": "CRUCIAL B",
+   "key": "crucial-b",
+   "performers": [
+    "crucial-b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:moorganic",
+   "name": "MOORGANIC",
+   "key": "moorganic",
+   "performers": [
+    "moorganic"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tremblay",
+   "name": "TREMBLAY",
+   "key": "tremblay",
+   "performers": [
+    "tremblay"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:surge",
+   "name": "SURGE",
+   "key": "surge",
+   "performers": [
+    "surge"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tommy-nox",
+   "name": "TOMMY NOX",
+   "key": "tommy-nox",
+   "performers": [
+    "tommy-nox"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:coyote",
+   "name": "COYOTE",
+   "key": "coyote",
+   "performers": [
+    "coyote"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:rmac",
+   "name": "RMAC",
+   "key": "rmac",
+   "performers": [
+    "rmac"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:sound-healing-and-meditation",
+   "name": "SOUND HEALING & MEDITATION",
+   "key": "sound-healing-and-meditation",
+   "performers": [
+    "sound-healing-and-meditation"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:spiritual-world-house",
+   "name": "SPIRITUAL WORLD HOUSE",
+   "key": "spiritual-world-house",
+   "performers": [
+    "spiritual-world-house"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:glow-in-the-dark-afrohouse",
+   "name": "GLOW IN THE DARK AFROHOUSE",
+   "key": "glow-in-the-dark-afrohouse",
+   "performers": [
+    "glow-in-the-dark-afrohouse"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:gene-farris",
+   "name": "GENE FARRIS",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:justn-mear-ie",
+   "name": "JUSTN - MEARƵIE",
+   "key": "justn-mear-ie",
+   "performers": [
+    "justn-mear-ie"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nxn-brrrb",
+   "name": "NXN - BRRRB",
+   "key": "nxn-brrrb",
+   "performers": [
+    "nxn-brrrb"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dr-unk-asend",
+   "name": "DR. UNK - ASEND",
+   "key": "dr-unk-asend",
+   "performers": [
+    "dr-unk-asend"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:deviants-gal",
+   "name": "DEVIANTS - GAL",
+   "key": "deviants-gal",
+   "performers": [
+    "deviants-gal"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:bunt",
+   "name": "BUNT",
+   "key": "bunt",
+   "performers": [
+    "bunt"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nilsix",
+   "name": "NILSIX",
+   "key": "nilsix",
+   "performers": [
+    "nilsix"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:adam-scott-trance-classics",
+   "name": "ADAM SCOTT (TRANCE CLASSICS)",
+   "key": "adam-scott-trance-classics",
+   "performers": [
+    "adam-scott-trance-classics"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:aimmia-b2b-max-low",
+   "name": "AIMMIA B2B MAX LOW",
+   "key": "aimmia-b2b-max-low",
+   "performers": [
+    "aimmia",
+    "max-low"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:anthony-attalla-b2b-gene-farris",
+   "name": "ANTHONY ATTALLA B2B GENE FARRIS",
+   "key": "anthony-attalla-b2b-gene-farris",
+   "performers": [
+    "anthony-attalla",
+    "gene-farris"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:odd-mob-b2b-joshwa",
+   "name": "ODD MOB B2B JOSHWA",
+   "key": "odd-mob-b2b-joshwa",
+   "performers": [
+    "odd-mob",
+    "joshwa"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:yotto-b2b-cristoph",
+   "name": "YOTTO B2B CRISTOPH",
+   "key": "yotto-b2b-cristoph",
+   "performers": [
+    "yotto",
+    "cristoph"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:nicole-moudaber-b2b-layton-giordani",
+   "name": "NICOLE MOUDABER B2B LAYTON GIORDANI",
+   "key": "nicole-moudaber-b2b-layton-giordani",
+   "performers": [
+    "nicole-moudaber",
+    "layton-giordani"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:roger-sanche-and-friends",
+   "name": "ROGER SANCHEƵ & FRIENDS",
+   "key": "roger-sanche-and-friends",
+   "performers": [
+    "roger-sanche-and-friends"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:seven-lions",
+   "name": "SEVEN LIONS",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:trivecta-b2b-blastoy",
+   "name": "TRIVECTA B2B BLASTOYƵ",
+   "key": "trivecta-b2b-blastoy",
+   "performers": [
+    "trivecta",
+    "blastoy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:ophelia-b2b",
+   "name": "OPHELIA B2B",
+   "key": "ophelia-b2b",
+   "performers": [
+    "ophelia-b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:deeper-purpose-b2b-anabel-englund",
+   "name": "DEEPER PURPOSE B2B ANABEL ENGLUND",
+   "key": "deeper-purpose-b2b-anabel-englund",
+   "performers": [
+    "deeper-purpose",
+    "anabel-englund"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:daxson",
+   "name": "DAXSON",
+   "key": "daxson",
+   "performers": [
+    "daxson"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:lujan",
+   "name": "LUJAN",
+   "key": "lujan",
+   "performers": [
+    "lujan"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:scotty-boy-w-special-guest",
+   "name": "SCOTTY BOY W/ SPECIAL GUEST",
+   "key": "scotty-boy-w-special-guest",
+   "performers": [
+    "scotty-boy-w-special-guest"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:licious",
+   "name": "LICIOUS",
+   "key": "licious",
+   "performers": [
+    "licious"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:adam-scott-not-trance-bro",
+   "name": "ADAM SCOTT (NOT TRANCE, BRO!)",
+   "key": "adam-scott-not-trance-bro",
+   "performers": [
+    "adam-scott-not-trance-bro"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:wngh-b2b",
+   "name": "WNGH B2B",
+   "key": "wngh-b2b",
+   "performers": [
+    "wngh-b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:smooth-sailing-sunset-sip-and-social-casmalia",
+   "name": "SMOOTH SAILING SUNSET SIP & SOCIAL CASMALIA",
+   "key": "smooth-sailing-sunset-sip-and-social-casmalia",
+   "performers": [
+    "smooth-sailing-sunset-sip-and-social-casmalia"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:lavelle-dupree",
+   "name": "LAVELLE DUPREE",
+   "key": "lavelle-dupree",
+   "performers": [
+    "lavelle-dupree"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:blake-wisner",
+   "name": "BLAKE WISNER",
+   "key": "blake-wisner",
+   "performers": [
+    "blake-wisner"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:truekolors",
+   "name": "TRUEKOLORS",
+   "key": "truekolors",
+   "performers": [
+    "truekolors"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dan-miles",
+   "name": "DAN MILES",
+   "key": "dan-miles",
+   "performers": [
+    "dan-miles"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:voyajer",
+   "name": "VOYAJER",
+   "key": "voyajer",
+   "performers": [
+    "voyajer"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:hidden-axis",
+   "name": "HIDDEN AXIS",
+   "key": "hidden-axis",
+   "performers": [
+    "hidden-axis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:heather-effie-b2b-titan-koios",
+   "name": "HEATHER EFFIE B2B TITAN:KOIOS",
+   "key": "heather-effie-b2b-titan-koios",
+   "performers": [
+    "heather-effie",
+    "titan-koios"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:fraktured",
+   "name": "FRAKTURED",
+   "key": "fraktured",
+   "performers": [
+    "fraktured"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:2so",
+   "name": "2SO",
+   "key": "2so",
+   "performers": [
+    "2so"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:rage-responsibly",
+   "name": "RAGE RESPONSIBLY",
+   "key": "rage-responsibly",
+   "performers": [
+    "rage-responsibly"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:shaman",
+   "name": "SHAMAN",
+   "key": "shaman",
+   "performers": [
+    "shaman"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:whistler",
+   "name": "WHISTLER",
+   "key": "whistler",
+   "performers": [
+    "whistler"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:durty",
+   "name": "DURTY",
+   "key": "durty",
+   "performers": [
+    "durty"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:gruv42",
+   "name": "GRUV42",
+   "key": "gruv42",
+   "performers": [
+    "gruv42"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:collelo",
+   "name": "COLLELO",
+   "key": "collelo",
+   "performers": [
+    "collelo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:carlito-realm",
+   "name": "CARLITO REALM",
+   "key": "carlito-realm",
+   "performers": [
+    "carlito-realm"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:tri-o",
+   "name": "TRIƵƵO",
+   "key": "tri-o",
+   "performers": [
+    "tri-o"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:dubyes-dnb-set",
+   "name": "DUBYES (DNB SET)",
+   "key": "dubyes-dnb-set",
+   "performers": [
+    "dubyes-dnb-set"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:gaspy",
+   "name": "GASPY",
+   "key": "gaspy",
+   "performers": [
+    "gaspy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:savasana-stretch-assist",
+   "name": "SAVASANA STRETCH ASSIST",
+   "key": "savasana-stretch-assist",
+   "performers": [
+    "savasana-stretch-assist"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:organic-house-w-shibari-performance",
+   "name": "ORGANIC HOUSE W/ SHIBARI PERFORMANCE",
+   "key": "organic-house-w-shibari-performance",
+   "performers": [
+    "organic-house-w-shibari-performance"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:afro-house",
+   "name": "AFRO HOUSE",
+   "key": "afro-house",
+   "performers": [
+    "afro-house"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:afrohouse",
+   "name": "AFROHOUSE",
+   "key": "afrohouse",
+   "performers": [
+    "afrohouse"
+   ]
+  },
+  {
+   "id": "groove-cruise-2025:deep-house",
+   "name": "DEEP HOUSE",
+   "key": "deep-house",
+   "performers": [
+    "deep-house"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "groove-cruise-2025:d1:aquatheater-deck-6:1430:ksofresko",
+   "artistId": "groove-cruise-2025:ksofresko",
+   "day": 1,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:aquatheater-deck-6:1530:cristoph",
+   "artistId": "groove-cruise-2025:cristoph",
+   "day": 1,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:aquatheater-deck-6:1700:eric-prydz-sunset-set",
+   "artistId": "groove-cruise-2025:eric-prydz-sunset-set",
+   "day": 1,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:aquatheater-deck-6:1900:james-hype-b2b-meduza-sail-away-set",
+   "artistId": "groove-cruise-2025:james-hype-b2b-meduza-sail-away-set",
+   "day": 1,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:aquatheater-deck-6:2030:jeremy-olander",
+   "artistId": "groove-cruise-2025:jeremy-olander",
+   "day": 1,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:aquatheater-deck-6:2200:adam-scott-eurodance-classic",
+   "artistId": "groove-cruise-2025:adam-scott-eurodance-classic",
+   "day": 1,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:amber-theater-deck-4-and-5:2300:markus-schulz-open-to-close",
+   "artistId": "groove-cruise-2025:markus-schulz-open-to-close",
+   "day": 1,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "23:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:studio-b-ice-rink-deck-4:2200:max-low",
+   "artistId": "groove-cruise-2025:max-low",
+   "day": 1,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:studio-b-ice-rink-deck-4:2300:r3wire",
+   "artistId": "groove-cruise-2025:r3wire",
+   "day": 1,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:studio-b-ice-rink-deck-4:0000:tita-lau",
+   "artistId": "groove-cruise-2025:tita-lau",
+   "day": 1,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:studio-b-ice-rink-deck-4:0130:james-hype",
+   "artistId": "groove-cruise-2025:james-hype",
+   "day": 1,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:studio-b-ice-rink-deck-4:0300:stereohype-b2b2b",
+   "artistId": "groove-cruise-2025:stereohype-b2b2b",
+   "day": 1,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:1200:david-raven",
+   "artistId": "groove-cruise-2025:david-raven",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:1330:shannon-williams",
+   "artistId": "groove-cruise-2025:shannon-williams",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:1500:keith-christopher",
+   "artistId": "groove-cruise-2025:keith-christopher",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:1630:tita-lau",
+   "artistId": "groove-cruise-2025:tita-lau",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:1800:dancetronaunts",
+   "artistId": "groove-cruise-2025:dancetronaunts",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:1930:telykast",
+   "artistId": "groove-cruise-2025:telykast",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:2100:casmalia",
+   "artistId": "groove-cruise-2025:casmalia",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:pool-deck-15:2200:drums-of-the-sun",
+   "artistId": "groove-cruise-2025:drums-of-the-sun",
+   "day": 1,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:1200:cj-durage",
+   "artistId": "groove-cruise-2025:cj-durage",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:1330:vintage-72",
+   "artistId": "groove-cruise-2025:vintage-72",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:1500:grube-and-hovsepian",
+   "artistId": "groove-cruise-2025:grube-and-hovsepian",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:1700:h3r",
+   "artistId": "groove-cruise-2025:h3r",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:1800:svnf8",
+   "artistId": "groove-cruise-2025:svnf8",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:1930:snugs",
+   "artistId": "groove-cruise-2025:snugs",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:royal-promenade-deck-5:2100:sarah-de-warren",
+   "artistId": "groove-cruise-2025:sarah-de-warren",
+   "day": 1,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:dazzels-deck-8-and-9:2100:dose",
+   "artistId": "groove-cruise-2025:dose",
+   "day": 1,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:dazzels-deck-8-and-9:2200:scooter-and-lavelle",
+   "artistId": "groove-cruise-2025:scooter-and-lavelle",
+   "day": 1,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:dazzels-deck-8-and-9:2300:skilah",
+   "artistId": "groove-cruise-2025:skilah",
+   "day": 1,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:dazzels-deck-8-and-9:0000:cheyenne-giles",
+   "artistId": "groove-cruise-2025:cheyenne-giles",
+   "day": 1,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:dazzels-deck-8-and-9:0130:matt-sassari",
+   "artistId": "groove-cruise-2025:matt-sassari",
+   "day": 1,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:2000:eve-b2b-trashley",
+   "artistId": "groove-cruise-2025:eve-b2b-trashley",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:2100:jen-blackburn",
+   "artistId": "groove-cruise-2025:jen-blackburn",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:2200:jdisko",
+   "artistId": "groove-cruise-2025:jdisko",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:2300:tee-so",
+   "artistId": "groove-cruise-2025:tee-so",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:0000:buck-rodgers",
+   "artistId": "groove-cruise-2025:buck-rodgers",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:0100:nate-wyatt",
+   "artistId": "groove-cruise-2025:nate-wyatt",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:blaze-deck-4:0230:dj-ruckus",
+   "artistId": "groove-cruise-2025:dj-ruckus",
+   "day": 1,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:1900:louis-d",
+   "artistId": "groove-cruise-2025:louis-d",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:2000:sebastian-morxx",
+   "artistId": "groove-cruise-2025:sebastian-morxx",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:2100:moska",
+   "artistId": "groove-cruise-2025:moska",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:2200:solaria",
+   "artistId": "groove-cruise-2025:solaria",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:2300:dubyes",
+   "artistId": "groove-cruise-2025:dubyes",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:0000:nikita-page-b2b-voyajer",
+   "artistId": "groove-cruise-2025:nikita-page-b2b-voyajer",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:0100:deepfake",
+   "artistId": "groove-cruise-2025:deepfake",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:0200:deeper-purpose",
+   "artistId": "groove-cruise-2025:deeper-purpose",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:comedy-live-deck-4:0330:brian-g",
+   "artistId": "groove-cruise-2025:brian-g",
+   "day": 1,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:2030:years-of-war",
+   "artistId": "groove-cruise-2025:years-of-war",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:2130:amidy",
+   "artistId": "groove-cruise-2025:amidy",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:2230:li-y-jane",
+   "artistId": "groove-cruise-2025:li-y-jane",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:2330:crystal-skies",
+   "artistId": "groove-cruise-2025:crystal-skies",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:0030:luci",
+   "artistId": "groove-cruise-2025:luci",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:0130:mitis-throwback-set",
+   "artistId": "groove-cruise-2025:mitis-throwback-set",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:0230:alleycvt",
+   "artistId": "groove-cruise-2025:alleycvt",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:fuel-deck-15:0330:surprise-b2b2b",
+   "artistId": "groove-cruise-2025:surprise-b2b2b",
+   "day": 1,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:casino-deck-4:1930:dave-neven",
+   "artistId": "groove-cruise-2025:dave-neven",
+   "day": 1,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:casino-deck-4:2100:trance-jesus",
+   "artistId": "groove-cruise-2025:trance-jesus",
+   "day": 1,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:casino-deck-4:2230:luccio",
+   "artistId": "groove-cruise-2025:luccio",
+   "day": 1,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:casino-deck-4:0000:bryan-lubliner",
+   "artistId": "groove-cruise-2025:bryan-lubliner",
+   "day": 1,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:casino-deck-4:0100:doc-brown-classic",
+   "artistId": "groove-cruise-2025:doc-brown-classic",
+   "day": 1,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:casino-deck-4:0300:basura-boy",
+   "artistId": "groove-cruise-2025:basura-boy",
+   "day": 1,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:living-room-deck-15:2000:dj-dave",
+   "artistId": "groove-cruise-2025:dj-dave",
+   "day": 1,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:living-room-deck-15:2100:daniel-navas",
+   "artistId": "groove-cruise-2025:daniel-navas",
+   "day": 1,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:living-room-deck-15:2200:flametonguemusic",
+   "artistId": "groove-cruise-2025:flametonguemusic",
+   "day": 1,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:living-room-deck-15:2300:madlon",
+   "artistId": "groove-cruise-2025:madlon",
+   "day": 1,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:1600:welcome-downtempo-dj",
+   "artistId": "groove-cruise-2025:welcome-downtempo-dj",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:1700:house-lounge",
+   "artistId": "groove-cruise-2025:house-lounge",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:1830:spiritual-house",
+   "artistId": "groove-cruise-2025:spiritual-house",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:2000:spiritual-house",
+   "artistId": "groove-cruise-2025:spiritual-house",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:2100:downtempo-deep-house",
+   "artistId": "groove-cruise-2025:downtempo-deep-house",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:2300:spiritual-house",
+   "artistId": "groove-cruise-2025:spiritual-house",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:0200:alley-kay",
+   "artistId": "groove-cruise-2025:alley-kay",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:0300:layton-giordani",
+   "artistId": "groove-cruise-2025:layton-giordani",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:0430:medu-a-techno-set",
+   "artistId": "groove-cruise-2025:medu-a-techno-set",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:solarium-afterhours-deck-15:0600:roger-sanche",
+   "artistId": "groove-cruise-2025:roger-sanche",
+   "day": 1,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "06:00",
+   "end": "07:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:central-park-deck-8:0000:dj-darion-dj-shifta",
+   "artistId": "groove-cruise-2025:dj-darion-dj-shifta",
+   "day": 1,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:central-park-deck-8:0100:u-u-ralph-mas",
+   "artistId": "groove-cruise-2025:u-u-ralph-mas",
+   "day": 1,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:central-park-deck-8:0200:di-y-high-orbit",
+   "artistId": "groove-cruise-2025:di-y-high-orbit",
+   "day": 1,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:central-park-deck-8:0300:dan-gray-nototo",
+   "artistId": "groove-cruise-2025:dan-gray-nototo",
+   "day": 1,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:terminal:1000:ravn-en",
+   "artistId": "groove-cruise-2025:ravn-en",
+   "day": 1,
+   "stageId": "groove-cruise-2025:terminal",
+   "start": "10:00",
+   "end": "11:30"
+  },
+  {
+   "id": "groove-cruise-2025:d1:terminal:1130:cicale",
+   "artistId": "groove-cruise-2025:cicale",
+   "day": 1,
+   "stageId": "groove-cruise-2025:terminal",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d1:terminal:1300:danny-detrose",
+   "artistId": "groove-cruise-2025:danny-detrose",
+   "day": 1,
+   "stageId": "groove-cruise-2025:terminal",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:1700:luccio",
+   "artistId": "groove-cruise-2025:luccio",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:1815:orjan-nilsen",
+   "artistId": "groove-cruise-2025:orjan-nilsen",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:1930:mark-sixma",
+   "artistId": "groove-cruise-2025:mark-sixma",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:2045:adam-scott",
+   "artistId": "groove-cruise-2025:adam-scott",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:2200:special-guest-b2b",
+   "artistId": "groove-cruise-2025:special-guest-b2b",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:2315:surprise-guest-classic-trance",
+   "artistId": "groove-cruise-2025:surprise-guest-classic-trance",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:aquatheater-deck-6:0030:robert-nickson",
+   "artistId": "groove-cruise-2025:robert-nickson",
+   "day": 2,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "groove-cruise-2025:d2:amber-theater-deck-4-and-5:2200:shannon-williams",
+   "artistId": "groove-cruise-2025:shannon-williams",
+   "day": 2,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:amber-theater-deck-4-and-5:2300:kristen-knight",
+   "artistId": "groove-cruise-2025:kristen-knight",
+   "day": 2,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:amber-theater-deck-4-and-5:0000:roger-sanche-extended-set",
+   "artistId": "groove-cruise-2025:roger-sanche-extended-set",
+   "day": 2,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "00:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:amber-theater-deck-4-and-5:0300:aimmia",
+   "artistId": "groove-cruise-2025:aimmia",
+   "day": 2,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:amber-theater-deck-4-and-5:0430:brian-g",
+   "artistId": "groove-cruise-2025:brian-g",
+   "day": 2,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:studio-b-ice-rink-deck-4:2000:ksofresko",
+   "artistId": "groove-cruise-2025:ksofresko",
+   "day": 2,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:studio-b-ice-rink-deck-4:2100:annicka",
+   "artistId": "groove-cruise-2025:annicka",
+   "day": 2,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:studio-b-ice-rink-deck-4:2200:anabel-englund",
+   "artistId": "groove-cruise-2025:anabel-englund",
+   "day": 2,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:studio-b-ice-rink-deck-4:2330:joshwa",
+   "artistId": "groove-cruise-2025:joshwa",
+   "day": 2,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:studio-b-ice-rink-deck-4:0100:ranger-trucco",
+   "artistId": "groove-cruise-2025:ranger-trucco",
+   "day": 2,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:studio-b-ice-rink-deck-4:0230:b2b2b2b2b2b",
+   "artistId": "groove-cruise-2025:b2b2b2b2b2b",
+   "day": 2,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "02:30",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1100:crusher-camp",
+   "artistId": "groove-cruise-2025:crusher-camp",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1200:sebastian-morxx",
+   "artistId": "groove-cruise-2025:sebastian-morxx",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1300:fresh-powder",
+   "artistId": "groove-cruise-2025:fresh-powder",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1400:nate-wyatt",
+   "artistId": "groove-cruise-2025:nate-wyatt",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1500:joshwa",
+   "artistId": "groove-cruise-2025:joshwa",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1600:it-s-murph",
+   "artistId": "groove-cruise-2025:it-s-murph",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1730:deeper-purpose",
+   "artistId": "groove-cruise-2025:deeper-purpose",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:1845:twinsick",
+   "artistId": "groove-cruise-2025:twinsick",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:2000:scotty-boy",
+   "artistId": "groove-cruise-2025:scotty-boy",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:pool-deck-15:2100:alley-kay",
+   "artistId": "groove-cruise-2025:alley-kay",
+   "day": 2,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:1200:dave-neven",
+   "artistId": "groove-cruise-2025:dave-neven",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:1400:tim-clark",
+   "artistId": "groove-cruise-2025:tim-clark",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:1500:grube-and-hovsepian",
+   "artistId": "groove-cruise-2025:grube-and-hovsepian",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:1600:markus-schul-adina-butar-and-sarah-de-warren",
+   "artistId": "groove-cruise-2025:markus-schul-adina-butar-and-sarah-de-warren",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:1730:daxton",
+   "artistId": "groove-cruise-2025:daxton",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:1900:nikita-page-taylors-version",
+   "artistId": "groove-cruise-2025:nikita-page-taylors-version",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:2000:dose-disco-set",
+   "artistId": "groove-cruise-2025:dose-disco-set",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:2100:trance-jesus-classic-sermon",
+   "artistId": "groove-cruise-2025:trance-jesus-classic-sermon",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:2200:the-brothers-grimm-taking-back-emo",
+   "artistId": "groove-cruise-2025:the-brothers-grimm-taking-back-emo",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:royal-promenade-deck-5:2300:keith-christopher-house-classic",
+   "artistId": "groove-cruise-2025:keith-christopher-house-classic",
+   "day": 2,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:1900:smooth-sailing-captains-soiree-scooter-and-lavelle",
+   "artistId": "groove-cruise-2025:smooth-sailing-captains-soiree-scooter-and-lavelle",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:2000:k3ss",
+   "artistId": "groove-cruise-2025:k3ss",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:2100:years-of-war",
+   "artistId": "groove-cruise-2025:years-of-war",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:2200:amidy",
+   "artistId": "groove-cruise-2025:amidy",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:2300:crystal-skies",
+   "artistId": "groove-cruise-2025:crystal-skies",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:0000:gem-and-tauri",
+   "artistId": "groove-cruise-2025:gem-and-tauri",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:0100:mitis",
+   "artistId": "groove-cruise-2025:mitis",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:0230:trivecta",
+   "artistId": "groove-cruise-2025:trivecta",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:dazzels-deck-8-and-9:0330:reborn-b2b2b2b",
+   "artistId": "groove-cruise-2025:reborn-b2b2b2b",
+   "day": 2,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:blaze-deck-4:2000:crspy",
+   "artistId": "groove-cruise-2025:crspy",
+   "day": 2,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:blaze-deck-4:2100:ca-tek",
+   "artistId": "groove-cruise-2025:ca-tek",
+   "day": 2,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:blaze-deck-4:2230:essential-freaks",
+   "artistId": "groove-cruise-2025:essential-freaks",
+   "day": 2,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:blaze-deck-4:0000:romeo",
+   "artistId": "groove-cruise-2025:romeo",
+   "day": 2,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:comedy-live-deck-4:2200:22-weeks",
+   "artistId": "groove-cruise-2025:22-weeks",
+   "day": 2,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:comedy-live-deck-4:2300:casmalia",
+   "artistId": "groove-cruise-2025:casmalia",
+   "day": 2,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:comedy-live-deck-4:0030:levelle-durpree",
+   "artistId": "groove-cruise-2025:levelle-durpree",
+   "day": 2,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:comedy-live-deck-4:0200:basura-boy",
+   "artistId": "groove-cruise-2025:basura-boy",
+   "day": 2,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:comedy-live-deck-4:0330:doc-brown",
+   "artistId": "groove-cruise-2025:doc-brown",
+   "day": 2,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:fuel-deck-15:2030:bryan-lublinger",
+   "artistId": "groove-cruise-2025:bryan-lublinger",
+   "day": 2,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:fuel-deck-15:2130:vintage-73-bump-and-grind-set",
+   "artistId": "groove-cruise-2025:vintage-73-bump-and-grind-set",
+   "day": 2,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:fuel-deck-15:2230:buck-rodgers",
+   "artistId": "groove-cruise-2025:buck-rodgers",
+   "day": 2,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:fuel-deck-15:0000:scooter",
+   "artistId": "groove-cruise-2025:scooter",
+   "day": 2,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "00:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1200:yiota",
+   "artistId": "groove-cruise-2025:yiota",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1300:pathfynder",
+   "artistId": "groove-cruise-2025:pathfynder",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1400:rico-and-miella-bass-house-set",
+   "artistId": "groove-cruise-2025:rico-and-miella-bass-house-set",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1500:ms-behave",
+   "artistId": "groove-cruise-2025:ms-behave",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1600:snugs",
+   "artistId": "groove-cruise-2025:snugs",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1700:dimibo",
+   "artistId": "groove-cruise-2025:dimibo",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1800:max-low-no-pants-party-throwback-set",
+   "artistId": "groove-cruise-2025:max-low-no-pants-party-throwback-set",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1900:final-boss",
+   "artistId": "groove-cruise-2025:final-boss",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:1945:helios-and-solara",
+   "artistId": "groove-cruise-2025:helios-and-solara",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:2030:cicale",
+   "artistId": "groove-cruise-2025:cicale",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:2130:tee-so",
+   "artistId": "groove-cruise-2025:tee-so",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:2230:kyliente",
+   "artistId": "groove-cruise-2025:kyliente",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:2330:celestials-dreamers",
+   "artistId": "groove-cruise-2025:celestials-dreamers",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:0030:arya-arya",
+   "artistId": "groove-cruise-2025:arya-arya",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:casino-deck-4:0200:the-blackburns",
+   "artistId": "groove-cruise-2025:the-blackburns",
+   "day": 2,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:1200:kelulu",
+   "artistId": "groove-cruise-2025:kelulu",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:1330:derek-vo",
+   "artistId": "groove-cruise-2025:derek-vo",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:1500:danny-detrose",
+   "artistId": "groove-cruise-2025:danny-detrose",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:1630:johnnie-ireland",
+   "artistId": "groove-cruise-2025:johnnie-ireland",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:1800:groove-trooper",
+   "artistId": "groove-cruise-2025:groove-trooper",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:1930:khalon",
+   "artistId": "groove-cruise-2025:khalon",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:living-room-deck-15:2100:shrugs",
+   "artistId": "groove-cruise-2025:shrugs",
+   "day": 2,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:1600:sound-healing",
+   "artistId": "groove-cruise-2025:sound-healing",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:1830:afro-organic",
+   "artistId": "groove-cruise-2025:afro-organic",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:2000:world-house-w-shibari-performance",
+   "artistId": "groove-cruise-2025:world-house-w-shibari-performance",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:2100:organic-house",
+   "artistId": "groove-cruise-2025:organic-house",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:2200:glow-in-the-dark-spirtual-house",
+   "artistId": "groove-cruise-2025:glow-in-the-dark-spirtual-house",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:2300:house-music",
+   "artistId": "groove-cruise-2025:house-music",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:solarium-afterhours-deck-15:0200:anthony-attalla",
+   "artistId": "groove-cruise-2025:anthony-attalla",
+   "day": 2,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "02:00",
+   "end": "07:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:central-park-deck-8:0000:susie-otto-dj-gtl",
+   "artistId": "groove-cruise-2025:susie-otto-dj-gtl",
+   "day": 2,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:central-park-deck-8:0100:kasalina-see-you-in-maui",
+   "artistId": "groove-cruise-2025:kasalina-see-you-in-maui",
+   "day": 2,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:central-park-deck-8:0200:jcru-disco-dave",
+   "artistId": "groove-cruise-2025:jcru-disco-dave",
+   "day": 2,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d2:central-park-deck-8:0300:bonbon-just-lav",
+   "artistId": "groove-cruise-2025:bonbon-just-lav",
+   "day": 2,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:aquatheater-deck-6:1600:ms-behave-b2b-snugs",
+   "artistId": "groove-cruise-2025:ms-behave-b2b-snugs",
+   "day": 3,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:aquatheater-deck-6:1730:dimibo",
+   "artistId": "groove-cruise-2025:dimibo",
+   "day": 3,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:aquatheater-deck-6:1830:amidy-b2b-crystal-skies",
+   "artistId": "groove-cruise-2025:amidy-b2b-crystal-skies",
+   "day": 3,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:aquatheater-deck-6:1930:trivecta",
+   "artistId": "groove-cruise-2025:trivecta",
+   "day": 3,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "groove-cruise-2025:d3:aquatheater-deck-6:2045:seven-lions-throwback-set",
+   "artistId": "groove-cruise-2025:seven-lions-throwback-set",
+   "day": 3,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:aquatheater-deck-6:2200:blastoyz",
+   "artistId": "groove-cruise-2025:blastoyz",
+   "day": 3,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:amber-theater-deck-4-and-5:2030:luccio",
+   "artistId": "groove-cruise-2025:luccio",
+   "day": 3,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:amber-theater-deck-4-and-5:2130:pretty-pink",
+   "artistId": "groove-cruise-2025:pretty-pink",
+   "day": 3,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:amber-theater-deck-4-and-5:2230:jeremy-olander",
+   "artistId": "groove-cruise-2025:jeremy-olander",
+   "day": 3,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:amber-theater-deck-4-and-5:0000:yotto",
+   "artistId": "groove-cruise-2025:yotto",
+   "day": 3,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:amber-theater-deck-4-and-5:0130:maddix",
+   "artistId": "groove-cruise-2025:maddix",
+   "day": 3,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:amber-theater-deck-4-and-5:0300:dancetronauts",
+   "artistId": "groove-cruise-2025:dancetronauts",
+   "day": 3,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:studio-b-ice-rink-deck-4:2200:gritney",
+   "artistId": "groove-cruise-2025:gritney",
+   "day": 3,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:studio-b-ice-rink-deck-4:2300:ida-engberg",
+   "artistId": "groove-cruise-2025:ida-engberg",
+   "day": 3,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:studio-b-ice-rink-deck-4:0030:layton-giordani",
+   "artistId": "groove-cruise-2025:layton-giordani",
+   "day": 3,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:studio-b-ice-rink-deck-4:0200:nicole-moudaber",
+   "artistId": "groove-cruise-2025:nicole-moudaber",
+   "day": 3,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "02:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:1000:ambedo",
+   "artistId": "groove-cruise-2025:ambedo",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "10:00",
+   "end": "12:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:1200:romeo-and-friends",
+   "artistId": "groove-cruise-2025:romeo-and-friends",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "12:00",
+   "end": "14:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:1430:kristen-knight",
+   "artistId": "groove-cruise-2025:kristen-knight",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:1600:aimmia",
+   "artistId": "groove-cruise-2025:aimmia",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:1700:odd-mob",
+   "artistId": "groove-cruise-2025:odd-mob",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:1900:kream",
+   "artistId": "groove-cruise-2025:kream",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:2000:gudfella",
+   "artistId": "groove-cruise-2025:gudfella",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:pool-deck-15:2100:cheyenne-giles",
+   "artistId": "groove-cruise-2025:cheyenne-giles",
+   "day": 3,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1000:jevelyn",
+   "artistId": "groove-cruise-2025:jevelyn",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "10:00",
+   "end": "11:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1130:research-and-development",
+   "artistId": "groove-cruise-2025:research-and-development",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "11:30",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1300:raquelevate-festival-anthems",
+   "artistId": "groove-cruise-2025:raquelevate-festival-anthems",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1430:factore",
+   "artistId": "groove-cruise-2025:factore",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1600:casmalia",
+   "artistId": "groove-cruise-2025:casmalia",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1730:licous",
+   "artistId": "groove-cruise-2025:licous",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:1900:alley-kay-dnb-set",
+   "artistId": "groove-cruise-2025:alley-kay-dnb-set",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:2030:tee-so",
+   "artistId": "groove-cruise-2025:tee-so",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:2200:nicolette",
+   "artistId": "groove-cruise-2025:nicolette",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:2300:k3ss",
+   "artistId": "groove-cruise-2025:k3ss",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:royal-promenade-deck-5:0030:li-y-jane",
+   "artistId": "groove-cruise-2025:li-y-jane",
+   "day": 3,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:dazzels-deck-8-and-9:2200:tim-clark",
+   "artistId": "groove-cruise-2025:tim-clark",
+   "day": 3,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:dazzels-deck-8-and-9:2300:andy-rui",
+   "artistId": "groove-cruise-2025:andy-rui",
+   "day": 3,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:dazzels-deck-8-and-9:0000:dj-malone",
+   "artistId": "groove-cruise-2025:dj-malone",
+   "day": 3,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:dazzels-deck-8-and-9:0100:ollie-sanders",
+   "artistId": "groove-cruise-2025:ollie-sanders",
+   "day": 3,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:dazzels-deck-8-and-9:0200:max-low",
+   "artistId": "groove-cruise-2025:max-low",
+   "day": 3,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:dazzels-deck-8-and-9:0500:daxon-sunrise-set",
+   "artistId": "groove-cruise-2025:daxon-sunrise-set",
+   "day": 3,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "05:00",
+   "end": "06:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:blaze-deck-4:2100:bryan-lubliner",
+   "artistId": "groove-cruise-2025:bryan-lubliner",
+   "day": 3,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:blaze-deck-4:2230:vavo",
+   "artistId": "groove-cruise-2025:vavo",
+   "day": 3,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:blaze-deck-4:0000:the-brothers-grimm",
+   "artistId": "groove-cruise-2025:the-brothers-grimm",
+   "day": 3,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:blaze-deck-4:0100:nikita-page",
+   "artistId": "groove-cruise-2025:nikita-page",
+   "day": 3,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:blaze-deck-4:0200:luci",
+   "artistId": "groove-cruise-2025:luci",
+   "day": 3,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:comedy-live-deck-4:2200:madison-orange",
+   "artistId": "groove-cruise-2025:madison-orange",
+   "day": 3,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:comedy-live-deck-4:2300:brookie",
+   "artistId": "groove-cruise-2025:brookie",
+   "day": 3,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:comedy-live-deck-4:0000:jdisko",
+   "artistId": "groove-cruise-2025:jdisko",
+   "day": 3,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:comedy-live-deck-4:0100:nicky-genesis",
+   "artistId": "groove-cruise-2025:nicky-genesis",
+   "day": 3,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:comedy-live-deck-4:0200:scotty-boy",
+   "artistId": "groove-cruise-2025:scotty-boy",
+   "day": 3,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:comedy-live-deck-4:0300:james-and-jules",
+   "artistId": "groove-cruise-2025:james-and-jules",
+   "day": 3,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:fuel-deck-15:2100:sebastian-morxx",
+   "artistId": "groove-cruise-2025:sebastian-morxx",
+   "day": 3,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:fuel-deck-15:2200:scooter-and-lavelle",
+   "artistId": "groove-cruise-2025:scooter-and-lavelle",
+   "day": 3,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:fuel-deck-15:2300:moska",
+   "artistId": "groove-cruise-2025:moska",
+   "day": 3,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:fuel-deck-15:0000:drums-of-the-sun",
+   "artistId": "groove-cruise-2025:drums-of-the-sun",
+   "day": 3,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "00:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:fuel-deck-15:0300:special-b2b",
+   "artistId": "groove-cruise-2025:special-b2b",
+   "day": 3,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:1800:tequila-or-water",
+   "artistId": "groove-cruise-2025:tequila-or-water",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:1900:palmer",
+   "artistId": "groove-cruise-2025:palmer",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:2000:kliente",
+   "artistId": "groove-cruise-2025:kliente",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:2100:ciclade",
+   "artistId": "groove-cruise-2025:ciclade",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:2200:ak-davis",
+   "artistId": "groove-cruise-2025:ak-davis",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:2300:rockee",
+   "artistId": "groove-cruise-2025:rockee",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:0000:vintage-72",
+   "artistId": "groove-cruise-2025:vintage-72",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:0100:crucial-b",
+   "artistId": "groove-cruise-2025:crucial-b",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:0200:deepfake",
+   "artistId": "groove-cruise-2025:deepfake",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:casino-deck-4:0300:keith-christopher",
+   "artistId": "groove-cruise-2025:keith-christopher",
+   "day": 3,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:living-room-deck-15:1800:moorganic",
+   "artistId": "groove-cruise-2025:moorganic",
+   "day": 3,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:living-room-deck-15:1900:tremblay",
+   "artistId": "groove-cruise-2025:tremblay",
+   "day": 3,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:living-room-deck-15:2000:surge",
+   "artistId": "groove-cruise-2025:surge",
+   "day": 3,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:living-room-deck-15:2100:tommy-nox",
+   "artistId": "groove-cruise-2025:tommy-nox",
+   "day": 3,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:living-room-deck-15:2200:coyote",
+   "artistId": "groove-cruise-2025:coyote",
+   "day": 3,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:living-room-deck-15:2300:rmac",
+   "artistId": "groove-cruise-2025:rmac",
+   "day": 3,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:1700:sound-healing-and-meditation",
+   "artistId": "groove-cruise-2025:sound-healing-and-meditation",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:1830:spiritual-world-house",
+   "artistId": "groove-cruise-2025:spiritual-world-house",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:2000:afro-organic",
+   "artistId": "groove-cruise-2025:afro-organic",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:2100:glow-in-the-dark-afrohouse",
+   "artistId": "groove-cruise-2025:glow-in-the-dark-afrohouse",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:2200:organic-house",
+   "artistId": "groove-cruise-2025:organic-house",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:0100:ksofresko",
+   "artistId": "groove-cruise-2025:ksofresko",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:0200:skilah",
+   "artistId": "groove-cruise-2025:skilah",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:0330:joshwa",
+   "artistId": "groove-cruise-2025:joshwa",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:solarium-afterhours-deck-15:0500:gene-farris",
+   "artistId": "groove-cruise-2025:gene-farris",
+   "day": 3,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "05:00",
+   "end": "07:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:central-park-deck-8:0000:justn-mear-ie",
+   "artistId": "groove-cruise-2025:justn-mear-ie",
+   "day": 3,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:central-park-deck-8:0100:nxn-brrrb",
+   "artistId": "groove-cruise-2025:nxn-brrrb",
+   "day": 3,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:central-park-deck-8:0200:dr-unk-asend",
+   "artistId": "groove-cruise-2025:dr-unk-asend",
+   "day": 3,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:central-park-deck-8:0300:deviants-gal",
+   "artistId": "groove-cruise-2025:deviants-gal",
+   "day": 3,
+   "stageId": "groove-cruise-2025:central-park-deck-8",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:nellie-s-beach-rising-tides-stage-1:1100:dose",
+   "artistId": "groove-cruise-2025:dose",
+   "day": 3,
+   "stageId": "groove-cruise-2025:nellie-s-beach-rising-tides-stage-1",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:nellie-s-beach-rising-tides-stage-1:1300:anabel-englund",
+   "artistId": "groove-cruise-2025:anabel-englund",
+   "day": 3,
+   "stageId": "groove-cruise-2025:nellie-s-beach-rising-tides-stage-1",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:nellie-s-beach-rising-tides-stage-1:1400:bunt",
+   "artistId": "groove-cruise-2025:bunt",
+   "day": 3,
+   "stageId": "groove-cruise-2025:nellie-s-beach-rising-tides-stage-1",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:nellie-s-beach-rising-tides-stage-1:1530:shannon-williams",
+   "artistId": "groove-cruise-2025:shannon-williams",
+   "day": 3,
+   "stageId": "groove-cruise-2025:nellie-s-beach-rising-tides-stage-1",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:adrenaline-beach-embark-stage:1100:grube-and-hovsepian",
+   "artistId": "groove-cruise-2025:grube-and-hovsepian",
+   "day": 3,
+   "stageId": "groove-cruise-2025:adrenaline-beach-embark-stage",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:adrenaline-beach-embark-stage:1300:trance-jesus",
+   "artistId": "groove-cruise-2025:trance-jesus",
+   "day": 3,
+   "stageId": "groove-cruise-2025:adrenaline-beach-embark-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2025:d3:adrenaline-beach-embark-stage:1400:nilsix",
+   "artistId": "groove-cruise-2025:nilsix",
+   "day": 3,
+   "stageId": "groove-cruise-2025:adrenaline-beach-embark-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "groove-cruise-2025:d3:adrenaline-beach-embark-stage:1530:adam-scott-trance-classics",
+   "artistId": "groove-cruise-2025:adam-scott-trance-classics",
+   "day": 3,
+   "stageId": "groove-cruise-2025:adrenaline-beach-embark-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:1700:k3ss",
+   "artistId": "groove-cruise-2025:k3ss",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:1800:deepfake",
+   "artistId": "groove-cruise-2025:deepfake",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:1900:aimmia-b2b-max-low",
+   "artistId": "groove-cruise-2025:aimmia-b2b-max-low",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:2000:anthony-attalla-b2b-gene-farris",
+   "artistId": "groove-cruise-2025:anthony-attalla-b2b-gene-farris",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:2130:odd-mob-b2b-joshwa",
+   "artistId": "groove-cruise-2025:odd-mob-b2b-joshwa",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:2300:yotto-b2b-cristoph",
+   "artistId": "groove-cruise-2025:yotto-b2b-cristoph",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:0030:nicole-moudaber-b2b-layton-giordani",
+   "artistId": "groove-cruise-2025:nicole-moudaber-b2b-layton-giordani",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:aquatheater-deck-6:0200:roger-sanche-and-friends",
+   "artistId": "groove-cruise-2025:roger-sanche-and-friends",
+   "day": 4,
+   "stageId": "groove-cruise-2025:aquatheater-deck-6",
+   "start": "02:00",
+   "end": "06:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:2000:gem-and-tauri",
+   "artistId": "groove-cruise-2025:gem-and-tauri",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:2100:luci",
+   "artistId": "groove-cruise-2025:luci",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:2200:alleycvt",
+   "artistId": "groove-cruise-2025:alleycvt",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:2300:mitis",
+   "artistId": "groove-cruise-2025:mitis",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:0000:seven-lions",
+   "artistId": "groove-cruise-2025:seven-lions",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:0115:trivecta-b2b-blastoy",
+   "artistId": "groove-cruise-2025:trivecta-b2b-blastoy",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "groove-cruise-2025:d4:amber-theater-deck-4-and-5:0215:ophelia-b2b",
+   "artistId": "groove-cruise-2025:ophelia-b2b",
+   "day": 4,
+   "stageId": "groove-cruise-2025:amber-theater-deck-4-and-5",
+   "start": "02:15",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:1900:keith-christopher",
+   "artistId": "groove-cruise-2025:keith-christopher",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:2000:nate-wyatt",
+   "artistId": "groove-cruise-2025:nate-wyatt",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:2100:telykast",
+   "artistId": "groove-cruise-2025:telykast",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:2200:kream",
+   "artistId": "groove-cruise-2025:kream",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:2300:deeper-purpose-b2b-anabel-englund",
+   "artistId": "groove-cruise-2025:deeper-purpose-b2b-anabel-englund",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:0000:it-s-murph",
+   "artistId": "groove-cruise-2025:it-s-murph",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:studio-b-ice-rink-deck-4:0100:bunt",
+   "artistId": "groove-cruise-2025:bunt",
+   "day": 4,
+   "stageId": "groove-cruise-2025:studio-b-ice-rink-deck-4",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1100:tee-so",
+   "artistId": "groove-cruise-2025:tee-so",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1200:annicka",
+   "artistId": "groove-cruise-2025:annicka",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1330:ranger-trucco",
+   "artistId": "groove-cruise-2025:ranger-trucco",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1500:matt-sassari",
+   "artistId": "groove-cruise-2025:matt-sassari",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1600:dj-ruckus",
+   "artistId": "groove-cruise-2025:dj-ruckus",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1800:trance-jesus",
+   "artistId": "groove-cruise-2025:trance-jesus",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:1915:dave-neven",
+   "artistId": "groove-cruise-2025:dave-neven",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:2030:robert-nickson",
+   "artistId": "groove-cruise-2025:robert-nickson",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:2200:pretty-pink",
+   "artistId": "groove-cruise-2025:pretty-pink",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:2330:nilsix",
+   "artistId": "groove-cruise-2025:nilsix",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:0100:maddix",
+   "artistId": "groove-cruise-2025:maddix",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:pool-deck-15:0200:daxson",
+   "artistId": "groove-cruise-2025:daxson",
+   "day": 4,
+   "stageId": "groove-cruise-2025:pool-deck-15",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1200:lujan",
+   "artistId": "groove-cruise-2025:lujan",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1300:brookie",
+   "artistId": "groove-cruise-2025:brookie",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1400:nicky-genesis",
+   "artistId": "groove-cruise-2025:nicky-genesis",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1500:scotty-boy-w-special-guest",
+   "artistId": "groove-cruise-2025:scotty-boy-w-special-guest",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1700:ca-tek",
+   "artistId": "groove-cruise-2025:ca-tek",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1800:madison-orange",
+   "artistId": "groove-cruise-2025:madison-orange",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:1900:licious",
+   "artistId": "groove-cruise-2025:licious",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:2000:ksofresko",
+   "artistId": "groove-cruise-2025:ksofresko",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:2100:adam-scott-not-trance-bro",
+   "artistId": "groove-cruise-2025:adam-scott-not-trance-bro",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:2230:bryan-lubliner",
+   "artistId": "groove-cruise-2025:bryan-lubliner",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:0000:drums-of-the-sun",
+   "artistId": "groove-cruise-2025:drums-of-the-sun",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:royal-promenade-deck-5:0100:wngh-b2b",
+   "artistId": "groove-cruise-2025:wngh-b2b",
+   "day": 4,
+   "stageId": "groove-cruise-2025:royal-promenade-deck-5",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:dazzels-deck-8-and-9:1900:smooth-sailing-sunset-sip-and-social-casmalia",
+   "artistId": "groove-cruise-2025:smooth-sailing-sunset-sip-and-social-casmalia",
+   "day": 4,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:dazzels-deck-8-and-9:2000:jdisko",
+   "artistId": "groove-cruise-2025:jdisko",
+   "day": 4,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:dazzels-deck-8-and-9:2130:lavelle-dupree",
+   "artistId": "groove-cruise-2025:lavelle-dupree",
+   "day": 4,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:dazzels-deck-8-and-9:2300:twinsick",
+   "artistId": "groove-cruise-2025:twinsick",
+   "day": 4,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:dazzels-deck-8-and-9:0030:vavo",
+   "artistId": "groove-cruise-2025:vavo",
+   "day": 4,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:dazzels-deck-8-and-9:0200:gudfella",
+   "artistId": "groove-cruise-2025:gudfella",
+   "day": 4,
+   "stageId": "groove-cruise-2025:dazzels-deck-8-and-9",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:blaze-deck-4:2100:kyliente",
+   "artistId": "groove-cruise-2025:kyliente",
+   "day": 4,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:blaze-deck-4:2230:fresh-powder",
+   "artistId": "groove-cruise-2025:fresh-powder",
+   "day": 4,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:blaze-deck-4:0000:sarah-de-warren",
+   "artistId": "groove-cruise-2025:sarah-de-warren",
+   "day": 4,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:blaze-deck-4:0130:dancetronauts",
+   "artistId": "groove-cruise-2025:dancetronauts",
+   "day": 4,
+   "stageId": "groove-cruise-2025:blaze-deck-4",
+   "start": "01:30",
+   "end": "03:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:comedy-live-deck-4:2000:blake-wisner",
+   "artistId": "groove-cruise-2025:blake-wisner",
+   "day": 4,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:comedy-live-deck-4:2100:truekolors",
+   "artistId": "groove-cruise-2025:truekolors",
+   "day": 4,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:comedy-live-deck-4:2200:dan-miles",
+   "artistId": "groove-cruise-2025:dan-miles",
+   "day": 4,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:comedy-live-deck-4:2300:voyajer",
+   "artistId": "groove-cruise-2025:voyajer",
+   "day": 4,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:comedy-live-deck-4:0000:hidden-axis",
+   "artistId": "groove-cruise-2025:hidden-axis",
+   "day": 4,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:comedy-live-deck-4:0100:jevelyn",
+   "artistId": "groove-cruise-2025:jevelyn",
+   "day": 4,
+   "stageId": "groove-cruise-2025:comedy-live-deck-4",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:fuel-deck-15:2130:heather-effie-b2b-titan-koios",
+   "artistId": "groove-cruise-2025:heather-effie-b2b-titan-koios",
+   "day": 4,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:fuel-deck-15:2230:fraktured",
+   "artistId": "groove-cruise-2025:fraktured",
+   "day": 4,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:fuel-deck-15:2330:essential-freaks",
+   "artistId": "groove-cruise-2025:essential-freaks",
+   "day": 4,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:fuel-deck-15:0030:luccio",
+   "artistId": "groove-cruise-2025:luccio",
+   "day": 4,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:fuel-deck-15:0130:doc-brown",
+   "artistId": "groove-cruise-2025:doc-brown",
+   "day": 4,
+   "stageId": "groove-cruise-2025:fuel-deck-15",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1200:2so",
+   "artistId": "groove-cruise-2025:2so",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1300:rage-responsibly",
+   "artistId": "groove-cruise-2025:rage-responsibly",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1430:brian-g",
+   "artistId": "groove-cruise-2025:brian-g",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1600:shaman",
+   "artistId": "groove-cruise-2025:shaman",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1700:li-y-jane",
+   "artistId": "groove-cruise-2025:li-y-jane",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1800:whistler",
+   "artistId": "groove-cruise-2025:whistler",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:1900:durty",
+   "artistId": "groove-cruise-2025:durty",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:2000:gruv42",
+   "artistId": "groove-cruise-2025:gruv42",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:2100:jen-blackburn",
+   "artistId": "groove-cruise-2025:jen-blackburn",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:2200:nicolette",
+   "artistId": "groove-cruise-2025:nicolette",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:2300:david-raven",
+   "artistId": "groove-cruise-2025:david-raven",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:0000:james-and-jules",
+   "artistId": "groove-cruise-2025:james-and-jules",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:casino-deck-4:0130:ollie-sanders",
+   "artistId": "groove-cruise-2025:ollie-sanders",
+   "day": 4,
+   "stageId": "groove-cruise-2025:casino-deck-4",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:living-room-deck-15:1200:collelo",
+   "artistId": "groove-cruise-2025:collelo",
+   "day": 4,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:living-room-deck-15:1330:carlito-realm",
+   "artistId": "groove-cruise-2025:carlito-realm",
+   "day": 4,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:living-room-deck-15:1500:tri-o",
+   "artistId": "groove-cruise-2025:tri-o",
+   "day": 4,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:living-room-deck-15:1630:dubyes-dnb-set",
+   "artistId": "groove-cruise-2025:dubyes-dnb-set",
+   "day": 4,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:living-room-deck-15:1800:gaspy",
+   "artistId": "groove-cruise-2025:gaspy",
+   "day": 4,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:living-room-deck-15:1930:ravn-en",
+   "artistId": "groove-cruise-2025:ravn-en",
+   "day": 4,
+   "stageId": "groove-cruise-2025:living-room-deck-15",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:solarium-afterhours-deck-15:1300:savasana-stretch-assist",
+   "artistId": "groove-cruise-2025:savasana-stretch-assist",
+   "day": 4,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "groove-cruise-2025:d4:solarium-afterhours-deck-15:1700:sound-healing",
+   "artistId": "groove-cruise-2025:sound-healing",
+   "day": 4,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "groove-cruise-2025:d4:solarium-afterhours-deck-15:2000:organic-house-w-shibari-performance",
+   "artistId": "groove-cruise-2025:organic-house-w-shibari-performance",
+   "day": 4,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:solarium-afterhours-deck-15:2100:afro-house",
+   "artistId": "groove-cruise-2025:afro-house",
+   "day": 4,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:solarium-afterhours-deck-15:2200:afrohouse",
+   "artistId": "groove-cruise-2025:afrohouse",
+   "day": 4,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2025:d4:solarium-afterhours-deck-15:2300:deep-house",
+   "artistId": "groove-cruise-2025:deep-house",
+   "day": 4,
+   "stageId": "groove-cruise-2025:solarium-afterhours-deck-15",
+   "start": "23:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "thatdrop.com",
-   "url": "https://thatdrop.com/groove-cruise-miami-unveils-2025-lineup/",
-   "title": "Groove Cruise Miami Unveils 2025 Lineup",
-   "publisher": "That Drop",
-   "published": "2024-04-10",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "5df62eb1ab0b8e16be6e39694c5685dba4895a249d923e2aa28cb50861d2090e",
-   "bytes": 4000
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/gc2025/",
+   "title": "Groove Cruise 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-01-17",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "1e952ad5be805b4c221ab02dde4d13e33a160ff2282d8172c166603bbb04141c",
+   "bytes": 15733
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://thatdrop.com/groove-cruise-miami-unveils-2025-lineup/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "5df62eb1ab0b8e16be6e39694c5685dba4895a249d923e2aa28cb50861d2090e"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/gc2025/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "1e952ad5be805b4c221ab02dde4d13e33a160ff2282d8172c166603bbb04141c"
    }
   ]
  }

@@ -525,6 +525,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "arc:elrow",
+     "names": [
+      {
+       "printed": "ELROW",
+       "editions": [
+        "arc-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "arc:area-909",
+     "names": [
+      {
+       "printed": "AREA 909",
+       "editions": [
+        "arc-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -685,6 +711,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "awakenings:area-n-camping",
+     "names": [
+      {
+       "printed": "Area N (Camping)",
+       "editions": [
+        "awakenings-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -723,6 +762,45 @@
        "printed": "Starlight",
        "editions": [
         "bass-canyon-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bass-canyon:canyon-stage",
+     "names": [
+      {
+       "printed": "Canyon Stage",
+       "editions": [
+        "bass-canyon-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bass-canyon:starlight-stage",
+     "names": [
+      {
+       "printed": "Starlight Stage",
+       "editions": [
+        "bass-canyon-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bass-canyon:the-crater",
+     "names": [
+      {
+       "printed": "The Crater",
+       "editions": [
+        "bass-canyon-2025"
        ]
       }
      ],
@@ -1203,6 +1281,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "bumbershoot:fountain",
+     "names": [
+      {
+       "printed": "Fountain",
+       "editions": [
+        "bumbershoot-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:vera",
+     "names": [
+      {
+       "printed": "Vera",
+       "editions": [
+        "bumbershoot-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1585,6 +1689,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "countdown-nye:beatbox",
+     "names": [
+      {
+       "printed": "Beatbox",
+       "editions": [
+        "countdown-nye-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1866,6 +1983,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "crssd-fall:ocean",
+     "names": [
+      {
+       "printed": "Ocean",
+       "editions": [
+        "crssd-fall-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "crssd-fall:palms",
+     "names": [
+      {
+       "printed": "Palms",
+       "editions": [
+        "crssd-fall-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "crssd-fall:city",
+     "names": [
+      {
+       "printed": "City",
+       "editions": [
+        "crssd-fall-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1922,6 +2078,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "das-energi:galactic-flats",
+     "names": [
+      {
+       "printed": "Galactic Flats",
+       "editions": [
+        "das-energi-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1960,6 +2129,105 @@
        "printed": "El Teatro",
        "editions": [
         "day-zero-tulum-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "decadence-arizona": {
+   "lineages": [
+    {
+     "id": "decadence-arizona:grand-palace",
+     "names": [
+      {
+       "printed": "Grand Palace",
+       "editions": [
+        "decadence-arizona-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:royal-ballroom",
+     "names": [
+      {
+       "printed": "Royal Ballroom",
+       "editions": [
+        "decadence-arizona-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:the-conservatory",
+     "names": [
+      {
+       "printed": "The Conservatory",
+       "editions": [
+        "decadence-arizona-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:playhouse",
+     "names": [
+      {
+       "printed": "Playhouse",
+       "editions": [
+        "decadence-arizona-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:the-bazaar",
+     "names": [
+      {
+       "printed": "The Bazaar",
+       "editions": [
+        "decadence-arizona-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "decadence-colorado": {
+   "lineages": [
+    {
+     "id": "decadence-colorado:mainframe",
+     "names": [
+      {
+       "printed": "Mainframe",
+       "editions": [
+        "decadence-colorado-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-colorado:motherboard",
+     "names": [
+      {
+       "printed": "Motherboard",
+       "editions": [
+        "decadence-colorado-2025"
        ]
       }
      ],
@@ -2216,6 +2484,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "defqon1:pink",
+     "names": [
+      {
+       "printed": "PINK",
+       "editions": [
+        "defqon1-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -2396,6 +2677,75 @@
        "printed": "BEATBOX ART CAR",
        "editions": [
         "dreamstate-socal-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "dwp": {
+   "lineages": [
+    {
+     "id": "dwp:garuda-land",
+     "names": [
+      {
+       "printed": "Garuda Land",
+       "editions": [
+        "dwp-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "dwp:neon-jungle",
+     "names": [
+      {
+       "printed": "Neon Jungle",
+       "editions": [
+        "dwp-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "dwp:orbit-360",
+     "names": [
+      {
+       "printed": "Orbit 360",
+       "editions": [
+        "dwp-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "dwp:cosmic-station",
+     "names": [
+      {
+       "printed": "Cosmic Station",
+       "editions": [
+        "dwp-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "dwp:the-darker-side",
+     "names": [
+      {
+       "printed": "The Darker Side",
+       "editions": [
+        "dwp-2025"
        ]
       }
      ],
@@ -3304,6 +3654,71 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "edc-mexico:kineticfield",
+     "names": [
+      {
+       "printed": "kineticFIELD",
+       "editions": [
+        "edc-mexico-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-mexico:circuitgrounds",
+     "names": [
+      {
+       "printed": "circuitGROUNDS",
+       "editions": [
+        "edc-mexico-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-mexico:neongarden",
+     "names": [
+      {
+       "printed": "neonGARDEN",
+       "editions": [
+        "edc-mexico-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-mexico:stereobloom",
+     "names": [
+      {
+       "printed": "stereoBLOOM",
+       "editions": [
+        "edc-mexico-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-mexico:boomboxartcart",
+     "names": [
+      {
+       "printed": "boomboxARTCART",
+       "editions": [
+        "edc-mexico-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -3544,6 +3959,75 @@
     }
    ]
   },
+  "edc-thailand": {
+   "lineages": [
+    {
+     "id": "edc-thailand:kinetic-field",
+     "names": [
+      {
+       "printed": "Kinetic Field",
+       "editions": [
+        "edc-thailand-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-thailand:circuit-grounds",
+     "names": [
+      {
+       "printed": "Circuit Grounds",
+       "editions": [
+        "edc-thailand-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-thailand:stereo-bloom",
+     "names": [
+      {
+       "printed": "Stereo Bloom",
+       "editions": [
+        "edc-thailand-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-thailand:bionic-jungle",
+     "names": [
+      {
+       "printed": "Bionic Jungle",
+       "editions": [
+        "edc-thailand-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-thailand:boombox-art-car",
+     "names": [
+      {
+       "printed": "Boombox Art Car",
+       "editions": [
+        "edc-thailand-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
   "electric-forest": {
    "lineages": [
     {
@@ -3687,6 +4171,32 @@
        "printed": "The Grand Artique",
        "editions": [
         "electric-forest-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-forest:carousel-club",
+     "names": [
+      {
+       "printed": "Carousel Club",
+       "editions": [
+        "electric-forest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-forest:grand-artique",
+     "names": [
+      {
+       "printed": "Grand Artique",
+       "editions": [
+        "electric-forest-2025"
        ]
       }
      ],
@@ -3967,6 +4477,62 @@
        "printed": "CASA BACARDI",
        "editions": [
         "escape-halloween-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "forbidden-kingdom": {
+   "lineages": [
+    {
+     "id": "forbidden-kingdom:forbidden-stage",
+     "names": [
+      {
+       "printed": "Forbidden Stage",
+       "editions": [
+        "forbidden-kingdom-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:mystic-stage",
+     "names": [
+      {
+       "printed": "Mystic Stage",
+       "editions": [
+        "forbidden-kingdom-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:cyberian-stage",
+     "names": [
+      {
+       "printed": "Cyberian Stage",
+       "editions": [
+        "forbidden-kingdom-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:village-stage",
+     "names": [
+      {
+       "printed": "Village Stage",
+       "editions": [
+        "forbidden-kingdom-2025"
        ]
       }
      ],
@@ -4298,6 +4864,218 @@
        "printed": "IHG HOTELS & RESORTS",
        "editions": [
         "governors-ball-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "groove-cruise": {
+   "lineages": [
+    {
+     "id": "groove-cruise:aquatheater-deck-6",
+     "names": [
+      {
+       "printed": "AQUATHEATER DECK 6",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:amber-theater-deck-4-and-5",
+     "names": [
+      {
+       "printed": "AMBER THEATER DECK 4 &5",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:studio-b-ice-rink-deck-4",
+     "names": [
+      {
+       "printed": "STUDIO B - ICE RINK DECK 4",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:pool-deck-15",
+     "names": [
+      {
+       "printed": "POOL DECK 15",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:royal-promenade-deck-5",
+     "names": [
+      {
+       "printed": "ROYAL PROMENADE DECK 5",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:dazzels-deck-8-and-9",
+     "names": [
+      {
+       "printed": "DAZZELS DECK 8&9",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:blaze-deck-4",
+     "names": [
+      {
+       "printed": "BLAZE DECK 4",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:comedy-live-deck-4",
+     "names": [
+      {
+       "printed": "COMEDY LIVE DECK 4",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:fuel-deck-15",
+     "names": [
+      {
+       "printed": "FUEL DECK 15",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:casino-deck-4",
+     "names": [
+      {
+       "printed": "CASINO DECK 4",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:living-room-deck-15",
+     "names": [
+      {
+       "printed": "LIVING ROOM DECK 15",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:solarium-afterhours-deck-15",
+     "names": [
+      {
+       "printed": "SOLARIUM AFTERHOURS DECK 15",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:central-park-deck-8",
+     "names": [
+      {
+       "printed": "CENTRAL PARK DECK 8",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:terminal",
+     "names": [
+      {
+       "printed": "TERMINAL",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:nellie-s-beach-rising-tides-stage-1",
+     "names": [
+      {
+       "printed": "NELLIE'S BEACH RISING TIDES STAGE 1",
+       "editions": [
+        "groove-cruise-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:adrenaline-beach-embark-stage",
+     "names": [
+      {
+       "printed": "ADRENALINE BEACH EMBARK STAGE",
+       "editions": [
+        "groove-cruise-2025"
        ]
       }
      ],
@@ -4818,6 +5596,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "iii-points:r-c-9-5",
+     "names": [
+      {
+       "printed": "R C 9 5",
+       "editions": [
+        "iii-points-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:despacio",
+     "names": [
+      {
+       "printed": "DESPACIO",
+       "editions": [
+        "iii-points-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -4934,6 +5738,19 @@
        "printed": "Nova (Hosted By Gou Talk by Peggy Gou)",
        "editions": [
         "kappa-futurfestival-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "kappa-futurfestival:starship",
+     "names": [
+      {
+       "printed": "Starship",
+       "editions": [
+        "kappa-futurfestival-2025"
        ]
       }
      ],
@@ -5191,6 +6008,88 @@
        "printed": "Thunder VIP",
        "editions": [
         "lightning-in-a-bottle-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:junkyard",
+     "names": [
+      {
+       "printed": "Junkyard",
+       "editions": [
+        "lightning-in-a-bottle-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:stacks",
+     "names": [
+      {
+       "printed": "Stacks",
+       "editions": [
+        "lightning-in-a-bottle-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "lights-all-night": {
+   "lineages": [
+    {
+     "id": "lights-all-night:disco-rodeo",
+     "names": [
+      {
+       "printed": "Disco Rodeo",
+       "editions": [
+        "lights-all-night-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:the-lonestar",
+     "names": [
+      {
+       "printed": "The Lonestar",
+       "editions": [
+        "lights-all-night-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:the-metroplex",
+     "names": [
+      {
+       "printed": "The Metroplex",
+       "editions": [
+        "lights-all-night-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:the-watering-hole",
+     "names": [
+      {
+       "printed": "The Watering Hole",
+       "editions": [
+        "lights-all-night-2025"
        ]
       }
      ],
@@ -5995,6 +6894,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:bud",
+     "names": [
+      {
+       "printed": "Bud",
+       "editions": [
+        "lollapalooza-brasil-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:samsung",
+     "names": [
+      {
+       "printed": "Samsung",
+       "editions": [
+        "lollapalooza-brasil-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:alternativo",
+     "names": [
+      {
+       "printed": "Alternativo",
+       "editions": [
+        "lollapalooza-brasil-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6228,6 +7166,58 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lost-lands:prehistoric",
+     "names": [
+      {
+       "printed": "Prehistoric",
+       "editions": [
+        "lost-lands-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:forest",
+     "names": [
+      {
+       "printed": "Forest",
+       "editions": [
+        "lost-lands-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:subsidia",
+     "names": [
+      {
+       "printed": "Subsidia",
+       "editions": [
+        "lost-lands-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:grove",
+     "names": [
+      {
+       "printed": "Grove",
+       "editions": [
+        "lost-lands-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6318,6 +7308,84 @@
        "printed": "Waterfront Stage",
        "editions": [
         "movement-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:movement",
+     "names": [
+      {
+       "printed": "Movement",
+       "editions": [
+        "movement-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:waterfront",
+     "names": [
+      {
+       "printed": "Waterfront",
+       "editions": [
+        "movement-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:stargate",
+     "names": [
+      {
+       "printed": "Stargate",
+       "editions": [
+        "movement-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:underground",
+     "names": [
+      {
+       "printed": "Underground",
+       "editions": [
+        "movement-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:pyramid",
+     "names": [
+      {
+       "printed": "Pyramid",
+       "editions": [
+        "movement-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:detroit",
+     "names": [
+      {
+       "printed": "Detroit",
+       "editions": [
+        "movement-2025"
        ]
       }
      ],
@@ -7151,6 +8219,58 @@
        "printed": "Ploom Heat Club",
        "editions": [
         "parookaville-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "parookaville:desert-valley-stage",
+     "names": [
+      {
+       "printed": "Desert Valley Stage",
+       "editions": [
+        "parookaville-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "parookaville:theatre",
+     "names": [
+      {
+       "printed": "Theatre",
+       "editions": [
+        "parookaville-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "parookaville:cupra-wacky-shack",
+     "names": [
+      {
+       "printed": "CUPRA Wacky Shack",
+       "editions": [
+        "parookaville-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "parookaville:jungle-of-memories",
+     "names": [
+      {
+       "printed": "Jungle of Memories",
+       "editions": [
+        "parookaville-2025"
        ]
       }
      ],
@@ -8009,6 +9129,162 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "primavera-sound:plenitude-by-nitsa",
+     "names": [
+      {
+       "printed": "Plenitude by Nitsa",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:amazon-music",
+     "names": [
+      {
+       "printed": "Amazon Music",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:pulse-by-cupra",
+     "names": [
+      {
+       "printed": "Pulse by Cupra",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:trainline",
+     "names": [
+      {
+       "printed": "Trainline",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:revolut-club",
+     "names": [
+      {
+       "printed": "Revolut Club",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:levi-s-warehouse",
+     "names": [
+      {
+       "printed": "Levi's Warehouse",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:levi-s-501-plaza",
+     "names": [
+      {
+       "printed": "Levi's 501 Plaza",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:levi-s-501-club",
+     "names": [
+      {
+       "printed": "Levi's 501 Club",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:barcelona-sona",
+     "names": [
+      {
+       "printed": "Barcelona Sona",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:paral-lel-62",
+     "names": [
+      {
+       "printed": "Paral·lel 62",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:cccb",
+     "names": [
+      {
+       "printed": "CCCB",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:sala-apolo",
+     "names": [
+      {
+       "printed": "Sala Apolo",
+       "editions": [
+        "primavera-sound-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -8535,6 +9811,58 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "sonar:sonarpark-by-nissan",
+     "names": [
+      {
+       "printed": "SonarPark by NISSAN",
+       "editions": [
+        "sonar-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sonar:complex-d",
+     "names": [
+      {
+       "printed": "Complex +D",
+       "editions": [
+        "sonar-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sonar:sonarlab-x-printworks",
+     "names": [
+      {
+       "printed": "SonarLab x Printworks",
+       "editions": [
+        "sonar-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sonar:sonarcar-x-boiler-room",
+     "names": [
+      {
+       "printed": "SonarCar x Boiler Room",
+       "editions": [
+        "sonar-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -8664,6 +9992,97 @@
        "printed": "AmFam House",
        "editions": [
         "summerfest-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:american-family-insurance-amphitheater",
+     "names": [
+      {
+       "printed": "American Family Insurance Amphitheater",
+       "editions": [
+        "summerfest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:johnsonville-summerville",
+     "names": [
+      {
+       "printed": "Johnsonville Summerville",
+       "editions": [
+        "summerfest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:briggs-and-stratton-big-backyard",
+     "names": [
+      {
+       "printed": "Briggs & Stratton Big Backyard",
+       "editions": [
+        "summerfest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:uline-warehouse-stage",
+     "names": [
+      {
+       "printed": "Uline Warehouse Stage",
+       "editions": [
+        "summerfest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:miller-lite-oasis-stage",
+     "names": [
+      {
+       "printed": "Miller Lite Oasis Stage",
+       "editions": [
+        "summerfest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:uscellular-connection-stage",
+     "names": [
+      {
+       "printed": "UScellular Connection Stage",
+       "editions": [
+        "summerfest-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:american-family-insurance-house-stage",
+     "names": [
+      {
+       "printed": "American Family Insurance House Stage",
+       "editions": [
+        "summerfest-2025"
        ]
       }
      ],
@@ -11670,6 +13089,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "tomorrowland-winter:moosebar-by-night",
+     "names": [
+      {
+       "printed": "MOOSEBAR by Night",
+       "editions": [
+        "tomorrowland-winter-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-winter:moosebar-by-day",
+     "names": [
+      {
+       "printed": "MOOSEBAR by Day",
+       "editions": [
+        "tomorrowland-winter-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-winter:amare-by-sephora",
+     "names": [
+      {
+       "printed": "AMARE by Sephora",
+       "editions": [
+        "tomorrowland-winter-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -11708,6 +13166,32 @@
        "printed": "Ubbi Stage",
        "editions": [
         "ubbi-dubbi-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ubbi-dubbi:ubbi-s-stage",
+     "names": [
+      {
+       "printed": "Ubbi's Stage",
+       "editions": [
+        "ubbi-dubbi-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ubbi-dubbi:dubbi-s-stage",
+     "names": [
+      {
+       "printed": "Dubbi's Stage",
+       "editions": [
+        "ubbi-dubbi-2025"
        ]
       }
      ],
@@ -12054,6 +13538,32 @@
        "printed": "UMF Radio (Hosted by Confessions.ZA)",
        "editions": [
         "ultra-south-africa-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-south-africa:ultra-main-stage",
+     "names": [
+      {
+       "printed": "ULTRA MAIN STAGE",
+       "editions": [
+        "ultra-south-africa-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-south-africa:clubhouse",
+     "names": [
+      {
+       "printed": "CLUBHOUSE",
+       "editions": [
+        "ultra-south-africa-2025"
        ]
       }
      ],

@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Mexico_City",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,721 +23,59 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "edc-mexico-2025:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-mexico-2025:circuitgrounds",
+   "name": "circuitGROUNDS"
+  },
+  {
+   "id": "edc-mexico-2025:neongarden",
+   "name": "neonGARDEN"
+  },
+  {
+   "id": "edc-mexico-2025:wasteland",
+   "name": "wasteLAND"
+  },
+  {
+   "id": "edc-mexico-2025:stereobloom",
+   "name": "stereoBLOOM"
+  },
+  {
+   "id": "edc-mexico-2025:bionicjungle",
+   "name": "bionicJUNGLE"
+  },
+  {
+   "id": "edc-mexico-2025:dos-equis-stage",
+   "name": "dos equis STAGE"
+  },
+  {
+   "id": "edc-mexico-2025:buho-stage",
+   "name": "buho Stage"
+  },
+  {
+   "id": "edc-mexico-2025:boomboxartcart",
+   "name": "boomboxARTCART"
+  }
+ ],
  "artists": [
   {
-   "id": "edc-mexico-2025:airrica",
-   "name": "Airrica",
-   "key": "airrica",
-   "performers": [
-    "airrica"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:alexandthere",
-   "name": "Alexandthere",
-   "key": "alexandthere",
-   "performers": [
-    "alexandthere"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
    "id": "edc-mexico-2025:anti",
-   "name": "ANTI",
+   "name": "Anti",
    "key": "anti",
    "performers": [
     "anti"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:argy",
-   "name": "Argy",
-   "key": "argy",
-   "performers": [
-    "argy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:badmoiselle",
-   "name": "Badmoiselle",
-   "key": "badmoiselle",
-   "performers": [
-    "badmoiselle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:beltran",
-   "name": "Beltran",
-   "key": "beltran",
-   "performers": [
-    "beltran"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:black-loops",
-   "name": "Black Loops",
-   "key": "black-loops",
-   "performers": [
-    "black-loops"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:demi-riquisimo",
-   "name": "Demi Riquísimo",
-   "key": "demi-riquisimo",
-   "performers": [
-    "demi-riquisimo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:blank",
-   "name": "Blank",
-   "key": "blank",
-   "performers": [
-    "blank"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:block-and-crown",
-   "name": "Block & Crown",
-   "key": "block-and-crown",
-   "performers": [
-    "block-and-crown"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:boris-brejcha",
-   "name": "Boris Brejcha",
-   "key": "boris-brejcha",
-   "performers": [
-    "boris-brejcha"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
-   "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:brian-cross",
-   "name": "Brian Cross",
-   "key": "brian-cross",
-   "performers": [
-    "brian-cross"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:dj-nano",
-   "name": "DJ Nano",
-   "key": "dj-nano",
-   "performers": [
-    "dj-nano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:broz-rdz",
-   "name": "Broz RDZ",
-   "key": "broz-rdz",
-   "performers": [
-    "broz-rdz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "edc-mexico-2025:bzars",
-   "name": "Bzars",
+   "name": "BZARS",
    "key": "bzars",
    "performers": [
     "bzars"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:cabizbajo",
-   "name": "Cabizbajo",
-   "key": "cabizbajo",
-   "performers": [
-    "cabizbajo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:caleb-calloway",
-   "name": "Caleb Calloway",
-   "key": "caleb-calloway",
-   "performers": [
-    "caleb-calloway"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:cassian",
-   "name": "Cassian",
-   "key": "cassian",
-   "performers": [
-    "cassian"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:chela-rivas",
-   "name": "Chela Rivas",
-   "key": "chela-rivas",
-   "performers": [
-    "chela-rivas"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:chris-stussy",
-   "name": "Chris Stussy",
-   "key": "chris-stussy",
-   "performers": [
-    "chris-stussy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:chusi",
-   "name": "Chusi",
-   "key": "chusi",
-   "performers": [
-    "chusi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:karlo",
-   "name": "Karlo",
-   "key": "karlo",
-   "performers": [
-    "karlo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:coco-and-breezy",
-   "name": "Coco & Breezy",
-   "key": "coco-and-breezy",
-   "performers": [
-    "coco-and-breezy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:colossio",
-   "name": "Colossio",
-   "key": "colossio",
-   "performers": [
-    "colossio"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:creeds",
-   "name": "Creeds",
-   "key": "creeds",
-   "performers": [
-    "creeds"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:cyclops",
-   "name": "Cyclops",
-   "key": "cyclops",
-   "performers": [
-    "cyclops"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:fisher",
-   "name": "FISHER",
-   "key": "fisher",
-   "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:gia-fu",
-   "name": "Gia Fu",
-   "key": "gia-fu",
-   "performers": [
-    "gia-fu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:gordo",
-   "name": "Gordo",
-   "key": "gordo",
-   "performers": [
-    "gordo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:hi-lo",
-   "name": "HI-LO",
-   "key": "hi-lo",
-   "performers": [
-    "hi-lo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:honey-dijon",
-   "name": "Honey Dijon",
-   "key": "honey-dijon",
-   "performers": [
-    "honey-dijon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:infekt",
-   "name": "INFEKT",
-   "key": "infekt",
-   "performers": [
-    "infekt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:innellea",
-   "name": "Innellea",
-   "key": "innellea",
-   "performers": [
-    "innellea"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:jaaw",
-   "name": "Jaaw",
-   "key": "jaaw",
-   "performers": [
-    "jaaw"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:jack-virgil",
-   "name": "Jack Virgil",
-   "key": "jack-virgil",
-   "performers": [
-    "jack-virgil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:darkho",
-   "name": "Darkho",
-   "key": "darkho",
-   "performers": [
-    "darkho"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:jonas-blue",
-   "name": "Jonas Blue",
-   "key": "jonas-blue",
-   "performers": [
-    "jonas-blue"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:juan-soto",
-   "name": "Juan Soto",
-   "key": "juan-soto",
-   "performers": [
-    "juan-soto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:khomha",
-   "name": "KhoMha",
-   "key": "khomha",
-   "performers": [
-    "khomha"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:layla-benitez",
-   "name": "Layla Benitez",
-   "key": "layla-benitez",
-   "performers": [
-    "layla-benitez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:layton-giordani",
-   "name": "Layton Giordani",
-   "key": "layton-giordani",
-   "performers": [
-    "layton-giordani"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:lilly-palmer",
-   "name": "Lilly Palmer",
-   "key": "lilly-palmer",
-   "performers": [
-    "lilly-palmer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:luch",
-   "name": "Luch",
-   "key": "luch",
-   "performers": [
-    "luch"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:lucille-croft",
-   "name": "Lucille Croft",
-   "key": "lucille-croft",
-   "performers": [
-    "lucille-croft"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:lunna-di-latice",
-   "name": "Lunna Di Latice",
-   "key": "lunna-di-latice",
-   "performers": [
-    "lunna-di-latice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:mar",
-   "name": "MAR",
-   "key": "mar",
-   "performers": [
-    "mar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:mau-p",
-   "name": "MAU P",
-   "key": "mau-p",
-   "performers": [
-    "mau-p"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:maz",
-   "name": "Maz",
-   "key": "maz",
-   "performers": [
-    "maz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:mikita",
-   "name": "Mikita",
-   "key": "mikita",
-   "performers": [
-    "mikita"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:milka",
-   "name": "Milka",
-   "key": "milka",
-   "performers": [
-    "milka"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:mira-mira",
-   "name": "Mira Mira",
-   "key": "mira-mira",
-   "performers": [
-    "mira-mira"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:moisees",
-   "name": "Moisees",
-   "key": "moisees",
-   "performers": [
-    "moisees"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:moritz-hofbauer",
-   "name": "Moritz Hofbauer",
-   "key": "moritz-hofbauer",
-   "performers": [
-    "moritz-hofbauer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -746,102 +84,102 @@
    "key": "morten",
    "performers": [
     "morten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:nic-fanciulli",
-   "name": "Nic Fanciulli",
-   "key": "nic-fanciulli",
+   "id": "edc-mexico-2025:cassian",
+   "name": "Cassian",
+   "key": "cassian",
    "performers": [
-    "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "cassian"
    ]
   },
   {
-   "id": "edc-mexico-2025:paula-martin",
-   "name": "Paula Martin",
-   "key": "paula-martin",
+   "id": "edc-mexico-2025:gordo",
+   "name": "Gordo",
+   "key": "gordo",
    "performers": [
-    "paula-martin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gordo"
    ]
   },
   {
-   "id": "edc-mexico-2025:peekaboo",
-   "name": "Peekaboo",
-   "key": "peekaboo",
+   "id": "edc-mexico-2025:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
    "performers": [
-    "peekaboo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "mau-p"
    ]
   },
   {
-   "id": "edc-mexico-2025:pretty-pink",
-   "name": "Pretty Pink",
-   "key": "pretty-pink",
+   "id": "edc-mexico-2025:fisher",
+   "name": "Fisher",
+   "key": "fisher",
    "performers": [
-    "pretty-pink"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "fisher"
    ]
   },
   {
-   "id": "edc-mexico-2025:prospa",
-   "name": "Prospa",
-   "key": "prospa",
+   "id": "edc-mexico-2025:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
    "performers": [
-    "prospa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "martin-garrix"
    ]
   },
   {
-   "id": "edc-mexico-2025:rinzen",
-   "name": "Rinzen",
-   "key": "rinzen",
+   "id": "edc-mexico-2025:lunna-di-lattice",
+   "name": "Lunna Di Lattice",
+   "key": "lunna-di-lattice",
    "performers": [
-    "rinzen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "lunna-di-lattice"
    ]
   },
   {
-   "id": "edc-mexico-2025:rooler",
-   "name": "Rooler",
-   "key": "rooler",
+   "id": "edc-mexico-2025:cabizbajo",
+   "name": "Cabizbajo",
+   "key": "cabizbajo",
    "performers": [
-    "rooler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "cabizbajo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:lucille-croft",
+   "name": "Lucille Croft",
+   "key": "lucille-croft",
+   "performers": [
+    "lucille-croft"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:mortiz-hofbauer-live",
+   "name": "Mortiz Hofbauer (Live)",
+   "key": "mortiz-hofbauer-live",
+   "performers": [
+    "mortiz-hofbauer-live"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:layton-giordani",
+   "name": "Layton Giordani",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:hi-lo",
+   "name": "HI-LO",
+   "key": "hi-lo",
+   "performers": [
+    "hi-lo"
    ]
   },
   {
@@ -850,37 +188,71 @@
    "key": "sara-landry",
    "performers": [
     "sara-landry"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:shubostar",
-   "name": "Shubostar",
-   "key": "shubostar",
+   "id": "edc-mexico-2025:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
    "performers": [
-    "shubostar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "boris-brejcha"
    ]
   },
   {
-   "id": "edc-mexico-2025:sweettooth",
-   "name": "SweetTooth",
-   "key": "sweettooth",
+   "id": "edc-mexico-2025:paula-martin",
+   "name": "Paula Martin",
+   "key": "paula-martin",
    "performers": [
-    "sweettooth"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "paula-martin"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:black-loops-b2b-demi-riquismo",
+   "name": "Black Loops B2B Demi Riquismo",
+   "key": "black-loops-b2b-demi-riquismo",
+   "performers": [
+    "black-loops",
+    "demi-riquismo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:airrica",
+   "name": "Airrica",
+   "key": "airrica",
+   "performers": [
+    "airrica"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:prospa",
+   "name": "Prospa",
+   "key": "prospa",
+   "performers": [
+    "prospa"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:beltran",
+   "name": "Beltran",
+   "key": "beltran",
+   "performers": [
+    "beltran"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chris-stussy",
+   "name": "Chris Stussy",
+   "key": "chris-stussy",
+   "performers": [
+    "chris-stussy"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:honey-dijon",
+   "name": "Honey Dijon",
+   "key": "honey-dijon",
+   "performers": [
+    "honey-dijon"
    ]
   },
   {
@@ -889,63 +261,47 @@
    "key": "the-martinez-brothers",
    "performers": [
     "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:tinlicker",
-   "name": "Tinlicker",
-   "key": "tinlicker",
+   "id": "edc-mexico-2025:jack-virgil-b2b-darkho",
+   "name": "Jack Virgil B2B Darkho",
+   "key": "jack-virgil-b2b-darkho",
    "performers": [
-    "tinlicker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jack-virgil",
+    "darkho"
    ]
   },
   {
-   "id": "edc-mexico-2025:warface",
-   "name": "Warface",
-   "key": "warface",
+   "id": "edc-mexico-2025:sweettooth",
+   "name": "Sweettooth",
+   "key": "sweettooth",
    "performers": [
-    "warface"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sweettooth"
    ]
   },
   {
-   "id": "edc-mexico-2025:wakyin",
-   "name": "Wakyin",
-   "key": "wakyin",
+   "id": "edc-mexico-2025:cyclops",
+   "name": "Cyclops",
+   "key": "cyclops",
    "performers": [
-    "wakyin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "cyclops"
    ]
   },
   {
-   "id": "edc-mexico-2025:wolffer",
-   "name": "Wolffer",
-   "key": "wolffer",
+   "id": "edc-mexico-2025:infekt",
+   "name": "Infekt",
+   "key": "infekt",
    "performers": [
-    "wolffer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "infekt"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:peekaboo",
+   "name": "Peekaboo",
+   "key": "peekaboo",
+   "performers": [
+    "peekaboo"
    ]
   },
   {
@@ -954,206 +310,400 @@
    "key": "wooli",
    "performers": [
     "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:adam-ten",
-   "name": "Adam Ten",
-   "key": "adam-ten",
+   "id": "edc-mexico-2025:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
    "performers": [
-    "adam-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "brennan-heart"
    ]
   },
   {
-   "id": "edc-mexico-2025:agudelo888",
-   "name": "Agudelo888",
-   "key": "agudelo888",
+   "id": "edc-mexico-2025:rooler",
+   "name": "Rooler",
+   "key": "rooler",
    "performers": [
-    "agudelo888"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "rooler"
    ]
   },
   {
-   "id": "edc-mexico-2025:amal-nemer",
-   "name": "Amal Nemer",
-   "key": "amal-nemer",
+   "id": "edc-mexico-2025:warface",
+   "name": "Warface",
+   "key": "warface",
    "performers": [
-    "amal-nemer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "warface"
    ]
   },
   {
-   "id": "edc-mexico-2025:ame",
-   "name": "Âme",
-   "key": "ame",
+   "id": "edc-mexico-2025:creeds",
+   "name": "Creeds",
+   "key": "creeds",
    "performers": [
-    "ame"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "creeds"
    ]
   },
   {
-   "id": "edc-mexico-2025:marcel-dettmann",
-   "name": "Marcel Dettmann",
-   "key": "marcel-dettmann",
+   "id": "edc-mexico-2025:blank",
+   "name": "Blank",
+   "key": "blank",
    "performers": [
-    "marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "blank"
    ]
   },
   {
-   "id": "edc-mexico-2025:ayybo",
-   "name": "AYYBO",
-   "key": "ayybo",
+   "id": "edc-mexico-2025:arodes",
+   "name": "Arodes",
+   "key": "arodes",
    "performers": [
-    "ayybo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "arodes"
    ]
   },
   {
-   "id": "edc-mexico-2025:ben-nicky",
-   "name": "Ben Nicky",
-   "key": "ben-nicky",
+   "id": "edc-mexico-2025:rinzen",
+   "name": "Rinzen",
+   "key": "rinzen",
    "performers": [
-    "ben-nicky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "rinzen"
    ]
   },
   {
-   "id": "edc-mexico-2025:b-front",
-   "name": "B-Front",
-   "key": "b-front",
+   "id": "edc-mexico-2025:pretty-pink",
+   "name": "Pretty Pink",
+   "key": "pretty-pink",
    "performers": [
-    "b-front"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pretty-pink"
    ]
   },
   {
-   "id": "edc-mexico-2025:phuture-noize",
-   "name": "Phuture Noize",
-   "key": "phuture-noize",
+   "id": "edc-mexico-2025:layla-benitez",
+   "name": "Layla Benitez",
+   "key": "layla-benitez",
    "performers": [
-    "phuture-noize"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "layla-benitez"
    ]
   },
   {
-   "id": "edc-mexico-2025:bjones",
-   "name": "Bjones",
-   "key": "bjones",
+   "id": "edc-mexico-2025:tinicker",
+   "name": "Tinicker",
+   "key": "tinicker",
    "performers": [
-    "bjones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tinicker"
    ]
   },
   {
-   "id": "edc-mexico-2025:chris-willis",
-   "name": "Chris Willis",
-   "key": "chris-willis",
+   "id": "edc-mexico-2025:innellea",
+   "name": "Innellea",
+   "key": "innellea",
    "performers": [
-    "chris-willis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "innellea"
    ]
   },
   {
-   "id": "edc-mexico-2025:guztavo-mx",
-   "name": "Guztavo Mx",
-   "key": "guztavo-mx",
+   "id": "edc-mexico-2025:argy",
+   "name": "Argy",
+   "key": "argy",
    "performers": [
-    "guztavo-mx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "argy"
    ]
   },
   {
-   "id": "edc-mexico-2025:cloonee",
-   "name": "Cloonee",
-   "key": "cloonee",
+   "id": "edc-mexico-2025:khomha",
+   "name": "Khomha",
+   "key": "khomha",
    "performers": [
-    "cloonee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "khomha"
    ]
   },
   {
-   "id": "edc-mexico-2025:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
+   "id": "edc-mexico-2025:alexandthere",
+   "name": "AlexAndThere",
+   "key": "alexandthere",
    "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "alexandthere"
    ]
   },
   {
-   "id": "edc-mexico-2025:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
+   "id": "edc-mexico-2025:pauza",
+   "name": "Pauza",
+   "key": "pauza",
    "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pauza"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:wakyin",
+   "name": "Wakyin",
+   "key": "wakyin",
+   "performers": [
+    "wakyin"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:maz",
+   "name": "Maz",
+   "key": "maz",
+   "performers": [
+    "maz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:nic-franciulli",
+   "name": "Nic Franciulli",
+   "key": "nic-franciulli",
+   "performers": [
+    "nic-franciulli"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:coco-and-breezy",
+   "name": "Coco & Breezy",
+   "key": "coco-and-breezy",
+   "performers": [
+    "coco-and-breezy"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:shubostar",
+   "name": "Shubostar",
+   "key": "shubostar",
+   "performers": [
+    "shubostar"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chlela-rivas",
+   "name": "Chlela Rivas",
+   "key": "chlela-rivas",
+   "performers": [
+    "chlela-rivas"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:gia-fu",
+   "name": "Gia Fu",
+   "key": "gia-fu",
+   "performers": [
+    "gia-fu"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:mar",
+   "name": "Mar",
+   "key": "mar",
+   "performers": [
+    "mar"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chusi-b2b-karlo",
+   "name": "Chusi B2B Karlo",
+   "key": "chusi-b2b-karlo",
+   "performers": [
+    "chusi",
+    "karlo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:caleb-callowey",
+   "name": "Caleb Callowey",
+   "key": "caleb-callowey",
+   "performers": [
+    "caleb-callowey"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:jonas-blue",
+   "name": "Jonas Blue",
+   "key": "jonas-blue",
+   "performers": [
+    "jonas-blue"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:block-and-crown",
+   "name": "Block & Crown",
+   "key": "block-and-crown",
+   "performers": [
+    "block-and-crown"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:broz-rdz-pres-retrofuturo",
+   "name": "Broz Rdz pres. Retrofuturo",
+   "key": "broz-rdz-pres-retrofuturo",
+   "performers": [
+    "broz-rdz-pres-retrofuturo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:mikita",
+   "name": "Mikita",
+   "key": "mikita",
+   "performers": [
+    "mikita"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:brian-cross-b2b-dj-nano",
+   "name": "Brian Cross B2B DJ Nano",
+   "key": "brian-cross-b2b-dj-nano",
+   "performers": [
+    "brian-cross",
+    "dj-nano"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:lessy",
+   "name": "Lessy",
+   "key": "lessy",
+   "performers": [
+    "lessy"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:jaaw",
+   "name": "Jaaw",
+   "key": "jaaw",
+   "performers": [
+    "jaaw"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:wolffer",
+   "name": "Wolffer",
+   "key": "wolffer",
+   "performers": [
+    "wolffer"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:badmoiselle",
+   "name": "Badmoiselle",
+   "key": "badmoiselle",
+   "performers": [
+    "badmoiselle"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:dj-milka",
+   "name": "DJ Milka",
+   "key": "dj-milka",
+   "performers": [
+    "dj-milka"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:juan-soto",
+   "name": "Juan Soto",
+   "key": "juan-soto",
+   "performers": [
+    "juan-soto"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:moisees",
+   "name": "Moisees",
+   "key": "moisees",
+   "performers": [
+    "moisees"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:mira-mira",
+   "name": "Mira Mira",
+   "key": "mira-mira",
+   "performers": [
+    "mira-mira"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:colossio",
+   "name": "Colossio",
+   "key": "colossio",
+   "performers": [
+    "colossio"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:cicibi",
+   "name": "Cicibi",
+   "key": "cicibi",
+   "performers": [
+    "cicibi"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:bante",
+   "name": "Bante",
+   "key": "bante",
+   "performers": [
+    "bante"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:l-a",
+   "name": "L.A.",
+   "key": "l-a",
+   "performers": [
+    "l-a"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:eluz",
+   "name": "Eluz",
+   "key": "eluz",
+   "performers": [
+    "eluz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:afro-queen",
+   "name": "Afro Queen",
+   "key": "afro-queen",
+   "performers": [
+    "afro-queen"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:lans-palm",
+   "name": "Lans Palm",
+   "key": "lans-palm",
+   "performers": [
+    "lans-palm"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:kaletri",
+   "name": "Kaletri",
+   "key": "kaletri",
+   "performers": [
+    "kaletri"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:alejandra-ayerbe",
+   "name": "Alejandra Ayerbe",
+   "key": "alejandra-ayerbe",
+   "performers": [
+    "alejandra-ayerbe"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:edrdo",
+   "name": "Edrdo",
+   "key": "edrdo",
+   "performers": [
+    "edrdo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:sullen",
+   "name": "Sullen",
+   "key": "sullen",
+   "performers": [
+    "sullen"
    ]
   },
   {
@@ -1162,167 +712,54 @@
    "key": "criminal-sounds",
    "performers": [
     "criminal-sounds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:darren-styles",
-   "name": "Darren Styles",
-   "key": "darren-styles",
+   "id": "edc-mexico-2025:b-jones",
+   "name": "B Jones",
+   "key": "b-jones",
    "performers": [
-    "darren-styles"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "b-jones"
    ]
   },
   {
-   "id": "edc-mexico-2025:deadmau5",
-   "name": "deadmau5",
-   "key": "deadmau5",
+   "id": "edc-mexico-2025:agudelo888",
+   "name": "Agudelo888",
+   "key": "agudelo888",
    "performers": [
-    "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "agudelo888"
    ]
   },
   {
-   "id": "edc-mexico-2025:deorro",
-   "name": "Deorro",
-   "key": "deorro",
+   "id": "edc-mexico-2025:mariana-bo",
+   "name": "Mariana Bo",
+   "key": "mariana-bo",
    "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mariana-bo"
    ]
   },
   {
-   "id": "edc-mexico-2025:dj-bryan-kingz",
-   "name": "DJ Bryan Kingz",
-   "key": "dj-bryan-kingz",
+   "id": "edc-mexico-2025:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
    "performers": [
-    "dj-bryan-kingz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cosmic-gate"
    ]
   },
   {
-   "id": "edc-mexico-2025:dj-fucci",
-   "name": "DJ Fucci",
-   "key": "dj-fucci",
+   "id": "edc-mexico-2025:oliver-heldens-sunset-set",
+   "name": "Oliver Heldens (Sunset Set)",
+   "key": "oliver-heldens-sunset-set",
    "performers": [
-    "dj-fucci"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oliver-heldens-sunset-set"
    ]
   },
   {
-   "id": "edc-mexico-2025:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
+   "id": "edc-mexico-2025:ksmhr",
+   "name": "KSMHR",
+   "key": "ksmhr",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:djs-pareja",
-   "name": "DJs Pareja",
-   "key": "djs-pareja",
-   "performers": [
-    "djs-pareja"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:d-sides",
-   "name": "D-Sides",
-   "key": "d-sides",
-   "performers": [
-    "d-sides"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
-   "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:fasko",
-   "name": "Fasko",
-   "key": "fasko",
-   "performers": [
-    "fasko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:fort-romeau",
-   "name": "Fort Romeau",
-   "key": "fort-romeau",
-   "performers": [
-    "fort-romeau"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ksmhr"
    ]
   },
   {
@@ -1331,391 +768,30 @@
    "key": "gryffin",
    "performers": [
     "gryffin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:hamdi",
-   "name": "Hamdi",
-   "key": "hamdi",
+   "id": "edc-mexico-2025:deorro-pres-el-reventon",
+   "name": "Deorro pres. El Reventon",
+   "key": "deorro-pres-el-reventon",
    "performers": [
-    "hamdi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "deorro-pres-el-reventon"
    ]
   },
   {
-   "id": "edc-mexico-2025:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
+   "id": "edc-mexico-2025:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
    "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-snake"
    ]
   },
   {
-   "id": "edc-mexico-2025:space-laces",
-   "name": "Space Laces",
-   "key": "space-laces",
+   "id": "edc-mexico-2025:fasko",
+   "name": "Fasko",
+   "key": "fasko",
    "performers": [
-    "space-laces"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:must-die",
-   "name": "MUST DIE!",
-   "key": "must-die",
-   "performers": [
-    "must-die"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:it-s-murph",
-   "name": "it's murph",
-   "key": "it-s-murph",
-   "performers": [
-    "it-s-murph"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:j-worra",
-   "name": "J. Worra",
-   "key": "j-worra",
-   "performers": [
-    "j-worra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:jeex",
-   "name": "Jeex",
-   "key": "jeex",
-   "performers": [
-    "jeex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:universe-controller",
-   "name": "Universe Controller",
-   "key": "universe-controller",
-   "performers": [
-    "universe-controller"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:kshmr",
-   "name": "KSHMR",
-   "key": "kshmr",
-   "performers": [
-    "kshmr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:layz",
-   "name": "LAYZ",
-   "key": "layz",
-   "performers": [
-    "layz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:lf-system",
-   "name": "LF System",
-   "key": "lf-system",
-   "performers": [
-    "lf-system"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:mariana-bo",
-   "name": "Mariana BO",
-   "key": "mariana-bo",
-   "performers": [
-    "mariana-bo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:matroda",
-   "name": "Matroda",
-   "key": "matroda",
-   "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:mavros",
-   "name": "Mavros",
-   "key": "mavros",
-   "performers": [
-    "mavros"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:michaelbm",
-   "name": "MichaelBM",
-   "key": "michaelbm",
-   "performers": [
-    "michaelbm"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:miguelle-and-tons",
-   "name": "Miguelle & Tons",
-   "key": "miguelle-and-tons",
-   "performers": [
-    "miguelle-and-tons"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:omri",
-   "name": "OMRI.",
-   "key": "omri",
-   "performers": [
-    "omri"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:oskier",
-   "name": "Oskier",
-   "key": "oskier",
-   "performers": [
-    "oskier"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:urboi",
-   "name": "Urboi",
-   "key": "urboi",
-   "performers": [
-    "urboi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:patrick-mason",
-   "name": "Patrick Mason",
-   "key": "patrick-mason",
-   "performers": [
-    "patrick-mason"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:quintino",
-   "name": "Quintino",
-   "key": "quintino",
-   "performers": [
-    "quintino"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:rayben",
-   "name": "Rayben",
-   "key": "rayben",
-   "performers": [
-    "rayben"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:riordan",
-   "name": "Riordan",
-   "key": "riordan",
-   "performers": [
-    "riordan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:sadgal",
-   "name": "Sadgal",
-   "key": "sadgal",
-   "performers": [
-    "sadgal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:san-pacho",
-   "name": "San Pacho",
-   "key": "san-pacho",
-   "performers": [
-    "san-pacho"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:silvie-loto",
-   "name": "Silvie Loto",
-   "key": "silvie-loto",
-   "performers": [
-    "silvie-loto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:tayhana",
-   "name": "Tayhana",
-   "key": "tayhana",
-   "performers": [
-    "tayhana"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:twenty-six",
-   "name": "TWENTY SIX",
-   "key": "twenty-six",
-   "performers": [
-    "twenty-six"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "fasko"
    ]
   },
   {
@@ -1724,11 +800,146 @@
    "key": "usb-gad",
    "performers": [
     "usb-gad"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:imnotakyd",
+   "name": "Imnotakyd",
+   "key": "imnotakyd",
+   "performers": [
+    "imnotakyd"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:rayben",
+   "name": "Rayben",
+   "key": "rayben",
+   "performers": [
+    "rayben"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:goncalo",
+   "name": "Goncalo",
+   "key": "goncalo",
+   "performers": [
+    "goncalo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:it-s-murph",
+   "name": "it's murph",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:sadgal",
+   "name": "Sadgal",
+   "key": "sadgal",
+   "performers": [
+    "sadgal"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:luch",
+   "name": "Luch",
+   "key": "luch",
+   "performers": [
+    "luch"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:miguelle-and-tons",
+   "name": "Miguelle & Tons",
+   "key": "miguelle-and-tons",
+   "performers": [
+    "miguelle-and-tons"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:silvie-loto",
+   "name": "Silvie Loto",
+   "key": "silvie-loto",
+   "performers": [
+    "silvie-loto"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:adam-ten",
+   "name": "Adam Ten",
+   "key": "adam-ten",
+   "performers": [
+    "adam-ten"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:ame-b2b-marcel-dettmann",
+   "name": "Ame B2B Marcel Dettmann",
+   "key": "ame-b2b-marcel-dettmann",
+   "performers": [
+    "ame",
+    "marcel-dettmann"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:cloonee-b2b-marco-carola",
+   "name": "Cloonee B2B Marco Carola",
+   "key": "cloonee-b2b-marco-carola",
+   "performers": [
+    "cloonee",
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:jeex-b2b-universe-controller",
+   "name": "Jeex B2B Universe Controller",
+   "key": "jeex-b2b-universe-controller",
+   "performers": [
+    "jeex",
+    "universe-controller"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:oskier-b2b-urboi",
+   "name": "Oskier B2B Urboi",
+   "key": "oskier-b2b-urboi",
+   "performers": [
+    "oskier",
+    "urboi"
    ]
   },
   {
@@ -1737,50 +948,22 @@
    "key": "vastive",
    "performers": [
     "vastive"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:yamagucci",
-   "name": "Yamagucci",
-   "key": "yamagucci",
+   "id": "edc-mexico-2025:emo-nite-grave-rave-set",
+   "name": "Emo Nite (Grave Rave Set)",
+   "key": "emo-nite-grave-rave-set",
    "performers": [
-    "yamagucci"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "emo-nite-grave-rave-set"
    ]
   },
   {
-   "id": "edc-mexico-2025:yourboyfriend",
-   "name": "Yourboyfriend",
-   "key": "yourboyfriend",
+   "id": "edc-mexico-2025:layz",
+   "name": "Layz",
+   "key": "layz",
    "performers": [
-    "yourboyfriend"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:zombies-in-miami",
-   "name": "Zombies In Miami",
-   "key": "zombies-in-miami",
-   "performers": [
-    "zombies-in-miami"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "layz"
    ]
   },
   {
@@ -1789,674 +972,456 @@
    "key": "zomboy",
    "performers": [
     "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "edc-mexico-2025:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kayzo"
    ]
   },
   {
-   "id": "edc-mexico-2025:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "edc-mexico-2025:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "darren-styles"
    ]
   },
   {
-   "id": "edc-mexico-2025:alfred-beck",
-   "name": "Alfred Beck",
-   "key": "alfred-beck",
+   "id": "edc-mexico-2025:hive-mind-kayzo-x-space-laces-x-must-die",
+   "name": "Hive Mind (Kayzo X Space Laces X Must Die!)",
+   "key": "hive-mind-kayzo-x-space-laces-x-must-die",
    "performers": [
-    "alfred-beck"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hive-mind-kayzo-x-space-laces-x-must-die"
    ]
   },
   {
-   "id": "edc-mexico-2025:allen-watts",
-   "name": "Allen Watts",
-   "key": "allen-watts",
+   "id": "edc-mexico-2025:ben-nicky-pres-xtreme",
+   "name": "Ben Nicky pres. Xtreme",
+   "key": "ben-nicky-pres-xtreme",
    "performers": [
-    "allen-watts"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ben-nicky-pres-xtreme"
    ]
   },
   {
-   "id": "edc-mexico-2025:alleycvt",
-   "name": "ALLEYCVT",
-   "key": "alleycvt",
+   "id": "edc-mexico-2025:b-front-b2b-phuture-noize",
+   "name": "B-Front B2B Phuture Noize",
+   "key": "b-front-b2b-phuture-noize",
    "performers": [
-    "alleycvt"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "b-front",
+    "phuture-noize"
    ]
   },
   {
-   "id": "edc-mexico-2025:amelie-lens",
-   "name": "Amelie Lens",
-   "key": "amelie-lens",
+   "id": "edc-mexico-2025:michealbm",
+   "name": "MichealBM",
+   "key": "michealbm",
    "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "michealbm"
    ]
   },
   {
-   "id": "edc-mexico-2025:ang",
-   "name": "ANG",
-   "key": "ang",
+   "id": "edc-mexico-2025:amal-nemer",
+   "name": "Amal Nemer",
+   "key": "amal-nemer",
    "performers": [
-    "ang"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "amal-nemer"
    ]
   },
   {
-   "id": "edc-mexico-2025:ann-garcia",
-   "name": "Ann Garcia",
-   "key": "ann-garcia",
+   "id": "edc-mexico-2025:riordan",
+   "name": "Riordan",
+   "key": "riordan",
    "performers": [
-    "ann-garcia"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "riordan"
    ]
   },
   {
-   "id": "edc-mexico-2025:asteroid",
-   "name": "Asteroid",
-   "key": "asteroid",
+   "id": "edc-mexico-2025:lf-system",
+   "name": "LF System",
+   "key": "lf-system",
    "performers": [
-    "asteroid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "lf-system"
    ]
   },
   {
-   "id": "edc-mexico-2025:astrix",
-   "name": "Astrix",
-   "key": "astrix",
+   "id": "edc-mexico-2025:ayybo",
+   "name": "Ayybo",
+   "key": "ayybo",
    "performers": [
-    "astrix"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ayybo"
    ]
   },
   {
-   "id": "edc-mexico-2025:bautista",
-   "name": "Bautista",
-   "key": "bautista",
+   "id": "edc-mexico-2025:j-worra",
+   "name": "J.Worra",
+   "key": "j-worra",
    "performers": [
-    "bautista"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "j-worra"
    ]
   },
   {
-   "id": "edc-mexico-2025:blond-ish",
-   "name": "BLOND:ISH",
-   "key": "blond-ish",
+   "id": "edc-mexico-2025:matroda",
+   "name": "Matroda",
+   "key": "matroda",
    "performers": [
-    "blond-ish"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "matroda"
    ]
   },
   {
-   "id": "edc-mexico-2025:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
+   "id": "edc-mexico-2025:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
    "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "san-pacho"
    ]
   },
   {
-   "id": "edc-mexico-2025:briela-veneno",
-   "name": "Briela Veneno",
-   "key": "briela-veneno",
+   "id": "edc-mexico-2025:twenty-six",
+   "name": "Twenty Six",
+   "key": "twenty-six",
    "performers": [
-    "briela-veneno"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "twenty-six"
    ]
   },
   {
-   "id": "edc-mexico-2025:brolorizo",
-   "name": "BROLORIZO",
-   "key": "brolorizo",
+   "id": "edc-mexico-2025:badwolf",
+   "name": "Badwolf",
+   "key": "badwolf",
    "performers": [
-    "brolorizo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "badwolf"
    ]
   },
   {
-   "id": "edc-mexico-2025:chase-and-status",
-   "name": "Chase & Status",
-   "key": "chase-and-status",
+   "id": "edc-mexico-2025:sabrina",
+   "name": "Sabrina",
+   "key": "sabrina",
    "performers": [
-    "chase-and-status"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sabrina"
    ]
   },
   {
-   "id": "edc-mexico-2025:chloe-caillet",
-   "name": "Chloé Caillet",
-   "key": "chloe-caillet",
+   "id": "edc-mexico-2025:fort-romeau",
+   "name": "Fort Romeau",
+   "key": "fort-romeau",
    "performers": [
-    "chloe-caillet"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fort-romeau"
    ]
   },
   {
-   "id": "edc-mexico-2025:coone",
-   "name": "Coone",
-   "key": "coone",
+   "id": "edc-mexico-2025:baggi",
+   "name": "Baggi",
+   "key": "baggi",
    "performers": [
-    "coone"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "baggi"
    ]
   },
   {
-   "id": "edc-mexico-2025:crankdat",
-   "name": "Crankdat",
-   "key": "crankdat",
+   "id": "edc-mexico-2025:yamagucci",
+   "name": "Yamagucci",
+   "key": "yamagucci",
    "performers": [
-    "crankdat"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yamagucci"
    ]
   },
   {
-   "id": "edc-mexico-2025:deadly-guns",
-   "name": "Deadly Guns",
-   "key": "deadly-guns",
+   "id": "edc-mexico-2025:omri",
+   "name": "Omri",
+   "key": "omri",
    "performers": [
-    "deadly-guns"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "omri"
    ]
   },
   {
-   "id": "edc-mexico-2025:deafny",
-   "name": "Deafny",
-   "key": "deafny",
+   "id": "edc-mexico-2025:zombies-in-miami",
+   "name": "Zombies In Miami",
+   "key": "zombies-in-miami",
    "performers": [
-    "deafny"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "zombies-in-miami"
    ]
   },
   {
-   "id": "edc-mexico-2025:desiree",
-   "name": "Desiree",
-   "key": "desiree",
+   "id": "edc-mexico-2025:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
    "performers": [
-    "desiree"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "patrick-mason"
    ]
   },
   {
-   "id": "edc-mexico-2025:dimitri-vegas",
-   "name": "Dimitri Vegas",
-   "key": "dimitri-vegas",
+   "id": "edc-mexico-2025:marcel-dettmann",
+   "name": "Marcel Dettmann",
+   "key": "marcel-dettmann",
    "performers": [
-    "dimitri-vegas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "marcel-dettmann"
    ]
   },
   {
-   "id": "edc-mexico-2025:anime",
-   "name": "AniMe",
-   "key": "anime",
+   "id": "edc-mexico-2025:mavros",
+   "name": "Mavros",
+   "key": "mavros",
    "performers": [
-    "anime"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mavros"
    ]
   },
   {
-   "id": "edc-mexico-2025:emjay",
-   "name": "Emjay",
-   "key": "emjay",
+   "id": "edc-mexico-2025:yourboyfriend",
+   "name": "YourBoyFriend",
+   "key": "yourboyfriend",
    "performers": [
-    "emjay"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yourboyfriend"
    ]
   },
   {
-   "id": "edc-mexico-2025:ferry-corsten",
-   "name": "Ferry Corsten",
-   "key": "ferry-corsten",
+   "id": "edc-mexico-2025:dj-foxy",
+   "name": "DJ Foxy",
+   "key": "dj-foxy",
    "performers": [
-    "ferry-corsten"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-foxy"
    ]
   },
   {
-   "id": "edc-mexico-2025:flamingo-en-tutu",
-   "name": "Flamingo En Tutu",
-   "key": "flamingo-en-tutu",
+   "id": "edc-mexico-2025:d-sides",
+   "name": "D-Sides",
+   "key": "d-sides",
    "performers": [
-    "flamingo-en-tutu"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "d-sides"
    ]
   },
   {
-   "id": "edc-mexico-2025:gabrielle-ag",
-   "name": "Gabrielle AG",
-   "key": "gabrielle-ag",
+   "id": "edc-mexico-2025:quintino",
+   "name": "Quintino",
+   "key": "quintino",
    "performers": [
-    "gabrielle-ag"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "quintino"
    ]
   },
   {
-   "id": "edc-mexico-2025:i-hate-models",
-   "name": "I Hate Models",
-   "key": "i-hate-models",
+   "id": "edc-mexico-2025:tayhana-dj-set",
+   "name": "Tayhana (DJ Set)",
+   "key": "tayhana-dj-set",
    "performers": [
-    "i-hate-models"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tayhana-dj-set"
    ]
   },
   {
-   "id": "edc-mexico-2025:inigo-vontier",
-   "name": "Iñigo Vontier",
-   "key": "inigo-vontier",
+   "id": "edc-mexico-2025:dj-fucci",
+   "name": "DJ Fucci",
+   "key": "dj-fucci",
    "performers": [
-    "inigo-vontier"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-fucci"
    ]
   },
   {
-   "id": "edc-mexico-2025:kasablanca",
-   "name": "Kasablanca",
-   "key": "kasablanca",
+   "id": "edc-mexico-2025:djs-pareja",
+   "name": "DJs Pareja",
+   "key": "djs-pareja",
    "performers": [
-    "kasablanca"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "djs-pareja"
    ]
   },
   {
-   "id": "edc-mexico-2025:kream",
-   "name": "KREAM",
-   "key": "kream",
+   "id": "edc-mexico-2025:dj-bryan-kingz",
+   "name": "DJ Bryan Kingz",
+   "key": "dj-bryan-kingz",
    "performers": [
-    "kream"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-bryan-kingz"
    ]
   },
   {
-   "id": "edc-mexico-2025:la-catalina",
-   "name": "La Catalina",
-   "key": "la-catalina",
+   "id": "edc-mexico-2025:dj-chaka",
+   "name": "DJ Chaka",
+   "key": "dj-chaka",
    "performers": [
-    "la-catalina"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-chaka"
    ]
   },
   {
-   "id": "edc-mexico-2025:labibe",
-   "name": "Labibe",
-   "key": "labibe",
+   "id": "edc-mexico-2025:chris-willis-and-guztavo-mx",
+   "name": "Chris Willis & Guztavo Mx",
+   "key": "chris-willis-and-guztavo-mx",
    "performers": [
-    "labibe"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "chris-willis-and-guztavo-mx"
    ]
   },
   {
-   "id": "edc-mexico-2025:maddix",
-   "name": "Maddix",
-   "key": "maddix",
+   "id": "edc-mexico-2025:morgan",
+   "name": "Morgan",
+   "key": "morgan",
    "performers": [
-    "maddix"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "morgan"
    ]
   },
   {
-   "id": "edc-mexico-2025:marlo",
-   "name": "MaRLo",
-   "key": "marlo",
+   "id": "edc-mexico-2025:ketza-gehen",
+   "name": "Ketza Gehen",
+   "key": "ketza-gehen",
    "performers": [
-    "marlo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ketza-gehen"
    ]
   },
   {
-   "id": "edc-mexico-2025:mathame",
-   "name": "Mathame",
-   "key": "mathame",
+   "id": "edc-mexico-2025:sebastian-vacoul",
+   "name": "Sebastian Vacoul",
+   "key": "sebastian-vacoul",
    "performers": [
-    "mathame"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sebastian-vacoul"
    ]
   },
   {
-   "id": "edc-mexico-2025:mike-martel",
-   "name": "Mike Martel",
-   "key": "mike-martel",
+   "id": "edc-mexico-2025:embi",
+   "name": "Embi",
+   "key": "embi",
    "performers": [
-    "mike-martel"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "embi"
    ]
   },
   {
-   "id": "edc-mexico-2025:misha-revera",
-   "name": "Misha Revera",
-   "key": "misha-revera",
+   "id": "edc-mexico-2025:amenti",
+   "name": "Amenti",
+   "key": "amenti",
    "performers": [
-    "misha-revera"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "amenti"
    ]
   },
   {
-   "id": "edc-mexico-2025:miss-monique",
-   "name": "Miss Monique",
-   "key": "miss-monique",
+   "id": "edc-mexico-2025:mauricio-hernandez",
+   "name": "Mauricio Hernández",
+   "key": "mauricio-hernandez",
    "performers": [
-    "miss-monique"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mauricio-hernandez"
    ]
   },
   {
-   "id": "edc-mexico-2025:mystery-affair",
-   "name": "Mystery Affair",
-   "key": "mystery-affair",
+   "id": "edc-mexico-2025:dj-oxxid",
+   "name": "DJ Oxxid",
+   "key": "dj-oxxid",
    "performers": [
-    "mystery-affair"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-oxxid"
    ]
   },
   {
-   "id": "edc-mexico-2025:nico-moreno",
-   "name": "Nico Moreno",
-   "key": "nico-moreno",
+   "id": "edc-mexico-2025:jay-ancor-b2b-shipping",
+   "name": "Jay Ancor B2B Shipping",
+   "key": "jay-ancor-b2b-shipping",
    "performers": [
-    "nico-moreno"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jay-ancor",
+    "shipping"
    ]
   },
   {
-   "id": "edc-mexico-2025:tta",
-   "name": "ØTTA",
-   "key": "tta",
+   "id": "edc-mexico-2025:another-mexican-dude",
+   "name": "Another Mexican Dude",
+   "key": "another-mexican-dude",
    "performers": [
-    "tta"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "another-mexican-dude"
    ]
   },
   {
-   "id": "edc-mexico-2025:paul-oakenfold",
-   "name": "Paul Oakenfold",
-   "key": "paul-oakenfold",
+   "id": "edc-mexico-2025:roni-martinez",
+   "name": "Roni Martinez",
+   "key": "roni-martinez",
    "performers": [
-    "paul-oakenfold"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "roni-martinez"
    ]
   },
   {
-   "id": "edc-mexico-2025:peggy-gou",
-   "name": "Peggy Gou",
-   "key": "peggy-gou",
+   "id": "edc-mexico-2025:zezart",
+   "name": "Zezart",
+   "key": "zezart",
    "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "zezart"
    ]
   },
   {
-   "id": "edc-mexico-2025:prunk",
-   "name": "Prunk",
-   "key": "prunk",
+   "id": "edc-mexico-2025:cezar-aragon",
+   "name": "Cezar Aragon",
+   "key": "cezar-aragon",
    "performers": [
-    "prunk"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cezar-aragon"
    ]
   },
   {
-   "id": "edc-mexico-2025:ray-volpe",
-   "name": "Ray Volpe",
-   "key": "ray-volpe",
+   "id": "edc-mexico-2025:rebecca-lasmar",
+   "name": "Rebecca Lasmar",
+   "key": "rebecca-lasmar",
    "performers": [
-    "ray-volpe"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "rebecca-lasmar"
    ]
   },
   {
-   "id": "edc-mexico-2025:rebolledo",
-   "name": "Rebolledo",
-   "key": "rebolledo",
+   "id": "edc-mexico-2025:mak-negron",
+   "name": "Mak Negron",
+   "key": "mak-negron",
    "performers": [
-    "rebolledo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mak-negron"
    ]
   },
   {
-   "id": "edc-mexico-2025:r-z",
-   "name": "RØZ",
-   "key": "r-z",
+   "id": "edc-mexico-2025:rayburger",
+   "name": "Rayburger",
+   "key": "rayburger",
    "performers": [
-    "r-z"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "rayburger"
    ]
   },
   {
-   "id": "edc-mexico-2025:secret-echoes",
-   "name": "Secret Echoes",
-   "key": "secret-echoes",
+   "id": "edc-mexico-2025:yudith",
+   "name": "Yudith",
+   "key": "yudith",
    "performers": [
-    "secret-echoes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yudith"
    ]
   },
   {
-   "id": "edc-mexico-2025:sergeiv",
-   "name": "Sergeiv",
-   "key": "sergeiv",
+   "id": "edc-mexico-2025:dj-freshly",
+   "name": "DJ Freshly",
+   "key": "dj-freshly",
    "performers": [
-    "sergeiv"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-freshly"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:karen-campos",
+   "name": "Karen Campos",
+   "key": "karen-campos",
+   "performers": [
+    "karen-campos"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:kaylux",
+   "name": "Kaylux",
+   "key": "kaylux",
+   "performers": [
+    "kaylux"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:feii-vega",
+   "name": "Feii Vega",
+   "key": "feii-vega",
+   "performers": [
+    "feii-vega"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chema-diaz",
+   "name": "Chema Diaz",
+   "key": "chema-diaz",
+   "performers": [
+    "chema-diaz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:alatriste",
+   "name": "Alatriste",
+   "key": "alatriste",
+   "performers": [
+    "alatriste"
    ]
   },
   {
@@ -2465,24 +1430,38 @@
    "key": "shanti-clasing",
    "performers": [
     "shanti-clasing"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:shl-mo",
-   "name": "Shlømo",
-   "key": "shl-mo",
+   "id": "edc-mexico-2025:alfred-beck",
+   "name": "Alfred Beck",
+   "key": "alfred-beck",
    "performers": [
-    "shl-mo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "alfred-beck"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:yosomatt",
+   "name": "Yosomatt",
+   "key": "yosomatt",
+   "performers": [
+    "yosomatt"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:mystery-affair",
+   "name": "Mystery Affair",
+   "key": "mystery-affair",
+   "performers": [
+    "mystery-affair"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
    ]
   },
   {
@@ -2491,50 +1470,22 @@
    "key": "solomun",
    "performers": [
     "solomun"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:sonido-flamin-hot",
-   "name": "Sonido Flamin Hot",
-   "key": "sonido-flamin-hot",
+   "id": "edc-mexico-2025:dimitri-vegas",
+   "name": "Dimitri Vegas",
+   "key": "dimitri-vegas",
    "performers": [
-    "sonido-flamin-hot"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dimitri-vegas"
    ]
   },
   {
-   "id": "edc-mexico-2025:sunzz",
-   "name": "Sunzz",
-   "key": "sunzz",
+   "id": "edc-mexico-2025:afroki",
+   "name": "Afroki",
+   "key": "afroki",
    "performers": [
-    "sunzz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:taylor-torrence",
-   "name": "Taylor Torrence",
-   "key": "taylor-torrence",
-   "performers": [
-    "taylor-torrence"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "afroki"
    ]
   },
   {
@@ -2543,37 +1494,14 @@
    "key": "tiesto",
    "performers": [
     "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:tnt-aka-technoboy-n-tuneboy",
-   "name": "TNT aka Technoboy 'n' Tuneboy",
-   "key": "tnt-aka-technoboy-n-tuneboy",
+   "id": "edc-mexico-2025:mike-martel",
+   "name": "Mike Martel",
+   "key": "mike-martel",
    "performers": [
-    "tnt-aka-technoboy-n-tuneboy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2025:trym",
-   "name": "Trym",
-   "key": "trym",
-   "performers": [
-    "trym"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mike-martel"
    ]
   },
   {
@@ -2582,37 +1510,151 @@
    "key": "valou",
    "performers": [
     "valou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:victor-ruiz",
-   "name": "Victor Ruiz",
-   "key": "victor-ruiz",
+   "id": "edc-mexico-2025:brolorizo",
+   "name": "BROLORIZO",
+   "key": "brolorizo",
    "performers": [
-    "victor-ruiz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "brolorizo"
    ]
   },
   {
-   "id": "edc-mexico-2025:vlind",
-   "name": "Vlind",
-   "key": "vlind",
+   "id": "edc-mexico-2025:kream",
+   "name": "KREAM",
+   "key": "kream",
    "performers": [
-    "vlind"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kream"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:maddix",
+   "name": "Maddix",
+   "key": "maddix",
+   "performers": [
+    "maddix"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:kasablanca",
+   "name": "Kasablanca",
+   "key": "kasablanca",
+   "performers": [
+    "kasablanca"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:mathame",
+   "name": "Mathame",
+   "key": "mathame",
+   "performers": [
+    "mathame"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:blod-ish-b2b-vintage-culture",
+   "name": "BLOD:ISH B2B Vintage Culture",
+   "key": "blod-ish-b2b-vintage-culture",
+   "performers": [
+    "blod-ish",
+    "vintage-culture"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
+   "performers": [
+    "dom-dolla"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:ann-garcia",
+   "name": "Ann García",
+   "key": "ann-garcia",
+   "performers": [
+    "ann-garcia"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:briela-veneno",
+   "name": "Briela Veneno",
+   "key": "briela-veneno",
+   "performers": [
+    "briela-veneno"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:tta",
+   "name": "ØTTA",
+   "key": "tta",
+   "performers": [
+    "tta"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:shl-mo",
+   "name": "Shlømo",
+   "key": "shl-mo",
+   "performers": [
+    "shl-mo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:trym",
+   "name": "Trym",
+   "key": "trym",
+   "performers": [
+    "trym"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:deafny",
+   "name": "DEAFNY",
+   "key": "deafny",
+   "performers": [
+    "deafny"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:sunzz",
+   "name": "SUNZZ",
+   "key": "sunzz",
+   "performers": [
+    "sunzz"
    ]
   },
   {
@@ -2621,49 +1663,2556 @@
    "key": "ydg",
    "performers": [
     "ydg"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-mexico-2025:yosoymatt",
-   "name": "YoSoyMatt",
-   "key": "yosoymatt",
+   "id": "edc-mexico-2025:alletcvt",
+   "name": "ALLETCVT",
+   "key": "alletcvt",
    "performers": [
-    "yosoymatt"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "alletcvt"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:ray-volpe",
+   "name": "Ray Volpe",
+   "key": "ray-volpe",
+   "performers": [
+    "ray-volpe"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:crankdat",
+   "name": "Crankdat",
+   "key": "crankdat",
+   "performers": [
+    "crankdat"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:tnt",
+   "name": "TNT",
+   "key": "tnt",
+   "performers": [
+    "tnt"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:dj-anime",
+   "name": "DJ AniMe",
+   "key": "dj-anime",
+   "performers": [
+    "dj-anime"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:deadly-guns",
+   "name": "Deadly Guns",
+   "key": "deadly-guns",
+   "performers": [
+    "deadly-guns"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:gabrielle-ag",
+   "name": "Gabrielle AG",
+   "key": "gabrielle-ag",
+   "performers": [
+    "gabrielle-ag"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:vlind",
+   "name": "Vlind",
+   "key": "vlind",
+   "performers": [
+    "vlind"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:taylor-torrence",
+   "name": "Taylor Torrence",
+   "key": "taylor-torrence",
+   "performers": [
+    "taylor-torrence"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:asteroid",
+   "name": "Asteroid",
+   "key": "asteroid",
+   "performers": [
+    "asteroid"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:allen-watts-pres-awaken",
+   "name": "Allen Watts pres. Awaken",
+   "key": "allen-watts-pres-awaken",
+   "performers": [
+    "allen-watts-pres-awaken"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:victor-ruiz",
+   "name": "Victor Ruiz",
+   "key": "victor-ruiz",
+   "performers": [
+    "victor-ruiz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:paul-oakenfold",
+   "name": "Paul Oakenfold",
+   "key": "paul-oakenfold",
+   "performers": [
+    "paul-oakenfold"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:marlo",
+   "name": "MaRLo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:labibe",
+   "name": "LABIBE",
+   "key": "labibe",
+   "performers": [
+    "labibe"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:secret-echos-live",
+   "name": "Secret Echos (Live)",
+   "key": "secret-echos-live",
+   "performers": [
+    "secret-echos-live"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:prunk",
+   "name": "Prunk",
+   "key": "prunk",
+   "performers": [
+    "prunk"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:desiree",
+   "name": "DESIREE",
+   "key": "desiree",
+   "performers": [
+    "desiree"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chloe-caillet",
+   "name": "Chloé Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:rebolledo",
+   "name": "Rebolledo",
+   "key": "rebolledo",
+   "performers": [
+    "rebolledo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:inigo-vontier",
+   "name": "INIGO VONTIER",
+   "key": "inigo-vontier",
+   "performers": [
+    "inigo-vontier"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:sonido-flamin-hot",
+   "name": "SONIDO FLAMIN HOT",
+   "key": "sonido-flamin-hot",
+   "performers": [
+    "sonido-flamin-hot"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:emjay",
+   "name": "EMJAY",
+   "key": "emjay",
+   "performers": [
+    "emjay"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:giugui",
+   "name": "GIUGUI",
+   "key": "giugui",
+   "performers": [
+    "giugui"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:r-z",
+   "name": "RØZ",
+   "key": "r-z",
+   "performers": [
+    "r-z"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:surprise-set",
+   "name": "Surprise Set",
+   "key": "surprise-set",
+   "performers": [
+    "surprise-set"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:bautista",
+   "name": "Bautista",
+   "key": "bautista",
+   "performers": [
+    "bautista"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:urb-i",
+   "name": "Urbøi",
+   "key": "urb-i",
+   "performers": [
+    "urb-i"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:flamingo-en-tutu-b2b-la-catalina",
+   "name": "FLAMINGO EN TUTU B2B LA CATALINA",
+   "key": "flamingo-en-tutu-b2b-la-catalina",
+   "performers": [
+    "flamingo-en-tutu",
+    "la-catalina"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:ang",
+   "name": "ANG",
+   "key": "ang",
+   "performers": [
+    "ang"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:misha-revera",
+   "name": "Misha Revera",
+   "key": "misha-revera",
+   "performers": [
+    "misha-revera"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:sergeiv",
+   "name": "SERGEIV",
+   "key": "sergeiv",
+   "performers": [
+    "sergeiv"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:julia-toporek",
+   "name": "JULIA TOPOREK",
+   "key": "julia-toporek",
+   "performers": [
+    "julia-toporek"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:khash",
+   "name": "KHASH",
+   "key": "khash",
+   "performers": [
+    "khash"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:nat-cantu-b2b-pawer",
+   "name": "NAT CANTU B2B PAWER",
+   "key": "nat-cantu-b2b-pawer",
+   "performers": [
+    "nat-cantu",
+    "pawer"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:yazz-escobar",
+   "name": "Yazz Escobar",
+   "key": "yazz-escobar",
+   "performers": [
+    "yazz-escobar"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:bolo",
+   "name": "Bolo",
+   "key": "bolo",
+   "performers": [
+    "bolo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:queen-rami",
+   "name": "Queen Rami",
+   "key": "queen-rami",
+   "performers": [
+    "queen-rami"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:alure-b2b-daniel-etienne",
+   "name": "Alure B2B Daniel Etienne",
+   "key": "alure-b2b-daniel-etienne",
+   "performers": [
+    "alure",
+    "daniel-etienne"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:chikle",
+   "name": "Chikle",
+   "key": "chikle",
+   "performers": [
+    "chikle"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:bastet",
+   "name": "Bastet",
+   "key": "bastet",
+   "performers": [
+    "bastet"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:nuup",
+   "name": "Nuup",
+   "key": "nuup",
+   "performers": [
+    "nuup"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:soloiist",
+   "name": "Soloiist",
+   "key": "soloiist",
+   "performers": [
+    "soloiist"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:disko-rock",
+   "name": "Disko Rock",
+   "key": "disko-rock",
+   "performers": [
+    "disko-rock"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:pato-shoucair",
+   "name": "Pato Shoucair",
+   "key": "pato-shoucair",
+   "performers": [
+    "pato-shoucair"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:sicaria",
+   "name": "Sicaria",
+   "key": "sicaria",
+   "performers": [
+    "sicaria"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:paulina-ricci",
+   "name": "Paulina Ricci",
+   "key": "paulina-ricci",
+   "performers": [
+    "paulina-ricci"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:cocktail",
+   "name": "Cocktail",
+   "key": "cocktail",
+   "performers": [
+    "cocktail"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:j-mauri",
+   "name": "J Mauri",
+   "key": "j-mauri",
+   "performers": [
+    "j-mauri"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:jonter",
+   "name": "Jonter",
+   "key": "jonter",
+   "performers": [
+    "jonter"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:danny-khas",
+   "name": "Danny Khas",
+   "key": "danny-khas",
+   "performers": [
+    "danny-khas"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:iluminadri",
+   "name": "Iluminadri",
+   "key": "iluminadri",
+   "performers": [
+    "iluminadri"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:m2one",
+   "name": "M2one",
+   "key": "m2one",
+   "performers": [
+    "m2one"
+   ]
+  },
+  {
+   "id": "edc-mexico-2025:solorz",
+   "name": "Solorz",
+   "key": "solorz",
+   "performers": [
+    "solorz"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:1600:anti",
+   "artistId": "edc-mexico-2025:anti",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:1650:bzars",
+   "artistId": "edc-mexico-2025:bzars",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "16:50",
+   "end": "17:50"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:1750:morten",
+   "artistId": "edc-mexico-2025:morten",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "17:50",
+   "end": "18:51"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:1851:cassian",
+   "artistId": "edc-mexico-2025:cassian",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "18:51",
+   "end": "19:54"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:2000:gordo",
+   "artistId": "edc-mexico-2025:gordo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "20:00",
+   "end": "21:25"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:2128:mau-p",
+   "artistId": "edc-mexico-2025:mau-p",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "21:28",
+   "end": "22:48"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:2253:fisher",
+   "artistId": "edc-mexico-2025:fisher",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "22:53",
+   "end": "00:23"
+  },
+  {
+   "id": "edc-mexico-2025:d1:kineticfield:0026:martin-garrix",
+   "artistId": "edc-mexico-2025:martin-garrix",
+   "day": 1,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "00:26",
+   "end": "01:56"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:1600:lunna-di-lattice",
+   "artistId": "edc-mexico-2025:lunna-di-lattice",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:1645:cabizbajo",
+   "artistId": "edc-mexico-2025:cabizbajo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:1745:lucille-croft",
+   "artistId": "edc-mexico-2025:lucille-croft",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:1845:mortiz-hofbauer-live",
+   "artistId": "edc-mexico-2025:mortiz-hofbauer-live",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:1945:layton-giordani",
+   "artistId": "edc-mexico-2025:layton-giordani",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:2045:lilly-palmer",
+   "artistId": "edc-mexico-2025:lilly-palmer",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:2200:hi-lo",
+   "artistId": "edc-mexico-2025:hi-lo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:2315:sara-landry",
+   "artistId": "edc-mexico-2025:sara-landry",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:circuitgrounds:0030:boris-brejcha",
+   "artistId": "edc-mexico-2025:boris-brejcha",
+   "day": 1,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:1600:paula-martin",
+   "artistId": "edc-mexico-2025:paula-martin",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:1700:black-loops-b2b-demi-riquismo",
+   "artistId": "edc-mexico-2025:black-loops-b2b-demi-riquismo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:1800:airrica",
+   "artistId": "edc-mexico-2025:airrica",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:1900:prospa",
+   "artistId": "edc-mexico-2025:prospa",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:2000:beltran",
+   "artistId": "edc-mexico-2025:beltran",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:2130:chris-stussy",
+   "artistId": "edc-mexico-2025:chris-stussy",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:2300:honey-dijon",
+   "artistId": "edc-mexico-2025:honey-dijon",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:neongarden:0030:the-martinez-brothers",
+   "artistId": "edc-mexico-2025:the-martinez-brothers",
+   "day": 1,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:1600:jack-virgil-b2b-darkho",
+   "artistId": "edc-mexico-2025:jack-virgil-b2b-darkho",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:1700:sweettooth",
+   "artistId": "edc-mexico-2025:sweettooth",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:1800:cyclops",
+   "artistId": "edc-mexico-2025:cyclops",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:1900:infekt",
+   "artistId": "edc-mexico-2025:infekt",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:2000:peekaboo",
+   "artistId": "edc-mexico-2025:peekaboo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:2100:wooli",
+   "artistId": "edc-mexico-2025:wooli",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:2200:brennan-heart",
+   "artistId": "edc-mexico-2025:brennan-heart",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:2300:rooler",
+   "artistId": "edc-mexico-2025:rooler",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:0000:warface",
+   "artistId": "edc-mexico-2025:warface",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:wasteland:0100:creeds",
+   "artistId": "edc-mexico-2025:creeds",
+   "day": 1,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:1600:blank",
+   "artistId": "edc-mexico-2025:blank",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:1700:arodes",
+   "artistId": "edc-mexico-2025:arodes",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:1800:rinzen",
+   "artistId": "edc-mexico-2025:rinzen",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:1900:pretty-pink",
+   "artistId": "edc-mexico-2025:pretty-pink",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:2015:layla-benitez",
+   "artistId": "edc-mexico-2025:layla-benitez",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:2130:tinicker",
+   "artistId": "edc-mexico-2025:tinicker",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:2245:innellea",
+   "artistId": "edc-mexico-2025:innellea",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:0000:argy",
+   "artistId": "edc-mexico-2025:argy",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:stereobloom:0100:khomha",
+   "artistId": "edc-mexico-2025:khomha",
+   "day": 1,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:1600:alexandthere",
+   "artistId": "edc-mexico-2025:alexandthere",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:1700:pauza",
+   "artistId": "edc-mexico-2025:pauza",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:1830:wakyin",
+   "artistId": "edc-mexico-2025:wakyin",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:2000:maz",
+   "artistId": "edc-mexico-2025:maz",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:2130:nic-franciulli",
+   "artistId": "edc-mexico-2025:nic-franciulli",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:2300:coco-and-breezy",
+   "artistId": "edc-mexico-2025:coco-and-breezy",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:bionicjungle:0030:shubostar",
+   "artistId": "edc-mexico-2025:shubostar",
+   "day": 1,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:1600:chlela-rivas",
+   "artistId": "edc-mexico-2025:chlela-rivas",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:1700:gia-fu",
+   "artistId": "edc-mexico-2025:gia-fu",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:1800:mar",
+   "artistId": "edc-mexico-2025:mar",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:1900:chusi-b2b-karlo",
+   "artistId": "edc-mexico-2025:chusi-b2b-karlo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:2000:caleb-callowey",
+   "artistId": "edc-mexico-2025:caleb-callowey",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:2100:jonas-blue",
+   "artistId": "edc-mexico-2025:jonas-blue",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:2200:block-and-crown",
+   "artistId": "edc-mexico-2025:block-and-crown",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:2300:broz-rdz-pres-retrofuturo",
+   "artistId": "edc-mexico-2025:broz-rdz-pres-retrofuturo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:0000:mikita",
+   "artistId": "edc-mexico-2025:mikita",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:dos-equis-stage:0100:brian-cross-b2b-dj-nano",
+   "artistId": "edc-mexico-2025:brian-cross-b2b-dj-nano",
+   "day": 1,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:1600:lessy",
+   "artistId": "edc-mexico-2025:lessy",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:1700:jaaw",
+   "artistId": "edc-mexico-2025:jaaw",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:1800:wolffer",
+   "artistId": "edc-mexico-2025:wolffer",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:1900:badmoiselle",
+   "artistId": "edc-mexico-2025:badmoiselle",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:2000:dj-milka",
+   "artistId": "edc-mexico-2025:dj-milka",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:2100:juan-soto",
+   "artistId": "edc-mexico-2025:juan-soto",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:2200:moisees",
+   "artistId": "edc-mexico-2025:moisees",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:2300:mira-mira",
+   "artistId": "edc-mexico-2025:mira-mira",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2025:d1:buho-stage:0030:colossio",
+   "artistId": "edc-mexico-2025:colossio",
+   "day": 1,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:1600:cicibi",
+   "artistId": "edc-mexico-2025:cicibi",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:1700:bante",
+   "artistId": "edc-mexico-2025:bante",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:1800:l-a",
+   "artistId": "edc-mexico-2025:l-a",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:1900:eluz",
+   "artistId": "edc-mexico-2025:eluz",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:2000:afro-queen",
+   "artistId": "edc-mexico-2025:afro-queen",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:2100:lans-palm",
+   "artistId": "edc-mexico-2025:lans-palm",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:2200:kaletri",
+   "artistId": "edc-mexico-2025:kaletri",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:2300:alejandra-ayerbe",
+   "artistId": "edc-mexico-2025:alejandra-ayerbe",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:0000:edrdo",
+   "artistId": "edc-mexico-2025:edrdo",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d1:boomboxartcart:0100:sullen",
+   "artistId": "edc-mexico-2025:sullen",
+   "day": 1,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:1500:criminal-sounds",
+   "artistId": "edc-mexico-2025:criminal-sounds",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:1545:b-jones",
+   "artistId": "edc-mexico-2025:b-jones",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:1630:agudelo888",
+   "artistId": "edc-mexico-2025:agudelo888",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "16:30",
+   "end": "17:25"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:1725:mariana-bo",
+   "artistId": "edc-mexico-2025:mariana-bo",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "17:25",
+   "end": "18:22"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:1822:cosmic-gate",
+   "artistId": "edc-mexico-2025:cosmic-gate",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "18:22",
+   "end": "19:22"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:1922:oliver-heldens-sunset-set",
+   "artistId": "edc-mexico-2025:oliver-heldens-sunset-set",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "19:22",
+   "end": "20:32"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:2038:ksmhr",
+   "artistId": "edc-mexico-2025:ksmhr",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "20:38",
+   "end": "22:02"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:2205:gryffin",
+   "artistId": "edc-mexico-2025:gryffin",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "22:05",
+   "end": "23:20"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:2323:deorro-pres-el-reventon",
+   "artistId": "edc-mexico-2025:deorro-pres-el-reventon",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "23:23",
+   "end": "00:33"
+  },
+  {
+   "id": "edc-mexico-2025:d2:kineticfield:0036:dj-snake",
+   "artistId": "edc-mexico-2025:dj-snake",
+   "day": 2,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "00:36",
+   "end": "01:56"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:1500:fasko",
+   "artistId": "edc-mexico-2025:fasko",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:1600:usb-gad",
+   "artistId": "edc-mexico-2025:usb-gad",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:1700:imnotakyd",
+   "artistId": "edc-mexico-2025:imnotakyd",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:1800:rayben",
+   "artistId": "edc-mexico-2025:rayben",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:1900:goncalo",
+   "artistId": "edc-mexico-2025:goncalo",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:2000:it-s-murph",
+   "artistId": "edc-mexico-2025:it-s-murph",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:2100:hamdi",
+   "artistId": "edc-mexico-2025:hamdi",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:2200:duke-dumont",
+   "artistId": "edc-mexico-2025:duke-dumont",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "22:00",
+   "end": "23:20"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:2320:excision",
+   "artistId": "edc-mexico-2025:excision",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "23:20",
+   "end": "00:40"
+  },
+  {
+   "id": "edc-mexico-2025:d2:circuitgrounds:0040:deadmau5",
+   "artistId": "edc-mexico-2025:deadmau5",
+   "day": 2,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "00:40",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:1500:sadgal",
+   "artistId": "edc-mexico-2025:sadgal",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:1630:luch",
+   "artistId": "edc-mexico-2025:luch",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:1745:miguelle-and-tons",
+   "artistId": "edc-mexico-2025:miguelle-and-tons",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:1900:silvie-loto",
+   "artistId": "edc-mexico-2025:silvie-loto",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:2030:adam-ten",
+   "artistId": "edc-mexico-2025:adam-ten",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:2200:ame-b2b-marcel-dettmann",
+   "artistId": "edc-mexico-2025:ame-b2b-marcel-dettmann",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:neongarden:0000:cloonee-b2b-marco-carola",
+   "artistId": "edc-mexico-2025:cloonee-b2b-marco-carola",
+   "day": 2,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:1500:jeex-b2b-universe-controller",
+   "artistId": "edc-mexico-2025:jeex-b2b-universe-controller",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:1600:oskier-b2b-urboi",
+   "artistId": "edc-mexico-2025:oskier-b2b-urboi",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:1700:vastive",
+   "artistId": "edc-mexico-2025:vastive",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:1800:emo-nite-grave-rave-set",
+   "artistId": "edc-mexico-2025:emo-nite-grave-rave-set",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:1900:layz",
+   "artistId": "edc-mexico-2025:layz",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:2000:zomboy",
+   "artistId": "edc-mexico-2025:zomboy",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:2100:kayzo",
+   "artistId": "edc-mexico-2025:kayzo",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:2200:darren-styles",
+   "artistId": "edc-mexico-2025:darren-styles",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:2300:hive-mind-kayzo-x-space-laces-x-must-die",
+   "artistId": "edc-mexico-2025:hive-mind-kayzo-x-space-laces-x-must-die",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:0000:ben-nicky-pres-xtreme",
+   "artistId": "edc-mexico-2025:ben-nicky-pres-xtreme",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:wasteland:0100:b-front-b2b-phuture-noize",
+   "artistId": "edc-mexico-2025:b-front-b2b-phuture-noize",
+   "day": 2,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:1500:michealbm",
+   "artistId": "edc-mexico-2025:michealbm",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:1600:amal-nemer",
+   "artistId": "edc-mexico-2025:amal-nemer",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:1700:riordan",
+   "artistId": "edc-mexico-2025:riordan",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:1800:lf-system",
+   "artistId": "edc-mexico-2025:lf-system",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:1900:ayybo",
+   "artistId": "edc-mexico-2025:ayybo",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:2000:j-worra",
+   "artistId": "edc-mexico-2025:j-worra",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:2115:matroda",
+   "artistId": "edc-mexico-2025:matroda",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:2230:san-pacho",
+   "artistId": "edc-mexico-2025:san-pacho",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:2345:twenty-six",
+   "artistId": "edc-mexico-2025:twenty-six",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:stereobloom:0100:badwolf",
+   "artistId": "edc-mexico-2025:badwolf",
+   "day": 2,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:1500:sabrina",
+   "artistId": "edc-mexico-2025:sabrina",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:1600:fort-romeau",
+   "artistId": "edc-mexico-2025:fort-romeau",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:1700:baggi",
+   "artistId": "edc-mexico-2025:baggi",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:1830:yamagucci",
+   "artistId": "edc-mexico-2025:yamagucci",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:2000:omri",
+   "artistId": "edc-mexico-2025:omri",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:2130:zombies-in-miami",
+   "artistId": "edc-mexico-2025:zombies-in-miami",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:2300:patrick-mason",
+   "artistId": "edc-mexico-2025:patrick-mason",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "23:00",
+   "end": "00:45"
+  },
+  {
+   "id": "edc-mexico-2025:d2:bionicjungle:0045:marcel-dettmann",
+   "artistId": "edc-mexico-2025:marcel-dettmann",
+   "day": 2,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:1500:mavros",
+   "artistId": "edc-mexico-2025:mavros",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:1600:yourboyfriend",
+   "artistId": "edc-mexico-2025:yourboyfriend",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:1700:dj-foxy",
+   "artistId": "edc-mexico-2025:dj-foxy",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:1800:d-sides",
+   "artistId": "edc-mexico-2025:d-sides",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:1900:quintino",
+   "artistId": "edc-mexico-2025:quintino",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:2000:tayhana-dj-set",
+   "artistId": "edc-mexico-2025:tayhana-dj-set",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:2100:dj-fucci",
+   "artistId": "edc-mexico-2025:dj-fucci",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:2200:djs-pareja",
+   "artistId": "edc-mexico-2025:djs-pareja",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:2300:dj-bryan-kingz",
+   "artistId": "edc-mexico-2025:dj-bryan-kingz",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:0000:dj-chaka",
+   "artistId": "edc-mexico-2025:dj-chaka",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:dos-equis-stage:0100:chris-willis-and-guztavo-mx",
+   "artistId": "edc-mexico-2025:chris-willis-and-guztavo-mx",
+   "day": 2,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:1500:morgan",
+   "artistId": "edc-mexico-2025:morgan",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:1600:ketza-gehen",
+   "artistId": "edc-mexico-2025:ketza-gehen",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:1700:sebastian-vacoul",
+   "artistId": "edc-mexico-2025:sebastian-vacoul",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:1800:embi",
+   "artistId": "edc-mexico-2025:embi",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:1900:amenti",
+   "artistId": "edc-mexico-2025:amenti",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:2000:mauricio-hernandez",
+   "artistId": "edc-mexico-2025:mauricio-hernandez",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:2100:dj-oxxid",
+   "artistId": "edc-mexico-2025:dj-oxxid",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:2200:jay-ancor-b2b-shipping",
+   "artistId": "edc-mexico-2025:jay-ancor-b2b-shipping",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:2300:another-mexican-dude",
+   "artistId": "edc-mexico-2025:another-mexican-dude",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:0000:roni-martinez",
+   "artistId": "edc-mexico-2025:roni-martinez",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:buho-stage:0100:zezart",
+   "artistId": "edc-mexico-2025:zezart",
+   "day": 2,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:1500:cezar-aragon",
+   "artistId": "edc-mexico-2025:cezar-aragon",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:1600:rebecca-lasmar",
+   "artistId": "edc-mexico-2025:rebecca-lasmar",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:1700:mak-negron",
+   "artistId": "edc-mexico-2025:mak-negron",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:1800:rayburger",
+   "artistId": "edc-mexico-2025:rayburger",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:1900:yudith",
+   "artistId": "edc-mexico-2025:yudith",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:2000:dj-freshly",
+   "artistId": "edc-mexico-2025:dj-freshly",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:2100:karen-campos",
+   "artistId": "edc-mexico-2025:karen-campos",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:2200:kaylux",
+   "artistId": "edc-mexico-2025:kaylux",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:2300:feii-vega",
+   "artistId": "edc-mexico-2025:feii-vega",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:0000:chema-diaz",
+   "artistId": "edc-mexico-2025:chema-diaz",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d2:boomboxartcart:0100:alatriste",
+   "artistId": "edc-mexico-2025:alatriste",
+   "day": 2,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:1500:shanti-clasing",
+   "artistId": "edc-mexico-2025:shanti-clasing",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:1545:alfred-beck",
+   "artistId": "edc-mexico-2025:alfred-beck",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:1630:yosomatt",
+   "artistId": "edc-mexico-2025:yosomatt",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:1730:mystery-affair",
+   "artistId": "edc-mexico-2025:mystery-affair",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "17:30",
+   "end": "18:25"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:1825:miss-monique",
+   "artistId": "edc-mexico-2025:miss-monique",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "18:25",
+   "end": "19:39"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:1945:solomun",
+   "artistId": "edc-mexico-2025:solomun",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "19:45",
+   "end": "21:45"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:2148:dimitri-vegas",
+   "artistId": "edc-mexico-2025:dimitri-vegas",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "21:48",
+   "end": "23:03"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:2306:afroki",
+   "artistId": "edc-mexico-2025:afroki",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "23:06",
+   "end": "00:21"
+  },
+  {
+   "id": "edc-mexico-2025:d3:kineticfield:0026:tiesto",
+   "artistId": "edc-mexico-2025:tiesto",
+   "day": 3,
+   "stageId": "edc-mexico-2025:kineticfield",
+   "start": "00:26",
+   "end": "01:56"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:1500:mike-martel",
+   "artistId": "edc-mexico-2025:mike-martel",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:1555:valou",
+   "artistId": "edc-mexico-2025:valou",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "15:55",
+   "end": "16:50"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:1650:brolorizo",
+   "artistId": "edc-mexico-2025:brolorizo",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "16:50",
+   "end": "17:50"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:1750:kream",
+   "artistId": "edc-mexico-2025:kream",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "17:50",
+   "end": "18:50"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:1850:maddix",
+   "artistId": "edc-mexico-2025:maddix",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:1955:kasablanca",
+   "artistId": "edc-mexico-2025:kasablanca",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:2100:mathame",
+   "artistId": "edc-mexico-2025:mathame",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:2200:blod-ish-b2b-vintage-culture",
+   "artistId": "edc-mexico-2025:blod-ish-b2b-vintage-culture",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:2315:dom-dolla",
+   "artistId": "edc-mexico-2025:dom-dolla",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:circuitgrounds:0030:peggy-gou",
+   "artistId": "edc-mexico-2025:peggy-gou",
+   "day": 3,
+   "stageId": "edc-mexico-2025:circuitgrounds",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:1500:ann-garcia",
+   "artistId": "edc-mexico-2025:ann-garcia",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:1600:briela-veneno",
+   "artistId": "edc-mexico-2025:briela-veneno",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:1715:tta",
+   "artistId": "edc-mexico-2025:tta",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:1830:shl-mo",
+   "artistId": "edc-mexico-2025:shl-mo",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:2000:trym",
+   "artistId": "edc-mexico-2025:trym",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:2130:nico-moreno",
+   "artistId": "edc-mexico-2025:nico-moreno",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:2300:i-hate-models",
+   "artistId": "edc-mexico-2025:i-hate-models",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:neongarden:0030:amelie-lens",
+   "artistId": "edc-mexico-2025:amelie-lens",
+   "day": 3,
+   "stageId": "edc-mexico-2025:neongarden",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:1500:deafny",
+   "artistId": "edc-mexico-2025:deafny",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:1600:sunzz",
+   "artistId": "edc-mexico-2025:sunzz",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:1700:ydg",
+   "artistId": "edc-mexico-2025:ydg",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:1800:alletcvt",
+   "artistId": "edc-mexico-2025:alletcvt",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:1900:ray-volpe",
+   "artistId": "edc-mexico-2025:ray-volpe",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:2000:crankdat",
+   "artistId": "edc-mexico-2025:crankdat",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:2100:chase-and-status",
+   "artistId": "edc-mexico-2025:chase-and-status",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:2200:coone",
+   "artistId": "edc-mexico-2025:coone",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:2300:tnt",
+   "artistId": "edc-mexico-2025:tnt",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:0000:dj-anime",
+   "artistId": "edc-mexico-2025:dj-anime",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:wasteland:0100:deadly-guns",
+   "artistId": "edc-mexico-2025:deadly-guns",
+   "day": 3,
+   "stageId": "edc-mexico-2025:wasteland",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:1500:gabrielle-ag",
+   "artistId": "edc-mexico-2025:gabrielle-ag",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:1600:vlind",
+   "artistId": "edc-mexico-2025:vlind",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:1700:taylor-torrence",
+   "artistId": "edc-mexico-2025:taylor-torrence",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:1800:asteroid",
+   "artistId": "edc-mexico-2025:asteroid",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:1900:allen-watts-pres-awaken",
+   "artistId": "edc-mexico-2025:allen-watts-pres-awaken",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:2000:victor-ruiz",
+   "artistId": "edc-mexico-2025:victor-ruiz",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:2100:paul-oakenfold",
+   "artistId": "edc-mexico-2025:paul-oakenfold",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:2215:ferry-corsten",
+   "artistId": "edc-mexico-2025:ferry-corsten",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:2330:marlo",
+   "artistId": "edc-mexico-2025:marlo",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "edc-mexico-2025:d3:stereobloom:0045:astrix",
+   "artistId": "edc-mexico-2025:astrix",
+   "day": 3,
+   "stageId": "edc-mexico-2025:stereobloom",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:1500:labibe",
+   "artistId": "edc-mexico-2025:labibe",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:1600:secret-echos-live",
+   "artistId": "edc-mexico-2025:secret-echos-live",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:1700:prunk",
+   "artistId": "edc-mexico-2025:prunk",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:1830:desiree",
+   "artistId": "edc-mexico-2025:desiree",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "18:30",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:2030:chloe-caillet",
+   "artistId": "edc-mexico-2025:chloe-caillet",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "20:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:2230:rebolledo",
+   "artistId": "edc-mexico-2025:rebolledo",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:bionicjungle:0000:inigo-vontier",
+   "artistId": "edc-mexico-2025:inigo-vontier",
+   "day": 3,
+   "stageId": "edc-mexico-2025:bionicjungle",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:1500:sonido-flamin-hot",
+   "artistId": "edc-mexico-2025:sonido-flamin-hot",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:1600:emjay",
+   "artistId": "edc-mexico-2025:emjay",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:1700:giugui",
+   "artistId": "edc-mexico-2025:giugui",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:1800:r-z",
+   "artistId": "edc-mexico-2025:r-z",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:1900:surprise-set",
+   "artistId": "edc-mexico-2025:surprise-set",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:2000:bautista",
+   "artistId": "edc-mexico-2025:bautista",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:2100:urb-i",
+   "artistId": "edc-mexico-2025:urb-i",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:2200:flamingo-en-tutu-b2b-la-catalina",
+   "artistId": "edc-mexico-2025:flamingo-en-tutu-b2b-la-catalina",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:2300:ang",
+   "artistId": "edc-mexico-2025:ang",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:0000:misha-revera",
+   "artistId": "edc-mexico-2025:misha-revera",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:dos-equis-stage:0100:sergeiv",
+   "artistId": "edc-mexico-2025:sergeiv",
+   "day": 3,
+   "stageId": "edc-mexico-2025:dos-equis-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:1500:julia-toporek",
+   "artistId": "edc-mexico-2025:julia-toporek",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:1600:khash",
+   "artistId": "edc-mexico-2025:khash",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:1700:nat-cantu-b2b-pawer",
+   "artistId": "edc-mexico-2025:nat-cantu-b2b-pawer",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:1800:yazz-escobar",
+   "artistId": "edc-mexico-2025:yazz-escobar",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:1900:bolo",
+   "artistId": "edc-mexico-2025:bolo",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:2000:queen-rami",
+   "artistId": "edc-mexico-2025:queen-rami",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:2100:alure-b2b-daniel-etienne",
+   "artistId": "edc-mexico-2025:alure-b2b-daniel-etienne",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:2200:chikle",
+   "artistId": "edc-mexico-2025:chikle",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:2300:bastet",
+   "artistId": "edc-mexico-2025:bastet",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:0000:nuup",
+   "artistId": "edc-mexico-2025:nuup",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:buho-stage:0100:soloiist",
+   "artistId": "edc-mexico-2025:soloiist",
+   "day": 3,
+   "stageId": "edc-mexico-2025:buho-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:1500:disko-rock",
+   "artistId": "edc-mexico-2025:disko-rock",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:1600:pato-shoucair",
+   "artistId": "edc-mexico-2025:pato-shoucair",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:1700:sicaria",
+   "artistId": "edc-mexico-2025:sicaria",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:1800:paulina-ricci",
+   "artistId": "edc-mexico-2025:paulina-ricci",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:1900:cocktail",
+   "artistId": "edc-mexico-2025:cocktail",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:2000:j-mauri",
+   "artistId": "edc-mexico-2025:j-mauri",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:2100:jonter",
+   "artistId": "edc-mexico-2025:jonter",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:2200:danny-khas",
+   "artistId": "edc-mexico-2025:danny-khas",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:2300:iluminadri",
+   "artistId": "edc-mexico-2025:iluminadri",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:0000:m2one",
+   "artistId": "edc-mexico-2025:m2one",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2025:d3:boomboxartcart:0100:solorz",
+   "artistId": "edc-mexico-2025:solorz",
+   "day": 3,
+   "stageId": "edc-mexico-2025:boomboxartcart",
+   "start": "01:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/edc-mexico-2025",
-   "title": "EDC Mexico 2025 Lineup - Feb 21 - 23, 2025",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/edcmx25/",
+   "title": "EDC Mexico 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2026-06-17",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "54aba762a8273f0216aa3a600948900664b8398a951fd001620bbcd9adb22977",
-   "bytes": 2916
+   "sha256": "38cb68d18cef4c357aca8716e4fc29a3ad3534c148287cf84b95aaf45c3c9929",
+   "bytes": 10082
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/edc-mexico-2025",
-    "fetchedAt": "2026-12-03",
-    "sha256": "54aba762a8273f0216aa3a600948900664b8398a951fd001620bbcd9adb22977"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/edcmx25/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "38cb68d18cef4c357aca8716e4fc29a3ad3534c148287cf84b95aaf45c3c9929"
    }
   ]
  }

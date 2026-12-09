@@ -818,7 +818,7 @@
     "year": 2025,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-06-19",
@@ -867,6 +867,12 @@
       "Weekend 3 · Thursday",
       "Weekend 3 · Friday",
       "Weekend 3 · Saturday"
-    ]
+    ],
+    "stageSpellings": {
+      "Aurora Pavillion": "Aurora Pavilion",
+      "American Family Insurance House Saga": "American Family Insurance House Stage",
+      "Uline Warehouse Saga": "Uline Warehouse Stage",
+      "Uline Insurance Stage": "Uline Warehouse Stage"
+    }
   }
 }

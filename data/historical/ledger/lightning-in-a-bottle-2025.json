@@ -1,22 +1,36 @@
 {
   "id": "lightning-in-a-bottle-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "liveforlivemusic.com",
-    "url": "https://liveforlivemusic.com/news/lightning-in-a-bottle-festival-2025-lineup/",
-    "title": "Lightning In A Bottle Sets 2025 Lineup: Khruangbin, John Summit, Four Tet, Channel Tres, More",
-    "publisher": "Live for Live Music",
-    "published": "2024-12-03",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lib2025music/",
+    "title": "Lightning in a Bottle 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-05-18",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3565fc4218fb92753c3bc749e896234d8760df774300f68710caa352664f8475",
-    "bytes": 1650
+    "sha256": "e79f4af0406843b71dcd45988e21c87584723fd8bba000a9956d286ece75d042",
+    "bytes": 9221
   },
   "printed": {
-    "days": null
+    "title": "Lightning in a Bottle 2025",
+    "days": [
+      "Friday May 23rd",
+      "Saturday May 24th",
+      "Sunday May 25th",
+      "Thursday May 22nd",
+      "Wednesday May 21st"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "94cf92062b6b9ec7219b374918b2d6ff633f9b43d86deb308faf2945bcaf5534",
+      "sets": 235,
+      "pageOffset": -25200
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +41,20 @@
     "evidence": "https://en.wikipedia.org/wiki/Lightning_in_a_Bottle",
     "published": "2026-11-12T22:29:09Z rev 1385346618"
   },
-  "note": "The A-Z music lineup as announced on 3 December 2024, with no days; the smaller community stages announced later and any later changes are not shown.",
+  "note": "235 music sets on 7 stages over all 5 days; 12-hour view (source.html saved); separate lib2025etc version (workshops/talks) not used; last edited 3 days before the festival.",
   "verified": {
-    "billings": 69,
-    "inSourceText": true
+    "billings": 218,
+    "inSourceText": true,
+    "sets": 235
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Lightning",
+    "Thunder",
+    "Woogie",
+    "Junkyard",
+    "Stacks",
+    "Grand Artique",
+    "Crossroads"
+  ],
   "dropped": []
 }

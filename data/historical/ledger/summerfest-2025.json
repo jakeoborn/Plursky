@@ -1,31 +1,31 @@
 {
   "id": "summerfest-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "milwaukeerecord.com",
-    "url": "https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/",
-    "title": "Hey! Here’s the 2025 Summerfest lineup!",
-    "publisher": "Milwaukee Record",
-    "published": "2025-02-12",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "milwaukeemag.com",
+    "url": "https://www.milwaukeemag.com/2025-summerfest-lineup/",
+    "title": "Here’s the 2025 Summerfest Lineup",
+    "publisher": "Milwaukee Magazine",
+    "published": "2025-06-17",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "152b187ea5d0327df658deb78b9ab643d78917f09b41ecafb3809eac8837c88e",
-    "bytes": 15424
+    "sha256": "1ad7ffbde66508b484c818a0a6b1cb1ecb8edc8a75eb119c86c283a9b5b718bd",
+    "bytes": 53089
   },
   "printed": {
     "days": {
-      "1": "THURSDAY, JUNE 19",
-      "2": "FRIDAY, JUNE 20",
-      "3": "SATURDAY, JUNE 21",
-      "4": "THURSDAY, JUNE 26",
-      "5": "FRIDAY, JUNE 27",
-      "6": "SATURDAY, JUNE 28",
-      "7": "THURSDAY, JULY 3",
-      "8": "FRIDAY, JULY 4",
-      "9": "SATURDAY, JULY 5"
+      "1": "June 19",
+      "2": "June 20",
+      "3": "June 21",
+      "4": "June 26",
+      "5": "June 27",
+      "6": "June 28",
+      "7": "July 3",
+      "8": "July 4",
+      "9": "July 5"
     }
   },
   "datesFrom": {
@@ -37,23 +37,29 @@
     "evidence": "https://s3.summerfest.com/assets/files/2025%20/schedules/SF25_DailyScheduleGraphics_052225_1-ThursdayJune19r2.jpg",
     "published": ""
   },
-  "note": "The stage-by-stage schedule printed on 12 February 2025, set times not kept; later changes are not shown. Left out as not music acts: the daily line-dancing session, a ballplayer's appearance, a Simon Says host and a dance showcase. Contest and tribute tags after an act's name (Rockonsin, \"Formerly Of\", \"A Led Zeppelin Tribute\", \"Retro 80s Dance Party\") are dropped; amphitheater bills are split into their acts.",
+  "note": "396 sets over all 9 festival dates (41-47 a day), start times only (end blank). Published 2025-06-17, two days before the festival, so later changes are missing. Stage names kept as printed, including typos: Aurora Pavillion (3), American Family Insurance House Saga (1), Uline Warehouse Saga (1), Uline Insurance Stage (1); 10 real stages. One artist printed as an escaped *Aya is recorded as Aya. No Clashfinder exists for 2025 (/m/sfmke26/ is 2026) and summerfest.com now shows 2026. Day numbers count the edition's nine festival days (not calendar days since the first).",
+  "stageSpellings": {
+    "Aurora Pavillion": "Aurora Pavilion",
+    "American Family Insurance House Saga": "American Family Insurance House Stage",
+    "Uline Warehouse Saga": "Uline Warehouse Stage",
+    "Uline Insurance Stage": "Uline Warehouse Stage"
+  },
   "verified": {
-    "billings": 421,
-    "inSourceText": true
+    "billings": 347,
+    "inSourceText": true,
+    "sets": 396
   },
   "stageOrder": [
-    "AMERICAN FAMILY INSURANCE AMPHITHEATER",
-    "BMO PAVILION",
-    "ULINE WAREHOUSE STAGE",
-    "MILLER LITE OASIS STAGE",
-    "USCELLULAR CONNECTION STAGE",
-    "AURORA PAVILION",
-    "BRIGGS & STRATTON BIG BACKYARD",
-    "GENERAC POWER STAGE",
-    "JOHNSONVILLE SUMMERVILLE",
-    "AMERICAN FAMILY INSURANCE HOUSE STAGE",
-    "LASSO LOUNGE"
+    "American Family Insurance Amphitheater",
+    "Johnsonville Summerville",
+    "Briggs & Stratton Big Backyard",
+    "Generac Power Stage",
+    "Uline Warehouse Stage",
+    "Miller Lite Oasis Stage",
+    "UScellular Connection Stage",
+    "American Family Insurance House Stage",
+    "BMO Pavilion",
+    "Aurora Pavilion"
   ],
   "dropped": []
 }

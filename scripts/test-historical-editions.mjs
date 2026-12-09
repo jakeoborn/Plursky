@@ -2552,6 +2552,12 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   ok(clashfinderDay(cf.days[0].heading, run) === 1 && clashfinderDay(cf.days[1].heading, run) === 2, "Clashfinder: a day heading (with a zero-width space) names its date");
   ok(clashfinderDay("Thursday 9th August", run) === null, "Clashfinder: a heading whose weekday is wrong for the date names no day");
   ok(clashfinderDay("Friday 9th July", run) === null, "Clashfinder: a heading in another month names no day");
+  // A view that prints the date alone names a day only when one reading of it, month first or day first, is an edition date.
+  ok(clashfinderDay("9/19/2025", ["2025-09-19", "2025-09-20"]) === 1 && clashfinderDay("9/20/2025", ["2025-09-19", "2025-09-20"]) === 2, "Clashfinder: a numeric day heading names its date");
+  ok(clashfinderDay("28/3/2025", ["2025-03-28", "2025-03-29"]) === 1 && clashfinderDay("24/5/25", ["2025-05-24"]) === 1, "Clashfinder: a numeric day heading may print the day first and a two-digit year");
+  ok(clashfinderDay("9/10/2025", ["2025-09-10", "2025-10-09"]) === null, "Clashfinder: a numeric heading whose two readings are both edition dates names no day");
+  ok(clashfinderDay("9/18/2025", ["2025-09-19"]) === null, "Clashfinder: a numeric heading outside the run names no day");
+  ok(parseClashfinder("# Lost Example 2025\n\n## 9/19/2025\n\n### Bass Stage\n\n20:00 - 21:00Act One\n").days[0]?.heading === "9/19/2025", "Clashfinder: a numeric day heading starts a day");
   let threw = false; try { parseClashfinder("# Empty 2019\n\n## Friday 9th August\n"); } catch { threw = true; }
   ok(threw, "Clashfinder: a timetable with no sets is not read");
   ok(billedIn("MARTIN GARRIX, Tiësto and Chase &amp; Status", "Martin Garrix") && billedIn("Tiësto", "Tiesto") && billedIn("Chase &amp; Status", "Chase & Status"), "billedIn ignores case, accents and markup");
@@ -2590,6 +2596,13 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     mustFail("an unofficial schedule stops saying so", m => { delete m.provenance.unofficial; }, us, undefined, /not marked unofficial/);
     mustFail("an unofficial schedule claims an official source", m => { m.provenance.official = "https://example.com/"; }, us, undefined, /names an official source/);
     mustFail("an unofficial schedule names a lineup-only source", m => { m.provenance.source.kind = "poster"; }, us, undefined, /not trusted for set times/);
+  }
+  // A stage a source misspells on a few rows is built under the spelling it prints elsewhere.
+  const spelt = unofficial.filter(e => existsSync(H(`ledger/${e.id}.json`)) && JSON.parse(readFileSync(H(`ledger/${e.id}.json`), "utf8")).stageSpellings);
+  ok(spelt.length > 0, "no unofficial edition maps a stage spelling (Summerfest 2025 should)");
+  for (const e of spelt) {
+    const names = new Set(e.stages.map(st => st.name));
+    for (const [from, to] of Object.entries(JSON.parse(readFileSync(H(`ledger/${e.id}.json`), "utf8")).stageSpellings)) ok(!names.has(from) && names.has(to), `${e.id}: stage "${from}" should be built as "${to}"`);
   }
   // A day the festival cancelled is left out, with the saved article's proof.
   const uc = unofficial.find(e => e.provenance.cancelledDays?.length);

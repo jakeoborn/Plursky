@@ -1,23 +1,23 @@
 {
   "id": "ubbi-dubbi-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2025",
-    "title": "Ubbi Dubbi 2025 Lineup - Apr 26 - 27, 2025",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ubbi-dubbi-2025",
+    "title": "Ubbi Dubbi 2025 Set Times & Lineup — April 26 - 27, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com festival listing)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "1602d755e1b02c93832818116497dfc45b57beff3416d9d0bd770ff4f1743d93",
-    "bytes": 946
+    "sha256": "c38317737708aac32973b3ff0675d64e4262267bcb1413e20176fd16788c968a",
+    "bytes": 25163
   },
   "printed": {
     "days": {
-      "1": "Apr 26, 2025",
-      "2": "Apr 27, 2025"
+      "1": "Saturday, April 26",
+      "2": "Sunday, April 27"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://www.edmtx.org/post/ubbi-dubbi-2025-bass-sound-soul",
     "published": "2025-05-12"
   },
-  "note": "JamBase's festival listing page, which prints the daily lineup; no publication date. A few undercard acts added later are not on it.",
+  "note": "No Clashfinder for Ubbi Dubbi 2025 (list search Ubbi shows 2019, 2021, 2023, 2024, 2026 only). Humble (updated May 31, 2025) prints 46 sets with start and end times on 3 stages: Ubbi's Stage, Dubbi's Stage, Zoom Room. After-midnight sets keep the night day number.",
   "verified": {
-    "billings": 42,
-    "inSourceText": true
+    "billings": 46,
+    "inSourceText": true,
+    "sets": 46
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ubbi's Stage",
+    "Dubbi's Stage",
+    "Zoom Room"
+  ],
   "dropped": []
 }

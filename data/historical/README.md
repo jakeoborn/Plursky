@@ -1065,7 +1065,24 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   printed `heading` and its `why`): a warm-up night, a city concert, another
   city's day. Each must be printed in the source; every set it removes is
   listed in the ledger's `excluded`. A billing with no letter or digit is no
-  billing and is dropped the same way.
+  billing and is dropped the same way. `sets` names a single printed set
+  (`day` number, `stage`, `start`, `billing` and its own `why`) when the billing also plays
+  sets the edition keeps.
+- A Clashfinder day heading may print the date alone, month first
+  ("9/19/2025") or day first ("28/3/2025", "24/5/25"). It names a day only
+  when exactly one of the two readings is one of the edition's dates.
+- A 12-hour view's timestamps are read at the offset the page itself declares
+  (`tzOffset`, one value, in seconds), whose wall clock is what it prints;
+  the ledger records it as `pageOffset` in place of a time zone (ARC 2025's editor set UTC+1 for a Chicago festival).
+- A source that misspells a stage on a few rows ("Aurora Pavillion" beside
+  "Aurora Pavilion") names each misspelling in the registry's
+  `stageSpellings` (`{"printed": "spelling used elsewhere"}`). Both must be
+  printed in the rows, a kept spelling is not itself mapped, and the mapping
+  runs before the exclusions, which name the kept spelling; the ledger lists
+  them.
+- An edition's line in `expected-counts.json` changes only with `--relock`,
+  after the source was re-reviewed; a lineup's line is replaced without it
+  when the edition becomes a schedule.
 - A listing app may print a tag against a name ("KygoHeadliner"); for a
   `rows` schedule a name may also be found with such a join split, never
   instead of the text as printed.

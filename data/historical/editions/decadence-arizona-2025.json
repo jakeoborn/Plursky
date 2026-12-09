@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Phoenix",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -47,12 +47,6 @@
    "key": "dmtri",
    "performers": [
     "dmtri"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -61,12 +55,6 @@
    "key": "darren-styles",
    "performers": [
     "darren-styles"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -75,12 +63,6 @@
    "key": "adventure-club",
    "performers": [
     "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -89,12 +71,6 @@
    "key": "sammy-virji",
    "performers": [
     "sammy-virji"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -103,12 +79,6 @@
    "key": "sara-landry",
    "performers": [
     "sara-landry"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -117,12 +87,6 @@
    "key": "knock2",
    "performers": [
     "knock2"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -131,12 +95,6 @@
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -145,12 +103,6 @@
    "key": "stevie-nova",
    "performers": [
     "stevie-nova"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -159,12 +111,6 @@
    "key": "hayden-james",
    "performers": [
     "hayden-james"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -173,12 +119,6 @@
    "key": "meduza",
    "performers": [
     "meduza"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -187,12 +127,6 @@
    "key": "whethan",
    "performers": [
     "whethan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -201,12 +135,6 @@
    "key": "hamdi",
    "performers": [
     "hamdi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -215,12 +143,6 @@
    "key": "max-styler",
    "performers": [
     "max-styler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -229,12 +151,6 @@
    "key": "kai-wachi-and-sullivan-king",
    "performers": [
     "kai-wachi-and-sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -243,12 +159,6 @@
    "key": "gio-lucca",
    "performers": [
     "gio-lucca"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -258,12 +168,6 @@
    "performers": [
     "brunello",
     "kinahau"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -272,12 +176,6 @@
    "key": "omri",
    "performers": [
     "omri"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -286,12 +184,6 @@
    "key": "riordan",
    "performers": [
     "riordan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -300,12 +192,6 @@
    "key": "ben-sterling",
    "performers": [
     "ben-sterling"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -314,12 +200,6 @@
    "key": "radwulf",
    "performers": [
     "radwulf"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -328,12 +208,6 @@
    "key": "st-clr",
    "performers": [
     "st-clr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -342,12 +216,6 @@
    "key": "ava-jane",
    "performers": [
     "ava-jane"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -356,12 +224,6 @@
    "key": "jmau5",
    "performers": [
     "jmau5"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -370,12 +232,6 @@
    "key": "southpaw",
    "performers": [
     "southpaw"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -384,12 +240,6 @@
    "key": "not-yurs",
    "performers": [
     "not-yurs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -398,12 +248,6 @@
    "key": "d-u-t-c-h-i",
    "performers": [
     "d-u-t-c-h-i"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -412,26 +256,6 @@
    "key": "medicine-mike",
    "performers": [
     "medicine-mike"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2025:afterparty",
-   "name": "Afterparty",
-   "key": "afterparty",
-   "performers": [
-    "afterparty"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -440,12 +264,6 @@
    "key": "silent-jay",
    "performers": [
     "silent-jay"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -454,12 +272,6 @@
    "key": "landell-ransom",
    "performers": [
     "landell-ransom"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -468,12 +280,6 @@
    "key": "avery-dahl",
    "performers": [
     "avery-dahl"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -482,12 +288,6 @@
    "key": "saleh",
    "performers": [
     "saleh"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -496,12 +296,6 @@
    "key": "eve-lauren",
    "performers": [
     "eve-lauren"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -510,12 +304,6 @@
    "key": "pontiac-house-project",
    "performers": [
     "pontiac-house-project"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -524,12 +312,6 @@
    "key": "carrie-keller",
    "performers": [
     "carrie-keller"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -538,12 +320,6 @@
    "key": "pedroz",
    "performers": [
     "pedroz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -552,12 +328,6 @@
    "key": "kaskade",
    "performers": [
     "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -566,12 +336,6 @@
    "key": "mike-posner",
    "performers": [
     "mike-posner"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -580,26 +344,14 @@
    "key": "tape-b",
    "performers": [
     "tape-b"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2025:griz-nye-countdown-set",
-   "name": "Griz (NYE countdown set)",
-   "key": "griz-nye-countdown-set",
+   "id": "decadence-arizona-2025:griz",
+   "name": "Griz",
+   "key": "griz",
    "performers": [
-    "griz-nye-countdown-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
+    "griz"
    ]
   },
   {
@@ -608,12 +360,6 @@
    "key": "fisher",
    "performers": [
     "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -622,12 +368,6 @@
    "key": "subtronics",
    "performers": [
     "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:grand-palace"
-    }
    ]
   },
   {
@@ -636,12 +376,6 @@
    "key": "deathbeat",
    "performers": [
     "deathbeat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -650,12 +384,6 @@
    "key": "phrva",
    "performers": [
     "phrva"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -664,12 +392,6 @@
    "key": "level-up",
    "performers": [
     "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -678,12 +400,6 @@
    "key": "voyd",
    "performers": [
     "voyd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -692,26 +408,14 @@
    "key": "sg-lewis",
    "performers": [
     "sg-lewis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2025:green-velvet-nye-countdown-set",
-   "name": "Green Velvet (NYE countdown set)",
-   "key": "green-velvet-nye-countdown-set",
+   "id": "decadence-arizona-2025:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
    "performers": [
-    "green-velvet-nye-countdown-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
+    "green-velvet"
    ]
   },
   {
@@ -720,12 +424,6 @@
    "key": "chase-and-status",
    "performers": [
     "chase-and-status"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -734,12 +432,6 @@
    "key": "odd-mob",
    "performers": [
     "odd-mob"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:royal-ballroom"
-    }
    ]
   },
   {
@@ -748,12 +440,6 @@
    "key": "michael-hooker",
    "performers": [
     "michael-hooker"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -762,12 +448,6 @@
    "key": "ky-william",
    "performers": [
     "ky-william"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
@@ -776,40 +456,22 @@
    "key": "prunk",
    "performers": [
     "prunk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2025:wakyin-nye-countdown-set",
-   "name": "Wakyin (NYE countdown set)",
-   "key": "wakyin-nye-countdown-set",
+   "id": "decadence-arizona-2025:wakyin",
+   "name": "Wakyin",
+   "key": "wakyin",
    "performers": [
-    "wakyin-nye-countdown-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
+    "wakyin"
    ]
   },
   {
-   "id": "decadence-arizona-2025:wax-motif-after-dark-set",
-   "name": "Wax Motif (after dark set)",
-   "key": "wax-motif-after-dark-set",
+   "id": "decadence-arizona-2025:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
    "performers": [
-    "wax-motif-after-dark-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-conservatory"
-    }
+    "wax-motif"
    ]
   },
   {
@@ -818,12 +480,6 @@
    "key": "russian-house-mafia",
    "performers": [
     "russian-house-mafia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -832,12 +488,6 @@
    "key": "edenna",
    "performers": [
     "edenna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -846,12 +496,6 @@
    "key": "jonis",
    "performers": [
     "jonis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -860,12 +504,6 @@
    "key": "stvrxd",
    "performers": [
     "stvrxd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -874,12 +512,14 @@
    "key": "hotsauce",
    "performers": [
     "hotsauce"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2025:aftershock-takeover",
+   "name": "Aftershock Takeover",
+   "key": "aftershock-takeover",
+   "performers": [
+    "aftershock-takeover"
    ]
   },
   {
@@ -888,12 +528,6 @@
    "key": "peachy-keen",
    "performers": [
     "peachy-keen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -902,12 +536,6 @@
    "key": "axon",
    "performers": [
     "axon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:playhouse"
-    }
    ]
   },
   {
@@ -916,12 +544,6 @@
    "key": "izzy-neutron",
    "performers": [
     "izzy-neutron"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -930,12 +552,6 @@
    "key": "cece",
    "performers": [
     "cece"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -944,12 +560,6 @@
    "key": "valerie-stoss",
    "performers": [
     "valerie-stoss"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -958,12 +568,6 @@
    "key": "avitas",
    "performers": [
     "avitas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -972,12 +576,6 @@
    "key": "tommy-toole",
    "performers": [
     "tommy-toole"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   },
   {
@@ -986,18 +584,625 @@
    "key": "just-manning",
    "performers": [
     "just-manning"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-arizona-2025:the-bazaar"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:1800:dmtri",
+   "artistId": "decadence-arizona-2025:dmtri",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:1905:darren-styles",
+   "artistId": "decadence-arizona-2025:darren-styles",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "19:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:2010:adventure-club",
+   "artistId": "decadence-arizona-2025:adventure-club",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "20:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:2115:sammy-virji",
+   "artistId": "decadence-arizona-2025:sammy-virji",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:2235:sara-landry",
+   "artistId": "decadence-arizona-2025:sara-landry",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "22:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:0010:knock2",
+   "artistId": "decadence-arizona-2025:knock2",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "00:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:grand-palace:0145:zedd",
+   "artistId": "decadence-arizona-2025:zedd",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "01:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:1800:stevie-nova",
+   "artistId": "decadence-arizona-2025:stevie-nova",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:1905:hayden-james",
+   "artistId": "decadence-arizona-2025:hayden-james",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "19:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:2025:meduza",
+   "artistId": "decadence-arizona-2025:meduza",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "20:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:2200:whethan",
+   "artistId": "decadence-arizona-2025:whethan",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:2305:hamdi",
+   "artistId": "decadence-arizona-2025:hamdi",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "23:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:0025:max-styler",
+   "artistId": "decadence-arizona-2025:max-styler",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "00:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:royal-ballroom:0200:kai-wachi-and-sullivan-king",
+   "artistId": "decadence-arizona-2025:kai-wachi-and-sullivan-king",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-conservatory:1800:gio-lucca",
+   "artistId": "decadence-arizona-2025:gio-lucca",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-conservatory:1900:brunello-b2b-kinahau",
+   "artistId": "decadence-arizona-2025:brunello-b2b-kinahau",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-conservatory:2100:omri",
+   "artistId": "decadence-arizona-2025:omri",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-conservatory:2300:riordan",
+   "artistId": "decadence-arizona-2025:riordan",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-conservatory:0100:ben-sterling",
+   "artistId": "decadence-arizona-2025:ben-sterling",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:1800:radwulf",
+   "artistId": "decadence-arizona-2025:radwulf",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:1900:st-clr",
+   "artistId": "decadence-arizona-2025:st-clr",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:2000:ava-jane",
+   "artistId": "decadence-arizona-2025:ava-jane",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:2100:jmau5",
+   "artistId": "decadence-arizona-2025:jmau5",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:2200:southpaw",
+   "artistId": "decadence-arizona-2025:southpaw",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:2300:not-yurs",
+   "artistId": "decadence-arizona-2025:not-yurs",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:0000:d-u-t-c-h-i",
+   "artistId": "decadence-arizona-2025:d-u-t-c-h-i",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:playhouse:0100:medicine-mike",
+   "artistId": "decadence-arizona-2025:medicine-mike",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-bazaar:1800:silent-jay",
+   "artistId": "decadence-arizona-2025:silent-jay",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-bazaar:1930:landell-ransom",
+   "artistId": "decadence-arizona-2025:landell-ransom",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-bazaar:2100:avery-dahl",
+   "artistId": "decadence-arizona-2025:avery-dahl",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-bazaar:2230:saleh",
+   "artistId": "decadence-arizona-2025:saleh",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-bazaar:0000:eve-lauren",
+   "artistId": "decadence-arizona-2025:eve-lauren",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d1:the-bazaar:0130:pontiac-house-project",
+   "artistId": "decadence-arizona-2025:pontiac-house-project",
+   "day": 1,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:1800:carrie-keller",
+   "artistId": "decadence-arizona-2025:carrie-keller",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:1850:pedroz",
+   "artistId": "decadence-arizona-2025:pedroz",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "18:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:1955:kaskade",
+   "artistId": "decadence-arizona-2025:kaskade",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "19:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:2115:mike-posner",
+   "artistId": "decadence-arizona-2025:mike-posner",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:2220:tape-b",
+   "artistId": "decadence-arizona-2025:tape-b",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "22:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:2340:griz",
+   "artistId": "decadence-arizona-2025:griz",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "23:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:0045:fisher",
+   "artistId": "decadence-arizona-2025:fisher",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:grand-palace:0200:subtronics",
+   "artistId": "decadence-arizona-2025:subtronics",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:grand-palace",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:1800:deathbeat",
+   "artistId": "decadence-arizona-2025:deathbeat",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:1830:phrva",
+   "artistId": "decadence-arizona-2025:phrva",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:1935:level-up",
+   "artistId": "decadence-arizona-2025:level-up",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "19:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:2040:voyd",
+   "artistId": "decadence-arizona-2025:voyd",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "20:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:2200:sg-lewis",
+   "artistId": "decadence-arizona-2025:sg-lewis",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:2320:green-velvet",
+   "artistId": "decadence-arizona-2025:green-velvet",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "23:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:0040:chase-and-status",
+   "artistId": "decadence-arizona-2025:chase-and-status",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "00:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:royal-ballroom:0145:odd-mob",
+   "artistId": "decadence-arizona-2025:odd-mob",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:royal-ballroom",
+   "start": "01:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-conservatory:1800:michael-hooker",
+   "artistId": "decadence-arizona-2025:michael-hooker",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-conservatory:1900:ky-william",
+   "artistId": "decadence-arizona-2025:ky-william",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-conservatory:2100:prunk",
+   "artistId": "decadence-arizona-2025:prunk",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-conservatory:2300:wakyin",
+   "artistId": "decadence-arizona-2025:wakyin",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-conservatory:0100:wax-motif",
+   "artistId": "decadence-arizona-2025:wax-motif",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-conservatory",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:1800:russian-house-mafia",
+   "artistId": "decadence-arizona-2025:russian-house-mafia",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:1900:edenna",
+   "artistId": "decadence-arizona-2025:edenna",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:2000:jonis",
+   "artistId": "decadence-arizona-2025:jonis",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:2100:stvrxd",
+   "artistId": "decadence-arizona-2025:stvrxd",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:2200:hotsauce",
+   "artistId": "decadence-arizona-2025:hotsauce",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:2300:aftershock-takeover",
+   "artistId": "decadence-arizona-2025:aftershock-takeover",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:0100:peachy-keen",
+   "artistId": "decadence-arizona-2025:peachy-keen",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:playhouse:0200:axon",
+   "artistId": "decadence-arizona-2025:axon",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:playhouse",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-bazaar:1800:izzy-neutron",
+   "artistId": "decadence-arizona-2025:izzy-neutron",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-bazaar:1930:cece",
+   "artistId": "decadence-arizona-2025:cece",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-bazaar:2100:valerie-stoss",
+   "artistId": "decadence-arizona-2025:valerie-stoss",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-bazaar:2230:avitas",
+   "artistId": "decadence-arizona-2025:avitas",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-bazaar:0015:tommy-toole",
+   "artistId": "decadence-arizona-2025:tommy-toole",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "decadence-arizona-2025:d2:the-bazaar:0130:just-manning",
+   "artistId": "decadence-arizona-2025:just-manning",
+   "day": 2,
+   "stageId": "decadence-arizona-2025:the-bazaar",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
@@ -1006,18 +1211,18 @@
    "title": "Your Decadence Arizona 2025 guide: Tickets, set times and survival tips",
    "publisher": "Phoenix New Times",
    "published": "2025-12-30",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "bbcd309f65ac19d2d605b178581100a315cc6e79573faac58f028e20899178d1",
-   "bytes": 3572
+   "sha256": "f62d4aea0be4fac4b2b8d5d10478f125987a45bf2da0650f0668cd18aafa0508",
+   "bytes": 32309
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://www.phoenixnewtimes.com/music/your-decadence-arizona-2025-guide-tickets-set-times-and-survival-tips-40632874/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "bbcd309f65ac19d2d605b178581100a315cc6e79573faac58f028e20899178d1"
+    "fetchedAt": "2026-12-08",
+    "sha256": "f62d4aea0be4fac4b2b8d5d10478f125987a45bf2da0650f0668cd18aafa0508"
    }
   ]
  }

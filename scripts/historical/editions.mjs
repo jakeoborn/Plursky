@@ -1274,6 +1274,9 @@ export const PRINTED_LONG_SETS = {
 // the archived page; the look-alike rule in validate.mjs still applies to
 // every other billing and stage.
 export const PRINTED_NON_LATIN = {
+  // Printed in the fan timetables in the artists' own scripts (Ukrainian, Thai).
+  "primavera-sound-2025": ["Heinali & Andriana-Yaroslava Saienko present Гільдеґарда"],
+  "sonar-2025": ["ญาบอยฮานอย yaboihanoi"],
   // The Cyrillic Я is the act's own styling, as the fan timetable printed it.
   "primavera-sound-2026": ["GЯEG"],
   "beyond-wonderland-socal-2026": ["Cntrl Alt DΞLΞTΞ"],

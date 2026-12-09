@@ -1,24 +1,23 @@
 {
   "id": "bumbershoot-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "fox13seattle.com",
-    "url": "https://www.fox13seattle.com/news/bumbershoot-lineup",
-    "title": "Bumbershoot 2025 lineup announced. Here’s who’s coming to Seattle",
-    "publisher": "FOX 13 Seattle",
-    "published": "2025-05-07",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bumbershoot-2025",
+    "title": "Bumbershoot 2025 Set Times & Lineup — August 30 - 31, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com festival listing)",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "f7cf49f171a9590ab42b343f8a9c9ecc6f1ed5985731f4088bb69b441d146986",
-    "bytes": 2454
+    "sha256": "b7166db6f1907e30a8a2e4a729e493133a845b728b7e29bd778a663fdc3848b4",
+    "bytes": 23726
   },
   "printed": {
     "days": {
-      "1": "Saturday, Aug. 30",
-      "2": "Sunday, Aug. 31"
+      "1": "Saturday, August 30",
+      "2": "Sunday, August 31"
     }
   },
   "datesFrom": {
@@ -30,11 +29,16 @@
     "evidence": "https://www.seattlemusicnews.com/2025/09/05/bumbershoot-2025/",
     "published": "2025-09-05"
   },
-  "note": "The full music lineup by day as announced on 7 May 2025, from the festival's press release; later changes are not shown. Arts programming is left out.",
+  "note": "No Clashfinder for Bumbershoot 2025 (list search Bumbershoot shows 2016, 2017, 2023, 2026 only). Humble (updated Sep 29, 2025) prints 49 music sets with start and end times on 3 stages: Fountain, Mural, Vera; a fan thread on the 2025 schedule also describes three music stages. Non-music programming (comedy, arts) is not included. Press said 30-plus acts per day, so a few smaller acts may be missing.",
   "verified": {
-    "billings": 50,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Fountain",
+    "Mural",
+    "Vera"
+  ],
   "dropped": []
 }

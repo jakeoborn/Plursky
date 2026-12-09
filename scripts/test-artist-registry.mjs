@@ -297,6 +297,7 @@ const out = build();
     'edc-las-vegas-2024:d2:basspod:1900:fallen-with-mc-dino',
     'edc-orlando-2024:d2:circuit-grounds:1300:fury-with-mc-dino',
     'electric-forest-2014:d2:tripolee:1330:fury-mc-dino',
+    'das-energi-2025:d2:synergy-station:2200:fury-mc-dino',
     'ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot',
     'ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize',
     'ultra-miami-2022:d2:live-stage:2300:kshmr-the-live-experience',

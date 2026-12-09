@@ -1,27 +1,29 @@
 {
   "id": "defqon1-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "hardstyle.com",
-    "url": "https://hardstyle.com/en/news/defqon-1-line-up-2025",
-    "title": "This is the full Defqon.1 2025 weekend line-up",
-    "publisher": "Hardstyle.com",
-    "published": "2025-03-27",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/defqon12025/",
+    "title": "Defqon.1 Festival 2025 - Where Legends Rise Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-06-24",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5d8f3dbe88edaf531f2439f66759d1713e19594c8d5b1fde0bfc26750f544dde",
-    "bytes": 10238
+    "sha256": "7463de807602cf609c7e6dc46e4b2b7dd5f73bd62c82fc119e7ebc8df329551e",
+    "bytes": 15860
   },
   "printed": {
-    "days": {
-      "1": "THURSDAY - THE GATHERING",
-      "2": "FRESH FRIDAY",
-      "3": "SATURDAY",
-      "4": "SUNDAY FUNDAY"
-    }
+    "title": "Defqon.1 Festival 2025 - Where Legends Rise",
+    "days": [
+      "Friday 27th June",
+      "Saturday 28th June",
+      "Sunday 29th June",
+      "Thursday 26th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,26 +34,29 @@
     "evidence": "https://festivalfans.nl/report-defqon-1-2025/",
     "published": "2025-07-10"
   },
-  "note": "The full lineup per day and stage as announced on 27 March 2025; later changes are not shown, and hosts and the Warrior Workout are left out.",
+  "note": "403 sets on 16 stages, Thu 26 - Sun 29 Jun (Thu 29, Fri 133, Sat 138, Sun 103). Edit date 2025-06-24 is two days before the festival (no during/after version exists), so late changes may be missing. Other version seen: https://clashfinder.com/m/defqon2025/ (364 sets, edit 2025-05-22, 3 edits) - older and less complete.",
   "verified": {
-    "billings": 329,
-    "inSourceText": true
+    "billings": 396,
+    "inSourceText": true,
+    "sets": 403
   },
   "stageOrder": [
+    "RED",
     "BLUE",
     "BLACK",
-    "INDIGO",
-    "RED",
-    "U.V.",
+    "UV",
     "MAGENTA",
+    "INDIGO",
     "YELLOW",
     "GOLD",
     "ORANGE",
     "PINK",
+    "STAMPKROEG",
     "GREEN",
-    "PURPLE",
     "SILVER",
-    "WHITE"
+    "PURPLE",
+    "WHITE",
+    "Brown"
   ],
   "dropped": []
 }

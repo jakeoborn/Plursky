@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,162 +18,27 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2025:fountain",
+   "name": "Fountain"
+  },
+  {
+   "id": "bumbershoot-2025:mural",
+   "name": "Mural"
+  },
+  {
+   "id": "bumbershoot-2025:vera",
+   "name": "Vera"
+  }
+ ],
  "artists": [
   {
-   "id": "bumbershoot-2025:weezer-voyage-to-the-blue-planet",
-   "name": "Weezer - Voyage to the Blue Planet",
-   "key": "weezer-voyage-to-the-blue-planet",
+   "id": "bumbershoot-2025:madison-mcferrin",
+   "name": "Madison McFerrin",
+   "key": "madison-mcferrin",
    "performers": [
-    "weezer-voyage-to-the-blue-planet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:car-seat-headrest",
-   "name": "Car Seat Headrest",
-   "key": "car-seat-headrest",
-   "performers": [
-    "car-seat-headrest"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:bright-eyes",
-   "name": "Bright Eyes",
-   "key": "bright-eyes",
-   "performers": [
-    "bright-eyes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:the-budos-band",
-   "name": "The Budos Band",
-   "key": "the-budos-band",
-   "performers": [
-    "the-budos-band"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:indigo-de-souza",
-   "name": "Indigo De Souza",
-   "key": "indigo-de-souza",
-   "performers": [
-    "indigo-de-souza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:tank-and-the-bangas",
-   "name": "Tank and the Bangas",
-   "key": "tank-and-the-bangas",
-   "performers": [
-    "tank-and-the-bangas"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:pretty-girls-make-graves",
-   "name": "Pretty Girls Make Graves",
-   "key": "pretty-girls-make-graves",
-   "performers": [
-    "pretty-girls-make-graves"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:pattie-gonia-dj-set",
-   "name": "Pattie Gonia (\"DJ Set\")",
-   "key": "pattie-gonia-dj-set",
-   "performers": [
-    "pattie-gonia-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:say-she-she",
-   "name": "Say She She",
-   "key": "say-she-she",
-   "performers": [
-    "say-she-she"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:hey-nothing",
-   "name": "Hey, Nothing",
-   "key": "hey-nothing",
-   "performers": [
-    "hey-nothing"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:quasi",
-   "name": "Quasi",
-   "key": "quasi",
-   "performers": [
-    "quasi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:scowl",
-   "name": "Scowl",
-   "key": "scowl",
-   "performers": [
-    "scowl"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "madison-mcferrin"
    ]
   },
   {
@@ -182,37 +47,54 @@
    "key": "great-grandpa",
    "performers": [
     "great-grandpa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2025:madison-mcferrin",
-   "name": "Madison McFerrin",
-   "key": "madison-mcferrin",
+   "id": "bumbershoot-2025:say-she-she",
+   "name": "Say She She",
+   "key": "say-she-she",
    "performers": [
-    "madison-mcferrin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "say-she-she"
    ]
   },
   {
-   "id": "bumbershoot-2025:kyle-dion",
-   "name": "Kyle Dion",
-   "key": "kyle-dion",
+   "id": "bumbershoot-2025:indigo-de-souza",
+   "name": "Indigo De Souza",
+   "key": "indigo-de-souza",
    "performers": [
-    "kyle-dion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "indigo-de-souza"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:the-budos-band",
+   "name": "The Budos Band",
+   "key": "the-budos-band",
+   "performers": [
+    "the-budos-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:bright-eyes",
+   "name": "Bright Eyes",
+   "key": "bright-eyes",
+   "performers": [
+    "bright-eyes"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:car-seat-headrest",
+   "name": "Car Seat Headrest",
+   "key": "car-seat-headrest",
+   "performers": [
+    "car-seat-headrest"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:weezer",
+   "name": "Weezer",
+   "key": "weezer",
+   "performers": [
+    "weezer"
    ]
   },
   {
@@ -221,115 +103,62 @@
    "key": "j-r-c-g",
    "performers": [
     "j-r-c-g"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2025:tezatalks",
-   "name": "Tezatalks",
-   "key": "tezatalks",
+   "id": "bumbershoot-2025:kyle-dion",
+   "name": "Kyle Dion",
+   "key": "kyle-dion",
    "performers": [
-    "tezatalks"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kyle-dion"
    ]
   },
   {
-   "id": "bumbershoot-2025:amelia-day-and-the-cloves",
-   "name": "Amelia Day & the Cloves",
-   "key": "amelia-day-and-the-cloves",
+   "id": "bumbershoot-2025:hey-nothing",
+   "name": "hey, nothing",
+   "key": "hey-nothing",
    "performers": [
-    "amelia-day-and-the-cloves"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "hey-nothing"
    ]
   },
   {
-   "id": "bumbershoot-2025:zookraght",
-   "name": "Zookraght",
-   "key": "zookraght",
+   "id": "bumbershoot-2025:scowl",
+   "name": "Scowl",
+   "key": "scowl",
    "performers": [
-    "zookraght"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "scowl"
    ]
   },
   {
-   "id": "bumbershoot-2025:biblioteka",
-   "name": "Biblioteka",
-   "key": "biblioteka",
+   "id": "bumbershoot-2025:quasi",
+   "name": "Quasi",
+   "key": "quasi",
    "performers": [
-    "biblioteka"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "quasi"
    ]
   },
   {
-   "id": "bumbershoot-2025:coffin-break",
-   "name": "Coffin Break",
-   "key": "coffin-break",
+   "id": "bumbershoot-2025:tank-and-the-bangas",
+   "name": "Tank and the Bangas",
+   "key": "tank-and-the-bangas",
    "performers": [
-    "coffin-break"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tank-and-the-bangas"
    ]
   },
   {
-   "id": "bumbershoot-2025:two-minute-hate",
-   "name": "Two Minute Hate",
-   "key": "two-minute-hate",
+   "id": "bumbershoot-2025:pretty-girls-make-graves",
+   "name": "Pretty Girls Make Graves",
+   "key": "pretty-girls-make-graves",
    "performers": [
-    "two-minute-hate"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "pretty-girls-make-graves"
    ]
   },
   {
-   "id": "bumbershoot-2025:liv-victorino",
-   "name": "Liv Victorino",
-   "key": "liv-victorino",
+   "id": "bumbershoot-2025:pattie-gonia-presents-dj-set",
+   "name": "Pattie Gonia presents: DJ Set",
+   "key": "pattie-gonia-presents-dj-set",
    "performers": [
-    "liv-victorino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:foot-ox",
-   "name": "Foot Ox",
-   "key": "foot-ox",
-   "performers": [
-    "foot-ox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "pattie-gonia-presents-dj-set"
    ]
   },
   {
@@ -338,180 +167,78 @@
    "key": "fleetwood-snack",
    "performers": [
     "fleetwood-snack"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bumbershoot-2025:aurora",
-   "name": "Aurora",
-   "key": "aurora",
+   "id": "bumbershoot-2025:foot-ox",
+   "name": "Foot Ox",
+   "key": "foot-ox",
    "performers": [
-    "aurora"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "foot-ox"
    ]
   },
   {
-   "id": "bumbershoot-2025:janelle-monae",
-   "name": "Janelle Monáe",
-   "key": "janelle-monae",
+   "id": "bumbershoot-2025:two-minute-hate",
+   "name": "Two Minute Hate",
+   "key": "two-minute-hate",
    "performers": [
-    "janelle-monae"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "two-minute-hate"
    ]
   },
   {
-   "id": "bumbershoot-2025:sylvan-esso",
-   "name": "Sylvan Esso",
-   "key": "sylvan-esso",
+   "id": "bumbershoot-2025:liv-victorino",
+   "name": "Liv Victorino",
+   "key": "liv-victorino",
    "performers": [
-    "sylvan-esso"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "liv-victorino"
    ]
   },
   {
-   "id": "bumbershoot-2025:digable-planets-blowout-comb-30th-anniversary",
-   "name": "Digable Planets - Blowout Comb 30th Anniversary",
-   "key": "digable-planets-blowout-comb-30th-anniversary",
+   "id": "bumbershoot-2025:zookraught",
+   "name": "Zookraught",
+   "key": "zookraught",
    "performers": [
-    "digable-planets-blowout-comb-30th-anniversary"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "zookraught"
    ]
   },
   {
-   "id": "bumbershoot-2025:tennis",
-   "name": "Tennis",
-   "key": "tennis",
+   "id": "bumbershoot-2025:coffin-break",
+   "name": "Coffin Break",
+   "key": "coffin-break",
    "performers": [
-    "tennis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "coffin-break"
    ]
   },
   {
-   "id": "bumbershoot-2025:saba",
-   "name": "Saba",
-   "key": "saba",
+   "id": "bumbershoot-2025:biblioteka",
+   "name": "Biblioteka",
+   "key": "biblioteka",
    "performers": [
-    "saba"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "biblioteka"
    ]
   },
   {
-   "id": "bumbershoot-2025:the-linda-lindas",
-   "name": "The Linda Lindas",
-   "key": "the-linda-lindas",
+   "id": "bumbershoot-2025:amelia-day-and-the-cloves",
+   "name": "Amelia Day & The Cloves",
+   "key": "amelia-day-and-the-cloves",
    "performers": [
-    "the-linda-lindas"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "amelia-day-and-the-cloves"
    ]
   },
   {
-   "id": "bumbershoot-2025:bob-the-drag-queen-dj-set",
-   "name": "Bob the Drag Queen (\"DJ Set\")",
-   "key": "bob-the-drag-queen-dj-set",
+   "id": "bumbershoot-2025:tezatalks",
+   "name": "Tezatalks",
+   "key": "tezatalks",
    "performers": [
-    "bob-the-drag-queen-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tezatalks"
    ]
   },
   {
-   "id": "bumbershoot-2025:real-estate",
-   "name": "Real Estate",
-   "key": "real-estate",
+   "id": "bumbershoot-2025:the-army-the-navy",
+   "name": "The Army, The Navy",
+   "key": "the-army-the-navy",
    "performers": [
-    "real-estate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:the-murder-city-devils",
-   "name": "The Murder City Devils",
-   "key": "the-murder-city-devils",
-   "performers": [
-    "the-murder-city-devils"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:frankie-and-the-witch-fingers",
-   "name": "Frankie and the Witch Fingers",
-   "key": "frankie-and-the-witch-fingers",
-   "performers": [
-    "frankie-and-the-witch-fingers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:spellling",
-   "name": "Spellling",
-   "key": "spellling",
-   "performers": [
-    "spellling"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:fat-dog",
-   "name": "Fat Dog",
-   "key": "fat-dog",
-   "performers": [
-    "fat-dog"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-army-the-navy"
    ]
   },
   {
@@ -520,102 +247,118 @@
    "key": "bebe-stockwell",
    "performers": [
     "bebe-stockwell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bumbershoot-2025:the-army-the-navy",
-   "name": "The Army, the Navy",
-   "key": "the-army-the-navy",
+   "id": "bumbershoot-2025:the-linda-lindas",
+   "name": "The Linda Lindas",
+   "key": "the-linda-lindas",
    "performers": [
-    "the-army-the-navy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-linda-lindas"
    ]
   },
   {
-   "id": "bumbershoot-2025:petra-haden",
-   "name": "Petra Haden",
-   "key": "petra-haden",
+   "id": "bumbershoot-2025:tennis",
+   "name": "Tennis",
+   "key": "tennis",
    "performers": [
-    "petra-haden"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tennis"
    ]
   },
   {
-   "id": "bumbershoot-2025:mega-cat",
-   "name": "Mega Cat",
-   "key": "mega-cat",
+   "id": "bumbershoot-2025:digable-planets",
+   "name": "Digable Planets",
+   "key": "digable-planets",
    "performers": [
-    "mega-cat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "digable-planets"
    ]
   },
   {
-   "id": "bumbershoot-2025:day-soul-exquisite",
-   "name": "Day Soul Exquisite",
-   "key": "day-soul-exquisite",
+   "id": "bumbershoot-2025:sylvan-esso",
+   "name": "Sylvan Esso",
+   "key": "sylvan-esso",
    "performers": [
-    "day-soul-exquisite"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sylvan-esso"
    ]
   },
   {
-   "id": "bumbershoot-2025:small-paul",
-   "name": "Small Paul",
-   "key": "small-paul",
+   "id": "bumbershoot-2025:janelle-monae",
+   "name": "Janelle Monáe",
+   "key": "janelle-monae",
    "performers": [
-    "small-paul"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "janelle-monae"
    ]
   },
   {
-   "id": "bumbershoot-2025:avery-cochrane",
-   "name": "Avery Cochrane",
-   "key": "avery-cochrane",
+   "id": "bumbershoot-2025:aurora",
+   "name": "AURORA",
+   "key": "aurora",
    "performers": [
-    "avery-cochrane"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "aurora"
    ]
   },
   {
-   "id": "bumbershoot-2025:the-jaws-of-brooklyn",
-   "name": "The Jaws of Brooklyn",
-   "key": "the-jaws-of-brooklyn",
+   "id": "bumbershoot-2025:vika-and-the-velvets",
+   "name": "Vika & The Velvets",
+   "key": "vika-and-the-velvets",
    "performers": [
-    "the-jaws-of-brooklyn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vika-and-the-velvets"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:fat-dog",
+   "name": "Fat Dog",
+   "key": "fat-dog",
+   "performers": [
+    "fat-dog"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:spellling",
+   "name": "SPELLLING",
+   "key": "spellling",
+   "performers": [
+    "spellling"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:frankie-and-the-witch-fingers",
+   "name": "Frankie and the Witch Fingers",
+   "key": "frankie-and-the-witch-fingers",
+   "performers": [
+    "frankie-and-the-witch-fingers"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:real-estate",
+   "name": "Real Estate",
+   "key": "real-estate",
+   "performers": [
+    "real-estate"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:the-murder-city-devils",
+   "name": "The Murder City Devils",
+   "key": "the-murder-city-devils",
+   "performers": [
+    "the-murder-city-devils"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:saba",
+   "name": "Saba",
+   "key": "saba",
+   "performers": [
+    "saba"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:bob-the-drag-queen-presents-dj-set",
+   "name": "Bob the Drag Queen presents: DJ Set",
+   "key": "bob-the-drag-queen-presents-dj-set",
+   "performers": [
+    "bob-the-drag-queen-presents-dj-set"
    ]
   },
   {
@@ -624,11 +367,46 @@
    "key": "vic-daggs-ii",
    "performers": [
     "vic-daggs-ii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:avery-cochrane",
+   "name": "Avery Cochrane",
+   "key": "avery-cochrane",
+   "performers": [
+    "avery-cochrane"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:day-soul-exquisite",
+   "name": "Day Soul Exquisite",
+   "key": "day-soul-exquisite",
+   "performers": [
+    "day-soul-exquisite"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:petra-fied",
+   "name": "Petra-fied!",
+   "key": "petra-fied",
+   "performers": [
+    "petra-fied"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:the-jaws-of-brooklyn",
+   "name": "The Jaws of Brooklyn",
+   "key": "the-jaws-of-brooklyn",
+   "performers": [
+    "the-jaws-of-brooklyn"
+   ]
+  },
+  {
+   "id": "bumbershoot-2025:mega-cat",
+   "name": "Mega Cat",
+   "key": "mega-cat",
+   "performers": [
+    "mega-cat"
    ]
   },
   {
@@ -637,63 +415,432 @@
    "key": "weep-wave",
    "performers": [
     "weep-wave"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bumbershoot-2025:vika-and-the-velvets",
-   "name": "Vika & the Velvets",
-   "key": "vika-and-the-velvets",
+   "id": "bumbershoot-2025:small-paul",
+   "name": "Small Paul",
+   "key": "small-paul",
    "performers": [
-    "vika-and-the-velvets"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2025:school-of-rock-seattle",
-   "name": "School of Rock Seattle",
-   "key": "school-of-rock-seattle",
-   "performers": [
-    "school-of-rock-seattle"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "small-paul"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2025:d1:fountain:1255:madison-mcferrin",
+   "artistId": "bumbershoot-2025:madison-mcferrin",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "12:55",
+   "end": "13:25"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:1350:great-grandpa",
+   "artistId": "bumbershoot-2025:great-grandpa",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "13:50",
+   "end": "14:20"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:1450:say-she-she",
+   "artistId": "bumbershoot-2025:say-she-she",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "14:50",
+   "end": "15:20"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:1550:indigo-de-souza",
+   "artistId": "bumbershoot-2025:indigo-de-souza",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "15:50",
+   "end": "16:35"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:1705:the-budos-band",
+   "artistId": "bumbershoot-2025:the-budos-band",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "17:05",
+   "end": "17:50"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:1830:bright-eyes",
+   "artistId": "bumbershoot-2025:bright-eyes",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:2015:car-seat-headrest",
+   "artistId": "bumbershoot-2025:car-seat-headrest",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "bumbershoot-2025:d1:fountain:2215:weezer",
+   "artistId": "bumbershoot-2025:weezer",
+   "day": 1,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:1340:j-r-c-g",
+   "artistId": "bumbershoot-2025:j-r-c-g",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "13:40",
+   "end": "14:10"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:1435:kyle-dion",
+   "artistId": "bumbershoot-2025:kyle-dion",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "14:35",
+   "end": "15:05"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:1530:hey-nothing",
+   "artistId": "bumbershoot-2025:hey-nothing",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:1630:scowl",
+   "artistId": "bumbershoot-2025:scowl",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:1745:quasi",
+   "artistId": "bumbershoot-2025:quasi",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:1900:tank-and-the-bangas",
+   "artistId": "bumbershoot-2025:tank-and-the-bangas",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:2015:pretty-girls-make-graves",
+   "artistId": "bumbershoot-2025:pretty-girls-make-graves",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "bumbershoot-2025:d1:mural:2130:pattie-gonia-presents-dj-set",
+   "artistId": "bumbershoot-2025:pattie-gonia-presents-dj-set",
+   "day": 1,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1335:fleetwood-snack",
+   "artistId": "bumbershoot-2025:fleetwood-snack",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "13:35",
+   "end": "14:05"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1425:foot-ox",
+   "artistId": "bumbershoot-2025:foot-ox",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "14:25",
+   "end": "14:55"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1525:two-minute-hate",
+   "artistId": "bumbershoot-2025:two-minute-hate",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "15:25",
+   "end": "15:55"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1625:liv-victorino",
+   "artistId": "bumbershoot-2025:liv-victorino",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "16:25",
+   "end": "16:55"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1725:zookraught",
+   "artistId": "bumbershoot-2025:zookraught",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "17:25",
+   "end": "17:55"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1825:coffin-break",
+   "artistId": "bumbershoot-2025:coffin-break",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "18:25",
+   "end": "18:55"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:1925:biblioteka",
+   "artistId": "bumbershoot-2025:biblioteka",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "19:25",
+   "end": "20:05"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:2035:amelia-day-and-the-cloves",
+   "artistId": "bumbershoot-2025:amelia-day-and-the-cloves",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "20:35",
+   "end": "21:15"
+  },
+  {
+   "id": "bumbershoot-2025:d1:vera:2145:tezatalks",
+   "artistId": "bumbershoot-2025:tezatalks",
+   "day": 1,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "21:45",
+   "end": "22:30"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:1255:the-army-the-navy",
+   "artistId": "bumbershoot-2025:the-army-the-navy",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "12:55",
+   "end": "13:25"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:1350:bebe-stockwell",
+   "artistId": "bumbershoot-2025:bebe-stockwell",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "13:50",
+   "end": "14:20"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:1450:the-linda-lindas",
+   "artistId": "bumbershoot-2025:the-linda-lindas",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "14:50",
+   "end": "15:20"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:1550:tennis",
+   "artistId": "bumbershoot-2025:tennis",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "15:50",
+   "end": "16:35"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:1705:digable-planets",
+   "artistId": "bumbershoot-2025:digable-planets",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "17:05",
+   "end": "17:50"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:1830:sylvan-esso",
+   "artistId": "bumbershoot-2025:sylvan-esso",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:2015:janelle-monae",
+   "artistId": "bumbershoot-2025:janelle-monae",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "bumbershoot-2025:d2:fountain:2215:aurora",
+   "artistId": "bumbershoot-2025:aurora",
+   "day": 2,
+   "stageId": "bumbershoot-2025:fountain",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:1325:vika-and-the-velvets",
+   "artistId": "bumbershoot-2025:vika-and-the-velvets",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "13:25",
+   "end": "13:55"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:1420:fat-dog",
+   "artistId": "bumbershoot-2025:fat-dog",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "14:20",
+   "end": "14:50"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:1515:spellling",
+   "artistId": "bumbershoot-2025:spellling",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:1615:frankie-and-the-witch-fingers",
+   "artistId": "bumbershoot-2025:frankie-and-the-witch-fingers",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:1730:real-estate",
+   "artistId": "bumbershoot-2025:real-estate",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:1845:the-murder-city-devils",
+   "artistId": "bumbershoot-2025:the-murder-city-devils",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:2000:saba",
+   "artistId": "bumbershoot-2025:saba",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "bumbershoot-2025:d2:mural:2130:bob-the-drag-queen-presents-dj-set",
+   "artistId": "bumbershoot-2025:bob-the-drag-queen-presents-dj-set",
+   "day": 2,
+   "stageId": "bumbershoot-2025:mural",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:1425:vic-daggs-ii",
+   "artistId": "bumbershoot-2025:vic-daggs-ii",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "14:25",
+   "end": "14:55"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:1525:avery-cochrane",
+   "artistId": "bumbershoot-2025:avery-cochrane",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "15:25",
+   "end": "15:55"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:1625:day-soul-exquisite",
+   "artistId": "bumbershoot-2025:day-soul-exquisite",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "16:25",
+   "end": "16:55"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:1725:petra-fied",
+   "artistId": "bumbershoot-2025:petra-fied",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "17:25",
+   "end": "17:55"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:1825:the-jaws-of-brooklyn",
+   "artistId": "bumbershoot-2025:the-jaws-of-brooklyn",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "18:25",
+   "end": "18:55"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:1925:mega-cat",
+   "artistId": "bumbershoot-2025:mega-cat",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "19:25",
+   "end": "20:05"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:2035:weep-wave",
+   "artistId": "bumbershoot-2025:weep-wave",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "20:35",
+   "end": "21:15"
+  },
+  {
+   "id": "bumbershoot-2025:d2:vera:2145:small-paul",
+   "artistId": "bumbershoot-2025:small-paul",
+   "day": 2,
+   "stageId": "bumbershoot-2025:vera",
+   "start": "21:45",
+   "end": "22:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "fox13seattle.com",
-   "url": "https://www.fox13seattle.com/news/bumbershoot-lineup",
-   "title": "Bumbershoot 2025 lineup announced. Here’s who’s coming to Seattle",
-   "publisher": "FOX 13 Seattle",
-   "published": "2025-05-07",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/bumbershoot-2025",
+   "title": "Bumbershoot 2025 Set Times & Lineup — August 30 - 31, 2025 • Humble",
+   "publisher": "Humble (tryhumble.com festival listing)",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "f7cf49f171a9590ab42b343f8a9c9ecc6f1ed5985731f4088bb69b441d146986",
-   "bytes": 2454
+   "sha256": "b7166db6f1907e30a8a2e4a729e493133a845b728b7e29bd778a663fdc3848b4",
+   "bytes": 23726
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.fox13seattle.com/news/bumbershoot-lineup",
-    "fetchedAt": "2026-12-02",
-    "sha256": "f7cf49f171a9590ab42b343f8a9c9ecc6f1ed5985731f4088bb69b441d146986"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/bumbershoot-2025",
+    "fetchedAt": "2026-12-08",
+    "sha256": "b7166db6f1907e30a8a2e4a729e493133a845b728b7e29bd778a663fdc3848b4"
    }
   ]
  }

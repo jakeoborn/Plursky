@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,32 +13,31 @@
    "label": "Wednesday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "countdown-nye-2025:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
-   "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "countdown-nye-2025:mothership",
+   "name": "Mothership"
   },
   {
-   "id": "countdown-nye-2025:ak-sports",
-   "name": "AK SPORTS",
-   "key": "ak-sports",
+   "id": "countdown-nye-2025:nebula",
+   "name": "Nebula"
+  },
+  {
+   "id": "countdown-nye-2025:twilight-zone",
+   "name": "Twilight Zone"
+  },
+  {
+   "id": "countdown-nye-2025:beatbox",
+   "name": "Beatbox"
+  }
+ ],
+ "artists": [
+  {
+   "id": "countdown-nye-2025:close-friends-only",
+   "name": "Close Friends Only",
+   "key": "close-friends-only",
    "performers": [
-    "ak-sports"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "close-friends-only"
    ]
   },
   {
@@ -47,89 +46,6 @@
    "key": "ar-co",
    "performers": [
     "ar-co"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:cera-khin",
-   "name": "Cera Khin",
-   "key": "cera-khin",
-   "performers": [
-    "cera-khin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:clara-cuve",
-   "name": "Clara Cuvé",
-   "key": "clara-cuve",
-   "performers": [
-    "clara-cuve"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:close-friends-only",
-   "name": "Close Friends Only",
-   "key": "close-friends-only",
-   "performers": [
-    "close-friends-only"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:crankdat",
-   "name": "Crankdat",
-   "key": "crankdat",
-   "performers": [
-    "crankdat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:gravagerz",
-   "name": "Gravagerz",
-   "key": "gravagerz",
-   "performers": [
-    "gravagerz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:hedex",
-   "name": "Hedex",
-   "key": "hedex",
-   "performers": [
-    "hedex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -138,11 +54,6 @@
    "key": "john-summit",
    "performers": [
     "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -151,76 +62,14 @@
    "key": "kevin-de-vries",
    "performers": [
     "kevin-de-vries"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "countdown-nye-2025:kobosil",
-   "name": "Kobosil",
-   "key": "kobosil",
+   "id": "countdown-nye-2025:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
    "performers": [
-    "kobosil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:madeon-dj-set",
-   "name": "Madeon (DJ Set)",
-   "key": "madeon-dj-set",
-   "performers": [
-    "madeon-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:marie-nyx",
-   "name": "Marie Nyx",
-   "key": "marie-nyx",
-   "performers": [
-    "marie-nyx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:mph",
-   "name": "MPH",
-   "key": "mph",
-   "performers": [
-    "mph"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:odymel",
-   "name": "OdyMel",
-   "key": "odymel",
-   "performers": [
-    "odymel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "above-and-beyond"
    ]
   },
   {
@@ -229,89 +78,22 @@
    "key": "pryda",
    "performers": [
     "pryda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "countdown-nye-2025:ship-wrek",
-   "name": "Ship Wrek",
-   "key": "ship-wrek",
+   "id": "countdown-nye-2025:madeon-dj-set",
+   "name": "Madeon (DJ Set)",
+   "key": "madeon-dj-set",
    "performers": [
-    "ship-wrek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "madeon-dj-set"
    ]
   },
   {
-   "id": "countdown-nye-2025:shl-mo",
-   "name": "Shlømo",
-   "key": "shl-mo",
+   "id": "countdown-nye-2025:crankdat",
+   "name": "Crankdat",
+   "key": "crankdat",
    "performers": [
-    "shl-mo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:slander",
-   "name": "SLANDER",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:southstar",
-   "name": "southstar",
-   "key": "southstar",
-   "performers": [
-    "southstar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:starjunk-95",
-   "name": "Starjunk 95",
-   "key": "starjunk-95",
-   "performers": [
-    "starjunk-95"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2025:sub-focus",
-   "name": "Sub Focus",
-   "key": "sub-focus",
-   "performers": [
-    "sub-focus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "crankdat"
    ]
   },
   {
@@ -320,37 +102,457 @@
    "key": "wuki",
    "performers": [
     "wuki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:breez",
+   "name": "Breez",
+   "key": "breez",
+   "performers": [
+    "breez"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:gravagerz",
+   "name": "GRAVAGERZ",
+   "key": "gravagerz",
+   "performers": [
+    "gravagerz"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:slander",
+   "name": "SLANDER",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:starjunk-95",
+   "name": "Starjunk 95",
+   "key": "starjunk-95",
+   "performers": [
+    "starjunk-95"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:hedex",
+   "name": "Hedex",
+   "key": "hedex",
+   "performers": [
+    "hedex"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:mph",
+   "name": "MPH",
+   "key": "mph",
+   "performers": [
+    "mph"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:ship-wrek",
+   "name": "Ship Wrek",
+   "key": "ship-wrek",
+   "performers": [
+    "ship-wrek"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:marie-nyx",
+   "name": "Marie Nyx",
+   "key": "marie-nyx",
+   "performers": [
+    "marie-nyx"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:ak-sports",
+   "name": "AK SPORTS",
+   "key": "ak-sports",
+   "performers": [
+    "ak-sports"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:odymel",
+   "name": "Odymel",
+   "key": "odymel",
+   "performers": [
+    "odymel"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:southstar",
+   "name": "southstar",
+   "key": "southstar",
+   "performers": [
+    "southstar"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:shl-mo",
+   "name": "Shlømo",
+   "key": "shl-mo",
+   "performers": [
+    "shl-mo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:kobosil",
+   "name": "Kobosil",
+   "key": "kobosil",
+   "performers": [
+    "kobosil"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:cera-khin",
+   "name": "Cera Khin",
+   "key": "cera-khin",
+   "performers": [
+    "cera-khin"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:clara-cuve",
+   "name": "Clara Cuvé",
+   "key": "clara-cuve",
+   "performers": [
+    "clara-cuve"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:harristone",
+   "name": "Harristone",
+   "key": "harristone",
+   "performers": [
+    "harristone"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:cray",
+   "name": "CRAY",
+   "key": "cray",
+   "performers": [
+    "cray"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:techno-tupac",
+   "name": "Techno Tupac",
+   "key": "techno-tupac",
+   "performers": [
+    "techno-tupac"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:kaysin",
+   "name": "Kaysin",
+   "key": "kaysin",
+   "performers": [
+    "kaysin"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:reza",
+   "name": "Reza",
+   "key": "reza",
+   "performers": [
+    "reza"
+   ]
+  },
+  {
+   "id": "countdown-nye-2025:lucati",
+   "name": "Lucati",
+   "key": "lucati",
+   "performers": [
+    "lucati"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "countdown-nye-2025:d1:mothership:1900:close-friends-only",
+   "artistId": "countdown-nye-2025:close-friends-only",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "19:00",
+   "end": "19:40"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:1940:ar-co",
+   "artistId": "countdown-nye-2025:ar-co",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "19:40",
+   "end": "20:45"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:2045:john-summit",
+   "artistId": "countdown-nye-2025:john-summit",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:2200:kevin-de-vries",
+   "artistId": "countdown-nye-2025:kevin-de-vries",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "22:00",
+   "end": "23:20"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:2320:above-and-beyond",
+   "artistId": "countdown-nye-2025:above-and-beyond",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "23:20",
+   "end": "00:35"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:0035:pryda",
+   "artistId": "countdown-nye-2025:pryda",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "00:35",
+   "end": "01:50"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:0150:madeon-dj-set",
+   "artistId": "countdown-nye-2025:madeon-dj-set",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "01:50",
+   "end": "02:55"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:0255:crankdat",
+   "artistId": "countdown-nye-2025:crankdat",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "02:55",
+   "end": "03:55"
+  },
+  {
+   "id": "countdown-nye-2025:d1:mothership:0355:wuki",
+   "artistId": "countdown-nye-2025:wuki",
+   "day": 1,
+   "stageId": "countdown-nye-2025:mothership",
+   "start": "03:55",
+   "end": "05:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:1900:breez",
+   "artistId": "countdown-nye-2025:breez",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:1955:gravagerz",
+   "artistId": "countdown-nye-2025:gravagerz",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:2055:slander",
+   "artistId": "countdown-nye-2025:slander",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:2210:starjunk-95",
+   "artistId": "countdown-nye-2025:starjunk-95",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "22:10",
+   "end": "23:40"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:2340:sub-focus",
+   "artistId": "countdown-nye-2025:sub-focus",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "23:40",
+   "end": "00:55"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:0055:hedex",
+   "artistId": "countdown-nye-2025:hedex",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "00:55",
+   "end": "01:55"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:0155:mph",
+   "artistId": "countdown-nye-2025:mph",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "01:55",
+   "end": "03:25"
+  },
+  {
+   "id": "countdown-nye-2025:d1:nebula:0325:ship-wrek",
+   "artistId": "countdown-nye-2025:ship-wrek",
+   "day": 1,
+   "stageId": "countdown-nye-2025:nebula",
+   "start": "03:25",
+   "end": "05:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:1900:marie-nyx",
+   "artistId": "countdown-nye-2025:marie-nyx",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:2000:ak-sports",
+   "artistId": "countdown-nye-2025:ak-sports",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:2100:odymel",
+   "artistId": "countdown-nye-2025:odymel",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:2215:southstar",
+   "artistId": "countdown-nye-2025:southstar",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "22:15",
+   "end": "23:45"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:2345:shl-mo",
+   "artistId": "countdown-nye-2025:shl-mo",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "23:45",
+   "end": "01:15"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:0115:kobosil",
+   "artistId": "countdown-nye-2025:kobosil",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:0230:cera-khin",
+   "artistId": "countdown-nye-2025:cera-khin",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "02:30",
+   "end": "03:45"
+  },
+  {
+   "id": "countdown-nye-2025:d1:twilight-zone:0345:clara-cuve",
+   "artistId": "countdown-nye-2025:clara-cuve",
+   "day": 1,
+   "stageId": "countdown-nye-2025:twilight-zone",
+   "start": "03:45",
+   "end": "05:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:beatbox:1900:harristone",
+   "artistId": "countdown-nye-2025:harristone",
+   "day": 1,
+   "stageId": "countdown-nye-2025:beatbox",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "countdown-nye-2025:d1:beatbox:2030:cray",
+   "artistId": "countdown-nye-2025:cray",
+   "day": 1,
+   "stageId": "countdown-nye-2025:beatbox",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "countdown-nye-2025:d1:beatbox:2130:techno-tupac",
+   "artistId": "countdown-nye-2025:techno-tupac",
+   "day": 1,
+   "stageId": "countdown-nye-2025:beatbox",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2025:d1:beatbox:2330:kaysin",
+   "artistId": "countdown-nye-2025:kaysin",
+   "day": 1,
+   "stageId": "countdown-nye-2025:beatbox",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:beatbox:0100:reza",
+   "artistId": "countdown-nye-2025:reza",
+   "day": 1,
+   "stageId": "countdown-nye-2025:beatbox",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "countdown-nye-2025:d1:beatbox:0300:lucati",
+   "artistId": "countdown-nye-2025:lucati",
+   "day": 1,
+   "stageId": "countdown-nye-2025:beatbox",
+   "start": "03:00",
+   "end": "05:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "edmtunes.com",
-   "url": "https://www.edmtunes.com/2025/10/13/countdown-nye-2025-reveals-lineup-for-los-angeles-convention-center-debut/",
-   "title": "Countdown NYE 2025 Reveals Lineup for Los Angeles Convention Center Debut",
-   "publisher": "EDMTunes",
-   "published": "2025-10-13",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/countdown2025/",
+   "title": "Countdown NYE 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-12-26",
+   "fetchedAt": "2026-12-08",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "65b75fc8ae0d9222fee5489fb998768673afab9f530e1106dfdd60bf8e71291a",
-   "bytes": 3104
+   "sha256": "ec6b4edd6514d29b663662de448537c3d77314820fb93b029f445b220ddf28c9",
+   "bytes": 3522
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.edmtunes.com/2025/10/13/countdown-nye-2025-reveals-lineup-for-los-angeles-convention-center-debut/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "65b75fc8ae0d9222fee5489fb998768673afab9f530e1106dfdd60bf8e71291a"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/countdown2025/",
+    "fetchedAt": "2026-12-08",
+    "sha256": "ec6b4edd6514d29b663662de448537c3d77314820fb93b029f445b220ddf28c9"
    }
   ]
  }

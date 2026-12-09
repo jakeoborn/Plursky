@@ -1,25 +1,30 @@
 {
   "id": "parookaville-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
     "kind": "fan_timetable",
-    "site": "festivalviewer.com",
-    "url": "https://festivalviewer.com/parookaville/lineup/2025",
-    "title": "Line-Up 2025 — Parookaville · festivalviewer.com",
-    "publisher": "Festival Viewer (festivalviewer.com)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/pville25/",
+    "title": "Parookaville 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-07-21",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7576f2d036d82e0da8df10c427e74c7fc9a64e7edaee2d7051b8e20b327d74bb",
-    "bytes": 56813
+    "sha256": "a1329f2c64feefa4dbbdef2350fb84c612725df238ae8cb6ded0d93de44b112f",
+    "bytes": 13535
   },
   "printed": {
-    "days": {
-      "1": "18 July | Friday",
-      "2": "19 July | Saturday",
-      "3": "20 July | Sunday"
-    }
+    "title": "Parookaville 2025",
+    "days": [
+      "Friday 18th July",
+      "Saturday 19th July",
+      "Sunday 20th July",
+      "Thursday 17th July",
+      "Wednesday 16th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,25 +35,332 @@
     "evidence": "https://www.rtl.de/rtl-west/party-auf-parookaville-so-war-das-jubilaeums-festival-in-weeze-id6507795.html",
     "published": "2025-07-21"
   },
-  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. Sets after midnight are dated with the festival night they belong to. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out.",
+  "note": "349 sets on 16 stage headings, edit date 2025-07-21 (day after the festival). Includes pre-days outside the edition: Wed 16 Jul (8) and Thu 17 Jul (30); edition days Fri 18 (111), Sat 19 (108), Sun 20 (92). Three Silent Disco channel headings hold 1 entry each.",
+  "excluded": [
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "17:00",
+      "end": "17:55",
+      "billing": "Brandon",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "17:55",
+      "end": "18:00",
+      "billing": "OPENING CEREMONY DESERT VALLEY STAGE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Ely Oaks",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Beauz",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "KAAZE",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "W&W",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Holy Priest",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Desert Valley Stage",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "AXMO",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jukebus",
+      "start": "17:00",
+      "end": "20:00",
+      "billing": "Steven Verrip",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jukebus",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "JC ZELLER'S FUN BUS",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jukebus",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Steven Verrip",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Alle und Jeder",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "ND.M",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Rizzy",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Stinson",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "MBP",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Justin Prince",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "Jungle of Memories",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Axelle Maga",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Dominik Koislmeyer",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Jasmin Blust",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Adaptiv",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Max Bering",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Mark Bale",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Oliver Magenta",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Jan-Christian Zeller",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Lucas & Steve",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Lari Luke",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "David Puentez",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Ummet Ozcan",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "PENNY DJ Tower",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Lost Identity",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "PENNY DJ Tower",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "DBroke",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "PENNY DJ Tower",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "David Dettmar & Mathis Neth",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "PENNY DJ Tower",
+      "start": "14:00",
+      "end": "17:00",
+      "billing": "faaRStuff & Tobias Embrica",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "PENNY DJ Tower",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Listorio",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "PENNY DJ Tower",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "JøA",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "Silent Disco | Channel 1 - Best of Party Hits",
+      "start": "20:00",
+      "end": "00:00",
+      "billing": "Headphone Revolution Soundsystem",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "Silent Disco | Channel 2 - EDM, Electronica & More",
+      "start": "20:00",
+      "end": "00:00",
+      "billing": "DJ Wildcut",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": "Wednesday 16th July",
+      "stage": "Silent Disco | Channel 3 - Silent Disco Classics",
+      "start": "20:00",
+      "end": "00:00",
+      "billing": "Simon Thierry",
+      "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    }
+  ],
   "verified": {
-    "billings": 242,
-    "inSourceText": true
+    "billings": 253,
+    "inSourceText": true,
+    "sets": 311
   },
   "stageOrder": [
-    "Bill's Factory",
-    "Brainwash",
-    "Cloud Factory",
-    "CUPRA Wacky Shack",
-    "Desert Valley Stage",
-    "Jukebus",
-    "Jungle of Memories",
     "Mainstage",
-    "PENNY DJ Tower",
-    "Ploom Heat Club",
+    "Bill's Factory",
+    "Cloud Factory",
     "Power Plant",
+    "Time Lab",
+    "Desert Valley Stage",
+    "Brainwash",
     "Theatre",
-    "Time Lab"
+    "Jukebus",
+    "CUPRA Wacky Shack",
+    "Jungle of Memories",
+    "PENNY DJ Tower",
+    "Ploom Heat Club"
   ],
   "dropped": []
 }
