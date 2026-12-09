@@ -73,6 +73,22 @@ async function fetchSetlists(artistName) {
   } catch (e) { if (e?._retry || e instanceof TypeError) throw e; return []; }
 }
 
+// setlist.fm dates are "dd-MM-yyyy"; sort newest first without parsing
+// through Date (no timezone shift). Undated entries go last.
+function _slNewestFirst(list) {
+  const key = (sl) => { const m = /^(\d{2})-(\d{2})-(\d{4})$/.exec(sl?.eventDate || ""); return m ? `${m[3]}${m[2]}${m[1]}` : ""; };
+  return list.slice().sort((a, b) => key(b).localeCompare(key(a)));
+}
+// The place after the city. setlist.fm's stateCode is a postal code only in
+// the US and Canada ("NV", "BC"); elsewhere it is an internal number or code
+// ("11" for Pärnu, "DIF" for Mexico City), so show the country's name there.
+function _slRegion(city) {
+  if (!city) return "";
+  const cc = city.country?.code || "";
+  const sc = city.stateCode || "";
+  if ((cc === "US" || cc === "CA") && /^[A-Z]{2}$/.test(sc)) return sc;
+  return city.country?.name || cc || "";
+}
 function _slDate(d) {
   // "17-05-2024" → "May 17, 2024"
   const [day, m, y] = d.split("-");
@@ -2275,7 +2291,7 @@ function ArtistScreen({ state, setState }) {
                     {ev.venueName}
                   </div>
                   <div className="mono" style={{ fontSize: 9, letterSpacing: 0.8, color: "var(--ink-2)", marginTop: 3 }}>
-                    {ev.location}{ev.time ? ` · ${ev.time.slice(0,5)}` : ""}
+                    {ev.location}{ev.time ? ` · ${typeof fmt12 === "function" ? fmt12(ev.time.slice(0, 5)) : ev.time.slice(0, 5)}` : ""}
                   </div>
                 </div>
 
@@ -2351,14 +2367,16 @@ function ArtistScreen({ state, setState }) {
               </div>
             )}
 
-            {Array.isArray(setlists) && setlists.map((sl, idx) => {
+            {/* Newest first. setlist.fm returns its own order, which mixed
+                Aug, Jul, then Nov on Afrojack's sheet (walkthrough W08). */}
+            {Array.isArray(setlists) && _slNewestFirst(setlists).map((sl, idx) => {
               const songs = (sl.sets?.set || []).flatMap(s => s.song || []);
               const isOpen = !!slExpanded[idx];
               const displaySongs = isOpen ? songs : songs.slice(0, 5);
               const isFest = _slIsThisFestival(sl);
               const venue = sl.venue?.name || "";
               const city  = sl.venue?.city?.name || "";
-              const state = sl.venue?.city?.stateCode || sl.venue?.city?.country?.code || "";
+              const state = _slRegion(sl.venue?.city);
               return (
                 <div key={idx} style={{
                   background: "var(--paper-2)", borderRadius: "var(--rad-md)",
