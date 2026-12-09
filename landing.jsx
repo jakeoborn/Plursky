@@ -568,9 +568,9 @@ function LandingPosterWall({ ordered, now, plus, onEnter }) {
             <button key={c.id} data-landing-poster={c.id} className="pw-card" onClick={() => onEnter(c.id, f)}
               aria-label={`${c.name}. ${when.label}. ${c.location || ""}`}
               style={{ "--pw": accent, "--pw-ink": ink }}>
-              <span className="pw-sun" aria-hidden="true" />
-              {/* Sized to the card (container units) and to the longest word, so a name never breaks mid-word in a phone's two columns. */}
-              <span className="pw-name" style={{ fontSize: `min(22px, ${(135 / Math.max(6, ...title.split(/\s+/).map(w => w.length))).toFixed(1)}cqi)` }}>{title}</span>
+              <span className="pw-art" aria-hidden="true"><span className="pw-sun" /></span>
+              {/* Sized to the card (container units) and its longest word (--pw-fit), so a name never breaks mid-word or pans, at any text size. */}
+              <span className="pw-name" style={{ "--pw-fit": `${(120 / Math.max(6, ...title.split(/\s+/).map(w => w.length))).toFixed(1)}cqi` }}>{title}</span>
               {year && <span className="pw-year" aria-hidden="true">{year}</span>}
               <span className="pw-meta">{c.dates || ""}</span>
               <span className="pw-sticker" aria-hidden="true">

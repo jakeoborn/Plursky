@@ -739,12 +739,14 @@ function LandingPosterWall({
         "--pw-ink": ink
       }
     }, React.createElement("span", {
-      className: "pw-sun",
+      className: "pw-art",
       "aria-hidden": "true"
-    }), React.createElement("span", {
+    }, React.createElement("span", {
+      className: "pw-sun"
+    })), React.createElement("span", {
       className: "pw-name",
       style: {
-        fontSize: `min(22px, ${(135 / Math.max(6, ...title.split(/\s+/).map(w => w.length))).toFixed(1)}cqi)`
+        "--pw-fit": `${(120 / Math.max(6, ...title.split(/\s+/).map(w => w.length))).toFixed(1)}cqi`
       }
     }, title), year && React.createElement("span", {
       className: "pw-year",
