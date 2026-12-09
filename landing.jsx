@@ -315,7 +315,8 @@ function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
     if (n) months.push({ key, label: _MONTH_SHORT[d.getUTCMonth()] + (d.getUTCFullYear() !== start.getUTCFullYear() ? ` ’${String(d.getUTCFullYear()).slice(2)}` : ""), n });
   }
   const chip = (on) => ({
-    flex: "0 0 auto", minHeight: 36, padding: "0 14px", borderRadius: 999, cursor: "pointer",
+    // 44 px: the app-wide touch-target floor (memories a11y gate).
+    flex: "0 0 auto", minHeight: 44, padding: "0 14px", borderRadius: 999, cursor: "pointer",
     fontFamily: "inherit", fontSize: 14, fontWeight: 600, whiteSpace: "nowrap",
     border: on ? "1px solid var(--signal)" : "1px solid var(--line)",
     background: on ? "var(--signal)" : "transparent", color: on ? "var(--on-signal)" : "var(--ink)",
@@ -332,10 +333,12 @@ function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
             {regions.filter(r => r.x != null).map(r => {
               const on = region === r.id, n = byRegion[r.id], rad = 7 + 7 * Math.sqrt(n / max);
               return (
-                <g key={r.id} data-landing-pin={r.id} role="button" tabIndex={0}
-                  aria-label={`${r.label}: ${n} ${n === 1 ? "festival" : "festivals"}`} aria-pressed={on}
+                // A pointer shortcut only: a pin is smaller than the 44 px
+                // touch floor, so the region chips below are the accessible
+                // control for the same filter and the pins stay out of the
+                // accessibility tree and the tab order.
+                <g key={r.id} data-landing-pin={r.id} aria-hidden="true"
                   onClick={() => { setRegion(on ? "all" : r.id); setMonth("any"); }}
-                  onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setRegion(on ? "all" : r.id); setMonth("any"); } }}
                   style={{ cursor: "pointer" }}>
                   <circle cx={r.x} cy={r.y} r={rad + 6} fill="var(--signal)" opacity={on ? 0.28 : 0.12} />
                   <circle cx={r.x} cy={r.y} r={rad} fill={on ? "var(--signal)" : "var(--paper)"} stroke="var(--signal)" strokeWidth="1.5" />
@@ -904,7 +907,7 @@ function GeneralLandingScreen({ state, setState }) {
               {region !== "all" ? ` in ${regionLabel}` : ""}{monthLabel ? ` · ${monthLabel}` : ""}
             </span>
             <button onClick={() => { setRegion("all"); setMonth("any"); }}
-              style={{ minHeight: 36, padding: "0 12px", borderRadius: 999, border: "1px solid var(--line)", background: "transparent", color: "var(--ink)", fontFamily: "inherit", fontSize: 14, fontWeight: 600, cursor: "pointer" }}>
+              style={{ minHeight: 44, padding: "0 14px", borderRadius: 999, border: "1px solid var(--line)", background: "transparent", color: "var(--ink)", fontFamily: "inherit", fontSize: 14, fontWeight: 600, cursor: "pointer" }}>
               Show all
             </button>
           </div>

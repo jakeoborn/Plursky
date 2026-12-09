@@ -354,7 +354,7 @@ function LandingFinder({
   }
   var chip = on => ({
     flex: "0 0 auto",
-    minHeight: 36,
+    minHeight: 44,
     padding: "0 14px",
     borderRadius: 999,
     cursor: "pointer",
@@ -401,50 +401,41 @@ function LandingFinder({
     var on = region === r.id,
       n = byRegion[r.id],
       rad = 7 + 7 * Math.sqrt(n / max);
-    return React.createElement("g", {
-      key: r.id,
-      "data-landing-pin": r.id,
-      role: "button",
-      tabIndex: 0,
-      "aria-label": `${r.label}: ${n} ${n === 1 ? "festival" : "festivals"}`,
-      "aria-pressed": on,
-      onClick: () => {
-        setRegion(on ? "all" : r.id);
-        setMonth("any");
-      },
-      onKeyDown: e => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
+    return (React.createElement("g", {
+        key: r.id,
+        "data-landing-pin": r.id,
+        "aria-hidden": "true",
+        onClick: () => {
           setRegion(on ? "all" : r.id);
           setMonth("any");
+        },
+        style: {
+          cursor: "pointer"
         }
-      },
-      style: {
-        cursor: "pointer"
-      }
-    }, React.createElement("circle", {
-      cx: r.x,
-      cy: r.y,
-      r: rad + 6,
-      fill: "var(--signal)",
-      opacity: on ? 0.28 : 0.12
-    }), React.createElement("circle", {
-      cx: r.x,
-      cy: r.y,
-      r: rad,
-      fill: on ? "var(--signal)" : "var(--paper)",
-      stroke: "var(--signal)",
-      strokeWidth: "1.5"
-    }), React.createElement("text", {
-      x: r.x,
-      y: r.y,
-      textAnchor: "middle",
-      dominantBaseline: "central",
-      style: {
-        font: `700 ${rad > 11 ? 11 : 9}px var(--f-ui, system-ui)`,
-        fill: on ? "var(--on-signal)" : "var(--ink)"
-      }
-    }, n));
+      }, React.createElement("circle", {
+        cx: r.x,
+        cy: r.y,
+        r: rad + 6,
+        fill: "var(--signal)",
+        opacity: on ? 0.28 : 0.12
+      }), React.createElement("circle", {
+        cx: r.x,
+        cy: r.y,
+        r: rad,
+        fill: on ? "var(--signal)" : "var(--paper)",
+        stroke: "var(--signal)",
+        strokeWidth: "1.5"
+      }), React.createElement("text", {
+        x: r.x,
+        y: r.y,
+        textAnchor: "middle",
+        dominantBaseline: "central",
+        style: {
+          font: `700 ${rad > 11 ? 11 : 9}px var(--f-ui, system-ui)`,
+          fill: on ? "var(--on-signal)" : "var(--ink)"
+        }
+      }, n))
+    );
   }))), React.createElement("div", {
     role: "group",
     "aria-label": "Region",
@@ -1165,8 +1156,8 @@ function GeneralLandingScreen({
       setMonth("any");
     },
     style: {
-      minHeight: 36,
-      padding: "0 12px",
+      minHeight: 44,
+      padding: "0 14px",
       borderRadius: 999,
       border: "1px solid var(--line)",
       background: "transparent",
