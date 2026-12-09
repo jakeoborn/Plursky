@@ -2597,6 +2597,21 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     mustFail("an unofficial schedule claims an official source", m => { m.provenance.official = "https://example.com/"; }, us, undefined, /names an official source/);
     mustFail("an unofficial schedule names a lineup-only source", m => { m.provenance.source.kind = "poster"; }, us, undefined, /not trusted for set times/);
   }
+  // A timetable kept on two pages (a weekend each) has one capture per page.
+  const up = unofficial.find(e => e.provenance.source.parts?.length);
+  ok(!!up, "no unofficial schedule is read from several pages (Tomorrowland 2025 should be)");
+  if (up) {
+    ok(up.provenance.captures.length === 1 + up.provenance.source.parts.length, `${up.id}: one capture per page`);
+    mustFail("a weekend page loses its capture", m => { m.provenance.captures.pop(); }, up, undefined, /capture is not its source/);
+    mustFail("a weekend page's capture names another page", m => { m.provenance.captures[1].url = m.provenance.captures[0].url; }, up, undefined, /capture is not its source/);
+    mustFail("a weekend page loses its hash", m => { m.provenance.source.parts[0].sha256 = ""; }, up, undefined, /hash missing|capture is not its source/);
+    mustFail("a weekend page on another site", m => { m.provenance.source.parts[0].url = "https://example.com/m/x/"; m.provenance.captures[1].url = "https://example.com/m/x/"; }, up, undefined, /is not on/);
+    mustFail("a weekend page and its capture both drop the hash", m => { delete m.provenance.source.parts[0].sha256; delete m.provenance.captures[1].sha256; }, up, undefined, /has no sha256|hash missing/);
+    mustFail("a weekend page names its own site", m => { m.provenance.source.parts[0].url = "https://example.com/m/x/"; m.provenance.captures[1].url = "https://example.com/m/x/"; m.provenance.source.parts[0].site = "example.com"; }, up, undefined, /names site|is not on/);
+    mustFail("a weekend page names its own kind", m => { m.provenance.source.parts[0].kind = "poster"; }, up, undefined, /names kind/);
+    mustFail("a weekend page is the first page again", m => { Object.assign(m.provenance.source.parts[0], { url: m.provenance.source.url, sha256: m.provenance.source.sha256 }); Object.assign(m.provenance.captures[1], { url: m.provenance.captures[0].url, sha256: m.provenance.captures[0].sha256 }); }, up, undefined, /are the same page/);
+    mustFail("the pages are not a list", m => { m.provenance.source.parts = {}; }, up, undefined, /not a list of pages/);
+  }
   // A stage a source misspells on a few rows is built under the spelling it prints elsewhere.
   const spelt = unofficial.filter(e => existsSync(H(`ledger/${e.id}.json`)) && JSON.parse(readFileSync(H(`ledger/${e.id}.json`), "utf8")).stageSpellings);
   ok(spelt.length > 0, "no unofficial edition maps a stage spelling (Summerfest 2025 should)");

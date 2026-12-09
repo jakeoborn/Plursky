@@ -1,22 +1,48 @@
 {
   "id": "tomorrowland-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "djlifemag.com",
-    "url": "https://djlifemag.com/2025/01/tomorrowland-belgium-2025-lineup-announced/",
-    "title": "Tomorrowland Belgium 2025 Lineup Announced",
-    "publisher": "DJ LIFE Magazine",
-    "published": "2025-01-24",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "734bd08fc945c09ab9b99fd5b25cfd482b06096b5893c90941b197c17dc7fcb1",
-    "bytes": 2641
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tml2025w1/",
+    "title": "Tomorrowland Weekend 1 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-07-20",
+    "fetchedAt": "2026-12-08",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "895a08c274b4cf4356705ff6fcbe59b80f62bcc2607f27e6a193ca934822190d",
+    "bytes": 14516,
+    "parts": [
+      {
+        "url": "https://clashfinder.com/m/tml2025w2/",
+        "title": "Tomorrowland Weekend 2 2025 Line-Up",
+        "edited": "2025-07-29",
+        "fetchedAt": "2026-12-08",
+        "fetchedVia": "firecrawl",
+        "sha256": "024f7d65ab82a947c005f74abbad4779978d75a5b1015bb4f007fb55d819f220",
+        "bytes": 14939
+      }
+    ]
   },
   "printed": {
-    "days": null
+    "title": "Tomorrowland Weekend 1 2025",
+    "days": [
+      "Friday 18th July",
+      "Saturday 19th July",
+      "Sunday 20th July",
+      "Thursday 17th July",
+      "Friday 25th July",
+      "Saturday 26th July",
+      "Sunday 27th July",
+      "Thursday 24th July"
+    ],
+    "titles": [
+      "Tomorrowland Weekend 1 2025",
+      "Tomorrowland Weekend 2 2025"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +53,300 @@
     "evidence": "https://en.wikipedia.org/wiki/Tomorrowland_(festival)",
     "published": "2026-11-04T04:51:44Z rev 1383688823"
   },
-  "note": "Press article on the lineup announcement, naming about 130 of the more than 600 acts in one comma list (\"and many more\"), without weekends, days or stages. Partial and kept without days; the full by-day timetable was not available from a source that could be saved whole.",
-  "verified": {
-    "billings": 129,
-    "inSourceText": true
+  "note": "Weekend 1; weekend 2 is the part in w2/, read with it as one timetable. 390 sets on 17 stages: Thu 17 Jul (16, The Gathering pre-party, outside edition dates), Fri 18 (121), Sat 19 (129), Sun 20 (124). Edit date 2025-07-20 is the last day of weekend 1. Other versions seen: https://clashfinder.com/m/tomorrowland2025w1/ (398 sets, 18 stages, but last edited 2025-07-10, before the festival) and https://clashfinder.com/m/tml25w1/ (154 sets, 6 stages, edit 2025-08-07).",
+  "stageSpellings": {
+    "House Of Fortune By Jbl": "House of Fortune by JBL",
+    "Melodia By Corona": "Melodia by Corona",
+    "Rise By Coca-Cola": "Rise by Coca-Cola"
   },
-  "stageOrder": [],
+  "excluded": [
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Ruby XX",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Chanelle",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Lucca Van Damme",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "5NAPBACK",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Portex",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Henri PFR",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Odymel",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Amber Broos b2b MANDY",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Oliver Heldens",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "R3hab",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Sub Zero Project",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering Stage II",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Muze",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering Stage II",
+      "start": "16:00",
+      "end": "18:00",
+      "billing": "Laura Hoogland",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering Stage II",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "Luna & Lenthe",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering Stage II",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Antdot",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 17th July",
+      "stage": "The Gathering Stage II",
+      "start": "22:00",
+      "end": "00:00",
+      "billing": "Prinz",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Aghatixx",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Oddsey",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Prinz",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Nina Black",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Michael Amani",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Pegassi",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Regi",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Yves V b2b Lucas & Steve",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Kaskade",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "ALOK",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "NOVAH",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering - Stage II",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Joulie",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering - Stage II",
+      "start": "16:00",
+      "end": "18:00",
+      "billing": "Niels Feijen",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering - Stage II",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "Axel Haube",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering - Stage II",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Youri Parker",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 24th July",
+      "stage": "The Gathering - Stage II",
+      "start": "22:00",
+      "end": "00:00",
+      "billing": "Marhu",
+      "why": "The Gathering, the campsite's pre-party on the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": 6,
+      "stage": "The Rose Garden",
+      "start": "12:00",
+      "end": "12:00",
+      "billing": "Villain",
+      "why": "Printed as 12:00 - 12:00, a set with no length, so its time cannot be read."
+    }
+  ],
+  "verified": {
+    "billings": 711,
+    "inSourceText": true,
+    "sets": 775
+  },
+  "stageOrder": [
+    "Mainstage",
+    "Freedom By Bud",
+    "The Great Library",
+    "Crystal Garden",
+    "Atmosphere",
+    "Core",
+    "The Rose Garden",
+    "Cage",
+    "Planaxis",
+    "Rise by Coca-Cola",
+    "Melodia by Corona",
+    "House of Fortune by JBL",
+    "Elixir hosted by MC Rim",
+    "The Rave Cave",
+    "Moosebar",
+    "Elixir hosted by Eddithehost"
+  ],
   "dropped": []
 }

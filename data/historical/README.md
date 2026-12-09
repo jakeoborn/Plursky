@@ -1068,6 +1068,12 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   billing and is dropped the same way. `sets` names a single printed set
   (`day` number, `stage`, `start`, `billing` and its own `why`) when the billing also plays
   sets the edition keeps.
+- A festival held over two weekends may keep each weekend on its own
+  Clashfinder page. `source.json` names a folder beside it for each further
+  page in `parts` (`["w2"]`), saved the same way (with its own `source.html`
+  for a 12-hour view); the pages are read as one timetable, `scope` covers all
+  of them, and the ledger and the edition keep each page's own hash and
+  capture.
 - A Clashfinder day heading may print the date alone, month first
   ("9/19/2025") or day first ("28/3/2025", "24/5/25"). It names a day only
   when exactly one of the two readings is one of the edition's dates.

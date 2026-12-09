@@ -300,7 +300,26 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     p.push(...sourceProblems(src, `${e.id} source`));
     if (e.provenance.unofficial !== true) p.push(`${e.id}: an unofficial source not marked unofficial`);
     if ("official" in e.provenance) p.push(`${e.id}: an unofficial lineup names an official source`);
-    if (c.length !== 1 || c[0].url !== src?.url || c[0].sha256 !== src?.sha256 || c[0].fetchedAt !== src?.fetchedAt) p.push(`${e.id}: its capture is not its source`);
+    // A timetable kept on several pages (a weekend each) has one capture per
+    // page, in order; each page is checked as a source of its own.
+    // A part names only what differs page to page; kind, site, scope and
+    // publisher are the timetable's, so a part may not restate them.
+    if (src?.parts !== undefined && !(Array.isArray(src.parts) && src.parts.length)) p.push(`${e.id}: source parts is not a list of pages`);
+    const parts = Array.isArray(src?.parts) ? src.parts : [];
+    const pages = [src, ...parts];
+    if (parts.length && !timed) p.push(`${e.id}: a lineup is read from one page`);
+    const PART_KEYS = ["url", "title", "edited", "fetchedAt", "fetchedVia", "sha256", "bytes"];
+    for (const [i, pt] of parts.entries()) {
+      const tag = `${e.id} source part ${i + 2}`;
+      if (!pt || typeof pt !== "object" || Array.isArray(pt)) { p.push(`${tag}: not a page`); continue; }
+      const extra = Object.keys(pt).filter(k => !PART_KEYS.includes(k));
+      if (extra.length) p.push(`${tag}: names ${extra.join(", ")}, which only the timetable's first page may`);
+      const missing = PART_KEYS.filter(k => k !== "edited" && pt[k] == null);
+      if (missing.length) p.push(`${tag}: has no ${missing.join(", ")}`);
+      p.push(...sourceProblems({ kind: src?.kind, site: src?.site, scope: src?.scope, ...Object.fromEntries(PART_KEYS.filter(k => k in pt).map(k => [k, pt[k]])) }, tag));
+    }
+    if (new Set(pages.map(s => s?.url)).size !== pages.length || new Set(pages.map(s => s?.sha256)).size !== pages.length) p.push(`${e.id}: two pages of its timetable are the same page`);
+    if (c.length !== pages.length || pages.some((s, i) => c[i]?.url !== s?.url || c[i]?.sha256 !== s?.sha256 || c[i]?.fetchedAt !== s?.fetchedAt || c[i]?.page !== c[0].page)) p.push(`${e.id}: its capture is not its source`);
     // The festival's own page, read live, is only ever a festival_site source;
     // any other kind is somewhere else.
     const own = hostIn(OFFICIAL_HOSTS[e.festivalId], hostOf(src?.url || ""));

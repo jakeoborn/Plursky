@@ -123,7 +123,8 @@ export function buildEdition(id, rows, ledger) {
 // named, and the one text the lineup or schedule was read from.
 function unofficialProvenance(ed, ledger) {
   return { extractionMethod: ed.method, unofficial: true, source: ledger.source,
-    captures: [{ page: ed.method === SCHEDULE_METHOD ? "schedule" : "lineup", url: ledger.source.url, fetchedAt: ledger.source.fetchedAt, sha256: ledger.source.sha256 }],
+    // One capture per page the timetable was read from (a weekend each).
+    captures: [ledger.source, ...(ledger.source.parts || [])].map(s => ({ page: ed.method === SCHEDULE_METHOD ? "schedule" : "lineup", url: s.url, fetchedAt: s.fetchedAt, sha256: s.sha256 })),
     // A day the festival cancelled: left out of `days`, its billings dropped.
     ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }) };
 }
