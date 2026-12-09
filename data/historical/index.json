@@ -29195,7 +29195,12 @@
    "name": "Tomorrowland 2024",
    "year": 2024,
    "timezone": "Europe/Brussels",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29230,8 +29235,8 @@
    ],
    "counts": {
     "stages": 15,
-    "artists": 675,
-    "sets": 0
+    "artists": 683,
+    "sets": 782
    },
    "top": [
     "Armin van Buuren",

@@ -661,15 +661,6 @@ export const EDITIONS = {
   "tomorrowland-2022": { festivalId: "tomorrowland", name: "Tomorrowland 2022", year: 2022,
     timezone: "Europe/Brussels", rolloverHour: 6, method: "official_sources", dates: [["2022-07-15", "Friday"], ["2022-07-16", "Saturday"], ["2022-07-17", "Sunday"], ["2022-07-22", "Friday"], ["2022-07-23", "Saturday"], ["2022-07-24", "Sunday"], ["2022-07-29", "Friday"], ["2022-07-30", "Saturday"], ["2022-07-31", "Sunday"]],
     dayLabels: TML_THREE_WEEKEND_LABELS },
-  // The day timetables of 2024 were never archived. The festival's own
-  // lineup page was (extract-tml-lineup.mjs): who played each stage on each of
-  // the six days, as printed in May 2024, with no times.
-  "tomorrowland-2024": { festivalId: "tomorrowland", name: "Tomorrowland 2024", year: 2024,
-    timezone: "Europe/Brussels", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-07-19", "Friday"], ["2024-07-20", "Saturday"], ["2024-07-21", "Sunday"], ["2024-07-26", "Friday"], ["2024-07-27", "Saturday"], ["2024-07-28", "Sunday"]],
-    dayLabels: ACL_WEEKEND_LABELS,
-    notes: [{ asOf: "2026-11-19", text: "The lineup as the festival's own page printed it on 13 May 2024, two months before the festival. Late changes after that day are not shown.",
-      source: "https://web.archive.org/web/20240513185007/https://www.tomorrowland.com/en/festival/line-up/stages/friday-19-july-2024" }] },
   // Time Warp Germany (Mannheim, Maimarkthalle): the festival's own lineup
   // page for each edition (timewarp-lineup.mjs, extract-timewarp-lineup.mjs),
   // which lists who plays each night A-Z with no stage and no time. Until 2020

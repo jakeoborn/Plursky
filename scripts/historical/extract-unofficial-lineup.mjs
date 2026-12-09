@@ -282,6 +282,18 @@ export function extract(id) {
   // registry's stageSpellings names each, both must be printed, and the
   // ledger lists them. It runs before the exclusions, which name the
   // spelling kept.
+  // A Clashfinder heading may print a host with the stage it takes over
+  // ("Afterlife @ Freedom by Bud", "Mainstage hosted by MC Stretch"). The
+  // registry's stageHosts maps each such heading to the stage it names, which
+  // must be printed inside the heading; the ledger lists them. It runs before
+  // stageSpellings.
+  const stageHosts = ed.stageHosts || {};
+  for (const [from, to] of Object.entries(stageHosts)) {
+    if (!rows.some(r => r.stage === from)) throw new Error(`${id}: stage host heading "${from}" is not in the source rows`);
+    if (!to || from === to || !from.includes(to)) throw new Error(`${id}: stage host heading "${from}" does not print the stage "${to}"`);
+  }
+  for (const r of rows) if (stageHosts[r.stage]) r.stage = stageHosts[r.stage];
+  stageOrder = [...new Set(stageOrder.map(s => stageHosts[s] || s))];
   const stageSpellings = ed.stageSpellings || {};
   for (const [from, to] of Object.entries(stageSpellings)) {
     if (!rows.some(r => r.stage === from)) throw new Error(`${id}: stage spelling "${from}" is not in the source rows`);
@@ -343,6 +355,7 @@ export function extract(id) {
     ...(cancelled.length && { cancelledDays: cancelled }),
     ...(emptyDays.length && { emptyDays }),
     ...(Object.keys(spellings).length && { spellings }),
+    ...(Object.keys(stageHosts).length && { stageHosts }),
     ...(Object.keys(stageSpellings).length && { stageSpellings }),
     ...(excluded.length && { excluded }),
     verified: { billings: new Set(rows.map(r => r.artist)).size, inSourceText: true, ...(timed && { sets: rows.length }) },
