@@ -2714,6 +2714,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Plursky+ intent — locked surfaces open the paywall, benefit rows name only what ships (#115)");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-plus-intent.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Plursky+ intent failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Promo-code redeem — offer-code entry ships off, fits the paywall row, re-reads the entitlement (SPEC-183 2b)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-promo-code-redeem.mjs"],
