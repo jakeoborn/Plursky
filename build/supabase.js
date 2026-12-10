@@ -357,10 +357,15 @@ async function sbPush(artistIds, notes) {
     var removedRaw = localStorage.getItem("plursky_removed_at_v1");
     if (removedRaw) row.meta.removed_at = JSON.parse(removedRaw);
   } catch {}
+  var momentRemoved = {};
+  try {
+    momentRemoved = _mergeMomentTombstones(serverMeta.moment_removed, _readMomentTombstones());
+    if (Object.keys(momentRemoved).length) row.meta.moment_removed = momentRemoved;
+  } catch {}
   try {
     var momentsRaw = localStorage.getItem("plursky_moments_v1");
     if (momentsRaw) {
-      var slim = _slimMomentsForSync(JSON.parse(momentsRaw));
+      var slim = _slimMomentsForSync(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
       var size = JSON.stringify(slim).length;
       if (size <= _MOMENTS_SYNC_BUDGET) {
         row.meta.moments = slim;
@@ -410,6 +415,66 @@ function sbMarkRemoved(artistId) {
     map[artistId] = new Date().toISOString();
     localStorage.setItem("plursky_removed_at_v1", JSON.stringify(map));
   } catch {}
+}
+var MOMENT_REMOVED_KEY = "plursky_moment_removed_v1";
+var _MOMENT_TOMBSTONE_CAP = 5000;
+function _readMomentTombstones() {
+  try {
+    var m = JSON.parse(localStorage.getItem(MOMENT_REMOVED_KEY) || "{}");
+    return m && typeof m === "object" && !Array.isArray(m) ? m : {};
+  } catch {
+    return {};
+  }
+}
+function _mergeMomentTombstones(...maps) {
+  var out = {};
+  for (var m of maps) {
+    if (!m || typeof m !== "object" || Array.isArray(m)) continue;
+    for (var [id, ts] of Object.entries(m)) {
+      if (typeof ts !== "string") continue;
+      if (!out[id] || ts > out[id]) out[id] = ts;
+    }
+  }
+  var ids = Object.keys(out);
+  if (ids.length <= _MOMENT_TOMBSTONE_CAP) return out;
+  ids.sort((a, b) => out[b] > out[a] ? 1 : out[b] < out[a] ? -1 : 0);
+  var kept = {};
+  for (var _id of ids.slice(0, _MOMENT_TOMBSTONE_CAP)) kept[_id] = out[_id];
+  return kept;
+}
+function sbMarkMomentsRemoved(ids) {
+  var list = (Array.isArray(ids) ? ids : [...(ids || [])]).filter(id => typeof id === "string" && id);
+  if (!list.length) return;
+  try {
+    var now = new Date().toISOString();
+    var add = {};
+    for (var id of list) add[id] = now;
+    localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(_mergeMomentTombstones(_readMomentTombstones(), add)));
+  } catch {}
+}
+function _dropRemovedMoments(all, removed) {
+  if (!all || typeof all !== "object" || !removed || !Object.keys(removed).length) return {
+    moments: all,
+    dropped: 0
+  };
+  var dropped = 0;
+  var out = {};
+  for (var night of Object.keys(all)) {
+    var arr = all[night];
+    if (!Array.isArray(arr)) {
+      out[night] = arr;
+      continue;
+    }
+    out[night] = arr.filter(m => {
+      var gone = !!(m && m.id && removed[m.id]);
+      if (gone) dropped++;
+      return !gone;
+    });
+  }
+  return {
+    moments: dropped ? out : all,
+    dropped
+  };
 }
 function sbClearRemoved(artistId) {
   try {
@@ -469,7 +534,7 @@ async function sbGetArtistSaveCounts(artistIds) {
   return result;
 }
 var _STORAGE_KEY_CLASSES = {
-  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
+  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
   setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_crew_autojoin", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
   secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state"],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
@@ -658,21 +723,29 @@ function AccountCard({
             };
           });
           try {
+            var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
+            if (Object.keys(removed).length) {
+              try {
+                localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed));
+              } catch {}
+            }
+            var pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
             var cloudMoments = cloud.meta?.moments;
-            if (cloudMoments && typeof cloudMoments === "object") {
-              var {
-                local,
-                added
-              } = _mergeCloudMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), cloudMoments);
-              if (added) {
-                localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
-                try {
-                  if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local);
-                } catch {}
-                try {
-                  window.dispatchEvent(new Event("plursky-moments-change"));
-                } catch {}
-              }
+            var {
+              local,
+              added
+            } = cloudMoments && typeof cloudMoments === "object" ? _mergeCloudMoments(pruned.moments, cloudMoments, removed) : {
+              local: pruned.moments,
+              added: 0
+            };
+            if (added || pruned.dropped) {
+              localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
+              try {
+                if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local);
+              } catch {}
+              try {
+                window.dispatchEvent(new Event("plursky-moments-change"));
+              } catch {}
             }
           } catch {}
           try {
@@ -4525,6 +4598,7 @@ Object.assign(window, {
   sbMarkRemoved,
   sbClearRemoved,
   sbPushMoments,
+  sbMarkMomentsRemoved,
   sbGetArtistSaveCounts,
   sbPresenceJoin,
   sbPresenceUpdate,
@@ -4567,7 +4641,8 @@ Object.assign(window, {
   joinStagePresence,
   leaveStagePresence
 });
-function _mergeCloudMoments(localIn, cloudMoments) {
+function _mergeCloudMoments(localIn, cloudMoments, removed) {
+  var gone = removed && typeof removed === "object" ? removed : {};
   var local = {
     ...(localIn && typeof localIn === "object" ? localIn : {})
   };
@@ -4576,7 +4651,7 @@ function _mergeCloudMoments(localIn, cloudMoments) {
   for (var arr of Object.values(local)) if (Array.isArray(arr)) for (var m of arr) if (m && m.id) haveIds.add(m.id);
   for (var night of Object.keys(cloudMoments || {})) {
     var localArr = Array.isArray(local[night]) ? local[night] : [];
-    var restored = (Array.isArray(cloudMoments[night]) ? cloudMoments[night] : []).filter(m => m && m.id && !haveIds.has(m.id));
+    var restored = (Array.isArray(cloudMoments[night]) ? cloudMoments[night] : []).filter(m => m && m.id && !haveIds.has(m.id) && !gone[m.id]);
     for (var _m of restored) haveIds.add(_m.id);
     if (restored.length) {
       local[night] = [...localArr, ...restored];
