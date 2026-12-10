@@ -1,26 +1,28 @@
 {
   "id": "defqon1-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "hardnews.nl",
-    "url": "https://hardnews.nl/en/this-is-the-entire-defqon-1-2019-line-up/",
-    "title": "This is the entire Defqon.1 2019 line-up",
-    "publisher": "Hardnews",
-    "published": "2019-02-27",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dq19/",
+    "title": "Defqon.1 Festival 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-06-21",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0bc7d82d23b65119b031550af42eb7446bf0dc8d68899fc3f3cb7a6c8faaa4a7",
-    "bytes": 5885
+    "sha256": "e5717a67b9b6fc683845e694f1b6f66d3d20da5ca50c8746dde492aa8aed4a2e",
+    "bytes": 6652
   },
   "printed": {
-    "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
-    }
+    "title": "Defqon.1 Festival 2019",
+    "days": [
+      "Saturday 29th June",
+      "Sunday 30th June",
+      "Friday 28th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,22 +33,42 @@
     "evidence": "https://www.dedrontenaar.nl/nieuws/biddinghuizen/128479/opvallend-veel-klachten-en-weinig-aanhoudingen-bij-defqon-1-er-gebeurt-altijd-wel-wat",
     "published": "2019-07-02"
   },
-  "note": "The full lineup per day and stage as announced on 27 February 2019, printed with acts run together on one line per stage and split here at each act; Saturday's night afterparty is counted on Saturday, later changes are not shown, and hosts and an unnamed contest-winner slot are left out.",
+  "billingSpellings": {
+    "Korskakoff": "Korsakoff",
+    "Noize Supressor": "Noize Suppressor",
+    "Skreiks & Kratchs": "Streiks & Kratchs",
+    "Requiem presents The Recknoning": "Requiem presents The Reckoning"
+  },
+  "billingSpellingsWhy": "The page misspells four acts by a letter (Korsakoff, Noize Suppressor, Streiks & Kratchs, The Reckoning); the lineup bills them as spelled here.",
+  "stageHosts": {
+    "BLUE The Afterparty": "BLUE"
+  },
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "BLACK",
+      "start": "19:00",
+      "end": "19:45",
+      "billing": "GPF [THE PRERECORDERED SEX SHOW V69 UNMASTERED TEST.WMA]",
+      "why": "A joke title typed over GPF's set: no clean billing can be read from it, so the set is left out rather than shown under that text."
+    }
+  ],
   "verified": {
-    "billings": 209,
-    "inSourceText": true
+    "billings": 215,
+    "inSourceText": true,
+    "sets": 216
   },
   "stageOrder": [
+    "RED",
     "BLUE",
     "BLACK",
-    "RED",
-    "UV",
+    "U.V.",
     "MAGENTA",
     "INDIGO",
     "YELLOW",
     "GOLD",
-    "PURPLE",
-    "SILVER"
+    "SILVER",
+    "PURPLE"
   ],
   "dropped": []
 }

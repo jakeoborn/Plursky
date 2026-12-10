@@ -1,25 +1,33 @@
 {
   "id": "ultra-miami-2015",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/ultra-2015-announces-set-times-7548187/",
-    "title": "Ultra 2015 Announces Set Times",
-    "publisher": "Miami New Times",
-    "published": "2015-03-19",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/umf2015/",
+    "title": "Ultra Music Festival 2015 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2015-03-24",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "61c4b7bfb19aff1fb25cd2950b5468d3b671db160d4dc59ee56b202649ca5e5b",
-    "bytes": 6276
+    "sha256": "13132f400336c72db201bc1e728bef000285fa386725bad8157d4e4d48914ba9",
+    "bytes": 5898
   },
   "printed": {
-    "days": {
-      "1": "Friday, March 27",
-      "2": "Saturday, March 28",
-      "3": "Sunday, March 29"
+    "title": "Ultra Music Festival 2015",
+    "days": [
+      "03/27/15",
+      "03/28/15",
+      "03/29/15"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "d7acb641285313a636b7ad644686fd65f5e52dcdbecac92757f02b41805a761b",
+      "sets": 227,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -31,23 +39,69 @@
     "evidence": "https://web.archive.org/web/20150813015938/http://media.ultramusicfestival.com/2015/03/2015_MIA_PH3_01-2.jpg",
     "published": "2015-08-13"
   },
-  "note": "The full schedule by day and stage as published on 19 March 2015 (times not kept); later changes are not shown. Two unnamed \"Special Guest\" slots are left out, and the three Resistance Stage sponsors are kept as one Resistance Stage.",
+  "billingSpellings": {
+    "Avicci": "Avicii",
+    "Kingande": "Klingande",
+    "Rodriga Vieira + Paciornik": "Rodrigo Viera + Paciornik"
+  },
+  "billingSpellingsWhy": "The page misspells three acts by a letter or two (Avicii, Klingande, Rodrigo Viera + Paciornik); the lineup bills them as spelled here.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "UMF Radio",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "(Special Guest)",
+      "why": "Names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "The Oasis",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "(Special Guest)",
+      "why": "Names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "Resistance",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "UMF Radio",
+      "start": "20:30",
+      "end": "23:00",
+      "billing": "(Special Guest)",
+      "why": "Names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "The Oasis",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "(Special Guest)",
+      "why": "Names no performer."
+    }
+  ],
   "verified": {
-    "billings": 191,
-    "inSourceText": true
+    "billings": 220,
+    "inSourceText": true,
+    "sets": 222
   },
   "stageOrder": [
     "Main Stage",
     "Live Stage",
-    "Carl Cox & Friends Arena",
-    "Resistance Stage",
-    "Ultra Korea Stage",
-    "UMF Radio Stage",
-    "Stage 7",
-    "Ultra Japan Stage",
-    "A State of Trance Arena",
+    "Carl Cox",
+    "Resistance",
     "Ultra Worldwide",
-    "OWSLA Stage"
+    "UMF Radio",
+    "Stage 7",
+    "The Oasis",
+    "A State of Trance"
   ],
   "dropped": []
 }
