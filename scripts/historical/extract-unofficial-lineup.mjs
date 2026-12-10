@@ -54,6 +54,16 @@ const readSheet = file => {
   return lines.map(l => Object.fromEntries(l.split("\t").map((v, i) => [cols[i], v])));
 };
 
+const editDistance = (a, b) => {
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
+};
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 
 // Each registered cancelled day: a date in the run, and a saved article
@@ -327,6 +337,27 @@ export function extract(id) {
   const missing = rows.filter(r => !inText(r.artist));
   if (missing.length) throw new Error(`${id}: not in the source text: ${[...new Set(missing.map(r => r.artist))].join("; ")}`);
   if (!rows.length) throw new Error(`${id}: no rows`);
+  // A fan timetable that misspells an act the edition's own lineup prints
+  // ("Nicole Moubader" for Nicole Moudaber) is read under the lineup's
+  // spelling: the registry's billingSpellings names each, with why. The
+  // misspelling must be printed in the timetable, the spelling must be a
+  // billing in the edition's lineup sheet (sheets/<id>.lineup.tsv), and the
+  // two must differ by at most two letters, so it corrects a typo and never
+  // swaps one act for another. The ledger lists them.
+  const billingSpellings = ed.billingSpellings || {};
+  if (Object.keys(billingSpellings).length) {
+    const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
+    if (!existsSync(lf)) throw new Error(`${id}: billingSpellings need the edition's lineup sheet ${lf}`);
+    const lineup = new Set(readSheet(lf).map(r => r.artist));
+    if (!ed.billingSpellingsWhy) throw new Error(`${id}: billingSpellings need a billingSpellingsWhy`);
+    for (const [from, to] of Object.entries(billingSpellings)) {
+      if (!rows.some(r => r.artist === from)) throw new Error(`${id}: billing spelling "${from}" is not in the source rows`);
+      if (!lineup.has(to)) throw new Error(`${id}: billing spelling "${from}" maps to "${to}", which the lineup sheet does not bill`);
+      if (lineup.has(from) || slug(from) === slug(to)) throw new Error(`${id}: billing spelling "${from}" is not a misspelling of "${to}"`);
+      if (editDistance(slug(from), slug(to)) > 2) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}"`);
+    }
+    for (const r of rows) if (billingSpellings[r.artist]) r.artist = billingSpellings[r.artist];
+  }
   // One spelling per name: the first the source prints.
   const first = new Map(), spellings = {};
   for (const r of rows) {
@@ -355,6 +386,7 @@ export function extract(id) {
     ...(cancelled.length && { cancelledDays: cancelled }),
     ...(emptyDays.length && { emptyDays }),
     ...(Object.keys(spellings).length && { spellings }),
+    ...(Object.keys(billingSpellings).length && { billingSpellings, billingSpellingsWhy: ed.billingSpellingsWhy }),
     ...(Object.keys(stageHosts).length && { stageHosts }),
     ...(Object.keys(stageSpellings).length && { stageSpellings }),
     ...(excluded.length && { excluded }),

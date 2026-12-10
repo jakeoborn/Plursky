@@ -4412,6 +4412,10 @@ async function _purgeVisibleMoments(match) {
     const kept = arr.filter(m => !doomed.has(m));
     if (kept.length) all[night] = kept; else delete all[night];
   }
+  // A purge is a delete ("Delete all N moments?"), so it syncs as one too:
+  // without tombstones the next sign-in restored every purged record from the
+  // cloud backup, as a tile with no photo.
+  try { window.sbMarkMomentsRemoved?.([...doomed].map(m => m && m.id).filter(Boolean)); } catch {}
   _writeMoments(all);
   return doomed.size;
 }
@@ -6784,6 +6788,9 @@ function MemoriesScreen({ state, setState }) {
       });
     }
     for (const b of blobs) { try { await _deletePhoto(b); } catch {} }
+    // Tombstone before the write, so the push it schedules carries the
+    // deletion to the cloud and other devices (supabase.jsx, board M27).
+    try { window.sbMarkMomentsRemoved?.([...gone]); } catch {}
     _writeMoments(next);
     setAll(next);
     try { window.dispatchEvent(new CustomEvent("plursky-moments-change")); } catch {}
@@ -6797,6 +6804,7 @@ function MemoriesScreen({ state, setState }) {
     for (const n of Object.keys(next)) {
       next[n] = (next[n] || []).filter(m => m.id !== moment.id);
     }
+    try { window.sbMarkMomentsRemoved?.([moment.id]); } catch {}
     _writeMoments(next);
     setAll(next);
   };

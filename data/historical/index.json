@@ -602,8 +602,8 @@
    },
    "top": [
     "FISHER",
-    "TroyBoi",
-    "GRiZ"
+    "RL Grime",
+    "TroyBoi"
    ]
   },
   {
@@ -1905,8 +1905,8 @@
    },
    "top": [
     "The Librarian",
-    "The Funk Hunters",
-    "VNSSA"
+    "VNSSA",
+    "The Funk Hunters"
    ]
   },
   {
@@ -2253,8 +2253,8 @@
    },
    "top": [
     "The Librarian",
-    "Ekali",
-    "The Funk Hunters"
+    "The Funk Hunters",
+    "Ekali"
    ]
   },
   {
@@ -2483,8 +2483,8 @@
    },
    "top": [
     "The Librarian",
-    "Mat the Alien",
-    "EPROM"
+    "EPROM",
+    "Mat the Alien"
    ]
   },
   {
@@ -4956,8 +4956,8 @@
     "sets": 354
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Maceo Plex"
    ]
   },
@@ -5019,10 +5019,10 @@
    "name": "Coachella 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5058,9 +5058,9 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 186,
-    "sets": 0
+    "stages": 9,
+    "artists": 266,
+    "sets": 461
    },
    "top": [
     "Zedd",
@@ -5075,10 +5075,10 @@
    "name": "Coachella 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Pitchfork",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5114,9 +5114,9 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 188,
-    "sets": 0
+    "stages": 9,
+    "artists": 273,
+    "sets": 473
    },
    "top": [
     "Jamie Jones",
@@ -8381,7 +8381,7 @@
    "top": [
     "Steve Aoki",
     "Tiesto",
-    "Zeds Dead"
+    "Oliver Heldens"
    ]
   },
   {
@@ -10339,7 +10339,18 @@
    "name": "EDC Las Vegas 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Art cars and side stages",
+     "when": "the official lineup bills about 130 more acts without naming their stage; the fan timetable keeps only the eight main stages"
+    }
+   ],
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -10358,12 +10369,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 333,
-    "sets": 0
+    "stages": 8,
+    "artists": 222,
+    "sets": 226
    },
    "top": [
-    "Tiësto",
+    "Tiesto",
     "Martin Garrix",
     "Alesso"
    ]
@@ -10375,7 +10386,42 @@
    "name": "EDC Las Vegas 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Wide Awake Art Car",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Parliament Art Car",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Icarus",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Forest House",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Corona Electric Beach",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "The Mayan Warrior",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Boombox Art Car",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    }
+   ],
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -10394,14 +10440,14 @@
     }
    ],
    "counts": {
-    "stages": 15,
-    "artists": 340,
-    "sets": 0
+    "stages": 8,
+    "artists": 212,
+    "sets": 213
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Tiesto"
    ]
   },
   {
@@ -13474,7 +13520,7 @@
    "top": [
     "Excision",
     "BORGORE",
-    "Wooli"
+    "ZOMBOY"
    ]
   },
   {
@@ -13690,7 +13736,7 @@
    "top": [
     "Excision",
     "12th Planet",
-    "Sullivan King"
+    "Zomboy"
    ]
   },
   {
@@ -15178,9 +15224,9 @@
     "sets": 0
    },
    "top": [
-    "Nicole Moudaber",
     "Alison Wonderland",
-    "Tchami"
+    "Nicole Moudaber",
+    "Chris Lake"
    ]
   },
   {
@@ -15314,7 +15360,7 @@
    "top": [
     "DJ Snake",
     "Zeds Dead",
-    "Tchami"
+    "Chris Lake"
    ]
   },
   {
@@ -15549,8 +15595,8 @@
     "sets": 0
    },
    "top": [
-    "Diplo",
     "Green Velvet",
+    "Diplo",
     "Major Lazer"
    ]
   },
@@ -15730,7 +15776,7 @@
    "top": [
     "Loco Dice",
     "FISHER",
-    "Nina Kraviz"
+    "Chris Lake"
    ]
   },
   {
@@ -16048,7 +16094,7 @@
    "top": [
     "Armin Van Buuren",
     "Seth Troxler",
-    "Maceo Plex"
+    "Chris Lake"
    ]
   },
   {
@@ -16129,8 +16175,8 @@
    },
    "top": [
     "TIËSTO",
-    "JAMIE JONES",
-    "ADAM BEYER"
+    "ADAM BEYER",
+    "JAMIE JONES"
    ]
   },
   {
@@ -16282,8 +16328,8 @@
     "sets": 0
    },
    "top": [
-    "JAMIE JONES",
     "ADAM BEYER",
+    "JAMIE JONES",
     "SETH TROXLER"
    ]
   },
@@ -16952,9 +16998,9 @@
     "sets": 0
    },
    "top": [
+    "Tokimonsta",
     "Big Gigantic",
-    "Jamie xx",
-    "Tokimonsta"
+    "Jamie xx"
    ]
   },
   {
@@ -17003,9 +17049,9 @@
     "sets": 0
    },
    "top": [
+    "RL Grime",
     "GRiZ",
-    "John Digweed",
-    "RL Grime"
+    "John Digweed"
    ]
   },
   {
@@ -17357,8 +17403,8 @@
    },
    "top": [
     "SKRILLEX",
-    "NGHTMRE",
-    "CHRIS LAKE"
+    "CHRIS LAKE",
+    "NGHTMRE"
    ]
   },
   {
@@ -18080,8 +18126,8 @@
    },
    "top": [
     "Alesso",
-    "Deorro",
-    "FISHER"
+    "FISHER",
+    "Deorro"
    ]
   },
   {
@@ -20650,8 +20696,8 @@
     "sets": 0
    },
    "top": [
-    "Alesso",
     "Adam Beyer",
+    "Alesso",
     "W&W"
    ]
   },
@@ -21334,7 +21380,7 @@
    "top": [
     "Loco Dice",
     "Zeds Dead",
-    "Dillon Francis"
+    "The Martinez Brothers"
    ]
   },
   {
@@ -21668,7 +21714,7 @@
    "top": [
     "EXCISION",
     "DILLON FRANCIS",
-    "VALENTINO KHAN"
+    "ZOMBOY"
    ]
   },
   {
@@ -21802,7 +21848,7 @@
    "top": [
     "Excision",
     "The Martinez Brothers",
-    "Markus Schulz"
+    "Green Velvet"
    ]
   },
   {
@@ -23263,8 +23309,8 @@
     "sets": 107
    },
    "top": [
-    "Porter Robinson",
     "RL Grime",
+    "Porter Robinson",
     "ODESZA"
    ]
   },
@@ -23983,7 +24029,7 @@
    "top": [
     "Carl Cox",
     "Eric Prydz",
-    "Skrillex"
+    "Chris Lake"
    ]
   },
   {
@@ -24731,7 +24777,7 @@
    "top": [
     "Excision",
     "Rezz",
-    "Slander"
+    "Chris Lake"
    ]
   },
   {
@@ -24862,8 +24908,8 @@
     "sets": 0
    },
    "top": [
-    "SLANDER",
     "Chris Lake",
+    "SLANDER",
     "Subtronics"
    ]
   },
@@ -24954,8 +25000,8 @@
     "sets": 0
    },
    "top": [
-    "Rezz",
     "FISHER",
+    "Rezz",
     "Justin Martin"
    ]
   },
@@ -26154,7 +26200,7 @@
    "top": [
     "Subtronics",
     "Big Wild",
-    "Spoon"
+    "Elderbrook"
    ]
   },
   {
@@ -26367,7 +26413,7 @@
    "top": [
     "Gryffin",
     "Odesza",
-    "Sofi Tukker"
+    "Sam Feldt"
    ]
   },
   {
@@ -27440,8 +27486,8 @@
    },
    "top": [
     "Alesso",
-    "Zeds Dead",
-    "Oliver Heldens"
+    "Oliver Heldens",
+    "Zeds Dead"
    ]
   },
   {
@@ -28682,8 +28728,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28739,8 +28785,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28827,8 +28873,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28853,8 +28899,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28879,8 +28925,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28905,8 +28951,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28957,8 +29003,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -29009,8 +29055,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -30545,7 +30591,7 @@
    "top": [
     "KASKADE",
     "ILLENIUM",
-    "SEVEN LIONS"
+    "GREEN VELVET"
    ]
   },
   {
@@ -31288,10 +31334,10 @@
    "name": "Ultra Miami 2018",
    "year": 2018,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -31312,14 +31358,14 @@
     }
    ],
    "counts": {
-    "stages": 9,
-    "artists": 198,
-    "sets": 0
+    "stages": 11,
+    "artists": 197,
+    "sets": 199
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Steve Aoki",
-    "Afrojack"
+    "Tiësto"
    ]
   },
   {
@@ -32693,8 +32739,8 @@
    },
    "top": [
     "Steve Aoki",
-    "Jamie Jones",
-    "Adam Beyer"
+    "Adam Beyer",
+    "Jamie Jones"
    ]
   },
   {

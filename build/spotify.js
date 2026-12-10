@@ -6191,6 +6191,9 @@ async function _purgeVisibleMoments(match) {
     var kept = arr.filter(m => !doomed.has(m));
     if (kept.length) all[_night2] = kept;else delete all[_night2];
   }
+  try {
+    window.sbMarkMomentsRemoved?.([...doomed].map(m => m && m.id).filter(Boolean));
+  } catch {}
   _writeMoments(all);
   return doomed.size;
 }
@@ -10021,6 +10024,9 @@ function MemoriesScreen({
         await _deletePhoto(b);
       } catch {}
     }
+    try {
+      window.sbMarkMomentsRemoved?.([...gone]);
+    } catch {}
     _writeMoments(next);
     setAll(next);
     try {
@@ -10041,6 +10047,9 @@ function MemoriesScreen({
     for (var n of Object.keys(next)) {
       next[n] = (next[n] || []).filter(m => m.id !== moment.id);
     }
+    try {
+      window.sbMarkMomentsRemoved?.([moment.id]);
+    } catch {}
     _writeMoments(next);
     setAll(next);
   };

@@ -5,7 +5,7 @@
     "year": 2018,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-03-23",
@@ -19,7 +19,20 @@
         "2018-03-25",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Main Stage Closing Slot",
+        "ASOT Closing Slot",
+        "Special Guest"
+      ],
+      "why": "Not a performer: the timetable holds the two unannounced closing slots and an unnamed guest slot open with placeholder text."
+    },
+    "billingSpellings": {
+      "Maruice West": "Maurice West",
+      "Carlo Lio B2B Marco Mailey": "Carlo Lio B2B Marco Bailey"
+    },
+    "billingSpellingsWhy": "The page swaps two letters in Maurice West and prints Marco Bailey as \"Marco Mailey\"; the lineup bills both as spelled here."
   },
   "ultra-miami-2015": {
     "festivalId": "ultra-miami",
