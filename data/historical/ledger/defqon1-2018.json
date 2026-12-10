@@ -1,26 +1,28 @@
 {
   "id": "defqon1-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2018/03/20/defqon-1-2018-lineup/",
-    "title": "Defqon.1 Festival Reveals 2018 Lineup; Tickets on Sale March 24",
-    "publisher": "EDM Identity",
-    "published": "2018-03-20",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dq18/",
+    "title": "Defqon.1 Festival 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-06-29",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "9b81cccf96b0524f3cb968a5db503daed5e2cc8960ba45de7b900addc6d4853c",
-    "bytes": 6127
+    "sha256": "5580dba7c8ab95d85a7f93ffd32f3017109726782191a9fd584fd00ae84e5b82",
+    "bytes": 7029
   },
   "printed": {
-    "days": {
-      "1": "Friday, June 22",
-      "2": "Saturday, June 23",
-      "3": "Sunday, June 24"
-    }
+    "title": "Defqon.1 Festival 2018",
+    "days": [
+      "Saturday 23rd June",
+      "Sunday 24th June",
+      "Friday 22nd June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,17 +33,28 @@
     "evidence": "https://www.destentor.nl/flevoland/43-aanhoudingen-rond-festival-defqon-1-in-biddinghuizen~a8a36345/",
     "published": "2018-06-25"
   },
-  "note": "The full lineup per day as announced on 20 March 2018; the saved text names only the Red, Blue, Black, Gold and Magenta stages, so acts on the other stages carry no stage, later changes are not shown, and hosts are left out.",
+  "billingSpellings": {
+    "NOSFRATU": "Nosferatu",
+    "TRASHER": "Thrasher"
+  },
+  "billingSpellingsWhy": "The page drops a letter from Nosferatu and from Thrasher; the lineup bills both as spelled here.",
   "verified": {
-    "billings": 225,
-    "inSourceText": true
+    "billings": 231,
+    "inSourceText": true,
+    "sets": 231
   },
   "stageOrder": [
-    "Red",
-    "Blue",
-    "Black",
-    "Gold",
-    "Magenta"
+    "RED",
+    "BLUE",
+    "BLACK",
+    "UV",
+    "GOLD",
+    "MAGENTA",
+    "WHITE",
+    "SILVER",
+    "PURPLE",
+    "INDIGO",
+    "YELLOW"
   ],
   "dropped": []
 }

@@ -40,8 +40,8 @@
     "sets": 96
    },
    "top": [
-    "I HATE MODELS",
     "MAU P",
+    "I HATE MODELS",
     "CHASE & STATUS"
    ]
   },
@@ -5918,7 +5918,12 @@
    "name": "Creamfields 2025",
    "year": 2025,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -5942,9 +5947,9 @@
     }
    ],
    "counts": {
-    "stages": 19,
-    "artists": 201,
-    "sets": 0
+    "stages": 17,
+    "artists": 227,
+    "sets": 243
    },
    "top": [
     "Martin Garrix",
@@ -5959,7 +5964,12 @@
    "name": "Creamfields 2024",
    "year": 2024,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -5983,9 +5993,9 @@
     }
    ],
    "counts": {
-    "stages": 21,
-    "artists": 219,
-    "sets": 0
+    "stages": 24,
+    "artists": 248,
+    "sets": 259
    },
    "top": [
     "Armin Van Buuren",
@@ -8925,10 +8935,10 @@
    "name": "Defqon.1 2018",
    "year": 2018,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8949,13 +8959,13 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 225,
-    "sets": 0
+    "stages": 11,
+    "artists": 231,
+    "sets": 231
    },
    "top": [
     "Da Tweekaz",
-    "Coone",
+    "COONE",
     "Brennan Heart"
    ]
   },
@@ -8966,10 +8976,10 @@
    "name": "Defqon.1 2017",
    "year": 2017,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8990,9 +9000,9 @@
     }
    ],
    "counts": {
-    "stages": 11,
-    "artists": 209,
-    "sets": 0
+    "stages": 12,
+    "artists": 210,
+    "sets": 222
    },
    "top": [
     "Da Tweekaz",
@@ -24570,8 +24580,8 @@
     "sets": 0
    },
    "top": [
-    "Four Tet",
     "Disclosure",
+    "Four Tet",
     "Tame Impala"
    ]
   },
