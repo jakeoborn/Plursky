@@ -518,7 +518,13 @@ try {
         check(!!ev && ev.kind === 'photo' && ev.bgImage.includes(a.asset.replace(/^\.\//, '')), `${tag}: the hero paints ${ev ? ev.kind + ' ' + ev.bgImage.slice(0, 80) : 'nothing'} (want the ledger asset ${a.asset})`);
         if (ev) {
           const have = new Set(ev.labels.map(l => l.label));
-          check(['back', 'day', 'name'].every(k => have.has(k)) && (have.has('genre') || have.has('stage')), `${tag}: labels measured: ${[...have].join(', ') || 'none'}`);
+          // The eyebrow names a genre or a real stage. An act with neither (no genre, stage
+          // not published) prints no eyebrow at all: a "STAGE TBA" badge was dropped (W11).
+          const bare = await o.page.evaluate((id) => {
+            const x = (window.ARTISTS || []).find(y => y.id === id);
+            return !!x && !(window.STAGES || []).some(st => st.id === x.stage) && !document.querySelector('[data-artist-hero-eyebrow]');
+          }, a.id);
+          check(['back', 'day', 'name'].every(k => have.has(k)) && (have.has('genre') || have.has('stage') || bare), `${tag}: labels measured: ${[...have].join(', ') || 'none'}`);
           const low = ev.labels.filter(l => l.ratio < l.floor);
           check(!low.length, `${tag}: below AA over the photo: ${low.map(l => `${l.label} "${l.text}" ${l.ratio}:1 on rgb(${l.bg.join(',')}) (floor ${l.floor})`).join('; ')}`);
           const t = ev.type;
