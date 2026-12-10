@@ -1643,6 +1643,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "coachella:coachella-stage",
+     "names": [
+      {
+       "printed": "Coachella Stage",
+       "editions": [
+        "coachella-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "coachella:outdoor-theatre",
+     "names": [
+      {
+       "printed": "Outdoor Theatre",
+       "editions": [
+        "coachella-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "coachella:heineken-house",
+     "names": [
+      {
+       "printed": "Heineken House",
+       "editions": [
+        "coachella-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -4568,6 +4607,32 @@
        "printed": "titanicsendARTCAR",
        "editions": [
         "edc-las-vegas-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-lv:stereobloom",
+     "names": [
+      {
+       "printed": "stereoBLOOM",
+       "editions": [
+        "edc-las-vegas-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-lv:sterobloom",
+     "names": [
+      {
+       "printed": "steroBloom",
+       "editions": [
+        "edc-las-vegas-2021"
        ]
       }
      ],
@@ -17084,6 +17149,97 @@
        "printed": "ARRIVAL",
        "editions": [
         "ultra-miami-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:main-stage",
+     "names": [
+      {
+       "printed": "Main Stage",
+       "editions": [
+        "ultra-miami-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:carl-cox-megastructure",
+     "names": [
+      {
+       "printed": "Carl Cox Megastructure",
+       "editions": [
+        "ultra-miami-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:ultra-worldwide",
+     "names": [
+      {
+       "printed": "Ultra Worldwide",
+       "editions": [
+        "ultra-miami-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:umf-radio-revealed",
+     "names": [
+      {
+       "printed": "UMF Radio Revealed",
+       "editions": [
+        "ultra-miami-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:umf-radio-brownies-and-lemonade",
+     "names": [
+      {
+       "printed": "UMF Radio Brownies & Lemonade",
+       "editions": [
+        "ultra-miami-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:a-state-of-trance-850-megastructure",
+     "names": [
+      {
+       "printed": "A State Of Trance 850 Megastructure",
+       "editions": [
+        "ultra-miami-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:umf-radio-jacked",
+     "names": [
+      {
+       "printed": "UMF Radio JACKED",
+       "editions": [
+        "ultra-miami-2018"
        ]
       }
      ],

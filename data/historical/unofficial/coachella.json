@@ -5,7 +5,7 @@
     "year": 2019,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-04-12",
@@ -39,7 +39,30 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 11th April",
+          "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+        },
+        {
+          "heading": "Thursday 18th April",
+          "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+        }
+      ],
+      "stages": [
+        "The Dome",
+        "The Turn Down",
+        "Art Studios",
+        "The Mountain"
+      ],
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close, Art Studios lists the morning art workshops, and The Mountain held the Easter Sunday Service in the campground before the gates opened."
+    },
+    "billingSpellings": {
+      "Nicole Moubader": "Nicole Moudaber"
+    },
+    "billingSpellingsWhy": "Both weekend pages print \"Nicole Moubader\" in the Yuma slot that the lineup bills as Nicole Moudaber; the letters b and d are swapped."
   },
   "coachella-2018": {
     "festivalId": "coachella",
@@ -47,7 +70,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-04-13",
@@ -81,7 +104,28 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 12th April",
+          "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+        },
+        {
+          "heading": "Thursday 19th April",
+          "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+        }
+      ],
+      "stages": [
+        "The Dome",
+        "The Turn Down"
+      ],
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    "billingSpellings": {
+      "French Monatana": "French Montana"
+    },
+    "billingSpellingsWhy": "Both weekend pages print \"French Monatana\" for the Sahara set the lineup bills as French Montana; the page adds a letter."
   },
   "coachella-2013": {
     "festivalId": "coachella",

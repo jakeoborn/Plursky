@@ -527,10 +527,18 @@ async function sbPush(artistIds, notes) {
   // irreplaceable hand-tagged data) so a wiped/switched phone can restore it.
   // Photo/video blobs live in IndexedDB and are NOT backed up here (too
   // large; needs Supabase Storage — see roadmap).
+  // Moment tombstones: the server's and this device's, so a device that never
+  // saw a deletion cannot erase the record of it, and the pushed library
+  // leaves out every deleted moment, including one this device still holds.
+  let momentRemoved = {};
+  try {
+    momentRemoved = _mergeMomentTombstones(serverMeta.moment_removed, _readMomentTombstones());
+    if (Object.keys(momentRemoved).length) row.meta.moment_removed = momentRemoved;
+  } catch {}
   try {
     const momentsRaw = localStorage.getItem("plursky_moments_v1");
     if (momentsRaw) {
-      const slim = _slimMomentsForSync(JSON.parse(momentsRaw));
+      const slim = _slimMomentsForSync(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
       const size = JSON.stringify(slim).length;
       if (size <= _MOMENTS_SYNC_BUDGET) {
         row.meta.moments = slim;
@@ -590,6 +598,67 @@ function sbMarkRemoved(artistId) {
     map[artistId] = new Date().toISOString();
     localStorage.setItem("plursky_removed_at_v1", JSON.stringify(map));
   } catch {}
+}
+
+// Moment deletions sync as tombstones: { [momentId]: ISO time }. Without them
+// a moment deleted on one phone came back: the sign-in restore adds every
+// cloud moment the device lacks, and any other device still holding it pushed
+// it back up with its next moment write (board M27). Moment ids are random per
+// import (m_<time>_<rand>), so an id is never reused and a tombstone never has
+// to be cleared: re-importing the same photo makes a new id.
+const MOMENT_REMOVED_KEY = "plursky_moment_removed_v1";
+// Newest tombstones kept when the map grows past this. At ~40 bytes each the
+// cap is ~200 KB, far under the moments budget.
+const _MOMENT_TOMBSTONE_CAP = 5000;
+function _readMomentTombstones() {
+  try {
+    const m = JSON.parse(localStorage.getItem(MOMENT_REMOVED_KEY) || "{}");
+    return m && typeof m === "object" && !Array.isArray(m) ? m : {};
+  } catch { return {}; }
+}
+// Union of tombstone maps, the later time per id, capped to the newest.
+function _mergeMomentTombstones(...maps) {
+  const out = {};
+  for (const m of maps) {
+    if (!m || typeof m !== "object" || Array.isArray(m)) continue;
+    for (const [id, ts] of Object.entries(m)) {
+      if (typeof ts !== "string") continue;
+      if (!out[id] || ts > out[id]) out[id] = ts;
+    }
+  }
+  const ids = Object.keys(out);
+  if (ids.length <= _MOMENT_TOMBSTONE_CAP) return out;
+  ids.sort((a, b) => (out[b] > out[a] ? 1 : out[b] < out[a] ? -1 : 0));
+  const kept = {};
+  for (const id of ids.slice(0, _MOMENT_TOMBSTONE_CAP)) kept[id] = out[id];
+  return kept;
+}
+function sbMarkMomentsRemoved(ids) {
+  const list = (Array.isArray(ids) ? ids : [...(ids || [])]).filter(id => typeof id === "string" && id);
+  if (!list.length) return;
+  try {
+    const now = new Date().toISOString();
+    const add = {};
+    for (const id of list) add[id] = now;
+    localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(_mergeMomentTombstones(_readMomentTombstones(), add)));
+  } catch {}
+}
+// The moment store minus every tombstoned id. Returns the same object when
+// nothing is dropped, so a caller can skip a write.
+function _dropRemovedMoments(all, removed) {
+  if (!all || typeof all !== "object" || !removed || !Object.keys(removed).length) return { moments: all, dropped: 0 };
+  let dropped = 0;
+  const out = {};
+  for (const night of Object.keys(all)) {
+    const arr = all[night];
+    if (!Array.isArray(arr)) { out[night] = arr; continue; }
+    out[night] = arr.filter(m => {
+      const gone = !!(m && m.id && removed[m.id]);
+      if (gone) dropped++;
+      return !gone;
+    });
+  }
+  return { moments: dropped ? out : all, dropped };
 }
 
 // Clear tombstone when user re-saves an artist they previously removed
@@ -663,7 +732,7 @@ async function sbGetArtistSaveCounts(artistIds) {
 const _STORAGE_KEY_CLASSES = {
   mine: [
     "*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1",
-    "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1",
+    "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_moment_removed_v1",
     "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1",
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
@@ -864,15 +933,20 @@ function AccountCard({ state, setState }) {
           // present locally so a wiped/new device gets the archive back. Local
           // wins (never clobber on-device edits). Blobs aren't restored here.
           try {
+            // Deletions first: take the cloud's tombstones, and drop any
+            // moment another device deleted before restoring what is missing.
+            const removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
+            if (Object.keys(removed).length) { try { localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed)); } catch {} }
+            const pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
             const cloudMoments = cloud.meta?.moments;
-            if (cloudMoments && typeof cloudMoments === "object") {
-              const { local, added } = _mergeCloudMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), cloudMoments);
-              if (added) {
-                localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
-                // Build 39 scan diagnostic: this restore bypasses _writeMoments.
-                try { if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local); } catch {}
-                try { window.dispatchEvent(new Event("plursky-moments-change")); } catch {}
-              }
+            const { local, added } = (cloudMoments && typeof cloudMoments === "object")
+              ? _mergeCloudMoments(pruned.moments, cloudMoments, removed)
+              : { local: pruned.moments, added: 0 };
+            if (added || pruned.dropped) {
+              localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
+              // Build 39 scan diagnostic: this restore bypasses _writeMoments.
+              try { if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local); } catch {}
+              try { window.dispatchEvent(new Event("plursky-moments-change")); } catch {}
             }
           } catch {}
           // BACKFILL. The push hook lives in _writeMoments, so it only fires on
@@ -3592,7 +3666,7 @@ async function sbDownloadMomentMedia(photoId) {
 Object.assign(window, {
   sbUploadMomentMedia, sbDownloadMomentMedia,
   AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbOnAuthChange,
-  sbMarkRemoved, sbClearRemoved, sbPushMoments,
+  sbMarkRemoved, sbClearRemoved, sbPushMoments, sbMarkMomentsRemoved,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,
   sbGetMyPresId, sbGetPresSnap, sbFindByPingCode,
@@ -3612,7 +3686,9 @@ Object.assign(window, {
 // ADD-ONLY: a moment id the device already has is never replaced, so a stale
 // cloud copy cannot undo a scan's tags, a manual pick or an Unknown. Moments
 // the cloud has and the device does not (a wiped or new phone) come back.
-function _mergeCloudMoments(localIn, cloudMoments) {
+// `removed` (tombstones) keeps a moment deleted on any device from coming back.
+function _mergeCloudMoments(localIn, cloudMoments, removed) {
+  const gone = removed && typeof removed === "object" ? removed : {};
   const local = { ...(localIn && typeof localIn === "object" ? localIn : {}) };
   let added = 0;
   // Ids across EVERY night: a moment the device re-filed to another night
@@ -3622,7 +3698,7 @@ function _mergeCloudMoments(localIn, cloudMoments) {
   for (const arr of Object.values(local)) if (Array.isArray(arr)) for (const m of arr) if (m && m.id) haveIds.add(m.id);
   for (const night of Object.keys(cloudMoments || {})) {
     const localArr = Array.isArray(local[night]) ? local[night] : [];
-    const restored = (Array.isArray(cloudMoments[night]) ? cloudMoments[night] : []).filter(m => m && m.id && !haveIds.has(m.id));
+    const restored = (Array.isArray(cloudMoments[night]) ? cloudMoments[night] : []).filter(m => m && m.id && !haveIds.has(m.id) && !gone[m.id]);
     for (const m of restored) haveIds.add(m.id);
     if (restored.length) { local[night] = [...localArr, ...restored]; added += restored.length; }
   }
