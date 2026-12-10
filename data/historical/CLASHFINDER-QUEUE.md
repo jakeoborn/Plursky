@@ -40,9 +40,9 @@ lineup-only edition already bills.
 
 | # | edition | ours | candidate | days/stages/acts | last edit | other candidates |
 |---|---|---|---|---|---|---|
-| 1 | coachella-2018 | 188 | [`coachella2018w2`](https://clashfinder.com/m/coachella2018w2/) | 4/11/244 | 2019-04-06 | `cc18` (244), `coachella2018w1` (242), `chella18w1` (232) |
+| 1 | ~~coachella-2018~~ (done, #711) | 188 | [`coachella2018w2`](https://clashfinder.com/m/coachella2018w2/) | 4/11/244 | 2019-04-06 | `cc18` (244), `coachella2018w1` (242), `chella18w1` (232) |
 | 2 | sziget-2018 | 187 | [`sziget2018`](https://clashfinder.com/m/sziget2018/) | 8/28/742 | 2018-08-06 |  |
-| 3 | coachella-2019 | 186 | [`coachella2019w1`](https://clashfinder.com/m/coachella2019w1/) | 4/12/242 | 2019-04-20 | `coachella2019w2` (240), `coachella2019wkd1` (224), `coachella2019weekend2` (205) |
+| 3 | ~~coachella-2019~~ (done, #711) | 186 | [`coachella2019w1`](https://clashfinder.com/m/coachella2019w1/) | 4/12/242 | 2019-04-20 | `coachella2019w2` (240), `coachella2019wkd1` (224), `coachella2019weekend2` (205) |
 | 4 | electric-forest-2018 | 211 | [`ef2018we2`](https://clashfinder.com/m/ef2018we2/) | 4/9/187 | 2018-06-13 | `ef2018we1` (183), `efweekend2` (171) |
 | 5 | ozora-2024 | 190 | [`ozora2024`](https://clashfinder.com/m/ozora2024/) | 10/7/370 | 2024-08-13 |  |
 | 6 | edc-las-vegas-2018 | 228 | [`edcvegas2018`](https://clashfinder.com/m/edcvegas2018/) | 3/14/361 | 2018-05-16 | `electricdaisycarnivallasvegas2018` (216), `edclv18` (113) |
@@ -74,7 +74,7 @@ lineup-only edition already bills.
 | 32 | creamfields-2018 | 281 | [`creamfields2018public`](https://clashfinder.com/m/creamfields2018public/) | 3/19/209 | 2018-08-23 | `creamfieldsfestival2018` (111) |
 | 33 | lightning-in-a-bottle-2017 | 104 | [`lightningbottle2017`](https://clashfinder.com/m/lightningbottle2017/) | 4/6/202 | 2017-05-24 | `lib17` (80) |
 | 34 | sziget-2022 | 101 | [`sziget2022`](https://clashfinder.com/m/sziget2022/) | 6/9/302 | 2022-08-15 |  |
-| 35 | ultra-miami-2018 | 198 | [`umf2018`](https://clashfinder.com/m/umf2018/) | 3/11/200 | 2018-03-18 | `umf20years` (84) |
+| 35 | ~~ultra-miami-2018~~ (done, #711) | 198 | [`umf2018`](https://clashfinder.com/m/umf2018/) | 3/11/200 | 2018-03-18 | `umf20years` (84) |
 | 36 | beyond-wonderland-socal-2023 | 102 | [`bw2023`](https://clashfinder.com/m/bw2023/) | 2/6/100 | 2023-03-14 | `beyond23` (100) |
 | 37 | ultra-miami-2014 | 191 | [`ultra14`](https://clashfinder.com/m/ultra14/) | 3/8/193 | 2026-01-10 |  |
 | 38 | electric-forest-2017 | 95 | [`ef2017w2`](https://clashfinder.com/m/ef2017w2/) | 4/9/177 | 2017-06-26 | `wk1ef2017` (169), `myforestweekend2` (165), `eforest17` (160) |
@@ -206,11 +206,8 @@ lineup-only edition already bills.
 | 164 | forbidden-kingdom-2021 | 67 | [`fk2021`](https://clashfinder.com/m/fk2021/) | 2/3/21 | 2021-06-04 |  |
 | 165 | lost-lands-2017 | 57 | [`lostlands2017`](https://clashfinder.com/m/lostlands2017/) | 2/1/10 | 2017-09-22 |  |
 
-## In progress
-
-- coachella-2018, coachella-2019, ultra-miami-2018: #711 (another window, opened 12-09).
-
 ## Done
 
 - tomorrowland-2024 — #705, `tml2024w1` + `tml2024w2`, 782 sets.
+- coachella-2019, coachella-2018 (both weekends), ultra-miami-2018 — #711 (merged 26f97b09), 461 + 473 + 199 sets.
 
