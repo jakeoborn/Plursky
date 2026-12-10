@@ -769,14 +769,6 @@ export const EDITIONS = {
   "creamfields-2022": { festivalId: "creamfields", name: "Creamfields 2022", year: 2022,
     timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2022-08-25", "Thursday"], ["2022-08-26", "Friday"], ["2022-08-27", "Saturday"], ["2022-08-28", "Sunday"]] },
-  "creamfields-2024": { festivalId: "creamfields", name: "Creamfields 2024", year: 2024,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-08-22", "Thursday"], ["2024-08-23", "Friday"], ["2024-08-24", "Saturday"], ["2024-08-25", "Sunday"]] },
-  "creamfields-2025": { festivalId: "creamfields", name: "Creamfields 2025", year: 2025,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-08-21", "Thursday"], ["2025-08-22", "Friday"], ["2025-08-23", "Saturday"], ["2025-08-24", "Sunday"]],
-    notes: [{ asOf: "2026-11-25", text: "The lineup as the festival's own page printed it the day after the festival. Five stage lists (Arc and APEX on Friday, APEX on Sunday, drip Hospitality on Friday and Saturday) ended \"+ more\" and were never completed, so some acts on those stages are not shown.",
-      source: "https://web.archive.org/web/20250825010416/https://creamfields.com/lineup/" }] },
   // Lollapalooza Brasil 2014-2019 (São Paulo): the festival's own lineup
   // pages on lollapaloozabr.com (lollabr-lineup.mjs,
   // extract-lollabr-lineup.mjs), each read from the last capture taken before

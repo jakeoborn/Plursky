@@ -1462,6 +1462,9 @@ if (base && edc) {
     // Only the respellings the extractor names, each a look-alike to Latin.
     for (const [cid, fixes] of Object.entries(CREAMFIELDS_RESPELLED)) {
       const led = JSON.parse(readFileSync(H(`ledger/${cid}.json`), "utf8"));
+      // An edition since read from another source (creamfields-2025: set
+      // times from Clashfinder) no longer runs through this extractor.
+      if (led.method && led.method !== "official_lineup_html") continue;
       ok(JSON.stringify((led.respelled || []).map(r => [r.printed, r.billedAs])) === JSON.stringify(Object.entries(fixes))
         && Object.entries(fixes).every(([a, b]) => /[^\u0000-\u024f]/.test(a) && !/[^\u0000-\u024f]/.test(b) && a.length === b.length),
         `${cid}: the ledger's respellings are not exactly the extractor's look-alike fixes`);

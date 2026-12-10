@@ -189,7 +189,7 @@
     "year": 2018,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-06-22",
@@ -203,7 +203,12 @@
         "2018-06-24",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "NOSFRATU": "Nosferatu",
+      "TRASHER": "Thrasher"
+    },
+    "billingSpellingsWhy": "The page drops a letter from Nosferatu and from Thrasher; the lineup bills both as spelled here."
   },
   "defqon1-2017": {
     "festivalId": "defqon1",
@@ -211,7 +216,7 @@
     "year": 2017,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-06-23",
@@ -225,7 +230,21 @@
         "2017-06-25",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Andy The Core & Lady Danmage": "Andy The Core & Lady Dammage",
+      "Theo Gobenses": "Theo Gobensen",
+      "Puinhoop Kollektiv": "Puinhoop Kollectiv",
+      "Snag U": "Shag Ü"
+    },
+    "billingSpellingsWhy": "The page misspells four acts by a letter (Lady Dammage, Theo Gobensen, Puinhoop Kollectiv, Shag Ü); the lineup bills them as spelled here.",
+    "exclude": {
+      "billings": [
+        "DEFQON.1 LEGENDS",
+        "Contest Winner"
+      ],
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    }
   },
   "defqon1-2016": {
     "festivalId": "defqon1",

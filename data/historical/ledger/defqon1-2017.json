@@ -1,26 +1,28 @@
 {
   "id": "defqon1-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "wikipedia",
-    "site": "de.wikipedia.org",
-    "url": "https://de.wikipedia.org/wiki/Defqon.1",
-    "title": "Defqon.1",
-    "publisher": "Wikipedia (German)",
-    "published": "2026-08-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/defqon/",
+    "title": "Defqon.1 Festival 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-06-19",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "9a11a8758c87de32315a36e27697a569d15295a0959d7f9831c82998ea24ab6e",
-    "bytes": 4007
+    "sha256": "225665997eb178a399332df0639a06b14b914d4d4aac2add9007ba5efcba9a6d",
+    "bytes": 6865
   },
   "printed": {
-    "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
-    }
+    "title": "Defqon.1 Festival 2017",
+    "days": [
+      "Saturday 24th June",
+      "Friday 23rd June",
+      "Sunday 25th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,23 +33,105 @@
     "evidence": "https://www.destentor.nl/dronten/127-aanhoudingen-tijdens-dancefestival-defqon-1-in-biddinghuizen~afa952a5/",
     "published": "2017-06-26"
   },
-  "note": "The German Wikipedia article's lineup for 23 to 25 June 2017, per day and stage, printed with acts run together and split here at each act; the Saturday afterparty is counted on Saturday, hosts and an unnamed contest-winner slot are left out, and the date is the page date Exa gave.",
+  "billingSpellings": {
+    "Andy The Core & Lady Danmage": "Andy The Core & Lady Dammage",
+    "Theo Gobenses": "Theo Gobensen",
+    "Puinhoop Kollektiv": "Puinhoop Kollectiv",
+    "Snag U": "Shag Ü"
+  },
+  "billingSpellingsWhy": "The page misspells four acts by a letter (Lady Dammage, Theo Gobensen, Puinhoop Kollectiv, Shag Ü); the lineup bills them as spelled here.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Purple",
+      "start": "15:30",
+      "end": "16:00",
+      "billing": "Contest Winner",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "Blue",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "U.V",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "GOLD",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "Magenta",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "White",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "Silver",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "Yellow",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "Indigo",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "DEFQON.1 LEGENDS",
+      "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
+    }
+  ],
   "verified": {
-    "billings": 209,
-    "inSourceText": true
+    "billings": 210,
+    "inSourceText": true,
+    "sets": 222
   },
   "stageOrder": [
-    "Blue",
-    "Black",
     "Red",
-    "UV",
-    "Gold",
+    "Black",
+    "Blue",
+    "U.V",
+    "GOLD",
     "Magenta",
     "White",
-    "Indigo",
     "Silver",
     "Purple",
-    "Yellow"
+    "Yellow",
+    "Indigo",
+    "The Big Chill"
   ],
   "dropped": []
 }

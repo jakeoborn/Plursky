@@ -1,17 +1,30 @@
 {
   "id": "creamfields-2025",
-  "method": "official_lineup_html",
-  "official": "https://creamfields.com/lineup/",
-  "format": "creamfields-lineup",
-  "window": {
-    "until": "2025-08-31",
-    "why": "captures more than 7 days after the last day show the next edition"
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/creamfields25/",
+    "title": "Creamfields 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-08-25",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "7f9d3aff22527d4f809da63a3607c5d83b028dd91b46318c5b0f7375eae61e43",
+    "bytes": 11777
   },
-  "chosen": "20250825010416",
-  "archivedUrl": "https://web.archive.org/web/20250825010416/https://creamfields.com/lineup/",
-  "sha256": "3dfdf6c3a9d5488dc6fa9fd3e1f2fd9f954337dde7f2a77361c71d1ff5223b0f",
-  "title": "Rockstar Energy presents Creamfields | lineup",
-  "relayedVia": "firecrawl",
+  "printed": {
+    "title": "Creamfields 2025",
+    "days": [
+      "Friday 22nd August",
+      "Saturday 23rd August",
+      "Sunday 24th August",
+      "Thursday 21st August"
+    ],
+    "clock": "24-hour"
+  },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
     "family": "creamfields",
@@ -21,472 +34,763 @@
     "evidence": "https://www.liverpoolworld.uk/read-this/creamfields-2025-review-5287242",
     "published": "2025-08-25"
   },
+  "billingSpellings": {
+    "Alessandria Roncone": "Alessandra Roncone"
+  },
+  "billingSpellingsWhy": "The page adds a letter to Alessandra Roncone, whom the official lineup bills as spelled here.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Mass Karaoke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Ravey-oke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Grid",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Creamfields Quiz",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Chilli Eating Competition",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Electric Avenue - DJ Booth",
+      "start": "12:00",
+      "end": "18:00",
+      "billing": "DJ Academy",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "Gentle Awakening Yoga Flow (w/ Lisa)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "RnB Dance Class (w/ Nikita)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Hip-Hop Yoga (w/ DJ Luke)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "Drum & Bass: Aerobics",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Rage Release Self Defence (w/ Wayne & Nicki)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Euphoric Breath & Meditation (w/ Laura)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "16:00",
+      "end": "18:00",
+      "billing": "Fight Klub D&B Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "08:00",
+      "end": "17:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "09:00",
+      "end": "09:35",
+      "billing": "Sunrise Shred - Full Body Metabolic Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "11:00",
+      "end": "11:30",
+      "billing": "Back 2 Back Boxing Set - Boxing Class",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Drop It Like A Squat - Legs & Abs Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "Flex Tent Pump - Upper Body Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "The Ball Park: Football Arena",
+      "start": "12:00",
+      "end": "18:00",
+      "billing": "Creamfields World Cup",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "The Ball Park: Mini Golf",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 2,
+      "stage": "Inflatable Church",
+      "start": "11:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Morning Glory Rave",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Mass Karaoke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Ravey-oke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Grid",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Back in the Daytime Rave",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Creamfields Quiz",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Chilli Eating Competition",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Electric Avenue - DJ Booth",
+      "start": "12:00",
+      "end": "18:00",
+      "billing": "DJ Academy",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "Tuned in Sound",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Rise & Shine Yoga Flow Old School Classics (w/ Bex)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "African Drumming (w/ Kay)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "Yoga Rave (w/ Leanne)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Clubbercise: Summer Anthems (w/ DJ Clara B)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Burlesque Fun (w/ Nicola)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Afrobeats Dancer (w/ Keena)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Fight Klub D&B Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "08:00",
+      "end": "17:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "09:00",
+      "end": "10:00",
+      "billing": "Campsite 5K",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "11:00",
+      "end": "11:30",
+      "billing": "Peach Party - Glutes and Abs",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Drop The Sweat - Cardio Class",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "15:00",
+      "end": "15:30",
+      "billing": "Sun's Out, Guns Out - Arms Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "The Ball Park: Football Arena",
+      "start": "10:00",
+      "end": "18:00",
+      "billing": "Creamfields World Cup",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "The Ball Park: Mini Golf",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 3,
+      "stage": "Inflatable Church",
+      "start": "11:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Downtown Line Dancing",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Ravey-oke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Mass Karaoke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Bingo Bango",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Grid",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Back in the Daytime Rave",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - The Pavillion",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Creamfields Quiz",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Electric Avenue - DJ Booth",
+      "start": "12:00",
+      "end": "18:00",
+      "billing": "DJ Academy",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "10:00",
+      "end": "10:45",
+      "billing": "Tuned in Sound",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Revitalise Yoga (w/ Lisa & Live DJ)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Breath & Massage Workshop",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "13:00",
+      "end": "13:45",
+      "billing": "African Drumming",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Yoga Rave (w/ Bex & Live DJ)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Afrobeats Dance (w/ Keena)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Fight Klub D&B Workout",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Clubbercise: Ibiza Anthems (w/ DJ Clara B)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "08:00",
+      "end": "17:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "09:00",
+      "end": "09:45",
+      "billing": "Rave Ready Cardio Class",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Campsite 5K",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Creamfields Throwdown - Competition Class",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Full Body Finale - Final Set",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "The Ball Park: Football Arena",
+      "start": "11:00",
+      "end": "18:00",
+      "billing": "Creamfields World Cup",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 4,
+      "stage": "The Ball Park: Mini Golf",
+      "start": "10:00",
+      "end": "19:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - The Grid",
+      "start": "14:00",
+      "end": "16:00",
+      "billing": "Silent Disco + Karaoke",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - The Grid",
+      "start": "16:15",
+      "end": "17:00",
+      "billing": "Bingo Bango - Silent Disco Version",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Electric Avenue - DJ Booth",
+      "start": "15:00",
+      "end": "18:00",
+      "billing": "DJ Academy",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Clubbercise: Dance Anthems (w/ DJ Clara B)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "15:00",
+      "end": "15:45",
+      "billing": "Dancehall Step Class (w/ Nikita)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Chakra Yoga Rave (w/ Rach Cox)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "16:45",
+      "end": "18:00",
+      "billing": "Chakra Rave (w/ Nikki Blackmarket)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "18:00",
+      "end": "18:45",
+      "billing": "DMT Breath Journey (w/ Laura Soma)",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - OM & Bass Wellness Dome",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Drum & Bounce: Dubstretch",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Gym Introduction",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "14:00",
+      "end": "14:30",
+      "billing": "Full Body Warm Up",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "15:00",
+      "end": "15:35",
+      "billing": "Lower Body Workout Class",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Sunrise Strip - The Gym",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Upper Body Workout - Main Stage Muscle",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "The Ball Park: Football Arena",
+      "start": "15:00",
+      "end": "18:00",
+      "billing": "Creamfields World Cup",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "The Ball Park: Mini Golf",
+      "start": "15:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Inflatable Church",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Wedding Ceremony",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Inflatable Church",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Wedding Ceremony",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    {
+      "day": 1,
+      "stage": "Inflatable Church",
+      "start": "16:00",
+      "end": "20:00",
+      "billing": "Open",
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    }
+  ],
+  "verified": {
+    "billings": 227,
+    "inSourceText": true,
+    "sets": 243
+  },
   "stageOrder": [
+    "Arc",
+    "APEX",
+    "Steel Yard",
+    "HALO",
+    "Teletech Arena",
+    "The Forest",
+    "Misfit",
+    "Pepsi presents Future Sound of Egypt",
+    "Drip Hospitality Arena - The Garden Party",
+    "Sub_Aural",
+    "Pepsi presents Rong & Goodgreef Xtra-Hard",
+    "Fatboy Slim Loves",
+    "Pepsi presents Full On & Full On Trance",
     "Cream",
-    "Rong",
     "Cream Terrace",
     "Nation",
-    "Arc",
-    "APEX with Capital Dance",
-    "Steel Yard",
-    "HALO presented by SHEIN",
-    "Teletech",
-    "Misfit",
-    "The Forest",
-    "Pepsi presents Future Sounds of Egypt",
-    "drip Hospitality",
-    "Sub_Aural",
-    "Pepsi presents RONG",
-    "Pepsi presents Goodgreef Xtra-Hard",
-    "Fatboy Slim Loves",
-    "Pepsi presents Full On Trance",
-    "Pepsi presents Full On"
-  ],
-  "folded": [],
-  "sameActs": [],
-  "respelled": [
-    {
-      "printed": "Obskϋr",
-      "billedAs": "Obskür",
-      "why": "a letter from another script typed in place of the artist's own Latin letter"
-    }
-  ],
-  "lowered": [],
-  "joined": [
-    {
-      "weekday": "Friday",
-      "stage": "Teletech",
-      "printed": [
-        "Alex Farell",
-        "Sikoti"
-      ],
-      "billedAs": "Alex Farell B2B Sikoti"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "Teletech",
-      "printed": [
-        "Basswell",
-        "Onlynumbers"
-      ],
-      "billedAs": "Basswell B2B Onlynumbers"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "Teletech",
-      "printed": [
-        "Jazzy",
-        "Jowi"
-      ],
-      "billedAs": "Jazzy B2B Jowi"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "The Forest",
-      "printed": [
-        "Kilimanjaro",
-        "Melé"
-      ],
-      "billedAs": "Kilimanjaro B2B Melé"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "Pepsi presents Future Sounds of Egypt",
-      "printed": [
-        "Sneijder",
-        "Paul Denton"
-      ],
-      "billedAs": "Sneijder B2B Paul Denton"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "Teletech",
-      "printed": [
-        "Faster Horses",
-        "Morgan Seatree"
-      ],
-      "billedAs": "Faster Horses B2B Morgan Seatree"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "Teletech",
-      "printed": [
-        "Funk Tribu",
-        "Bad Boombox"
-      ],
-      "billedAs": "Funk Tribu B2B Bad Boombox"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "Sub_Aural",
-      "printed": [
-        "Culture Shock",
-        "Grafix"
-      ],
-      "billedAs": "Culture Shock B2B Grafix"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "Pepsi presents RONG",
-      "printed": [
-        "Bryan Kearney",
-        "Mauro Picotto"
-      ],
-      "billedAs": "Bryan Kearney B2B Mauro Picotto"
-    }
-  ],
-  "actLines": [
-    {
-      "artist": "Thrillseekers",
-      "weekday": "Thursday",
-      "stage": "Rong",
-      "printed": [
-        {
-          "where": "after",
-          "line": "(25 YEARS SET)"
-        }
-      ]
-    },
-    {
-      "artist": "Maddix",
-      "weekday": "Friday",
-      "stage": "Misfit",
-      "printed": [
-        {
-          "where": "above",
-          "line": "SPECIAL GUEST"
-        }
-      ]
-    },
-    {
-      "artist": "Chris Stussy",
-      "weekday": "Saturday",
-      "stage": "APEX with Capital Dance",
-      "printed": [
-        {
-          "where": "below",
-          "line": "PRESENTS LINGER AV DJ SET"
-        }
-      ]
-    },
-    {
-      "artist": "Chris Stussy B2B Josh Baker",
-      "weekday": "Saturday",
-      "stage": "Steel Yard",
-      "printed": [
-        {
-          "where": "above",
-          "line": "EXCLUSIVE ADDITIONAL SET"
-        }
-      ]
-    },
-    {
-      "artist": "East End Dubs",
-      "weekday": "Sunday",
-      "stage": "The Forest",
-      "printed": [
-        {
-          "where": "above",
-          "line": "SPECIAL GUEST"
-        },
-        {
-          "where": "below",
-          "line": "PRESENTS CITE TECHNO SET"
-        }
-      ]
-    }
-  ],
-  "stageNotes": [
-    {
-      "weekday": "Thursday",
-      "stage": "Cream",
-      "silentDisco": true
-    },
-    {
-      "weekday": "Thursday",
-      "stage": "Rong",
-      "silentDisco": true
-    },
-    {
-      "weekday": "Thursday",
-      "stage": "Cream Terrace",
-      "silentDisco": true
-    },
-    {
-      "weekday": "Thursday",
-      "stage": "Nation",
-      "silentDisco": true
-    },
-    {
-      "weekday": "Friday",
-      "stage": "APEX with Capital Dance",
-      "subtitle": "Indoor Main Stage"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "HALO presented by SHEIN",
-      "subtitle": "Hosted by Paradise"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "The Forest",
-      "subtitle": "Hosted by History of Rave"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "drip Hospitality",
-      "subtitle": "Hosted by The Garden Party"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "APEX with Capital Dance",
-      "subtitle": "Indoor Main Stage"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "HALO presented by SHEIN",
-      "subtitle": "Hosted by Trick"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "drip Hospitality",
-      "subtitle": "Hosted by The Garden Party"
-    },
-    {
-      "weekday": "Sunday",
-      "stage": "APEX with Capital Dance",
-      "subtitle": "Indoor Main Stage"
-    },
-    {
-      "weekday": "Sunday",
-      "stage": "drip Hospitality",
-      "subtitle": "Hosted by The Garden Party"
-    }
-  ],
-  "unfinished": [
-    {
-      "weekday": "Friday",
-      "stage": "Arc"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "APEX with Capital Dance"
-    },
-    {
-      "weekday": "Friday",
-      "stage": "drip Hospitality"
-    },
-    {
-      "weekday": "Saturday",
-      "stage": "drip Hospitality"
-    },
-    {
-      "weekday": "Sunday",
-      "stage": "APEX with Capital Dance"
-    }
-  ],
-  "considered": [
-    {
-      "captureTimestamp": "20250117075550",
-      "notFiled": "relay: capture 20250117075550 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250312200345",
-      "notFiled": "relay: capture 20250312200345 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250322061755",
-      "notFiled": "relay: capture 20250322061755 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250324225831",
-      "notFiled": "relay: capture 20250324225831 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250404005312",
-      "notFiled": "relay: capture 20250404005312 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250420130311",
-      "notFiled": "relay: capture 20250420130311 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250421211634",
-      "notFiled": "relay: capture 20250421211634 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250516012739",
-      "notFiled": "relay: capture 20250516012739 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250617041740",
-      "notFiled": "relay: capture 20250617041740 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250623185231",
-      "notFiled": "relay: capture 20250623185231 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250711053752",
-      "archivedUrl": "https://web.archive.org/web/20250711053752/https://creamfields.com/lineup/",
-      "sha256": "3e74d4e3bd845f09d0940398f4a3ec87b44860ccd45a321392afb5d22a8d3b91",
-      "bytes": 283479,
-      "via": "firecrawl",
-      "title": "Rockstar Energy presents Creamfields | lineup",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": [
-        "2025-08-21",
-        "2025-08-22",
-        "2025-08-23",
-        "2025-08-24"
-      ],
-      "dated": true,
-      "valid": true,
-      "billings": 200,
-      "diffVsChosen": [
-        "added by the final: Patrick Topping B2B Gaskin"
-      ]
-    },
-    {
-      "captureTimestamp": "20250728201509",
-      "archivedUrl": "https://web.archive.org/web/20250728201509/https://creamfields.com/lineup/",
-      "sha256": "7fe8c6aa04b5634515178a30465801cf4b668241ed53e201186ae168032b8519",
-      "bytes": 283533,
-      "via": "firecrawl",
-      "title": "Rockstar Energy presents Creamfields | lineup",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": [
-        "2025-08-21",
-        "2025-08-22",
-        "2025-08-23",
-        "2025-08-24"
-      ],
-      "dated": true,
-      "valid": true,
-      "billings": 200,
-      "diffVsChosen": [
-        "added by the final: Patrick Topping B2B Gaskin"
-      ]
-    },
-    {
-      "captureTimestamp": "20250813034828",
-      "archivedUrl": "https://web.archive.org/web/20250813034828/https://creamfields.com/lineup/",
-      "sha256": "49baa357b01b2d5c3730ab7fd33bd9459bab7743b836ea2aaead41ec59e60340",
-      "bytes": 283379,
-      "via": "firecrawl",
-      "title": "Rockstar Energy presents Creamfields | lineup",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": [
-        "2025-08-21",
-        "2025-08-22",
-        "2025-08-23",
-        "2025-08-24"
-      ],
-      "dated": true,
-      "valid": true,
-      "billings": 200,
-      "diffVsChosen": [
-        "added by the final: Patrick Topping B2B Gaskin"
-      ]
-    },
-    {
-      "captureTimestamp": "20250813090553",
-      "archivedUrl": "https://web.archive.org/web/20250813090553/https://creamfields.com/lineup/",
-      "sha256": "0153831b26df4ec3fff985d44ae471ebf869c8c5cc1d8424cc261e9196c4a6ab",
-      "bytes": 283379,
-      "via": "firecrawl",
-      "title": "Rockstar Energy presents Creamfields | lineup",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": [
-        "2025-08-21",
-        "2025-08-22",
-        "2025-08-23",
-        "2025-08-24"
-      ],
-      "dated": true,
-      "valid": true,
-      "billings": 200,
-      "diffVsChosen": [
-        "added by the final: Patrick Topping B2B Gaskin"
-      ]
-    },
-    {
-      "captureTimestamp": "20250825010416",
-      "archivedUrl": "https://web.archive.org/web/20250825010416/https://creamfields.com/lineup/",
-      "sha256": "3dfdf6c3a9d5488dc6fa9fd3e1f2fd9f954337dde7f2a77361c71d1ff5223b0f",
-      "bytes": 284052,
-      "via": "firecrawl",
-      "title": "Rockstar Energy presents Creamfields | lineup",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": [
-        "2025-08-21",
-        "2025-08-22",
-        "2025-08-23",
-        "2025-08-24"
-      ],
-      "dated": true,
-      "valid": true,
-      "billings": 201
-    },
-    {
-      "captureTimestamp": "20250831081034",
-      "archivedUrl": "https://web.archive.org/web/20250831081034/https://creamfields.com/lineup/",
-      "sha256": "d2c1eaa5b7f9715a1c0cdfc312d15fda353c13f3d1c2ca9bdf07430302e37905",
-      "bytes": 47903,
-      "via": "firecrawl",
-      "title": null,
-      "days": [],
-      "printedDates": null,
-      "dated": false,
-      "valid": false,
-      "unread": "creamfields-lineup: no day",
-      "billings": 0
-    }
+    "Rong"
   ],
   "dropped": []
 }
