@@ -1,25 +1,33 @@
 {
   "id": "movement-2013",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "synthtopia.com",
-    "url": "https://www.synthtopia.com/content/2013/05/01/movement-detroit-electronic-music-festival-schedule-announced/",
-    "title": "Movement Detroit Electronic Music Festival Schedule Announced",
-    "publisher": "Synthtopia",
-    "published": "2013-05-01",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/demf2013/",
+    "title": "DEMF/Movement 2013 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2013-05-22",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "1d61b8c072e449999206234789fad17a4e7fca5ddd02274239a44d724a38b2cd",
-    "bytes": 3110
+    "sha256": "7847a09bf6c7c47fa3e25af187e51af6c845ea3b4b910cf0a7c4b349428d16d1",
+    "bytes": 3519
   },
   "printed": {
-    "days": {
-      "1": "Saturday, May 25",
-      "2": "Sunday, May 26",
-      "3": "Monday, May 27"
+    "title": "DEMF/Movement 2013",
+    "days": [
+      "Saturday 25th May 2013",
+      "Sunday 26th May 2013",
+      "Monday 27th May 2013"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "72f3f36b5ed25c44e6e11a76965f250dbc81751d1a6dbd2d4708db972413f327",
+      "sets": 115,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -31,17 +39,22 @@
     "evidence": "https://en.wikipedia.org/wiki/Detroit_Electronic_Music_Festival",
     "published": "2026-11-04T02:48:35Z rev 1383675456"
   },
-  "note": "The lineup by day and stage as announced on 1 May 2013; later changes are not shown.",
+  "billingSpellings": {
+    "Brendon Moeller aka Ecologist": "Brendon Moeller aka Echologist",
+    "Daestro - live": "Deastro – live"
+  },
+  "billingSpellingsWhy": "The page misspells two acts by a letter or two (Echologist, Deastro); the lineup bills them as spelled here.",
   "verified": {
-    "billings": 116,
-    "inSourceText": true
+    "billings": 115,
+    "inSourceText": true,
+    "sets": 115
   },
   "stageOrder": [
-    "Red Bull Music Academy Stage",
-    "Beatport Stage",
-    "Made in Detroit Stage",
-    "Underground Stage",
-    "Electric Forest Festival Stage"
+    "Red Bull Music Academy",
+    "Beatport",
+    "Made in Detroit",
+    "Underground",
+    "Electric Forest"
   ],
   "dropped": []
 }

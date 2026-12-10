@@ -1,25 +1,27 @@
 {
   "id": "awakenings-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "ra.co",
-    "url": "https://ra.co/news/68622",
-    "title": "Awakenings announces lineup for 2018",
-    "publisher": "Resident Advisor",
-    "published": "2018-01-16",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "9d854ee0fd5a3818f3491d154e57f8c674ea2391cf9c98bb9a5ac56bb796511c",
-    "bytes": 1892
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/awake2018/",
+    "title": "Awakenings Festival 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-05-23",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "90f9c6aec04d04f235d255acd41334b0d5601789f41e0fb6fd1a550357af9d26",
+    "bytes": 3449
   },
   "printed": {
-    "days": {
-      "1": "Sat, Jun 30, 2018",
-      "2": "Sun, Jul 1, 2018"
-    }
+    "title": "Awakenings Festival 2018",
+    "days": [
+      "Saturday 30th June",
+      "Sunday 1st July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,20 @@
     "evidence": "https://www.ravejungle.com/2018/07/02/awakenings-festival-2018-warm-and-successful/",
     "published": "2018-07-02"
   },
-  "note": "The two day listings attached to Resident Advisor's lineup announcement of 16 January 2018; they name only the artists tagged in each listing, split back-to-back pairs into single names, and leave out some billed acts (Sven Väth and Kölsch among them), so this is not the complete lineup.",
   "verified": {
-    "billings": 95,
-    "inSourceText": true
+    "billings": 88,
+    "inSourceText": true,
+    "sets": 100
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Area V_",
+    "Area W_",
+    "Area X_",
+    "Area Y_",
+    "Area Z_",
+    "Area A_",
+    "Area B_",
+    "Area C_"
+  ],
   "dropped": []
 }

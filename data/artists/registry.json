@@ -506,6 +506,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:beatport:1400:16-bit-lolitas",
    "nocturnal-wonderland-2012:d2:upside-down-room:1600:16-bit-lolitas",
    "tomorrowland-2010:d2:la-rocca:1430:16-bit-lolitas",
    "tomorrowland-2018:d4:tulip:1900:16-bit-lolitas"
@@ -841,10 +842,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-v:1345:bart-skils-b2b-2000-and-one",
    "tomorrowland-2012:d3:riva-starr-presents-bateria-fantastica:2200:2000-and-one-b2b-madskillz"
   ],
   "firstSeen": "2012-07-29",
-  "lastSeen": "2012-07-29",
+  "lastSeen": "2018-06-30",
   "photo": null,
   "links": []
  },
@@ -2747,7 +2749,9 @@
    "crssd-fall-2026:crssd-999999999",
    "arc-2026:arc-999999999-expansions-d2",
    "escape-halloween-2026:esc-999999999-d2",
+   "awakenings-2019:d1:a-area:1545:999999999-live",
    "awakenings-2022:d3:area-y:2115:999999999",
+   "awakenings-2023:d2:y:2300:999999999",
    "awakenings-2025:d3:area-y:2130:999999999",
    "awakenings-2026:d3:area-y:1900:999999999",
    "beyond-wonderland-gorge-2026:d2:caterpillar-s-garden:0015:999999999",
@@ -2767,7 +2771,7 @@
    "tomorrowland-2024:d6:atmosphere:2230:999999999",
    "ultra-miami-2025:d3:the-cove:1730:999999999"
   ],
-  "firstSeen": "2019-07-19",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2026-10-31",
   "photo": null,
   "links": []
@@ -3628,10 +3632,11 @@
   "billings": [
    "coachella-2015:d5:do-lab:2045:a-tribe-called-red",
    "electric-forest-2013:d1:tripolee:1830:a-tribe-called-red",
+   "movement-2013:d3:electric-forest:1600:a-tribe-called-red",
    "shambhala-2014:d3:fractal-forest:0230:a-tribe-called-red",
    "shambhala-2014:d4:amphitheatre:0130:a-tribe-called-red"
   ],
-  "firstSeen": "2013-06-27",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2015-04-18",
   "photo": null,
   "links": []
@@ -5683,7 +5688,12 @@
    "groove-cruise-2027:gc-adam-beyer",
    "arc-2023:d1:the-grid:1700:adam-beyer",
    "arc-2025:d2:the-grid:1900:adam-beyer-b2b-layton-giordani",
+   "awakenings-2018:d1:area-x:2100:adam-beyer",
+   "awakenings-2018:d2:area-v:2100:adam-beyer",
+   "awakenings-2019:d1:x-area:2100:adam-beyer",
+   "awakenings-2019:d2:v-area-open-air:2100:adam-beyer",
    "awakenings-2022:d2:area-v:2305:adam-beyer",
+   "awakenings-2023:d2:v:2300:adam-beyer",
    "awakenings-2025:d2:area-v:2100:adam-beyer",
    "awakenings-2026:d2:area-v:2300:adam-beyer",
    "beyond-wonderland-socal-2012:d1:cheshire-woods:2130:adam-beyer",
@@ -7133,6 +7143,7 @@
    "ultra-miami-2026:ul135",
    "edc-mexico-2027:edcmx27-adriatique",
    "arc-2025:d1:the-grid:1730:adriatique",
+   "awakenings-2019:d1:w-area-open-air:1500:adriatique",
    "awakenings-2025:d1:area-b:2330:adriatique",
    "awakenings-2026:d3:area-v:1800:adriatique",
    "beyond-wonderland-socal-2016:d2:cheshire-woods:2330:adriatique",
@@ -7222,6 +7233,21 @@
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2026-08-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "adult-live",
+  "name": "Adult. - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:red-bull-music-academy:1730:adult-live"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -8594,6 +8620,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-a:1700:agoria",
    "coachella-2019:d1:do-lab:2030:agoria",
    "coachella-2019:d2:yuma:1245:agoria",
    "coachella-2019:d5:yuma:1245:agoria",
@@ -9221,6 +9248,7 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d1:area-u:1900:airod",
+   "awakenings-2023:d2:u:2100:airod",
    "kappa-futurfestival-2025:d1:solar:1500:airod-b2b-anxhela",
    "tomorrowland-2022:d7:atmosphere:1400:airod",
    "tomorrowland-2025:d3:atmosphere:1700:airod",
@@ -10036,6 +10064,21 @@
   "links": []
  },
  {
+  "key": "al-ester",
+  "name": "Al Ester",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:made-in-detroit:1830:al-ester"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "al-green",
   "name": "Al Green",
   "aliases": [],
@@ -10205,6 +10248,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul72",
+   "awakenings-2019:d2:w-area-open-air:1800:alan-fitzpatrick",
    "awakenings-2022:d2:area-v:1500:alan-fitzpatrick",
    "awakenings-2025:d3:area-c:1745:alan-fitzpatrick",
    "awakenings-2026:d1:area-c:2000:alan-fitzpatrick",
@@ -10218,6 +10262,21 @@
   ],
   "firstSeen": "2016-06-19",
   "lastSeen": "2026-07-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "alan-fitzpatrick-and-luigi-madonna",
+  "name": "Alan Fitzpatrick & Luigi Madonna",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:w:1500:alan-fitzpatrick-and-luigi-madonna"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -10685,6 +10744,21 @@
   ],
   "firstSeen": "2025-06-29",
   "lastSeen": "2025-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "albert-van-abbe",
+  "name": "Albert van Abbe",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-z:1200:albert-van-abbe"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -15455,6 +15529,21 @@
   "links": []
  },
  {
+  "key": "alton-miller",
+  "name": "Alton Miller",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:made-in-detroit:2000:alton-miller"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "altre-di-b",
   "name": "ALTRE DI B",
   "aliases": [],
@@ -16787,6 +16876,7 @@
   ],
   "billings": [
    "arc-2023:d3:the-grid:1700:ame-b2b-dixon",
+   "awakenings-2018:d1:area-b:1645:ame",
    "awakenings-2025:d1:area-b:1900:ame",
    "coachella-2019:d2:yuma:1630:ame",
    "coachella-2019:d5:yuma:1630:ame",
@@ -16989,6 +17079,10 @@
    "hard-summer-2026:hs2-amelie-lens",
    "lightning-in-a-bottle-2027:lib27-amelie-lens",
    "arc-2025:d1:expansions:2030:amelie-lens",
+   "awakenings-2018:d1:area-x:1700:amelie-lens",
+   "awakenings-2018:d2:area-v:1600:amelie-lens",
+   "awakenings-2019:d1:x-area:1800:amelie-lens",
+   "awakenings-2019:d2:y-area:2130:amelie-lens",
    "awakenings-2022:d3:area-w:2115:amelie-lens",
    "awakenings-2026:d1:area-v:2330:amelie-lens",
    "coachella-2019:d1:yuma:1730:amelie-lens",
@@ -17681,6 +17775,21 @@
   "links": []
  },
  {
+  "key": "amoral",
+  "name": "AMORAL",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:x:1300:amoral"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "amore",
   "name": "Amore",
   "aliases": [
@@ -17963,6 +18072,7 @@
    "edc-las-vegas-2016:d1:cosmicmeadow:2115:amtrac",
    "hard-summer-2012:d2:rbma-discotheque:1710:amtrac",
    "hard-summer-2019:d1:pink-tent:1500:amtrac",
+   "movement-2013:d2:electric-forest:1900:amtrac",
    "shambhala-2015:d4:fractal-forest:0400:amtrac"
   ],
   "firstSeen": "2012-08-04",
@@ -18670,15 +18780,18 @@
  },
  {
   "key": "anastasia-kristensen",
-  "name": "ANASTASIA KRISTENSEN",
-  "aliases": [],
+  "name": "Anastasia Kristensen",
+  "aliases": [
+   "ANASTASIA KRISTENSEN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:y-area:1330:anastasia-kristensen",
    "awakenings-2022:d2:area-x:1500:anastasia-kristensen"
   ],
-  "firstSeen": "2022-07-30",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2022-07-30",
   "photo": null,
   "links": []
@@ -18802,12 +18915,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-a:2115:and",
+   "awakenings-2019:d2:a-area:1930:and",
    "awakenings-2022:d1:area-u:2030:and",
    "awakenings-2025:d3:area-y:1745:and",
    "kappa-futurfestival-2024:d3:solar:1630:and",
    "ultra-south-africa-2025:d1:clubhouse:1400:and"
   ],
-  "firstSeen": "2022-07-29",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2025-07-13",
   "photo": null,
   "links": []
@@ -19117,6 +19232,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-b:1345:andhim",
+   "awakenings-2019:d2:x-area:1345:andhim",
    "tomorrowland-2015:d2:ketaloco:2000:andhim",
    "tomorrowland-2018:d3:core:1730:andhim",
    "tomorrowland-2018:d6:garden-of-madness:1730:andhim",
@@ -20087,6 +20204,7 @@
    "electric-forest-2014:d2:tripolee:0030:andy-c",
    "electric-forest-2026:d2:tripolee:2245:andy-c",
    "lost-lands-2025:d2:forest:2300:andy-c",
+   "movement-2013:d1:electric-forest:2230:andy-c",
    "nocturnal-wonderland-2012:d1:sunken-garden:2300:andy-c",
    "nocturnal-wonderland-2013:d1:queen-s-grounds:2300:andy-c",
    "nocturnal-wonderland-2022:d2:labyrinth:2100:andy-c",
@@ -21774,7 +21892,9 @@
    "edc-lv-2026:cg20",
    "arc-2026:arc-anna-b2b-traumer-expansions-d4",
    "arc-2022:d1:expansions:1900:anna",
+   "awakenings-2019:d2:w-area-open-air:1345:anna",
    "awakenings-2022:d1:area-y:2030:anna",
+   "awakenings-2023:d1:y:1930:anna",
    "coachella-2022:d2:yuma:1800:anna",
    "coachella-2022:d5:yuma:1800:anna",
    "edc-las-vegas-2019:d3:neongarden:0400:anna",
@@ -22213,9 +22333,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:beatport:1200:annie-hall",
    "tomorrowland-2017:d6:coincidence:1900:annie-hall"
   ],
-  "firstSeen": "2017-07-30",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2017-07-30",
   "photo": null,
   "links": []
@@ -22369,6 +22490,7 @@
   "projects": [],
   "billings": [
    "arc-2024:d3:the-grid:1700:anotr",
+   "awakenings-2018:d1:area-v:1200:anotr",
    "coachella-2024:d1:yuma:2015:anotr",
    "coachella-2024:d4:yuma:2015:anotr",
    "creamfields-2024:d4:runway:2000:anotr",
@@ -22948,15 +23070,18 @@
  },
  {
   "key": "antigone",
-  "name": "ANTIGONE",
-  "aliases": [],
+  "name": "Antigone",
+  "aliases": [
+   "ANTIGONE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:a-area:1330:antigone",
    "awakenings-2022:d3:area-x:1430:antigone"
   ],
-  "firstSeen": "2022-07-31",
+  "firstSeen": "2019-06-30",
   "lastSeen": "2022-07-31",
   "photo": null,
   "links": []
@@ -23284,6 +23409,21 @@
   ],
   "firstSeen": "2013-08-09",
   "lastSeen": "2013-08-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "anuschka",
+  "name": "Anuschka",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d1:l-the-lab:1700:anuschka"
+  ],
+  "firstSeen": "2023-07-07",
+  "lastSeen": "2023-07-07",
   "photo": null,
   "links": []
  },
@@ -23778,6 +23918,7 @@
   "projects": [],
   "billings": [
    "coachella-2027:coa27-apollonia",
+   "awakenings-2019:d1:b-area-open-air:1700:apollonia",
    "awakenings-2022:d2:area-b:1900:apollonia",
    "tomorrowland-2016:d3:cocoon:1600:apollonia",
    "ultra-miami-2015:d3:resistance:1800:apollonia",
@@ -23800,6 +23941,21 @@
   ],
   "firstSeen": "2019-05-30",
   "lastSeen": "2019-05-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "applescal",
+  "name": "Applescal",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-c:1330:some-chemistry-b2b-applescal"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
   "photo": null,
   "links": []
  },
@@ -25982,6 +26138,7 @@
    "edc-las-vegas-2013:d3:neongarden:0030:art-department",
    "electric-forest-2014:d3:tripolee:0145:art-department",
    "lollapalooza-2013:d3:perry-s:1630:art-department",
+   "movement-2013:d2:beatport:1800:art-department",
    "tomorrowland-2013:d1:jamie-jones-pr-paradise:2130:art-department",
    "tomorrowland-2014:d1:jamie-jones-pr-paradise:2130:art-department",
    "tomorrowland-2014:d4:jamie-jones-pr-paradise:2130:art-department",
@@ -26110,6 +26267,7 @@
    "dwp-2026:dwp-artbat",
    "tomorrowland-thailand-2026:tmlth-artbat",
    "tomorrowland-thailand-2026:tmlth-artbat-b2b-r3hab",
+   "awakenings-2019:d2:x-area:1200:artbat",
    "coachella-2022:d1:yuma:2315:artbat",
    "coachella-2022:d4:yuma:2315:artbat",
    "coachella-2024:d3:yuma:2230:artbat",
@@ -26877,6 +27035,21 @@
   ],
   "firstSeen": "2022-05-29",
   "lastSeen": "2023-05-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ash-roy",
+  "name": "Ash Roy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-a:1200:ash-roy-b2b-tuhin-mehta"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -27816,11 +27989,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:made-in-detroit:1400:ataxia",
    "movement-2022:d3:waterfront-stage:1400:ataxia",
    "movement-2024:d1:pyramid:1400:ataxia-b2b-mister-joshooa",
    "movement-2026:d1:detroit-stage:1800:ataxia-b2b-mister-joshooa"
   ],
-  "firstSeen": "2022-05-30",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
@@ -28633,6 +28807,22 @@
   "links": []
  },
  {
+  "key": "attention-deficit-disorder-and-and-dasha-rush-live",
+  "name": "Attention Deficit Disorder (AnD & Dasha Rush live)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-z:1530:attention-deficit-disorder-and-and-dasha-rush-live",
+   "awakenings-2019:d1:a-area:1815:attention-deficit-disorder-and-and-dasha-rush-live"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2019-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "attlas",
   "name": "ATTLAS",
   "aliases": [],
@@ -29125,6 +29315,21 @@
   ],
   "firstSeen": "2022-05-28",
   "lastSeen": "2026-05-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "audion-live",
+  "name": "Audion - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:red-bull-music-academy:2000:audion-live"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -31478,6 +31683,21 @@
   ],
   "firstSeen": "2023-06-17",
   "lastSeen": "2023-06-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "azari-and-iii-live",
+  "name": "Azari & III - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:red-bull-music-academy:1730:azari-and-iii-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -35810,8 +36030,11 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "bart-skils-x-victor-ruiz"
+  ],
   "billings": [
+   "awakenings-2018:d1:area-v:1345:bart-skils-b2b-2000-and-one",
    "awakenings-2022:d1:campsite-area-h:0300:bart-skils",
    "awakenings-2025:d3:area-v:1630:bart-skils",
    "beyond-wonderland-socal-2026:d1:the-looking-glass:1830:bart-skils",
@@ -35838,6 +36061,24 @@
   ],
   "firstSeen": "2022-07-30",
   "lastSeen": "2022-07-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bart-skils-x-victor-ruiz",
+  "name": "Bart Skils X Victor Ruiz",
+  "aliases": [],
+  "kind": "collab",
+  "parents": [
+   "bart-skils",
+   "victor-ruiz"
+  ],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:v-area-open-air:1500:bart-skils-x-victor-ruiz"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -39033,6 +39274,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:w:1300:bec",
    "edc-las-vegas-2024:d2:stereo-bloom:0415:bec",
    "world-club-dome-2022:d2:frankfurter-berg:1430:bec"
   ],
@@ -39905,6 +40147,7 @@
   "billings": [
    "outside-lands-2026:os80",
    "arc-2022:d3:expansions:2030:ben-bohmer",
+   "awakenings-2023:d1:v:2200:ben-bohmer-live",
    "awakenings-2025:d1:area-b:2030:ben-bohmer",
    "coachella-2025:d3:sahara:1700:ben-bohmer",
    "coachella-2025:d6:sahara:1700:ben-bohmer",
@@ -40164,7 +40407,11 @@
   "billings": [
    "time-warp-2027:tw27-ben-klock-b2b-rodhad",
    "edc-mexico-2027:edcmx27-ben-klock-b2b-shdw",
+   "awakenings-2018:d1:area-y:2100:ben-klock",
+   "awakenings-2018:d2:area-x:1800:ben-klock-b2b-marcel-dettmann",
+   "awakenings-2019:d2:x-area:2100:ben-klock",
    "awakenings-2022:d1:area-x:2100:ben-klock",
+   "awakenings-2023:d2:v:2100:ben-klock",
    "awakenings-2025:d2:area-x:2300:ben-klock",
    "awakenings-2026:d3:area-x:1930:ben-klock",
    "coachella-2015:d3:yuma:1835:ben-klock",
@@ -40172,6 +40419,7 @@
    "escape-halloween-2022:d2:sewer-district:2100:ben-klock",
    "escape-halloween-2024:d2:wicked-woods:2300:ben-klock-b2b-marcel-dettmann",
    "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:2030:ben-klock-b2b-marcel-dettmann",
+   "movement-2013:d2:underground:1930:ben-klock-b2b-marcel-dettmann",
    "movement-2023:d2:movement:1830:ben-klock",
    "sonar-2016:d3:sonarlab:0530:ben-klock",
    "time-warp-2026:d1:floor-4:0500:ben-klock-b2b-marr-n",
@@ -40446,11 +40694,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:z-area:1800:ben-sims",
    "medusa-2022:d1:resonance:0130:ben-sims",
+   "movement-2013:d1:underground:2100:ben-sims",
    "movement-2023:d2:underground:1930:ben-sims",
    "tomorrowland-2013:d2:kozzmozz:1730:ben-sims"
   ],
-  "firstSeen": "2013-07-27",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2023-05-28",
   "photo": null,
   "links": []
@@ -40877,9 +41127,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:underground:1300:benjamin-damage",
    "sonar-2018:d2:sonarpub-by-thunder-bitch:0040:benjamin-damage"
   ],
-  "firstSeen": "2018-06-15",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2018-06-15",
   "photo": null,
   "links": []
@@ -41843,9 +42094,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d1:l-the-lab:1830:beste-hira",
    "awakenings-2026:d2:area-h:1930:beste-hira"
   ],
-  "firstSeen": "2026-07-11",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-07-11",
   "photo": null,
   "links": []
@@ -42921,6 +43173,21 @@
   "links": []
  },
  {
+  "key": "big-chocolate",
+  "name": "Big Chocolate",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:electric-forest:2100:big-chocolate"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "big-daddy-kane",
   "name": "Big Daddy Kane",
   "aliases": [],
@@ -43065,6 +43332,21 @@
   ],
   "firstSeen": "2012-06-23",
   "lastSeen": "2026-08-14",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "big-gigantic-live",
+  "name": "Big Gigantic - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:electric-forest:2300:big-gigantic-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -43804,9 +44086,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "iii-points-2026:iiip-bill-patrick-b2b-bort"
+   "iii-points-2026:iiip-bill-patrick-b2b-bort",
+   "movement-2013:d2:beatport:1400:bill-patrick"
   ],
-  "firstSeen": "2026-10-16",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2026-10-16",
   "photo": null,
   "links": []
@@ -46733,9 +47016,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d1:l-the-lab:2330:blasha-and-allatt",
+   "awakenings-2023:d2:u:1445:blasha-and-allatt",
    "tomorrowland-2026:d6:cage:1900:blasha-and-allatt"
   ],
-  "firstSeen": "2026-07-26",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-07-26",
   "photo": null,
   "links": []
@@ -47981,6 +48266,21 @@
   ],
   "firstSeen": "2017-04-15",
   "lastSeen": "2017-08-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "blot",
+  "name": "BLOT",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:a-area:1200:blot"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -50893,6 +51193,8 @@
    "coachella-2027:coa27-boris-brejcha",
    "arc-2022:d1:the-grid:2030:boris-brejcha",
    "arc-2023:d1:the-grid:1830:boris-brejcha",
+   "awakenings-2018:d2:area-y:1415:boris-brejcha",
+   "awakenings-2019:d2:v-area-open-air:1600:boris-brejcha",
    "awakenings-2026:d3:area-v:1630:boris-brejcha",
    "coachella-2023:d3:sahara:2320:boris-brejcha",
    "coachella-2023:d6:sahara:2145:boris-brejcha",
@@ -50924,7 +51226,7 @@
    "untold-2023:d1:galaxy:0100:boris-brejcha",
    "world-club-dome-2022:d1:pool-stage:2100:boris-brejcha"
   ],
-  "firstSeen": "2018-07-22",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2027-04-11",
   "photo": null,
   "links": []
@@ -52971,6 +53273,21 @@
   "links": []
  },
  {
+  "key": "break-science-live",
+  "name": "Break Science - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:electric-forest:1815:break-science-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "break-science-live-band",
   "name": "Break Science Live Band",
   "aliases": [],
@@ -53331,6 +53648,21 @@
   ],
   "firstSeen": "2022-08-12",
   "lastSeen": "2024-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "brendon-moeller-aka-echologist",
+  "name": "Brendon Moeller aka Echologist",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:underground:1400:brendon-moeller-aka-echologist"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -54759,6 +55091,7 @@
    "coachella-2017:d5:sahara:1555:brodinski",
    "electric-forest-2015:d1:jubilee:2115:brodinski",
    "hard-summer-2012:d2:rbma-discotheque:2220:brodinski",
+   "movement-2013:d2:electric-forest:2300:brodinski",
    "outside-lands-2017:d1:the-house-by-heineken:1800:brodinski",
    "tomorrowland-2011:d2:format:1930:brodinski"
   ],
@@ -55552,6 +55885,21 @@
   "links": []
  },
  {
+  "key": "browncoat",
+  "name": "Browncoat",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:a-area:1200:browncoat"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "brownies-and-lemonade",
   "name": "Brownies & Lemonade",
   "aliases": [],
@@ -55672,9 +56020,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:made-in-detroit:1700:bruce-bailey",
    "movement-2024:d3:detroit:1600:bruce-bailey"
   ],
-  "firstSeen": "2024-05-27",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2024-05-27",
   "photo": null,
   "links": []
@@ -57067,9 +57416,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d1:l-the-lab:1600:bullzeye",
    "awakenings-2026:d1:area-x:1600:bullzeye"
   ],
-  "firstSeen": "2026-07-10",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-07-10",
   "photo": null,
   "links": []
@@ -57895,15 +58245,18 @@
  },
  {
   "key": "buzz-goree",
-  "name": "BUZZ GOREE",
-  "aliases": [],
+  "name": "Buzz Goree",
+  "aliases": [
+   "BUZZ GOREE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d3:made-in-detroit:2030:buzz-goree",
    "movement-2023:d2:detroit:2000:buzz-goree"
   ],
-  "firstSeen": "2023-05-28",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2023-05-28",
   "photo": null,
   "links": []
@@ -59003,10 +59356,11 @@
    "arc-2025:d2:area-909:1800:cajmere-b2b-carl-craig",
    "coachella-2014:d2:yuma:1800:cajmere",
    "coachella-2014:d5:yuma:1800:cajmere",
+   "movement-2013:d3:beatport:1900:cajmere",
    "movement-2026:d1:stargate-stage:2135:carl-craig-b2b-cajmere",
    "tomorrowland-2015:d1:jamie-jones-pr-paradise:2000:cajmere"
   ],
-  "firstSeen": "2014-04-12",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
@@ -59359,6 +59713,21 @@
   ],
   "firstSeen": "2025-06-21",
   "lastSeen": "2025-06-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "calico",
+  "name": "Calico",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:red-bull-music-academy:1300:calico"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -61642,6 +62011,8 @@
    "ultra-miami-2026:ul76",
    "arc-2022:d2:the-grid:1830:carl-cox",
    "arc-2024:d3:expansions:2030:carl-cox-b2b-green-velvet",
+   "awakenings-2018:d1:area-v:2100:carl-cox",
+   "awakenings-2018:d2:area-w:2100:carl-cox",
    "awakenings-2025:d2:area-v:2300:carl-cox",
    "bumbershoot-2024:d1:mural:2220:carl-cox",
    "creamfields-2023:d2:steel-yard:2130:carl-cox-hybrid-set",
@@ -61837,12 +62208,13 @@
    "edc-las-vegas-2022:d1:bionic-jungle:2330:carl-craig",
    "kappa-futurfestival-2022:d2:jager-stage:2300:carl-craig",
    "kappa-futurfestival-2024:d3:kosmo:2200:carl-craig-b2b-moodyman",
+   "movement-2013:d1:red-bull-music-academy:1900:carl-craig",
    "movement-2022:d1:stargate-stage:2130:carl-craig",
    "movement-2024:d1:pyramid:2230:carl-craig",
    "movement-2025:d1:stargate:2200:carl-craig-b2b-moodmann-ft-mike-banks",
    "movement-2026:d1:stargate-stage:2135:carl-craig-b2b-cajmere"
   ],
-  "firstSeen": "2015-04-11",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
@@ -62353,10 +62725,26 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d3:made-in-detroit:1530:carlos-souffront",
    "outside-lands-2024:d3:hard-french-dolores:1525:carlos-souffront"
   ],
-  "firstSeen": "2024-08-11",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2024-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "carlos-valdes",
+  "name": "Carlos Valdes",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:l-the-lab:1700:carlos-valdes"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -62471,11 +62859,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d1:y:1600:carmen-lisa",
    "awakenings-2025:d2:area-n-camping:0330:carmen-lisa",
    "awakenings-2026:d3:area-s-hosted-by-collective-riot:1830:carmen-lisa",
    "tomorrowland-2023:d1:atmosphere:1400:carmen-lisa"
   ],
-  "firstSeen": "2023-07-21",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-07-12",
   "photo": null,
   "links": []
@@ -66987,6 +67376,9 @@
    "tomorrowland-winter-2027:tmlw27-charlotte-de-witte-d7",
    "arc-2022:d2:the-grid:2030:charlotte-de-witte",
    "arc-2024:d1:the-grid:2000:charlotte-de-witte",
+   "awakenings-2018:d2:area-x:1600:charlotte-de-witte",
+   "awakenings-2019:d1:z-area:2100:charlotte-de-witte",
+   "awakenings-2019:d2:v-area-open-air:1730:charlotte-de-witte",
    "awakenings-2022:d1:area-v:2330:charlotte-de-witte",
    "awakenings-2025:d3:area-v:2100:charlotte-de-witte",
    "awakenings-2026:d3:area-v:2100:charlotte-de-witte",
@@ -70099,6 +70491,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-x:2100:chris-liebing",
    "awakenings-2022:d2:area-w:1900:chris-liebing",
    "beyond-wonderland-socal-2012:d1:cheshire-woods:2000:chris-liebing",
    "coachella-2018:d3:yuma:1955:chris-liebing",
@@ -70206,9 +70599,10 @@
   "projects": [],
   "billings": [
    "coachella-2015:d1:yuma:2035:chris-malinchak",
-   "coachella-2015:d4:yuma:1645:chris-malinchak"
+   "coachella-2015:d4:yuma:1645:chris-malinchak",
+   "movement-2013:d1:beatport:1230:chris-malinchak"
   ],
-  "firstSeen": "2015-04-10",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2015-04-17",
   "photo": null,
   "links": []
@@ -70420,6 +70814,7 @@
    "edc-lv-2026:cg22",
    "arc-2026:arc-chris-stussy-expansions-d1",
    "arc-2024:d3:expansions:1900:hot-since-82-b2b-chris-stussy",
+   "awakenings-2018:d1:area-c:1200:prunk-b2b-chris-stussy",
    "awakenings-2022:d2:area-d:2100:chris-stussy",
    "awakenings-2022:d2:campsite-area-k:0145:chris-stussy",
    "awakenings-2025:d3:area-b:1700:chris-stussy",
@@ -70443,7 +70838,7 @@
    "tomorrowland-2024:d4:planaxis:1900:chris-stussy",
    "ultra-miami-2023:d1:megastructure:1715:chris-stussy"
   ],
-  "firstSeen": "2022-07-30",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2026-09-04",
   "photo": null,
   "links": []
@@ -71535,10 +71930,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:made-in-detroit:1530:chuck-daniels",
    "movement-2022:d2:pyramid-stage:1400:chuck-daniels",
    "movement-2025:d3:detroit:1700:chuck-daniels"
   ],
-  "firstSeen": "2022-05-29",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2025-05-26",
   "photo": null,
   "links": []
@@ -72447,6 +72843,21 @@
   "links": []
  },
  {
+  "key": "circa-tapes-live",
+  "name": "Circa Tapes - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:electric-forest:1300:circa-tapes-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "circa-waves",
   "name": "Circa Waves",
   "aliases": [],
@@ -72938,6 +73349,21 @@
   ],
   "firstSeen": "2025-06-21",
   "lastSeen": "2025-06-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "claire-morgan",
+  "name": "Claire Morgan",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:w-area-open-air:1200:claire-morgan"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -73463,6 +73889,21 @@
   ],
   "firstSeen": "2026-12-11",
   "lastSeen": "2026-12-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "claudio-prc",
+  "name": "Claudio PRC",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:h:1745:claudio-prc"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -75901,10 +76342,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:z-area:1500:colin-benders",
    "awakenings-2022:d1:area-y:1800:colin-benders-live",
    "movement-2024:d1:underground:2100:colin-benders"
   ],
-  "firstSeen": "2022-07-29",
+  "firstSeen": "2019-06-30",
   "lastSeen": "2024-05-25",
   "photo": null,
   "links": []
@@ -78011,6 +78453,21 @@
   "links": []
  },
  {
+  "key": "corbin-davis",
+  "name": "Corbin Davis",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:made-in-detroit:1200:corbin-davis"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "corbu",
   "name": "Corbu",
   "aliases": [],
@@ -79425,6 +79882,21 @@
   ],
   "firstSeen": "2026-06-06",
   "lastSeen": "2026-06-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cravo-and-vil",
+  "name": "Cravo & VIL",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:h:2115:cravo-and-vil"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -84363,6 +84835,21 @@
   "links": []
  },
  {
+  "key": "dabrye",
+  "name": "Dabrye",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:red-bull-music-academy:1500:dabrye"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dabrye-and-kadence",
   "name": "Dabrye & Kadence",
   "aliases": [],
@@ -85983,6 +86470,21 @@
   "links": []
  },
  {
+  "key": "dan-wagner",
+  "name": "Dan Wagner",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:made-in-detroit:1200:dan-wagner"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dan-whitlam-moment",
   "name": "DAN WHITLAM MOMENT",
   "aliases": [],
@@ -86554,6 +87056,21 @@
   ],
   "firstSeen": "2016-06-04",
   "lastSeen": "2016-06-04",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "daniel-bell",
+  "name": "Daniel Bell",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:made-in-detroit:2100:daniel-bell"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -87966,9 +88483,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "electric-forest-2014:d2:forest-stage:2300:dantiez-saunderson-b2b-kevin-saunderson"
+   "electric-forest-2014:d2:forest-stage:2300:dantiez-saunderson-b2b-kevin-saunderson",
+   "movement-2013:d3:made-in-detroit:1400:dantiez-saunderson"
   ],
-  "firstSeen": "2014-06-27",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2014-06-27",
   "photo": null,
   "links": []
@@ -88178,6 +88696,7 @@
    "arc-2024:d1:expansions:1500:daria-kolosova",
    "awakenings-2022:d3:area-a:1800:daria-kolosova",
    "awakenings-2022:d3:campsite-area-h:0000:daria-kolosova",
+   "awakenings-2023:d2:l-the-lab:2200:daria-kolosova",
    "awakenings-2025:d2:area-x:1630:daria-kolosova",
    "medusa-2023:d1:techno:2330:daria-kolosova-b2b-etapp-live",
    "sonar-2026:d2:sonarclub:0545:daria-kolosova",
@@ -88529,6 +89048,21 @@
   ],
   "firstSeen": "2012-06-08",
   "lastSeen": "2026-09-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "darling-x-tracey",
+  "name": "Darling X Tracey",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:b-area-open-air:1200:darling-x-tracey"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -89215,6 +89749,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:y-area:1530:dave-clarke",
+   "movement-2013:d1:red-bull-music-academy:2030:dave-clarke",
    "tomorrowland-2012:d3:dave-clarke-presents:2200:dave-clarke",
    "tomorrowland-2013:d3:dave-clarke-presents:2200:dave-clarke",
    "tomorrowland-2014:d3:dave-clarke-presents:2230:dave-clarke",
@@ -90314,9 +90850,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "iii-points-2026:iiip-david-vunk"
+   "iii-points-2026:iiip-david-vunk",
+   "awakenings-2023:d2:d:1500:david-vunk"
   ],
-  "firstSeen": "2026-10-17",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-10-17",
   "photo": null,
   "links": []
@@ -90622,7 +91159,11 @@
   "billings": [
    "edc-mexico-2027:edcmx27-dax-j",
    "arc-2023:d3:area-909:1730:dax-j",
+   "awakenings-2018:d2:area-z:1900:dax-j",
+   "awakenings-2019:d1:y-area:1930:dax-j",
+   "awakenings-2019:d2:y-area:1830:dax-j",
    "awakenings-2022:d3:area-y:1930:dax-j",
+   "awakenings-2023:d2:y:2100:dax-j",
    "awakenings-2026:d2:area-x:2315:dax-j",
    "escape-halloween-2025:d2:the-cage:2300:dax-j-b2b-spfdj",
    "kappa-futurfestival-2024:d3:solar:1800:dax-j-b2b-spdj",
@@ -90631,7 +91172,7 @@
    "tomorrowland-2019:d1:cage:2200:dax-j",
    "tomorrowland-2022:d7:atmosphere:2300:dax-j-b2b-kobosil"
   ],
-  "firstSeen": "2019-07-19",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2027-02-21",
   "photo": null,
   "links": []
@@ -91934,10 +92475,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:d:1645:de-sluwe-vos",
    "tomorrowland-2015:d3:desperados:1800:de-sluwe-vos"
   ],
   "firstSeen": "2015-07-26",
-  "lastSeen": "2015-07-26",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -92141,6 +92683,21 @@
   ],
   "firstSeen": "2024-05-18",
   "lastSeen": "2026-05-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "deadbeat",
+  "name": "Deadbeat",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:underground:1500:deadbeat"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -92618,6 +93175,21 @@
   "links": []
  },
  {
+  "key": "deastro-live",
+  "name": "Deastro – live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:electric-forest:1400:deastro-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "death-by-design",
   "name": "Death By Design",
   "aliases": [],
@@ -92991,6 +93563,7 @@
   "projects": [],
   "billings": [
    "edc-mexico-2027:edcmx27-deborah-de-luca-b2b-eli-brown",
+   "awakenings-2023:d2:v:1500:deborah-de-luca",
    "creamfields-2023:d2:nina-kraviz-and-friends:1830:deborah-de-luca",
    "edc-las-vegas-2022:d3:neon-garden:0400:deborah-de-luca",
    "edc-las-vegas-2024:d3:neon-garden:2300:deborah-de-luca",
@@ -95418,10 +95991,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:z-area:1200:deniro",
    "awakenings-2022:d2:area-u:1445:deniro",
    "tomorrowland-2019:d2:l-orangerie:1530:deniro"
   ],
-  "firstSeen": "2019-07-20",
+  "firstSeen": "2019-06-30",
   "lastSeen": "2022-07-30",
   "photo": null,
   "links": []
@@ -95664,6 +96238,7 @@
    "arc-2024:d2:elrow:1900:honeyluv-b2b-dennis-ferrer",
    "edc-las-vegas-2012:d3:cosmicmeadow:1930:dennis-ferrer",
    "edc-las-vegas-2023:d3:bionic-jungle:0000:dennis-ferrer",
+   "movement-2013:d2:beatport:2000:dennis-ferrer",
    "movement-2025:d1:stargate:1900:dennis-ferrer",
    "tomorrowland-2010:d1:mainstage:1700:dennis-ferrer",
    "ultra-south-africa-2026:d1:resistance:2200:dennis-ferrer"
@@ -96278,6 +96853,21 @@
   ],
   "firstSeen": "2010-07-24",
   "lastSeen": "2016-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "derrick-may-and-kevin-saunderson",
+  "name": "Derrick May & Kevin Saunderson",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:red-bull-music-academy:2230:derrick-may-and-kevin-saunderson"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -99386,6 +99976,21 @@
   "links": []
  },
  {
+  "key": "dimi-angelis",
+  "name": "Dimi Angélis",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:y-area:1200:dimi-angelis"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dimibo",
   "name": "Dimibo",
   "aliases": [
@@ -99414,10 +100019,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-x:1200:dimitri-b2b-vemy",
+   "awakenings-2019:d2:b-area-open-air:1400:dimitri",
    "tomorrowland-2014:d6:cafe-d-anvers-25-years:1400:dimitri"
   ],
   "firstSeen": "2014-07-27",
-  "lastSeen": "2014-07-27",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -101837,6 +102444,7 @@
   "projects": [],
   "billings": [
    "arc-2023:d3:the-grid:1700:ame-b2b-dixon",
+   "awakenings-2019:d2:x-area:1715:dixon",
    "coachella-2014:d1:yuma:2315:dixon",
    "coachella-2014:d4:yuma:2315:dixon",
    "coachella-2017:d1:yuma:1935:dixon",
@@ -104872,6 +105480,21 @@
   "links": []
  },
  {
+  "key": "dj-hatcha",
+  "name": "DJ Hatcha",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:red-bull-music-academy:1430:dj-hatcha"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-hazel",
   "name": "DJ Hazel",
   "aliases": [],
@@ -106990,6 +107613,21 @@
   "links": []
  },
  {
+  "key": "dj-minx-ft-diviniti-and-eva-soul",
+  "name": "DJ Minx ft. Diviniti & Eva Soul",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:made-in-detroit:1800:dj-minx-ft-diviniti-and-eva-soul"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-mir",
   "name": "DJ Mir",
   "aliases": [],
@@ -108467,9 +109105,14 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "dj-rush-x-j-fernandes"
+  ],
   "billings": [
+   "awakenings-2018:d1:area-y:1730:dj-rush",
+   "awakenings-2019:d2:a-area:2100:dj-rush",
    "awakenings-2022:d3:area-x:2000:dj-rush",
+   "awakenings-2023:d2:u:2230:dj-rush",
    "awakenings-2025:d2:area-y:1930:dj-rush",
    "awakenings-2026:d1:area-x:2100:dj-rush",
    "kappa-futurfestival-2026:d3:voyager:2230:dj-rush",
@@ -108479,6 +109122,24 @@
   ],
   "firstSeen": "2010-07-25",
   "lastSeen": "2026-07-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-rush-x-j-fernandes",
+  "name": "DJ Rush X J. Fernandes",
+  "aliases": [],
+  "kind": "collab",
+  "parents": [
+   "dj-rush",
+   "j-fernandes"
+  ],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:z-area:1730:dj-rush-x-j-fernandes"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -108726,6 +109387,7 @@
   "billings": [
    "hard-summer-2026:hs1-dj-seinfeld-b2b-luuk-van-dijk",
    "arc-2024:d2:area-909:1830:dj-seinfeld",
+   "awakenings-2023:d2:d:2015:dj-seinfeld",
    "coachella-2019:d2:do-lab:1645:dj-seinfeld",
    "coachella-2024:d3:yuma:1400:dj-seinfeld",
    "coachella-2024:d6:yuma:1400:dj-seinfeld",
@@ -112719,6 +113381,21 @@
   "links": []
  },
  {
+  "key": "don-dada-dj-godfather-and-dj-zebo",
+  "name": "Don Dada (DJ Godfather & DJ Zebo)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:made-in-detroit:1800:don-dada-dj-godfather-and-dj-zebo"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "don-diablo",
   "name": "Don Diablo",
   "aliases": [
@@ -114178,6 +114855,7 @@
    "edc-las-vegas-2012:d2:basspod:2230:downlink",
    "forbidden-kingdom-2022:d1:village-stage:1800:downlink",
    "lost-lands-2022:d2:the-forest-stage:2100:downlink",
+   "movement-2013:d1:electric-forest:1930:downlink",
    "nocturnal-wonderland-2012:d1:sunken-garden:2200:downlink",
    "nocturnal-wonderland-2021:d1:labyrinth:2200:modestep-b2b-downlink-dnb-set",
    "shambhala-2011:d3:village:2200:downlink",
@@ -116298,6 +116976,21 @@
   "links": []
  },
  {
+  "key": "drumcell",
+  "name": "Drumcell",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:underground:1800:drumcell"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "drumcode",
   "name": "Drumcode",
   "aliases": [
@@ -116335,6 +117028,21 @@
   ],
   "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "drumcomplex-and-roel-salemink",
+  "name": "Drumcomplex & Roel Salemink",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-w:1330:drumcomplex-and-roel-salemink"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -117013,6 +117721,7 @@
   "projects": [],
   "billings": [
    "arc-2026:arc-nicole-moudaber-b2b-paco-osuna-b2b-dubfire-midway-d2",
+   "awakenings-2018:d1:area-b:1830:dubfire",
    "beyond-wonderland-socal-2012:d1:cheshire-woods:2300:dubfire",
    "coachella-2016:d2:mojave:0000:dubfire",
    "coachella-2016:d5:mojave:0000:dubfire",
@@ -117022,6 +117731,7 @@
    "edc-mexico-2022:d1:neongarden:2200:dubfire-b3b-nicole-moudaber-b3b-paco-osuna",
    "edc-orlando-2022:d3:neon-garden:2030:dubfire-b2b-ilario-alicante",
    "escape-halloween-2019:d1:sewer-district:2310:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
+   "movement-2013:d2:red-bull-music-academy:1830:dubfire",
    "movement-2025:d2:movement:1730:dubfire",
    "sonar-2017:d3:sonarclub:0510:dubfire",
    "tomorrowland-2011:d3:cafe-d-anvers-invites-ovum-recordings:2200:dubfire",
@@ -118331,11 +119041,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-a:1645:dvs1",
    "awakenings-2022:d1:area-x:1900:dvs1",
+   "awakenings-2023:d2:x:1900:dvs1",
    "kappa-futurfestival-2024:d1:nova:2230:dvs1",
+   "movement-2013:d3:underground:2230:dvs1",
    "tomorrowland-2017:d4:kozzmozz:1900:dvs1"
   ],
-  "firstSeen": "2017-07-28",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2024-07-05",
   "photo": null,
   "links": []
@@ -119575,6 +120288,7 @@
   "billings": [
    "arc-2022:d1:elrow:1900:eats-everything-b2b-skream",
    "arc-2024:d1:elrow:1900:sonny-fodera-b2b-eats-everything",
+   "awakenings-2018:d2:area-y:1615:eats-everything",
    "awakenings-2022:d3:area-b:1730:eats-everything",
    "creamfields-2023:d3:runway-trick:1830:eats-everything",
    "creamfields-2024:d4:fatboy-slim-loves:1700:eats-everything",
@@ -120832,6 +121546,21 @@
   ],
   "firstSeen": "2010-04-17",
   "lastSeen": "2016-04-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "edwin-oosterwal",
+  "name": "Edwin Oosterwal",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-b:1200:edwin-oosterwal"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -123955,6 +124684,7 @@
    "awakenings-2025:d2:area-x:1800:ellen-allien",
    "edc-las-vegas-2023:d3:neon-garden:2030:ellen-allien",
    "edc-orlando-2022:d3:neon-garden:1730:ellen-allien",
+   "movement-2013:d3:beatport:1730:ellen-allien",
    "movement-2022:d3:underground-stage:1730:ellen-allien",
    "movement-2024:d2:underground:1930:ellen-allien",
    "movement-2026:d1:underground-stage:2230:ellen-allien-b2b-dj-stingray",
@@ -123963,7 +124693,7 @@
    "tomorrowland-2019:d6:core:1900:ellen-allien",
    "tomorrowland-2024:d5:atmosphere:2030:ellen-allien"
   ],
-  "firstSeen": "2014-07-26",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2026-09-07",
   "photo": null,
   "links": []
@@ -124006,13 +124736,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d1:l-the-lab:2100:elli-acula",
    "awakenings-2025:d3:area-x:1445:elli-acula",
    "awakenings-2026:d1:area-x:1800:elli-acula",
    "crssd-fall-2025:d1:city:1345:elli-acula",
    "kappa-futurfestival-2025:d2:nova:2100:fjaak-b2b-elli-acula",
    "tomorrowland-2026:d2:atmosphere:1700:elli-acula"
   ],
-  "firstSeen": "2025-07-05",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-07-18",
   "photo": null,
   "links": []
@@ -126390,7 +127121,10 @@
    "dreamstate-socal-2026:dssc-enrico-sangiuliano",
    "time-warp-2027:tw27-enrico-sangiuliano",
    "arc-2022:d2:the-grid:1600:enrico-sangiuliano",
+   "awakenings-2018:d2:area-v:1300:enrico-sangiuliano",
+   "awakenings-2019:d1:x-area:1700:enrico-sangiuliano",
    "awakenings-2022:d1:area-v:2030:enrico-sangiuliano",
+   "awakenings-2023:d2:w:1900:enrico-sangiuliano",
    "awakenings-2025:d3:area-v:1800:enrico-sangiuliano",
    "creamfields-2023:d3:steel-yard:2230:enrico-sangiuliano",
    "creamfields-2024:d2:steel-yard:2000:enrico-sangiuliano",
@@ -126412,7 +127146,7 @@
    "ultra-miami-2019:d1:arrival:2300:enrico-sangiuliano",
    "ultra-miami-2023:d3:megastructure:1500:enrico-sangiuliano"
   ],
-  "firstSeen": "2018-07-20",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2027-04-03",
   "photo": null,
   "links": []
@@ -126661,7 +127395,9 @@
   "projects": [],
   "billings": [
    "time-warp-2027:tw27-ben-ufo-b2b-enzo-siragusa",
+   "awakenings-2019:d1:b-area-open-air:1330:enzo-siragusa",
    "awakenings-2022:d2:area-d:2300:enzo-siragusa",
+   "awakenings-2023:d2:c:1830:enzo-siragusa",
    "awakenings-2026:d2:area-b:1700:enzo-siragusa",
    "ultra-miami-2019:d3:arrival:1830:archie-hamilton-b2b-enzo-siragusa"
   ],
@@ -127604,6 +128340,21 @@
   "links": []
  },
  {
+  "key": "erika-live",
+  "name": "Erika - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:made-in-detroit:1700:erika-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "erin-rae",
   "name": "Erin Rae",
   "aliases": [],
@@ -128227,11 +128978,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d1:u:1600:estella-boersma",
+   "awakenings-2023:d2:l-the-lab:1830:estella-boersma",
    "awakenings-2025:d1:area-v:1730:estella-boersma",
    "awakenings-2026:d1:area-n-camping-after:0200:estella-boersma",
    "tomorrowland-2026:d2:atmosphere:1530:estella-boersma"
   ],
-  "firstSeen": "2025-07-11",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-07-18",
   "photo": null,
   "links": []
@@ -132322,6 +133075,7 @@
   "billings": [
    "awakenings-2022:d3:campsite-area-h:0200:farrago",
    "awakenings-2022:d3:area-x:1300:farrago",
+   "awakenings-2023:d2:u:1930:farrago",
    "crssd-fall-2023:d1:city-steps:1900:farrago",
    "defqon1-2023:d2:green-silver:1700:farrago",
    "kappa-futurfestival-2022:d1:futur-stage:1400:farrago",
@@ -136293,7 +137047,9 @@
   "projects": [],
   "billings": [
    "arc-2024:d1:expansions:1900:fjaak",
+   "awakenings-2019:d1:y-area:1830:fjaak-live",
    "awakenings-2022:d2:area-x:1900:fjaak-live",
+   "awakenings-2023:d1:y:2115:fjaak",
    "awakenings-2025:d1:area-a:1915:fjaak",
    "awakenings-2026:d2:area-x:2130:fjaak",
    "crssd-fall-2023:d1:city-steps:2015:fjaak",
@@ -136306,7 +137062,7 @@
    "tomorrowland-2019:d1:cage:1800:fjaak-live",
    "tomorrowland-2025:d5:cage:2100:fjaak"
   ],
-  "firstSeen": "2019-07-19",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2026-07-11",
   "photo": null,
   "links": []
@@ -138954,9 +139710,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-a:1330:format-b-b2b-oliver-schories",
    "parookaville-2018:d3:center-shelter:2230:format-b"
   ],
-  "firstSeen": "2018-07-22",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
@@ -140117,6 +140874,21 @@
   ],
   "firstSeen": "2022-05-29",
   "lastSeen": "2022-05-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "francois-k",
+  "name": "François K",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:red-bull-music-academy:2100:francois-k"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -142955,6 +143727,21 @@
   ],
   "firstSeen": "2024-05-18",
   "lastSeen": "2026-08-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "function",
+  "name": "Function",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:h:1930:function"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -147440,11 +148227,12 @@
   "billings": [
    "coachella-2016:d1:yuma:1600:george-fitzgerald",
    "coachella-2016:d4:yuma:1600:george-fitzgerald",
+   "movement-2013:d3:beatport:1600:george-fitzgerald",
    "portola-2022:d1:crane-tent:1450:george-fitzgerald",
    "tomorrowland-2014:d1:we-play-house-recordings:1630:george-fitzgerald",
    "tomorrowland-2014:d4:we-play-house-recordings:2300:george-fitzgerald"
   ],
-  "firstSeen": "2014-07-18",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2022-09-24",
   "photo": null,
   "links": []
@@ -147647,6 +148435,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:b-area-open-air:1700:gerd-janson",
    "movement-2024:d3:pyramid:1830:dj-tennis-b2b-gerd-janson",
    "primavera-sound-2018:d3:desperados-club:0230:gerd-janson",
    "sonar-2016:d2:sonardome:2030:gerd-janson",
@@ -147728,6 +148517,7 @@
    "hard-summer-2012:d1:harder-stage:2230:gesaffelstein",
    "hard-summer-2025:d2:purple-stage:2049:gesaffelstein",
    "lollapalooza-2014:d3:perry-s:1615:gesaffelstein",
+   "movement-2013:d2:electric-forest:2200:gesaffelstein",
    "outside-lands-2025:d2:sutro:2040:gesaffelstein",
    "portola-2024:d1:crane-stage:2145:gesaffelstein",
    "ultra-miami-2025:d2:live-stage:2245:gesaffelstein"
@@ -153558,6 +154348,7 @@
    "lightning-in-a-bottle-2019:d3:lightning:2245:gramatik",
    "lollapalooza-2014:d2:perry-s:1630:gramatik",
    "lollapalooza-2017:d2:perry-s:1915:gramatik",
+   "movement-2013:d3:electric-forest:2030:gramatik",
    "shambhala-2013:d2:village:0000:gramatik",
    "untold-2026:d1:alchemy:2310:gramatik"
   ],
@@ -154581,15 +155372,18 @@
  },
  {
   "key": "gregor-tresher-live",
-  "name": "Gregor Tresher Live",
-  "aliases": [],
+  "name": "Gregor Tresher - live",
+  "aliases": [
+   "Gregor Tresher Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:underground:1700:gregor-tresher-live",
    "world-club-dome-2022:d3:pool-stage:2000:gregor-tresher-live"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2022-06-05",
   "photo": null,
   "links": []
@@ -155143,6 +155937,7 @@
    "lights-all-night-2025:d2:the-metroplex:1930:griz",
    "lollapalooza-2013:d2:perry-s:untimed:griz",
    "lollapalooza-2016:d2:perry-s:1915:griz",
+   "movement-2013:d3:electric-forest:2140:griz",
    "outside-lands-2013:d2:panhandle:1950:griz",
    "outside-lands-2016:d3:twin-peaks:1705:griz",
    "shambhala-2013:d4:village:2300:griz",
@@ -156882,6 +157677,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:b-area-open-air:1530:guti-live",
    "escape-halloween-2019:d2:sewer-district:1900:guti-live",
    "tomorrowland-2013:d2:ketaloco:1330:guti-live",
    "ultra-miami-2015:d2:resistance:2000:guti"
@@ -157550,6 +158346,21 @@
   ],
   "firstSeen": "2022-07-22",
   "lastSeen": "2022-07-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "hadone-and-somewhen",
+  "name": "Hadone & Somewhen",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:u:1800:hadone-and-somewhen"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -160831,9 +161642,10 @@
   ],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-a:2015:headstrong-randomer-and-clouds",
    "tomorrowland-2019:d1:cage:1900:headstrong-randomer-and-clouds"
   ],
-  "firstSeen": "2019-07-19",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
@@ -161159,6 +161971,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:beatport:1830:hector",
    "tomorrowland-2012:d3:richie-hawtin-presents-enter:1200:hector",
    "ultra-miami-2017:d2:arcadia-the-spider:1330:hector",
    "ultra-miami-2018:d2:resistance:1725:technasia-b2b-hector",
@@ -161173,9 +161986,9 @@
  },
  {
   "key": "hector-oaks",
-  "name": "Héctor Oaks",
+  "name": "Hector Oaks",
   "aliases": [
-   "Hector Oaks",
+   "Héctor Oaks",
    "HECTOR OAKS",
    "HÉCTOR OAKS"
   ],
@@ -161186,6 +161999,7 @@
   ],
   "billings": [
    "awakenings-2022:d3:area-a:2100:hector-oaks",
+   "awakenings-2023:d2:y:1900:hector-oaks",
    "dreamstate-socal-2024:d1:the-void:2000:hector-oaks",
    "edc-mexico-2023:d1:neongarden:1900:hector-oaks",
    "kappa-futurfestival-2024:d1:solar:1800:adiel-b2b-hector-oaks",
@@ -161527,6 +162341,7 @@
   "projects": [],
   "billings": [
    "crssd-fall-2026:crssd-helena-hauff",
+   "awakenings-2019:d2:c-area-open-air:2045:helena-hauff",
    "kappa-futurfestival-2022:d3:dora-stage:2200:helena-hauff",
    "kappa-futurfestival-2025:d2:nova:1600:dj-stingray-313-b2b-helena-hauff",
    "movement-2025:d1:underground:1930:helena-hauff",
@@ -162026,11 +162841,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-v:1530:henrik-schwarz-b2b-kink-live",
+   "awakenings-2018:d2:area-a:1830:henrik-schwarz-live",
    "primavera-sound-2017:d2:bacardi-live:0245:henrik-schwarz",
    "tomorrowland-2011:d1:we-play-house-recordings:2200:henrik-schwarz-live"
   ],
   "firstSeen": "2011-07-22",
-  "lastSeen": "2017-06-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -164643,6 +165460,7 @@
    "arc-2022:d2:expansions:2030:honey-dijon",
    "arc-2024:d3:the-grid:1830:honey-dijon",
    "arc-2025:d3:expansions:2030:honey-dijon-b2b-derrick-carter",
+   "awakenings-2018:d1:area-c:1800:honey-dijon",
    "coachella-2017:d2:yuma:1330:honey-dijon",
    "coachella-2017:d5:yuma:1330:honey-dijon",
    "coachella-2024:d1:quasar:2030:honey-dijon",
@@ -168146,10 +168964,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:c-area-open-air:1530:i-f",
    "primavera-sound-2016:d4:bowers-and-wilkins-sound-system:0230:i-f"
   ],
   "firstSeen": "2016-06-04",
-  "lastSeen": "2016-06-04",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -168193,6 +169012,8 @@
    "edc-thailand-2026:edcth-i-hate-models",
    "time-warp-2027:tw27-i-hate-models",
    "edc-mexico-2027:edcmx27-i-hate-models",
+   "awakenings-2018:d1:area-a:1500:i-hate-models",
+   "awakenings-2019:d1:a-area:1945:i-hate-models",
    "awakenings-2022:d3:area-x:2130:i-hate-models",
    "awakenings-2025:d3:area-y:1930:i-hate-models",
    "awakenings-2026:d1:area-v:2030:i-hate-models",
@@ -168223,7 +169044,7 @@
    "ultra-europe-2026:d3:resistance:2300:i-hate-models",
    "ultra-miami-2025:d3:the-cove:1900:i-hate-models"
   ],
-  "firstSeen": "2022-05-21",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2027-04-03",
   "photo": null,
   "links": []
@@ -168884,6 +169705,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-v:1430:ida-engberg",
+   "awakenings-2019:d2:v-area-open-air:1400:ida-engberg",
    "awakenings-2022:d2:area-v:1715:ida-engberg",
    "coachella-2016:d3:yuma:2015:adam-beyer-b2b-ida-engberg",
    "coachella-2016:d6:yuma:2015:adam-beyer-b2b-ida-engberg",
@@ -169627,7 +170450,10 @@
   "projects": [],
   "billings": [
    "arc-2023:d2:elrow:2030:ilario-alicante-b2b-dennis-cruz",
+   "awakenings-2018:d2:area-v:1730:ilario-alicante",
+   "awakenings-2019:d2:w-area-open-air:1630:ilario-alicante",
    "awakenings-2022:d1:area-y:2200:ilario-alicante",
+   "awakenings-2023:d2:w:1700:ilario-alicante",
    "edc-las-vegas-2022:d3:neon-garden:2130:ilario-alicante",
    "edc-orlando-2022:d3:neon-garden:2030:dubfire-b2b-ilario-alicante",
    "escape-halloween-2025:d1:the-cage:2100:nicole-moudaber-b2b-ilario-alicante",
@@ -171322,6 +172148,21 @@
   "links": []
  },
  {
+  "key": "ingi-visions",
+  "name": "Ingi Visions",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:b-area-open-air:1200:ingi-visions"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "inglish",
   "name": "Inglish",
   "aliases": [],
@@ -171590,6 +172431,7 @@
   "billings": [
    "edc-lv-2026:q29",
    "ultra-miami-2026:ul82",
+   "awakenings-2023:d1:v:1830:innellea",
    "awakenings-2025:d2:area-c:1930:innellea",
    "awakenings-2026:d3:area-v:1500:innellea",
    "coachella-2024:d1:yuma:1615:innellea",
@@ -172246,6 +173088,21 @@
   "links": []
  },
  {
+  "key": "interstellar-funk",
+  "name": "Interstellar Funk",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:c-area-open-air:1200:interstellar-funk"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "interventionboi",
   "name": "interventionboi",
   "aliases": [],
@@ -172525,6 +173382,21 @@
   ],
   "firstSeen": "2023-05-25",
   "lastSeen": "2023-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ion-ludwig",
+  "name": "Ion Ludwig",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:c-area-open-air:1330:ion-ludwig"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -174292,7 +175164,9 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "dj-rush-x-j-fernandes"
+  ],
   "billings": [
    "tomorrowland-2012:d1:kne-deep:1400:j-fernandes",
    "tomorrowland-2013:d3:kne-deep:1200:j-fernandes",
@@ -174538,10 +175412,11 @@
    "coachella-2015:d6:do-lab:2115:j-phlip",
    "edc-las-vegas-2016:d1:neongarden:0400:j-phlip",
    "electric-forest-2014:d1:tripolee:1930:j-phlip",
+   "movement-2013:d2:electric-forest:1600:j-phlip",
    "shambhala-2014:d2:pagoda:2000:j-phlip",
    "shambhala-2015:d2:pagoda:2200:j-phlip"
   ],
-  "firstSeen": "2014-06-26",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2016-06-17",
   "photo": null,
   "links": []
@@ -177645,6 +178520,8 @@
   "billings": [
    "escape-halloween-2026:esc-jamie-jones-b2b-franky-rizardo-d1",
    "edc-thailand-2026:edcth-jamie-jones",
+   "awakenings-2018:d1:area-w:1700:jamie-jones",
+   "awakenings-2018:d2:area-b:1700:jamie-jones",
    "coachella-2018:d3:yuma:2105:jamie-jones",
    "coachella-2018:d6:yuma:2105:jamie-jones",
    "coachella-2023:d1:sahara:2005:jamie-jones",
@@ -179146,6 +180023,21 @@
   ],
   "firstSeen": "2014-06-06",
   "lastSeen": "2016-08-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "jason-kendig",
+  "name": "Jason Kendig",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:made-in-detroit:1630:jason-kendig"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -181341,6 +182233,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-z:2100:jeff-mills",
+   "awakenings-2019:d2:z-area:2100:jeff-mills",
    "awakenings-2022:d3:area-u:2115:jeff-mills",
    "edc-las-vegas-2023:d3:neon-garden:2330:jeff-mills",
    "iii-points-2023:d1:s3quenc3:0030:jeff-mills",
@@ -185366,6 +186260,7 @@
   "projects": [],
   "billings": [
    "edc-mexico-2027:edcmx27-chloe-caillet-b2b-job-jobse",
+   "awakenings-2018:d1:area-c:2115:job-jobse",
    "coachella-2016:d3:do-lab:2130:job-jobse",
    "primavera-sound-2019:d2:desperados-cube:0100:job-jobse",
    "tomorrowland-2025:d5:atmosphere:2245:job-jobse",
@@ -186085,12 +186980,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:c:1300:joella-jackson",
+   "awakenings-2023:d2:l-the-lab:1530:joella-jackson",
    "awakenings-2025:d3:area-b:1300:joella-jackson",
    "awakenings-2026:d3:area-b:1500:joella-jackson",
    "creamfields-2024:d4:runway:1400:joella-jackson",
    "creamfields-2025:d4:fatboy-slim-loves:1500:joella-jackson"
   ],
-  "firstSeen": "2024-08-25",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-07-12",
   "photo": null,
   "links": []
@@ -186834,6 +187731,7 @@
    "edc-las-vegas-2012:d3:cosmicmeadow:0030:john-digweed",
    "edc-las-vegas-2013:d2:neongarden:2330:john-digweed",
    "edc-las-vegas-2017:d2:neongarden:2300:john-digweed",
+   "movement-2013:d3:beatport:2200:john-digweed",
    "nocturnal-wonderland-2012:d2:upside-down-room:2300:john-digweed",
    "tomorrowland-2012:d1:carl-cox-and-friends:1700:john-digweed",
    "tomorrowland-2013:d1:carl-cox-and-friends:1700:john-digweed",
@@ -188200,6 +189098,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-w:1500:jon-rundell",
    "edc-las-vegas-2013:d2:neongarden:1900:jon-rundell",
    "tomorrowland-2011:d1:carl-cox-and-friends:1400:jon-rundell",
    "tomorrowland-2012:d1:carl-cox-and-friends:1230:jon-rundell",
@@ -188842,10 +189741,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-y:1200:joran-van-pol",
+   "awakenings-2019:d1:x-area:1330:joran-van-pol",
    "tomorrowland-2014:d3:richie-hawtin-pr-minus:1500:joran-van-pol"
   ],
   "firstSeen": "2014-07-20",
-  "lastSeen": "2014-07-20",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -189142,8 +190043,13 @@
    "tomorrowland-thailand-2026:tmlth-joris-voorn-b2b-krystal-klear",
    "tomorrowland-winter-2027:tmlw27-joris-voorn-b2b-kolsch",
    "tomorrowland-winter-2027:tmlw27-joris-voorn",
+   "awakenings-2018:d1:area-w:2100:joris-voorn-b2b-kolsch",
+   "awakenings-2018:d2:area-b:2045:joris-voorn",
+   "awakenings-2019:d1:v-area-open-air:2100:joris-voorn",
+   "awakenings-2019:d2:b-area-open-air:1930:joris-voorn",
    "awakenings-2022:d1:campsite-area-h:0130:joris-voorn",
    "awakenings-2022:d1:area-v:2200:joris-voorn",
+   "awakenings-2023:d2:w:2300:joris-voorn",
    "awakenings-2025:d2:area-v:1830:joris-voorn",
    "awakenings-2026:d1:area-c:2300:joris-voorn",
    "edc-mexico-2020:d3:neon-garden:2215:joris-voorn",
@@ -189671,6 +190577,10 @@
    "escape-halloween-2026:esc-joseph-capriati-b2b-sosa-d1",
    "time-warp-2027:tw27-joseph-capriati",
    "arc-2022:d2:the-grid:1700:joseph-capriati",
+   "awakenings-2018:d1:area-v:1900:joseph-capriati",
+   "awakenings-2018:d2:area-w:1930:joseph-capriati",
+   "awakenings-2019:d1:b-area-open-air:2030:joseph-capriati",
+   "awakenings-2019:d2:w-area-open-air:1930:joseph-capriati",
    "awakenings-2022:d2:area-v:2105:joseph-capriati",
    "awakenings-2026:d2:area-v:2130:joseph-capriati",
    "coachella-2018:d3:yuma:1840:joseph-capriati",
@@ -190712,7 +191622,9 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:z-area:1200:joyhauser",
    "awakenings-2022:d1:area-v:1600:joyhauser",
+   "awakenings-2023:d1:y:1745:joyhauser",
    "awakenings-2025:d3:area-v:1500:joyhauser",
    "awakenings-2026:d3:stelz-boat:1830:joyhauser",
    "awakenings-2026:d3:area-n-camping-after:0100:joyhauser",
@@ -191327,6 +192239,21 @@
   ],
   "firstSeen": "2025-11-21",
   "lastSeen": "2025-11-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "juan-sanchez",
+  "name": "Juan Sanchez",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:y-area:1200:juan-sanchez"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -192359,10 +193286,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:v:1300:julian-jeweil",
    "tomorrowland-2015:d3:richie-hawtin-pr-minus:1700:julian-jeweil"
   ],
   "firstSeen": "2015-07-26",
-  "lastSeen": "2015-07-26",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -194754,6 +195682,21 @@
   "links": []
  },
  {
+  "key": "k-dog",
+  "name": "K@dog",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:electric-forest:1400:k-dog"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "k-flay",
   "name": "K.Flay",
   "aliases": [],
@@ -197022,11 +197965,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:x:2100:karenn-live",
    "primavera-sound-2023:d1:pull-and-bear:0050:karenn",
    "tomorrowland-2019:d2:l-orangerie:1730:karenn-live"
   ],
   "firstSeen": "2019-07-20",
-  "lastSeen": "2023-06-01",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -199371,9 +200315,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-z:1345:keith-carnal",
    "tomorrowland-2018:d5:arch:1830:keith-carnal"
   ],
-  "firstSeen": "2018-07-28",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2018-07-28",
   "photo": null,
   "links": []
@@ -201785,6 +202730,7 @@
    "coachella-2027:coa27-ki-ki",
    "time-warp-2027:tw27-cloudy-b2b-ki-ki",
    "arc-2025:d3:area-909:2000:ki-ki",
+   "awakenings-2023:d1:u:2315:ki-ki",
    "edc-mexico-2026:d1:neongarden-hosted-by-time-warp:2000:ki-ki",
    "hard-summer-2025:d2:purple-stage:1830:ki-ki-b2b-dj-gigola",
    "kappa-futurfestival-2024:d1:solar:1630:ki-ki",
@@ -201793,7 +202739,7 @@
    "primavera-sound-2026:d2:cupra:0410:ki-ki",
    "tomorrowland-2024:d6:core:2200:ki-ki"
   ],
-  "firstSeen": "2024-07-05",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2027-04-10",
   "photo": null,
   "links": []
@@ -202325,10 +203271,11 @@
   "projects": [],
   "billings": [
    "coachella-2014:d4:do-lab:1815:kidnap-kid",
+   "movement-2013:d3:electric-forest:1500:kidnap-kid",
    "outside-lands-2015:d3:the-house-by-heineken:1800:kidnap-kid",
    "shambhala-2015:d3:pagoda:2130:kidnap-kid"
   ],
-  "firstSeen": "2014-04-18",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2015-08-09",
   "photo": null,
   "links": []
@@ -203965,6 +204912,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-v:1530:henrik-schwarz-b2b-kink-live",
+   "awakenings-2019:d2:b-area-open-air:1830:kink-live",
    "awakenings-2022:d3:area-w:1600:kink-live",
    "bass-coast-2026:d3:slay-bay:0030:kink",
    "beyond-wonderland-socal-2016:d1:cheshire-woods:2230:kink",
@@ -204636,6 +205585,7 @@
    "edc-orlando-2026:ecu20",
    "arc-2024:d3:area-909:1900:klangkuenstler",
    "awakenings-2022:d1:area-u:1600:klangkuenstler",
+   "awakenings-2023:d2:y:1700:klangkuenstler",
    "beyond-wonderland-socal-2026:d1:the-looking-glass:0030:klangkuenstler",
    "coachella-2025:d2:yuma:1615:klangkuenstler",
    "coachella-2025:d5:yuma:1615:klangkuenstler",
@@ -205855,7 +206805,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-x:1400:kobosil",
+   "awakenings-2019:d2:a-area:1600:kobosil",
    "awakenings-2022:d1:area-x:2300:kobosil",
+   "awakenings-2023:d1:u:2015:kobosil",
    "awakenings-2025:d2:area-y:2115:kobosil",
    "countdown-nye-2025:d1:twilight-zone:0115:kobosil",
    "creamfields-2024:d4:teletech:1830:kobosil",
@@ -205871,7 +206824,7 @@
    "tomorrowland-2026:d6:atmosphere:2230:kobosil",
    "tomorrowland-winter-2026:d7:cage:2230:kobosil"
   ],
-  "firstSeen": "2022-05-30",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2026-07-26",
   "photo": null,
   "links": []
@@ -206325,7 +207278,12 @@
    "tomorrowland-thailand-2026:tmlth-kolsch",
    "tomorrowland-winter-2027:tmlw27-kolsch",
    "tomorrowland-winter-2027:tmlw27-joris-voorn-b2b-kolsch",
+   "awakenings-2018:d1:area-w:2100:joris-voorn-b2b-kolsch",
+   "awakenings-2018:d2:area-b:1900:kolsch",
+   "awakenings-2019:d1:v-area-open-air:1900:kolsch",
+   "awakenings-2019:d2:b-area-open-air:2100:kolsch",
    "awakenings-2022:d1:area-v:1900:kolsch",
+   "awakenings-2023:d1:v:2330:kolsch",
    "coachella-2018:d3:yuma:1400:kolsch",
    "coachella-2018:d6:yuma:1400:kolsch",
    "coachella-2019:d1:yuma:1845:kolsch",
@@ -206628,16 +207586,19 @@
  },
  {
   "key": "konstantin",
-  "name": "KONSTANTIN",
-  "aliases": [],
+  "name": "Konstantin",
+  "aliases": [
+   "KONSTANTIN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-w:1330:konstantin",
    "primavera-sound-2018:d3:the-warehouse:0200:dj-dustin-b2b-konstantin"
   ],
   "firstSeen": "2018-06-01",
-  "lastSeen": "2018-06-01",
+  "lastSeen": "2018-06-30",
   "photo": null,
   "links": []
  },
@@ -206651,6 +207612,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:w-area-open-air:1330:konstantin-sibold",
    "awakenings-2022:d2:area-c:1700:konstantin-sibold",
    "tomorrowland-2018:d4:core:1700:konstantin-sibold",
    "tomorrowland-2019:d1:kara-savi:2330:konstantin-sibold",
@@ -213869,6 +214831,21 @@
   "links": []
  },
  {
+  "key": "laura-jones",
+  "name": "Laura Jones",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:beatport:1300:laura-jones"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "laura-low",
   "name": "Laura Low",
   "aliases": [],
@@ -216668,7 +217645,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-z:1900:len-faki",
+   "awakenings-2018:d2:area-c:2045:len-faki",
    "awakenings-2022:d2:area-y:2300:len-faki",
+   "awakenings-2023:d2:w:2100:len-faki",
    "awakenings-2025:d2:area-x:1930:len-faki",
    "awakenings-2026:d2:area-x:1945:len-faki",
    "escape-halloween-2019:d1:sewer-district:1830:len-faki",
@@ -218168,9 +219148,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:a-area:1345:lewis-fautzi",
    "tomorrowland-2019:d4:cage:2230:lewis-fautzi"
   ],
-  "firstSeen": "2019-07-26",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2019-07-26",
   "photo": null,
   "links": []
@@ -218204,6 +219185,21 @@
   ],
   "firstSeen": "2024-08-24",
   "lastSeen": "2024-08-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lewski",
+  "name": "Lewski",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:x-area:1200:lewski"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -222480,6 +223476,9 @@
    "time-warp-2027:tw27-loco-dice",
    "arc-2023:d2:expansions:1930:fischer-b2b-loco-dice-b2b-nic-fancuilli",
    "arc-2025:d2:expansions:1900:loco-dice",
+   "awakenings-2018:d1:area-v:1700:loco-dice",
+   "awakenings-2018:d2:area-y:1800:loco-dice",
+   "awakenings-2019:d1:b-area-open-air:1900:loco-dice",
    "awakenings-2022:d2:area-b:2300:loco-dice",
    "beyond-wonderland-socal-2026:d1:the-sea-of-wonder:2250:loco-dice",
    "coachella-2015:d2:yuma:2220:loco-dice",
@@ -227801,12 +228800,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:d:1300:lucky-done-gone",
    "awakenings-2025:d1:area-n-camping:0200:lucky-done-gone",
    "awakenings-2026:d3:area-a:1430:lucky-done-gone",
    "awakenings-2026:d3:stelz-boat:1700:lucky-done-gone",
    "sziget-2026:d5:yettel-colosseum:1900:lucky-done-gone"
   ],
-  "firstSeen": "2025-07-11",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-08-15",
   "photo": null,
   "links": []
@@ -227903,16 +228903,19 @@
  {
   "key": "lucy",
   "name": "Lücy",
-  "aliases": [],
+  "aliases": [
+   "Lucy"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:underground:1400:lucy",
    "primavera-sound-2022:d3:night-pro-bits:2130:lucy",
    "primavera-sound-2022:d4:day-pro:1340:lucy",
    "primavera-sound-2022:d5:night-pro-bits:1900:lucy"
   ],
-  "firstSeen": "2022-06-04",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2022-06-10",
   "photo": null,
   "links": []
@@ -228192,12 +229195,15 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-x:1515:luigi-madonna-b2b-roberto-capuano",
+   "awakenings-2019:d2:w-area-open-air:1500:luigi-madonna",
+   "awakenings-2023:d1:n-nightvillage:0200:luigi-madonna",
    "ultra-miami-2018:d2:resistance:1425:luigi-madonna",
    "ultra-miami-2019:d1:arrival:2130:luigi-madonna",
    "ultra-miami-2023:d1:the-cove:1900:luigi-madonna-b2b-roberto-capuano"
   ],
   "firstSeen": "2018-03-24",
-  "lastSeen": "2023-03-24",
+  "lastSeen": "2023-07-07",
   "photo": null,
   "links": []
  },
@@ -228705,6 +229711,21 @@
   ],
   "firstSeen": "2015-07-25",
   "lastSeen": "2015-07-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "luke-slater-p-a-s",
+  "name": "Luke Slater - P.A.S.",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:underground:2115:luke-slater-p-a-s"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -229624,6 +230645,8 @@
    "arc-2026:arc-luuk-van-dijk-b2b-sidney-charles-midway-d2",
    "tomorrowland-thailand-2026:tmlth-dj-boring-b2b-luuk-van-dijk",
    "tomorrowland-thailand-2026:tmlth-luuk-van-dijk",
+   "awakenings-2018:d1:area-b:1200:luuk-van-dijk",
+   "awakenings-2019:d2:w-area-open-air:1200:luuk-van-dijk",
    "awakenings-2025:d3:area-b:1430:luuk-van-dijk",
    "creamfields-2025:d4:fatboy-slim-loves:1800:luuk-van-dijk",
    "creamfields-2026:d4:halo:1700:luuk-van-dijk",
@@ -229631,7 +230654,7 @@
    "edc-orlando-2025:d1:casabacardi:2130:luuk-van-dijk",
    "tomorrowland-2019:d5:leaf-by-jbl:1700:luuk-van-dijk"
   ],
-  "firstSeen": "2019-07-27",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2026-12-12",
   "photo": null,
   "links": []
@@ -231035,7 +232058,12 @@
    "hard-summer-2026:hs1-maceo-plex",
    "time-warp-2027:tw27-kevin-de-vries-b2b-maceo-plex",
    "tomorrowland-winter-2027:tmlw27-maceo-plex",
+   "awakenings-2018:d1:area-w:1900:maceo-plex",
+   "awakenings-2018:d2:area-c:1845:maceo-plex",
+   "awakenings-2019:d1:w-area-open-air:1900:maceo-plex",
+   "awakenings-2019:d2:c-area-open-air:1830:maceo-plex",
    "awakenings-2022:d3:area-v:1900:maceo-plex",
+   "awakenings-2023:d2:d:2200:maceo-plex",
    "beyond-wonderland-socal-2013:d1:cheshire-woods:2230:maceo-plex",
    "coachella-2014:d3:yuma:1900:maceo-plex",
    "coachella-2014:d6:yuma:1900:maceo-plex",
@@ -232632,15 +233660,16 @@
   "key": "maetrik",
   "name": "Maetrik",
   "aliases": [],
-  "kind": "project",
+  "kind": "performer",
   "parents": [
    "maceo-plex"
   ],
   "projects": [],
   "billings": [
+   "movement-2013:d3:beatport:2030:maetrik",
    "ultra-miami-2018:d2:resistance:2255:maceo-plex-pres-maetrik-live"
   ],
-  "firstSeen": "2018-03-24",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2018-03-24",
   "photo": null,
   "links": []
@@ -232767,6 +233796,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2012:d2:cosmicmeadow:2230:magda",
+   "movement-2013:d2:made-in-detroit:1930:magda",
    "movement-2023:d1:pyramid:1630:magda-b2b-mike-servito",
    "tomorrowland-2010:d1:m-nus:1800:magda",
    "tomorrowland-2011:d3:m-nus:1700:magda"
@@ -234343,11 +235373,12 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2026:d2:lab:1830:mala",
+   "movement-2013:d2:red-bull-music-academy:1600:mala",
    "primavera-sound-2023:d3:the-warehouse:0045:mala",
    "shambhala-2023:d2:grove:0200:mala",
    "tomorrowland-2014:d6:daily-dubstep:2100:mala-ft-son-of-selah"
   ],
-  "firstSeen": "2014-07-27",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2026-07-04",
   "photo": null,
   "links": []
@@ -236918,6 +237949,8 @@
    "ame-x-marcel-dettmann"
   ],
   "billings": [
+   "awakenings-2018:d1:area-z:1715:marcel-dettmann",
+   "awakenings-2018:d2:area-x:1800:ben-klock-b2b-marcel-dettmann",
    "coachella-2017:d3:yuma:1900:marcel-dettmann",
    "coachella-2017:d6:yuma:1900:marcel-dettmann",
    "crssd-fall-2022:d1:city-steps:1915:marcel-dettmann",
@@ -236927,6 +237960,7 @@
    "edc-mexico-2025:d2:bionicjungle:0045:marcel-dettmann",
    "escape-halloween-2024:d2:wicked-woods:2300:ben-klock-b2b-marcel-dettmann",
    "kappa-futurfestival-2026:d2:nova-hosted-by-ear-wax:2030:ben-klock-b2b-marcel-dettmann",
+   "movement-2013:d2:underground:1930:ben-klock-b2b-marcel-dettmann",
    "movement-2022:d2:movement-stage:1900:marcel-dettmann",
    "movement-2025:d2:underground:1930:marcel-dettmann",
    "primavera-sound-2018:d2:desperados-club:0400:marcel-dettmann",
@@ -236940,7 +237974,7 @@
    "ultra-miami-2017:d2:arcadia-the-spider:1930:marcel-dettmann",
    "ultra-miami-2019:d2:reflector:1930:marcel-dettmann"
   ],
-  "firstSeen": "2013-07-28",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2026-07-04",
   "photo": null,
   "links": []
@@ -237259,6 +238293,7 @@
   "billings": [
    "ultra-miami-2026:ul72",
    "groove-cruise-2027:gc-marco-faraone",
+   "awakenings-2018:d2:area-v:1200:marco-faraone",
    "awakenings-2026:d1:area-c:1830:marco-faraone",
    "edc-las-vegas-2017:d3:neongarden:2000:marco-faraone",
    "tomorrowland-2014:d6:cafe-d-anvers-25-years:1300:marco-faraone",
@@ -237679,6 +238714,21 @@
   ],
   "firstSeen": "2023-04-16",
   "lastSeen": "2023-04-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "margaret-dygas",
+  "name": "Margaret Dygas",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:c-area-open-air:1830:margaret-dygas"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -239606,6 +240656,36 @@
   "links": []
  },
  {
+  "key": "markantonio",
+  "name": "Markantonio",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-x:1345:markantonio"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "markantonio-and-roberto-capuano",
+  "name": "Markantonio & Roberto Capuano",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d1:n-nightvillage:0330:markantonio-and-roberto-capuano"
+  ],
+  "firstSeen": "2023-07-07",
+  "lastSeen": "2023-07-07",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "markhese",
   "name": "Markhese",
   "aliases": [],
@@ -240170,6 +241250,21 @@
   ],
   "firstSeen": "2022-05-21",
   "lastSeen": "2025-07-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mars-levi",
+  "name": "Mars Levi",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:c-area-open-air:1400:mars-levi"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -242202,18 +243297,20 @@
   "key": "masters-at-work",
   "name": "Masters At Work",
   "aliases": [
+   "Masters at Work",
    "MASTERS AT WORK"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:beatport:2200:masters-at-work",
    "movement-2023:d1:pyramid:2230:masters-at-work",
    "movement-2024:d2:startgate:2200:masters-at-work",
    "sonar-2017:d3:sonarcar:0000:masters-at-work-6h-set",
    "tomorrowland-2013:d2:derrick-carter-presents-family-and-friends:2300:masters-at-work"
   ],
-  "firstSeen": "2013-07-27",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2024-05-26",
   "photo": null,
   "links": []
@@ -242467,15 +243564,18 @@
  },
  {
   "key": "matador-live",
-  "name": "Matador live",
-  "aliases": [],
+  "name": "Matador - live",
+  "aliases": [
+   "Matador live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2013:d1:neongarden:0430:matador-live"
+   "edc-las-vegas-2013:d1:neongarden:0430:matador-live",
+   "movement-2013:d1:beatport:2000:matador-live"
   ],
-  "firstSeen": "2013-06-21",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2013-06-21",
   "photo": null,
   "links": []
@@ -243363,6 +244463,21 @@
   ],
   "firstSeen": "2023-08-24",
   "lastSeen": "2024-08-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "matt-tolfrey",
+  "name": "Matt Tolfrey",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:beatport:1430:matt-tolfrey"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -250938,6 +252053,21 @@
   "links": []
  },
  {
+  "key": "midnite-jackers",
+  "name": "Midnite Jackers",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:made-in-detroit:1500:midnite-jackers"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "midori-takada",
   "name": "MIDORI TAKADA",
   "aliases": [],
@@ -251208,6 +252338,21 @@
   ],
   "firstSeen": "2024-08-11",
   "lastSeen": "2024-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "miguel-campbell",
+  "name": "Miguel Campbell",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:beatport:1700:miguel-campbell"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -252096,6 +253241,21 @@
   ],
   "firstSeen": "2021-10-09",
   "lastSeen": "2021-10-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mike-parker",
+  "name": "Mike Parker",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:underground:1530:mike-parker"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -253143,9 +254303,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "electric-forest-2013:d2:tripolee:1830:milkman"
+   "electric-forest-2013:d2:tripolee:1830:milkman",
+   "movement-2013:d2:electric-forest:1800:milkman"
   ],
-  "firstSeen": "2013-06-28",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2013-06-28",
   "photo": null,
   "links": []
@@ -253705,7 +254866,10 @@
   "billings": [
    "ultra-miami-2026:ul134",
    "tomorrowland-thailand-2026:tmlth-mind-against",
+   "awakenings-2018:d1:area-c:1500:mind-against",
+   "awakenings-2019:d2:x-area:1530:mind-against",
    "awakenings-2022:d2:area-y:1700:mind-against",
+   "awakenings-2023:d1:v:2015:mind-against",
    "awakenings-2025:d2:area-c:2245:mind-against",
    "coachella-2025:d2:yuma:2000:mind-against-b2b-massano",
    "coachella-2025:d5:yuma:2000:mind-against-b2b-massano",
@@ -254434,10 +255598,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-a:1200:mirella-kroes",
+   "awakenings-2019:d2:v-area-open-air:1200:mirella-kroes",
    "tomorrowland-2015:d3:coincidence:2000:mirella-kroes"
   ],
   "firstSeen": "2015-07-26",
-  "lastSeen": "2015-07-26",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -256311,6 +257477,21 @@
   "links": []
  },
  {
+  "key": "moby-dj-set",
+  "name": "Moby - DJ set",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:beatport:2230:moby-dj-set"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "moceans",
   "name": "MOCEANS",
   "aliases": [],
@@ -257580,6 +258761,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:x-area:1500:monika-kruse",
    "escape-halloween-2019:d1:sewer-district:1700:monika-kruse",
    "kappa-futurfestival-2022:d3:futur-stage:1900:monika-kruse",
    "parookaville-2019:d1:desert-valley-stage:2200:monika-kruse",
@@ -258337,15 +259519,18 @@
  },
  {
   "key": "moodymann",
-  "name": "MOODYMANN",
-  "aliases": [],
+  "name": "Moodymann",
+  "aliases": [
+   "MOODYMANN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:red-bull-music-academy:1730:moodymann",
    "movement-2023:d1:stargate:1730:moodymann"
   ],
-  "firstSeen": "2023-05-27",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2023-05-27",
   "photo": null,
   "links": []
@@ -260560,16 +261745,19 @@
  },
  {
   "key": "moxie",
-  "name": "MOXIE",
-  "aliases": [],
+  "name": "Moxie",
+  "aliases": [
+   "MOXIE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:d:1830:moxie",
    "sonar-2023:d1:sonarvillage:1915:bradley-zero-b2b-moxie"
   ],
   "firstSeen": "2023-06-15",
-  "lastSeen": "2023-06-15",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -261201,6 +262389,21 @@
   ],
   "firstSeen": "2014-10-11",
   "lastSeen": "2014-10-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mr-joshooa",
+  "name": "Mr. Joshooa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:made-in-detroit:1200:mr-joshooa"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -268429,6 +269632,7 @@
   "projects": [],
   "billings": [
    "acl-2018:d2:homeaway:1900:nelly",
+   "awakenings-2023:d2:h:1400:nelly",
    "bottlerock-2024:d1:verizon-stage:1830:nelly"
   ],
   "firstSeen": "2018-10-06",
@@ -270767,9 +271971,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d3:red-bull-music-academy:1400:nick-hook",
    "sonar-2017:d4:sonarpub-by-thunder-bitch:0020:nick-hook"
   ],
-  "firstSeen": "2017-06-17",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2017-06-17",
   "photo": null,
   "links": []
@@ -271674,6 +272879,21 @@
   "links": []
  },
  {
+  "key": "nicolas-jaar-live",
+  "name": "Nicolas Jaar - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:red-bull-music-academy:1830:nicolas-jaar-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nicolas-julian",
   "name": "Nicolas Julian",
   "aliases": [],
@@ -271868,6 +273088,7 @@
   "billings": [
    "arc-2026:arc-nicole-moudaber-b2b-paco-osuna-b2b-dubfire-midway-d2",
    "arc-2025:d1:expansions:1900:nicole-moudaber-b2b-anfisa-letyego",
+   "awakenings-2018:d2:area-w:1630:nicole-moudaber",
    "beyond-wonderland-socal-2026:d1:the-sea-of-wonder:0020:nicole-moudaber",
    "coachella-2014:d2:yuma:1930:nicole-moudaber",
    "coachella-2014:d5:yuma:1930:nicole-moudaber",
@@ -271894,6 +273115,7 @@
    "groove-cruise-2025:d4:aquatheater-deck-6:0030:nicole-moudaber-b2b-layton-giordani",
    "kappa-futurfestival-2026:d1:futur:1600:paco-osuna-b2b-nicole-moudaber",
    "lightning-in-a-bottle-2018:d3:woogie:0000:nicole-moudaber",
+   "movement-2013:d1:underground:1930:nicole-moudaber",
    "movement-2024:d2:movement:1900:nicole-moudaber",
    "nocturnal-wonderland-2012:d2:upside-down-room:1700:nicole-moudaber",
    "shambhala-2023:d3:pagoda:2200:nicole-moudaber",
@@ -273521,7 +274743,12 @@
    "escape-halloween-2026:esc-nina-kraviz-d2",
    "time-warp-2027:tw27-nina-kraviz",
    "arc-2023:d1:expansions:2030:nina-kraviz",
+   "awakenings-2018:d1:area-y:1530:nina-kraviz",
+   "awakenings-2018:d2:area-z:2100:nina-kraviz",
+   "awakenings-2019:d1:y-area:2100:nina-kraviz",
+   "awakenings-2019:d2:z-area:1930:nina-kraviz",
    "awakenings-2022:d2:area-x:2230:nina-kraviz",
+   "awakenings-2023:d2:x:2230:nina-kraviz",
    "awakenings-2025:d3:area-v:1930:nina-kraviz",
    "awakenings-2026:d3:area-x:1630:nina-kraviz",
    "coachella-2014:d4:yuma:1645:nina-kraviz",
@@ -273538,6 +274765,7 @@
    "iii-points-2025:d1:s3quenc3:0230:nina-kraviz",
    "kappa-futurfestival-2024:d1:solar:1930:nina-kraviz",
    "kappa-futurfestival-2025:d1:voyager:2230:nina-kraviz",
+   "movement-2013:d1:underground:1600:nina-kraviz",
    "movement-2025:d1:movement:2100:nina-kraviz",
    "primavera-sound-2019:d2:ray-ban:0400:nina-kraviz",
    "sonar-2017:d3:sonarpub-by-thunder-bitch:0505:nina-kraviz",
@@ -273556,7 +274784,7 @@
    "ultra-miami-2022:d1:megastructure:2030:nina-kraviz",
    "ultra-miami-2024:d1:megastructure:1900:nina-kraviz"
   ],
-  "firstSeen": "2014-04-18",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2027-04-03",
   "photo": null,
   "links": []
@@ -273868,15 +275096,18 @@
  {
   "key": "nit-grit",
   "name": "Nit GriT",
-  "aliases": [],
+  "aliases": [
+   "NiT GriT"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "electric-forest-2012:d2:tripolee:1730:nit-grit"
+   "electric-forest-2012:d2:tripolee:1730:nit-grit",
+   "movement-2013:d1:electric-forest:1730:nit-grit"
   ],
   "firstSeen": "2012-06-29",
-  "lastSeen": "2012-06-29",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -275300,7 +276531,8 @@
    "edc-las-vegas-2012:d3:basspod:0130:noisia",
    "edc-las-vegas-2013:d3:basspod:0020:noisia",
    "electric-forest-2013:d2:tripolee:0045:noisia",
-   "escape-halloween-2021:d1:psycho-circus:2200:noisia"
+   "escape-halloween-2021:d1:psycho-circus:2200:noisia",
+   "movement-2013:d1:electric-forest:2130:noisia"
   ],
   "firstSeen": "2012-06-10",
   "lastSeen": "2021-10-29",
@@ -277577,6 +278809,21 @@
   "links": []
  },
  {
+  "key": "nuno-dos-santos",
+  "name": "Nuno dos Santos",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-c:1200:nuno-dos-santos"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nunya",
   "name": "Nunya",
   "aliases": [],
@@ -278024,6 +279271,21 @@
   ],
   "firstSeen": "2018-05-31",
   "lastSeen": "2018-05-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "o-phase-x-matrixxman",
+  "name": "Ø [Phase] X Matrixxman",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:y-area:1630:phase-x-matrixxman"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
  },
@@ -278490,6 +279752,21 @@
   ],
   "firstSeen": "2025-07-20",
   "lastSeen": "2026-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "obscure-shape",
+  "name": "Obscure Shape",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-y:1345:shdw-b2b-obscure-shape"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
   "photo": null,
   "links": []
  },
@@ -280434,6 +281711,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-a:2100:oliver-koletzki",
    "coachella-2018:d2:do-lab:1430:oliver-koletzki",
    "coachella-2023:d1:yuma:1500:oliver-koletzki",
    "coachella-2023:d4:yuma:1500:oliver-koletzki",
@@ -280508,6 +281786,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-a:1330:format-b-b2b-oliver-schories",
    "parookaville-2018:d1:dessert-valley-stage:2100:oliver-schories",
    "tomorrowland-2012:d2:parquet-recordings:1830:oliver-schories"
   ],
@@ -280955,6 +282234,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul78",
+   "awakenings-2023:d1:v:1600:olympe",
    "kappa-futurfestival-2024:d3:nova:1600:olympe",
    "kappa-futurfestival-2025:d3:nova:1500:olympe",
    "kappa-futurfestival-2026:d1:nova:1800:olympe",
@@ -280969,7 +282249,7 @@
    "ultra-miami-2025:d2:the-cove:1600:olympe",
    "world-club-dome-2026:d2:360-mainstage:1700:olympe"
   ],
-  "firstSeen": "2023-07-28",
+  "firstSeen": "2023-07-07",
   "lastSeen": "2026-08-13",
   "photo": null,
   "links": []
@@ -282010,6 +283290,21 @@
   "links": []
  },
  {
+  "key": "onra",
+  "name": "Onra",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:red-bull-music-academy:1630:onra"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "onuc",
   "name": "Onuc",
   "aliases": [],
@@ -282691,6 +283986,21 @@
   "links": []
  },
  {
+  "key": "oracy",
+  "name": "Oracy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:b-area-open-air:1530:oracy"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "orange-sherbet",
   "name": "Orange Sherbet",
   "aliases": [],
@@ -283149,6 +284459,21 @@
   "links": []
  },
  {
+  "key": "orleus",
+  "name": "Orleus",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d1:n-nightvillage:0030:orleus"
+  ],
+  "firstSeen": "2023-07-07",
+  "lastSeen": "2023-07-07",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "oro-jondo",
   "name": "ORO JONDO",
   "aliases": [],
@@ -283529,6 +284854,8 @@
    "monochrome-av"
   ],
   "billings": [
+   "awakenings-2018:d1:area-a:1830:oscar-mulero",
+   "awakenings-2023:d2:x:1700:oscar-mulero",
    "medusa-2022:d1:resonance:0000:oscar-mulero",
    "movement-2026:d2:underground-stage:1930:oscar-mulero",
    "primavera-sound-2022:d2:dice-fka-lotus-bits:0130:oscar-mulero",
@@ -285830,6 +287157,7 @@
    "kappa-futurfestival-2026:d1:futur:1600:paco-osuna-b2b-nicole-moudaber",
    "medusa-2023:d2:techno:0200:paco-osuna",
    "medusa-2023:d2:techno:0600:paco-osuna-b2b-marco-carola",
+   "movement-2013:d1:beatport:2100:paco-osuna",
    "sonar-2016:d3:sonarclub:0535:paco-osuna",
    "tomorrowland-2012:d3:richie-hawtin-presents-enter:1600:paco-osuna",
    "tomorrowland-2013:d3:minus:1900:paco-osuna",
@@ -286298,9 +287626,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-c:1400:palmbomen-ii-live",
    "tomorrowland-2019:d3:rave-cave:1500:palmbomen-ii-dj-set"
   ],
-  "firstSeen": "2019-07-21",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
@@ -286479,7 +287808,12 @@
   "billings": [
    "time-warp-2027:tw27-pan-pot",
    "arc-2022:d1:expansions:1600:pan-pot",
+   "awakenings-2018:d1:area-x:1900:pan-pot",
+   "awakenings-2018:d2:area-w:1800:pan-pot",
+   "awakenings-2019:d1:w-area-open-air:2100:pan-pot",
+   "awakenings-2019:d2:v-area-open-air:1900:pan-pot",
    "awakenings-2022:d2:area-v:1905:pan-pot",
+   "awakenings-2023:d2:v:1900:pan-pot",
    "awakenings-2025:d3:area-c:1915:pan-pot",
    "awakenings-2026:d3:area-c:1915:pan-pot",
    "beyond-wonderland-socal-2016:d2:cheshire-woods:0045:pan-pot",
@@ -287169,6 +288503,7 @@
    "electric-forest-2014:d1:ranch-arena:2030:paper-diamond",
    "governors-ball-2013:d2:hondastage:1500:paper-diamond",
    "lollapalooza-2017:d1:perry-s:1430:paper-diamond",
+   "movement-2013:d3:electric-forest:1920:paper-diamond",
    "outside-lands-2011:d2:panhandle:1950:paper-diamond",
    "shambhala-2013:d3:pagoda:2230:paper-diamond",
    "shambhala-2014:d3:village:0030:paper-diamond",
@@ -289155,6 +290490,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-b:1330:patrice-baumel",
+   "awakenings-2019:d1:v-area-open-air:1330:patrice-baumel",
    "awakenings-2022:d3:area-v:1500:patrice-baumel",
    "coachella-2019:d3:yuma:1400:patrice-baumel",
    "coachella-2019:d6:yuma:1400:patrice-baumel",
@@ -289317,6 +290654,7 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d1:area-u:1730:patrick-mason",
+   "awakenings-2023:d1:u:1745:patrick-mason",
    "awakenings-2026:d1:area-v:1900:patrick-mason",
    "coachella-2024:d1:quasar:1700:patrick-mason",
    "coachella-2024:d2:yuma:2130:patrick-mason",
@@ -289408,7 +290746,9 @@
    "nocturnal-wonderland-2026:nw-patrick-topping",
    "decadence-arizona-2026:daz-patrick-topping",
    "arc-2023:d2:the-grid:1700:patrick-topping",
+   "awakenings-2018:d2:area-a:1530:patrick-topping",
    "awakenings-2022:d2:area-b:2100:patrick-topping",
+   "awakenings-2023:d2:c:2030:patrick-topping",
    "beyond-wonderland-socal-2016:d1:cheshire-woods:1830:patrick-topping",
    "coachella-2017:d3:yuma:1400:patrick-topping",
    "coachella-2017:d6:yuma:1400:patrick-topping",
@@ -290420,13 +291760,15 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-z:1515:paula-temple-b2b-rebekah",
+   "awakenings-2019:d1:a-area:1645:paula-temple",
    "creamfields-2023:d2:nina-kraviz-and-friends:2000:paula-temple",
    "movement-2022:d2:underground-stage:2100:paula-temple",
    "tomorrowland-2019:d2:l-orangerie:1900:paula-temple",
    "tomorrowland-2023:d1:cage:2100:paula-temple",
    "tomorrowland-2024:d5:atmosphere:2230:paula-temple-b2b-snts"
   ],
-  "firstSeen": "2019-07-20",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2024-07-27",
   "photo": null,
   "links": []
@@ -291454,6 +292796,7 @@
    "edc-lv-2026:n4",
    "coachella-2027:coa27-peggy-gou",
    "arc-2023:d3:the-grid:1830:peggy-gou",
+   "awakenings-2018:d1:area-c:1945:peggy-gou",
    "coachella-2018:d3:yuma:1510:peggy-gou",
    "coachella-2018:d6:yuma:1510:peggy-gou",
    "coachella-2022:d1:yuma:2015:peggy-gou",
@@ -291996,16 +293339,35 @@
  },
  {
   "key": "perc",
-  "name": "PERC",
+  "name": "Perc",
+  "aliases": [
+   "PERC"
+  ],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:z-area:1915:perc",
+   "awakenings-2022:d1:area-u:2330:perc",
+   "awakenings-2023:d1:u:1915:perc-live"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2023-07-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "perc-live-x-ansome-hybrid",
+  "name": "Perc (live) X Ansome Hybrid (live)",
   "aliases": [],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "awakenings-2022:d1:area-u:2330:perc"
+   "awakenings-2019:d2:a-area:1500:perc-live-x-ansome-hybrid-live"
   ],
-  "firstSeen": "2022-07-29",
-  "lastSeen": "2022-07-29",
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -293267,6 +294629,21 @@
   ],
   "firstSeen": "2019-07-21",
   "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "phantasmagoria",
+  "name": "Phantasmagoria",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:beatport:1200:phantasmagoria"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -297002,14 +298379,17 @@
  {
   "key": "pnny-collective",
   "name": "Pnny Collective",
-  "aliases": [],
+  "aliases": [
+   "PNNY Collective"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-thailand-2026:edcth-pnny-collective"
+   "edc-thailand-2026:edcth-pnny-collective",
+   "awakenings-2023:d2:l-the-lab:1400:pnny-collective"
   ],
-  "firstSeen": "2026-12-18",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-12-18",
   "photo": null,
   "links": []
@@ -300383,6 +301763,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-c:1200:prunk-b2b-chris-stussy",
    "creamfields-2026:d4:the-forest:1630:olive-f-b2b-prunk",
    "decadence-arizona-2025:d2:the-conservatory:2100:prunk",
    "edc-las-vegas-2024:d3:bionic-jungle:2100:prunk",
@@ -300393,7 +301774,7 @@
    "tomorrowland-2022:d1:leaf-by-jbl:2000:prunk-b2b-mhigh",
    "tomorrowland-2022:d6:leaf-by-jbl:1830:prunk"
   ],
-  "firstSeen": "2022-07-15",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2026-08-30",
   "photo": null,
   "links": []
@@ -302473,10 +303854,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:u:1300:quelza",
    "time-warp-2026:d1:floor-4:2300:quelza",
    "tomorrowland-2026:d6:cage:1700:quelza"
   ],
-  "firstSeen": "2026-03-21",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-07-26",
   "photo": null,
   "links": []
@@ -305923,6 +307305,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-b:1515:raresh",
+   "awakenings-2019:d1:c-area-open-air:1500:raresh",
    "awakenings-2022:d3:area-w:1430:raresh",
    "tomorrowland-2011:d2:cafe-d-anvers-invites-cocoon:1800:raresh"
   ],
@@ -307832,6 +309216,8 @@
   "projects": [],
   "billings": [
    "edc-lv-2026:w8",
+   "awakenings-2018:d1:area-z:1515:paula-temple-b2b-rebekah",
+   "awakenings-2019:d1:z-area:1630:rebekah-live",
    "awakenings-2022:d2:area-x:1700:rebekah",
    "escape-halloween-2024:d1:feeding-grounds:1900:rebekah",
    "tomorrowland-2012:d3:coincidence:2100:rebekah",
@@ -308262,6 +309648,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d2:c-area-open-air:1700:recondite-live",
+   "awakenings-2023:d1:v:1730:recondite-live",
    "awakenings-2025:d2:area-v:1500:recondite",
    "lightning-in-a-bottle-2019:d5:woogie:0100:recondite-live",
    "tomorrowland-2018:d5:garden-of-madness:2200:recondite-live",
@@ -308920,6 +310308,21 @@
   "links": []
  },
  {
+  "key": "reference-live",
+  "name": "Reference - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:made-in-detroit:2200:reference-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "reflektor",
   "name": "Reflektor",
   "aliases": [],
@@ -309075,11 +310478,12 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d1:area-u:2200:regal",
+   "awakenings-2023:d2:n-nightvillage:0330:regal",
    "medusa-2022:d1:resonance:0430:regal",
    "tomorrowland-2022:d7:atmosphere:1530:regal"
   ],
   "firstSeen": "2022-07-29",
-  "lastSeen": "2022-08-12",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -309431,6 +310835,7 @@
   "billings": [
    "dreamstate-socal-2026:dssc-reinier-zonneveld-live",
    "arc-2024:d1:expansions:1730:reinier-zonneveld-live",
+   "awakenings-2019:d1:z-area:1515:reinier-zonneveld-live",
    "awakenings-2025:d1:area-v:2030:reinier-zonneveld",
    "coachella-2024:d2:yuma:2000:reinier-zonneveld",
    "coachella-2024:d5:yuma:2000:reinier-zonneveld",
@@ -309449,7 +310854,7 @@
    "ultra-miami-2022:d3:megastructure:1700:reinier-zonneveld-live",
    "ultra-miami-2024:d2:the-cove:2330:reinier-zonneveld-live"
   ],
-  "firstSeen": "2021-10-23",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2026-11-20",
   "photo": null,
   "links": []
@@ -309511,17 +310916,20 @@
  },
  {
   "key": "reiss",
-  "name": "REISS",
-  "aliases": [],
+  "name": "Reiss",
+  "aliases": [
+   "REISS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "awakenings-2022:d3:campsite-area-k:0000:reiss",
-   "awakenings-2022:d3:area-w:1300:reiss"
+   "awakenings-2022:d3:area-w:1300:reiss",
+   "awakenings-2023:d2:c:1500:reiss"
   ],
   "firstSeen": "2022-07-31",
-  "lastSeen": "2022-07-31",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -309782,9 +311190,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-y:1200:remco-beekwilder",
    "defqon1-2022:d2:silver:1600:remco-beekwilder"
   ],
-  "firstSeen": "2022-06-24",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2022-06-24",
   "photo": null,
   "links": []
@@ -311773,6 +313182,8 @@
   "projects": [],
   "billings": [
    "arc-2025:d3:expansions:1900:luciano-b2b-ricardo-villalobos",
+   "awakenings-2018:d1:area-w:1500:ricardo-villalobos-b2b-seth-troxler",
+   "awakenings-2019:d1:c-area-open-air:2030:ricardo-villalobos",
    "awakenings-2022:d3:area-w:1745:ricardo-villalobos",
    "kappa-futurfestival-2022:d2:latz-stage:2000:ricardo-villalobos",
    "kappa-futurfestival-2022:d2:latz-stage:2200:ricardo-villalobos",
@@ -312172,7 +313583,10 @@
    "edc-mexico-2027:edcmx27-richie-hawtin",
    "arc-2022:d1:expansions:2030:richie-hawtin",
    "arc-2025:d2:area-909:2030:richie-hawtin",
+   "awakenings-2019:d1:x-area:1930:richie-hawtin",
+   "awakenings-2019:d2:w-area-open-air:2115:richie-hawtin",
    "awakenings-2022:d3:area-w:1930:richie-hawtin",
+   "awakenings-2023:d1:y:2300:richie-hawtin",
    "awakenings-2025:d2:area-x:2115:richie-hawtin",
    "awakenings-2026:d3:area-v:1930:richie-hawtin",
    "coachella-2022:d2:yuma:2300:richie-hawtin",
@@ -312186,6 +313600,7 @@
    "electric-forest-2012:d4:tripolee:2145:richie-hawtin",
    "iii-points-2023:d1:s3quenc3:0230:richie-hawtin",
    "medusa-2024:d1:resonance:0130:richie-hawtin",
+   "movement-2013:d1:red-bull-music-academy:2200:richie-hawtin",
    "movement-2022:d1:movement-stage:2200:richie-hawtin",
    "movement-2026:d1:pyramid-stage:2230:richie-hawtin",
    "parookaville-2019:d2:cloud-factory:2230:richie-hawtin",
@@ -312228,6 +313643,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-y:2130:richie-hawtin-close",
    "coachella-2017:d1:mojave:2005:richie-hawtin-close",
    "coachella-2017:d4:mojave:2000:richie-hawtin-close",
    "primavera-sound-2019:d4:lotus:0250:richie-hawtin-close",
@@ -314911,15 +316327,18 @@
  },
  {
   "key": "roberto-capuano",
-  "name": "ROBERTO CAPUANO",
-  "aliases": [],
+  "name": "Roberto Capuano",
+  "aliases": [
+   "ROBERTO CAPUANO"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-x:1515:luigi-madonna-b2b-roberto-capuano",
    "ultra-miami-2023:d1:the-cove:1900:luigi-madonna-b2b-roberto-capuano"
   ],
-  "firstSeen": "2023-03-24",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2023-03-24",
   "photo": null,
   "links": []
@@ -315769,6 +317188,10 @@
   "projects": [],
   "billings": [
    "time-warp-2027:tw27-ben-klock-b2b-rodhad",
+   "awakenings-2018:d1:area-y:1915:r-dhad",
+   "awakenings-2018:d2:area-c:1700:r-dhad",
+   "awakenings-2019:d1:w-area-open-air:1715:r-dhad",
+   "awakenings-2019:d2:y-area:2000:r-dhad",
    "awakenings-2022:d2:area-y:2100:r-dhad",
    "awakenings-2025:d3:area-x:2000:rodhad",
    "awakenings-2026:d2:area-x:1800:r-dhad",
@@ -316932,6 +318355,21 @@
   ],
   "firstSeen": "2013-08-09",
   "lastSeen": "2013-08-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ronin-selecta-w-bombscare",
+  "name": "Ronin Selecta w/ Bombscare",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:electric-forest:1500:ronin-selecta-w-bombscare"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -318553,6 +319991,21 @@
   ],
   "firstSeen": "2023-11-17",
   "lastSeen": "2023-11-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "rrose",
+  "name": "Rrose",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:underground:1700:rrose"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -320591,13 +322044,14 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d3:area-d:1500:ryan-elliott",
+   "movement-2013:d3:made-in-detroit:1900:ryan-elliott",
    "movement-2022:d1:underground-stage:1800:audion-b2b-ryan-elliott",
    "movement-2024:d1:startgate:1830:ryan-elliott",
    "movement-2026:d2:stargate-stage:1730:ryan-elliott-b2b-ogazon",
    "sonar-2026:d3:sonarlab-x-rinse:0530:danielle-b2b-ryan-elliott",
    "time-warp-2026:d1:floor-4:0100:ogazon-b2b-ryan-elliott"
   ],
-  "firstSeen": "2022-05-28",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2026-06-20",
   "photo": null,
   "links": []
@@ -320615,6 +322069,21 @@
   ],
   "firstSeen": "2015-04-10",
   "lastSeen": "2015-04-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ryan-james-ford",
+  "name": "Ryan James Ford",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-z:1200:ryan-james-ford"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
   "photo": null,
   "links": []
  },
@@ -323545,7 +325014,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d2:area-z:1715:sam-paganini",
+   "awakenings-2019:d1:a-area:2115:sam-paganini",
+   "awakenings-2019:d2:y-area:1700:sam-paganini",
    "awakenings-2022:d1:area-y:2330:sam-paganini",
+   "awakenings-2023:d2:v:1700:sam-paganini",
    "parookaville-2018:d2:cloud-factory:1930:sam-paganini",
    "tomorrowland-2014:d6:kne-deep:1645:sam-paganini",
    "tomorrowland-2018:d1:atmosphere:1830:sam-paganini",
@@ -323553,7 +325026,7 @@
    "ultra-miami-2018:d2:resistance:2025:sam-paganini"
   ],
   "firstSeen": "2014-07-27",
-  "lastSeen": "2022-07-29",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -324040,9 +325513,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "electric-forest-2013:d3:forest-stage:2300:samo-sound-boy"
+   "electric-forest-2013:d3:forest-stage:2300:samo-sound-boy",
+   "movement-2013:d2:electric-forest:2000:samo-sound-boy"
   ],
-  "firstSeen": "2013-06-29",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2013-06-29",
   "photo": null,
   "links": []
@@ -324696,6 +326170,21 @@
   "links": []
  },
  {
+  "key": "sandoz-ft-marcus-flow",
+  "name": "Sandoz ft. Marcus Flow",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:electric-forest:1400:sandoz-ft-marcus-flow"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sandra-collins",
   "name": "Sandra Collins",
   "aliases": [],
@@ -324718,10 +326207,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:y-area:1500:sandrien",
+   "awakenings-2023:d2:h:1600:sandrien",
    "tomorrowland-2017:d4:krankenhaus:2200:sandrien"
   ],
   "firstSeen": "2017-07-28",
-  "lastSeen": "2017-07-28",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -329335,10 +330826,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:n-nightvillage:0200:secret-cinema",
    "awakenings-2026:d2:stelz-boat:1830:secret-cinema",
    "awakenings-2026:d2:area-n-camping-after:0330:secret-cinema"
   ],
-  "firstSeen": "2026-07-11",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-07-11",
   "photo": null,
   "links": []
@@ -329937,6 +331429,21 @@
   ],
   "firstSeen": "2016-06-03",
   "lastSeen": "2016-06-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "seleccion-natural-oscar-mulero-reeko-and-exium",
+  "name": "Selección Natural (Oscar Mulero, Reeko & Exium)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:a-area:1730:seleccion-natural-oscar-mulero-reeko-and-exium"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -330998,6 +332505,21 @@
   "links": []
  },
  {
+  "key": "setaoc-mass-and-matrixxman",
+  "name": "Setaoc Mass & Matrixxman",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:x:1500:setaoc-mass-and-matrixxman"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "seth-david",
   "name": "Seth David",
   "aliases": [
@@ -331084,7 +332606,10 @@
    "iii-points-2026:iiip-seth-troxler",
    "time-warp-2027:tw27-seth-troxler",
    "arc-2022:d2:expansions:1600:carl-craig-b2b-seth-troxler",
+   "awakenings-2018:d1:area-w:1500:ricardo-villalobos-b2b-seth-troxler",
+   "awakenings-2018:d2:area-a:1930:seth-troxler",
    "awakenings-2022:d3:area-b:1930:seth-troxler",
+   "awakenings-2023:d2:c:2200:seth-troxler",
    "day-zero-tulum-2026:d1:main-stage:0330:mau-p-b2b-seth-troxler",
    "edc-las-vegas-2012:d2:cosmicmeadow:2000:seth-troxler",
    "edc-mexico-2026:d2:neongarden-hosted-by-factory-93:2200:seth-troxler",
@@ -333084,10 +334609,11 @@
   "billings": [
    "edc-orlando-2026:ecu31",
    "edc-mexico-2027:edcmx27-ben-klock-b2b-shdw",
+   "awakenings-2018:d1:area-y:1345:shdw-b2b-obscure-shape",
    "awakenings-2026:d3:area-h:1800:shdw",
    "tomorrowland-2026:d3:atmosphere:1730:shdw-b2b-uberkikz"
   ],
-  "firstSeen": "2026-07-12",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2027-02-21",
   "photo": null,
   "links": []
@@ -333107,6 +334633,21 @@
   ],
   "firstSeen": "2018-07-28",
   "lastSeen": "2022-07-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "shdw-x-obscure-shape",
+  "name": "SHDW X Obscure Shape",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:y-area:1400:shdw-x-obscure-shape"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
  },
@@ -333727,6 +335268,21 @@
   "links": []
  },
  {
+  "key": "shigeto-live",
+  "name": "Shigeto - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:red-bull-music-academy:1530:shigeto-live"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "shigeto-live-ensemble",
   "name": "Shigeto Live Ensemble",
   "aliases": [],
@@ -333818,6 +335374,21 @@
   ],
   "firstSeen": "2023-09-02",
   "lastSeen": "2026-08-08",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "shinedoe",
+  "name": "Shinedoe",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:l-the-lab:1930:shinedoe"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -334154,6 +335725,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:z-area:1345:shl-mo",
    "countdown-nye-2024:d1:twilight-zone:2330:shl-mo",
    "countdown-nye-2025:d1:twilight-zone:2345:shl-mo",
    "dreamstate-socal-2023:d1:the-void:2200:shl-mo",
@@ -334166,7 +335738,7 @@
    "tomorrowland-2023:d5:cage:1530:shl-mo",
    "ultra-miami-2025:d2:umf-radio:2100:shl-mo"
   ],
-  "firstSeen": "2023-07-29",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2025-12-31",
   "photo": null,
   "links": []
@@ -336262,9 +337834,12 @@
   "projects": [
    "rainforest-spiritual-enslavement"
   ],
-  "billings": [],
-  "firstSeen": null,
-  "lastSeen": null,
+  "billings": [
+   "awakenings-2018:d2:area-c:1530:silent-servant",
+   "movement-2013:d3:underground:2100:silent-servant"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -336531,12 +338106,13 @@
    "iii-points-2026:iiip-silvie-loto-b2b-ms-mada",
    "arc-2026:arc-silvie-loto-b2b-kinahau-grid-d4",
    "escape-halloween-2026:esc-silvie-loto-d1",
+   "awakenings-2023:d2:c:1700:silvie-loto",
    "crssd-fall-2024:d2:the-palms:1330:silvie-loto",
    "day-zero-tulum-2026:d1:main-stage:1930:silvie-loto",
    "edc-mexico-2025:d2:neongarden:1900:silvie-loto",
    "edc-mexico-2026:d2:neongarden-hosted-by-factory-93:1700:silvie-loto"
   ],
-  "firstSeen": "2024-09-29",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-10-30",
   "photo": null,
   "links": []
@@ -337246,15 +338822,18 @@
  },
  {
   "key": "sinistarr",
-  "name": "SINISTARR",
-  "aliases": [],
+  "name": "Sinistarr",
+  "aliases": [
+   "SINISTARR"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:electric-forest:1600:sinistarr",
    "movement-2023:d3:detroit:2000:sinistarr"
   ],
-  "firstSeen": "2023-05-29",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2023-05-29",
   "photo": null,
   "links": []
@@ -339661,9 +341240,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:underground:2230:slam",
    "tomorrowland-2014:d5:kozzmozz:1930:slam"
   ],
-  "firstSeen": "2014-07-26",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2014-07-26",
   "photo": null,
   "links": []
@@ -341991,12 +343571,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2018:d1:area-a:1400:snts-live",
    "awakenings-2022:d2:area-a:2300:snts",
    "medusa-2024:d2:warehouse:0000:snts",
    "tomorrowland-2024:d5:atmosphere:2230:paula-temple-b2b-snts",
    "world-club-dome-2022:d3:forrest-stage:1700:snts"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2024-08-10",
   "photo": null,
   "links": []
@@ -343824,6 +345405,21 @@
   "links": []
  },
  {
+  "key": "some-chemistry",
+  "name": "Some Chemistry",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-c:1330:some-chemistry-b2b-applescal"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "someones-daughter",
   "name": "Someones Daughter",
   "aliases": [],
@@ -344386,6 +345982,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:c-area-open-air:1645:sonja-moonear",
    "kappa-futurfestival-2022:d2:latz-stage:1800:sonja-moonear",
    "kappa-futurfestival-2022:d2:latz-stage:2200:sonja-moonear",
    "tomorrowland-2016:d3:cocoon:1800:sonja-moonear"
@@ -345083,12 +346680,13 @@
    "coachella-2016:d3:yuma:1625:soul-clap",
    "coachella-2016:d6:yuma:1625:soul-clap",
    "electric-forest-2014:d3:tripolee:2300:soul-clap",
+   "movement-2013:d2:beatport:1600:soul-clap",
    "movement-2025:d3:pyramid:1700:soul-clap",
    "outside-lands-2015:d1:the-house-by-heineken:1630:wolf-lamb-vs-soul-clap",
    "shambhala-2026:d1:living-room:2200:soul-clap",
    "tomorrowland-2013:d1:we-play-house-recordings:2130:soul-clap"
   ],
-  "firstSeen": "2013-07-26",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2026-07-24",
   "photo": null,
   "links": []
@@ -347099,6 +348697,21 @@
   "links": []
  },
  {
+  "key": "spekki-webu",
+  "name": "Spekki Webu",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:h:2300:spekki-webu"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "spekt1",
   "name": "Spekt1",
   "aliases": [
@@ -347327,6 +348940,8 @@
   "projects": [],
   "billings": [
    "edc-mexico-2027:edcmx27-otta-b2b-spfdj",
+   "awakenings-2023:d1:u:2145:spfdj",
+   "awakenings-2023:d1:l-the-lab:2000:spfdj",
    "escape-halloween-2025:d2:the-cage:2300:dax-j-b2b-spfdj",
    "movement-2023:d3:underground:2000:spfdj",
    "primavera-sound-2022:d5:dice-fka-lotus-bits:0230:spfdj",
@@ -347904,15 +349519,18 @@
  },
  {
   "key": "spokenn-ferro-and-reiss",
-  "name": "SPOKENN (FERRO & REISS)",
-  "aliases": [],
+  "name": "Spokenn (Ferro & Reiss)",
+  "aliases": [
+   "SPOKENN (FERRO & REISS)"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2019:d1:c-area-open-air:1200:spokenn-ferro-and-reiss",
    "awakenings-2022:d2:area-b:1700:spokenn-ferro-and-reiss"
   ],
-  "firstSeen": "2022-07-30",
+  "firstSeen": "2019-06-29",
   "lastSeen": "2022-07-30",
   "photo": null,
   "links": []
@@ -348267,6 +349885,21 @@
   ],
   "firstSeen": "2012-08-04",
   "lastSeen": "2022-06-04",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "squarepusher-live",
+  "name": "Squarepusher - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:red-bull-music-academy:2245:squarepusher-live"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -348655,13 +350288,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:red-bull-music-academy:2100:stacey-pullen",
    "movement-2022:d1:stargate-stage:1830:stacey-pullen",
    "movement-2023:d1:movement:1930:stacey-pullen",
    "movement-2024:d1:movement:1900:stacey-pullen",
    "movement-2025:d1:stargate:2030:stacey-pullen",
    "movement-2026:d1:stargate-stage:2000:stacey-pullen"
   ],
-  "firstSeen": "2022-05-28",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
@@ -349879,6 +351513,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:underground:1800:steffi",
    "primavera-sound-2019:d3:desperados-cube:2030:steffi",
    "tomorrowland-2011:d3:coincidence-records:1900:steffi"
   ],
@@ -350098,6 +351733,7 @@
    "live"
   ],
   "billings": [
+   "awakenings-2018:d2:area-b:1530:stephan-bodzin-live",
    "awakenings-2022:d3:area-v:1700:stephan-bodzin",
    "awakenings-2026:d2:area-c:2300:stephan-bodzin-live",
    "coachella-2019:d2:yuma:2300:stephan-bodzin",
@@ -350407,6 +352043,21 @@
   ],
   "firstSeen": "2015-06-21",
   "lastSeen": "2018-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "sterac",
+  "name": "Sterac",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-z:1345:sterac"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -351112,6 +352763,21 @@
   "links": []
  },
  {
+  "key": "steve-rachmad",
+  "name": "Steve Rachmad",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:underground:2230:steve-rachmad"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "steve-romani-and-the-addiction",
   "name": "Steve Romani & The Addiction",
   "aliases": [],
@@ -351783,6 +353449,21 @@
   "links": []
  },
  {
+  "key": "stone-owl",
+  "name": "Stone Owl",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:made-in-detroit:1400:stone-owl"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "stone-sober",
   "name": "Stone Sober",
   "aliases": [],
@@ -352270,10 +353951,12 @@
    "stranger-x-talismann"
   ],
   "billings": [
+   "awakenings-2018:d2:area-x:1200:stranger",
+   "awakenings-2019:d2:z-area:1330:stranger",
    "defqon1-2022:d2:silver:1730:stranger",
    "tomorrowland-2018:d6:rave-cave:2100:stranger"
   ],
-  "firstSeen": "2018-07-29",
+  "firstSeen": "2018-07-01",
   "lastSeen": "2022-06-24",
   "photo": null,
   "links": []
@@ -355914,6 +357597,21 @@
   "links": []
  },
  {
+  "key": "supervision",
+  "name": "SuperVision",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:electric-forest:1830:supervision"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "supla",
   "name": "Supla",
   "aliases": [],
@@ -357018,6 +358716,9 @@
   "billings": [
    "time-warp-2027:tw27-sven-vath",
    "arc-2024:d1:the-grid:1700:sven-vath",
+   "awakenings-2018:d1:area-b:2030:sven-vath",
+   "awakenings-2018:d2:area-v:1900:sven-vath",
+   "awakenings-2019:d1:v-area-open-air:1700:sven-vath",
    "awakenings-2022:d2:area-w:2100:sven-vath",
    "coachella-2011:d3:sahara:1730:sven-vath",
    "crssd-fall-2022:d2:city-steps:1700:sven-vath",
@@ -358466,6 +360167,21 @@
   "links": []
  },
  {
+  "key": "system-of-survival",
+  "name": "System of Survival",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:beatport:1530:system-of-survival"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "system-overload",
   "name": "System Overload",
   "aliases": [
@@ -359048,6 +360764,21 @@
   ],
   "firstSeen": "2018-08-12",
   "lastSeen": "2018-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "t-williams",
+  "name": "T. Williams",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:red-bull-music-academy:1400:t-williams"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -359864,6 +361595,8 @@
   "projects": [],
   "billings": [
    "arc-2023:d3:the-grid:2000:tale-of-us",
+   "awakenings-2018:d2:area-y:1945:tale-of-us",
+   "awakenings-2019:d2:x-area:1900:tale-of-us",
    "awakenings-2022:d3:area-v:2100:tale-of-us",
    "coachella-2015:d2:yuma:1620:tale-of-us",
    "coachella-2015:d5:yuma:1620:tale-of-us",
@@ -359922,18 +361655,21 @@
  },
  {
   "key": "talismann",
-  "name": "TALISMANN",
-  "aliases": [],
+  "name": "Talismann",
+  "aliases": [
+   "TALISMANN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [
    "stranger-x-talismann"
   ],
   "billings": [
-   "awakenings-2022:d2:area-u:1745:talismann"
+   "awakenings-2022:d2:area-u:1745:talismann",
+   "awakenings-2023:d1:l-the-lab:2200:talismann"
   ],
   "firstSeen": "2022-07-30",
-  "lastSeen": "2022-07-30",
+  "lastSeen": "2023-07-07",
   "photo": null,
   "links": []
  },
@@ -362480,6 +364216,21 @@
   "links": []
  },
  {
+  "key": "teed-live",
+  "name": "TEED - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:red-bull-music-academy:2000:teed-live"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "teedee",
   "name": "TeeDee",
   "aliases": [],
@@ -363593,9 +365344,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:made-in-detroit:2130:terrence-parker",
    "movement-2024:d3:detroit:2030:terrence-parker"
   ],
-  "firstSeen": "2024-05-27",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2024-05-27",
   "photo": null,
   "links": []
@@ -366359,6 +368111,21 @@
   ],
   "firstSeen": "2010-08-15",
   "lastSeen": "2025-08-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "the-bug-live",
+  "name": "The Bug - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:electric-forest:2030:the-bug-live"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -371171,6 +372938,7 @@
   "billings": [
    "edc-las-vegas-2012:d3:neongarden:1945:the-m-machine",
    "electric-forest-2012:d4:tripolee:1600:the-m-machine",
+   "movement-2013:d3:electric-forest:1700:the-m-machine",
    "outside-lands-2012:d3:twin-peaks-hellman-hollow:1240:the-m-machine",
    "shambhala-2014:d3:pagoda:0330:the-m-machine",
    "shambhala-2016:d4:pagoda:2030:the-m-machine",
@@ -380328,6 +382096,21 @@
   "links": []
  },
  {
+  "key": "tim-wolff",
+  "name": "Tim Wolff",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:n-nightvillage:0030:tim-wolff"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "tim-wolff-and-orleus",
   "name": "TIM WOLFF & ORLEUS",
   "aliases": [],
@@ -382424,6 +384207,7 @@
    "lightning-in-a-bottle-2023:d4:thunder:2140:tokimonsta",
    "lightning-in-a-bottle-2023:d4:the-junkyard:0100:tokimonsta-dj-set",
    "lightning-in-a-bottle-2026:d1:the-stacks:0030:tokimonsta",
+   "movement-2013:d3:red-bull-music-academy:1630:tokimonsta",
    "outside-lands-2016:d1:panhandle:1630:tokimonsta",
    "outside-lands-2022:d2:soma-tent:1845:tokimonsta",
    "ultra-miami-2025:d2:live-stage:1930:tokimonsta"
@@ -383270,12 +385054,13 @@
   "billings": [
    "edc-lv-2026:s9",
    "arc-2025:d3:expansions:1500:miguelle-and-tons-b2b-toman",
+   "awakenings-2018:d1:area-w:1200:toman",
    "awakenings-2022:d2:area-d:1900:toman",
    "awakenings-2026:d3:area-b:1630:toman",
    "tomorrowland-2019:d5:leaf-by-jbl:1500:toman",
    "tomorrowland-2022:d3:leaf-by-jbl:1730:toman"
   ],
-  "firstSeen": "2019-07-27",
+  "firstSeen": "2018-06-30",
   "lastSeen": "2026-07-12",
   "photo": null,
   "links": []
@@ -383567,9 +385352,10 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d3:area-a:1600:tommy-four-seven",
+   "movement-2013:d2:underground:1800:tommy-four-seven",
    "tomorrowland-2019:d1:cage:2030:tommy-four-seven"
   ],
-  "firstSeen": "2019-07-19",
+  "firstSeen": "2013-05-26",
   "lastSeen": "2022-07-31",
   "photo": null,
   "links": []
@@ -383586,6 +385372,21 @@
   ],
   "firstSeen": "2022-05-28",
   "lastSeen": "2022-05-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tommy-holohan",
+  "name": "Tommy Holohan",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:l-the-lab:2030:tommy-holohan"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
   "photo": null,
   "links": []
  },
@@ -383889,6 +385690,21 @@
   ],
   "firstSeen": "2025-12-12",
   "lastSeen": "2025-12-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tomy-declerque",
+  "name": "Tomy DeClerque",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-w:1200:tomy-declerque"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -388288,6 +390104,21 @@
   "links": []
  },
  {
+  "key": "truncate",
+  "name": "Truncate",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d3:underground:1930:truncate"
+  ],
+  "firstSeen": "2013-05-27",
+  "lastSeen": "2013-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "trupa-trupa",
   "name": "TRUPA TRUPA",
   "aliases": [],
@@ -388811,6 +390642,21 @@
   ],
   "firstSeen": "2018-06-24",
   "lastSeen": "2018-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tuhin-mehta",
+  "name": "Tuhin Mehta",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d2:area-a:1200:ash-roy-b2b-tuhin-mehta"
+  ],
+  "firstSeen": "2018-07-01",
+  "lastSeen": "2018-07-01",
   "photo": null,
   "links": []
  },
@@ -391055,9 +392901,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "awakenings-2023:d2:y:1300:u-r-trax",
    "sziget-2026:d5:yettel-colosseum:2330:u-r-trax"
   ],
-  "firstSeen": "2026-08-15",
+  "firstSeen": "2023-07-08",
   "lastSeen": "2026-08-15",
   "photo": null,
   "links": []
@@ -391922,6 +393769,21 @@
   "links": []
  },
  {
+  "key": "under-black-helmet",
+  "name": "Under Black Helmet",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2023:d2:u:1630:under-black-helmet"
+  ],
+  "firstSeen": "2023-07-08",
+  "lastSeen": "2023-07-08",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "underbite",
   "name": "UnderBite",
   "aliases": [],
@@ -391967,6 +393829,21 @@
   ],
   "firstSeen": "2024-07-26",
   "lastSeen": "2025-07-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "underground-kaoz-kerri-chandler-and-jeremy-underground",
+  "name": "Underground Kaoz (Kerri Chandler & Jeremy Underground)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-c:1630:underground-kaoz-kerri-chandler-and-jeremy-underground"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
   "photo": null,
   "links": []
  },
@@ -395282,6 +397159,21 @@
   "links": []
  },
  {
+  "key": "vemy",
+  "name": "Vemy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2018:d1:area-x:1200:dimitri-b2b-vemy"
+  ],
+  "firstSeen": "2018-06-30",
+  "lastSeen": "2018-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ven-nus",
   "name": "Ven'nus",
   "aliases": [
@@ -396472,7 +398364,9 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "bart-skils-x-victor-ruiz"
+  ],
   "billings": [
    "dreamstate-socal-2024:d2:the-dream:1700:victor-ruiz",
    "dreamstate-socal-2025:d2:the-void:2000:victor-ruiz",
@@ -399583,6 +401477,21 @@
   "links": []
  },
  {
+  "key": "vrilski",
+  "name": "Vrilski",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d2:z-area:1630:vrilski"
+  ],
+  "firstSeen": "2019-06-30",
+  "lastSeen": "2019-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vs-self",
   "name": "vs self",
   "aliases": [],
@@ -400546,6 +402455,7 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d3:area-a:1500:wallis-live",
+   "awakenings-2023:d2:y:1500:wallis",
    "shambhala-2015:d2:pagoda:1600:wallis",
    "shambhala-2016:d2:pagoda:0530:wallis",
    "sonar-2025:d3:sonarpark-by-nissan:2100:wallis"
@@ -405211,6 +407121,21 @@
   "links": []
  },
  {
+  "key": "william-djoko",
+  "name": "William Djoko",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "awakenings-2019:d1:v-area-open-air:1200:william-djoko"
+  ],
+  "firstSeen": "2019-06-29",
+  "lastSeen": "2019-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "william-kiss",
   "name": "William Kiss",
   "aliases": [],
@@ -408876,6 +410801,21 @@
   ],
   "firstSeen": "2023-06-02",
   "lastSeen": "2023-06-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "xxxy",
+  "name": "xxxy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d1:red-bull-music-academy:1300:xxxy"
+  ],
+  "firstSeen": "2013-05-25",
+  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },

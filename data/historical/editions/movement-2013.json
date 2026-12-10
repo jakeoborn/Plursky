@@ -5,7 +5,7 @@
  "year": 2013,
  "timezone": "America/Detroit",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,24 +25,24 @@
  ],
  "stages": [
   {
-   "id": "movement-2013:red-bull-music-academy-stage",
-   "name": "Red Bull Music Academy Stage"
+   "id": "movement-2013:red-bull-music-academy",
+   "name": "Red Bull Music Academy"
   },
   {
-   "id": "movement-2013:beatport-stage",
-   "name": "Beatport Stage"
+   "id": "movement-2013:beatport",
+   "name": "Beatport"
   },
   {
-   "id": "movement-2013:made-in-detroit-stage",
-   "name": "Made in Detroit Stage"
+   "id": "movement-2013:made-in-detroit",
+   "name": "Made in Detroit"
   },
   {
-   "id": "movement-2013:underground-stage",
-   "name": "Underground Stage"
+   "id": "movement-2013:underground",
+   "name": "Underground"
   },
   {
-   "id": "movement-2013:electric-forest-festival-stage",
-   "name": "Electric Forest Festival Stage"
+   "id": "movement-2013:electric-forest",
+   "name": "Electric Forest"
   }
  ],
  "artists": [
@@ -52,40 +52,22 @@
    "key": "xxxy",
    "performers": [
     "xxxy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:t-williams",
-   "name": "T.Williams",
+   "name": "T. Williams",
    "key": "t-williams",
    "performers": [
     "t-williams"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:shigeto-live",
-   "name": "Shigeto – live",
+   "name": "Shigeto - live",
    "key": "shigeto-live",
    "performers": [
     "shigeto-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -94,12 +76,6 @@
    "key": "onra",
    "performers": [
     "onra"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -108,12 +84,6 @@
    "key": "moodymann",
    "performers": [
     "moodymann"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -122,12 +92,6 @@
    "key": "carl-craig",
    "performers": [
     "carl-craig"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -136,12 +100,6 @@
    "key": "dave-clarke",
    "performers": [
     "dave-clarke"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -150,12 +108,6 @@
    "key": "richie-hawtin",
    "performers": [
     "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -164,12 +116,6 @@
    "key": "chris-malinchak",
    "performers": [
     "chris-malinchak"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -178,12 +124,6 @@
    "key": "16-bit-lolitas",
    "performers": [
     "16-bit-lolitas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -192,12 +132,6 @@
    "key": "system-of-survival",
    "performers": [
     "system-of-survival"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -206,12 +140,6 @@
    "key": "miguel-campbell",
    "performers": [
     "miguel-campbell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -220,26 +148,14 @@
    "key": "hector",
    "performers": [
     "hector"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:matador-live",
-   "name": "Matador – live",
+   "name": "Matador - live",
    "key": "matador-live",
    "performers": [
     "matador-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -248,26 +164,14 @@
    "key": "paco-osuna",
    "performers": [
     "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:moby-dj-set",
-   "name": "MOBY – DJ set",
+   "name": "Moby - DJ set",
    "key": "moby-dj-set",
    "performers": [
     "moby-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -276,12 +180,6 @@
    "key": "mr-joshooa",
    "performers": [
     "mr-joshooa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -290,12 +188,6 @@
    "key": "ataxia",
    "performers": [
     "ataxia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -304,12 +196,6 @@
    "key": "chuck-daniels",
    "performers": [
     "chuck-daniels"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -318,12 +204,6 @@
    "key": "bruce-bailey",
    "performers": [
     "bruce-bailey"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -332,12 +212,6 @@
    "key": "al-ester",
    "performers": [
     "al-ester"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -346,12 +220,6 @@
    "key": "alton-miller",
    "performers": [
     "alton-miller"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -360,26 +228,6 @@
    "key": "terrence-parker",
    "performers": [
     "terrence-parker"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
-   "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -388,12 +236,14 @@
    "key": "lucy",
    "performers": [
     "lucy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:underground-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2013:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
    ]
   },
   {
@@ -402,12 +252,6 @@
    "key": "steffi",
    "performers": [
     "steffi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -416,12 +260,6 @@
    "key": "nicole-moudaber",
    "performers": [
     "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -430,12 +268,6 @@
    "key": "ben-sims",
    "performers": [
     "ben-sims"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -444,12 +276,6 @@
    "key": "slam",
    "performers": [
     "slam"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -458,12 +284,6 @@
    "key": "sandoz-ft-marcus-flow",
    "performers": [
     "sandoz-ft-marcus-flow"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -472,12 +292,6 @@
    "key": "ronin-selecta-w-bombscare",
    "performers": [
     "ronin-selecta-w-bombscare"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -486,12 +300,6 @@
    "key": "sinistarr",
    "performers": [
     "sinistarr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -500,12 +308,6 @@
    "key": "nit-grit",
    "performers": [
     "nit-grit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -514,12 +316,6 @@
    "key": "supervision",
    "performers": [
     "supervision"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -528,26 +324,14 @@
    "key": "downlink",
    "performers": [
     "downlink"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:the-bug-live",
-   "name": "The Bug – live",
+   "name": "The Bug - live",
    "key": "the-bug-live",
    "performers": [
     "the-bug-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -556,12 +340,6 @@
    "key": "noisia",
    "performers": [
     "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -570,12 +348,6 @@
    "key": "andy-c",
    "performers": [
     "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -584,12 +356,6 @@
    "key": "calico",
    "performers": [
     "calico"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -598,12 +364,6 @@
    "key": "dj-hatcha",
    "performers": [
     "dj-hatcha"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -612,26 +372,14 @@
    "key": "mala",
    "performers": [
     "mala"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:adult-live",
-   "name": "Adult. -live",
+   "name": "Adult. - live",
    "key": "adult-live",
    "performers": [
     "adult-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -640,26 +388,14 @@
    "key": "dubfire",
    "performers": [
     "dubfire"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:audion-live",
-   "name": "Audion – live",
+   "name": "Audion - live",
    "key": "audion-live",
    "performers": [
     "audion-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -668,26 +404,14 @@
    "key": "stacey-pullen",
    "performers": [
     "stacey-pullen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:squarepusher-live",
-   "name": "Squarepusher – live",
+   "name": "Squarepusher - live",
    "key": "squarepusher-live",
    "performers": [
     "squarepusher-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -696,12 +420,6 @@
    "key": "annie-hall",
    "performers": [
     "annie-hall"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -710,12 +428,6 @@
    "key": "bill-patrick",
    "performers": [
     "bill-patrick"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -724,26 +436,6 @@
    "key": "soul-clap",
    "performers": [
     "soul-clap"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:tensnake",
-   "name": "Tensnake",
-   "key": "tensnake",
-   "performers": [
-    "tensnake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -752,12 +444,6 @@
    "key": "art-department",
    "performers": [
     "art-department"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
@@ -766,26 +452,14 @@
    "key": "dennis-ferrer",
    "performers": [
     "dennis-ferrer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
    ]
   },
   {
-   "id": "movement-2013:masters-at-work-kenny-dope-and-louie-vega",
-   "name": "Masters at Work – Kenny Dope & Louie Vega",
-   "key": "masters-at-work-kenny-dope-and-louie-vega",
+   "id": "movement-2013:masters-at-work",
+   "name": "Masters at Work",
+   "key": "masters-at-work",
    "performers": [
-    "masters-at-work-kenny-dope-and-louie-vega"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:beatport-stage"
-    }
+    "masters-at-work"
    ]
   },
   {
@@ -794,12 +468,6 @@
    "key": "dan-wagner",
    "performers": [
     "dan-wagner"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -808,12 +476,6 @@
    "key": "stone-owl",
    "performers": [
     "stone-owl"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -822,12 +484,6 @@
    "key": "midnite-jackers",
    "performers": [
     "midnite-jackers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -836,12 +492,6 @@
    "key": "jason-kendig",
    "performers": [
     "jason-kendig"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -850,12 +500,6 @@
    "key": "dj-minx-ft-diviniti-and-eva-soul",
    "performers": [
     "dj-minx-ft-diviniti-and-eva-soul"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -864,12 +508,6 @@
    "key": "magda",
    "performers": [
     "magda"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -878,12 +516,6 @@
    "key": "daniel-bell",
    "performers": [
     "daniel-bell"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -892,12 +524,6 @@
    "key": "benjamin-damage",
    "performers": [
     "benjamin-damage"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -906,26 +532,14 @@
    "key": "deadbeat",
    "performers": [
     "deadbeat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:gregor-tresher-live",
-   "name": "Gregor Tresher – live",
+   "name": "Gregor Tresher - live",
    "key": "gregor-tresher-live",
    "performers": [
     "gregor-tresher-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -934,12 +548,6 @@
    "key": "tommy-four-seven",
    "performers": [
     "tommy-four-seven"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -949,26 +557,14 @@
    "performers": [
     "ben-klock",
     "marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
-   "id": "movement-2013:luke-slater-planetary-assault-systems-live",
-   "name": "Luke Slater / Planetary Assault Systems – live",
-   "key": "luke-slater-planetary-assault-systems-live",
+   "id": "movement-2013:luke-slater-p-a-s",
+   "name": "Luke Slater - P.A.S.",
+   "key": "luke-slater-p-a-s",
    "performers": [
-    "luke-slater-planetary-assault-systems-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
+    "luke-slater-p-a-s"
    ]
   },
   {
@@ -977,12 +573,6 @@
    "key": "steve-rachmad",
    "performers": [
     "steve-rachmad"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:underground-stage"
-    }
    ]
   },
   {
@@ -991,26 +581,14 @@
    "key": "k-dog",
    "performers": [
     "k-dog"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:j-phlip",
-   "name": "J.Phlip",
+   "name": "J. Phlip",
    "key": "j-phlip",
    "performers": [
     "j-phlip"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1019,12 +597,6 @@
    "key": "milkman",
    "performers": [
     "milkman"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1033,12 +605,6 @@
    "key": "amtrac",
    "performers": [
     "amtrac"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1047,544 +613,6 @@
    "key": "samo-sound-boy",
    "performers": [
     "samo-sound-boy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:the-m-machine-live",
-   "name": "The M Machine – live",
-   "key": "the-m-machine-live",
-   "performers": [
-    "the-m-machine-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:gesaffelstein",
-   "name": "Gesaffelstein",
-   "key": "gesaffelstein",
-   "performers": [
-    "gesaffelstein"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:brodinski",
-   "name": "Brodinski",
-   "key": "brodinski",
-   "performers": [
-    "brodinski"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:nick-hook",
-   "name": "Nick Hook",
-   "key": "nick-hook",
-   "performers": [
-    "nick-hook"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:dabrye",
-   "name": "Dabrye",
-   "key": "dabrye",
-   "performers": [
-    "dabrye"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:tokimonsta",
-   "name": "TOKiMONSTA",
-   "key": "tokimonsta",
-   "performers": [
-    "tokimonsta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:azari-and-iii-live",
-   "name": "Azari & III – live",
-   "key": "azari-and-iii-live",
-   "performers": [
-    "azari-and-iii-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:nicolas-jaar-live",
-   "name": "Nicolas Jaar – live",
-   "key": "nicolas-jaar-live",
-   "performers": [
-    "nicolas-jaar-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:totally-enormous-extinct-dinosaurs-live",
-   "name": "Totally Enormous Extinct Dinosaurs – live",
-   "key": "totally-enormous-extinct-dinosaurs-live",
-   "performers": [
-    "totally-enormous-extinct-dinosaurs-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:francois-k",
-   "name": "François K",
-   "key": "francois-k",
-   "performers": [
-    "francois-k"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:derrick-may-and-kevin-saunderson-the-hi-tech-soul-concept",
-   "name": "Derrick May & Kevin Saunderson – The Hi-Tech Soul Concept",
-   "key": "derrick-may-and-kevin-saunderson-the-hi-tech-soul-concept",
-   "performers": [
-    "derrick-may-and-kevin-saunderson-the-hi-tech-soul-concept"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:phantasmagoria-live",
-   "name": "Phantasmagoria – live",
-   "key": "phantasmagoria-live",
-   "performers": [
-    "phantasmagoria-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:laura-jones",
-   "name": "Laura Jones",
-   "key": "laura-jones",
-   "performers": [
-    "laura-jones"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:matt-tolfrey",
-   "name": "Matt Tolfrey",
-   "key": "matt-tolfrey",
-   "performers": [
-    "matt-tolfrey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:george-fitzgerald",
-   "name": "George FitzGerald",
-   "key": "george-fitzgerald",
-   "performers": [
-    "george-fitzgerald"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:ellen-allien",
-   "name": "Ellen Allien",
-   "key": "ellen-allien",
-   "performers": [
-    "ellen-allien"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:cajmere",
-   "name": "Cajmere",
-   "key": "cajmere",
-   "performers": [
-    "cajmere"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:maetrik",
-   "name": "Maetrik",
-   "key": "maetrik",
-   "performers": [
-    "maetrik"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
-   "performers": [
-    "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:beatport-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:corbin-davis",
-   "name": "Corbin Davis",
-   "key": "corbin-davis",
-   "performers": [
-    "corbin-davis"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:dantiez-saunderson",
-   "name": "Dantiez Saunderson",
-   "key": "dantiez-saunderson",
-   "performers": [
-    "dantiez-saunderson"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:carlos-souffront",
-   "name": "Carlos Souffront",
-   "key": "carlos-souffront",
-   "performers": [
-    "carlos-souffront"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:erika-live",
-   "name": "Erika -live",
-   "key": "erika-live",
-   "performers": [
-    "erika-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:don-dada-dj-godfather-and-dj-zebo",
-   "name": "Don Dada (DJ Godfather and DJ Zebo)",
-   "key": "don-dada-dj-godfather-and-dj-zebo",
-   "performers": [
-    "don-dada-dj-godfather-and-dj-zebo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:ryan-elliott",
-   "name": "Ryan Elliott",
-   "key": "ryan-elliott",
-   "performers": [
-    "ryan-elliott"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:buzz-goree",
-   "name": "Buzz Goree",
-   "key": "buzz-goree",
-   "performers": [
-    "buzz-goree"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:reference-live",
-   "name": "Reference – live",
-   "key": "reference-live",
-   "performers": [
-    "reference-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:brendon-moeller-aka-echologist",
-   "name": "Brendon Moeller aka Echologist",
-   "key": "brendon-moeller-aka-echologist",
-   "performers": [
-    "brendon-moeller-aka-echologist"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:mike-parker",
-   "name": "Mike Parker",
-   "key": "mike-parker",
-   "performers": [
-    "mike-parker"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:rrose",
-   "name": "Rrose",
-   "key": "rrose",
-   "performers": [
-    "rrose"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:drumcell",
-   "name": "Drumcell",
-   "key": "drumcell",
-   "performers": [
-    "drumcell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:truncate",
-   "name": "Truncate",
-   "key": "truncate",
-   "performers": [
-    "truncate"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:silent-servant",
-   "name": "Silent Servant",
-   "key": "silent-servant",
-   "performers": [
-    "silent-servant"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:dvs1",
-   "name": "DVS1",
-   "key": "dvs1",
-   "performers": [
-    "dvs1"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:circa-tapes-live",
-   "name": "Circa Tapes – live",
-   "key": "circa-tapes-live",
-   "performers": [
-    "circa-tapes-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:deastro-live",
-   "name": "Deastro – live",
-   "key": "deastro-live",
-   "performers": [
-    "deastro-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:kidnap-kid",
-   "name": "Kidnap Kid",
-   "key": "kidnap-kid",
-   "performers": [
-    "kidnap-kid"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2013:a-tribe-called-red",
-   "name": "A Tribe Called Red",
-   "key": "a-tribe-called-red",
-   "performers": [
-    "a-tribe-called-red"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1593,26 +621,318 @@
    "key": "big-chocolate",
    "performers": [
     "big-chocolate"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2013:gesaffelstein",
+   "name": "Gesaffelstein",
+   "key": "gesaffelstein",
+   "performers": [
+    "gesaffelstein"
+   ]
+  },
+  {
+   "id": "movement-2013:brodinski",
+   "name": "Brodinski",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ]
+  },
+  {
+   "id": "movement-2013:nick-hook",
+   "name": "Nick Hook",
+   "key": "nick-hook",
+   "performers": [
+    "nick-hook"
+   ]
+  },
+  {
+   "id": "movement-2013:dabrye",
+   "name": "Dabrye",
+   "key": "dabrye",
+   "performers": [
+    "dabrye"
+   ]
+  },
+  {
+   "id": "movement-2013:tokimonsta",
+   "name": "TOKiMONSTA",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ]
+  },
+  {
+   "id": "movement-2013:azari-and-iii-live",
+   "name": "Azari & III - live",
+   "key": "azari-and-iii-live",
+   "performers": [
+    "azari-and-iii-live"
+   ]
+  },
+  {
+   "id": "movement-2013:nicolas-jaar-live",
+   "name": "Nicolas Jaar - live",
+   "key": "nicolas-jaar-live",
+   "performers": [
+    "nicolas-jaar-live"
+   ]
+  },
+  {
+   "id": "movement-2013:teed-live",
+   "name": "TEED - live",
+   "key": "teed-live",
+   "performers": [
+    "teed-live"
+   ]
+  },
+  {
+   "id": "movement-2013:francois-k",
+   "name": "François K",
+   "key": "francois-k",
+   "performers": [
+    "francois-k"
+   ]
+  },
+  {
+   "id": "movement-2013:derrick-may-and-kevin-saunderson",
+   "name": "Derrick May & Kevin Saunderson",
+   "key": "derrick-may-and-kevin-saunderson",
+   "performers": [
+    "derrick-may-and-kevin-saunderson"
+   ]
+  },
+  {
+   "id": "movement-2013:phantasmagoria",
+   "name": "Phantasmagoria",
+   "key": "phantasmagoria",
+   "performers": [
+    "phantasmagoria"
+   ]
+  },
+  {
+   "id": "movement-2013:laura-jones",
+   "name": "Laura Jones",
+   "key": "laura-jones",
+   "performers": [
+    "laura-jones"
+   ]
+  },
+  {
+   "id": "movement-2013:matt-tolfrey",
+   "name": "Matt Tolfrey",
+   "key": "matt-tolfrey",
+   "performers": [
+    "matt-tolfrey"
+   ]
+  },
+  {
+   "id": "movement-2013:george-fitzgerald",
+   "name": "George FitzGerald",
+   "key": "george-fitzgerald",
+   "performers": [
+    "george-fitzgerald"
+   ]
+  },
+  {
+   "id": "movement-2013:ellen-allien",
+   "name": "Ellen Allien",
+   "key": "ellen-allien",
+   "performers": [
+    "ellen-allien"
+   ]
+  },
+  {
+   "id": "movement-2013:cajmere",
+   "name": "Cajmere",
+   "key": "cajmere",
+   "performers": [
+    "cajmere"
+   ]
+  },
+  {
+   "id": "movement-2013:maetrik",
+   "name": "Maetrik",
+   "key": "maetrik",
+   "performers": [
+    "maetrik"
+   ]
+  },
+  {
+   "id": "movement-2013:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ]
+  },
+  {
+   "id": "movement-2013:corbin-davis",
+   "name": "Corbin Davis",
+   "key": "corbin-davis",
+   "performers": [
+    "corbin-davis"
+   ]
+  },
+  {
+   "id": "movement-2013:dantiez-saunderson",
+   "name": "Dantiez Saunderson",
+   "key": "dantiez-saunderson",
+   "performers": [
+    "dantiez-saunderson"
+   ]
+  },
+  {
+   "id": "movement-2013:carlos-souffront",
+   "name": "Carlos Souffront",
+   "key": "carlos-souffront",
+   "performers": [
+    "carlos-souffront"
+   ]
+  },
+  {
+   "id": "movement-2013:erika-live",
+   "name": "Erika - live",
+   "key": "erika-live",
+   "performers": [
+    "erika-live"
+   ]
+  },
+  {
+   "id": "movement-2013:don-dada-dj-godfather-and-dj-zebo",
+   "name": "Don Dada (DJ Godfather & DJ Zebo)",
+   "key": "don-dada-dj-godfather-and-dj-zebo",
+   "performers": [
+    "don-dada-dj-godfather-and-dj-zebo"
+   ]
+  },
+  {
+   "id": "movement-2013:ryan-elliott",
+   "name": "Ryan Elliott",
+   "key": "ryan-elliott",
+   "performers": [
+    "ryan-elliott"
+   ]
+  },
+  {
+   "id": "movement-2013:buzz-goree",
+   "name": "Buzz Goree",
+   "key": "buzz-goree",
+   "performers": [
+    "buzz-goree"
+   ]
+  },
+  {
+   "id": "movement-2013:reference-live",
+   "name": "Reference - live",
+   "key": "reference-live",
+   "performers": [
+    "reference-live"
+   ]
+  },
+  {
+   "id": "movement-2013:brendon-moeller-aka-echologist",
+   "name": "Brendon Moeller aka Echologist",
+   "key": "brendon-moeller-aka-echologist",
+   "performers": [
+    "brendon-moeller-aka-echologist"
+   ]
+  },
+  {
+   "id": "movement-2013:mike-parker",
+   "name": "Mike Parker",
+   "key": "mike-parker",
+   "performers": [
+    "mike-parker"
+   ]
+  },
+  {
+   "id": "movement-2013:rrose",
+   "name": "Rrose",
+   "key": "rrose",
+   "performers": [
+    "rrose"
+   ]
+  },
+  {
+   "id": "movement-2013:drumcell",
+   "name": "Drumcell",
+   "key": "drumcell",
+   "performers": [
+    "drumcell"
+   ]
+  },
+  {
+   "id": "movement-2013:truncate",
+   "name": "Truncate",
+   "key": "truncate",
+   "performers": [
+    "truncate"
+   ]
+  },
+  {
+   "id": "movement-2013:silent-servant",
+   "name": "Silent Servant",
+   "key": "silent-servant",
+   "performers": [
+    "silent-servant"
+   ]
+  },
+  {
+   "id": "movement-2013:dvs1",
+   "name": "DVS1",
+   "key": "dvs1",
+   "performers": [
+    "dvs1"
+   ]
+  },
+  {
+   "id": "movement-2013:circa-tapes-live",
+   "name": "Circa Tapes - live",
+   "key": "circa-tapes-live",
+   "performers": [
+    "circa-tapes-live"
+   ]
+  },
+  {
+   "id": "movement-2013:deastro-live",
+   "name": "Deastro – live",
+   "key": "deastro-live",
+   "performers": [
+    "deastro-live"
+   ]
+  },
+  {
+   "id": "movement-2013:kidnap-kid",
+   "name": "Kidnap Kid",
+   "key": "kidnap-kid",
+   "performers": [
+    "kidnap-kid"
+   ]
+  },
+  {
+   "id": "movement-2013:a-tribe-called-red",
+   "name": "A Tribe Called Red",
+   "key": "a-tribe-called-red",
+   "performers": [
+    "a-tribe-called-red"
+   ]
+  },
+  {
+   "id": "movement-2013:the-m-machine",
+   "name": "The M Machine",
+   "key": "the-m-machine",
+   "performers": [
+    "the-m-machine"
    ]
   },
   {
    "id": "movement-2013:break-science-live",
-   "name": "Break Science – live",
+   "name": "Break Science - live",
    "key": "break-science-live",
    "performers": [
     "break-science-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1621,12 +941,6 @@
    "key": "paper-diamond",
    "performers": [
     "paper-diamond"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1635,12 +949,6 @@
    "key": "gramatik",
    "performers": [
     "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
@@ -1649,52 +957,961 @@
    "key": "griz",
    "performers": [
     "griz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   },
   {
    "id": "movement-2013:big-gigantic-live",
-   "name": "Big Gigantic – live",
+   "name": "Big Gigantic - live",
    "key": "big-gigantic-live",
    "performers": [
     "big-gigantic-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2013:electric-forest-festival-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:1300:xxxy",
+   "artistId": "movement-2013:xxxy",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:1400:t-williams",
+   "artistId": "movement-2013:t-williams",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:1530:shigeto-live",
+   "artistId": "movement-2013:shigeto-live",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:1630:onra",
+   "artistId": "movement-2013:onra",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:1730:moodymann",
+   "artistId": "movement-2013:moodymann",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:1900:carl-craig",
+   "artistId": "movement-2013:carl-craig",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:2030:dave-clarke",
+   "artistId": "movement-2013:dave-clarke",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2013:d1:red-bull-music-academy:2200:richie-hawtin",
+   "artistId": "movement-2013:richie-hawtin",
+   "day": 1,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d1:beatport:1230:chris-malinchak",
+   "artistId": "movement-2013:chris-malinchak",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d1:beatport:1400:16-bit-lolitas",
+   "artistId": "movement-2013:16-bit-lolitas",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2013:d1:beatport:1530:system-of-survival",
+   "artistId": "movement-2013:system-of-survival",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2013:d1:beatport:1700:miguel-campbell",
+   "artistId": "movement-2013:miguel-campbell",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2013:d1:beatport:1830:hector",
+   "artistId": "movement-2013:hector",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2013:d1:beatport:2000:matador-live",
+   "artistId": "movement-2013:matador-live",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d1:beatport:2100:paco-osuna",
+   "artistId": "movement-2013:paco-osuna",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2013:d1:beatport:2230:moby-dj-set",
+   "artistId": "movement-2013:moby-dj-set",
+   "day": 1,
+   "stageId": "movement-2013:beatport",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:1200:mr-joshooa",
+   "artistId": "movement-2013:mr-joshooa",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:1400:ataxia",
+   "artistId": "movement-2013:ataxia",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:1530:chuck-daniels",
+   "artistId": "movement-2013:chuck-daniels",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:1700:bruce-bailey",
+   "artistId": "movement-2013:bruce-bailey",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:1830:al-ester",
+   "artistId": "movement-2013:al-ester",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:2000:alton-miller",
+   "artistId": "movement-2013:alton-miller",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2013:d1:made-in-detroit:2130:terrence-parker",
+   "artistId": "movement-2013:terrence-parker",
+   "day": 1,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2013:d1:underground:1400:lucy",
+   "artistId": "movement-2013:lucy",
+   "day": 1,
+   "stageId": "movement-2013:underground",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d1:underground:1600:nina-kraviz",
+   "artistId": "movement-2013:nina-kraviz",
+   "day": 1,
+   "stageId": "movement-2013:underground",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d1:underground:1800:steffi",
+   "artistId": "movement-2013:steffi",
+   "day": 1,
+   "stageId": "movement-2013:underground",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2013:d1:underground:1930:nicole-moudaber",
+   "artistId": "movement-2013:nicole-moudaber",
+   "day": 1,
+   "stageId": "movement-2013:underground",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d1:underground:2100:ben-sims",
+   "artistId": "movement-2013:ben-sims",
+   "day": 1,
+   "stageId": "movement-2013:underground",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2013:d1:underground:2230:slam",
+   "artistId": "movement-2013:slam",
+   "day": 1,
+   "stageId": "movement-2013:underground",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:1400:sandoz-ft-marcus-flow",
+   "artistId": "movement-2013:sandoz-ft-marcus-flow",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:1500:ronin-selecta-w-bombscare",
+   "artistId": "movement-2013:ronin-selecta-w-bombscare",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:1600:sinistarr",
+   "artistId": "movement-2013:sinistarr",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:1730:nit-grit",
+   "artistId": "movement-2013:nit-grit",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:1830:supervision",
+   "artistId": "movement-2013:supervision",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:1930:downlink",
+   "artistId": "movement-2013:downlink",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:2030:the-bug-live",
+   "artistId": "movement-2013:the-bug-live",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:2130:noisia",
+   "artistId": "movement-2013:noisia",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2013:d1:electric-forest:2230:andy-c",
+   "artistId": "movement-2013:andy-c",
+   "day": 1,
+   "stageId": "movement-2013:electric-forest",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:1300:calico",
+   "artistId": "movement-2013:calico",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:1430:dj-hatcha",
+   "artistId": "movement-2013:dj-hatcha",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:1600:mala",
+   "artistId": "movement-2013:mala",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:1730:adult-live",
+   "artistId": "movement-2013:adult-live",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:1830:dubfire",
+   "artistId": "movement-2013:dubfire",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:2000:audion-live",
+   "artistId": "movement-2013:audion-live",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:2100:stacey-pullen",
+   "artistId": "movement-2013:stacey-pullen",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "21:00",
+   "end": "22:40"
+  },
+  {
+   "id": "movement-2013:d2:red-bull-music-academy:2245:squarepusher-live",
+   "artistId": "movement-2013:squarepusher-live",
+   "day": 2,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d2:beatport:1200:annie-hall",
+   "artistId": "movement-2013:annie-hall",
+   "day": 2,
+   "stageId": "movement-2013:beatport",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d2:beatport:1400:bill-patrick",
+   "artistId": "movement-2013:bill-patrick",
+   "day": 2,
+   "stageId": "movement-2013:beatport",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d2:beatport:1600:soul-clap",
+   "artistId": "movement-2013:soul-clap",
+   "day": 2,
+   "stageId": "movement-2013:beatport",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d2:beatport:1800:art-department",
+   "artistId": "movement-2013:art-department",
+   "day": 2,
+   "stageId": "movement-2013:beatport",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2013:d2:beatport:2000:dennis-ferrer",
+   "artistId": "movement-2013:dennis-ferrer",
+   "day": 2,
+   "stageId": "movement-2013:beatport",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2013:d2:beatport:2200:masters-at-work",
+   "artistId": "movement-2013:masters-at-work",
+   "day": 2,
+   "stageId": "movement-2013:beatport",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:1200:dan-wagner",
+   "artistId": "movement-2013:dan-wagner",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:1400:stone-owl",
+   "artistId": "movement-2013:stone-owl",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:1500:midnite-jackers",
+   "artistId": "movement-2013:midnite-jackers",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:1630:jason-kendig",
+   "artistId": "movement-2013:jason-kendig",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:1800:dj-minx-ft-diviniti-and-eva-soul",
+   "artistId": "movement-2013:dj-minx-ft-diviniti-and-eva-soul",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:1930:magda",
+   "artistId": "movement-2013:magda",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d2:made-in-detroit:2100:daniel-bell",
+   "artistId": "movement-2013:daniel-bell",
+   "day": 2,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2013:d2:underground:1300:benjamin-damage",
+   "artistId": "movement-2013:benjamin-damage",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2013:d2:underground:1500:deadbeat",
+   "artistId": "movement-2013:deadbeat",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2013:d2:underground:1700:gregor-tresher-live",
+   "artistId": "movement-2013:gregor-tresher-live",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d2:underground:1800:tommy-four-seven",
+   "artistId": "movement-2013:tommy-four-seven",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2013:d2:underground:1930:ben-klock-b2b-marcel-dettmann",
+   "artistId": "movement-2013:ben-klock-b2b-marcel-dettmann",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "19:30",
+   "end": "21:15"
+  },
+  {
+   "id": "movement-2013:d2:underground:2115:luke-slater-p-a-s",
+   "artistId": "movement-2013:luke-slater-p-a-s",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2013:d2:underground:2230:steve-rachmad",
+   "artistId": "movement-2013:steve-rachmad",
+   "day": 2,
+   "stageId": "movement-2013:underground",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:1400:k-dog",
+   "artistId": "movement-2013:k-dog",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:1600:j-phlip",
+   "artistId": "movement-2013:j-phlip",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:1800:milkman",
+   "artistId": "movement-2013:milkman",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:1900:amtrac",
+   "artistId": "movement-2013:amtrac",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:2000:samo-sound-boy",
+   "artistId": "movement-2013:samo-sound-boy",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:2100:big-chocolate",
+   "artistId": "movement-2013:big-chocolate",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:2200:gesaffelstein",
+   "artistId": "movement-2013:gesaffelstein",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2013:d2:electric-forest:2300:brodinski",
+   "artistId": "movement-2013:brodinski",
+   "day": 2,
+   "stageId": "movement-2013:electric-forest",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:1400:nick-hook",
+   "artistId": "movement-2013:nick-hook",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:1500:dabrye",
+   "artistId": "movement-2013:dabrye",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:1630:tokimonsta",
+   "artistId": "movement-2013:tokimonsta",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:1730:azari-and-iii-live",
+   "artistId": "movement-2013:azari-and-iii-live",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:1830:nicolas-jaar-live",
+   "artistId": "movement-2013:nicolas-jaar-live",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:2000:teed-live",
+   "artistId": "movement-2013:teed-live",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:2100:francois-k",
+   "artistId": "movement-2013:francois-k",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2013:d3:red-bull-music-academy:2230:derrick-may-and-kevin-saunderson",
+   "artistId": "movement-2013:derrick-may-and-kevin-saunderson",
+   "day": 3,
+   "stageId": "movement-2013:red-bull-music-academy",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d3:beatport:1200:phantasmagoria",
+   "artistId": "movement-2013:phantasmagoria",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "movement-2013:d3:beatport:1300:laura-jones",
+   "artistId": "movement-2013:laura-jones",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "movement-2013:d3:beatport:1430:matt-tolfrey",
+   "artistId": "movement-2013:matt-tolfrey",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d3:beatport:1600:george-fitzgerald",
+   "artistId": "movement-2013:george-fitzgerald",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2013:d3:beatport:1730:ellen-allien",
+   "artistId": "movement-2013:ellen-allien",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2013:d3:beatport:1900:cajmere",
+   "artistId": "movement-2013:cajmere",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2013:d3:beatport:2030:maetrik",
+   "artistId": "movement-2013:maetrik",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2013:d3:beatport:2200:john-digweed",
+   "artistId": "movement-2013:john-digweed",
+   "day": 3,
+   "stageId": "movement-2013:beatport",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:1200:corbin-davis",
+   "artistId": "movement-2013:corbin-davis",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:1400:dantiez-saunderson",
+   "artistId": "movement-2013:dantiez-saunderson",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:1530:carlos-souffront",
+   "artistId": "movement-2013:carlos-souffront",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:1700:erika-live",
+   "artistId": "movement-2013:erika-live",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:1800:don-dada-dj-godfather-and-dj-zebo",
+   "artistId": "movement-2013:don-dada-dj-godfather-and-dj-zebo",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:1900:ryan-elliott",
+   "artistId": "movement-2013:ryan-elliott",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:2030:buzz-goree",
+   "artistId": "movement-2013:buzz-goree",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2013:d3:made-in-detroit:2200:reference-live",
+   "artistId": "movement-2013:reference-live",
+   "day": 3,
+   "stageId": "movement-2013:made-in-detroit",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2013:d3:underground:1400:brendon-moeller-aka-echologist",
+   "artistId": "movement-2013:brendon-moeller-aka-echologist",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2013:d3:underground:1530:mike-parker",
+   "artistId": "movement-2013:mike-parker",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2013:d3:underground:1700:rrose",
+   "artistId": "movement-2013:rrose",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2013:d3:underground:1800:drumcell",
+   "artistId": "movement-2013:drumcell",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2013:d3:underground:1930:truncate",
+   "artistId": "movement-2013:truncate",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2013:d3:underground:2100:silent-servant",
+   "artistId": "movement-2013:silent-servant",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2013:d3:underground:2230:dvs1",
+   "artistId": "movement-2013:dvs1",
+   "day": 3,
+   "stageId": "movement-2013:underground",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1300:circa-tapes-live",
+   "artistId": "movement-2013:circa-tapes-live",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1400:deastro-live",
+   "artistId": "movement-2013:deastro-live",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1500:kidnap-kid",
+   "artistId": "movement-2013:kidnap-kid",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1600:a-tribe-called-red",
+   "artistId": "movement-2013:a-tribe-called-red",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1700:the-m-machine",
+   "artistId": "movement-2013:the-m-machine",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1815:break-science-live",
+   "artistId": "movement-2013:break-science-live",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "18:15",
+   "end": "19:20"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:1920:paper-diamond",
+   "artistId": "movement-2013:paper-diamond",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "19:20",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:2030:gramatik",
+   "artistId": "movement-2013:gramatik",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "20:30",
+   "end": "21:40"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:2140:griz",
+   "artistId": "movement-2013:griz",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "21:40",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2013:d3:electric-forest:2300:big-gigantic-live",
+   "artistId": "movement-2013:big-gigantic-live",
+   "day": 3,
+   "stageId": "movement-2013:electric-forest",
+   "start": "23:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "synthtopia.com",
-   "url": "https://www.synthtopia.com/content/2013/05/01/movement-detroit-electronic-music-festival-schedule-announced/",
-   "title": "Movement Detroit Electronic Music Festival Schedule Announced",
-   "publisher": "Synthtopia",
-   "published": "2013-05-01",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/demf2013/",
+   "title": "DEMF/Movement 2013 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2013-05-22",
+   "fetchedAt": "2026-12-10",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "1d61b8c072e449999206234789fad17a4e7fca5ddd02274239a44d724a38b2cd",
-   "bytes": 3110
+   "sha256": "7847a09bf6c7c47fa3e25af187e51af6c845ea3b4b910cf0a7c4b349428d16d1",
+   "bytes": 3519
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.synthtopia.com/content/2013/05/01/movement-detroit-electronic-music-festival-schedule-announced/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "1d61b8c072e449999206234789fad17a4e7fca5ddd02274239a44d724a38b2cd"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/demf2013/",
+    "fetchedAt": "2026-12-10",
+    "sha256": "7847a09bf6c7c47fa3e25af187e51af6c845ea3b4b910cf0a7c4b349428d16d1"
    }
   ]
  }
