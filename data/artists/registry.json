@@ -1328,8 +1328,10 @@
  },
  {
   "key": "2manydjs",
-  "name": "2manydjs",
-  "aliases": [],
+  "name": "2manydjs - DJ set",
+  "aliases": [
+   "2manydjs"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [
@@ -1340,6 +1342,7 @@
    "coachella-2016:d4:sahara:1810:2manydjs-live",
    "coachella-2023:d3:gobi:1755:2manydjs",
    "coachella-2023:d6:gobi:1755:2manydjs",
+   "movement-2022:d2:waterfront-stage:2100:2manydjs-dj-set",
    "portola-2025:d2:warehouse:1715:2manydjs-b2b-erol-alkan",
    "sonar-2018:d3:sonarvillage-by-estrella-damm:2100:2manydjs",
    "sziget-2026:d5:revolut-stage:0130:2manydjs-dj-set",
@@ -1348,21 +1351,6 @@
   ],
   "firstSeen": "2016-04-15",
   "lastSeen": "2026-08-15",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "2manydjs-dj-set",
-  "name": "2manydjs - DJ set",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d2:waterfront-stage:2100:2manydjs-dj-set"
-  ],
-  "firstSeen": "2022-05-29",
-  "lastSeen": "2022-05-29",
   "photo": null,
   "links": []
  },
@@ -2735,8 +2723,10 @@
  },
  {
   "key": "999999999",
-  "name": "999999999",
-  "aliases": [],
+  "name": "999999999 - Live",
+  "aliases": [
+   "999999999"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [
@@ -2762,6 +2752,7 @@
    "edc-orlando-2025:d3:neongarden:1800:999999999-acid-set",
    "edc-thailand-2025:d3:stereo-bloom:2245:999999999",
    "hard-summer-2025:d2:green-stage:2000:999999999",
+   "movement-2022:d2:underground-stage:1930:999999999-live",
    "movement-2024:d2:underground:2230:999999999",
    "movement-2026:d1:movement-stage:2100:999999999",
    "parookaville-2022:d3:desert-valley-stage:2300:999999999",
@@ -2773,21 +2764,6 @@
   ],
   "firstSeen": "2019-06-29",
   "lastSeen": "2026-10-31",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "999999999-live",
-  "name": "999999999 - Live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d2:underground-stage:1930:999999999-live"
-  ],
-  "firstSeen": "2022-05-29",
-  "lastSeen": "2022-05-29",
   "photo": null,
   "links": []
  },
@@ -7222,6 +7198,21 @@
   "links": []
  },
  {
+  "key": "adult",
+  "name": "Adult. - live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2013:d2:red-bull-music-academy:1730:adult-live"
+  ],
+  "firstSeen": "2013-05-26",
+  "lastSeen": "2013-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "adult-hits",
   "name": "Adult Hits",
   "aliases": [],
@@ -7233,21 +7224,6 @@
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2026-08-02",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "adult-live",
-  "name": "Adult. - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d2:red-bull-music-academy:1730:adult-live"
-  ],
-  "firstSeen": "2013-05-26",
-  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -29303,33 +29279,20 @@
   "key": "audion",
   "name": "Audion",
   "aliases": [
-   "AUDION"
+   "AUDION",
+   "Audion - live"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:red-bull-music-academy:2000:audion-live",
    "movement-2022:d1:underground-stage:1800:audion-b2b-ryan-elliott",
    "movement-2023:d3:movement:1700:audion-live",
    "movement-2026:d1:movement-stage:1600:audion-live"
   ],
-  "firstSeen": "2022-05-28",
-  "lastSeen": "2026-05-23",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "audion-live",
-  "name": "Audion - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d2:red-bull-music-academy:2000:audion-live"
-  ],
   "firstSeen": "2013-05-26",
-  "lastSeen": "2013-05-26",
+  "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
  },
@@ -29591,31 +29554,19 @@
  {
   "key": "augustus-williams",
   "name": "Augustus Williams",
-  "aliases": [],
+  "aliases": [
+   "Augustus Williams - Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2022:d1:detroit-stage:1930:augustus-williams-live",
    "movement-2024:d3:underground:1500:augustus-williams",
    "movement-2025:d2:underground:1500:augustus-williams"
   ],
-  "firstSeen": "2024-05-27",
-  "lastSeen": "2025-05-25",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "augustus-williams-live",
-  "name": "Augustus Williams - Live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d1:detroit-stage:1930:augustus-williams-live"
-  ],
   "firstSeen": "2022-05-28",
-  "lastSeen": "2022-05-28",
+  "lastSeen": "2025-05-25",
   "photo": null,
   "links": []
  },
@@ -31687,7 +31638,7 @@
   "links": []
  },
  {
-  "key": "azari-and-iii-live",
+  "key": "azari-and-iii",
   "name": "Azari & III - live",
   "aliases": [],
   "kind": "performer",
@@ -43300,7 +43251,8 @@
   "key": "big-gigantic",
   "name": "Big Gigantic",
   "aliases": [
-   "BIG GIGANTIC"
+   "BIG GIGANTIC",
+   "Big Gigantic - live"
   ],
   "kind": "performer",
   "parents": [],
@@ -43323,6 +43275,7 @@
    "lightning-in-a-bottle-2019:d4:lightning:0045:big-gigantic",
    "lollapalooza-2012:d3:perry-s:1745:big-gigantic",
    "lollapalooza-2016:d3:perry-s:1900:big-gigantic",
+   "movement-2013:d3:electric-forest:2300:big-gigantic-live",
    "outside-lands-2012:d3:twin-peaks-hellman-hollow:1405:big-gigantic",
    "outside-lands-2018:d2:sutro:1645:big-gigantic",
    "shambhala-2013:d3:pagoda:0000:big-gigantic",
@@ -43332,21 +43285,6 @@
   ],
   "firstSeen": "2012-06-23",
   "lastSeen": "2026-08-14",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "big-gigantic-live",
-  "name": "Big Gigantic - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d3:electric-forest:2300:big-gigantic-live"
-  ],
-  "firstSeen": "2013-05-27",
-  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -53255,7 +53193,9 @@
  {
   "key": "break-science",
   "name": "Break Science",
-  "aliases": [],
+  "aliases": [
+   "Break Science - live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -53265,25 +53205,11 @@
    "electric-forest-2012:d2:sherwood-court:1845:break-science-featuring-chali-2na",
    "electric-forest-2013:d2:sherwood-court:1900:break-science",
    "electric-forest-2015:d4:jubilee:0100:break-science",
+   "movement-2013:d3:electric-forest:1815:break-science-live",
    "shambhala-2012:d4:rock-pit:0200:break-science"
   ],
   "firstSeen": "2012-06-29",
   "lastSeen": "2016-10-09",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "break-science-live",
-  "name": "Break Science - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d3:electric-forest:1815:break-science-live"
-  ],
-  "firstSeen": "2013-05-27",
-  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -72843,7 +72769,7 @@
   "links": []
  },
  {
-  "key": "circa-tapes-live",
+  "key": "circa-tapes",
   "name": "Circa Tapes - live",
   "aliases": [],
   "kind": "performer",
@@ -93175,7 +93101,7 @@
   "links": []
  },
  {
-  "key": "deastro-live",
+  "key": "deastro",
   "name": "Deastro – live",
   "aliases": [],
   "kind": "performer",
@@ -94320,7 +94246,7 @@
   "links": []
  },
  {
-  "key": "deeps-and-wakcutt-2x4-set",
+  "key": "deeps-and-wakcutt",
   "name": "Deeps & Wakcutt - 2x4 set",
   "aliases": [],
   "kind": "performer",
@@ -119659,6 +119585,21 @@
   "links": []
  },
  {
+  "key": "e-dancer",
+  "name": "E-Dancer - Live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2022:d2:stargate-stage:2130:e-dancer-live"
+  ],
+  "firstSeen": "2022-05-29",
+  "lastSeen": "2022-05-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "e-dancer-kevin-saunderson-and-dantiez",
   "name": "E-DANCER (Kevin Saunderson & Dantiez)",
   "aliases": [],
@@ -119670,21 +119611,6 @@
   ],
   "firstSeen": "2026-05-24",
   "lastSeen": "2026-05-24",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "e-dancer-live",
-  "name": "E-Dancer - Live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d2:stargate-stage:2130:e-dancer-live"
-  ],
-  "firstSeen": "2022-05-29",
-  "lastSeen": "2022-05-29",
   "photo": null,
   "links": []
  },
@@ -128285,18 +128211,20 @@
   "key": "erika",
   "name": "Erika",
   "aliases": [
-   "ERIKA"
+   "ERIKA",
+   "Erika - live"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "portola-2026:pt1-erika-b2b-sf-cowboy",
+   "movement-2013:d3:made-in-detroit:1700:erika-live",
    "movement-2022:d1:underground-stage:1630:erika",
    "movement-2023:d1:underground:1500:erika",
    "movement-2025:d2:underground:1630:erika"
   ],
-  "firstSeen": "2022-05-28",
+  "firstSeen": "2013-05-27",
   "lastSeen": "2026-09-26",
   "photo": null,
   "links": []
@@ -128336,21 +128264,6 @@
   ],
   "firstSeen": "2024-06-01",
   "lastSeen": "2024-06-01",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "erika-live",
-  "name": "Erika - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d3:made-in-detroit:1700:erika-live"
-  ],
-  "firstSeen": "2013-05-27",
-  "lastSeen": "2013-05-27",
   "photo": null,
   "links": []
  },
@@ -140850,30 +140763,18 @@
  {
   "key": "francois-dillinger",
   "name": "Francois Dillinger",
-  "aliases": [],
+  "aliases": [
+   "Francois Dillinger - Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2022:d2:detroit-stage:2030:francois-dillinger-live",
    "movement-2024:d1:detroit:1900:francois-dillinger"
   ],
-  "firstSeen": "2024-05-25",
-  "lastSeen": "2024-05-25",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "francois-dillinger-live",
-  "name": "Francois Dillinger - Live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d2:detroit-stage:2030:francois-dillinger-live"
-  ],
   "firstSeen": "2022-05-29",
-  "lastSeen": "2022-05-29",
+  "lastSeen": "2024-05-25",
   "photo": null,
   "links": []
  },
@@ -155354,11 +155255,14 @@
  {
   "key": "gregor-tresher",
   "name": "Gregor Tresher",
-  "aliases": [],
+  "aliases": [
+   "Gregor Tresher - live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d2:underground:1700:gregor-tresher-live",
    "parookaville-2019:d2:cloud-factory:1900:gregor-tresher",
    "tomorrowland-2012:d2:ketaloco:2100:gregor-tresher",
    "tomorrowland-2014:d6:dave-clarke-presents:1400:gregor-tresher",
@@ -155372,18 +155276,15 @@
  },
  {
   "key": "gregor-tresher-live",
-  "name": "Gregor Tresher - live",
-  "aliases": [
-   "Gregor Tresher Live"
-  ],
+  "name": "Gregor Tresher Live",
+  "aliases": [],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "movement-2013:d2:underground:1700:gregor-tresher-live",
    "world-club-dome-2022:d3:pool-stage:2000:gregor-tresher-live"
   ],
-  "firstSeen": "2013-05-26",
+  "firstSeen": "2022-06-05",
   "lastSeen": "2022-06-05",
   "photo": null,
   "links": []
@@ -155907,7 +155808,8 @@
   "name": "GRiZ",
   "aliases": [
    "GRIZ",
-   "Griz"
+   "Griz",
+   "GRiZ - DJ Set"
   ],
   "kind": "performer",
   "parents": [],
@@ -155938,6 +155840,7 @@
    "lollapalooza-2013:d2:perry-s:untimed:griz",
    "lollapalooza-2016:d2:perry-s:1915:griz",
    "movement-2013:d3:electric-forest:2140:griz",
+   "movement-2022:d3:waterfront-stage:1930:griz-dj-set",
    "outside-lands-2013:d2:panhandle:1950:griz",
    "outside-lands-2016:d3:twin-peaks:1705:griz",
    "shambhala-2013:d4:village:2300:griz",
@@ -155967,21 +155870,6 @@
   ],
   "firstSeen": "2022-06-26",
   "lastSeen": "2026-06-28",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "griz-dj-set",
-  "name": "GRiZ - DJ Set",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d3:waterfront-stage:1930:griz-dj-set"
-  ],
-  "firstSeen": "2022-05-30",
-  "lastSeen": "2022-05-30",
   "photo": null,
   "links": []
  },
@@ -161337,19 +161225,31 @@
   "links": []
  },
  {
-  "key": "hazmat-live",
+  "key": "hazmat",
   "name": "Hazmat - Live",
-  "aliases": [
-   "Hazmat Live"
-  ],
+  "aliases": [],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "movement-2022:d3:detroit-stage:1630:hazmat-live",
-   "movement-2026:d3:detroit-stage:1600:hazmat-live"
+   "movement-2022:d3:detroit-stage:1630:hazmat-live"
   ],
   "firstSeen": "2022-05-30",
+  "lastSeen": "2022-05-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "hazmat-live",
+  "name": "Hazmat Live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "movement-2026:d3:detroit-stage:1600:hazmat-live"
+  ],
+  "firstSeen": "2026-05-25",
   "lastSeen": "2026-05-25",
   "photo": null,
   "links": []
@@ -181880,17 +181780,20 @@
  },
  {
   "key": "jdx",
-  "name": "JDX",
-  "aliases": [],
+  "name": "JDX - Oldschool Set",
+  "aliases": [
+   "JDX"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "defqon1-2024:d3:magenta-early-hardstyle-hosted-by-ruffian:1800:jdx",
+   "defqon1-2025:d4:gold:1515:jdx-oldschool-set",
    "edc-las-vegas-2012:d1:q-dancestage:2030:jdx"
   ],
   "firstSeen": "2012-06-08",
-  "lastSeen": "2024-06-29",
+  "lastSeen": "2025-06-29",
   "photo": null,
   "links": []
  },
@@ -181906,21 +181809,6 @@
   ],
   "firstSeen": "2023-06-23",
   "lastSeen": "2023-06-23",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "jdx-oldschool-set",
-  "name": "JDX - Oldschool Set",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "defqon1-2025:d4:gold:1515:jdx-oldschool-set"
-  ],
-  "firstSeen": "2025-06-29",
-  "lastSeen": "2025-06-29",
   "photo": null,
   "links": []
  },
@@ -192198,7 +192086,7 @@
   "links": []
  },
  {
-  "key": "juan-maclean-dj-set",
+  "key": "juan-maclean",
   "name": "Juan MacLean - DJ set",
   "aliases": [],
   "kind": "performer",
@@ -199973,7 +199861,7 @@
   "links": []
  },
  {
-  "key": "ke-thu-live",
+  "key": "ke-thu",
   "name": "Ke thu - Live",
   "aliases": [],
   "kind": "performer",
@@ -212586,7 +212474,7 @@
   "links": []
  },
  {
-  "key": "lady-starlight-live",
+  "key": "lady-starlight",
   "name": "Lady Starlight - Live",
   "aliases": [],
   "kind": "performer",
@@ -243541,13 +243429,15 @@
   "key": "matador",
   "name": "Matador",
   "aliases": [
-   "MATADOR"
+   "MATADOR",
+   "Matador - live"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "iii-points-2022:d2:rc-cola:1930:matador",
+   "movement-2013:d1:beatport:2000:matador-live",
    "tomorrowland-2013:d3:minus:1600:matador-live",
    "tomorrowland-2015:d3:richie-hawtin-pr-minus:1930:matador",
    "tomorrowland-2016:d1:jamie-jones-pr-paradise:1800:matador-live",
@@ -243557,25 +243447,22 @@
    "ultra-miami-2019:d2:reflector:2100:matador",
    "ultra-miami-2022:d3:the-cove:1630:matador"
   ],
-  "firstSeen": "2013-07-28",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2022-10-22",
   "photo": null,
   "links": []
  },
  {
   "key": "matador-live",
-  "name": "Matador - live",
-  "aliases": [
-   "Matador live"
-  ],
+  "name": "Matador live",
+  "aliases": [],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2013:d1:neongarden:0430:matador-live",
-   "movement-2013:d1:beatport:2000:matador-live"
+   "edc-las-vegas-2013:d1:neongarden:0430:matador-live"
   ],
-  "firstSeen": "2013-05-25",
+  "firstSeen": "2013-06-21",
   "lastSeen": "2013-06-21",
   "photo": null,
   "links": []
@@ -257460,7 +257347,9 @@
  {
   "key": "moby",
   "name": "Moby",
-  "aliases": [],
+  "aliases": [
+   "Moby - DJ set"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -257468,26 +257357,12 @@
    "coachella-2026:d1:mojave:2010:moby",
    "coachella-2026:d4:mojave:2010:moby",
    "electric-forest-2014:d4:tripolee:0030:moby",
+   "movement-2013:d1:beatport:2230:moby-dj-set",
    "portola-2025:d2:crane-stage:2015:moby",
    "shambhala-2014:d2:pagoda:0030:moby-dj-set"
   ],
-  "firstSeen": "2014-06-29",
-  "lastSeen": "2026-04-17",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "moby-dj-set",
-  "name": "Moby - DJ set",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d1:beatport:2230:moby-dj-set"
-  ],
   "firstSeen": "2013-05-25",
-  "lastSeen": "2013-05-25",
+  "lastSeen": "2026-04-17",
   "photo": null,
   "links": []
  },
@@ -272862,7 +272737,9 @@
  {
   "key": "nicolas-jaar",
   "name": "Nicolas Jaar",
-  "aliases": [],
+  "aliases": [
+   "Nicolas Jaar - live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -272871,25 +272748,11 @@
    "coachella-2014:d4:yuma:1930:nicolas-jaar",
    "coachella-2017:d2:mojave:2240:nicolas-jaar",
    "coachella-2017:d5:mojave:2240:nicolas-jaar",
+   "movement-2013:d3:red-bull-music-academy:1830:nicolas-jaar-live",
    "sonar-2017:d3:sonarpub-by-thunder-bitch:0145:nicolas-jaar"
   ],
-  "firstSeen": "2014-04-11",
-  "lastSeen": "2017-06-16",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "nicolas-jaar-live",
-  "name": "Nicolas Jaar - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d3:red-bull-music-academy:1830:nicolas-jaar-live"
-  ],
   "firstSeen": "2013-05-27",
-  "lastSeen": "2013-05-27",
+  "lastSeen": "2017-06-16",
   "photo": null,
   "links": []
  },
@@ -286119,7 +285982,8 @@
   "key": "overmono",
   "name": "Overmono",
   "aliases": [
-   "OVERMONO"
+   "OVERMONO",
+   "Overmono - Live"
   ],
   "kind": "performer",
   "parents": [],
@@ -286136,6 +286000,7 @@
    "lightning-in-a-bottle-2026:d3:lightning:2230:overmono",
    "lollapalooza-2025:d1:the-grove:1830:overmono",
    "lollapalooza-argentina-2024:d3:escenario-perry-s:2000:overmono",
+   "movement-2022:d3:movement-stage:1800:overmono-live",
    "movement-2026:d3:waterfront-stage:2200:overmono",
    "primavera-sound-2023:d3:plenitude:0445:overmono",
    "primavera-sound-2026:d1:occident:0300:overmono",
@@ -286145,21 +286010,6 @@
   ],
   "firstSeen": "2017-06-17",
   "lastSeen": "2026-09-27",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "overmono-live",
-  "name": "Overmono - Live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d3:movement-stage:1800:overmono-live"
-  ],
-  "firstSeen": "2022-05-30",
-  "lastSeen": "2022-05-30",
   "photo": null,
   "links": []
  },
@@ -309148,30 +308998,18 @@
  {
   "key": "rebecca-goldberg",
   "name": "Rebecca Goldberg",
-  "aliases": [],
+  "aliases": [
+   "Rebecca Goldberg - Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2022:d1:detroit-stage:1830:rebecca-goldberg-live",
    "movement-2026:d1:detroit-stage:1700:rebecca-goldberg-live"
   ],
-  "firstSeen": "2026-05-23",
-  "lastSeen": "2026-05-23",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "rebecca-goldberg-live",
-  "name": "Rebecca Goldberg - Live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2022:d1:detroit-stage:1830:rebecca-goldberg-live"
-  ],
   "firstSeen": "2022-05-28",
-  "lastSeen": "2022-05-28",
+  "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
  },
@@ -310295,30 +310133,18 @@
  {
   "key": "reference",
   "name": "Reference",
-  "aliases": [],
+  "aliases": [
+   "Reference - live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d3:made-in-detroit:2200:reference-live",
    "movement-2024:d1:underground:1630:reference"
   ],
-  "firstSeen": "2024-05-25",
-  "lastSeen": "2024-05-25",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "reference-live",
-  "name": "Reference - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d3:made-in-detroit:2200:reference-live"
-  ],
   "firstSeen": "2013-05-27",
-  "lastSeen": "2013-05-27",
+  "lastSeen": "2024-05-25",
   "photo": null,
   "links": []
  },
@@ -327439,7 +327265,7 @@
   "links": []
  },
  {
-  "key": "sard-live",
+  "key": "sard",
   "name": "Sard - Live",
   "aliases": [],
   "kind": "performer",
@@ -335240,14 +335066,17 @@
  {
   "key": "shigeto",
   "name": "Shigeto",
-  "aliases": [],
+  "aliases": [
+   "Shigeto - live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "movement-2013:d1:red-bull-music-academy:1530:shigeto-live",
    "shambhala-2016:d4:grove:0200:shigeto"
   ],
-  "firstSeen": "2016-08-07",
+  "firstSeen": "2013-05-25",
   "lastSeen": "2016-08-07",
   "photo": null,
   "links": []
@@ -335264,21 +335093,6 @@
   ],
   "firstSeen": "2023-05-27",
   "lastSeen": "2023-05-27",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "shigeto-live",
-  "name": "Shigeto - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d1:red-bull-music-academy:1530:shigeto-live"
-  ],
-  "firstSeen": "2013-05-25",
-  "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
  },
@@ -346692,7 +346506,7 @@
   "links": []
  },
  {
-  "key": "soul-clap-w-amp-fiddler-live",
+  "key": "soul-clap-w-amp-fiddler",
   "name": "Soul Clap w/Amp Fiddler - Live",
   "aliases": [],
   "kind": "performer",
@@ -349872,7 +349686,8 @@
   "key": "squarepusher",
   "name": "Squarepusher",
   "aliases": [
-   "SQUAREPUSHER"
+   "SQUAREPUSHER",
+   "Squarepusher - live"
   ],
   "kind": "performer",
   "parents": [],
@@ -349881,25 +349696,11 @@
    "coachella-2015:d1:gobi:2250:squarepusher",
    "coachella-2015:d4:gobi:2250:squarepusher",
    "hard-summer-2012:d2:hard-stage:2000:squarepusher",
+   "movement-2013:d2:red-bull-music-academy:2245:squarepusher-live",
    "primavera-sound-2022:d3:tous-bits:0200:squarepusher"
   ],
   "firstSeen": "2012-08-04",
   "lastSeen": "2022-06-04",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "squarepusher-live",
-  "name": "Squarepusher - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d2:red-bull-music-academy:2245:squarepusher-live"
-  ],
-  "firstSeen": "2013-05-26",
-  "lastSeen": "2013-05-26",
   "photo": null,
   "links": []
  },
@@ -364199,8 +364000,10 @@
  },
  {
   "key": "teed",
-  "name": "TEED",
-  "aliases": [],
+  "name": "TEED - live",
+  "aliases": [
+   "TEED"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -364208,25 +364011,11 @@
    "lightning-in-a-bottle-2027:lib27-teed",
    "coachella-2026:d2:sahara:1450:teed",
    "coachella-2026:d5:sahara:1450:teed",
+   "movement-2013:d3:red-bull-music-academy:2000:teed-live",
    "movement-2026:d2:waterfront-stage-presented-by-jars:1730:teed"
   ],
-  "firstSeen": "2026-04-11",
-  "lastSeen": "2026-05-24",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "teed-live",
-  "name": "TEED - live",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "movement-2013:d3:red-bull-music-academy:2000:teed-live"
-  ],
   "firstSeen": "2013-05-27",
-  "lastSeen": "2013-05-27",
+  "lastSeen": "2026-05-24",
   "photo": null,
   "links": []
  },
@@ -368115,7 +367904,7 @@
   "links": []
  },
  {
-  "key": "the-bug-live",
+  "key": "the-bug",
   "name": "The Bug - live",
   "aliases": [],
   "kind": "performer",
@@ -395339,7 +395128,7 @@
   "links": []
  },
  {
-  "key": "uun-live",
+  "key": "uun",
   "name": "Uun - Live",
   "aliases": [],
   "kind": "performer",
