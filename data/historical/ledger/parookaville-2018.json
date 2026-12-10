@@ -1,25 +1,30 @@
 {
   "id": "parookaville-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
     "kind": "fan_timetable",
-    "site": "festivalviewer.com",
-    "url": "https://festivalviewer.com/parookaville/lineup/2018",
-    "title": "Line-Up 2018 — Parookaville · festivalviewer.com",
-    "publisher": "Festival Viewer (festivalviewer.com)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/pv2018/",
+    "title": "Parookaville 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-06-28",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "eb363d33fa13e199d82bc42a4fbfca38a19f409f74240bcb53a981be14e6a3a0",
-    "bytes": 51337
+    "sha256": "12a0074e9b50729eb367e3a3f1382afe08e3f75607f27419896a8ac5b14333e6",
+    "bytes": 8930
   },
   "printed": {
-    "days": {
-      "1": "20 July | Friday",
-      "2": "21 July | Saturday",
-      "3": "22 July | Sunday"
-    }
+    "title": "Parookaville 2018",
+    "days": [
+      "Friday 20th July",
+      "Saturday 21st July",
+      "Sunday 22nd July",
+      "Thursday 19th July",
+      "Monday 23rd July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,24 +35,407 @@
     "evidence": "https://de.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Parookaville&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-09T22:31:31Z rev 272028857"
   },
-  "note": "Community-sourced festival database table of every set (stage, date, time); the site says its data may not be fully accurate. Times are not used. Sets after midnight are dated with the festival night they belong to. Pre-party and arrival-day sets outside the festival days, and non-music items (ceremonies, comedy, games, contests, fitness shows, surprise slots) are left out. Axwell Λ Ingrosso is left out because the site spells it with a Greek capital lambda, which the library cannot hold as printed.",
+  "billingSpellings": {
+    "Da Tweekas": "Da Tweekaz",
+    "Flo Mrdzk": "Flo Mrzdk",
+    "Wilson Gonzalez": "Wilson Gonzales",
+    "Vogue": "Vøgue"
+  },
+  "billingSpellingsWhy": "The page misspells four acts by a letter or two (Da Tweekaz, Flo Mrzdk, Wilson Gonzales, Vøgue); the lineup bills them as spelled here.",
+  "stageHosts": {
+    "MAINSTAGE by MC Haits": "MAINSTAGE",
+    "CENTER SHELTER hosted by Villain": "CENTER SHELTER",
+    "CENTER SHELTER hosted by MC DL": "CENTER SHELTER",
+    "EAST SHELTER hosted by MC Haits": "EAST SHELTER"
+  },
+  "excluded": [
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "17:00",
+      "end": "17:45",
+      "billing": "Inpetto",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "17:45",
+      "end": "18:30",
+      "billing": "Mark Villa",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "18:30",
+      "end": "19:15",
+      "billing": "Florian Picasso",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "19:15",
+      "end": "20:00",
+      "billing": "D.O.D.",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "20:00",
+      "end": "20:45",
+      "billing": "Dirtcaps",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "20:45",
+      "end": "21:45",
+      "billing": "Blasterjaxx",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "21:45",
+      "end": "23:15",
+      "billing": "Laidback Luke",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "DESSERT VALLEY STAGE",
+      "start": "23:15",
+      "end": "00:00",
+      "billing": "Pyrodox",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Vitize",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Chris Wacup",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Max Bering",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Dave Replay",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Oliver Magenta",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Jan-Christian Zeller",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "DBN",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "FRDY",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Sophie Francis",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "le Shuuk",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Dannic",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "PENNY DJ TOWER",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Lost Identity",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "CASA BACARDI",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "HEYHEY",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "CASA BACARDI",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Matty Menck",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "CASA BACARDI",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "DJ Licious",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "CASA BACARDI",
+      "start": "20:15",
+      "end": "21:30",
+      "billing": "HUGEL",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "CASA BACARDI",
+      "start": "21:30",
+      "end": "22:45",
+      "billing": "Gregor Salto",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Thursday 19th July",
+      "stage": "CASA BACARDI",
+      "start": "22:45",
+      "end": "00:00",
+      "billing": "Topic",
+      "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+    },
+    {
+      "day": "Monday 23rd July",
+      "stage": "PENNY DJ TOWER",
+      "start": "10:00",
+      "end": "13:00",
+      "billing": "Oliver Magenta",
+      "why": "The Monday morning departure set on the Penny DJ Tower is outside the edition's dates."
+    },
+    {
+      "day": 1,
+      "stage": "BRAINWASH",
+      "start": "16:30",
+      "end": "17:30",
+      "billing": "Rave Aerobic",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 1,
+      "stage": "BRAINWASH",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 1,
+      "stage": "BRAINWASH",
+      "start": "19:45",
+      "end": "20:15",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 1,
+      "stage": "BRAINWASH",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 1,
+      "stage": "BRAINWASH",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Surprise B2B Action",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "MAINSTAGE",
+      "start": "00:45",
+      "end": "01:00",
+      "billing": "Official Parookaville Ceremony",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "BRAINWASH",
+      "start": "16:30",
+      "end": "17:30",
+      "billing": "Rave Aerobic",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "BRAINWASH",
+      "start": "17:30",
+      "end": "19:00",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "BRAINWASH",
+      "start": "19:45",
+      "end": "20:15",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "BRAINWASH",
+      "start": "20:45",
+      "end": "21:30",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "BRAINWASH",
+      "start": "22:30",
+      "end": "23:15",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 2,
+      "stage": "BRAINWASH",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Surprise B2B Action",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "WACKY SHACK",
+      "start": "15:00",
+      "end": "16:15",
+      "billing": "1Live Comedy",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "WACKY SHACK",
+      "start": "17:30",
+      "end": "18:45",
+      "billing": "1Live Comedy",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "BRAINWASH",
+      "start": "15:30",
+      "end": "16:30",
+      "billing": "Rave Aerobic",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "BRAINWASH",
+      "start": "16:30",
+      "end": "18:30",
+      "billing": "Bingolinchen",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "BRAINWASH",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "BRAINWASH",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Team Rhythmusgymnastik",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    {
+      "day": 3,
+      "stage": "BRAINWASH",
+      "start": "23:00",
+      "end": "01:00",
+      "billing": "Surprise B2B Action",
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    }
+  ],
   "verified": {
-    "billings": 242,
-    "inSourceText": true
+    "billings": 233,
+    "inSourceText": true,
+    "sets": 246
   },
   "stageOrder": [
-    "Bill's Factory",
-    "Brainwash",
-    "Casa Bacardi",
-    "Cloud Factory",
-    "Desert Valley Stage",
-    "Electrisize Bunker",
-    "Jägermeister Superkühlhaus",
-    "Mainstage",
-    "Penny DJ Tower",
-    "Power Plant",
-    "Time Lab",
-    "Wacky Shack"
+    "MAINSTAGE",
+    "BILL'S FACTORY",
+    "CLOUD FACTORY",
+    "CENTER SHELTER",
+    "EAST SHELTER",
+    "WACKY SHACK",
+    "DESSERT VALLEY STAGE",
+    "BRAINWASH",
+    "ELECTRISIZE BUNKER",
+    "PENNY DJ TOWER",
+    "CASA BACARDI",
+    "JÄGERMEISTER SUPERKÜHLHAUS"
   ],
   "dropped": []
 }
