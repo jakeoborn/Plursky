@@ -167,7 +167,7 @@
     "year": 2019,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-06-28",
@@ -181,7 +181,23 @@
         "2019-06-30",
         "Sunday"
       ]
-    ]
+    ],
+    "stageHosts": {
+      "BLUE The Afterparty": "BLUE"
+    },
+    "billingSpellings": {
+      "Korskakoff": "Korsakoff",
+      "Noize Supressor": "Noize Suppressor",
+      "Skreiks & Kratchs": "Streiks & Kratchs",
+      "Requiem presents The Recknoning": "Requiem presents The Reckoning"
+    },
+    "billingSpellingsWhy": "The page misspells four acts by a letter (Korsakoff, Noize Suppressor, Streiks & Kratchs, The Reckoning); the lineup bills them as spelled here.",
+    "exclude": {
+      "billings": [
+        "GPF [THE PRERECORDERED SEX SHOW V69 UNMASTERED TEST.WMA]"
+      ],
+      "why": "A joke title typed over GPF's set: no clean billing can be read from it, so the set is left out rather than shown under that text."
+    }
   },
   "defqon1-2018": {
     "festivalId": "defqon1",

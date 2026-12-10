@@ -8894,10 +8894,10 @@
    "name": "Defqon.1 2019",
    "year": 2019,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "hardnews.nl",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8919,8 +8919,8 @@
    ],
    "counts": {
     "stages": 10,
-    "artists": 209,
-    "sets": 0
+    "artists": 215,
+    "sets": 216
    },
    "top": [
     "Da Tweekaz",
@@ -15200,7 +15200,7 @@
    "top": [
     "Loco Dice",
     "Deorro",
-    "Dillon Francis"
+    "The Martinez Brothers"
    ]
   },
   {
@@ -21724,7 +21724,7 @@
    "top": [
     "EXCISION",
     "DILLON FRANCIS",
-    "ZOMBOY"
+    "VALENTINO KHAN"
    ]
   },
   {
@@ -31457,10 +31457,10 @@
    "name": "Ultra Miami 2015",
    "year": 2015,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -31481,14 +31481,14 @@
     }
    ],
    "counts": {
-    "stages": 11,
-    "artists": 191,
-    "sets": 0
+    "stages": 9,
+    "artists": 220,
+    "sets": 222
    },
    "top": [
-    "Armin van Buuren",
+    "Armin Van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Tiesto"
    ]
   },
   {

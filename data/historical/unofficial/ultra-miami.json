@@ -40,7 +40,7 @@
     "year": 2015,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-03-27",
@@ -54,7 +54,19 @@
         "2015-03-29",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Avicci": "Avicii",
+      "Kingande": "Klingande",
+      "Rodriga Vieira + Paciornik": "Rodrigo Viera + Paciornik"
+    },
+    "billingSpellingsWhy": "The page misspells three acts by a letter or two (Avicii, Klingande, Rodrigo Viera + Paciornik); the lineup bills them as spelled here.",
+    "exclude": {
+      "billings": [
+        "(Special Guest)"
+      ],
+      "why": "Names no performer."
+    }
   },
   "ultra-miami-2014": {
     "festivalId": "ultra-miami",
