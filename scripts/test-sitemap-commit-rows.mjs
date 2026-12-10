@@ -56,11 +56,13 @@ const cases = [
   ['homepage ledger date hand-edited', dir => edit(dir, 'sitemap-lastmod.json', t => {
       const j = JSON.parse(t); j[`${ORIGIN}/`].lastmod = '2000-01-01'; return JSON.stringify(j, null, 2) + '\n';
     }), 1, /sitemap\.xml \(\/: <lastmod> \d{4}-\d\d-\d\d, should be 2000-01-01/],
+  ['the /f/ hub <lastmod> hand-edited in sitemap.xml', dir => edit(dir, 'sitemap.xml', t =>
+      t.replace(new RegExp(`(<loc>${ORIGIN}/f/</loc>\\s*<lastmod>)[^<]*`), '$12000-01-01')), 1, /sitemap\.xml \(\/f\/: <lastmod> 2000-01-01/],
   // Controls: the calendar-owned festival rows stay strict-only.
   ['control: a festival <lastmod> in sitemap.xml differs', dir => edit(dir, 'sitemap.xml', t =>
-      t.replace(/(<loc>[^<]*\/f\/[^<]*<\/loc>\s*<lastmod>)[^<]*/, '$12000-01-01')), 0, null],
+      t.replace(/(<loc>[^<]*\/f\/[^<\/]+\/<\/loc>\s*<lastmod>)[^<]*/, '$12000-01-01')), 0, null],
   ['control: a festival ledger row differs', dir => edit(dir, 'sitemap-lastmod.json', t => {
-      const j = JSON.parse(t); const k = Object.keys(j).find(x => x.includes('/f/'));
+      const j = JSON.parse(t); const k = Object.keys(j).find(x => /\/f\/[^/]+\/$/.test(x));
       j[k] = { fp: '0000000000000000', lastmod: '2000-01-01' }; return JSON.stringify(j, null, 2) + '\n';
     }), 0, null],
 ];
@@ -98,4 +100,4 @@ if (fails.length) {
   console.error(`  ${fails.length} of ${checks} sitemap commit-row checks failed`);
   process.exit(1);
 }
-console.log(`  ✓ sitemap commit rows: plain --check catches a stale homepage/welcome/terms/privacy fingerprint or <lastmod>, festival rows stay strict-only, a regenerate moves only the homepage row, ${checks} checks`);
+console.log(`  ✓ sitemap commit rows: plain --check catches a stale homepage/welcome/festival-hub/terms/privacy fingerprint or <lastmod>, festival rows stay strict-only, a regenerate moves only the homepage row, ${checks} checks`);
