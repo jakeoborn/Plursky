@@ -206,6 +206,16 @@ function IOSDevice({ children, dark = false }) {
   );
 }
 
+// Where a portalled sheet mounts: inside .ps-shell. On a wide window the
+// shell's transform is the containing block for position:fixed, so a sheet
+// opens in the app column like every other sheet; document.body spans the
+// whole monitor (the paywall did, until 2026-12-09). Only a menu pinned to
+// viewport coordinates (getBoundingClientRect) may portal to document.body,
+// marked `portal: viewport-anchored`; scripts/test-sheet-host.mjs holds it.
+function sheetHost() {
+  return document.querySelector(".ps-shell") || document.body;
+}
+
 // ─────────────────────────────────────────────────────────────
 // Keyboard — iOS 26 liquid glass
 // ─────────────────────────────────────────────────────────────

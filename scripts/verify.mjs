@@ -2713,6 +2713,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Sheet host — portalled sheets open in the app column, not across a desktop window");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-sheet-host.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Sheet host failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Moment tombstones — a moment deleted on one device stays deleted after sync (board M27)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-moment-tombstones.mjs"],
