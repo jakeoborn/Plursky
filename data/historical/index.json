@@ -23711,10 +23711,10 @@
    "name": "Parookaville 2019",
    "year": 2019,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festivalviewer.com (fan-made)",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -23737,7 +23737,7 @@
    "counts": {
     "stages": 11,
     "artists": 235,
-    "sets": 0
+    "sets": 243
    },
    "top": [
     "Armin van Buuren",
@@ -23752,10 +23752,10 @@
    "name": "Parookaville 2018",
    "year": 2018,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festivalviewer.com (fan-made)",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -23777,8 +23777,8 @@
    ],
    "counts": {
     "stages": 12,
-    "artists": 242,
-    "sets": 0
+    "artists": 233,
+    "sets": 246
    },
    "top": [
     "Armin van Buuren",

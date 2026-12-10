@@ -1985,6 +1985,7 @@
    "lollapalooza-2018:d1:perry-s:untimed:4b",
    "nocturnal-wonderland-2018:d1:wolves-den:2205:4b",
    "nocturnal-wonderland-2021:d1:wolves-den:2000:4b",
+   "parookaville-2019:d3:time-lab:2100:4b",
    "ultra-miami-2016:d1:stage-7:1900:4b",
    "ultra-miami-2017:d3:worldwide-stage:1500:4b",
    "ultra-miami-2018:d3:ultra-worldwide:1500:4b",
@@ -4569,6 +4570,7 @@
    "lollapalooza-brasil-2024:d2:palco-perry:2200:above-and-beyond",
    "nocturnal-wonderland-2012:d1:alice-s-house:0000:above-and-beyond",
    "outside-lands-2017:d3:twin-peaks:2025:above-and-beyond",
+   "parookaville-2019:d3:cloud-factory:2000:above-and-beyond",
    "tomorrowland-2011:d2:above-and-beyond-s-group-therapy-stage:2130:above-and-beyond",
    "tomorrowland-2012:d1:above-and-beyond-group-therapy-stage:2130:above-and-beyond",
    "tomorrowland-2014:d5:mainstage:1700:above-and-beyond",
@@ -4981,6 +4983,7 @@
    "dreamstate-socal-2025:d2:the-sequence:2100:ace-ventura",
    "edc-las-vegas-2016:d3:circuitgrounds:2100:astrix-b2b-ace-ventura",
    "edc-las-vegas-2017:d3:quantumvalley:2100:ace-ventura",
+   "parookaville-2018:d2:dessert-valley-stage:0100:ace-ventura",
    "tomorrowland-2018:d2:arch:1600:ace-ventura",
    "tomorrowland-2019:d5:l-orangerie:1730:ace-ventura"
   ],
@@ -5665,6 +5668,7 @@
    "kappa-futurfestival-2025:d3:nova:2100:adam-beyer-b2b-maceo-plex",
    "medusa-2024:d2:resonance:0200:adam-beyer",
    "movement-2022:d2:movement-stage:2200:adam-beyer",
+   "parookaville-2018:d2:cloud-factory:2130:adam-beyer",
    "sziget-2010:d5:party-arena:0130:adam-beyer-s",
    "time-warp-2026:d1:floor-1:0130:adam-beyer",
    "tomorrowland-2011:d1:carl-cox-and-friends:2130:adam-beyer",
@@ -6092,17 +6096,20 @@
  },
  {
   "key": "adam-trigger",
-  "name": "ADAM TRIGGER",
-  "aliases": [],
+  "name": "Adam Trigger",
+  "aliases": [
+   "ADAM TRIGGER"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:bill-s-factory:1600:adam-trigger",
    "ultra-miami-2016:d2:stage-7:1600:adam-trigger",
    "ultra-miami-2017:d2:biscayne:1600:adam-trigger"
   ],
   "firstSeen": "2016-03-19",
-  "lastSeen": "2017-03-25",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -6212,9 +6219,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:electrisize-bunker:1900:adaptiv",
    "parookaville-2026:d3:penny-dj-tower:1200:adaptiv-90s-vs-00s-special-set"
   ],
-  "firstSeen": "2026-07-19",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2026-07-19",
   "photo": null,
   "links": []
@@ -6227,9 +6235,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:1500:adaptive",
    "parookaville-2022:d1:penny-dj-tower:1400:adaptive"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2022-07-22",
   "photo": null,
   "links": []
@@ -6468,6 +6477,22 @@
   "billings": [],
   "firstSeen": null,
   "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "adele-be-x-kay-shanghai-x-ulf-alexander",
+  "name": "Adele.Be x Kay Shanghai x Ulf Alexander",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:center-shelter:1500:adele-be-x-kay-shanghai-x-ulf-alexander",
+   "parookaville-2019:d3:power-plant:1500:adele-be-x-kay-shanghai-x-ulf-alexander"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -7626,6 +7651,21 @@
   "links": []
  },
  {
+  "key": "afrob-soundsystem",
+  "name": "Afrob Soundsystem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:brainwash:1815:afrob-soundsystem"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "afrobeta",
   "name": "Afrobeta",
   "aliases": [
@@ -7782,6 +7822,7 @@
    "lollapalooza-2011:d1:perry-s:1915:afrojack",
    "lollapalooza-2023:d4:perry-s:1805:afrojack",
    "medusa-2024:d3:hathor:0010:afrojack",
+   "parookaville-2019:d1:mainstage:2215:afrojack",
    "parookaville-2022:d1:mainstage:2130:afrojack",
    "parookaville-2023:d3:mainstage:2130:afrojack",
    "parookaville-2025:d3:mainstage:2045:afrojack",
@@ -9174,10 +9215,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2017:d2:purple:1400:airtunes"
+   "defqon1-2017:d2:purple:1400:airtunes",
+   "parookaville-2018:d2:center-shelter:1600:airtunes"
   ],
   "firstSeen": "2017-06-24",
-  "lastSeen": "2017-06-24",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -9505,6 +9547,24 @@
   ],
   "firstSeen": "2015-06-20",
   "lastSeen": "2015-06-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "aka-aka",
+  "name": "Aka Aka",
+  "aliases": [
+   "AKA AKA"
+  ],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:2300:aka-aka",
+   "parookaville-2019:d1:desert-valley-stage:1630:aka-aka"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -10205,6 +10265,7 @@
    "lollapalooza-argentina-2022:d2:samsung:2330:alan-walker",
    "lollapalooza-chile-2022:d3:perry-s:2130:alan-walker",
    "nocturnal-wonderland-2019:d1:wolves-den:2200:alan-walker",
+   "parookaville-2019:d3:bill-s-factory:0000:alan-walker",
    "parookaville-2022:d3:mainstage:2025:alan-walker",
    "tomorrowland-2016:d1:v-sessions:1600:alan-walker",
    "tomorrowland-2017:d6:mainstage:1700:alan-walker",
@@ -11403,6 +11464,7 @@
    "lollapalooza-chile-2022:d2:perry-s:2130:alesso",
    "nocturnal-wonderland-2011:d2:alice-s-house:1930:alesso",
    "nocturnal-wonderland-2012:d1:labyrinth:2300:alesso",
+   "parookaville-2019:d3:mainstage:2130:alesso",
    "parookaville-2023:d1:mainstage:2130:alesso",
    "sunset-on-the-river-2022:d3:sunset-stage:2045:alesso",
    "tomorrowland-2011:d1:mainstage:1430:alesso",
@@ -11764,6 +11826,21 @@
   ],
   "firstSeen": "2012-03-17",
   "lastSeen": "2012-03-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "alex-hovelmann",
+  "name": "Alex Hövelmann",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:electrisize-bunker:1700:alex-hovelmann"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -13537,6 +13614,8 @@
    "lollapalooza-argentina-2023:d1:escenario-perry-s:2230:alison-wonderland",
    "lollapalooza-brasil-2023:d3:perry-s:2015:alison-wonderland",
    "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:2030:alison-wonderland",
+   "parookaville-2018:d3:cloud-factory:2200:alison-wonderland",
+   "parookaville-2019:d1:mainstage:1700:alison-wonderland",
    "summerfest-2024:d4:miller-lite-oasis-stage:2245:alison-wonderland",
    "tomorrowland-2016:d1:hush-hush:1930:alison-wonderland",
    "tomorrowland-2017:d1:my-house:1930:alison-wonderland",
@@ -14030,6 +14109,24 @@
   ],
   "firstSeen": "2014-07-20",
   "lastSeen": "2026-07-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "alle-farben-and-friends",
+  "name": "Alle Farben (& friends)",
+  "aliases": [
+   "Alle Farben & Friends"
+  ],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:bill-s-factory:2030:alle-farben-and-friends",
+   "parookaville-2019:d3:bill-s-factory:2220:alle-farben-and-friends"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -18966,6 +19063,38 @@
   "links": []
  },
  {
+  "key": "andi-teller",
+  "name": "Andi Teller",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:brainwash:1600:andi-teller",
+   "parookaville-2018:d2:brainwash:1600:andi-teller",
+   "parookaville-2018:d3:brainwash:1500:andi-teller"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "andi-teller-and-flunk-you-crew",
+  "name": "ANDI TELLER & FLUNK YOU CREW",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:brainwash:1600:andi-teller-and-flunk-you-crew"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "andmore",
   "name": "andmore",
   "aliases": [],
@@ -19014,15 +19143,19 @@
  {
   "key": "andre-galluzzi",
   "name": "André Galluzzi",
-  "aliases": [],
+  "aliases": [
+   "Andre Galluzzi"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:cloud-factory:1700:andre-galluzzi",
+   "parookaville-2019:d2:cloud-factory:1700:andre-galluzzi",
    "tomorrowland-2012:d2:cocoon-heroes:1830:andre-galluzzi"
   ],
   "firstSeen": "2012-07-28",
-  "lastSeen": "2012-07-28",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -20868,6 +21001,7 @@
    "escape-halloween-2025:d1:feeding-grounds:0100:angerfist",
    "medusa-2023:d3:dragon:2300:angerfist",
    "medusa-2024:d3:dragon:2300:angerfist",
+   "parookaville-2018:d2:center-shelter:0300:angerfist",
    "tomorrowland-2012:d3:q-dance:2300:angerfist",
    "tomorrowland-2014:d2:q-dance:2330:angerfist-live",
    "tomorrowland-2014:d5:q-dance:2330:angerfist-live",
@@ -21718,10 +21852,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:power-plant:1630:anna-reusch",
    "world-club-dome-2022:d1:frankfurter-berg:1800:anna-reusch",
    "world-club-dome-2026:d1:outdoor-mainstage:1800:anna-reusch-b2b-a-d-h-s"
   ],
-  "firstSeen": "2022-06-03",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2026-06-05",
   "photo": null,
   "links": []
@@ -23803,6 +23938,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:1930:arado",
    "tomorrowland-2018:d5:rave-cave:2100:arado",
    "tomorrowland-2019:d5:casa-corona:1730:arado",
    "tomorrowland-2024:d1:melodia-by-casa-corona:1800:arado",
@@ -23811,8 +23947,23 @@
    "tomorrowland-2026:d2:melodia-by-corona:2300:arado",
    "tomorrowland-winter-2025:d6:amare-by-sephora:1200:arado"
   ],
-  "firstSeen": "2018-07-28",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "arado-and-khaan",
+  "name": "Arado & Khaan",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:jagermeister-superkuhl-haus:1930:arado-and-khaan"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -25164,6 +25315,8 @@
    "lollapalooza-argentina-2023:d1:escenario-samsung:2345:armin-van-buuren",
    "lollapalooza-brasil-2023:d3:perry-s:2130:armin-van-buuren",
    "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:2145:armin-van-buuren",
+   "parookaville-2018:d3:mainstage:2130:armin-van-buuren",
+   "parookaville-2019:d3:mainstage:2230:armin-van-buuren",
    "parookaville-2022:d2:mainstage:0045:armin-van-buuren",
    "parookaville-2025:d3:mainstage:2150:armin-van-buuren",
    "parookaville-2026:d1:mainstage:2310:armin-van-buuren",
@@ -27189,6 +27342,7 @@
    "edc-las-vegas-2017:d1:quantumvalley:0100:astrix",
    "edc-las-vegas-2022:d2:quantum-valley:0330:astrix",
    "edc-mexico-2025:d3:stereobloom:0045:astrix",
+   "parookaville-2019:d2:desert-valley-stage:2100:astrix",
    "parookaville-2022:d2:desert-valley-stage:2230:astrix",
    "tomorrowland-2011:d1:b2b:2330:astrix",
    "tomorrowland-2013:d1:b2b:2200:astrix",
@@ -27514,6 +27668,7 @@
    "edc-orlando-2024:d3:stereo-bloom:2245:atb",
    "medusa-2024:d2:hathor:2130:atb",
    "nocturnal-wonderland-2012:d2:alice-s-house:2300:atb",
+   "parookaville-2019:d3:cloud-factory:2130:atb",
    "parookaville-2022:d1:bill-s-factory:0200:atb",
    "parookaville-2023:d1:bill-s-factory:0200:atb",
    "parookaville-2025:d2:power-plant:0000:atb",
@@ -28094,6 +28249,7 @@
    "edc-las-vegas-2019:d3:wasteland:2330:atmozfears",
    "edc-las-vegas-2021:d1:wasteland:2130:atmozfears",
    "edc-las-vegas-2024:d2:wasteland:2230:atmozfears",
+   "parookaville-2018:d2:center-shelter:2330:atmozfears",
    "parookaville-2023:d3:power-plant:1925:atmozfears",
    "tomorrowland-2013:d2:q-dance:2130:atmozfears",
    "tomorrowland-2014:d2:q-dance:1600:atmozfears-live",
@@ -28246,10 +28402,11 @@
    "lightning-in-a-bottle-2027:lib27-atrip",
    "arc-2025:d2:the-grid:1500:atrip",
    "outside-lands-2025:d1:soma:1335:atrip",
+   "parookaville-2019:d3:time-lab:1600:atrip",
    "shambhala-2026:d2:pagoda:2100:atrip",
    "sziget-2026:d2:yettel-colosseum:2100:atrip"
   ],
-  "firstSeen": "2025-08-08",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2026-08-12",
   "photo": null,
   "links": []
@@ -28833,6 +28990,7 @@
    "defqon1-2022:d2:uv:1530:audiotricz-live",
    "defqon1-2025:d3:uv:1700:audiotricz",
    "edc-las-vegas-2016:d3:wasteland:2130:audiotricz",
+   "parookaville-2018:d2:center-shelter:1930:audiotricz",
    "tomorrowland-2016:d2:q-dance:1500:audiotricz",
    "tomorrowland-2017:d2:q-dance:1300:audiotricz",
    "tomorrowland-2018:d2:atmosphere:1500:audiotricz",
@@ -30108,6 +30266,21 @@
   "links": []
  },
  {
+  "key": "averro",
+  "name": "Averro",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:electrisize-bunker:2100:averro"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "avers",
   "name": "Avers",
   "aliases": [],
@@ -30889,6 +31062,7 @@
    "edc-las-vegas-2016:d2:kineticfield:0140:axwell-ingrosso",
    "edc-las-vegas-2017:d3:circuitgrounds:0000:axwell-ingrosso",
    "governors-ball-2014:d3:honda-stage:2145:axwell-ingrosso",
+   "parookaville-2018:d2:mainstage:0100:axwell-ingrosso",
    "tomorrowland-2015:d2:mainstage:2345:axwell-ingrosso",
    "tomorrowland-2016:d2:mainstage:2345:axwell-ingrosso",
    "tomorrowland-2017:d1:mainstage:2300:axwell-ingrosso",
@@ -34027,6 +34201,21 @@
   "links": []
  },
  {
+  "key": "balls-by-jan-christian-zeller",
+  "name": "Balls. by Jan-Christian Zeller",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:wacky-shack:2000:balls-by-jan-christian-zeller"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "balma",
   "name": "Balma",
   "aliases": [],
@@ -34915,6 +35104,7 @@
    "lost-lands-2022:d2:wompy-woods:1930:barely-alive",
    "lost-lands-2023:d3:prehistoric-stage:1925:virtual-riot-b2b-barely-alive",
    "lost-lands-2025:d1:the-crater:2045:barely-alive",
+   "parookaville-2018:d2:wacky-shack:0230:barely-alive",
    "tomorrowland-2019:d3:l-orangerie:2245:barely-alive-b2b-phaseone-b2b-virtual-riot",
    "tomorrowland-brasil-2023:d1:tulip:2100:barely-alive-b2b-kompany"
   ],
@@ -35345,6 +35535,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:jagermeister-superkuhlhaus:2200:bart-b-more",
    "tomorrowland-2010:d1:versuz-invites-martin-solveig-and-friends:2030:bart-b-more",
    "tomorrowland-2011:d2:format:1630:bart-b-more",
    "tomorrowland-2019:d1:lotus:1445:bart-b-more"
@@ -36191,6 +36382,8 @@
    "edc-las-vegas-2013:d1:circuitgrounds:2000:bassjackers",
    "nocturnal-wonderland-2011:d2:queen-s-grounds:1700:bassjackers",
    "nocturnal-wonderland-2012:d2:queen-s-grounds:2235:bassjackers",
+   "parookaville-2018:d3:mainstage:1600:bassjackers",
+   "parookaville-2019:d1:time-lab:2345:bassjackers",
    "tomorrowland-2012:d2:v-sessions:1930:bassjackers",
    "tomorrowland-2013:d1:jacked:1700:bassjackers-b2b-apster",
    "tomorrowland-2014:d4:lotto:2000:bassjackers",
@@ -40671,6 +40864,7 @@
    "escape-halloween-2021:d2:the-grimm:2045:benny-benassi",
    "nocturnal-wonderland-2012:d2:labyrinth:2230:benny-benassi",
    "nocturnal-wonderland-2013:d1:labyrinth:0000:benny-benassi",
+   "parookaville-2018:d2:east-shelter:0100:benny-benassi",
    "parookaville-2022:d2:time-lab:0000:benny-benassi",
    "parookaville-2023:d2:mainstage:0200:benny-benassi",
    "tomorrowland-2013:d2:super-you-and-me:0000:benny-benassi",
@@ -42724,6 +42918,21 @@
   "links": []
  },
  {
+  "key": "big-mike",
+  "name": "Big Mike",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:brainwash:2015:big-mike"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "big-mike-colonia",
   "name": "Big Mike Colonia",
   "aliases": [],
@@ -42736,6 +42945,21 @@
   ],
   "firstSeen": "2022-07-23",
   "lastSeen": "2023-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "big-mike-x-ganni-la-bamba",
+  "name": "Big Mike x Ganni la Bamba",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:brainwash:1930:big-mike-x-ganni-la-bamba"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -43583,10 +43807,11 @@
    "edc-las-vegas-2016:d3:smirnoff-house:2145:billy-kenny-b2b-maximono",
    "edc-las-vegas-2017:d3:cosmicmeadow:0430:billy-kenny",
    "nocturnal-wonderland-2017:d2:sunken-garden:2130:billy-kenny",
+   "parookaville-2018:d2:jagermeister-superkuhlhaus:0000:billy-kenny",
    "tomorrowland-2017:d1:my-house:1430:billy-kenny"
   ],
   "firstSeen": "2016-03-18",
-  "lastSeen": "2017-09-16",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -43766,6 +43991,7 @@
    "edc-las-vegas-2012:d3:neongarden:0300:bingo-players",
    "edc-las-vegas-2013:d2:circuitgrounds:0030:bingo-players",
    "nocturnal-wonderland-2013:d1:labyrinth:2300:bingo-players",
+   "parookaville-2019:d1:time-lab:1730:bingo-players",
    "parookaville-2023:d2:time-lab:1800:bingo-players",
    "tomorrowland-2011:d1:versuz:2100:bingo-players",
    "tomorrowland-2012:d2:v-sessions:2030:bingo-players",
@@ -44648,6 +44874,22 @@
   ],
   "firstSeen": "2015-06-06",
   "lastSeen": "2023-04-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bjorn-grimm",
+  "name": "Björn Grimm",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:dessert-valley-stage:1500:bjorn-grimm",
+   "parookaville-2019:d1:power-plant:1500:bjorn-grimm"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -46355,6 +46597,8 @@
    "edc-mexico-2024:d1:stereobloom:0045:blastoyz",
    "edc-orlando-2023:d3:stereo-bloom:2300:blastoyz",
    "groove-cruise-2025:d3:aquatheater-deck-6:2200:blastoyz",
+   "parookaville-2018:d2:dessert-valley-stage:0230:blastoyz",
+   "parookaville-2019:d2:desert-valley-stage:0130:blastoyz",
    "parookaville-2022:d2:desert-valley-stage:0230:blastoyz",
    "tomorrowland-2017:d5:b2b:2300:blastoyz",
    "tomorrowland-2019:d3:kara-savi:2300:blastoyz",
@@ -46747,12 +46991,15 @@
   "aliases": [],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "blinders-x-tv-noise"
+  ],
   "billings": [
+   "parookaville-2019:d2:wacky-shack:2145:blinders",
    "tomorrowland-2019:d1:lotus:1530:blinders-b2b-tv-noise"
   ],
   "firstSeen": "2019-07-19",
-  "lastSeen": "2019-07-19",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -46760,8 +47007,11 @@
   "key": "blinders-x-tv-noise",
   "name": "Blinders x TV Noise",
   "aliases": [],
-  "kind": "performer",
-  "parents": [],
+  "kind": "collab",
+  "parents": [
+   "blinders",
+   "tv-noise"
+  ],
   "projects": [],
   "billings": [
    "tomorrowland-2022:d7:the-library:1800:blinders-x-tv-noise"
@@ -46823,6 +47073,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2024:d1:the-sequence:2215:bliss",
+   "parookaville-2019:d2:desert-valley-stage:2230:bliss",
    "tomorrowland-2014:d5:b2b:2200:bliss",
    "tomorrowland-2018:d2:arch:2230:bliss",
    "tomorrowland-2019:d5:l-orangerie:2330:bliss",
@@ -49117,6 +49368,21 @@
   "links": []
  },
  {
+  "key": "bomba-latina-soundsystem",
+  "name": "Bomba Latina Soundsystem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:casa-barcardi:1800:bomba-latina-soundsystem"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bombargo",
   "name": "Bombargo",
   "aliases": [
@@ -50312,6 +50578,8 @@
    "forbidden-kingdom-2025:d2:forbidden-stage:1830:borgore",
    "lollapalooza-2017:d4:perry-s:1745:borgore",
    "lost-lands-2023:d2:wompy-woods:1830:borgore-b2b-level-up",
+   "parookaville-2018:d2:bill-s-factory:2100:borgore",
+   "parookaville-2019:d3:time-lab:2200:borgore",
    "sunset-on-the-river-2022:d1:eclipse-stage:2300:borgore",
    "tomorrowland-2014:d1:dim-mak-fight-club:1715:borgore",
    "tomorrowland-2014:d4:dim-mak-fight-club:2030:borgore",
@@ -50385,6 +50653,8 @@
    "edc-mexico-2025:d1:circuitgrounds:0030:boris-brejcha",
    "kappa-futurfestival-2022:d1:jager-stage:1900:boris-brejcha",
    "kappa-futurfestival-2025:d3:voyager:1930:boris-brejcha",
+   "parookaville-2018:d3:dessert-valley-stage:1930:boris-brejcha",
+   "parookaville-2019:d3:desert-valley-stage:2300:boris-brejcha",
    "parookaville-2025:d1:mainstage:2025:boris-brejcha",
    "shambhala-2026:d2:pagoda:2300:boris-brejcha",
    "tomorrowland-2018:d6:atmosphere:1600:boris-brejcha",
@@ -50401,7 +50671,7 @@
    "untold-2023:d1:galaxy:0100:boris-brejcha",
    "world-club-dome-2022:d1:pool-stage:2100:boris-brejcha"
   ],
-  "firstSeen": "2018-07-29",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2027-04-11",
   "photo": null,
   "links": []
@@ -51940,13 +52210,15 @@
   "projects": [],
   "billings": [
    "countdown-nye-2026:cdny-brandon",
+   "parookaville-2018:d3:penny-dj-tower:1200:brandon",
+   "parookaville-2019:d1:wacky-shack:1800:brandon",
    "parookaville-2022:d3:time-lab:1600:brandon",
    "parookaville-2023:d3:time-lab:1600:brandon",
    "parookaville-2025:d2:desert-valley-stage:0300:brandon",
    "parookaville-2026:d2:desert-valley-stage-bu-cupra:1730:brandon",
    "world-club-dome-2026:d3:secret-stage:1530:brandon"
   ],
-  "firstSeen": "2022-07-24",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2026-12-31",
   "photo": null,
   "links": []
@@ -52854,6 +53126,8 @@
    "electric-love-2022:d2:hard-dance-factory:2200:brennan-heart",
    "electric-love-2023:d3:hard-dance-factory:2200:brennan-heart",
    "escape-halloween-2025:d1:feeding-grounds:2300:brennan-heart",
+   "parookaville-2018:d2:bill-s-factory:0300:brennan-heart",
+   "parookaville-2019:d1:cloud-factory:2230:brennan-heart",
    "parookaville-2022:d1:mainstage:1710:yellow-claw-b2b-brennan-heart",
    "parookaville-2022:d2:bill-s-factory:2000:brennan-heart",
    "parookaville-2025:d2:bill-s-factory:2230:brennan-heart",
@@ -54263,11 +54537,12 @@
   "billings": [
    "edc-orlando-2017:d1:kineticfield:1456:brohug",
    "lollapalooza-2018:d3:perry-s:untimed:brohug",
+   "parookaville-2019:d1:time-lab:2000:brohug",
    "tomorrowland-2018:d1:freedom-stage-by-budweiser:1700:brohug",
    "ultra-miami-2018:d2:ultra-worldwide:1400:brohug"
   ],
   "firstSeen": "2017-11-10",
-  "lastSeen": "2018-08-04",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -54316,6 +54591,7 @@
   "billings": [
    "defqon1-2018:d2:purple:1715:broken-element",
    "defqon1-2022:d3:purple:2030:broken-element",
+   "parookaville-2019:d2:power-plant:1700:broken-element",
    "parookaville-2022:d1:power-plant:1700:broken-element",
    "parookaville-2025:d1:cloud-factory:1500:broken-element",
    "parookaville-2026:d1:cloud-factory:1630:broken-element"
@@ -54705,6 +54981,7 @@
    "brooks-x-julian-jordan"
   ],
   "billings": [
+   "parookaville-2019:d1:time-lab:2130:brooks",
    "tomorrowland-2018:d2:organ-of-harmony:2000:brooks",
    "tomorrowland-2019:d1:lotus:1700:brooks-b2b-julian-jordan",
    "ultra-miami-2019:d3:umf-radio:0000:julian-jordan-b2b-brooks"
@@ -55379,6 +55656,7 @@
    "edc-las-vegas-2019:d3:kineticfield:1900:bruno-martini",
    "edc-mexico-2022:d3:circuitgrounds:1700:bruno-martini",
    "lollapalooza-brasil-2025:d2:perry-s:1630:bruno-martini",
+   "parookaville-2018:d3:east-shelter:1700:bruno-martini",
    "tomorrowland-2017:d6:the-sound-of-tomorrow:1600:bruno-martini",
    "tomorrowland-2018:d4:garden-of-madness:1330:bruno-martini",
    "tomorrowland-2019:d1:l-orangerie:1500:bruno-martini",
@@ -56258,6 +56536,22 @@
   "links": []
  },
  {
+  "key": "bugatty",
+  "name": "Bugatty",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:east-shelter:1500:bugatty",
+   "parookaville-2019:d2:time-lab:1500:bugatty"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bugwell",
   "name": "Bugwell",
   "aliases": [],
@@ -56686,9 +56980,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:east-shelter:2200:burak-yeter",
    "tomorrowland-2018:d4:garden-of-madness:1730:burak-yeter"
   ],
-  "firstSeen": "2018-07-27",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2018-07-27",
   "photo": null,
   "links": []
@@ -57126,10 +57421,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:cloud-factory:2000:butch",
    "tomorrowland-2018:d3:core:2230:butch",
    "tomorrowland-2019:d3:core:1600:butch"
   ],
-  "firstSeen": "2018-07-22",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
@@ -61883,7 +62179,9 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "carnage-x-gravedgr"
+  ],
   "billings": [
    "beyond-wonderland-socal-2016:d1:queen-s-domain:2330:carnage",
    "beyond-wonderland-socal-2019:d1:queen-s-domain:2120:carnage",
@@ -61894,6 +62192,7 @@
    "edc-las-vegas-2016:d3:kineticfield:2244:carnage",
    "lollapalooza-2015:d2:perry-s:1900:carnage",
    "nocturnal-wonderland-2013:d1:queen-s-grounds:0000:carnage",
+   "parookaville-2018:d2:bill-s-factory:0200:carnage",
    "tomorrowland-2013:d1:dim-mak-fight-club:1720:carnage",
    "tomorrowland-2013:d1:tape:2245:carnage",
    "tomorrowland-2014:d5:mainstage:1500:carnage",
@@ -61903,6 +62202,24 @@
   ],
   "firstSeen": "2013-06-22",
   "lastSeen": "2019-07-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "carnage-x-gravedgr",
+  "name": "Carnage x GRAVEDGR",
+  "aliases": [],
+  "kind": "collab",
+  "parents": [
+   "carnage",
+   "gravedgr"
+  ],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:bill-s-factory:2315:carnage-x-gravedgr"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -63171,10 +63488,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:brainwash:2030:cat-ballou",
    "parookaville-2023:d2:brainwash:2045:cat-ballou",
    "parookaville-2025:d2:brainwash:1615:cat-ballou"
   ],
-  "firstSeen": "2023-07-22",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2025-07-19",
   "photo": null,
   "links": []
@@ -64666,6 +64984,21 @@
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2026-08-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cervelleaux",
+  "name": "Cervelleaux",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:time-lab:2000:cervelleaux"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -66366,6 +66699,7 @@
    "lollapalooza-brasil-2025:d3:perry-s:2145:charlotte-de-witte",
    "movement-2023:d2:movement:2225:charlotte-de-witte",
    "movement-2025:d2:movement:2230:charlotte-de-witte",
+   "parookaville-2019:d1:desert-valley-stage:0000:charlotte-de-witte",
    "parookaville-2026:d1:mainstage:0045:charlotte-de-witte",
    "primavera-sound-2023:d3:amazon-music:0300:charlotte-de-witte",
    "sonar-2018:d3:sonarclub:0545:charlotte-de-witte",
@@ -66594,6 +66928,7 @@
   "billings": [
    "defqon1-2015:d1:black:2300:charly-lownoise-and-mental-theo",
    "defqon1-2017:d1:black:2100:charly-lownoise-and-mental-theo",
+   "parookaville-2019:d2:time-lab:0230:charly-lownoise-and-mental-theo",
    "tomorrowland-2013:d3:i-love-the-90-s:2100:charly-lownoise-and-mental-theo",
    "tomorrowland-2017:d2:q-dance:1900:charly-lownoise-and-mental-theo",
    "tomorrowland-2017:d6:i-love-the-90-s:2300:charly-lownoise-and-mental-theo",
@@ -66618,6 +66953,25 @@
   ],
   "firstSeen": "2022-07-30",
   "lastSeen": "2022-07-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "charming-horses",
+  "name": "Charming Horses",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:penny-dj-tower:1400:charming-horses",
+   "parookaville-2018:d3:east-shelter:1500:charming-horses",
+   "parookaville-2019:d1:time-lab:1500:charming-horses",
+   "parookaville-2019:d2:penny-dj-tower:1300:charming-horses",
+   "parookaville-2019:d3:penny-dj-tower:1300:charming-horses"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -67974,15 +68328,18 @@
  },
  {
   "key": "chicane",
-  "name": "CHICANE",
-  "aliases": [],
+  "name": "Chicane",
+  "aliases": [
+   "CHICANE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "dreamstate-socal-2025:d1:the-vision:2300:chicane-classics-set"
+   "dreamstate-socal-2025:d1:the-vision:2300:chicane-classics-set",
+   "parookaville-2018:d2:east-shelter:2030:chicane"
   ],
-  "firstSeen": "2025-11-21",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2025-11-21",
   "photo": null,
   "links": []
@@ -68825,6 +69182,7 @@
   "projects": [],
   "billings": [
    "edc-orlando-2016:d1:kineticfield:1556:chocolate-puma",
+   "parookaville-2018:d1:east-shelter:2330:chocolate-puma",
    "tomorrowland-2011:d2:krush-club-invites-defected:2300:chocolate-puma",
    "tomorrowland-2015:d2:super-you-and-me:1400:chocolate-puma",
    "tomorrowland-2017:d6:heldeep:1700:chocolate-puma",
@@ -69609,6 +69967,22 @@
   "links": []
  },
  {
+  "key": "chris-rocka",
+  "name": "Chris Rocka",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:1500:chris-rocka",
+   "parookaville-2018:d2:cloud-factory:1500:chris-rocka"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "chris-schambacher",
   "name": "Chris Schambacher",
   "aliases": [
@@ -69880,6 +70254,21 @@
   ],
   "firstSeen": "2010-08-15",
   "lastSeen": "2010-08-15",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "chrissi-f",
+  "name": "Chrissi_F",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:electrisize-bunker:1500:chrissi-f"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -70368,13 +70757,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:cloud-factory:1500:christopher-bongard",
    "parookaville-2022:d1:desert-valley-stage:1500:christopher-bongard-b2b-nek-tarios",
    "parookaville-2022:d1:desert-valley-stage:0300:christopher-bongard",
    "parookaville-2023:d3:desert-valley-stage:0000:christopher-bongard",
    "parookaville-2025:d2:cloud-factory:1500:christopher-bongard",
    "parookaville-2026:d3:desert-valley-stage-bu-cupra:1500:christopher-bongard"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2026-07-19",
   "photo": null,
   "links": []
@@ -71769,6 +72159,21 @@
   "links": []
  },
  {
+  "key": "circle-of-alchemists",
+  "name": "Circle of Alchemists",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:penny-dj-tower:1200:circle-of-alchemists"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "circuit",
   "name": "Circuit",
   "aliases": [],
@@ -72322,6 +72727,7 @@
    "nocturnal-wonderland-2021:d1:sunken-garden:2300:claptone",
    "outside-lands-2018:d3:panhandle:1935:claptone",
    "outside-lands-2025:d3:soma:1645:claptone",
+   "parookaville-2019:d3:power-plant:2230:claptone",
    "parookaville-2023:d2:desert-valley-stage:2300:claptone",
    "tomorrowland-2017:d3:claptone:2030:claptone",
    "tomorrowland-2018:d3:core:2030:claptone",
@@ -73235,6 +73641,21 @@
   "links": []
  },
  {
+  "key": "clnr",
+  "name": "CLNR",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:electrisize-bunker:2330:clnr"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "cloak-and-dagger",
   "name": "Cloak & Dagger",
   "aliases": [],
@@ -73862,6 +74283,21 @@
   "links": []
  },
  {
+  "key": "clueso-x-baris-aldag",
+  "name": "Clueso x Baris Aldag (DJ Set)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:power-plant:2100:clueso-x-baris-aldag-dj-set"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "clumsy",
   "name": "Clumsy",
   "aliases": [],
@@ -73938,12 +74374,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:2300:cmc",
    "tomorrowland-2017:d2:stmpd-rcrds:1400:cmc",
    "tomorrowland-2018:d2:organ-of-harmony:1600:cmc",
    "tomorrowland-2019:d1:lotus:1300:todd-helder-b2b-cmc"
   ],
   "firstSeen": "2017-07-22",
-  "lastSeen": "2019-07-19",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -74422,6 +74859,8 @@
    "edc-orlando-2021:d1:stereo-bloom:2100:code-black",
    "electric-love-2022:d3:hard-dance-factory:2230:code-black",
    "escape-halloween-2023:d1:sanitarium:2000:code-black",
+   "parookaville-2018:d2:center-shelter:1800:code-black",
+   "parookaville-2019:d1:cloud-factory:1830:code-black",
    "tomorrowland-2012:d2:q-dance:1500:code-black",
    "tomorrowland-2013:d2:q-dance:1800:code-black",
    "tomorrowland-2016:d2:q-dance:1400:code-black",
@@ -76988,6 +77427,8 @@
    "electric-love-2022:d3:hard-dance-factory:2130:coone",
    "escape-halloween-2017:d1:chopping-block:2200:coone",
    "escape-halloween-2019:d1:sanitarium:2200:coone",
+   "parookaville-2018:d1:center-shelter:2300:coone",
+   "parookaville-2019:d1:cloud-factory:2030:coone",
    "parookaville-2022:d2:bill-s-factory:1900:coone",
    "parookaville-2023:d2:bill-s-factory:1900:coone",
    "parookaville-2025:d2:bill-s-factory:2010:coone",
@@ -77709,6 +78150,7 @@
    "edc-orlando-2024:d3:stereo-bloom:2015:cosmic-gate",
    "edc-thailand-2025:d2:circuit-grounds:2015:cosmic-gate",
    "nocturnal-wonderland-2012:d1:alice-s-house:2100:cosmic-gate",
+   "parookaville-2019:d3:cloud-factory:1900:cosmic-gate",
    "parookaville-2022:d3:cloud-factory:2000:cosmic-gate",
    "parookaville-2023:d3:cloud-factory:2100:cosmic-gate",
    "parookaville-2025:d3:cloud-factory:1830:cosmic-gate",
@@ -78574,6 +79016,7 @@
    "lights-all-night-2025:d2:the-metroplex:1825:crankdat",
    "lost-lands-2024:d2:prehistoric-stage:1950:crankdat",
    "lost-lands-2025:d2:prehistoric:2050:crankdat",
+   "parookaville-2018:d2:bill-s-factory:1500:crankdat",
    "shambhala-2026:d3:village:0145:crankdat",
    "tomorrowland-2022:d9:youphoria:1830:crankdat",
    "tomorrowland-2023:d5:youphoria:1700:crankdat",
@@ -78582,7 +79025,7 @@
    "ultra-miami-2023:d3:worldwide-stage:1300:crankdat",
    "ultra-miami-2025:d2:worldwide-stage:1930:crankdat"
   ],
-  "firstSeen": "2022-07-31",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2026-12-31",
   "photo": null,
   "links": []
@@ -79254,6 +79697,7 @@
    "edc-las-vegas-2016:d3:wasteland:1900:darksiderz-b2b-crisis-era",
    "edc-las-vegas-2017:d2:wasteland:2030:crisis-era",
    "escape-halloween-2017:d1:chopping-block:1800:crisis-era",
+   "parookaville-2018:d1:center-shelter:1800:crisis-era",
    "tomorrowland-2018:d5:youphoria:1610:crisis-era",
    "tomorrowland-2018:d6:freedom-stage-by-budweiser:1400:crisis-era"
   ],
@@ -79677,6 +80121,21 @@
   "links": []
  },
  {
+  "key": "crossnaders",
+  "name": "Crossnaders",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:wacky-shack:2330:crossnaders"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "crowe-boys",
   "name": "CROWE BOYS",
   "aliases": [],
@@ -79861,6 +80320,21 @@
   ],
   "firstSeen": "2025-01-24",
   "lastSeen": "2025-01-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "crux-pistols",
+  "name": "Crux Pistols",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:0000:crux-pistols"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -81095,6 +81569,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:bill-s-factory:1500:curtis-alto-live",
    "tomorrowland-2017:d1:my-house:1200:curtis-alto-live",
    "tomorrowland-2017:d5:lost-frequencies-and-friends:1230:curtis-alto-live",
    "tomorrowland-2018:d2:mainstage:1450:curtis-alto",
@@ -82157,8 +82632,8 @@
   "name": "D-Block & S-te-Fan",
   "aliases": [
    "D-Block & S-te-fan",
-   "D-Block & S-TE-FAN",
    "D-Block & S-Te-Fan",
+   "D-Block & S-TE-FAN",
    "D‑Block & S‑te‑Fan"
   ],
   "kind": "performer",
@@ -82180,6 +82655,8 @@
    "edc-las-vegas-2017:d1:wasteland:0130:d-block-and-s-te-fan",
    "electric-love-2022:d2:hard-dance-factory:2100:d-block-and-s-te-fan",
    "medusa-2022:d1:circus-of-madness:0430:d-block-and-s-te-fan",
+   "parookaville-2018:d1:center-shelter:2100:d-block-and-s-te-fan",
+   "parookaville-2019:d1:cloud-factory:1930:d-block-and-s-te-fan",
    "parookaville-2023:d2:bill-s-factory:2000:d-block-and-s-te-fan",
    "parookaville-2025:d2:bill-s-factory:2350:d-block-and-s-te-fan",
    "tomorrowland-2010:d1:q-dance:1645:d-block-and-s-te-fan",
@@ -82418,6 +82895,21 @@
   "links": []
  },
  {
+  "key": "d-liciouz",
+  "name": "D-Liciouz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:center-shelter:1500:d-liciouz"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "d-luxe",
   "name": "D.Luxe",
   "aliases": [],
@@ -82440,9 +82932,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:casa-barcardi:0000:d-masta",
+   "parookaville-2019:d2:casa-barcardi:0000:d-masta",
    "parookaville-2022:d2:casa-bacardi:1800:d-masta"
   ],
-  "firstSeen": "2022-07-23",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2022-07-23",
   "photo": null,
   "links": []
@@ -82552,6 +83046,21 @@
   ],
   "firstSeen": "2012-07-27",
   "lastSeen": "2027-01-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "d-one",
+  "name": "D-One",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:casa-barcardi:2000:d-one"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -83104,6 +83613,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:east-shelter:2200:da-hool",
+   "parookaville-2019:d2:time-lab:2200:da-hool",
    "parookaville-2022:d2:time-lab:1930:da-hool",
    "parookaville-2023:d2:time-lab:2000:da-hool",
    "parookaville-2025:d2:power-plant:2130:da-hool",
@@ -83173,7 +83684,9 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "da-tweekaz-x-destructive-tendencies"
+  ],
   "billings": [
    "edc-lv-2026:w17",
    "ultra-miami-2026:ul97",
@@ -83211,6 +83724,8 @@
    "escape-halloween-2022:d1:sanitarium:2300:da-tweekaz",
    "escape-halloween-2024:d1:feeding-grounds:2300:da-tweekaz",
    "medusa-2024:d3:hathor:0510:da-tweekaz",
+   "parookaville-2018:d1:center-shelter:2200:da-tweekaz",
+   "parookaville-2019:d1:cloud-factory:2345:da-tweekaz",
    "parookaville-2022:d3:bill-s-factory:0000:da-tweekaz",
    "parookaville-2023:d2:bill-s-factory:2300:da-tweekaz",
    "parookaville-2025:d2:bill-s-factory:2115:da-tweekaz",
@@ -83265,6 +83780,24 @@
   ],
   "firstSeen": "2025-06-27",
   "lastSeen": "2025-06-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "da-tweekaz-x-destructive-tendencies",
+  "name": "Da Tweekaz x Destructive Tendencies",
+  "aliases": [],
+  "kind": "collab",
+  "parents": [
+   "da-tweekaz",
+   "destructive-tendencies"
+  ],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:center-shelter:0300:da-tweekaz-x-destructive-tendencies"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -84442,6 +84975,21 @@
   ],
   "firstSeen": "2026-08-07",
   "lastSeen": "2026-08-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "damian-duda",
+  "name": "Damian Duda",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:cloud-factory:1500:damian-duda"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -87298,6 +87846,21 @@
   "links": []
  },
  {
+  "key": "darius-and-finlay",
+  "name": "Darius & Finlay",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:1600:darius-and-finlay"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dark-drake",
   "name": "Dark Drake",
   "aliases": [],
@@ -87686,6 +88249,7 @@
    "edc-mexico-2025:d2:wasteland:2200:darren-styles",
    "escape-halloween-2017:d1:chopping-block:2100:darren-styles",
    "escape-halloween-2023:d1:sanitarium:0000:darren-styles",
+   "parookaville-2019:d1:wacky-shack:0000:darren-styles",
    "tomorrowland-2018:d6:freedom-stage-by-budweiser:1930:darren-styles",
    "tomorrowland-2022:d9:youphoria:2130:darren-styles",
    "tomorrowland-2023:d6:youphoria:1900:darren-styles",
@@ -87740,6 +88304,7 @@
    "edc-lv-2026:q5",
    "dreamstate-socal-2024:d2:the-vision:1800:darude",
    "edc-mexico-2026:d3:dos-equis-stage:2200:darude",
+   "parookaville-2019:d2:time-lab:0100:darude",
    "parookaville-2023:d2:time-lab:2215:darude",
    "tomorrowland-2014:d1:i-love-the-90-s:2030:darude",
    "tomorrowland-2014:d4:i-love-the-90-s:2030:darude",
@@ -87810,6 +88375,21 @@
   ],
   "firstSeen": "2023-06-23",
   "lastSeen": "2023-06-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "das-bo",
+  "name": "Das Bo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:brainwash:2315:das-bo"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -88462,6 +89042,22 @@
   "links": []
  },
  {
+  "key": "dave-replay",
+  "name": "Dave Replay",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:electrisize-bunker:2215:dave-replay",
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:1900:dave-replay"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dave-seaman",
   "name": "Dave Seaman",
   "aliases": [],
@@ -88787,6 +89383,7 @@
   "billings": [
    "beyond-wonderland-socal-2019:d1:caterpillar-s-garden:2130:david-gravell",
    "edc-las-vegas-2019:d3:quantumvalley:2100:david-gravell",
+   "parookaville-2018:d2:dessert-valley-stage:1730:david-gravell",
    "tomorrowland-2017:d4:a-state-of-trance:1530:david-gravell",
    "tomorrowland-2018:d4:freedom-stage-by-budweiser:1630:david-gravell",
    "ultra-miami-2017:d3:megastructure:1300:david-gravell"
@@ -88826,6 +89423,7 @@
    "edc-mexico-2020:d3:kinetic-field:0028:david-guetta",
    "edc-mexico-2024:d2:kineticfield:0026:david-guetta",
    "medusa-2023:d3:main:0010:david-guetta",
+   "parookaville-2018:d1:mainstage:2300:david-guetta",
    "tomorrowland-2010:d2:mainstage:2030:david-guetta",
    "tomorrowland-2011:d3:mainstage:2030:david-guetta",
    "tomorrowland-2012:d3:mainstage:2030:david-guetta",
@@ -90439,11 +91037,17 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:electrisize-bunker:2230:dbn",
+   "parookaville-2018:d1:penny-dj-tower:1300:dbn",
+   "parookaville-2018:d2:penny-dj-tower:1300:dbn",
+   "parookaville-2018:d3:penny-dj-tower:1300:dbn",
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:1800:dbn",
+   "parookaville-2019:d3:penny-dj-tower:1400:dbn",
    "tomorrowland-2012:d1:samsung-galaxy-secret-forest:2100:dbn",
    "tomorrowland-2014:d2:lotto:1800:dbn"
   ],
   "firstSeen": "2012-07-27",
-  "lastSeen": "2014-07-19",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -94478,6 +95082,7 @@
   "projects": [],
   "billings": [
    "nocturnal-wonderland-2012:d2:labyrinth:1730:deniz-koyu",
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:0000:deniz-koyu",
    "tomorrowland-2013:d3:mainstage:1300:deniz-koyu",
    "tomorrowland-2022:d9:rose-garden:1600:deniz-koyu"
   ],
@@ -94728,6 +95333,21 @@
   "links": []
  },
  {
+  "key": "denyo",
+  "name": "Denyo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:brainwash:1915:denyo"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "denzel-curry",
   "name": "Denzel Curry",
   "aliases": [
@@ -94851,6 +95471,7 @@
    "lollapalooza-chile-2022:d2:perry-s:2015:deorro",
    "nocturnal-wonderland-2018:d2:wolves-den:0045:deorro",
    "nocturnal-wonderland-2019:d1:wolves-den:2100:deorro",
+   "parookaville-2019:d1:time-lab:0115:deorro",
    "tomorrowland-2013:d1:dim-mak-fight-club:1550:deorro",
    "tomorrowland-2014:d1:dim-mak-fight-club:1615:deorro",
    "tomorrowland-2014:d2:mainstage:1500:deorro",
@@ -95706,7 +96327,9 @@
   "aliases": [],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "da-tweekaz-x-destructive-tendencies"
+  ],
   "billings": [
    "defqon1-2015:d2:orange:0230:destructive-tendencies",
    "defqon1-2017:d2:black:2100:destructive-tendencies",
@@ -96277,6 +96900,7 @@
    "edc-las-vegas-2025:d2:wasteland:2030:devin-wild",
    "edc-mexico-2024:d3:wasteland:2200:devin-wild",
    "electric-love-2022:d1:hard-dance-factory:1700:devin-wild",
+   "parookaville-2018:d2:center-shelter:1700:devin-wild",
    "parookaville-2025:d1:cloud-factory:1600:devin-wild",
    "tomorrowland-2022:d2:freedom:1500:devin-wild",
    "tomorrowland-2022:d7:youphoria:1630:devin-wild",
@@ -98531,6 +99155,7 @@
    "electric-love-2022:d3:mainstage:0100:dimitri-vegas-and-like-mike",
    "electric-love-2023:d3:mainstage:0000:dimitri-vegas-and-like-mike",
    "nocturnal-wonderland-2012:d2:queen-s-grounds:1730:dimitri-vegas-and-like-mike",
+   "parookaville-2019:d1:mainstage:2330:dimitri-vegas-and-like-mike",
    "parookaville-2022:d1:mainstage:0000:dimitri-vegas-and-like-mike",
    "parookaville-2023:d1:mainstage:2240:dimitri-vegas-and-like-mike",
    "tomorrowland-2010:d1:mainstage:2230:dimitri-vegas-and-like-mike",
@@ -99135,11 +99760,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:electrisize-bunker:1600:dirk-siedhoff",
    "parookaville-2023:d2:penny-dj-tower:1400:dirk-siedhoff",
    "parookaville-2025:d3:penny-dj-tower:1300:dirk-siedhoff",
    "parookaville-2026:d1:jukebus:2030:dirk-siedhoff"
   ],
-  "firstSeen": "2023-07-22",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -99187,12 +99813,13 @@
    "defqon1-2015:d2:brown:1600:dirtcaps",
    "defqon1-2017:d3:white:1545:dirtcaps",
    "defqon1-2018:d3:white:1530:dirtcaps",
+   "parookaville-2018:d3:cloud-factory:1800:dirtcaps",
    "tomorrowland-2014:d1:qult:1530:dirtcaps",
    "tomorrowland-2014:d4:qult:1530:dirtcaps",
    "tomorrowland-2015:d1:qult:1500:dirtcaps"
   ],
   "firstSeen": "2014-06-28",
-  "lastSeen": "2018-06-24",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -100776,6 +101403,7 @@
    "iii-points-2023:d1:isotropic:0200:ame-b2b-dixon",
    "kappa-futurfestival-2025:d2:voyager:1900:dixon",
    "outside-lands-2022:d3:soma-tent:1530:dixon",
+   "parookaville-2018:d1:cloud-factory:2200:dixon",
    "primavera-sound-2015:d3:ray-ban:0400:dixon",
    "primavera-sound-2015:d3:bowers-and-wilkins-sound-system:2100:dixon",
    "primavera-sound-2017:d3:desperados-club-feat-bowers-and-wilkins-sound-system:0400:dixon",
@@ -102261,6 +102889,36 @@
   "links": []
  },
  {
+  "key": "dj-d-masta",
+  "name": "DJ D-Masta",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:casa-bacardi:2000:dj-d-masta"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-d-one",
+  "name": "DJ D-One",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:casa-bacardi:0200:dj-d-one"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-daan",
   "name": "DJ Daan",
   "aliases": [],
@@ -103007,6 +103665,21 @@
   "links": []
  },
  {
+  "key": "dj-flashdance-a-k-a-jan-delay",
+  "name": "DJ Flashdance A.K.A. Jan Delay",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:power-plant:1800:dj-flashdance-a-k-a-jan-delay"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-flashdrive",
   "name": "DJ Flashdrive",
   "aliases": [
@@ -103056,15 +103729,18 @@
  },
  {
   "key": "dj-flow",
-  "name": "DJ FLOW",
-  "aliases": [],
+  "name": "DJ Flow",
+  "aliases": [
+   "DJ FLOW"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:casa-barcardi:2200:dj-flow",
    "tomorrowland-2023:d5:rise-by-coke-studio:1230:dj-flow"
   ],
-  "firstSeen": "2023-07-29",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2023-07-29",
   "photo": null,
   "links": []
@@ -103113,6 +103789,21 @@
   ],
   "firstSeen": "2022-06-02",
   "lastSeen": "2022-06-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-francisco",
+  "name": "DJ Francisco",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:casa-barcardi:1500:dj-francisco"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -104594,6 +105285,21 @@
   "links": []
  },
  {
+  "key": "dj-katch",
+  "name": "DJ Katch",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:casa-bacardi:0000:dj-katch"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-kent",
   "name": "DJ Kent",
   "aliases": [],
@@ -104687,6 +105393,21 @@
   ],
   "firstSeen": "2012-08-12",
   "lastSeen": "2012-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-kid-rush",
+  "name": "DJ Kid Rush",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:casa-barcardi:1500:dj-kid-rush"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -105135,6 +105856,21 @@
   "links": []
  },
  {
+  "key": "dj-lnd",
+  "name": "DJ LND",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:casa-barcardi:1630:dj-lnd"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-lok",
   "name": "DJ Lok",
   "aliases": [],
@@ -105302,9 +106038,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:casa-bacardi:1630:dj-mad",
    "parookaville-2022:d1:casa-bacardi:0000:dj-mad-b2b-dj-sake"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2022-07-22",
   "photo": null,
   "links": []
@@ -105488,6 +106225,21 @@
   ],
   "firstSeen": "2026-06-20",
   "lastSeen": "2026-06-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-marious",
+  "name": "DJ Marious",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:brainwash:2100:dj-marious"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -105775,15 +106527,18 @@
  },
  {
   "key": "dj-moe",
-  "name": "DJ Moe",
-  "aliases": [],
+  "name": "DJ moe",
+  "aliases": [
+   "DJ Moe"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:wacky-shack:2000:dj-moe",
    "tomorrowland-2019:d2:garden-of-madness:1230:dj-moe"
   ],
-  "firstSeen": "2019-07-20",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
@@ -106128,6 +106883,21 @@
   ],
   "firstSeen": "2018-06-02",
   "lastSeen": "2018-06-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-noz",
+  "name": "DJ NOZ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:casa-bacardi:0000:dj-noz"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -106866,9 +107636,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:time-lab:1600:dj-quicksilver",
    "tomorrowland-2025:d2:the-rose-garden:2230:dj-quicksilver"
   ],
-  "firstSeen": "2025-07-19",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2025-07-19",
   "photo": null,
   "links": []
@@ -107892,6 +108663,7 @@
    "medusa-2024:d1:hathor:0130:dj-snake",
    "nocturnal-wonderland-2019:d2:wolves-den:2245:dj-snake",
    "outside-lands-2018:d3:twin-peaks:2020:dj-snake",
+   "parookaville-2019:d3:mainstage:2345:dj-snake",
    "tomorrowland-2014:d1:mad-decent:2030:dj-snake",
    "tomorrowland-2014:d4:mad-decent:2230:dj-snake",
    "tomorrowland-2017:d4:mainstage:0000:dj-snake",
@@ -109132,6 +109904,22 @@
   "links": []
  },
  {
+  "key": "dj-waxfiend",
+  "name": "DJ Waxfiend",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:casa-bacardi:1800:dj-waxfiend",
+   "parookaville-2019:d3:casa-barcardi:1800:dj-waxfiend"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-wey",
   "name": "DJ WEY",
   "aliases": [],
@@ -110048,9 +110836,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:electrisize-bunker:2230:dmnk",
+   "parookaville-2019:d1:penny-dj-tower:1400:dmnk",
    "parookaville-2023:d2:bill-s-factory:1500:dmnk"
   ],
-  "firstSeen": "2023-07-22",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2023-07-22",
   "photo": null,
   "links": []
@@ -111441,6 +112231,7 @@
    "lollapalooza-2016:d1:perry-s:1630:don-diablo",
    "lollapalooza-2024:d1:perry-s:1800:don-diablo",
    "medusa-2023:d2:main:2000:don-diablo",
+   "parookaville-2018:d3:mainstage:2000:don-diablo",
    "tomorrowland-2010:d2:forma-t:2230:don-diablo",
    "tomorrowland-2011:d1:versuz:1800:don-diablo",
    "tomorrowland-2014:d5:v-sessions-vs-doorn:1630:don-diablo",
@@ -112639,6 +113430,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:east-shelter:1600:double-pleasure",
    "tomorrowland-2013:d1:samsung-secret-forest:2100:double-pleasure",
    "tomorrowland-2014:d1:blueflame:1400:double-pleasure",
    "tomorrowland-2015:d1:blueflame:1715:double-pleasure",
@@ -113412,6 +114204,7 @@
    "defqon1-2023:d4:uv:2030:dr-rude",
    "electric-love-2022:d1:hard-dance-factory:1630:dr-rude",
    "electric-love-2023:d2:hard-dance-factory:1800:dr-rude",
+   "parookaville-2018:d1:center-shelter:1930:dr-rude",
    "tomorrowland-2010:d1:q-dance:1200:dr-rude",
    "tomorrowland-2011:d1:q-dance:1830:dr-rude",
    "tomorrowland-2012:d3:q-dance:1300:dr-rude",
@@ -114390,6 +115183,22 @@
   "links": []
  },
  {
+  "key": "drigao",
+  "name": "Drigao",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:casa-barcardi:0200:drigao",
+   "parookaville-2019:d2:casa-barcardi:0200:drigao"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "drigao-and-iamgunz",
   "name": "DRIGAO & IAMGUNZ",
   "aliases": [],
@@ -114967,13 +115776,15 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:0230:drumcomplex",
+   "parookaville-2019:d1:power-plant:0230:drumcomplex",
    "parookaville-2022:d2:cloud-factory:1500:drumcomplex",
    "parookaville-2023:d2:cloud-factory:1500:drumcomplex",
    "parookaville-2025:d2:cloud-factory:1600:drumcomplex",
    "parookaville-2026:d1:time-lab:1500:drumcomplex",
    "world-club-dome-2022:d2:frankfurter-berg:1300:drumcomplex"
   ],
-  "firstSeen": "2022-06-04",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -115088,9 +115899,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:brainwash:2145:drunken-masters",
    "parookaville-2026:d2:brainwash:2315:drunken-masters"
   ],
-  "firstSeen": "2026-07-18",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2026-07-18",
   "photo": null,
   "links": []
@@ -116913,6 +117725,8 @@
    "tomorrowland-thailand-2026:tmlth-dvbbs",
    "electric-forest-2013:d3:forest-stage:2145:dvbbs",
    "lollapalooza-2017:d4:perry-s:1900:dvbbs",
+   "parookaville-2018:d1:mainstage:1915:dvbbs",
+   "parookaville-2019:d3:mainstage:1830:dvbbs",
    "tomorrowland-2014:d2:super-you-and-me:1600:dvbbs",
    "tomorrowland-2014:d5:super-you-and-me:1715:dvbbs",
    "tomorrowland-2015:d3:mainstage:1640:dvbbs",
@@ -119074,6 +119888,21 @@
   ],
   "firstSeen": "2022-06-26",
   "lastSeen": "2022-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "edenheimer-kerstin-eden-x-pappenheimer",
+  "name": "Edenheimer (Kerstin Eden x Pappenheimer)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:power-plant:0030:edenheimer-kerstin-eden-x-pappenheimer"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -124198,9 +125027,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:wacky-shack:2100:empra",
    "tomorrowland-2019:d2:lotus:1500:empra-the-sound-of-tomorrow"
   ],
-  "firstSeen": "2019-07-20",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
@@ -125476,6 +126306,7 @@
    "forbidden-kingdom-2025:d2:cyberian-stage:1900:eptic",
    "lost-lands-2022:d3:wompy-woods:1730:eptic",
    "lost-lands-2025:d2:prehistoric:1850:eptic",
+   "parookaville-2018:d2:bill-s-factory:1600:eptic",
    "parookaville-2022:d1:cloud-factory:2200:eptic",
    "tomorrowland-2012:d1:untitled-invites-dub-police:0000:eptic",
    "tomorrowland-2022:d1:rose-garden:2300:eptic",
@@ -126564,13 +127395,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:0200:eskei83",
    "parookaville-2023:d2:cupra-wacky-shack:2000:eskei83",
    "parookaville-2025:d1:power-plant:1900:eskei83",
    "parookaville-2026:d1:power-plant:2015:eskei83",
    "tomorrowland-2025:d4:the-rose-garden:1800:eskei83",
    "world-club-dome-2022:d3:outdoor-stage:1245:eskei83"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -128171,6 +129003,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:brainwash:2315:evil-jared",
    "parookaville-2022:d3:brainwash:1900:evil-jared",
    "parookaville-2025:d1:brainwash:1500:evil-jared",
    "parookaville-2025:d1:jukebus:1800:evil-jared",
@@ -128184,7 +129017,7 @@
    "parookaville-2026:d2:brainwash:1500:evil-jared",
    "parookaville-2026:d2:jukebus:2115:evil-jared"
   ],
-  "firstSeen": "2022-07-24",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2026-07-18",
   "photo": null,
   "links": []
@@ -128493,6 +129326,7 @@
    "lost-lands-2025:d3:wompy-woods:1955:excision-detox-set",
    "nocturnal-wonderland-2013:d1:labyrinth:1900:excision",
    "nocturnal-wonderland-2017:d2:wolves-den:0045:excision",
+   "parookaville-2018:d2:bill-s-factory:0100:excision",
    "shambhala-2011:d3:village:0000:excision",
    "shambhala-2012:d3:village:2330:excision",
    "shambhala-2013:d3:village:2300:excision",
@@ -130160,6 +130994,22 @@
   ],
   "firstSeen": "2014-08-08",
   "lastSeen": "2017-09-15",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "falex",
+  "name": "Falex",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:dessert-valley-stage:1600:falex",
+   "parookaville-2019:d2:desert-valley-stage:1600:falex"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -131888,6 +132738,7 @@
    "nocturnal-wonderland-2011:d1:alice-s-house:0000:fedde-le-grand",
    "nocturnal-wonderland-2012:d1:labyrinth:2130:fedde-le-grand",
    "nocturnal-wonderland-2013:d1:labyrinth:2000:fedde-le-grand",
+   "parookaville-2018:d1:mainstage:1500:fedde-le-grand",
    "parookaville-2022:d2:mainstage:1725:fedde-le-grand",
    "parookaville-2023:d3:mainstage:1600:fedde-le-grand",
    "parookaville-2025:d2:power-plant:0130:fedde-le-grand",
@@ -132292,6 +133143,21 @@
   "links": []
  },
  {
+  "key": "felde-le-grand",
+  "name": "Felde Le Grand",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:mainstage:1500:felde-le-grand"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "felguk",
   "name": "Felguk",
   "aliases": [],
@@ -132490,6 +133356,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:bill-s-factory:2130:felix-jaehn",
+   "parookaville-2019:d2:mainstage:1730:felix-jaehn",
    "parookaville-2022:d3:mainstage:1815:felix-jaehn",
    "parookaville-2023:d2:mainstage:1835:felix-jaehn",
    "parookaville-2025:d1:bill-s-factory:2055:felix-jaehn",
@@ -132533,6 +133401,8 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2012:d2:discoverystage:2300:felix-krocher",
+   "parookaville-2018:d3:dessert-valley-stage:1730:felix-krocher",
+   "parookaville-2019:d1:power-plant:1830:felix-krocher",
    "parookaville-2022:d1:time-lab:1630:felix-krocher",
    "parookaville-2023:d1:time-lab:1830:felix-krocher",
    "parookaville-2025:d1:time-lab:1730:felix-krocher",
@@ -133122,6 +133992,7 @@
    "edc-mexico-2025:d3:stereobloom:2215:ferry-corsten",
    "edc-orlando-2022:d1:stereo-bloom:2030:ferry-corsten",
    "medusa-2023:d1:main:2245:ferry-corsten",
+   "parookaville-2019:d3:cloud-factory:1800:ferry-corsten",
    "parookaville-2022:d3:cloud-factory:1900:ferry-corsten",
    "tomorrowland-2011:d1:tranceaddict:2200:ferry-corsten",
    "tomorrowland-2012:d2:paul-van-dyk-presents-evolution:1600:ferry-corsten",
@@ -133658,9 +134529,10 @@
   "billings": [
    "edc-mexico-2020:d1:stereo-bloom:2300:fight-clvb",
    "edc-mexico-2022:d1:stereobloom:2300:fight-clvb",
-   "edc-orlando-2021:d1:corona-electric-beach:2000:fight-clvb"
+   "edc-orlando-2021:d1:corona-electric-beach:2000:fight-clvb",
+   "parookaville-2018:d2:wacky-shack:2330:fight-clvb"
   ],
-  "firstSeen": "2020-02-28",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2022-02-25",
   "photo": null,
   "links": []
@@ -133690,10 +134562,11 @@
   "billings": [
    "edc-las-vegas-2012:d1:basspod:2330:figure",
    "edc-las-vegas-2013:d1:basspod:0355:figure",
+   "parookaville-2019:d2:bill-s-factory:1500:figure",
    "shambhala-2012:d4:pagoda:0330:figure"
   ],
   "firstSeen": "2012-06-08",
-  "lastSeen": "2013-06-21",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -134560,6 +135433,7 @@
    "lollapalooza-2024:d1:perry-s:2030:fisher",
    "movement-2023:d3:pyramid:2130:fisher",
    "outside-lands-2023:d2:sutro:2030:fisher",
+   "parookaville-2019:d1:desert-valley-stage:2000:fisher",
    "parookaville-2022:d1:desert-valley-stage:2030:fisher",
    "parookaville-2023:d1:desert-valley-stage:2030:fisher",
    "parookaville-2026:d3:mainstage:2045:fisher",
@@ -135628,6 +136502,21 @@
   "links": []
  },
  {
+  "key": "flo-mrzdk",
+  "name": "Flo Mrzdk",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:jagermeister-superkuhlhaus:2200:flo-mrzdk"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "flo-rida",
   "name": "Flo Rida",
   "aliases": [],
@@ -135770,6 +136659,22 @@
   ],
   "firstSeen": "2022-07-08",
   "lastSeen": "2022-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "flobu-x-sekula-x-twinx",
+  "name": "Flobu x Sekula x Twinx",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:cloud-factory:1500:flobu-x-sekula-x-twinx",
+   "parookaville-2019:d3:time-lab:1500:flobu-x-sekula-x-twinx"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -136452,10 +137357,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:casa-barcardi:1800:flowliner",
    "parookaville-2022:d2:casa-bacardi:0000:flowliner",
    "parookaville-2023:d1:casa-bacardi:0200:flowliner"
   ],
-  "firstSeen": "2022-07-23",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2023-07-21",
   "photo": null,
   "links": []
@@ -137445,6 +138351,21 @@
   ],
   "firstSeen": "2022-06-24",
   "lastSeen": "2022-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "format-b",
+  "name": "Format:B",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:center-shelter:2230:format-b"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -139337,12 +140258,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:mainstage:1600:frdy",
+   "parookaville-2019:d2:mainstage:1500:frdy",
    "parookaville-2022:d1:bill-s-factory:1600:frdy",
    "parookaville-2022:d1:wacky-shack:0200:frdy",
    "parookaville-2023:d1:bill-s-factory:1500:frdy",
    "parookaville-2023:d1:cupra-wacky-shack:2130:frdy"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2023-07-21",
   "photo": null,
   "links": []
@@ -140191,6 +141114,8 @@
    "defqon1-2018:d1:blue:0000:frequencerz",
    "defqon1-2023:d3:uv:2130:frequencerz",
    "defqon1-2025:d2:magenta:1900:frequencerz",
+   "parookaville-2018:d1:center-shelter:0200:frequencerz",
+   "parookaville-2019:d2:power-plant:2300:frequencerz",
    "parookaville-2022:d2:bill-s-factory:2300:frequencerz",
    "tomorrowland-2014:d2:q-dance:2230:endymion-b2b-frequencerz",
    "tomorrowland-2016:d2:q-dance:2200:frequencerz",
@@ -140542,6 +141467,21 @@
   "links": []
  },
  {
+  "key": "friendson",
+  "name": "Friendson",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:electrisize-bunker:1700:friendson"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "frightened-rabbit",
   "name": "Frightened Rabbit",
   "aliases": [],
@@ -140689,10 +141629,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:brainwash:2300:frizzo",
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:2030:frizzo",
    "parookaville-2025:d2:brainwash:0015:frizzo",
    "world-club-dome-2026:d3:outdoor-mainstage:1300:frizzo"
   ],
-  "firstSeen": "2025-07-19",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-06-07",
   "photo": null,
   "links": []
@@ -140850,6 +141792,7 @@
    "defqon1-2025:d3:uv:2100:frontliner",
    "edc-las-vegas-2012:d3:q-dancestage:0230:frontliner",
    "edc-las-vegas-2017:d2:wasteland:0030:frontliner",
+   "parookaville-2019:d2:power-plant:1900:frontliner",
    "tomorrowland-2010:d2:q-dance:1800:frontliner",
    "tomorrowland-2013:d1:q-dance:2030:frontliner",
    "tomorrowland-2014:d2:q-dance:1830:frontliner",
@@ -143469,6 +144412,7 @@
    "defqon1-2022:d3:uv:1315:galactixx",
    "defqon1-2023:d3:red:1200:galactixx",
    "defqon1-2025:d2:red:1400:galactixx",
+   "parookaville-2019:d1:cloud-factory:1500:galactixx",
    "tomorrowland-2025:d6:the-rose-garden:1300:galactixx"
   ],
   "firstSeen": "2017-06-24",
@@ -143540,6 +144484,7 @@
    "lollapalooza-2015:d3:perry-s:1710:galantis",
    "lollapalooza-2018:d1:perry-s:untimed:galantis",
    "lollapalooza-2024:d2:perry-s:1915:galantis",
+   "parookaville-2018:d3:bill-s-factory:2205:galantis",
    "tomorrowland-2016:d1:mainstage:1800:galantis",
    "tomorrowland-2018:d2:freedom-stage-by-budweiser:2115:galantis",
    "tomorrowland-winter-2026:d7:orbyz:1600:galantis",
@@ -143771,6 +144716,7 @@
   "kind": "performer",
   "parents": [],
   "projects": [
+   "kayzo-x-gammer",
    "tweekacore-x-gammer"
   ],
   "billings": [
@@ -143783,6 +144729,7 @@
    "edc-las-vegas-2021:d2:wasteland:2330:gammer",
    "edc-las-vegas-2023:d3:wasteland:0230:gammer-b2b-tweekacore",
    "hard-summer-2019:d2:green-tent:1900:gammer",
+   "parookaville-2019:d3:time-lab:1900:gammer",
    "tomorrowland-2019:d1:rose-garden:1700:gammer",
    "tomorrowland-2022:d3:youphoria:1730:gammer",
    "ultra-miami-2022:d3:umf-radio:2100:gammer"
@@ -144157,6 +145104,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:time-lab:0245:garmiani",
    "tomorrowland-2014:d1:dim-mak-fight-club:1230:garmiani",
    "tomorrowland-2017:d2:refune:2345:garmiani",
    "tomorrowland-2017:d4:dim-mak:2300:garmiani",
@@ -146480,6 +147428,8 @@
    "escape-halloween-2017:d1:ghouls-graveyard:2200:ghastly",
    "hard-summer-2019:d1:hard-stage:1745:ghastly",
    "lollapalooza-2018:d3:perry-s:untimed:ghastly",
+   "parookaville-2018:d3:cloud-factory:2000:ghastly",
+   "parookaville-2019:d3:time-lab:2300:ghastly",
    "shambhala-2016:d4:fractal-forest:0130:ghastly",
    "ultra-miami-2018:d3:ultra-worldwide:1600:ghastly",
    "ultra-miami-2019:d3:worldwide-stage:2100:ghastly"
@@ -148524,6 +149474,21 @@
   "links": []
  },
  {
+  "key": "giz-mo",
+  "name": "Giz'mo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:casa-barcardi:1500:giz-mo"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "giza-djs",
   "name": "Giza DJs",
   "aliases": [],
@@ -149309,6 +150274,21 @@
   ],
   "firstSeen": "2018-05-26",
   "lastSeen": "2018-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "gntn",
+  "name": "GNTN",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:jagermeister-superkuhl-haus:1500:gntn"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -152248,6 +153228,7 @@
   "kind": "performer",
   "parents": [],
   "projects": [
+   "carnage-x-gravedgr",
    "gravedgr-x-dan-lee"
   ],
   "billings": [
@@ -152549,9 +153530,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:wacky-shack:2015:green-tree",
    "tomorrowland-2022:d4:rose-garden:1400:green-tree"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2022-07-22",
   "photo": null,
   "links": []
@@ -152950,6 +153932,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:cloud-factory:1900:gregor-tresher",
    "tomorrowland-2012:d2:ketaloco:2100:gregor-tresher",
    "tomorrowland-2014:d6:dave-clarke-presents:1400:gregor-tresher",
    "tomorrowland-2016:d1:mau5trap:1600:gregor-tresher",
@@ -155065,6 +156048,7 @@
    "edc-las-vegas-2019:d2:wasteland:0345:gunz-for-hire",
    "edc-las-vegas-2021:d2:wasteland:0130:gunz-for-hire",
    "electric-love-2023:d1:hard-dance-factory:0000:gunz-for-hire",
+   "parookaville-2019:d1:cloud-factory:0315:gunz-for-hire",
    "parookaville-2025:d1:cloud-factory:1815:gunz-for-hire",
    "tomorrowland-2013:d2:q-dance:0030:gunz-for-hire",
    "tomorrowland-2017:d5:q-dance:2215:gunz-for-hire",
@@ -155823,6 +156807,7 @@
    "lost-lands-2024:d3:forest-stage:2300:habstrakt",
    "nocturnal-wonderland-2018:d1:wolves-den:2105:habstrakt",
    "nocturnal-wonderland-2021:d1:wolves-den:1900:habstrakt",
+   "parookaville-2018:d2:bill-s-factory:1800:habstrakt",
    "parookaville-2023:d1:cloud-factory:2200:habstrakt",
    "tomorrowland-2022:d6:youphoria:1830:habstrakt",
    "tomorrowland-winter-2024:d5:cage:2300:habstrakt",
@@ -157517,6 +158502,7 @@
    "defqon1-2023:d2:red:1730:hard-driver",
    "defqon1-2024:d1:blue-the-gathering-hosted-by-villain:1915:hard-driver",
    "electric-love-2022:d1:hard-dance-factory:2000:hard-driver",
+   "parookaville-2018:d1:center-shelter:0045:hard-driver",
    "parookaville-2023:d3:power-plant:2200:hard-driver",
    "parookaville-2025:d3:power-plant:2200:hard-driver",
    "parookaville-2026:d3:power-plant:2300:hard-driver",
@@ -157853,6 +158839,7 @@
    "electric-love-2023:d1:mainstage:0000:hardwell",
    "lollapalooza-2016:d3:perry-s:2030:hardwell",
    "medusa-2024:d3:hathor:0130:hardwell",
+   "parookaville-2018:d3:mainstage:2300:hardwell",
    "parookaville-2023:d2:mainstage:2310:hardwell",
    "parookaville-2025:d3:mainstage:2330:hardwell",
    "parookaville-2026:d3:mainstage:2335:hardwell",
@@ -158033,6 +159020,21 @@
   ],
   "firstSeen": "2024-08-24",
   "lastSeen": "2024-08-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "harris-and-dj-maxxx",
+  "name": "Harris & DJ Maxxx",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:1830:harris-and-dj-maxxx"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -159094,6 +160096,8 @@
    "electric-love-2023:d2:hard-dance-factory:2100:headhunterz",
    "escape-halloween-2019:d1:sanitarium:2300:headhunterz",
    "medusa-2023:d3:main:0430:headhunterz",
+   "parookaville-2018:d3:cloud-factory:0000:headhunterz",
+   "parookaville-2019:d1:cloud-factory:2130:headhunterz",
    "parookaville-2022:d2:bill-s-factory:2200:headhunterz",
    "tomorrowland-2011:d2:q-dance:1630:headhunterz",
    "tomorrowland-2012:d2:q-dance:1830:headhunterz",
@@ -160234,6 +161238,7 @@
   "projects": [],
   "billings": [
    "tomorrowland-thailand-2026:tmlth-henri-pfr",
+   "parookaville-2018:d1:mainstage:1700:henri-pfr",
    "parookaville-2025:d1:time-lab:1500:henri-pfr",
    "parookaville-2026:d3:time-lab:1700:henri-pfr",
    "tomorrowland-2017:d2:mainstage:1600:henri-pfr",
@@ -161553,6 +162558,21 @@
   "links": []
  },
  {
+  "key": "hight",
+  "name": "Hight",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:bill-s-factory:1500:hight"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "hiio",
   "name": "HIIO",
   "aliases": [],
@@ -162633,6 +163653,7 @@
    "electric-love-2022:d2:club-circus:2100:holy-goof",
    "electric-love-2023:d2:club-circus:2300:holy-goof",
    "hard-summer-2019:d1:harder-stage:1550:holy-goof",
+   "parookaville-2019:d1:wacky-shack:0100:holy-goof",
    "parookaville-2023:d1:cloud-factory:2000:holy-goof",
    "parookaville-2025:d1:power-plant:2245:holy-goof",
    "tomorrowland-2018:d4:rose-garden:1530:holy-goof",
@@ -163541,6 +164562,21 @@
   "links": []
  },
  {
+  "key": "hosh",
+  "name": "Hosh",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:cloud-factory:1800:hosh"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "hostage-situation",
   "name": "Hostage Situation",
   "aliases": [
@@ -164023,6 +165059,21 @@
   ],
   "firstSeen": "2025-12-31",
   "lastSeen": "2025-12-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "hotte",
+  "name": "Hotte",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:penny-dj-tower:1200:hotte"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -164793,6 +165844,7 @@
    "kappa-futurfestival-2024:d3:futur:1530:hugel",
    "lights-all-night-2023:d2:disco-rodeo:2330:hugel",
    "nocturnal-wonderland-2022:d2:sunken-garden:1900:hugel",
+   "parookaville-2019:d1:bill-s-factory:0100:hugel",
    "parookaville-2023:d2:desert-valley-stage:1900:hugel",
    "parookaville-2025:d1:desert-valley-stage:2300:hugel",
    "parookaville-2025:d1:cupra-wacky-shack:0115:hugel",
@@ -166516,6 +167568,21 @@
   "links": []
  },
  {
+  "key": "i-motion-soundsystem",
+  "name": "I-Motion Soundsystem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:casa-barcardi:1630:i-motion-soundsystem"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "i-o",
   "name": "i_o",
   "aliases": [],
@@ -167837,6 +168904,7 @@
    "dreamstate-socal-2025:d1:the-vision:2200:ilan-bluestone",
    "edc-las-vegas-2021:d2:quantumvalley:0130:ilan-bluestone",
    "edc-las-vegas-2022:d1:quantum-valley:0100:ilan-bluestone",
+   "parookaville-2019:d3:cloud-factory:1700:ilan-bluestone",
    "tomorrowland-2018:d1:garden-of-madness:0000:ilan-bluestone",
    "tomorrowland-2019:d1:youphoria:2000:ilan-bluestone",
    "tomorrowland-2022:d8:crystal-garden:2000:ilan-bluestone",
@@ -167865,6 +168933,7 @@
    "edc-orlando-2022:d3:neon-garden:2030:dubfire-b2b-ilario-alicante",
    "escape-halloween-2025:d1:the-cage:2100:nicole-moudaber-b2b-ilario-alicante",
    "medusa-2024:d3:resonance:0500:andrea-oliva-b2b-ilario-alicante",
+   "parookaville-2019:d2:cloud-factory:2030:ilario-alicante",
    "tomorrowland-2014:d5:cocoon:1630:ilario-alicante",
    "tomorrowland-2017:d3:cda-invites-cocoon:1530:ilario-alicante",
    "tomorrowland-2018:d3:youphoria:1530:ilario-alicante",
@@ -169320,6 +170389,7 @@
    "edc-mexico-2026:d3:stereobloom-hosted-by-dreamstates:2215:infected-mushroom",
    "edc-orlando-2017:d1:neongarden:1830:infected-mushroom-dj-set",
    "lost-lands-2024:d3:raptor-stage:0100:infected-mushroom",
+   "parookaville-2019:d2:desert-valley-stage:0000:infected-mushroom",
    "sziget-2010:d6:party-arena:0100:infected-mushroom-isr",
    "tomorrowland-2013:d1:b2b:2330:infected-mushroom",
    "tomorrowland-2018:d2:arch:2330:infected-mushroom",
@@ -174372,6 +175442,21 @@
   "links": []
  },
  {
+  "key": "jaggs",
+  "name": "Jaggs",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:electrisize-bunker:2015:jaggs"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jaguar",
   "name": "Jaguar",
   "aliases": [],
@@ -175460,6 +176545,8 @@
    "lollapalooza-2022:d4:solana-x-perry-s:1530:james-hype",
    "lollapalooza-argentina-2025:d3:escenario-perry-s:2230:james-hype",
    "lollapalooza-brasil-2025:d1:perry-s:2145:james-hype",
+   "parookaville-2018:d3:east-shelter:2100:james-hype",
+   "parookaville-2019:d1:bill-s-factory:0200:james-hype",
    "parookaville-2025:d2:desert-valley-stage:0030:james-hype",
    "tomorrowland-2022:d6:mainstage:1430:james-hype",
    "tomorrowland-2023:d2:mainstage:1825:james-hype",
@@ -175474,7 +176561,7 @@
    "world-club-dome-2022:d2:outdoor-stage:1710:james-hype",
    "world-club-dome-2026:d2:360-mainstage:2115:james-hype"
   ],
-  "firstSeen": "2022-05-21",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2026-12-31",
   "photo": null,
   "links": []
@@ -177695,6 +178782,8 @@
    "lollapalooza-2021:d2:solana-x-perry-s:1915:jauz",
    "nocturnal-wonderland-2019:d1:wolves-den:2300:jauz",
    "outside-lands-2016:d2:twin-peaks:1715:jauz",
+   "parookaville-2018:d2:bill-s-factory:2200:jauz",
+   "parookaville-2019:d2:bill-s-factory:2200:jauz",
    "parookaville-2022:d1:cloud-factory:0000:nghtmre-b2b-jauz",
    "shambhala-2015:d4:fractal-forest:0100:jauz",
    "tomorrowland-2016:d3:barong-family:2200:jauz",
@@ -178025,6 +179114,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:bill-s-factory:2345:jax-jones",
    "tomorrowland-2017:d6:potion:1930:jax-jones",
    "tomorrowland-2018:d3:organ-of-harmony:1930:jax-jones",
    "tomorrowland-2018:d4:arch:2100:jax-jones",
@@ -178230,6 +179320,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:east-shelter:0230:jay-hardway",
    "tomorrowland-2014:d3:lotto:1900:jay-hardway",
    "tomorrowland-2016:d1:v-sessions:1800:jay-hardway",
    "tomorrowland-2018:d6:rose-garden:1700:jay-hardway",
@@ -183041,6 +184132,21 @@
   "links": []
  },
  {
+  "key": "jnsptrs",
+  "name": "JNSPTRS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:wacky-shack:1915:jnsptrs"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jnxd",
   "name": "JNXD",
   "aliases": [],
@@ -186452,6 +187558,8 @@
    "edc-orlando-2019:d3:circuitgrounds:1720:jonas-blue",
    "edc-orlando-2022:d3:kinetic-field:1525:endless-summer-sam-feldt-b2b-jonas-blue",
    "lollapalooza-2019:d3:perry-s:untimed:jonas-blue",
+   "parookaville-2018:d1:bill-s-factory:0015:jonas-blue",
+   "parookaville-2019:d1:bill-s-factory:2130:jonas-blue",
    "tomorrowland-2016:d3:bakermat-and-friends:1500:jonas-blue-ft-dakota",
    "tomorrowland-2017:d3:robin-schulz-and-friends:1830:jonas-blue",
    "tomorrowland-2018:d2:organ-of-harmony:2100:jonas-blue",
@@ -188025,6 +189133,21 @@
   "links": []
  },
  {
+  "key": "josh-brown",
+  "name": "Josh Brown",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:jagermeister-superkuhlhaus:1830:josh-brown"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "josh-butler",
   "name": "Josh Butler",
   "aliases": [
@@ -188419,6 +189542,21 @@
   ],
   "firstSeen": "2022-05-21",
   "lastSeen": "2027-01-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "josi-miller",
+  "name": "Josi Miller",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:1630:josi-miller"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -189138,6 +190276,21 @@
   "links": []
  },
  {
+  "key": "jr",
+  "name": "JR",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:cloud-factory:1500:jr"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jr-destrukt",
   "name": "JR Destrukt",
   "aliases": [],
@@ -189832,10 +190985,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:casa-bacardi:2200:jugglerz",
+   "parookaville-2019:d2:casa-barcardi:2000:jugglerz",
    "parookaville-2022:d2:casa-bacardi:2200:jugglerz",
    "parookaville-2023:d2:casa-bacardi:2200:jugglerz"
   ],
-  "firstSeen": "2022-07-23",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2023-07-22",
   "photo": null,
   "links": []
@@ -190831,9 +191986,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:jagermeister-superkuhlhaus:2000:juliet-sikora",
+   "parookaville-2019:d3:jagermeister-superkuhl-haus:2200:juliet-sikora",
    "world-club-dome-2022:d3:masquerade:1130:juliet-sikora"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2022-06-05",
   "photo": null,
   "links": []
@@ -191057,6 +192214,22 @@
   ],
   "firstSeen": "2026-06-06",
   "lastSeen": "2026-06-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "junge-junge",
+  "name": "Junge Junge",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:1800:junge-junge",
+   "parookaville-2019:d3:desert-valley-stage:1600:junge-junge"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -191358,6 +192531,7 @@
    "edc-orlando-2019:d1:stereobloom:1730:junkie-kid",
    "escape-halloween-2019:d1:sanitarium:1930:junkie-kid",
    "escape-halloween-2021:d1:sanitarium:1900:junkie-kid",
+   "parookaville-2019:d3:time-lab:1800:junkie-kid",
    "tomorrowland-2025:d1:house-of-fortune-by-jbl:0000:junkie-kid",
    "tomorrowland-2026:d1:the-rave-cave:2300:junkie-kid",
    "tomorrowland-brasil-2024:d3:youphoria:1600:junkie-kid"
@@ -193414,6 +194588,7 @@
   "billings": [
    "dreamstate-socal-2019:d1:the-vision:2200:kai-tracid",
    "edc-las-vegas-2021:d1:quantumvalley:0330:kai-tracid",
+   "parookaville-2019:d2:time-lab:2030:kai-tracid",
    "parookaville-2023:d2:time-lab:1900:kai-tracid",
    "tomorrowland-2013:d3:i-love-the-90-s:1800:kai-tracid",
    "world-club-dome-2022:d2:cmc-dorian-gray:1930:kai-tracid"
@@ -195298,11 +196473,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:0030:karotte",
+   "parookaville-2019:d3:desert-valley-stage:2100:karotte",
    "tomorrowland-2010:d1:cafe-d-anvers-invites-cocoon:2100:karotte",
    "tomorrowland-2015:d2:ketaloco:1400:karotte"
   ],
   "firstSeen": "2010-07-24",
-  "lastSeen": "2015-07-25",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -196633,6 +197810,21 @@
   "links": []
  },
  {
+  "key": "kaylab",
+  "name": "Kaylab",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:electrisize-bunker:0300:kaylab"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kaylux",
   "name": "Kaylux",
   "aliases": [],
@@ -196819,6 +198011,7 @@
   "parents": [],
   "projects": [
    "crayzo",
+   "kayzo-x-gammer",
    "unleashed-xl"
   ],
   "billings": [
@@ -196845,6 +198038,8 @@
    "lollapalooza-2018:d1:perry-s:untimed:kayzo",
    "lost-lands-2023:d1:wompy-woods:2130:kayzo",
    "lost-lands-2024:d1:prehistoric-stage:1955:kayzo",
+   "parookaville-2018:d3:cloud-factory:2100:kayzo",
+   "parookaville-2019:d2:bill-s-factory:0200:kayzo",
    "parookaville-2022:d1:cloud-factory:0200:kayzo",
    "parookaville-2023:d1:cloud-factory:0100:kayzo",
    "tomorrowland-2018:d1:rose-garden:1900:kayzo",
@@ -196871,6 +198066,24 @@
   ],
   "firstSeen": "2024-05-19",
   "lastSeen": "2024-05-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kayzo-x-gammer",
+  "name": "Kayzo x Gammer",
+  "aliases": [],
+  "kind": "collab",
+  "parents": [
+   "gammer",
+   "kayzo"
+  ],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:time-lab:0000:kayzo-x-gammer"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -197699,6 +198912,7 @@
    "electric-love-2022:d2:hard-dance-factory:2000:keltek",
    "escape-halloween-2023:d1:sanitarium:1900:keltek",
    "escape-halloween-2024:d1:feeding-grounds:2100:keltek",
+   "parookaville-2019:d2:power-plant:1800:keltek",
    "tomorrowland-2019:d5:q-dance:1600:keltek",
    "tomorrowland-2022:d2:freedom:1400:keltek",
    "tomorrowland-2023:d3:freedom-by-bud:1700:keltek"
@@ -202519,9 +203733,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:time-lab:1900:klaas",
    "tomorrowland-2022:d6:the-library:1600:klaas"
   ],
-  "firstSeen": "2022-07-24",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2022-07-24",
   "photo": null,
   "links": []
@@ -202838,6 +204053,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:dessert-valley-stage:2130:klaudia-gawlas",
+   "parookaville-2019:d1:power-plant:2030:klaudia-gawlas",
    "parookaville-2022:d1:time-lab:2230:klaudia-gawlas",
    "parookaville-2023:d1:time-lab:2030:klaudia-gawlas",
    "parookaville-2025:d1:time-lab:1900:klaudia-gawlas",
@@ -202845,7 +204062,7 @@
    "tomorrowland-2023:d2:atmosphere:1930:klaudia-gawlas",
    "tomorrowland-2024:d2:cage:1800:klaudia-gawlas"
   ],
-  "firstSeen": "2022-07-15",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2025-07-18",
   "photo": null,
   "links": []
@@ -202980,6 +204197,7 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2016:d2:queen-s-domain:1815:klingande",
+   "parookaville-2018:d3:bill-s-factory:1610:klingande-live",
    "tomorrowland-2014:d3:bakermat-and-friends:1700:klingande",
    "tomorrowland-2014:d6:bakermat-and-friends:1400:klingande",
    "tomorrowland-2015:d3:bakermat-and-friends:1500:klingande",
@@ -205701,6 +206919,7 @@
    "electric-love-2022:d2:club-circus:0200:krewella",
    "lollapalooza-2014:d2:perry-s:2030:krewella",
    "nocturnal-wonderland-2013:d1:labyrinth:2100:krewella",
+   "parookaville-2018:d2:bill-s-factory:1900:krewella",
    "parookaville-2022:d1:cloud-factory:2100:krewella",
    "tomorrowland-2014:d3:mainstage:1600:krewella",
    "tomorrowland-2014:d6:mainstage:1600:krewella",
@@ -205770,6 +206989,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:east-shelter:2200:kris-kross-amsterdam",
    "tomorrowland-2016:d3:mazda-the-sound-of-tomorrow-island:1800:kris-kross-amsterdam",
    "tomorrowland-2017:d4:spinnin-sessions:1600:kris-kross-amsterdam",
    "tomorrowland-2018:d6:rose-garden:1800:kris-kross-amsterdam",
@@ -206376,6 +207596,7 @@
   "projects": [],
   "billings": [
    "tomorrowland-thailand-2026:tmlth-kryder",
+   "parookaville-2018:d3:east-shelter:1800:kryder",
    "tomorrowland-2014:d1:lotto:2100:kryder",
    "tomorrowland-2016:d2:axtone:1800:kryder",
    "tomorrowland-2017:d5:axtone:1730:kryder",
@@ -206624,6 +207845,8 @@
    "electric-love-2023:d1:mainstage:2300:kshmr",
    "escape-halloween-2021:d2:the-grimm:2245:kshmr",
    "escape-halloween-2025:d2:the-big-top:2100:kshmr-b2b-r3hab",
+   "parookaville-2018:d3:bill-s-factory:2350:kshmr-live",
+   "parookaville-2019:d2:mainstage:2030:kshmr-live",
    "parookaville-2022:d2:mainstage:2315:kshmr",
    "parookaville-2022:d2:power-plant:0200:kshmr",
    "parookaville-2023:d1:mainstage:2025:kshmr",
@@ -207013,6 +208236,8 @@
    "coachella-2017:d4:sahara:1520:kungs",
    "edc-las-vegas-2017:d2:circuitgrounds:0415:kungs",
    "escape-halloween-2017:d2:slaughterhouse:1800:kungs",
+   "parookaville-2018:d1:bill-s-factory:2000:kungs",
+   "parookaville-2019:d1:bill-s-factory:2030:kungs",
    "parookaville-2023:d1:bill-s-factory:2200:kungs",
    "tomorrowland-2017:d1:my-house:1830:kungs",
    "tomorrowland-2017:d5:mainstage:1500:kungs",
@@ -209864,14 +211089,17 @@
  {
   "key": "lahos",
   "name": "Lahos",
-  "aliases": [],
+  "aliases": [
+   "LAHOS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:bill-s-factory:1515:lahos",
    "parookaville-2025:d2:penny-dj-tower:1300:lahos"
   ],
-  "firstSeen": "2025-07-19",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2025-07-19",
   "photo": null,
   "links": []
@@ -210849,6 +212077,21 @@
   "links": []
  },
  {
+  "key": "larry",
+  "name": "Larry",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:electrisize-bunker:1500:larry"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "larry-fleet",
   "name": "Larry Fleet",
   "aliases": [],
@@ -210972,6 +212215,21 @@
   ],
   "firstSeen": "2024-05-25",
   "lastSeen": "2025-08-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "las-bombas",
+  "name": "Las Bombas",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:brainwash:1900:las-bombas"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -213111,6 +214369,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:wacky-shack:0045:le-shuuk",
+   "parookaville-2019:d1:time-lab:1900:le-shuuk",
    "parookaville-2022:d3:power-plant:2025:le-shuuk",
    "parookaville-2023:d2:power-plant:0100:le-shuuk",
    "parookaville-2025:d1:bill-s-factory:0200:le-shuuk",
@@ -216010,9 +217270,9 @@
  },
  {
   "key": "levt",
-  "name": "Levt",
+  "name": "LEVt",
   "aliases": [
-   "LEVt",
+   "Levt",
    "LEVT"
   ],
   "kind": "performer",
@@ -216020,10 +217280,11 @@
   "projects": [],
   "billings": [
    "electric-love-2023:d3:club-circus:1900:levt",
+   "parookaville-2019:d3:desert-valley-stage:1500:levt",
    "parookaville-2025:d3:desert-valley-stage:1630:levt",
    "parookaville-2026:d3:desert-valley-stage-bu-cupra:1630:levt"
   ],
-  "firstSeen": "2023-07-08",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2026-07-19",
   "photo": null,
   "links": []
@@ -218623,6 +219884,8 @@
    "dreamstate-socal-2023:d1:the-sequence:1900:liquid-soul",
    "edc-las-vegas-2017:d2:quantumvalley:0130:liquid-soul",
    "edc-orlando-2017:d1:neongarden:1700:liquid-soul",
+   "parookaville-2018:d2:dessert-valley-stage:2330:liquid-soul",
+   "parookaville-2019:d2:desert-valley-stage:1930:liquid-soul",
    "parookaville-2023:d1:time-lab:0000:liquid-soul",
    "tomorrowland-2016:d2:b2b:1500:liquid-soul",
    "tomorrowland-2018:d2:arch:1500:liquid-soul",
@@ -219992,6 +221255,8 @@
    "edc-las-vegas-2019:d3:wasteland:2130:lny-tnz",
    "edc-las-vegas-2022:d1:wasteland:2230:lny-tnz",
    "escape-halloween-2023:d1:sanitarium:2200:lny-tnz",
+   "parookaville-2018:d3:cloud-factory:1600:lny-tnz",
+   "parookaville-2019:d2:wacky-shack:0300:lny-tnz",
    "parookaville-2022:d3:power-plant:2300:lny-tnz",
    "parookaville-2023:d3:power-plant:2025:lny-tnz",
    "parookaville-2025:d3:power-plant:2300:lny-tnz",
@@ -222640,6 +223905,9 @@
    "electric-love-2023:d1:mainstage:2000:lost-frequencies",
    "escape-halloween-2024:d1:the-grimm:1945:lost-frequencies",
    "kappa-futurfestival-2024:d3:futur:1830:lost-frequencies",
+   "parookaville-2018:d1:bill-s-factory:2300:lost-frequencies",
+   "parookaville-2019:d1:bill-s-factory:2230:lost-frequencies",
+   "parookaville-2019:d3:mainstage:1630:lost-frequencies",
    "tomorrowland-2015:d3:smash-the-house:1500:lost-frequencies",
    "tomorrowland-2016:d2:lost-frequencies:2115:lost-frequencies",
    "tomorrowland-2017:d3:mainstage:2100:lost-frequencies",
@@ -222713,6 +223981,10 @@
    "defqon1-2022:d1:wasted-land-1:1400:lost-identity",
    "electric-love-2022:d2:hard-dance-factory:1800:lost-identity",
    "electric-love-2023:d2:hard-dance-factory:1700:lost-identity",
+   "parookaville-2018:d1:mainstage:0145:lost-identity",
+   "parookaville-2018:d2:wacky-shack:2200:lost-identity",
+   "parookaville-2019:d1:mainstage:0030:lost-identity",
+   "parookaville-2019:d1:wacky-shack:2100:lost-identity",
    "parookaville-2022:d1:mainstage:0105:lost-identity",
    "parookaville-2022:d2:bill-s-factory:1700:lost-identity",
    "parookaville-2022:d3:power-plant:1825:lost-identity",
@@ -222729,7 +224001,7 @@
    "tomorrowland-2026:d6:the-rose-garden:1300:lost-identity",
    "world-club-dome-2022:d2:zombie-stage:1300:lost-identity"
   ],
-  "firstSeen": "2018-07-28",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-26",
   "photo": null,
   "links": []
@@ -223124,6 +224396,7 @@
    "lollapalooza-2019:d3:perry-s:untimed:loud-luxury",
    "lollapalooza-2024:d2:perry-s:1800:loud-luxury",
    "lollapalooza-argentina-2024:d2:escenario-perry-s:2115:loud-luxury",
+   "parookaville-2019:d1:bill-s-factory:1830:loud-luxury",
    "summerfest-2025:d7:generac-power-stage:2130:loud-luxury",
    "tomorrowland-2019:d2:mainstage:1550:loud-luxury",
    "tomorrowland-2019:d5:lotus:1700:loud-luxury"
@@ -224192,6 +225465,8 @@
   "billings": [
    "defqon1-2015:d2:brown:1400:lowriderz",
    "electric-forest-2013:d4:forest-stage:1945:lowriderz",
+   "parookaville-2018:d1:wacky-shack:2200:lowriderz",
+   "parookaville-2019:d1:wacky-shack:0200:lowriderz",
    "shambhala-2011:d4:living-room:0200:lowriderz",
    "shambhala-2012:d2:village:0100:lowriderz",
    "tomorrowland-2015:d3:pussylounge:1430:lowriderz",
@@ -224203,7 +225478,7 @@
    "tomorrowland-2018:d5:youphoria:1300:lowriderz"
   ],
   "firstSeen": "2011-08-07",
-  "lastSeen": "2018-07-28",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -224884,6 +226159,8 @@
   "projects": [],
   "billings": [
    "tomorrowland-thailand-2026:tmlth-lucas-and-steve",
+   "parookaville-2018:d1:east-shelter:2030:lucas-and-steve",
+   "parookaville-2019:d1:time-lab:2230:lucas-and-steve",
    "parookaville-2022:d1:mainstage:1500:lucas-and-steve",
    "parookaville-2023:d2:power-plant:2300:lucas-and-steve",
    "tomorrowland-2016:d2:lost-frequencies:1530:lucas-and-steve",
@@ -229752,6 +231029,7 @@
    "escape-halloween-2024:d2:the-grimm:2000:maddix",
    "groove-cruise-2025:d3:amber-theater-deck-4-and-5:0130:maddix",
    "groove-cruise-2025:d4:pool-deck-15:0100:maddix",
+   "parookaville-2018:d2:electrisize-bunker:0100:maddix",
    "parookaville-2026:d3:desert-valley-stage-bu-cupra:1930:maddix",
    "tomorrowland-2024:d1:the-library:2000:maddix",
    "tomorrowland-2024:d6:the-library:1700:maddix",
@@ -229772,7 +231050,7 @@
    "untold-2026:d1:main:0330:maddix",
    "world-club-dome-2022:d3:cmc-mausio-and-friends:1715:maddix"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2026-12-11",
   "photo": null,
   "links": []
@@ -230937,11 +232215,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:cloud-factory:1630:magit-cacoon",
    "tomorrowland-2018:d5:core:1330:magit-cacoon",
    "tomorrowland-2019:d1:garden-of-madness:1530:magit-cacoon",
    "tomorrowland-2024:d5:crystal-garden:1400:henri-bergmann-b2b-magit-cacoon"
   ],
-  "firstSeen": "2018-07-28",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2024-07-27",
   "photo": null,
   "links": []
@@ -232943,6 +234222,21 @@
   "links": []
  },
  {
+  "key": "mamacita-soundsystem",
+  "name": "Mamacita! Soundsystem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:casa-barcardi:0200:mamacita-soundsystem"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mamafesta",
   "name": "Mamafesta",
   "aliases": [],
@@ -232985,10 +234279,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:brainwash:1900:mambo-kurt",
    "parookaville-2023:d1:brainwash:1845:mambo-kurt",
    "parookaville-2025:d2:brainwash:1715:mambo-kurt"
   ],
-  "firstSeen": "2023-07-21",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2025-07-19",
   "photo": null,
   "links": []
@@ -235433,6 +236728,21 @@
   "links": []
  },
  {
+  "key": "marek-hemmann",
+  "name": "Marek Hemmann",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:desert-valley-stage:1830:marek-hemmann"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "maren-morris",
   "name": "Maren Morris",
   "aliases": [
@@ -236346,6 +237656,21 @@
   "links": []
  },
  {
+  "key": "marika-rossa",
+  "name": "Marika Rossa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:power-plant:2230:marika-rossa"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "marilina-bertoldi",
   "name": "Marilina Bertoldi",
   "aliases": [
@@ -236724,10 +238049,13 @@
   "projects": [],
   "billings": [
    "electric-love-2023:d3:heineken-starclub:1630:mark-bale",
+   "parookaville-2018:d3:electrisize-bunker:1800:mark-bale",
+   "parookaville-2018:d3:penny-dj-tower:1400:mark-bale",
+   "parookaville-2019:d1:penny-dj-tower:1300:mark-bale",
    "parookaville-2022:d1:wacky-shack:2200:mark-bale",
    "parookaville-2023:d1:cupra-wacky-shack:1800:mark-bale"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2023-07-21",
   "photo": null,
   "links": []
@@ -237280,10 +238608,10 @@
   "key": "mark-with-a-k-and-mc-chucky",
   "name": "Mark with a K & MC Chucky",
   "aliases": [
+   "Mark With a K & MC Chucky",
    "Mark With A K & MC Chucky",
    "Mark with a K & Mc Chucky",
-   "Mark with A K & MC Chucky",
-   "Mark With a K & MC Chucky"
+   "Mark with A K & MC Chucky"
   ],
   "kind": "performer",
   "parents": [],
@@ -237292,6 +238620,7 @@
    "defqon1-2022:d4:uv:1500:mark-with-a-k-and-mc-chucky",
    "defqon1-2023:d4:uv:1930:mark-with-a-k-and-mc-chucky",
    "defqon1-2025:d4:uv:1800:mark-with-a-k-and-mc-chucky",
+   "parookaville-2019:d2:power-plant:2100:mark-with-a-k-and-mc-chucky",
    "parookaville-2022:d3:power-plant:2200:mark-with-a-k-and-mc-chucky",
    "parookaville-2025:d3:power-plant:2000:mark-with-a-k-and-mc-chucky",
    "tomorrowland-2024:d6:the-rose-garden:2000:mark-with-a-k-and-mc-chucky",
@@ -237300,7 +238629,7 @@
    "tomorrowland-winter-2024:d1:cage:2300:mark-with-a-k-and-mc-chucky",
    "tomorrowland-winter-2026:d6:cage:2130:mark-with-a-k-and-mc-chucky"
   ],
-  "firstSeen": "2022-06-26",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2026-07-26",
   "photo": null,
   "links": []
@@ -237689,6 +239018,7 @@
   "name": "MaRLo",
   "aliases": [
    "Marlo",
+   "MaRlo",
    "MARLO"
   ],
   "kind": "performer",
@@ -237708,6 +239038,7 @@
    "edc-mexico-2025:d3:stereobloom:2330:marlo",
    "edc-orlando-2023:d3:stereo-bloom:1915:marlo",
    "edc-thailand-2025:d2:circuit-grounds:2245:marlo",
+   "parookaville-2018:d2:dessert-valley-stage:1900:marlo",
    "parookaville-2022:d3:cloud-factory:1700:marlo",
    "tomorrowland-2014:d4:tranceaddict:1400:marlo",
    "tomorrowland-2015:d2:ferry-corsten-pr-full-on:1845:marlo",
@@ -238230,6 +239561,7 @@
    "beyond-wonderland-gorge-2024:d1:caterpillar-s-garden:1930:marten-h-rger",
    "edc-las-vegas-2023:d3:kinetic-field:1900:marten-h-rger",
    "nocturnal-wonderland-2022:d2:sunken-garden:1800:marten-h-rger",
+   "parookaville-2018:d2:jagermeister-superkuhlhaus:1630:marten-horger",
    "parookaville-2022:d2:power-plant:2100:marten-horger",
    "parookaville-2023:d2:mainstage:1730:marten-h-rger",
    "parookaville-2025:d3:ploom-heat-club:2100:marten-h-rger",
@@ -238374,6 +239706,7 @@
    "lollapalooza-2025:d4:perry-s:2030:martin-garrix",
    "lollapalooza-argentina-2022:d3:samsung:2330:martin-garrix",
    "lollapalooza-chile-2022:d1:banco-de-chile:1945:martin-garrix",
+   "parookaville-2018:d1:mainstage:0030:martin-garrix",
    "tomorrowland-2014:d4:mainstage:1800:martin-garrix",
    "tomorrowland-2014:d6:smash-the-house:2000:martin-garrix",
    "tomorrowland-2015:d2:mainstage:2030:martin-garrix",
@@ -238502,6 +239835,8 @@
    "edc-las-vegas-2016:d1:smirnoff-house:2130:martin-solveig",
    "edc-las-vegas-2017:d2:kineticfield:0417:martin-solveig",
    "nocturnal-wonderland-2013:d1:sunken-garden:2300:martin-solveig",
+   "parookaville-2018:d2:mainstage:1900:martin-solveig",
+   "parookaville-2019:d1:mainstage:1900:martin-solveig",
    "parookaville-2022:d1:bill-s-factory:2345:martin-solveig",
    "tomorrowland-2010:d1:versuz-invites-martin-solveig-and-friends:2230:martin-solveig",
    "tomorrowland-2011:d2:mainstage:2030:martin-solveig",
@@ -240065,16 +241400,19 @@
  {
   "key": "mat-joe",
   "name": "MAT.Joe",
-  "aliases": [],
+  "aliases": [
+   "Mat.Joe"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:jagermeister-superkuhl-haus:2000:mat-joe",
    "tomorrowland-2017:d3:claptone:1430:mat-joe",
    "tomorrowland-2018:d3:core:1430:mat-joe"
   ],
   "firstSeen": "2017-07-23",
-  "lastSeen": "2018-07-22",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -240362,6 +241700,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:electrisize-bunker:1800:mathy",
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:1700:mathy",
    "tomorrowland-2014:d5:woody-weekend:1330:mathy",
    "tomorrowland-2015:d2:woody-weekend:1530:mathy",
    "tomorrowland-2015:d3:mazda-journey-island:1400:mathy",
@@ -241298,6 +242638,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:desert-valley-stage:1900:matthias-tanzmann",
    "tomorrowland-2011:d1:cafe-d-anvers:2100:matthias-tanzmann",
    "tomorrowland-2017:d3:ants:1800:matthias-tanzmann",
    "tomorrowland-2018:d6:garden-of-madness:1900:matthias-tanzmann",
@@ -241372,6 +242713,7 @@
    "tomorrowland-winter-2027:tmlw27-mattn-d4",
    "tomorrowland-winter-2027:tmlw27-mattn-d6",
    "medusa-2023:d2:main:0315:mattn",
+   "parookaville-2019:d3:mainstage:1500:mattn",
    "parookaville-2023:d3:mainstage:1500:mattn",
    "tomorrowland-2016:d3:smash-the-house:1730:mattn",
    "tomorrowland-2017:d3:smash-the-house:1630:mattn",
@@ -241696,6 +243038,7 @@
    "creamfields-2025:d3:pepsi-presents-rong-and-goodgreef-xtra-hard:1945:bryan-kearney-b2b-mauro-picotto",
    "creamfields-2026:d3:pepsi-max-presents-rong-and-goodgreef-xtra-hard:1830:mauro-picotto",
    "dreamstate-socal-2023:d2:the-vision:0000:mauro-picotto",
+   "parookaville-2018:d2:east-shelter:2330:mauro-picotto",
    "parookaville-2023:d2:time-lab:2330:mauro-picotto",
    "tomorrowland-2013:d3:kne-deep:2115:mauro-picotto"
   ],
@@ -241727,11 +243070,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:jagermeister-superkuhl-haus:0230:mausio",
    "parookaville-2022:d1:time-lab:0230:mausio",
    "parookaville-2023:d1:time-lab:2230:mausio",
    "world-club-dome-2022:d3:cmc-mausio-and-friends:1830:mausio"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2023-07-21",
   "photo": null,
   "links": []
@@ -241877,10 +243221,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:electrisize-bunker:1800:max-bering",
    "parookaville-2022:d1:wacky-shack:1900:max-bering",
    "parookaville-2023:d1:cupra-wacky-shack:1600:max-bering"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2023-07-21",
   "photo": null,
   "links": []
@@ -242444,10 +243789,11 @@
    "edc-las-vegas-2016:d3:cosmicmeadow:2000:maximono",
    "edc-las-vegas-2016:d3:smirnoff-house:2145:billy-kenny-b2b-maximono",
    "edc-las-vegas-2017:d3:upside-downhouse:0215:maximono",
-   "nocturnal-wonderland-2017:d2:sunken-garden:2030:maximono"
+   "nocturnal-wonderland-2017:d2:sunken-garden:2030:maximono",
+   "parookaville-2018:d2:jagermeister-superkuhlhaus:1500:maximono"
   ],
   "firstSeen": "2016-06-19",
-  "lastSeen": "2017-09-16",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -243040,10 +244386,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:electrisize-bunker:2000:mbp",
    "parookaville-2025:d1:jungle-of-memories:0300:mbp",
    "parookaville-2025:d2:jungle-of-memories:1700:mbp"
   ],
-  "firstSeen": "2025-07-18",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2025-07-19",
   "photo": null,
   "links": []
@@ -244025,6 +245372,21 @@
   ],
   "firstSeen": "2015-05-28",
   "lastSeen": "2024-04-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "me-and-my-monkey",
+  "name": "Me & my Monkey",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:2100:me-and-my-monkey"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -245854,6 +247216,21 @@
   "links": []
  },
  {
+  "key": "menderes",
+  "name": "Menderes",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:brainwash:2230:menderes"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mendosa",
   "name": "Mendosa",
   "aliases": [],
@@ -246567,10 +247944,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:east-shelter:1730:mesto",
    "parookaville-2026:d2:mainstage:1625:mesto",
    "tomorrowland-2026:d5:the-great-library:1500:mesto"
   ],
-  "firstSeen": "2026-07-18",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-25",
   "photo": null,
   "links": []
@@ -248303,6 +249681,21 @@
   "links": []
  },
  {
+  "key": "microwave",
+  "name": "Microwave",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:penny-dj-tower:1200:microwave"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mictlan",
   "name": "Mictlan",
   "aliases": [],
@@ -249443,12 +250836,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:wacky-shack:0100:mike-cervello",
    "tomorrowland-2015:d3:barong-family:1315:mike-cervello",
    "tomorrowland-2016:d3:barong-family:1600:mike-cervello",
    "tomorrowland-2017:d5:barong-family:1950:mike-cervello"
   ],
   "firstSeen": "2015-07-26",
-  "lastSeen": "2017-07-29",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -250030,6 +251424,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2016:d1:kineticfield:1900:mike-williams",
+   "parookaville-2018:d1:bill-s-factory:0145:mike-williams",
    "parookaville-2022:d2:mainstage:1615:mike-williams",
    "parookaville-2023:d1:mainstage:1605:mike-williams",
    "parookaville-2025:d3:time-lab:2100:mike-williams",
@@ -253776,9 +255171,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d3:brainwash:1930:mo-torres",
    "parookaville-2026:d1:brainwash:1755:mo-torres"
   ],
-  "firstSeen": "2026-07-17",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -254318,6 +255714,21 @@
   "links": []
  },
  {
+  "key": "modestep-x-barely-alive-x-virtual-riot",
+  "name": "Modestep x Barely Alive x Virtual Riot",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:bill-s-factory:1600:modestep-x-barely-alive-x-virtual-riot"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "modoc",
   "name": "MODOC",
   "aliases": [],
@@ -254403,6 +255814,8 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2012:d1:caterpillars-garden:1730:moguai",
+   "parookaville-2018:d1:bill-s-factory:1700:moguai",
+   "parookaville-2019:d1:bill-s-factory:1715:moguai",
    "parookaville-2022:d1:bill-s-factory:1800:moguai",
    "parookaville-2023:d1:bill-s-factory:1800:moguai",
    "parookaville-2025:d1:bill-s-factory:1830:moguai",
@@ -254585,6 +255998,8 @@
    "edc-orlando-2022:d3:kinetic-field:1425:moksi",
    "lollapalooza-2017:d2:tito-s-handmade-vodka:2000:moksi",
    "nocturnal-wonderland-2022:d1:wolves-den:1900:moksi",
+   "parookaville-2018:d2:mainstage:1500:moksi",
+   "parookaville-2019:d2:bill-s-factory:1900:moksi",
    "parookaville-2022:d1:cloud-factory:1700:moksi",
    "parookaville-2023:d3:time-lab:2300:moksi",
    "tomorrowland-2015:d3:barong-family:1700:moksi",
@@ -255198,6 +256613,7 @@
   "billings": [
    "escape-halloween-2019:d1:sewer-district:1700:monika-kruse",
    "kappa-futurfestival-2022:d3:futur-stage:1900:monika-kruse",
+   "parookaville-2019:d1:desert-valley-stage:2200:monika-kruse",
    "tomorrowland-2015:d1:carl-cox-and-friends:1700:monika-kruse",
    "tomorrowland-2018:d2:core:1700:monika-kruse-b2b-anna",
    "tomorrowland-2019:d4:atmosphere:1700:monika-kruse",
@@ -255278,9 +256694,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:center-shelter:1630:monkey-safari",
    "world-club-dome-2022:d3:masquerade:1530:monkey-safari"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2022-06-05",
   "photo": null,
   "links": []
@@ -255489,6 +256906,21 @@
   ],
   "firstSeen": "2024-01-28",
   "lastSeen": "2024-01-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "monotunes",
+  "name": "Monotunes",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:jagermeister-superkuhlhaus:1500:monotunes"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -256096,6 +257528,21 @@
   ],
   "firstSeen": "2024-05-25",
   "lastSeen": "2024-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "moonbootica",
+  "name": "Moonbootica",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:power-plant:1930:moonbootica"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -257475,11 +258922,12 @@
   "billings": [
    "tomorrowland-winter-2027:tmlw27-mosimann-d1",
    "tomorrowland-winter-2027:tmlw27-mosimann-d4",
+   "parookaville-2019:d3:bill-s-factory:1915:mosimann-live",
    "tomorrowland-2026:d5:freedom-by-bud:1600:mosimann-b2b-elfigo",
    "tomorrowland-2026:d5:house-of-fortune-by-jbl:1800:mosimann",
    "tomorrowland-winter-2026:d4:orbyz:1430:mosimann"
   ],
-  "firstSeen": "2026-03-24",
+  "firstSeen": "2019-07-21",
   "lastSeen": "2027-03-23",
   "photo": null,
   "links": []
@@ -258412,6 +259860,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:time-lab:1600:mr-belt-and-wezol",
    "parookaville-2026:d2:desert-valley-stage-bu-cupra:2230:mr-belt-and-wezol",
    "tomorrowland-2018:d5:organ-of-harmony:1500:mr-belt-and-wezol",
    "tomorrowland-2019:d2:lotus:1600:mr-belt-and-wezol",
@@ -265572,6 +267021,8 @@
    "dreamstate-socal-2026:dssc-neelix",
    "dreamstate-socal-2016:d1:the-sequence:0100:neelix",
    "electric-love-2023:d2:mainstage:1900:neelix",
+   "parookaville-2018:d3:mainstage:1500:neelix",
+   "parookaville-2019:d2:desert-valley-stage:0230:neelix",
    "parookaville-2022:d2:desert-valley-stage:2330:neelix",
    "parookaville-2023:d3:mainstage:1710:neelix",
    "parookaville-2025:d3:mainstage:1925:neelix",
@@ -266305,6 +267756,21 @@
   "links": []
  },
  {
+  "key": "neon-extreme-by-jc-zeller",
+  "name": "Neon EXTREME by JC Zeller",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:wacky-shack:1900:neon-extreme-by-jc-zeller"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "neon-future-live",
   "name": "Neon Future LIVE",
   "aliases": [],
@@ -266694,6 +268160,7 @@
    "electric-forest-2013:d4:tripolee:2315:nervo",
    "medusa-2023:d3:main:0130:nervo",
    "medusa-2024:d2:hathor:0010:nervo",
+   "parookaville-2019:d1:mainstage:2000:nervo",
    "parookaville-2022:d3:mainstage:1920:nervo",
    "tomorrowland-2011:d3:mainstage:1430:nervo",
    "tomorrowland-2012:d2:mainstage:1430:nervo",
@@ -267729,7 +269196,8 @@
   "parents": [],
   "projects": [
    "gud-vibrations",
-   "mindfull"
+   "mindfull",
+   "nghtmre-x-slander"
   ],
   "billings": [
    "lost-lands-2026:llf32",
@@ -267765,6 +269233,7 @@
    "lollapalooza-2017:d3:perry-s:1645:nghtmre",
    "lost-lands-2023:d2:prehistoric-stage:2045:nghtmre",
    "nocturnal-wonderland-2021:d1:wolves-den:2200:nghtmre",
+   "parookaville-2018:d2:bill-s-factory:2000:nghtmre",
    "parookaville-2022:d1:cloud-factory:0000:nghtmre-b2b-jauz",
    "tomorrowland-2018:d3:arch:2000:nghtmre",
    "tomorrowland-2022:d3:youphoria:2130:nghtmre",
@@ -267823,6 +269292,24 @@
   ],
   "firstSeen": "2016-07-22",
   "lastSeen": "2016-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "nghtmre-x-slander",
+  "name": "NGHTMRE x Slander",
+  "aliases": [],
+  "kind": "collab",
+  "parents": [
+   "nghtmre",
+   "slander"
+  ],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:bill-s-factory:2030:nghtmre-x-slander"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -268653,6 +270140,7 @@
    "lollapalooza-2015:d3:perry-s:2020:nicky-romero",
    "medusa-2024:d2:hathor:0130:nicky-romero",
    "nocturnal-wonderland-2011:d1:alice-s-house:1600:nicky-romero",
+   "parookaville-2018:d3:mainstage:1700:nicky-romero",
    "parookaville-2022:d1:mainstage:2025:nicky-romero",
    "parookaville-2023:d2:mainstage:1955:nicky-romero",
    "tomorrowland-2012:d3:mainstage:1630:nicky-romero",
@@ -268982,6 +270470,22 @@
   ],
   "firstSeen": "2023-07-06",
   "lastSeen": "2023-07-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "nico-rush",
+  "name": "Nico Rush",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:electrisize-bunker:1700:nico-rush",
+   "parookaville-2019:d1:penny-dj-tower:1200:nico-rush"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -270473,6 +271977,21 @@
   "links": []
  },
  {
+  "key": "niko-schwind",
+  "name": "Niko Schwind",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:jagermeister-superkuhl-haus:2230:niko-schwind"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "niko-zografos",
   "name": "Niko Zografos",
   "aliases": [
@@ -271604,6 +273123,21 @@
   "links": []
  },
  {
+  "key": "nizami-plus",
+  "name": "Nizami Plus",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:electrisize-bunker:0200:nizami-plus"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nizas",
   "name": "Nizas",
   "aliases": [],
@@ -272254,6 +273788,21 @@
   ],
   "firstSeen": "2012-06-30",
   "lastSeen": "2012-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "nobodys-face",
+  "name": "Nobodys Face",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:brainwash:2045:nobodys-face"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -274143,6 +275692,21 @@
   "links": []
  },
  {
+  "key": "notsocool",
+  "name": "notsocool",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:wacky-shack:1800:notsocool"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "noume",
   "name": "Noumé",
   "aliases": [],
@@ -274334,6 +275898,24 @@
   ],
   "firstSeen": "2026-06-05",
   "lastSeen": "2026-06-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "novotix",
+  "name": "Novotix",
+  "aliases": [
+   "NOVOTIX"
+  ],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:dessert-valley-stage:1500:novotix",
+   "parookaville-2019:d2:desert-valley-stage:1500:novotix"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -276723,6 +278305,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:bill-s-factory:1930:ofenbach",
    "parookaville-2022:d1:bill-s-factory:2000:ofenbach",
    "parookaville-2023:d1:bill-s-factory:0000:ofenbach",
    "tomorrowland-2018:d5:organ-of-harmony:1900:ofenbach",
@@ -277753,6 +279336,7 @@
    "lollapalooza-2016:d3:perry-s:1745:oliver-heldens",
    "lollapalooza-2021:d3:solana-x-perry-s:1905:oliver-heldens",
    "medusa-2023:d1:main:2000:oliver-heldens",
+   "parookaville-2019:d3:mainstage:1930:oliver-heldens",
    "parookaville-2022:d3:mainstage:2130:oliver-heldens",
    "parookaville-2023:d3:mainstage:2025:oliver-heldens",
    "parookaville-2025:d2:mainstage:2030:oliver-heldens",
@@ -277852,12 +279436,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:electrisize-bunker:2000:oliver-magenta",
+   "parookaville-2019:d1:wacky-shack:1900:oliver-magenta",
    "parookaville-2022:d3:power-plant:1555:oliver-magenta",
    "parookaville-2023:d3:time-lab:1500:oliver-magenta",
    "parookaville-2025:d3:time-lab:1600:oliver-magenta",
    "parookaville-2026:d2:time-lab:1700:oliver-magenta"
   ],
-  "firstSeen": "2022-07-24",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-18",
   "photo": null,
   "links": []
@@ -277888,10 +279474,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:2100:oliver-schories",
    "tomorrowland-2012:d2:parquet-recordings:1830:oliver-schories"
   ],
   "firstSeen": "2012-07-28",
-  "lastSeen": "2012-07-28",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -277904,6 +279491,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2019:d2:the-dream:1800:oliver-smith",
+   "parookaville-2019:d3:cloud-factory:1600:oliver-smith",
    "tomorrowland-2018:d1:garden-of-madness:1700:oliver-smith",
    "tomorrowland-2019:d1:youphoria:1600:oliver-smith",
    "tomorrowland-2022:d8:crystal-garden:1800:oliver-smith"
@@ -279516,6 +281104,7 @@
    "hard-summer-2019:d2:corona-electric-beach:1900:ookay",
    "lollapalooza-2017:d2:perry-s:1430:ookay",
    "nocturnal-wonderland-2017:d2:wolves-den:2145:ookay-live",
+   "parookaville-2018:d3:cloud-factory:1900:ookay",
    "shambhala-2014:d4:village:2000:ookay",
    "tomorrowland-2015:d1:dim-mak:1530:ookay",
    "tomorrowland-2016:d1:hush-hush:0000:ookay",
@@ -280416,6 +282005,7 @@
   "billings": [
    "groove-cruise-2025:d2:aquatheater-deck-6:1815:orjan-nilsen",
    "medusa-2023:d2:main:2245:orjan-nilsen",
+   "parookaville-2018:d2:dessert-valley-stage:2030:orjan-nilsen",
    "tomorrowland-2011:d1:tranceaddict:1600:orjan-nilsen",
    "tomorrowland-2013:d2:ferry-corsten-pr-full-on:2345:orjan-nilsen",
    "tomorrowland-2014:d1:tranceaddict:1900:orjan-nilsen",
@@ -281183,9 +282773,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:mainstage:1730:ostblockschlampen",
+   "parookaville-2019:d2:mainstage:1600:ostblockschlampen",
+   "parookaville-2019:d2:wacky-shack:0130:ostblockschlampen",
    "parookaville-2022:d3:mainstage:1605:ostblockschlampen"
   ],
-  "firstSeen": "2022-07-24",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2022-07-24",
   "photo": null,
   "links": []
@@ -282459,6 +284052,21 @@
   "links": []
  },
  {
+  "key": "p-a-c-o",
+  "name": "P.A.C.O",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:jagermeister-superkuhl-haus:1500:p-a-c-o"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "p-haze-3",
   "name": "P.HAZE 3",
   "aliases": [],
@@ -283415,6 +285023,22 @@
   "links": []
  },
  {
+  "key": "paji",
+  "name": "Paji",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:jagermeister-superkuhlhaus:1700:paji",
+   "parookaville-2019:d3:jagermeister-superkuhl-haus:1700:paji"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "pako-marckx",
   "name": "Pako Marckx",
   "aliases": [],
@@ -283784,6 +285408,7 @@
    "escape-halloween-2017:d2:cannibals-tea-party:2130:pan-pot",
    "kappa-futurfestival-2022:d2:futur-stage:2200:pan-pot",
    "kappa-futurfestival-2024:d2:solar:2100:pan-pot",
+   "parookaville-2019:d1:desert-valley-stage:0200:pan-pot",
    "parookaville-2022:d2:cloud-factory:1830:pan-pot",
    "sziget-2026:d3:yettel-colosseum:0330:pan-pot",
    "tomorrowland-2014:d2:ketaloco:2300:pan-pot",
@@ -284591,9 +286216,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:dessert-valley-stage:2330:pappenheimer",
    "parookaville-2022:d1:time-lab:0030:pappenheimer"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2022-07-22",
   "photo": null,
   "links": []
@@ -285635,6 +287261,21 @@
   ],
   "firstSeen": "2013-06-29",
   "lastSeen": "2013-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "party-thieves",
+  "name": "Party Thieves",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:cloud-factory:1700:party-thieves"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -287415,6 +289056,7 @@
    "edc-orlando-2021:d2:stereo-bloom:2130:paul-van-dyk",
    "edc-orlando-2023:d3:stereo-bloom:2030:paul-van-dyk",
    "medusa-2023:d3:main:2245:paul-van-dyk",
+   "parookaville-2019:d3:cloud-factory:2330:paul-van-dyk",
    "parookaville-2023:d3:cloud-factory:2200:paul-van-dyk",
    "tomorrowland-2011:d3:paul-van-dyk-presents-evolution:2230:paul-van-dyk",
    "tomorrowland-2012:d2:paul-van-dyk-presents-evolution:2100:paul-van-dyk",
@@ -290740,9 +292382,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:east-shelter:1900:phats-and-small",
    "parookaville-2025:d2:power-plant:1630:phats-and-small"
   ],
-  "firstSeen": "2025-07-19",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2025-07-19",
   "photo": null,
   "links": []
@@ -290957,10 +292600,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:center-shelter:2000:phil-fuldner",
+   "parookaville-2019:d3:power-plant:1700:phil-fuldner",
    "parookaville-2023:d2:desert-valley-stage:0300:phil-fuldner",
    "world-club-dome-2022:d3:masquerade:1300:phil-fuldner"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2023-07-22",
   "photo": null,
   "links": []
@@ -291085,6 +292730,21 @@
   ],
   "firstSeen": "2015-04-12",
   "lastSeen": "2015-07-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "philipp-poisel-and-florian-ostertag",
+  "name": "Philipp Poisel & Florian Ostertag",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:center-shelter:1800:philipp-poisel-and-florian-ostertag"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -291811,6 +293471,7 @@
    "defqon1-2025:d4:blue:1500:phuture-noize",
    "edc-mexico-2025:d2:wasteland:0100:b-front-b2b-phuture-noize",
    "electric-love-2022:d2:hard-dance-factory:2300:phuture-noize",
+   "parookaville-2019:d2:power-plant:0100:phuture-noize",
    "parookaville-2022:d1:power-plant:2200:phuture-noize",
    "parookaville-2026:d1:cloud-factory:1745:phuture-noize",
    "tomorrowland-2017:d6:loudness:1730:phuture-noize",
@@ -292957,6 +294618,21 @@
   "links": []
  },
  {
+  "key": "pintovic",
+  "name": "Pintovic",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:electrisize-bunker:1600:pintovic"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "pional",
   "name": "Pional",
   "aliases": [],
@@ -293564,9 +295240,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d1:brainwash:1815:planschemaloor",
    "parookaville-2023:d3:brainwash:1730:planschemaloor"
   ],
-  "firstSeen": "2023-07-23",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2023-07-23",
   "photo": null,
   "links": []
@@ -293701,6 +295378,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul139",
+   "parookaville-2018:d1:electrisize-bunker:2330:plastik-funk",
    "parookaville-2022:d2:power-plant:1600:plastik-funk",
    "parookaville-2023:d2:power-plant:1900:plastik-funk",
    "parookaville-2025:d3:time-lab:1800:plastik-funk",
@@ -295053,6 +296731,7 @@
    "turbulences"
   ],
   "billings": [
+   "parookaville-2018:d2:cloud-factory:0200:popof",
    "tomorrowland-2014:d2:cocoon:2030:popof",
    "ultra-miami-2018:d1:resistance:1655:popof",
    "ultra-miami-2019:d2:arrival:2130:popof",
@@ -295588,6 +297267,23 @@
   ],
   "firstSeen": "2022-08-13",
   "lastSeen": "2022-08-13",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "pow-pow-movement",
+  "name": "Pow Pow Movement",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:brainwash:2015:pow-pow-movement",
+   "parookaville-2018:d2:casa-bacardi:2200:pow-pow-movement",
+   "parookaville-2019:d2:brainwash:2300:pow-pow-movement"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -297489,10 +299185,11 @@
   "projects": [],
   "billings": [
    "coachella-2010:d1:sahara:1600:proxy",
-   "edc-las-vegas-2013:d1:cosmicmeadow:0430:proxy"
+   "edc-las-vegas-2013:d1:cosmicmeadow:0430:proxy",
+   "parookaville-2018:d2:jagermeister-superkuhlhaus:2030:proxy"
   ],
   "firstSeen": "2010-04-16",
-  "lastSeen": "2013-06-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -297613,6 +299310,21 @@
   ],
   "firstSeen": "2012-06-30",
   "lastSeen": "2012-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "psaiko-dino",
+  "name": "Psaiko.Dino",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:center-shelter:1900:psaiko-dino"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -298228,6 +299940,21 @@
   "links": []
  },
  {
+  "key": "punk-punkt-komma-strich",
+  "name": "Punk Punkt Komma Strich",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:jagermeister-superkuhl-haus:1630:punk-punkt-komma-strich"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "punkybutter",
   "name": "Punkybutter",
   "aliases": [],
@@ -298520,6 +300247,7 @@
    "lollapalooza-chile-2023:d3:perry-s-stage-by-costanera-center:2015:purple-disco-machine",
    "outside-lands-2016:d2:the-house-by-heineken:1730:purple-disco-machine",
    "outside-lands-2022:d1:sutro:1840:purple-disco-machine",
+   "parookaville-2019:d1:bill-s-factory:1600:purple-disco-machine",
    "parookaville-2022:d1:bill-s-factory:2115:purple-disco-machine",
    "shambhala-2016:d4:fractal-forest:2100:purple-disco-machine",
    "tomorrowland-2018:d2:cage:2030:purple-disco-machine",
@@ -299643,11 +301371,27 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:brainwash:1930:querbeat",
    "parookaville-2022:d3:bill-s-factory:1745:querbeat",
    "world-club-dome-2022:d3:outdoor-stage:2100:querbeat"
   ],
-  "firstSeen": "2022-06-05",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2022-07-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "querbeat-vs-257ers",
+  "name": "Querbeat vs. 257ers",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:bill-s-factory:1700:querbeat-vs-257ers"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
  },
@@ -300918,6 +302662,8 @@
    "edc-las-vegas-2022:d2:wasteland:0130:radical-redemption",
    "electric-love-2022:d2:hard-dance-factory:0000:radical-redemption",
    "escape-halloween-2022:d1:sanitarium:0100:radical-redemption",
+   "parookaville-2018:d2:center-shelter:0200:radical-redemption",
+   "parookaville-2019:d1:cloud-factory:0215:radical-redemption",
    "parookaville-2025:d1:cloud-factory:2300:radical-redemption",
    "tomorrowland-2017:d6:coone-and-the-gang:2300:radical-redemption",
    "tomorrowland-2019:d5:q-dance:2200:radical-redemption",
@@ -301034,6 +302780,22 @@
   ],
   "firstSeen": "2023-07-21",
   "lastSeen": "2023-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "radio-sabor-soundsystem",
+  "name": "Radio Sabor Soundsystem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:casa-bacardi:2000:radio-sabor-soundsystem",
+   "parookaville-2019:d1:casa-barcardi:2200:radio-sabor-soundsystem"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -301489,6 +303251,21 @@
   ],
   "firstSeen": "2015-07-24",
   "lastSeen": "2025-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "rafik",
+  "name": "Rafik",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:2200:rafik"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -302435,6 +304212,7 @@
    "electric-love-2022:d1:hard-dance-factory:2100:ran-d",
    "electric-love-2023:d1:hard-dance-factory:2000:ran-d",
    "medusa-2023:d1:main:0430:ran-d",
+   "parookaville-2019:d2:power-plant:0000:ran-d",
    "parookaville-2022:d2:bill-s-factory:0100:ran-d",
    "parookaville-2025:d2:bill-s-factory:0200:ran-d",
    "parookaville-2026:d1:cloud-factory:1945:ran-d",
@@ -305193,10 +306971,11 @@
    "defqon1-2015:d3:uv:1245:rebourne",
    "defqon1-2017:d2:u-v:1930:rebourne",
    "defqon1-2018:d2:uv:1300:rebourne",
+   "parookaville-2019:d1:cloud-factory:1615:rebourne",
    "tomorrowland-2017:d5:q-dance:1300:rebourne"
   ],
   "firstSeen": "2014-06-28",
-  "lastSeen": "2018-06-23",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -306040,6 +307819,8 @@
    "defqon1-2022:d3:uv:1145:refuzion",
    "defqon1-2024:d3:u-v-hardstyle-hosted-by-dl-and-synergy:1100:refuzion",
    "defqon1-2025:d2:uv:1300:refuzion",
+   "parookaville-2018:d1:center-shelter:1500:refuzion",
+   "parookaville-2019:d1:wacky-shack:0300:refuzion",
    "parookaville-2022:d3:power-plant:1725:mandy-b2b-refuzion",
    "tomorrowland-2018:d5:atmosphere:1300:refuzion",
    "tomorrowland-2019:d1:q-dance:1400:refuzion",
@@ -306052,7 +307833,7 @@
    "tomorrowland-winter-2023:d5:youphoria:2100:refuzion",
    "world-club-dome-2022:d3:zombie-stage:1300:refuzion"
   ],
-  "firstSeen": "2018-07-28",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2025-07-20",
   "photo": null,
   "links": []
@@ -309179,6 +310960,7 @@
    "medusa-2024:d1:resonance:0130:richie-hawtin",
    "movement-2022:d1:movement-stage:2200:richie-hawtin",
    "movement-2026:d1:pyramid-stage:2230:richie-hawtin",
+   "parookaville-2019:d2:cloud-factory:2230:richie-hawtin",
    "primavera-sound-2015:d2:atp:0420:richie-hawtin",
    "sonar-2016:d2:sonarclub:0330:richie-hawtin",
    "sonar-2022:d2:sonarclub:0410:richie-hawtin",
@@ -311440,6 +313222,21 @@
   "links": []
  },
  {
+  "key": "rob-van-o",
+  "name": "Rob van O",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:electrisize-bunker:0200:rob-van-o"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "robag-whrume",
   "name": "Robag Whrume",
   "aliases": [],
@@ -311688,6 +313485,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:electrisize-bunker:2330:robert-falcon",
+   "parookaville-2019:d1:wacky-shack:2300:robert-falcon",
    "parookaville-2022:d1:wacky-shack:0000:robert-falcon",
    "parookaville-2023:d3:cupra-wacky-shack:2200:robert-falcon",
    "tomorrowland-2017:d4:the-sound-of-tomorrow:1530:robert-falcon",
@@ -311968,6 +313767,8 @@
   "billings": [
    "electric-love-2022:d2:mainstage:1920:robin-schulz",
    "electric-love-2023:d2:mainstage:2000:robin-schulz",
+   "parookaville-2018:d1:mainstage:2200:robin-schulz",
+   "parookaville-2019:d2:mainstage:1930:robin-schulz",
    "parookaville-2022:d2:mainstage:2050:robin-schulz",
    "parookaville-2025:d1:mainstage:2145:robin-schulz",
    "tomorrowland-2014:d1:desperados:1300:robin-schulz",
@@ -312897,6 +314698,21 @@
   ],
   "firstSeen": "2024-03-02",
   "lastSeen": "2024-03-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "roger-horton",
+  "name": "Roger Horton",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:penny-dj-tower:1200:roger-horton"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -316310,6 +318126,36 @@
   "links": []
  },
  {
+  "key": "rumbateca-dj-crew",
+  "name": "Rumbateca DJ Crew",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:casa-bacardi:2000:rumbateca-dj-crew"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "rumbateca-soundsystem",
+  "name": "Rumbateca Soundsystem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:casa-barcardi:2200:rumbateca-soundsystem"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "rumbateca-soundsystem-dj-nacho-and-dj-dee",
   "name": "Rumbateca Soundsystem Dj Nacho & DJ Dee",
   "aliases": [],
@@ -316835,6 +318681,21 @@
   ],
   "firstSeen": "2013-07-26",
   "lastSeen": "2016-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "russe",
+  "name": "Russe",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:electrisize-bunker:1600:russe"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -319899,6 +321760,8 @@
    "beyond-wonderland-socal-2019:d1:queen-s-domain:1920:salvatore-ganacci",
    "edc-las-vegas-2019:d1:kineticfield:2010:salvatore-ganacci",
    "edc-orlando-2019:d2:kineticfield:1700:salvatore-ganacci",
+   "parookaville-2018:d1:mainstage:1800:salvatore-ganacci",
+   "parookaville-2019:d2:mainstage:1830:salvatore-ganacci",
    "tomorrowland-2017:d2:refune:2130:salvatore-ganacci",
    "tomorrowland-2018:d2:mainstage:1550:salvatore-ganacci",
    "tomorrowland-2018:d5:freedom-stage-by-budweiser:1800:salvatore-ganacci",
@@ -320177,6 +322040,8 @@
    "coachella-2016:d4:sahara:1550:sam-feldt",
    "coachella-2019:d2:sahara:1335:beartraxx-b2b-sam-feldt",
    "edc-mexico-2026:d2:kineticfield-hosted-by-dos-equis:1822:sam-feldt",
+   "parookaville-2018:d3:bill-s-factory:1855:sam-feldt-live",
+   "parookaville-2019:d3:bill-s-factory:2035:sam-feldt",
    "summerfest-2023:d2:miller-lite-oasis-stage:2030:sam-feldt",
    "tomorrowland-2016:d3:bakermat-and-friends:1700:sam-feldt",
    "tomorrowland-2017:d3:robin-schulz-and-friends:1630:sam-feldt",
@@ -320410,6 +322275,7 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d1:area-y:2330:sam-paganini",
+   "parookaville-2018:d2:cloud-factory:1930:sam-paganini",
    "tomorrowland-2014:d6:kne-deep:1645:sam-paganini",
    "tomorrowland-2018:d1:atmosphere:1830:sam-paganini",
    "tomorrowland-2019:d3:atmosphere:1900:sam-paganini",
@@ -321506,6 +323372,7 @@
    "edc-las-vegas-2013:d2:kineticfield:2200:sander-van-doorn",
    "edc-mexico-2026:d3:dos-equis-stage:2100:sander-van-doorn",
    "nocturnal-wonderland-2013:d1:sunken-garden:2100:sander-van-doorn",
+   "parookaville-2018:d3:east-shelter:2330:sander-van-doorn",
    "parookaville-2026:d2:power-plant:2215:sander-van-doorn",
    "sziget-2010:d3:party-arena:0130:sander-van-doorn-nl",
    "tomorrowland-2011:d2:above-and-beyond-s-group-therapy-stage:1830:sander-van-doorn",
@@ -322798,11 +324665,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:dessert-valley-stage:1630:sarazar",
+   "parookaville-2019:d1:desert-valley-stage:1500:sarazar",
    "parookaville-2023:d3:desert-valley-stage:1500:sarazar",
    "parookaville-2025:d1:time-lab:1600:sarazar",
    "parookaville-2026:d1:time-lab:1600:sarazar"
   ],
-  "firstSeen": "2023-07-23",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -323885,6 +325754,7 @@
    "lollapalooza-2021:d1:solana-x-perry-s:1630:saymyname",
    "nocturnal-wonderland-2019:d2:wolves-den:1930:saymyname",
    "nocturnal-wonderland-2022:d1:labyrinth:2100:saymyname",
+   "parookaville-2018:d3:cloud-factory:2300:saymyname",
    "ultra-miami-2022:d2:worldwide-stage:1730:4b-b2b-saymyname"
   ],
   "firstSeen": "2013-06-23",
@@ -326582,6 +328452,7 @@
    "electric-love-2022:d2:hard-dance-factory:0100:sefa",
    "electric-love-2023:d3:hard-dance-factory:0000:sefa",
    "medusa-2023:d1:main:0515:sefa",
+   "parookaville-2019:d2:power-plant:0300:sefa",
    "parookaville-2022:d2:bill-s-factory:0200:sefa",
    "parookaville-2023:d2:bill-s-factory:0200:sefa",
    "parookaville-2025:d1:cloud-factory:0100:sefa",
@@ -327341,6 +329212,7 @@
    "defqon1-2018:d2:uv:1500:sephyx",
    "defqon1-2022:d2:uv:1615:sephyx-live",
    "defqon1-2025:d2:uv:1100:sephyx",
+   "parookaville-2018:d1:center-shelter:1630:sephyx",
    "tomorrowland-2016:d1:dirty-workz:1200:sephyx",
    "tomorrowland-2017:d6:coone-and-the-gang:1330:sephyx",
    "tomorrowland-2018:d6:freedom-stage-by-budweiser:1300:sephyx",
@@ -330815,6 +332687,21 @@
   "links": []
  },
  {
+  "key": "shippo",
+  "name": "Shippo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:electrisize-bunker:2115:shippo"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "shir-miya",
   "name": "Shir Miya",
   "aliases": [
@@ -331548,6 +333435,8 @@
    "medusa-2024:d2:hathor:2000:showtek",
    "nocturnal-wonderland-2011:d2:labyrinth:0100:showtek",
    "nocturnal-wonderland-2012:d2:alice-s-house:2130:showtek",
+   "parookaville-2018:d3:mainstage:1800:showtek",
+   "parookaville-2019:d1:mainstage:1800:showtek",
    "parookaville-2023:d3:mainstage:1815:showtek",
    "tomorrowland-2013:d3:smash-the-house-vs-dirty-dutch:2100:showtek",
    "ultra-miami-2017:d3:ultra-main-stage:1515:showtek"
@@ -332758,6 +334647,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:bill-s-factory:1830:sigala",
    "tomorrowland-2016:d2:lost-frequencies:1830:sigala",
    "tomorrowland-2017:d5:lost-frequencies-and-friends:1700:sigala",
    "tomorrowland-2018:d5:mainstage:1450:sigala",
@@ -332997,6 +334887,7 @@
    "coachella-2019:d4:heineken-house:1815:sikdope",
    "edc-orlando-2017:d2:circuitgrounds:1515:sikdope",
    "lost-lands-2022:d3:the-forest-stage:2300:sikdope",
+   "parookaville-2018:d1:wacky-shack:0245:sikdope",
    "parookaville-2022:d2:power-plant:0300:sikdope",
    "tomorrowland-2017:d2:the-sound-of-tomorrow:2030:sikdope",
    "world-club-dome-2022:d3:cmc-mausio-and-friends:1945:sikdope"
@@ -333160,6 +335051,21 @@
   ],
   "firstSeen": "2025-07-31",
   "lastSeen": "2025-07-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "silly-walks-discotheque",
+  "name": "Silly Walks Discotheque",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:casa-barcardi:2000:silly-walks-discotheque"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -335244,6 +337150,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:desert-valley-stage:1730:skazi",
    "tomorrowland-2010:d2:b2b:2230:skazi",
    "tomorrowland-2012:d1:b2b:2330:skazi",
    "tomorrowland-2014:d2:b2b:2330:skazi",
@@ -336547,7 +338454,8 @@
   "parents": [],
   "projects": [
    "before-dawn",
-   "gud-vibrations"
+   "gud-vibrations",
+   "nghtmre-x-slander"
   ],
   "billings": [
    "lost-lands-2026:lls50",
@@ -339350,6 +341258,7 @@
    "lollapalooza-brasil-2023:d2:adidas:1855:sofi-tukker",
    "lollapalooza-chile-2023:d3:axe-stage:1830:sofi-tukker",
    "outside-lands-2017:d3:twin-peaks:1530:sofi-tukker",
+   "parookaville-2018:d3:bill-s-factory:1735:sofi-tukker-live",
    "shambhala-2025:d4:fractal-forest:2200:sofi-tukker-dj-set",
    "summerfest-2023:d2:miller-lite-oasis-stage:2215:sofi-tukker",
    "tomorrowland-2019:d3:youphoria:1800:sofi-tukker",
@@ -340336,6 +342245,7 @@
    "kappa-futurfestival-2025:d3:futur:1500:solomun-extended-set",
    "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:2230:solomun",
    "kappa-futurfestival-2026:d2:futur:1500:solomun-extended-set",
+   "parookaville-2018:d1:cloud-factory:0100:solomun",
    "sonar-2023:d2:sonarclub:0505:solomun",
    "tomorrowland-2012:d1:we-play-house-recordings:2130:solomun",
    "tomorrowland-2013:d2:ketaloco:1600:solomun",
@@ -341453,12 +343363,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:east-shelter:1600:sophie-francis",
    "tomorrowland-2017:d4:spinnin-sessions:1230:sophie-francis",
    "tomorrowland-2017:d6:the-sound-of-tomorrow:1900:sophie-francis",
    "ultra-miami-2017:d2:worldwide-stage:1500:sophie-francis"
   ],
   "firstSeen": "2017-03-25",
-  "lastSeen": "2017-07-30",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -342624,6 +344535,7 @@
    "edc-mexico-2026:d1:wasteland-hosted-by-basscon-and-bassrush:1900:sound-rush",
    "electric-love-2023:d3:hard-dance-factory:1715:sound-rush",
    "escape-halloween-2022:d1:sanitarium:1900:sound-rush",
+   "parookaville-2019:d2:power-plant:2000:sound-rush",
    "parookaville-2022:d2:bill-s-factory:1800:sound-rush",
    "parookaville-2023:d2:bill-s-factory:1800:sound-rush",
    "parookaville-2025:d3:power-plant:2100:sound-rush",
@@ -343254,6 +345166,7 @@
    "beyond-wonderland-socal-2016:d2:outer-realm:1700:spag-heddy",
    "edc-las-vegas-2021:d3:basspod:2330:herobust-b2b-spag-heddy",
    "edc-orlando-2016:d1:circuitgrounds:1350:spag-heddy",
+   "parookaville-2019:d3:time-lab:1700:spag-heddy",
    "tomorrowland-2019:d4:kara-savi:1800:spag-heddy"
   ],
   "firstSeen": "2016-03-19",
@@ -346843,6 +348756,21 @@
   "links": []
  },
  {
+  "key": "stephan-bodin",
+  "name": "Stephan Bodin",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:cloud-factory:0230:stephan-bodin-live"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "stephan-bodzin",
   "name": "Stephan Bodzin",
   "aliases": [
@@ -347459,6 +349387,8 @@
    "lollapalooza-2013:d1:perry-s:2045:steve-aoki",
    "lollapalooza-2021:d1:solana-x-perry-s:2030:steve-aoki",
    "medusa-2022:d1:circus-of-madness:2030:steve-aoki",
+   "parookaville-2018:d2:mainstage:2315:steve-aoki",
+   "parookaville-2019:d2:mainstage:0045:steve-aoki",
    "parookaville-2022:d3:mainstage:2235:steve-aoki",
    "parookaville-2023:d1:mainstage:2345:steve-aoki",
    "parookaville-2025:d2:mainstage:0020:steve-aoki",
@@ -350017,6 +351947,7 @@
    "escape-halloween-2019:d1:sanitarium:0000:sub-zero-project-live",
    "escape-halloween-2022:d1:sanitarium:2200:sub-zero-project",
    "medusa-2024:d2:hathor:0430:sub-zero-project",
+   "parookaville-2019:d1:cloud-factory:0115:sub-zero-project",
    "parookaville-2022:d2:bill-s-factory:0000:sub-zero-project",
    "parookaville-2023:d2:bill-s-factory:0000:sub-zero-project",
    "parookaville-2025:d2:bill-s-factory:0055:sub-zero-project",
@@ -351660,6 +353591,7 @@
    "edc-las-vegas-2013:d2:kineticfield:2100:sunnery-james-and-ryan-marciano",
    "nocturnal-wonderland-2011:d1:alice-s-house:1900:sunnery-james-and-ryan-marciano",
    "nocturnal-wonderland-2013:d1:sunken-garden:2000:sunnery-james-and-ryan-marciano",
+   "parookaville-2018:d3:east-shelter:1900:sunnery-james-and-ryan-marciano",
    "tomorrowland-2010:d2:blue-flame:2030:sunnery-james-and-ryan-marciano",
    "tomorrowland-2011:d1:versuz:1930:sunnery-james-and-ryan-marciano",
    "tomorrowland-2012:d2:super-you-and-me:1930:sunnery-james-and-ryan-marciano",
@@ -352508,6 +354440,21 @@
   ],
   "firstSeen": "2010-07-25",
   "lastSeen": "2026-01-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "supersonic-sound",
+  "name": "Supersonic Sound",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:casa-bacardi:2200:supersonic-sound"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
  },
@@ -353634,6 +355581,21 @@
   "links": []
  },
  {
+  "key": "sven-schaller",
+  "name": "Sven Schaller",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:dessert-valley-stage:1600:sven-schaller"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sven-tm",
   "name": "Sven TM",
   "aliases": [],
@@ -353691,6 +355653,8 @@
    "edc-mexico-2020:d2:neon-garden:2330:sven-vath",
    "edc-mexico-2022:d2:neongarden:2230:sven-vath",
    "kappa-futurfestival-2026:d3:futur:2230:sven-vath",
+   "parookaville-2018:d2:cloud-factory:2330:sven-vath",
+   "parookaville-2019:d2:cloud-factory:0000:sven-vath",
    "time-warp-2026:d1:floor-2:0200:sven-vath",
    "tomorrowland-2011:d2:cafe-d-anvers-invites-cocoon:2200:sven-vath",
    "tomorrowland-2012:d2:cocoon-heroes:2200:sven-vath",
@@ -353866,6 +355830,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:0100:swanky-tunes",
    "tomorrowland-2011:d3:smash-the-house:1200:swanky-tunes",
    "tomorrowland-2012:d2:super-you-and-me:1500:swanky-tunes",
    "tomorrowland-2016:d1:v-sessions:0000:swanky-tunes",
@@ -355491,6 +357456,21 @@
   "links": []
  },
  {
+  "key": "t-h-a-b-clueso-and-baris-aladag",
+  "name": "T.H.A.B. (Clueso & Baris Aladag)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:center-shelter:2100:t-h-a-b-clueso-and-baris-aladag"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "t-hardy-morris",
   "name": "T. Hardy Morris",
   "aliases": [],
@@ -356453,6 +358433,21 @@
   "links": []
  },
  {
+  "key": "talawah",
+  "name": "Talawah",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:casa-barcardi:0000:talawah"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "talaz",
   "name": "TALAZ",
   "aliases": [],
@@ -356706,6 +358701,7 @@
    "dreamstate-socal-2022:d1:the-vision:2000:talla-2xlc",
    "dreamstate-socal-2024:d2:the-vision:1700:talla-2xlc",
    "edc-las-vegas-2024:d2:quantum-valley:2130:talla-2xlc",
+   "parookaville-2019:d3:cloud-factory:2230:talla-2xlc",
    "parookaville-2023:d2:time-lab:0245:talla-2xlc",
    "tomorrowland-2017:d2:bonzai:2030:talla-2xlc",
    "tomorrowland-2018:d2:tulip:2230:talla-2xlc",
@@ -358403,6 +360399,8 @@
   "projects": [],
   "billings": [
    "decadence-colorado-2024:d2:motherboard-stage:2125:tchami-x-malaa",
+   "parookaville-2018:d2:bill-s-factory:2330:tchami-x-malaa",
+   "parookaville-2019:d2:bill-s-factory:1800:tchami-x-malaa",
    "tomorrowland-2018:d2:organ-of-harmony:1800:tchami-x-malaa"
   ],
   "firstSeen": "2018-07-21",
@@ -359364,6 +361362,7 @@
   "projects": [],
   "billings": [
    "defqon1-2024:d1:stampkroeg-hosted-by-klapperkebab-hosted-by-mike:1515:teknoclash",
+   "parookaville-2019:d1:wacky-shack:2200:teknoclash",
    "parookaville-2022:d2:bill-s-factory:1600:teknoclash",
    "parookaville-2022:d3:power-plant:1925:teknoclash",
    "parookaville-2023:d3:power-plant:1825:teknoclash",
@@ -359371,7 +361370,7 @@
    "parookaville-2026:d2:bill-s-factory:1725:teknoclash",
    "parookaville-2026:d3:power-plant:1800:teknoclash"
   ],
-  "firstSeen": "2022-07-23",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2026-07-19",
   "photo": null,
   "links": []
@@ -360374,6 +362373,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:electrisize-bunker:0300:tesfy",
+   "parookaville-2019:d2:power-plant:1500:tesfy",
    "parookaville-2022:d1:power-plant:1600:tesfy",
    "parookaville-2022:d2:bill-s-factory:1500:tesfy",
    "parookaville-2023:d2:bill-s-factory:1530:tesfy",
@@ -360382,7 +362383,7 @@
    "world-club-dome-2022:d1:zombie-stage:1615:tesfy",
    "world-club-dome-2022:d3:cmc-mausio-and-friends:2100:tesfy"
   ],
-  "firstSeen": "2022-06-03",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -363111,6 +365112,7 @@
    "escape-halloween-2021:d1:the-grimm:2215:the-chainsmokers",
    "lollapalooza-2015:d3:perry-s:1915:the-chainsmokers",
    "lollapalooza-2019:d1:bud-light:untimed:the-chainsmokers",
+   "parookaville-2019:d2:mainstage:2300:the-chainsmokers",
    "parookaville-2023:d2:mainstage:0030:the-chainsmokers",
    "parookaville-2026:d2:mainstage:2150:the-chainsmokers",
    "tomorrowland-2014:d1:dim-mak-fight-club:1515:the-chainsmokers",
@@ -364118,16 +366120,19 @@
  {
   "key": "the-disco-boys",
   "name": "The Disco Boys",
-  "aliases": [],
+  "aliases": [
+   "The disco boys"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d2:east-shelter:1730:the-disco-boys",
    "parookaville-2022:d2:time-lab:1615:the-disco-boys",
    "parookaville-2023:d2:time-lab:1700:the-disco-boys",
    "world-club-dome-2022:d2:cmc-global-stage:2000:the-disco-boys"
   ],
-  "firstSeen": "2022-06-04",
+  "firstSeen": "2018-07-21",
   "lastSeen": "2023-07-22",
   "photo": null,
   "links": []
@@ -371231,6 +373236,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:time-lab:1730:the-shapeshifters",
    "parookaville-2025:d2:power-plant:1800:the-shapeshifters",
    "tomorrowland-2011:d2:krush-club-invites-defected:1930:the-shapeshifters",
    "tomorrowland-2018:d2:cage:1830:the-shapeshifters",
@@ -375874,9 +377880,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:electrisize-bunker:1900:tiefblau",
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:2000:tiefblau",
    "parookaville-2023:d3:power-plant:1625:tiefblau"
   ],
-  "firstSeen": "2023-07-23",
+  "firstSeen": "2018-07-22",
   "lastSeen": "2023-07-23",
   "photo": null,
   "links": []
@@ -376301,6 +378309,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:wacky-shack:0015:tigerlily",
    "tomorrowland-2016:d1:mazda-the-sound-of-tomorrow-island:2030:tigerlily",
    "tomorrowland-2024:d4:house-of-fortune-by-jbl:2100:tigerlily",
    "tomorrowland-2026:d6:house-of-fortune-by-jbl:1800:tigerlily"
@@ -376567,6 +378576,21 @@
   "links": []
  },
  {
+  "key": "tim-engelhardt",
+  "name": "Tim Engelhardt",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:desert-valley-stage:1730:tim-engelhardt-live"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "tim-gleason",
   "name": "Tim Gleason",
   "aliases": [],
@@ -376798,6 +378822,22 @@
   "links": []
  },
  {
+  "key": "timbo",
+  "name": "Timbo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:electrisize-bunker:2115:timbo",
+   "parookaville-2018:d1:penny-dj-tower:1400:timbo"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "timbo-and-this-chris",
   "name": "Timbo & This Chris",
   "aliases": [],
@@ -376936,6 +378976,8 @@
    "lollapalooza-2023:d1:perry-s:1800:timmy-trumpet",
    "lollapalooza-argentina-2024:d2:escenario-perry-s:2230:timmy-trumpet",
    "lollapalooza-brasil-2024:d2:palco-perry:2045:timmy-trumpet",
+   "parookaville-2018:d1:mainstage:2045:timmy-trumpet",
+   "parookaville-2019:d2:mainstage:2145:timmy-trumpet",
    "parookaville-2023:d3:mainstage:2355:timmy-trumpet",
    "parookaville-2025:d2:mainstage:2300:timmy-trumpet",
    "parookaville-2026:d2:mainstage:2315:timmy-trumpet",
@@ -378205,15 +380247,18 @@
  {
   "key": "tnt-aka-technoboy-n-tuneboy",
   "name": "TNT (aka TECHNOBOY 'N TUNEBOY)",
-  "aliases": [],
+  "aliases": [
+   "TNT aka technoboy 'n' tuneboy"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2018:d2:blue:0000:tnt-aka-technoboy-n-tuneboy"
+   "defqon1-2018:d2:blue:0000:tnt-aka-technoboy-n-tuneboy",
+   "parookaville-2018:d2:center-shelter:2100:tnt-aka-technoboy-n-tuneboy"
   ],
   "firstSeen": "2018-06-23",
-  "lastSeen": "2018-06-23",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -378475,13 +380520,29 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:0230:toby-romeo",
    "parookaville-2023:d2:mainstage:1500:toby-romeo",
    "parookaville-2025:d2:ploom-heat-club:2200:toby-romeo",
    "untold-2026:d4:time:0230:toby-romeo-b2b-arias",
    "world-club-dome-2026:d1:secret-stage:1630:toby-romeo"
   ],
-  "firstSeen": "2023-07-22",
+  "firstSeen": "2019-07-20",
   "lastSeen": "2026-08-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tocadisco",
+  "name": "Tocadisco",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:east-shelter:1600:tocadisco"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -378584,10 +380645,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:wacky-shack:2300:todd-helder",
    "tomorrowland-2019:d1:lotus:1300:todd-helder-b2b-cmc"
   ],
   "firstSeen": "2019-07-19",
-  "lastSeen": "2019-07-19",
+  "lastSeen": "2019-07-20",
   "photo": null,
   "links": []
  },
@@ -379794,6 +381856,21 @@
   "links": []
  },
  {
+  "key": "tomcraft",
+  "name": "Tomcraft",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:east-shelter:0230:tomcraft"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "tomike",
   "name": "Tomike",
   "aliases": [],
@@ -380384,6 +382461,7 @@
    "edc-las-vegas-2017:d2:wasteland:0315:toneshifterz",
    "edc-las-vegas-2021:d2:wasteland:0030:toneshifterz",
    "escape-halloween-2021:d1:sanitarium:2000:toneshifterz",
+   "parookaville-2019:d1:cloud-factory:1730:toneshifterz",
    "tomorrowland-2011:d3:q-dance:1330:toneshifterz",
    "tomorrowland-2013:d2:q-dance:1900:toneshifterz",
    "tomorrowland-2019:d5:q-dance:1400:toneshifterz"
@@ -380836,6 +382914,21 @@
   ],
   "firstSeen": "2021-11-12",
   "lastSeen": "2021-11-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "too-late",
+  "name": "Too Late",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d1:bill-s-factory:1500:too-late"
+  ],
+  "firstSeen": "2019-07-19",
+  "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
  },
@@ -381852,10 +383945,11 @@
    "edc-las-vegas-2023:d3:quantum-valley:0330:township-rebellion",
    "edc-mexico-2024:d1:circuitgrounds:1700:township-rebellion",
    "electric-forest-2022:d2:the-observatory:2300:township-rebellion",
+   "parookaville-2019:d1:jagermeister-superkuhl-haus:0030:township-rebellion",
    "parookaville-2023:d3:desert-valley-stage:1630:township-rebellion",
    "ultra-miami-2024:d3:umf-radio:1515:township-rebellion"
   ],
-  "firstSeen": "2022-06-24",
+  "firstSeen": "2019-07-19",
   "lastSeen": "2024-03-24",
   "photo": null,
   "links": []
@@ -384055,6 +386149,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2019:d2:jagermeister-superkuhl-haus:2200:trobi",
    "tomorrowland-2018:d6:rose-garden:1400:trobi",
    "tomorrowland-2023:d2:elixir:2200:trobi"
   ],
@@ -385048,6 +387143,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d3:jagermeister-superkuhlhaus:1800:tube-and-berger",
+   "parookaville-2019:d3:jagermeister-superkuhl-haus:1800:tube-and-berger",
    "parookaville-2022:d2:power-plant:2000:tube-and-berger",
    "parookaville-2025:d3:time-lab:1700:tube-and-berger",
    "tomorrowland-2014:d3:bakermat-and-friends:2230:tube-and-berger",
@@ -385626,7 +387723,9 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "blinders-x-tv-noise"
+  ],
   "billings": [
    "tomorrowland-2017:d4:the-sound-of-tomorrow:1800:tv-noise",
    "tomorrowland-2018:d2:organ-of-harmony:1500:tv-noise",
@@ -385789,6 +387888,21 @@
   ],
   "firstSeen": "2018-06-24",
   "lastSeen": "2022-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tweekacore-x-darrenstyles",
+  "name": "Tweekacore x Darrenstyles",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:center-shelter:0000:tweekacore-x-darrenstyles"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
   "photo": null,
   "links": []
  },
@@ -388012,6 +390126,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:east-shelter:0100:ummet-ozcan",
+   "parookaville-2019:d3:mainstage:1730:ummet-ozcan",
    "tomorrowland-2011:d3:paul-van-dyk-presents-evolution:1300:ummet-ozcan",
    "tomorrowland-2014:d3:smash-the-house:1800:ummet-ozcan",
    "tomorrowland-2015:d1:mainstage:1530:ummet-ozcan",
@@ -392921,6 +395037,21 @@
   "links": []
  },
  {
+  "key": "vieton",
+  "name": "Vieton",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d3:electrisize-bunker:1500:vieton"
+  ],
+  "firstSeen": "2018-07-22",
+  "lastSeen": "2018-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vieux-farka-toure",
   "name": "Vieux Farka Toure",
   "aliases": [],
@@ -393632,6 +395763,8 @@
    "edc-thailand-2025:d2:circuit-grounds:2130:vini-vici",
    "electric-love-2022:d3:mainstage:0000:vini-vici",
    "medusa-2024:d1:hathor:2300:vini-vici",
+   "parookaville-2018:d2:mainstage:0215:vini-vici",
+   "parookaville-2018:d2:dessert-valley-stage:2200:vini-vici",
    "parookaville-2022:d2:mainstage:1945:vini-vici",
    "parookaville-2023:d2:mainstage:2100:vini-vici",
    "tomorrowland-2016:d2:b2b:2330:vini-vici",
@@ -394597,6 +396730,21 @@
   "links": []
  },
  {
+  "key": "vitize",
+  "name": "VITIZE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:penny-dj-tower:1400:vitize"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vito-mendez",
   "name": "Vito Mendez",
   "aliases": [],
@@ -395169,6 +397317,21 @@
   "links": []
  },
  {
+  "key": "vogue",
+  "name": "Vøgue",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d1:jagermeister-superkuhlhaus:1500:v-gue"
+  ],
+  "firstSeen": "2018-07-20",
+  "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "voices-from-the-lake",
   "name": "Voices From The Lake",
   "aliases": [],
@@ -395311,15 +397474,18 @@
  },
  {
   "key": "vol2cat",
-  "name": "Vol2Cat",
-  "aliases": [],
+  "name": "Vol2cat",
+  "aliases": [
+   "Vol2Cat"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:electrisize-bunker:1900:vol2cat",
    "parookaville-2022:d1:wacky-shack:2000:vol2cat"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2022-07-22",
   "photo": null,
   "links": []
@@ -396123,6 +398289,8 @@
    "medusa-2023:d2:main:0010:w-and-w",
    "nocturnal-wonderland-2011:d1:labyrinth:2000:w-and-w",
    "nocturnal-wonderland-2012:d2:alice-s-house:2000:w-and-w",
+   "parookaville-2018:d2:mainstage:2030:w-and-w",
+   "parookaville-2019:d3:mainstage:2030:w-and-w",
    "parookaville-2022:d2:mainstage:2155:w-and-w",
    "parookaville-2023:d2:mainstage:2205:w-and-w",
    "parookaville-2025:d1:mainstage:2250:w-and-w",
@@ -397320,6 +399488,7 @@
    "edc-mexico-2020:d1:wasteland:1900:warface",
    "edc-mexico-2025:d1:wasteland:0000:warface",
    "escape-halloween-2022:d1:sanitarium:0000:d-sturb-b2b-warface",
+   "parookaville-2019:d2:power-plant:0200:warface",
    "parookaville-2022:d1:power-plant:0200:warface",
    "parookaville-2023:d2:bill-s-factory:0100:warface",
    "parookaville-2025:d1:cloud-factory:2200:warface",
@@ -399367,6 +401536,21 @@
   "links": []
  },
  {
+  "key": "westerbam-ml",
+  "name": "Westerbam/ML",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:time-lab:2330:westerbam-ml"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "westerley",
   "name": "Westerley",
   "aliases": [],
@@ -400888,6 +403072,21 @@
   "links": []
  },
  {
+  "key": "wildfyre",
+  "name": "Wildfyre",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:power-plant:1600:wildfyre"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "wildout",
   "name": "WildOut",
   "aliases": [
@@ -400933,6 +403132,8 @@
    "edc-thailand-2025:d1:stereo-bloom:1900:wildstylez",
    "electric-love-2022:d1:hard-dance-factory:1800:wildstylez",
    "electric-love-2023:d3:hard-dance-factory:2100:wildstylez",
+   "parookaville-2018:d2:center-shelter:2200:wildstylez",
+   "parookaville-2019:d2:power-plant:2200:wildstylez",
    "parookaville-2022:d2:bill-s-factory:2100:wildstylez",
    "tomorrowland-2010:d1:q-dance:1515:wildstylez",
    "tomorrowland-2011:d3:q-dance:2000:wildstylez",
@@ -401644,6 +403845,21 @@
   ],
   "firstSeen": "2024-07-26",
   "lastSeen": "2024-07-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "wilson-gonzales",
+  "name": "Wilson Gonzales",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:brainwash:2130:wilson-gonzales"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -406163,6 +408379,8 @@
    "lollapalooza-2021:d4:solana-x-perry-s:1915:yellow-claw",
    "medusa-2022:d1:circus-of-madness:0015:yellow-claw",
    "nocturnal-wonderland-2022:d1:wolves-den:2200:yellow-claw",
+   "parookaville-2018:d3:mainstage:1900:yellow-claw",
+   "parookaville-2019:d1:mainstage:2115:yellow-claw",
    "parookaville-2022:d1:mainstage:1710:yellow-claw-b2b-brennan-heart",
    "parookaville-2022:d2:mainstage:1840:yellow-claw",
    "tomorrowland-2013:d2:desperados:1800:yellow-claw",
@@ -406181,6 +408399,36 @@
   ],
   "firstSeen": "2013-07-27",
   "lastSeen": "2026-12-13",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "yellow-claw-x-flux-pavilion-x-valentino-khan",
+  "name": "Yellow Claw x Flux Pavilion x Valentino Khan",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d2:bill-s-factory:1700:yellow-claw-x-flux-pavilion-x-valentino-khan"
+  ],
+  "firstSeen": "2019-07-20",
+  "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "yellow-claw-x-moksi-x-cesqeaux",
+  "name": "Yellow Claw x Moksi x Cesqeaux",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2018:d2:bill-s-factory:1700:yellow-claw-x-moksi-x-cesqeaux"
+  ],
+  "firstSeen": "2018-07-21",
+  "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
  },
@@ -407838,21 +410086,22 @@
  },
  {
   "key": "younotus",
-  "name": "YouNotUs",
+  "name": "Younotus",
   "aliases": [
-   "Younotus",
+   "YouNotUs",
    "YOUNOTUS"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "parookaville-2018:d1:electrisize-bunker:0100:younotus",
    "parookaville-2022:d1:bill-s-factory:1500:younotus",
    "parookaville-2025:d1:bill-s-factory:1620:younotus",
    "parookaville-2026:d2:time-lab:1830:younotus",
    "tomorrowland-2023:d6:freedom-by-bud:1400:younotus"
   ],
-  "firstSeen": "2022-07-22",
+  "firstSeen": "2018-07-20",
   "lastSeen": "2026-07-18",
   "photo": null,
   "links": []
@@ -409651,6 +411900,7 @@
    "edc-las-vegas-2012:d2:q-dancestage:0315:zatox",
    "edc-las-vegas-2012:d3:q-dancestage:0015:zatox",
    "edc-las-vegas-2017:d2:wasteland:2230:zatox",
+   "parookaville-2018:d2:center-shelter:0100:zatox",
    "tomorrowland-2010:d1:q-dance:1815:zatox",
    "tomorrowland-2011:d3:q-dance:2130:zatox",
    "tomorrowland-2012:d2:q-dance:2000:zatox",
@@ -409922,6 +412172,7 @@
    "outside-lands-2013:d1:twin-peaks:1725:zedd",
    "outside-lands-2016:d2:twin-peaks:2040:zedd",
    "outside-lands-2023:d1:twin-peaks:2035:zedd",
+   "parookaville-2018:d2:mainstage:2205:zedd",
    "tomorrowland-2012:d1:dim-mak-fight-club:2315:zedd",
    "tomorrowland-2012:d2:super-you-and-me:1400:zedd",
    "tomorrowland-2013:d2:mainstage:1530:zedd",
@@ -411237,6 +413488,7 @@
    "medusa-2024:d3:hathor:0300:zomboy",
    "nocturnal-wonderland-2017:d2:wolves-den:2345:zomboy",
    "nocturnal-wonderland-2019:d2:labyrinth:2300:zomboy",
+   "parookaville-2019:d2:bill-s-factory:0045:zomboy",
    "shambhala-2015:d4:village:0130:zomboy",
    "sziget-2026:d5:bolt-night-stage:0300:zomboy"
   ],
@@ -411261,6 +413513,21 @@
   "links": []
  },
  {
+  "key": "zona-dura",
+  "name": "Zona Dura",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "parookaville-2019:d3:casa-barcardi:1630:zona-dura"
+  ],
+  "firstSeen": "2019-07-21",
+  "lastSeen": "2019-07-21",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "zonderling",
   "name": "Zonderling",
   "aliases": [
@@ -411271,6 +413538,7 @@
   "projects": [],
   "billings": [
    "edc-orlando-2017:d1:kineticfield:1358:zonderling",
+   "parookaville-2018:d1:east-shelter:1900:zonderling",
    "tomorrowland-2017:d5:lost-frequencies-and-friends:1400:zonderling",
    "tomorrowland-2018:d5:organ-of-harmony:1800:zonderling",
    "tomorrowland-2019:d2:lotus:1700:zonderling",

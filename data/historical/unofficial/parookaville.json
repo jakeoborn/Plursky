@@ -63,7 +63,7 @@
     "year": 2018,
     "timezone": "Europe/Berlin",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-07-20",
@@ -77,7 +77,41 @@
         "2018-07-22",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 19th July",
+          "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+        },
+        {
+          "heading": "Monday 23rd July",
+          "why": "The Monday morning departure set on the Penny DJ Tower is outside the edition's dates."
+        }
+      ],
+      "billings": [
+        "1Live Comedy",
+        "Bingolinchen",
+        "Official Parookaville Ceremony",
+        "Rave Aerobic",
+        "Surprise B2B Action",
+        "Team Rhythmusgymnastik"
+      ],
+      "why": "Not a music set: the radio comedy show, bingo, the opening ceremony, the aerobics and rhythmic-gymnastics shows on Brainwash, and \"Surprise B2B Action\", which names no performer."
+    },
+    "stageHosts": {
+      "MAINSTAGE by MC Haits": "MAINSTAGE",
+      "CENTER SHELTER hosted by Villain": "CENTER SHELTER",
+      "CENTER SHELTER hosted by MC DL": "CENTER SHELTER",
+      "EAST SHELTER hosted by MC Haits": "EAST SHELTER"
+    },
+    "billingSpellings": {
+      "Da Tweekas": "Da Tweekaz",
+      "Flo Mrdzk": "Flo Mrzdk",
+      "Wilson Gonzalez": "Wilson Gonzales",
+      "Vogue": "Vøgue"
+    },
+    "billingSpellingsWhy": "The page misspells four acts by a letter or two (Da Tweekaz, Flo Mrzdk, Wilson Gonzales, Vøgue); the lineup bills them as spelled here."
   },
   "parookaville-2019": {
     "festivalId": "parookaville",
@@ -85,7 +119,7 @@
     "year": 2019,
     "timezone": "Europe/Berlin",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-07-19",
@@ -99,7 +133,25 @@
         "2019-07-21",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 18th July",
+          "why": "The Thursday check-in night on the campsite stages is outside the edition's dates (the festival runs Friday to Sunday)."
+        }
+      ],
+      "billings": [
+        "1Live Comedy-Sessions",
+        "Flunkyball Turnier",
+        "Offizial Parookaville Ceremony",
+        "Sunrise B2B Action",
+        "Team Phytmusgymnastik",
+        "Team Rhythmusgymnastik",
+        "Team Rhytmusgymnastik"
+      ],
+      "why": "Not a music set: the radio comedy show, the flunkyball tournament, the opening ceremony, the rhythmic-gymnastics show on Brainwash (printed three ways), and \"Sunrise B2B Action\", which names no performer."
+    }
   },
   "parookaville-2022": {
     "festivalId": "parookaville",
