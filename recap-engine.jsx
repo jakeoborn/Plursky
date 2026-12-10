@@ -17,6 +17,29 @@
 // artist.jsx / map.jsx / supabase.jsx keep working.
 // ─────────────────────────────────────────────────────────────────
 
+// The plursky.com mark on every exported card and story frame (board M24).
+// Every share is an ad, and the address is the call to action, so it has to
+// read at feed size: a 1080-wide card is shown about 393pt wide on a phone
+// (x0.36), where the old 11-24px marks came out at 4-9pt, many at 40-65%
+// opacity. The floor: 30px per 1080px of canvas width (about 11pt on that
+// phone), bold mono, at 90% ink or more. `shadow` adds a soft dark halo for a
+// mark drawn over a photo, where no flat colour holds its contrast.
+// scripts/test-share-mark.mjs holds every mark in this file to it.
+const SHARE_MARK_PX_PER_1080 = 30;
+function _shareMarkPx(W, px) {
+  const floor = Math.ceil(SHARE_MARK_PX_PER_1080 * Math.min(W, 1080) / 1080);
+  return Math.max(floor, px || 0);
+}
+function _drawShareMark(ctx, text, x, y, { W, px, align = "left", ink = "rgba(247,237,224,0.92)", shadow = false } = {}) {
+  ctx.save();
+  ctx.font = `700 ${_shareMarkPx(W, px)}px 'Geist Mono', monospace`;
+  ctx.fillStyle = ink;
+  ctx.textAlign = align;
+  if (shadow) { ctx.shadowColor = "rgba(0,0,0,0.65)"; ctx.shadowBlur = 12; ctx.shadowOffsetY = 2; }
+  ctx.fillText(text, x, y);
+  ctx.restore();
+}
+
 // v147: shareable image card — paints the recap stats onto a 1080x1920 canvas
 // (Instagram story aspect), then shares via navigator.share files API (which
 // pops the iOS share sheet — IG, Messages, AirDrop, save to camera roll) or
@@ -127,10 +150,9 @@ async function _renderRecapShareCard(recap) {
   }
 
   // Watermark
+  _drawShareMark(ctx, "PLURSKY.COM", 72, H - 90, { W });
   ctx.fillStyle = "rgba(247,237,224,0.55)";
-  ctx.textAlign = "left";
   ctx.font = "700 26px 'Geist Mono', monospace";
-  ctx.fillText("PLURSKY.COM", 72, H - 90);
   ctx.textAlign = "right";
   ctx.fillText("UNDER THE ELECTRIC SKY", W - 72, H - 90);
 
@@ -530,10 +552,9 @@ async function _renderFestivalYearCard(yd) {
   }
 
   // Watermark — the free-tier differentiator, always on
+  _drawShareMark(ctx, "PLURSKY.COM", 72, H - 90, { W });
   ctx.fillStyle = "rgba(247,237,224,0.55)";
-  ctx.textAlign = "left";
   ctx.font = "700 26px 'Geist Mono', monospace";
-  ctx.fillText("PLURSKY.COM", 72, H - 90);
   ctx.textAlign = "right";
   ctx.fillText(`FESTIVAL YEAR · ${yd.year}`, W - 72, H - 90);
 
@@ -900,10 +921,7 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
   // Story export carries the Plursky watermark on every photo frame —
   // the free-tier differentiator stays visible when the clip leaves the app.
   if (chrome.story) {
-    ctx.fillStyle = "rgba(255,255,255,0.6)";
-    ctx.font = "700 17px 'Geist Mono', monospace";
-    ctx.textAlign = "right";
-    ctx.fillText("MADE WITH PLURSKY · PLURSKY.COM", W - 50, H - safe - 50);
+    _drawShareMark(ctx, "MADE WITH PLURSKY · PLURSKY.COM", W - 50, H - safe - 50, { W, align: "right", ink: "rgba(255,255,255,0.95)", shadow: true });
     ctx.textAlign = "left";
   }
 
@@ -1273,10 +1291,7 @@ async function _renderCollageGif({ title, subtitle, kicker, accent, moments, ava
     ctx.textAlign = "left";
     ctx.font = "700 11px 'Geist Mono', monospace";
     ctx.fillText("MADE WITH PLURSKY", ftx, H - 27);
-    ctx.fillStyle = "rgba(247,237,224,0.7)";
-    ctx.font = "italic 400 12px 'Instrument Serif', serif";
-    ctx.textAlign = "right";
-    ctx.fillText("plursky.com", W - 30, H - 27);
+    _drawShareMark(ctx, "plursky.com", W - 30, H - 27, { W, align: "right" });
   };
 
   const drawPhoto = (img, zoom, panX, panY, alpha) => {
@@ -1478,10 +1493,7 @@ async function _renderCollage({ title, subtitle, kicker, accent, moments, avatar
   ctx.textAlign = "left";
   ctx.font = "700 22px 'Geist Mono', monospace";
   ctx.fillText(`MADE WITH PLURSKY · ${n} MOMENT${n === 1 ? "" : "S"}`, footerTextX, H - 55);
-  ctx.fillStyle = "rgba(247,237,224,0.7)";
-  ctx.font = "italic 400 24px 'Instrument Serif', serif";
-  ctx.textAlign = "right";
-  ctx.fillText("plursky.com", W - 60, H - 55);
+  _drawShareMark(ctx, "plursky.com", W - 60, H - 55, { W, align: "right" });
 
   return canvas;
 }
@@ -1732,9 +1744,7 @@ async function _renderFestivalDNA(moments) {
   ctx.fillStyle = "rgba(247,237,224,0.5)";
   ctx.font = "700 14px 'Geist Mono', monospace";
   ctx.fillText("MADE WITH PLURSKY+", W/2, H - 80);
-  ctx.fillStyle = "rgba(247,237,224,0.65)";
-  ctx.font = "italic 400 20px 'Instrument Serif', serif";
-  ctx.fillText("plursky.com", W/2, H - 50);
+  _drawShareMark(ctx, "plursky.com", W/2, H - 44, { W, align: "center" });
 
   return c;
 }
@@ -1879,9 +1889,7 @@ async function _renderFestivalPassport(state) {
   ctx.font = "700 14px 'Geist Mono', monospace";
   ctx.textAlign = "center";
   ctx.fillText("MADE WITH PLURSKY+", W/2, H - 80);
-  ctx.fillStyle = "rgba(26,18,13,0.6)";
-  ctx.font = "italic 400 18px 'Instrument Serif', serif";
-  ctx.fillText("plursky.com", W/2, H - 55);
+  _drawShareMark(ctx, "plursky.com", W/2, H - 44, { W, align: "center", ink: "rgba(26,18,13,0.9)" });
 
   return c;
 }
@@ -1967,10 +1975,7 @@ async function _renderFilmStrip(moments) {
   ctx.font = "italic 400 36px 'Instrument Serif', serif";
   ctx.textAlign = "left";
   ctx.fillText(`${CFG.shortName || "Festival"} Memories`, filmPad, H - 30);
-  ctx.fillStyle = "rgba(247,237,224,0.4)";
-  ctx.font = "700 11px 'Geist Mono', monospace";
-  ctx.textAlign = "right";
-  ctx.fillText("PLURSKY+ · plursky.com", W - filmPad, H - 35);
+  _drawShareMark(ctx, "PLURSKY+ · plursky.com", W - filmPad, H - 30, { W, align: "right" });
   if (!_isPlusSub()) {
     ctx.save(); ctx.translate(W/2, stripY + stripH/2); ctx.rotate(-Math.PI/12);
     ctx.fillStyle = "rgba(247,237,224,0.2)"; ctx.font = "700 48px 'Geist Mono', monospace"; ctx.textAlign = "center";
@@ -2098,13 +2103,11 @@ async function _renderCrewComparison(myName, myState, otherName, otherArtistIds)
     ctx.fillStyle = "rgba(247,237,224,0.12)"; ctx.font = "700 64px 'Geist Mono', monospace"; ctx.textAlign = "center";
     ctx.fillText("PLURSKY+", 0, 0); ctx.restore();
   }
-  ctx.fillStyle = "rgba(247,237,224,0.2)";
-  ctx.font = "700 11px 'Geist Mono', monospace";
+  ctx.fillStyle = "rgba(247,237,224,0.5)";
+  ctx.font = "700 14px 'Geist Mono', monospace";
   ctx.textAlign = "center";
-  ctx.fillText("MADE WITH PLURSKY+", W/2, H - 70);
-  ctx.fillStyle = "rgba(247,237,224,0.4)";
-  ctx.font = "italic 400 18px 'Instrument Serif', serif";
-  ctx.fillText("plursky.com", W/2, H - 42);
+  ctx.fillText("MADE WITH PLURSKY+", W/2, H - 76);
+  _drawShareMark(ctx, "plursky.com", W/2, H - 36, { W, align: "center" });
 
   return c;
 }
