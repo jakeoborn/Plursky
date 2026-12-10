@@ -12,6 +12,25 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 // Anything served on a page image budget: an image over this is not rendered.
 export const MAX_PAGE_IMAGE_BYTES = 150 * 1024;
 
+// The festival's illustrated venue poster (data/venue-art.json): our own art,
+// generated from text prompts with no festival logos, marks or stage designs,
+// so unlike festival-art/ photos it may appear on a public page. The hero
+// shows venue-art/<scene>.webp and the share card is venue-art/og/<scene>.jpg.
+// Null when the festival has no scene or either file is missing.
+export const VENUE_ART_W = 880, VENUE_ART_H = 660;
+let _venueArt;
+export function venueArtFor(id, root = ROOT) {
+  if (_venueArt === undefined) {
+    const f = path.join(root, 'data', 'venue-art.json');
+    _venueArt = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).festivals || {} : {};
+  }
+  const scene = _venueArt[id];
+  if (!scene || !/^[a-z0-9-]+$/.test(scene)) return null;
+  const file = `venue-art/${scene}.webp`, og = `venue-art/og/${scene}.jpg`;
+  if (!existsSync(path.join(root, file)) || !existsSync(path.join(root, og))) return null;
+  return { scene, file, og, w: VENUE_ART_W, h: VENUE_ART_H };
+}
+
 // A stage that exists only to hold acts until the schedule places them
 // (EDC Orlando's "Schedule TBA"). It is not a stage the festival has.
 export const isPlaceholderStage = (s) => !s || s.id === 'tba' || /^PROVISIONAL\b/.test(s.desc || '');

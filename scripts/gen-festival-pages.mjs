@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, venueArtFor } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -1017,6 +1017,9 @@ function stub(entry, statusOverride, lastmod) {
   const stages = (ds?.stages || []).filter(s => !isPlaceholderStage(s));
   const blocks = weekendBlocks(cfg);
   const plate = plateFor(cfg);
+  const art = venueArtFor(id);
+  // The share image: the venue poster's 1200x630 cut, else the site card.
+  const shareImg = art ? `${ORIGIN}/${art.og}` : `${ORIGIN}/og-card.png`;
   const editions = pastYearsFor(id);
   const story = festivalStory(id);
   // The next edition, once the registry carries one.
@@ -1087,10 +1090,10 @@ function stub(entry, statusOverride, lastmod) {
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     description: desc,
     location: { '@type': 'Place', name: venue, ...(Object.keys(addr).length ? { address: { '@type': 'PostalAddress', ...addr } } : {}) },
-    // Only an image that is ours: the plate, else the site's own share card
-    // (the page's og:image). Card art is official photography and patron maps
-    // are official art; neither is licensed to us.
-    image: plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/og-card.png`,
+    // Only an image that is ours: the venue poster (generated art, ours), else
+    // the plate, else the site's own share card. Card art is official
+    // photography and patron maps are official art; neither is licensed to us.
+    image: art ? `${ORIGIN}/${art.og}` : plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/og-card.png`,
     // performer is emitted ONLY when the names are also visible on the page
     // below — structured data that isn't in the rendered content is a
     // Google structured-data violation.
@@ -1176,11 +1179,12 @@ ${appBannerMeta(festivalCt(id))}
 <meta property="og:title" content="${esc(cfg.name)} — ${titleTail}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${ORIGIN}/og-card.png">
+<meta property="og:image" content="${shareImg}">
+${art ? `<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(cfg.name)} — ${titleTail}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${ORIGIN}/og-card.png">
+<meta name="twitter:image" content="${shareImg}">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">
@@ -1272,6 +1276,13 @@ ${appBannerMeta(festivalCt(id))}
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
+  /* The illustrated venue poster (data/venue-art.json) replaces the drawn sun,
+     hills and floor; the year and the vertical name stay printed over it. */
+  .poster-art.has-art { min-height:240px; background:var(--cream-ink); }
+  .poster-art.has-art .venue { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 60%; }
+  .poster-art.has-art .sun, .poster-art.has-art .hills, .poster-art.has-art .floor, .poster-art.has-art .bands, .poster-art.has-art::after { display:none; }
+  .poster-art.has-art .bigyear { font-size:68px; bottom:-6px; color:var(--cream); -webkit-text-stroke:2px var(--cream-ink); text-shadow:5px 5px 0 var(--fest); }
+  .poster-art.has-art .vert { color:var(--cream); background:rgba(21,28,29,.62); padding:10px 4px; border-radius:3px; bottom:auto; max-height:calc(100% - 28px); overflow:hidden; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -1293,6 +1304,7 @@ ${appBannerMeta(festivalCt(id))}
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-art.has-art .bigyear { font-size:100px; bottom:-10px; right:40px; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
@@ -1487,7 +1499,7 @@ ${stayScript(isPast)}</head>
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? `<span class="loc"> · ${esc(cfg.locationShort)}</span>` : ''}</span></div>
+   <div class="poster-art${art ? ' has-art' : ''}" aria-hidden="true">${art ? `<img class="venue" src="/${art.file}" width="${art.w}" height="${art.h}" alt="" fetchpriority="high" decoding="async">` : ''}<span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? `<span class="loc"> · ${esc(cfg.locationShort)}</span>` : ''}</span></div>
    <div class="poster-copy">
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>

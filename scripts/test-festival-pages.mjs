@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
-import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts } from './lib/festival-page-data.mjs';
+import { plateFor, venueArtFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const F_DIR = join(ROOT, 'f');
@@ -184,7 +184,12 @@ function checkPage(entry, html, { verified }) {
   // (in-app card art is unaffected). One exception, by Jake's ruling
   // (2026-11-29, option (a)): our own App Store QR, only at its path and only
   // while its bytes match the decoded file's pinned sha256 (lib/app-qr.mjs).
-  const allowed = new Set([plate && `/${plate.file}`, QR_OK && APP_QR_SRC].filter(Boolean));
+  // Also our own illustrated venue poster (generated from text prompts, no
+  // festival marks; data/venue-art.json), only this festival's own scene.
+  const art = venueArtFor(id);
+  const allowed = new Set([plate && `/${plate.file}`, QR_OK && APP_QR_SRC, art && `/${art.file}`].filter(Boolean));
+  if (art && !html.includes(`<img class="venue" src="/${art.file}"`)) out.push(`hero does not show the venue poster ${art.file}`);
+  if (art) for (const f of [art.file, art.og]) if (statSync(join(ROOT, f)).size > (f === art.og ? 200 * 1024 : MAX_PAGE_IMAGE_BYTES)) out.push(`venue poster ${f} is over its byte budget`);
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
     const tag = m[0];
     const src = (/\bsrc="([^"]*)"/.exec(tag) || [])[1] || '';
@@ -273,7 +278,9 @@ function checkPage(entry, html, { verified }) {
   if (ev) {
     const ORIGIN = 'https://plursky.com';
     // image: always present, and always ours (the plate, else the share card).
-    const ours = plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/og-card.png`;
+    const va = venueArtFor(id);
+    const ours = va ? `${ORIGIN}/${va.og}` : plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/og-card.png`;
+    if (va && !html.includes(`<meta property="og:image" content="${ORIGIN}/${va.og}">`)) out.push(`og:image is not the venue poster ${va.og}`);
     if (ev.image !== ours) out.push(`JSON-LD image ${ev.image} is not ours (want ${ours})`);
     else if (!existsSync(join(ROOT, ev.image.slice(ORIGIN.length + 1)))) out.push(`JSON-LD image ${ev.image} is not a file in the repo`);
     // organizer.url: the festival's own official site, or nothing. Never

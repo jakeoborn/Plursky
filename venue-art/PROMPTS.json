@@ -1,0 +1,283 @@
+{
+ "model": "gemini-nano-banana-3",
+ "aspect": "4:3",
+ "style": "Illustrated screen-print travel poster art in a 1980s Japanese city-pop print style: flat colour, risograph grain, halftone dots, cream paper border. Palette: {acc} as the main colour, with coral, warm gold, deep teal and near-black ink on cream. A large striped sun or moon in the sky. Scene: {scene}. Leave calm sky in the upper part. Absolutely no text, letters, numbers, signage, logos, flags or brand marks anywhere; no recognisable real festival stage design; no recognisable real people.",
+ "scenes": {
+  "lvms": {
+   "accent": "#ec4899",
+   "scene": "a desert motor speedway oval at dusk under rugged desert mountains, a festival crowd and a giant stage with light beams in the infield, a ferris wheel, palm trees and cacti"
+  },
+  "coachella-polo": {
+   "accent": "#ec4899",
+   "scene": "wide green polo fields lined with tall palm trees at golden hour, purple desert mountains behind, a big tent stage, a ferris wheel and a crowd on the grass"
+  },
+  "grant-park": {
+   "accent": "#f472b6",
+   "scene": "a lakefront city park in front of a tall downtown skyline of a big midwest city on a summer evening, a stage with light beams, a big crowd on the lawn, a stone fountain"
+  },
+  "miami-bayfront": {
+   "accent": "#38bdf8",
+   "scene": "a bayfront downtown park beside turquoise water with tall glass towers and palm trees, a huge stage with lasers at night, a crowd on the lawn, a cruise ship in the harbour"
+  },
+  "golden-gate": {
+   "accent": "#22c55e",
+   "scene": "a foggy park of eucalyptus and cypress trees with a meadow stage, a crowd on the grass, rolling fog and a red suspension bridge silhouette far off"
+  },
+  "zilker": {
+   "accent": "#e85d2e",
+   "scene": "a big green city park on a river in Texas with a modest downtown skyline behind, a stage with light beams, a crowd on the grass, live oak trees"
+  },
+  "nos-sanbernardino": {
+   "accent": "#c084fc",
+   "scene": "a night rave at an outdoor events centre in the southern California inland desert hills, mountains behind, neon stages with lasers, a ferris wheel and crowd"
+  },
+  "gorge": {
+   "accent": "#2dd4bf",
+   "scene": "a grass amphitheatre on a cliff above a winding river gorge in the dry basalt canyon country of Washington, a stage at the edge, the crowd on the slope at sunset"
+  },
+  "tinker-orlando": {
+   "accent": "#22c55e",
+   "scene": "a festival on an old baseball field in Orlando Florida at night, palm trees, a small downtown skyline, neon stages and lasers, a ferris wheel"
+  },
+  "edc-mexico": {
+   "accent": "#f43f5e",
+   "scene": "a festival inside a racetrack infield next to a grand stadium in Mexico City, volcano mountains far away, papel picado style bunting without words, stage lasers at dusk"
+  },
+  "double-jj-forest": {
+   "accent": "#34d399",
+   "scene": "a magical pine forest at night lit with hanging lanterns and glowing art, a ranch clearing stage with lasers through the trees, people wandering"
+  },
+  "tomorrowland-boom": {
+   "accent": "#fbbf24",
+   "scene": "a fairytale-like valley with a lake and woods in Belgium, a towering whimsical illustrated stage made of giant books, flowers and trees (original design), fireworks at dusk, crowd"
+  },
+  "hart-plaza": {
+   "accent": "#94a3b8",
+   "scene": "a riverfront concrete plaza in Detroit with a tall cylindrical glass skyscraper cluster behind and a river, a techno stage with stark white light beams at dusk"
+  },
+  "ultra-europe-split": {
+   "accent": "#3b82f6",
+   "scene": "a stadium festival on the Adriatic coast with a seaside old town, islands and sailboats, stage lasers at night"
+  },
+  "outdoor-shambhala": {
+   "accent": "#4ade80",
+   "scene": "a riverside ranch stage in a forested mountain valley in British Columbia, a river, log cabin stage art, lasers in the trees at night"
+  },
+  "defqon": {
+   "accent": "#ef4444",
+   "scene": "a flat Dutch polder field with a huge campground of tents, a massive industrial stage throwing flames at night, a fiery red sky"
+  },
+  "creamfields": {
+   "accent": "#a855f7",
+   "scene": "an English countryside field with rolling green hills and hedgerows, a giant tent stage and a big stage with lasers at dusk, rain clouds clearing"
+  },
+  "kappa-turin": {
+   "accent": "#38bdf8",
+   "scene": "a post-industrial steel park with tall rusted pillars in Turin with snowy Alps behind, a stage at sunset, summer crowd"
+  },
+  "awakenings": {
+   "accent": "#e5e7eb",
+   "scene": "a dark techno festival in a Dutch woodland at night, white strobes and beams through the trees, monochrome with one accent colour"
+  },
+  "parookaville": {
+   "accent": "#facc15",
+   "scene": "a festival on an airfield with a parked vintage airplane and a hangar, a whimsical town-like stage at dusk in Germany, fireworks"
+  },
+  "electric-love": {
+   "accent": "#f43f5e",
+   "scene": "a lakeside alpine festival near Salzburg with green mountains and a lake, a stage at sunset, hearts of light"
+  },
+  "bass-coast": {
+   "accent": "#14b8a6",
+   "scene": "a riverside festival in dry sagebrush hills of British Columbia, art installations and a stage by the river at sunset"
+  },
+  "sziget": {
+   "accent": "#ef4444",
+   "scene": "a festival on a leafy island in the middle of the Danube with the domed parliament-like city skyline across the river, a stage with lights at dusk"
+  },
+  "boom-portugal": {
+   "accent": "#f59e0b",
+   "scene": "a psychedelic lakeside festival in dry Portuguese hills with cork oaks, organic sculptural stage, lake, colourful sunset"
+  },
+  "ozora": {
+   "accent": "#a3e635",
+   "scene": "a psychedelic festival in rolling Hungarian farmland, a giant wooden organic dome stage, sunflowers, glowing at dusk"
+  },
+  "barcelona-forum": {
+   "accent": "#f472b6",
+   "scene": "a seaside concrete esplanade in Barcelona with a giant solar panel canopy, the Mediterranean sea, stage lights at sunset"
+  },
+  "india-racecourse": {
+   "accent": "#f97316",
+   "scene": "a historic horse racecourse in Mumbai with the city skyline and sea behind, a festival stage at dusk with marigold colours"
+  },
+  "argentina-hipodromo": {
+   "accent": "#38bdf8",
+   "scene": "a grand old horse racing track in Buenos Aires province with a historic grandstand, a big stage with lights at dusk, a crowd on the grass"
+  },
+  "napa": {
+   "accent": "#dc2626",
+   "scene": "rows of grapevines and rolling golden hills in Napa valley, a festival stage under oak trees, a crowd and sunset"
+  },
+  "seattle-center": {
+   "accent": "#eab308",
+   "scene": "a city centre park in Seattle with a futuristic tall needle tower and a curvy metallic museum, a stage with lights at dusk, a crowd"
+  },
+  "frankfurt-stadium": {
+   "accent": "#6366f1",
+   "scene": "a festival inside a huge football stadium with a fabric roof, the Frankfurt skyline visible beyond, lasers and confetti at night"
+  },
+  "cullera-beach": {
+   "accent": "#14b8a6",
+   "scene": "a Spanish beach festival with palm trees, a hill with an old castle and a lighthouse, a stage on the sand, sea at sunset"
+  },
+  "rfk-dc": {
+   "accent": "#a855f7",
+   "scene": "a festival on fields beside a river in Washington DC with a tall obelisk monument and a domed capitol far off, stage lasers at night"
+  },
+  "chicagoland-speedway": {
+   "accent": "#ec4899",
+   "scene": "an oval speedway in flat Illinois prairie with a whimsical wonderland-themed stage of giant mushrooms in the infield, at night with lasers"
+  },
+  "la-state-park": {
+   "accent": "#818cf8",
+   "scene": "a long grassy park beside downtown Los Angeles skyline with palms and the railway, a dreamy stage at sunset with pastel clouds"
+  },
+  "downsview-toronto": {
+   "accent": "#22d3ee",
+   "scene": "a big flat park in Toronto with the tall CN-style needle tower skyline far off, a stage with lasers at dusk, crowd"
+  },
+  "jean-drapeau": {
+   "accent": "#34d399",
+   "scene": "an island park in the St Lawrence river with a geodesic sphere dome and the Montreal skyline across the water, a stage at sunset"
+  },
+  "indoor-hall": {
+   "accent": "#d946ef",
+   "scene": "a cavernous indoor convention hall rave with steel trusses, a huge LED stage wall, lasers, haze and a packed crowd"
+  },
+  "quebec-plains": {
+   "accent": "#60a5fa",
+   "scene": "green historic plains on a cliff above a wide river in Quebec City with a castle-like chateau hotel, a big stage at dusk"
+  },
+  "mysteryland": {
+   "accent": "#c084fc",
+   "scene": "a green Dutch festival park with a lake, windmills far off, a mystical stage, colourful tents, dusk"
+  },
+  "legend-valley": {
+   "accent": "#84cc16",
+   "scene": "a bass music festival in a wooded Ohio valley, a heavy mechanical stage with green lasers, campers in the trees at night"
+  },
+  "flushing-meadows": {
+   "accent": "#ec4899",
+   "scene": "a park in Queens with a giant steel globe sculpture and two observation towers, New York skyline far away, a stage with lights at dusk"
+  },
+  "milwaukee-lakefront": {
+   "accent": "#fbbf24",
+   "scene": "a lakefront festival park on Lake Michigan with a winged white art museum, a stage at dusk, crowd"
+  },
+  "wynwood": {
+   "accent": "#22d3ee",
+   "scene": "a gritty Miami arts district lot covered in colourful murals with abstract (wordless) graffiti, warehouse stage with lasers at night, palm trees"
+  },
+  "glen-helen": {
+   "accent": "#a855f7",
+   "scene": "a festival in a dry California regional park with oak trees and a lake, mountains behind, a whimsical carnival-like stage at night"
+  },
+  "san-diego-waterfront": {
+   "accent": "#56fbf1",
+   "scene": "a waterfront park on San Diego bay with palm trees, a historic waterfront building and sailboats, a stage at sunset"
+  },
+  "pier-80": {
+   "accent": "#2C4096",
+   "scene": "an industrial shipping pier in San Francisco with giant cranes and stacked containers, a warehouse stage with lasers at night, bay bridge lights far off"
+  },
+  "inglewood": {
+   "accent": "#E51D1D",
+   "scene": "a festival on a flat lot beside a gigantic modern stadium with a sweeping translucent roof in Los Angeles, palm trees, stage lasers at dusk"
+  },
+  "union-park-chicago": {
+   "accent": "#C4F82A",
+   "scene": "a small city park in Chicago with brick buildings and an elevated train passing, a house music stage at dusk"
+  },
+  "queen-mary": {
+   "accent": "#6366f1",
+   "scene": "a waterfront in Long Beach with a historic ocean liner with three red funnels, a trance stage with lasers at night over the water"
+  },
+  "fair-park-dallas": {
+   "accent": "#f59e0b",
+   "scene": "an art deco fairgrounds with a giant ferris wheel and a reflecting pool, Dallas skyline, a stage with lasers at night, new year's fireworks"
+  },
+  "phoenix-raceway": {
+   "accent": "#e879f9",
+   "scene": "a desert racetrack with saguaro cactus and mountains, a stage with lasers and new year's fireworks at night"
+  },
+  "tampa-river": {
+   "accent": "#fb923c",
+   "scene": "a riverfront park in Tampa with minaret-topped Moorish revival university building across the river, a stage at sunset"
+  },
+  "phuket": {
+   "accent": "#2dd4bf",
+   "scene": "a tropical festival on a Thai island with limestone karst islands in the sea, palm trees, a stage at sunset"
+  },
+  "thai-valley": {
+   "accent": "#f59e0b",
+   "scene": "a lush tropical valley in Thailand with a lake and jungle hills, a whimsical fairytale stage, lanterns, dusk"
+  },
+  "jakarta": {
+   "accent": "#22d3ee",
+   "scene": "a huge indoor-outdoor expo complex in Jakarta with a tall monument with a golden flame top far off, a stage with lasers at night, tropical heat haze"
+  },
+  "cruise": {
+   "accent": "#38bdf8",
+   "scene": "a huge cruise ship on the open Caribbean sea at sunset with a deck party, lights and lasers on the top deck, tropical islands"
+  },
+  "tulum": {
+   "accent": "#d4a373",
+   "scene": "an ancient stone pyramid temple in a Mayan jungle near Tulum with a candlelit deep house stage, full moon over the jungle"
+  },
+  "alpine-snow": {
+   "accent": "#93c5fd",
+   "scene": "a ski resort festival in the French Alps with snowy peaks, a stage on the snow, skiers and a crowd at sunset"
+  },
+  "interlagos": {
+   "accent": "#22c55e",
+   "scene": "a motor racing circuit in Sao Paulo with the city skyline beyond, a festival stage at dusk, tropical trees"
+  },
+  "santiago-park": {
+   "accent": "#ef4444",
+   "scene": "a big city park in Santiago Chile with the snowy Andes behind, a stage at sunset, crowd"
+  },
+  "fort-worth-river": {
+   "accent": "#f472b6",
+   "scene": "a riverside park in Fort Worth Texas with the downtown skyline, a bass music stage at night with neon lasers"
+  },
+  "buena-vista-lake": {
+   "accent": "#f59e0b",
+   "scene": "a lakeside festival in dry central California hills with art installations, yoga domes and a stage at sunset"
+  },
+  "cluj": {
+   "accent": "#c084fc",
+   "scene": "a festival in a stadium in a Transylvanian city with gothic church spires and green hills, a stage with lasers at night"
+  },
+  "itu-brazil": {
+   "accent": "#22c55e",
+   "scene": "a festival in lush green Brazilian countryside with tropical trees and a fairytale stage, dusk"
+  },
+  "south-africa": {
+   "accent": "#a855f7",
+   "scene": "a festival in Cape Town with a flat-topped table mountain behind, a stage at sunset"
+  },
+  "saltair": {
+   "accent": "#22d3ee",
+   "scene": "a domed moorish pavilion on the shore of a great salt lake with pink salt flats and mountains, a rave stage at night"
+  },
+  "central-florida-fair": {
+   "accent": "#a3e635",
+   "scene": "a fairgrounds with a castle-like fantasy stage and a ferris wheel in Florida at night, spanish moss oaks"
+  },
+  "surrey-park": {
+   "accent": "#f472b6",
+   "scene": "a city park in metro Vancouver with snowy coast mountains behind, a stage at sunset"
+  }
+ }
+}

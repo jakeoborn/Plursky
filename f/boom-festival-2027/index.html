@@ -12,11 +12,14 @@
 <meta property="og:title" content="Boom Festival 2027 — Dates &amp; Venue">
 <meta property="og:description" content="Boom Festival 2027 dates: Jul 18–25, 2027 at Idanha-a-Nova, Portugal, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <meta property="og:url" content="https://plursky.com/f/boom-festival-2027/">
-<meta property="og:image" content="https://plursky.com/og-card.png">
+<meta property="og:image" content="https://plursky.com/venue-art/og/boom-portugal.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Boom Festival 2027 — Dates &amp; Venue">
 <meta name="twitter:description" content="Boom Festival 2027 dates: Jul 18–25, 2027 at Idanha-a-Nova, Portugal, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
-<meta name="twitter:image" content="https://plursky.com/og-card.png">
+<meta name="twitter:image" content="https://plursky.com/venue-art/og/boom-portugal.jpg">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">
@@ -108,6 +111,13 @@
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
+  /* The illustrated venue poster (data/venue-art.json) replaces the drawn sun,
+     hills and floor; the year and the vertical name stay printed over it. */
+  .poster-art.has-art { min-height:240px; background:var(--cream-ink); }
+  .poster-art.has-art .venue { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 60%; }
+  .poster-art.has-art .sun, .poster-art.has-art .hills, .poster-art.has-art .floor, .poster-art.has-art .bands, .poster-art.has-art::after { display:none; }
+  .poster-art.has-art .bigyear { font-size:68px; bottom:-6px; color:var(--cream); -webkit-text-stroke:2px var(--cream-ink); text-shadow:5px 5px 0 var(--fest); }
+  .poster-art.has-art .vert { color:var(--cream); background:rgba(21,28,29,.62); padding:10px 4px; border-radius:3px; bottom:auto; max-height:calc(100% - 28px); overflow:hidden; }
   .poster-copy { padding:20px 18px 22px; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
@@ -129,6 +139,7 @@
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
     .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-art.has-art .bigyear { font-size:100px; bottom:-10px; right:40px; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
@@ -315,7 +326,7 @@
     "@type": "Place",
     "name": "Idanha-a-Nova, Portugal"
   },
-  "image": "https://plursky.com/og-card.png",
+  "image": "https://plursky.com/venue-art/og/boom-portugal.jpg",
   "organizer": {
     "@type": "Organization",
     "name": "Boom Festival",
@@ -394,7 +405,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Boom Festival 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Boom Festival<span class="loc"> · Idanha-a-Nova</span></span></div>
+   <div class="poster-art has-art" aria-hidden="true"><img class="venue" src="/venue-art/boom-portugal.webp" width="880" height="660" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Boom Festival<span class="loc"> · Idanha-a-Nova</span></span></div>
    <div class="poster-copy">
   <h1>Boom Festival 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jul 18–25, 2027 · Idanha-a-Nova, Portugal</p>
@@ -577,7 +588,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.boomfestival.org/" rel="noopener">https://www.boomfestival.org/</a> (read 2026-11-11)</li>
       <li>Tickets: <a href="https://www.boomfestival.org/tickets/tickets-info" rel="noopener">https://www.boomfestival.org/tickets/tickets-info</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
   </section>
 
   <footer>

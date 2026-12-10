@@ -19,7 +19,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { plateFor, pastEditionsFor, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts } from './festival-page-data.mjs';
+import { plateFor, pastEditionsFor, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts, venueArtFor } from './festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedFingerprintInput, embedWindowStart } from './official-embeds.mjs';
 import { loadDayAfter, selectDayAfter, dayAfterFingerprintInput } from './day-after.mjs';
 
@@ -195,6 +195,8 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     // Page sections fed from outside the registry, through the SAME helpers
     // the generator renders with (scripts/lib/festival-page-data.mjs).
     plate: (() => { const p = plateFor(cfg); return p ? [p.file, p.w, p.h, fp(p.svg)] : null; })(),
+    // The hero's venue poster and the share image (null when none).
+    venueArt: (() => { const v = venueArtFor(cfg.id); return v ? v.scene : null; })(),
     editions: pastEditionsFor(cfg.id),
     // The year ribbon's stamped years, the regulars and the numbers.
     story: festivalStory(cfg.id),
