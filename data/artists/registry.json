@@ -328,6 +328,8 @@
    "countdown-nye-2019:d1:nebula:0035:12th-planet",
    "edc-las-vegas-2013:d2:basspod:0115:12th-planet",
    "edc-las-vegas-2016:d1:basspod:2300:12th-planet-b2b-protohype-b2b-lumberjvck",
+   "edc-las-vegas-2021:d2:basspod:0430:12th-planet-throwback-set",
+   "edc-las-vegas-2021:d3:cosmicmeadow:0440:12th-planet-b2b-saymyname",
    "edc-las-vegas-2022:d3:parliament-art-car:2245:12th-planet",
    "edc-las-vegas-2023:d2:basspod:0430:12th-planet",
    "edc-las-vegas-2023:d3:boombox-art-car:0230:12th-planet-b2b-airglo",
@@ -376,6 +378,7 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2019:d1:cheshire-woods:2000:13",
+   "edc-las-vegas-2019:d2:circuitgrounds:1900:13",
    "edc-orlando-2019:d1:circuitgrounds:1425:13",
    "edc-orlando-2019:d2:wideawakeartcar:1900:13"
   ],
@@ -504,6 +507,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:circuitgrounds:0345:1788-l",
    "edc-mexico-2022:d2:circuitgrounds:2000:1788-l",
    "electric-forest-2022:d2:tripolee:2030:1788-l",
    "escape-halloween-2023:d1:feeding-grounds:2200:k-d-b2b-1788-l",
@@ -1754,13 +1758,16 @@
  },
  {
   "key": "3lau",
-  "name": "3LAU",
-  "aliases": [],
+  "name": "3Lau",
+  "aliases": [
+   "3LAU"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d1:circuitgrounds:0300:audien-b2b-3lau",
+   "edc-las-vegas-2021:d3:kineticfield:2305:3lau",
    "edc-orlando-2019:d1:kineticfield:1624:3lau",
    "electric-forest-2013:d3:sherwood-court:2130:3lau",
    "lollapalooza-2017:d2:perry-s:1800:3lau",
@@ -1925,6 +1932,7 @@
   "billings": [
    "countdown-nye-2016:d2:infinity:2030:4b",
    "edc-las-vegas-2016:d2:cosmicmeadow:2115:4b",
+   "edc-las-vegas-2019:d1:cosmicmeadow:2100:4b",
    "edc-orlando-2022:d1:kinetic-field:1629:4b",
    "edc-orlando-2022:d1:corona-electric-beach:2300:4b-b2b-mikey-barreneche",
    "edc-orlando-2024:d3:circuit-grounds:1530:4b-b2b-jstjr",
@@ -2814,6 +2822,7 @@
    "coachella-2012:d5:gobi:2335:a-ap-rocky",
    "coachella-2016:d1:outdoor:1930:a-ap-rocky",
    "coachella-2016:d4:outdoor:1930:a-ap-rocky",
+   "edc-las-vegas-2019:d2:cosmicmeadow:2320:a-ap-rocky",
    "lollapalooza-2015:d3:bud-light:1930:a-ap-rocky",
    "lollapalooza-2025:d4:bud-light:2045:a-ap-rocky",
    "lollapalooza-argentina-2022:d1:samsung:2100:a-ap-rocky",
@@ -3173,6 +3182,21 @@
   ],
   "firstSeen": "2022-05-06",
   "lastSeen": "2026-05-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "a-m-c-turno",
+  "name": "A.M.C + Turno",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d2:basspod:2000:a-m-c-turno"
+  ],
+  "firstSeen": "2019-05-18",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -4485,6 +4509,7 @@
    "edc-las-vegas-2013:d3:kineticfield:0030:above-and-beyond",
    "edc-las-vegas-2016:d2:circuitgrounds:0130:above-and-beyond",
    "edc-las-vegas-2017:d2:circuitgrounds:0130:above-and-beyond",
+   "edc-las-vegas-2019:d1:circuitgrounds:0000:above-and-beyond",
    "edc-las-vegas-2023:d1:circuit-grounds:0100:above-and-beyond",
    "edc-mexico-2023:d3:circuitgrounds:2315:above-and-beyond",
    "edc-mexico-2026:d1:kineticfield-hosted-by-dos-equis:2249:above-and-beyond",
@@ -4595,7 +4620,8 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2019:d2:the-sequence:0100:abraxis-seven-lions-and-dimibo",
-   "dreamstate-socal-2022:d2:the-dream:0100:abraxis"
+   "dreamstate-socal-2022:d2:the-dream:0100:abraxis",
+   "edc-las-vegas-2021:d2:quantumvalley:0330:abraxis"
   ],
   "firstSeen": "2019-11-23",
   "lastSeen": "2022-11-19",
@@ -4823,6 +4849,7 @@
    "coachella-2018:d2:sahara:1430:ac-slater",
    "coachella-2018:d5:sahara:1430:ac-slater",
    "crssd-fall-2022:d1:the-palms:1730:ac-slater",
+   "edc-las-vegas-2021:d2:cosmicmeadow:2200:ac-slater",
    "edc-las-vegas-2022:d2:kinetic-field:0415:ac-slater-b2b-chris-lorenzo",
    "edc-las-vegas-2023:d3:cosmic-meadow:0000:tchami-b2b-ac-slater",
    "edc-orlando-2021:d3:kinetic-field:1616:ac-slater",
@@ -5562,6 +5589,7 @@
    "edc-las-vegas-2013:d2:neongarden:0100:adam-beyer",
    "edc-las-vegas-2016:d3:neongarden:0200:adam-beyer",
    "edc-las-vegas-2017:d3:neongarden:0130:adam-beyer",
+   "edc-las-vegas-2019:d3:neongarden:0000:adam-beyer",
    "edc-las-vegas-2022:d3:neon-garden:0100:adam-beyer",
    "edc-las-vegas-2024:d1:neon-garden:0100:adam-beyer",
    "edc-mexico-2023:d2:neongarden:2300:adam-beyer",
@@ -6153,6 +6181,8 @@
    "defqon1-2024:d2:magenta-raw-classics-hosted-by-da-syndrome:1600:adaro",
    "defqon1-2024:d4:blue-raw-hardstyle-hosted-by-livid-and-nolz:1600:adaro",
    "edc-las-vegas-2016:d2:wasteland:0430:adaro",
+   "edc-las-vegas-2019:d3:wasteland:0430:adaro",
+   "edc-las-vegas-2021:d2:wasteland:0330:adaro",
    "edc-mexico-2022:d1:wasteland:2215:adaro",
    "tomorrowland-2017:d6:loudness:1530:adaro"
   ],
@@ -6511,13 +6541,17 @@
  },
  {
   "key": "adin",
-  "name": "ADIN",
-  "aliases": [],
+  "name": "Adin",
+  "aliases": [
+   "ADIN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d2:wideawakeartcar:0330:adin",
+   "edc-las-vegas-2019:d3:circuitgrounds:1900:adin",
+   "edc-las-vegas-2021:d2:neongarden:1900:adin",
    "edc-mexico-2020:d3:neon-garden:1500:adin",
    "edc-orlando-2019:d1:neongarden:1300:adin",
    "edc-orlando-2021:d2:neon-garden:1300:adin",
@@ -6716,6 +6750,7 @@
   "billings": [
    "defqon1-2022:d3:uv:1700:adrenalize",
    "edc-las-vegas-2016:d1:wasteland:2200:adrenalize",
+   "edc-las-vegas-2019:d3:wasteland:2230:adrenalize",
    "edc-las-vegas-2022:d1:wasteland:2130:adrenalize",
    "edc-las-vegas-2023:d3:wasteland:2230:adrenalize",
    "edc-las-vegas-2024:d2:wasteland:2330:adrenalize-b2b-wasted-penguinz",
@@ -7056,6 +7091,7 @@
    "decadence-arizona-2025:d1:grand-palace:2010:adventure-club",
    "edc-las-vegas-2012:d1:basspod:0430:adventure-club",
    "edc-las-vegas-2016:d1:circuitgrounds:2245:adventure-club",
+   "edc-las-vegas-2019:d3:basspod:0130:adventure-club",
    "edc-las-vegas-2024:d1:basspod:0330:adventure-club",
    "edc-orlando-2019:d1:circuitgrounds:1725:adventure-club-b2b-bear-grillz-sunset",
    "electric-forest-2012:d4:tripolee:1445:adventure-club",
@@ -7647,6 +7683,7 @@
    "edc-las-vegas-2013:d1:kineticfield:0130:afrojack",
    "edc-las-vegas-2016:d2:circuitgrounds:0415:afrojack",
    "edc-las-vegas-2017:d1:kineticfield:0306:afrojack",
+   "edc-las-vegas-2021:d3:kineticfield:0302:afrojack-b2b-r3hab",
    "edc-las-vegas-2023:d2:circuit-grounds:0415:afrojack-sunrise-set",
    "edc-las-vegas-2025:d2:kinetic-field:2206:afrojack",
    "edc-mexico-2022:d1:kineticfield:2301:afrojack",
@@ -8600,10 +8637,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:quantumvalley:2130:ahmed-romel",
    "tomorrowland-2018:d5:tulip:1700:ahmed-romel"
   ],
   "firstSeen": "2018-07-28",
-  "lastSeen": "2018-07-28",
+  "lastSeen": "2021-10-23",
   "photo": null,
   "links": []
  },
@@ -9946,6 +9984,7 @@
    "awakenings-2026:d1:area-c:2000:alan-fitzpatrick",
    "edc-las-vegas-2016:d3:neongarden:0400:alan-fitzpatrick",
    "edc-las-vegas-2017:d3:neongarden:2330:alan-fitzpatrick",
+   "edc-las-vegas-2019:d2:neongarden:0400:alan-fitzpatrick",
    "edc-orlando-2022:d1:neon-garden:1800:alan-fitzpatrick",
    "tomorrowland-2017:d4:kozzmozz:2200:alan-fitzpatrick",
    "tomorrowland-2018:d5:amicorum-spectaculum-presents-theatre-formidable:1700:alan-fitzpatrick",
@@ -10050,6 +10089,7 @@
    "coachella-2018:d4:sahara:1815:alan-walker",
    "edc-las-vegas-2017:d2:circuitgrounds:2015:alan-walker",
    "edc-las-vegas-2017:d2:parliamentartcar:0000:alan-walker",
+   "edc-las-vegas-2021:d2:kineticfield:2258:alan-walker",
    "edc-las-vegas-2022:d1:kinetic-field:2331:alan-walker",
    "edc-mexico-2022:d2:kineticfield:2314:alan-walker",
    "edc-mexico-2024:d2:kineticfield:2313:alan-walker",
@@ -11149,6 +11189,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2019:d1:the-vision:1700:alessandra-roncone",
+   "edc-las-vegas-2021:d2:quantumvalley:2030:alessandra-roncone",
    "edc-mexico-2020:d2:stereo-bloom:1745:alessandra-roncone",
    "tomorrowland-2018:d5:tulip:1600:alessandra-roncone",
    "tomorrowland-2022:d7:kara-savi:2300:alessandra-roncone"
@@ -11239,6 +11280,8 @@
    "edc-las-vegas-2012:d1:kineticfield:0300:alesso",
    "edc-las-vegas-2016:d1:kineticfield:0008:alesso",
    "edc-las-vegas-2017:d2:circuitgrounds:0000:alesso",
+   "edc-las-vegas-2019:d1:kineticfield:0010:alesso",
+   "edc-las-vegas-2021:d1:kineticfield:0148:alesso",
    "edc-las-vegas-2022:d2:circuit-grounds:2300:alesso",
    "edc-las-vegas-2024:d3:kinetic-field:2318:alesso",
    "edc-las-vegas-2025:d1:kinetic-field:0031:alesso",
@@ -13363,6 +13406,8 @@
    "edc-las-vegas-2016:d3:kineticfield:2130:alison-wonderland",
    "edc-las-vegas-2017:d2:cosmicmeadow:0145:alison-wonderland",
    "edc-las-vegas-2017:d3:kineticfield:0128:alison-wonderland-b2b-diplo-b2b-jauz",
+   "edc-las-vegas-2019:d1:kineticfield:0300:alison-wonderland",
+   "edc-las-vegas-2021:d1:circuitgrounds:0045:alison-wonderland",
    "edc-las-vegas-2023:d1:kinetic-field:2319:alison-wonderland",
    "edc-las-vegas-2024:d2:kinetic-field:0300:alison-wonderland",
    "edc-las-vegas-2024:d3:rynobus:2300:alison-wonderland-techno-set",
@@ -14564,8 +14609,10 @@
  },
  {
   "key": "alpha-9",
-  "name": "ALPHA 9",
-  "aliases": [],
+  "name": "Alpha 9",
+  "aliases": [
+   "ALPHA 9"
+  ],
   "kind": "performer",
   "parents": [
    "arty"
@@ -14575,6 +14622,7 @@
    "dreamstate-socal-2026:dssc-alpha-9-and-ilan-bluestone",
    "edc-thailand-2026:edcth-alpha-9",
    "edc-mexico-2027:edcmx27-alpha-9",
+   "edc-las-vegas-2021:d3:quantumvalley:2300:alpha-9",
    "ultra-miami-2017:d3:megastructure:1400:arty-presents-alpha-9"
   ],
   "firstSeen": "2017-03-26",
@@ -15529,6 +15577,8 @@
    "edc-las-vegas-2012:d3:circuitgrounds:0415:aly-and-fila",
    "edc-las-vegas-2016:d3:circuitgrounds:0430:aly-and-fila",
    "edc-las-vegas-2017:d3:quantumvalley:0000:aly-and-fila",
+   "edc-las-vegas-2019:d1:quantumvalley:0000:aly-and-fila",
+   "edc-las-vegas-2021:d3:quantumvalley:0200:aly-and-fila",
    "edc-las-vegas-2022:d2:quantum-valley:0030:aly-and-fila",
    "edc-las-vegas-2024:d2:quantum-valley:0230:aly-and-fila",
    "edc-mexico-2024:d1:stereobloom:2215:aly-and-fila",
@@ -16635,6 +16685,7 @@
    "coachella-2025:d5:yuma:2130:amelie-lens",
    "creamfields-2023:d3:all-gone-pete-tong:0000:amelie-lens",
    "crssd-fall-2023:d1:city-steps:2130:amelie-lens",
+   "edc-las-vegas-2019:d3:neongarden:2200:amelie-lens",
    "edc-las-vegas-2025:d3:neon-garden:0130:amelie-lens",
    "edc-mexico-2025:d3:neongarden:0030:amelie-lens",
    "edc-orlando-2021:d3:neon-garden:2100:amelie-lens",
@@ -19286,6 +19337,8 @@
    "dreamstate-socal-2023:d2:the-dream:1900:andrew-bayer",
    "dreamstate-socal-2024:d2:the-dream:0000:andrew-bayer",
    "edc-las-vegas-2012:d1:circuitgrounds:1930:andrew-bayer",
+   "edc-las-vegas-2019:d3:quantumvalley:0130:andrew-bayer",
+   "edc-las-vegas-2021:d3:quantumvalley:2200:andrew-bayer",
    "edc-las-vegas-2024:d2:quantum-valley:2330:andrew-bayer",
    "electric-forest-2022:d1:the-observatory:2215:andrew-bayer",
    "tomorrowland-2018:d1:garden-of-madness:2000:andrew-bayer",
@@ -19471,6 +19524,8 @@
    "beyond-wonderland-socal-2019:d1:caterpillar-s-garden:0100:andrew-rayel",
    "dreamstate-socal-2016:d1:the-dream:2300:andrew-rayel",
    "edc-las-vegas-2017:d1:kineticfield:0423:andrew-rayel",
+   "edc-las-vegas-2019:d3:quantumvalley:0000:andrew-rayel",
+   "edc-las-vegas-2021:d2:kineticfield:2155:andrew-rayel",
    "edc-las-vegas-2022:d3:quantum-valley:0000:andrew-rayel",
    "edc-las-vegas-2024:d1:quantum-valley:2300:andrew-rayel",
    "edc-mexico-2024:d1:stereobloom:2100:andrew-rayel",
@@ -19667,6 +19722,7 @@
    "edc-las-vegas-2013:d3:basspod:0120:andy-c-w-armanni-reign",
    "edc-las-vegas-2016:d2:basspod:0230:andy-c",
    "edc-las-vegas-2017:d1:basspod:2330:andy-c",
+   "edc-las-vegas-2019:d1:basspod:0330:andy-c",
    "edc-las-vegas-2023:d1:basspod:0030:andy-c",
    "edc-las-vegas-2025:d1:basspod:2230:andy-c",
    "edc-orlando-2019:d2:circuitgrounds:2000:andy-c",
@@ -20591,6 +20647,7 @@
    "defqon1-2025:d1:black:1800:angerfist",
    "edc-las-vegas-2016:d3:wasteland:0430:angerfist",
    "edc-las-vegas-2017:d1:wasteland:0330:angerfist",
+   "edc-las-vegas-2019:d1:wasteland:0330:angerfist",
    "edc-las-vegas-2024:d3:wasteland:0230:angerfist",
    "edc-mexico-2024:d3:wasteland:0100:angerfist",
    "edc-mexico-2026:d2:wasteland-hosted-by-basscon-and-bassrush:2205:angerfist",
@@ -21261,6 +21318,7 @@
    "awakenings-2022:d1:area-y:2030:anna",
    "coachella-2022:d2:yuma:1800:anna",
    "coachella-2022:d5:yuma:1800:anna",
+   "edc-las-vegas-2019:d3:neongarden:0400:anna",
    "edc-mexico-2023:d2:neongarden:2000:anna",
    "edc-mexico-2026:d2:circuitgrounds-hosted-by-dos-equis:1900:anna",
    "edc-orlando-2019:d2:neongarden:1900:anna",
@@ -24515,6 +24573,21 @@
   "links": []
  },
  {
+  "key": "arkham-knights",
+  "name": "Arkham Knights",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d1:quantumvalley:2200:arkham-knights"
+  ],
+  "firstSeen": "2019-05-17",
+  "lastSeen": "2019-05-17",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "arkiin",
   "name": "ARKIIN",
   "aliases": [],
@@ -24845,6 +24918,7 @@
    "edc-las-vegas-2013:d1:kineticfield:0030:armin-van-buuren",
    "edc-las-vegas-2016:d2:circuitgrounds:0300:armin-van-buuren",
    "edc-las-vegas-2017:d1:kineticfield:0017:armin-van-buuren",
+   "edc-las-vegas-2019:d3:kineticfield:0130:armin-van-buuren",
    "edc-las-vegas-2022:d3:kinetic-field:0257:armin-van-buuren",
    "edc-las-vegas-2023:d3:kinetic-field:0145:armin-van-buuren",
    "edc-las-vegas-2024:d1:kinetic-field:0031:armin-van-buuren",
@@ -24966,6 +25040,8 @@
    "beyond-wonderland-gorge-2026:d1:queen-s-valley:2030:armnhmr",
    "beyond-wonderland-socal-2026:d1:caterpillar-s-garden:2355:armnhmr",
    "decadence-arizona-2024:d2:royal-ballroom:2145:armnhmr",
+   "edc-las-vegas-2019:d2:circuitgrounds:2130:armnhmr",
+   "edc-las-vegas-2021:d2:circuitgrounds:1950:armnhmr",
    "edc-las-vegas-2022:d1:kinetic-field:2231:armnhmr",
    "edc-las-vegas-2022:d2:corona-stage:2300:armnhmr",
    "edc-las-vegas-2023:d1:cosmic-meadow:0240:armnhmr",
@@ -25481,6 +25557,8 @@
    "coachella-2024:d6:yuma:2230:artbat",
    "creamfields-2023:d4:steel-yard:1930:artbat",
    "crssd-fall-2022:d2:the-palms:1900:artbat",
+   "edc-las-vegas-2019:d2:neongarden:2000:artbat",
+   "edc-las-vegas-2021:d3:neongarden:2130:artbat",
    "edc-las-vegas-2023:d1:neon-garden:2330:artbat",
    "edc-las-vegas-2025:d3:kinetic-field:2200:artbat-b2b-morten",
    "edc-mexico-2023:d2:circuitgrounds:2200:artbat",
@@ -25503,7 +25581,7 @@
    "ultra-miami-2024:d3:megastructure:1615:artbat",
    "ultra-miami-2025:d1:megastructure:1900:artbat"
   ],
-  "firstSeen": "2019-07-20",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2026-12-13",
   "photo": null,
   "links": []
@@ -25897,6 +25975,7 @@
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:2130:arty",
    "edc-las-vegas-2012:d3:kineticfield:1930:arty",
    "edc-las-vegas-2013:d1:circuitgrounds:0300:arty",
+   "edc-las-vegas-2021:d3:kineticfield:1900:arty",
    "edc-orlando-2019:d1:kineticfield:1428:arty",
    "nocturnal-wonderland-2011:d1:labyrinth:2130:arty",
    "nocturnal-wonderland-2012:d2:labyrinth:2130:arty",
@@ -25904,7 +25983,7 @@
    "tomorrowland-2015:d3:mainstage:1450:arty"
   ],
   "firstSeen": "2011-09-23",
-  "lastSeen": "2019-11-08",
+  "lastSeen": "2021-10-24",
   "photo": null,
   "links": []
  },
@@ -26658,6 +26737,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d3:kalliopeartcar:1900:assembly",
+   "edc-las-vegas-2019:d3:stereobloom:1900:assembly",
    "edc-las-vegas-2022:d3:parliament-art-car:1900:assembly",
    "edc-las-vegas-2023:d3:parliamentartcar:2015:assembly",
    "edc-las-vegas-2024:d3:rynobus:1900:assembly",
@@ -27602,6 +27682,7 @@
    "bass-canyon-2026:d3:canyon:1905:atliens",
    "beyond-wonderland-socal-2026:d1:mad-hatter-s-castle:2345:atliens",
    "countdown-nye-2019:d1:nebula:1800:atliens",
+   "edc-las-vegas-2021:d1:circuitgrounds:0430:atliens",
    "edc-las-vegas-2022:d3:basspod:0330:atliens",
    "edc-las-vegas-2024:d3:basspod:0030:atliens",
    "edc-las-vegas-2025:d3:circuit-grounds:2245:atliens",
@@ -27757,6 +27838,8 @@
    "defqon1-2022:d2:red:1730:atmozfears",
    "defqon1-2025:d4:magenta:1700:atmozfears",
    "edc-las-vegas-2017:d1:wasteland:0030:atmozfears",
+   "edc-las-vegas-2019:d3:wasteland:2330:atmozfears",
+   "edc-las-vegas-2021:d1:wasteland:2130:atmozfears",
    "edc-las-vegas-2024:d2:wasteland:2230:atmozfears",
    "parookaville-2023:d3:power-plant:1925:atmozfears",
    "tomorrowland-2013:d2:q-dance:2130:atmozfears",
@@ -28174,6 +28257,8 @@
    "das-energi-2023:d1:energi-field:2100:audien",
    "edc-las-vegas-2013:d2:kineticfield:1900:audien",
    "edc-las-vegas-2017:d1:circuitgrounds:0300:audien-b2b-3lau",
+   "edc-las-vegas-2019:d1:circuitgrounds:0300:audien",
+   "edc-las-vegas-2021:d3:quantumvalley:0000:audien",
    "edc-las-vegas-2022:d2:kinetic-field:2100:audien",
    "edc-mexico-2023:d3:kineticfield:1753:audien",
    "edc-mexico-2026:d3:dos-equis-stage:2000:audien",
@@ -28353,6 +28438,7 @@
    "defqon1-2022:d4:black:1200:audiofreq",
    "edc-las-vegas-2016:d1:wasteland:2100:audiofreq",
    "edc-las-vegas-2017:d1:wasteland:2230:audiofreq",
+   "edc-las-vegas-2021:d3:wasteland:2000:audiofreq",
    "edc-las-vegas-2022:d2:wasteland:0330:audiofreq",
    "edc-las-vegas-2023:d2:wasteland:2230:audiofreq",
    "edc-las-vegas-2024:d1:wasteland:0230:audiofreq",
@@ -29934,13 +30020,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:neongarden:2030:avision",
    "edc-las-vegas-2022:d3:neon-garden:2000:avision",
    "edc-mexico-2023:d1:neongarden:1800:avision",
    "edc-orlando-2021:d3:neon-garden:1300:avision",
    "edc-orlando-2024:d1:neon-garden:1500:avision",
    "escape-halloween-2021:d2:sewer-district:1600:avision"
   ],
-  "firstSeen": "2021-10-30",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2024-11-08",
   "photo": null,
   "links": []
@@ -34503,6 +34590,7 @@
    "coachella-2018:d4:heineken-house:1830:barely-alive-b2b-virtual-riot",
    "das-energi-2025:d1:synergy-station:2215:barely-alive",
    "edc-las-vegas-2017:d2:basspod:0430:virtual-riot-b2b-barely-alive-b2b-dubloadz",
+   "edc-las-vegas-2019:d2:basspod:0430:barely-alive-b2b-phaseone",
    "edc-las-vegas-2023:d1:basspod:0330:barely-alive",
    "edc-mexico-2024:d3:wasteland:1755:barely-alive",
    "edc-orlando-2023:d1:circuit-grounds:1715:barely-alive",
@@ -34996,6 +35084,7 @@
    "awakenings-2025:d3:area-v:1630:bart-skils",
    "beyond-wonderland-socal-2026:d1:the-looking-glass:1830:bart-skils",
    "edc-las-vegas-2016:d3:neongarden:2000:bart-skils",
+   "edc-las-vegas-2019:d3:neongarden:2030:layton-giordani-b2b-bart-skils",
    "edc-orlando-2019:d2:neongarden:1700:bart-skils",
    "edc-orlando-2025:d1:neongarden:1630:bart-skils",
    "tomorrowland-2024:d4:atmosphere:1730:bart-skils"
@@ -38784,6 +38873,21 @@
   "links": []
  },
  {
+  "key": "bellecour",
+  "name": "Bellecour",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d2:sterobloom:1900:bellecour"
+  ],
+  "firstSeen": "2021-10-23",
+  "lastSeen": "2021-10-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bellorum",
   "name": "Bellorum",
   "aliases": [],
@@ -39733,6 +39837,7 @@
    "beyond-wonderland-socal-2019:d1:mad-hatter-s-castle:1800:benda",
    "das-energi-2025:d1:synergy-station:2100:og-nixin-b2b-benda",
    "das-energi-2026:d3:galactic-awakening:1850:benda",
+   "edc-las-vegas-2019:d3:stereobloom:2000:benda",
    "edc-orlando-2023:d2:circuit-grounds:1500:benda",
    "escape-halloween-2019:d2:crazy-town:2000:benda",
    "forbidden-kingdom-2022:d1:cyberian-stage:1530:benda",
@@ -40184,6 +40289,7 @@
    "coachella-2010:d1:sahara:2215:benny-benassi",
    "edc-las-vegas-2012:d1:cosmicmeadow:0030:benny-benassi",
    "edc-las-vegas-2013:d2:circuitgrounds:0230:benny-benassi",
+   "edc-las-vegas-2021:d2:circuitgrounds:2045:benny-benassi",
    "edc-las-vegas-2024:d2:kinetic-field:2100:benny-benassi",
    "edc-orlando-2024:d1:kinetic-field:1853:oliver-heldens-b2b-benny-benassi",
    "electric-forest-2013:d1:ranch-arena:0000:benny-benassi",
@@ -42627,6 +42733,8 @@
    "das-energi-2024:d1:synergy-station:2145:bijou",
    "decadence-arizona-2024:d2:grand-palace:2240:dr-fresch-b2b-bijou",
    "edc-las-vegas-2017:d1:kineticfield:1900:bijou",
+   "edc-las-vegas-2019:d1:stereobloom:0030:bijou",
+   "edc-las-vegas-2021:d2:sterobloom:0130:bijou",
    "edc-las-vegas-2022:d3:cosmic-meadow:1730:bijou-b2b-habstrakt",
    "edc-orlando-2017:d1:boombox-art-car:1730:bijou",
    "edc-orlando-2017:d1:boombox-art-car:1930:angelz-b2b-bijou-b2b-ciszak",
@@ -42778,6 +42886,21 @@
   ],
   "firstSeen": "2019-07-19",
   "lastSeen": "2024-06-01",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bill-nye-opening-ceremony",
+  "name": "Bill Nye (Opening Ceremony)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d1:cosmicmeadow:1845:bill-nye-opening-ceremony"
+  ],
+  "firstSeen": "2019-05-17",
+  "lastSeen": "2019-05-17",
   "photo": null,
   "links": []
  },
@@ -44343,6 +44466,8 @@
    "coachella-2022:d1:sahara:2010:black-coffee",
    "coachella-2022:d4:sahara:2010:black-coffee",
    "creamfields-2023:d2:steel-yard:1830:black-coffee",
+   "edc-las-vegas-2019:d2:neongarden:0030:black-coffee",
+   "edc-las-vegas-2021:d3:neongarden:2300:black-coffee",
    "edc-orlando-2021:d1:kinetic-field:1726:black-coffee-sunset",
    "iii-points-2022:d2:rc-cola:0200:black-coffee",
    "iii-points-2023:d1:mind-melt:0200:black-coffee",
@@ -44744,6 +44869,7 @@
    "countdown-nye-2024:d1:area-51:2355:black-tiger-sex-machine",
    "decadence-colorado-2024:d1:mainframe-stage:2240:black-tiger-sex-machine",
    "edc-las-vegas-2017:d3:cosmicmeadow:2050:black-tiger-sex-machine",
+   "edc-las-vegas-2019:d2:basspod:0130:black-tiger-sex-machine",
    "edc-las-vegas-2023:d3:basspod:0225:black-tiger-sex-machine",
    "edc-las-vegas-2025:d3:circuit-grounds:0250:black-tiger-sex-machine",
    "edc-mexico-2022:d2:wasteland:0100:black-tiger-sex-machine",
@@ -44813,6 +44939,7 @@
   "projects": [],
   "billings": [
    "das-energi-2024:d1:synergy-station:2045:black-v-neck",
+   "edc-las-vegas-2021:d3:sterobloom:2030:black-v-neck",
    "edc-las-vegas-2022:d1:stereo-bloom:0215:westend-b2b-black-v-neck",
    "edc-las-vegas-2022:d1:corona-stage:2245:black-v-neck",
    "edc-orlando-2021:d3:stereo-bloom:1500:westend-b2b-black-v-neck",
@@ -44821,7 +44948,7 @@
    "outside-lands-2022:d2:the-house-by-heineken:1830:black-v-neck",
    "ultra-miami-2023:d2:umf-radio:1700:black-v-neck"
   ],
-  "firstSeen": "2021-11-14",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2024-08-09",
   "photo": null,
   "links": []
@@ -45028,6 +45155,21 @@
   ],
   "firstSeen": "2016-06-17",
   "lastSeen": "2016-06-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "blacklizt",
+  "name": "Blacklizt",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d1:circuitgrounds:2130:blacklizt"
+  ],
+  "firstSeen": "2019-05-17",
+  "lastSeen": "2019-05-17",
   "photo": null,
   "links": []
  },
@@ -45530,6 +45672,7 @@
   "billings": [
    "bass-canyon-2022:d3:canyon-stage:1650:blanke-b2b-ray-volpe",
    "beyond-wonderland-gorge-2026:d2:queen-s-valley:1900:blanke",
+   "edc-las-vegas-2021:d2:circuitgrounds:0440:blanke",
    "edc-las-vegas-2023:d3:circuit-grounds:2030:blanke",
    "forbidden-kingdom-2024:d1:mystic-stage:1700:blanke",
    "hard-summer-2019:d2:green-tent:1500:blanke",
@@ -45995,6 +46138,7 @@
   "projects": [],
   "billings": [
    "dwp-2023:d1:garuda-land:2045:bleu-clair",
+   "edc-las-vegas-2021:d1:sterobloom:0330:bleu-clair",
    "edc-las-vegas-2022:d1:stereo-bloom:0100:matroda-b2b-bleu-clair",
    "edc-las-vegas-2023:d1:stereo-bloom:2200:bleu-clair",
    "edc-orlando-2022:d3:stereo-bloom:1900:bleu-clair",
@@ -46002,7 +46146,7 @@
    "parookaville-2023:d2:desert-valley-stage:1700:bleu-clair",
    "tomorrowland-2023:d1:the-library:1500:bleu-clair"
   ],
-  "firstSeen": "2022-05-20",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2023-12-08",
   "photo": null,
   "links": []
@@ -46413,6 +46557,7 @@
    "coachella-2024:d4:yuma:1730:blond-ish",
    "coachella-2024:d6:quasar:1600:blond-ish",
    "crssd-fall-2024:d1:the-palms:2000:blond-ish",
+   "edc-las-vegas-2021:d1:neongarden:2000:blond-ish",
    "edc-las-vegas-2025:d1:neon-garden:0030:blond-ish",
    "edc-mexico-2023:d3:stereobloom:2115:blond-ish",
    "edc-mexico-2023:d3:bionicjungle:0000:blond-ish",
@@ -46802,6 +46947,8 @@
    "bass-canyon-2022:d3:hilltop-stage:1920:blossom",
    "bass-canyon-2025:d2:the-crater:1730:blossom",
    "das-energi-2025:d2:synergy-station:0025:blossom",
+   "edc-las-vegas-2021:d2:sterobloom:2030:blossom",
+   "edc-las-vegas-2021:d3:cosmicmeadow:1700:blossom",
    "edc-las-vegas-2022:d2:circuit-grounds:1900:blossom",
    "edc-mexico-2022:d2:circuitgrounds:1700:blossom",
    "escape-halloween-2022:d1:the-grimm:1700:blossom",
@@ -47186,15 +47333,18 @@
  },
  {
   "key": "blvckjesus",
-  "name": "BLVCKJESUS",
-  "aliases": [],
+  "name": "BlvckJesus",
+  "aliases": [
+   "BLVCKJESUS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "bass-canyon-2023:d2:starlight-stage:1500:blvckjesus"
+   "bass-canyon-2023:d2:starlight-stage:1500:blvckjesus",
+   "edc-las-vegas-2021:d3:wasteland:0400:crime-family-b2b-blvckjesus-b2b-wshngton"
   ],
-  "firstSeen": "2023-08-19",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2023-08-19",
   "photo": null,
   "links": []
@@ -48878,6 +49028,7 @@
    "das-energi-2024:d1:synergy-station:2300:bonnie-x-clyde",
    "edc-las-vegas-2017:d1:upside-downhouse:0100:bonnie-x-clyde",
    "edc-las-vegas-2017:d2:parliamentartcar:2215:bonnie-x-clyde",
+   "edc-las-vegas-2019:d3:circuitgrounds:0415:bonnie-x-clyde",
    "edc-orlando-2016:d2:circuitgrounds:1500:bonnie-x-clyde",
    "edc-orlando-2017:d2:circuitgrounds:1615:bonnie-x-clyde",
    "edc-orlando-2017:d2:corona-electric-beach:2130:bonnie-x-clyde",
@@ -49227,6 +49378,7 @@
   "billings": [
    "bass-canyon-2022:d1:canyon-stage:2120:boombox-cartel",
    "edc-las-vegas-2017:d2:basspod:2330:boombox-cartel",
+   "edc-las-vegas-2019:d3:cosmicmeadow:0230:boombox-cartel",
    "edc-orlando-2016:d1:circuitgrounds:1645:boombox-cartel",
    "edc-orlando-2017:d2:kineticfield:1554:boombox-cartel",
    "electric-love-2022:d2:club-circus:0100:boombox-cartel",
@@ -49631,6 +49783,7 @@
    "edc-las-vegas-2013:d1:kineticfield:0430:borgore",
    "edc-las-vegas-2013:d2:basspod:0025:borgore",
    "edc-las-vegas-2017:d1:basspod:0230:borgore",
+   "edc-las-vegas-2021:d3:circuitgrounds:0430:borgore",
    "edc-las-vegas-2022:d2:basspod:0230:borgore",
    "edc-las-vegas-2023:d3:basspod:2220:borgore-b2b-level-up",
    "edc-mexico-2020:d1:circuit-grounds:2100:borgore",
@@ -49806,6 +49959,8 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d2:upside-downhouse:2115:born-dirty",
+   "edc-las-vegas-2019:d1:cosmicmeadow:0315:born-dirty",
+   "edc-las-vegas-2021:d1:cosmicmeadow:2050:born-dirty",
    "edc-las-vegas-2022:d2:stereo-bloom:2300:lp-giobbi-b2b-born-dirty",
    "edc-las-vegas-2022:d2:parliament-art-car:0200:born-dirty-techno-set",
    "edc-las-vegas-2023:d1:stereo-bloom:0330:born-dirty",
@@ -52154,6 +52309,7 @@
    "edc-las-vegas-2012:d3:q-dancestage:0115:brennan-heart",
    "edc-las-vegas-2016:d2:wasteland:0030:brennan-heart",
    "edc-las-vegas-2017:d3:wasteland:0230:brennan-heart",
+   "edc-las-vegas-2019:d3:wasteland:0030:brennan-heart",
    "edc-las-vegas-2023:d3:wasteland:0030:brennan-heart",
    "edc-mexico-2025:d1:wasteland:2200:brennan-heart",
    "electric-love-2022:d2:hard-dance-factory:2200:brennan-heart",
@@ -54665,6 +54821,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:kineticfield:1900:bruno-martini",
    "edc-mexico-2022:d3:circuitgrounds:1700:bruno-martini",
    "lollapalooza-brasil-2025:d2:perry-s:1630:bruno-martini",
    "tomorrowland-2017:d6:the-sound-of-tomorrow:1600:bruno-martini",
@@ -54856,6 +55013,7 @@
    "dreamstate-socal-2025:d2:the-vision:0000:bryan-kearney",
    "edc-las-vegas-2013:d1:basscon:2100:bryan-kearney",
    "edc-las-vegas-2017:d3:quantumvalley:2200:bryan-kearney",
+   "edc-las-vegas-2019:d2:quantumvalley:2200:bryan-kearney",
    "edc-las-vegas-2024:d2:quantum-valley:2230:bryan-kearney",
    "edc-orlando-2016:d1:neongarden:1800:bryan-kearney",
    "tomorrowland-2013:d3:tranceaddict:1500:bryan-kearney",
@@ -55065,6 +55223,7 @@
   "billings": [
    "dreamstate-socal-2026:dssc-bt",
    "edc-las-vegas-2012:d3:circuitgrounds:2015:bt",
+   "edc-las-vegas-2021:d2:quantumvalley:2330:bt",
    "ultra-miami-2017:d3:ultra-main-stage:1410:bt"
   ],
   "firstSeen": "2012-06-10",
@@ -58544,6 +58703,8 @@
    "coachella-2023:d6:yuma:1930:camelphat",
    "creamfields-2023:d4:steel-yard:2100:camelphat",
    "creamfields-2026:d3:steel-yard:2200:camelphat",
+   "edc-las-vegas-2019:d1:kineticfield:0415:gorgon-city-b2b-camelphat",
+   "edc-las-vegas-2019:d3:cosmicmeadow:2100:camelphat",
    "edc-mexico-2022:d1:neongarden:2030:camelphat",
    "edc-mexico-2024:d1:circuitgrounds:2200:camelphat",
    "edc-mexico-2026:d1:circuitgrounds-hosted-by-dos-equis:2115:camelphat",
@@ -59660,6 +59821,7 @@
    "dreamstate-socal-2022:d1:the-sequence:2045:captain-hook",
    "dreamstate-socal-2023:d1:the-sequence:2000:captain-hook",
    "dreamstate-socal-2024:d2:the-sequence:2000:captain-hook",
+   "edc-las-vegas-2019:d2:quantumvalley:0430:captain-hook",
    "edc-mexico-2022:d2:stereobloom:0030:captain-hook",
    "parookaville-2022:d2:desert-valley-stage:2100:captain-hook"
   ],
@@ -61551,6 +61713,7 @@
   "billings": [
    "edc-thailand-2026:edcth-carta",
    "creamfields-2023:d4:horizon:1430:carta",
+   "edc-las-vegas-2019:d1:kineticfield:1900:carta-b2b-yako",
    "tomorrowland-2017:d4:spinnin-sessions:1400:carta-b2b-curtis",
    "tomorrowland-2018:d6:rose-garden:1600:carta",
    "tomorrowland-2019:d4:garden-of-madness:1730:carta",
@@ -61809,6 +61972,7 @@
   "billings": [
    "coachella-2018:d1:sahara:1545:cash-cash",
    "coachella-2018:d4:sahara:1545:cash-cash",
+   "edc-las-vegas-2019:d3:circuitgrounds:2145:cash-cash",
    "edc-mexico-2020:d2:kinetic-field:1753:cash-cash",
    "edc-orlando-2021:d2:kinetic-field:1626:cash-cash",
    "electric-forest-2014:d1:ranch-arena:1845:cash-cash",
@@ -61893,17 +62057,20 @@
  },
  {
   "key": "casmalia",
-  "name": "CASMALIA",
-  "aliases": [],
+  "name": "Casmalia",
+  "aliases": [
+   "CASMALIA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d3:sterobloom:1900:casmalia",
    "groove-cruise-2025:d1:pool-deck-15:2100:casmalia",
    "groove-cruise-2025:d2:comedy-live-deck-4:2300:casmalia",
    "groove-cruise-2025:d3:royal-promenade-deck-5:1600:casmalia"
   ],
-  "firstSeen": "2025-01-23",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2025-01-25",
   "photo": null,
   "links": []
@@ -64328,6 +64495,7 @@
   "billings": [
    "lost-lands-2026:llu8",
    "bass-canyon-2023:d1:canyon-stage:1900:champagne-drip",
+   "edc-las-vegas-2019:d1:basspod:2130:zeke-beats-b2b-champagne-drip",
    "edc-las-vegas-2023:d1:basspod:2040:champagne-drip",
    "edc-orlando-2024:d2:circuit-grounds:1655:champagne-drip",
    "forbidden-kingdom-2022:d2:cyberian-stage:1615:champagne-drip",
@@ -65515,6 +65683,8 @@
    "coachella-2024:d5:mojave:2005:charlotte-de-witte",
    "crssd-fall-2023:d2:city-steps:2030:charlotte-de-witte",
    "dwp-2025:d2:garuda-land:0130:charlotte-de-witte",
+   "edc-las-vegas-2019:d2:neongarden:2300:charlotte-de-witte",
+   "edc-las-vegas-2021:d2:neongarden:0230:charlotte-de-witte",
    "edc-las-vegas-2022:d1:circuit-grounds:0315:charlotte-de-witte",
    "edc-las-vegas-2025:d2:circuit-grounds:0230:charlotte-de-witte",
    "edc-mexico-2023:d1:neongarden:0000:charlotte-de-witte",
@@ -68525,6 +68695,8 @@
    "decadence-colorado-2024:d1:motherboard-stage:2350:chris-lake",
    "edc-las-vegas-2012:d2:kineticfield:1920:chris-lake",
    "edc-las-vegas-2016:d1:cosmicmeadow:0430:chris-lake",
+   "edc-las-vegas-2019:d2:stereobloom:0145:chris-lake",
+   "edc-las-vegas-2019:d3:cosmicmeadow:2215:chris-lake",
    "edc-las-vegas-2022:d1:circuit-grounds:2330:chris-lake",
    "edc-las-vegas-2023:d2:kinetic-field:0306:chris-lake",
    "edc-mexico-2023:d2:circuitgrounds:0030:chris-lake",
@@ -68620,6 +68792,7 @@
    "das-energi-2022:d2:synergy-station:0030:chris-lorenzo",
    "das-energi-2026:d1:synergy-station:0045:chris-lorenzo",
    "edc-las-vegas-2016:d1:cosmicmeadow:2000:chris-lorenzo",
+   "edc-las-vegas-2019:d1:stereobloom:0145:chris-lorenzo",
    "edc-las-vegas-2022:d2:kinetic-field:0415:ac-slater-b2b-chris-lorenzo",
    "edc-las-vegas-2023:d3:cosmic-meadow:2245:chris-lorenzo",
    "edc-mexico-2022:d2:circuitgrounds:2100:chris-lorenzo",
@@ -70354,6 +70527,7 @@
    "creamfields-2023:d4:pepsi-max:2200:ciaran-mcauley",
    "creamfields-2026:d2:pepsi-max-presents-full-on:1700:ciaran-mcauley",
    "dreamstate-socal-2024:d2:the-vision:1600:ciaran-mcauley",
+   "edc-las-vegas-2021:d1:quantumvalley:2100:ciaran-mcauley",
    "edc-mexico-2022:d2:stereobloom:1800:ciaran-mcauley",
    "tomorrowland-2018:d5:tulip:1500:ciaran-mcauley"
   ],
@@ -70490,6 +70664,7 @@
    "countdown-nye-2016:d1:resolution:1800:cid",
    "countdown-nye-2019:d1:mothership:1800:cid",
    "edc-las-vegas-2017:d3:circuitgrounds:2100:cid",
+   "edc-las-vegas-2021:d1:kineticfield:2000:cid",
    "edc-las-vegas-2022:d2:stereo-bloom:0230:cid",
    "edc-las-vegas-2022:d2:allegiant-rave-hangar:0100:cid",
    "edc-las-vegas-2023:d2:cosmic-meadow:2030:cid-b2b-sage-armstrong",
@@ -71438,6 +71613,7 @@
   "billings": [
    "arc-2022:d3:elrow:1900:claptone",
    "coachella-2016:d5:do-lab:0022:claptone-dj-set",
+   "edc-las-vegas-2021:d1:circuitgrounds:2100:claptone",
    "edc-orlando-2022:d2:neon-garden:1830:claptone",
    "escape-halloween-2019:d2:psycho-circus:1930:claptone",
    "lollapalooza-argentina-2023:d3:escenario-perry-s:2230:claptone",
@@ -71796,6 +71972,7 @@
    "coachella-2018:d5:do-lab:2130:claude-vonstroke",
    "crssd-fall-2025:d1:palms:2145:claude-vonstroke",
    "edc-las-vegas-2013:d2:cosmicmeadow:0415:claude-vonstroke",
+   "edc-las-vegas-2019:d2:cosmicmeadow:2220:claude-vonstroke",
    "electric-forest-2015:d3:tripolee:0145:claude-vonstroke",
    "electric-forest-2026:d2:tripolee:0230:claude-vonstroke",
    "hard-summer-2012:d2:rbma-discotheque:2320:claude-vonstroke",
@@ -73515,6 +73692,7 @@
    "defqon1-2025:d3:uv:2015:code-black",
    "edc-las-vegas-2016:d1:wasteland:0100:code-black",
    "edc-las-vegas-2017:d1:wasteland:0230:code-black",
+   "edc-las-vegas-2021:d3:wasteland:0200:code-black",
    "edc-las-vegas-2023:d3:wasteland:2330:code-black",
    "edc-las-vegas-2025:d2:wasteland:2130:code-black",
    "edc-mexico-2020:d1:wasteland:2330:code-black",
@@ -75664,10 +75842,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2016:d1:wideawakeartcar:2345:consouls"
+   "edc-las-vegas-2016:d1:wideawakeartcar:2345:consouls",
+   "edc-las-vegas-2019:d2:basspod:1900:consouls-b2b-nightstalker"
   ],
   "firstSeen": "2016-06-17",
-  "lastSeen": "2016-06-17",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -76776,6 +76955,8 @@
    "dreamstate-socal-2023:d2:the-dream:2000:cosmic-gate",
    "edc-las-vegas-2013:d2:circuitgrounds:2330:cosmic-gate",
    "edc-las-vegas-2017:d2:quantumvalley:0330:cosmic-gate",
+   "edc-las-vegas-2019:d3:quantumvalley:0300:cosmic-gate",
+   "edc-las-vegas-2021:d3:quantumvalley:0100:cosmic-gate",
    "edc-las-vegas-2022:d1:quantum-valley:0215:cosmic-gate",
    "edc-las-vegas-2023:d1:quantum-valley:0000:cosmic-gate",
    "edc-las-vegas-2025:d2:quantum-valley:2230:cosmic-gate",
@@ -77455,12 +77636,13 @@
   "billings": [
    "creamfields-2023:d2:pepsi-max:2100:craig-connelly",
    "dreamstate-socal-2022:d2:the-vision:0100:craig-connelly",
+   "edc-las-vegas-2019:d2:quantumvalley:2100:craig-connelly",
    "edc-las-vegas-2022:d2:quantum-valley:0430:craig-connelly",
    "edc-mexico-2020:d2:stereo-bloom:2015:craig-connelly",
    "tomorrowland-2022:d7:kara-savi:0000:paul-denton-b2b-craig-connelly",
    "untold-2023:d2:fortune:0200:craig-connelly-b2b-factor-b"
   ],
-  "firstSeen": "2020-02-29",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2023-08-25",
   "photo": null,
   "links": []
@@ -78196,9 +78378,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:wasteland:2030:crime-family",
+   "edc-las-vegas-2021:d3:wasteland:0400:crime-family-b2b-blvckjesus-b2b-wshngton",
    "edc-las-vegas-2022:d2:wasteland:1900:crime-family"
   ],
-  "firstSeen": "2022-05-21",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2022-05-21",
   "photo": null,
   "links": []
@@ -79768,6 +79952,7 @@
    "creamfields-2026:d3:sub-aural:1800:culture-shock",
    "edc-las-vegas-2013:d3:basspod:2020:culture-shock",
    "edc-las-vegas-2016:d3:basspod:2100:culture-shock-b2b-delta-heavy-b2b-dimension",
+   "edc-las-vegas-2019:d3:basspod:2230:culture-shock-b2b-dimension",
    "edc-las-vegas-2024:d2:meta-phoenix:0130:culture-shock",
    "electric-forest-2025:d1:honeycomb:2100:culture-shock",
    "electric-forest-2025:d2:tripolee:0215:sub-focus-b2b-dimension-b2b-culture-shock-b2b-1991",
@@ -80307,10 +80492,12 @@
   "billings": [
    "coachella-2016:d5:do-lab:2100:cut-snake",
    "edc-las-vegas-2017:d2:upside-downhouse:0100:cut-snake",
+   "edc-las-vegas-2019:d3:cosmicmeadow:2000:cut-snake",
+   "edc-las-vegas-2021:d3:sterobloom:0415:cut-snake",
    "nocturnal-wonderland-2017:d1:sunken-garden:2100:cut-snake"
   ],
   "firstSeen": "2016-04-23",
-  "lastSeen": "2017-09-15",
+  "lastSeen": "2021-10-24",
   "photo": null,
   "links": []
  },
@@ -80510,10 +80697,11 @@
   "projects": [],
   "billings": [
    "countdown-nye-2015:d1:quantum-stage:1800:cyantific-b2b-mob-tactics-b2b-insideinfo",
-   "edc-las-vegas-2016:d3:basspod:0430:brookes-brothers-b2b-cyantific-b2b-insideinfo-b2b-the-prototypes"
+   "edc-las-vegas-2016:d3:basspod:0430:brookes-brothers-b2b-cyantific-b2b-insideinfo-b2b-the-prototypes",
+   "edc-las-vegas-2019:d2:basspod:2200:matrix-and-futurebound-b2b-cyantific-b2b-murdock"
   ],
   "firstSeen": "2015-12-31",
-  "lastSeen": "2016-06-19",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -82131,6 +82319,8 @@
    "dwp-2023:d1:neon-jungle:0105:da-tweekaz",
    "edc-las-vegas-2016:d2:wasteland:2330:da-tweekaz",
    "edc-las-vegas-2017:d3:wasteland:0130:da-tweekaz",
+   "edc-las-vegas-2019:d2:wasteland:2345:da-tweekaz",
+   "edc-las-vegas-2021:d3:wasteland:2300:da-tweekaz",
    "edc-las-vegas-2022:d2:wasteland:0030:da-tweekaz",
    "edc-las-vegas-2023:d1:wasteland:0130:da-tweekaz",
    "edc-las-vegas-2024:d3:wasteland:0130:da-tweekaz",
@@ -82357,6 +82547,7 @@
    "beyond-wonderland-gorge-2026:d2:queen-s-valley:2105:dabin",
    "beyond-wonderland-socal-2026:d1:caterpillar-s-garden:0100:dabin",
    "das-energi-2023:d2:synergy-station:0030:dabin",
+   "edc-las-vegas-2021:d2:cosmicmeadow:0340:dabin",
    "edc-las-vegas-2024:d1:cosmic-meadow:2305:dabin",
    "edc-orlando-2021:d3:circuit-grounds:1905:dabin",
    "edc-thailand-2025:d3:circuit-grounds:2015:dabin",
@@ -82459,6 +82650,7 @@
   "billings": [
    "nocturnal-wonderland-2026:nw-dack-janiels-b2b-mongrel",
    "edc-las-vegas-2017:d1:wideawakeartcar:0300:dack-janiels",
+   "edc-las-vegas-2019:d1:basspod:1930:dack-janiels",
    "escape-halloween-2021:d1:psycho-circus:1600:dack-janiels",
    "forbidden-kingdom-2024:d1:village-stage:1720:algo-b2b-dack-janiels",
    "forbidden-kingdom-2025:d1:village-stage:1800:algo-b2b-dack-janiels",
@@ -85307,11 +85499,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:basspod:2030:danny-byrd-b2b-rene-lavice",
    "nocturnal-wonderland-2018:d1:labyrinth:2000:danny-byrd",
    "shambhala-2014:d2:village:0200:danny-byrd"
   ],
   "firstSeen": "2014-08-08",
-  "lastSeen": "2018-09-14",
+  "lastSeen": "2019-05-17",
   "photo": null,
   "links": []
  },
@@ -86420,6 +86613,7 @@
    "edc-las-vegas-2013:d1:basscon:2300:darksiderz",
    "edc-las-vegas-2016:d3:wasteland:1900:darksiderz-b2b-crisis-era",
    "edc-las-vegas-2017:d1:wasteland:1900:darksiderz",
+   "edc-las-vegas-2021:d1:wasteland:2030:darksiderz-b2b-mrotek",
    "edc-las-vegas-2022:d3:wasteland:2040:darksiderz",
    "edc-las-vegas-2024:d2:wasteland:2030:kreation-b2b-darksiderz",
    "edc-mexico-2020:d3:wasteland:1800:darksiderz",
@@ -86539,6 +86733,7 @@
    "edc-las-vegas-2013:d2:basscon:0230:darren-styles",
    "edc-las-vegas-2016:d1:wasteland:0330:darren-styles-b2b-gammer",
    "edc-las-vegas-2016:d1:wasteland:0400:darren-styles",
+   "edc-las-vegas-2019:d2:wasteland:0245:darren-styles",
    "edc-las-vegas-2022:d1:wasteland:0030:darren-styles",
    "edc-las-vegas-2023:d2:wasteland:0130:darren-styles",
    "edc-las-vegas-2025:d2:wasteland:0030:darren-styles",
@@ -87643,12 +87838,13 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2019:d1:caterpillar-s-garden:2130:david-gravell",
+   "edc-las-vegas-2019:d3:quantumvalley:2100:david-gravell",
    "tomorrowland-2017:d4:a-state-of-trance:1530:david-gravell",
    "tomorrowland-2018:d4:freedom-stage-by-budweiser:1630:david-gravell",
    "ultra-miami-2017:d3:megastructure:1300:david-gravell"
   ],
   "firstSeen": "2017-03-26",
-  "lastSeen": "2019-03-22",
+  "lastSeen": "2019-05-19",
   "photo": null,
   "links": []
  },
@@ -87675,6 +87871,7 @@
    "creamfields-2023:d3:horizon:2130:david-guetta",
    "dwp-2023:d3:garuda-land:0115:david-guetta",
    "edc-las-vegas-2012:d3:kineticfield:0030:david-guetta",
+   "edc-las-vegas-2019:d1:kineticfield:2235:david-guetta",
    "edc-las-vegas-2023:d1:kinetic-field:0027:david-guetta",
    "edc-las-vegas-2024:d1:kinetic-field:0300:david-guetta",
    "edc-mexico-2020:d3:kinetic-field:0028:david-guetta",
@@ -90106,6 +90303,8 @@
    "coachella-2010:d1:sahara:2335:deadmau5",
    "das-energi-2022:d1:energi-field:0040:deadmau5",
    "decadence-arizona-2024:d1:grand-palace:2235:deadmau5",
+   "edc-las-vegas-2019:d1:cosmicmeadow:0030:deadmau5",
+   "edc-las-vegas-2021:d2:circuitgrounds:0130:deadmau5",
    "edc-las-vegas-2024:d3:cosmic-meadow:0145:deadmau5",
    "edc-mexico-2022:d1:kineticfield:0029:deadmau5",
    "edc-mexico-2024:d1:wasteland:2100:deadmau5-dnb-set",
@@ -90918,6 +91117,22 @@
   ],
   "firstSeen": "2016-08-07",
   "lastSeen": "2022-06-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "declan-james",
+  "name": "Declan James",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d3:neongarden:1900:declan-james",
+   "edc-las-vegas-2021:d3:neongarden:1900:declan-james"
+  ],
+  "firstSeen": "2019-05-19",
+  "lastSeen": "2021-10-24",
   "photo": null,
   "links": []
  },
@@ -91788,11 +92003,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:basspod:2030:phiso-b2b-definitive",
    "edc-las-vegas-2022:d3:basspod:1900:definitive-b2b-replicant",
    "edc-mexico-2020:d2:wasteland:1845:definitive",
    "escape-halloween-2019:d1:psycho-circus:1700:definitive"
   ],
-  "firstSeen": "2019-10-25",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2022-05-22",
   "photo": null,
   "links": []
@@ -92588,6 +92804,8 @@
    "edc-las-vegas-2013:d3:basspod:0440:delta-heavy",
    "edc-las-vegas-2016:d3:basspod:2100:culture-shock-b2b-delta-heavy-b2b-dimension",
    "edc-las-vegas-2017:d2:kalliopeartcar:0200:delta-heavy",
+   "edc-las-vegas-2019:d3:basspod:0330:delta-heavy-b2b-dirtyphonics",
+   "edc-las-vegas-2021:d1:basspod:0230:delta-heavy-b2b-loadstar",
    "edc-las-vegas-2022:d2:basspod:2230:delta-heavy-b2b-koven-b2b-muzz",
    "forbidden-kingdom-2022:d1:village-stage:2000:delta-heavy",
    "forbidden-kingdom-2024:d1:mystic-stage:1800:delta-heavy",
@@ -93523,6 +93741,7 @@
    "das-energi-2025:d1:galactic-flats:0045:deorro",
    "decadence-arizona-2024:d2:grand-palace:0200:deorro",
    "edc-las-vegas-2016:d2:circuitgrounds:2245:deorro",
+   "edc-las-vegas-2019:d1:kineticfield:2120:deorro",
    "edc-las-vegas-2022:d2:kinetic-field:2206:deorro",
    "edc-las-vegas-2023:d3:circuit-grounds:2300:deorro",
    "edc-las-vegas-2024:d2:cosmic-meadow:0015:deorro",
@@ -94833,6 +95052,7 @@
    "coachella-2018:d5:heineken-house:1315:devault",
    "coachella-2026:d5:quasar:1700:devault",
    "das-energi-2026:d2:energi-field:2205:devault",
+   "edc-las-vegas-2021:d2:sterobloom:2145:devault",
    "edc-las-vegas-2024:d1:cosmic-meadow:0300:devault",
    "edc-mexico-2024:d3:circuitgrounds:1900:devault",
    "edc-orlando-2021:d1:circuit-grounds:1500:devault",
@@ -96166,6 +96386,8 @@
   "billings": [
    "lost-lands-2026:lls13",
    "das-energi-2025:d2:synergy-station:1900:dieselboy-b2b-vegas",
+   "edc-las-vegas-2019:d3:basspod:2130:dieselboy",
+   "edc-las-vegas-2021:d1:basspod:2000:dieselboy",
    "lost-lands-2022:d1:wompy-woods:0200:dieselboy",
    "lost-lands-2023:d1:raptor-alley:0300:dieselboy",
    "lost-lands-2024:d2:forest-stage:0300:dieselboy",
@@ -96711,6 +96933,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:basspod:2030:dillinja",
    "sonar-2026:d2:sonarlab-x-rinse:0040:dillinja-b2b-doc-scott-ft-medic-mc",
    "tomorrowland-2014:d2:star-warz:2100:dillinja"
   ],
@@ -96773,6 +96996,7 @@
    "decadence-colorado-2022:d2:motherboard:2300:dillon-francis",
    "edc-las-vegas-2013:d2:basspod:0250:dillon-francis",
    "edc-las-vegas-2017:d2:kineticfield:0131:dillon-francis",
+   "edc-las-vegas-2019:d3:kineticfield:2235:dillon-francis",
    "edc-las-vegas-2022:d3:cosmic-meadow:0130:dillon-francis",
    "edc-las-vegas-2024:d2:cosmic-meadow:0145:dillon-francis",
    "edc-mexico-2022:d3:circuitgrounds:2215:dillon-francis",
@@ -96848,6 +97072,7 @@
   "billings": [
    "coachella-2019:d1:heineken-house:1315:dillon-nathaniel",
    "coachella-2019:d4:heineken-house:1315:dillon-nathaniel",
+   "edc-las-vegas-2019:d2:stereobloom:2100:dillon-nathaniel",
    "lollapalooza-2023:d4:perry-s:1300:dillon-nathaniel",
    "ultra-miami-2025:d2:worldwide-stage:1230:dillon-nathaniel"
   ],
@@ -96931,6 +97156,8 @@
    "countdown-nye-2016:d2:quantum:1800:dimension-b2b-1991",
    "creamfields-2023:d3:sub-aural:0300:dimension",
    "edc-las-vegas-2016:d3:basspod:2100:culture-shock-b2b-delta-heavy-b2b-dimension",
+   "edc-las-vegas-2019:d3:basspod:2230:culture-shock-b2b-dimension",
+   "edc-las-vegas-2021:d3:basspod:0330:dimension",
    "edc-las-vegas-2023:d3:basspod:0120:dimension",
    "edc-las-vegas-2024:d3:basspod:2330:dimension",
    "edc-las-vegas-2025:d2:kinetic-field:2000:dimension",
@@ -97573,6 +97800,7 @@
    "bass-canyon-2025:d3:canyon-stage:1815:dion-timmer",
    "bass-canyon-2026:d1:canyon:1900:dion-timmer",
    "das-energi-2022:d1:galactic-flats:2320:dion-timmer",
+   "edc-las-vegas-2019:d2:basspod:2330:dion-timmer",
    "edc-las-vegas-2023:d2:basspod:0030:excision-b2b-dion-timmer",
    "forbidden-kingdom-2022:d1:cyberian-stage:1700:dion-timmer",
    "lost-lands-2022:d2:prehistoric-evolution:1855:dion-timmer",
@@ -97686,6 +97914,9 @@
    "countdown-nye-2016:d2:infinity:1915:diplo",
    "countdown-nye-2024:d1:the-mothership:1740:diplo",
    "edc-las-vegas-2017:d3:kineticfield:0128:alison-wonderland-b2b-diplo-b2b-jauz",
+   "edc-las-vegas-2019:d3:kineticfield:2355:diplo",
+   "edc-las-vegas-2021:d2:cosmicmeadow:1745:diplo-b2b-lee-foss",
+   "edc-las-vegas-2021:d2:cosmicmeadow:2300:diplo",
    "edc-las-vegas-2024:d3:cosmic-meadow:0015:diplo",
    "edc-mexico-2020:d2:circuit-grounds:0030:diplo",
    "edc-mexico-2023:d1:circuitgrounds:2310:diplo",
@@ -98115,6 +98346,7 @@
    "edc-las-vegas-2013:d2:basspod:0340:dirtyphonics",
    "edc-las-vegas-2017:d2:basspod:0330:dirtyphonics-b2b-habstrakt",
    "edc-las-vegas-2017:d2:kalliopeartcar:0100:dirtyphonics",
+   "edc-las-vegas-2019:d3:basspod:0330:delta-heavy-b2b-dirtyphonics",
    "electric-forest-2014:d2:tripolee:2030:dirtyphonics",
    "forbidden-kingdom-2022:d2:mystic-stage:1830:dirtyphonics",
    "lost-lands-2024:d1:the-crater:2100:dirtyphonics",
@@ -101113,6 +101345,7 @@
    "countdown-nye-2026:cdny-dj-diesel",
    "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:0030:dj-diesel",
    "beyond-wonderland-socal-2026:d2:mad-hatter-s-castle:0100:dj-diesel",
+   "edc-las-vegas-2021:d2:basspod:2130:dj-diesel",
    "edc-mexico-2026:d1:wasteland-hosted-by-basscon-and-bassrush:2300:dj-diesel",
    "electric-forest-2026:d3:tripolee:0245:dj-diesel-b2b-teddy-pain",
    "lollapalooza-brasil-2026:d1:perry-s:1800:dj-diesel",
@@ -102761,6 +102994,8 @@
    "defqon1-2026:d1:blue:1900:dj-isaac",
    "edc-las-vegas-2016:d1:wasteland:0200:dj-isaac",
    "edc-las-vegas-2017:d2:wasteland:2330:dj-isaac",
+   "edc-las-vegas-2019:d2:wasteland:0045:dj-isaac",
+   "edc-las-vegas-2021:d3:wasteland:2200:dj-isaac",
    "edc-las-vegas-2022:d3:wasteland:0030:dj-isaac",
    "edc-las-vegas-2023:d1:wasteland:0030:dj-isaac",
    "escape-halloween-2017:d1:chopping-block:0000:dj-isaac",
@@ -106450,6 +106685,7 @@
    "das-energi-2023:d2:galactic-flats:0040:dj-snake",
    "dwp-2023:d2:garuda-land:0140:dj-snake",
    "edc-las-vegas-2016:d3:kineticfield:0140:dj-snake",
+   "edc-las-vegas-2021:d2:kineticfield:0143:dj-snake",
    "edc-las-vegas-2022:d2:kinetic-field:0302:dj-snake",
    "edc-las-vegas-2024:d2:kinetic-field:2318:dj-snake",
    "edc-las-vegas-2025:d1:kinetic-field:0300:dj-snake",
@@ -107181,6 +107417,7 @@
   "projects": [],
   "billings": [
    "defqon1-2022:d3:red:1400:dj-the-prophet",
+   "edc-las-vegas-2019:d1:wasteland:2330:dj-the-prophet",
    "edc-mexico-2023:d3:wasteland:2330:dj-the-prophet",
    "tomorrowland-2018:d1:amicorum-spectaculum-presents-theatre-formidable:2130:dj-the-prophet",
    "tomorrowland-2022:d8:freedom:1500:dj-the-prophet"
@@ -108704,9 +108941,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d2:cosmicmeadow:1940:dnmo",
    "lost-lands-2023:d1:forest-stage:0300:dnmo"
   ],
-  "firstSeen": "2023-09-22",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2023-09-22",
   "photo": null,
   "links": []
@@ -109419,6 +109657,7 @@
    "creamfields-2026:d3:steel-yard:2330:dom-dolla",
    "crssd-fall-2022:d1:the-palms:2000:dom-dolla",
    "decadence-arizona-2024:d1:grand-palace:0010:dom-dolla",
+   "edc-las-vegas-2021:d1:circuitgrounds:2215:dom-dolla",
    "edc-las-vegas-2022:d1:neon-garden:2330:dom-dolla",
    "edc-las-vegas-2022:d3:kinetic-field:2201:dom-dolla",
    "edc-las-vegas-2023:d2:circuit-grounds:2300:dom-dolla",
@@ -109506,6 +109745,7 @@
    "crssd-fall-2025:d1:palms:1530:dombresky",
    "das-energi-2023:d1:synergy-station:0030:dombresky",
    "edc-las-vegas-2017:d2:upside-downhouse:0215:dombresky",
+   "edc-las-vegas-2021:d1:cosmicmeadow:2145:dombresky",
    "edc-las-vegas-2023:d2:stereo-bloom:0000:dombresky",
    "edc-las-vegas-2023:d3:kinetic-field:2105:dombresky",
    "edc-las-vegas-2025:d3:cosmic-meadow:2200:dombresky",
@@ -109967,6 +110207,8 @@
    "creamfields-2023:d2:arc:2000:don-diablo",
    "edc-las-vegas-2016:d1:kineticfield:2012:don-diablo",
    "edc-las-vegas-2017:d1:circuitgrounds:2130:don-diablo",
+   "edc-las-vegas-2019:d2:kineticfield:0420:don-diablo",
+   "edc-las-vegas-2021:d1:kineticfield:2315:don-diablo",
    "edc-mexico-2020:d1:kinetic-field:2315:don-diablo",
    "edc-mexico-2024:d1:kineticfield:2138:don-diablo",
    "edc-orlando-2016:d2:kineticfield:1642:don-diablo",
@@ -111716,6 +111958,7 @@
    "decadence-arizona-2024:d2:grand-palace:2240:dr-fresch-b2b-bijou",
    "decadence-colorado-2025:d1:motherboard:2035:dr-fresch",
    "edc-las-vegas-2016:d1:cosmicmeadow:2230:snbrn-b2b-dr-fresch",
+   "edc-las-vegas-2021:d2:sterobloom:0015:dr-fresch",
    "edc-mexico-2023:d2:circuitgrounds:1900:dr-fresch",
    "lollapalooza-2021:d4:solana-x-perry-s:1515:dr-fresch",
    "lollapalooza-2025:d3:perry-s:1645:dr-fresch",
@@ -111855,6 +112098,8 @@
    "defqon1-2014:d1:orange:2000:dr-phunk",
    "defqon1-2015:d3:brown:1200:dr-phunk",
    "defqon1-2022:d3:uv:1415:dr-phunk",
+   "edc-las-vegas-2019:d1:wasteland:2230:dr-phunk",
+   "edc-las-vegas-2021:d3:wasteland:2100:dr-phunk",
    "edc-las-vegas-2022:d3:wasteland:2130:dr-phunk",
    "edc-las-vegas-2023:d1:wasteland:2130:dr-phunk",
    "edc-mexico-2022:d1:wasteland:2115:dr-phunk",
@@ -112782,10 +113027,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:circuitgrounds:2015:drezo",
    "nocturnal-wonderland-2019:d1:wolves-den:1800:drezo",
    "world-club-dome-2022:d3:cmc-mausio-and-friends:1445:drezo"
   ],
-  "firstSeen": "2019-09-14",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2022-06-05",
   "photo": null,
   "links": []
@@ -114161,6 +114407,7 @@
    "coachella-2016:d5:mojave:0000:dubfire",
    "edc-las-vegas-2012:d2:cosmicmeadow:0030:dubfire",
    "edc-las-vegas-2013:d2:neongarden:2200:dubfire",
+   "edc-las-vegas-2021:d3:neongarden:0200:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
    "edc-mexico-2022:d1:neongarden:2200:dubfire-b3b-nicole-moudaber-b3b-paco-osuna",
    "edc-orlando-2022:d3:neon-garden:2030:dubfire-b2b-ilario-alicante",
    "escape-halloween-2019:d1:sewer-district:2310:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
@@ -114468,6 +114715,7 @@
   "billings": [
    "coachella-2018:d3:heineken-house:1315:ducky",
    "coachella-2018:d6:heineken-house:1315:ducky",
+   "edc-las-vegas-2019:d1:cosmicmeadow:1900:ducky-live",
    "edc-orlando-2017:d2:circuitgrounds:1415:ducky",
    "lollapalooza-2019:d1:perry-s:untimed:ducky-live",
    "nocturnal-wonderland-2017:d1:wolves-den:1900:ducky",
@@ -114616,6 +114864,7 @@
    "creamfields-2026:d4:apex:1830:duke-dumont",
    "edc-las-vegas-2016:d1:circuitgrounds:0300:duke-dumont",
    "edc-las-vegas-2017:d2:circuitgrounds:2245:duke-dumont",
+   "edc-las-vegas-2021:d3:cosmicmeadow:0030:duke-dumont",
    "edc-las-vegas-2023:d1:circuit-grounds:0230:duke-dumont",
    "edc-mexico-2020:d2:circuit-grounds:2215:duke-dumont",
    "edc-mexico-2025:d2:circuitgrounds:2200:duke-dumont",
@@ -115293,10 +115542,12 @@
   "billings": [
    "bass-canyon-2022:d3:hilltop-stage:2240:dustycloud",
    "bass-canyon-2025:d3:the-crater:2300:dustycloud",
+   "edc-las-vegas-2019:d1:stereobloom:0415:dustycloud",
+   "edc-las-vegas-2021:d2:sterobloom:0245:dustycloud",
    "edc-las-vegas-2022:d3:corona-stage:0200:wenzday-b2b-dustycloud-b2b-special-guest",
    "nocturnal-wonderland-2019:d1:sunken-garden:1900:dustycloud"
   ],
-  "firstSeen": "2019-09-14",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2025-08-17",
   "photo": null,
   "links": []
@@ -116660,6 +116911,7 @@
    "awakenings-2022:d3:area-b:1730:eats-everything",
    "creamfields-2023:d3:runway-trick:1830:eats-everything",
    "creamfields-2026:d2:the-forest:1900:eats-everything",
+   "edc-las-vegas-2019:d1:neongarden:0400:eats-everything-b2b-patrick-topping",
    "edc-orlando-2023:d3:neon-garden:1600:eats-everything",
    "movement-2026:d1:pyramid-stage:1930:eats-everything",
    "nocturnal-wonderland-2022:d1:sunken-garden:2000:eats-everything",
@@ -118465,6 +118717,7 @@
    "coachella-2018:d1:do-lab:2345:ekali",
    "coachella-2018:d2:sahara:1530:ekali",
    "coachella-2018:d5:sahara:1530:ekali",
+   "edc-las-vegas-2019:d3:circuitgrounds:2300:ekali",
    "edc-mexico-2020:d3:kinetic-field:1750:ekali",
    "edc-orlando-2021:d3:circuit-grounds:2005:ekali",
    "escape-halloween-2021:d2:psycho-circus:2245:ekali",
@@ -119868,6 +120121,8 @@
   "projects": [],
   "billings": [
    "countdown-nye-2019:d1:mothership:1900:elephante",
+   "edc-las-vegas-2019:d1:circuitgrounds:0415:elephante",
+   "edc-las-vegas-2021:d2:kineticfield:1949:elephante",
    "edc-las-vegas-2025:d2:beatbox-art-car:0100:elephante",
    "edc-orlando-2021:d2:kinetic-field:1426:elephante",
    "escape-halloween-2021:d1:the-grimm:1945:elephante",
@@ -120013,6 +120268,8 @@
    "creamfields-2023:d3:steel-yard:1930:eli-brown",
    "creamfields-2026:d3:steel-yard:1730:eli-brown",
    "crssd-fall-2025:d1:city:2015:eli-brown",
+   "edc-las-vegas-2019:d1:neongarden:2000:eli-brown-b2b-mason-maynard",
+   "edc-las-vegas-2021:d2:neongarden:2200:eli-brown",
    "edc-las-vegas-2023:d1:neon-garden:2200:eli-brown",
    "edc-las-vegas-2024:d2:circuit-grounds:0215:eli-brown-b2b-hi-lo",
    "edc-las-vegas-2024:d2:stereo-bloom:2315:eli-brown",
@@ -120039,7 +120296,7 @@
    "ultra-miami-2024:d3:the-cove:1900:hi-lo-b2b-eli-brown",
    "ultra-miami-2025:d1:the-cove:2200:eli-brown"
   ],
-  "firstSeen": "2019-09-15",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2027-02-19",
   "photo": null,
   "links": []
@@ -123370,6 +123627,8 @@
    "awakenings-2025:d3:area-v:1800:enrico-sangiuliano",
    "creamfields-2023:d3:steel-yard:2230:enrico-sangiuliano",
    "crssd-fall-2023:d2:city-steps:1900:enrico-sangiuliano",
+   "edc-las-vegas-2019:d3:neongarden:0200:enrico-sangiuliano",
+   "edc-las-vegas-2021:d2:neongarden:2330:enrico-sangiuliano",
    "edc-mexico-2020:d3:neon-garden:2030:enrico-sangiuliano",
    "edc-orlando-2019:d2:neongarden:2030:enrico-sangiuliano",
    "edc-orlando-2022:d3:neon-garden:1900:enrico-sangiuliano",
@@ -124201,6 +124460,8 @@
    "creamfields-2026:d2:apex:1925:eric-prydz",
    "edc-las-vegas-2013:d2:kineticfield:2300:eric-prydz",
    "edc-las-vegas-2016:d1:circuitgrounds:0000:eric-prydz",
+   "edc-las-vegas-2019:d1:circuitgrounds:0130:eric-prydz",
+   "edc-las-vegas-2021:d3:circuitgrounds:0000:eric-prydz",
    "edc-las-vegas-2022:d1:circuit-grounds:0045:eric-prydz",
    "edc-las-vegas-2024:d1:circuit-grounds:0130:eric-prydz",
    "edc-las-vegas-2025:d2:kinetic-field:2318:eric-prydz",
@@ -126819,6 +127080,8 @@
    "edc-las-vegas-2012:d1:neongarden:0125:excision",
    "edc-las-vegas-2016:d2:basspod:0130:excision",
    "edc-las-vegas-2017:d3:circuitgrounds:0230:excision",
+   "edc-las-vegas-2019:d1:kineticfield:0145:excision",
+   "edc-las-vegas-2021:d1:circuitgrounds:0200:excision",
    "edc-las-vegas-2022:d2:basspod:0130:excision-detox-set",
    "edc-las-vegas-2022:d3:circuit-grounds:0330:excision",
    "edc-las-vegas-2023:d2:basspod:0030:excision-b2b-dion-timmer",
@@ -126890,15 +127153,18 @@
  {
   "key": "excision-detox",
   "name": "Excision Detox",
-  "aliases": [],
+  "aliases": [
+   "Excision (Detox)"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:basspod:0130:excision-detox",
    "forbidden-kingdom-2022:d2:forbidden-stage:2000:excision-detox",
    "lost-lands-2023:d3:prehistoric-stage:2140:excision-detox-b2b-liquid-stranger"
   ],
-  "firstSeen": "2022-05-07",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2023-09-24",
   "photo": null,
   "links": []
@@ -128546,6 +128812,8 @@
    "edc-las-vegas-2016:d2:basspod:1900:fallen",
    "edc-las-vegas-2016:d2:boomboxartcar:2000:fallen",
    "edc-las-vegas-2017:d1:basspod:1900:fury-b2b-fallen",
+   "edc-las-vegas-2019:d1:basspod:1900:fallen-b2b-fury-mc-dino",
+   "edc-las-vegas-2021:d2:basspod:1900:fallen-b2b-richter",
    "edc-las-vegas-2022:d1:basspod:1900:fallen-b2b-richter",
    "edc-las-vegas-2022:d1:forest-house-art-car:2245:fallen-b2b-richter-b2b-fury-b2b-nightstalker-with-mc-dino-mc-xyz",
    "edc-las-vegas-2023:d1:basspod:1900:fallen-b2b-richter-with-mc-dino",
@@ -129773,10 +130041,11 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2019:d1:queen-s-domain:1735:fatum",
+   "edc-las-vegas-2021:d1:quantumvalley:2200:fatum",
    "ultra-miami-2019:d3:live-arena:1400:fatum"
   ],
   "firstSeen": "2019-03-22",
-  "lastSeen": "2019-03-31",
+  "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
  },
@@ -131425,7 +131694,8 @@
   "kind": "performer",
   "parents": [],
   "projects": [
-   "gouryella"
+   "gouryella",
+   "system-f"
   ],
   "billings": [
    "dreamstate-socal-2026:dssc-ferry-corsten-and-marsh",
@@ -131440,6 +131710,7 @@
    "edc-las-vegas-2012:d3:circuitgrounds:0245:ferry-corsten",
    "edc-las-vegas-2013:d3:circuitgrounds:0330:ferry-corsten",
    "edc-las-vegas-2017:d2:quantumvalley:2330:ferry-corsten",
+   "edc-las-vegas-2021:d2:quantumvalley:0230:ferry-corsten",
    "edc-las-vegas-2022:d2:quantum-valley:2330:ferry-corsten",
    "edc-las-vegas-2023:d1:quantum-valley:0300:ferry-corsten",
    "edc-las-vegas-2024:d2:quantum-valley:0030:ferry-corsten",
@@ -132859,6 +133130,7 @@
    "decadence-colorado-2025:d2:motherboard:1930:fisher",
    "dwp-2023:d3:garuda-land:2330:fisher",
    "dwp-2025:d3:garuda-land:2250:fisher",
+   "edc-las-vegas-2019:d1:neongarden:0100:fisher",
    "edc-las-vegas-2022:d1:kinetic-field:0257:fisher",
    "edc-las-vegas-2023:d1:circuit-grounds:2330:fisher",
    "edc-las-vegas-2023:d1:neon-garden:0230:loco-dice-b2b-fisher",
@@ -134536,6 +134808,7 @@
    "coachella-2015:d5:outdoor:2230:flosstradamus",
    "edc-las-vegas-2013:d1:basspod:0110:flosstradamus",
    "edc-las-vegas-2017:d3:circuitgrounds:2300:flosstradamus",
+   "edc-las-vegas-2021:d1:cosmicmeadow:0125:flosstradamus",
    "electric-forest-2013:d3:tripolee:2330:flosstradamus",
    "escape-halloween-2017:d1:ghouls-graveyard:0100:flosstradamus",
    "escape-halloween-2022:d2:feeding-grounds:2245:flosstradamus",
@@ -137158,6 +137431,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul1",
+   "edc-las-vegas-2021:d1:kineticfield:1900:frank-walker",
    "edc-orlando-2021:d3:kinetic-field:1401:frank-walker",
    "outside-lands-2017:d1:the-house-by-heineken:1530:frank-walker",
    "summerfest-2023:d1:miller-lite-oasis-stage:1800:frank-walker",
@@ -138692,6 +138966,7 @@
    "creamfields-2023:d2:andy-c-presents:2200:friction",
    "das-energi-2026:d2:synergy-station:2100:friction",
    "edc-las-vegas-2017:d3:basspod:2110:friction",
+   "edc-las-vegas-2019:d1:basspod:2230:friction-b2b-metrik",
    "edc-las-vegas-2022:d3:basspod:2040:friction-b2b-kanine",
    "edc-las-vegas-2023:d1:basspod:2130:friction",
    "edc-orlando-2016:d1:circuitgrounds:1545:friction",
@@ -140004,6 +140279,7 @@
    "countdown-nye-2015:d1:quantum-stage:0000:cookie-monsta-b2b-funtcase",
    "edc-las-vegas-2012:d1:basspod:0130:funtcase",
    "edc-las-vegas-2016:d3:basspod:0230:doctor-p-b2b-cookie-monsta-b2b-funtcase",
+   "edc-las-vegas-2019:d1:basspod:0430:funtcase",
    "edc-las-vegas-2022:d1:basspod:2230:doctor-p-b2b-funtcase-classics-set",
    "edc-las-vegas-2022:d1:forest-house-art-car:0330:funtcase-dnb-set",
    "edc-las-vegas-2023:d1:basspod:2230:funtcase",
@@ -140139,6 +140415,7 @@
    "edc-las-vegas-2012:d3:basspod:1900:fury",
    "edc-las-vegas-2016:d3:basspod:1900:fury",
    "edc-las-vegas-2017:d1:basspod:1900:fury-b2b-fallen",
+   "edc-las-vegas-2021:d3:basspod:1900:fury-mc-dino",
    "edc-las-vegas-2022:d1:forest-house-art-car:2245:fallen-b2b-richter-b2b-fury-b2b-nightstalker-with-mc-dino-mc-xyz",
    "edc-las-vegas-2022:d2:basspod:1900:fury-b2b-nightstalker-with-mc-dino",
    "edc-las-vegas-2023:d2:basspod:1900:fury-b2b-nightstalker",
@@ -140175,15 +140452,18 @@
  },
  {
   "key": "fury-mc-dino",
-  "name": "Fury MC Dino",
-  "aliases": [],
+  "name": "Fury + MC Dino",
+  "aliases": [
+   "Fury MC Dino"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:basspod:1900:fallen-b2b-fury-mc-dino",
    "forbidden-kingdom-2022:d1:village-stage:1300:fury-mc-dino"
   ],
-  "firstSeen": "2022-05-06",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2022-05-06",
   "photo": null,
   "links": []
@@ -142041,6 +142321,8 @@
    "edc-las-vegas-2016:d1:wasteland:0300:gammer",
    "edc-las-vegas-2016:d1:wasteland:0330:darren-styles-b2b-gammer",
    "edc-las-vegas-2017:d3:wasteland:2230:gammer",
+   "edc-las-vegas-2021:d2:cosmicmeadow:0435:gammer-b2b-k-d",
+   "edc-las-vegas-2021:d2:wasteland:2330:gammer",
    "edc-las-vegas-2023:d3:wasteland:0230:gammer-b2b-tweekacore",
    "hard-summer-2019:d2:green-tent:1900:gammer",
    "tomorrowland-2019:d1:rose-garden:1700:gammer",
@@ -142102,7 +142384,9 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2019:d1:caterpillar-s-garden:1830:ganesh",
-   "dreamstate-socal-2022:d2:the-void:1800:ganesh"
+   "dreamstate-socal-2022:d2:the-void:1800:ganesh",
+   "edc-las-vegas-2019:d2:quantumvalley:2000:ganesh",
+   "edc-las-vegas-2021:d2:quantumvalley:0430:ganesh"
   ],
   "firstSeen": "2019-03-22",
   "lastSeen": "2022-11-19",
@@ -142208,6 +142492,8 @@
    "das-energi-2026:d2:galactic-awakening:0045:ganja-white-night",
    "decadence-colorado-2022:d2:mainframe:2340:ganja-white-night",
    "decadence-colorado-2024:d2:mainframe-stage:2220:ganja-white-night",
+   "edc-las-vegas-2019:d1:basspod:0230:ganja-white-night",
+   "edc-las-vegas-2021:d2:basspod:0230:ganja-white-night",
    "edc-las-vegas-2022:d1:basspod:0230:ganja-white-night",
    "edc-orlando-2024:d2:circuit-grounds:2300:ganja-white-night",
    "electric-forest-2026:d1:sherwood-court:0145:ganja-white-night",
@@ -142364,6 +142650,7 @@
    "edc-las-vegas-2016:d3:circuitgrounds:0330:gareth-emery",
    "edc-las-vegas-2017:d2:quantumvalley:0230:gareth-emery",
    "edc-las-vegas-2017:d2:kalliopeartcar:0430:gareth-emery",
+   "edc-las-vegas-2019:d1:circuitgrounds:2245:gareth-emery",
    "edc-las-vegas-2023:d3:kinetic-field:2216:gareth-emery",
    "edc-mexico-2026:d1:kineticfield-hosted-by-dos-equis:1850:gareth-emery",
    "edc-orlando-2017:d1:neongarden:2230:gareth-emery",
@@ -143881,9 +144168,10 @@
   "billings": [
    "creamfields-2023:d2:pepsi-max:2200:gentech",
    "dreamstate-socal-2019:d1:the-vision:2300:gentech-mark-sherry-and-scot-project",
-   "dreamstate-socal-2023:d2:the-vision:2300:gentech"
+   "dreamstate-socal-2023:d2:the-vision:2300:gentech",
+   "edc-las-vegas-2019:d1:quantumvalley:0300:gentech-mark-sherry-and-scot-project"
   ],
-  "firstSeen": "2019-11-22",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2023-11-18",
   "photo": null,
   "links": []
@@ -143946,12 +144234,13 @@
   "projects": [],
   "billings": [
    "countdown-nye-2019:d1:area-51:2300:gentlemens-club",
+   "edc-las-vegas-2019:d3:stereobloom:2330:gentlemens-club",
    "edc-las-vegas-2023:d3:basspod:0430:gentlemens-club",
    "nocturnal-wonderland-2019:d1:labyrinth:2000:gentlemens-club",
    "shambhala-2024:d2:amp:0130:gentlemens-club",
    "tomorrowland-2025:d4:the-rose-garden:1600:gentlemens-club"
   ],
-  "firstSeen": "2019-09-14",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2025-07-25",
   "photo": null,
   "links": []
@@ -143981,6 +144270,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:wasteland:1900:geo",
+   "edc-las-vegas-2021:d1:wasteland:0430:geo",
    "edc-las-vegas-2022:d2:wasteland:2130:junkie-kid-b2b-geo",
    "edc-las-vegas-2024:d3:wasteland:2030:geo",
    "edc-mexico-2022:d1:wasteland:1900:geo",
@@ -143988,7 +144279,7 @@
    "edc-orlando-2021:d1:stereo-bloom:1830:geo",
    "escape-halloween-2023:d1:sanitarium:1800:gravedgr-b2b-geo"
   ],
-  "firstSeen": "2019-11-08",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2024-05-19",
   "photo": null,
   "links": []
@@ -144460,9 +144751,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "arc-2022:d2:elrow:2030:get-real"
+   "arc-2022:d2:elrow:2030:get-real",
+   "edc-las-vegas-2019:d2:kineticfield:2010:get-real"
   ],
-  "firstSeen": "2022-09-03",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2022-09-03",
   "photo": null,
   "links": []
@@ -144644,6 +144936,7 @@
    "lights-all-night-2026:lan-gg-magree",
    "coachella-2022:d1:sahara:1405:gg-magree",
    "coachella-2022:d4:sahara:1405:gg-magree",
+   "edc-las-vegas-2021:d1:cosmicmeadow:1955:gg-magree",
    "escape-halloween-2019:d2:sanitarium:1945:gg-magree",
    "hard-summer-2019:d1:harder-stage:1450:gg-magree",
    "lollapalooza-2019:d4:perry-s:untimed:gg-magree",
@@ -144694,6 +144987,8 @@
    "coachella-2019:d3:heineken-house:1930:ghastly",
    "countdown-nye-2016:d2:quantum:2100:ghastly",
    "edc-las-vegas-2017:d1:cosmicmeadow:2200:ghastly",
+   "edc-las-vegas-2019:d3:cosmicmeadow:0330:ghastly",
+   "edc-las-vegas-2021:d1:circuitgrounds:0315:ghastly",
    "edc-mexico-2022:d2:wasteland:2255:ghastly",
    "electric-love-2022:d2:club-circus:2200:ghastly",
    "escape-halloween-2017:d1:ghouls-graveyard:2200:ghastly",
@@ -146653,6 +146948,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2019:d1:the-dream:2100:giuseppe-ottaviani-live-2-0",
+   "edc-las-vegas-2019:d1:quantumvalley:0130:giuseppe-ottaviani-live-2-0",
    "tomorrowland-2018:d5:tulip:1900:giuseppe-ottaviani-live-2-0"
   ],
   "firstSeen": "2018-07-28",
@@ -149242,6 +149538,8 @@
    "creamfields-2026:d4:halo:2000:gorgon-city",
    "crssd-fall-2024:d2:the-palms:2100:gorgon-city",
    "das-energi-2024:d1:galactic-flats:2305:gorgon-city",
+   "edc-las-vegas-2019:d1:kineticfield:0415:gorgon-city-b2b-camelphat",
+   "edc-las-vegas-2019:d1:cosmicmeadow:2315:gorgon-city-live",
    "edc-las-vegas-2025:d1:kinetic-field:0413:gorgon-city",
    "edc-mexico-2023:d2:circuitgrounds:2315:gorgon-city",
    "edc-orlando-2019:d3:neongarden:1830:gorgon-city",
@@ -150581,11 +150879,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:stereobloom:2100:great-dane-b2b-tsuruda",
    "lightning-in-a-bottle-2023:d4:the-stacks:2200:great-dane",
    "lightning-in-a-bottle-2026:d2:the-stacks:2330:great-dane",
    "shambhala-2025:d1:amp:1300:great-dane"
   ],
-  "firstSeen": "2023-05-27",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2026-05-21",
   "photo": null,
   "links": []
@@ -150757,6 +151056,7 @@
    "edc-las-vegas-2013:d2:neongarden:2030:green-velvet",
    "edc-las-vegas-2017:d2:neongarden:0030:green-velvet",
    "edc-las-vegas-2017:d3:neongarden:0330:green-velvet",
+   "edc-las-vegas-2019:d1:neongarden:2330:green-velvet",
    "edc-las-vegas-2024:d3:kinetic-field:0413:john-summit-b2b-green-velvet",
    "edc-orlando-2017:d2:neongarden:2030:green-velvet",
    "edc-orlando-2019:d3:neongarden:2130:green-velvet",
@@ -152334,6 +152634,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:quantumvalley:2230:grum",
    "edc-orlando-2017:d1:neongarden:1500:grum",
    "edc-orlando-2021:d2:stereo-bloom:1815:grum",
    "tomorrowland-2018:d1:garden-of-madness:2100:grum",
@@ -152474,6 +152775,7 @@
    "coachella-2019:d5:sahara:1920:gryffin",
    "countdown-nye-2019:d1:nebula:1900:gryffin-dj-set",
    "edc-las-vegas-2017:d1:cosmicmeadow:0430:gryffin",
+   "edc-las-vegas-2021:d2:cosmicmeadow:0000:gryffin",
    "edc-las-vegas-2024:d3:kinetic-field:0031:gryffin",
    "edc-mexico-2025:d2:kineticfield:2205:gryffin",
    "edc-orlando-2023:d1:kinetic-field:2114:gryffin",
@@ -153230,6 +153532,8 @@
    "defqon1-2024:d2:blue-raw-hardstyle-hosted-by-livid:1745:gunz-for-hire",
    "edc-las-vegas-2016:d2:wasteland:0245:gunz-for-hire",
    "edc-las-vegas-2017:d2:wasteland:0130:gunz-for-hire",
+   "edc-las-vegas-2019:d2:wasteland:0345:gunz-for-hire",
+   "edc-las-vegas-2021:d2:wasteland:0130:gunz-for-hire",
    "electric-love-2023:d1:hard-dance-factory:0000:gunz-for-hire",
    "parookaville-2025:d1:cloud-factory:1815:gunz-for-hire",
    "tomorrowland-2013:d2:q-dance:0030:gunz-for-hire",
@@ -153973,6 +154277,7 @@
    "countdown-nye-2015:d1:quantum-stage:2300:eptic-b2b-habstrakt",
    "edc-las-vegas-2016:d2:basspod:2230:habstrakt",
    "edc-las-vegas-2017:d2:basspod:0330:dirtyphonics-b2b-habstrakt",
+   "edc-las-vegas-2021:d3:kineticfield:2056:habstrakt",
    "edc-las-vegas-2022:d3:cosmic-meadow:1730:bijou-b2b-habstrakt",
    "edc-las-vegas-2023:d2:cosmic-meadow:0400:habstrakt",
    "edc-las-vegas-2024:d2:cosmic-meadow:2130:joyryde-b2b-habstrakt",
@@ -154593,11 +154898,12 @@
   "billings": [
    "lost-lands-2026:llu19",
    "bass-canyon-2023:d1:hilltop-stage:1820:haliene",
+   "edc-las-vegas-2021:d1:quantumvalley:2300:haliene",
    "edc-las-vegas-2024:d2:house-of-dunkin:0000:haliene",
    "edc-orlando-2021:d2:stereo-bloom:1915:haliene-live",
    "lost-lands-2023:d3:subsidia-stage:2100:haliene"
   ],
-  "firstSeen": "2021-11-13",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2026-09-20",
   "photo": null,
   "links": []
@@ -155542,10 +155848,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2017:d3:wasteland:1900:happi"
+   "edc-las-vegas-2017:d3:wasteland:1900:happi",
+   "edc-las-vegas-2019:d2:wasteland:1900:happi"
   ],
   "firstSeen": "2017-06-18",
-  "lastSeen": "2017-06-18",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -157896,6 +158203,7 @@
    "bass-canyon-2026:d3:starlight:2000:hekler",
    "coachella-2018:d3:heineken-house:1200:hekler",
    "coachella-2018:d6:heineken-house:1200:hekler",
+   "edc-las-vegas-2019:d2:cosmicmeadow:2020:hekler",
    "escape-halloween-2023:d1:feeding-grounds:1900:hekler",
    "forbidden-kingdom-2022:d1:mystic-stage:2200:hekler",
    "forbidden-kingdom-2024:d2:cyberian-stage:1700:hekler",
@@ -158891,6 +159199,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d3:basspod:2210:herobust",
+   "edc-las-vegas-2021:d3:basspod:2330:herobust-b2b-spag-heddy",
    "forbidden-kingdom-2022:d1:forbidden-stage:1800:herobust-b2b-doctor-p",
    "hard-summer-2019:d2:green-tent:2100:herobust",
    "lollapalooza-2014:d2:perry-s:1300:herobust",
@@ -160752,6 +161061,7 @@
   "billings": [
    "coachella-2019:d1:heineken-house:1700:holy-goof",
    "creamfields-2023:d3:sub-aural:1930:holy-goof",
+   "edc-las-vegas-2019:d1:stereobloom:2315:holy-goof",
    "electric-love-2022:d2:club-circus:2100:holy-goof",
    "electric-love-2023:d2:club-circus:2300:holy-goof",
    "hard-summer-2019:d1:harder-stage:1550:holy-goof",
@@ -161215,6 +161525,7 @@
    "tomorrowland-thailand-2026:tmlth-ameme-b2b-honeyluv",
    "arc-2024:d2:elrow:1900:honeyluv-b2b-dennis-ferrer",
    "creamfields-2023:d4:mk-presents:1400:honeyluv",
+   "edc-las-vegas-2021:d1:sterobloom:2015:honeyluv",
    "edc-las-vegas-2022:d2:stereo-bloom:2100:honeyluv",
    "edc-las-vegas-2024:d3:stereo-bloom:0145:honeyluv",
    "edc-mexico-2023:d1:stereobloom:1900:honeyluv",
@@ -161234,7 +161545,7 @@
    "ubbi-dubbi-2026:d1:zoom-room:1745:honeyluv",
    "world-club-dome-2026:d3:pool-stage:1800:honeyluv"
   ],
-  "firstSeen": "2022-05-21",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2026-12-13",
   "photo": null,
   "links": []
@@ -164635,6 +164946,7 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2019:d1:cheshire-woods:2100:i-o",
+   "edc-las-vegas-2019:d1:circuitgrounds:1900:i-o",
    "edc-orlando-2019:d2:kineticfield:1500:i-o",
    "escape-halloween-2019:d2:the-grimm:1830:i-o"
   ],
@@ -165447,6 +165759,7 @@
    "creamfields-2023:d3:higher-ground:1930:idris-elba",
    "creamfields-2023:d3:higher-ground:2100:idris-elba-b2b-hannah-wants",
    "crssd-fall-2024:d2:the-palms:1845:idris-elba",
+   "edc-las-vegas-2019:d1:neongarden:2200:solardo-b2b-idris-elba",
    "movement-2024:d2:pyramid:2200:kevin-saunderson-b2b-idris-elba",
    "tomorrowland-2018:d6:core:1630:idris-elba"
   ],
@@ -165927,6 +166240,7 @@
    "creamfields-2026:d2:pepsi-max-presents-full-on:1800:ilan-bluestone",
    "dreamstate-socal-2019:d2:the-dream:0100:andrew-bayer-b2b-ilan-bluestone",
    "dreamstate-socal-2025:d1:the-vision:2200:ilan-bluestone",
+   "edc-las-vegas-2021:d2:quantumvalley:0130:ilan-bluestone",
    "edc-las-vegas-2022:d1:quantum-valley:0100:ilan-bluestone",
    "tomorrowland-2018:d1:garden-of-madness:0000:ilan-bluestone",
    "tomorrowland-2019:d1:youphoria:2000:ilan-bluestone",
@@ -166230,6 +166544,7 @@
    "decadence-colorado-2024:d2:mainframe-stage:0045:illenium-b2b-salnder",
    "decadence-colorado-2025:d2:mainframe:2325:illenium-b2b-excision",
    "edc-las-vegas-2017:d1:cosmicmeadow:2300:illenium",
+   "edc-las-vegas-2019:d3:circuitgrounds:0130:illenium-dj-set",
    "edc-las-vegas-2022:d3:kinetic-field:0139:illenium",
    "edc-las-vegas-2024:d1:kinetic-field:0147:illenium",
    "edc-las-vegas-2025:d2:kinetic-field:0147:illenium-b2b-slander",
@@ -166290,6 +166605,21 @@
   ],
   "firstSeen": "2019-08-04",
   "lastSeen": "2025-06-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "illuminize",
+  "name": "Illuminize",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d2:wasteland:1900:illuminize"
+  ],
+  "firstSeen": "2021-10-23",
+  "lastSeen": "2021-10-23",
   "photo": null,
   "links": []
  },
@@ -167383,6 +167713,8 @@
    "dreamstate-socal-2016:d1:the-sequence:0000:infected-mushroom-psytrance-dj-set",
    "dreamstate-socal-2023:d1:the-sequence:0000:infected-mushroom",
    "edc-las-vegas-2017:d2:quantumvalley:0430:infected-mushroom-dj-set",
+   "edc-las-vegas-2019:d2:quantumvalley:0330:infected-mushroom",
+   "edc-las-vegas-2021:d3:quantumvalley:0330:infected-mushroom",
    "edc-las-vegas-2023:d1:quantum-valley:0200:infected-mushroom",
    "edc-las-vegas-2024:d1:quantum-valley:0200:infected-mushroom",
    "edc-mexico-2022:d3:circuitgrounds:2000:infected-mushroom",
@@ -167455,6 +167787,7 @@
    "beyond-wonderland-gorge-2025:d2:mad-hatter-s-castle:2030:infekt",
    "beyond-wonderland-gorge-2026:d1:mad-hatter-s-castle:2330:riot-ten-b2b-infekt",
    "das-energi-2025:d1:synergy-station:2330:infekt",
+   "edc-las-vegas-2019:d3:basspod:1900:infekt-b2b-mvrda-b2b-samplifire",
    "edc-las-vegas-2025:d2:basspod:2130:infekt",
    "edc-mexico-2025:d1:wasteland:1900:infekt",
    "edc-orlando-2025:d2:circuitgrounds:1800:infekt",
@@ -167468,7 +167801,7 @@
    "tomorrowland-2024:d5:planaxis:2300:jessica-audiffred-b2b-infekt",
    "tomorrowland-2025:d4:the-rose-garden:2100:infekt"
   ],
-  "firstSeen": "2022-09-25",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2026-09-19",
   "photo": null,
   "links": []
@@ -170993,8 +171326,8 @@
   "name": "J. Worra",
   "aliases": [
    "J. WORRA",
-   "J.Worra",
-   "J Worra"
+   "J Worra",
+   "J.Worra"
   ],
   "kind": "performer",
   "parents": [],
@@ -171002,6 +171335,7 @@
   "billings": [
    "arc-2024:d1:elrow:1600:j-worra",
    "beyond-wonderland-socal-2019:d2:cheshire-woods:2100:sage-armstrong-b2b-j-worra",
+   "edc-las-vegas-2021:d1:sterobloom:0215:j-worra",
    "edc-las-vegas-2023:d3:cosmic-meadow:2130:j-worra",
    "edc-las-vegas-2024:d1:stereo-bloom:0000:j-worra",
    "edc-mexico-2022:d3:stereobloom:1730:j-worra",
@@ -173860,6 +174194,7 @@
    "crssd-fall-2025:d2:palms:1900:jamie-jones-b2b-adam-ten",
    "edc-las-vegas-2013:d3:neongarden:0330:jamie-jones",
    "edc-las-vegas-2017:d2:neongarden:0200:jamie-jones",
+   "edc-las-vegas-2019:d3:kineticfield:0420:jamie-jones",
    "edc-las-vegas-2024:d2:neon-garden:0100:jamie-jones",
    "edc-mexico-2026:d3:neongarden-hosted-by-factory-93:2300:jamie-jones",
    "edc-orlando-2016:d2:neongarden:2230:jamie-jones",
@@ -175120,6 +175455,21 @@
   "links": []
  },
  {
+  "key": "jase-thirlwall",
+  "name": "Jase Thirlwall",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d1:quantumvalley:2000:jase-thirlwall"
+  ],
+  "firstSeen": "2019-05-17",
+  "lastSeen": "2019-05-17",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jasiah",
   "name": "JASIAH",
   "aliases": [],
@@ -175450,6 +175800,7 @@
    "groove-cruise-2027:gc-jason-ross",
    "dreamstate-socal-2016:d1:the-dream:1900:jason-ross",
    "dreamstate-socal-2019:d2:the-dream:2100:jason-ross",
+   "edc-las-vegas-2021:d2:kineticfield:2049:jason-ross",
    "edc-las-vegas-2022:d2:circuit-grounds:0430:jason-ross",
    "edc-orlando-2021:d2:kinetic-field:1526:jason-ross",
    "nocturnal-wonderland-2021:d2:sunken-garden:2000:jason-ross",
@@ -175641,6 +175992,8 @@
    "edc-las-vegas-2016:d1:kineticfield:2244:jauz",
    "edc-las-vegas-2017:d1:cosmicmeadow:0000:jauz",
    "edc-las-vegas-2017:d3:kineticfield:0128:alison-wonderland-b2b-diplo-b2b-jauz",
+   "edc-las-vegas-2021:d1:basspod:2330:jauz-b2b-peekaboo",
+   "edc-las-vegas-2021:d2:circuitgrounds:0245:jauz",
    "edc-las-vegas-2022:d2:cosmic-meadow:0430:jauz",
    "edc-mexico-2020:d3:kinetic-field:2012:jauz",
    "edc-orlando-2016:d2:kineticfield:1747:jauz",
@@ -176710,11 +177063,12 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2012:d1:circuitgrounds:2030:jaytech",
+   "edc-las-vegas-2021:d3:quantumvalley:2000:jaytech",
    "tomorrowland-2011:d2:above-and-beyond-s-group-therapy-stage:2000:jaytech",
    "tomorrowland-2012:d1:above-and-beyond-group-therapy-stage:2030:jaytech"
   ],
   "firstSeen": "2011-07-23",
-  "lastSeen": "2012-07-27",
+  "lastSeen": "2021-10-24",
   "photo": null,
   "links": []
  },
@@ -178623,6 +178977,7 @@
   "key": "jerome-isma-ae",
   "name": "Jerome Isma-Ae",
   "aliases": [
+   "Jerome Isma-ae",
    "JEROME ISMA-AE"
   ],
   "kind": "performer",
@@ -178630,10 +178985,11 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2023:d1:the-vision:1800:jerome-isma-ae",
+   "edc-las-vegas-2021:d3:quantumvalley:2100:jerome-isma-ae",
    "edc-las-vegas-2023:d1:quantum-valley:2000:jerome-isma-ae",
    "edc-las-vegas-2024:d3:quantum-valley:2200:jerome-isma-ae"
   ],
-  "firstSeen": "2023-05-19",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2024-05-19",
   "photo": null,
   "links": []
@@ -182598,6 +182954,7 @@
    "dreamstate-socal-2016:d2:the-vision:0000:john-askew",
    "edc-las-vegas-2016:d3:circuitgrounds:2000:john-askew",
    "edc-las-vegas-2017:d1:quantumvalley:2200:john-askew",
+   "edc-las-vegas-2019:d1:quantumvalley:2300:john-askew",
    "edc-orlando-2019:d3:stereobloom:2000:john-askew",
    "tomorrowland-2018:d6:arch:1630:john-askew"
   ],
@@ -183171,6 +183528,7 @@
    "dreamstate-socal-2025:d2:the-vision:2300:john-o-callaghan",
    "edc-las-vegas-2016:d1:stage7:0330:john-o-callaghan",
    "edc-las-vegas-2017:d3:quantumvalley:2300:john-o-callaghan",
+   "edc-las-vegas-2019:d2:quantumvalley:2300:john-o-callaghan",
    "edc-las-vegas-2022:d1:quantum-valley:0330:john-o-callaghan",
    "tomorrowland-2010:d1:tranceaddict:0000:john-o-callaghan",
    "tomorrowland-2013:d2:ferry-corsten-pr-full-on:2045:john-o-callaghan",
@@ -183303,6 +183661,9 @@
    "creamfields-2023:d3:runway-trick:2000:john-summit",
    "crssd-fall-2025:d2:ocean:2030:john-summit",
    "decadence-colorado-2023:d1:motherboard-stage:1955:john-summit",
+   "edc-las-vegas-2021:d1:cosmicmeadow:1700:john-summit",
+   "edc-las-vegas-2021:d3:sterobloom:2300:john-summit",
+   "edc-las-vegas-2021:d3:sterobloom:0130:lee-foss-b2b-john-summit",
    "edc-las-vegas-2022:d3:circuit-grounds:2200:john-summit",
    "edc-las-vegas-2024:d1:circuit-grounds:0300:john-summit",
    "edc-las-vegas-2024:d3:kinetic-field:0413:john-summit-b2b-green-velvet",
@@ -183340,7 +183701,7 @@
    "ultra-miami-2022:d2:the-cove:1630:john-summit",
    "ultra-south-africa-2026:d1:ultra-mainstage:0030:john-summit"
   ],
-  "firstSeen": "2021-11-13",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2026-07-30",
   "photo": null,
   "links": []
@@ -185344,11 +185705,12 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2022:d1:the-vision:2100:jorza",
+   "edc-las-vegas-2021:d3:quantumvalley:1900:jorza",
    "edc-las-vegas-2022:d1:quantum-valley:2100:jorza",
    "edc-las-vegas-2023:d2:quantum-valley:2130:jorza",
    "edc-orlando-2023:d3:stereo-bloom:1500:jorza"
   ],
-  "firstSeen": "2022-05-20",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2023-11-12",
   "photo": null,
   "links": []
@@ -185699,6 +186061,7 @@
    "coachella-2018:d6:yuma:1840:joseph-capriati",
    "creamfields-2026:d3:steel-yard:0230:joseph-capriati-b2b-sosa",
    "crssd-fall-2022:d1:city-steps:2130:joseph-capriati",
+   "edc-las-vegas-2019:d2:neongarden:0230:joseph-capriati",
    "edc-las-vegas-2022:d2:neon-garden:0000:joseph-capriati",
    "edc-las-vegas-2024:d2:neon-garden:0400:joseph-capriati",
    "edc-mexico-2023:d2:neongarden:0030:joseph-capriati",
@@ -186731,6 +187094,7 @@
    "countdown-nye-2024:d1:nebula:2115:joyryde",
    "edc-las-vegas-2016:d3:cosmicmeadow:2115:joyryde",
    "edc-las-vegas-2017:d3:circuitgrounds:0330:joyryde",
+   "edc-las-vegas-2019:d1:cosmicmeadow:0200:joyryde",
    "edc-las-vegas-2024:d2:cosmic-meadow:2130:joyryde-b2b-habstrakt",
    "edc-mexico-2020:d3:circuit-grounds:2030:joyryde",
    "edc-orlando-2017:d2:circuitgrounds:1930:joyryde",
@@ -186744,6 +187108,21 @@
   ],
   "firstSeen": "2016-06-19",
   "lastSeen": "2026-10-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "joyryde-dnb",
+  "name": "Joyryde (DnB)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d3:basspod:2130:joyryde-dnb"
+  ],
+  "firstSeen": "2021-10-24",
+  "lastSeen": "2021-10-24",
   "photo": null,
   "links": []
  },
@@ -187110,6 +187489,7 @@
    "decadence-arizona-2024:d1:grand-palace:1905:jstjr-b2b-nostalgix",
    "edc-las-vegas-2016:d1:upsidedownhouse:0100:jstjr",
    "edc-las-vegas-2017:d1:upside-downhouse:0215:jstjr",
+   "edc-las-vegas-2019:d2:basspod:2100:jstjr",
    "edc-las-vegas-2022:d1:cosmic-meadow:0230:jstjr",
    "edc-las-vegas-2023:d2:cosmic-meadow:0140:jstjr",
    "edc-mexico-2023:d1:circuitgrounds:1715:jstjr",
@@ -189208,6 +189588,7 @@
   "billings": [
    "creamfields-2026:d1:nation:2100:junkie-kid",
    "edc-las-vegas-2017:d1:wasteland:0430:junkie-kid",
+   "edc-las-vegas-2021:d2:wasteland:0230:junkie-kid",
    "edc-las-vegas-2022:d2:wasteland:2130:junkie-kid-b2b-geo",
    "edc-mexico-2022:d3:wasteland:1915:junkie-kid",
    "edc-mexico-2026:d2:wasteland-hosted-by-basscon-and-bassrush:2345:junkie-kid",
@@ -189939,6 +190320,7 @@
    "coachella-2018:d1:sahara:1655:justin-martin",
    "coachella-2018:d4:sahara:1655:justin-martin",
    "edc-las-vegas-2013:d3:cosmicmeadow:0315:justin-martin",
+   "edc-las-vegas-2019:d1:cosmicmeadow:0415:justin-martin",
    "edc-orlando-2022:d2:stereo-bloom:2130:justin-martin",
    "electric-forest-2014:d1:tripolee:2200:justin-martin",
    "hard-summer-2012:d2:rbma-discotheque:2120:justin-martin",
@@ -190648,6 +191030,7 @@
   ],
   "billings": [
    "edc-las-vegas-2017:d3:cosmicmeadow:1940:k-d",
+   "edc-las-vegas-2021:d2:cosmicmeadow:0435:gammer-b2b-k-d",
    "edc-las-vegas-2022:d1:cosmic-meadow:2150:k-d",
    "edc-mexico-2023:d2:wasteland:2100:k-d",
    "edc-orlando-2017:d2:circuitgrounds:1830:k-d",
@@ -191260,6 +191643,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2019:d1:the-vision:2200:kai-tracid",
+   "edc-las-vegas-2021:d1:quantumvalley:0330:kai-tracid",
    "parookaville-2023:d2:time-lab:1900:kai-tracid",
    "tomorrowland-2013:d3:i-love-the-90-s:1800:kai-tracid",
    "world-club-dome-2022:d2:cmc-dorian-gray:1930:kai-tracid"
@@ -191288,6 +191672,7 @@
    "forbidden-kingdom-2027:fk27-kai-wachi",
    "bass-canyon-2022:d2:canyon-stage:1910:kai-wachi",
    "bass-canyon-2024:d2:canyon-stage:2045:kai-wachi",
+   "edc-las-vegas-2019:d3:stereobloom:2215:kai-wachi",
    "edc-las-vegas-2022:d1:basspod:0430:kai-wachi",
    "edc-las-vegas-2023:d1:basspod:0130:sullivan-king-b2b-kai-wachi",
    "edc-las-vegas-2024:d3:basspod:0230:kai-wachi",
@@ -191301,7 +191686,7 @@
    "lost-lands-2023:d3:prehistoric-stage:1830:kai-wachi",
    "shambhala-2026:d3:pagoda:0015:kai-wachi"
   ],
-  "firstSeen": "2022-05-07",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2026-10-30",
   "photo": null,
   "links": []
@@ -191539,6 +191924,7 @@
    "bass-canyon-2022:d1:canyon-stage:1710:kaivon",
    "beyond-wonderland-gorge-2024:d1:queen-s-valley:1920:kaivon",
    "das-energi-2023:d2:synergy-station:2200:kaivon",
+   "edc-las-vegas-2021:d2:cosmicmeadow:2000:kaivon",
    "edc-las-vegas-2023:d1:cosmic-meadow:2130:kaivon",
    "edc-mexico-2022:d3:kineticfield:1655:kaivon",
    "escape-halloween-2023:d1:the-grimm:1900:kaivon",
@@ -193536,6 +193922,8 @@
    "decadence-colorado-2025:d2:motherboard:0045:kaskade",
    "edc-las-vegas-2012:d1:kineticfield:0130:kaskade",
    "edc-las-vegas-2016:d1:circuitgrounds:0130:kaskade",
+   "edc-las-vegas-2019:d2:kineticfield:0130:kaskade",
+   "edc-las-vegas-2021:d3:kineticfield:0008:kaskade",
    "edc-las-vegas-2023:d2:circuit-grounds:0030:kaskade",
    "edc-las-vegas-2024:d3:kinetic-field:0147:kaskade",
    "edc-las-vegas-2025:d2:kinetic-field:0300:kaskade",
@@ -194653,6 +195041,8 @@
    "coachella-2019:d4:sahara:0005:kayzo",
    "das-energi-2022:d2:energi-field:2315:kayzo",
    "dwp-2023:d1:neon-jungle:2340:kayzo",
+   "edc-las-vegas-2019:d2:circuitgrounds:2245:kayzo",
+   "edc-las-vegas-2021:d1:basspod:0130:kayzo-b2b-knife-party",
    "edc-las-vegas-2022:d2:circuit-grounds:0330:kayzo",
    "edc-mexico-2020:d2:kinetic-field:2013:kayzo",
    "edc-mexico-2025:d2:wasteland:2100:kayzo",
@@ -195768,6 +196158,7 @@
   "billings": [
    "beyond-wonderland-socal-2019:d2:cheshire-woods:1800:kendoll",
    "das-energi-2023:d2:galactic-flats:1900:kendoll",
+   "edc-las-vegas-2019:d1:stereobloom:2100:kendoll",
    "edc-las-vegas-2022:d1:rynobus:0100:kendoll",
    "edc-las-vegas-2024:d1:rynobus:2000:kittrix-b2b-kendoll",
    "escape-halloween-2019:d1:crazy-town:2000:kendoll",
@@ -197514,6 +197905,7 @@
    "dreamstate-socal-2023:d1:the-sequence:1600:khromata",
    "dreamstate-socal-2024:d2:the-sequence:1300:khromata",
    "dreamstate-socal-2025:d2:the-sequence:1600:khromata",
+   "edc-las-vegas-2021:d1:quantumvalley:1900:khromata",
    "edc-las-vegas-2022:d2:quantum-valley:1900:khromata",
    "lightning-in-a-bottle-2019:d4:the-stacks:2210:khromata",
    "ultra-miami-2025:d2:umf-radio:1400:khromata"
@@ -198331,16 +198723,18 @@
  },
  {
   "key": "kikeone",
-  "name": "KikeONE",
+  "name": "KikeOne",
   "aliases": [],
   "kind": "performer",
   "parents": [],
   "projects": [
    "k1"
   ],
-  "billings": [],
-  "firstSeen": null,
-  "lastSeen": null,
+  "billings": [
+   "edc-las-vegas-2019:d1:wasteland:2030:kikeone"
+  ],
+  "firstSeen": "2019-05-17",
+  "lastSeen": "2019-05-17",
   "photo": null,
   "links": []
  },
@@ -198555,13 +198949,14 @@
   "projects": [],
   "billings": [
    "das-energi-2022:d1:energi-field:1740:kill-script",
+   "edc-las-vegas-2021:d2:kineticfield:1900:kill-script",
    "edc-las-vegas-2023:d1:circuit-grounds:1900:kill-script",
    "edc-orlando-2021:d1:kinetic-field:1410:kill-script",
    "edc-orlando-2022:d1:kinetic-field:1429:kill-script",
    "escape-halloween-2022:d2:the-grimm:1600:kill-script",
    "lights-all-night-2022:d2:the-metroplex:1800:kill-script"
   ],
-  "firstSeen": "2021-11-12",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2023-05-19",
   "photo": null,
   "links": []
@@ -200899,9 +201294,10 @@
    "escape-halloween-2026:esc-kloud-d1",
    "countdown-nye-2026:cdny-kloud",
    "edc-mexico-2027:edcmx27-kloud",
+   "edc-las-vegas-2021:d2:circuitgrounds:1900:kloud",
    "escape-halloween-2022:d2:the-grimm:1815:kloud"
   ],
-  "firstSeen": "2022-10-29",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2027-02-20",
   "photo": null,
   "links": []
@@ -201129,6 +201525,8 @@
    "edc-las-vegas-2013:d1:kineticfield:0230:knife-party",
    "edc-las-vegas-2013:d3:cosmicmeadow:0030:knife-party",
    "edc-las-vegas-2016:d1:cosmicmeadow:0215:knife-party",
+   "edc-las-vegas-2021:d1:basspod:0130:kayzo-b2b-knife-party",
+   "edc-las-vegas-2021:d3:cosmicmeadow:0345:knife-party",
    "edc-mexico-2020:d2:circuit-grounds:2330:knife-party",
    "electric-forest-2013:d3:sherwood-court:0115:knife-party",
    "lollapalooza-2013:d3:perry-s:2025:knife-party",
@@ -204365,6 +204763,7 @@
    "coachella-2016:d3:sahara:2140:kshmr",
    "coachella-2016:d6:sahara:2135:kshmr",
    "edc-las-vegas-2016:d1:circuitgrounds:0415:kshmr",
+   "edc-las-vegas-2021:d2:kineticfield:0310:kshmr",
    "edc-mexico-2020:d3:kinetic-field:2142:kshmr",
    "edc-orlando-2017:d2:kineticfield:1752:kshmr",
    "edc-orlando-2021:d2:kinetic-field:2003:kshmr",
@@ -205406,6 +205805,7 @@
    "coachella-2018:d1:coachella-stage:2030:kygo",
    "coachella-2018:d4:coachella-stage:2030:kygo",
    "edc-las-vegas-2017:d2:kineticfield:2240:kygo",
+   "edc-las-vegas-2021:d3:kineticfield:0132:kygo",
    "edc-orlando-2021:d3:kinetic-field:1728:kygo-sunset",
    "electric-forest-2014:d4:forest-stage:1745:kygo",
    "electric-love-2022:d1:mainstage:2020:kygo",
@@ -207116,6 +207516,8 @@
    "edc-las-vegas-2013:d2:basscon:2330:lady-faith",
    "edc-las-vegas-2016:d3:wasteland:0230:lady-faith",
    "edc-las-vegas-2017:d1:wasteland:2130:lady-faith",
+   "edc-las-vegas-2019:d2:wasteland:2145:lady-faith",
+   "edc-las-vegas-2021:d1:wasteland:0130:lady-faith",
    "edc-las-vegas-2022:d2:wasteland:2330:lady-faith",
    "edc-las-vegas-2023:d2:wasteland:2330:lady-faith",
    "edc-las-vegas-2024:d3:wasteland:2330:lady-faith",
@@ -208210,6 +208612,7 @@
    "countdown-nye-2016:d1:quantum:0030:lane-8",
    "edc-las-vegas-2016:d2:neongarden:2200:lane-8",
    "edc-las-vegas-2016:d2:smirnoff-house:0000:lane-8",
+   "edc-las-vegas-2021:d3:circuitgrounds:2245:lane-8",
    "edc-las-vegas-2023:d3:quantum-valley:2300:lane-8",
    "electric-forest-2026:d4:tripolee:0045:lane-8",
    "iii-points-2023:d2:rc-cola:2345:lane-8",
@@ -210286,6 +210689,7 @@
    "coachella-2025:d5:yuma:1500:layton-giordani",
    "das-energi-2024:d1:galactic-flats:2200:cassian-b2b-layton-giordani",
    "das-energi-2026:d1:galactic-awakening:2045:layton-giordani",
+   "edc-las-vegas-2019:d3:neongarden:2030:layton-giordani-b2b-bart-skils",
    "edc-las-vegas-2025:d1:circuit-grounds:0430:layton-giordani",
    "edc-mexico-2025:d1:circuitgrounds:1945:layton-giordani",
    "edc-orlando-2019:d2:neongarden:1500:layton-giordani",
@@ -210301,7 +210705,7 @@
    "tomorrowland-2026:d5:crystal-garden:2100:hi-lo-b2b-layton-giordani",
    "tomorrowland-brasil-2023:d1:essence-by-beck-s:2200:nicole-moudaber-b2b-layton-giordani"
   ],
-  "firstSeen": "2019-07-28",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2026-09-26",
   "photo": null,
   "links": []
@@ -210954,6 +211358,7 @@
   "billings": [
    "coachella-2016:d3:do-lab:1630:le-youth",
    "decadence-arizona-2024:d1:royal-ballroom:1910:le-youth",
+   "edc-las-vegas-2021:d3:circuitgrounds:2015:le-youth",
    "edc-las-vegas-2023:d3:quantum-valley:2200:le-youth",
    "edc-las-vegas-2025:d3:quantum-valley:2200:le-youth",
    "ubbi-dubbi-2024:d1:zoom-room:2015:le-youth"
@@ -211389,6 +211794,9 @@
    "coachella-2015:d4:yuma:1530:lee-foss",
    "coachella-2016:d3:do-lab:1900:lee-foss",
    "edc-las-vegas-2017:d2:neongarden:0400:lee-foss",
+   "edc-las-vegas-2021:d2:cosmicmeadow:1745:diplo-b2b-lee-foss",
+   "edc-las-vegas-2021:d3:sterobloom:0015:lee-foss",
+   "edc-las-vegas-2021:d3:sterobloom:0130:lee-foss-b2b-john-summit",
    "edc-las-vegas-2022:d3:circuit-grounds:2100:lee-foss",
    "edc-las-vegas-2022:d3:bionic-jungle:0330:lee-foss",
    "edc-orlando-2019:d2:stereobloom:2230:lee-foss",
@@ -211816,10 +212224,11 @@
    "beyond-wonderland-socal-2019:d1:caterpillar-s-garden:1700:leiel",
    "dreamstate-socal-2016:d2:the-sequence:1700:leiel",
    "edc-las-vegas-2016:d1:wasteland:1900:leiel",
-   "edc-las-vegas-2017:d3:quantumvalley:1900:leiel"
+   "edc-las-vegas-2017:d3:quantumvalley:1900:leiel",
+   "edc-las-vegas-2019:d3:quantumvalley:1900:leiel"
   ],
   "firstSeen": "2016-03-18",
-  "lastSeen": "2019-03-22",
+  "lastSeen": "2019-05-19",
   "photo": null,
   "links": []
  },
@@ -215225,6 +215634,8 @@
    "defqon1-2023:d4:yellow:1400:lil-texas",
    "defqon1-2024:d2:black-hardcore-hosted-by-nolz:2000:lil-texas",
    "defqon1-2025:d2:black:2030:lil-texas",
+   "edc-las-vegas-2019:d1:wasteland:2130:lil-texas",
+   "edc-las-vegas-2021:d2:wasteland:0430:lil-texas",
    "edc-las-vegas-2022:d2:wasteland:0230:lil-texas",
    "edc-las-vegas-2023:d1:wasteland:0230:lil-texas",
    "edc-las-vegas-2024:d2:wasteland:0130:lil-texas",
@@ -216294,6 +216705,8 @@
    "das-energi-2026:d2:galactic-awakening:2340:liquid-stranger",
    "decadence-colorado-2024:d1:mainframe-stage:0100:liquid-stranger",
    "edc-las-vegas-2017:d1:basspod:2230:liquid-stranger-b2b-space-jesus-b2b-bleep-bloop",
+   "edc-las-vegas-2019:d1:basspod:2330:liquid-stranger",
+   "edc-las-vegas-2021:d3:basspod:0130:liquid-stranger",
    "edc-las-vegas-2022:d3:basspod:0030:liquid-stranger",
    "edc-las-vegas-2025:d3:basspod:0030:liquid-stranger",
    "edc-mexico-2023:d2:wasteland:0000:liquid-stranger",
@@ -217624,6 +218037,7 @@
    "defqon1-2025:d4:uv:1400:lny-tnz",
    "edc-las-vegas-2016:d1:wasteland:2300:lny-tnz",
    "edc-las-vegas-2017:d3:wasteland:2030:lny-tnz",
+   "edc-las-vegas-2019:d3:wasteland:2130:lny-tnz",
    "edc-las-vegas-2022:d1:wasteland:2230:lny-tnz",
    "escape-halloween-2023:d1:sanitarium:2200:lny-tnz",
    "parookaville-2022:d3:power-plant:2300:lny-tnz",
@@ -217753,13 +218167,14 @@
    "edc-las-vegas-2012:d3:basspod:2200:loadstar",
    "edc-las-vegas-2013:d3:basspod:2220:loadstar",
    "edc-las-vegas-2016:d2:basspod:2000:frankee-b2b-loadstar",
+   "edc-las-vegas-2021:d1:basspod:0230:delta-heavy-b2b-loadstar",
    "edc-orlando-2017:d1:circuitgrounds:1800:dc-breaks-b2b-loadstar",
    "nocturnal-wonderland-2011:d2:sunken-garden:2230:loadstar",
    "nocturnal-wonderland-2019:d2:labyrinth:1645:loadstar",
    "shambhala-2013:d3:village:0200:loadstar"
   ],
   "firstSeen": "2011-09-24",
-  "lastSeen": "2019-09-15",
+  "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
  },
@@ -218009,6 +218424,7 @@
    "edc-las-vegas-2012:d2:cosmicmeadow:0300:loco-dice",
    "edc-las-vegas-2013:d1:neongarden:2330:loco-dice",
    "edc-las-vegas-2016:d1:neongarden:0100:loco-dice",
+   "edc-las-vegas-2021:d1:neongarden:0000:loco-dice",
    "edc-las-vegas-2023:d1:neon-garden:0230:loco-dice-b2b-fisher",
    "edc-las-vegas-2024:d2:neon-garden:0230:loco-dice",
    "edc-las-vegas-2025:d2:neon-garden:0030:the-martinez-brothers-b2b-loco-dice",
@@ -220394,6 +220810,7 @@
    "coachella-2022:d1:sahara:1450:lost-kings",
    "coachella-2022:d4:sahara:1450:lost-kings",
    "countdown-nye-2019:d1:mothership:1700:lost-kings",
+   "edc-las-vegas-2021:d3:kineticfield:2000:lost-kings",
    "edc-orlando-2019:d3:kineticfield:1519:lost-kings",
    "lollapalooza-2021:d3:solana-x-perry-s:1800:lost-kings",
    "summerfest-2023:d1:miller-lite-oasis-stage:2030:lost-kings",
@@ -220742,6 +221159,8 @@
    "countdown-nye-2026:cdny-loud-luxury",
    "beyond-wonderland-gorge-2025:d1:queen-s-valley:2225:loud-luxury",
    "decadence-colorado-2025:d1:motherboard:2355:loud-luxury",
+   "edc-las-vegas-2019:d2:kineticfield:2120:loud-luxury",
+   "edc-las-vegas-2021:d1:kineticfield:2207:loud-luxury",
    "edc-las-vegas-2023:d3:kinetic-field:2319:loud-luxury",
    "edc-las-vegas-2025:d3:cosmic-meadow:0000:loud-luxury",
    "edc-mexico-2026:d2:kineticfield-hosted-by-dos-equis:2032:loud-luxury",
@@ -220756,7 +221175,7 @@
    "tomorrowland-2019:d2:mainstage:1550:loud-luxury",
    "tomorrowland-2019:d5:lotus:1700:loud-luxury"
   ],
-  "firstSeen": "2019-07-20",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2027-01-01",
   "photo": null,
   "links": []
@@ -220923,6 +221342,7 @@
    "das-energi-2022:d2:galactic-flats:0045:louis-the-child",
    "decadence-colorado-2025:d2:motherboard:2220:louis-the-child",
    "edc-las-vegas-2017:d2:cosmicmeadow:2130:louis-the-child",
+   "edc-las-vegas-2021:d2:cosmicmeadow:0125:louis-the-child",
    "edc-mexico-2020:d3:circuit-grounds:2315:louis-the-child",
    "edc-orlando-2021:d3:circuit-grounds:2245:louis-the-child",
    "electric-forest-2022:d1:tripolee:2130:louis-the-child",
@@ -221928,6 +222348,7 @@
    "coachella-2026:d6:quasar:1800:lp-giobbi",
    "creamfields-2023:d4:fatboy-slim-loves:1830:lp-giobbi",
    "crssd-fall-2023:d1:ocean-view:1430:lp-giobbi",
+   "edc-las-vegas-2021:d1:sterobloom:2230:lp-giobbi",
    "edc-las-vegas-2022:d2:kinetic-field:2000:lp-giobbi",
    "edc-las-vegas-2022:d2:stereo-bloom:2300:lp-giobbi-b2b-born-dirty",
    "edc-las-vegas-2022:d3:forest-house-art-car:0130:lp-giobbi",
@@ -222624,6 +223045,8 @@
   "billings": [
    "countdown-nye-2019:d1:biosphere:0001:lucati",
    "countdown-nye-2025:d1:beatbox:0300:lucati",
+   "edc-las-vegas-2019:d2:stereobloom:2000:lucati",
+   "edc-las-vegas-2021:d1:circuitgrounds:1900:lucati",
    "edc-las-vegas-2022:d1:cosmic-meadow:1700:westend-b2b-lucati",
    "edc-las-vegas-2022:d2:parliament-art-car:0300:lucati",
    "edc-las-vegas-2022:d3:stereo-bloom:0330:lucati",
@@ -222635,7 +223058,7 @@
    "nocturnal-wonderland-2021:d2:wolves-den:1600:lucati",
    "sunset-on-the-river-2022:d3:horizon-stage:1630:lucati"
   ],
-  "firstSeen": "2019-08-03",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2025-12-31",
   "photo": null,
   "links": []
@@ -222997,6 +223420,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:basspod:2230:lucii",
    "edc-orlando-2021:d3:circuit-grounds:1605:lucii",
    "escape-halloween-2021:d1:psycho-circus:1800:lucii",
    "escape-halloween-2022:d2:feeding-grounds:2045:lucii",
@@ -223966,10 +224390,11 @@
   "billings": [
    "countdown-nye-2019:d1:twilight-zone:1700:luke-andy",
    "countdown-nye-2019:d1:biosphere:1830:luke-andy",
+   "edc-las-vegas-2021:d1:sterobloom:0430:luke-andy",
    "hard-summer-2019:d1:corona-electric-beach:1400:luke-andy"
   ],
   "firstSeen": "2019-08-03",
-  "lastSeen": "2019-12-31",
+  "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
  },
@@ -226420,6 +226845,7 @@
    "coachella-2018:d4:gobi:2245:maceo-plex",
    "coachella-2023:d1:yuma:2315:maceo-plex",
    "coachella-2023:d4:yuma:2315:maceo-plex",
+   "edc-las-vegas-2021:d2:neongarden:0100:maceo-plex",
    "edc-mexico-2024:d1:neongarden:2300:maceo-plex",
    "kappa-futurfestival-2024:d2:voyager:2230:maceo-plex",
    "kappa-futurfestival-2025:d3:nova:2100:adam-beyer-b2b-maceo-plex",
@@ -226805,6 +227231,7 @@
    "defqon1-2024:d1:black-the-gathering-hosted-by-da-mouth-of-madness:1800:mad-dog",
    "defqon1-2025:d4:black:1500:mad-dog",
    "edc-las-vegas-2017:d2:wasteland:0415:mad-dog-b2b-dj-anime",
+   "edc-las-vegas-2021:d1:wasteland:0230:mad-dog",
    "edc-las-vegas-2022:d1:wasteland:0430:mad-dog",
    "escape-halloween-2021:d1:sanitarium:0100:mad-dog",
    "kappa-futurfestival-2026:d2:solar:1630:mad-dog",
@@ -227580,6 +228007,7 @@
    "lights-all-night-2026:lan-madgrrl",
    "bass-canyon-2025:d1:starlight-stage:2300:madgrrl",
    "beyond-wonderland-socal-2019:d2:caterpillar-s-garden:1700:madgrrl",
+   "edc-las-vegas-2019:d1:wasteland:1900:madgrrl",
    "escape-halloween-2025:d1:feeding-grounds:1800:madgrrl",
    "lost-lands-2023:d3:artifact-stage:0100:madgrrl",
    "lost-lands-2024:d2:raptor-stage:0300:madgrrl"
@@ -227874,9 +228302,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d3:basspod:2030:maduk",
    "tomorrowland-2022:d1:rose-garden:1800:maduk"
   ],
-  "firstSeen": "2022-07-15",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2022-07-15",
   "photo": null,
   "links": []
@@ -229744,6 +230173,8 @@
    "coachella-2023:d1:sahara:1615:malaa",
    "coachella-2023:d4:sahara:1555:malaa",
    "decadence-colorado-2023:d2:mainframe-stage:2230:malaa",
+   "edc-las-vegas-2019:d1:cosmicmeadow:1730:malaa",
+   "edc-las-vegas-2021:d3:circuitgrounds:0230:malaa",
    "edc-las-vegas-2023:d1:kinetic-field:0306:malaa-b2b-wax-motif",
    "edc-mexico-2022:d3:circuitgrounds:2100:malaa",
    "edc-orlando-2023:d2:kinetic-field:1727:malaa-b2b-wax-motif-sunset-set",
@@ -231852,6 +232283,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d3:basspod:2230:marauda",
    "edc-las-vegas-2022:d2:basspod:0030:marauda",
    "edc-las-vegas-2024:d1:basspod:0130:marauda",
    "electric-love-2022:d2:club-circus:0000:marauda",
@@ -231862,7 +232294,7 @@
    "lost-lands-2024:d2:wompy-woods:2300:marauda",
    "parookaville-2022:d1:cloud-factory:0100:marauda"
   ],
-  "firstSeen": "2022-05-07",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2024-12-28",
   "photo": null,
   "links": []
@@ -234597,15 +235029,18 @@
  },
  {
   "key": "mark-sixma",
-  "name": "MARK SIXMA",
-  "aliases": [],
+  "name": "Mark Sixma",
+  "aliases": [
+   "MARK SIXMA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:quantumvalley:2300:mark-sixma",
    "groove-cruise-2025:d2:aquatheater-deck-6:1930:mark-sixma"
   ],
-  "firstSeen": "2025-01-24",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2025-01-24",
   "photo": null,
   "links": []
@@ -234961,6 +235396,7 @@
    "edc-las-vegas-2012:d2:circuitgrounds:2345:markus-schulz",
    "edc-las-vegas-2013:d2:circuitgrounds:0430:markus-schulz",
    "edc-las-vegas-2016:d3:circuitgrounds:0130:markus-schulz",
+   "edc-las-vegas-2021:d1:quantumvalley:0215:markus-schulz",
    "edc-las-vegas-2024:d1:quantum-valley:0000:markus-schulz",
    "edc-mexico-2022:d1:kineticfield:1857:markus-schulz",
    "edc-orlando-2016:d1:neongarden:2230:markus-schulz",
@@ -235116,6 +235552,7 @@
    "dreamstate-socal-2016:d2:the-dream:2100:marlo",
    "dreamstate-socal-2024:d1:the-dream:1930:marlo",
    "edc-las-vegas-2017:d2:quantumvalley:0030:marlo",
+   "edc-las-vegas-2019:d3:quantumvalley:0415:marlo",
    "edc-las-vegas-2022:d3:quantum-valley:0100:marlo",
    "edc-mexico-2023:d1:kineticfield:1857:marlo",
    "edc-mexico-2025:d3:stereobloom:2330:marlo",
@@ -235768,6 +236205,8 @@
    "creamfields-2026:d3:apex:2015:martin-garrix",
    "edc-las-vegas-2016:d2:circuitgrounds:0000:martin-garrix",
    "edc-las-vegas-2017:d1:kineticfield:2315:martin-garrix",
+   "edc-las-vegas-2019:d2:circuitgrounds:0115:martin-garrix",
+   "edc-las-vegas-2021:d2:circuitgrounds:0000:martin-garrix",
    "edc-las-vegas-2023:d3:kinetic-field:0029:martin-garrix",
    "edc-las-vegas-2024:d3:circuit-grounds:0015:martin-garrix",
    "edc-las-vegas-2025:d3:kinetic-field:0011:martin-garrix",
@@ -236881,12 +237320,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:neongarden:2000:eli-brown-b2b-mason-maynard",
    "edc-mexico-2020:d2:neon-garden:1730:mason-maynard",
    "nocturnal-wonderland-2019:d2:sunken-garden:2000:mason-maynard",
    "nocturnal-wonderland-2022:d1:sunken-garden:1800:mason-maynard",
    "tomorrowland-2022:d4:crystal-garden:1830:mason-maynard"
   ],
-  "firstSeen": "2019-09-15",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2022-09-17",
   "photo": null,
   "links": []
@@ -237701,6 +238141,7 @@
    "coachella-2023:d5:yuma:1615:mathame",
    "crssd-fall-2024:d2:city-steps:1700:mathame",
    "dwp-2023:d3:the-darker-side:2300:mathame",
+   "edc-las-vegas-2021:d3:neongarden:2000:mathame",
    "edc-mexico-2022:d3:neongarden:1830:mathame",
    "edc-mexico-2025:d3:circuitgrounds:2100:mathame",
    "edc-orlando-2024:d3:circuit-grounds:1940:mathame",
@@ -237992,6 +238433,7 @@
    "beyond-wonderland-socal-2013:d1:chess-village:1800:matrix-and-futurebound",
    "das-energi-2022:d1:synergy-station:0030:matrix-and-futurebound",
    "edc-las-vegas-2016:d1:basspod:0430:matrix-and-futurebound",
+   "edc-las-vegas-2019:d2:basspod:2200:matrix-and-futurebound-b2b-cyantific-b2b-murdock",
    "edc-mexico-2020:d2:wasteland:2000:matrix-and-futurebound",
    "tomorrowland-2015:d2:star-warz:0000:matrix-and-futurebound-ft-mc-rhymestar"
   ],
@@ -238033,6 +238475,7 @@
    "beyond-wonderland-socal-2026:d2:caterpillar-s-garden:0100:matroda",
    "countdown-nye-2016:d2:resolution:1800:matroda",
    "das-energi-2026:d3:energi-field:2340:matroda",
+   "edc-las-vegas-2021:d2:sterobloom:2300:matroda",
    "edc-las-vegas-2022:d1:stereo-bloom:0100:matroda-b2b-bleu-clair",
    "edc-las-vegas-2022:d2:circuit-grounds:2100:matroda",
    "edc-las-vegas-2023:d1:cosmic-meadow:2230:matroda",
@@ -240567,6 +241010,7 @@
    "das-energi-2022:d1:synergy-station:1945:fury-with-mc-dino",
    "das-energi-2024:d2:synergy-station:2000:fury-mc-dino",
    "das-energi-2025:d2:synergy-station:2200:fury-mc-dino",
+   "edc-las-vegas-2021:d3:basspod:1900:fury-mc-dino",
    "edc-las-vegas-2024:d2:basspod:1900:fallen-with-mc-dino",
    "edc-las-vegas-2025:d2:basspod:1900:fury-with-mc-dino",
    "edc-orlando-2017:d1:circuitgrounds:1300:fury-mc-dino",
@@ -241729,10 +242173,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d2:cosmicmeadow:0330:medasin",
    "lollapalooza-2018:d4:tito-s-handmade-vodka:untimed:medasin"
   ],
   "firstSeen": "2018-08-05",
-  "lastSeen": "2018-08-05",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -241905,6 +242350,7 @@
    "arc-2024:d1:the-grid:1830:meduza",
    "decadence-arizona-2025:d1:royal-ballroom:2025:meduza",
    "decadence-colorado-2024:d2:motherboard-stage:2345:meduza-b2b-james-hype",
+   "edc-las-vegas-2021:d1:circuitgrounds:2000:meduza",
    "edc-las-vegas-2022:d1:circuit-grounds:2215:meduza",
    "edc-las-vegas-2023:d1:circuit-grounds:2200:meduza",
    "edc-las-vegas-2025:d2:kinetic-field:0413:meduza",
@@ -242663,12 +243109,14 @@
   "key": "mele",
   "name": "Melé",
   "aliases": [
+   "Mele",
    "MELÉ"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d2:stereobloom:0415:mele",
    "edc-las-vegas-2024:d1:cosmic-meadow:1730:noizu-b2b-westend-b2b-mele",
    "edc-las-vegas-2024:d2:stereo-bloom:2000:mele",
    "edc-las-vegas-2024:d2:beatbox-boombox-art-car:2245:mele",
@@ -244136,6 +244584,7 @@
    "countdown-nye-2019:d1:area-51:1900:metrik-b2b-tc",
    "edc-las-vegas-2013:d2:basspod:1900:metrik",
    "edc-las-vegas-2017:d3:basspod:2010:fred-v-and-grafix-b2b-metrik-b2b-tc",
+   "edc-las-vegas-2019:d1:basspod:2230:friction-b2b-metrik",
    "edc-las-vegas-2023:d2:basspod:2130:metrik-b2b-grafix",
    "shambhala-2013:d3:village:0330:metrik",
    "tomorrowland-2023:d4:the-rose-garden:1800:metrik",
@@ -244901,6 +245350,7 @@
    "coachella-2022:d3:yuma:2200:michael-bibi",
    "coachella-2022:d6:yuma:1900:michael-bibi",
    "coachella-2024:d2:quasar:1915:michael-bibi",
+   "edc-las-vegas-2021:d1:neongarden:2200:michael-bibi",
    "edc-mexico-2022:d3:neongarden:2130:michael-bibi",
    "edc-mexico-2023:d3:neongarden:2300:michael-bibi",
    "edc-orlando-2021:d1:neon-garden:2100:the-martinez-brothers-b2b-michael-bibi",
@@ -245880,6 +246330,7 @@
    "coachella-2019:d3:heineken-house:1545:midnight-tyrannosaurus",
    "coachella-2019:d6:heineken-house:1545:midnight-tyrannosaurus",
    "edc-las-vegas-2017:d3:basspod:0430:megalodon-b2b-midnight-tyrannosaurus",
+   "edc-las-vegas-2021:d1:basspod:0330:midnight-tyrannosaurus",
    "edc-las-vegas-2023:d3:basspod:0330:midnight-tyrannosaurus",
    "edc-mexico-2023:d1:wasteland:2115:midnight-tyrannosaurus",
    "edc-orlando-2016:d1:circuitgrounds:1300:midnight-tyrannosaurus",
@@ -246342,15 +246793,18 @@
  },
  {
   "key": "mihalis-safras",
-  "name": "MIHALIS SAFRAS",
-  "aliases": [],
+  "name": "Mihalis Safras",
+  "aliases": [
+   "MIHALIS SAFRAS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:neongarden:2100:mihalis-safras",
    "edc-orlando-2019:d3:neongarden:1400:mihalis-safras"
   ],
-  "firstSeen": "2019-11-10",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2019-11-10",
   "photo": null,
   "links": []
@@ -251106,6 +251560,7 @@
   "billings": [
    "bass-canyon-2022:d2:hilltop-stage:1710:mob-tactics",
    "countdown-nye-2015:d1:quantum-stage:1800:cyantific-b2b-mob-tactics-b2b-insideinfo",
+   "edc-las-vegas-2021:d1:basspod:2115:mob-tactics-b2b-prolix",
    "escape-halloween-2019:d1:psycho-circus:1900:prolix-b2b-mob-tactics"
   ],
   "firstSeen": "2015-12-31",
@@ -251530,6 +251985,7 @@
   ],
   "billings": [
    "edc-las-vegas-2012:d1:neongarden:1930:modestep",
+   "edc-las-vegas-2021:d3:basspod:0430:modestep",
    "edc-mexico-2023:d2:wasteland:2000:modestep",
    "escape-halloween-2022:d1:feeding-grounds:2050:modestep",
    "forbidden-kingdom-2022:d2:mystic-stage:2200:modestep",
@@ -253627,6 +254083,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d1:cosmicmeadow:1900:moore-kismet",
    "edc-las-vegas-2022:d3:circuit-grounds:0430:moore-kismet",
    "electric-forest-2022:d2:tripolee:1915:moore-kismet",
    "escape-halloween-2022:d2:feeding-grounds:1945:moore-kismet",
@@ -253955,6 +254412,8 @@
    "escape-halloween-2026:esc-morelia-d1",
    "escape-halloween-2026:esc-morelia-b2b-pixie-dust-d1",
    "beyond-wonderland-socal-2019:d2:cheshire-woods:1700:morelia",
+   "edc-las-vegas-2019:d1:stereobloom:2000:morelia",
+   "edc-las-vegas-2021:d1:sterobloom:1900:morelia",
    "edc-las-vegas-2022:d3:boombox-art-car:0000:morelia",
    "escape-halloween-2025:d1:danse-macabre:2300:morelia",
    "hard-summer-2019:d1:corona-electric-beach:1530:morelia",
@@ -255721,6 +256180,7 @@
    "dreamstate-socal-2016:d2:timeless:1700:mr-brooks",
    "dreamstate-socal-2023:d2:the-vision:1600:mr-brooks",
    "dreamstate-socal-2024:d1:the-dream:1300:mr-brooks",
+   "edc-las-vegas-2021:d3:quantumvalley:0430:mr-brooks",
    "edc-las-vegas-2022:d1:quantum-valley:1900:mr-brooks",
    "edc-las-vegas-2025:d1:quantum-valley:1900:mr-brooks",
    "nocturnal-wonderland-2012:d1:discovery-project:2200:mr-brooks"
@@ -256520,11 +256980,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d1:wasteland:2030:darksiderz-b2b-mrotek",
    "edc-las-vegas-2023:d3:wasteland:1900:mrotek",
    "edc-orlando-2021:d1:stereo-bloom:1700:mrotek",
    "escape-halloween-2021:d1:sanitarium:1730:mrotek"
   ],
-  "firstSeen": "2021-10-29",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2023-05-21",
   "photo": null,
   "links": []
@@ -257582,6 +258043,7 @@
   "projects": [],
   "billings": [
    "defqon1-2025:d2:pink:2000:murdock",
+   "edc-las-vegas-2019:d2:basspod:2200:matrix-and-futurebound-b2b-cyantific-b2b-murdock",
    "lost-lands-2025:d3:subsidia:0200:murdock",
    "tomorrowland-2013:d2:desperados:1900:murdock",
    "tomorrowland-2014:d3:daily-dubstep:2000:murdock",
@@ -258444,9 +258906,10 @@
   "projects": [],
   "billings": [
    "forbidden-kingdom-2027:fk27-mvrda",
+   "edc-las-vegas-2019:d3:basspod:1900:infekt-b2b-mvrda-b2b-samplifire",
    "forbidden-kingdom-2025:d2:village-stage:1615:mvrda"
   ],
-  "firstSeen": "2025-05-31",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2025-05-31",
   "photo": null,
   "links": []
@@ -263775,6 +264238,7 @@
    "coachella-2012:d6:sahara:1830:nero",
    "coachella-2015:d1:outdoor:2135:nero",
    "coachella-2015:d4:outdoor:2135:nero",
+   "edc-las-vegas-2019:d2:basspod:0230:nero-dj-set",
    "edc-orlando-2016:d1:circuitgrounds:2300:nero-live",
    "escape-halloween-2017:d1:ghouls-graveyard:2300:nero-dj-set",
    "hard-summer-2012:d2:hard-stage:2255:nero",
@@ -264889,6 +265353,8 @@
    "das-energi-2025:d2:energi-field:2325:nghtmre-b2b-viperactive",
    "edc-las-vegas-2016:d2:basspod:2330:nghtmre",
    "edc-las-vegas-2017:d1:cosmicmeadow:0215:nghtmre",
+   "edc-las-vegas-2019:d2:cosmicmeadow:0020:nghtmre",
+   "edc-las-vegas-2021:d1:basspod:0030:nghtmre",
    "edc-las-vegas-2024:d1:basspod:2330:nghtmre",
    "edc-las-vegas-2025:d3:circuit-grounds:0115:slander-b2b-nghtmre",
    "edc-mexico-2020:d3:kinetic-field:1856:nghtmre",
@@ -265789,6 +266255,7 @@
    "ultra-miami-2026:ul50",
    "edc-las-vegas-2012:d2:kineticfield:2050:nicky-romero",
    "edc-las-vegas-2013:d1:kineticfield:2130:nicky-romero",
+   "edc-las-vegas-2021:d1:kineticfield:2100:nicky-romero",
    "edc-thailand-2025:d1:kinetic-field:1930:nicky-romero",
    "lollapalooza-2015:d3:perry-s:2020:nicky-romero",
    "medusa-2024:d2:hathor:0130:nicky-romero",
@@ -266501,6 +266968,7 @@
    "edc-las-vegas-2016:d2:neongarden:0100:nicole-moudaber",
    "edc-las-vegas-2017:d1:neongarden:0145:nicole-moudaber-b2b-chris-liebing",
    "edc-las-vegas-2017:d1:neongarden:0245:nicole-moudaber",
+   "edc-las-vegas-2021:d3:neongarden:0200:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
    "edc-las-vegas-2024:d1:neon-garden:0400:carl-cox-b2b-nicole-moudaber",
    "edc-las-vegas-2024:d1:neon-garden:2330:nicole-moudaber",
    "edc-mexico-2022:d1:neongarden:2200:dubfire-b3b-nicole-moudaber-b3b-paco-osuna",
@@ -267128,6 +267596,7 @@
    "edc-las-vegas-2016:d1:basspod:1900:nightstalker",
    "edc-las-vegas-2016:d1:wideawakeartcar:0115:nightstalker",
    "edc-las-vegas-2017:d2:basspod:1900:hazen-b2b-nightstalker",
+   "edc-las-vegas-2019:d2:basspod:1900:consouls-b2b-nightstalker",
    "edc-las-vegas-2023:d2:basspod:1900:fury-b2b-nightstalker",
    "edc-las-vegas-2023:d3:boombox-art-car:1900:nightstalker",
    "edc-las-vegas-2024:d1:basspod:1900:nightstalker",
@@ -267618,7 +268087,8 @@
    "dreamstate-socal-2016:d1:the-vision:1700:niko-zografos",
    "dreamstate-socal-2025:d1:beatbox-art-car:2200:niko-zografos",
    "edc-las-vegas-2016:d2:kalliopeartcar:2000:niko-zografos",
-   "edc-las-vegas-2017:d2:quantumvalley:1900:niko-zografos"
+   "edc-las-vegas-2017:d2:quantumvalley:1900:niko-zografos",
+   "edc-las-vegas-2019:d1:quantumvalley:1900:niko-zografos"
   ],
   "firstSeen": "2016-06-18",
   "lastSeen": "2025-11-21",
@@ -268129,6 +268599,7 @@
    "coachella-2019:d1:mojave:2230:nina-kraviz",
    "coachella-2019:d4:mojave:2215:nina-kraviz",
    "coachella-2019:d4:do-lab:2330:nina-kraviz",
+   "edc-las-vegas-2021:d3:neongarden:0030:nina-kraviz",
    "edc-mexico-2024:d2:neongarden:0000:nina-kraviz",
    "escape-halloween-2022:d2:sewer-district:0015:nina-kraviz",
    "escape-halloween-2024:d2:wicked-woods:0030:nina-kraviz",
@@ -268592,6 +269063,8 @@
   "billings": [
    "countdown-nye-2019:d1:nebula:2000:nitti-gritti",
    "edc-las-vegas-2017:d2:parliamentartcar:0445:nitti-gritti",
+   "edc-las-vegas-2019:d2:circuitgrounds:2015:nitti-gritti",
+   "edc-las-vegas-2021:d1:cosmicmeadow:0425:nitti-gritti",
    "edc-las-vegas-2022:d1:cosmic-meadow:0330:nitti-gritti-b2b-wuki",
    "edc-mexico-2020:d1:stereo-bloom:1915:nitti-gritti",
    "edc-orlando-2017:d2:boombox-art-car:1700:nitti-gritti",
@@ -269023,10 +269496,11 @@
   "projects": [],
   "billings": [
    "decadence-arizona-2024:d1:grand-palace:2115:tchami-malaa-presents-no-redemption",
+   "edc-las-vegas-2019:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption",
    "edc-las-vegas-2025:d2:circuit-grounds:0330:tchami-x-malaa-no-redemption",
    "edc-mexico-2024:d2:circuitgrounds:2315:no-redemption"
   ],
-  "firstSeen": "2024-02-24",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2025-05-17",
   "photo": null,
   "links": []
@@ -269686,6 +270160,7 @@
    "defqon1-2024:d4:magenta-hardstyle-classics-hosted-by-dv8:1800:noisecontrollers",
    "edc-las-vegas-2012:d1:q-dancestage:2300:noisecontrollers",
    "edc-las-vegas-2017:d3:wasteland:0030:noisecontrollers",
+   "edc-las-vegas-2021:d3:wasteland:0000:noisecontrollers",
    "tomorrowland-2011:d2:q-dance:1900:noisecontrollers",
    "tomorrowland-2012:d2:q-dance:1715:noisecontrollers",
    "tomorrowland-2013:d3:q-dance:2030:noisecontrollers",
@@ -269858,6 +270333,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:black:1700:noize-suppressor",
+   "edc-las-vegas-2021:d1:wasteland:0330:noize-suppressor",
    "edc-mexico-2022:d3:wasteland:0045:noize-suppressor",
    "tomorrowland-2018:d3:tulip:2200:noize-suppressor"
   ],
@@ -269914,6 +270390,8 @@
    "countdown-nye-2019:d1:twilight-zone:2100:noizu",
    "das-energi-2023:d1:synergy-station:2300:noizu",
    "das-energi-2026:d3:energi-field:2220:noizu",
+   "edc-las-vegas-2019:d2:stereobloom:2200:noizu",
+   "edc-las-vegas-2021:d1:sterobloom:0100:noizu",
    "edc-las-vegas-2023:d2:cosmic-meadow:2145:noizu",
    "edc-las-vegas-2023:d3:stereo-bloom:2315:acraze-b2b-noizu",
    "edc-las-vegas-2024:d1:cosmic-meadow:1730:noizu-b2b-westend-b2b-mele",
@@ -274790,6 +275268,7 @@
    "dwp-2023:d1:garuda-land:2155:oliver-heldens",
    "edc-las-vegas-2016:d2:kineticfield:2244:oliver-heldens",
    "edc-las-vegas-2017:d2:circuitgrounds:0300:oliver-heldens",
+   "edc-las-vegas-2021:d2:circuitgrounds:2145:oliver-heldens",
    "edc-mexico-2020:d1:kinetic-field:2013:oliver-heldens",
    "edc-mexico-2025:d2:kineticfield:1922:oliver-heldens-sunset-set",
    "edc-orlando-2024:d1:kinetic-field:1853:oliver-heldens-b2b-benny-benassi",
@@ -275963,6 +276442,7 @@
    "countdown-nye-2024:d1:galactik-gate:1930:omnom",
    "das-energi-2023:d1:synergy-station:1945:omnom",
    "das-energi-2026:d2:energi-field:0040:omnom",
+   "edc-las-vegas-2021:d1:sterobloom:2130:omnom",
    "edc-las-vegas-2025:d1:stereo-bloom:2215:omnom",
    "edc-orlando-2019:d2:stereobloom:1730:omnom",
    "edc-orlando-2025:d2:stereobloom:2000:omnom",
@@ -276580,9 +277060,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:stereobloom:0315:oolacile",
    "forbidden-kingdom-2022:d2:village-stage:1900:oolacile"
   ],
-  "firstSeen": "2022-05-07",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2022-05-07",
   "photo": null,
   "links": []
@@ -280166,6 +280647,7 @@
    "coachella-2022:d5:yuma:1630:paco-osuna",
    "edc-las-vegas-2012:d2:cosmicmeadow:0415:paco-osuna",
    "edc-las-vegas-2013:d1:neongarden:0300:paco-osuna",
+   "edc-las-vegas-2021:d3:neongarden:0200:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
    "edc-las-vegas-2023:d2:neon-garden:2200:paco-osuna",
    "edc-mexico-2022:d1:neongarden:2200:dubfire-b3b-nicole-moudaber-b3b-paco-osuna",
    "edc-mexico-2023:d3:neongarden:2000:paco-osuna",
@@ -282543,6 +283025,7 @@
    "coachella-2018:d2:sahara:1645:party-favor",
    "coachella-2018:d5:sahara:1645:party-favor",
    "edc-las-vegas-2016:d1:circuitgrounds:2015:party-favor",
+   "edc-las-vegas-2019:d1:cosmicmeadow:2200:party-favor",
    "edc-mexico-2020:d1:kinetic-field:1753:party-favor",
    "edc-orlando-2017:d1:kineticfield:1554:party-favor",
    "edc-orlando-2017:d1:corona-electric-beach:2030:party-favor",
@@ -283681,6 +284164,8 @@
    "creamfields-2023:d3:runway-trick:2130:patrick-topping",
    "creamfields-2026:d3:halo:2000:patrick-topping",
    "creamfields-2026:d3:halo:2130:patrick-topping-b2b-rebuke",
+   "edc-las-vegas-2019:d1:neongarden:0400:eats-everything-b2b-patrick-topping",
+   "edc-las-vegas-2021:d3:neongarden:0400:patrick-topping",
    "edc-las-vegas-2023:d1:neon-garden:0100:patrick-topping",
    "edc-mexico-2020:d2:neon-garden:2015:patrick-topping",
    "edc-orlando-2021:d1:neon-garden:1600:patrick-topping",
@@ -284033,10 +284518,11 @@
   "billings": [
    "dreamstate-socal-2022:d2:the-void:2000:paul-denton",
    "dreamstate-socal-2023:d2:the-vision:2000:paul-denton",
+   "edc-las-vegas-2019:d1:quantumvalley:2100:paul-denton",
    "edc-las-vegas-2023:d1:quantum-valley:0400:paul-denton",
    "tomorrowland-2022:d7:kara-savi:0000:paul-denton-b2b-craig-connelly"
   ],
-  "firstSeen": "2022-07-29",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2023-11-18",
   "photo": null,
   "links": []
@@ -284280,6 +284766,8 @@
    "dreamstate-socal-2024:d2:the-vision:2345:paul-oakenfold-perfecto-classics",
    "dreamstate-socal-2025:d2:the-vision:2200:paul-oakenfold",
    "edc-las-vegas-2016:d3:circuitgrounds:2230:paul-oakenfold",
+   "edc-las-vegas-2019:d2:quantumvalley:0230:paul-oakenfold",
+   "edc-las-vegas-2021:d1:quantumvalley:0100:paul-oakenfold",
    "edc-las-vegas-2024:d1:quantum-valley:2000:paul-oakenfold-full-on-fluoro",
    "edc-las-vegas-2025:d1:quantum-valley:2100:paul-oakenfold",
    "edc-mexico-2025:d3:stereobloom:2100:paul-oakenfold",
@@ -284401,6 +284889,8 @@
    "dwp-2025:d2:garuda-land:2150:paul-van-dyk",
    "edc-las-vegas-2016:d3:circuitgrounds:2330:paul-van-dyk",
    "edc-las-vegas-2017:d3:quantumvalley:0100:paul-van-dyk",
+   "edc-las-vegas-2019:d2:quantumvalley:0000:paul-van-dyk",
+   "edc-las-vegas-2021:d1:quantumvalley:0000:paul-van-dyk",
    "edc-las-vegas-2022:d2:quantum-valley:0130:paul-van-dyk",
    "edc-las-vegas-2024:d2:quantum-valley:0130:paul-van-dyk",
    "edc-mexico-2024:d1:stereobloom:2330:paul-van-dyk",
@@ -285557,6 +286047,8 @@
    "beyond-wonderland-gorge-2025:d2:mad-hatter-s-castle:2230:peekaboo",
    "das-energi-2023:d1:galactic-flats:2200:peekaboo",
    "das-energi-2025:d1:energi-field:2205:peekaboo",
+   "edc-las-vegas-2021:d1:cosmicmeadow:0225:peekaboo",
+   "edc-las-vegas-2021:d1:basspod:2330:jauz-b2b-peekaboo",
    "edc-las-vegas-2023:d3:circuit-grounds:2145:peekaboo",
    "edc-mexico-2025:d1:wasteland:2000:peekaboo",
    "escape-halloween-2024:d1:sewer-district:0000:peekaboo",
@@ -285876,6 +286368,21 @@
   ],
   "firstSeen": "2016-03-20",
   "lastSeen": "2016-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "pendulum-trinity",
+  "name": "Pendulum Trinity",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d2:basspod:0330:pendulum-trinity"
+  ],
+  "firstSeen": "2021-10-23",
+  "lastSeen": "2021-10-23",
   "photo": null,
   "links": []
  },
@@ -287543,12 +288050,13 @@
    "dj-set"
   ],
   "billings": [
+   "edc-las-vegas-2021:d2:cosmicmeadow:2100:phantoms",
    "edc-mexico-2020:d3:circuit-grounds:1725:phantoms-live",
    "nocturnal-wonderland-2017:d2:labyrinth:1945:phantoms",
    "ultra-miami-2019:d2:live-arena:1700:phantoms"
   ],
   "firstSeen": "2017-09-16",
-  "lastSeen": "2020-03-01",
+  "lastSeen": "2021-10-23",
   "photo": null,
   "links": []
  },
@@ -287645,12 +288153,13 @@
    "bass-canyon-2022:d3:canyon-stage:1740:phaseone",
    "bass-canyon-2024:d1:canyon-stage:1930:phaseone-b2b-funtcase",
    "das-energi-2023:d2:energi-field:2100:phaseone",
+   "edc-las-vegas-2019:d2:basspod:0430:barely-alive-b2b-phaseone",
    "lost-lands-2023:d1:prehistoric-stage:1750:funtcase-b2b-phaseone",
    "lost-lands-2024:d1:the-crater:2000:phaseone",
    "lost-lands-2025:d3:wompy-woods:1850:phaseone",
    "tomorrowland-2019:d3:l-orangerie:2245:barely-alive-b2b-phaseone-b2b-virtual-riot"
   ],
-  "firstSeen": "2019-07-21",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2026-09-19",
   "photo": null,
   "links": []
@@ -288307,10 +288816,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2017:d1:basspod:2030:phiso-b2b-ponicz"
+   "edc-las-vegas-2017:d1:basspod:2030:phiso-b2b-ponicz",
+   "edc-las-vegas-2019:d3:basspod:2030:phiso-b2b-definitive"
   ],
   "firstSeen": "2017-06-16",
-  "lastSeen": "2017-06-16",
+  "lastSeen": "2019-05-19",
   "photo": null,
   "links": []
  },
@@ -293971,6 +294481,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d2:basspod:2015:phace-b2b-rockwell-b2b-prolix",
+   "edc-las-vegas-2021:d1:basspod:2115:mob-tactics-b2b-prolix",
    "escape-halloween-2019:d1:psycho-circus:1900:prolix-b2b-mob-tactics",
    "lost-lands-2023:d2:forest-stage:0300:prolix"
   ],
@@ -295331,6 +295842,7 @@
    "coachella-2024:d2:sahara:1740:purple-disco-machine",
    "coachella-2024:d5:sahara:1740:purple-disco-machine",
    "crssd-fall-2025:d1:palms:1930:purple-disco-machine",
+   "edc-las-vegas-2021:d3:kineticfield:2202:purple-disco-machine",
    "edc-las-vegas-2024:d2:cosmic-meadow:2300:purple-disco-machine",
    "edc-mexico-2022:d2:kineticfield:2013:purple-disco-machine",
    "kappa-futurfestival-2024:d3:futur:1700:purple-disco-machine",
@@ -295367,6 +295879,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2017:d2:quantumvalley:2230:purple-haze",
+   "edc-las-vegas-2019:d1:quantumvalley:0415:sander-van-doorn-presents-purple-haze",
    "tomorrowland-2017:d1:trance-energy:1900:purple-haze",
    "tomorrowland-2022:d7:kara-savi:1830:sander-van-doorn-presents-purple-haze"
   ],
@@ -295928,6 +296441,7 @@
   "projects": [],
   "billings": [
    "das-energi-2024:d2:galactic-flats:1855:qrion",
+   "edc-las-vegas-2021:d3:sterobloom:0300:qrion",
    "edc-las-vegas-2022:d1:parliament-art-car:2245:qrion",
    "edc-las-vegas-2022:d2:cosmic-meadow:1700:qrion",
    "edc-mexico-2020:d1:kinetic-field:1653:qrion",
@@ -296858,6 +297372,7 @@
    "coachella-2018:d1:heineken-house:1615:quix",
    "coachella-2018:d4:heineken-house:1615:quix",
    "edc-las-vegas-2017:d1:upside-downhouse:2230:quix",
+   "edc-las-vegas-2019:d1:cosmicmeadow:2000:quix",
    "nocturnal-wonderland-2017:d2:wolves-den:1845:quix",
    "shambhala-2023:d3:village:0300:quix",
    "ultra-miami-2018:d2:umf-radio-brownies-and-lemonade:1600:quix-b2b-wuki"
@@ -297159,6 +297674,7 @@
    "coachella-2015:d4:sahara:1910:r3hab",
    "edc-las-vegas-2012:d1:neongarden:0225:r3hab",
    "edc-las-vegas-2013:d1:circuitgrounds:2100:r3hab",
+   "edc-las-vegas-2021:d3:kineticfield:0302:afrojack-b2b-r3hab",
    "edc-mexico-2023:d2:kineticfield:2013:r3hab",
    "edc-orlando-2019:d3:kineticfield:1819:r3hab",
    "edc-orlando-2021:d1:kinetic-field:2111:afrojack-b2b-r3hab",
@@ -297712,6 +298228,7 @@
    "defqon1-2022:d4:blue:1900:radical-redemption",
    "edc-las-vegas-2016:d3:wasteland:0330:radical-redemption",
    "edc-las-vegas-2017:d2:wasteland:0215:radical-redemption",
+   "edc-las-vegas-2019:d3:wasteland:0230:radical-redemption",
    "edc-las-vegas-2022:d2:wasteland:0130:radical-redemption",
    "electric-love-2022:d2:hard-dance-factory:0000:radical-redemption",
    "escape-halloween-2022:d1:sanitarium:0100:radical-redemption",
@@ -299208,6 +299725,8 @@
    "defqon1-2025:d3:red:2000:ran-d",
    "edc-las-vegas-2012:d1:q-dancestage:0245:ran-d",
    "edc-las-vegas-2016:d1:wasteland:0430:ran-d",
+   "edc-las-vegas-2019:d1:wasteland:0230:ran-d",
+   "edc-las-vegas-2021:d1:wasteland:2230:ran-d",
    "electric-love-2022:d1:hard-dance-factory:2100:ran-d",
    "electric-love-2023:d1:hard-dance-factory:2000:ran-d",
    "medusa-2023:d1:main:0430:ran-d",
@@ -300596,6 +301115,7 @@
   "billings": [
    "beyond-wonderland-socal-2019:d2:mad-hatter-s-castle:1740:rawtek",
    "edc-las-vegas-2017:d1:wideawakeartcar:0000:rawtek",
+   "edc-las-vegas-2019:d3:stereobloom:0430:rawtek",
    "edc-mexico-2020:d1:stereo-bloom:1800:rawtek",
    "escape-halloween-2017:d2:chopping-block:1630:rawtek",
    "nocturnal-wonderland-2017:d1:temple-noctem:1945:rawtek",
@@ -301391,6 +301911,7 @@
    "dreamstate-socal-2019:d2:the-sequence:2000:reality-test",
    "dreamstate-socal-2022:d2:the-sequence:0030:reality-test",
    "dreamstate-socal-2023:d2:the-sequence:2230:reality-test",
+   "edc-las-vegas-2021:d1:quantumvalley:0430:reality-test",
    "parookaville-2023:d1:time-lab:0200:reality-test",
    "tomorrowland-2019:d3:kara-savi:1800:reality-test",
    "tomorrowland-2022:d4:kara-savi:2230:reality-test"
@@ -302417,6 +302938,7 @@
   "billings": [
    "beyond-wonderland-socal-2016:d2:cheshire-woods:2100:redlight",
    "edc-las-vegas-2016:d3:stage7:2300:redlight",
+   "edc-las-vegas-2019:d1:stereobloom:0300:redlight",
    "nocturnal-wonderland-2017:d1:sunken-garden:2215:redlight",
    "nocturnal-wonderland-2019:d1:sunken-garden:2200:redlight",
    "outside-lands-2016:d1:the-house-by-heineken:1630:redlight"
@@ -303141,6 +303663,7 @@
    "awakenings-2025:d1:area-v:2030:reinier-zonneveld",
    "coachella-2024:d2:yuma:2000:reinier-zonneveld",
    "coachella-2024:d5:yuma:2000:reinier-zonneveld",
+   "edc-las-vegas-2021:d2:neongarden:0400:reinier-zonneveld",
    "electric-love-2023:d3:club-circus:2230:reinier-zonneveld",
    "escape-halloween-2023:d2:sewer-district:0030:reinier-zonneveld-live",
    "kappa-futurfestival-2022:d1:futur-stage:2130:reinier-zonneveld",
@@ -303155,7 +303678,7 @@
    "ultra-miami-2022:d3:megastructure:1700:reinier-zonneveld-live",
    "ultra-miami-2024:d2:the-cove:2330:reinier-zonneveld-live"
   ],
-  "firstSeen": "2022-03-25",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2026-11-20",
   "photo": null,
   "links": []
@@ -303720,6 +304243,7 @@
   "key": "rene-lavice",
   "name": "Rene LaVice",
   "aliases": [
+   "Rene Lavice",
    "RENE LAVICE",
    "René LaVice"
   ],
@@ -303729,6 +304253,7 @@
   "billings": [
    "bass-canyon-2023:d2:hilltop-stage:1605:rene-lavice",
    "edc-las-vegas-2013:d3:basspod:1900:rene-lavice",
+   "edc-las-vegas-2019:d1:basspod:2030:danny-byrd-b2b-rene-lavice",
    "edc-orlando-2017:d1:circuitgrounds:1500:rene-lavice",
    "shambhala-2014:d2:village:0330:rene-lavice"
   ],
@@ -304994,6 +305519,8 @@
    "das-energi-2024:d2:energi-field:0045:rezz",
    "decadence-colorado-2024:d2:motherboard-stage:2230:rezz",
    "edc-las-vegas-2017:d3:circuitgrounds:2200:rezz",
+   "edc-las-vegas-2019:d2:circuitgrounds:0000:rezz",
+   "edc-las-vegas-2021:d3:circuitgrounds:0130:rezz",
    "edc-las-vegas-2022:d3:circuit-grounds:0115:rezz",
    "edc-las-vegas-2025:d2:circuit-grounds:0005:rezz",
    "edc-mexico-2022:d3:circuitgrounds:2315:rezz",
@@ -305972,6 +306499,7 @@
   "projects": [],
   "billings": [
    "countdown-nye-2019:d1:area-51:1600:richter-b2b-fallen-mc-dino",
+   "edc-las-vegas-2021:d2:basspod:1900:fallen-b2b-richter",
    "edc-las-vegas-2022:d1:basspod:1900:fallen-b2b-richter",
    "edc-las-vegas-2022:d1:forest-house-art-car:2245:fallen-b2b-richter-b2b-fury-b2b-nightstalker-with-mc-dino-mc-xyz"
   ],
@@ -306146,9 +306674,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:cosmicmeadow:1600:rick-trainor",
    "hard-summer-2019:d2:pink-tent:1300:rick-trainor"
   ],
-  "firstSeen": "2019-08-04",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2019-08-04",
   "photo": null,
   "links": []
@@ -306927,6 +307456,7 @@
    "beyond-wonderland-gorge-2026:d1:mad-hatter-s-castle:2330:riot-ten-b2b-infekt",
    "coachella-2018:d3:heineken-house:1815:riot-ten",
    "coachella-2018:d6:heineken-house:1700:riot-ten",
+   "edc-las-vegas-2019:d3:basspod:0430:riot-ten",
    "edc-las-vegas-2022:d1:basspod:2330:riot-ten",
    "edc-las-vegas-2023:d1:basspod:2330:riot-ten-b2b-jessica-audiffred",
    "edc-las-vegas-2025:d1:basspod:0030:riot-ten",
@@ -307565,6 +308095,21 @@
   "links": []
  },
  {
+  "key": "rj-van-xetton",
+  "name": "RJ Van Xetton",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d2:quantumvalley:1900:rj-van-xetton"
+  ],
+  "firstSeen": "2019-05-18",
+  "lastSeen": "2019-05-18",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "rjd2",
   "name": "RJD2",
   "aliases": [],
@@ -307602,6 +308147,7 @@
    "countdown-nye-2016:d1:infinity:0045:rl-grime",
    "edc-las-vegas-2016:d3:cosmicmeadow:0100:rl-grime",
    "edc-las-vegas-2017:d1:circuitgrounds:2245:rl-grime",
+   "edc-las-vegas-2019:d2:kineticfield:2235:rl-grime",
    "edc-las-vegas-2025:d1:cosmic-meadow:2315:rl-grime",
    "edc-orlando-2016:d2:circuitgrounds:2240:rl-grime",
    "edc-orlando-2019:d3:kineticfield:2026:rl-grime",
@@ -307894,6 +308440,8 @@
    "defqon1-2024:d3:gold-hardcore-classics-hosted-by-da-mouth-of-madness-and-da-syndrome:1615:rob-gee",
    "defqon1-2025:d2:gold:1500:rob-gee",
    "edc-las-vegas-2016:d2:kalliopeartcar:2230:rob-gee",
+   "edc-las-vegas-2019:d2:wasteland:0430:rob-gee",
+   "edc-las-vegas-2021:d3:wasteland:0300:rob-gee",
    "edc-las-vegas-2022:d2:wasteland:0430:rob-gee",
    "escape-halloween-2024:d1:feeding-grounds:1800:rob-gee"
   ],
@@ -312212,6 +312760,7 @@
    "dreamstate-socal-2022:d2:the-dream:1900:ruben-de-ronde",
    "dreamstate-socal-2024:d1:the-dream:1600:ruben-de-ronde",
    "edc-las-vegas-2017:d2:quantumvalley:2030:ruben-de-ronde",
+   "edc-las-vegas-2019:d3:quantumvalley:2200:ruben-de-ronde",
    "edc-las-vegas-2022:d2:quantum-valley:2230:ruben-de-ronde",
    "edc-orlando-2022:d1:stereo-bloom:1600:ruben-de-ronde",
    "parookaville-2022:d3:cloud-factory:1600:ruben-de-ronde",
@@ -313229,6 +313778,7 @@
    "edc-las-vegas-2012:d2:basspod:2330:rusko",
    "edc-las-vegas-2013:d3:cosmicmeadow:0200:rusko",
    "edc-las-vegas-2016:d2:basspod:0030:caspa-b2b-rusko",
+   "edc-las-vegas-2019:d1:basspod:0030:skream-b2b-rusko",
    "edc-las-vegas-2022:d3:basspod:2130:rusko",
    "edc-las-vegas-2025:d1:basspod:0230:caspa-b2b-rusko",
    "edc-mexico-2024:d3:wasteland:1955:rusko",
@@ -315428,6 +315978,7 @@
    "beyond-wonderland-socal-2019:d2:cheshire-woods:2100:sage-armstrong-b2b-j-worra",
    "coachella-2018:d6:do-lab:1530:sage-armstrong",
    "edc-las-vegas-2017:d3:upside-downhouse:2000:sage-armstrong",
+   "edc-las-vegas-2021:d2:cosmicmeadow:1900:sage-armstrong",
    "edc-las-vegas-2023:d2:cosmic-meadow:2030:cid-b2b-sage-armstrong",
    "edc-mexico-2020:d3:stereo-bloom:1515:sage-armstrong-b2b-lucati",
    "nocturnal-wonderland-2017:d2:temple-noctem:2330:sage-armstrong-b2b-bot",
@@ -315590,6 +316141,8 @@
    "beyond-wonderland-gorge-2025:d2:queen-s-valley:2105:said-the-sky",
    "beyond-wonderland-socal-2019:d2:mad-hatter-s-castle:0005:said-the-sky",
    "countdown-nye-2019:d1:mothership:2200:said-the-sky",
+   "edc-las-vegas-2021:d1:cosmicmeadow:2245:said-the-sky",
+   "edc-las-vegas-2021:d3:kineticfield:0430:slander-b2b-said-the-sky",
    "edc-las-vegas-2023:d1:cosmic-meadow:0135:said-the-sky",
    "edc-mexico-2020:d1:kinetic-field:1857:said-the-sky",
    "edc-orlando-2021:d1:circuit-grounds:1910:said-the-sky",
@@ -316424,6 +316977,7 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2019:d1:queen-s-domain:1920:salvatore-ganacci",
+   "edc-las-vegas-2019:d1:kineticfield:2010:salvatore-ganacci",
    "edc-orlando-2019:d2:kineticfield:1700:salvatore-ganacci",
    "tomorrowland-2017:d2:refune:2130:salvatore-ganacci",
    "tomorrowland-2018:d2:mainstage:1550:salvatore-ganacci",
@@ -317522,13 +318076,14 @@
    "forbidden-kingdom-2027:fk27-samplifire",
    "bass-canyon-2025:d1:canyon-stage:1805:calcium-b2b-samplifire",
    "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:1730:samplifire",
+   "edc-las-vegas-2019:d3:basspod:1900:infekt-b2b-mvrda-b2b-samplifire",
    "edc-las-vegas-2025:d2:basspod:2040:samplifire",
    "edc-mexico-2024:d3:wasteland:1555:samplifire",
    "lost-lands-2023:d1:subsidia-stage:1700:samplifire",
    "lost-lands-2024:d1:prehistoric-stage:1455:samplifire",
    "lost-lands-2025:d2:the-crater:1940:samplifire"
   ],
-  "firstSeen": "2023-09-22",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2026-09-19",
   "photo": null,
   "links": []
@@ -317775,6 +318330,7 @@
    "countdown-nye-2016:d2:quantum:2300:san-holo",
    "decadence-colorado-2022:d2:motherboard:0010:san-holo",
    "edc-las-vegas-2017:d1:cosmicmeadow:2100:san-holo",
+   "edc-las-vegas-2019:d3:kineticfield:0305:san-holo",
    "edc-las-vegas-2022:d2:corona-stage:0200:san-holo",
    "edc-las-vegas-2022:d3:cosmic-meadow:2305:san-holo",
    "edc-mexico-2026:d3:wasteland-hosted-by-basscon-and-bassrush:1800:san-holo-wholesome-riddim-set",
@@ -320345,8 +320901,9 @@
  },
  {
   "key": "saymyname",
-  "name": "SAYMYNAME",
+  "name": "Saymyname",
   "aliases": [
+   "SAYMYNAME",
    "SAYMYNAME!"
   ],
   "kind": "performer",
@@ -320361,6 +320918,9 @@
    "countdown-nye-2019:d1:nebula:2110:saymyname",
    "edc-las-vegas-2013:d3:discovery-project:0300:saymyname",
    "edc-las-vegas-2016:d2:wideawakeartcar:0000:saymyname",
+   "edc-las-vegas-2019:d3:circuitgrounds:2030:saymyname",
+   "edc-las-vegas-2021:d2:wasteland:2230:saymyname",
+   "edc-las-vegas-2021:d3:cosmicmeadow:0440:12th-planet-b2b-saymyname",
    "edc-las-vegas-2023:d3:circuit-grounds:0400:saymyname",
    "edc-orlando-2021:d1:circuit-grounds:1800:saymyname",
    "edc-thailand-2025:d1:circuit-grounds:1730:saymyname",
@@ -324585,6 +325145,7 @@
    "decadence-colorado-2024:d1:motherboard-stage:2245:seven-lions",
    "edc-las-vegas-2016:d2:kineticfield:2130:seven-lions",
    "edc-las-vegas-2017:d3:circuitgrounds:0115:seven-lions",
+   "edc-las-vegas-2021:d1:kineticfield:0303:seven-lions",
    "edc-las-vegas-2022:d1:kinetic-field:0032:seven-lions",
    "edc-las-vegas-2024:d3:circuit-grounds:2302:seven-lions",
    "edc-mexico-2022:d1:circuitgrounds:2145:seven-lions",
@@ -326608,11 +327169,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:wasteland:2130:shei",
    "edc-las-vegas-2023:d1:wasteland:2030:shei",
    "edc-mexico-2022:d2:kineticfield:1500:shei",
    "edc-mexico-2024:d2:wasteland:1500:shei"
   ],
-  "firstSeen": "2022-02-26",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2024-02-24",
   "photo": null,
   "links": []
@@ -327309,13 +327871,14 @@
   "projects": [],
   "billings": [
    "forbidden-kingdom-2027:fk27-shiverz",
+   "edc-las-vegas-2021:d1:basspod:0430:shiverz",
    "escape-halloween-2022:d1:feeding-grounds:1750:shiverz",
    "forbidden-kingdom-2025:d2:village-stage:1700:shiverz",
    "lost-lands-2025:d3:wompy-woods:0105:shiverz",
    "sunset-on-the-river-2022:d1:eclipse-stage:1650:shiverz",
    "tomorrowland-2025:d4:the-rose-garden:1500:shiverz"
   ],
-  "firstSeen": "2022-05-27",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2025-09-21",
   "photo": null,
   "links": []
@@ -328806,6 +329369,8 @@
    "beyond-wonderland-socal-2026:d1:queen-s-domain:2140:sidepiece",
    "decadence-arizona-2024:d2:royal-ballroom:0025:sidepiece",
    "decadence-colorado-2023:d2:motherboard-stage:0035:sidepiece",
+   "edc-las-vegas-2021:d1:sterobloom:2345:sidepiece",
+   "edc-las-vegas-2021:d2:cosmicmeadow:1700:sidepiece",
    "edc-las-vegas-2022:d2:circuit-grounds:2200:sidepiece",
    "edc-las-vegas-2023:d1:kinetic-field:2216:sidepiece",
    "edc-las-vegas-2025:d3:cosmic-meadow:2300:sidepiece",
@@ -328824,7 +329389,7 @@
    "sunset-on-the-river-2022:d1:horizon-stage:2115:sidepiece",
    "tomorrowland-2022:d1:crystal-garden:1730:sidepiece"
   ],
-  "firstSeen": "2021-11-14",
+  "firstSeen": "2021-10-22",
   "lastSeen": "2026-09-20",
   "photo": null,
   "links": []
@@ -330545,10 +331110,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:neongarden:1900:sinopoli",
    "edc-las-vegas-2022:d1:neon-garden:1900:sinopoli-b2b-danyelino",
    "escape-halloween-2019:d2:sewer-district:1600:sinopoli"
   ],
-  "firstSeen": "2019-10-26",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2022-05-20",
   "photo": null,
   "links": []
@@ -331262,6 +331828,21 @@
   ],
   "firstSeen": "2022-10-22",
   "lastSeen": "2025-06-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "sita-abellan",
+  "name": "SITA ABELLÁN",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d1:neongarden:1900:sita-abellan"
+  ],
+  "firstSeen": "2021-10-22",
+  "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
  },
@@ -332238,6 +332819,7 @@
    "awakenings-2022:d3:area-b:2100:skream",
    "coachella-2024:d6:mojave:1730:skream",
    "crssd-fall-2024:d1:the-palms:1900:skream",
+   "edc-las-vegas-2019:d1:basspod:0030:skream-b2b-rusko",
    "edc-las-vegas-2025:d1:bionic-jungle:2130:skream-b2b-partiboi69",
    "edc-orlando-2017:d2:neongarden:1730:skream",
    "escape-halloween-2017:d1:cannibals-tea-party:2030:skream",
@@ -332909,6 +333491,9 @@
    "countdown-nye-2025:d1:nebula:2055:slander",
    "edc-las-vegas-2016:d2:cosmicmeadow:0045:slander",
    "edc-las-vegas-2017:d3:kineticfield:2120:slander",
+   "edc-las-vegas-2019:d2:circuitgrounds:0245:slander",
+   "edc-las-vegas-2021:d2:circuitgrounds:2245:slander",
+   "edc-las-vegas-2021:d3:kineticfield:0430:slander-b2b-said-the-sky",
    "edc-las-vegas-2023:d3:kinetic-field:0303:slander",
    "edc-las-vegas-2024:d1:cosmic-meadow:0020:slander",
    "edc-las-vegas-2025:d2:kinetic-field:0147:illenium-b2b-slander",
@@ -334754,6 +335339,7 @@
    "coachella-2016:d5:sahara:2105:snails",
    "edc-las-vegas-2016:d1:basspod:0130:snails",
    "edc-las-vegas-2017:d2:basspod:0130:snails",
+   "edc-las-vegas-2019:d3:basspod:0230:snails",
    "edc-orlando-2017:d1:circuitgrounds:2100:snails",
    "lollapalooza-2016:d4:perry-s:1515:snails",
    "lollapalooza-2019:d2:perry-s:untimed:snails",
@@ -334783,6 +335369,8 @@
    "coachella-2016:d4:mojave:2245:snakehips",
    "coachella-2018:d2:sahara:1805:snakehips",
    "coachella-2018:d5:sahara:1805:snakehips",
+   "edc-las-vegas-2019:d3:cosmicmeadow:0430:snakehips",
+   "edc-las-vegas-2021:d3:circuitgrounds:0330:snakehips",
    "escape-halloween-2024:d2:the-grimm:1800:snakehips",
    "lollapalooza-2016:d4:pepsi:1830:snakehips",
    "nocturnal-wonderland-2019:d1:wolves-den:2000:snakehips",
@@ -336274,6 +336862,9 @@
    "creamfields-2023:d4:horizon:1700:solardo",
    "creamfields-2023:d4:runway:2130:solardo-b2b-vintage-culture",
    "edc-las-vegas-2017:d1:neongarden:2130:solardo",
+   "edc-las-vegas-2019:d1:neongarden:2200:solardo-b2b-idris-elba",
+   "edc-las-vegas-2021:d1:cosmicmeadow:1730:solardo-b2b-vintage-culture",
+   "edc-las-vegas-2021:d3:circuitgrounds:2130:solardo",
    "edc-orlando-2019:d3:neongarden:1530:solardo",
    "edc-thailand-2025:d1:bionic-jungle:2030:solardo",
    "electric-love-2022:d1:club-circus:2200:solardo",
@@ -337846,6 +338437,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul101",
+   "edc-las-vegas-2021:d2:wasteland:2030:soren",
    "edc-las-vegas-2022:d1:wasteland:1950:soren",
    "edc-las-vegas-2022:d2:parliament-art-car:2245:soren-house-set",
    "edc-las-vegas-2023:d3:wasteland:2000:soren",
@@ -339286,6 +339878,21 @@
   "links": []
  },
  {
+  "key": "space-corps",
+  "name": "Space Corps",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d3:quantumvalley:2000:space-corps"
+  ],
+  "firstSeen": "2019-05-19",
+  "lastSeen": "2019-05-19",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "space-elephants",
   "name": "SPACE ELEPHANTS",
   "aliases": [],
@@ -339529,11 +340136,12 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2016:d2:outer-realm:1700:spag-heddy",
+   "edc-las-vegas-2021:d3:basspod:2330:herobust-b2b-spag-heddy",
    "edc-orlando-2016:d1:circuitgrounds:1350:spag-heddy",
    "tomorrowland-2019:d4:kara-savi:1800:spag-heddy"
   ],
   "firstSeen": "2016-03-19",
-  "lastSeen": "2019-07-26",
+  "lastSeen": "2021-10-24",
   "photo": null,
   "links": []
  },
@@ -343697,6 +344305,7 @@
    "countdown-nye-2016:d1:resolution:2330:steve-aoki",
    "decadence-colorado-2023:d2:motherboard-stage:1950:steve-aoki",
    "decadence-colorado-2025:d1:motherboard:0100:steve-aoki",
+   "edc-las-vegas-2019:d3:circuitgrounds:0245:steve-aoki",
    "edc-las-vegas-2024:d1:kinetic-field:0413:steve-aoki",
    "edc-mexico-2024:d3:kineticfield:2313:steve-aoki",
    "edc-orlando-2019:d1:kineticfield:2112:steve-aoki",
@@ -345976,9 +346585,10 @@
   "projects": [],
   "billings": [
    "defqon1-2024:d2:the-wasted-lands-north-silent:0100:suae",
+   "edc-las-vegas-2019:d2:wasteland:1945:suae",
    "edc-las-vegas-2023:d2:wasteland:1900:suae"
   ],
-  "firstSeen": "2023-05-20",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2024-06-28",
   "photo": null,
   "links": []
@@ -346063,6 +346673,7 @@
    "coachella-2012:d5:mojave:2340:sub-focus",
    "countdown-nye-2025:d1:nebula:2340:sub-focus",
    "edc-las-vegas-2013:d1:basspod:0015:sub-focus",
+   "edc-las-vegas-2019:d2:basspod:0330:sub-focus-b2b-wilkinson",
    "edc-las-vegas-2024:d3:circuit-grounds:2100:sub-focus",
    "edc-orlando-2025:d1:circuitgrounds:1730:sub-focus-sunset-set",
    "electric-forest-2025:d1:sherwood-court:2230:sub-focus",
@@ -346229,6 +346840,8 @@
    "defqon1-2024:d2:red-hosted-by-villain-and-dv8:1915:sub-zero-project",
    "defqon1-2025:d1:blue:2000:sub-zero-project",
    "dwp-2023:d2:neon-jungle:0120:sub-zero-project",
+   "edc-las-vegas-2019:d2:wasteland:2245:sub-zero-project",
+   "edc-las-vegas-2021:d3:wasteland:0100:sub-zero-project",
    "edc-las-vegas-2022:d3:wasteland:0230:sub-zero-project",
    "edc-las-vegas-2023:d2:wasteland:0230:sub-zero-project",
    "edc-las-vegas-2023:d3:wasteland:0130:ben-nicky-presents-xtreme-b2b-sub-zero-project",
@@ -346822,6 +347435,7 @@
    "decadence-colorado-2024:d2:mainframe-stage:2325:subtronics",
    "decadence-colorado-2025:d1:mainframe:2245:subtronics",
    "decadence-colorado-2025:d1:mainframe:0100:zeds-dead-b3b-subtronics-b3b-tape-b",
+   "edc-las-vegas-2021:d3:basspod:0030:subtronics",
    "edc-las-vegas-2022:d2:circuit-grounds:0230:subtronics",
    "edc-las-vegas-2022:d3:basspod:0130:subtronics-b2b-boogie-t",
    "edc-las-vegas-2023:d2:circuit-grounds:0200:subtronics",
@@ -347386,6 +348000,7 @@
    "bass-canyon-2026:d1:canyon:2230:sullivan-king",
    "beyond-wonderland-gorge-2024:d2:queen-s-valley:2220:sullivan-king",
    "beyond-wonderland-socal-2026:d2:mad-hatter-s-castle:2245:sullivan-king",
+   "edc-las-vegas-2021:d1:basspod:2230:sullivan-king",
    "edc-las-vegas-2023:d1:basspod:0130:sullivan-king-b2b-kai-wachi",
    "edc-las-vegas-2023:d2:cosmic-meadow:0300:sullivan-king",
    "edc-las-vegas-2025:d1:basspod:0130:sullivan-king",
@@ -348047,6 +348662,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2019:d2:the-dream:1700:sunny-lax",
+   "edc-las-vegas-2021:d1:quantumvalley:2000:sunny-lax",
    "tomorrowland-2023:d5:crystal-garden:1600:sunny-lax"
   ],
   "firstSeen": "2019-11-23",
@@ -349740,6 +350356,7 @@
    "coachella-2018:d3:heineken-house:1430:afk-b2b-svdden-death",
    "coachella-2018:d6:heineken-house:1430:afk-b2b-svdden-death",
    "decadence-arizona-2024:d1:royal-ballroom:0030:svdden-death",
+   "edc-las-vegas-2019:d3:basspod:0030:svdden-death",
    "edc-las-vegas-2022:d1:basspod:0030:svdden-death",
    "edc-las-vegas-2023:d3:circuit-grounds:0015:marshmello-b2b-svdden-death",
    "edc-las-vegas-2024:d3:basspod:0130:svdden-death",
@@ -349786,15 +350403,18 @@
  },
  {
   "key": "svdden-death-voyd",
-  "name": "Svdden Death: VOYD",
-  "aliases": [],
+  "name": "Svdden Death: Voyd",
+  "aliases": [
+   "Svdden Death: VOYD"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:basspod:0030:svdden-death-voyd",
    "edc-las-vegas-2025:d3:circuit-grounds:0410:svdden-death-voyd"
   ],
-  "firstSeen": "2025-05-18",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2025-05-18",
   "photo": null,
   "links": []
@@ -350915,10 +351535,11 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:uv:1400:sylence",
-   "edc-las-vegas-2016:d3:wasteland:2030:sylence"
+   "edc-las-vegas-2016:d3:wasteland:2030:sylence",
+   "edc-las-vegas-2019:d2:wasteland:2045:sylence"
   ],
   "firstSeen": "2014-06-28",
-  "lastSeen": "2016-06-19",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -351271,6 +351892,23 @@
   ],
   "firstSeen": "2019-11-09",
   "lastSeen": "2019-11-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "system-f",
+  "name": "System F",
+  "aliases": [],
+  "kind": "project",
+  "parents": [
+   "ferry-corsten"
+  ],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d2:quantumvalley:0115:ferry-corsten-presents-system-f"
+  ],
+  "firstSeen": "2019-05-18",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -352335,10 +352973,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d2:cosmicmeadow:1900:tails",
    "shambhala-2016:d2:amphitheatre:0430:tails"
   ],
   "firstSeen": "2016-08-05",
-  "lastSeen": "2016-08-05",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -354452,6 +355091,7 @@
    "coachella-2022:d2:sahara:1915:tchami",
    "coachella-2022:d5:sahara:1900:tchami",
    "das-energi-2023:d2:galactic-flats:2315:tchami",
+   "edc-las-vegas-2021:d1:circuitgrounds:2330:tchami",
    "edc-las-vegas-2022:d3:cosmic-meadow:0010:tchami",
    "edc-las-vegas-2023:d3:cosmic-meadow:0000:tchami-b2b-ac-slater",
    "edc-mexico-2022:d2:circuitgrounds:2315:tchami",
@@ -354917,11 +355557,12 @@
    "edc-las-vegas-2012:d2:q-dancestage:0100:technoboy",
    "edc-las-vegas-2013:d2:basscon:0030:technoboy",
    "edc-las-vegas-2016:d1:wasteland:0000:technoboy",
+   "edc-las-vegas-2019:d2:wasteland:0145:technoboy",
    "tomorrowland-2011:d3:q-dance:1500:technoboy",
    "tomorrowland-2018:d1:amicorum-spectaculum-presents-theatre-formidable:1830:technoboy"
   ],
   "firstSeen": "2011-07-24",
-  "lastSeen": "2018-07-20",
+  "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
  },
@@ -356663,6 +357304,7 @@
    "coachella-2023:d1:yuma:2145:testpilot",
    "coachella-2023:d4:yuma:2145:testpilot",
    "crssd-fall-2022:d1:city-steps:1630:testpilot",
+   "edc-las-vegas-2021:d1:neongarden:0400:testpilot",
    "edc-las-vegas-2022:d1:circuit-grounds:0430:testpilot",
    "edc-mexico-2022:d1:neongarden:1900:testpilot",
    "escape-halloween-2019:d2:sewer-district:0030:testpilot",
@@ -359177,6 +359819,7 @@
    "countdown-nye-2016:d1:resolution:2000:the-chainsmokers",
    "countdown-nye-2019:d1:mothership:2000:the-chainsmokers",
    "edc-las-vegas-2016:d2:kineticfield:0008:the-chainsmokers",
+   "edc-las-vegas-2021:d1:kineticfield:0028:the-chainsmokers",
    "edc-mexico-2022:d2:kineticfield:0029:the-chainsmokers",
    "edc-orlando-2016:d1:kineticfield:2117:the-chainsmokers",
    "edc-orlando-2023:d3:kinetic-field:2232:the-chainsmokers",
@@ -361556,6 +362199,7 @@
    "coachella-2014:d1:sahara:1930:the-glitch-mob",
    "coachella-2014:d4:sahara:1930:the-glitch-mob",
    "decadence-colorado-2024:d1:mainframe-stage:2130:the-glitch-mob",
+   "edc-las-vegas-2019:d1:basspod:0130:the-glitch-mob",
    "electric-forest-2014:d1:ranch-arena:2215:the-glitch-mob",
    "governors-ball-2014:d2:gotham-tent:1745:the-glitch-mob",
    "governors-ball-2018:d1:american-eagle-stage:2000:the-glitch-mob",
@@ -364010,6 +364654,8 @@
    "coachella-2018:d2:do-lab:2000:the-martinez-brothers",
    "coachella-2022:d1:yuma:2145:the-martinez-brothers",
    "coachella-2022:d4:yuma:2145:the-martinez-brothers",
+   "edc-las-vegas-2019:d2:neongarden:2130:the-martinez-brothers",
+   "edc-las-vegas-2021:d1:neongarden:0200:the-martinez-brothers",
    "edc-las-vegas-2023:d2:neon-garden:0100:the-martinez-brothers",
    "edc-las-vegas-2025:d2:neon-garden:0030:the-martinez-brothers-b2b-loco-dice",
    "edc-mexico-2022:d3:neongarden:2300:the-martinez-brothers",
@@ -366036,12 +366682,13 @@
    "defqon1-2014:d2:uv:2030:the-prophet",
    "edc-las-vegas-2012:d3:q-dancestage:0330:the-prophet",
    "edc-las-vegas-2017:d3:wasteland:2130:the-prophet",
+   "edc-las-vegas-2021:d1:wasteland:2330:the-prophet",
    "tomorrowland-2010:d1:q-dance:2230:the-prophet",
    "tomorrowland-2012:d1:q-dance:2330:the-prophet",
    "tomorrowland-2013:d3:q-dance:1915:the-prophet"
   ],
   "firstSeen": "2010-07-24",
-  "lastSeen": "2017-06-18",
+  "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
  },
@@ -371201,6 +371848,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2016:d1:stage7:2330:throttle",
+   "edc-las-vegas-2021:d3:circuitgrounds:1900:throttle",
    "edc-orlando-2016:d1:kineticfield:1358:throttle",
    "tomorrowland-2016:d3:mazda-the-sound-of-tomorrow-island:1700:throttle",
    "tomorrowland-2017:d6:heldeep:1800:throttle",
@@ -371819,6 +372467,8 @@
    "edc-las-vegas-2013:d2:kineticfield:0130:tiesto",
    "edc-las-vegas-2016:d3:kineticfield:0008:tiesto",
    "edc-las-vegas-2017:d2:kineticfield:2355:tiesto",
+   "edc-las-vegas-2019:d2:kineticfield:2355:tiesto",
+   "edc-las-vegas-2021:d2:kineticfield:0006:tiesto",
    "edc-las-vegas-2022:d2:kinetic-field:0022:tiesto",
    "edc-las-vegas-2023:d2:kinetic-field:0027:tiesto",
    "edc-las-vegas-2024:d2:kinetic-field:0031:tiesto",
@@ -372769,6 +373419,7 @@
    "beyond-wonderland-gorge-2025:d1:queen-s-valley:2125:timmy-trumpet",
    "beyond-wonderland-socal-2019:d1:queen-s-domain:2020:timmy-trumpet",
    "das-energi-2023:d1:energi-field:2200:timmy-trumpet",
+   "edc-las-vegas-2019:d3:kineticfield:2130:timmy-trumpet",
    "edc-las-vegas-2022:d1:kinetic-field:0415:timmy-trumpet",
    "edc-las-vegas-2024:d3:circuit-grounds:0425:timmy-trumpet",
    "edc-mexico-2022:d3:kineticfield:2144:timmy-trumpet",
@@ -373498,6 +374149,7 @@
    "coachella-2019:d1:heineken-house:1430:tisoki",
    "coachella-2019:d4:heineken-house:1430:tisoki",
    "countdown-nye-2019:d1:nebula:1700:tisoki",
+   "edc-las-vegas-2019:d3:stereobloom:0045:tisoki",
    "escape-halloween-2017:d1:ghouls-graveyard:1900:ray-volpe-b2b-tisoki",
    "lost-lands-2022:d1:the-forest-stage:0000:tisoki",
    "lost-lands-2025:d1:forest:1800:tisoki",
@@ -374634,6 +375286,8 @@
    "coachella-2018:d4:do-lab:2330:tokimonsta",
    "coachella-2022:d1:gobi:2010:tokimonsta",
    "coachella-2022:d4:gobi:2010:tokimonsta",
+   "edc-las-vegas-2019:d2:cosmicmeadow:0430:tokimonsta",
+   "edc-las-vegas-2021:d3:cosmicmeadow:2315:tokimonsta",
    "edc-las-vegas-2025:d3:cosmic-meadow:2100:tokimonsta",
    "edc-las-vegas-2025:d3:metaphoenix:0030:tokimonsta",
    "edc-mexico-2020:d3:circuit-grounds:1930:tokimonsta",
@@ -376186,6 +376840,7 @@
    "defqon1-2025:d3:uv:1300:toneshifterz",
    "defqon1-2025:d4:magenta:1300:toneshifterz",
    "edc-las-vegas-2017:d2:wasteland:0315:toneshifterz",
+   "edc-las-vegas-2021:d2:wasteland:0030:toneshifterz",
    "escape-halloween-2021:d1:sanitarium:2000:toneshifterz",
    "tomorrowland-2011:d3:q-dance:1330:toneshifterz",
    "tomorrowland-2013:d2:q-dance:1900:toneshifterz",
@@ -376506,6 +377161,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d2:sterobloom:0400:tony-romera",
    "tomorrowland-2022:d9:youphoria:1530:tony-romera",
    "tomorrowland-2023:d5:the-library:1900:tony-romera",
    "tomorrowland-winter-2023:d6:mainstage:1900:tony-romera",
@@ -376513,7 +377169,7 @@
    "tomorrowland-winter-2024:d5:cage:2130:tony-romera",
    "tomorrowland-winter-2026:d1:reflection-of-love:1400:tony-romera"
   ],
-  "firstSeen": "2022-07-31",
+  "firstSeen": "2021-10-23",
   "lastSeen": "2026-03-21",
   "photo": null,
   "links": []
@@ -378965,6 +379621,21 @@
   "links": []
  },
  {
+  "key": "trice",
+  "name": "Trice",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d2:quantumvalley:1900:trice"
+  ],
+  "firstSeen": "2021-10-23",
+  "lastSeen": "2021-10-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "triceradrops",
   "name": "Triceradrops",
   "aliases": [],
@@ -379694,6 +380365,7 @@
   "billings": [
    "edc-las-vegas-2012:d3:circuitgrounds:2130:tritonal",
    "edc-las-vegas-2013:d2:kineticfield:2000:tritonal",
+   "edc-las-vegas-2019:d3:kineticfield:2030:tritonal",
    "edc-las-vegas-2022:d3:quantum-valley:2300:tritonal",
    "edc-mexico-2022:d2:kineticfield:1857:tritonal",
    "lollapalooza-2017:d1:perry-s:1630:tritonal",
@@ -380155,6 +380827,7 @@
    "decadence-arizona-2024:d1:grand-palace:2010:troyboi",
    "decadence-colorado-2025:d1:mainframe:2035:troyboi",
    "edc-las-vegas-2016:d3:basspod:2230:troyboi",
+   "edc-las-vegas-2021:d3:cosmicmeadow:0245:troyboi",
    "edc-las-vegas-2024:d2:cosmic-meadow:0300:troyboi",
    "edc-mexico-2020:d3:circuit-grounds:2135:troyboi",
    "edc-orlando-2017:d1:circuitgrounds:2000:troyboi",
@@ -380727,12 +381400,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:stereobloom:2100:great-dane-b2b-tsuruda",
+   "edc-las-vegas-2021:d1:basspod:1900:tsuruda",
    "edc-orlando-2022:d2:circuit-grounds:1600:chee-b2b-tsuruda",
    "electric-forest-2022:d4:the-observatory:1815:tsuruda",
    "lost-lands-2022:d1:the-asteroid:0200:tsuruda",
    "shambhala-2024:d1:amp:2130:tsuruda"
   ],
-  "firstSeen": "2022-06-26",
+  "firstSeen": "2019-05-19",
   "lastSeen": "2024-07-25",
   "photo": null,
   "links": []
@@ -381040,10 +381715,11 @@
   "billings": [
    "edc-las-vegas-2013:d1:basscon:0000:tuneboy",
    "edc-las-vegas-2016:d3:wasteland:0130:tuneboy",
+   "edc-las-vegas-2019:d3:wasteland:0130:tuneboy",
    "tomorrowland-2010:d2:q-dance:1915:tuneboy"
   ],
   "firstSeen": "2010-07-25",
-  "lastSeen": "2016-06-19",
+  "lastSeen": "2019-05-19",
   "photo": null,
   "links": []
  },
@@ -381500,12 +382176,14 @@
   ],
   "billings": [
    "defqon1-2024:d2:u-v-hosted-by-dl:2045:tweekacore",
+   "edc-las-vegas-2019:d1:wasteland:0030:tweekacore",
+   "edc-las-vegas-2021:d1:wasteland:0030:tweekacore",
    "edc-las-vegas-2022:d1:wasteland:0230:tweekacore",
    "edc-las-vegas-2023:d3:wasteland:0230:gammer-b2b-tweekacore",
    "edc-mexico-2020:d3:wasteland:2115:tweekacore",
    "tomorrowland-2024:d6:the-rose-garden:1900:tweekacore"
   ],
-  "firstSeen": "2020-03-01",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2024-07-28",
   "photo": null,
   "links": []
@@ -382451,6 +383129,21 @@
   ],
   "firstSeen": "2026-12-11",
   "lastSeen": "2026-12-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tyeguys",
+  "name": "Tyeguys",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d1:wasteland:1900:tyeguys"
+  ],
+  "firstSeen": "2021-10-22",
+  "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
  },
@@ -385913,6 +386606,7 @@
    "decadence-arizona-2024:d2:royal-ballroom:2025:valentino-khan",
    "edc-las-vegas-2016:d3:cosmicmeadow:0430:valentino-khan",
    "edc-las-vegas-2017:d2:basspod:0030:valentino-khan",
+   "edc-las-vegas-2019:d2:cosmicmeadow:0230:valentino-khan",
    "edc-las-vegas-2023:d2:kinetic-field:2105:valentino-khan",
    "edc-las-vegas-2024:d3:cosmic-meadow:0415:valentino-khan",
    "edc-mexico-2020:d2:kinetic-field:1653:valentino-khan",
@@ -389263,6 +389957,8 @@
    "dreamstate-socal-2024:d2:the-sequence:0000:vini-vici",
    "dreamstate-socal-2025:d2:the-sequence:2200:vini-vici",
    "edc-las-vegas-2017:d3:circuitgrounds:0430:vini-vici",
+   "edc-las-vegas-2021:d1:kineticfield:0418:vini-vici",
+   "edc-las-vegas-2021:d2:quantumvalley:0030:vini-vici",
    "edc-las-vegas-2022:d2:quantum-valley:0230:vini-vici",
    "edc-las-vegas-2023:d1:circuit-grounds:0400:vini-vici",
    "edc-las-vegas-2023:d2:quantum-valley:0130:vini-vici",
@@ -389482,6 +390178,8 @@
    "creamfields-2023:d4:runway:2130:solardo-b2b-vintage-culture",
    "creamfields-2023:d4:fatboy-slim-loves:2000:vintage-culture",
    "day-zero-tulum-2026:d1:main-stage:0130:vintage-culture",
+   "edc-las-vegas-2021:d1:cosmicmeadow:1730:solardo-b2b-vintage-culture",
+   "edc-las-vegas-2021:d2:kineticfield:0418:vintage-culture",
    "edc-las-vegas-2022:d2:kinetic-field:2309:vintage-culture",
    "edc-las-vegas-2022:d2:parliament-art-car:0100:vintage-culture",
    "edc-las-vegas-2022:d3:stereo-bloom:0000:vintage-culture-b2b-james-hype",
@@ -389997,6 +390695,7 @@
    "countdown-nye-2016:d2:quantum:1900:virtual-riot",
    "das-energi-2024:d1:energi-field:2205:virtual-riot",
    "edc-las-vegas-2017:d2:basspod:0430:virtual-riot-b2b-barely-alive-b2b-dubloadz",
+   "edc-las-vegas-2019:d2:basspod:0030:virtual-riot",
    "edc-las-vegas-2022:d3:basspod:2330:virtual-riot",
    "edc-las-vegas-2024:d3:basspod:0330:virtual-riot",
    "edc-mexico-2024:d2:wasteland:2300:virtual-riot",
@@ -390748,6 +391447,8 @@
    "coachella-2022:d2:sahara:1410:vnssa",
    "coachella-2022:d5:sahara:1410:vnssa",
    "countdown-nye-2019:d1:twilight-zone:2000:vnssa",
+   "edc-las-vegas-2019:d3:cosmicmeadow:1900:vnssa",
+   "edc-las-vegas-2021:d3:cosmicmeadow:2000:vnssa",
    "edc-las-vegas-2025:d1:stereo-bloom:0315:vnssa",
    "edc-mexico-2020:d3:stereo-bloom:1615:vnssa",
    "edc-orlando-2019:d2:stereobloom:1620:vnssa",
@@ -390968,10 +391669,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:stereobloom:2200:volac",
    "edc-las-vegas-2022:d1:stereo-bloom:2215:volac",
    "nocturnal-wonderland-2022:d2:sunken-garden:2100:volac"
   ],
-  "firstSeen": "2022-05-20",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2022-09-18",
   "photo": null,
   "links": []
@@ -391747,6 +392449,7 @@
    "edc-las-vegas-2012:d2:circuitgrounds:0415:w-and-w",
    "edc-las-vegas-2016:d1:kineticfield:0419:w-and-w",
    "edc-las-vegas-2017:d2:kineticfield:0300:w-and-w",
+   "edc-las-vegas-2019:d2:kineticfield:0305:w-and-w",
    "edc-mexico-2024:d2:kineticfield:2013:w-and-w",
    "edc-orlando-2016:d1:kineticfield:1902:w-and-w",
    "edc-orlando-2019:d3:kineticfield:1924:w-and-w",
@@ -392329,6 +393032,8 @@
    "crssd-fall-2024:d1:the-palms:2100:walker-and-royce",
    "das-energi-2024:d1:synergy-station:0030:walker-and-royce",
    "edc-las-vegas-2016:d3:stage7:0400:walker-and-royce",
+   "edc-las-vegas-2019:d2:stereobloom:2315:walker-and-royce",
+   "edc-las-vegas-2021:d3:cosmicmeadow:2200:walker-and-royce",
    "edc-las-vegas-2025:d3:stereo-bloom:0030:walker-and-royce",
    "edc-mexico-2020:d2:circuit-grounds:1900:walker-and-royce",
    "edc-orlando-2025:d2:stereobloom:2115:walker-and-royce",
@@ -392927,6 +393632,7 @@
    "defqon1-2023:d1:blue:2200:warface",
    "defqon1-2024:d3:red-hosted-by-villain-and-dv8:2045:warface",
    "defqon1-2025:d2:blue:1845:warface",
+   "edc-las-vegas-2019:d3:wasteland:0330:warface",
    "edc-las-vegas-2023:d1:wasteland:2230:warface",
    "edc-las-vegas-2023:d2:wasteland:0330:warface-b2b-d-sturb",
    "edc-las-vegas-2024:d1:wasteland:0030:warface",
@@ -393288,6 +393994,7 @@
    "defqon1-2024:d4:magenta-hardstyle-classics-hosted-by-dv8:1600:wasted-penguinz",
    "edc-las-vegas-2016:d3:wasteland:2230:wasted-penguinz",
    "edc-las-vegas-2017:d2:wasteland:2130:wasted-penguinz",
+   "edc-las-vegas-2019:d1:wasteland:0130:wasted-penguinz",
    "edc-las-vegas-2024:d2:wasteland:2330:adrenalize-b2b-wasted-penguinz",
    "edc-las-vegas-2024:d3:wasteland:2230:wasted-penguinz",
    "tomorrowland-2013:d3:q-dance:1630:wasted-penguinz",
@@ -393451,11 +394158,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2021:d3:wasteland:1900:water-spirit",
    "edc-las-vegas-2024:d1:wasteland:1900:water-spirit",
    "edc-las-vegas-2025:d1:beatbox-art-car:2330:water-spirit",
    "escape-halloween-2023:d1:sanitarium:1700:llllnnnn-b2b-water-spirit"
   ],
-  "firstSeen": "2023-10-27",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2025-05-16",
   "photo": null,
   "links": []
@@ -393673,6 +394381,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d3:stereobloom:0200:wavedash",
    "escape-halloween-2025:d2:the-warehouse:2100:wavedash",
    "lollapalooza-2019:d3:perry-s:untimed:wavedash",
    "nocturnal-wonderland-2018:d2:labyrinth:1810:wavedash",
@@ -393839,6 +394548,7 @@
    "decadence-arizona-2025:d2:the-conservatory:0100:wax-motif",
    "decadence-colorado-2024:d1:motherboard-stage:2025:wax-motif",
    "edc-las-vegas-2013:d2:wide-awake-art-car:0230:wax-motif",
+   "edc-las-vegas-2021:d3:cosmicmeadow:2100:wax-motif",
    "edc-las-vegas-2022:d3:cosmic-meadow:0230:wax-motif",
    "edc-las-vegas-2023:d1:kinetic-field:0306:malaa-b2b-wax-motif",
    "edc-las-vegas-2023:d3:cosmic-meadow:0138:wax-motif",
@@ -394899,6 +395609,7 @@
    "countdown-nye-2024:d1:galactik-gate:2315:westend",
    "crssd-fall-2022:d1:the-palms:1530:westend",
    "das-energi-2026:d1:synergy-station:2330:westend",
+   "edc-las-vegas-2021:d3:sterobloom:2145:westend",
    "edc-las-vegas-2022:d1:cosmic-meadow:1700:westend-b2b-lucati",
    "edc-las-vegas-2022:d1:stereo-bloom:0215:westend-b2b-black-v-neck",
    "edc-las-vegas-2022:d3:circuit-grounds:1900:westend",
@@ -394919,7 +395630,7 @@
    "outside-lands-2023:d1:the-music-den-by-toyota:1415:westend",
    "shambhala-2026:d3:fractal-forest:0100:westend"
   ],
-  "firstSeen": "2021-11-14",
+  "firstSeen": "2021-10-24",
   "lastSeen": "2027-02-20",
   "photo": null,
   "links": []
@@ -395182,6 +395893,7 @@
    "countdown-nye-2015:d1:infinity-stage:1900:what-so-not",
    "das-energi-2026:d3:galactic-awakening:1950:what-so-not",
    "edc-las-vegas-2016:d3:cosmicmeadow:2345:what-so-not",
+   "edc-las-vegas-2019:d3:cosmicmeadow:0130:what-so-not",
    "electric-forest-2014:d4:tripolee:1930:what-so-not",
    "escape-halloween-2019:d2:sanitarium:2245:what-so-not",
    "escape-halloween-2025:d2:the-warehouse:0000:what-so-not",
@@ -395330,6 +396042,7 @@
    "coachella-2018:d4:sahara:1445:whethan",
    "das-energi-2023:d2:synergy-station:2305:whethan",
    "decadence-arizona-2025:d1:royal-ballroom:2200:whethan",
+   "edc-las-vegas-2021:d2:cosmicmeadow:0240:whethan",
    "edc-orlando-2022:d3:circuit-grounds:1940:whethan",
    "electric-forest-2022:d1:tripolee:2245:whethan",
    "electric-forest-2025:d1:honeycomb:2230:whethan",
@@ -395379,6 +396092,7 @@
    "coachella-2019:d6:heineken-house:1700:whipped-cream",
    "coachella-2022:d2:sahara:1455:whipped-cream",
    "coachella-2022:d5:sahara:1455:whipped-cream",
+   "edc-las-vegas-2019:d2:circuitgrounds:0415:whipped-cream",
    "edc-las-vegas-2022:d1:cosmic-meadow:0430:whipped-cream",
    "edc-orlando-2021:d3:circuit-grounds:1805:whipped-cream",
    "lollapalooza-2019:d3:perry-s:untimed:whipped-cream",
@@ -396558,6 +397272,7 @@
    "edc-las-vegas-2012:d3:basspod:2000:wilkinson",
    "edc-las-vegas-2013:d3:basspod:2120:wilkinson",
    "edc-las-vegas-2017:d2:basspod:2130:wilkinson",
+   "edc-las-vegas-2019:d2:basspod:0330:sub-focus-b2b-wilkinson",
    "edc-las-vegas-2024:d2:basspod:2230:wilkinson",
    "edc-orlando-2022:d1:circuit-grounds:1915:wilkinson",
    "edc-orlando-2023:d2:circuit-grounds:1900:wilkinson",
@@ -396870,6 +397585,7 @@
    "lights-all-night-2026:lan-william-black",
    "bass-canyon-2026:d2:canyon:1910:william-black",
    "decadence-colorado-2024:d1:mainframe-stage:1920:william-black",
+   "edc-las-vegas-2021:d3:cosmicmeadow:1900:william-black",
    "edc-mexico-2022:d2:kineticfield:1753:william-black",
    "edc-orlando-2021:d3:circuit-grounds:1505:william-black",
    "escape-halloween-2021:d2:the-grimm:1815:william-black",
@@ -398699,6 +399415,7 @@
    "das-energi-2026:d1:energi-field:2330:wooli",
    "decadence-arizona-2024:d1:royal-ballroom:2150:wooli",
    "decadence-colorado-2025:d2:mainframe:2120:wooli",
+   "edc-las-vegas-2021:d2:basspod:2330:wooli",
    "edc-las-vegas-2023:d2:basspod:0230:wooli",
    "edc-las-vegas-2024:d2:basspod:0030:wooli",
    "edc-mexico-2025:d1:wasteland:2100:wooli",
@@ -399236,6 +399953,21 @@
   "links": []
  },
  {
+  "key": "wshngton",
+  "name": "Wshngton",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2021:d3:wasteland:0400:crime-family-b2b-blvckjesus-b2b-wshngton"
+  ],
+  "firstSeen": "2021-10-24",
+  "lastSeen": "2021-10-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "wssrt",
   "name": "WSSRT",
   "aliases": [],
@@ -399345,6 +400077,7 @@
    "countdown-nye-2025:d1:mothership:0355:wuki",
    "das-energi-2025:d2:galactic-flats:2100:wuki",
    "edc-las-vegas-2016:d1:stage7:0130:wuki",
+   "edc-las-vegas-2021:d1:cosmicmeadow:0325:wuki",
    "edc-las-vegas-2022:d1:cosmic-meadow:0330:nitti-gritti-b2b-wuki",
    "edc-las-vegas-2024:d3:kinetic-field:2000:wuki",
    "edc-mexico-2020:d1:stereo-bloom:2030:wuki",
@@ -400491,6 +401224,7 @@
   ],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d1:wasteland:0430:ben-nicky-presents-xtreme",
    "edc-las-vegas-2022:d3:wasteland:2330:ben-nicky-presents-xtreme",
    "edc-mexico-2020:d3:wasteland:2000:ben-nicky-presents-xtreme",
    "edc-mexico-2025:d2:wasteland:0000:ben-nicky-pres-xtreme",
@@ -400499,7 +401233,7 @@
    "parookaville-2022:d3:cloud-factory:0000:ben-nicky-pres-xtreme",
    "tomorrowland-2023:d1:youphoria:1930:ben-nicky-presents-xtreme"
   ],
-  "firstSeen": "2020-03-01",
+  "firstSeen": "2019-05-17",
   "lastSeen": "2025-02-22",
   "photo": null,
   "links": []
@@ -400791,6 +401525,21 @@
   ],
   "firstSeen": null,
   "lastSeen": null,
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "yako",
+  "name": "Yako",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d1:kineticfield:1900:carta-b2b-yako"
+  ],
+  "firstSeen": "2019-05-17",
+  "lastSeen": "2019-05-17",
   "photo": null,
   "links": []
  },
@@ -402553,10 +403302,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d2:stereobloom:0030:yolanda-be-cool",
    "edc-las-vegas-2022:d3:cosmic-meadow:1900:yolanda-be-cool",
    "edc-las-vegas-2022:d3:allegiant-rave-hangar:0000:yolanda-be-cool"
   ],
-  "firstSeen": "2022-05-22",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2022-05-22",
   "photo": null,
   "links": []
@@ -403400,6 +404150,7 @@
   "billings": [
    "creamfields-2023:d3:steel-yard:1500:yousef",
    "edc-las-vegas-2013:d2:neongarden:0430:yousef",
+   "edc-las-vegas-2019:d2:neongarden:1900:yousef",
    "edc-mexico-2020:d1:neon-garden:1930:yousef",
    "tomorrowland-2011:d1:carl-cox-and-friends:1530:yousef",
    "tomorrowland-2012:d1:carl-cox-and-friends:1530:yousef",
@@ -403808,11 +404559,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "edc-las-vegas-2019:d2:cosmicmeadow:2120:yultron",
    "edc-orlando-2019:d1:circuitgrounds:1840:yultron",
    "hard-summer-2019:d2:harder-stage:1750:yultron",
    "lollapalooza-2019:d2:perry-s:untimed:yultron"
   ],
-  "firstSeen": "2019-08-02",
+  "firstSeen": "2019-05-18",
   "lastSeen": "2019-11-08",
   "photo": null,
   "links": []
@@ -404508,6 +405260,7 @@
   "projects": [],
   "billings": [
    "coachella-2010:d2:sahara:2230:z-trip",
+   "edc-las-vegas-2021:d3:cosmicmeadow:1730:z-trip",
    "lollapalooza-2014:d2:perry-s:1400:z-trip",
    "nocturnal-wonderland-2021:d2:labyrinth:1900:z-trip",
    "shambhala-2014:d4:fractal-forest:0100:z-trip",
@@ -405156,6 +405909,21 @@
   "links": []
  },
  {
+  "key": "zaxx",
+  "name": "ZAXX",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "edc-las-vegas-2019:d2:kineticfield:1900:zaxx"
+  ],
+  "firstSeen": "2019-05-18",
+  "lastSeen": "2019-05-18",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "zbra",
   "name": "ZBRA",
   "aliases": [],
@@ -405332,6 +406100,7 @@
    "decadence-colorado-2025:d2:motherboard:2325:zedd",
    "edc-las-vegas-2016:d2:cosmicmeadow:2230:zedd",
    "edc-las-vegas-2017:d1:circuitgrounds:0015:zedd",
+   "edc-las-vegas-2021:d3:cosmicmeadow:0130:zedd",
    "edc-las-vegas-2022:d3:kinetic-field:0017:zedd",
    "edc-las-vegas-2023:d2:kinetic-field:0148:zedd",
    "edc-las-vegas-2024:d2:kinetic-field:0147:zedd",
@@ -405398,6 +406167,7 @@
    "decadence-colorado-2025:d1:mainframe:0100:zeds-dead-b3b-subtronics-b3b-tape-b",
    "edc-las-vegas-2012:d2:basspod:0030:zeds-dead",
    "edc-las-vegas-2013:d2:kineticfield:0400:zeds-dead",
+   "edc-las-vegas-2019:d3:circuitgrounds:0015:zeds-dead",
    "edc-las-vegas-2022:d3:circuit-grounds:0230:zeds-dead",
    "edc-las-vegas-2022:d3:parliament-art-car:0415:zeds-dead-after-hours-set",
    "edc-las-vegas-2023:d2:cosmic-meadow:0010:zeds-dead-b2b-chase-and-status",
@@ -405521,6 +406291,7 @@
   "billings": [
    "bass-canyon-2022:d1:hilltop-stage:2250:zeke-beats",
    "bass-canyon-2023:d1:hilltop-stage:2250:zeke-beats",
+   "edc-las-vegas-2019:d1:basspod:2130:zeke-beats-b2b-champagne-drip",
    "edc-orlando-2019:d2:circuitgrounds:1700:zeke-beats",
    "forbidden-kingdom-2022:d1:forbidden-stage:1445:zeke-beats",
    "lightning-in-a-bottle-2018:d3:thunder:2235:zeke-beats",
@@ -405975,6 +406746,8 @@
    "coachella-2016:d2:sahara:2235:zhu",
    "coachella-2016:d5:sahara:2230:zhu",
    "coachella-2018:d2:do-lab:2130:zhu",
+   "edc-las-vegas-2019:d2:cosmicmeadow:0130:zhu",
+   "edc-las-vegas-2021:d1:cosmicmeadow:0000:zhu",
    "edc-las-vegas-2022:d3:circuit-grounds:2335:zhu",
    "edc-orlando-2019:d3:circuitgrounds:2255:zhu",
    "governors-ball-2019:d2:bacardi-stage:2000:zhu",
@@ -406653,6 +407426,7 @@
    "edc-las-vegas-2012:d1:basspod:0230:zomboy",
    "edc-las-vegas-2016:d3:basspod:0130:zomboy",
    "edc-las-vegas-2017:d1:basspod:0130:zomboy",
+   "edc-las-vegas-2021:d3:basspod:0230:zomboy",
    "edc-las-vegas-2022:d3:basspod:0230:zomboy",
    "edc-las-vegas-2024:d1:basspod:0030:zomboy",
    "edc-mexico-2020:d2:wasteland:0000:zomboy",

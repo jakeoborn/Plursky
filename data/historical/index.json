@@ -4956,8 +4956,8 @@
     "sets": 354
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Maceo Plex"
    ]
   },
@@ -10339,7 +10339,18 @@
    "name": "EDC Las Vegas 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Art cars and side stages",
+     "when": "the official lineup bills about 130 more acts without naming their stage; the fan timetable keeps only the eight main stages"
+    }
+   ],
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -10358,12 +10369,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 333,
-    "sets": 0
+    "stages": 8,
+    "artists": 222,
+    "sets": 226
    },
    "top": [
-    "Tiësto",
+    "Tiesto",
     "Martin Garrix",
     "Alesso"
    ]
@@ -10375,7 +10386,42 @@
    "name": "EDC Las Vegas 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Wide Awake Art Car",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Parliament Art Car",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Icarus",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Forest House",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Corona Electric Beach",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "The Mayan Warrior",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    },
+    {
+     "stage": "Boombox Art Car",
+     "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+    }
+   ],
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -10394,14 +10440,14 @@
     }
    ],
    "counts": {
-    "stages": 15,
-    "artists": 340,
-    "sets": 0
+    "stages": 8,
+    "artists": 212,
+    "sets": 213
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Tiesto"
    ]
   },
   {
@@ -15178,8 +15224,8 @@
     "sets": 0
    },
    "top": [
-    "Nicole Moudaber",
     "Alison Wonderland",
+    "Nicole Moudaber",
     "Chris Lake"
    ]
   },
@@ -15549,8 +15595,8 @@
     "sets": 0
    },
    "top": [
-    "Diplo",
     "Green Velvet",
+    "Diplo",
     "Major Lazer"
    ]
   },
@@ -16129,8 +16175,8 @@
    },
    "top": [
     "TIËSTO",
-    "JAMIE JONES",
-    "ADAM BEYER"
+    "ADAM BEYER",
+    "JAMIE JONES"
    ]
   },
   {
@@ -16282,8 +16328,8 @@
     "sets": 0
    },
    "top": [
-    "JAMIE JONES",
     "ADAM BEYER",
+    "JAMIE JONES",
     "SETH TROXLER"
    ]
   },
@@ -20650,8 +20696,8 @@
     "sets": 0
    },
    "top": [
-    "Alesso",
     "Adam Beyer",
+    "Alesso",
     "W&W"
    ]
   },
@@ -21802,7 +21848,7 @@
    "top": [
     "Excision",
     "The Martinez Brothers",
-    "Markus Schulz"
+    "Green Velvet"
    ]
   },
   {
@@ -28682,8 +28728,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28739,8 +28785,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28827,8 +28873,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28853,8 +28899,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28879,8 +28925,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28905,8 +28951,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -28957,8 +29003,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -29009,8 +29055,8 @@
     "sets": 0
    },
    "top": [
-    "Jamie Jones",
     "Adam Beyer",
+    "Jamie Jones",
     "Loco Dice"
    ]
   },
@@ -30545,7 +30591,7 @@
    "top": [
     "KASKADE",
     "ILLENIUM",
-    "SEVEN LIONS"
+    "GREEN VELVET"
    ]
   },
   {
@@ -32693,8 +32739,8 @@
    },
    "top": [
     "Steve Aoki",
-    "Jamie Jones",
-    "Adam Beyer"
+    "Adam Beyer",
+    "Jamie Jones"
    ]
   },
   {

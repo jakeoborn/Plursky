@@ -2713,6 +2713,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Moment tombstones — a moment deleted on one device stays deleted after sync (board M27)");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-moment-tombstones.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Moment tombstones failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Share mark — plursky.com on exported cards reads at feed size (board M24)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-share-mark.mjs"],
