@@ -11481,6 +11481,8 @@ function RecapScreen({ state, setState }) {
   const [wrappedOpen, setWrappedOpen] = React.useState(false);
   // The paywall for the free extras' "remove the watermark" line (#115).
   const [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
+  const [accentPlusOpen, setAccentPlusOpen] = React.useState(false);
+  const [archivePlusOpen, setArchivePlusOpen] = React.useState(false);
 
   const back = () => window._popNav ? window._popNav() : setState(s => ({ ...s, tab: "me" }));
 
@@ -12286,38 +12288,79 @@ function RecapScreen({ state, setState }) {
           </RecapCard>
         )}
 
-        {/* P5: CUSTOM ACCENT (Plus-only) */}
-        {_isPlusSub() && (
-          <RecapCard kicker="YOUR STYLE" paper="var(--paper)">
-            <div className="serif" style={{ fontSize: 22, lineHeight: 1.1, letterSpacing: -0.3 }}>
-              Pick your <span style={{ fontStyle: "italic", color: _getCustomAccent() || "var(--ember-ink)" }}>accent color</span>.
-            </div>
-            <div className="mono" style={{ fontSize: 9, color: "var(--muted)", marginTop: 4, letterSpacing: 1 }}>
-              Applies to all collages, GIFs, and video exports.
-            </div>
-            <div style={{ display: "flex", gap: 8, marginTop: 12, flexWrap: "wrap" }}>
-              {["#e85d2e","#6D28D9","#ec4899","#2563eb","#22c55e","#f97316","#1a120d","#14b8a6","#fbbf24"].map(c => (
-                <button key={c} onClick={() => { _setCustomAccent(c); setState(s => ({ ...s })); }} style={{
-                  width: 32, height: 32, borderRadius: 32, background: c, border: _getCustomAccent() === c ? "3px solid var(--ink)" : "2px solid var(--line)",
-                  cursor: "pointer", boxShadow: _getCustomAccent() === c ? "0 0 0 2px var(--paper), 0 0 0 4px var(--ink)" : "none",
-                }} />
-              ))}
-              <button onClick={() => { _setCustomAccent(""); setState(s => ({ ...s })); }} className="mono" style={{
-                height: 32, padding: "0 10px", borderRadius: 32, background: "var(--paper-2)", border: "1px solid var(--line-2)",
-                cursor: "pointer", fontSize: 8, letterSpacing: 1, color: "var(--muted)", fontWeight: 700,
-              }}>RESET</button>
-            </div>
-          </RecapCard>
-        )}
+        {/* P5: CUSTOM ACCENT (Plus-only). A free user sees the same card with
+            the swatches muted; the row is one button that opens the paywall
+            (#115: a locked control is a door, never a hidden feature). The
+            accent reaches _shareCollage (collage + GIF), not video exports. */}
+        {(() => {
+          const SWATCHES = ["#e85d2e","#6D28D9","#ec4899","#2563eb","#22c55e","#f97316","#1a120d","#14b8a6","#fbbf24"];
+          const plus = _isPlusSub();
+          const current = _getCustomAccent();
+          return (
+            <RecapCard kicker="YOUR STYLE" paper="var(--paper)">
+              <div className="serif" style={{ fontSize: 22, lineHeight: 1.1, letterSpacing: -0.3 }}>
+                Pick your <span style={{ fontStyle: "italic", color: current || "var(--ember-ink)" }}>accent color</span>.
+              </div>
+              <div className="mono" style={{ fontSize: 9, color: "var(--muted)", marginTop: 4, letterSpacing: 1 }}>
+                Colors your collage and GIF shares.
+              </div>
+              {plus ? (
+                <div style={{ display: "flex", gap: 8, marginTop: 12, flexWrap: "wrap" }}>
+                  {SWATCHES.map(c => (
+                    <button key={c} aria-label={`Accent ${c}`} onClick={() => { _setCustomAccent(c); setState(s => ({ ...s })); }} style={{
+                      width: 32, height: 32, borderRadius: 32, background: c, border: current === c ? "3px solid var(--ink)" : "2px solid var(--line)",
+                      cursor: "pointer", boxShadow: current === c ? "0 0 0 2px var(--paper), 0 0 0 4px var(--ink)" : "none",
+                    }} />
+                  ))}
+                  <button onClick={() => { _setCustomAccent(""); setState(s => ({ ...s })); }} className="mono" style={{
+                    height: 32, padding: "0 10px", borderRadius: 32, background: "var(--paper-2)", border: "1px solid var(--line-2)",
+                    cursor: "pointer", fontSize: 8, letterSpacing: 1, color: "var(--muted)", fontWeight: 700,
+                  }}>RESET</button>
+                </div>
+              ) : (
+                <button data-plus-accent onClick={() => setAccentPlusOpen(true)} style={{
+                  display: "block", width: "100%", marginTop: 12, padding: 0, background: "none", border: "none",
+                  textAlign: "left", cursor: "pointer", fontFamily: "inherit", color: "inherit",
+                }}>
+                  <span aria-hidden="true" style={{ display: "flex", gap: 8, flexWrap: "wrap", opacity: 0.4 }}>
+                    {SWATCHES.map(c => <span key={c} style={{ width: 32, height: 32, borderRadius: 32, background: c, border: "2px solid var(--line)", boxSizing: "border-box" }} />)}
+                  </span>
+                  <span className="mono" style={{ display: "flex", alignItems: "center", minHeight: 44, fontSize: 9, letterSpacing: 1.2, color: "var(--text-2)" }}>
+                    PICK YOUR OWN WITH PLURSKY+ ›
+                  </span>
+                </button>
+              )}
+              {accentPlusOpen && <PlusSheet feature="custom accent colors" onClose={() => setAccentPlusOpen(false)} />}
+            </RecapCard>
+          );
+        })()}
 
         {/* #6 (v226): YOUR FESTIVAL YEAR — cross-festival annual recap */}
         <FestivalYearCard yearData={yearData} />
 
-        {/* P3: FESTIVAL ARCHIVE (Plus-only) */}
-        {_isPlusSub() && (() => {
+        {/* P3: FESTIVAL ARCHIVE (Plus-only). Every recap visit saves a snapshot
+            for every user (_archiveRecap; the free Memories Recaps filter reads
+            it too), so a free user with past recaps is told they are kept and
+            gets a door to see them (#115), never a silent store. */}
+        {(() => {
           const archive = _getRecapArchive();
           const archiveEntries = Object.entries(archive).filter(([id]) => id !== FESTIVAL_CONFIG.id);
           if (!archiveEntries.length) return null;
+          if (!_isPlusSub()) {
+            const n = archiveEntries.length;
+            return (
+              <RecapCard kicker="PAST FESTIVALS" paper="var(--paper)">
+                <div className="serif" style={{ fontSize: 22, lineHeight: 1.1, letterSpacing: -0.3 }}>
+                  {n} past festival {n === 1 ? "recap is" : "recaps are"} <span style={{ fontStyle: "italic", color: "var(--horizon)" }}>saved</span>.
+                </div>
+                <button data-plus-archive onClick={() => setArchivePlusOpen(true)} className="mono" style={{
+                  display: "flex", alignItems: "center", width: "100%", minHeight: 44, marginTop: 4, padding: 0, background: "none", border: "none",
+                  color: "var(--text-2)", fontSize: 9, letterSpacing: 1.2, textAlign: "left", cursor: "pointer", fontFamily: "inherit",
+                }}>SEE YOUR ARCHIVE WITH PLURSKY+ ›</button>
+                {archivePlusOpen && <PlusSheet feature="your festival archive" onClose={() => setArchivePlusOpen(false)} />}
+              </RecapCard>
+            );
+          }
           return (
             <RecapCard kicker="PAST FESTIVALS" paper="var(--paper)">
               <div className="serif" style={{ fontSize: 22, lineHeight: 1.1, letterSpacing: -0.3, marginBottom: 10 }}>
@@ -12325,7 +12368,7 @@ function RecapScreen({ state, setState }) {
               </div>
               {archiveEntries.map(([id, r]) => (
                 <div key={id} style={{ padding: "10px 12px", borderRadius: 10, background: "var(--paper-2)", border: "1px solid var(--line)", marginBottom: 6 }}>
-                  <div className="serif" style={{ fontSize: 16 }}>{id.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase())}</div>
+                  <div className="serif" style={{ fontSize: 16 }}>{(() => { try { const e = FESTIVALS_REGISTRY.find(f => f.config.id === id); if (e && e.config.name) return e.config.name; } catch {} return id.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase()); })()}</div>
                   <div className="mono" style={{ fontSize: 9, color: "var(--muted)", marginTop: 2 }}>
                     {r.setsCount || 0} sets · {r.momentsCount || 0} memories · {r.stagesVisitedCount || 0} stages
                   </div>

@@ -40,6 +40,8 @@ function check(S) {
   const sites = [
     ["spotify", "data-plus-soundtrack", /setVidPlusOpen\(/],
     ["spotify", "data-plus-extras", /setExtrasPlusOpen\(true\)/],
+    ["spotify", "data-plus-accent", /setAccentPlusOpen\(true\)/],
+    ["spotify", "data-plus-archive", /setArchivePlusOpen\(true\)/],
     ["lineup", "data-sched-watch-upsell", /setPlusOpen\(true\)/],
     ["supabase", "data-crew-plus-promo", /setPlusOpen\(true\)/],
   ];
@@ -51,6 +53,14 @@ function check(S) {
     need(opener.test(el.head), `${file}.jsx: ${attr} does not open the paywall`);
   }
   need(/extrasPlusOpen && <PlusSheet/.test(S.spotify), "spotify.jsx: the extras line's PlusSheet is not rendered");
+  need(/accentPlusOpen && <PlusSheet/.test(S.spotify), "spotify.jsx: the accent card's PlusSheet is not rendered");
+  need(/archivePlusOpen && <PlusSheet/.test(S.spotify), "spotify.jsx: the archive card's PlusSheet is not rendered");
+  // The archive is written for everyone, so a free user is told it is kept.
+  need(!/\{_isPlusSub\(\) && \(\(\) => \{\s*const archive = _getRecapArchive\(\)/.test(S.spotify), "spotify.jsx: the festival archive is hidden from free users again");
+  // The accent card shows to everyone; only its controls differ.
+  need(!/\{_isPlusSub\(\) && \((\(\) => \{\s*const SWATCHES|\s*<RecapCard kicker="YOUR STYLE")/.test(S.spotify), "spotify.jsx: the accent card is hidden from free users again");
+  // The accent reaches collage + GIF shares only (recap-engine _shareCollage).
+  need(!/video exports/i.test(S.spotify.slice(S.spotify.indexOf('kicker="YOUR STYLE"'), S.spotify.indexOf('kicker="YOUR STYLE"') + 900)), "spotify.jsx: the accent card claims video exports");
   need(/plusOpen && <PlusSheet feature="schedule alerts"/.test(S.lineup), "lineup.jsx: the Schedule Update sheet renders no PlusSheet");
   need(/plusOpen && <PlusSheet/.test(S.supabase), "supabase.jsx: CrewChat renders no PlusSheet");
   need(!/Upgrade to Plursky\+ to pick your own soundtrack\s*<\/div>/.test(S.spotify), "spotify.jsx: the soundtrack lock is a static note again");
@@ -94,6 +104,10 @@ const swap = (key, from, to) => {
 const mutants = [
   ["soundtrack back to a div", swap("spotify", "<button data-plus-soundtrack", "<div data-plus-soundtrack")],
   ["extras line opens nothing", swap("spotify", "onClick={() => setExtrasPlusOpen(true)}", "onClick={() => {}}")],
+  ["archive card hidden from free users", swap("spotify", "        {(() => {\n          const archive = _getRecapArchive();", "        {_isPlusSub() && (() => {\n          const archive = _getRecapArchive();")],
+  ["accent card hidden from free users", swap("spotify", '        {(() => {\n          const SWATCHES', '        {_isPlusSub() && (() => {\n          const SWATCHES')],
+  ["accent card opens nothing", swap("spotify", "onClick={() => setAccentPlusOpen(true)}", "onClick={() => {}}")],
+  ["accent card claims video", swap("spotify", "Colors your collage and GIF shares.", "Applies to all collages, GIFs, and video exports.")],
   ["exclusives kicker", swap("spotify", 'kicker="MORE TO SHARE"', 'kicker="PLURSKY+ EXCLUSIVES"')],
   ["offline row dropped", swap("spotify", '["Offline maps + schedule alerts",', '["Planning extras",')],
   ["early access row while none is previewOnly", anyPreviewOnly ? null
@@ -109,4 +123,4 @@ for (const [name, S] of mutants) {
   else console.log(`  ✗ mutant survived: ${name}`);
 }
 if (caught !== mutants.length) process.exit(1);
-console.log(`  ✓ plus intent: 4 locked surfaces open the paywall, benefit rows true to what ships${anyPreviewOnly ? "" : " (no early-access row: no festival is previewOnly)"} · ${caught}/${mutants.length} mutants caught`);
+console.log(`  ✓ plus intent: 6 locked surfaces open the paywall, benefit rows true to what ships${anyPreviewOnly ? "" : " (no early-access row: no festival is previewOnly)"} · ${caught}/${mutants.length} mutants caught`);
