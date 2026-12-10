@@ -170,14 +170,23 @@ function pastEditionLine(e) {
 // Home's "Past editions" section for the active festival. Renders nothing
 // until the library answers, and nothing when this festival has no edition:
 // no empty year card pretends an edition exists.
+// Shows the newest three; a festival with a long archive (DWP has 14 years)
+// folds the rest behind one "Show all" row instead of a 900px list (W17).
+const PAST_EDITIONS_FOLD = 3;
 function PastEditionsSection({ festivalId }) {
   const { editions } = usePastEditions(festivalId);
+  const [all, setAll] = React.useState(false);
+  React.useEffect(() => { setAll(false); }, [festivalId]);
   const before = +((/-(\d{4})$/.exec(festivalId || "") || [])[1]) || null;
   if (!editions.length) return null;
+  const folded = !all && editions.length > PAST_EDITIONS_FOLD + 1;
+  const shown = folded ? editions.slice(0, PAST_EDITIONS_FOLD) : editions;
+  const rest = editions.slice(PAST_EDITIONS_FOLD);
+  const restSpan = rest.length ? (rest[rest.length - 1].year === rest[0].year ? `${rest[0].year}` : `${rest[rest.length - 1].year}–${rest[0].year}`) : "";
   return (
     <section aria-labelledby="past-editions-h" style={{ padding: "0 20px" }}>
       <h2 id="past-editions-h" className="duo-sect" style={{ marginBottom: 4 }}>Past editions</h2>
-      {editions.map(e => (
+      {shown.map(e => (
         <button key={e.id} onClick={() => openPastEdition(e.id, before)} style={{
           width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 64, padding: "10px 0",
           background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
@@ -190,6 +199,18 @@ function PastEditionsSection({ festivalId }) {
           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 6 L15 12 L9 18"/></svg>
         </button>
       ))}
+      {folded && (
+        <button type="button" data-past-more onClick={() => setAll(true)} aria-expanded="false" style={{
+          width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 52, padding: "10px 0",
+          background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
+          color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
+        }}>
+          <span style={{ flex: 1, minWidth: 0, fontSize: 15, lineHeight: "20px", fontWeight: 600 }}>
+            Show all {editions.length} years <span style={{ fontWeight: 400, color: "var(--text-2)", fontVariantNumeric: "tabular-nums" }}>· {rest.length} more, {restSpan}</span>
+          </span>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9 L12 15 L18 9"/></svg>
+        </button>
+      )}
     </section>
   );
 }

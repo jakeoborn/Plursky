@@ -1337,6 +1337,7 @@ function ArtistScreen({ state, setState }) {
   // Spotify hero the eyebrow is on paper and needs none.
   const heroNameInner = (backed) => (
     <>
+      {(heroGenre || (stage && stage.id)) && <>
       {/* 12px clears the name's cap height: at lineHeight 0.88 a two-line
           name (Amyl And The Sniffers at 320) put its first line into the
           eyebrow at 8px. A placeholder genre ("—") prints nothing. */}
@@ -1350,18 +1351,20 @@ function ArtistScreen({ state, setState }) {
         {heroGenre && <div className="mono" data-artist-hero-label="genre" style={{ fontSize: 10, letterSpacing: 1.6, opacity: 0.85, fontWeight: 600 }}>
           {heroGenre.toUpperCase()}
         </div>}
-        {heroGenre && stage && (
+        {heroGenre && stage && stage.id && (
           <div style={{
             width: 4, height: 4, borderRadius: 4, background: "var(--signal)",
             boxShadow: `0 0 6px var(--signal)`,
           }}/>
         )}
-        {stage && (
+        {/* No "STAGE TBA" badge: the set card below says once what is not published (W11). */}
+        {stage && stage.id && (
           <div className="mono" data-artist-hero-label="stage" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--signal-ink)", fontWeight: 700 }}>
             {stage.name.toUpperCase()}
           </div>
         )}
       </div>
+      </>}
       {/* data-fit-words: a single word too wide for the box steps the size
           down (fitWords, chrome.jsx) instead of clipping; "UNDERWORLD" at 40px
           ran past the 320 hero. */}
@@ -1521,23 +1524,33 @@ function ArtistScreen({ state, setState }) {
             } catch {}
           }
           const go = (n) => (window._pushNav || ((x) => setState({ ...state, ...x })))(n);
+          // Say what is missing once (W11, 12-10): an act with no stage, day or
+          // time read "Day TBA", "Stage TBA" and "DAY + SET TIME NOT PUBLISHED"
+          // on one card, and offered "On map" with no stage to show.
+          const placed = !!stage.id;
+          const noDay = a.day == null || !!a.provisional;   // a provisional day is a lineup bucket, not a published day
+          const missing = noDay || !a.start
+            ? (noDay ? (placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED")
+              : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : (placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED"))
+            : (placed ? null : "STAGE NOT PUBLISHED");
           return (
             <div data-artist-set-card className={`duo-card${live ? " duo-lift" : ""}`} style={{ padding: "14px 16px", marginBottom: 16 }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", columnGap: 12, rowGap: 4, flexWrap: "wrap" }}>
                 {live ? <span style={{ whiteSpace: "nowrap" }}><DuoLive>{`Live now${dayLabel ? ` · ${dayLabel}` : ""}`}</DuoLive></span>
-                  : <span className="duo-label duo-ink3">{dayLabel || "Day TBA"}</span>}
+                  : dayLabel ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
                 {minsLeft != null && <span className="duo-data-s duo-ink3" style={{ whiteSpace: "nowrap" }}>{minsLeft} MIN LEFT</span>}
               </div>
-              <div className="duo-headline" style={{ marginTop: 8 }}>{stage.name}</div>
-              {a.day == null || !a.start
-                ? <div className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{a.day == null ? "DAY + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : "SET TIME NOT PUBLISHED"}</div>
-                : <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
+              {placed
+                ? <div className="duo-headline" style={{ marginTop: live || dayLabel ? 8 : 0 }}>{stage.name}</div>
+                : !dayLabel && !live && <div className="duo-headline">Not on the schedule yet</div>}
+              {a.day != null && a.start && <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
+              {missing && <div data-artist-set-missing className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{missing}</div>}
               {live && <div className="duo-track" style={{ marginTop: 12 }}><b style={{ width: `${pct}%` }} /></div>}
               {saveCount != null && saveCount >= 2 && (
                 <div className="duo-data-s duo-acc" style={{ marginTop: 10 }}>{saveCount} FANS GOING</div>
               )}
               <div style={{ display: "flex", columnGap: 8, flexWrap: "wrap", marginTop: 6 }}>
-                <button className="duo-chip" onClick={() => go({ tab: "map", focusStage: a.stage, artist: null })}><span>On map</span></button>
+                {placed && <button className="duo-chip" onClick={() => go({ tab: "map", focusStage: a.stage, artist: null })}><span>On map</span></button>}
                 {a.day != null && <button className="duo-chip" onClick={() => go({ tab: "lineup", lineupDay: a.day, lineupHighlight: a.id, artist: null })}><span>Schedule</span></button>}
               </div>
               {typeof SetAttendanceRow === "function" && <SetAttendanceRow a={a} />}

@@ -56,8 +56,10 @@ try {
     const base = { stage, genre: "house", tier: 1, img: "linear-gradient(#222,#444)" };
     const noDay  = { ...base, id: "fixture-no-day-act",  name: "Fixture No Day Act",  day: null, start: null, end: null };
     const noTime = { ...base, id: "fixture-no-time-act", name: "Fixture No Time Act", day: window.DAYS[0].n, start: null, end: null };
-    window.ARTISTS = [...window.ARTISTS, noDay, noTime];
-    return { noDay, noTime };
+    // W11: no stage either (a lineup-only festival's act). The card says what is missing once.
+    const noStage = { ...base, stage: null, id: "fixture-no-stage-act", name: "Fixture No Stage Act", day: null, start: null, end: null };
+    window.ARTISTS = [...window.ARTISTS, noDay, noTime, noStage];
+    return { noDay, noTime, noStage };
   });
 
   const open = async (a) => {
@@ -70,6 +72,8 @@ try {
       schedule: [...document.querySelectorAll("button")].some(b => /^schedule$/i.test(b.innerText.trim())),
       // Exact text of the hero pill. A substring match let "DAY TBA · —" pass.
       pill: [...document.querySelectorAll("[data-artist-day-pill]")].map(e => e.textContent.trim()),
+      card: document.querySelector("[data-artist-set-card]")?.innerText || "",
+      onMap: [...document.querySelectorAll("[data-artist-set-card] button")].some(b => /^on map$/i.test(b.innerText.trim())),
     }));
     await page.evaluate(() => window._popNav && window._popNav());
     await page.waitForTimeout(300);
@@ -83,6 +87,15 @@ try {
   check(nd.pill.length === 1 && nd.pill[0] === "DAY TBA", `no-day act: the hero pill is exactly "DAY TBA", no separator and no placeholder time (got ${JSON.stringify(nd.pill)})`);
   check(!/DAY null|DAY undefined/.test(nd.text), "no-day act: no 'null'/'undefined' leaks into the copy");
   check(!nd.schedule, "no-day act: no SCHEDULE jump (there is no day to jump to)");
+
+  check(!/TBA/i.test(nd.card) && nd.onMap, `no-day act with a stage: the set card names its stage, says once what is missing, and keeps On map (got ${JSON.stringify(nd.card)})`);
+
+  const ns = await open(fixtures.noStage);
+  check(ns.errs.length === 0, `no-stage act: the artist screen throws nothing (got ${JSON.stringify(ns.errs)})`);
+  const tbaCount = (ns.card.match(/TBA|NOT PUBLISHED/gi) || []).length;
+  check(tbaCount === 1 && ns.card.includes("DAY, STAGE + SET TIME NOT PUBLISHED"), `no-stage act: the set card says once that day, stage and set time are not published (got ${JSON.stringify(ns.card)})`);
+  check(!ns.onMap, "no-stage act: no On map jump (there is no stage to show)");
+  check(!ns.schedule, "no-stage act: no SCHEDULE jump");
 
   const nt = await open(fixtures.noTime);
   check(nt.errs.length === 0, `no-time act: the artist screen throws nothing (got ${JSON.stringify(nt.errs)})`);

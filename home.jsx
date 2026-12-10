@@ -2929,13 +2929,43 @@ function NpTool({ label, pressed, on, onClick, children }) {
       style={on ? { textDecoration: "underline", textUnderlineOffset: 6 } : undefined}>{children}</button>
   );
 }
-// The print head: wordmark left, the page's three tools right (search,
+// Save/Unsave for the festival on screen, in the print head (W07, 12-10):
+// the home screen's empty state says "open a festival and tap Save", and the
+// only Save control lived under Me > Festival. Same store and event as
+// FestivalSaveRow (landing.jsx), so the two always agree. Saving never
+// navigates.
+function NpSaveTool() {
+  const id = FESTIVAL_CONFIG?.id;
+  const can = !!id && typeof isFestivalSaved === "function" && typeof toggleSavedFestival === "function";
+  const [saved, setSaved] = React.useState(() => can && isFestivalSaved(id));
+  React.useEffect(() => {
+    if (!can) return undefined;
+    const refresh = () => setSaved(isFestivalSaved(id));
+    refresh();
+    window.addEventListener("plursky-saved-festivals-change", refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener("plursky-saved-festivals-change", refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, [id, can]);
+  if (!can) return null;
+  const name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
+  return (
+    <NpTool label={saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`}
+      pressed={saved} onClick={() => { toggleSavedFestival(id); setSaved(isFestivalSaved(id)); }}>
+      <svg data-np-save={saved ? "on" : "off"} width="22" height="22" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"/></svg>
+    </NpTool>
+  );
+}
+// The print head: wordmark left, the page's tools right (save, search,
 // offline, alerts), each a 44px target.
 function NpHead({ online, offline, onToggleOffline, unread, onAlerts, onSearch }) {
   return (
     <div className="np-head" data-np-head>
       <span className="np-mono-m" style={{ fontWeight: 600 }}>PLURSKY®{!online ? <b style={{ fontWeight: 400, marginLeft: 8 }}>· NO SIGNAL</b> : null}</span>
       <span className="np-tools">
+        <NpSaveTool />
         {onSearch && (
           <NpTool label="Search artists, stages, genres" onClick={onSearch}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13z M15.3 15.3 20 20"/></svg>

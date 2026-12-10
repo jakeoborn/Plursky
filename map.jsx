@@ -2644,7 +2644,9 @@ function MapScreen({ state, setState }) {
       {/* MAP + PEEK WINDOW — full bleed; chrome floats over the map
           (Apple Maps / Snap Map pattern). */}
       <div style={{ flex: 1, position: "relative", overflow: "hidden", background: "var(--paper-2)" }}>
-        <WellnessPill />
+        {/* Water + feet timers only on a real festival night (W15): before
+            the gates they counted down on a desk with no explanation. */}
+        {NOW.night != null && <WellnessPill />}
 
         {/* ── Top-right icon column — GPS toggle + Layers menu. Glass
             background so it reads over any map style. */}

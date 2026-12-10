@@ -268,7 +268,8 @@ try {
   // ── 4. Home: the active festival's past editions, or nothing ──
   try {
 
-    const withEd = REG.find(f => f.available && pastEditionsFor(f.config.id).length);
+    // Prefer a festival with a long archive, so the fold (W17) is exercised.
+    const withEd = REG.find(f => f.available && pastEditionsFor(f.config.id).length > 4) || REG.find(f => f.available && pastEditionsFor(f.config.id).length);
     const without = REG.find(f => f.available && !pastEditionsFor(f.config.id).length && !f.config.id.startsWith("edc-orlando"));
     for (const [f, want] of [[withEd, true], [without, false]]) {
       if (!f) { ok(false, `no available festival ${want ? "with" : "without"} past editions to test Home on`); continue; }
@@ -279,7 +280,15 @@ try {
       const eds = pastEditionsFor(f.config.id);
       if (want) {
         await page.getByRole("heading", { name: "Past editions" }).waitFor({ timeout: 15000 }).catch(() => {});
+        // More than four editions fold to the newest three plus one "Show all N years" row (W17).
+        const more = page.locator("[data-past-more]");
+        if (eds.length > 4) {
+          ok(await more.count() === 1 && (await more.textContent()).includes(`Show all ${eds.length} years`), `${f.config.id} Home does not fold ${eds.length} past editions behind "Show all ${eds.length} years"`);
+          ok(await page.getByRole("button", { name: /^Look back: / }).count() === 3, `${f.config.id} Home shows more than three past editions before "Show all"`);
+          await more.click().catch(() => {});
+        } else ok(await more.count() === 0, `${f.config.id} Home folds ${eds.length} past editions`);
         for (const e of eds) ok(await page.getByRole("button", { name: new RegExp(`^Look back: ${e.year}`) }).count() === 1, `${f.config.id} Home does not offer "Look back: ${e.year}"`);
+        console.log(`  · Home past editions checked on ${f.config.id} (${eds.length} editions${eds.length > 4 ? ", folded" : ""})`);
         await page.getByRole("heading", { name: "Past editions" }).scrollIntoViewIfNeeded().catch(() => {});
         await noSideScroll(page, `${f.config.id} Home`);
         await shot(page, "lookback-4-home");

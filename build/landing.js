@@ -1227,7 +1227,7 @@ function GeneralLandingScreen({
       lineHeight: 1.4,
       color: "var(--text-2)"
     }
-  }, "Open a festival and tap Save to keep it here."), orphanCount > 0 && React.createElement("button", {
+  }, "Open a festival and tap the ☆ at the top to keep it here."), orphanCount > 0 && React.createElement("button", {
     onClick: openUnsettled,
     style: {
       width: "100%",

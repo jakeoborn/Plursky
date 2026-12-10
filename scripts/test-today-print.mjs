@@ -431,6 +431,11 @@ try {
           lastStep = '.np-tool[aria-label="Offline mode"]'; await page.click('.np-tool[aria-label="Offline mode"]'); await page.waitForTimeout(300);
           check(await page.evaluate(() => document.querySelector('.np-tool[aria-label="Offline mode"]').getAttribute('aria-pressed') === 'true' && /offline mode/i.test(document.body.innerText)), `${tag}: the offline toggle did not take`);
           lastStep = '.np-tool[aria-label="Offline mode"]'; await page.click('.np-tool[aria-label="Offline mode"]'); await page.waitForTimeout(200);
+          // Save (W07): the star saves the festival on screen to the home screen's Saved list, and unsaves it.
+          lastStep = '.np-tool[aria-label^="Save"]'; await page.click('.np-tool[aria-label^="Save"]'); await page.waitForTimeout(200);
+          check(await page.evaluate(f => { const t = document.querySelector('.np-tool[aria-label^="Saved"]'); let ids = []; try { ids = JSON.parse(localStorage.getItem('plursky_saved_festivals_v1')).ids; } catch {} return !!t && t.getAttribute('aria-pressed') === 'true' && ids.includes(f); }, fid), `${tag}: the save tool did not save ${fid}`);
+          lastStep = '.np-tool[aria-label^="Saved"]'; await page.click('.np-tool[aria-label^="Saved"]'); await page.waitForTimeout(200);
+          check(await page.evaluate(f => { let ids = []; try { ids = JSON.parse(localStorage.getItem('plursky_saved_festivals_v1')).ids; } catch {} return !ids.includes(f) && !!document.querySelector('.np-tool[aria-label^="Save "][aria-pressed="false"]'); }, fid), `${tag}: the save tool did not unsave ${fid}`);
           lastStep = '.np-tool[aria-label^="Search"]'; await page.click('.np-tool[aria-label^="Search"]'); await page.waitForTimeout(400);
           check(!!(await page.$('input[placeholder="Artist, stage, genre, day…"]')), `${tag}: the search tool did not open search`);
           await page.keyboard.press('Escape'); await page.waitForTimeout(200);
