@@ -3125,6 +3125,16 @@ for (const [script, label] of [
     const detail = gateDetail(e);
     fail(`landing finder failed${detail ? ` — ${detail}` : ""}`);
   }
+
+  console.log("▸ Days to go — every \"In N days\" counts calendar days to the first printed day");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-days-to-go.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`days to go failed${detail ? ` — ${detail}` : ""}`);
+  }
 }
 
 // Item 6: festival list rows carry official art from the festival-art ledger
