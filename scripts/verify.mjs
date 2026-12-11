@@ -3116,6 +3116,16 @@ for (const [script, label] of [
     fail(`landing state failed${detail ? ` — ${detail}` : ""}`);
   }
 
+  console.log("▸ Registry text gate — dates name the year once, locations name city and region (W04/W05)");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-registry-text.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`registry text failed${detail ? ` — ${detail}` : ""}`);
+  }
+
   console.log("▸ Landing finder gate — regions and months add up, every region filters to itself");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-landing-finder.mjs"],
