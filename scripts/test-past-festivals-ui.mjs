@@ -102,8 +102,8 @@ try {
   await page.getByRole("heading", { name: "Past festivals", level: 1 }).waitFor({ timeout: 10000 });
   await page.getByText(INDEX.editions[0].festivalName, { exact: true }).first().waitFor({ timeout: 10000 });
   for (const e of INDEX.editions) {
-    // An unofficial edition must SAY so on its row (Jake 2026-11-27: labelled unofficial ok).
-    const want = (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`) + (e.unofficialSource || (e.liveSource && !e.liveSource.official) ? " · unofficial" : "");
+    // No row says "unofficial" (Jake 2026-12-11: "Don't say unofficial").
+    const want = (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`);
     ok(await page.getByText(want, { exact: true }).count() >= 1, `library row for ${e.id} does not read "${want}"`);
   }
   ok(await page.getByText("3 acts · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");
@@ -320,14 +320,14 @@ try {
     await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    const head = s.official ? `${ed.year} schedule · from the festival's own schedule` : `${ed.year} schedule · from ${site}, not the festival's own`;
+    const head = s.official ? `${ed.year} schedule · from the festival's own schedule` : `${ed.year} schedule · from ${site}`;
     ok(await page.getByText(head, { exact: true }).count() === 1, `${id}: the header does not read "${head}"`);
     ok(await page.getByText(/· archived$/).count() === 0, `${id}: a live-schedule edition is called archived`);
     await page.getByRole("button", { name: "About this schedule" }).click();
     const about = page.getByRole("dialog", { name: "About this schedule" });
     await about.waitFor({ timeout: 5000 });
     const text = (await about.locator("[data-live-dataset-source]").textContent()) || "";
-    ok(/Plursky showed while the festival was on/.test(text) && (s.official ? /the festival's own schedule\./.test(text) : text.includes(`read from ${site}, not the festival's own pages`)),
+    ok(/Plursky showed while the festival was on/.test(text) && (s.official ? /the festival's own schedule\./.test(text) : text.includes(`read from ${site}.`)),
       `${id}: the About sheet says "${text.slice(0, 200)}"`);
     ok(!/Wayback/.test((await about.textContent()) || ""), `${id}: the About sheet claims a Wayback archive`);
     ok(await about.getByRole("link").count() === (s.official ? 1 : 0), `${id}: the About sheet links ${await about.getByRole("link").count()} sources (want ${s.official ? 1 : 0}: only the festival's own page is linked)`);

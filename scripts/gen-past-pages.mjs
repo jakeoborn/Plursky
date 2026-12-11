@@ -95,11 +95,11 @@ function sourceSentence(row, ed) {
   const lineupOnly = row.completeness === 'lineup_only';
   const un = row.unofficialSource;
   if (lineupOnly) return un
-    ? `The lineup is from an unofficial source, ${esc(un.name)}, because Plursky has no official lineup for that year. Set times were not verified for this edition.`
+    ? `The lineup is from ${esc(un.name)}. Set times were not verified for this edition.`
     : `The lineup is from the festival's official lineup. Set times were not verified for this edition.`;
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
-  if (un) return `The day, stage and time of each set are from an unofficial source, ${esc(un.name)}, because Plursky has no official schedule for that year.`;
-  if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : `${esc(row.liveSource.site)}, not the festival's own pages`}.`;
+  if (un) return `The day, stage and time of each set are from ${esc(un.name)}.`;
+  if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : esc(row.liveSource.site)}.`;
   if (!(ed.sets || []).some(s => s.start)) return `The day and stage of each set are as the festival's official schedule printed them, without set times.`;
   const miss = row.missingStages?.length ? ` Selected stages: the official schedule also listed ${listJoin(row.missingStages.map(m => `${esc(m.stage)} (${esc(m.when)})`))}, not included yet.` : '';
   return `The day, stage and time of each set are as the festival's official schedule printed them.${miss}`;

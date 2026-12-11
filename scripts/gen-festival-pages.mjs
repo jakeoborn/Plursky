@@ -679,11 +679,11 @@ const pastHref = e => PAST_PAGES.has(e.id) ? `/past/${esc(e.id)}/` : editionHref
 const missingList = ms => { const p = ms.map(m => `${esc(m.stage)} (${esc(m.when)})`); return p.length < 2 ? p.join('') : `${p.slice(0, -1).join(', ')} and ${p[p.length - 1]}`; };
 function editionSummary(e) {
   return e.lineupOnly
-    ? e.unofficial ? `${actsN(e.artists)} from an unofficial source, ${esc(e.unofficial)}, because Plursky has no official lineup for that year. Set times not verified for this edition.`
+    ? e.unofficial ? `${actsN(e.artists)} from ${esc(e.unofficial)}. Set times not verified for this edition.`
       : `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
     : e.unofficial && e.ownSite ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from the festival's own timetable on ${esc(e.unofficial)}.`
-    : e.unofficial ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from an unofficial source, ${esc(e.unofficial)}, because Plursky has no official schedule for that year.`
-    : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : `${esc(e.liveSource.site)}, not the festival's own pages`}.`
+    : e.unofficial ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from ${esc(e.unofficial)}.`
+    : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : esc(e.liveSource.site)}.`
     : `${e.sets} sets on ${e.stages} stages, with the day, stage and time the festival's official schedule printed.${e.missingStages ? ` Selected stages: the official schedule also listed ${missingList(e.missingStages)}, not included yet.` : ''}`;
 }
 
@@ -731,7 +731,7 @@ function pastSection(entry, editions, story, { isPast, next }) {
   const tiles = [
     ...editions.map(e => ({ year: e.year, html: e.datesOnly
       ? `      <li>${yr(e.year)}<a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
-      : `      <li>${yr(e.year)}<a href="${pastHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, unofficial lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : e.unofficial ? `, ${e.ownSite ? '' : 'unofficial '}set times from ${esc(e.unofficial)}` : ''}${e.missingStages ? ', selected stages' : ''}</li>` })),
+      : `      <li>${yr(e.year)}<a href="${pastHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : e.unofficial ? `, set times from ${esc(e.unofficial)}` : ''}${e.missingStages ? ', selected stages' : ''}</li>` })),
     ...story.gaps.filter(g => !editions.some(e => e.year === g.year)).map(g => ({ year: g.year,
       html: `      <li class="gap">${yr(g.year)}<span class="stamp">${esc(g.label)}</span> <span class="what">${esc(nameNoYear(cfg))} ${g.year}</span>${g.evidence ? ` <a class="src" href="${esc(g.evidence)}" rel="noopener">Source</a>` : ''}</li>` })),
   ].sort((a, b) => b.year - a.year);

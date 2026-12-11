@@ -41,7 +41,8 @@ function problems(row, html) {
   if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
   const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
   if (row.unofficialSource && !intro.includes(esc(row.unofficialSource.name))) out.push(`intro does not name the source ${row.unofficialSource.name}`);
-  if (row.unofficialSource && row.unofficialSource.kind !== 'festival_site' && !intro.includes('unofficial source')) out.push('intro does not say unofficial');
+  // Jake, 2026-12-11: "Don't say unofficial". The source is named, the word never shown.
+  if (/unofficial/i.test(html)) out.push('page says "unofficial"');
   if (!timed && !intro.includes('Set times were not verified')) out.push('lineup-only intro does not say set times were not verified');
   if (!timed && html.includes('id="sched-h"')) out.push('lineup-only page prints a schedule');
   // Schedule: every set, under its day and stage, with its start.
@@ -113,8 +114,9 @@ if (sample) {
   const [row, html] = sample;
   const MUTANTS = [
     ['a dropped set', h => h.replace(/\n      <li><time [^\n]*/, '')],
-    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)unofficial source, [^,]*,/, '$1a source,')],
+    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)are from [^.]*\./, '$1are from a source.')],
     ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
+    ['the word unofficial', h => h.replace('<p class="intro">', '<p class="intro">Unofficial. ')],
     ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],
     ['no app link', h => h.replaceAll(`href="/?tab=past&amp;edition=${row.id}"`, 'href="/"')],
   ];

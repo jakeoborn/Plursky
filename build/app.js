@@ -465,7 +465,8 @@ function OnboardingModal({
   var [page, setPage] = React.useState("scan");
   var [q, setQ] = React.useState("");
   var heads = React.useMemo(() => _onbHeadliners(3), []);
-  var finish = (festId, tab = "home") => {
+  var arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
+  var finish = (festId, tab = arrivedAt.current || "home") => {
     try {
       localStorage.setItem("onboarded", ONBOARD_VERSION);
     } catch {}

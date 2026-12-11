@@ -59,7 +59,7 @@ export function sourceDate(edition) {
   const latest = pv.extractionMethod === 'official_sources';
   // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
-    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'Festival timetable read' : 'Unofficial source read') : latest ? 'Latest official source' : 'Official source archived' };
+    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'Festival timetable read' : 'Source read') : latest ? 'Latest official source' : 'Official source archived' };
 }
 
 function emptyDaysOf(id, root) {

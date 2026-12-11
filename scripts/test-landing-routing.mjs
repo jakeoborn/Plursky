@@ -437,6 +437,19 @@ try {
     await ctx.close();
   }
   {
+    // A first run that arrived on a deep link (a /past/ page's "Open in
+    // Plursky") goes on to that screen when the wizard is done, not to Today.
+    const { ctx, page } = await open(browser, { url: `${BASE}?tab=past`, init: {
+      __onboarding: '1', active_festival_id: 'edc-orlando-2026', active_festival_explicit: '1',
+    }});
+    await finishOnboarding(page, null);
+    const t = await text(page);
+    check(/Past festivals/.test(t) && !/browse festivals/i.test(t),
+      `onboarding (?tab=past): lands on Past festivals after the wizard (saw ${JSON.stringify(t.slice(0, 80))})`);
+    check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past): the wizard is dismissed');
+    await ctx.close();
+  }
+  {
     // An ended active festival is never the button's offer: EDC Las Vegas
     // closed in May, so at the pinned clock the button names an open one.
     const { ctx, page } = await open(browser, { init: {

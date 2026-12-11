@@ -154,10 +154,10 @@ function _histMissingList(missing) {
 }
 
 // Where an edition not read from the festival's archived pages came from:
-// "unofficial, from Clashfinder (fan-made)", or, for the festival's own
-// timetable read after the fact, "from <site>, read in 2026".
+// "from Clashfinder (fan-made)". The word "unofficial" is never shown (Jake,
+// 2026-12-11: "Don't say unofficial").
 function _histUnofficialTag(u) {
-  return u.kind === "festival_site" ? `from ${u.name}` : `unofficial, from ${u.name}`;
+  return `from ${u.name}`;
 }
 
 function pastEditionLine(e) {
@@ -375,17 +375,12 @@ function _histShortRange(days) {
   return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
 }
 
-// A year whose lineup or schedule came from a source that is not the festival.
-const _histUnofficial = e => !!(e.unofficialSource || (e.liveSource && !e.liveSource.official));
-
 // A tile's foot line, short so the act names carry the tile: "3 days · 240
-// sets" or "120 acts · lineup only", and "unofficial" whenever the year came
-// from a source that is not the festival (Jake 2026-11-27: labelled
-// unofficial is fine). The source itself is named inside the year.
-const _histTileLine = e => (e.completeness === "lineup_only"
+// sets" or "120 acts · lineup only". No "unofficial" label (Jake, 2026-12-11:
+// "Don't say unofficial"); the source is named inside the year.
+const _histTileLine = e => e.completeness === "lineup_only"
   ? `${e.counts.artists} acts · lineup only`
-  : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`)
-  + (_histUnofficial(e) ? " · unofficial" : "");
+  : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
 
 // A stamp's tilt, the same for the same year every time.
 function _histTilt(id) {
@@ -551,7 +546,7 @@ function _HistLibrary({ state, setState }) {
               <div className="hist-titlebox">
                 <div className="hist-year hist-libyear" aria-hidden="true">{first ? `’${String(first).slice(2)}` : "’10"}</div>
                 <h1 className="hist-fname hist-libname">Past festivals</h1>
-                <p className="hist-libintro">Every lineup and set time as each festival printed it. Where we have no official lineup, a year may come from a fan-made timetable or an article, and says so. Read-only; nothing here changes your plan.</p>
+                <p className="hist-libintro">Every lineup and set time we could find, from festival pages, fan-made timetables and articles, with each year's source named inside it. Read-only; nothing here changes your plan.</p>
               </div>
               {res.status === "ready" && (
                 <dl className="hist-stats" data-library-stats>
@@ -633,7 +628,7 @@ function _HistLibrary({ state, setState }) {
                             const lineupOnly = e.completeness === "lineup_only";
                             return (
                               <button key={e.id} type="button" className={`hist-tile${mine.has(e.id) ? " is-mine" : ""}`} data-library-edition={e.id}
-                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${_histUnofficial(e) ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`}
+                                aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`}
                                 onClick={() => open(e.id)}>
                                 <span className="hist-tile-top np-mono"><span>{_histShortRange(e.days)}</span><i aria-hidden="true">{lineupOnly ? "□" : "■"}</i></span>
                                 <span className="hist-tile-name">{e.festivalName}</span>
@@ -702,7 +697,7 @@ function _HistProvenance({ edition, onClose }) {
       <FieldSheet title="About this schedule" onClose={onClose}>
         <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: "21px" }}>
           <p data-live-dataset-source style={{ margin: 0, color: "var(--text-2)" }}>
-            This is the {edition.year} schedule Plursky showed while the festival was on, kept here now that it's over. {s.official ? "It was read from the festival's own schedule." : `It was read from ${site || "another site"}, not the festival's own pages.`} Artist and stage names appear as that schedule printed them. Non-music activities are left out.{n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""}
+            This is the {edition.year} schedule Plursky showed while the festival was on, kept here now that it's over. {s.official ? "It was read from the festival's own schedule." : `It was read from ${site || "another site"}.`} Artist and stage names appear as that schedule printed them. Non-music activities are left out.{n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""}
           </p>
           <div>
             <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
@@ -714,11 +709,11 @@ function _HistProvenance({ edition, onClose }) {
     );
   }
   if (p.unofficial) {
-    // Not the festival's own: say where it came from, plainly, before anything else.
+    // Say where it came from, plainly, before anything else.
     const s = p.source || {}, site = (s.publisher || s.site || "").replace(/^www\./, "");
     const from = (_HIST_UNOFFICIAL[s.kind] || (n => n))(s.kind === "fan_timetable" && s.site === "clashfinder.com" ? "Clashfinder" : site);
     const day = d => d ? _histDate(d, { month: "short", day: "numeric", year: "numeric" }) : "";
-    // An unofficial schedule keeps the times its source printed; a lineup has none.
+    // A timetable keeps the times its source printed; a lineup has none.
     const timed = edition.sets?.length > 0;
     return (
       <FieldSheet title={timed ? "About this schedule" : "About this lineup"} onClose={onClose}>
@@ -727,11 +722,11 @@ function _HistProvenance({ edition, onClose }) {
             <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
               {s.kind === "festival_site"
                 ? `From ${from}, read in ${(s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.`
-                : `Unofficial: set times from ${from}, not the festival's own pages. Plursky has no official ${edition.year} schedule, so this one is used instead.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
+                : `Set times from ${from}.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
             </p>
           ) : (
             <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
-              Unofficial: from {from}, not the festival's own pages. Plursky has no official {edition.year} lineup, so this one is used instead.{s.scope === "partial" ? " It names only part of the lineup." : ""}{edition.undated ? " It prints no days, so acts are not split by day." : ""} Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out.
+              Lineup from {from}.{s.scope === "partial" ? " It names only part of the lineup." : ""}{edition.undated ? " It prints no days, so acts are not split by day." : ""} Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out.
             </p>
           )}
           {(p.cancelledDays || []).map(c => (
@@ -1043,7 +1038,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const frozen = meta.unofficialSource
     ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}`
     : meta.liveSource
-    ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}, not the festival's own`}`
+    ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}`}`
     : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
 
   const view = React.useMemo(() => {
@@ -1113,7 +1108,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   if (e && lineupOnly) {
     const printedDays = e.artists.some(a => (a.appearances || []).some(x => x.day));
     const note = e.provenance?.unofficial
-      ? `Unofficial lineup, from ${meta.unofficialSource?.name || "a source that is not the festival"}: Plursky has no official ${meta.year} lineup.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.`
+      ? `Lineup from ${meta.unofficialSource?.name || "a published source"}.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.`
       : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     let list;
     if (query || day === "all" || !printedDays) {

@@ -323,7 +323,11 @@ function OnboardingModal({ onDone, setState, state }) {
   // festival called onDone() over a state whose tab was already "landing"
   // (a first launch has no deep link), so dismissing the modal revealed the
   // chooser too. Either way the user picked a festival and got asked again.
-  const finish = (festId, tab = "home") => {
+  // A visitor who arrived on a deep link (a /past/ page's "Open in Plursky",
+  // a shared artist) goes on to the screen the link named once they finish,
+  // not to Today: finishing used to drop ?tab=past on the floor.
+  const arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
+  const finish = (festId, tab = arrivedAt.current || "home") => {
     try { localStorage.setItem("onboarded", ONBOARD_VERSION); } catch {}
     if (festId && festId !== FESTIVAL_CONFIG.id) {
       try { sessionStorage.setItem("plursky_landing_entered", festId); } catch {}
