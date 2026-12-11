@@ -96,7 +96,7 @@
     "year": 2019,
     "timezone": "America/Mexico_City",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-02-23",
@@ -107,7 +107,18 @@
         "Sunday"
       ]
     ],
-    "undated": true
+    "billingSpellings": {
+      "Broz Rdz B2B Fight Clvb": "Bro Rdz b2b Fight Clvb",
+      "Jessica Audifred": "Jessica Audiffred",
+      "Snakeships": "Snakehips"
+    },
+    "billingSpellingsWhy": "The timetable misprints three acts the lineup bills: \"Broz Rdz\" for Bro Rdz, \"Jessica Audifred\" for Jessica Audiffred and \"Snakeships\" for Snakehips; each is a letter or two off.",
+    "exclude": {
+      "billings": [
+        "Surprise Set"
+      ],
+      "why": "An unnamed surprise slot, not a billed set by a named act."
+    }
   },
   "edc-mexico-2022": {
     "festivalId": "edc-mexico",

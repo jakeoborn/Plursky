@@ -5,7 +5,7 @@
  "year": 2019,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -35,12 +35,6 @@
    "key": "mersiv",
    "performers": [
     "mersiv"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -49,12 +43,6 @@
    "key": "clozee",
    "performers": [
     "clozee"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -63,12 +51,6 @@
    "key": "whethan",
    "performers": [
     "whethan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -77,12 +59,6 @@
    "key": "jai-wolf",
    "performers": [
     "jai-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -91,12 +67,6 @@
    "key": "bassnectar",
    "performers": [
     "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -105,12 +75,6 @@
    "key": "gigantic-nghtmre",
    "performers": [
     "gigantic-nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -119,12 +83,6 @@
    "key": "ganja-white-night",
    "performers": [
     "ganja-white-night"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -133,12 +91,6 @@
    "key": "ekg",
    "performers": [
     "ekg"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -147,12 +99,6 @@
    "key": "softest-hard",
    "performers": [
     "softest-hard"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -161,12 +107,6 @@
    "key": "cash-cash",
    "performers": [
     "cash-cash"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -175,12 +115,6 @@
    "key": "tiesto",
    "performers": [
     "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -189,12 +123,6 @@
    "key": "feed-me",
    "performers": [
     "feed-me"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -203,12 +131,6 @@
    "key": "boys-noize",
    "performers": [
     "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -217,12 +139,6 @@
    "key": "oliver-heldens",
    "performers": [
     "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -231,12 +147,6 @@
    "key": "tchami-and-malaa",
    "performers": [
     "tchami-and-malaa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -245,12 +155,6 @@
    "key": "trajikk",
    "performers": [
     "trajikk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -259,12 +163,6 @@
    "key": "covex",
    "performers": [
     "covex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -273,12 +171,6 @@
    "key": "graves",
    "performers": [
     "graves"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -287,12 +179,6 @@
    "key": "diesel",
    "performers": [
     "diesel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -301,26 +187,14 @@
    "key": "slander",
    "performers": [
     "slander"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
    "id": "decadence-colorado-2019:louis-the-child",
-   "name": "Louis the Child",
+   "name": "Louis The Child",
    "key": "louis-the-child",
    "performers": [
     "louis-the-child"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -329,12 +203,6 @@
    "key": "san-holo",
    "performers": [
     "san-holo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -343,12 +211,6 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:cybernetic-arena"
-    }
    ]
   },
   {
@@ -357,12 +219,6 @@
    "key": "ecotek",
    "performers": [
     "ecotek"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -371,12 +227,6 @@
    "key": "fisher",
    "performers": [
     "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -385,12 +235,6 @@
    "key": "arty",
    "performers": [
     "arty"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -399,12 +243,6 @@
    "key": "steve-aoki",
    "performers": [
     "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -413,12 +251,6 @@
    "key": "gareth-emery",
    "performers": [
     "gareth-emery"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -427,12 +259,6 @@
    "key": "rezz",
    "performers": [
     "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -441,12 +267,6 @@
    "key": "don-diablo",
    "performers": [
     "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   },
   {
@@ -455,38 +275,281 @@
    "key": "cosmic-gate",
    "performers": [
     "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "decadence-colorado-2019:evolutionary-arena"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:1830:mersiv",
+   "artistId": "decadence-colorado-2019:mersiv",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:1930:clozee",
+   "artistId": "decadence-colorado-2019:clozee",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:2030:whethan",
+   "artistId": "decadence-colorado-2019:whethan",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:2130:jai-wolf",
+   "artistId": "decadence-colorado-2019:jai-wolf",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "21:30",
+   "end": "22:35"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:2255:bassnectar",
+   "artistId": "decadence-colorado-2019:bassnectar",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "22:55",
+   "end": "00:25"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:0045:gigantic-nghtmre",
+   "artistId": "decadence-colorado-2019:gigantic-nghtmre",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:cybernetic-arena:0200:ganja-white-night",
+   "artistId": "decadence-colorado-2019:ganja-white-night",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:1830:ekg",
+   "artistId": "decadence-colorado-2019:ekg",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:1900:softest-hard",
+   "artistId": "decadence-colorado-2019:softest-hard",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:2000:cash-cash",
+   "artistId": "decadence-colorado-2019:cash-cash",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:2110:tiesto",
+   "artistId": "decadence-colorado-2019:tiesto",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "21:10",
+   "end": "22:40"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:2245:feed-me",
+   "artistId": "decadence-colorado-2019:feed-me",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:0000:boys-noize",
+   "artistId": "decadence-colorado-2019:boys-noize",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:0100:oliver-heldens",
+   "artistId": "decadence-colorado-2019:oliver-heldens",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d1:evolutionary-arena:0200:tchami-and-malaa",
+   "artistId": "decadence-colorado-2019:tchami-and-malaa",
+   "day": 1,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:1830:trajikk",
+   "artistId": "decadence-colorado-2019:trajikk",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "18:30",
+   "end": "19:10"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:1910:covex",
+   "artistId": "decadence-colorado-2019:covex",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "19:10",
+   "end": "20:10"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:2010:graves",
+   "artistId": "decadence-colorado-2019:graves",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:2110:diesel",
+   "artistId": "decadence-colorado-2019:diesel",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "21:10",
+   "end": "22:10"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:2210:slander",
+   "artistId": "decadence-colorado-2019:slander",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "22:10",
+   "end": "23:10"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:2335:louis-the-child",
+   "artistId": "decadence-colorado-2019:louis-the-child",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "23:35",
+   "end": "00:50"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:0100:san-holo",
+   "artistId": "decadence-colorado-2019:san-holo",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:cybernetic-arena:0200:zeds-dead",
+   "artistId": "decadence-colorado-2019:zeds-dead",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:cybernetic-arena",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:1830:ecotek",
+   "artistId": "decadence-colorado-2019:ecotek",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:1930:fisher",
+   "artistId": "decadence-colorado-2019:fisher",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:2030:arty",
+   "artistId": "decadence-colorado-2019:arty",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:2130:steve-aoki",
+   "artistId": "decadence-colorado-2019:steve-aoki",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:2230:gareth-emery",
+   "artistId": "decadence-colorado-2019:gareth-emery",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:2330:rezz",
+   "artistId": "decadence-colorado-2019:rezz",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:0045:don-diablo",
+   "artistId": "decadence-colorado-2019:don-diablo",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2019:d2:evolutionary-arena:0200:cosmic-gate",
+   "artistId": "decadence-colorado-2019:cosmic-gate",
+   "day": 2,
+   "stageId": "decadence-colorado-2019:evolutionary-arena",
+   "start": "02:00",
+   "end": "03:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "westword.com",
-   "url": "https://www.westword.com/music/decadence-festival-schedule-announced-by-global-dance-11589216/",
-   "title": "And the Decadence Schedule Is…",
-   "publisher": "Denver Westword",
-   "published": "2019-12-26",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/decadank19/",
+   "title": "Decadence CO NYE 2019 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2019-12-27",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ddb6977f52e5ba417090a745404eaa50cfe83451cdbb4db5ea83f5743a1c8c19",
-   "bytes": 2150
+   "sha256": "50c0a525c84dfcfa6e96b9f03e7f19c5112c0ccf2874afb2b451fcc585cdb6bc",
+   "bytes": 3536
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.westword.com/music/decadence-festival-schedule-announced-by-global-dance-11589216/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "ddb6977f52e5ba417090a745404eaa50cfe83451cdbb4db5ea83f5743a1c8c19"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/decadank19/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "50c0a525c84dfcfa6e96b9f03e7f19c5112c0ccf2874afb2b451fcc585cdb6bc"
    }
   ]
  }

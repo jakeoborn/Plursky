@@ -142,7 +142,7 @@
     "year": 2019,
     "timezone": "America/Denver",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-12-30",
@@ -152,7 +152,13 @@
         "2019-12-31",
         "Tuesday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Ganga White Night": "Ganja White Night",
+      "Gigantic Nghtmare": "Gigantic NGHTMRE",
+      "Tachmi & Malaa": "Tchami & Malaa"
+    },
+    "billingSpellingsWhy": "The timetable misprints three acts the lineup bills: \"Ganga White Night\" for Ganja White Night, \"Gigantic Nghtmare\" for Gigantic NGHTMRE and \"Tachmi & Malaa\" for Tchami & Malaa; each is a letter or two off."
   },
   "decadence-colorado-2021": {
     "festivalId": "decadence-colorado",

@@ -146,7 +146,7 @@
     "year": 2019,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-06-27",
@@ -164,7 +164,18 @@
         "2019-06-30",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "SCI": "String Cheese Incident"
+    },
+    "billingSpellingsWhy": "The timetable prints the String Cheese Incident by its initials, \"SCI\", for the three nights the lineup bills it.",
+    "exclude": {
+      "billings": [
+        "GATES OPEN",
+        "YOGA"
+      ],
+      "why": "\"GATES OPEN\" marks when the gates open and \"YOGA\" is the morning yoga class on the Tripolee stage; neither is a billed set."
+    }
   },
   "electric-forest-2017": {
     "festivalId": "electric-forest",

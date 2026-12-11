@@ -1,22 +1,27 @@
 {
   "id": "edc-mexico-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mehaceruido.com",
-    "url": "https://www.mehaceruido.com/2018/11/cartel-del-edc-mexico-2019/",
-    "title": "Cartel del EDC México 2019",
-    "publisher": "Me hace ruido",
-    "published": "2018-11-20",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/edcmexico2019/",
+    "title": "EDC Mexico 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-02-19",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6df1339f2e32efad80e4c7d79a96b5f98eaed3bcec5af31ab568b4229f8d0516",
-    "bytes": 2911
+    "sha256": "452bf9e2c54a36dc58f675441c3d9ada9d780a39bf02024e39bfd1e38dcfc923",
+    "bytes": 8056
   },
   "printed": {
-    "days": null
+    "title": "EDC Mexico 2019",
+    "days": [
+      "2/23/19",
+      "2/24/19"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +32,147 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The full lineup as announced in November 2018, printed as one run of names without days; later changes are not shown, the names are split at their boundaries without changing a letter, spellings are kept as printed, and the stage and brand billings Basscon, Bassrush Experience, Insomniac Records and Mayan Warrior (Full Art Car) are left out.",
-  "verified": {
-    "billings": 139,
-    "inSourceText": true
+  "note": "186 sets on 9 stages. Edited four days before the festival.",
+  "billingSpellings": {
+    "Broz Rdz B2B Fight Clvb": "Bro Rdz b2b Fight Clvb",
+    "Jessica Audifred": "Jessica Audiffred",
+    "Snakeships": "Snakehips"
   },
-  "stageOrder": [],
-  "dropped": []
+  "billingSpellingsWhy": "The timetable misprints three acts the lineup bills: \"Broz Rdz\" for Bro Rdz, \"Jessica Audifred\" for Jessica Audiffred and \"Snakeships\" for Snakehips; each is a letter or two off.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "neonGARDEN",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Surprise Set",
+      "why": "An unnamed surprise slot, not a billed set by a named act."
+    }
+  ],
+  "verified": {
+    "billings": 179,
+    "inSourceText": true,
+    "sets": 185
+  },
+  "stageOrder": [
+    "kineticFIELD",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "wasteLAND",
+    "Dos Equis Stage",
+    "stereoBLOOM",
+    "Boombox Art Car",
+    "Wide Awake Art Car",
+    "Mayan Warrior Art Car"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "18:51",
+      "end": "18:57",
+      "billing": "Opening Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "20:10",
+      "end": "20:13",
+      "billing": "Intermezzo Greece",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "21:41",
+      "end": "21:44",
+      "billing": "Intermezzo Asia",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "23:12",
+      "end": "23:14",
+      "billing": "Intermezzo Sci-Fi Egypt",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "00:27",
+      "end": "00:29",
+      "billing": "Intermezzo Middle East",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "01:57",
+      "end": "02:00",
+      "billing": "Closing Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "18:51",
+      "end": "18:57",
+      "billing": "Opening Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "19:55",
+      "end": "19:58",
+      "billing": "Intermezzo Greece",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "21:26",
+      "end": "21:29",
+      "billing": "Intermezzo Asia",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "22:57",
+      "end": "22:59",
+      "billing": "Intermezzo Sci-Fi Egypt",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "00:27",
+      "end": "00:29",
+      "billing": "Intermezzo Middle East",
+      "category": "show-segment",
+      "reason": "Kinetic Field show segment (an interlude, ceremony or fireworks printed between sets), not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "01:57",
+      "end": "02:00",
+      "billing": "Closing Ceremony",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

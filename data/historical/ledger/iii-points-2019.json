@@ -1,26 +1,28 @@
 {
   "id": "iii-points-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/iii-points-2019-full-lineup-by-day-sza-tyler-the-creator-asap-rocky-beach-house-10948775/",
-    "title": "III Points 2019 Daily Lineup Revealed",
-    "publisher": "Miami New Times",
-    "published": "2018-12-11",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/iiipoints2019/",
+    "title": "III Points 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-02-20",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "83af397747e18a02048662d665a79d8720ec76e5bb5ed3f7648e3a4943178646",
-    "bytes": 2916
+    "sha256": "1eedbaddc495c7b9690d06db405df44fa6c74ade116071da3a436328df20ca94",
+    "bytes": 7732
   },
   "printed": {
-    "days": {
-      "1": "Friday, February 15",
-      "2": "Saturday, February 16",
-      "3": "Sunday, February 17"
-    }
+    "title": "III Points 2019",
+    "days": [
+      "Friday 15th February",
+      "Saturday 16th February",
+      "Sunday 17th February"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,30 @@
     "evidence": "https://www.bocamag.com/festival-review-iii-points-2019-in-miami/",
     "published": "2019-02-19"
   },
-  "note": "Miami New Times's copy of the full daily lineup released on 11 December 2018; later changes are not shown. Text saved from Exa's search extract of the article.",
+  "note": "165 sets on 7 stages.",
   "verified": {
-    "billings": 110,
-    "inSourceText": true
+    "billings": 164,
+    "inSourceText": true,
+    "sets": 165
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Mind Melt",
+    "Main Frame",
+    "Sector 3",
+    "Isotropic",
+    "Boiler Room",
+    "Door IV",
+    "Skate Space"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Door IV",
+      "start": "03:30",
+      "end": "05:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

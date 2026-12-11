@@ -756,7 +756,7 @@
    "top": [
     "The Chainsmokers",
     "Major Lazer",
-    "Flume"
+    "Bob Moses"
    ]
   },
   {
@@ -1824,7 +1824,7 @@
    "top": [
     "Excision",
     "Subtronics",
-    "Liquid Stranger"
+    "12th Planet"
    ]
   },
   {
@@ -1905,8 +1905,8 @@
    },
    "top": [
     "The Librarian",
-    "VNSSA",
-    "The Funk Hunters"
+    "The Funk Hunters",
+    "VNSSA"
    ]
   },
   {
@@ -2028,8 +2028,8 @@
    },
    "top": [
     "Justin Martin",
-    "Hamdi",
-    "The Librarian"
+    "The Librarian",
+    "Hamdi"
    ]
   },
   {
@@ -4548,8 +4548,8 @@
    },
    "top": [
     "Zedd",
-    "Tchami",
-    "Borgore"
+    "Borgore",
+    "Tchami"
    ]
   },
   {
@@ -7308,8 +7308,8 @@
    },
    "top": [
     "Kaskade",
-    "Illenium",
-    "Seven Lions"
+    "Seven Lions",
+    "Illenium"
    ]
   },
   {
@@ -8365,10 +8365,10 @@
    "name": "Decadence Colorado 2019",
    "year": 2019,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "westword.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8386,7 +8386,7 @@
    "counts": {
     "stages": 2,
     "artists": 31,
-    "sets": 0
+    "sets": 31
    },
    "top": [
     "Steve Aoki",
@@ -11016,10 +11016,10 @@
    "name": "EDC Mexico 2019",
    "year": 2019,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mehaceruido.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -11035,9 +11035,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 139,
-    "sets": 0
+    "stages": 9,
+    "artists": 173,
+    "sets": 173
    },
    "top": [
     "Alesso",
@@ -12027,11 +12027,11 @@
    "name": "Electric Forest 2019",
    "year": 2019,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "liveforlivemusic.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -12056,14 +12056,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 31,
-    "sets": 0
+    "stages": 7,
+    "artists": 167,
+    "sets": 191
    },
    "top": [
     "Zeds Dead",
     "Alison Wonderland",
-    "Bassnectar"
+    "Subtronics"
    ]
   },
   {
@@ -13530,7 +13530,7 @@
    "top": [
     "Excision",
     "BORGORE",
-    "ZOMBOY"
+    "Wooli"
    ]
   },
   {
@@ -15832,10 +15832,10 @@
    "name": "III Points 2019",
    "year": 2019,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -15856,14 +15856,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 110,
-    "sets": 0
+    "stages": 7,
+    "artists": 163,
+    "sets": 164
    },
    "top": [
     "Peggy Gou",
     "Honey Dijon",
-    "Tyler the Creator"
+    "Tyler, The Creator"
    ]
   },
   {
@@ -20134,7 +20134,7 @@
    "top": [
     "Excision",
     "Rezz",
-    "Andy C"
+    "Wooli"
    ]
   },
   {
@@ -20706,8 +20706,8 @@
     "sets": 0
    },
    "top": [
-    "Adam Beyer",
     "Alesso",
+    "Adam Beyer",
     "W&W"
    ]
   },
@@ -21072,10 +21072,10 @@
    "name": "Movement 2019",
    "year": 2019,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Dancing Astronaut",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -21096,9 +21096,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 6,
     "artists": 89,
-    "sets": 0
+    "sets": 89
    },
    "top": [
     "Loco Dice",
@@ -21308,7 +21308,7 @@
    "top": [
     "Jamie Jones",
     "Loco Dice",
-    "Richie Hawtin"
+    "DJ Snake"
    ]
   },
   {
@@ -24659,7 +24659,7 @@
    "top": [
     "Jamie XX",
     "Caribou",
-    "Interpol"
+    "Caspa"
    ]
   },
   {
@@ -25795,8 +25795,8 @@
    },
    "top": [
     "Loco Dice",
-    "Richie Hawtin",
-    "Dj Snake"
+    "Dj Snake",
+    "Richie Hawtin"
    ]
   },
   {
@@ -27599,8 +27599,8 @@
    },
    "top": [
     "Rezz",
-    "NGHTMRE",
-    "Borgore"
+    "Borgore",
+    "NGHTMRE"
    ]
   },
   {
@@ -27672,7 +27672,7 @@
    "top": [
     "Hardwell",
     "Rezz",
-    "NGHTMRE"
+    "Borgore"
    ]
   },
   {
@@ -28208,7 +28208,7 @@
    "top": [
     "Above & Beyond",
     "The Martinez Brothers",
-    "Don Diablo"
+    "Borgore"
    ]
   },
   {
@@ -30344,10 +30344,10 @@
    "name": "Tomorrowland Winter 2019",
    "year": 2019,
    "timezone": "Europe/Paris",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30388,9 +30388,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 102,
-    "sets": 0
+    "stages": 19,
+    "artists": 117,
+    "sets": 253
    },
    "top": [
     "Armin van Buuren",
@@ -30852,11 +30852,11 @@
    "name": "Ultra Europe 2019",
    "year": 2019,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "journal.hr",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -30876,14 +30876,14 @@
     }
    ],
    "counts": {
-    "stages": 2,
-    "artists": 38,
-    "sets": 0
+    "stages": 3,
+    "artists": 75,
+    "sets": 75
    },
    "top": [
-    "Armin van Buuren",
-    "Adam Beyer",
-    "Jamie Jones"
+    "Armin Van Buuren",
+    "Steve Aoki",
+    "Afrojack"
    ]
   },
   {
@@ -32325,11 +32325,11 @@
    "name": "Untold 2019",
    "year": 2019,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "infomusic.ro",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -32354,14 +32354,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 8,
+    "artists": 226,
+    "sets": 237
    },
    "top": [
-    "Armin Van Buuren",
-    "Martin Garrix",
-    "Loco Dice"
+    "Armin van Buuren",
+    "Steve Aoki",
+    "Martin Garrix"
    ]
   },
   {

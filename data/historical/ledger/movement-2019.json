@@ -1,25 +1,33 @@
 {
   "id": "movement-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "dancingastronaut.com",
-    "url": "https://dancingastronaut.com/2019/01/movements-2019-lineup-displays-true-talent-detroit/",
-    "title": "Movement's 2019 lineup displays true talent in Detroit",
-    "publisher": "Dancing Astronaut",
-    "published": "2019-01-24",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/movement2019postjack/",
+    "title": "Movement 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-05-23",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "253d2c1c60cf763418c81a8cc47b2798b1320ca135d881db78052c3b71c18837",
-    "bytes": 2142
+    "sha256": "1eec84060c0aab92bfbbb1f6fe401e372b157dbef4ed3481142f3b2826d51a63",
+    "bytes": 5612
   },
   "printed": {
-    "days": {
-      "1": "SATURDAY, MAY 25",
-      "2": "SUNDAY, MAY 26",
-      "3": "MONDAY, MAY 27"
+    "title": "Movement 2019",
+    "days": [
+      "Saturday 25th May",
+      "Sunday 26th May",
+      "Monday 27th May"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "a70654f9246148a6b3fd4173fb2dc76d2f84be3b33088e3f1d9b0b72dc3ec1c2",
+      "sets": 89,
+      "pageOffset": -18000
     }
   },
   "datesFrom": {
@@ -31,11 +39,24 @@
     "evidence": "https://edmidentity.com/2019/06/03/movement-detroit-2019-review/",
     "published": "2019-06-03"
   },
-  "note": "The full daily lineup as announced on 24 January 2019; later changes are not shown. Text saved from the article's lineup section (intro trimmed).",
+  "note": "89 sets on 6 stages. 12-hour times, source.html saved from the same fetch; a second version (movement19) has the same 89 sets in 24-hour times.",
+  "billingSpellings": {
+    "Ryan Elliot": "Ryan Elliott",
+    "Al Ester b2b Earl \"Mixxin\" McKinny": "Al Ester b2b Earl Mixxin Mckinney"
+  },
+  "billingSpellingsWhy": "The timetable drops a letter from two acts the lineup bills: \"Ryan Elliot\" for Ryan Elliott and \"McKinny\" for McKinney in Al Ester b2b Earl Mixxin McKinney.",
   "verified": {
     "billings": 89,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 89
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Movement",
+    "Red Bull",
+    "Stargate",
+    "Underground",
+    "Pyramid",
+    "Tito's River Garden"
+  ],
   "dropped": []
 }
