@@ -88,8 +88,13 @@ const US_STATES = new Set(['AL','AK','AZ','AR','CA','CO','CT','DE','FL','GA','HI
 // "Legend Valley · Thornville, OH" -> venue + PostalAddress parts.
 // `entry.region` supplies the country when the location string omits it
 // ("Tinker Field · Orlando" gives a locality but no country).
+// Canadian provinces were read as countries ("Toronto, ON" gave
+// addressCountry "ON"); they are a region of CA.
+const CA_PROVINCES = new Set(['AB','BC','MB','NB','NL','NS','NT','NU','ON','PE','QC','SK','YT']);
 function place(cfg, region) {
-  const [venueRaw, whereRaw] = String(cfg.location || '').split('·').map(s => (s || '').trim());
+  const loc = String(cfg.location || '');
+  // "Budapest, Hungary" (no venue, no "·") is a place, not a venue name.
+  const [venueRaw, whereRaw] = loc.includes('·') ? loc.split('·').map(s => (s || '').trim()) : ['', loc.trim()];
   const venue = venueRaw || cfg.locationShort || cfg.name;
   const parts = (whereRaw || '').split(',').map(s => s.trim()).filter(Boolean);
   const addr = {};
@@ -97,10 +102,12 @@ function place(cfg, region) {
     addr.addressLocality = parts[0];
     const tail = parts[1];
     if (US_STATES.has(tail)) { addr.addressRegion = tail; addr.addressCountry = 'US'; }
+    else if (CA_PROVINCES.has(tail)) { addr.addressRegion = tail; addr.addressCountry = 'CA'; }
     else addr.addressCountry = tail;
   } else if (parts.length === 1) {
     if (US_STATES.has(parts[0])) { addr.addressRegion = parts[0]; addr.addressCountry = 'US'; }
-    else addr.addressLocality = parts[0];
+    else if (CA_PROVINCES.has(parts[0])) { addr.addressRegion = parts[0]; addr.addressCountry = 'CA'; }
+    else addr.addressCountry = parts[0];
   }
   if (!addr.addressCountry && region === 'North America') addr.addressCountry = 'US';
   return { venue, addr };

@@ -98,7 +98,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Medusa Festival 2027 | `medusa-2027` | Aug 13–16, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Movement 2027 | `movement-2027` | May 29–31, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Mysteryland 2027 | `mysteryland-2027` | Aug 27–29, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| O.Z.O.R.A. Festival 2027 | `ozora-2027` | Jul 23, 2027 – Aug 3, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| O.Z.O.R.A. Festival 2027 | `ozora-2027` | Jul 23 – Aug 3, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Outside Lands 2027 | `outside-lands-2027` | Aug 6–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Parookaville 2027 | `parookaville-2027` | Jul 16–18, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -108,10 +108,10 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Sueños Music Festival 2027 | `suenos-2027` | May 29–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sziget 2027 | `sziget-2027` | Aug 10–14, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Tomorrowland 2027 | `tomorrowland-2027` | Jul 16–18 & 23–25, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30, 2027 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Europe 2027 | `ultra-europe-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30, 2027 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | VELD Music Festival 2027 | `veld-2027` | Jul 30 – Aug 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Wasteland Southern California 2027 | `wasteland-2027` | Sep 3–4, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
