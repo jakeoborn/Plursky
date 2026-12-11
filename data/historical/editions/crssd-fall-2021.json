@@ -5,8 +5,7 @@
  "year": 2021,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -19,259 +18,28 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "crssd-fall-2021:the-palms",
+   "name": "The Palms"
+  },
+  {
+   "id": "crssd-fall-2021:city-steps",
+   "name": "City Steps"
+  },
+  {
+   "id": "crssd-fall-2021:ocean-view",
+   "name": "Ocean View"
+  }
+ ],
  "artists": [
-  {
-   "id": "crssd-fall-2021:alex-wax",
-   "name": "Alex Wax",
-   "key": "alex-wax",
-   "performers": [
-    "alex-wax"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:anna",
-   "name": "ANNA",
-   "key": "anna",
-   "performers": [
-    "anna"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:boys-don-t-disco",
-   "name": "Boys Don't Disco",
-   "key": "boys-don-t-disco",
-   "performers": [
-    "boys-don-t-disco"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:boys-noize",
-   "name": "Boys Noize",
-   "key": "boys-noize",
-   "performers": [
-    "boys-noize"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:camelphat",
-   "name": "CamelPhat",
-   "key": "camelphat",
-   "performers": [
-    "camelphat"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:carl-craig",
-   "name": "Carl Craig",
-   "key": "carl-craig",
-   "performers": [
-    "carl-craig"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:chris-lorenzo",
-   "name": "Chris Lorenzo",
-   "key": "chris-lorenzo",
-   "performers": [
-    "chris-lorenzo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:dennis-ferrer",
-   "name": "Dennis Ferrer",
-   "key": "dennis-ferrer",
-   "performers": [
-    "dennis-ferrer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:dj-sneak",
-   "name": "DJ Sneak",
-   "key": "dj-sneak",
-   "performers": [
-    "dj-sneak"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:flying-lotus",
-   "name": "Flying Lotus",
-   "key": "flying-lotus",
-   "performers": [
-    "flying-lotus"
-   ],
-   "appearances": []
-  },
   {
    "id": "crssd-fall-2021:heminguey",
    "name": "Heminguey",
    "key": "heminguey",
    "performers": [
     "heminguey"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:jia",
-   "name": "Jia",
-   "key": "jia",
-   "performers": [
-    "jia"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:joel-corry",
-   "name": "Joel Corry",
-   "key": "joel-corry",
-   "performers": [
-    "joel-corry"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
-   "performers": [
-    "john-digweed"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:jon-hopkins",
-   "name": "Jon Hopkins",
-   "key": "jon-hopkins",
-   "performers": [
-    "jon-hopkins"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kareem-ali",
-   "name": "Kareem Ali",
-   "key": "kareem-ali",
-   "performers": [
-    "kareem-ali"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kaytranada",
-   "name": "Kaytranada",
-   "key": "kaytranada",
-   "performers": [
-    "kaytranada"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kelly-lee-owens",
-   "name": "Kelly Lee Owens",
-   "key": "kelly-lee-owens",
-   "performers": [
-    "kelly-lee-owens"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kenny-glasgow",
-   "name": "Kenny Glasgow",
-   "key": "kenny-glasgow",
-   "performers": [
-    "kenny-glasgow"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kerri-chandler",
-   "name": "Kerri Chandler",
-   "key": "kerri-chandler",
-   "performers": [
-    "kerri-chandler"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kobosil",
-   "name": "Kobosil",
-   "key": "kobosil",
-   "performers": [
-    "kobosil"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
-   "performers": [
-    "kolsch"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:manics",
-   "name": "Manics",
-   "key": "manics",
-   "performers": [
-    "manics"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:mason-collective",
-   "name": "Mason Collective",
-   "key": "mason-collective",
-   "performers": [
-    "mason-collective"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:mood-ii-swing",
-   "name": "Mood II Swing",
-   "key": "mood-ii-swing",
-   "performers": [
-    "mood-ii-swing"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:moodymann",
-   "name": "Moodymann",
-   "key": "moodymann",
-   "performers": [
-    "moodymann"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "crssd-fall-2021:nasser-baker",
@@ -279,17 +47,39 @@
    "key": "nasser-baker",
    "performers": [
     "nasser-baker"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "crssd-fall-2021:oona-dahl",
-   "name": "Öona Dahl",
-   "key": "oona-dahl",
+   "id": "crssd-fall-2021:mood-ii-swing",
+   "name": "Mood II Swing",
+   "key": "mood-ii-swing",
    "performers": [
-    "oona-dahl"
-   ],
-   "appearances": []
+    "mood-ii-swing"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:dj-sneak",
+   "name": "DJ Sneak",
+   "key": "dj-sneak",
+   "performers": [
+    "dj-sneak"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:carl-craig",
+   "name": "Carl Craig",
+   "key": "carl-craig",
+   "performers": [
+    "carl-craig"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:moodymann",
+   "name": "Moodymann",
+   "key": "moodymann",
+   "performers": [
+    "moodymann"
+   ]
   },
   {
    "id": "crssd-fall-2021:park-hye-jin",
@@ -297,26 +87,56 @@
    "key": "park-hye-jin",
    "performers": [
     "park-hye-jin"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "crssd-fall-2021:paul-kalkbrenner",
-   "name": "Paul Kalkbrenner",
-   "key": "paul-kalkbrenner",
+   "id": "crssd-fall-2021:kerri-chandler",
+   "name": "Kerri Chandler",
+   "key": "kerri-chandler",
    "performers": [
-    "paul-kalkbrenner"
-   ],
-   "appearances": []
+    "kerri-chandler"
+   ]
   },
   {
-   "id": "crssd-fall-2021:paula-temple",
-   "name": "Paula Temple",
-   "key": "paula-temple",
+   "id": "crssd-fall-2021:camelphat",
+   "name": "Camelphat",
+   "key": "camelphat",
    "performers": [
-    "paula-temple"
-   ],
-   "appearances": []
+    "camelphat"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:alex-wax",
+   "name": "Alex Wax",
+   "key": "alex-wax",
+   "performers": [
+    "alex-wax"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:t-williams",
+   "name": "T. Williams",
+   "key": "t-williams",
+   "performers": [
+    "t-williams"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:kareem-ali",
+   "name": "Kareem Ali",
+   "key": "kareem-ali",
+   "performers": [
+    "kareem-ali"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:dennis-ferrer-b2b-cassy",
+   "name": "Dennis Ferrer b2b Cassy",
+   "key": "dennis-ferrer-b2b-cassy",
+   "performers": [
+    "dennis-ferrer",
+    "cassy"
+   ]
   },
   {
    "id": "crssd-fall-2021:robert-hood",
@@ -324,8 +144,47 @@
    "key": "robert-hood",
    "performers": [
     "robert-hood"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:kobosil",
+   "name": "Kobosil",
+   "key": "kobosil",
+   "performers": [
+    "kobosil"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:paula-temple",
+   "name": "Paula Temple",
+   "key": "paula-temple",
+   "performers": [
+    "paula-temple"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:anna",
+   "name": "ANNA",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:we",
+   "name": "WE",
+   "key": "we",
+   "performers": [
+    "we"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:manics",
+   "name": "Manics",
+   "key": "manics",
+   "performers": [
+    "manics"
+   ]
   },
   {
    "id": "crssd-fall-2021:sango",
@@ -333,17 +192,7 @@
    "key": "sango",
    "performers": [
     "sango"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "crssd-fall-2021:seth-troxler",
-   "name": "Seth Troxler",
-   "key": "seth-troxler",
-   "performers": [
-    "seth-troxler"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "crssd-fall-2021:shallou",
@@ -351,44 +200,71 @@
    "key": "shallou",
    "performers": [
     "shallou"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "crssd-fall-2021:surf-mesa",
-   "name": "Surf Mesa",
-   "key": "surf-mesa",
+   "id": "crssd-fall-2021:love-minus-zero",
+   "name": "Love Minus Zero",
+   "key": "love-minus-zero",
    "performers": [
-    "surf-mesa"
-   ],
-   "appearances": []
+    "love-minus-zero"
+   ]
   },
   {
-   "id": "crssd-fall-2021:sven-vath",
-   "name": "Sven Väth",
-   "key": "sven-vath",
+   "id": "crssd-fall-2021:jon-hopkins",
+   "name": "Jon Hopkins",
+   "key": "jon-hopkins",
    "performers": [
-    "sven-vath"
-   ],
-   "appearances": []
+    "jon-hopkins"
+   ]
   },
   {
-   "id": "crssd-fall-2021:the-midnight",
-   "name": "The Midnight",
-   "key": "the-midnight",
+   "id": "crssd-fall-2021:flying-lotus",
+   "name": "Flying Lotus",
+   "key": "flying-lotus",
    "performers": [
-    "the-midnight"
-   ],
-   "appearances": []
+    "flying-lotus"
+   ]
   },
   {
-   "id": "crssd-fall-2021:tiga",
-   "name": "Tiga",
-   "key": "tiga",
+   "id": "crssd-fall-2021:zhu",
+   "name": "Zhu",
+   "key": "zhu",
    "performers": [
-    "tiga"
-   ],
-   "appearances": []
+    "zhu"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:boys-don-t-disco",
+   "name": "Boys Don't Disco",
+   "key": "boys-don-t-disco",
+   "performers": [
+    "boys-don-t-disco"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:mason-collective",
+   "name": "Mason Collective",
+   "key": "mason-collective",
+   "performers": [
+    "mason-collective"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:joel-corry",
+   "name": "Joel Corry",
+   "key": "joel-corry",
+   "performers": [
+    "joel-corry"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
+   ]
   },
   {
    "id": "crssd-fall-2021:todd-terry",
@@ -396,8 +272,55 @@
    "key": "todd-terry",
    "performers": [
     "todd-terry"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:jia",
+   "name": "Jia",
+   "key": "jia",
+   "performers": [
+    "jia"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:kenny-glasgow",
+   "name": "Kenny Glasgow",
+   "key": "kenny-glasgow",
+   "performers": [
+    "kenny-glasgow"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:oona-dahl",
+   "name": "Oona Dahl",
+   "key": "oona-dahl",
+   "performers": [
+    "oona-dahl"
+   ]
   },
   {
    "id": "crssd-fall-2021:township-rebellion",
@@ -405,41 +328,505 @@
    "key": "township-rebellion",
    "performers": [
     "township-rebellion"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "crssd-fall-2021:zhu",
-   "name": "ZHU",
-   "key": "zhu",
+   "id": "crssd-fall-2021:kolsch",
+   "name": "Kolsch",
+   "key": "kolsch",
    "performers": [
-    "zhu"
-   ],
-   "appearances": []
+    "kolsch"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:sasha-john-digweed",
+   "name": "Sasha/John Digweed",
+   "key": "sasha-john-digweed",
+   "performers": [
+    "sasha-john-digweed"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:sven-vath",
+   "name": "Sven Vath",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:erick-diaz",
+   "name": "Erick Diaz",
+   "key": "erick-diaz",
+   "performers": [
+    "erick-diaz"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:kelly-lee-owens",
+   "name": "Kelly Lee Owens",
+   "key": "kelly-lee-owens",
+   "performers": [
+    "kelly-lee-owens"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:aluna",
+   "name": "Aluna",
+   "key": "aluna",
+   "performers": [
+    "aluna"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:the-midnight",
+   "name": "The Midnight",
+   "key": "the-midnight",
+   "performers": [
+    "the-midnight"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:surf-mesa",
+   "name": "Surf Mesa",
+   "key": "surf-mesa",
+   "performers": [
+    "surf-mesa"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ]
+  },
+  {
+   "id": "crssd-fall-2021:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1200:heminguey",
+   "artistId": "crssd-fall-2021:heminguey",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1245:nasser-baker",
+   "artistId": "crssd-fall-2021:nasser-baker",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "12:45",
+   "end": "14:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1400:mood-ii-swing",
+   "artistId": "crssd-fall-2021:mood-ii-swing",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1500:dj-sneak",
+   "artistId": "crssd-fall-2021:dj-sneak",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1615:carl-craig",
+   "artistId": "crssd-fall-2021:carl-craig",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "16:15",
+   "end": "17:45"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1745:moodymann",
+   "artistId": "crssd-fall-2021:moodymann",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:1900:park-hye-jin",
+   "artistId": "crssd-fall-2021:park-hye-jin",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:2000:kerri-chandler",
+   "artistId": "crssd-fall-2021:kerri-chandler",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "crssd-fall-2021:d1:the-palms:2130:camelphat",
+   "artistId": "crssd-fall-2021:camelphat",
+   "day": 1,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1200:alex-wax",
+   "artistId": "crssd-fall-2021:alex-wax",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1245:t-williams",
+   "artistId": "crssd-fall-2021:t-williams",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "12:45",
+   "end": "14:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1400:kareem-ali",
+   "artistId": "crssd-fall-2021:kareem-ali",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1500:dennis-ferrer-b2b-cassy",
+   "artistId": "crssd-fall-2021:dennis-ferrer-b2b-cassy",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "15:00",
+   "end": "16:45"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1645:robert-hood",
+   "artistId": "crssd-fall-2021:robert-hood",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "16:45",
+   "end": "18:15"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1815:kobosil",
+   "artistId": "crssd-fall-2021:kobosil",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:1945:paula-temple",
+   "artistId": "crssd-fall-2021:paula-temple",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "crssd-fall-2021:d1:city-steps:2115:anna",
+   "artistId": "crssd-fall-2021:anna",
+   "day": 1,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:1200:we",
+   "artistId": "crssd-fall-2021:we",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:1315:manics",
+   "artistId": "crssd-fall-2021:manics",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:1415:sango",
+   "artistId": "crssd-fall-2021:sango",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "14:15",
+   "end": "15:30"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:1600:shallou",
+   "artistId": "crssd-fall-2021:shallou",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:1700:love-minus-zero",
+   "artistId": "crssd-fall-2021:love-minus-zero",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:1900:jon-hopkins",
+   "artistId": "crssd-fall-2021:jon-hopkins",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:2030:flying-lotus",
+   "artistId": "crssd-fall-2021:flying-lotus",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "crssd-fall-2021:d1:ocean-view:2200:zhu",
+   "artistId": "crssd-fall-2021:zhu",
+   "day": 1,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1200:boys-don-t-disco",
+   "artistId": "crssd-fall-2021:boys-don-t-disco",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1300:mason-collective",
+   "artistId": "crssd-fall-2021:mason-collective",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "13:00",
+   "end": "14:15"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1415:joel-corry",
+   "artistId": "crssd-fall-2021:joel-corry",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1515:chris-lorenzo",
+   "artistId": "crssd-fall-2021:chris-lorenzo",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1615:todd-terry",
+   "artistId": "crssd-fall-2021:todd-terry",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1730:seth-troxler",
+   "artistId": "crssd-fall-2021:seth-troxler",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:1900:jamie-jones",
+   "artistId": "crssd-fall-2021:jamie-jones",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "crssd-fall-2021:d2:the-palms:2030:hot-since-82",
+   "artistId": "crssd-fall-2021:hot-since-82",
+   "day": 2,
+   "stageId": "crssd-fall-2021:the-palms",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:1200:jia",
+   "artistId": "crssd-fall-2021:jia",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:1245:kenny-glasgow",
+   "artistId": "crssd-fall-2021:kenny-glasgow",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "12:45",
+   "end": "13:45"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:1345:oona-dahl",
+   "artistId": "crssd-fall-2021:oona-dahl",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "13:45",
+   "end": "15:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:1500:township-rebellion",
+   "artistId": "crssd-fall-2021:township-rebellion",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:1630:kolsch",
+   "artistId": "crssd-fall-2021:kolsch",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:1800:sasha-john-digweed",
+   "artistId": "crssd-fall-2021:sasha-john-digweed",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:city-steps:2000:sven-vath",
+   "artistId": "crssd-fall-2021:sven-vath",
+   "day": 2,
+   "stageId": "crssd-fall-2021:city-steps",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1230:erick-diaz",
+   "artistId": "crssd-fall-2021:erick-diaz",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1300:kelly-lee-owens",
+   "artistId": "crssd-fall-2021:kelly-lee-owens",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1400:aluna",
+   "artistId": "crssd-fall-2021:aluna",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1530:the-midnight",
+   "artistId": "crssd-fall-2021:the-midnight",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1645:surf-mesa",
+   "artistId": "crssd-fall-2021:surf-mesa",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1800:paul-kalkbrenner",
+   "artistId": "crssd-fall-2021:paul-kalkbrenner",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:1945:boys-noize",
+   "artistId": "crssd-fall-2021:boys-noize",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "crssd-fall-2021:d2:ocean-view:2100:kaytranada",
+   "artistId": "crssd-fall-2021:kaytranada",
+   "day": 2,
+   "stageId": "crssd-fall-2021:ocean-view",
+   "start": "21:00",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "en.wikipedia.org",
-   "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-   "title": "CRSSD Festival",
-   "publisher": "Wikipedia (en)",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
-   "bytes": 9519
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/crssdfall2021/",
+   "title": "CRSSD Fall 2021 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2021-09-21",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "07efa3159d7e6889f881f2ec9296a5a58bbdbc065f6d9065220fe74b2b1c44fc",
+   "bytes": 4053
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-    "fetchedAt": "2026-12-02",
-    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/crssdfall2021/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "07efa3159d7e6889f881f2ec9296a5a58bbdbc065f6d9065220fe74b2b1c44fc"
    }
   ]
  }

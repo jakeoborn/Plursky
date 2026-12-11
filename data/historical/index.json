@@ -42,7 +42,7 @@
    "top": [
     "MAU P",
     "I HATE MODELS",
-    "CHASE & STATUS"
+    "CLOONEE"
    ]
   },
   {
@@ -1752,10 +1752,10 @@
    "name": "Bass Canyon 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -1776,14 +1776,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 65,
-    "sets": 0
+    "stages": 2,
+    "artists": 62,
+    "sets": 63
    },
    "top": [
-    "Excision",
+    "EXCISION",
     "SLANDER",
-    "Subtronics"
+    "SUBTRONICS"
    ]
   },
   {
@@ -2483,8 +2483,8 @@
    },
    "top": [
     "The Librarian",
-    "EPROM",
-    "Mat the Alien"
+    "Mat the Alien",
+    "EPROM"
    ]
   },
   {
@@ -5655,10 +5655,10 @@
    "name": "Countdown NYE 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -5674,12 +5674,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 78,
-    "sets": 0
+    "stages": 4,
+    "artists": 77,
+    "sets": 77
    },
    "top": [
-    "Tiësto",
+    "Tiesto",
     "Afrojack",
     "Rezz"
    ]
@@ -6707,11 +6707,11 @@
    "name": "CRSSD Fest Fall 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -6726,14 +6726,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 48,
+    "sets": 48
    },
    "top": [
     "Jamie Jones",
     "Seth Troxler",
-    "Sven Väth"
+    "Sven Vath"
    ]
   },
   {
@@ -6805,7 +6805,7 @@
    "top": [
     "Nina Kraviz",
     "Claptone",
-    "John Digweed"
+    "Louis The Child"
    ]
   },
   {
@@ -7108,10 +7108,10 @@
    "name": "Das Energi 2021",
    "year": 2021,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -7127,14 +7127,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 51,
-    "sets": 0
+    "stages": 3,
+    "artists": 49,
+    "sets": 49
    },
    "top": [
     "Kaskade",
     "Illenium",
-    "Claude VonStroke"
+    "Claude Vonstroke"
    ]
   },
   {
@@ -9959,10 +9959,10 @@
    "name": "Dreamstate SoCal 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9978,9 +9978,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 71,
-    "sets": 0
+    "stages": 4,
+    "artists": 70,
+    "sets": 70
    },
    "top": [
     "Vini Vici",
@@ -13956,10 +13956,10 @@
    "name": "Governors Ball 2021",
    "year": 2021,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "avclub.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -13980,14 +13980,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 60,
-    "sets": 0
+    "stages": 5,
+    "artists": 63,
+    "sets": 68
    },
    "top": [
-    "Jamie xx",
-    "RÜFÜS DU SOL",
-    "Portugal. The Man"
+    "JAMIE XX",
+    "RUFUS DU SOL",
+    "PORTUGAL. THE MAN"
    ]
   },
   {
@@ -14539,8 +14539,8 @@
     "sets": 0
    },
    "top": [
-    "Ferry Corsten",
     "Markus Schulz",
+    "Ferry Corsten",
     "John Summit"
    ]
   },
@@ -15246,10 +15246,10 @@
    "name": "HARD Summer 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -15265,14 +15265,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 5,
     "artists": 87,
-    "sets": 0
+    "sets": 87
    },
    "top": [
-    "REZZ",
+    "Rezz",
     "Dillon Francis",
-    "JAUZ"
+    "Jauz"
    ]
   },
   {
@@ -15986,7 +15986,7 @@
    "top": [
     "The Martinez Brothers",
     "DJ Tennis",
-    "Soul Clap"
+    "Nala"
    ]
   },
   {
@@ -17340,8 +17340,8 @@
     "sets": 67
    },
    "top": [
-    "ILLENIUM",
     "GREEN VELVET",
+    "ILLENIUM",
     "WOOLI"
    ]
   },
@@ -20267,10 +20267,10 @@
    "name": "Lost Lands 2021",
    "year": 2021,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20291,13 +20291,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 155,
-    "sets": 0
+    "stages": 6,
+    "artists": 160,
+    "sets": 163
    },
    "top": [
     "Excision",
-    "SLANDER",
+    "Slander",
     "NGHTMRE"
    ]
   },
@@ -21507,7 +21507,7 @@
    "top": [
     "Deorro",
     "NGHTMRE",
-    "Illenium"
+    "Green Velvet"
    ]
   },
   {
@@ -21949,8 +21949,8 @@
     "sets": 0
    },
    "top": [
-    "Ferry Corsten",
     "Markus Schulz",
+    "Ferry Corsten",
     "Steve Angello"
    ]
   },
@@ -23110,10 +23110,10 @@
    "name": "Outside Lands 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "riffmagazine.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -23134,14 +23134,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 76,
-    "sets": 0
+    "stages": 6,
+    "artists": 109,
+    "sets": 109
    },
    "top": [
-    "TroyBoi",
-    "Shiba San",
-    "ZHU"
+    "Hot Since 82",
+    "Green Velvet",
+    "Boys Noize"
    ]
   },
   {
@@ -24003,7 +24003,7 @@
    "top": [
     "Fisher",
     "Chase & Status",
-    "Sara Landry"
+    "LP Giobbi"
    ]
   },
   {
@@ -25390,8 +25390,8 @@
    },
    "top": [
     "Charlotte de Witte",
-    "Dom Dolla",
-    "Boys Noize"
+    "Boys Noize",
+    "Dom Dolla"
    ]
   },
   {
@@ -30600,8 +30600,8 @@
    },
    "top": [
     "KASKADE",
-    "ILLENIUM",
-    "GREEN VELVET"
+    "GREEN VELVET",
+    "ILLENIUM"
    ]
   },
   {

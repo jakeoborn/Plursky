@@ -1,21 +1,27 @@
 {
   "id": "crssd-fall-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-    "title": "CRSSD Festival",
-    "publisher": "Wikipedia (en)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
-    "bytes": 9519
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/crssdfall2021/",
+    "title": "CRSSD Fall 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-09-21",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "07efa3159d7e6889f881f2ec9296a5a58bbdbc065f6d9065220fe74b2b1c44fc",
+    "bytes": 4053
   },
   "printed": {
-    "days": null
+    "title": "CRSSD Fall 2021",
+    "days": [
+      "Saturday 25th Sep",
+      "Sunday 26th Sep"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +32,16 @@
     "evidence": "https://web.archive.org/web/20210921010339/https://www.crssdfest.com/talent/",
     "published": "2021-09-21"
   },
-  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read. The cell also lists the stage names City Steps and The Palms as if they were acts; they are left out. 'Paul Kalkbrenner L' (cut off) is listed as Paul Kalkbrenner.",
+  "note": "48 sets on 3 stages. Only version found; edited before the festival (1 edit).",
   "verified": {
-    "billings": 44,
-    "inSourceText": true
+    "billings": 48,
+    "inSourceText": true,
+    "sets": 48
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "The Palms",
+    "City Steps",
+    "Ocean View"
+  ],
   "dropped": []
 }
