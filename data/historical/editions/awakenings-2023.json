@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "Europe/Amsterdam",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,123 +18,71 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "awakenings-2023:v",
+   "name": "V"
+  },
+  {
+   "id": "awakenings-2023:y",
+   "name": "Y"
+  },
+  {
+   "id": "awakenings-2023:u",
+   "name": "U"
+  },
+  {
+   "id": "awakenings-2023:l-the-lab",
+   "name": "L (The Lab)"
+  },
+  {
+   "id": "awakenings-2023:n-nightvillage",
+   "name": "N (Nightvillage)"
+  },
+  {
+   "id": "awakenings-2023:w",
+   "name": "W"
+  },
+  {
+   "id": "awakenings-2023:x",
+   "name": "X"
+  },
+  {
+   "id": "awakenings-2023:c",
+   "name": "C"
+  },
+  {
+   "id": "awakenings-2023:d",
+   "name": "D"
+  },
+  {
+   "id": "awakenings-2023:h",
+   "name": "H"
+  }
+ ],
  "artists": [
   {
-   "id": "awakenings-2023:anna",
-   "name": "ANNA",
-   "key": "anna",
+   "id": "awakenings-2023:olympe",
+   "name": "Olympe",
+   "key": "olympe",
    "performers": [
-    "anna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "olympe"
    ]
   },
   {
-   "id": "awakenings-2023:ben-bohmer-live",
-   "name": "Ben Böhmer (live)",
-   "key": "ben-bohmer-live",
+   "id": "awakenings-2023:recondite-live",
+   "name": "Recondite (LIVE)",
+   "key": "recondite-live",
    "performers": [
-    "ben-bohmer-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "recondite-live"
    ]
   },
   {
-   "id": "awakenings-2023:carmen-lisa",
-   "name": "Carmen Lisa",
-   "key": "carmen-lisa",
+   "id": "awakenings-2023:innellea",
+   "name": "Innellea",
+   "key": "innellea",
    "performers": [
-    "carmen-lisa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:estella-boersma",
-   "name": "Estella Boersma",
-   "key": "estella-boersma",
-   "performers": [
-    "estella-boersma"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:fjaak",
-   "name": "FJAAK",
-   "key": "fjaak",
-   "performers": [
-    "fjaak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:joyhauser",
-   "name": "Joyhauser",
-   "key": "joyhauser",
-   "performers": [
-    "joyhauser"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:ki-ki",
-   "name": "KI/KI",
-   "key": "ki-ki",
-   "performers": [
-    "ki-ki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
-   "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:mathame",
-   "name": "Mathame",
-   "key": "mathame",
-   "performers": [
-    "mathame"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "innellea"
    ]
   },
   {
@@ -143,76 +91,54 @@
    "key": "mind-against",
    "performers": [
     "mind-against"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "awakenings-2023:nicky-elisabeth",
-   "name": "Nicky Elisabeth",
-   "key": "nicky-elisabeth",
+   "id": "awakenings-2023:ben-bohmer-live",
+   "name": "Ben Böhmer (LIVE)",
+   "key": "ben-bohmer-live",
    "performers": [
-    "nicky-elisabeth"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ben-bohmer-live"
    ]
   },
   {
-   "id": "awakenings-2023:orleus",
-   "name": "Orleus",
-   "key": "orleus",
+   "id": "awakenings-2023:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
    "performers": [
-    "orleus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kolsch"
    ]
   },
   {
-   "id": "awakenings-2023:patrick-mason",
-   "name": "Patrick Mason",
-   "key": "patrick-mason",
+   "id": "awakenings-2023:carmen-lisa",
+   "name": "Carmen Lisa",
+   "key": "carmen-lisa",
    "performers": [
-    "patrick-mason"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "carmen-lisa"
    ]
   },
   {
-   "id": "awakenings-2023:perc-live",
-   "name": "Perc (live)",
-   "key": "perc-live",
+   "id": "awakenings-2023:joyhauser",
+   "name": "Joyhauser",
+   "key": "joyhauser",
    "performers": [
-    "perc-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "joyhauser"
    ]
   },
   {
-   "id": "awakenings-2023:recondite-live",
-   "name": "Recondite (live)",
-   "key": "recondite-live",
+   "id": "awakenings-2023:anna",
+   "name": "ANNA",
+   "key": "anna",
    "performers": [
-    "recondite-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "anna"
+   ]
+  },
+  {
+   "id": "awakenings-2023:fjaak",
+   "name": "FJAAK",
+   "key": "fjaak",
+   "performers": [
+    "fjaak"
    ]
   },
   {
@@ -221,11 +147,38 @@
    "key": "richie-hawtin",
    "performers": [
     "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "awakenings-2023:estella-boersma",
+   "name": "Estella Boersma",
+   "key": "estella-boersma",
+   "performers": [
+    "estella-boersma"
+   ]
+  },
+  {
+   "id": "awakenings-2023:patrick-mason",
+   "name": "Patrick Mason",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
+   ]
+  },
+  {
+   "id": "awakenings-2023:perc-live",
+   "name": "Perc (LIVE)",
+   "key": "perc-live",
+   "performers": [
+    "perc-live"
+   ]
+  },
+  {
+   "id": "awakenings-2023:kobosil",
+   "name": "Kobosil",
+   "key": "kobosil",
+   "performers": [
+    "kobosil"
    ]
   },
   {
@@ -234,323 +187,86 @@
    "key": "spfdj",
    "performers": [
     "spfdj"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "awakenings-2023:999999999",
-   "name": "999999999",
-   "key": "999999999",
+   "id": "awakenings-2023:ki-ki",
+   "name": "KI/KI",
+   "key": "ki-ki",
    "performers": [
-    "999999999"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ki-ki"
    ]
   },
   {
-   "id": "awakenings-2023:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
+   "id": "awakenings-2023:bullzeye",
+   "name": "Bullzeye",
+   "key": "bullzeye",
    "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bullzeye"
    ]
   },
   {
-   "id": "awakenings-2023:airod",
-   "name": "Airod",
-   "key": "airod",
+   "id": "awakenings-2023:anuschka",
+   "name": "Anuschka",
+   "key": "anuschka",
    "performers": [
-    "airod"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anuschka"
    ]
   },
   {
-   "id": "awakenings-2023:alan-fitzpatrick-and-luigi-madonna",
-   "name": "Alan Fitzpatrick & Luigi Madonna",
-   "key": "alan-fitzpatrick-and-luigi-madonna",
+   "id": "awakenings-2023:beste-hira",
+   "name": "Beste Hira",
+   "key": "beste-hira",
    "performers": [
-    "alan-fitzpatrick-and-luigi-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "beste-hira"
    ]
   },
   {
-   "id": "awakenings-2023:amoral",
-   "name": "Amoral",
-   "key": "amoral",
+   "id": "awakenings-2023:elli-acula",
+   "name": "Elli Acula",
+   "key": "elli-acula",
    "performers": [
-    "amoral"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "elli-acula"
    ]
   },
   {
-   "id": "awakenings-2023:bec",
-   "name": "BEC",
-   "key": "bec",
+   "id": "awakenings-2023:talismann",
+   "name": "Talismann",
+   "key": "talismann",
    "performers": [
-    "bec"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "talismann"
    ]
   },
   {
-   "id": "awakenings-2023:ben-klock",
-   "name": "Ben Klock",
-   "key": "ben-klock",
+   "id": "awakenings-2023:blasha-and-allatt",
+   "name": "Blasha & Allatt",
+   "key": "blasha-and-allatt",
    "performers": [
-    "ben-klock"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "blasha-and-allatt"
    ]
   },
   {
-   "id": "awakenings-2023:blasha-and-allat",
-   "name": "Blasha & Allat",
-   "key": "blasha-and-allat",
+   "id": "awakenings-2023:orleus",
+   "name": "Orleus",
+   "key": "orleus",
    "performers": [
-    "blasha-and-allat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "orleus"
    ]
   },
   {
-   "id": "awakenings-2023:claudio-prc",
-   "name": "Claudio PRC",
-   "key": "claudio-prc",
+   "id": "awakenings-2023:luigi-madonna",
+   "name": "Luigi Madonna",
+   "key": "luigi-madonna",
    "performers": [
-    "claudio-prc"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "luigi-madonna"
    ]
   },
   {
-   "id": "awakenings-2023:cravo-and-vil",
-   "name": "Cravo & VIL",
-   "key": "cravo-and-vil",
+   "id": "awakenings-2023:markantonio-and-roberto-capuano",
+   "name": "Markantonio & Roberto Capuano",
+   "key": "markantonio-and-roberto-capuano",
    "performers": [
-    "cravo-and-vil"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:david-vunk",
-   "name": "David Vunk",
-   "key": "david-vunk",
-   "performers": [
-    "david-vunk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:dax-j",
-   "name": "Dax J",
-   "key": "dax-j",
-   "performers": [
-    "dax-j"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:deborah-de-luca",
-   "name": "Deborah de Luca",
-   "key": "deborah-de-luca",
-   "performers": [
-    "deborah-de-luca"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:de-sluwe-vos",
-   "name": "De Sluwe Vos",
-   "key": "de-sluwe-vos",
-   "performers": [
-    "de-sluwe-vos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:dj-rush",
-   "name": "DJ Rush",
-   "key": "dj-rush",
-   "performers": [
-    "dj-rush"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:dj-seinfeld",
-   "name": "Dj Seinfeld",
-   "key": "dj-seinfeld",
-   "performers": [
-    "dj-seinfeld"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:dvs1",
-   "name": "DVS1",
-   "key": "dvs1",
-   "performers": [
-    "dvs1"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:enrico-sangiuliano",
-   "name": "Enrico Sangiuliano",
-   "key": "enrico-sangiuliano",
-   "performers": [
-    "enrico-sangiuliano"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:enzo-siragusa",
-   "name": "Enzo Siragusa",
-   "key": "enzo-siragusa",
-   "performers": [
-    "enzo-siragusa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:hadone-and-somewhen",
-   "name": "Hadone & Somewhen",
-   "key": "hadone-and-somewhen",
-   "performers": [
-    "hadone-and-somewhen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:hector-oaks",
-   "name": "Héctor Oaks",
-   "key": "hector-oaks",
-   "performers": [
-    "hector-oaks"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:ilario-alicante",
-   "name": "Ilario Alicante",
-   "key": "ilario-alicante",
-   "performers": [
-    "ilario-alicante"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:joella-jackson",
-   "name": "Joella Jackson",
-   "key": "joella-jackson",
-   "performers": [
-    "joella-jackson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:joris-voorn",
-   "name": "Joris Voorn",
-   "key": "joris-voorn",
-   "performers": [
-    "joris-voorn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "markantonio-and-roberto-capuano"
    ]
   },
   {
@@ -559,180 +275,14 @@
    "key": "julian-jeweil",
    "performers": [
     "julian-jeweil"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "awakenings-2023:karenn-blawan-and-pariah",
-   "name": "Karenn (Blawan & Pariah)",
-   "key": "karenn-blawan-and-pariah",
+   "id": "awakenings-2023:deborah-de-luca",
+   "name": "Deborah de Luca",
+   "key": "deborah-de-luca",
    "performers": [
-    "karenn-blawan-and-pariah"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:klangkuenstler",
-   "name": "Klangkuenstler",
-   "key": "klangkuenstler",
-   "performers": [
-    "klangkuenstler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:len-faki",
-   "name": "Len Faki",
-   "key": "len-faki",
-   "performers": [
-    "len-faki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:lucky-done-gone",
-   "name": "Lucky Done Gone",
-   "key": "lucky-done-gone",
-   "performers": [
-    "lucky-done-gone"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:maceo-plex",
-   "name": "Maceo Plex",
-   "key": "maceo-plex",
-   "performers": [
-    "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:moxie",
-   "name": "Moxie",
-   "key": "moxie",
-   "performers": [
-    "moxie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:nelly",
-   "name": "Nelly",
-   "key": "nelly",
-   "performers": [
-    "nelly"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
-   "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:oscar-mulero",
-   "name": "Oscar Mulero",
-   "key": "oscar-mulero",
-   "performers": [
-    "oscar-mulero"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:pan-pot",
-   "name": "Pan-Pot",
-   "key": "pan-pot",
-   "performers": [
-    "pan-pot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:patrick-topping",
-   "name": "Patrick Topping",
-   "key": "patrick-topping",
-   "performers": [
-    "patrick-topping"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:quelza",
-   "name": "Quelza",
-   "key": "quelza",
-   "performers": [
-    "quelza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:reiss",
-   "name": "Reiss",
-   "key": "reiss",
-   "performers": [
-    "reiss"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "deborah-de-luca"
    ]
   },
   {
@@ -741,37 +291,86 @@
    "key": "sam-paganini",
    "performers": [
     "sam-paganini"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "awakenings-2023:sandrien",
-   "name": "Sandrien",
-   "key": "sandrien",
+   "id": "awakenings-2023:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
    "performers": [
-    "sandrien"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pan-pot"
    ]
   },
   {
-   "id": "awakenings-2023:secret-cinema",
-   "name": "Secret Cinema",
-   "key": "secret-cinema",
+   "id": "awakenings-2023:ben-klock",
+   "name": "Ben Klock",
+   "key": "ben-klock",
    "performers": [
-    "secret-cinema"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ben-klock"
+   ]
+  },
+  {
+   "id": "awakenings-2023:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ]
+  },
+  {
+   "id": "awakenings-2023:bec",
+   "name": "BEC",
+   "key": "bec",
+   "performers": [
+    "bec"
+   ]
+  },
+  {
+   "id": "awakenings-2023:alan-fitzpatrick-and-luigi-madonna",
+   "name": "Alan Fitzpatrick & Luigi Madonna",
+   "key": "alan-fitzpatrick-and-luigi-madonna",
+   "performers": [
+    "alan-fitzpatrick-and-luigi-madonna"
+   ]
+  },
+  {
+   "id": "awakenings-2023:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
+   ]
+  },
+  {
+   "id": "awakenings-2023:enrico-sangiuliano",
+   "name": "Enrico Sangiuliano",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ]
+  },
+  {
+   "id": "awakenings-2023:len-faki",
+   "name": "Len Faki",
+   "key": "len-faki",
+   "performers": [
+    "len-faki"
+   ]
+  },
+  {
+   "id": "awakenings-2023:joris-voorn",
+   "name": "Joris Voorn",
+   "key": "joris-voorn",
+   "performers": [
+    "joris-voorn"
+   ]
+  },
+  {
+   "id": "awakenings-2023:amoral",
+   "name": "AMORAL",
+   "key": "amoral",
+   "performers": [
+    "amoral"
    ]
   },
   {
@@ -780,89 +379,46 @@
    "key": "setaoc-mass-and-matrixxman",
    "performers": [
     "setaoc-mass-and-matrixxman"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "awakenings-2023:seth-troxler",
-   "name": "Seth Troxler",
-   "key": "seth-troxler",
+   "id": "awakenings-2023:oscar-mulero",
+   "name": "Oscar Mulero",
+   "key": "oscar-mulero",
    "performers": [
-    "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oscar-mulero"
    ]
   },
   {
-   "id": "awakenings-2023:silvi-loto",
-   "name": "Silvi Loto",
-   "key": "silvi-loto",
+   "id": "awakenings-2023:dvs1",
+   "name": "DVS1",
+   "key": "dvs1",
    "performers": [
-    "silvi-loto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dvs1"
    ]
   },
   {
-   "id": "awakenings-2023:spekki-webu",
-   "name": "Spekki Webu",
-   "key": "spekki-webu",
+   "id": "awakenings-2023:karenn-live",
+   "name": "Karenn (LIVE)",
+   "key": "karenn-live",
    "performers": [
-    "spekki-webu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "karenn-live"
    ]
   },
   {
-   "id": "awakenings-2023:tim-wolff",
-   "name": "Tim Wolff",
-   "key": "tim-wolff",
+   "id": "awakenings-2023:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
    "performers": [
-    "tim-wolff"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "nina-kraviz"
    ]
   },
   {
    "id": "awakenings-2023:u-r-trax",
-   "name": "U.R. Trax",
+   "name": "u.r.trax",
    "key": "u-r-trax",
    "performers": [
     "u-r-trax"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "awakenings-2023:under-black-helmet",
-   "name": "Under Black Helmet",
-   "key": "under-black-helmet",
-   "performers": [
-    "under-black-helmet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -871,37 +427,1009 @@
    "key": "wallis",
    "performers": [
     "wallis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "awakenings-2023:klangkuenstler",
+   "name": "Klangkuenstler",
+   "key": "klangkuenstler",
+   "performers": [
+    "klangkuenstler"
+   ]
+  },
+  {
+   "id": "awakenings-2023:hector-oaks",
+   "name": "Hector Oaks",
+   "key": "hector-oaks",
+   "performers": [
+    "hector-oaks"
+   ]
+  },
+  {
+   "id": "awakenings-2023:dax-j",
+   "name": "Dax J",
+   "key": "dax-j",
+   "performers": [
+    "dax-j"
+   ]
+  },
+  {
+   "id": "awakenings-2023:999999999",
+   "name": "999999999",
+   "key": "999999999",
+   "performers": [
+    "999999999"
+   ]
+  },
+  {
+   "id": "awakenings-2023:quelza",
+   "name": "Quelza",
+   "key": "quelza",
+   "performers": [
+    "quelza"
+   ]
+  },
+  {
+   "id": "awakenings-2023:under-black-helmet",
+   "name": "Under Black Helmet",
+   "key": "under-black-helmet",
+   "performers": [
+    "under-black-helmet"
+   ]
+  },
+  {
+   "id": "awakenings-2023:hadone-and-somewhen",
+   "name": "Hadone & Somewhen",
+   "key": "hadone-and-somewhen",
+   "performers": [
+    "hadone-and-somewhen"
+   ]
+  },
+  {
+   "id": "awakenings-2023:farrago",
+   "name": "Farrago",
+   "key": "farrago",
+   "performers": [
+    "farrago"
+   ]
+  },
+  {
+   "id": "awakenings-2023:airod",
+   "name": "AIROD",
+   "key": "airod",
+   "performers": [
+    "airod"
+   ]
+  },
+  {
+   "id": "awakenings-2023:dj-rush",
+   "name": "DJ Rush",
+   "key": "dj-rush",
+   "performers": [
+    "dj-rush"
+   ]
+  },
+  {
+   "id": "awakenings-2023:joella-jackson",
+   "name": "Joëlla Jackson",
+   "key": "joella-jackson",
+   "performers": [
+    "joella-jackson"
+   ]
+  },
+  {
+   "id": "awakenings-2023:reiss",
+   "name": "Reiss",
+   "key": "reiss",
+   "performers": [
+    "reiss"
+   ]
+  },
+  {
+   "id": "awakenings-2023:silvie-loto",
+   "name": "Silvie Loto",
+   "key": "silvie-loto",
+   "performers": [
+    "silvie-loto"
+   ]
+  },
+  {
+   "id": "awakenings-2023:enzo-siragusa",
+   "name": "Enzo Siragusa",
+   "key": "enzo-siragusa",
+   "performers": [
+    "enzo-siragusa"
+   ]
+  },
+  {
+   "id": "awakenings-2023:patrick-topping",
+   "name": "Patrick Topping",
+   "key": "patrick-topping",
+   "performers": [
+    "patrick-topping"
+   ]
+  },
+  {
+   "id": "awakenings-2023:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "awakenings-2023:lucky-done-gone",
+   "name": "Lucky Done Gone",
+   "key": "lucky-done-gone",
+   "performers": [
+    "lucky-done-gone"
+   ]
+  },
+  {
+   "id": "awakenings-2023:david-vunk",
+   "name": "David Vunk",
+   "key": "david-vunk",
+   "performers": [
+    "david-vunk"
+   ]
+  },
+  {
+   "id": "awakenings-2023:de-sluwe-vos",
+   "name": "De Sluwe Vos",
+   "key": "de-sluwe-vos",
+   "performers": [
+    "de-sluwe-vos"
+   ]
+  },
+  {
+   "id": "awakenings-2023:moxie",
+   "name": "Moxie",
+   "key": "moxie",
+   "performers": [
+    "moxie"
+   ]
+  },
+  {
+   "id": "awakenings-2023:dj-seinfeld",
+   "name": "DJ Seinfeld",
+   "key": "dj-seinfeld",
+   "performers": [
+    "dj-seinfeld"
+   ]
+  },
+  {
+   "id": "awakenings-2023:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ]
+  },
+  {
+   "id": "awakenings-2023:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ]
+  },
+  {
+   "id": "awakenings-2023:sandrien",
+   "name": "Sandrien",
+   "key": "sandrien",
+   "performers": [
+    "sandrien"
+   ]
+  },
+  {
+   "id": "awakenings-2023:claudio-prc",
+   "name": "Claudio PRC",
+   "key": "claudio-prc",
+   "performers": [
+    "claudio-prc"
+   ]
+  },
+  {
+   "id": "awakenings-2023:function",
+   "name": "Function",
+   "key": "function",
+   "performers": [
+    "function"
+   ]
+  },
+  {
+   "id": "awakenings-2023:cravo-and-vil",
+   "name": "Cravo & VIL",
+   "key": "cravo-and-vil",
+   "performers": [
+    "cravo-and-vil"
+   ]
+  },
+  {
+   "id": "awakenings-2023:spekki-webu",
+   "name": "Spekki Webu",
+   "key": "spekki-webu",
+   "performers": [
+    "spekki-webu"
+   ]
+  },
+  {
+   "id": "awakenings-2023:pnny-collective",
+   "name": "PNNY Collective",
+   "key": "pnny-collective",
+   "performers": [
+    "pnny-collective"
+   ]
+  },
+  {
+   "id": "awakenings-2023:carlos-valdes",
+   "name": "Carlos Valdes",
+   "key": "carlos-valdes",
+   "performers": [
+    "carlos-valdes"
+   ]
+  },
+  {
+   "id": "awakenings-2023:shinedoe",
+   "name": "Shinedoe",
+   "key": "shinedoe",
+   "performers": [
+    "shinedoe"
+   ]
+  },
+  {
+   "id": "awakenings-2023:tommy-holohan",
+   "name": "Tommy Holohan",
+   "key": "tommy-holohan",
+   "performers": [
+    "tommy-holohan"
+   ]
+  },
+  {
+   "id": "awakenings-2023:daria-kolosova",
+   "name": "Daria Kolosova",
+   "key": "daria-kolosova",
+   "performers": [
+    "daria-kolosova"
+   ]
+  },
+  {
+   "id": "awakenings-2023:tim-wolff",
+   "name": "Tim Wolff",
+   "key": "tim-wolff",
+   "performers": [
+    "tim-wolff"
+   ]
+  },
+  {
+   "id": "awakenings-2023:secret-cinema",
+   "name": "Secret Cinema",
+   "key": "secret-cinema",
+   "performers": [
+    "secret-cinema"
+   ]
+  },
+  {
+   "id": "awakenings-2023:regal",
+   "name": "Regal",
+   "key": "regal",
+   "performers": [
+    "regal"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "awakenings-2023:d1:v:1600:olympe",
+   "artistId": "awakenings-2023:olympe",
+   "day": 1,
+   "stageId": "awakenings-2023:v",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "awakenings-2023:d1:v:1730:recondite-live",
+   "artistId": "awakenings-2023:recondite-live",
+   "day": 1,
+   "stageId": "awakenings-2023:v",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "awakenings-2023:d1:v:1830:innellea",
+   "artistId": "awakenings-2023:innellea",
+   "day": 1,
+   "stageId": "awakenings-2023:v",
+   "start": "18:30",
+   "end": "20:15"
+  },
+  {
+   "id": "awakenings-2023:d1:v:2015:mind-against",
+   "artistId": "awakenings-2023:mind-against",
+   "day": 1,
+   "stageId": "awakenings-2023:v",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "awakenings-2023:d1:v:2200:ben-bohmer-live",
+   "artistId": "awakenings-2023:ben-bohmer-live",
+   "day": 1,
+   "stageId": "awakenings-2023:v",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "awakenings-2023:d1:v:2330:kolsch",
+   "artistId": "awakenings-2023:kolsch",
+   "day": 1,
+   "stageId": "awakenings-2023:v",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d1:y:1600:carmen-lisa",
+   "artistId": "awakenings-2023:carmen-lisa",
+   "day": 1,
+   "stageId": "awakenings-2023:y",
+   "start": "16:00",
+   "end": "17:45"
+  },
+  {
+   "id": "awakenings-2023:d1:y:1745:joyhauser",
+   "artistId": "awakenings-2023:joyhauser",
+   "day": 1,
+   "stageId": "awakenings-2023:y",
+   "start": "17:45",
+   "end": "19:30"
+  },
+  {
+   "id": "awakenings-2023:d1:y:1930:anna",
+   "artistId": "awakenings-2023:anna",
+   "day": 1,
+   "stageId": "awakenings-2023:y",
+   "start": "19:30",
+   "end": "21:15"
+  },
+  {
+   "id": "awakenings-2023:d1:y:2115:fjaak",
+   "artistId": "awakenings-2023:fjaak",
+   "day": 1,
+   "stageId": "awakenings-2023:y",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2023:d1:y:2300:richie-hawtin",
+   "artistId": "awakenings-2023:richie-hawtin",
+   "day": 1,
+   "stageId": "awakenings-2023:y",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d1:u:1600:estella-boersma",
+   "artistId": "awakenings-2023:estella-boersma",
+   "day": 1,
+   "stageId": "awakenings-2023:u",
+   "start": "16:00",
+   "end": "17:45"
+  },
+  {
+   "id": "awakenings-2023:d1:u:1745:patrick-mason",
+   "artistId": "awakenings-2023:patrick-mason",
+   "day": 1,
+   "stageId": "awakenings-2023:u",
+   "start": "17:45",
+   "end": "19:15"
+  },
+  {
+   "id": "awakenings-2023:d1:u:1915:perc-live",
+   "artistId": "awakenings-2023:perc-live",
+   "day": 1,
+   "stageId": "awakenings-2023:u",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "awakenings-2023:d1:u:2015:kobosil",
+   "artistId": "awakenings-2023:kobosil",
+   "day": 1,
+   "stageId": "awakenings-2023:u",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "awakenings-2023:d1:u:2145:spfdj",
+   "artistId": "awakenings-2023:spfdj",
+   "day": 1,
+   "stageId": "awakenings-2023:u",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "awakenings-2023:d1:u:2315:ki-ki",
+   "artistId": "awakenings-2023:ki-ki",
+   "day": 1,
+   "stageId": "awakenings-2023:u",
+   "start": "23:15",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:1600:bullzeye",
+   "artistId": "awakenings-2023:bullzeye",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:1700:anuschka",
+   "artistId": "awakenings-2023:anuschka",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:1830:beste-hira",
+   "artistId": "awakenings-2023:beste-hira",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:2000:spfdj",
+   "artistId": "awakenings-2023:spfdj",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:2100:elli-acula",
+   "artistId": "awakenings-2023:elli-acula",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:2200:talismann",
+   "artistId": "awakenings-2023:talismann",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "awakenings-2023:d1:l-the-lab:2330:blasha-and-allatt",
+   "artistId": "awakenings-2023:blasha-and-allatt",
+   "day": 1,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d1:n-nightvillage:0030:orleus",
+   "artistId": "awakenings-2023:orleus",
+   "day": 1,
+   "stageId": "awakenings-2023:n-nightvillage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "awakenings-2023:d1:n-nightvillage:0200:luigi-madonna",
+   "artistId": "awakenings-2023:luigi-madonna",
+   "day": 1,
+   "stageId": "awakenings-2023:n-nightvillage",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "awakenings-2023:d1:n-nightvillage:0330:markantonio-and-roberto-capuano",
+   "artistId": "awakenings-2023:markantonio-and-roberto-capuano",
+   "day": 1,
+   "stageId": "awakenings-2023:n-nightvillage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "awakenings-2023:d2:v:1300:julian-jeweil",
+   "artistId": "awakenings-2023:julian-jeweil",
+   "day": 2,
+   "stageId": "awakenings-2023:v",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2023:d2:v:1500:deborah-de-luca",
+   "artistId": "awakenings-2023:deborah-de-luca",
+   "day": 2,
+   "stageId": "awakenings-2023:v",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d2:v:1700:sam-paganini",
+   "artistId": "awakenings-2023:sam-paganini",
+   "day": 2,
+   "stageId": "awakenings-2023:v",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2023:d2:v:1900:pan-pot",
+   "artistId": "awakenings-2023:pan-pot",
+   "day": 2,
+   "stageId": "awakenings-2023:v",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2023:d2:v:2100:ben-klock",
+   "artistId": "awakenings-2023:ben-klock",
+   "day": 2,
+   "stageId": "awakenings-2023:v",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2023:d2:v:2300:adam-beyer",
+   "artistId": "awakenings-2023:adam-beyer",
+   "day": 2,
+   "stageId": "awakenings-2023:v",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d2:w:1300:bec",
+   "artistId": "awakenings-2023:bec",
+   "day": 2,
+   "stageId": "awakenings-2023:w",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2023:d2:w:1500:alan-fitzpatrick-and-luigi-madonna",
+   "artistId": "awakenings-2023:alan-fitzpatrick-and-luigi-madonna",
+   "day": 2,
+   "stageId": "awakenings-2023:w",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d2:w:1700:ilario-alicante",
+   "artistId": "awakenings-2023:ilario-alicante",
+   "day": 2,
+   "stageId": "awakenings-2023:w",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2023:d2:w:1900:enrico-sangiuliano",
+   "artistId": "awakenings-2023:enrico-sangiuliano",
+   "day": 2,
+   "stageId": "awakenings-2023:w",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2023:d2:w:2100:len-faki",
+   "artistId": "awakenings-2023:len-faki",
+   "day": 2,
+   "stageId": "awakenings-2023:w",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2023:d2:w:2300:joris-voorn",
+   "artistId": "awakenings-2023:joris-voorn",
+   "day": 2,
+   "stageId": "awakenings-2023:w",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d2:x:1300:amoral",
+   "artistId": "awakenings-2023:amoral",
+   "day": 2,
+   "stageId": "awakenings-2023:x",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2023:d2:x:1500:setaoc-mass-and-matrixxman",
+   "artistId": "awakenings-2023:setaoc-mass-and-matrixxman",
+   "day": 2,
+   "stageId": "awakenings-2023:x",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d2:x:1700:oscar-mulero",
+   "artistId": "awakenings-2023:oscar-mulero",
+   "day": 2,
+   "stageId": "awakenings-2023:x",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2023:d2:x:1900:dvs1",
+   "artistId": "awakenings-2023:dvs1",
+   "day": 2,
+   "stageId": "awakenings-2023:x",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2023:d2:x:2100:karenn-live",
+   "artistId": "awakenings-2023:karenn-live",
+   "day": 2,
+   "stageId": "awakenings-2023:x",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "awakenings-2023:d2:x:2230:nina-kraviz",
+   "artistId": "awakenings-2023:nina-kraviz",
+   "day": 2,
+   "stageId": "awakenings-2023:x",
+   "start": "22:30",
+   "end": "00:30"
+  },
+  {
+   "id": "awakenings-2023:d2:y:1300:u-r-trax",
+   "artistId": "awakenings-2023:u-r-trax",
+   "day": 2,
+   "stageId": "awakenings-2023:y",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2023:d2:y:1500:wallis",
+   "artistId": "awakenings-2023:wallis",
+   "day": 2,
+   "stageId": "awakenings-2023:y",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d2:y:1700:klangkuenstler",
+   "artistId": "awakenings-2023:klangkuenstler",
+   "day": 2,
+   "stageId": "awakenings-2023:y",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2023:d2:y:1900:hector-oaks",
+   "artistId": "awakenings-2023:hector-oaks",
+   "day": 2,
+   "stageId": "awakenings-2023:y",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2023:d2:y:2100:dax-j",
+   "artistId": "awakenings-2023:dax-j",
+   "day": 2,
+   "stageId": "awakenings-2023:y",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2023:d2:y:2300:999999999",
+   "artistId": "awakenings-2023:999999999",
+   "day": 2,
+   "stageId": "awakenings-2023:y",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "awakenings-2023:d2:u:1300:quelza",
+   "artistId": "awakenings-2023:quelza",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "13:00",
+   "end": "14:45"
+  },
+  {
+   "id": "awakenings-2023:d2:u:1445:blasha-and-allatt",
+   "artistId": "awakenings-2023:blasha-and-allatt",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "14:45",
+   "end": "16:30"
+  },
+  {
+   "id": "awakenings-2023:d2:u:1630:under-black-helmet",
+   "artistId": "awakenings-2023:under-black-helmet",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "awakenings-2023:d2:u:1800:hadone-and-somewhen",
+   "artistId": "awakenings-2023:hadone-and-somewhen",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "awakenings-2023:d2:u:1930:farrago",
+   "artistId": "awakenings-2023:farrago",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2023:d2:u:2100:airod",
+   "artistId": "awakenings-2023:airod",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "awakenings-2023:d2:u:2230:dj-rush",
+   "artistId": "awakenings-2023:dj-rush",
+   "day": 2,
+   "stageId": "awakenings-2023:u",
+   "start": "22:30",
+   "end": "00:30"
+  },
+  {
+   "id": "awakenings-2023:d2:c:1300:joella-jackson",
+   "artistId": "awakenings-2023:joella-jackson",
+   "day": 2,
+   "stageId": "awakenings-2023:c",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2023:d2:c:1500:reiss",
+   "artistId": "awakenings-2023:reiss",
+   "day": 2,
+   "stageId": "awakenings-2023:c",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d2:c:1700:silvie-loto",
+   "artistId": "awakenings-2023:silvie-loto",
+   "day": 2,
+   "stageId": "awakenings-2023:c",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "awakenings-2023:d2:c:1830:enzo-siragusa",
+   "artistId": "awakenings-2023:enzo-siragusa",
+   "day": 2,
+   "stageId": "awakenings-2023:c",
+   "start": "18:30",
+   "end": "20:30"
+  },
+  {
+   "id": "awakenings-2023:d2:c:2030:patrick-topping",
+   "artistId": "awakenings-2023:patrick-topping",
+   "day": 2,
+   "stageId": "awakenings-2023:c",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "awakenings-2023:d2:c:2200:seth-troxler",
+   "artistId": "awakenings-2023:seth-troxler",
+   "day": 2,
+   "stageId": "awakenings-2023:c",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "awakenings-2023:d2:d:1300:lucky-done-gone",
+   "artistId": "awakenings-2023:lucky-done-gone",
+   "day": 2,
+   "stageId": "awakenings-2023:d",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2023:d2:d:1500:david-vunk",
+   "artistId": "awakenings-2023:david-vunk",
+   "day": 2,
+   "stageId": "awakenings-2023:d",
+   "start": "15:00",
+   "end": "16:45"
+  },
+  {
+   "id": "awakenings-2023:d2:d:1645:de-sluwe-vos",
+   "artistId": "awakenings-2023:de-sluwe-vos",
+   "day": 2,
+   "stageId": "awakenings-2023:d",
+   "start": "16:45",
+   "end": "18:30"
+  },
+  {
+   "id": "awakenings-2023:d2:d:1830:moxie",
+   "artistId": "awakenings-2023:moxie",
+   "day": 2,
+   "stageId": "awakenings-2023:d",
+   "start": "18:30",
+   "end": "20:15"
+  },
+  {
+   "id": "awakenings-2023:d2:d:2015:dj-seinfeld",
+   "artistId": "awakenings-2023:dj-seinfeld",
+   "day": 2,
+   "stageId": "awakenings-2023:d",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "awakenings-2023:d2:d:2200:maceo-plex",
+   "artistId": "awakenings-2023:maceo-plex",
+   "day": 2,
+   "stageId": "awakenings-2023:d",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "awakenings-2023:d2:h:1400:nelly",
+   "artistId": "awakenings-2023:nelly",
+   "day": 2,
+   "stageId": "awakenings-2023:h",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "awakenings-2023:d2:h:1600:sandrien",
+   "artistId": "awakenings-2023:sandrien",
+   "day": 2,
+   "stageId": "awakenings-2023:h",
+   "start": "16:00",
+   "end": "17:45"
+  },
+  {
+   "id": "awakenings-2023:d2:h:1745:claudio-prc",
+   "artistId": "awakenings-2023:claudio-prc",
+   "day": 2,
+   "stageId": "awakenings-2023:h",
+   "start": "17:45",
+   "end": "19:30"
+  },
+  {
+   "id": "awakenings-2023:d2:h:1930:function",
+   "artistId": "awakenings-2023:function",
+   "day": 2,
+   "stageId": "awakenings-2023:h",
+   "start": "19:30",
+   "end": "21:15"
+  },
+  {
+   "id": "awakenings-2023:d2:h:2115:cravo-and-vil",
+   "artistId": "awakenings-2023:cravo-and-vil",
+   "day": 2,
+   "stageId": "awakenings-2023:h",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2023:d2:h:2300:spekki-webu",
+   "artistId": "awakenings-2023:spekki-webu",
+   "day": 2,
+   "stageId": "awakenings-2023:h",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:1400:pnny-collective",
+   "artistId": "awakenings-2023:pnny-collective",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:1530:joella-jackson",
+   "artistId": "awakenings-2023:joella-jackson",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:1700:carlos-valdes",
+   "artistId": "awakenings-2023:carlos-valdes",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:1830:estella-boersma",
+   "artistId": "awakenings-2023:estella-boersma",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:1930:shinedoe",
+   "artistId": "awakenings-2023:shinedoe",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:2030:tommy-holohan",
+   "artistId": "awakenings-2023:tommy-holohan",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "awakenings-2023:d2:l-the-lab:2200:daria-kolosova",
+   "artistId": "awakenings-2023:daria-kolosova",
+   "day": 2,
+   "stageId": "awakenings-2023:l-the-lab",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2023:d2:n-nightvillage:0030:tim-wolff",
+   "artistId": "awakenings-2023:tim-wolff",
+   "day": 2,
+   "stageId": "awakenings-2023:n-nightvillage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "awakenings-2023:d2:n-nightvillage:0200:secret-cinema",
+   "artistId": "awakenings-2023:secret-cinema",
+   "day": 2,
+   "stageId": "awakenings-2023:n-nightvillage",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "awakenings-2023:d2:n-nightvillage:0330:regal",
+   "artistId": "awakenings-2023:regal",
+   "day": 2,
+   "stageId": "awakenings-2023:n-nightvillage",
+   "start": "03:30",
+   "end": "05:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "thedjrevolution.com",
-   "url": "https://www.thedjrevolution.com/awakenings-summer-festival-2023-lineup/",
-   "title": "Huge 3-day schedule announced for Awakenings Summer Festival 2023",
-   "publisher": "The DJ Revolution",
-   "published": "2023-02-03",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/summerawakenings23/",
+   "title": "Awakenings Summer Festival 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-07-10",
+   "fetchedAt": "2026-12-10",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "0f3ee24d641f62f5468b436f5f2720a37c37b8417c18c225acaafb4d4b740a57",
-   "bytes": 3114
+   "sha256": "ef6e9c47b7f3ee63559642ea80c7d2b56d2a0da7dd4b52bce16245d7ed4a0f9d",
+   "bytes": 2725
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.thedjrevolution.com/awakenings-summer-festival-2023-lineup/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "0f3ee24d641f62f5468b436f5f2720a37c37b8417c18c225acaafb4d4b740a57"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/summerawakenings23/",
+    "fetchedAt": "2026-12-10",
+    "sha256": "ef6e9c47b7f3ee63559642ea80c7d2b56d2a0da7dd4b52bce16245d7ed4a0f9d"
    }
   ],
   "cancelledDays": [
@@ -917,9 +1445,9 @@
      "publisher": "EDM House Network",
      "published": "2023-07-20",
      "fetchedAt": "2026-11-27",
-     "sha256": "0512d37f0c7b56db4c015d2e135990aa52d57ef47c78eeeb13701ce164ebf3dd"
+     "sha256": "73c074b272f0bc4d64e32523c4bb3a44c5d08872b2be03a240f37f5d735acfec"
     },
-    "dropped": 46
+    "dropped": 0
    }
   ]
  }

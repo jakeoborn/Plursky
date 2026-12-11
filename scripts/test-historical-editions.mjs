@@ -2629,7 +2629,9 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   if (uc) {
     const c = uc.provenance.cancelledDays[0];
     ok(!uc.days.some(d => d.date === c.date), `${uc.id}: cancelled day ${c.date} is still an edition day`);
-    ok(c.dropped > 0 && /^[0-9a-f]{64}$/.test(c.source?.sha256 || ""), `${uc.id}: cancelled day ${c.date} carries no dropped count or article hash`);
+    // dropped is 0 when the source was edited after the cancellation and no
+    // longer prints the day (Awakenings 2023's Clashfinder); it is still counted.
+    ok(Number.isInteger(c.dropped) && c.dropped >= 0 && /^[0-9a-f]{64}$/.test(c.source?.sha256 || ""), `${uc.id}: cancelled day ${c.date} carries no dropped count or article hash`);
     mustFail("an unofficial cancelled day loses its proof", m => { delete m.provenance.cancelledDays; }, uc, undefined, /no ledger proof from its saved article/);
     mustFail("an unofficial cancelled day's quote changes", m => { m.provenance.cancelledDays[0].quote = "it went ahead"; }, uc, undefined, /no ledger proof from its saved article/);
   }

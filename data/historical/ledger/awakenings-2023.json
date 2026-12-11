@@ -1,26 +1,27 @@
 {
   "id": "awakenings-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "thedjrevolution.com",
-    "url": "https://www.thedjrevolution.com/awakenings-summer-festival-2023-lineup/",
-    "title": "Huge 3-day schedule announced for Awakenings Summer Festival 2023",
-    "publisher": "The DJ Revolution",
-    "published": "2023-02-03",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/summerawakenings23/",
+    "title": "Awakenings Summer Festival 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-07-10",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0f3ee24d641f62f5468b436f5f2720a37c37b8417c18c225acaafb4d4b740a57",
-    "bytes": 3114
+    "sha256": "ef6e9c47b7f3ee63559642ea80c7d2b56d2a0da7dd4b52bce16245d7ed4a0f9d",
+    "bytes": 2725
   },
   "printed": {
-    "days": {
-      "1": "Fri 7 th July",
-      "2": "Sat 8 th July",
-      "3": "Sun 9 th July"
-    }
+    "title": "Awakenings Summer Festival 2023",
+    "days": [
+      "Friday 7th July",
+      "Saturday 8th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,7 +32,6 @@
     "evidence": "https://edmhousenetwork.com/this-was-awakenings-2023/",
     "published": "2023-07-20"
   },
-  "note": "The full lineup by day as announced on 3 February 2023; later changes are not shown.",
   "cancelledDays": [
     {
       "date": "2023-07-09",
@@ -45,15 +45,27 @@
         "publisher": "EDM House Network",
         "published": "2023-07-20",
         "fetchedAt": "2026-11-27",
-        "sha256": "0512d37f0c7b56db4c015d2e135990aa52d57ef47c78eeeb13701ce164ebf3dd"
+        "sha256": "73c074b272f0bc4d64e32523c4bb3a44c5d08872b2be03a240f37f5d735acfec"
       },
-      "dropped": 46
+      "dropped": 0
     }
   ],
   "verified": {
-    "billings": 66,
-    "inSourceText": true
+    "billings": 82,
+    "inSourceText": true,
+    "sets": 86
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "V",
+    "Y",
+    "U",
+    "L (The Lab)",
+    "N (Nightvillage)",
+    "W",
+    "X",
+    "C",
+    "D",
+    "H"
+  ],
   "dropped": []
 }

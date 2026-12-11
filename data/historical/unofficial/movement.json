@@ -72,7 +72,7 @@
     "year": 2013,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-05-25",
@@ -86,7 +86,12 @@
         "2013-05-27",
         "Monday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Brendon Moeller aka Ecologist": "Brendon Moeller aka Echologist",
+      "Daestro - live": "Deastro – live"
+    },
+    "billingSpellingsWhy": "The page misspells two acts by a letter or two (Echologist, Deastro); the lineup bills them as spelled here."
   },
   "movement-2014": {
     "festivalId": "movement",

@@ -1150,10 +1150,10 @@
    "name": "Awakenings Festival 2023",
    "year": 2023,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "thedjrevolution.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -1169,9 +1169,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 66,
-    "sets": 0
+    "stages": 10,
+    "artists": 82,
+    "sets": 86
    },
    "top": [
     "Adam Beyer",
@@ -1227,10 +1227,10 @@
    "name": "Awakenings Festival 2019",
    "year": 2019,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -1246,9 +1246,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 95,
-    "sets": 0
+    "stages": 8,
+    "artists": 92,
+    "sets": 105
    },
    "top": [
     "Adam Beyer",
@@ -1263,11 +1263,11 @@
    "name": "Awakenings Festival 2018",
    "year": 2018,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Resident Advisor",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -1282,9 +1282,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 95,
-    "sets": 0
+    "stages": 8,
+    "artists": 88,
+    "sets": 100
    },
    "top": [
     "Adam Beyer",
@@ -21318,10 +21318,10 @@
    "name": "Movement 2013",
    "year": 2013,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "synthtopia.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -21343,8 +21343,8 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 116,
-    "sets": 0
+    "artists": 115,
+    "sets": 115
    },
    "top": [
     "Richie Hawtin",
@@ -32668,7 +32668,7 @@
    "top": [
     "Steve Aoki",
     "Jamie Jones",
-    "Richie Hawtin"
+    "DJ Snake"
    ]
   },
   {
