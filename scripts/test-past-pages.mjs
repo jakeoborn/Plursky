@@ -124,4 +124,4 @@ if (sample) {
 } else check(false, 'no unofficial timed edition to mutate');
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 5 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 6 mutations caught)`);

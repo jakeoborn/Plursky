@@ -491,6 +491,22 @@ try {
     check(onb === 'v1', `onboarding (different festival): first run is recorded as done (onboarded=${onb})`);
     await ctx.close();
   }
+  {
+    // A /past/ page's "Open in Plursky" names one edition. Picking another
+    // festival in the wizard reloads the app; the edition must ride along,
+    // since the Past library is the same whichever festival is open.
+    const { ctx, page } = await open(browser, { url: `${BASE}?tab=past&edition=acl-2019`, init: {
+      __onboarding: '1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
+    }});
+    await finishOnboarding(page, 'acl-2026');
+    const sw = await waitForSwitch(page, 'acl-2026');
+    check(sw.ok, `onboarding (?tab=past&edition, different festival): switches (${JSON.stringify(sw)})`);
+    const q = await page.evaluate(() => window.location.search);
+    check(/[?&]tab=past\b/.test(q) && /[?&]edition=acl-2019\b/.test(q),
+      `onboarding (?tab=past&edition, different festival): the reload keeps the edition (address ${JSON.stringify(q)})`);
+    check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past&edition, different festival): the wizard is dismissed');
+    await ctx.close();
+  }
 
   // ── 7c. Onboarding uses the SAME entitlement policy as everywhere else ───
   // A subscriber reinstalling the app must still be able to pick the

@@ -3488,7 +3488,7 @@ function FestivalSwitcher({
       lineHeight: "18px",
       color: "var(--text-2)"
     }
-  }, "Official lineups and set times, archived")), chevron), React.createElement("p", {
+  }, "Every lineup and set time we could find")), chevron), React.createElement("p", {
     style: {
       margin: "16px 0",
       fontSize: 13,

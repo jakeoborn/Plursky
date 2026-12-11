@@ -56,7 +56,7 @@ const live = ed => ed.provenance?.extractionMethod === "live_dataset" ? (() => {
 })() : null;
 // An unofficial schedule names its source (historical.jsx _histUnofficialTag).
 const unofficialTag = src => `from ${sourceShort(src)}`;
-const frozenLabel = (ed, year) => { const l = live(ed); return ed.provenance?.unofficial ? `${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"} · ${unofficialTag(ed.provenance.source)}` : l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}, not the festival's own`}` : `Official ${year} schedule · archived`; };
+const frozenLabel = (ed, year) => { const l = live(ed); return ed.provenance?.unofficial ? `${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"} · ${unofficialTag(ed.provenance.source)}` : l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}`}` : `Official ${year} schedule · archived`; };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const dateLabel = iso => { const [y, m, d] = iso.split("-").map(Number); return `${MON[m - 1]} ${d}, ${y}`; };
 const INDEX = H("index.json");
