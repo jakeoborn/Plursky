@@ -444,7 +444,9 @@ try {
     }});
     await finishOnboarding(page, null);
     const t = await text(page);
-    check(/Past festivals/.test(t) && !/browse festivals/i.test(t),
+    // The library's cover is set in caps (np-mono), so innerText reads
+    // "PLURSKY ARCHIVE"; Today never shows it.
+    check(/plursky archive/i.test(t) && !/browse festivals/i.test(t),
       `onboarding (?tab=past): lands on Past festivals after the wizard (saw ${JSON.stringify(t.slice(0, 80))})`);
     check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past): the wizard is dismissed');
     await ctx.close();
