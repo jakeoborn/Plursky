@@ -5,7 +5,7 @@
     "year": 2021,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-10-29",
@@ -19,6 +19,14 @@
         "2021-10-31",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Gastromagic",
+        "Cocktail Magic",
+        "Grass Lands"
+      ],
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    }
   }
 }

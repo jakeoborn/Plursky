@@ -5,7 +5,7 @@
  "year": 2021,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,188 +23,39 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "outside-lands-2021:lands-end",
+   "name": "Lands End"
+  },
+  {
+   "id": "outside-lands-2021:twin-peaks",
+   "name": "Twin Peaks"
+  },
+  {
+   "id": "outside-lands-2021:sutro",
+   "name": "Sutro"
+  },
+  {
+   "id": "outside-lands-2021:panhandle",
+   "name": "Panhandle"
+  },
+  {
+   "id": "outside-lands-2021:soma-tent",
+   "name": "Soma Tent"
+  },
+  {
+   "id": "outside-lands-2021:the-house-by-heineken",
+   "name": "The House by Heineken"
+  }
+ ],
  "artists": [
   {
-   "id": "outside-lands-2021:the-strokes",
-   "name": "The Strokes",
-   "key": "the-strokes",
+   "id": "outside-lands-2021:amy-allen",
+   "name": "Amy Allen",
+   "key": "amy-allen",
    "performers": [
-    "the-strokes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:tyler-the-creator",
-   "name": "Tyler, the Creator",
-   "key": "tyler-the-creator",
-   "performers": [
-    "tyler-the-creator"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:glass-animals",
-   "name": "Glass Animals",
-   "key": "glass-animals",
-   "performers": [
-    "glass-animals"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:kaytranada",
-   "name": "Kaytranada",
-   "key": "kaytranada",
-   "performers": [
-    "kaytranada"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:khruangbin",
-   "name": "Khruangbin",
-   "key": "khruangbin",
-   "performers": [
-    "khruangbin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:earthgang",
-   "name": "EARTHGANG",
-   "key": "earthgang",
-   "performers": [
-    "earthgang"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:sharon-van-etten",
-   "name": "Sharon Van Etten",
-   "key": "sharon-van-etten",
-   "performers": [
-    "sharon-van-etten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:sg-lewis",
-   "name": "SG Lewis",
-   "key": "sg-lewis",
-   "performers": [
-    "sg-lewis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:flo-milli",
-   "name": "Flo Milli",
-   "key": "flo-milli",
-   "performers": [
-    "flo-milli"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:jpegmafia",
-   "name": "JPEGMAFIA",
-   "key": "jpegmafia",
-   "performers": [
-    "jpegmafia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:drama",
-   "name": "DRAMA",
-   "key": "drama",
-   "performers": [
-    "drama"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:070-shake",
-   "name": "070 Shake",
-   "key": "070-shake",
-   "performers": [
-    "070-shake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:trevor-daniel",
-   "name": "Trevor Daniel",
-   "key": "trevor-daniel",
-   "performers": [
-    "trevor-daniel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:moses-sumney",
-   "name": "Moses Sumney",
-   "key": "moses-sumney",
-   "performers": [
-    "moses-sumney"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "amy-allen"
    ]
   },
   {
@@ -213,76 +64,46 @@
    "key": "the-hu",
    "performers": [
     "the-hu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:yung-bae",
-   "name": "Yung Bae",
-   "key": "yung-bae",
+   "id": "outside-lands-2021:trevor-daniel",
+   "name": "Trevor Daniel",
+   "key": "trevor-daniel",
    "performers": [
-    "yung-bae"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "trevor-daniel"
    ]
   },
   {
-   "id": "outside-lands-2021:the-soul-rebels",
-   "name": "The Soul Rebels",
-   "key": "the-soul-rebels",
+   "id": "outside-lands-2021:sharon-von-etten",
+   "name": "Sharon Von Etten",
+   "key": "sharon-von-etten",
    "performers": [
-    "the-soul-rebels"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sharon-von-etten"
    ]
   },
   {
-   "id": "outside-lands-2021:crooked-colours",
-   "name": "Crooked Colours",
-   "key": "crooked-colours",
+   "id": "outside-lands-2021:khruangbin",
+   "name": "Khruangbin",
+   "key": "khruangbin",
    "performers": [
-    "crooked-colours"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "khruangbin"
    ]
   },
   {
-   "id": "outside-lands-2021:buscabulla",
-   "name": "Buscabulla",
-   "key": "buscabulla",
+   "id": "outside-lands-2021:glass-animals",
+   "name": "Glass Animals",
+   "key": "glass-animals",
    "performers": [
-    "buscabulla"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "glass-animals"
    ]
   },
   {
-   "id": "outside-lands-2021:q",
-   "name": "Q",
-   "key": "q",
+   "id": "outside-lands-2021:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
    "performers": [
-    "q"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "the-strokes"
    ]
   },
   {
@@ -291,50 +112,46 @@
    "key": "sofia-valdes",
    "performers": [
     "sofia-valdes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:bartees-strange",
-   "name": "Bartees Strange",
-   "key": "bartees-strange",
+   "id": "outside-lands-2021:070-shake",
+   "name": "070 Shake",
+   "key": "070-shake",
    "performers": [
-    "bartees-strange"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "070-shake"
    ]
   },
   {
-   "id": "outside-lands-2021:amy-allen",
-   "name": "Amy Allen",
-   "key": "amy-allen",
+   "id": "outside-lands-2021:yung-bae",
+   "name": "Yung Bae",
+   "key": "yung-bae",
    "performers": [
-    "amy-allen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "yung-bae"
    ]
   },
   {
-   "id": "outside-lands-2021:noga-erez",
-   "name": "Noga Erez",
-   "key": "noga-erez",
+   "id": "outside-lands-2021:flo-milli",
+   "name": "Flo Milli",
+   "key": "flo-milli",
    "performers": [
-    "noga-erez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "flo-milli"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:earthgang",
+   "name": "EARTHGANG",
+   "key": "earthgang",
+   "performers": [
+    "earthgang"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:tyler-the-creator",
+   "name": "Tyler, the Creator",
+   "key": "tyler-the-creator",
+   "performers": [
+    "tyler-the-creator"
    ]
   },
   {
@@ -343,271 +160,14 @@
    "key": "madeline-kenney",
    "performers": [
     "madeline-kenney"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:shilan",
-   "name": "Shilan",
-   "key": "shilan",
+   "id": "outside-lands-2021:bartees-strange",
+   "name": "Bartees Strange",
+   "key": "bartees-strange",
    "performers": [
-    "shilan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:lizzo",
-   "name": "Lizzo",
-   "key": "lizzo",
-   "performers": [
-    "lizzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:vampire-weekend",
-   "name": "Vampire Weekend",
-   "key": "vampire-weekend",
-   "performers": [
-    "vampire-weekend"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:zhu",
-   "name": "ZHU",
-   "key": "zhu",
-   "performers": [
-    "zhu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:young-thug",
-   "name": "Young Thug",
-   "key": "young-thug",
-   "performers": [
-    "young-thug"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:lord-huron",
-   "name": "Lord Huron",
-   "key": "lord-huron",
-   "performers": [
-    "lord-huron"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:melanie-martinez",
-   "name": "Melanie Martinez",
-   "key": "melanie-martinez",
-   "performers": [
-    "melanie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:24kgoldn",
-   "name": "24kGoldn",
-   "key": "24kgoldn",
-   "performers": [
-    "24kgoldn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:angel-olsen",
-   "name": "Angel Olsen",
-   "key": "angel-olsen",
-   "performers": [
-    "angel-olsen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:marc-rebillet",
-   "name": "Marc Rebillet",
-   "key": "marc-rebillet",
-   "performers": [
-    "marc-rebillet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:a-r-i-z-o-n-a",
-   "name": "A R I Z O N A",
-   "key": "a-r-i-z-o-n-a",
-   "performers": [
-    "a-r-i-z-o-n-a"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:rico-nasty",
-   "name": "Rico Nasty",
-   "key": "rico-nasty",
-   "performers": [
-    "rico-nasty"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:dr-dog",
-   "name": "Dr. Dog",
-   "key": "dr-dog",
-   "performers": [
-    "dr-dog"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:andrew-mcmahon-in-the-wilderness",
-   "name": "Andrew McMahon in the Wilderness",
-   "key": "andrew-mcmahon-in-the-wilderness",
-   "performers": [
-    "andrew-mcmahon-in-the-wilderness"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:the-midnight",
-   "name": "The Midnight",
-   "key": "the-midnight",
-   "performers": [
-    "the-midnight"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:dijon",
-   "name": "Dijon",
-   "key": "dijon",
-   "performers": [
-    "dijon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:bakar",
-   "name": "Bakar",
-   "key": "bakar",
-   "performers": [
-    "bakar"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:hinds",
-   "name": "Hinds",
-   "key": "hinds",
-   "performers": [
-    "hinds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:julia-jacklin",
-   "name": "Julia Jacklin",
-   "key": "julia-jacklin",
-   "performers": [
-    "julia-jacklin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bartees-strange"
    ]
   },
   {
@@ -616,24 +176,174 @@
    "key": "remi-wolf",
    "performers": [
     "remi-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:rexx-life-raj",
-   "name": "Rexx Life Raj",
-   "key": "rexx-life-raj",
+   "id": "outside-lands-2021:moses-sumney",
+   "name": "Moses Sumney",
+   "key": "moses-sumney",
    "performers": [
-    "rexx-life-raj"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "moses-sumney"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:drama",
+   "name": "DRAMA",
+   "key": "drama",
+   "performers": [
+    "drama"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sg-lewis",
+   "name": "SG Lewis",
+   "key": "sg-lewis",
+   "performers": [
+    "sg-lewis"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:kaytranada",
+   "name": "Kaytranada",
+   "key": "kaytranada",
+   "performers": [
+    "kaytranada"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:shilan",
+   "name": "Shilan",
+   "key": "shilan",
+   "performers": [
+    "shilan"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:salami-rose-joe-louis",
+   "name": "Salami Rose Joe Louis",
+   "key": "salami-rose-joe-louis",
+   "performers": [
+    "salami-rose-joe-louis"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:buscabulla",
+   "name": "Buscabulla",
+   "key": "buscabulla",
+   "performers": [
+    "buscabulla"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:q",
+   "name": "Q",
+   "key": "q",
+   "performers": [
+    "q"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:the-soul-rebels",
+   "name": "The Soul Rebels",
+   "key": "the-soul-rebels",
+   "performers": [
+    "the-soul-rebels"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:jpegmafia",
+   "name": "JPEGMAFIA",
+   "key": "jpegmafia",
+   "performers": [
+    "jpegmafia"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rachel-torro",
+   "name": "Rachel Torro",
+   "key": "rachel-torro",
+   "performers": [
+    "rachel-torro"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:atish",
+   "name": "Atish",
+   "key": "atish",
+   "performers": [
+    "atish"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:waajeed",
+   "name": "Waajeed",
+   "key": "waajeed",
+   "performers": [
+    "waajeed"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sohmi",
+   "name": "SOHMI",
+   "key": "sohmi",
+   "performers": [
+    "sohmi"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:mathame",
+   "name": "Mathame",
+   "key": "mathame",
+   "performers": [
+    "mathame"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:lirl-79",
+   "name": "LIRL.79",
+   "key": "lirl-79",
+   "performers": [
+    "lirl-79"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:banksia",
+   "name": "Banksia",
+   "key": "banksia",
+   "performers": [
+    "banksia"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:miramar",
+   "name": "Miramar",
+   "key": "miramar",
+   "performers": [
+    "miramar"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:aaron-axelsen",
+   "name": "Aaron Axelsen",
+   "key": "aaron-axelsen",
+   "performers": [
+    "aaron-axelsen"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sango",
+   "name": "Sango",
+   "key": "sango",
+   "performers": [
+    "sango"
    ]
   },
   {
@@ -642,37 +352,102 @@
    "key": "jessia",
    "performers": [
     "jessia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:brijean",
-   "name": "Brijean",
-   "key": "brijean",
+   "id": "outside-lands-2021:hinds",
+   "name": "Hinds",
+   "key": "hinds",
    "performers": [
-    "brijean"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hinds"
    ]
   },
   {
-   "id": "outside-lands-2021:odie",
-   "name": "ODIE",
-   "key": "odie",
+   "id": "outside-lands-2021:a-r-i-z-o-n-a",
+   "name": "A R I Z O N A",
+   "key": "a-r-i-z-o-n-a",
    "performers": [
-    "odie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "a-r-i-z-o-n-a"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:melanie-martinez",
+   "name": "Melanie Martinez",
+   "key": "melanie-martinez",
+   "performers": [
+    "melanie-martinez"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:young-thug",
+   "name": "Young Thug",
+   "key": "young-thug",
+   "performers": [
+    "young-thug"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:vampire-weekend",
+   "name": "Vampire Weekend",
+   "key": "vampire-weekend",
+   "performers": [
+    "vampire-weekend"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:lizzo",
+   "name": "Lizzo",
+   "key": "lizzo",
+   "performers": [
+    "lizzo"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rexx-life-raj",
+   "name": "Rexx Life Raj",
+   "key": "rexx-life-raj",
+   "performers": [
+    "rexx-life-raj"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:dijon",
+   "name": "Dijon",
+   "key": "dijon",
+   "performers": [
+    "dijon"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rico-nasty",
+   "name": "Rico Nasty",
+   "key": "rico-nasty",
+   "performers": [
+    "rico-nasty"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:24kgoldn",
+   "name": "24kGoldn",
+   "key": "24kgoldn",
+   "performers": [
+    "24kgoldn"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
    ]
   },
   {
@@ -681,11 +456,62 @@
    "key": "post-animal",
    "performers": [
     "post-animal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:noga-erez",
+   "name": "Noga Erez",
+   "key": "noga-erez",
+   "performers": [
+    "noga-erez"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:andrew-mcmahon-in-the-wilderness",
+   "name": "Andrew McMahon in the Wilderness",
+   "key": "andrew-mcmahon-in-the-wilderness",
+   "performers": [
+    "andrew-mcmahon-in-the-wilderness"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:dr-dog",
+   "name": "Dr. Dog",
+   "key": "dr-dog",
+   "performers": [
+    "dr-dog"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:angel-olsen",
+   "name": "Angel Olsen",
+   "key": "angel-olsen",
+   "performers": [
+    "angel-olsen"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:marc-rebillet",
+   "name": "Marc Rebillet",
+   "key": "marc-rebillet",
+   "performers": [
+    "marc-rebillet"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:lord-huron",
+   "name": "Lord Huron",
+   "key": "lord-huron",
+   "performers": [
+    "lord-huron"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:boy-scouts",
+   "name": "Boy Scouts",
+   "key": "boy-scouts",
+   "performers": [
+    "boy-scouts"
    ]
   },
   {
@@ -694,271 +520,126 @@
    "key": "nap-eyes",
    "performers": [
     "nap-eyes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:tame-impala",
-   "name": "Tame Impala",
-   "key": "tame-impala",
+   "id": "outside-lands-2021:brijean",
+   "name": "Brijean",
+   "key": "brijean",
    "performers": [
-    "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "brijean"
    ]
   },
   {
-   "id": "outside-lands-2021:j-balvin",
-   "name": "J Balvin",
-   "key": "j-balvin",
+   "id": "outside-lands-2021:odie",
+   "name": "ODIE",
+   "key": "odie",
    "performers": [
-    "j-balvin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "odie"
    ]
   },
   {
-   "id": "outside-lands-2021:rufus-du-sol",
-   "name": "Rüfüs Du Sol",
-   "key": "rufus-du-sol",
+   "id": "outside-lands-2021:bakar",
+   "name": "Bakar",
+   "key": "bakar",
    "performers": [
-    "rufus-du-sol"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bakar"
    ]
   },
   {
-   "id": "outside-lands-2021:kehlani",
-   "name": "Kehlani",
-   "key": "kehlani",
+   "id": "outside-lands-2021:the-midnight",
+   "name": "The Midnight",
+   "key": "the-midnight",
    "performers": [
-    "kehlani"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-midnight"
    ]
   },
   {
-   "id": "outside-lands-2021:nelly",
-   "name": "Nelly",
-   "key": "nelly",
+   "id": "outside-lands-2021:amorphous",
+   "name": "Amorphous",
+   "key": "amorphous",
    "performers": [
-    "nelly"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "amorphous"
    ]
   },
   {
-   "id": "outside-lands-2021:brittany-howard",
-   "name": "Brittany Howard",
-   "key": "brittany-howard",
+   "id": "outside-lands-2021:nancy-whang",
+   "name": "Nancy Whang",
+   "key": "nancy-whang",
    "performers": [
-    "brittany-howard"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nancy-whang"
    ]
   },
   {
-   "id": "outside-lands-2021:burna-boy",
-   "name": "Burna Boy",
-   "key": "burna-boy",
+   "id": "outside-lands-2021:kyle-walker",
+   "name": "Kyle Walker",
+   "key": "kyle-walker",
    "performers": [
-    "burna-boy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kyle-walker"
    ]
   },
   {
-   "id": "outside-lands-2021:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
+   "id": "outside-lands-2021:cloonee",
+   "name": "Cloonee",
+   "key": "cloonee",
    "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cloonee"
    ]
   },
   {
-   "id": "outside-lands-2021:sofi-tukker",
-   "name": "SOFI TUKKER",
-   "key": "sofi-tukker",
+   "id": "outside-lands-2021:walker-and-royce",
+   "name": "Walker & Royce",
+   "key": "walker-and-royce",
    "performers": [
-    "sofi-tukker"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "walker-and-royce"
    ]
   },
   {
-   "id": "outside-lands-2021:boy-pablo",
-   "name": "Boy Pablo",
-   "key": "boy-pablo",
+   "id": "outside-lands-2021:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
    "performers": [
-    "boy-pablo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hot-since-82"
    ]
   },
   {
-   "id": "outside-lands-2021:mxmtoon",
-   "name": "mxmtoon",
-   "key": "mxmtoon",
+   "id": "outside-lands-2021:motion-potion",
+   "name": "Motion Potion",
+   "key": "motion-potion",
    "performers": [
-    "mxmtoon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "motion-potion"
    ]
   },
   {
-   "id": "outside-lands-2021:caroline-polachek",
-   "name": "Caroline Polachek",
-   "key": "caroline-polachek",
+   "id": "outside-lands-2021:all-good-funk-alliance",
+   "name": "All Good Funk Alliance",
+   "key": "all-good-funk-alliance",
    "performers": [
-    "caroline-polachek"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "all-good-funk-alliance"
    ]
   },
   {
-   "id": "outside-lands-2021:yves-tumor-and-its-band",
-   "name": "Yves Tumor and Its Band",
-   "key": "yves-tumor-and-its-band",
+   "id": "outside-lands-2021:geo-star",
+   "name": "Geo Star",
+   "key": "geo-star",
    "performers": [
-    "yves-tumor-and-its-band"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "geo-star"
    ]
   },
   {
-   "id": "outside-lands-2021:scarypoolparty",
-   "name": "Scarypoolparty",
-   "key": "scarypoolparty",
+   "id": "outside-lands-2021:kelis-dj-set",
+   "name": "Kelis (DJ Set)",
+   "key": "kelis-dj-set",
    "performers": [
-    "scarypoolparty"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kelis-dj-set"
    ]
   },
   {
-   "id": "outside-lands-2021:j-phlip",
-   "name": "J.Phlip",
-   "key": "j-phlip",
+   "id": "outside-lands-2021:fort-knox-five",
+   "name": "Fort Knox Five",
+   "key": "fort-knox-five",
    "performers": [
-    "j-phlip"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:marc-e-bassy",
-   "name": "Marc E. Bassy",
-   "key": "marc-e-bassy",
-   "performers": [
-    "marc-e-bassy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:goth-babe",
-   "name": "Goth Babe",
-   "key": "goth-babe",
-   "performers": [
-    "goth-babe"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:cam",
-   "name": "Cam",
-   "key": "cam",
-   "performers": [
-    "cam"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:neil-frances",
-   "name": "Neil Frances",
-   "key": "neil-frances",
-   "performers": [
-    "neil-frances"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "outside-lands-2021:cannons",
-   "name": "Cannons",
-   "key": "cannons",
-   "performers": [
-    "cannons"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fort-knox-five"
    ]
   },
   {
@@ -967,11 +648,94 @@
    "key": "resistance-revival-chorus",
    "performers": [
     "resistance-revival-chorus"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:cannons",
+   "name": "Cannons",
+   "key": "cannons",
+   "performers": [
+    "cannons"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:nelly",
+   "name": "Nelly",
+   "key": "nelly",
+   "performers": [
+    "nelly"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:brittany-howard",
+   "name": "Brittany Howard",
+   "key": "brittany-howard",
+   "performers": [
+    "brittany-howard"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:rufus-du-sol",
+   "name": "Rufus du Sol",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
+   "performers": [
+    "tame-impala"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:marc-e-bassy",
+   "name": "Marc E. Bassy",
+   "key": "marc-e-bassy",
+   "performers": [
+    "marc-e-bassy"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:caroline-polachek",
+   "name": "Caroline Polachek",
+   "key": "caroline-polachek",
+   "performers": [
+    "caroline-polachek"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:yves-tumor",
+   "name": "Yves Tumor",
+   "key": "yves-tumor",
+   "performers": [
+    "yves-tumor"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:burna-boy",
+   "name": "Burna Boy",
+   "key": "burna-boy",
+   "performers": [
+    "burna-boy"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:j-balvin",
+   "name": "J Balvin",
+   "key": "j-balvin",
+   "performers": [
+    "j-balvin"
    ]
   },
   {
@@ -980,24 +744,54 @@
    "key": "claud",
    "performers": [
     "claud"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "outside-lands-2021:evann-mcintosh",
-   "name": "Evann McIntosh",
-   "key": "evann-mcintosh",
+   "id": "outside-lands-2021:cam",
+   "name": "Cam",
+   "key": "cam",
    "performers": [
-    "evann-mcintosh"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cam"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:goth-babe",
+   "name": "Goth Babe",
+   "key": "goth-babe",
+   "performers": [
+    "goth-babe"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:mxmtoon",
+   "name": "mxmtoon",
+   "key": "mxmtoon",
+   "performers": [
+    "mxmtoon"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:boy-pablo",
+   "name": "Boy Pablo",
+   "key": "boy-pablo",
+   "performers": [
+    "boy-pablo"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:kehlani",
+   "name": "Kehlani",
+   "key": "kehlani",
+   "performers": [
+    "kehlani"
    ]
   },
   {
@@ -1006,37 +800,1026 @@
    "key": "neal-francis",
    "performers": [
     "neal-francis"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "outside-lands-2021:neil-frances",
+   "name": "Neil Frances",
+   "key": "neil-frances",
+   "performers": [
+    "neil-frances"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:evann-mcintosh",
+   "name": "Evann McIntosh",
+   "key": "evann-mcintosh",
+   "performers": [
+    "evann-mcintosh"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:scarypoolparty",
+   "name": "scarypoolparty",
+   "key": "scarypoolparty",
+   "performers": [
+    "scarypoolparty"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:j-philip",
+   "name": "J.Philip",
+   "key": "j-philip",
+   "performers": [
+    "j-philip"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:nicola-cruz",
+   "name": "Nicola Cruz",
+   "key": "nicola-cruz",
+   "performers": [
+    "nicola-cruz"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:bad-girl-bailey-b2b-cm-4",
+   "name": "Bad Girl Bailey B2B CM-4",
+   "key": "bad-girl-bailey-b2b-cm-4",
+   "performers": [
+    "bad-girl-bailey",
+    "cm-4"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:ash-lauryn",
+   "name": "Ash Lauryn",
+   "key": "ash-lauryn",
+   "performers": [
+    "ash-lauryn"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:anja-schneider",
+   "name": "Anja Schneider",
+   "key": "anja-schneider",
+   "performers": [
+    "anja-schneider"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:michael-milano",
+   "name": "Michael Milano",
+   "key": "michael-milano",
+   "performers": [
+    "michael-milano"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:bender",
+   "name": "Bender",
+   "key": "bender",
+   "performers": [
+    "bender"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:dj-equal",
+   "name": "DJ Equal",
+   "key": "dj-equal",
+   "performers": [
+    "dj-equal"
+   ]
+  },
+  {
+   "id": "outside-lands-2021:the-egyptian-lover",
+   "name": "The Egyptian Lover",
+   "key": "the-egyptian-lover",
+   "performers": [
+    "the-egyptian-lover"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "outside-lands-2021:d1:lands-end:1200:amy-allen",
+   "artistId": "outside-lands-2021:amy-allen",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "outside-lands-2021:d1:lands-end:1315:the-hu",
+   "artistId": "outside-lands-2021:the-hu",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "13:15",
+   "end": "14:05"
+  },
+  {
+   "id": "outside-lands-2021:d1:lands-end:1435:trevor-daniel",
+   "artistId": "outside-lands-2021:trevor-daniel",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "14:35",
+   "end": "15:20"
+  },
+  {
+   "id": "outside-lands-2021:d1:lands-end:1550:sharon-von-etten",
+   "artistId": "outside-lands-2021:sharon-von-etten",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "15:50",
+   "end": "16:40"
+  },
+  {
+   "id": "outside-lands-2021:d1:lands-end:1710:khruangbin",
+   "artistId": "outside-lands-2021:khruangbin",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "17:10",
+   "end": "18:00"
+  },
+  {
+   "id": "outside-lands-2021:d1:lands-end:1830:glass-animals",
+   "artistId": "outside-lands-2021:glass-animals",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "18:30",
+   "end": "19:40"
+  },
+  {
+   "id": "outside-lands-2021:d1:lands-end:2025:the-strokes",
+   "artistId": "outside-lands-2021:the-strokes",
+   "day": 1,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "20:25",
+   "end": "21:55"
+  },
+  {
+   "id": "outside-lands-2021:d1:twin-peaks:1245:sofia-valdes",
+   "artistId": "outside-lands-2021:sofia-valdes",
+   "day": 1,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "12:45",
+   "end": "13:25"
+  },
+  {
+   "id": "outside-lands-2021:d1:twin-peaks:1410:070-shake",
+   "artistId": "outside-lands-2021:070-shake",
+   "day": 1,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "14:10",
+   "end": "14:55"
+  },
+  {
+   "id": "outside-lands-2021:d1:twin-peaks:1545:yung-bae",
+   "artistId": "outside-lands-2021:yung-bae",
+   "day": 1,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "15:45",
+   "end": "16:35"
+  },
+  {
+   "id": "outside-lands-2021:d1:twin-peaks:1720:flo-milli",
+   "artistId": "outside-lands-2021:flo-milli",
+   "day": 1,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "17:20",
+   "end": "18:05"
+  },
+  {
+   "id": "outside-lands-2021:d1:twin-peaks:1850:earthgang",
+   "artistId": "outside-lands-2021:earthgang",
+   "day": 1,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "18:50",
+   "end": "19:40"
+  },
+  {
+   "id": "outside-lands-2021:d1:twin-peaks:2025:tyler-the-creator",
+   "artistId": "outside-lands-2021:tyler-the-creator",
+   "day": 1,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "20:25",
+   "end": "21:40"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:1210:madeline-kenney",
+   "artistId": "outside-lands-2021:madeline-kenney",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "12:10",
+   "end": "12:55"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:1325:bartees-strange",
+   "artistId": "outside-lands-2021:bartees-strange",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "13:25",
+   "end": "14:10"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:1440:remi-wolf",
+   "artistId": "outside-lands-2021:remi-wolf",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "14:40",
+   "end": "15:30"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:1600:moses-sumney",
+   "artistId": "outside-lands-2021:moses-sumney",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:1720:drama",
+   "artistId": "outside-lands-2021:drama",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "17:20",
+   "end": "18:10"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:1840:sg-lewis",
+   "artistId": "outside-lands-2021:sg-lewis",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "18:40",
+   "end": "19:30"
+  },
+  {
+   "id": "outside-lands-2021:d1:sutro:2000:kaytranada",
+   "artistId": "outside-lands-2021:kaytranada",
+   "day": 1,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "20:00",
+   "end": "21:10"
+  },
+  {
+   "id": "outside-lands-2021:d1:panhandle:1200:shilan",
+   "artistId": "outside-lands-2021:shilan",
+   "day": 1,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "outside-lands-2021:d1:panhandle:1325:salami-rose-joe-louis",
+   "artistId": "outside-lands-2021:salami-rose-joe-louis",
+   "day": 1,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "13:25",
+   "end": "14:05"
+  },
+  {
+   "id": "outside-lands-2021:d1:panhandle:1500:buscabulla",
+   "artistId": "outside-lands-2021:buscabulla",
+   "day": 1,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "15:00",
+   "end": "15:40"
+  },
+  {
+   "id": "outside-lands-2021:d1:panhandle:1635:q",
+   "artistId": "outside-lands-2021:q",
+   "day": 1,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "16:35",
+   "end": "17:15"
+  },
+  {
+   "id": "outside-lands-2021:d1:panhandle:1805:the-soul-rebels",
+   "artistId": "outside-lands-2021:the-soul-rebels",
+   "day": 1,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "18:05",
+   "end": "18:45"
+  },
+  {
+   "id": "outside-lands-2021:d1:panhandle:1940:jpegmafia",
+   "artistId": "outside-lands-2021:jpegmafia",
+   "day": 1,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "19:40",
+   "end": "20:20"
+  },
+  {
+   "id": "outside-lands-2021:d1:soma-tent:1230:rachel-torro",
+   "artistId": "outside-lands-2021:rachel-torro",
+   "day": 1,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "12:30",
+   "end": "14:15"
+  },
+  {
+   "id": "outside-lands-2021:d1:soma-tent:1415:atish",
+   "artistId": "outside-lands-2021:atish",
+   "day": 1,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "14:15",
+   "end": "15:45"
+  },
+  {
+   "id": "outside-lands-2021:d1:soma-tent:1545:waajeed",
+   "artistId": "outside-lands-2021:waajeed",
+   "day": 1,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "15:45",
+   "end": "17:15"
+  },
+  {
+   "id": "outside-lands-2021:d1:soma-tent:1715:sohmi",
+   "artistId": "outside-lands-2021:sohmi",
+   "day": 1,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "17:15",
+   "end": "18:45"
+  },
+  {
+   "id": "outside-lands-2021:d1:soma-tent:1845:boys-noize",
+   "artistId": "outside-lands-2021:boys-noize",
+   "day": 1,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "18:45",
+   "end": "20:15"
+  },
+  {
+   "id": "outside-lands-2021:d1:soma-tent:2015:mathame",
+   "artistId": "outside-lands-2021:mathame",
+   "day": 1,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "20:15",
+   "end": "21:55"
+  },
+  {
+   "id": "outside-lands-2021:d1:the-house-by-heineken:1200:lirl-79",
+   "artistId": "outside-lands-2021:lirl-79",
+   "day": 1,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "outside-lands-2021:d1:the-house-by-heineken:1330:banksia",
+   "artistId": "outside-lands-2021:banksia",
+   "day": 1,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "outside-lands-2021:d1:the-house-by-heineken:1500:miramar",
+   "artistId": "outside-lands-2021:miramar",
+   "day": 1,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "outside-lands-2021:d1:the-house-by-heineken:1700:aaron-axelsen",
+   "artistId": "outside-lands-2021:aaron-axelsen",
+   "day": 1,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "outside-lands-2021:d1:the-house-by-heineken:1900:sango",
+   "artistId": "outside-lands-2021:sango",
+   "day": 1,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "19:00",
+   "end": "20:25"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:1200:jessia",
+   "artistId": "outside-lands-2021:jessia",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:1310:hinds",
+   "artistId": "outside-lands-2021:hinds",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "13:10",
+   "end": "13:55"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:1425:a-r-i-z-o-n-a",
+   "artistId": "outside-lands-2021:a-r-i-z-o-n-a",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "14:25",
+   "end": "15:10"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:1540:melanie-martinez",
+   "artistId": "outside-lands-2021:melanie-martinez",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "15:40",
+   "end": "16:30"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:1700:young-thug",
+   "artistId": "outside-lands-2021:young-thug",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "17:00",
+   "end": "17:50"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:1830:vampire-weekend",
+   "artistId": "outside-lands-2021:vampire-weekend",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "18:30",
+   "end": "19:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:lands-end:2025:lizzo",
+   "artistId": "outside-lands-2021:lizzo",
+   "day": 2,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "20:25",
+   "end": "21:55"
+  },
+  {
+   "id": "outside-lands-2021:d2:twin-peaks:1245:rexx-life-raj",
+   "artistId": "outside-lands-2021:rexx-life-raj",
+   "day": 2,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "outside-lands-2021:d2:twin-peaks:1415:dijon",
+   "artistId": "outside-lands-2021:dijon",
+   "day": 2,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "outside-lands-2021:d2:twin-peaks:1545:rico-nasty",
+   "artistId": "outside-lands-2021:rico-nasty",
+   "day": 2,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "15:45",
+   "end": "16:35"
+  },
+  {
+   "id": "outside-lands-2021:d2:twin-peaks:1720:shiba-san",
+   "artistId": "outside-lands-2021:shiba-san",
+   "day": 2,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "17:20",
+   "end": "18:10"
+  },
+  {
+   "id": "outside-lands-2021:d2:twin-peaks:1855:24kgoldn",
+   "artistId": "outside-lands-2021:24kgoldn",
+   "day": 2,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "18:55",
+   "end": "19:45"
+  },
+  {
+   "id": "outside-lands-2021:d2:twin-peaks:2035:zhu",
+   "artistId": "outside-lands-2021:zhu",
+   "day": 2,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "20:35",
+   "end": "21:50"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:1240:post-animal",
+   "artistId": "outside-lands-2021:post-animal",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "12:40",
+   "end": "13:25"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:1355:noga-erez",
+   "artistId": "outside-lands-2021:noga-erez",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "13:55",
+   "end": "14:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:1510:andrew-mcmahon-in-the-wilderness",
+   "artistId": "outside-lands-2021:andrew-mcmahon-in-the-wilderness",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "15:10",
+   "end": "16:00"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:1630:dr-dog",
+   "artistId": "outside-lands-2021:dr-dog",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "16:30",
+   "end": "17:20"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:1750:angel-olsen",
+   "artistId": "outside-lands-2021:angel-olsen",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "17:50",
+   "end": "18:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:1910:marc-rebillet",
+   "artistId": "outside-lands-2021:marc-rebillet",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "19:10",
+   "end": "20:00"
+  },
+  {
+   "id": "outside-lands-2021:d2:sutro:2030:lord-huron",
+   "artistId": "outside-lands-2021:lord-huron",
+   "day": 2,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "20:30",
+   "end": "21:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:panhandle:1200:boy-scouts",
+   "artistId": "outside-lands-2021:boy-scouts",
+   "day": 2,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:panhandle:1330:nap-eyes",
+   "artistId": "outside-lands-2021:nap-eyes",
+   "day": 2,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "13:30",
+   "end": "14:10"
+  },
+  {
+   "id": "outside-lands-2021:d2:panhandle:1500:brijean",
+   "artistId": "outside-lands-2021:brijean",
+   "day": 2,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "15:00",
+   "end": "15:40"
+  },
+  {
+   "id": "outside-lands-2021:d2:panhandle:1635:odie",
+   "artistId": "outside-lands-2021:odie",
+   "day": 2,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "16:35",
+   "end": "17:15"
+  },
+  {
+   "id": "outside-lands-2021:d2:panhandle:1810:bakar",
+   "artistId": "outside-lands-2021:bakar",
+   "day": 2,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "18:10",
+   "end": "18:50"
+  },
+  {
+   "id": "outside-lands-2021:d2:panhandle:1945:the-midnight",
+   "artistId": "outside-lands-2021:the-midnight",
+   "day": 2,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "outside-lands-2021:d2:soma-tent:1245:amorphous",
+   "artistId": "outside-lands-2021:amorphous",
+   "day": 2,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "12:45",
+   "end": "14:15"
+  },
+  {
+   "id": "outside-lands-2021:d2:soma-tent:1415:nancy-whang",
+   "artistId": "outside-lands-2021:nancy-whang",
+   "day": 2,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "14:15",
+   "end": "15:45"
+  },
+  {
+   "id": "outside-lands-2021:d2:soma-tent:1545:kyle-walker",
+   "artistId": "outside-lands-2021:kyle-walker",
+   "day": 2,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "15:45",
+   "end": "17:15"
+  },
+  {
+   "id": "outside-lands-2021:d2:soma-tent:1715:cloonee",
+   "artistId": "outside-lands-2021:cloonee",
+   "day": 2,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "17:15",
+   "end": "18:45"
+  },
+  {
+   "id": "outside-lands-2021:d2:soma-tent:1845:walker-and-royce",
+   "artistId": "outside-lands-2021:walker-and-royce",
+   "day": 2,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "18:45",
+   "end": "20:15"
+  },
+  {
+   "id": "outside-lands-2021:d2:soma-tent:2015:hot-since-82",
+   "artistId": "outside-lands-2021:hot-since-82",
+   "day": 2,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "20:15",
+   "end": "21:55"
+  },
+  {
+   "id": "outside-lands-2021:d2:the-house-by-heineken:1200:motion-potion",
+   "artistId": "outside-lands-2021:motion-potion",
+   "day": 2,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "12:00",
+   "end": "13:45"
+  },
+  {
+   "id": "outside-lands-2021:d2:the-house-by-heineken:1345:all-good-funk-alliance",
+   "artistId": "outside-lands-2021:all-good-funk-alliance",
+   "day": 2,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "13:45",
+   "end": "15:30"
+  },
+  {
+   "id": "outside-lands-2021:d2:the-house-by-heineken:1530:geo-star",
+   "artistId": "outside-lands-2021:geo-star",
+   "day": 2,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "15:30",
+   "end": "17:20"
+  },
+  {
+   "id": "outside-lands-2021:d2:the-house-by-heineken:1720:kelis-dj-set",
+   "artistId": "outside-lands-2021:kelis-dj-set",
+   "day": 2,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "17:20",
+   "end": "19:00"
+  },
+  {
+   "id": "outside-lands-2021:d2:the-house-by-heineken:1900:fort-knox-five",
+   "artistId": "outside-lands-2021:fort-knox-five",
+   "day": 2,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "19:00",
+   "end": "20:25"
+  },
+  {
+   "id": "outside-lands-2021:d3:lands-end:1240:resistance-revival-chorus",
+   "artistId": "outside-lands-2021:resistance-revival-chorus",
+   "day": 3,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "12:40",
+   "end": "13:25"
+  },
+  {
+   "id": "outside-lands-2021:d3:lands-end:1355:cannons",
+   "artistId": "outside-lands-2021:cannons",
+   "day": 3,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "13:55",
+   "end": "14:40"
+  },
+  {
+   "id": "outside-lands-2021:d3:lands-end:1510:nelly",
+   "artistId": "outside-lands-2021:nelly",
+   "day": 3,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "15:10",
+   "end": "16:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:lands-end:1630:brittany-howard",
+   "artistId": "outside-lands-2021:brittany-howard",
+   "day": 3,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "outside-lands-2021:d3:lands-end:1800:rufus-du-sol",
+   "artistId": "outside-lands-2021:rufus-du-sol",
+   "day": 3,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "18:00",
+   "end": "19:10"
+  },
+  {
+   "id": "outside-lands-2021:d3:lands-end:2000:tame-impala",
+   "artistId": "outside-lands-2021:tame-impala",
+   "day": 3,
+   "stageId": "outside-lands-2021:lands-end",
+   "start": "20:00",
+   "end": "21:35"
+  },
+  {
+   "id": "outside-lands-2021:d3:twin-peaks:1245:marc-e-bassy",
+   "artistId": "outside-lands-2021:marc-e-bassy",
+   "day": 3,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "12:45",
+   "end": "13:25"
+  },
+  {
+   "id": "outside-lands-2021:d3:twin-peaks:1410:caroline-polachek",
+   "artistId": "outside-lands-2021:caroline-polachek",
+   "day": 3,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "14:10",
+   "end": "14:55"
+  },
+  {
+   "id": "outside-lands-2021:d3:twin-peaks:1540:yves-tumor",
+   "artistId": "outside-lands-2021:yves-tumor",
+   "day": 3,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "15:40",
+   "end": "16:25"
+  },
+  {
+   "id": "outside-lands-2021:d3:twin-peaks:1710:troyboi",
+   "artistId": "outside-lands-2021:troyboi",
+   "day": 3,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "17:10",
+   "end": "18:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:twin-peaks:1845:burna-boy",
+   "artistId": "outside-lands-2021:burna-boy",
+   "day": 3,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "18:45",
+   "end": "19:35"
+  },
+  {
+   "id": "outside-lands-2021:d3:twin-peaks:2025:j-balvin",
+   "artistId": "outside-lands-2021:j-balvin",
+   "day": 3,
+   "stageId": "outside-lands-2021:twin-peaks",
+   "start": "20:25",
+   "end": "21:35"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:1240:claud",
+   "artistId": "outside-lands-2021:claud",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "12:40",
+   "end": "13:25"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:1355:cam",
+   "artistId": "outside-lands-2021:cam",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "13:55",
+   "end": "14:40"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:1510:goth-babe",
+   "artistId": "outside-lands-2021:goth-babe",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "15:10",
+   "end": "15:55"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:1625:mxmtoon",
+   "artistId": "outside-lands-2021:mxmtoon",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "16:25",
+   "end": "17:10"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:1740:boy-pablo",
+   "artistId": "outside-lands-2021:boy-pablo",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "17:40",
+   "end": "18:30"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:1900:sofi-tukker",
+   "artistId": "outside-lands-2021:sofi-tukker",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "19:00",
+   "end": "19:50"
+  },
+  {
+   "id": "outside-lands-2021:d3:sutro:2020:kehlani",
+   "artistId": "outside-lands-2021:kehlani",
+   "day": 3,
+   "stageId": "outside-lands-2021:sutro",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "outside-lands-2021:d3:panhandle:1200:neal-francis",
+   "artistId": "outside-lands-2021:neal-francis",
+   "day": 3,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "outside-lands-2021:d3:panhandle:1325:neil-frances",
+   "artistId": "outside-lands-2021:neil-frances",
+   "day": 3,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "13:25",
+   "end": "14:05"
+  },
+  {
+   "id": "outside-lands-2021:d3:panhandle:1455:evann-mcintosh",
+   "artistId": "outside-lands-2021:evann-mcintosh",
+   "day": 3,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "14:55",
+   "end": "15:35"
+  },
+  {
+   "id": "outside-lands-2021:d3:panhandle:1625:scarypoolparty",
+   "artistId": "outside-lands-2021:scarypoolparty",
+   "day": 3,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "16:25",
+   "end": "17:05"
+  },
+  {
+   "id": "outside-lands-2021:d3:panhandle:1800:j-philip",
+   "artistId": "outside-lands-2021:j-philip",
+   "day": 3,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "18:00",
+   "end": "18:40"
+  },
+  {
+   "id": "outside-lands-2021:d3:panhandle:1935:nicola-cruz",
+   "artistId": "outside-lands-2021:nicola-cruz",
+   "day": 3,
+   "stageId": "outside-lands-2021:panhandle",
+   "start": "19:35",
+   "end": "20:20"
+  },
+  {
+   "id": "outside-lands-2021:d3:soma-tent:1230:bad-girl-bailey-b2b-cm-4",
+   "artistId": "outside-lands-2021:bad-girl-bailey-b2b-cm-4",
+   "day": 3,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:soma-tent:1400:ash-lauryn",
+   "artistId": "outside-lands-2021:ash-lauryn",
+   "day": 3,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "outside-lands-2021:d3:soma-tent:1530:lp-giobbi",
+   "artistId": "outside-lands-2021:lp-giobbi",
+   "day": 3,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:soma-tent:1700:anja-schneider",
+   "artistId": "outside-lands-2021:anja-schneider",
+   "day": 3,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "outside-lands-2021:d3:soma-tent:1830:green-velvet",
+   "artistId": "outside-lands-2021:green-velvet",
+   "day": 3,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:soma-tent:2000:maya-jane-coles",
+   "artistId": "outside-lands-2021:maya-jane-coles",
+   "day": 3,
+   "stageId": "outside-lands-2021:soma-tent",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "outside-lands-2021:d3:the-house-by-heineken:1200:michael-milano",
+   "artistId": "outside-lands-2021:michael-milano",
+   "day": 3,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:the-house-by-heineken:1400:bender",
+   "artistId": "outside-lands-2021:bender",
+   "day": 3,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:the-house-by-heineken:1600:dj-equal",
+   "artistId": "outside-lands-2021:dj-equal",
+   "day": 3,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "outside-lands-2021:d3:the-house-by-heineken:1800:the-egyptian-lover",
+   "artistId": "outside-lands-2021:the-egyptian-lover",
+   "day": 3,
+   "stageId": "outside-lands-2021:the-house-by-heineken",
+   "start": "18:00",
+   "end": "20:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "riffmagazine.com",
-   "url": "https://riffmagazine.com/festivals/outside-lands-2021-daily-lineups/",
-   "title": "Outside Lands reveals daily lineups, 1-day tickets on sale Thursday",
-   "publisher": "RIFF Magazine",
-   "published": "2021-04-27",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/sfoutsidelands2021/",
+   "title": "Outside Lands 2021 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2021-10-21",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "96e492df92d60e883545ae0d46a353e2f2bc0a212c7c8938b3324dfbeb97f553",
-   "bytes": 1774
+   "sha256": "bb0d4f4d2163d7be810ca929d767b1311a8c4130a831240d0838d091813733a3",
+   "bytes": 7939
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://riffmagazine.com/festivals/outside-lands-2021-daily-lineups/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "96e492df92d60e883545ae0d46a353e2f2bc0a212c7c8938b3324dfbeb97f553"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/sfoutsidelands2021/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "bb0d4f4d2163d7be810ca929d767b1311a8c4130a831240d0838d091813733a3"
    }
   ]
  }

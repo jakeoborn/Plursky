@@ -1,24 +1,27 @@
 {
   "id": "das-energi-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/das-energi-2021",
-    "title": "Das Energi 2021 Lineup - Aug 13 - 14, 2021",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dasenergi2021/",
+    "title": "Das Energi 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-08-06",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "62f9296a554823a2b53b9e42055a81316b57320f6b077c58171219e81b4241a3",
-    "bytes": 1115
+    "sha256": "9bbc9904d6f3028ff5af70b57ce8f519ed7da3945a2e68120611483c3071ea12",
+    "bytes": 4041
   },
   "printed": {
-    "days": {
-      "1": "Aug 13, 2021",
-      "2": "Aug 14, 2021"
-    }
+    "title": "Das Energi 2021",
+    "days": [
+      "Friday 13th August",
+      "Saturday 14th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,16 @@
     "evidence": "https://thefestivalvoice.com/das-energi-sandy-beach-vibes-at-the-great-saltair/",
     "published": "2021-08-22"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names some back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "49 sets on 3 stages.",
   "verified": {
-    "billings": 51,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Galactic Flats",
+    "Energi Field",
+    "Synergy Station"
+  ],
   "dropped": []
 }

@@ -1,24 +1,33 @@
 {
   "id": "lost-lands-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lost-lands-2021",
-    "title": "Lost Lands 2021 Lineup - Sep 24",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/shroomshirtgang/",
+    "title": "Lost Lands 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-09-23",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "81c937267e8a0c97b24e7c7ec7b39ee60e5386b3e9bda817bf49a09b06f98eed",
-    "bytes": 2230
+    "sha256": "d57d9522e7e5f89ff670fa43a184b6fc6a3e3e6788bb49501677259baa3acd71",
+    "bytes": 7032
   },
   "printed": {
-    "days": {
-      "1": "Sep 24, 2021",
-      "2": "Sep 25, 2021",
-      "3": "Sep 26, 2021"
+    "title": "Lost Lands 2021",
+    "days": [
+      "Friday 24th Sep",
+      "Saturday 25th Sep",
+      "Sunday 26th Sep"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "71887b7855301453b85c38a4954bda6cafe2dca46892f6b27fbd34dd42155714",
+      "sets": 163,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -30,11 +39,23 @@
     "evidence": "https://edmidentity.com/2021/09/20/lost-lands-2021-essentials/",
     "published": "2021-09-20"
   },
-  "note": "JamBase festival listing with the lineup by date (no stages). The page's 2020-06-26 date is when the listing was created, so it gives no publication date for this lineup. A name the listing prints twice on one day (Felmax) is kept once. Text saved from Exa's search extract of the page.",
-  "verified": {
-    "billings": 155,
-    "inSourceText": true
+  "note": "163 sets on 6 stages. Fan page titled Lost Lands 2021 Line-Up; 12-hour times, source.html saved from the same fetch.",
+  "spellings": {
+    "GRiZ": "Griz",
+    "SIPPY": "Sippy"
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 160,
+    "inSourceText": true,
+    "sets": 163
+  },
+  "stageOrder": [
+    "Prehistoric Evolution",
+    "Wompy Woods",
+    "Forest Stage",
+    "Asteroid",
+    "Subsidia",
+    "Raptor Valley"
+  ],
   "dropped": []
 }

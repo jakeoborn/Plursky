@@ -1,22 +1,27 @@
 {
   "id": "hard-summer-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2021/03/30/hard-summer-music-festival-2021-lineup/",
-    "title": "HARD Summer Drops Insane Lineup for 2021 Edition",
-    "publisher": "EDM Identity",
-    "published": "2021-03-30",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/hardsummer2021/",
+    "title": "Hard Summer 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-07-27",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "280298618f29804ee136df4a2b23951d5d1f68f287cf82607ec76ee9aec91e01",
-    "bytes": 4087
+    "sha256": "d0fceb17865f4fdcb6b09057e6775abcf91066b04b9db4bf36e39953e64fd947",
+    "bytes": 5036
   },
   "printed": {
-    "days": null
+    "title": "Hard Summer 2021",
+    "days": [
+      "Saturday 31st July",
+      "Sunday 1st August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +32,18 @@
     "evidence": "https://web.archive.org/web/20210917201319/https://www.hardsummer.com/lineup/",
     "published": "2021-09-17"
   },
-  "note": "EDM Identity's lineup by artist as announced on 30 March 2021; the text prints no days (the day split was only in the flyer image), and later changes are not shown.",
+  "note": "87 sets on 5 stages.",
   "verified": {
     "billings": 87,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 87
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Hard",
+    "Harder",
+    "Purple",
+    "Pink",
+    "Green"
+  ],
   "dropped": []
 }

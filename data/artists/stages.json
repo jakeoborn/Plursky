@@ -1235,6 +1235,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "bass-canyon:main-stage",
+     "names": [
+      {
+       "printed": "MAIN STAGE",
+       "editions": [
+        "bass-canyon-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -2243,6 +2256,19 @@
        "printed": "Beatbox",
        "editions": [
         "countdown-nye-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "countdown-nye:the-nebula",
+     "names": [
+      {
+       "printed": "The Nebula",
+       "editions": [
+        "countdown-nye-2021"
        ]
       }
      ],
@@ -6902,6 +6928,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "governors-ball:govballnyc-main-stage",
+     "names": [
+      {
+       "printed": "GOVBALLNYC (Main stage)",
+       "editions": [
+        "governors-ball-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "governors-ball:grubhub-stage",
+     "names": [
+      {
+       "printed": "Grubhub stage",
+       "editions": [
+        "governors-ball-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "governors-ball:bud-light-seltzer-sessions",
+     "names": [
+      {
+       "printed": "Bud Light Seltzer Sessions",
+       "editions": [
+        "governors-ball-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10078,6 +10143,19 @@
        "printed": "RAPTOR VALLEY",
        "editions": [
         "lost-lands-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:asteroid",
+     "names": [
+      {
+       "printed": "Asteroid",
+       "editions": [
+        "lost-lands-2021"
        ]
       }
      ],

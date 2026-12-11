@@ -305,6 +305,7 @@ const out = build();
     'das-energi-2022:d1:synergy-station:1945:fury-with-mc-dino',
     'electric-forest-2022:d2:tripolee:1400:fury-mc-dino',
     'tomorrowland-winter-2022:d5:cage:0100:mark-with-a-k-and-mc-chucky',
+    'das-energi-2021:d2:synergy-station:2100:fury-mc-dino',
     'tomorrowland-2025:d1:elixir-hosted-by-mc-rim:2100:flo-windey-ft-skyve',
     'ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot',
     'ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize',

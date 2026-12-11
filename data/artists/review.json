@@ -385,6 +385,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "bass-canyon-2021:d3:main-stage:1830:excision-detox",
+  "printed": "EXCISION(DETOX)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "bass-canyon-2022:d3:hilltop-stage:1600:corrupt-uk",
   "printed": "Corrupt (UK)",
   "reason": "parenthetical is not a known set tag",
@@ -2884,6 +2891,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "lost-lands-2021:d3:forest-stage:1900:corrupt-uk",
+  "printed": "Corrupt (UK)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "lost-lands-2023:d1:prehistoric-stage:2210:excision-2-hour",
   "printed": "Excision (2 hour)",
   "reason": "parenthetical is not a known set tag",
@@ -4963,6 +4977,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:au5",
+  "printed": "Au5",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:roi",
   "printed": "ROI*",
   "reason": "very short name billed at more than one festival brand",
@@ -5243,6 +5264,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:q",
+  "printed": "Q",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:bia",
   "printed": "BIA",
   "reason": "very short name billed at more than one festival brand",
@@ -5300,7 +5328,7 @@
  },
  {
   "id": "key:um",
-  "printed": "um..",
+  "printed": "UM..",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -5544,6 +5572,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:dot",
+  "printed": "Dot",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:blk",
   "printed": "blk.",
   "reason": "very short name billed at more than one festival brand",
@@ -5684,13 +5719,6 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:dot",
-  "printed": "Dot",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
   "id": "key:kx5",
   "printed": "Kx5",
   "reason": "very short name billed at more than one festival brand",
@@ -5775,6 +5803,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:rmr",
+  "printed": "RMR",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:oza",
   "printed": "OZA",
   "reason": "very short name billed at more than one festival brand",
@@ -5826,6 +5861,13 @@
  {
   "id": "key:due",
   "printed": "Due",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:r-o",
+  "printed": "R.O",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."

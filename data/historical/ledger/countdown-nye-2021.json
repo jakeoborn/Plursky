@@ -1,24 +1,27 @@
 {
   "id": "countdown-nye-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/countdown-nye-2021",
-    "title": "Countdown NYE 2021 Lineup - Dec 31, 2021 - Jan 1, 2022",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/countdown2021/",
+    "title": "Countdown NYE 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-12-27",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e6808d949ca77a76439d77ec886df8dd76059275d88cbe790c0c993cd8287bfc",
-    "bytes": 1594
+    "sha256": "8b7552b10f7fcb7737269003b838241848bec464bc00f7c17938a5544f3477ea",
+    "bytes": 4803
   },
   "printed": {
-    "days": {
-      "1": "Dec 31, 2021",
-      "2": "Jan 1, 2022"
-    }
+    "title": "Countdown NYE 2021",
+    "days": [
+      "Friday 31st December",
+      "Saturday 1st January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,27 @@
     "evidence": "https://web.archive.org/web/20211206075520/https://countdownnye.com/lineup/",
     "published": "2021-12-06"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "78 sets on 4 stages.",
   "verified": {
     "billings": 78,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 78
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "The Mothership",
+    "The Nebula",
+    "Area 51",
+    "Twilight Zone"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "The Mothership",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Discovery Project",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

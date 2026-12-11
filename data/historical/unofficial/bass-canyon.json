@@ -104,7 +104,7 @@
     "year": 2021,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-08-20",
@@ -118,7 +118,17 @@
         "2021-08-22",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Doors Open"
+      ],
+      "why": "\"Doors Open\" marks when the gates open, not a billed set."
+    },
+    "billingSpellings": {
+      "GANJA WHITE KNIGHT": "Ganja White Night"
+    },
+    "billingSpellingsWhy": "The timetable prints \"GANJA WHITE KNIGHT\" for the Saturday main-stage set the lineup bills as Ganja White Night; the page adds a letter."
   },
   "bass-canyon-2019": {
     "festivalId": "bass-canyon",
