@@ -437,6 +437,21 @@ try {
     await ctx.close();
   }
   {
+    // A first run that arrived on a deep link (a /past/ page's "Open in
+    // Plursky") goes on to that screen when the wizard is done, not to Today.
+    const { ctx, page } = await open(browser, { url: `${BASE}?tab=past`, init: {
+      __onboarding: '1', active_festival_id: 'edc-orlando-2026', active_festival_explicit: '1',
+    }});
+    await finishOnboarding(page, null);
+    const t = await text(page);
+    // The library's cover is set in caps (np-mono), so innerText reads
+    // "PLURSKY ARCHIVE"; Today never shows it.
+    check(/plursky archive/i.test(t) && !/browse festivals/i.test(t),
+      `onboarding (?tab=past): lands on Past festivals after the wizard (saw ${JSON.stringify(t.slice(0, 80))})`);
+    check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past): the wizard is dismissed');
+    await ctx.close();
+  }
+  {
     // An ended active festival is never the button's offer: EDC Las Vegas
     // closed in May, so at the pinned clock the button names an open one.
     const { ctx, page } = await open(browser, { init: {
@@ -476,6 +491,22 @@ try {
     check(!wiz, 'onboarding (different festival): the reload does NOT ask the same question again');
     const onb = await page.evaluate(() => localStorage.getItem('onboarded'));
     check(onb === 'v1', `onboarding (different festival): first run is recorded as done (onboarded=${onb})`);
+    await ctx.close();
+  }
+  {
+    // A /past/ page's "Open in Plursky" names one edition. Picking another
+    // festival in the wizard reloads the app; the edition must ride along,
+    // since the Past library is the same whichever festival is open.
+    const { ctx, page } = await open(browser, { url: `${BASE}?tab=past&edition=acl-2019`, init: {
+      __onboarding: '1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
+    }});
+    await finishOnboarding(page, 'acl-2026');
+    const sw = await waitForSwitch(page, 'acl-2026');
+    check(sw.ok, `onboarding (?tab=past&edition, different festival): switches (${JSON.stringify(sw)})`);
+    const q = await page.evaluate(() => window.location.search);
+    check(/[?&]tab=past\b/.test(q) && /[?&]edition=acl-2019\b/.test(q),
+      `onboarding (?tab=past&edition, different festival): the reload keeps the edition (address ${JSON.stringify(q)})`);
+    check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past&edition, different festival): the wizard is dismissed');
     await ctx.close();
   }
 

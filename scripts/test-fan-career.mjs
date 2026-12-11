@@ -43,7 +43,7 @@ function lift(src, name) {
 
 const H = read("historical.jsx"), P = read("photo-tag.jsx");
 const code = [
-  ...["_histFold", "_histNameKey", "_histUnofficial", "_histTileLine"].map(n => lift(H, n)),
+  ...["_histFold", "_histNameKey", "_histTileLine"].map(n => lift(H, n)),
   ...["_histDate", "_histDateRange", "_histShortRange", "_histThisWeek", "_fanCareer"].map(n => lift(H, n)),
   lift(P, "_histCareerSource"),
   "Object.assign(globalThis, { _fanCareer, _histThisWeek, _histShortRange, _histTileLine, _histCareerSource, _histNameKey });",
@@ -129,10 +129,12 @@ ok(_histThisWeek(ny, new Date(2026, 0, 2)).length === 1, "this week does not wra
 ok(_histShortRange(EDITIONS[0].days) === "May 17–18", `short range: ${_histShortRange(EDITIONS[0].days)}`);
 ok(_histShortRange([day(1, "2019-05-31"), day(2, "2019-06-02")]) === "May 31 – Jun 2", `short range across months: ${_histShortRange([day(1, "2019-05-31"), day(2, "2019-06-02")])}`);
 ok(_histTileLine(EDITIONS[2]) === "120 acts · lineup only", `tile line: ${_histTileLine(EDITIONS[2])}`);
-ok(_histTileLine({ ...EDITIONS[2], unofficialSource: { name: "jambase.com" } }) === "120 acts · lineup only · unofficial", "an unofficial year's tile does not say unofficial");
+ok(_histTileLine({ ...EDITIONS[2], unofficialSource: { name: "jambase.com" } }) === "120 acts · lineup only", "a lineup-only tile from an article says unofficial");
 ok(_histTileLine(EDITIONS[0]) === "2 days · 240 sets", `tile line: ${_histTileLine(EDITIONS[0])}`);
-ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: false, site: "fan.example" } }) === "2 days · 240 sets · unofficial", "a year scheduled from a fan site does not say unofficial");
-ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival.example" } }) === "2 days · 240 sets", "a year from the festival's own schedule says unofficial");
+// Jake, 2026-12-11: "Don't say unofficial". No tile carries the word.
+ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: false, site: "fan.example" } }) === "2 days · 240 sets", "a year scheduled from a fan site says unofficial");
+ok(_histTileLine({ ...EDITIONS[0], unofficialSource: { kind: "fan_timetable", name: "Clashfinder (fan-made)" } }) === "2 days · 240 sets", "a year from a fan timetable says unofficial");
+ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival.example" } }) === "2 days · 240 sets", "a year from the festival's own schedule gains a label");
 
 // ── a tile's big names are the top of its year poster's bill ──
 // The index's top acts (build-editions.mjs topActs) and the cover's bill
