@@ -431,6 +431,11 @@ try {
           lastStep = '.np-tool[aria-label="Offline mode"]'; await page.click('.np-tool[aria-label="Offline mode"]'); await page.waitForTimeout(300);
           check(await page.evaluate(() => document.querySelector('.np-tool[aria-label="Offline mode"]').getAttribute('aria-pressed') === 'true' && /offline mode/i.test(document.body.innerText)), `${tag}: the offline toggle did not take`);
           lastStep = '.np-tool[aria-label="Offline mode"]'; await page.click('.np-tool[aria-label="Offline mode"]'); await page.waitForTimeout(200);
+          // Save (W07): the star saves the festival on screen to the home screen's Saved list, and unsaves it.
+          lastStep = '.np-tool[aria-label^="Save"]'; await page.click('.np-tool[aria-label^="Save"]'); await page.waitForTimeout(200);
+          check(await page.evaluate(f => { const t = document.querySelector('.np-tool[aria-label^="Saved"]'); let ids = []; try { ids = JSON.parse(localStorage.getItem('plursky_saved_festivals_v1')).ids; } catch {} return !!t && t.getAttribute('aria-pressed') === 'true' && ids.includes(f); }, fid), `${tag}: the save tool did not save ${fid}`);
+          lastStep = '.np-tool[aria-label^="Saved"]'; await page.click('.np-tool[aria-label^="Saved"]'); await page.waitForTimeout(200);
+          check(await page.evaluate(f => { let ids = []; try { ids = JSON.parse(localStorage.getItem('plursky_saved_festivals_v1')).ids; } catch {} return !ids.includes(f) && !!document.querySelector('.np-tool[aria-label^="Save "][aria-pressed="false"]'); }, fid), `${tag}: the save tool did not unsave ${fid}`);
           lastStep = '.np-tool[aria-label^="Search"]'; await page.click('.np-tool[aria-label^="Search"]'); await page.waitForTimeout(400);
           check(!!(await page.$('input[placeholder="Artist, stage, genre, day…"]')), `${tag}: the search tool did not open search`);
           await page.keyboard.press('Escape'); await page.waitForTimeout(200);
@@ -513,7 +518,13 @@ try {
         check(!!ev && ev.kind === 'photo' && ev.bgImage.includes(a.asset.replace(/^\.\//, '')), `${tag}: the hero paints ${ev ? ev.kind + ' ' + ev.bgImage.slice(0, 80) : 'nothing'} (want the ledger asset ${a.asset})`);
         if (ev) {
           const have = new Set(ev.labels.map(l => l.label));
-          check(['back', 'day', 'name'].every(k => have.has(k)) && (have.has('genre') || have.has('stage')), `${tag}: labels measured: ${[...have].join(', ') || 'none'}`);
+          // The eyebrow names a genre or a real stage. An act with neither (no genre, stage
+          // not published) prints no eyebrow at all: a "STAGE TBA" badge was dropped (W11).
+          const bare = await o.page.evaluate((id) => {
+            const x = (window.ARTISTS || []).find(y => y.id === id);
+            return !!x && !(window.STAGES || []).some(st => st.id === x.stage) && !document.querySelector('[data-artist-hero-eyebrow]');
+          }, a.id);
+          check(['back', 'day', 'name'].every(k => have.has(k)) && (have.has('genre') || have.has('stage') || bare), `${tag}: labels measured: ${[...have].join(', ') || 'none'}`);
           const low = ev.labels.filter(l => l.ratio < l.floor);
           check(!low.length, `${tag}: below AA over the photo: ${low.map(l => `${l.label} "${l.text}" ${l.ratio}:1 on rgb(${l.bg.join(',')}) (floor ${l.floor})`).join('; ')}`);
           const t = ev.type;

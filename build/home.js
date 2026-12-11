@@ -4506,6 +4506,43 @@ function NpTool({
     } : undefined
   }, children);
 }
+function NpSaveTool() {
+  var id = FESTIVAL_CONFIG?.id;
+  var can = !!id && typeof isFestivalSaved === "function" && typeof toggleSavedFestival === "function";
+  var [saved, setSaved] = React.useState(() => can && isFestivalSaved(id));
+  React.useEffect(() => {
+    if (!can) return undefined;
+    var refresh = () => setSaved(isFestivalSaved(id));
+    refresh();
+    window.addEventListener("plursky-saved-festivals-change", refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener("plursky-saved-festivals-change", refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, [id, can]);
+  if (!can) return null;
+  var name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
+  return React.createElement(NpTool, {
+    label: saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`,
+    pressed: saved,
+    onClick: () => {
+      toggleSavedFestival(id);
+      setSaved(isFestivalSaved(id));
+    }
+  }, React.createElement("svg", {
+    "data-np-save": saved ? "on" : "off",
+    width: "22",
+    height: "22",
+    viewBox: "0 0 24 24",
+    fill: saved ? "currentColor" : "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    strokeLinejoin: "round"
+  }, React.createElement("path", {
+    d: "M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"
+  })));
+}
 function NpHead({
   online,
   offline,
@@ -4529,7 +4566,7 @@ function NpHead({
     }
   }, "· NO SIGNAL") : null), React.createElement("span", {
     className: "np-tools"
-  }, onSearch && React.createElement(NpTool, {
+  }, React.createElement(NpSaveTool, null), onSearch && React.createElement(NpTool, {
     label: "Search artists, stages, genres",
     onClick: onSearch
   }, React.createElement("svg", {

@@ -3263,7 +3263,7 @@ function MapScreen({
       overflow: "hidden",
       background: "var(--paper-2)"
     }
-  }, React.createElement(WellnessPill, null), React.createElement("div", {
+  }, NOW.night != null && React.createElement(WellnessPill, null), React.createElement("div", {
     style: {
       position: "absolute",
       top: 12,

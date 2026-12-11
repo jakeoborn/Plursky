@@ -941,7 +941,7 @@ function GeneralLandingScreen({ state, setState }) {
         <h2 className="duo-sect" style={eyebrow}>Saved festivals</h2>
         {saved.length > 0 ? saved.map(card) : (
           <p style={{ margin: "6px 0 0", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
-            Open a festival and tap Save to keep it here.
+            Open a festival and tap the ☆ at the top to keep it here.
           </p>
         )}
 

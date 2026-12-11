@@ -223,14 +223,23 @@ function pastEditionLine(e) {
   var what = e.completeness === "lineup_only" ? `${e.counts.artists} artists · ${e.unofficialSource ? _histUnofficialTag(e.unofficialSource) : "set times not verified"}` : `${e.counts.sets} sets · ${e.counts.stages} stages${e.completeness === "selected_stages" ? " · selected stages" : ""}${e.unofficialSource ? ` · ${_histUnofficialTag(e.unofficialSource)}` : ""}`;
   return `${_histDateRange(e.days)} · ${what}`;
 }
+var PAST_EDITIONS_FOLD = 3;
 function PastEditionsSection({
   festivalId
 }) {
   var {
     editions
   } = usePastEditions(festivalId);
+  var [all, setAll] = React.useState(false);
+  React.useEffect(() => {
+    setAll(false);
+  }, [festivalId]);
   var before = +(/-(\d{4})$/.exec(festivalId || "") || [])[1] || null;
   if (!editions.length) return null;
+  var folded = !all && editions.length > PAST_EDITIONS_FOLD + 1;
+  var shown = folded ? editions.slice(0, PAST_EDITIONS_FOLD) : editions;
+  var rest = editions.slice(PAST_EDITIONS_FOLD);
+  var restSpan = rest.length ? rest[rest.length - 1].year === rest[0].year ? `${rest[0].year}` : `${rest[rest.length - 1].year}–${rest[0].year}` : "";
   return React.createElement("section", {
     "aria-labelledby": "past-editions-h",
     style: {
@@ -242,7 +251,7 @@ function PastEditionsSection({
     style: {
       marginBottom: 4
     }
-  }, "Past editions"), editions.map(e => React.createElement("button", {
+  }, "Past editions"), shown.map(e => React.createElement("button", {
     key: e.id,
     onClick: () => openPastEdition(e.id, before),
     style: {
@@ -290,7 +299,53 @@ function PastEditionsSection({
     strokeLinejoin: "round"
   }, React.createElement("path", {
     d: "M9 6 L15 12 L9 18"
-  })))));
+  })))), folded && React.createElement("button", {
+    type: "button",
+    "data-past-more": true,
+    onClick: () => setAll(true),
+    "aria-expanded": "false",
+    style: {
+      width: "100%",
+      display: "flex",
+      alignItems: "center",
+      gap: 12,
+      minHeight: 52,
+      padding: "10px 0",
+      background: "transparent",
+      border: "none",
+      borderBottom: "1px solid var(--line)",
+      color: "var(--ink)",
+      textAlign: "left",
+      fontFamily: "inherit",
+      cursor: "pointer"
+    }
+  }, React.createElement("span", {
+    style: {
+      flex: 1,
+      minWidth: 0,
+      fontSize: 15,
+      lineHeight: "20px",
+      fontWeight: 600
+    }
+  }, "Show all ", editions.length, " years ", React.createElement("span", {
+    style: {
+      fontWeight: 400,
+      color: "var(--text-2)",
+      fontVariantNumeric: "tabular-nums"
+    }
+  }, "· ", rest.length, " more, ", restSpan)), React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "16",
+    height: "16",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "var(--text-3)",
+    strokeWidth: "2",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  }, React.createElement("path", {
+    d: "M6 9 L12 15 L18 9"
+  }))));
 }
 function PastFestivalsScreen({
   state,

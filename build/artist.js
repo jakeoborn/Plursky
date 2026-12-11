@@ -1605,7 +1605,7 @@ function ArtistScreen({
     backed: backed
   })));
   var heroGenre = /[A-Za-z0-9]/.test(a.genre || "") ? a.genre : "";
-  var heroNameInner = backed => React.createElement(React.Fragment, null, React.createElement("div", {
+  var heroNameInner = backed => React.createElement(React.Fragment, null, (heroGenre || stage && stage.id) && React.createElement(React.Fragment, null, React.createElement("div", {
     "data-artist-hero-eyebrow": true,
     style: {
       display: backed ? "inline-flex" : "flex",
@@ -1628,7 +1628,7 @@ function ArtistScreen({
       opacity: 0.85,
       fontWeight: 600
     }
-  }, heroGenre.toUpperCase()), heroGenre && stage && React.createElement("div", {
+  }, heroGenre.toUpperCase()), heroGenre && stage && stage.id && React.createElement("div", {
     style: {
       width: 4,
       height: 4,
@@ -1636,7 +1636,7 @@ function ArtistScreen({
       background: "var(--signal)",
       boxShadow: `0 0 6px var(--signal)`
     }
-  }), stage && React.createElement("div", {
+  }), stage && stage.id && React.createElement("div", {
     className: "mono",
     "data-artist-hero-label": "stage",
     style: {
@@ -1645,7 +1645,7 @@ function ArtistScreen({
       color: "var(--signal-ink)",
       fontWeight: 700
     }
-  }, stage.name.toUpperCase())), React.createElement("div", {
+  }, stage.name.toUpperCase()))), React.createElement("div", {
     className: "serif",
     "data-fit-words": true,
     "data-fit-min": "28",
@@ -1840,6 +1840,9 @@ function ArtistScreen({
       ...state,
       ...x
     })))(n);
+    var placed = !!stage.id;
+    var noDay = a.day == null || !!a.provisional;
+    var missing = noDay || !a.start ? noDay ? placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED" : placed ? null : "STAGE NOT PUBLISHED";
     return React.createElement("div", {
       "data-artist-set-card": true,
       className: `duo-card${live ? " duo-lift" : ""}`,
@@ -1860,24 +1863,21 @@ function ArtistScreen({
       style: {
         whiteSpace: "nowrap"
       }
-    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : React.createElement("span", {
+    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel ? React.createElement("span", {
       className: "duo-label duo-ink3"
-    }, dayLabel || "Day TBA"), minsLeft != null && React.createElement("span", {
+    }, dayLabel) : null, minsLeft != null && React.createElement("span", {
       className: "duo-data-s duo-ink3",
       style: {
         whiteSpace: "nowrap"
       }
-    }, minsLeft, " MIN LEFT")), React.createElement("div", {
+    }, minsLeft, " MIN LEFT")), placed ? React.createElement("div", {
       className: "duo-headline",
       style: {
-        marginTop: 8
+        marginTop: live || dayLabel ? 8 : 0
       }
-    }, stage.name), a.day == null || !a.start ? React.createElement("div", {
-      className: "duo-data-s duo-ink2",
-      style: {
-        marginTop: 6
-      }
-    }, a.day == null ? "DAY + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : "SET TIME NOT PUBLISHED") : React.createElement("div", {
+    }, stage.name) : !dayLabel && !live && React.createElement("div", {
+      className: "duo-headline"
+    }, "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
       className: "duo-clock",
       style: {
         fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)",
@@ -1888,7 +1888,13 @@ function ArtistScreen({
       style: {
         fontSize: "0.65em"
       }
-    }, " → "), fmt12(a.end)), live && React.createElement("div", {
+    }, " → "), fmt12(a.end)), missing && React.createElement("div", {
+      "data-artist-set-missing": true,
+      className: "duo-data-s duo-ink2",
+      style: {
+        marginTop: 6
+      }
+    }, missing), live && React.createElement("div", {
       className: "duo-track",
       style: {
         marginTop: 12
@@ -1909,7 +1915,7 @@ function ArtistScreen({
         flexWrap: "wrap",
         marginTop: 6
       }
-    }, React.createElement("button", {
+    }, placed && React.createElement("button", {
       className: "duo-chip",
       onClick: () => go({
         tab: "map",
