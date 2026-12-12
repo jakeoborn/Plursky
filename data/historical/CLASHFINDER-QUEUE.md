@@ -6,11 +6,8 @@ Clashfinder timetable; this is the ranked list of the other lineup-only years
 that Clashfinder covers. Read each one as README.md says under "Unofficial
 schedules" (`fan_timetable`, the line-up view `clashfinder.com/m/<event>/`,
 `source.html` beside `source.txt` for a 12-hour view, `parts` for a second
-weekend). Firecrawl credits ran out on 12-09; TinyFish `fetch_content` reads
-Clashfinder. An anonymous visit to `/m/<event>/` is redirected to
-`?user=<new anonymous id>`; that is a fresh session, not someone's saved
-selection, and on 12-09 it carried the full timetable (`coachella2018w2`:
-538 times, `edclv2019correct`: 732).
+weekend). The mobile view may redirect to a fresh anonymous session; verify
+that it exposes the full timetable before using it.
 
 ## How this list was made (2026-12-09)
 
@@ -210,4 +207,3 @@ lineup-only edition already bills.
 
 - tomorrowland-2024 — #705, `tml2024w1` + `tml2024w2`, 782 sets.
 - coachella-2019, coachella-2018 (both weekends), ultra-miami-2018 — #711 (merged 26f97b09), 461 + 473 + 199 sets.
-
