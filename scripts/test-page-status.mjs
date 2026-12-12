@@ -47,6 +47,12 @@ const statusAt = (status, cfg, today) => status(eventDates(cfg), daysOf(cfg), to
 
 // id → { date: expected }. Dates are the festival's own, read off the registry.
 const CASES = {
+  // Regression for #726: on Sat Dec 12 the 6-day rule read "This weekend" for
+  // a Dec 18 start - that is next weekend. The rule keeps Sat/Sun 'upcoming'
+  // and turns 'soon' on the Monday of festival week (a Thu-Sun start inside
+  // the current week); the Wednesday-view cases below pin the same window.
+  'edc-thailand-2026':     { '2026-12-12': 'upcoming', '2026-12-13': 'upcoming', '2026-12-14': 'soon', '2026-12-17': 'soon',
+                             '2026-12-18': 'live', '2026-12-20': 'live', '2026-12-21': 'past' },
   'iii-points-2026':       { '2026-10-09': 'upcoming', '2026-10-15': 'soon', '2026-10-16': 'live', '2026-10-17': 'live', '2026-10-18': 'past' },
   'dreamstate-socal-2026': { '2026-11-19': 'soon', '2026-11-20': 'live', '2026-11-21': 'live', '2026-11-22': 'past' },
   'countdown-nye-2026':    { '2026-12-30': 'soon', '2026-12-31': 'live', '2027-01-01': 'live', '2027-01-02': 'past' },

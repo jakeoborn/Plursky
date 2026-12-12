@@ -252,7 +252,16 @@ export function pageStatus(dates, eventDays, today, dayBuckets) {
   }
   if (days.includes(today) || (!days.length && today >= dates.start)) return 'live';
   const next = days.find(d => d > today) || dates.start;
-  return (Date.parse(next) - Date.parse(today)) / _DAY_MS <= 6 ? 'soon' : 'upcoming';
+  // "This weekend" stays truthful twice over: the next festival day falls
+  // inside the current week (this Sunday or earlier - a fixed N-day horizon
+  // lies at the edge, calling next Friday "This weekend" on a Saturday; #726,
+  // EDC Thailand on Dec 12 for Dec 18), AND that day is itself a weekend-ish
+  // start. Thursday counts, the same call the Countdown NYE pin already makes;
+  // a Monday-Wednesday start never reads "This weekend".
+  const t = Date.parse(today), n = Date.parse(next);
+  const sunday = t + ((7 - new Date(t).getUTCDay()) % 7) * _DAY_MS;
+  const dow = new Date(n).getUTCDay();
+  return n <= sunday && (dow === 0 || dow >= 4) ? 'soon' : 'upcoming';
 }
 
 // Official stage/day billings separate from timed app acts. A running order
