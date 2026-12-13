@@ -73,6 +73,8 @@ const LOCAL = [
   `./data/artist-key.js?v=${APP_VER}`,
   // Festival-art ledger (Item 6): official tile art, data/festival-art.js.
   `./data/festival-art.js?v=${APP_VER}`,
+  // Festival photo galleries: Commons credits ledger (the photos load on demand).
+  `./data/festival-gallery.js?v=${APP_VER}`,
   // General Home's dotted world (scripts/gen-world-dots.mjs).
   `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
@@ -228,6 +230,11 @@ const LOCAL = [
   './festival-art/ubbi-dubbi-2027.webp',
   './festival-art/ultra-europe-2027.webp',
   './festival-art/ultra-miami-2026.webp',
+  './festival-art/ultra-miami-2027.webp',
+  './festival-art/outside-lands-2027.webp',
+  './festival-art/feq-2027.webp',
+  './festival-art/mysteryland-2027.webp',
+  './festival-art/edc-orlando-2027.webp',
   './festival-art/untold-2027.webp',
   './festival-art/groove-cruise-2027.webp',
   './festival-art/ozora-2027.webp',
@@ -303,6 +310,11 @@ const LOCAL = [
   './festival-art/tiles/ubbi-dubbi-2027.webp',
   './festival-art/tiles/ultra-europe-2027.webp',
   './festival-art/tiles/ultra-miami-2026.webp',
+  './festival-art/tiles/ultra-miami-2027.webp',
+  './festival-art/tiles/outside-lands-2027.webp',
+  './festival-art/tiles/feq-2027.webp',
+  './festival-art/tiles/mysteryland-2027.webp',
+  './festival-art/tiles/edc-orlando-2027.webp',
   './festival-art/tiles/untold-2027.webp',
   './festival-art/tiles/groove-cruise-2027.webp',
   './festival-art/tiles/ozora-2027.webp',

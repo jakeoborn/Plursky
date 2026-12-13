@@ -27,6 +27,7 @@ import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 import { pastPageIds } from './lib/past-pages.mjs';
+import { loadGallery, galleryFor, licenseLabel } from './lib/festival-gallery.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -52,6 +53,8 @@ const OUT_DIR = path.join(root, 'f');
 }
 
 const EMBEDS = loadEmbedData(root);
+// Openly licensed festival photos (Wikimedia Commons), one gallery per series.
+const GALLERY = loadGallery(root);
 const NOW_MS = Date.now();
 // Day-after cards (row 9): every record is checked, whatever its status, so a
 // bad draft stops the build instead of waiting to be published.
@@ -695,6 +698,39 @@ function editionSummary(e) {
 // A source that listed acts for only part of the run says so beside the dates.
 const listedNote = (e) => e.listedDays ? ` (the source listed ${e.listedDays.n} of the ${e.listedDays.of} days)` : '';
 const lookBackOf = (entry, editions) => entry.available ? null : editions.find(e => !e.datesOnly) || null;
+// Photos: the series' openly licensed gallery (data/festival-gallery.js),
+// each with its author, licence and Commons page under it. Never
+// festival-art/ (official photos, reuse not granted). A photo with no
+// descriptive file name is described as "<festival> photo n of N".
+const PHOTOS_CSS = `  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
+`;
+function photosSection(entry) {
+  const cfg = entry.config, pics = galleryFor(GALLERY, cfg.id);
+  if (!pics.length) return '';
+  const name = nameNoYear(cfg);
+  return `
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from ${esc(name)}</h2>
+    <ul class="strip">
+${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"><figcaption><a href="${esc(p.sourcePage)}" rel="noopener">${esc(p.author)}</a> · <a href="${esc(p.licenseUrl)}" rel="license noopener">${esc(licenseLabel(p.license))}</a>${p.changes ? ` · ${esc(p.changes)}` : ''}</figcaption></figure></li>`).join('\n')}
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
+  </section>`;
+}
 function lookBackSection(entry, editions) {
   const e = lookBackOf(entry, editions);
   if (!e) return '';
@@ -987,6 +1023,7 @@ const JUMPS = [
   ['past-h', 'Past years', 'Explore every year'],
   ['numbers-h', 'Numbers', 'See the numbers'],
   ['plan-h', 'Plan', 'Plan your trip'],
+  ['photos-h', 'Photos', 'Photos'],
   ['tickets-h', 'Tickets', 'Resale tickets'],
   ['stay-h', 'Stay', 'Where to stay'],
   ['eat-h', 'Eat', 'Where to eat'],
@@ -1164,9 +1201,12 @@ ${lineupSection(entry, blocks, dates, names, hasTimes)}${regularsSection(entry, 
 ${stagesSection(entry, blocks, dates)}
 ${pastSection(entry, editions, story, { isPast, next })}${numbersSection(entry, story)}
 ${planSection(entry, amenities)}${ticketsSection(entry, isPast)}${staySection(entry, dates, isPast)}${eatSection(entry)}`;
-  const bodyHtml = `${billSection(entry, names, editions)}${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts })}
+  const bodyHtml = `${billSection(entry, names, editions)}${photosSection(entry)}${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts })}
 ${mainHtml}`;
   const hero2 = heroJump(bodyHtml, names);
+  // The poster's art is the gallery's first photo when the series has one;
+  // its credit is the first caption in the Photos section.
+  const heroPic = galleryFor(GALLERY, id)[0] || null;
   const shownNear = otherFestivals(entry), shownRegion = sameRegion(entry, shownNear);
 
   return `<!DOCTYPE html>
@@ -1257,7 +1297,7 @@ ${appBannerMeta(festivalCt(id))}
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
-  /* the bill: the lineup as a poster wall */
+${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
   .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
@@ -1494,7 +1534,7 @@ ${stayScript(isPast)}</head>
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">${esc(cfg.name)}</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? `<span class="loc"> · ${esc(cfg.locationShort)}</span>` : ''}</span></div>
+   <div class="poster-art${heroPic ? ' has-photo' : ''}" aria-hidden="true">${heroPic ? `<img class="photo" src="/${esc(heroPic.file)}" width="${heroPic.width}" height="${heroPic.height}" alt="" fetchpriority="high" decoding="async">` : ''}<span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">${esc(String(cfg.year || id.slice(-4)))}</span><span class="vert">${esc(nameNoYear(cfg))}${cfg.locationShort ? `<span class="loc"> · ${esc(cfg.locationShort)}</span>` : ''}</span></div>
    <div class="poster-copy">
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>

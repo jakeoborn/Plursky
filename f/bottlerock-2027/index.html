@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -400,7 +415,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">BottleRock Napa Valley 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">BottleRock Napa Valley<span class="loc"> · Napa Valley Expo</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/bottlerock/1.webp" width="960" height="640" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">BottleRock Napa Valley<span class="loc"> · Napa Valley Expo</span></span></div>
    <div class="poster-copy">
   <h1>BottleRock Napa Valley 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>May 28–30, 2027 · Napa Valley Expo · Napa, CA</p>
@@ -414,7 +429,7 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
@@ -425,6 +440,14 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-row bill-md"><a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bigxthaplug/">BigXThaPlug</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lil-wayne/">Lil Wayne</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sombr/">Sombr</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/teddy-swims/">Teddy Swims</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-beths/">The Beths</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/almost-monday/">Almost Monday</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/good-neighbours/">Good Neighbours</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-warning/">The Warning</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/busta-rhymes/">Busta Rhymes</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ludacris/">Ludacris</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=bottlerock-2026">Open BottleRock Napa Valley 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from BottleRock Napa Valley</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/bottlerock/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="BottleRock Napa Valley photo 1 of 2"><figcaption><a href="https://commons.wikimedia.org/wiki/File:BottleRock_2016.jpg" rel="noopener">JasaNic</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/bottlerock/2.webp" width="960" height="695" loading="lazy" decoding="async" alt="Avett Brothers Bottlerock"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Avett_Brothers_Bottlerock_2013.jpg" rel="noopener">Trevor Bolliger</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -577,7 +600,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.bottlerocknapavalley.com/" rel="noopener">https://www.bottlerocknapavalley.com/</a> (read 2026-11-15)</li>
       <li>Tickets: <a href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener">https://www.bottlerocknapavalley.com/tickets/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-13">2026-12-13</time>.</p>
   </section>
 
   <footer>
