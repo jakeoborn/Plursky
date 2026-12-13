@@ -2044,6 +2044,11 @@ function HomeScreen({
       ...state,
       tab: "map"
     })
+  }, !isPostFestival && _officialTicketsUrl() && {
+    id: "tickets",
+    label: "Tickets",
+    sub: "Official",
+    href: _officialTicketsUrl()
   }, !isPostFestival && {
     id: "tonight",
     label: "Sun & weather",
@@ -2194,12 +2199,14 @@ function HomeScreen({
     id,
     label,
     sub,
-    onClick
+    onClick,
+    href
   }) => ({
     id,
     label: label.toUpperCase(),
     sub: sub ? sub.toUpperCase() : null,
-    onClick
+    onClick,
+    href
   }));
   var claim = isLive ? React.createElement(NpClaim, {
     eyebrow: `${liveCount} LIVE NOW / NO SETS SAVED`,
@@ -5088,6 +5095,10 @@ function NpGallery() {
     }
   })))))));
 }
+function _officialTicketsUrl() {
+  var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.officialEvent && FESTIVAL_CONFIG.officialEvent.tickets;
+  return typeof u === "string" && /^https:\/\//.test(u) ? u : null;
+}
 function NpUtility({
   eyebrow,
   links
@@ -5101,7 +5112,17 @@ function NpUtility({
   }, eyebrow), React.createElement("div", {
     className: "np-links",
     "data-today-essentials": true
-  }, links.map(l => React.createElement("button", {
+  }, links.map(l => l.href ? React.createElement("a", {
+    key: l.id,
+    className: "np-link",
+    "data-np-link": l.id,
+    href: l.href,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": `${l.sub ? `${l.label}, ${l.sub}` : l.label} (opens the festival's site)`
+  }, React.createElement("span", null, l.label, l.sub && React.createElement("b", null, l.sub)), React.createElement("span", {
+    "aria-hidden": "true"
+  }, "↗")) : React.createElement("button", {
     type: "button",
     key: l.id,
     className: "np-link",
