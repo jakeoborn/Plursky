@@ -106,7 +106,7 @@ const indexHtml = readFileSync(join(ROOT, "index.html"), "utf8");
 const sw = readFileSync(join(ROOT, "sw.js"), "utf8");
 const build = readFileSync(join(ROOT, "scripts/build.mjs"), "utf8");
 const home = readFileSync(join(ROOT, "home.jsx"), "utf8");
-check(indexHtml.includes('<script src="data/festival-gallery.js?v=v0000000000"></script>'), "index.html loads data/festival-gallery.js");
+check(/<script src="data\/festival-gallery\.js\?v=[^"]+"><\/script>/.test(indexHtml), "index.html loads data/festival-gallery.js");
 check(sw.includes("`./data/festival-gallery.js?v=${APP_VER}`"), "sw.js precaches data/festival-gallery.js");
 check(!/'\.\/festival-gallery\//.test(sw), "sw.js does not precache the photos (they load on demand)");
 check(build.includes("'data/festival-gallery.js'") && !/festival-gallery\//.test(build.replace(/\/\/.*$/gm, "")), "build.mjs copies the ledger, not the photos");
