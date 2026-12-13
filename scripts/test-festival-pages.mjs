@@ -26,6 +26,7 @@ import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
+import { loadGallery, galleryFor } from './lib/festival-gallery.mjs';
 import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,6 +88,7 @@ function expectedSetRows(cfg) {
   return timed.length;
 }
 
+const GALLERY = loadGallery(ROOT);
 function checkPage(entry, html, { verified }) {
   const out = [];
   const cfg = entry.config, id = cfg.id;
@@ -184,7 +186,10 @@ function checkPage(entry, html, { verified }) {
   // (in-app card art is unaffected). One exception, by Jake's ruling
   // (2026-11-29, option (a)): our own App Store QR, only at its path and only
   // while its bytes match the decoded file's pinned sha256 (lib/app-qr.mjs).
-  const allowed = new Set([plate && `/${plate.file}`, QR_OK && APP_QR_SRC].filter(Boolean));
+  // And this festival's own openly licensed gallery (data/festival-gallery.js,
+  // Wikimedia Commons), each shown with its credit (test-festival-gallery.mjs).
+  const pics = galleryFor(GALLERY, cfg.id).map(p => `/${p.file}`);
+  const allowed = new Set([plate && `/${plate.file}`, QR_OK && APP_QR_SRC, ...pics].filter(Boolean));
   for (const m of html.matchAll(/<img\b[^>]*>/g)) {
     const tag = m[0];
     const src = (/\bsrc="([^"]*)"/.exec(tag) || [])[1] || '';

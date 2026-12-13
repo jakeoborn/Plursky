@@ -1766,6 +1766,8 @@ function HomeScreen({ state, setState }) {
 
       <NpUtility eyebrow={isPostFestival ? "AFTER THE NIGHT" : isLive ? "TONIGHT" : "BEFORE YOU GO"} links={utilityLinks} />
 
+      <NpGallery />
+
       {/* This festival's past editions (historical.jsx), newest first.
           Read-only look-backs; nothing renders when there are none. */}
       {typeof PastEditionsSection === "function" && <div style={{ padding: "8px 0 32px" }} data-np-after><PastEditionsSection festivalId={FESTIVAL_CONFIG.id} /></div>}
@@ -3206,6 +3208,47 @@ function NpJourney({ steps }) {
       ) : (
         <button type="button" key={s.id} className="np-j" data-np-step={s.id} onClick={s.onClick} aria-label={s.aria}>{row(s, i)}</button>
       ))}
+    </section>
+  );
+}
+// Photos from this festival: the series' openly licensed gallery
+// (data/festival-gallery.js, Wikimedia Commons), each frame with the shared
+// PhotoCredit. Galleries are keyed by series, so every edition of a festival
+// shares one. The files are not bundled into the app: on the web they come
+// from this origin, in the native app from plursky.com, and a frame that
+// cannot load (offline) drops out; with none left the section goes too.
+function festivalGalleryFor(id) {
+  const g = window.PLURSKY_FESTIVAL_GALLERY || {};
+  const pics = g[String(id || "").replace(/-\d{4}$/, "")] || [];
+  return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
+}
+function festivalGallerySrc(file) {
+  const own = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
+  return (own ? "./" : "https://plursky.com/") + file;
+}
+function NpGallery() {
+  const pics = festivalGalleryFor(FESTIVAL_CONFIG.id);
+  const [failed, setFailed] = React.useState(() => new Set());
+  const shown = pics.map((p, i) => ({ p, i })).filter(x => !failed.has(x.i));
+  if (!shown.length) return null;
+  const name = String(FESTIVAL_CONFIG.name || "").replace(/\s+\d{4}$/, "");
+  return (
+    <section className="np-gallery" data-np-gallery aria-labelledby="np-gallery-h">
+      <h2 id="np-gallery-h" className="np-mono">PHOTOS FROM {name.toUpperCase()}</h2>
+      <ul className="np-gallery-grid">
+        {shown.map(({ p, i }) => (
+          <li key={p.file} data-np-gallery-photo={i + 1}>
+            <figure>
+              <img src={festivalGallerySrc(p.file)} width={p.width} height={p.height} loading="lazy" decoding="async"
+                alt={p.alt || `${name} photo ${i + 1} of ${pics.length}`}
+                onError={() => setFailed(f => new Set(f).add(i))} />
+              {typeof PhotoCredit === "function" && (
+                <figcaption><PhotoCredit credit={{ author: p.author, sourceUrl: p.sourcePage, license: p.license, licenseUrl: p.licenseUrl, changes: p.changes }} style={{ overflowWrap: "anywhere", color: "inherit" }} /></figcaption>
+              )}
+            </figure>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
