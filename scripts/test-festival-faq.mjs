@@ -155,8 +155,8 @@ for (const id of pages) {
     // A stated act count must equal the one the lineup section prints.
     // f56: the count is of billing lines, so it reads "acts", never "artists".
     if (/^\d+ artists (?:are|is) announced/.test(answer)) fail(`${id}: answer counts billing lines as artists`);
-    const stated = /^(\d+) acts? (?:are|is) announced/.exec(answer);
-    const printed = /(\d+) acts? announced\./.exec(text);
+    const stated = /^(\d+) (?:acts?|billed sets?) (?:are|is) (?:announced|in the published)/.exec(answer);
+    const printed = /(\d+) (?:acts?|billed sets?) announced\./.exec(text);
     if (stated) {
       countSeen++;
       if (!printed || printed[1] !== stated[1]) {

@@ -67495,9 +67495,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "18:30",
+  "end": "20:00",
   "printed": "&friends",
   "setTag": null,
   "performers": [
@@ -67507,8 +67507,8 @@
    }
   ],
   "act": "and-friends",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -67519,9 +67519,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "20:09",
+  "end": "21:24",
   "printed": "Above & Beyond",
   "setTag": null,
   "performers": [
@@ -67531,8 +67531,8 @@
    }
   ],
   "act": "above-and-beyond",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -67543,9 +67543,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "21:30",
+  "end": "23:00",
   "printed": "Adiel B2B Annē",
   "setTag": null,
   "performers": [
@@ -67559,32 +67559,8 @@
    }
   ],
   "act": "adiel-b2b-anne",
-  "closing": null,
-  "stageLineage": null,
-  "mainStage": null
- },
- {
-  "id": "edc-thailand-2026:edcth-alleycvt",
-  "source": "live",
-  "festivalId": "edc-thailand-2026",
-  "festivalBrand": "edc-thailand",
-  "year": 2026,
-  "date": "2026-12-18",
-  "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
-  "printed": "ALLEYCVT",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "alleycvt",
-    "role": "performer"
-   }
-  ],
-  "act": "alleycvt",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -67595,9 +67571,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "16:00",
+  "end": "17:15",
   "printed": "Ana Rova",
   "setTag": null,
   "performers": [
@@ -67607,8 +67583,8 @@
    }
   ],
   "act": "ana-rova",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -67619,9 +67595,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "21:10",
+  "end": "22:10",
   "printed": "Andy C",
   "setTag": null,
   "performers": [
@@ -67631,8 +67607,8 @@
    }
   ],
   "act": "andy-c",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -67643,9 +67619,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "22:10",
+  "end": "23:10",
   "printed": "ATLiens",
   "setTag": null,
   "performers": [
@@ -67655,8 +67631,36 @@
    }
   ],
   "act": "atliens",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-b-set-b2b-ex-dee",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "16:00",
+  "end": "17:15",
+  "printed": "B-Set B2B Ex-Dee",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "b-set",
+    "role": "b2b"
+   },
+   {
+    "key": "ex-dee",
+    "role": "b2b"
+   }
+  ],
+  "act": "b-set-b2b-ex-dee",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -67667,9 +67671,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "Baggi",
   "setTag": null,
   "performers": [
@@ -67679,8 +67683,32 @@
    }
   ],
   "act": "baggi",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-baiyia",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "20:30",
+  "end": "21:30",
+  "printed": "Baiyia",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "baiyia",
+    "role": "performer"
+   }
+  ],
+  "act": "baiyia",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -67691,9 +67719,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "20:00",
+  "end": "21:30",
   "printed": "Barbara Lago",
   "setTag": null,
   "performers": [
@@ -67703,8 +67731,8 @@
    }
   ],
   "act": "barbara-lago",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -67715,9 +67743,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "19:10",
+  "end": "20:10",
   "printed": "Basstripper",
   "setTag": null,
   "performers": [
@@ -67727,8 +67755,32 @@
    }
   ],
   "act": "basstripper",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-bazerx",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "18:30",
+  "end": "19:30",
+  "printed": "BAZERX",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bazerx",
+    "role": "performer"
+   }
+  ],
+  "act": "bazerx",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -67739,9 +67791,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "21:30",
+  "end": "23:00",
   "printed": "CamelPhat",
   "setTag": null,
   "performers": [
@@ -67751,8 +67803,8 @@
    }
   ],
   "act": "camelphat",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -67763,9 +67815,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Charlotte de Witte",
   "setTag": null,
   "performers": [
@@ -67775,8 +67827,8 @@
    }
   ],
   "act": "charlotte-de-witte",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -67787,9 +67839,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "17:00",
+  "end": "18:00",
   "printed": "Coop",
   "setTag": null,
   "performers": [
@@ -67799,8 +67851,8 @@
    }
   ],
   "act": "coop",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -67811,9 +67863,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "18:10",
+  "end": "19:10",
   "printed": "Dennett",
   "setTag": null,
   "performers": [
@@ -67823,8 +67875,8 @@
    }
   ],
   "act": "dennett",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -67835,9 +67887,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "21:24",
+  "end": "22:54",
   "printed": "Dom Dolla",
   "setTag": null,
   "performers": [
@@ -67847,8 +67899,8 @@
    }
   ],
   "act": "dom-dolla",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -67859,9 +67911,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "19:09",
+  "end": "20:09",
   "printed": "Funk Tribu",
   "setTag": null,
   "performers": [
@@ -67871,8 +67923,8 @@
    }
   ],
   "act": "funk-tribu",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -67883,9 +67935,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "16:00",
+  "end": "17:00",
   "printed": "Guide",
   "setTag": null,
   "performers": [
@@ -67895,8 +67947,8 @@
    }
   ],
   "act": "guide",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -67907,9 +67959,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "16:00",
+  "end": "17:09",
   "printed": "Hanky",
   "setTag": null,
   "performers": [
@@ -67919,8 +67971,32 @@
    }
   ],
   "act": "hanky",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-hi3nd",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "19:30",
+  "end": "20:30",
+  "printed": "HI3ND",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hi3nd",
+    "role": "performer"
+   }
+  ],
+  "act": "hi3nd",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -67931,9 +68007,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "18:00",
+  "end": "19:15",
   "printed": "Jackie Hollander",
   "setTag": null,
   "performers": [
@@ -67943,8 +68019,8 @@
    }
   ],
   "act": "jackie-hollander",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -67955,9 +68031,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "16:00",
+  "end": "17:15",
   "printed": "JWP.",
   "setTag": null,
   "performers": [
@@ -67967,8 +68043,8 @@
    }
   ],
   "act": "jwp",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -67979,9 +68055,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "17:05",
+  "end": "18:10",
   "printed": "Kamiko",
   "setTag": null,
   "performers": [
@@ -67991,8 +68067,8 @@
    }
   ],
   "act": "kamiko",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68003,9 +68079,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "21:45",
+  "end": "23:00",
   "printed": "Korolova",
   "setTag": null,
   "performers": [
@@ -68015,8 +68091,8 @@
    }
   ],
   "act": "korolova",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68027,9 +68103,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "20:30",
+  "end": "21:45",
   "printed": "KREAM",
   "setTag": null,
   "performers": [
@@ -68039,8 +68115,32 @@
    }
   ],
   "act": "kream",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-l33",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "21:30",
+  "end": "22:30",
+  "printed": "l33",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "l33",
+    "role": "performer"
+   }
+  ],
+  "act": "l33",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68051,9 +68151,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "23:15",
+  "end": "00:30",
   "printed": "Leveltronics (Subtronics B2B Level Up)",
   "setTag": null,
   "performers": [
@@ -68063,8 +68163,8 @@
    }
   ],
   "act": "leveltronics-subtronics-b2b-level-up",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68075,9 +68175,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "16:00",
+  "end": "17:05",
   "printed": "Nghtshift",
   "setTag": null,
   "performers": [
@@ -68087,8 +68187,8 @@
    }
   ],
   "act": "nghtshift",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68099,9 +68199,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Noise Mafia B2B Afem Syko",
   "setTag": null,
   "performers": [
@@ -68115,8 +68215,8 @@
    }
   ],
   "act": "noise-mafia-b2b-afem-syko",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68127,9 +68227,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Odd Mob",
   "setTag": null,
   "performers": [
@@ -68139,8 +68239,8 @@
    }
   ],
   "act": "odd-mob",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68151,9 +68251,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "19:15",
+  "end": "20:30",
   "printed": "OMNOM",
   "setTag": null,
   "performers": [
@@ -68163,8 +68263,32 @@
    }
   ],
   "act": "omnom",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-peekaboo",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Circuit Grounds",
+  "start": "20:10",
+  "end": "21:10",
+  "printed": "Peekaboo",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "peekaboo",
+    "role": "performer"
+   }
+  ],
+  "act": "peekaboo",
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68175,9 +68299,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "18:30",
+  "end": "20:00",
   "printed": "PETERBLUE",
   "setTag": null,
   "performers": [
@@ -68187,8 +68311,8 @@
    }
   ],
   "act": "peterblue",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68199,9 +68323,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "Pnny Collective",
   "setTag": null,
   "performers": [
@@ -68211,8 +68335,8 @@
    }
   ],
   "act": "pnny-collective",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68223,9 +68347,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "17:09",
+  "end": "18:09",
   "printed": "SABAI",
   "setTag": null,
   "performers": [
@@ -68235,8 +68359,81 @@
    }
   ],
   "act": "sabai",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-sean-fortune",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "17:15",
+  "end": "18:30",
+  "printed": "Sean Fortune",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sean-fortune",
+    "role": "performer"
+   }
+  ],
+  "act": "sean-fortune",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-siren-th",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "22:30",
+  "end": "23:30",
+  "printed": "Siren (TH)",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "siren-th",
+    "role": "act"
+   }
+  ],
+  "act": "siren-th",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null,
+  "review": "parenthetical is not a known set tag"
+ },
+ {
+  "id": "edc-thailand-2026:edcth-tini-space",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Boombox Stage",
+  "start": "23:30",
+  "end": "00:30",
+  "printed": "Tini Space",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tini-space",
+    "role": "performer"
+   }
+  ],
+  "act": "tini-space",
+  "closing": true,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68247,9 +68444,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Vintage Culture",
   "setTag": null,
   "performers": [
@@ -68259,8 +68456,8 @@
    }
   ],
   "act": "vintage-culture",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -68271,9 +68468,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "20:00",
+  "end": "21:30",
   "printed": "WhoMadeWho (Hybrid DJ Set)",
   "setTag": "Hybrid DJ Set",
   "performers": [
@@ -68283,8 +68480,8 @@
    }
   ],
   "act": "whomadewho",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -68295,9 +68492,9 @@
   "year": 2026,
   "date": "2026-12-18",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "18:09",
+  "end": "19:09",
   "printed": "Wujackers",
   "setTag": null,
   "performers": [
@@ -68307,8 +68504,8 @@
    }
   ],
   "act": "wujackers",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -68319,9 +68516,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Afem Syko B2B Funk Tribu",
   "setTag": null,
   "performers": [
@@ -68335,8 +68532,8 @@
    }
   ],
   "act": "afem-syko-b2b-funk-tribu",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -68347,9 +68544,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "20:00",
+  "end": "21:30",
   "printed": "Alex Wann",
   "setTag": null,
   "performers": [
@@ -68359,8 +68556,8 @@
    }
   ],
   "act": "alex-wann",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68371,9 +68568,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "ALPHA 9",
   "setTag": null,
   "performers": [
@@ -68383,8 +68580,8 @@
    }
   ],
   "act": "alpha-9",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68395,9 +68592,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "16:00",
+  "end": "17:15",
   "printed": "Am Not Joy",
   "setTag": null,
   "performers": [
@@ -68407,8 +68604,8 @@
    }
   ],
   "act": "am-not-joy",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -68419,9 +68616,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "20:00",
+  "end": "21:00",
   "printed": "Andrew Rayel",
   "setTag": null,
   "performers": [
@@ -68431,8 +68628,32 @@
    }
   ],
   "act": "andrew-rayel",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-certified",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "18:05",
+  "end": "19:00",
+  "printed": "Certified",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "certified",
+    "role": "performer"
+   }
+  ],
+  "act": "certified",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68443,9 +68664,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "ChaseWest",
   "setTag": null,
   "performers": [
@@ -68455,8 +68676,8 @@
    }
   ],
   "act": "chasewest",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68467,9 +68688,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "17:00",
+  "end": "18:00",
   "printed": "Daxson",
   "setTag": null,
   "performers": [
@@ -68479,8 +68700,8 @@
    }
   ],
   "act": "daxson",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68491,9 +68712,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "16:00",
+  "end": "17:15",
   "printed": "Ekanan",
   "setTag": null,
   "performers": [
@@ -68503,8 +68724,56 @@
    }
   ],
   "act": "ekanan",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-elsss",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "19:55",
+  "end": "20:50",
+  "printed": "ELSSS",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "elsss",
+    "role": "performer"
+   }
+  ],
+  "act": "elsss",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-fazad",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "20:50",
+  "end": "21:45",
+  "printed": "Fazad",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "fazad",
+    "role": "performer"
+   }
+  ],
+  "act": "fazad",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68515,9 +68784,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Giuseppe Ottaviani",
   "setTag": null,
   "performers": [
@@ -68527,8 +68796,8 @@
    }
   ],
   "act": "giuseppe-ottaviani",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68539,9 +68808,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "GUDFELLA",
   "setTag": null,
   "performers": [
@@ -68551,8 +68820,8 @@
    }
   ],
   "act": "gudfella",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68563,9 +68832,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "22:00",
+  "end": "23:15",
   "printed": "Hannah Laing",
   "setTag": null,
   "performers": [
@@ -68575,8 +68844,8 @@
    }
   ],
   "act": "hannah-laing",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68587,9 +68856,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "20:00",
+  "end": "21:30",
   "printed": "horsegiirL",
   "setTag": null,
   "performers": [
@@ -68599,8 +68868,8 @@
    }
   ],
   "act": "horsegiirl",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -68611,9 +68880,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "I Hate Models",
   "setTag": null,
   "performers": [
@@ -68623,8 +68892,8 @@
    }
   ],
   "act": "i-hate-models",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68635,9 +68904,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "16:00",
+  "end": "17:00",
   "printed": "Jaidee",
   "setTag": null,
   "performers": [
@@ -68647,8 +68916,8 @@
    }
   ],
   "act": "jaidee",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68659,9 +68928,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "20:39",
+  "end": "21:39",
   "printed": "James Hype",
   "setTag": null,
   "performers": [
@@ -68671,8 +68940,8 @@
    }
   ],
   "act": "james-hype",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -68683,9 +68952,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "17:00",
+  "end": "18:15",
   "printed": "Kaku",
   "setTag": null,
   "performers": [
@@ -68695,8 +68964,8 @@
    }
   ],
   "act": "kaku",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68707,9 +68976,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "20:30",
+  "end": "21:45",
   "printed": "Kanine B2B Sota",
   "setTag": null,
   "performers": [
@@ -68723,8 +68992,8 @@
    }
   ],
   "act": "kanine-b2b-sota",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68735,9 +69004,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "19:35",
+  "end": "20:39",
   "printed": "Kaskade",
   "setTag": null,
   "performers": [
@@ -68747,8 +69016,8 @@
    }
   ],
   "act": "kaskade",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -68759,9 +69028,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "Kikie",
   "setTag": null,
   "performers": [
@@ -68771,8 +69040,56 @@
    }
   ],
   "act": "kikie",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-lee-on",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "16:00",
+  "end": "17:10",
+  "printed": "LEE:ON",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lee-on",
+    "role": "performer"
+   }
+  ],
+  "act": "lee-on",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-lisitsyn",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "21:45",
+  "end": "22:40",
+  "printed": "Lisitsyn",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lisitsyn",
+    "role": "performer"
+   }
+  ],
+  "act": "lisitsyn",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68783,9 +69100,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "23:15",
+  "end": "00:30",
   "printed": "MaRLo",
   "setTag": null,
   "performers": [
@@ -68795,8 +69112,8 @@
    }
   ],
   "act": "marlo",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68807,9 +69124,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "23:10",
+  "end": "00:30",
   "printed": "Martin Garrix",
   "setTag": null,
   "performers": [
@@ -68819,8 +69136,8 @@
    }
   ],
   "act": "martin-garrix",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -68831,9 +69148,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "21:44",
+  "end": "23:04",
   "printed": "Mau P",
   "setTag": null,
   "performers": [
@@ -68843,8 +69160,8 @@
    }
   ],
   "act": "mau-p",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -68855,9 +69172,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "Nakadia",
   "setTag": null,
   "performers": [
@@ -68867,8 +69184,56 @@
    }
   ],
   "act": "nakadia",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-noon",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Neon Garden",
+  "start": "16:00",
+  "end": "17:15",
+  "printed": "NOON",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "noon",
+    "role": "performer"
+   }
+  ],
+  "act": "noon",
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-n-sense",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "17:10",
+  "end": "18:05",
+  "printed": "NØ Sense",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "no-sense",
+    "role": "performer"
+   }
+  ],
+  "act": "no-sense",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68879,9 +69244,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "18:30",
+  "end": "20:00",
   "printed": "OMRI.",
   "setTag": null,
   "performers": [
@@ -68891,8 +69256,8 @@
    }
   ],
   "act": "omri",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68903,9 +69268,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "Paul van Dyk",
   "setTag": null,
   "performers": [
@@ -68915,8 +69280,8 @@
    }
   ],
   "act": "paul-van-dyk",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -68927,9 +69292,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "21:30",
+  "end": "22:00",
   "printed": "Rafael",
   "setTag": null,
   "performers": [
@@ -68939,8 +69304,8 @@
    }
   ],
   "act": "rafael",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -68951,9 +69316,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "21:45",
+  "end": "23:00",
   "printed": "Restricted",
   "setTag": null,
   "performers": [
@@ -68963,8 +69328,32 @@
    }
   ],
   "act": "restricted",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-sam-linden",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "23:35",
+  "end": "00:30",
+  "printed": "Sam Linden",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sam-linden",
+    "role": "performer"
+   }
+  ],
+  "act": "sam-linden",
+  "closing": true,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -68975,9 +69364,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "19:15",
+  "end": "20:30",
   "printed": "Space 92 x Popof Present: Turbulences",
   "setTag": null,
   "performers": [
@@ -68987,8 +69376,8 @@
    }
   ],
   "act": "space-92-x-popof-present-turbulences",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -68999,9 +69388,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "18:30",
+  "end": "19:30",
   "printed": "Subtronics (Sunset Set)",
   "setTag": "Sunset Set",
   "performers": [
@@ -69011,8 +69400,8 @@
    }
   ],
   "act": "subtronics",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -69023,9 +69412,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "18:30",
+  "end": "20:00",
   "printed": "Supergloss",
   "setTag": null,
   "performers": [
@@ -69035,8 +69424,8 @@
    }
   ],
   "act": "supergloss",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -69047,9 +69436,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "18:15",
+  "end": "19:15",
   "printed": "Taiki Nulight",
   "setTag": null,
   "performers": [
@@ -69059,8 +69448,8 @@
    }
   ],
   "act": "taiki-nulight",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69071,9 +69460,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "16:00",
+  "end": "17:00",
   "printed": "Thanac",
   "setTag": null,
   "performers": [
@@ -69083,8 +69472,8 @@
    }
   ],
   "act": "thanac",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69095,9 +69484,9 @@
   "year": 2026,
   "date": "2026-12-19",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "21:30",
+  "end": "23:00",
   "printed": "VTSS",
   "setTag": null,
   "performers": [
@@ -69107,8 +69496,56 @@
    }
   ],
   "act": "vtss",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-xulalit",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "19:00",
+  "end": "19:55",
+  "printed": "Xulalit",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "xulalit",
+    "role": "performer"
+   }
+  ],
+  "act": "xulalit",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-yann-lawyer",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-19",
+  "day": 2,
+  "stage": "Boombox Stage",
+  "start": "22:40",
+  "end": "23:35",
+  "printed": "Yann Lawyer",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "yann-lawyer",
+    "role": "performer"
+   }
+  ],
+  "act": "yann-lawyer",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -69119,9 +69556,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "Anderex",
   "setTag": null,
   "performers": [
@@ -69131,8 +69568,32 @@
    }
   ],
   "act": "anderex",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-anti-headliner",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "22:30",
+  "end": "23:30",
+  "printed": "Anti Headliner",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "anti-headliner",
+    "role": "performer"
+   }
+  ],
+  "act": "anti-headliner",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -69143,9 +69604,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "18:30",
+  "end": "20:00",
   "printed": "Bella Claxton B2B Kyle Starkey",
   "setTag": null,
   "performers": [
@@ -69159,8 +69620,8 @@
    }
   ],
   "act": "bella-claxton-b2b-kyle-starkey",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -69171,9 +69632,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "16:00",
+  "end": "17:10",
   "printed": "Bravery",
   "setTag": null,
   "performers": [
@@ -69183,8 +69644,32 @@
    }
   ],
   "act": "bravery",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-brenda",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "23:30",
+  "end": "00:30",
+  "printed": "Brenda",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "brenda",
+    "role": "performer"
+   }
+  ],
+  "act": "brenda",
+  "closing": true,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -69195,9 +69680,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "18:24",
+  "end": "19:24",
   "printed": "Carta",
   "setTag": null,
   "performers": [
@@ -69207,8 +69692,8 @@
    }
   ],
   "act": "carta",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -69219,9 +69704,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Clara Cuvé",
   "setTag": null,
   "performers": [
@@ -69231,8 +69716,8 @@
    }
   ],
   "act": "clara-cuve",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -69243,9 +69728,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "18:30",
+  "end": "19:30",
   "printed": "Coone",
   "setTag": null,
   "performers": [
@@ -69255,8 +69740,8 @@
    }
   ],
   "act": "coone",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69267,9 +69752,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "22:30",
+  "end": "23:30",
   "printed": "Da Tweekaz",
   "setTag": null,
   "performers": [
@@ -69279,8 +69764,8 @@
    }
   ],
   "act": "da-tweekaz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69291,9 +69776,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "20:30",
+  "end": "21:30",
   "printed": "Darren Styles",
   "setTag": null,
   "performers": [
@@ -69303,8 +69788,8 @@
    }
   ],
   "act": "darren-styles",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69315,9 +69800,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "18:30",
+  "end": "20:00",
   "printed": "Dean Turnley",
   "setTag": null,
   "performers": [
@@ -69327,8 +69812,8 @@
    }
   ],
   "act": "dean-turnley",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -69339,9 +69824,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "23:15",
+  "end": "00:30",
   "printed": "DJ Snake",
   "setTag": null,
   "performers": [
@@ -69351,8 +69836,8 @@
    }
   ],
   "act": "dj-snake",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -69363,9 +69848,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "FIFI",
   "setTag": null,
   "performers": [
@@ -69375,8 +69860,8 @@
    }
   ],
   "act": "fifi",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -69387,9 +69872,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "17:15",
+  "end": "18:30",
   "printed": "Genji",
   "setTag": null,
   "performers": [
@@ -69399,8 +69884,8 @@
    }
   ],
   "act": "genji",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -69411,9 +69896,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "21:39",
+  "end": "23:09",
   "printed": "Green Velvet B2B Steve Angello",
   "setTag": null,
   "performers": [
@@ -69427,8 +69912,8 @@
    }
   ],
   "act": "green-velvet-b2b-steve-angello",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
@@ -69439,9 +69924,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "19:30",
+  "end": "20:45",
   "printed": "Hamdi",
   "setTag": null,
   "performers": [
@@ -69451,8 +69936,8 @@
    }
   ],
   "act": "hamdi",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69463,9 +69948,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Jamie Jones",
   "setTag": null,
   "performers": [
@@ -69475,8 +69960,80 @@
    }
   ],
   "act": "jamie-jones",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-jojoh",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "18:30",
+  "end": "19:30",
+  "printed": "Jojoh",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jojoh",
+    "role": "performer"
+   }
+  ],
+  "act": "jojoh",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-juntaro",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Kinetic Field",
+  "start": "17:10",
+  "end": "18:24",
+  "printed": "Juntaro",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "juntaro",
+    "role": "performer"
+   }
+  ],
+  "act": "juntaro",
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-karlie",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "19:30",
+  "end": "20:30",
+  "printed": "Karlie",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "karlie",
+    "role": "performer"
+   }
+  ],
+  "act": "karlie",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -69487,9 +70044,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "23:30",
+  "end": "00:30",
   "printed": "Lil Texas",
   "setTag": null,
   "performers": [
@@ -69499,8 +70056,8 @@
    }
   ],
   "act": "lil-texas",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69511,9 +70068,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "21:30",
+  "end": "23:00",
   "printed": "Loco Dice",
   "setTag": null,
   "performers": [
@@ -69523,8 +70080,8 @@
    }
   ],
   "act": "loco-dice",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -69535,9 +70092,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "22:00",
+  "end": "23:15",
   "printed": "Max Styler",
   "setTag": null,
   "performers": [
@@ -69547,8 +70104,8 @@
    }
   ],
   "act": "max-styler",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69559,9 +70116,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "19:24",
+  "end": "20:24",
   "printed": "Miss Monique",
   "setTag": null,
   "performers": [
@@ -69571,22 +70128,22 @@
    }
   ],
   "act": "miss-monique",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
-  "id": "edc-thailand-2026:edcth-mr-sour-b2b-sachi-moki",
+  "id": "edc-thailand-2026:edcth-mr-sour-b2b-sacha-muki",
   "source": "live",
   "festivalId": "edc-thailand-2026",
   "festivalBrand": "edc-thailand",
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
-  "printed": "Mr. Sour B2B Sachi Moki",
+  "stage": "Neon Garden",
+  "start": "16:00",
+  "end": "17:15",
+  "printed": "Mr. Sour B2B Sacha Muki",
   "setTag": null,
   "performers": [
    {
@@ -69594,13 +70151,65 @@
     "role": "b2b"
    },
    {
-    "key": "sachi-moki",
+    "key": "sacha-muki",
     "role": "b2b"
    }
   ],
-  "act": "mr-sour-b2b-sachi-moki",
-  "closing": null,
-  "stageLineage": null,
+  "act": "mr-sour-b2b-sacha-muki",
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-nobiblack",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "17:15",
+  "end": "18:30",
+  "printed": "Nobiblack",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nobiblack",
+    "role": "performer"
+   }
+  ],
+  "act": "nobiblack",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-noise-mafia-b2b-supergloss",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Bionic Jungle",
+  "start": "21:30",
+  "end": "22:00",
+  "printed": "Noise Mafia B2B Supergloss",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "noise-mafia",
+    "role": "b2b"
+   },
+   {
+    "key": "supergloss",
+    "role": "b2b"
+   }
+  ],
+  "act": "noise-mafia-b2b-supergloss",
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -69611,9 +70220,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Neon Garden",
+  "start": "20:00",
+  "end": "21:30",
   "printed": "Omar+",
   "setTag": null,
   "performers": [
@@ -69623,8 +70232,8 @@
    }
   ],
   "act": "omar",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -69635,9 +70244,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "17:00",
+  "end": "18:15",
   "printed": "Osmosis Jones",
   "setTag": null,
   "performers": [
@@ -69647,8 +70256,8 @@
    }
   ],
   "act": "osmosis-jones",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69659,9 +70268,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "16:00",
+  "end": "17:15",
   "printed": "Oxyboy",
   "setTag": null,
   "performers": [
@@ -69671,8 +70280,8 @@
    }
   ],
   "act": "oxyboy",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -69683,9 +70292,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Bionic Jungle",
+  "start": "20:00",
+  "end": "21:30",
   "printed": "Quest",
   "setTag": null,
   "performers": [
@@ -69695,8 +70304,8 @@
    }
   ],
   "act": "quest",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:bionic-jungle",
   "mainStage": null
  },
  {
@@ -69707,9 +70316,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "18:15",
+  "end": "19:30",
   "printed": "RØZ",
   "setTag": null,
   "performers": [
@@ -69719,8 +70328,8 @@
    }
   ],
   "act": "roz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69731,10 +70340,10 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
-  "printed": "Showtek (Hardstyle Set)",
+  "stage": "Stereo Bloom",
+  "start": "19:30",
+  "end": "20:30",
+  "printed": "Showtek Hardstyle Set",
   "setTag": "Hardstyle Set",
   "performers": [
    {
@@ -69742,9 +70351,9 @@
     "role": "performer"
    }
   ],
-  "act": "showtek",
-  "closing": null,
-  "stageLineage": null,
+  "act": "showtek-hardstyle-set",
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69755,9 +70364,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "21:30",
+  "end": "22:30",
   "printed": "Sickmode",
   "setTag": null,
   "performers": [
@@ -69767,8 +70376,8 @@
    }
   ],
   "act": "sickmode",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69779,9 +70388,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Stereo Bloom",
+  "start": "16:00",
+  "end": "17:15",
   "printed": "Sihk",
   "setTag": null,
   "performers": [
@@ -69791,8 +70400,8 @@
    }
   ],
   "act": "sihk",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:stereo-bloom",
   "mainStage": null
  },
  {
@@ -69803,9 +70412,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "20:45",
+  "end": "22:00",
   "printed": "Sofi Tukker",
   "setTag": null,
   "performers": [
@@ -69815,8 +70424,8 @@
    }
   ],
   "act": "sofi-tukker",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69827,9 +70436,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "16:00",
+  "end": "17:00",
   "printed": "SundaySundae",
   "setTag": null,
   "performers": [
@@ -69839,8 +70448,56 @@
    }
   ],
   "act": "sundaysundae",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:circuit-grounds",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-sweetheatt",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "16:00",
+  "end": "17:15",
+  "printed": "Sweetheatt",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sweetheatt",
+    "role": "performer"
+   }
+  ],
+  "act": "sweetheatt",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-thanawisut-yotmek",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-20",
+  "day": 3,
+  "stage": "Boombox Stage",
+  "start": "21:30",
+  "end": "22:30",
+  "printed": "Thanawisut Yotmek",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "thanawisut-yotmek",
+    "role": "performer"
+   }
+  ],
+  "act": "thanawisut-yotmek",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
@@ -69851,9 +70508,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Circuit Grounds",
+  "start": "23:15",
+  "end": "00:30",
   "printed": "Tiësto",
   "setTag": null,
   "performers": [
@@ -69863,8 +70520,8 @@
    }
   ],
   "act": "tiesto",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "edc-thailand:circuit-grounds",
   "mainStage": null
  },
  {
@@ -69875,9 +70532,9 @@
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Kinetic Field",
+  "start": "20:24",
+  "end": "21:39",
   "printed": "Worship",
   "setTag": null,
   "performers": [
@@ -69887,32 +70544,32 @@
    }
   ],
   "act": "worship",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
  },
  {
-  "id": "edc-thailand-2026:edcth-yanamaste",
+  "id": "edc-thailand-2026:edcth-yao",
   "source": "live",
   "festivalId": "edc-thailand-2026",
   "festivalBrand": "edc-thailand",
   "year": 2026,
   "date": "2026-12-20",
   "day": 3,
-  "stage": null,
-  "start": null,
-  "end": null,
-  "printed": "Yanamaste",
+  "stage": "Boombox Stage",
+  "start": "20:30",
+  "end": "21:30",
+  "printed": "YAO",
   "setTag": null,
   "performers": [
    {
-    "key": "yanamaste",
+    "key": "yao",
     "role": "performer"
    }
   ],
-  "act": "yanamaste",
-  "closing": null,
-  "stageLineage": null,
+  "act": "yao",
+  "closing": false,
+  "stageLineage": "edc-thailand:boombox-stage",
   "mainStage": null
  },
  {
