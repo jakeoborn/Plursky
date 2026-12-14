@@ -1637,6 +1637,10 @@ function HomeScreen({ state, setState }) {
   const essentials = [
     { id: "map", label: "Map", icon: icon("M9 4 L3 6 V20 L9 18 L15 20 L21 18 V4 L15 6 Z M9 4 V18 M15 6 V20"),
       onClick: () => setState({ ...state, tab: "map" }) },
+    // The festival's own ticket page (officialEvent.tickets, the same field the
+    // /f/ pages print as "Official tickets"). Before and during the festival
+    // only; an outbound link, never an in-app purchase.
+    !isPostFestival && _officialTicketsUrl() && { id: "tickets", label: "Tickets", sub: "Official", href: _officialTicketsUrl() },
     !isPostFestival && { id: "tonight", label: "Sun & weather", icon: icon("M12 3 V5 M12 19 V21 M3 12 H5 M19 12 H21 M5.6 5.6 L7 7 M17 17 L18.4 18.4 M5.6 18.4 L7 17 M17 7 L18.4 5.6 M12 8 A4 4 0 1 0 12 16 A4 4 0 1 0 12 8"),
       onClick: () => setSheet("tonight") },
     !isPostFestival && { id: "dontmiss", label: "Don't miss", icon: icon("M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"),
@@ -1691,7 +1695,7 @@ function HomeScreen({ state, setState }) {
     { id: "gallery", title: ["Create your", "gallery."], aria: "Create your gallery: open Memories",
       sub: "Keep your festival photos together.", onClick: () => setState({ ...state, tab: "memories" }) },
   ];
-  const utilityLinks = essentials.map(({ id, label, sub, onClick }) => ({ id, label: label.toUpperCase(), sub: sub ? sub.toUpperCase() : null, onClick }));
+  const utilityLinks = essentials.map(({ id, label, sub, onClick, href }) => ({ id, label: label.toUpperCase(), sub: sub ? sub.toUpperCase() : null, onClick, href }));
   const claim = isLive
     ? <NpClaim eyebrow={`${liveCount} LIVE NOW / NO SETS SAVED`} title="ONE SET. YOUR WHOLE NIGHT." body="Nothing saved yet. Pick an act that's on now, or the next one up." action="FIND A SET NOW" onAction={() => setState({ ...state, tab: "lineup" })} />
     : <NpClaim eyebrow={`NO SETS SAVED / ${bill} ON THE BILL`} title="ONE SET. YOUR WHOLE NIGHT."
@@ -3254,15 +3258,29 @@ function NpGallery() {
 }
 // The utility strip: every essential as a type link, inverted. Nothing from
 // the essentials row is dropped; each is a 44px target with its full label.
+// The active festival's official ticket page, or null. https only, so a bad
+// value in the data can never become a javascript: or http link.
+function _officialTicketsUrl() {
+  const u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.officialEvent && FESTIVAL_CONFIG.officialEvent.tickets;
+  return typeof u === "string" && /^https:\/\//.test(u) ? u : null;
+}
+
 function NpUtility({ eyebrow, links }) {
   return (
     <section className="np-util" data-np-util aria-label={eyebrow}>
       <span className="np-mono">{eyebrow}</span>
       <div className="np-links" data-today-essentials>
         {links.map(l => (
+          l.href ? (
+            <a key={l.id} className="np-link" data-np-link={l.id} href={l.href} target="_blank" rel="noopener noreferrer"
+              aria-label={`${l.sub ? `${l.label}, ${l.sub}` : l.label} (opens the festival's site)`}>
+              <span>{l.label}{l.sub && <b>{l.sub}</b>}</span><span aria-hidden="true">↗</span>
+            </a>
+          ) : (
           <button type="button" key={l.id} className="np-link" data-np-link={l.id} onClick={l.onClick} aria-label={l.sub ? `${l.label}, ${l.sub}` : l.label}>
             <span>{l.label}{l.sub && <b>{l.sub}</b>}</span><span aria-hidden="true">↗</span>
           </button>
+          )
         ))}
       </div>
     </section>

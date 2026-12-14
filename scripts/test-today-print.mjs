@@ -48,6 +48,7 @@ const reservePort = () => new Promise((res, rej) => { const s = createServer(); 
 const TOKENS = { light: { paper: 'rgb(245, 243, 237)', ink: 'rgb(32, 35, 35)' }, dark: { paper: 'rgb(21, 28, 29)', ink: 'rgb(242, 243, 235)' } };
 
 // key, festival, clock, saved ids, extra storage, widths, expected essentials, phase
+// 'tickets' appears only where the festival has officialEvent.tickets and has not ended (Nocturnal here).
 const FIXTURES = [
   ['pre-empty', 'edc-lv-2026', '2026-05-01T18:00:00Z', [], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
   ['pre-saved', 'edc-lv-2026', '2026-05-01T18:00:00Z', ['k15', 'k16', 'q17', 'bp8', 'n4', 'k1', 'k9'], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
@@ -55,7 +56,7 @@ const FIXTURES = [
   ['day-saved', 'edc-lv-2026', '2026-05-17T07:50:00Z', ['k15', 'k16', 'q17', 'bp8'], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'lastnight', 'upcoming', 'basics', 'alerts'], 'live'],
   ['post', 'edc-lv-2026', '2026-06-01T18:00:00Z', ['k15', 'k16', 'q17', 'bp8'], { plursky_attended_v1: JSON.stringify({ 1: ['k15'] }) }, [390], ['map', 'basics', 'alerts'], 'post'],
   ['iii-pre', 'iii-points-2026', '2026-10-09T18:00:00Z', [], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
-  ['nocturnal', 'nocturnal-wonderland-2026', '2026-08-01T18:00:00Z', [], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
+  ['nocturnal', 'nocturnal-wonderland-2026', '2026-08-01T18:00:00Z', [], {}, [390, 320], ['map', 'tickets', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
   ['neutral', 'summerfest-2026', '2026-06-01T18:00:00Z', [], {}, [390], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
   // ACL on Weekend 2's last night (Sun Oct 11, 8:30pm CDT): the stamp carries that date, not Weekend 1's.
   ['acl-w2', 'acl-2026', '2026-10-12T01:30:00Z', [], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'lastnight', 'basics', 'alerts'], 'live'],
