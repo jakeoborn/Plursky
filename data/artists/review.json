@@ -14,6 +14,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "edc-thailand-2026:edcth-siren-th",
+  "printed": "Siren (TH)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "EDC Thailand prints Siren (TH) as a single artist with its own site ID. Leave the full billing as printed; do not merge with another Siren without identity evidence."
+ },
+ {
   "id": "day-zero-tulum-2027:dzt-rpr-soundsystem-raresh-rhadoo-petre-inspirescu",
   "printed": "RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)",
   "reason": "parenthetical names people",

@@ -425,7 +425,7 @@ function billSection(entry, names, editions) {
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">${own ? `Who's playing ${esc(cfg.name)}` : `Who played ${esc(nameNoYear(cfg))} ${past.year}`}</h2>
 ${own ? '' : `    <p class="note">${esc(cfg.name)}'s lineup is not on Plursky yet. These acts played the ${past.year} edition.</p>\n`}${rows.map((r, i) => `    <p class="bill-row bill-${BILL_SIZES[i][2]}">${r.map(x => `<a href="${artistHref(x.k)}">${esc(x.n)}</a>`).join('&nbsp;<span class="dot" aria-hidden="true">●</span> ')}</p>`).join('\n')}
-${more > 0 ? `    <p class="bill-more"><a href="#lineup-h">+ ${actsN(more)} more in the full lineup</a></p>\n` : ''}${!own ? `    <p class="bill-more"><a href="${editionHref(past)}">Open ${esc(past.name)} in Plursky</a></p>\n` : ''}    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+${more > 0 ? `    <p class="bill-more"><a href="#lineup-h">+ ${billedN(cfg, more)} more in the full lineup</a></p>\n` : ''}${!own ? `    <p class="bill-more"><a href="${editionHref(past)}">Open ${esc(past.name)} in Plursky</a></p>\n` : ''}    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>`;
 }
 
@@ -458,12 +458,12 @@ function lineupSection(entry, blocks, dates, names, hasTimes) {
   return `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(cfg.name)} lineup</h2>
-    <p>${actsN(names.length)} announced.</p>
+    <p>${billedN(cfg, names.length)} announced.</p>
 ${hasTimes ? '' : `    <p class="note">Plursky does not have stage assignments or set times for every act at ${esc(cfg.name)} yet; each row shows what it has.</p>\n`}    <ul class="lineup">
 ${rows.slice(0, LINEUP_SHOWN).join('\n')}
     </ul>
 ${rows.length > LINEUP_SHOWN ? `    <details class="more">
-      <summary>Show all ${actsN(rows.length)}</summary>
+      <summary>Show all ${billedN(cfg, rows.length)}</summary>
       <ul class="lineup">
 ${rows.slice(LINEUP_SHOWN).map(r => '  ' + r).join('\n')}
       </ul>
@@ -674,6 +674,9 @@ function ymdLabel(a, b) {
 // A billing line is one ACT: a B2B or a duo is one line and more than one
 // artist, so a count of lines is never printed as "artists" (f56).
 const actsN = n => `${n} act${n === 1 ? '' : 's'}`;
+// stageScope festivals count billed sets (a b2b line is one set, several performers),
+// never unique performers and never all festival programming.
+const billedN = (cfg, n) => cfg.stageScope ? `${n} billed set${n === 1 ? '' : 's'}` : actsN(n);
 const editionHref = e => `/?tab=past&amp;edition=${esc(e.id)}`;
 // A year that has its own crawlable page (scripts/lib/past-pages.mjs) links
 // there; that page opens the edition in Plursky. Any other year opens in the app.
@@ -763,7 +766,7 @@ function pastSection(entry, editions, story, { isPast, next }) {
   // A finished edition the library holds: its own tile opens it in Past
   // Festivals, so the page's own lineup and set times are a tap away (Jake,
   // 2026-12-05: "make sure our data is linked to each festival page").
-  const own = story.own && `      <li class="now">${yr(story.own.year)}<a href="${editionHref(story.own)}">${esc(cfg.name)}</a> <span class="chip">This page</span> ${esc(cfg.dates)}, ${actsN(story.own.acts)}</li>`;
+  const own = story.own && `      <li class="now">${yr(story.own.year)}<a href="${editionHref(story.own)}">${esc(cfg.name)}</a> <span class="chip">This page</span> ${esc(cfg.dates)}, ${billedN(cfg, story.own.acts)}</li>`;
   const tiles = [
     ...editions.map(e => ({ year: e.year, html: e.datesOnly
       ? `      <li>${yr(e.year)}<a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
@@ -800,7 +803,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
   const cells = [
     ['When', `${esc(cfg.dates)}${blocks.length > 1 ? `<span class="sub">${blocks.length} weekends</span>` : ''}`],
     cfg.location && ['Where', esc(cfg.location)],
-    ['Lineup', names.length ? `<a href="#lineup-h">${actsN(names.length)}</a>` : 'Not on Plursky yet'],
+    ['Lineup', names.length ? `<a href="#lineup-h">${billedN(cfg, names.length)}</a>` : 'Not on Plursky yet'],
     ['Set times', has('schedule-h') ? '<a href="#schedule-h">On this page</a>' : officialTimes
       ? `<a href="${esc(officialTimes.url)}" rel="noopener">Official set times</a> <span class="sub">Not yet on Plursky</span>`
       : 'Not on Plursky yet'],
@@ -914,7 +917,10 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
   } else if (hasTimes) {
     const src = cfg.scheduleSource;
     // "full" only when every billed act has a time; otherwise say what is here (f56).
-    const schedLead = allTimed ? `The full ${cfg.name} schedule is` : `The ${cfg.name} set times Plursky has are`;
+    // cfg.stageScope festivals may have programming outside the published grid,
+    // so even a complete grid is "the published timetable", never "the full
+    // schedule".
+    const schedLead = allTimed ? (cfg.stageScope ? `The published ${cfg.name} timetable is` : `The full ${cfg.name} schedule is`) : `The ${cfg.name} set times Plursky has are`;
     items.push({
       q: `Have the ${cfg.name} set times been announced?`,
       a: src && src.official === true
@@ -939,7 +945,9 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
   if (names.length) {
     items.push({
       q: `Who is playing ${cfg.name}?`,
-      a: `${actsN(names.length)} ${names.length === 1 ? 'is' : 'are'} announced for ${cfg.name}, and every one of them is listed on this page.`,
+      a: cfg.stageScope
+        ? `${billedN(cfg, names.length)} ${names.length === 1 ? 'is' : 'are'} in the published ${cfg.name} lineup, and every one of them is listed on this page.`
+        : `${actsN(names.length)} ${names.length === 1 ? 'is' : 'are'} announced for ${cfg.name}, and every one of them is listed on this page.`,
     });
   }
 
@@ -950,8 +958,9 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
       q: `How many stages does ${cfg.name} have?`,
       // Ends at what this page actually shows. `stages.length` proves a stage
       // list exists; it proves nothing about what the app maps, so the answer
-      // does not claim it.
-      a: `${cfg.name} has ${stages.length} stage${stages.length === 1 ? '' : 's'}${cfg.locationShort ? ` at ${cfg.locationShort}` : ''}, each one listed on this page.`,
+      // does not claim it. cfg.stageScope qualifies the count itself when the
+      // published timetable may not be the festival's whole program.
+      a: `${cfg.name} has ${stages.length} stage${stages.length === 1 ? '' : 's'}${cfg.stageScope ? ` ${cfg.stageScope}` : ''}${cfg.locationShort ? ` at ${cfg.locationShort}` : ''}, each one listed on this page.`,
     });
   }
 
@@ -1109,9 +1118,9 @@ function stub(entry, statusOverride, lastmod) {
   });
 
   const desc = hasTimes
-    ? `${cfg.name} set times and lineup — ${actsN(names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
+    ? `${cfg.name} set times and lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
     : names.length
-      ? `${cfg.name} lineup — ${actsN(names.length)} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`
+      ? `${cfg.name} lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`
       : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
 
   // Real URLs from our data only (GSC Events, 2026-11-11). https or nothing.
