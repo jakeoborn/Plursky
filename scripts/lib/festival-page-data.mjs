@@ -191,6 +191,14 @@ export const editionHours = cfg => (cfg && hoursMatchEdition(cfg.hours, cfg.date
 // cfg.print, so the stamp cannot claim a check that did not happen. A
 // festival with no recorded read gets no stamp.
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+// Organizer schedule links are separate from ingested scheduleSource data.
+// The edition key prevents a rolling organizer URL from wiring other years.
+export function officialScheduleLink(id) {
+  return id === 'edc-thailand-2026'
+    ? { url: 'https://thailand.edc.com/en/set-times/', observedAt: '2026-12-13' }
+    : null;
+}
+
 export function checkedOn(cfg) {
   if (!cfg) return null;
   // Only a source the page lists (it has a link) counts, so the stamp's date

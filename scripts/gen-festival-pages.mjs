@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -795,12 +795,15 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
   const cfg = entry.config;
   const site = cfg.officialEvent && cfg.officialEvent.website;
   const has = h => body.includes(`id="${h}"`);
+  const officialTimes = officialScheduleLink(cfg.id);
   const host = u => String(u).replace(/^https?:\/\//, '').replace(/\/$/, '');
   const cells = [
     ['When', `${esc(cfg.dates)}${blocks.length > 1 ? `<span class="sub">${blocks.length} weekends</span>` : ''}`],
     cfg.location && ['Where', esc(cfg.location)],
     ['Lineup', names.length ? `<a href="#lineup-h">${actsN(names.length)}</a>` : 'Not on Plursky yet'],
-    ['Set times', has('schedule-h') ? '<a href="#schedule-h">On this page</a>' : 'Not on Plursky yet'],
+    ['Set times', has('schedule-h') ? '<a href="#schedule-h">On this page</a>' : officialTimes
+      ? `<a href="${esc(officialTimes.url)}" rel="noopener">Official set times</a> <span class="sub">Not yet on Plursky</span>`
+      : 'Not on Plursky yet'],
     has('map-h') && ['Map', `<a href="#map-h">${plate ? "Plursky's site plate" : "The festival's map"}</a>`],
     ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>`],
     facts?.age && ['Ages', `<a href="${esc(facts.age.url)}" rel="noopener">${esc(facts.age.min)}</a>${facts.age.note ? ` <span class="sub">${esc(facts.age.note)}</span>` : ''}${facts.age.alcohol ? ` <span class="sub">${esc(facts.age.alcohol)} to drink</span>` : ''}${factYear(facts.age, cfg)}`],
@@ -929,7 +932,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
     // what Plursky has; it may not say what the festival has done.
     items.push({
       q: `Have the ${cfg.name} set times been announced?`,
-      a: `Plursky does not have set times for ${cfg.name} yet. The announced lineup is listed on this page; the schedule will appear here when it is available.`,
+      a: `Plursky does not have set times for ${cfg.name} yet. ${officialScheduleLink(cfg.id) ? "Use the official set times link above. " : ""}The announced lineup is listed on this page; the schedule will appear here when it is available.`,
     });
   }
 
@@ -1176,6 +1179,7 @@ function stub(entry, statusOverride, lastmod) {
   const src = cfg.scheduleSource;
   const site = cfg.officialEvent && cfg.officialEvent.website;
   const checked = checkedOn(cfg);
+  const officialTimes = officialScheduleLink(cfg.id);
   const sources = [
     // The site's read date is shown like every other row's, so the stamp's
     // date (the newest read) is always one a reader can find in this list.
@@ -1186,6 +1190,7 @@ function stub(entry, statusOverride, lastmod) {
     // came from the same page is already cited by the Set times row.
     cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'}${cfg.lineupSource.observedAt ? `, read ${esc(cfg.lineupSource.observedAt)}` : ''})</li>`,
     src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'}${src.observedAt ? `, checked ${esc(src.observedAt)}` : ''})</li>`,
+    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official, checked ${esc(officialTimes.observedAt)})</li>`,
     cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official, checked ${esc(cfg.mapSource.observedAt)})</li>`,
     editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official, checked ${esc(cfg.hours.observedAt)})</li>`,
   ].filter(Boolean);
@@ -1558,7 +1563,7 @@ ${bodyHtml}
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, ${mapBacked ? 'find stages on a live map, ' : ''}meet your crew, and turn the weekend into a shareable recap.</p>
 ${entry.available
   ? (entry.scheduleTBA
-      ? (cfg.id === 'iii-points-2026' ? `    <p class="note">The full stage timetable is on this website. The app uses the same stage timetable.</p>\n` : `    <p class="note">${esc(cfg.name)} is open in the app with the lineup announced so far. Set times appear as soon as the festival publishes them.</p>\n`)
+      ? (cfg.id === 'iii-points-2026' ? `    <p class="note">The full stage timetable is on this website. The app uses the same stage timetable.</p>\n` : `    <p class="note">${esc(cfg.name)} is open in the app with the lineup announced so far. ${officialTimes ? 'The organizer schedule is linked above and is not yet in the app.' : 'Set times appear as soon as the festival publishes them.'}</p>\n`)
       : '')
   : `    <p class="note">${esc(cfg.name)} is not switchable in the app yet — it goes live once the official schedule is published. The links above open Plursky on the current festival.</p>\n`}${isPast && entry.available ? `    <p><a href="/?f=${esc(id)}&amp;tab=memories">Your ${esc(cfg.name)} Memories in Plursky</a>${next ? ` · Next edition: <a href="/f/${esc(next.config.id)}/">${esc(next.config.name)}</a>` : ''}</p>\n` : ''}  </section>
 
