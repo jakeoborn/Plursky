@@ -287,7 +287,8 @@ export function build(root = ROOT, overrides = null) {
 
   // A sourced ruling replaces the parser's reading of that printing.
   const ruled = (o, printed) => {
-    const tagless = o.setTag ? printed.replace(/\s*\([^()]*\)\s*$/, '') : printed;
+    const split = o.setTag ? splitSetTag(printed) : null;
+    const tagless = split && split.setTag === o.setTag ? split.name : o.setTag ? printed.replace(/\s*\([^()]*\)\s*$/, '') : printed;
     const project = o.performers.some(x => x.role === 'project');
     return { act: keyOf(tagless), setTag: o.setTag || null, kind: project ? 'project' : 'performer', ruled: true,
       performers: o.performers.map(x => ({ key: keyOf(x.name), role: x.role, name: x.name, ...(x.parents ? { parents: x.parents.map(keyOf), parentNames: x.parents } : {}) })), review: null };
