@@ -25,6 +25,8 @@
   }
   function splitSetTag(printed) {
     var name = String(printed).trim();
+    // EDC Thailand 2026 prints this exact billed set without delimiters.
+    if (name === "Showtek Hardstyle Set") return { name: "Showtek", setTag: "Hardstyle Set", paren: null };
     // A set tag the page marks with square brackets or stars ("Noisecontrollers
     // [LIVE]", "Ophidian *BLACKBOX SET*") is lifted like a bracketed one; any
     // other such mark stays part of the name ("A*S*Y*S*", "MARLO [TECH ENERGY]").

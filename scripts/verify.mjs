@@ -2713,6 +2713,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Sheet host — portalled sheets open in the app column, not across a desktop window");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-sheet-host.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Sheet host failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Moment tombstones — a moment deleted on one device stays deleted after sync (board M27)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-moment-tombstones.mjs"],
@@ -3137,6 +3148,18 @@ for (const [script, label] of [
   }
 }
 
+// Festival photo galleries: openly licensed Commons photos, credited.
+{
+  console.log("▸ Festival gallery — Commons photos credited on /f/ pages and the Today page");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-festival-gallery.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`festival gallery failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Item 6: festival list rows carry official art from the festival-art ledger
 // (or a tile in the festival's own accent) and a right-aligned state chip.
 {

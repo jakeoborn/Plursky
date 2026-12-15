@@ -709,7 +709,7 @@
     }
    ],
    "why": "The parenthetical names the two artists behind the billed project: Leveltronics is a project with Subtronics and Level Up as parents (the Tchami x Malaa (No Redemption) rule, reversed). Both parents are billed on their own elsewhere in the data.",
-   "source": "https://thailand.edc.com/en/lineup/"
+   "source": "https://thailand.edc.com/en/set-times/"
   },
   {
    "printed": "Adnan Veron x HBRP",
@@ -7354,9 +7354,25 @@
    ],
    "why": "The printing names the MC as \"MC <name>\" (or \"<name> MC\"): the DJ is the performer and the MC is credited as MC on the same set.",
    "source": "https://mexico.electricdaisycarnival.com/en/lineup/set-times/"
+  },
+  {
+   "printed": "Showtek Hardstyle Set",
+   "performers": [
+    {
+     "name": "Showtek",
+     "role": "performer"
+    }
+   ],
+   "setTag": "Hardstyle Set",
+   "why": "EDC Thailand prints the tag bare (\"Showtek Hardstyle Set\"); EDC Las Vegas 2025, EDC Mexico 2024 and Escape Halloween 2026 print the same bill as \"Showtek (Hardstyle Set)\". Showtek is the performer and \"Hardstyle Set\" is the set tag, so the bare printing is kept as printed and lifted by this ruling.",
+   "source": "https://thailand.edc.com/en/set-times/"
   }
  ],
  "pending": [
+  {
+   "printed": "Siren (TH)",
+   "why": "EDC Thailand prints Siren (TH) as a single artist with its own site ID. Leave the full billing as printed; do not merge with another Siren without identity evidence."
+  },
   {
    "printed": "Endymion ft Murda",
    "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."

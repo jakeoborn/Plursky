@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -709,7 +724,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Governors Ball 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Governors Ball<span class="loc"> · Flushing Meadows</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/governors-ball/1.webp" width="960" height="640" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Governors Ball<span class="loc"> · Flushing Meadows</span></span></div>
    <div class="poster-copy">
   <h1>Governors Ball 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Jun 5–7, 2026 · Flushing Meadows Corona Park · Queens, NY</p>
@@ -721,7 +736,7 @@
  </div>
 </div>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#eat-h">Eat</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#photos-h">Photos</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
@@ -731,6 +746,15 @@
     <p class="bill-row bill-md"><a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/wet-leg/">Wet Leg</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dominic-fike/">Dominic Fike</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mariah-the-scientist/">Mariah the Scientist</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/2hollis/">2hollis</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/del-water-gap/">Del Water Gap</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/flipturn/">Flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/holly-humberstone/">Holly Humberstone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/king-princess/">King Princess</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/slayyyter/">Slayyyter</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-dare/">The Dare</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ravyn-lenae/">Ravyn Lenae</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 37 acts more in the full lineup</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Governors Ball</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/governors-ball/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="Gov Ball Flume"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Gov_Ball_Flume_(Unsplash).jpg" rel="noopener">Andre Benz trapnation</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener">CC0 1.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/governors-ball/2.webp" width="960" height="540" loading="lazy" decoding="async" alt="Governor&#39;s Ball Sign"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Governor%27s_Ball_Sign.jpg" rel="noopener">Zusowski</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/governors-ball/3.webp" width="960" height="640" loading="lazy" decoding="async" alt="Das Racist Governors Ball"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Das_Racist_Governors_Ball_2011.jpg" rel="noopener">LG Rocket</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
@@ -1135,7 +1159,7 @@
       <li>Set times: <a href="https://governorsballmusicfestival.com/schedule" rel="noopener">https://governorsballmusicfestival.com/schedule</a> (official, checked 2026-08-28)</li>
       <li>Map: <a href="https://support.govball.com/hc/en-us/articles/11579732251284-Is-there-a-current-festival-map" rel="noopener">https://support.govball.com/hc/en-us/articles/11579732251284-Is-there-a-current-festival-map</a> (official, checked 2026-09-24)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-15">2026-12-15</time>.</p>
   </section>
 
   <footer>

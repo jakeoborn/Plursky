@@ -14992,6 +14992,9 @@ function PlusSheet({
     style: {
       marginTop: "auto",
       width: "100%",
+      maxWidth: 560,
+      alignSelf: "center",
+      boxSizing: "border-box",
       flexShrink: 0,
       position: "relative",
       background: "var(--paper-3)",
@@ -15065,7 +15068,7 @@ function PlusSheet({
     layout: "sheet",
     step: step,
     onStep: setStep
-  }))), document.body);
+  }))), sheetHost());
 }
 function _payoffMoments() {
   try {
@@ -15755,7 +15758,7 @@ function PlusGate({
       "data-plan-name": true,
       style: {
         flex: "1 1 120px",
-        minWidth: 0
+        overflowWrap: "anywhere"
       }
     }, React.createElement("span", {
       style: {
@@ -15775,11 +15778,13 @@ function PlusGate({
       "data-plan-price": true,
       style: {
         marginLeft: "auto",
+        maxWidth: "100%",
+        textAlign: "right",
+        overflowWrap: "anywhere",
         fontSize: 17,
         lineHeight: "22px",
         fontWeight: 600,
-        fontVariantNumeric: "tabular-nums",
-        whiteSpace: "nowrap"
+        fontVariantNumeric: "tabular-nums"
       }
     }, price ? `${price}${p.unit}` : React.createElement("span", {
       style: {
@@ -18998,7 +19003,7 @@ function LiveCheckinSheet({
       justifyContent: "flex-end",
       flexWrap: "wrap"
     }
-  }, btn("CANCEL", onCancel), !choosing && btn("CHANGE SET", () => setChoosing(true)), btn("SAVE CHECK-IN", onSave, true, mustChoose || !res.night))))), document.body);
+  }, btn("CANCEL", onCancel), !choosing && btn("CHANGE SET", () => setChoosing(true)), btn("SAVE CHECK-IN", onSave, true, mustChoose || !res.night))))), sheetHost());
 }
 function NowPlayingBar() {
   var [liveState, setLiveState] = React.useState({

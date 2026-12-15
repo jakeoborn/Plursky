@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -399,7 +414,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">World Club Dome 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">World Club Dome<span class="loc"> · Deutsche Bank Park</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/world-club-dome/1.webp" width="960" height="720" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">World Club Dome<span class="loc"> · Deutsche Bank Park</span></span></div>
    <div class="poster-copy">
   <h1>World Club Dome 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jun 4–6, 2027 · Deutsche Bank Park · Frankfurt, Germany</p>
@@ -413,7 +428,7 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
@@ -424,6 +439,13 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-row bill-md"><a href="/artists/lilly-palmer/">Lilly Palmer</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-k8/">Miss K8</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/robin-schulz/">Robin Schulz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/azyr/">AZYR</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kasia/">KASIA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/olympe/">Olympe</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/holy-priest/">Holy Priest</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-avantgarde/">Chris Avantgarde</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lovra/">LOVRA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cloudy/">Cloudy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bebe-rexha/">Bebe Rexha</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/le-shuuk/">Le Shuuk</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=world-club-dome-2026">Open World Club Dome 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from World Club Dome</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/world-club-dome/1.webp" width="960" height="720" loading="lazy" decoding="async" alt="World Club Dome photo 1 of 1"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Julian_Jordan_@_World_Club_Dome_Winter_Edition_2017_(2).jpg" rel="noopener">Julia Keiser</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -577,7 +599,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.worldclubdome.com/" rel="noopener">https://www.worldclubdome.com/</a> (read 2026-11-17)</li>
       <li>Tickets: <a href="https://www.worldclubdome.com/en/tickets" rel="noopener">https://www.worldclubdome.com/en/tickets</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-14">2026-12-14</time>.</p>
   </section>
 
   <footer>
