@@ -129,3 +129,25 @@ Indexing is not instant. A brand-new domain property typically takes days to a
 couple of weeks before the festival pages show up for lineup queries. The pages
 being crawlable at all is the change here; ranking follows separately, and mostly
 follows from the lineup content actually being complete and current.
+
+## "Server error (5xx)" in the indexing report
+
+Search Console mailed this reason on 2026-12-14. Checked 2026-12-15: three full
+passes over all 12,210 sitemap URLs as Googlebot found every page answering 200,
+except 1 or 2 random URLs per pass that answered `503` once and `200` on the
+next request. The 503 body is GitHub Pages' own "Unicorn!" error page (headers
+`x-github-request-id`, `via: varnish`) behind Cloudflare, whose cache status for
+HTML is `DYNAMIC` (not cached), so every Googlebot hit reaches GitHub's origin.
+Nothing in the repo causes it: the Tollbit worker on the zone passes requests
+through untouched.
+
+What to do:
+
+- Open the report's **Server error (5xx)** list. If its URLs load now, press
+  **Validate fix**. Google retries the pages either way.
+- `site-watchdog` retries a 429/5xx, so these never turn the job red. It now
+  prints them as `⚠ origin blips` (and a run warning), so the rate stays visible.
+- To stop them reaching Google at all, Cloudflare has to cache HTML: a cache
+  served page is answered stale when the origin returns 5xx. That needs a Cache
+  Rule on the zone plus a cache refresh after each Pages deploy, or pages would
+  stay old after a push. Not set up as of 2026-12-15.
