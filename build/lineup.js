@@ -2199,7 +2199,7 @@ function LineupScreen({
       marginTop: 2,
       fontWeight: 400
     }
-  }, "The full lineup is here. Save the acts you want and the schedule fills itself in as soon as ", FESTIVAL_CONFIG.shortName || "the festival", " publishes it.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
+  }, FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here.", " Save the acts you want and the schedule fills itself in as soon as ", FESTIVAL_CONFIG.shortName || "the festival", " publishes it.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
     var {
       acts,
       billed
