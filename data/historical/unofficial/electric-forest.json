@@ -236,7 +236,7 @@
     "year": 2018,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-06-21",
@@ -280,6 +280,12 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "B2B2B2B2B"
+      ],
+      "why": "A back-to-back slot that names none of its acts, not a billed set by a named act."
+    }
   }
 }

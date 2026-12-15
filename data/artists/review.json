@@ -2114,6 +2114,41 @@
   "why": "A label showcase billing (\"Crew Love:\") whose list joins names with \"+\" and \"/\": the page does not say which names are acts of their own (Wolf + Lamb is itself one duo's name). The billing renders as printed until a source rules it."
  },
  {
+  "id": "electric-forest-2018:d2:the-observatory:0015:29-palms-oooh-and-boreta-the-glitch-mob",
+  "printed": "29 Palms (Oooh & Boreta / The Glitch Mob)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "electric-forest-2018:d2:tripolee:1530:fury-w-mc-dino",
+  "printed": "Fury w/ MC Dino",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "electric-forest-2018:d2:sherwood-court:2145:floating-points-solo-live",
+  "printed": "Floating Points (Solo Live)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "electric-forest-2018:d4:carousel-club:2130:star-kitchen-ft-marc-brownstein",
+  "printed": "Star Kitchen ft. Marc Brownstein",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "electric-forest-2018:d8:sherwood-court:2000:boogie-t-rio-live-band",
+  "printed": "Boogie T.Rio (Live Band)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "electric-forest-2019:d1:jubilee:1830:knower-full-band",
   "printed": "Knower (Full Band)",
   "reason": "parenthetical is not a known set tag",
@@ -5495,15 +5530,15 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:13",
-  "printed": "13",
+  "id": "key:i-o",
+  "printed": "i_o",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:i-o",
-  "printed": "i_o",
+  "id": "key:13",
+  "printed": "13",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -5885,6 +5920,13 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at Nocturnal Wonderland 2022 and Lights All Night 2026 (from a press relay of the poster). Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+ },
+ {
+  "id": "key:pho",
+  "printed": "Pho",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
   "id": "key:nez",

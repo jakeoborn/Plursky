@@ -154,8 +154,10 @@ const decode = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => e[0] === "#" ?
 export function clashfinderTimes(html) {
   const out = [], re = /<div class="act[^"]*"[^>]*?data-start-time="(\d+)" data-end-time="(\d+)"[^>]*><span class="actTime">([^<]*)<\/span><span class="actNm">([\s\S]*?)<\/span>/g;
   let m;
+  // A slot the editor left without a name ("noname" ids, a blank actNm) is
+  // not a set: the page's text prints nothing for it.
   while ((m = re.exec(html))) out.push({ start: +m[1], end: +m[2], printed: m[3].trim(), act: decode(m[4].replace(/<[^>]+>/g, "")).replace(ZW, "").trim() });
-  return out;
+  return out.filter(x => x.act);
 }
 // "HH:MM" of a timestamp in a time zone.
 export const localHHMM = (ms, tz) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(ms));
