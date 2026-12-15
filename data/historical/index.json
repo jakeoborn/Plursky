@@ -9517,7 +9517,7 @@
    "top": [
     "Armin van Buuren",
     "Alesso",
-    "KSHMR"
+    "Porter Robinson"
    ]
   },
   {
@@ -16964,53 +16964,43 @@
    "name": "Lightning in a Bottle 2016",
    "year": 2016,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "laweekly.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
     {
      "day": 1,
-     "date": "2016-05-25",
-     "label": "Wednesday"
-    },
-    {
-     "day": 2,
      "date": "2016-05-26",
      "label": "Thursday"
     },
     {
-     "day": 3,
+     "day": 2,
      "date": "2016-05-27",
      "label": "Friday"
     },
     {
-     "day": 4,
+     "day": 3,
      "date": "2016-05-28",
      "label": "Saturday"
     },
     {
-     "day": 5,
+     "day": 4,
      "date": "2016-05-29",
      "label": "Sunday"
-    },
-    {
-     "day": 6,
-     "date": "2016-05-30",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 70,
-    "sets": 0
+    "stages": 5,
+    "artists": 160,
+    "sets": 162
    },
    "top": [
-    "Tokimonsta",
+    "TOKIMONSTA",
     "Big Gigantic",
-    "Jamie xx"
+    "Jamie XX"
    ]
   },
   {
@@ -17020,10 +17010,10 @@
    "name": "Lightning in a Bottle 2015",
    "year": 2015,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "ocweekly.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -17046,21 +17036,16 @@
      "day": 4,
      "date": "2015-05-24",
      "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2015-05-25",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 72,
-    "sets": 0
+    "stages": 5,
+    "artists": 152,
+    "sets": 157
    },
    "top": [
     "RL Grime",
-    "GRiZ",
+    "GRIZ",
     "John Digweed"
    ]
   },
@@ -17306,7 +17291,7 @@
    "top": [
     "Big Gigantic",
     "The Glitch Mob",
-    "Lee Burridge"
+    "El Papachango"
    ]
   },
   {
@@ -21277,10 +21262,10 @@
    "name": "Movement 2014",
    "year": 2014,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "ihouseu.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -21301,9 +21286,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 120,
-    "sets": 0
+    "stages": 5,
+    "artists": 121,
+    "sets": 121
    },
    "top": [
     "Jamie Jones",
@@ -27682,10 +27667,10 @@
    "name": "Sunset Music Festival 2015",
    "year": 2015,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mor-tv.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -27701,14 +27686,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 49,
-    "sets": 0
+    "stages": 3,
+    "artists": 57,
+    "sets": 57
    },
    "top": [
-    "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "OLIVER HELDENS"
+    "Armin van Buuren",
+    "Tiesto",
+    "Oliver Heldens"
    ]
   },
   {
@@ -27718,10 +27703,10 @@
    "name": "Sunset Music Festival 2014",
    "year": 2014,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "thatdrop.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -27737,9 +27722,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 47,
-    "sets": 0
+    "stages": 3,
+    "artists": 59,
+    "sets": 59
    },
    "top": [
     "Hardwell",

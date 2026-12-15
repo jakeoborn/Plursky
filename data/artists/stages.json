@@ -8788,6 +8788,48 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:lightning-stage",
+     "names": [
+      {
+       "printed": "Lightning Stage",
+       "editions": [
+        "lightning-in-a-bottle-2015",
+        "lightning-in-a-bottle-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:thunder-stage",
+     "names": [
+      {
+       "printed": "Thunder Stage",
+       "editions": [
+        "lightning-in-a-bottle-2015",
+        "lightning-in-a-bottle-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:the-woogie",
+     "names": [
+      {
+       "printed": "The Woogie",
+       "editions": [
+        "lightning-in-a-bottle-2015",
+        "lightning-in-a-bottle-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10984,6 +11026,19 @@
        "printed": "Opportunity Detroit",
        "editions": [
         "movement-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:moog",
+     "names": [
+      {
+       "printed": "Moog",
+       "editions": [
+        "movement-2014"
        ]
       }
      ],
@@ -14465,6 +14520,32 @@
        "printed": "Cooldown Tent",
        "editions": [
         "sunset-on-the-river-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sunset-on-the-river:sunrise-stage",
+     "names": [
+      {
+       "printed": "Sunrise Stage",
+       "editions": [
+        "sunset-on-the-river-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sunset-on-the-river:sunshine-stage",
+     "names": [
+      {
+       "printed": "Sunshine Stage",
+       "editions": [
+        "sunset-on-the-river-2014"
        ]
       }
      ],

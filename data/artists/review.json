@@ -2758,6 +2758,48 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "lightning-in-a-bottle-2015:d4:the-woogie:1600:wolf-lamb",
+  "printed": "Wolf + Lamb",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lightning-in-a-bottle-2016:d2:lightning-stage:1230:yoga-of-bass-w-fred-nasty-and-claire-thompson",
+  "printed": "Yoga of Bass w/ FreD Nasty & Claire Thompson",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lightning-in-a-bottle-2016:d2:pagoda-bar:1415:11-11-imagika-om-and-beatty",
+  "printed": "11:11 (Imagika Om & Beatty)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lightning-in-a-bottle-2016:d3:lightning-stage:1200:yoga-under-the-earth-harp-feat-kishan-shah",
+  "printed": "Yoga Under the Earth Harp feat. Kishan Shah",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lightning-in-a-bottle-2016:d3:pagoda-bar:1930:parker-barrow",
+  "printed": "Parker + Barrow",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lightning-in-a-bottle-2016:d4:lightning-stage:1230:sonic-shamanic-yoga-w-nicole-doherty-feat-marques-wyatt",
+  "printed": "Sonic Shamanic Yoga w/ Nicole Doherty feat. Marques Wyatt",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "lightning-in-a-bottle-2018:d4:crossroads:2130:comunit-takeover-w-itzone-jonn-wuuan",
   "printed": "Comunit Takeover w/ Itzone, Jonn, Wuuan",
   "reason": "feat / with billing",
@@ -3176,6 +3218,27 @@
   "reason": "parenthetical names people",
   "pending": true,
   "why": "Left as printed: the parenthetical names people, but whether they are the members behind Don Dada or acts in their own right is not sourced (the Bunny (Rabbit in the Moon) rule), so the billing is neither split nor credited to them."
+ },
+ {
+  "id": "movement-2014:d1:moog:1830:riff-raff-w-lil-debbie",
+  "printed": "RiFF RAFF w/ Lil Debbie",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "movement-2014:d1:moog:2230:ed-rush-and-optical-w-mc-armanni-reign",
+  "printed": "Ed Rush & Optical w/ MC Armanni Reign",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "movement-2014:d2:underground:1800:zeitgeber-speedy-j-and-lucy",
+  "printed": "Zeitgeber (Speedy J & Lucy)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
   "id": "movement-2016:d2:red-bull-music-academy:2130:will-sessions-feat-amp-fiddler-live",
@@ -6076,6 +6139,13 @@
   "why": "Short name billed at Nocturnal Wonderland 2022 and Lights All Night 2026 (from a press relay of the poster). Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
+  "id": "key:ott",
+  "printed": "Ott",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:pho",
   "printed": "Pho",
   "reason": "very short name billed at more than one festival brand",
@@ -6134,6 +6204,20 @@
  {
   "id": "key:anz",
   "printed": "ANZ",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:dov",
+  "printed": "DOV",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:m-nt",
+  "printed": "M!NT",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
