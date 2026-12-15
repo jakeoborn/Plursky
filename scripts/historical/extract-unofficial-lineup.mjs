@@ -192,42 +192,47 @@ export function extract(id) {
         const offs = [...new Set([...html.matchAll(/["']?\btzOffset["']?\s*:\s*(-?\d+)/g)].map(m => +m[1]))];
         if (offs.length > 1) throw new Error(`${id}: ${hf} declares several tzOffset values (${offs.join(", ")})`);
         if (offs.length && (Math.abs(offs[0]) > 14 * 3600 || offs[0] % 60)) throw new Error(`${id}: ${hf} declares tzOffset ${offs[0]}, not an offset in seconds`);
-        offsets.add(offs.length ? offs[0] : null);
+        const off = offs.length ? offs[0] : null;
+        offsets.add(off);
         const n = r.page.days.reduce((x, d) => x + d.stages.reduce((y, st) => y + st.acts.length, 0), 0);
         if (own.length !== n) throw new Error(`${id}: ${hf} has ${own.length} timed sets, the text ${n}`);
-        times.push(...own);
-        files.push({ file: r.name ? `${r.name}/source.html` : "source.html", sha256: sha256(readFileSync(hf)), sets: n });
+        times.push(...own.map(t => ({ ...t, off })));
+        files.push({ file: r.name ? `${r.name}/source.html` : "source.html", sha256: sha256(readFileSync(hf)), sets: n, off });
       }
-      if (offsets.size > 1) throw new Error(`${id}: the pages declare different tzOffset values`);
+      // Two weekends' pages may each declare their own offset (an editor set
+      // Central time for Electric Forest 2017's second weekend): each set is
+      // then read at its own page's offset, and the ledger names each page's.
+      if (offsets.size > 1 && offsets.has(null)) throw new Error(`${id}: some pages declare a tzOffset and some do not`);
       pageOffset = [...offsets][0];
-      clock = { ...files[0], ...(pageOffset !== null ? { pageOffset } : { timezone: ed.timezone }), ...(files.length > 1 && { parts: files.slice(1) }) };
+      const perPage = ({ off, ...f }) => offsets.size > 1 ? { ...f, pageOffset: off } : f;
+      clock = { ...perPage(files[0]), ...(offsets.size === 1 && (pageOffset !== null ? { pageOffset } : { timezone: ed.timezone })), ...(files.length > 1 && { parts: files.slice(1).map(perPage) }) };
     }
     const hm = t => { const [h, m] = t.split(":").map(Number); return `${h % 12}:${m}`; };
     // A set belongs to a day's night when it starts that day, or the next
     // morning before the edition's rollover hour (the hour the build and the
     // validator use to place a set after midnight on the night before).
-    const wall = ms => new Date(ms + pageOffset * 1000).toISOString();
-    const dateIn = ms => pageOffset !== null ? wall(ms).slice(0, 10) : new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
-    const clockAt = ms => pageOffset !== null ? wall(ms).slice(11, 16) : localHHMM(ms, ed.timezone);
+    const wall = (ms, off) => new Date(ms + off * 1000).toISOString();
+    const dateIn = (ms, off) => off !== null ? wall(ms, off).slice(0, 10) : new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
+    const clockAt = (ms, off) => off !== null ? wall(ms, off).slice(11, 16) : localHHMM(ms, ed.timezone);
     const nextDay = d => new Date(Date.parse(d + "T12:00:00Z") + 864e5).toISOString().slice(0, 10);
-    const early = ms => +clockAt(ms).slice(0, 2) < (ed.rolloverHour ?? 6);
-    const onNight = (ms, d) => dateIn(ms) === d || (dateIn(ms) === nextDay(d) && early(ms));
+    const early = (ms, off) => +clockAt(ms, off).slice(0, 2) < (ed.rolloverHour ?? 6);
+    const onNight = (ms, d, off) => dateIn(ms, off) === d || (dateIn(ms, off) === nextDay(d) && early(ms, off));
     // When that reads two sets onto one night (the same billing at the same
     // printed time on consecutive nights), a set before the rollover hour on
     // its own date is the night before's.
-    const strictly = (ms, d) => (dateIn(ms) === d && !early(ms)) || (dateIn(ms) === nextDay(d) && early(ms));
+    const strictly = (ms, d, off) => (dateIn(ms, off) === d && !early(ms, off)) || (dateIn(ms, off) === nextDay(d) && early(ms, off));
     const printedAs = new Map();
     for (const d of page.days) for (const st of d.stages) for (const a of st.acts) { const k = `${a.start} - ${a.end}|${slug(a.act)}`; printedAs.set(k, (printedAs.get(k) || 0) + 1); }
     const toClock = (a, day) => {
-      let hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, dates[day - 1]));
+      let hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, dates[day - 1], t.off));
       const agree = h => h.length && h.every(t => t.start === h[0].start && t.end === h[0].end);
-      if (!agree(hits)) hits = hits.filter(t => strictly(t.start, dates[day - 1]));
+      if (!agree(hits)) hits = hits.filter(t => strictly(t.start, dates[day - 1], t.off));
       // The same billing at the same printed time twice on a night (two
       // stages' "Surprise" sets) is one reading: any of its timestamps will do
       // when they all agree and the page prints no more such sets than that.
       if (!agree(hits) || hits.length > printedAs.get(`${a.start} - ${a.end}|${slug(a.act)}`)) throw new Error(`${id}: "${a.start} - ${a.end} ${a.act}" on ${dates[day - 1]} matches ${hits.length} timestamps in source.html`);
       const t = hits[0]; t.used = true;
-      const start = clockAt(t.start), end = clockAt(t.end);
+      const start = clockAt(t.start, t.off), end = clockAt(t.end, t.off);
       if (hm(start) !== hm(a.start) || hm(end) !== hm(a.end)) throw new Error(`${id}: ${a.act}: the page's timestamp reads ${start}-${end}, not ${a.start}-${a.end} on a 12-hour clock`);
       return { start, end };
     };

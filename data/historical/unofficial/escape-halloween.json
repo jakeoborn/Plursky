@@ -23,7 +23,7 @@
     "year": 2016,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-10-28",
@@ -33,7 +33,11 @@
         "2016-10-29",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Sonny Fedora": "Sonny Fodera"
+    },
+    "billingSpellingsWhy": "The timetable misspells Sonny Fodera, as the lineup bills the act."
   },
   "escape-halloween-2014": {
     "festivalId": "escape-halloween",

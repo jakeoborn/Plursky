@@ -3119,6 +3119,20 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "das-energi:energi-field-temple-of-boom",
+     "names": [
+      {
+       "printed": "Energi Field: Temple of Boom",
+       "editions": [
+        "das-energi-2016",
+        "das-energi-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -5315,6 +5329,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "edc-lv:wench-art-car",
+     "names": [
+      {
+       "printed": "Wench Art Car",
+       "editions": [
+        "edc-las-vegas-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-lv:kalliope-art-car",
+     "names": [
+      {
+       "printed": "Kalliope Art Car",
+       "editions": [
+        "edc-las-vegas-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-lv:corona-electric-beach",
+     "names": [
+      {
+       "printed": "Corona Electric Beach",
+       "editions": [
+        "edc-las-vegas-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6252,6 +6305,32 @@
        "printed": "The Honeycomb",
        "editions": [
         "electric-forest-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-forest:the-hanger",
+     "names": [
+      {
+       "printed": "The Hanger",
+       "editions": [
+        "electric-forest-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-forest:observatory",
+     "names": [
+      {
+       "printed": "Observatory",
+       "editions": [
+        "electric-forest-2017"
        ]
       }
      ],
@@ -7742,6 +7821,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "hard-summer:corona-electric-beach-stage",
+     "names": [
+      {
+       "printed": "Corona Electric Beach Stage",
+       "editions": [
+        "hard-summer-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -8157,6 +8249,45 @@
        "printed": "Boiler Room",
        "editions": [
         "iii-points-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:sunset-noon",
+     "names": [
+      {
+       "printed": "Sunset @ Noon",
+       "editions": [
+        "iii-points-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:s3ctor-3",
+     "names": [
+      {
+       "printed": "S3ctor 3",
+       "editions": [
+        "iii-points-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:the-white-dragon",
+     "names": [
+      {
+       "printed": "The White Dragon",
+       "editions": [
+        "iii-points-2017"
        ]
       }
      ],
@@ -9945,6 +10076,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:itau",
+     "names": [
+      {
+       "printed": "Itaú",
+       "editions": [
+        "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:acer",
+     "names": [
+      {
+       "printed": "Acer",
+       "editions": [
+        "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:kidzapalooza",
+     "names": [
+      {
+       "printed": "Kidzapalooza",
+       "editions": [
+        "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10775,6 +10945,45 @@
        "printed": "Tito's River Garden",
        "editions": [
         "movement-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:movement-main-stage",
+     "names": [
+      {
+       "printed": "Movement Main Stage",
+       "editions": [
+        "movement-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:thump",
+     "names": [
+      {
+       "printed": "Thump",
+       "editions": [
+        "movement-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:opportunity-detroit",
+     "names": [
+      {
+       "printed": "Opportunity Detroit",
+       "editions": [
+        "movement-2016"
        ]
       }
      ],
