@@ -357,6 +357,9 @@ function IOSDevice({
     }
   }, children));
 }
+function sheetHost() {
+  return document.querySelector(".ps-shell") || document.body;
+}
 function IOSKeyboard({
   dark = false
 }) {

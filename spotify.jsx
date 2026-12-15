@@ -10552,7 +10552,9 @@ function PlusSheet({ feature, onClose }) {
           scroll from its top. Never centred: a centred sheet taller than the
           window clipped RESTORE (Guideline 3.1.1) on 2026-09-07. */}
       <div role="dialog" aria-modal="true" aria-label="Plursky+" onClick={stop} style={{
-        marginTop: "auto", width: "100%", flexShrink: 0, position: "relative",
+        // Capped and centred on a wide window, like the other bottom sheets;
+        // a phone (<560px) is unchanged.
+        marginTop: "auto", width: "100%", maxWidth: 560, alignSelf: "center", boxSizing: "border-box", flexShrink: 0, position: "relative",
         background: "var(--paper-3)", color: "var(--ink)", borderRadius: "14px 14px 0 0",
         padding: "8px 20px calc(24px + env(safe-area-inset-bottom, 0px))",
       }}>
@@ -10575,7 +10577,7 @@ function PlusSheet({ feature, onClose }) {
         <PlusGate feature={feature} layout="sheet" step={step} onStep={setStep} />
       </div>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
@@ -10986,11 +10988,15 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
                   border: on ? "none" : "1.5px solid var(--line-2)", background: on ? "var(--signal)" : "transparent",
                   color: "var(--on-signal)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 800,
                 }}>{on ? "✓" : ""}</span>
-                <span data-plan-name style={{ flex: "1 1 120px", minWidth: 0 }}>
+                {/* No minWidth:0: the name may not shrink below its longest word, so a
+                    wide font or 200% text wraps the price to its own line (the row's
+                    flexWrap) instead of running the name under it; overflowWrap only
+                    for a single word wider than the row. */}
+                <span data-plan-name style={{ flex: "1 1 120px", overflowWrap: "anywhere" }}>
                   <span style={{ display: "block", fontSize: 17, lineHeight: "22px", fontWeight: 600 }}>{p.name}</span>
                   <span style={{ display: "block", fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{p.sub}</span>
                 </span>
-                <span data-plan-price style={{ marginLeft: "auto", fontSize: 17, lineHeight: "22px", fontWeight: 600, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>
+                <span data-plan-price style={{ marginLeft: "auto", maxWidth: "100%", textAlign: "right", overflowWrap: "anywhere", fontSize: 17, lineHeight: "22px", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
                   {price ? `${price}${p.unit}` : <span style={{ fontSize: 13, fontWeight: 500, color: "var(--text-2)" }}>{isNative ? "Loading…" : "App Store price"}</span>}
                 </span>
               </button>
@@ -12791,7 +12797,7 @@ function LiveCheckinSheet({ st, onPick, onSave, onCancel }) {
         </div>
       </div>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
