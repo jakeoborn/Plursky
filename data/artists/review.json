@@ -3780,6 +3780,13 @@
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
  },
  {
+  "id": "primavera-sound-2010:d3:atp:1900:michael-rotter-neu",
+  "printed": "Michael Rotter (NEU!)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "primavera-sound-2016:d2:ray-ban:0400:optimo-espacio",
   "printed": "OPTIMO (ESPACIO)",
   "reason": "parenthetical is not a known set tag",
@@ -4254,6 +4261,41 @@
   "reason": "feat / with billing",
   "pending": true,
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "sonar-2012:d2:sonarhall:1700:supersilent-feat-john-paul-jones",
+  "printed": "Supersilent feat. John Paul Jones",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "sonar-2012:d2:sonardome:1830:club-cheval-feat-canblaster-myd-panteros-666-and-sam-tiba",
+  "printed": "Club Cheval feat. Canblaster, Myd, Panteros 666 & Sam Tiba",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "sonar-2012:d2:sonarpub:0030:james-blake-dj",
+  "printed": "James Blake (DJ)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "sonar-2012:d2:sonarpub:0230:james-murphy-dj",
+  "printed": "James Murphy (DJ)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "sonar-2012:d3:sonarhall:1900:diamond-version-atsuhiro-ito",
+  "printed": "Diamond Version + Atsuhiro Ito",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
   "id": "sonar-2016:d2:sonarvillage-by-estrella-damm:1800:congo-natty-feat-congo-dubz-tenor-fly-nanci-and-phoebe",

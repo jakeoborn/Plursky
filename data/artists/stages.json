@@ -13549,6 +13549,71 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "primavera-sound:adidas",
+     "names": [
+      {
+       "printed": "Adidas",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:san-miguel",
+     "names": [
+      {
+       "printed": "San Miguel",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:vice",
+     "names": [
+      {
+       "printed": "Vice",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:auditori",
+     "names": [
+      {
+       "printed": "Auditori",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:myspace",
+     "names": [
+      {
+       "printed": "MySpace",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -14174,6 +14239,19 @@
        "printed": "Stage+D",
        "editions": [
         "sonar-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sonar:sonardome-2",
+     "names": [
+      {
+       "printed": "SonarDome",
+       "editions": [
+        "sonar-2012"
        ]
       }
      ],
@@ -19519,6 +19597,32 @@
        "printed": "CMC: Endless Music",
        "editions": [
         "world-club-dome-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "world-club-dome:neonsplash-music-tent",
+     "names": [
+      {
+       "printed": "Neonsplash @ Music Tent",
+       "editions": [
+        "world-club-dome-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "world-club-dome:dubstep-floor-music-tent",
+     "names": [
+      {
+       "printed": "Dubstep Floor @ Music Tent",
+       "editions": [
+        "world-club-dome-2014"
        ]
       }
      ],

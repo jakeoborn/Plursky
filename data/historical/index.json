@@ -4075,9 +4075,9 @@
     "sets": 0
    },
    "top": [
-    "Florence + The Machine",
     "Cold War Kids",
-    "Red Hot Chili Peppers"
+    "Red Hot Chili Peppers",
+    "Florence + The Machine"
    ]
   },
   {
@@ -24654,10 +24654,10 @@
    "name": "Primavera Sound 2010",
    "year": 2010,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "altafidelidad.org",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24678,14 +24678,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 109,
-    "sets": 0
+    "stages": 9,
+    "artists": 147,
+    "sets": 160
    },
    "top": [
     "Diplo",
     "Major Lazer",
-    "The XX"
+    "The xx"
    ]
   },
   {
@@ -25832,10 +25832,10 @@
    "name": "Sónar Barcelona 2012",
    "year": 2012,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "dodmagazine.es",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -25858,12 +25858,12 @@
    "counts": {
     "stages": 7,
     "artists": 116,
-    "sets": 0
+    "sets": 119
    },
    "top": [
     "Richie Hawtin",
     "Nina Kraviz",
-    "Deadmau5"
+    "deadmau5"
    ]
   },
   {
@@ -32950,11 +32950,11 @@
    "name": "World Club Dome 2014",
    "year": 2014,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "stadtleben.de",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -32969,9 +32969,9 @@
     }
    ],
    "counts": {
-    "stages": 1,
-    "artists": 15,
-    "sets": 0
+    "stages": 3,
+    "artists": 28,
+    "sets": 28
    },
    "top": [
     "Steve Aoki",
