@@ -176,7 +176,7 @@ for (const f of findings) (byKind[f.kind] ||= []).push(f);
 if (JSON_OUT) writeFileSync(JSON_OUT, JSON.stringify({ origin: ORIGIN, sitemaps, pages: pages.length, refs: refList.length, findings, blips }, null, 2) + '\n');
 const summary = `${pages.length} sitemap URL(s) from ${sitemaps.length} sitemap(s), ${refList.length} other internal link(s)/asset(s)`;
 if (blips.length) {
-  const msg = `origin blips: ${blips.length} request(s) answered 429/5xx, then 200 on a retry (Googlebot would have logged the error)`;
+  const msg = `origin blips: ${blips.length} request(s) answered 429/5xx, then answered on a retry (Googlebot would have logged the error)`;
   console.log(`⚠ ${msg}`);
   for (const b of blips.slice(0, 25)) console.log(`    ⚠ ${b.url} ${b.statuses.join(',')} -> ${b.then}`);
   if (blips.length > 25) console.log(`    … ${blips.length - 25} more (--json for all)`);
