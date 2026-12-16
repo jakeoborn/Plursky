@@ -779,11 +779,6 @@ export const EDITIONS = {
   // each act's stage (its printed times are not kept); 2018 is the
   // interactive lineup's cards, one day title per act. Nothing names a stage
   // in 2014-2016 or 2018.
-  "lollapalooza-brasil-2014": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2014", year: 2014,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2014-04-05", "Saturday"], ["2014-04-06", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 27 February 2014, five weeks before the festival. Changes after that day are not shown.",
-      source: "https://web.archive.org/web/20140227001309/http://www.lollapaloozabr.com/2014-line-up-por-dia" }] },
   "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
@@ -806,9 +801,6 @@ export const EDITIONS = {
   // or during the festival. The site header (or the title) prints the run with
   // its year; each list is headed by its day. Only Chile 2016 names a stage:
   // a Kidzapalooza list under each day.
-  "lollapalooza-chile-2014": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2014", year: 2014,
-    timezone: "America/Santiago", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2014-03-29", "Saturday"], ["2014-03-30", "Sunday"]] },
   "lollapalooza-chile-2015": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2015", year: 2015,
     timezone: "America/Santiago", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-14", "Saturday"], ["2015-03-15", "Sunday"]],

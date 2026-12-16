@@ -205,8 +205,8 @@
    },
    "top": [
     "Richie Hawtin",
-    "Joseph Capriati",
-    "Carl Cox"
+    "Carl Cox",
+    "Joseph Capriati"
    ]
   },
   {
@@ -1582,8 +1582,8 @@
    },
    "top": [
     "Excision",
-    "NGHTMRE",
-    "Borgore"
+    "Borgore",
+    "NGHTMRE"
    ]
   },
   {
@@ -3019,10 +3019,10 @@
    "name": "Beyond Wonderland SoCal 2015",
    "year": 2015,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "orangecountyedm.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -3038,12 +3038,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 59,
-    "sets": 0
+    "stages": 4,
+    "artists": 61,
+    "sets": 65
    },
    "top": [
-    "Tiesto",
+    "Tiësto",
     "Adam Beyer",
     "Hardwell"
    ]
@@ -4164,7 +4164,7 @@
    "top": [
     "Matt & Kim",
     "Third Eye Blind",
-    "Moonalice"
+    "Robert Delong"
    ]
   },
   {
@@ -4528,10 +4528,10 @@
    "name": "Bumbershoot 2015",
    "year": 2015,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "seattlemet.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -4552,9 +4552,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 85,
-    "sets": 0
+    "stages": 5,
+    "artists": 91,
+    "sets": 93
    },
    "top": [
     "Zedd",
@@ -6603,8 +6603,8 @@
    },
    "top": [
     "John Summit",
-    "Boys Noize",
-    "Claude Vonstroke"
+    "Claude Vonstroke",
+    "Boys Noize"
    ]
   },
   {
@@ -8714,8 +8714,8 @@
    },
    "top": [
     "Coone",
-    "D-Block & S-te-Fan",
-    "DJ Isaac"
+    "DJ Isaac",
+    "D-Block & S-te-Fan"
    ]
   },
   {
@@ -10595,10 +10595,10 @@
    "name": "EDC Las Vegas 2015",
    "year": 2015,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "neon.reviewjournal.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -10620,13 +10620,13 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 202,
-    "sets": 0
+    "artists": 212,
+    "sets": 221
    },
    "top": [
-    "Armin Van Buuren",
-    "Tiesto",
-    "Afrojack"
+    "Armin van Buuren",
+    "Tiësto",
+    "AFROJACK"
    ]
   },
   {
@@ -10636,10 +10636,10 @@
    "name": "EDC Las Vegas 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronic.vegas",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -10660,14 +10660,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 179,
-    "sets": 0
+    "stages": 8,
+    "artists": 222,
+    "sets": 227
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiesto"
+    "Tiësto"
    ]
   },
   {
@@ -11175,10 +11175,10 @@
    "name": "EDC Mexico 2015",
    "year": 2015,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "milenio.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11194,9 +11194,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 68,
-    "sets": 0
+    "stages": 4,
+    "artists": 73,
+    "sets": 73
    },
    "top": [
     "Tiësto",
@@ -11211,10 +11211,10 @@
    "name": "EDC Mexico 2014",
    "year": 2014,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "mehaceruido.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11230,9 +11230,9 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 48,
-    "sets": 0
+    "stages": 4,
+    "artists": 68,
+    "sets": 68
    },
    "top": [
     "Loco Dice",
@@ -11709,10 +11709,10 @@
    "name": "EDC Orlando 2012",
    "year": 2012,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "savepleasureisland.blogspot.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11728,14 +11728,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 49,
-    "sets": 0
+    "stages": 3,
+    "artists": 58,
+    "sets": 58
    },
    "top": [
     "Armin van Buuren",
     "Tiësto",
-    "Afrojack"
+    "AFROJACK"
    ]
   },
   {
@@ -15446,10 +15446,10 @@
    "name": "HARD Summer 2015",
    "year": 2015,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "music.mxdwn.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -15465,9 +15465,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 90,
-    "sets": 0
+    "stages": 5,
+    "artists": 97,
+    "sets": 97
    },
    "top": [
     "Zeds Dead",
@@ -15482,10 +15482,10 @@
    "name": "HARD Summer 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "festivalsherpa.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -15501,14 +15501,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 94,
-    "sets": 0
+    "stages": 5,
+    "artists": 98,
+    "sets": 98
    },
    "top": [
-    "TIESTO",
-    "MARTIN GARRIX",
-    "DJ SNAKE"
+    "Tiësto",
+    "Martin Garrix",
+    "DJ Snake"
    ]
   },
   {
@@ -15518,10 +15518,10 @@
    "name": "HARD Summer 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "Dancing Astronaut",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -15537,14 +15537,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 57,
-    "sets": 0
+    "stages": 4,
+    "artists": 64,
+    "sets": 65
    },
    "top": [
-    "ZEDD",
-    "DILLON FRANCIS",
-    "JUSTIN MARTIN"
+    "Zedd",
+    "Dillon Francis",
+    "Justin Martin"
    ]
   },
   {
@@ -15985,10 +15985,10 @@
    "name": "III Points 2015",
    "year": 2015,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "miaminewtimes.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -16010,13 +16010,13 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 132,
-    "sets": 0
+    "artists": 134,
+    "sets": 135
    },
    "top": [
     "The Martinez Brothers",
-    "DJ Tennis",
-    "Bonobo"
+    "Damian Lazarus",
+    "DJ Tennis"
    ]
   },
   {
@@ -16298,7 +16298,7 @@
    "top": [
     "Jamie Jones",
     "Seth Troxler",
-    "Joseph Capriati"
+    "Carl Cox"
    ]
   },
   {
@@ -16405,8 +16405,8 @@
    },
    "top": [
     "Jamie Jones",
-    "Joseph Capriati",
-    "Carl Cox"
+    "Carl Cox",
+    "Joseph Capriati"
    ]
   },
   {
@@ -16549,8 +16549,8 @@
    },
    "top": [
     "Richie Hawtin",
-    "Joseph Capriati",
-    "Carl Cox"
+    "Carl Cox",
+    "Joseph Capriati"
    ]
   },
   {
@@ -18809,7 +18809,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Don Diablo"
+    "Borgore"
    ]
   },
   {
@@ -18881,10 +18881,10 @@
    "name": "Lollapalooza Argentina 2014",
    "year": 2014,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lanacion.com.ar",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -18902,7 +18902,7 @@
    "counts": {
     "stages": 4,
     "artists": 50,
-    "sets": 0
+    "sets": 50
    },
    "top": [
     "Zedd",
@@ -19215,7 +19215,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Vintage Culture"
+    "Borgore"
    ]
   },
   {
@@ -19292,7 +19292,12 @@
    "name": "Lollapalooza Brasil 2014",
    "year": 2014,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19306,14 +19311,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 5,
+    "artists": 48,
+    "sets": 48
    },
    "top": [
     "Flux Pavilion",
     "Krewella",
-    "Flume"
+    "Disclosure"
    ]
   },
   {
@@ -19323,10 +19328,10 @@
    "name": "Lollapalooza Brasil 2013",
    "year": 2013,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "rollingstone.com.br",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19347,9 +19352,9 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 62,
-    "sets": 0
+    "stages": 6,
+    "artists": 69,
+    "sets": 74
    },
    "top": [
     "Steve Aoki",
@@ -19364,10 +19369,10 @@
    "name": "Lollapalooza Brasil 2012",
    "year": 2012,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "rollingstone.com.br",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19383,13 +19388,13 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 43,
-    "sets": 0
+    "stages": 5,
+    "artists": 49,
+    "sets": 49
    },
    "top": [
     "Skrillex",
-    "Bassnectar",
+    "BASSNECTAR",
     "Calvin Harris"
    ]
   },
@@ -19713,7 +19718,7 @@
    "top": [
     "Martin Garrix",
     "Oliver Heldens",
-    "Don Diablo"
+    "Borgore"
    ]
   },
   {
@@ -19785,7 +19790,12 @@
    "name": "Lollapalooza Chile 2014",
    "year": 2014,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19799,9 +19809,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 6,
     "artists": 66,
-    "sets": 0
+    "sets": 67
    },
    "top": [
     "Zedd",
@@ -19852,10 +19862,10 @@
    "name": "Lollapalooza Chile 2012",
    "year": 2012,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19871,14 +19881,14 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 44,
-    "sets": 0
+    "stages": 6,
+    "artists": 62,
+    "sets": 63
    },
    "top": [
     "Above & Beyond",
     "Skrillex",
-    "Bassnectar"
+    "BASSNECTAR"
    ]
   },
   {
@@ -20106,9 +20116,9 @@
     "sets": 206
    },
    "top": [
+    "Borgore",
     "Nghtmre",
-    "Slander",
-    "Borgore"
+    "Slander"
    ]
   },
   {
@@ -20354,7 +20364,7 @@
    "top": [
     "Excision",
     "Zeds Dead",
-    "NGHTMRE"
+    "Borgore"
    ]
   },
   {
@@ -21251,10 +21261,10 @@
    "name": "Movement 2015",
    "year": 2015,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "freep.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -21277,7 +21287,7 @@
    "counts": {
     "stages": 6,
     "artists": 138,
-    "sets": 0
+    "sets": 138
    },
    "top": [
     "Loco Dice",
@@ -21405,7 +21415,7 @@
    "top": [
     "Loco Dice",
     "Zeds Dead",
-    "The Martinez Brothers"
+    "Dillon Francis"
    ]
   },
   {
@@ -28470,8 +28480,8 @@
     "sets": 0
    },
    "top": [
-    "Skrillex",
     "Borgore",
+    "Skrillex",
     "Laidback Luke"
    ]
   },
@@ -31031,10 +31041,10 @@
    "name": "Ultra Europe 2015",
    "year": 2015,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "europske.noviny.sk",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -31057,12 +31067,12 @@
    "counts": {
     "stages": 4,
     "artists": 91,
-    "sets": 0
+    "sets": 92
    },
    "top": [
-    "Armin Van Buuren",
+    "Armin van Buuren",
     "Tiësto",
-    "Afrojack"
+    "AFROJACK"
    ]
   },
   {
@@ -31615,10 +31625,10 @@
    "name": "Ultra Miami 2012",
    "year": 2012,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "miaminewtimes.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -31639,14 +31649,14 @@
     }
    ],
    "counts": {
-    "stages": 12,
+    "stages": 8,
     "artists": 235,
-    "sets": 0
+    "sets": 244
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiėsto"
+    "Tiësto"
    ]
   },
   {
