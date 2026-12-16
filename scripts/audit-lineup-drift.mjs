@@ -25,6 +25,7 @@
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { freshFetch, bustUrl, cleanUrl, FRESH_HEADERS, BUSTER } from "./lib/fresh-fetch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -122,7 +123,7 @@ async function get(url) {
   if (wait > 0) await new Promise(r => setTimeout(r, wait));
   lastHit.set(host, Date.now());
   try {
-    const r = await fetch(url, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(30000) });
+    const r = await freshFetch(url, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(30000) });
     return { status: r.status, url: r.url, html: r.ok ? await r.text() : "" };
   } catch (e) { return { status: 0, url, html: "", error: e.message }; }
 }
@@ -323,6 +324,14 @@ function selfTest() {
      diffLineup(["Brayden Terzo"], `<script>{"slug":"brayden-terzo","name":"Brayden Terzo"}</script><div class="lineup-tile__name">Braydon Terzo</div>`).dropped[0] === "Brayden Terzo");
   ok("a script-rendered page is UNREAD, not a mass drop",
      (() => { const x = diffLineup(["A1", "B2", "C3", "D4"], "<div id=root></div><script>render()</script>"); return x.unread && x.dropped.length === 0; })());
+  // cache-busting (Instinct lesson 2026-12-15: a cached fetch returned stale bytes)
+  const b1 = bustUrl("https://thailand.edc.com/en/set-times/day-1/"), b2 = bustUrl("https://thailand.edc.com/en/set-times/day-1/");
+  ok("every source read carries a query buster", new URL(b1).searchParams.has(BUSTER));
+  ok("two reads of the same page never share a cache key", b1 !== b2);
+  ok("the buster is stripped from the URL reports cite", cleanUrl(b1) === "https://thailand.edc.com/en/set-times/day-1/");
+  ok("a page's own query survives the buster", cleanUrl(bustUrl("https://x.test/p?day=2")) === "https://x.test/p?day=2");
+  ok("requests ask caches to revalidate", /no-cache/.test(FRESH_HEADERS["cache-control"]) && FRESH_HEADERS.pragma === "no-cache");
+  ok("get() reads through freshFetch, not a bare fetch", /freshFetch\(url/.test(get.toString()) && !/[^h]fetch\(url/.test(get.toString().replace(/freshFetch/g, "")));
   console.log(`audit-lineup-drift self-test: ${pass}/${pass + fail}`);
   process.exit(fail ? 1 : 0);
 }
