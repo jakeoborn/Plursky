@@ -2634,7 +2634,7 @@ function FestivalSwitcher({ onClose }) {
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontSize: 17, lineHeight: "22px", fontWeight: 600 }}>Past festivals</div>
-          <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>Official lineups and set times, archived</div>
+          <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>Every lineup and set time we could find</div>
         </div>
         {chevron}
       </button>
