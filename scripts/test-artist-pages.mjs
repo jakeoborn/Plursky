@@ -72,7 +72,11 @@ function checkPage(k, html) {
     if (/"sameAs"/.test(s)) out.push(`${k}: sameAs with no links ledger`);
     if (/"offers"/.test(s)) out.push(`${k}: offers in JSON-LD`);
   }
-  if (/people saw|you've seen|attended|\bclips?\b/i.test(text)) out.push(`${k}: personal or popularity copy`);
+  // The artist's own name may hold one of these words (Sónar 2012 billed an act
+  // named Clip), so it is taken out before the check.
+  const own = (a.n || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const copy = own ? text.replace(new RegExp(own, 'gi'), ' ') : text;
+  if (/people saw|you've seen|attended|\bclips?\b/i.test(copy)) out.push(`${k}: personal or popularity copy`);
   // The intro's edition count is a claim: it must equal the data's distinct past editions.
   const m = text.match(/is billed at (\d+) past festival editions? in Plursky's records/);
   if (m) {

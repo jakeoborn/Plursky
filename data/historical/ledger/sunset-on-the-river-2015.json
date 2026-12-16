@@ -1,22 +1,27 @@
 {
   "id": "sunset-on-the-river-2015",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mor-tv.com",
-    "url": "https://www.mor-tv.com/article/price-increase-alert/8360027",
-    "title": "PRICE INCREASE ALERT",
-    "publisher": "WMOR",
-    "published": "2015-04-01",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/smf15/",
+    "title": "Sunset Music Festival 2015 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2015-05-21",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7d32d4ebd5f41c0635aae089831823982f5f3cadebadd09a5661451176f58061",
-    "bytes": 1684
+    "sha256": "51abd154f8d39c8959ed8c6b4667ef23b48e14f62a1328c56567304ec985cbac",
+    "bytes": 4645
   },
   "printed": {
-    "days": null
+    "title": "Sunset Music Festival 2015",
+    "days": [
+      "Saturday 23rd May",
+      "Sunday 24th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +32,130 @@
     "evidence": "https://raverschoice.com/sunset-music-festival-2015-tampa-florida/",
     "published": "2015-05-31"
   },
-  "note": "A TV station's page reprinting the festival's full-lineup press release of 31 March 2015; only the three headliners are given days, so the lineup is kept without days. Names are in capitals as printed. Later changes are not shown.",
+  "note": "71 sets on 5 stages.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "14:30",
+      "end": "14:45",
+      "billing": "Ferry Tayle",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "15:00",
+      "end": "15:15",
+      "billing": "Jordan Suckley",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "17:30",
+      "end": "17:45",
+      "billing": "Arctic Moon",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "18:00",
+      "end": "18:15",
+      "billing": "Botnek",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "18:30",
+      "end": "18:50",
+      "billing": "Solarstone",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Oliver Heldens",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 1,
+      "stage": "Meet & Greet Schedule",
+      "start": "19:45",
+      "end": "20:00",
+      "billing": "Bixel Boys",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "15:00",
+      "end": "15:15",
+      "billing": "Meaux Green",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "16:00",
+      "end": "16:15",
+      "billing": "Slander",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "16:30",
+      "end": "16:45",
+      "billing": "Botnek",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "16:45",
+      "end": "17:00",
+      "billing": "Hunter Siegel",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "17:00",
+      "end": "17:15",
+      "billing": "Duelle",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "18:45",
+      "end": "19:00",
+      "billing": "Sam Feldt",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    },
+    {
+      "day": 2,
+      "stage": "Stage 1",
+      "start": "19:15",
+      "end": "19:30",
+      "billing": "Thomas Jack",
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    }
+  ],
   "verified": {
-    "billings": 49,
-    "inSourceText": true
+    "billings": 57,
+    "inSourceText": true,
+    "sets": 57
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Sunset Stage",
+    "Horizon Stage",
+    "Eclipse Stage"
+  ],
   "dropped": []
 }

@@ -275,7 +275,7 @@
     "year": 2010,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-05-27",
@@ -289,7 +289,11 @@
         "2010-05-29",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "The Almighty Defender": "The Almighty Defenders"
+    },
+    "billingSpellingsWhy": "the timetable drops the final s of The Almighty Defenders"
   },
   "primavera-sound-2026": {
     "festivalId": "primavera-sound",

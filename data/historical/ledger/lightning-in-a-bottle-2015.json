@@ -1,22 +1,35 @@
 {
   "id": "lightning-in-a-bottle-2015",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "ocweekly.com",
-    "url": "https://www.ocweekly.com/lightning-in-a-bottle-2015-lineup-announced-6592435/",
-    "title": "Lightning in a Bottle 2015 Lineup Announced",
-    "publisher": "OC Weekly",
-    "published": "2015-02-05",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lib2015/",
+    "title": "Lightning In A Bottle 2015 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2015-05-20",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8017a04c8bbce8f53a655793dfdfe5b0e210cdd1492dc54edf52e003f9bfbfeb",
-    "bytes": 2103
+    "sha256": "883cf2185295511493421ab3ed182a2f5916ab8205c870fbf27104a2ceb739ad",
+    "bytes": 7747
   },
   "printed": {
-    "days": null
+    "title": "Lightning In A Bottle 2015",
+    "days": [
+      "Friday 22nd May",
+      "Saturday 23rd May",
+      "Sunday 24th May",
+      "Thursday 21st May"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "6a1d6950a48031e7c0fbf90fe0b84e2cfcc85271d6474e3250b226930e85a642",
+      "sets": 190,
+      "pageOffset": -25200
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +40,322 @@
     "evidence": "https://buzzbands.la/2015/06/01/lightning-in-a-bottle-2015/",
     "published": "2015-06-01"
   },
-  "note": "The full artist list as announced on 5 February 2015, with no days or stages; later changes are not shown. The list's entry for Âme lost its first letter in the saved text (\"me\") and is left out rather than billed under a broken name; other names are kept as printed.",
+  "note": "190 sets on 7 stages.",
+  "emptyDays": [
+    "2015-05-25"
+  ],
+  "excluded": [
+    {
+      "day": 4,
+      "stage": "Favela Bar",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
   "verified": {
-    "billings": 72,
-    "inSourceText": true
+    "billings": 175,
+    "inSourceText": true,
+    "sets": 189
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Lightning Stage",
+    "Thunder Stage",
+    "The Woogie",
+    "Pagoda Bar",
+    "Favela Bar",
+    "Silent Disco (A)",
+    "Silent Disco (B)"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Silent Disco (A)",
+      "start": "00:00",
+      "end": "02:15",
+      "billing": "Motion Potion / Radiohead Set",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (A)",
+      "start": "02:30",
+      "end": "03:30",
+      "billing": "Haze - Daft",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (A)",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (A)",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "Shouts!",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (A)",
+      "start": "05:30",
+      "end": "06:30",
+      "billing": "Phleck",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (B)",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "J.Sun",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (B)",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Peter Blick",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (B)",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Nick.The.Nick",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (B)",
+      "start": "04:00",
+      "end": "05:00",
+      "billing": "Amanda Panda",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (B)",
+      "start": "05:00",
+      "end": "06:00",
+      "billing": "Deep Jesus",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (A)",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "Shouts!",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (A)",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (A)",
+      "start": "02:30",
+      "end": "03:30",
+      "billing": "Louie Bagels",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (A)",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "The Gentle Giant",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (A)",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "DJ Alarm",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (A)",
+      "start": "05:30",
+      "end": "06:30",
+      "billing": "Matt Haze",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (B)",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "A. Fox",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (B)",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Jon Dadon",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (B)",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Maven",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (B)",
+      "start": "04:00",
+      "end": "05:00",
+      "billing": "J. Cush",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (B)",
+      "start": "05:00",
+      "end": "06:00",
+      "billing": "Tara Brooks",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (A)",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "Godfather",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (A)",
+      "start": "01:30",
+      "end": "02:30",
+      "billing": "Simo",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (A)",
+      "start": "02:30",
+      "end": "03:30",
+      "billing": "Malarkey",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (A)",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (A)",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "Craigslist Hookup",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (A)",
+      "start": "05:30",
+      "end": "06:35",
+      "billing": "The Gentle Giant",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (B)",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Drew Holly",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (B)",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Cody Lee",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (B)",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Romy Ancona",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (B)",
+      "start": "04:00",
+      "end": "05:00",
+      "billing": "Secret Guest",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (B)",
+      "start": "05:00",
+      "end": "06:00",
+      "billing": "Riley Warren",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

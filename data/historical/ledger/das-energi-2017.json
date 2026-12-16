@@ -1,24 +1,27 @@
 {
   "id": "das-energi-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/das-energi-2017",
-    "title": "Das Energi 2017 Lineup - Aug 18 - 19, 2017",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/de2017/",
+    "title": "Das Energi 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-08-17",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "4f4f5a61747375641ca631768ede5f1c16db32d962ceba641cb846c98c6a2fc0",
-    "bytes": 1040
+    "sha256": "8013640105f08470516d20b05247ed19f467e18d0a963239d775e5cde3755279",
+    "bytes": 4047
   },
   "printed": {
-    "days": {
-      "1": "Aug 18, 2017",
-      "2": "Aug 19, 2017"
-    }
+    "title": "Das Energi 2017",
+    "days": [
+      "Friday 18th August",
+      "Saturday 19th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,16 @@
     "evidence": "https://www.dancemusicnw.com/das-energi-2017-utah-review/",
     "published": "2017-08-31"
   },
-  "note": "JamBase's festival listing for the edition, which prints the two headliners of each date under that date and every other act under \"Dates Pending\", so most acts carry no day; the page carries no publication date.",
+  "note": "51 sets on 3 stages.",
   "verified": {
-    "billings": 42,
-    "inSourceText": true
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 51
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Galactic Flats",
+    "Synergy Station",
+    "Energi Field: Temple of Boom"
+  ],
   "dropped": []
 }

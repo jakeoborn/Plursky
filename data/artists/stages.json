@@ -3119,6 +3119,20 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "das-energi:energi-field-temple-of-boom",
+     "names": [
+      {
+       "printed": "Energi Field: Temple of Boom",
+       "editions": [
+        "das-energi-2016",
+        "das-energi-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -5315,6 +5329,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "edc-lv:wench-art-car",
+     "names": [
+      {
+       "printed": "Wench Art Car",
+       "editions": [
+        "edc-las-vegas-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-lv:kalliope-art-car",
+     "names": [
+      {
+       "printed": "Kalliope Art Car",
+       "editions": [
+        "edc-las-vegas-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-lv:corona-electric-beach",
+     "names": [
+      {
+       "printed": "Corona Electric Beach",
+       "editions": [
+        "edc-las-vegas-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6252,6 +6305,32 @@
        "printed": "The Honeycomb",
        "editions": [
         "electric-forest-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-forest:the-hanger",
+     "names": [
+      {
+       "printed": "The Hanger",
+       "editions": [
+        "electric-forest-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-forest:observatory",
+     "names": [
+      {
+       "printed": "Observatory",
+       "editions": [
+        "electric-forest-2017"
        ]
       }
      ],
@@ -7742,6 +7821,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "hard-summer:corona-electric-beach-stage",
+     "names": [
+      {
+       "printed": "Corona Electric Beach Stage",
+       "editions": [
+        "hard-summer-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -8157,6 +8249,45 @@
        "printed": "Boiler Room",
        "editions": [
         "iii-points-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:sunset-noon",
+     "names": [
+      {
+       "printed": "Sunset @ Noon",
+       "editions": [
+        "iii-points-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:s3ctor-3",
+     "names": [
+      {
+       "printed": "S3ctor 3",
+       "editions": [
+        "iii-points-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:the-white-dragon",
+     "names": [
+      {
+       "printed": "The White Dragon",
+       "editions": [
+        "iii-points-2017"
        ]
       }
      ],
@@ -8652,6 +8783,48 @@
        "printed": "LIBEACH",
        "editions": [
         "lightning-in-a-bottle-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:lightning-stage",
+     "names": [
+      {
+       "printed": "Lightning Stage",
+       "editions": [
+        "lightning-in-a-bottle-2015",
+        "lightning-in-a-bottle-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:thunder-stage",
+     "names": [
+      {
+       "printed": "Thunder Stage",
+       "editions": [
+        "lightning-in-a-bottle-2015",
+        "lightning-in-a-bottle-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:the-woogie",
+     "names": [
+      {
+       "printed": "The Woogie",
+       "editions": [
+        "lightning-in-a-bottle-2015",
+        "lightning-in-a-bottle-2016"
        ]
       }
      ],
@@ -9945,6 +10118,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:itau",
+     "names": [
+      {
+       "printed": "Itaú",
+       "editions": [
+        "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:acer",
+     "names": [
+      {
+       "printed": "Acer",
+       "editions": [
+        "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:kidzapalooza",
+     "names": [
+      {
+       "printed": "Kidzapalooza",
+       "editions": [
+        "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10775,6 +10987,58 @@
        "printed": "Tito's River Garden",
        "editions": [
         "movement-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:movement-main-stage",
+     "names": [
+      {
+       "printed": "Movement Main Stage",
+       "editions": [
+        "movement-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:thump",
+     "names": [
+      {
+       "printed": "Thump",
+       "editions": [
+        "movement-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:opportunity-detroit",
+     "names": [
+      {
+       "printed": "Opportunity Detroit",
+       "editions": [
+        "movement-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:moog",
+     "names": [
+      {
+       "printed": "Moog",
+       "editions": [
+        "movement-2014"
        ]
       }
      ],
@@ -13285,6 +13549,71 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "primavera-sound:adidas",
+     "names": [
+      {
+       "printed": "Adidas",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:san-miguel",
+     "names": [
+      {
+       "printed": "San Miguel",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:vice",
+     "names": [
+      {
+       "printed": "Vice",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:auditori",
+     "names": [
+      {
+       "printed": "Auditori",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "primavera-sound:myspace",
+     "names": [
+      {
+       "printed": "MySpace",
+       "editions": [
+        "primavera-sound-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -13915,6 +14244,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "sonar:sonardome-2",
+     "names": [
+      {
+       "printed": "SonarDome",
+       "editions": [
+        "sonar-2012"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -14256,6 +14598,32 @@
        "printed": "Cooldown Tent",
        "editions": [
         "sunset-on-the-river-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sunset-on-the-river:sunrise-stage",
+     "names": [
+      {
+       "printed": "Sunrise Stage",
+       "editions": [
+        "sunset-on-the-river-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sunset-on-the-river:sunshine-stage",
+     "names": [
+      {
+       "printed": "Sunshine Stage",
+       "editions": [
+        "sunset-on-the-river-2014"
        ]
       }
      ],
@@ -19229,6 +19597,32 @@
        "printed": "CMC: Endless Music",
        "editions": [
         "world-club-dome-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "world-club-dome:neonsplash-music-tent",
+     "names": [
+      {
+       "printed": "Neonsplash @ Music Tent",
+       "editions": [
+        "world-club-dome-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "world-club-dome:dubstep-floor-music-tent",
+     "names": [
+      {
+       "printed": "Dubstep Floor @ Music Tent",
+       "editions": [
+        "world-club-dome-2014"
        ]
       }
      ],

@@ -1,26 +1,28 @@
 {
   "id": "edc-las-vegas-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "orangecountyedm.com",
-    "url": "https://orangecountyedm.com/2018/02/15/edc-las-vegas-2018-lineup/",
-    "title": "EDC Las Vegas 2018 Lineup",
-    "publisher": "Orange County EDM",
-    "published": "2018-02-15",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/edcvegas2018/",
+    "title": "Electric Daisy Carnival - Las Vegas 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-05-16",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "73804beee5206fb1f5766a401027204e5235abe77304c1844741ddc5c6df2ec8",
-    "bytes": 5668
+    "sha256": "052fe9e3cf330684008f7ba06cd557f4762333555d7f5c0793984571f1d4f1ff",
+    "bytes": 15171
   },
   "printed": {
-    "days": {
-      "1": "Friday, May 18",
-      "2": "Saturday, May 19",
-      "3": "Sunday, May 20"
-    }
+    "title": "Electric Daisy Carnival - Las Vegas 2018",
+    "days": [
+      "Friday 18th May",
+      "Saturday 19th May",
+      "Sunday 20th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,260 @@
     "evidence": "https://web.archive.org/web/20180625125909/https://lasvegas.electricdaisycarnival.com/lineup/set-times/",
     "published": "2018-06-25"
   },
-  "note": "The full daily lineup as announced on 15 February 2018, three months before the festival; later changes are not shown, and the blog's own spellings (e.g. Robotokai, Yuki Yoshiyama) are kept as printed. Rows come from the three day lists only, not the highlights paragraph above them.",
-  "verified": {
-    "billings": 228,
-    "inSourceText": true
+  "note": "404 sets on 14 stages.",
+  "billingSpellings": {
+    "Nightstalker B2B Soothslayer": "Nightstalker b2b Soothsayer"
   },
-  "stageOrder": [],
-  "dropped": []
+  "billingSpellingsWhy": "The timetable misspells Soothsayer in the Nightstalker back-to-back, as the lineup bills it.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "22:37",
+      "end": "22:43",
+      "billing": "kineticFIELD Opening Ceremony",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "23:55",
+      "end": "23:58",
+      "billing": "kineticFIELD Ceremony: Intermezzo Greece",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "01:32",
+      "end": "01:35",
+      "billing": "kineticFIELD Ceremony: Intermezzo Asia",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "03:02",
+      "end": "03:04",
+      "billing": "kineticFIELD Ceremony: Intermezzo Sci-Fi Egypt",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "04:16",
+      "end": "04:18",
+      "billing": "kineticFIELD Ceremony: Intermezzo Middle East",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "22:37",
+      "end": "22:43",
+      "billing": "kineticFIELD Opening Ceremony",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "23:55",
+      "end": "23:58",
+      "billing": "kineticFIELD Ceremony: Intermezzo Greece",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "01:32",
+      "end": "01:35",
+      "billing": "kineticFIELD Ceremony: Intermezzo Asia",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "03:02",
+      "end": "03:04",
+      "billing": "kineticFIELD Ceremony: Intermezzo Sci-Fi Egypt",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "04:16",
+      "end": "04:18",
+      "billing": "kineticFIELD Ceremony: Intermezzo Middle East",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 2,
+      "stage": "Wench Art Car",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "Special Guests",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "22:35",
+      "end": "22:41",
+      "billing": "kineticFIELD Opening Ceremony",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "23:53",
+      "end": "23:56",
+      "billing": "kineticFIELD Ceremony: Intermezzo Greece",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "01:08",
+      "end": "01:11",
+      "billing": "kineticFIELD Ceremony: Intermezzo Asia",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "03:14",
+      "end": "03:16",
+      "billing": "kineticFIELD Ceremony: Intermezzo Sci-Fi Egypt",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "04:14",
+      "end": "04:16",
+      "billing": "kineticFIELD Ceremony: Intermezzo Middle East",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "05:28",
+      "end": "05:30",
+      "billing": "kineticFIELD Closing Ceremony",
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    }
+  ],
+  "verified": {
+    "billings": 354,
+    "inSourceText": true,
+    "sets": 387
+  },
+  "stageOrder": [
+    "kineticFIELD",
+    "cosmicMEADOW",
+    "circuitGROUNDS",
+    "neonGARDEN",
+    "bassPOD",
+    "wasteLAND",
+    "quantumVALLEY",
+    "stereoBLOOM",
+    "Wide Awake Art Car",
+    "Parliament Art Car",
+    "Wench Art Car",
+    "Boombox Art Car",
+    "Kalliope Art Car",
+    "Corona Electric Beach"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "kineticFIELD",
+      "start": "01:25",
+      "end": "01:32",
+      "billing": "Fireworks",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "kineticFIELD",
+      "start": "01:25",
+      "end": "01:32",
+      "billing": "Fireworks",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Parliament Art Car",
+      "start": "01:00",
+      "end": "01:45",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "kineticFIELD",
+      "start": "02:09",
+      "end": "02:16",
+      "billing": "Fireworks",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Parliament Art Car",
+      "start": "00:00",
+      "end": "01:15",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Parliament Art Car",
+      "start": "01:15",
+      "end": "02:30",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Parliament Art Car",
+      "start": "02:30",
+      "end": "03:30",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Parliament Art Car",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Parliament Art Car",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Kalliope Art Car",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

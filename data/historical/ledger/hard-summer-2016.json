@@ -1,24 +1,32 @@
 {
   "id": "hard-summer-2016",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "news.pollstar.com",
-    "url": "https://news.pollstar.com/2016/05/26/festival-noize-newport-folk-fest-riot-fest-lowlands-paradise-hard-summer-loufest/",
-    "title": "Festival Noize: Newport Folk Fest, Riot Fest, Lowlands Paradise, Hard Summer, Loufest",
-    "publisher": "Pollstar",
-    "published": "2016-05-26",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/hsmf16/",
+    "title": "Hard Summer Music Festival 2016 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2016-07-30",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "afccc7c99a5bde46ae5b398d24f6fb5d58728577b28695bbceaa16018cbefbdc",
-    "bytes": 2432
+    "sha256": "ee6351bb25217822c8b616711fed10e8b3cd148e512cb1e558c0850cf7935850",
+    "bytes": 4872
   },
   "printed": {
-    "days": {
-      "1": "Saturday, July 30",
-      "2": "Sunday, July 31"
+    "title": "Hard Summer Music Festival 2016",
+    "days": [
+      "Saturday 30th July",
+      "Sunday 31st July"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "bae694c28dc911a2045e73dc6f9214aa9ef691481d55318ca05dfa586799467e",
+      "sets": 84,
+      "pageOffset": -25200
     }
   },
   "datesFrom": {
@@ -30,11 +38,23 @@
     "evidence": "https://en.wikipedia.org/wiki/Hard_(music_festival)",
     "published": "2026-11-04T04:39:46Z rev 1383687522"
   },
-  "note": "Pollstar's round-up of 26 May 2016, which prints the daily lineup as it stood then (after the April announcement's days were reshuffled); text saved from its HARD Summer section, and later changes are not shown.",
-  "verified": {
-    "billings": 80,
-    "inSourceText": true
+  "note": "84 sets on 5 stages.",
+  "billingSpellings": {
+    "Boys Noise": "Boys Noize",
+    "Reid Stefan": "Reid Steffan"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Boys Noize and Reid Steffan.",
+  "verified": {
+    "billings": 83,
+    "inSourceText": true,
+    "sets": 84
+  },
+  "stageOrder": [
+    "HARD Stage",
+    "HARDER Stage",
+    "Green Stage",
+    "Purple Stage",
+    "Pink Stage"
+  ],
   "dropped": []
 }

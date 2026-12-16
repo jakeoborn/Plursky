@@ -1,24 +1,27 @@
 {
   "id": "das-energi-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/das-energi-2018",
-    "title": "Das Energi 2018 Lineup - Aug 17 - 18, 2018",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/de2018/",
+    "title": "Das Energi 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-08-15",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d7f0a6c3f37bb820e147249a40e187c9d431ff035fccdda851678ba618797d05",
-    "bytes": 1153
+    "sha256": "5d2c6d2635abf98d3fc369c2b903760ea45651006682cb6db62a3fc15f9d4595",
+    "bytes": 4121
   },
   "printed": {
-    "days": {
-      "1": "Aug 17, 2018",
-      "2": "Aug 18, 2018"
-    }
+    "title": "Das Energi 2018",
+    "days": [
+      "Friday 17th August",
+      "Saturday 18th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,30 @@
     "evidence": "https://www.dancemusicnw.com/das-energi-2018-review/",
     "published": "2018-08-23"
   },
-  "note": "JamBase's festival listing for the edition, which prints the two headliners of each date under that date and every other act under \"Dates Pending\", so most acts carry no day; the page carries no publication date.",
-  "verified": {
-    "billings": 49,
-    "inSourceText": true
+  "note": "52 sets on 3 stages.",
+  "billingSpellings": {
+    "Shstr": "SNSTR"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The timetable misspells SNSTR, as the lineup bills the act.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Energi Field",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "*Special Guest*",
+      "why": "An unnamed guest slot, not a billed set by a named act."
+    }
+  ],
+  "verified": {
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 51
+  },
+  "stageOrder": [
+    "Energi Field",
+    "Synergy Station",
+    "Galactic Flats"
+  ],
   "dropped": []
 }

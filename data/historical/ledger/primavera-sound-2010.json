@@ -1,26 +1,28 @@
 {
   "id": "primavera-sound-2010",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "altafidelidad.org",
-    "url": "https://www.altafidelidad.org/primavera-sound-2010-cartel-por-dias/",
-    "title": "Primavera Sound 2010: cartel por días",
-    "publisher": "AltaFidelidad.org",
-    "published": "2010-05-03",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/ps2010/",
+    "title": "Primavera Sound 2010 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-12-11",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "f587eb7719e96dcc991ba567e0e756fa81d7214b58462008a74a73dbb8714fa9",
-    "bytes": 3702
+    "sha256": "3d322c4fb1051d4a7ab84c5d8eec128ce7730b5a3f406e8f25cd26d87a2009d6",
+    "bytes": 7654
   },
   "printed": {
-    "days": {
-      "1": "JUEVES 27 DE MAYO (PARC DEL FòRUM)",
-      "2": "VIERNES 28 DE MAYO (PARC DEL FòRUM)",
-      "3": "SáBADO 29 DE MAYO (PARC DEL FòRUM)"
-    }
+    "title": "Primavera Sound 2010",
+    "days": [
+      "Thursday 27th May",
+      "Friday 28th May",
+      "Saturday 29th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,26 @@
     "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
     "published": "2026-11-04T03:51:18Z rev 1383682106"
   },
-  "note": "The Spanish music site's day-by-day lineup as published on 3 May 2010, three weeks before the festival; later changes (such as Seefeel's cancellation) are not shown. Only the Parc del Fòrum lists are used: the city shows (Parque Joan Miró, club showcases) and the ODDSAC film screening are left out.",
-  "verified": {
-    "billings": 109,
-    "inSourceText": true
+  "note": "160 sets on 9 stages.",
+  "billingSpellings": {
+    "The Almighty Defender": "The Almighty Defenders"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "the timetable drops the final s of The Almighty Defenders",
+  "verified": {
+    "billings": 147,
+    "inSourceText": true,
+    "sets": 160
+  },
+  "stageOrder": [
+    "Adidas",
+    "ATP",
+    "San Miguel",
+    "Pitchfork",
+    "Ray-Ban",
+    "Vice",
+    "Ray-Ban Unplugged",
+    "Auditori",
+    "MySpace"
+  ],
   "dropped": []
 }

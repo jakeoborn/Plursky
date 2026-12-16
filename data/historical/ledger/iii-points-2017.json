@@ -1,26 +1,28 @@
 {
   "id": "iii-points-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/uncategorized/iii-points-festival-2017-lineup-and-set-times-9734464/",
-    "title": "III Points 2017 Lineup and Set Times",
-    "publisher": "Miami New Times",
-    "published": "2017-10-10",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/iiipts17/",
+    "title": "III Points 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-10-08",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7b20579082cb60fc9a2e1813d80708b654a0aac4a678752143e6f940975af059",
-    "bytes": 4951
+    "sha256": "9bc743ea9892382dcff9c41c79a80a89b8e34f8fee0667c11079fd03f4dc329e",
+    "bytes": 6597
   },
   "printed": {
-    "days": {
-      "1": "Friday, October 13",
-      "2": "Saturday, October 14",
-      "3": "Sunday, October 15"
-    }
+    "title": "III Points 2017",
+    "days": [
+      "Friday 13th October",
+      "Saturday 14th October",
+      "Sunday 15th October"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,10 +33,16 @@
     "evidence": "https://www.miaminewtimes.com/uncategorized/iii-points-festival-2017-lineup-and-set-times-9734464/",
     "published": "2017-10-10"
   },
-  "note": "Set times by day and stage for all five stages, published on 10 October 2017; later changes are not shown. Each act follows its start time in the saved text. Poorgrrrl is listed under the name the article gives in brackets beside the glyph-string billing; Mark Ronson vs. Kevin Parker is listed as two acts, and the \"Royal Rumble\" label is dropped from the back-to-back set it names. Set types such as \"(Live)\" and \"(DJ Set)\" are dropped. Text saved from Exa's search extract of the article.",
+  "note": "128 sets on 5 stages.",
+  "billingSpellings": {
+    "Jailai": "Jaialai",
+    "Santiago Cabellero": "Santiago Caballero"
+  },
+  "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Jaialai and Santiago Caballero.",
   "verified": {
-    "billings": 122,
-    "inSourceText": true
+    "billings": 127,
+    "inSourceText": true,
+    "sets": 128
   },
   "stageOrder": [
     "Mind Melt",

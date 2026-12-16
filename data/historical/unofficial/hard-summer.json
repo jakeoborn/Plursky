@@ -23,7 +23,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-05",
@@ -33,7 +33,13 @@
         "2017-08-06",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Qiron": "Qrion",
+      "Sita Abbelan": "Sita Abellan",
+      "LA Lakers": "LA Leakers"
+    },
+    "billingSpellingsWhy": "The timetable misspells three acts that the lineup bills as Qrion, Sita Abellan and LA Leakers."
   },
   "hard-summer-2016": {
     "festivalId": "hard-summer",
@@ -41,7 +47,7 @@
     "year": 2016,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-07-30",
@@ -51,7 +57,12 @@
         "2016-07-31",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Boys Noise": "Boys Noize",
+      "Reid Stefan": "Reid Steffan"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Boys Noize and Reid Steffan."
   },
   "hard-summer-2015": {
     "festivalId": "hard-summer",
