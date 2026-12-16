@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -793,8 +793,15 @@ ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
 const FACT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return `${FACT_MONTHS[m - 1]} ${dd}, ${y}`; };
 // A fact read off a page about another edition says which.
+// The ticket reading the offers markup carries, said on the page in the same
+// terms: the pass, its price and what the price covers, or that it was sold
+// out, with the day and the page it was read on. Nothing when there is none.
+const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
+const offerLine = o => !o ? '' : o.availability === 'SoldOut'
+  ? ` <span class="sub">Sold out when <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`;
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
-function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts }) {
+function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
   const cfg = entry.config;
   const site = cfg.officialEvent && cfg.officialEvent.website;
   const has = h => body.includes(`id="${h}"`);
@@ -808,7 +815,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
       ? `<a href="${esc(officialTimes.url)}" rel="noopener">Official set times</a> <span class="sub">Not yet on Plursky</span>`
       : 'Not on Plursky yet'],
     has('map-h') && ['Map', `<a href="#map-h">${plate ? "Plursky's site plate" : "The festival's map"}</a>`],
-    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>`],
+    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>${offerLine(offer)}`],
     facts?.age && ['Ages', `<a href="${esc(facts.age.url)}" rel="noopener">${esc(facts.age.min)}</a>${facts.age.note ? ` <span class="sub">${esc(facts.age.note)}</span>` : ''}${facts.age.alcohol ? ` <span class="sub">${esc(facts.age.alcohol)} to drink</span>` : ''}${factYear(facts.age, cfg)}`],
     facts?.camping && ['Camping', `<a href="${esc(facts.camping.url)}" rel="noopener">${facts.camping.onsite ? 'On site' : 'No camping on site'}</a>${factYear(facts.camping, cfg)}`],
     editions.length && ['Past years', `<a href="#past-h">${yearsN(editions.length)} on Plursky</a>`],
@@ -1056,7 +1063,7 @@ function heroJump(html, names) {
   return HERO_FIRST.map(h => js.find(j => j.id === h)).find(Boolean) || js[0] || null;
 }
 
-function stub(entry, statusOverride, lastmod) {
+function stub(entry, statusOverride, lastmod, offerOverride) {
   const cfg = entry.config;
   const id = cfg.id;
   const url = `${ORIGIN}/f/${id}/`;
@@ -1128,10 +1135,13 @@ function stub(entry, statusOverride, lastmod) {
   const officialSite = httpsOr(cfg.officialEvent && cfg.officialEvent.website);
   // offers only where the festival's own ticket link is already in the data,
   // and only before the edition ends: a past edition sells nothing. No price
-  // or availability is claimed, because none is recorded. The same link is
-  // printed in the sources list below, so the markup matches the page.
+  // or availability is claimed unless the festival's own ticket page showed
+  // one and it was read in the last OFFER_DAYS (facts `offer`); the same
+  // reading is printed in the Tickets cell. The link is printed in the
+  // sources list below, so the markup matches the page.
   const facts = isPast ? null : festivalFacts(id);
   const ticketsUrl = isPast ? null : httpsOr((cfg.officialEvent && cfg.officialEvent.tickets) || (facts && facts.tickets));
+  const offer = ticketsUrl && facts?.offer && (offerOverride !== undefined ? offerOverride : offerIsCurrent(facts.offer, TODAY)) ? facts.offer : null;
 
   const ld = {
     '@context': 'https://schema.org',
@@ -1159,7 +1169,9 @@ function stub(entry, statusOverride, lastmod) {
     // official site, never plursky.com (that would name us as the
     // organizer's website). No official site in the data: no url.
     ...(cfg.brand ? { organizer: { '@type': 'Organization', name: cfg.brand, ...(officialSite ? { url: officialSite } : {}) } } : {}),
-    ...(ticketsUrl ? { offers: { '@type': 'Offer', url: ticketsUrl } } : {}),
+    ...(ticketsUrl ? { offers: { '@type': 'Offer', url: ticketsUrl,
+      ...(offer?.price ? { price: offer.price, priceCurrency: offer.currency } : {}),
+      ...(offer ? { availability: `https://schema.org/${offer.availability}` } : {}) } } : {}),
   };
 
   // Built from `answers`, the same array answersSection() renders below.
@@ -1215,7 +1227,7 @@ ${lineupSection(entry, blocks, dates, names, hasTimes)}${regularsSection(entry, 
 ${stagesSection(entry, blocks, dates)}
 ${pastSection(entry, editions, story, { isPast, next })}${numbersSection(entry, story)}
 ${planSection(entry, amenities)}${ticketsSection(entry, isPast)}${staySection(entry, dates, isPast)}${eatSection(entry)}`;
-  const bodyHtml = `${billSection(entry, names, editions)}${photosSection(entry)}${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts })}
+  const bodyHtml = `${billSection(entry, names, editions)}${photosSection(entry)}${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts, offer })}
 ${mainHtml}`;
   const hero2 = heroJump(bodyHtml, names);
   // The poster's art is the gallery's first photo when the series has one;
@@ -1781,8 +1793,11 @@ for (const entry of REG) {
   // two-modes note above: the chip moves with the calendar, not with a commit.
   // Ignored by --check-strict.
   const status = statusOf(entry.config, TODAY);
+  // A ticket price also leaves the page with the calendar (OFFER_DAYS after it
+  // was read), so the PR check accepts the page with or without it too.
+  const offerStates = festivalFacts(id)?.offer ? [true, false] : [undefined];
   emit(path.join(dir, 'index.html'), stub(entry, status, lastmod),
-       CHECK && !CHECK_STRICT && status ? STATUSES.filter(x => x !== status).map(x => stub(entry, x, lastmod)) : null);
+       CHECK && !CHECK_STRICT && status ? STATUSES.flatMap(x => offerStates.map(o => [x, o])).filter(([x, o]) => x !== status || o !== undefined).map(([x, o]) => stub(entry, x, lastmod, o)) : null);
   // Every open festival ships a feed, INCLUDING one whose set times are still
   // pending. A blank feed is not a fabricated one: `source` is null and each
   // act carries start "" / end "", which is a first-class state throughout —

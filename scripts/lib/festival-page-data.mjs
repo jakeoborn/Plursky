@@ -339,6 +339,21 @@ export function festivalFacts(id, root = ROOT) {
   return e ? { checked: all.checked, ...e } : null;
 }
 
+// A ticket price or a sold-out notice read from the festival's own ticket
+// page (festival-facts.json `offer`: pass, price, currency, fees,
+// availability, the page it was read on and the day). Prices move with tiers,
+// so a reading is shown only for OFFER_DAYS after the day it was read; after
+// that the page drops back to the bare ticket link until someone reads the
+// page again. Never a guessed or carried-forward price.
+export const OFFER_DAYS = 14;
+// The price as the page prints it ("$270.99", "€135", "ZAR 1,095").
+export const offerPriceText = o => new Intl.NumberFormat('en-US', { style: 'currency', currency: o.currency, minimumFractionDigits: /\./.test(o.price) ? 2 : 0 }).format(Number(o.price));
+export function offerIsCurrent(offer, today) {
+  if (!offer || !/^\d{4}-\d{2}-\d{2}$/.test(offer.checked || '')) return false;
+  const age = (Date.parse(today) - Date.parse(offer.checked)) / 864e5;
+  return age >= 0 && age <= OFFER_DAYS;
+}
+
 export function festivalStory(id, root = ROOT) {
   const m = /^(.*)-(\d{4})$/.exec(String(id));
   const base = m ? m[1] : String(id), pageYear = m ? +m[2] : Infinity;

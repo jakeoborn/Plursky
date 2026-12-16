@@ -28,7 +28,7 @@ check(Object.keys(facts).length > 0, 'no festival facts');
 
 for (const [id, f] of Object.entries(facts)) {
   check(pages.includes(id), `${id}: has facts but no /f/ page`);
-  check(f.age || f.camping || f.tickets, `${id}: empty entry`);
+  check(f.age || f.camping || f.tickets || f.offer, `${id}: empty entry`);
   for (const [k, v] of [['age', f.age], ['camping', f.camping]]) {
     if (!v) continue;
     check(cleanUrl(v.url), `${id}: ${k} source ${v.url} is not a clean https link`);
@@ -37,6 +37,22 @@ for (const [id, f] of Object.entries(facts)) {
   if (f.age) check(typeof f.age.min === 'string' && f.age.min.length > 0 && f.age.min.length <= 12, `${id}: age "${f.age.min}" is missing or too long for the cell`);
   if (f.camping) check(typeof f.camping.onsite === 'boolean', `${id}: camping onsite is not true or false`);
   if (f.tickets) check(cleanUrl(f.tickets), `${id}: tickets ${f.tickets} is not a clean https link`);
+  // A ticket reading: what the festival's own ticket page showed on one day.
+  if (f.offer) {
+    const o = f.offer;
+    check(f.tickets, `${id}: a ticket reading with no tickets link`);
+    check(cleanUrl(o.url), `${id}: ticket reading source ${o.url} is not a clean https link`);
+    check(/^\d{4}-\d{2}-\d{2}$/.test(o.checked || ''), `${id}: ticket reading has no YYYY-MM-DD day`);
+    check(['InStock', 'SoldOut'].includes(o.availability), `${id}: ticket reading availability "${o.availability}" is not InStock or SoldOut`);
+    if (o.availability === 'SoldOut') check(!('price' in o) && !('currency' in o), `${id}: a sold-out reading carries a price`);
+    else {
+      check(typeof o.pass === 'string' && o.pass.length > 0 && o.pass.length <= 40, `${id}: ticket reading names no pass, or one too long for the cell`);
+      check(/^\d+(\.\d{2})?$/.test(o.price || ''), `${id}: ticket price "${o.price}" is not a plain amount`);
+      check(/^[A-Z]{3}$/.test(o.currency || ''), `${id}: ticket currency "${o.currency}" is not a three-letter code`);
+      check(['included', 'extra', 'unstated'].includes(o.fees), `${id}: ticket fees "${o.fees}" is not included, extra or unstated`);
+    }
+    for (const k of Object.keys(o)) check(['pass', 'price', 'currency', 'fees', 'availability', 'url', 'checked'].includes(k), `${id}: ticket reading has an unknown field "${k}"`);
+  }
 }
 
 for (const id of pages) {
