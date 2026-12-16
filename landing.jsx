@@ -627,7 +627,7 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
   return (
     <section data-landing-spotlight aria-label="Coming up" className="lp-spot">
       <div className="lp-sect">
-        <h2>Coming up</h2>
+        <h2 data-fit-words data-fit-min="14">Coming up</h2>
         {picks.length > 1 && <span aria-hidden="true" className="np-mono">Swipe →</span>}
       </div>
       <div className="spot-rail">
@@ -932,7 +932,7 @@ function GeneralLandingScreen({ state, setState }) {
               <span className="np-mono">The festival companion</span>
               <span className="np-mono">Plan · Live · Keep</span>
             </div>
-            <h2 className="lp-word" data-fit-words data-fit-min="40"><span>Pick a</span> <span>festival.</span></h2>
+            <h2 className="lp-word" data-fit-words data-fit-min="40">Pick a<br />festival.</h2>
             <p className="np-body lp-lede">Plan it, live it, and keep it. Every festival gets the same four steps, from the first artist you pick to the last photo you keep.</p>
             {showPrimary && (
               <button type="button" className="np-act" onClick={() => enterFestival(primary.config.id)}>
@@ -947,7 +947,7 @@ function GeneralLandingScreen({ state, setState }) {
 
         <section className="lp-four" aria-label="Every festival, four steps">
           <div className="lp-sect">
-            <h2>Every festival, four steps</h2>
+            <h2 data-fit-words data-fit-min="14">Every festival, four steps</h2>
             {leadName && <span className="np-mono">Starts with {leadName}</span>}
           </div>
           {typeof NpJourney === "function" && <NpJourney steps={steps} />}
@@ -956,7 +956,7 @@ function GeneralLandingScreen({ state, setState }) {
         {!term && <LandingSpotlight ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
 
         {/* ── Saved festivals ──────────────────────────────────────────── */}
-        <div className="lp-sect"><h2>Saved festivals</h2>{saved.length > 0 && <span className="np-mono">{saved.length}</span>}</div>
+        <div className="lp-sect"><h2 data-fit-words data-fit-min="14">Saved festivals</h2>{saved.length > 0 && <span className="np-mono">{saved.length}</span>}</div>
         <div className="lp-pad">
           {saved.length > 0 ? <div className="lp-rows">{saved.map(card)}</div> : (
             <p className="np-body lp-empty">Open a festival and tap the ☆ at the top to keep it here.</p>
@@ -974,7 +974,7 @@ function GeneralLandingScreen({ state, setState }) {
         </div>
 
         {/* ── Browse ───────────────────────────────────────────────────── */}
-        <div className="lp-sect" ref={browseRef}><h2>Browse festivals</h2><span className="np-mono">{registry.length}</span></div>
+        <div className="lp-sect" ref={browseRef}><h2 data-fit-words data-fit-min="14">Browse festivals</h2><span className="np-mono">{registry.length}</span></div>
         <div className="lp-pad">
           {!term && (
             <LandingFinder upcoming={comingUp} region={region} setRegion={setRegion}
@@ -1055,10 +1055,10 @@ function LandingNextUp({ target, onEnter }) {
       style={sk ? { "--np-rule": sk.acc } : undefined} aria-label={`${eyebrow}: ${c.name}`}>
       <div className="np-meta">
         <span className="np-mono">{eyebrow}</span>
-        <span className="np-mono" style={{ whiteSpace: "nowrap" }}>Edition {m.year || ""}</span>
+        <span className="np-mono">Edition {m.year || ""}</span>
       </div>
       <h2 className="lp-tname" data-fit-words data-fit-min="24">
-        {words.map((x, i) => <React.Fragment key={i}>{i ? " " : ""}<span className={x.roman ? "np-roman" : undefined}>{x.w}</span></React.Fragment>)}
+        {words.map((x, i) => <React.Fragment key={i}>{i ? " " : ""}{x.roman ? <span className="np-roman">{x.w}</span> : x.w}</React.Fragment>)}
       </h2>
       <div className="np-mono-m lp-tmeta">{nb(c.dates || "")}{m.place ? <><br />{m.place}</> : null}</div>
       <dl className="hist-stats lp-cells" aria-label={m.caption} style={{ gridTemplateColumns: `repeat(${Math.max(1, cells.length)},minmax(0,1fr))` }}>

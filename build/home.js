@@ -4999,12 +4999,9 @@ function NpJourney({
     }
   }, React.createElement("h3", {
     className: "np-jt duo-name"
-  }, s.title.map((t, k) => React.createElement("span", {
-    key: k,
-    style: {
-      display: "block"
-    }
-  }, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
+  }, s.title.map((t, k) => React.createElement(React.Fragment, {
+    key: k
+  }, k ? React.createElement("br", null) : null, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
     className: "np-arrow",
     "aria-hidden": "true"
   }, "↗"));

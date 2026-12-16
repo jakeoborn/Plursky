@@ -822,7 +822,10 @@ function LandingSpotlight({
     className: "lp-spot"
   }, React.createElement("div", {
     className: "lp-sect"
-  }, React.createElement("h2", null, "Coming up"), picks.length > 1 && React.createElement("span", {
+  }, React.createElement("h2", {
+    "data-fit-words": true,
+    "data-fit-min": "14"
+  }, "Coming up"), picks.length > 1 && React.createElement("span", {
     "aria-hidden": "true",
     className: "np-mono"
   }, "Swipe →")), React.createElement("div", {
@@ -1180,7 +1183,7 @@ function GeneralLandingScreen({
     className: "lp-word",
     "data-fit-words": true,
     "data-fit-min": "40"
-  }, React.createElement("span", null, "Pick a"), " ", React.createElement("span", null, "festival.")), React.createElement("p", {
+  }, "Pick a", React.createElement("br", null), "festival."), React.createElement("p", {
     className: "np-body lp-lede"
   }, "Plan it, live it, and keep it. Every festival gets the same four steps, from the first artist you pick to the last photo you keep."), showPrimary && React.createElement("button", {
     type: "button",
@@ -1196,7 +1199,10 @@ function GeneralLandingScreen({
     "aria-label": "Every festival, four steps"
   }, React.createElement("div", {
     className: "lp-sect"
-  }, React.createElement("h2", null, "Every festival, four steps"), leadName && React.createElement("span", {
+  }, React.createElement("h2", {
+    "data-fit-words": true,
+    "data-fit-min": "14"
+  }, "Every festival, four steps"), leadName && React.createElement("span", {
     className: "np-mono"
   }, "Starts with ", leadName)), typeof NpJourney === "function" && React.createElement(NpJourney, {
     steps: steps
@@ -1207,7 +1213,10 @@ function GeneralLandingScreen({
     onEnter: enterFestival
   }), React.createElement("div", {
     className: "lp-sect"
-  }, React.createElement("h2", null, "Saved festivals"), saved.length > 0 && React.createElement("span", {
+  }, React.createElement("h2", {
+    "data-fit-words": true,
+    "data-fit-min": "14"
+  }, "Saved festivals"), saved.length > 0 && React.createElement("span", {
     className: "np-mono"
   }, saved.length)), React.createElement("div", {
     className: "lp-pad"
@@ -1221,7 +1230,10 @@ function GeneralLandingScreen({
   }, "⚑ ", orphanCount, " ", orphanCount === 1 ? "memory is" : "memories are", " not confirmed to a festival · Review")), React.createElement("div", {
     className: "lp-sect",
     ref: browseRef
-  }, React.createElement("h2", null, "Browse festivals"), React.createElement("span", {
+  }, React.createElement("h2", {
+    "data-fit-words": true,
+    "data-fit-min": "14"
+  }, "Browse festivals"), React.createElement("span", {
     className: "np-mono"
   }, registry.length)), React.createElement("div", {
     className: "lp-pad"
@@ -1336,19 +1348,16 @@ function LandingNextUp({
   }, React.createElement("span", {
     className: "np-mono"
   }, eyebrow), React.createElement("span", {
-    className: "np-mono",
-    style: {
-      whiteSpace: "nowrap"
-    }
+    className: "np-mono"
   }, "Edition ", m.year || "")), React.createElement("h2", {
     className: "lp-tname",
     "data-fit-words": true,
     "data-fit-min": "24"
   }, words.map((x, i) => React.createElement(React.Fragment, {
     key: i
-  }, i ? " " : "", React.createElement("span", {
-    className: x.roman ? "np-roman" : undefined
-  }, x.w)))), React.createElement("div", {
+  }, i ? " " : "", x.roman ? React.createElement("span", {
+    className: "np-roman"
+  }, x.w) : x.w))), React.createElement("div", {
     className: "np-mono-m lp-tmeta"
   }, nb(c.dates || ""), m.place ? React.createElement(React.Fragment, null, React.createElement("br", null), m.place) : null), React.createElement("dl", {
     className: "hist-stats lp-cells",
