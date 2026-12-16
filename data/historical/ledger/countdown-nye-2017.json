@@ -1,23 +1,23 @@
 {
   "id": "countdown-nye-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/countdown-nye-2017",
-    "title": "Countdown NYE 2017 Lineup - Dec 30 - 31, 2017",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/countdown-nye-2017",
+    "title": "Countdown NYE 2017 Set Times & Lineup — December 30 - 31, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b7e22561628f4d281624d81a3f21f978e2806424245df223f052e59e307963da",
-    "bytes": 1407
+    "sha256": "72cc5501bf828dccf2628155fd440db9cdbf58d54227040401b9dd28933f6c35",
+    "bytes": 11729
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2017",
-      "2": "Dec 31, 2017"
+      "1": "Saturday, December 30",
+      "2": "Sunday, December 31"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://web.archive.org/web/20190920191409/https://countdownnye.com/past-highlights/2017-lineup/",
     "published": "2019-09-20"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; seven names it prints twice under Dec 31 are kept once. The page carries no publication date.",
+  "note": "49 sets on 3 stages (Continuum Stage, Infinity Stage, Resolution Stage); per day {1: 25, 2: 24}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (4).",
   "verified": {
-    "billings": 58,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Continuum Stage",
+    "Infinity Stage",
+    "Resolution Stage"
+  ],
   "dropped": []
 }

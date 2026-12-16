@@ -148,5 +148,23 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-brasil-2016": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2016",
+    "year": 2016,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2016-03-12",
+        "Saturday"
+      ],
+      [
+        "2016-03-13",
+        "Sunday"
+      ]
+    ]
   }
 }

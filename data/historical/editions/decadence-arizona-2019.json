@@ -5,7 +5,7 @@
  "year": 2019,
  "timezone": "America/Phoenix",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,32 +18,67 @@
    "label": "Tuesday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "decadence-arizona-2019:bass-face",
+   "name": "Bass Face"
+  },
+  {
+   "id": "decadence-arizona-2019:grand-pavilion",
+   "name": "Grand Pavilion"
+  },
+  {
+   "id": "decadence-arizona-2019:rbdeep",
+   "name": "RBDeep"
+  },
+  {
+   "id": "decadence-arizona-2019:royal-circus",
+   "name": "Royal Circus"
+  },
+  {
+   "id": "decadence-arizona-2019:weird-and-wonderful",
+   "name": "Weird & Wonderful"
+  }
+ ],
  "artists": [
   {
-   "id": "decadence-arizona-2019:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
+   "id": "decadence-arizona-2019:storytime",
+   "name": "Storytime",
+   "key": "storytime",
    "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "storytime"
    ]
   },
   {
-   "id": "decadence-arizona-2019:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
+   "id": "decadence-arizona-2019:bigstabes",
+   "name": "Bigstabes",
+   "key": "bigstabes",
    "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "bigstabes"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:skelefriend",
+   "name": "Skelefriend",
+   "key": "skelefriend",
+   "performers": [
+    "skelefriend"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:mike-dao",
+   "name": "Mike Dao",
+   "key": "mike-dao",
+   "performers": [
+    "mike-dao"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:youms",
+   "name": "Youms",
+   "key": "youms",
+   "performers": [
+    "youms"
    ]
   },
   {
@@ -52,25 +87,22 @@
    "key": "blossom",
    "performers": [
     "blossom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2019:dab-the-sky-dabin-b2b-said-the-sky",
-   "name": "Dab the Sky (Dabin b2b Said the Sky)",
-   "key": "dab-the-sky-dabin-b2b-said-the-sky",
+   "id": "decadence-arizona-2019:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
    "performers": [
-    "dab-the-sky-dabin",
-    "said-the-sky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ac-slater"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:tchami-malaa-pres-no-redemption",
+   "name": "Tchami × Malaa pres. No Redemption",
+   "key": "tchami-malaa-pres-no-redemption",
+   "performers": [
+    "tchami-malaa-pres-no-redemption"
    ]
   },
   {
@@ -79,50 +111,14 @@
    "key": "dillon-francis",
    "performers": [
     "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2019:illenium-ascend-live",
-   "name": "Illenium: Ascend Live",
-   "key": "illenium-ascend-live",
+   "id": "decadence-arizona-2019:illenium-pres-ascend-live",
+   "name": "ILLENIUM pres. Ascend Live",
+   "key": "illenium-pres-ascend-live",
    "performers": [
-    "illenium-ascend-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2019:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2019:nora-en-pure",
-   "name": "Nora En Pure",
-   "key": "nora-en-pure",
-   "performers": [
-    "nora-en-pure"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "illenium-pres-ascend-live"
    ]
   },
   {
@@ -131,11 +127,62 @@
    "key": "skrillex",
    "performers": [
     "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:evan-allen",
+   "name": "Evan Allen",
+   "key": "evan-allen",
+   "performers": [
+    "evan-allen"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:avitas",
+   "name": "Avitas",
+   "key": "avitas",
+   "performers": [
+    "avitas"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:qlank",
+   "name": "Qlank",
+   "key": "qlank",
+   "performers": [
+    "qlank"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:michael-hooker",
+   "name": "Michael Hooker",
+   "key": "michael-hooker",
+   "performers": [
+    "michael-hooker"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:lance-fairchild",
+   "name": "Lance Fairchild",
+   "key": "lance-fairchild",
+   "performers": [
+    "lance-fairchild"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:bardz",
+   "name": "Bardz",
+   "key": "bardz",
+   "performers": [
+    "bardz"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:whipped-cream",
+   "name": "WHIPPED CREAM",
+   "key": "whipped-cream",
+   "performers": [
+    "whipped-cream"
    ]
   },
   {
@@ -144,102 +191,126 @@
    "key": "space-jesus",
    "performers": [
     "space-jesus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2019:tchami-x-malaa-no-redemption",
-   "name": "Tchami x Malaa: No Redemption",
-   "key": "tchami-x-malaa-no-redemption",
+   "id": "decadence-arizona-2019:dab-the-sky",
+   "name": "Dab The Sky",
+   "key": "dab-the-sky",
    "performers": [
-    "tchami-x-malaa-no-redemption"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dab-the-sky"
    ]
   },
   {
-   "id": "decadence-arizona-2019:whipped-cream",
-   "name": "Whipped Cream",
-   "key": "whipped-cream",
+   "id": "decadence-arizona-2019:nora-en-pure",
+   "name": "Nora En Pure",
+   "key": "nora-en-pure",
    "performers": [
-    "whipped-cream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nora-en-pure"
    ]
   },
   {
-   "id": "decadence-arizona-2019:ardalan",
-   "name": "Ardalan",
-   "key": "ardalan",
+   "id": "decadence-arizona-2019:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
    "performers": [
-    "ardalan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jamie-jones"
    ]
   },
   {
-   "id": "decadence-arizona-2019:decadon",
-   "name": "Decadon",
-   "key": "decadon",
+   "id": "decadence-arizona-2019:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
    "performers": [
-    "decadon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "adam-beyer"
    ]
   },
   {
-   "id": "decadence-arizona-2019:diplo",
-   "name": "Diplo",
-   "key": "diplo",
+   "id": "decadence-arizona-2019:mykill",
+   "name": "Mykill",
+   "key": "mykill",
    "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mykill"
    ]
   },
   {
-   "id": "decadence-arizona-2019:fisher",
-   "name": "Fisher",
-   "key": "fisher",
+   "id": "decadence-arizona-2019:elwer",
+   "name": "Elwer",
+   "key": "elwer",
    "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "elwer"
    ]
   },
   {
-   "id": "decadence-arizona-2019:galantis",
-   "name": "Galantis",
-   "key": "galantis",
+   "id": "decadence-arizona-2019:alaska",
+   "name": "Alaska",
+   "key": "alaska",
    "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "alaska"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:slippe",
+   "name": "Slippe",
+   "key": "slippe",
+   "performers": [
+    "slippe"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:housekneckt",
+   "name": "Housekneckt",
+   "key": "housekneckt",
+   "performers": [
+    "housekneckt"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:cafe-caderas",
+   "name": "Cafe Caderas",
+   "key": "cafe-caderas",
+   "performers": [
+    "cafe-caderas"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:stvtc",
+   "name": "STVTC",
+   "key": "stvtc",
+   "performers": [
+    "stvtc"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:chiief",
+   "name": "Chiief.",
+   "key": "chiief",
+   "performers": [
+    "chiief"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:2soon",
+   "name": "2Soon",
+   "key": "2soon",
+   "performers": [
+    "2soon"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:dark-mark",
+   "name": "Dark Mark",
+   "key": "dark-mark",
+   "performers": [
+    "dark-mark"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:voodreau",
+   "name": "Voodreau",
+   "key": "voodreau",
+   "performers": [
+    "voodreau"
    ]
   },
   {
@@ -248,51 +319,14 @@
    "key": "gerry-gonza",
    "performers": [
     "gerry-gonza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2019:g-jones",
-   "name": "G Jones",
-   "key": "g-jones",
+   "id": "decadence-arizona-2019:diplo",
+   "name": "Diplo",
+   "key": "diplo",
    "performers": [
-    "g-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2019:griztronics-griz-b2b-subtronics",
-   "name": "Griztronics (GRiZ b2b Subtronics)",
-   "key": "griztronics-griz-b2b-subtronics",
-   "performers": [
-    "griztronics-griz",
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2019:joyride",
-   "name": "Joyride",
-   "key": "joyride",
-   "performers": [
-    "joyride"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "diplo"
    ]
   },
   {
@@ -301,37 +335,656 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:joyryde",
+   "name": "JOYRYDE",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:griztronics",
+   "name": "GRiZTRONICS",
+   "key": "griztronics",
+   "performers": [
+    "griztronics"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:ghost-effect",
+   "name": "Ghost Effect",
+   "key": "ghost-effect",
+   "performers": [
+    "ghost-effect"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:muzhak",
+   "name": "Muzhak",
+   "key": "muzhak",
+   "performers": [
+    "muzhak"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:orenda",
+   "name": "Orenda",
+   "key": "orenda",
+   "performers": [
+    "orenda"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:disco-zombie",
+   "name": "Disco Zombie",
+   "key": "disco-zombie",
+   "performers": [
+    "disco-zombie"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:lujan",
+   "name": "Lujan",
+   "key": "lujan",
+   "performers": [
+    "lujan"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:ekonovah",
+   "name": "Ekonovah",
+   "key": "ekonovah",
+   "performers": [
+    "ekonovah"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:tony-romera",
+   "name": "Tony Romera",
+   "key": "tony-romera",
+   "performers": [
+    "tony-romera"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:arius",
+   "name": "Arius",
+   "key": "arius",
+   "performers": [
+    "arius"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:ardalan",
+   "name": "Ardalan",
+   "key": "ardalan",
+   "performers": [
+    "ardalan"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:kody-black",
+   "name": "Kody Black",
+   "key": "kody-black",
+   "performers": [
+    "kody-black"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:fairydvst",
+   "name": "FAIRYDVST",
+   "key": "fairydvst",
+   "performers": [
+    "fairydvst"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:mustache-sweat",
+   "name": "Mustache Sweat",
+   "key": "mustache-sweat",
+   "performers": [
+    "mustache-sweat"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:atlast",
+   "name": "Atlast",
+   "key": "atlast",
+   "performers": [
+    "atlast"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2019:guilty",
+   "name": "GUiLTY",
+   "key": "guilty",
+   "performers": [
+    "guilty"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-arizona-2019:d1:bass-face:1800:storytime",
+   "artistId": "decadence-arizona-2019:storytime",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:bass-face:1930:bigstabes",
+   "artistId": "decadence-arizona-2019:bigstabes",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:bass-face:2100:skelefriend",
+   "artistId": "decadence-arizona-2019:skelefriend",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:bass-face:2230:mike-dao",
+   "artistId": "decadence-arizona-2019:mike-dao",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:bass-face:0000:youms",
+   "artistId": "decadence-arizona-2019:youms",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:grand-pavilion:1800:blossom",
+   "artistId": "decadence-arizona-2019:blossom",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:grand-pavilion:1920:ac-slater",
+   "artistId": "decadence-arizona-2019:ac-slater",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "19:20",
+   "end": "20:50"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:grand-pavilion:2055:tchami-malaa-pres-no-redemption",
+   "artistId": "decadence-arizona-2019:tchami-malaa-pres-no-redemption",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:grand-pavilion:2215:dillon-francis",
+   "artistId": "decadence-arizona-2019:dillon-francis",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:grand-pavilion:0000:illenium-pres-ascend-live",
+   "artistId": "decadence-arizona-2019:illenium-pres-ascend-live",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:grand-pavilion:0145:skrillex",
+   "artistId": "decadence-arizona-2019:skrillex",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:rbdeep:1800:evan-allen",
+   "artistId": "decadence-arizona-2019:evan-allen",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:rbdeep:1930:avitas",
+   "artistId": "decadence-arizona-2019:avitas",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:rbdeep:2100:qlank",
+   "artistId": "decadence-arizona-2019:qlank",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:rbdeep:2230:michael-hooker",
+   "artistId": "decadence-arizona-2019:michael-hooker",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:rbdeep:0000:lance-fairchild",
+   "artistId": "decadence-arizona-2019:lance-fairchild",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:1800:bardz",
+   "artistId": "decadence-arizona-2019:bardz",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:1905:whipped-cream",
+   "artistId": "decadence-arizona-2019:whipped-cream",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:2010:space-jesus",
+   "artistId": "decadence-arizona-2019:space-jesus",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:2125:dab-the-sky",
+   "artistId": "decadence-arizona-2019:dab-the-sky",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "21:25",
+   "end": "22:25"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:2240:nora-en-pure",
+   "artistId": "decadence-arizona-2019:nora-en-pure",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "22:40",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:0000:jamie-jones",
+   "artistId": "decadence-arizona-2019:jamie-jones",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:royal-circus:0130:adam-beyer",
+   "artistId": "decadence-arizona-2019:adam-beyer",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:weird-and-wonderful:1800:mykill",
+   "artistId": "decadence-arizona-2019:mykill",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:weird-and-wonderful:1930:elwer",
+   "artistId": "decadence-arizona-2019:elwer",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:weird-and-wonderful:2030:alaska",
+   "artistId": "decadence-arizona-2019:alaska",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:weird-and-wonderful:2130:slippe",
+   "artistId": "decadence-arizona-2019:slippe",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:weird-and-wonderful:2230:housekneckt",
+   "artistId": "decadence-arizona-2019:housekneckt",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d1:weird-and-wonderful:0000:cafe-caderas",
+   "artistId": "decadence-arizona-2019:cafe-caderas",
+   "day": 1,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:bass-face:1800:stvtc",
+   "artistId": "decadence-arizona-2019:stvtc",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:bass-face:1930:chiief",
+   "artistId": "decadence-arizona-2019:chiief",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:bass-face:2100:2soon",
+   "artistId": "decadence-arizona-2019:2soon",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:bass-face:2230:dark-mark",
+   "artistId": "decadence-arizona-2019:dark-mark",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:bass-face:0030:voodreau",
+   "artistId": "decadence-arizona-2019:voodreau",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:bass-face",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:grand-pavilion:1800:gerry-gonza",
+   "artistId": "decadence-arizona-2019:gerry-gonza",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "18:00",
+   "end": "19:25"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:grand-pavilion:1930:diplo",
+   "artistId": "decadence-arizona-2019:diplo",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:grand-pavilion:2105:zeds-dead",
+   "artistId": "decadence-arizona-2019:zeds-dead",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "21:05",
+   "end": "22:20"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:grand-pavilion:2230:galantis",
+   "artistId": "decadence-arizona-2019:galantis",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:grand-pavilion:2355:joyryde",
+   "artistId": "decadence-arizona-2019:joyryde",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "23:55",
+   "end": "01:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:grand-pavilion:0145:griztronics",
+   "artistId": "decadence-arizona-2019:griztronics",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:grand-pavilion",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:rbdeep:1800:ghost-effect",
+   "artistId": "decadence-arizona-2019:ghost-effect",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:rbdeep:1930:muzhak",
+   "artistId": "decadence-arizona-2019:muzhak",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:rbdeep:2100:orenda",
+   "artistId": "decadence-arizona-2019:orenda",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:rbdeep:2230:disco-zombie",
+   "artistId": "decadence-arizona-2019:disco-zombie",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:rbdeep:0030:lujan",
+   "artistId": "decadence-arizona-2019:lujan",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:rbdeep",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:1800:ekonovah",
+   "artistId": "decadence-arizona-2019:ekonovah",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:1905:decadon",
+   "artistId": "decadence-arizona-2019:decadon",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "19:05",
+   "end": "20:20"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:2025:tony-romera",
+   "artistId": "decadence-arizona-2019:tony-romera",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "20:25",
+   "end": "21:55"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:2200:arius",
+   "artistId": "decadence-arizona-2019:arius",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:2325:g-jones",
+   "artistId": "decadence-arizona-2019:g-jones",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "23:25",
+   "end": "00:25"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:0030:ardalan",
+   "artistId": "decadence-arizona-2019:ardalan",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:royal-circus:0130:fisher",
+   "artistId": "decadence-arizona-2019:fisher",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:royal-circus",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:weird-and-wonderful:1800:kody-black",
+   "artistId": "decadence-arizona-2019:kody-black",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:weird-and-wonderful:1930:fairydvst",
+   "artistId": "decadence-arizona-2019:fairydvst",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:weird-and-wonderful:2030:mustache-sweat",
+   "artistId": "decadence-arizona-2019:mustache-sweat",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:weird-and-wonderful:2130:atlast",
+   "artistId": "decadence-arizona-2019:atlast",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:weird-and-wonderful:2230:guilty",
+   "artistId": "decadence-arizona-2019:guilty",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-arizona-2019:d2:weird-and-wonderful:0030:decadon",
+   "artistId": "decadence-arizona-2019:decadon",
+   "day": 2,
+   "stageId": "decadence-arizona-2019:weird-and-wonderful",
+   "start": "00:30",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "dancebreak.net",
-   "url": "https://dancebreak.net/2019/countdown-to-decadence-az-2019/",
-   "title": "Countdown to Decadence AZ 2019",
-   "publisher": "Dancebreak",
-   "published": "2019-11-19",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/decadence-az-2019",
+   "title": "Decadence Arizona 2019 Set Times & Lineup — December 30 - 31, 2019 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "9bb82d6baff91fc85d98bc346f46ff7c48d58c88d052f1e2ebc25ac854bd591c",
-   "bytes": 1235
+   "sha256": "38600bd77770d77869dc616dfa50c18d2106f79b5c3e4897e7a01b4ed075c315",
+   "bytes": 30385
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://dancebreak.net/2019/countdown-to-decadence-az-2019/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "9bb82d6baff91fc85d98bc346f46ff7c48d58c88d052f1e2ebc25ac854bd591c"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/decadence-az-2019",
+    "fetchedAt": "2026-12-16",
+    "sha256": "38600bd77770d77869dc616dfa50c18d2106f79b5c3e4897e7a01b4ed075c315"
    }
   ]
  }

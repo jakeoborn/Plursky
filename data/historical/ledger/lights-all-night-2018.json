@@ -1,24 +1,23 @@
 {
   "id": "lights-all-night-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edm.com",
-    "url": "https://edm.com/events/lights-all-night-esports-dreamhack-2018/",
-    "title": "Lights All Night to Feature Onsite eSports Gaming Lounge in 2018",
-    "publisher": "EDM.com",
-    "published": "2018-12-18",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2018",
+    "title": "Lights All Night 2018 Set Times & Lineup — December 28 - 29, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3f7f2d4928287f8b00ac3f87a1f6cf2d37f02bce1a6f7e8727685f290e534119",
-    "bytes": 3945
+    "sha256": "e0b73fc9b6d38dbddb08d00d4055c97c54c2fcfeb39f63e5047c30f00c3fd700",
+    "bytes": 10712
   },
   "printed": {
     "days": {
-      "1": "FRIDAY, DECEMBER 28",
-      "2": "SATURDAY, DECEMBER 29"
+      "1": "Friday, December 28",
+      "2": "Saturday, December 29"
     }
   },
   "datesFrom": {
@@ -30,17 +29,18 @@
     "evidence": "https://iheartraves.com/en-ca/blogs/post/lights-all-night-2018-the-perfect-way-to-end-the-year",
     "published": "2019-01-09"
   },
-  "note": "Each night's schedule by stage as published on 18 December 2018 (set times not used); no Space Station acts are printed for Saturday. The pre-party sets before doors (Kaskade's Redux set, Ekali's house set) are left out; both artists also play the main schedule. A site headline ('Brooklyn Pacha to Open...') sits inside the saved text where the page placed it.",
+  "note": "54 sets on 5 stages (Galaxy Disco, Intergalactic, Planet Prime, Space Station, Supernova); per day {1: 27, 2: 27}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 50,
-    "inSourceText": true
+    "billings": 53,
+    "inSourceText": true,
+    "sets": 54
   },
   "stageOrder": [
-    "SUPERNOVA STAGE",
-    "INTERGALACTIC STAGE",
-    "PLANET PRIME",
-    "GALAXY DISCO",
-    "SPACE STATION"
+    "Galaxy Disco",
+    "Intergalactic",
+    "Planet Prime",
+    "Space Station",
+    "Supernova"
   ],
   "dropped": []
 }

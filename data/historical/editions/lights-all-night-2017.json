@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,149 +18,32 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "lights-all-night-2017:bassnectar",
-   "name": "Bassnectar",
-   "key": "bassnectar",
-   "performers": [
-    "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "lights-all-night-2017:satellite",
+   "name": "Satellite"
   },
+  {
+   "id": "lights-all-night-2017:supernova",
+   "name": "Supernova"
+  }
+ ],
+ "artists": [
   {
    "id": "lights-all-night-2017:carlyle",
    "name": "Carlyle",
    "key": "carlyle",
    "performers": [
     "carlyle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2017:devault",
-   "name": "Devault",
-   "key": "devault",
+   "id": "lights-all-night-2017:sage-armstrong-b2b-bot",
+   "name": "Sage Armstrong B2B Bot",
+   "key": "sage-armstrong-b2b-bot",
    "performers": [
-    "devault"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:drezo",
-   "name": "Drezo",
-   "key": "drezo",
-   "performers": [
-    "drezo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:illenium",
-   "name": "Illenium",
-   "key": "illenium",
-   "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
-   "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:ookay",
-   "name": "Ookay",
-   "key": "ookay",
-   "performers": [
-    "ookay"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:porter-robinson",
-   "name": "Porter Robinson",
-   "key": "porter-robinson",
-   "performers": [
-    "porter-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:smokepurpp",
-   "name": "Smokepurpp",
-   "key": "smokepurpp",
-   "performers": [
-    "smokepurpp"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:ugly-god",
-   "name": "Ugly God",
-   "key": "ugly-god",
-   "performers": [
-    "ugly-god"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:whipped-cream",
-   "name": "Whipped Cream",
-   "key": "whipped-cream",
-   "performers": [
-    "whipped-cream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sage-armstrong",
+    "bot"
    ]
   },
   {
@@ -169,193 +52,104 @@
    "key": "wongo",
    "performers": [
     "wongo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2017:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
+   "id": "lights-all-night-2017:whipped-cream",
+   "name": "WHIPPED CREAM",
+   "key": "whipped-cream",
    "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "whipped-cream"
    ]
   },
   {
-   "id": "lights-all-night-2017:brothel",
-   "name": "Brothel",
-   "key": "brothel",
+   "id": "lights-all-night-2017:smokepurpp",
+   "name": "Smokepurpp",
+   "key": "smokepurpp",
    "performers": [
-    "brothel"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "smokepurpp"
    ]
   },
   {
-   "id": "lights-all-night-2017:essex",
-   "name": "Essex",
-   "key": "essex",
+   "id": "lights-all-night-2017:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
    "performers": [
+    "liquid-stranger"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:ugly-god",
+   "name": "Ugly God",
+   "key": "ugly-god",
+   "performers": [
+    "ugly-god"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:devault",
+   "name": "Devault",
+   "key": "devault",
+   "performers": [
+    "devault"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:drezo",
+   "name": "Drezo",
+   "key": "drezo",
+   "performers": [
+    "drezo"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:ookay-live",
+   "name": "Ookay (Live)",
+   "key": "ookay-live",
+   "performers": [
+    "ookay-live"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:illenium-dj-set",
+   "name": "ILLENIUM (DJ Set)",
+   "key": "illenium-dj-set",
+   "performers": [
+    "illenium-dj-set"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:porter-robinson-dj-set",
+   "name": "Porter Robinson (DJ Set)",
+   "key": "porter-robinson-dj-set",
+   "performers": [
+    "porter-robinson-dj-set"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:bassnectar",
+   "name": "BASSNECTAR",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:brothel-b2b-essex",
+   "name": "Brothel B2B Essex",
+   "key": "brothel-b2b-essex",
+   "performers": [
+    "brothel",
     "essex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lights-all-night-2017:blackgummy",
-   "name": "BlackGummy",
-   "key": "blackgummy",
+   "id": "lights-all-night-2017:holly-b2b-sayer",
+   "name": "HOLLY B2B Sayer",
+   "key": "holly-b2b-sayer",
    "performers": [
-    "blackgummy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:destructo",
-   "name": "Destructo",
-   "key": "destructo",
-   "performers": [
-    "destructo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:lynn-hollyfield",
-   "name": "Lynn Hollyfield",
-   "key": "lynn-hollyfield",
-   "performers": [
-    "lynn-hollyfield"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:sayer",
-   "name": "Sayer",
-   "key": "sayer",
-   "performers": [
+    "holly",
     "sayer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:marshmello",
-   "name": "Marshmello",
-   "key": "marshmello",
-   "performers": [
-    "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:maxo-kream",
-   "name": "Maxo Kream",
-   "key": "maxo-kream",
-   "performers": [
-    "maxo-kream"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:morgan-page",
-   "name": "Morgan Page",
-   "key": "morgan-page",
-   "performers": [
-    "morgan-page"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:niko-the-kid",
-   "name": "Niko The Kid",
-   "key": "niko-the-kid",
-   "performers": [
-    "niko-the-kid"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
-   "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2017:tokimonsta",
-   "name": "TOKiMONSTA",
-   "key": "tokimonsta",
-   "performers": [
-    "tokimonsta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -364,36 +158,320 @@
    "key": "vincent",
    "performers": [
     "vincent"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:tokimonsta",
+   "name": "TOKiMONSTA",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:maxo-kream",
+   "name": "Maxo Kream",
+   "key": "maxo-kream",
+   "performers": [
+    "maxo-kream"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:niko-the-kid",
+   "name": "Niko The Kid",
+   "key": "niko-the-kid",
+   "performers": [
+    "niko-the-kid"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:blackgummy",
+   "name": "BlackGummy",
+   "key": "blackgummy",
+   "performers": [
+    "blackgummy"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:morgan-page",
+   "name": "Morgan Page",
+   "key": "morgan-page",
+   "performers": [
+    "morgan-page"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "lights-all-night-2017:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2017:d1:satellite:1800:carlyle",
+   "artistId": "lights-all-night-2017:carlyle",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:satellite:1900:sage-armstrong-b2b-bot",
+   "artistId": "lights-all-night-2017:sage-armstrong-b2b-bot",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:satellite:2000:wongo",
+   "artistId": "lights-all-night-2017:wongo",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:satellite:2100:whipped-cream",
+   "artistId": "lights-all-night-2017:whipped-cream",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:satellite:2215:smokepurpp",
+   "artistId": "lights-all-night-2017:smokepurpp",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "22:15",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:satellite:2315:liquid-stranger",
+   "artistId": "lights-all-night-2017:liquid-stranger",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "lights-all-night-2017:d1:satellite:0030:ugly-god",
+   "artistId": "lights-all-night-2017:ugly-god",
+   "day": 1,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "lights-all-night-2017:d1:supernova:1800:devault",
+   "artistId": "lights-all-night-2017:devault",
+   "day": 1,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:supernova:1900:drezo",
+   "artistId": "lights-all-night-2017:drezo",
+   "day": 1,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:supernova:2015:ookay-live",
+   "artistId": "lights-all-night-2017:ookay-live",
+   "day": 1,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2017:d1:supernova:2130:illenium-dj-set",
+   "artistId": "lights-all-night-2017:illenium-dj-set",
+   "day": 1,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2017:d1:supernova:2245:porter-robinson-dj-set",
+   "artistId": "lights-all-night-2017:porter-robinson-dj-set",
+   "day": 1,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2017:d1:supernova:0015:bassnectar",
+   "artistId": "lights-all-night-2017:bassnectar",
+   "day": 1,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "00:15",
+   "end": "01:30"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:1815:brothel-b2b-essex",
+   "artistId": "lights-all-night-2017:brothel-b2b-essex",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:1915:holly-b2b-sayer",
+   "artistId": "lights-all-night-2017:holly-b2b-sayer",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:2015:vincent",
+   "artistId": "lights-all-night-2017:vincent",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:2115:tokimonsta",
+   "artistId": "lights-all-night-2017:tokimonsta",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:2215:maxo-kream",
+   "artistId": "lights-all-night-2017:maxo-kream",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:2315:destructo",
+   "artistId": "lights-all-night-2017:destructo",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:satellite:0015:ac-slater",
+   "artistId": "lights-all-night-2017:ac-slater",
+   "day": 2,
+   "stageId": "lights-all-night-2017:satellite",
+   "start": "00:15",
+   "end": "01:45"
+  },
+  {
+   "id": "lights-all-night-2017:d2:supernova:1815:niko-the-kid",
+   "artistId": "lights-all-night-2017:niko-the-kid",
+   "day": 2,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2017:d2:supernova:1930:blackgummy",
+   "artistId": "lights-all-night-2017:blackgummy",
+   "day": 2,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2017:d2:supernova:2045:morgan-page",
+   "artistId": "lights-all-night-2017:morgan-page",
+   "day": 2,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2017:d2:supernova:2200:nghtmre",
+   "artistId": "lights-all-night-2017:nghtmre",
+   "day": 2,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2017:d2:supernova:2315:seven-lions",
+   "artistId": "lights-all-night-2017:seven-lions",
+   "day": 2,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2017:d2:supernova:0045:marshmello",
+   "artistId": "lights-all-night-2017:marshmello",
+   "day": 2,
+   "stageId": "lights-all-night-2017:supernova",
+   "start": "00:45",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/lights-all-night-2017",
-   "title": "Lights All Night 2017 Lineup - Dec 29 - 30, 2017",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lights-all-night-2017",
+   "title": "Lights All Night 2017 Set Times & Lineup — December 29 - 30, 2017 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "7d480b098441b4bb22bb91d355071e0a896ccd7f0dce8e81cda48bfbd901f02b",
-   "bytes": 853
+   "sha256": "08ef87a6556e69db9186e7975f3debf91f53baa8bb17c6506e6dc7cd9b99949e",
+   "bytes": 7391
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/lights-all-night-2017",
-    "fetchedAt": "2026-12-02",
-    "sha256": "7d480b098441b4bb22bb91d355071e0a896ccd7f0dce8e81cda48bfbd901f02b"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2017",
+    "fetchedAt": "2026-12-16",
+    "sha256": "08ef87a6556e69db9186e7975f3debf91f53baa8bb17c6506e6dc7cd9b99949e"
    }
   ]
  }

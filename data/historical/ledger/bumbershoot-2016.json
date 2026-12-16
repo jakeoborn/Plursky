@@ -1,24 +1,24 @@
 {
   "id": "bumbershoot-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bumbershoot-2016",
-    "title": "Bumbershoot 2016 Lineup - Sep 2 - 4, 2016",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bumbershoot-2016",
+    "title": "Bumbershoot 2016 Set Times & Lineup — September 2 - 4, 2016 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "204c63f4125f934735b41e29194d3d671e515334531d8e696194c2964fa60229",
-    "bytes": 1954
+    "sha256": "c242766d3523df25730f779ebcb95d30ef17c3e1739c1411a87c735817f5658d",
+    "bytes": 12607
   },
   "printed": {
     "days": {
-      "1": "Sep 2, 2016",
-      "2": "Sep 3, 2016",
-      "3": "Sep 4, 2016"
+      "1": "Friday, September 2",
+      "2": "Saturday, September 3",
+      "3": "Sunday, September 4"
     }
   },
   "datesFrom": {
@@ -30,11 +30,18 @@
     "evidence": "https://www.seattlemet.com/arts-and-culture/2016/09/bumbershoot-2016-nothing-in-the-right-place",
     "published": "2016-09-07"
   },
-  "note": "JamBase's festival listing page, music lineup by day; no publication date. A few smaller acts from the April 2016 announcement are not on it.",
+  "note": "90 sets on 5 stages (Fisher, KEXP, KeyArena, Memorial Stadium, Mural); per day {1: 32, 2: 30, 3: 28}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 85,
-    "inSourceText": true
+    "billings": 89,
+    "inSourceText": true,
+    "sets": 90
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Fisher",
+    "KEXP",
+    "KeyArena",
+    "Memorial Stadium",
+    "Mural"
+  ],
   "dropped": []
 }

@@ -1,19 +1,18 @@
 {
   "id": "movement-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "metrotimes.com",
-    "url": "https://www.metrotimes.com/music-2/heres-the-full-schedule-for-2017s-movement-electronic-music-festival-3236767/",
-    "title": "Here’s the full schedule for 2017’s Movement Electronic Music Festival",
-    "publisher": "Detroit Metro Times",
-    "published": "2017-04-06",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/movement-detroit-2017",
+    "title": "Movement Electronic Music Festival 2017 Set Times & Lineup — May 27 - 29, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "02bd999cb960eec63f8d9285bcd6a6a9aeb6d582845bebfcbd9a653225d55b23",
-    "bytes": 5341
+    "sha256": "a94761fc233fd8f4abc5c6fd0486549f655cd8662c877ed7e25f73a9606405c0",
+    "bytes": 17174
   },
   "printed": {
     "days": {
@@ -31,18 +30,19 @@
     "evidence": "https://www.billboard.com/music/music-news/movement-festival-2017-recap-7816556/",
     "published": "2017-05-31"
   },
-  "note": "The lineup by day and stage as announced on 6 April 2017; later changes are not shown. The article prints set times, which are not used.",
+  "note": "113 sets on 6 stages (Made In Detroit Stage, Movement Stage, Pyramid Stage, Red Bull Stage, Stargate Stage, Underground Stage); per day {1: 39, 2: 37, 3: 37}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 113,
-    "inSourceText": true
+    "billings": 112,
+    "inSourceText": true,
+    "sets": 113
   },
   "stageOrder": [
-    "Main Stage",
-    "Red Bull Music Academy Stage",
-    "Stargate Stage presented by Thump",
-    "Resident Advisor Underground Stage",
+    "Made In Detroit Stage",
+    "Movement Stage",
     "Pyramid Stage",
-    "Made in Detroit Stage"
+    "Red Bull Stage",
+    "Stargate Stage",
+    "Underground Stage"
   ],
   "dropped": []
 }

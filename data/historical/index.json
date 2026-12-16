@@ -216,10 +216,10 @@
    "name": "ARC Music Festival 2021",
    "year": 2021,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "urbanmatter.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -237,10 +237,10 @@
    "counts": {
     "stages": 4,
     "artists": 48,
-    "sets": 0
+    "sets": 50
    },
    "top": [
-    "Fisher",
+    "FISHER",
     "The Martinez Brothers",
     "Nicole Moudaber"
    ]
@@ -1660,7 +1660,7 @@
    "top": [
     "Excision",
     "ATLiens",
-    "Ray Volpe"
+    "Ganja White Night"
    ]
   },
   {
@@ -3938,10 +3938,10 @@
    "name": "BottleRock Napa Valley 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "variety.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -3962,14 +3962,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 79,
-    "sets": 0
+    "stages": 6,
+    "artists": 83,
+    "sets": 116
    },
    "top": [
+    "Paul Oakenfold",
     "Gary Clark Jr.",
-    "Imagine Dragons",
-    "Lord Huron"
+    "Imagine Dragons"
    ]
   },
   {
@@ -4487,10 +4487,10 @@
    "name": "Bumbershoot 2016",
    "year": 2016,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -4511,9 +4511,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 85,
-    "sets": 0
+    "stages": 5,
+    "artists": 89,
+    "sets": 90
    },
    "top": [
     "Zeds Dead",
@@ -5732,10 +5732,10 @@
    "name": "Countdown NYE 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -5746,13 +5746,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 36,
-    "sets": 0
+    "stages": 4,
+    "artists": 37,
+    "sets": 37
    },
    "top": [
     "Tiësto",
-    "Afrojack",
+    "AFROJACK",
     "Zedd"
    ]
   },
@@ -5763,10 +5763,10 @@
    "name": "Countdown NYE 2017",
    "year": 2017,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -5782,14 +5782,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 58,
-    "sets": 0
+    "stages": 3,
+    "artists": 49,
+    "sets": 49
    },
    "top": [
     "W&W",
-    "Zeds Dead",
-    "Alison Wonderland"
+    "Alison Wonderland",
+    "Borgore"
    ]
   },
   {
@@ -6758,11 +6758,11 @@
    "name": "CRSSD Fest Fall 2019",
    "year": 2019,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -6777,14 +6777,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 3,
     "artists": 50,
-    "sets": 0
+    "sets": 50
    },
    "top": [
     "Richie Hawtin",
     "Kaskade",
-    "Fisher"
+    "FISHER"
    ]
   },
   {
@@ -6794,11 +6794,11 @@
    "name": "CRSSD Fest Fall 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -6813,14 +6813,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 51,
+    "sets": 51
    },
    "top": [
     "Nina Kraviz",
-    "Claptone",
-    "Louis The Child"
+    "Duke Dumont",
+    "Claptone"
    ]
   },
   {
@@ -7953,10 +7953,10 @@
    "name": "Decadence Arizona 2021",
    "year": 2021,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM Identity",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -7972,9 +7972,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
+    "stages": 3,
+    "artists": 46,
+    "sets": 46
    },
    "top": [
     "Alesso",
@@ -7989,10 +7989,10 @@
    "name": "Decadence Arizona 2019",
    "year": 2019,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "dancebreak.net",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -8008,9 +8008,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 22,
-    "sets": 0
+    "stages": 5,
+    "artists": 57,
+    "sets": 58
    },
    "top": [
     "Jamie Jones",
@@ -9532,7 +9532,7 @@
    "top": [
     "Armin van Buuren",
     "Alesso",
-    "Porter Robinson"
+    "KSHMR"
    ]
   },
   {
@@ -10077,10 +10077,10 @@
    "name": "Dreamstate SoCal 2017",
    "year": 2017,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -10096,14 +10096,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 4,
     "artists": 68,
-    "sets": 0
+    "sets": 68
    },
    "top": [
     "Armin van Buuren",
     "Vini Vici",
-    "Paul van Dyk"
+    "Andrew Rayel"
    ]
   },
   {
@@ -11067,10 +11067,10 @@
    "name": "EDC Mexico 2018",
    "year": 2018,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "mehaceruido.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11086,9 +11086,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 115,
-    "sets": 0
+    "stages": 8,
+    "artists": 157,
+    "sets": 157
    },
    "top": [
     "Tiësto",
@@ -11503,7 +11503,12 @@
    "name": "EDC Orlando 2018",
    "year": 2018,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -11517,14 +11522,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 77,
-    "sets": 0
+    "stages": 4,
+    "artists": 75,
+    "sets": 75
    },
    "top": [
     "Martin Garrix",
-    "Alesso",
-    "Kaskade"
+    "Jamie Jones",
+    "Alesso"
    ]
   },
   {
@@ -13668,10 +13673,10 @@
    "name": "Forbidden Kingdom 2021",
    "year": 2021,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM Identity",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -13687,9 +13692,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 67,
-    "sets": 0
+    "stages": 3,
+    "artists": 68,
+    "sets": 68
    },
    "top": [
     "Excision",
@@ -13730,7 +13735,7 @@
    "top": [
     "Excision",
     "Rezz",
-    "12th Planet"
+    "Liquid Stranger"
    ]
   },
   {
@@ -13740,10 +13745,10 @@
    "name": "Forbidden Kingdom 2019",
    "year": 2019,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "exronmusic.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -13759,9 +13764,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 20,
-    "sets": 0
+    "stages": 1,
+    "artists": 22,
+    "sets": 22
    },
    "top": [
     "Excision",
@@ -15220,7 +15225,7 @@
    "top": [
     "Loco Dice",
     "Deorro",
-    "The Martinez Brothers"
+    "Dillon Francis"
    ]
   },
   {
@@ -15295,8 +15300,8 @@
     "sets": 87
    },
    "top": [
-    "Rezz",
     "Dillon Francis",
+    "Rezz",
     "Jauz"
    ]
   },
@@ -15430,8 +15435,8 @@
    },
    "top": [
     "Zeds Dead",
-    "Rezz",
-    "Dillon Francis"
+    "Dillon Francis",
+    "Rezz"
    ]
   },
   {
@@ -16933,10 +16938,10 @@
    "name": "Lightning in a Bottle 2017",
    "year": 2017,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM Identity",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -16964,21 +16969,16 @@
      "day": 5,
      "date": "2017-05-28",
      "label": "Sunday"
-    },
-    {
-     "day": 6,
-     "date": "2017-05-29",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 104,
-    "sets": 0
+    "stages": 7,
+    "artists": 214,
+    "sets": 224
    },
    "top": [
     "Richie Hawtin",
-    "Bassnectar",
+    "BASSNECTAR",
     "TroyBoi"
    ]
   },
@@ -17470,10 +17470,10 @@
    "name": "Lights All Night 2021",
    "year": 2021,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -17489,14 +17489,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 54,
-    "sets": 0
+    "stages": 4,
+    "artists": 52,
+    "sets": 52
    },
    "top": [
     "DJ Snake",
     "Above & Beyond",
-    "SLANDER"
+    "Slander"
    ]
   },
   {
@@ -17542,10 +17542,10 @@
    "name": "Lights All Night 2018",
    "year": 2018,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -17562,8 +17562,8 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 50,
-    "sets": 0
+    "artists": 53,
+    "sets": 54
    },
    "top": [
     "Tiësto",
@@ -17578,10 +17578,10 @@
    "name": "Lights All Night 2017",
    "year": 2017,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -17597,14 +17597,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 27,
-    "sets": 0
+    "stages": 2,
+    "artists": 26,
+    "sets": 26
    },
    "top": [
     "NGHTMRE",
-    "Illenium",
-    "Seven Lions"
+    "Seven Lions",
+    "Liquid Stranger"
    ]
   },
   {
@@ -18188,7 +18188,7 @@
    "top": [
     "ZEDD",
     "Excision",
-    "REZZ"
+    "Dillon Francis"
    ]
   },
   {
@@ -19225,7 +19225,12 @@
    "name": "Lollapalooza Brasil 2016",
    "year": 2016,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19239,9 +19244,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 52,
-    "sets": 0
+    "stages": 5,
+    "artists": 51,
+    "sets": 52
    },
    "top": [
     "Zedd",
@@ -20318,10 +20323,10 @@
    "name": "Lost Lands 2019",
    "year": 2019,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "edm.fandom.com (fan-made)",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -20343,8 +20348,8 @@
    ],
    "counts": {
     "stages": 7,
-    "artists": 104,
-    "sets": 0
+    "artists": 103,
+    "sets": 103
    },
    "top": [
     "Excision",
@@ -20400,10 +20405,10 @@
    "name": "Lost Lands 2017",
    "year": 2017,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "edm.fandom.com (fan-made)",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -20425,13 +20430,13 @@
    ],
    "counts": {
     "stages": 2,
-    "artists": 57,
-    "sets": 0
+    "artists": 59,
+    "sets": 59
    },
    "top": [
     "Excision",
     "Zeds Dead",
-    "REZZ"
+    "Rezz"
    ]
   },
   {
@@ -21164,10 +21169,10 @@
    "name": "Movement 2017",
    "year": 2017,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "metrotimes.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -21189,13 +21194,13 @@
    ],
    "counts": {
     "stages": 6,
-    "artists": 113,
-    "sets": 0
+    "artists": 112,
+    "sets": 113
    },
    "top": [
     "Jamie Jones",
     "Adam Beyer",
-    "Seth Troxler"
+    "Richie Hawtin"
    ]
   },
   {
@@ -21318,7 +21323,7 @@
    "top": [
     "Jamie Jones",
     "Loco Dice",
-    "DJ Snake"
+    "Richie Hawtin"
    ]
   },
   {
@@ -21608,8 +21613,8 @@
     "sets": 53
    },
    "top": [
-    "REZZ",
     "DILLON FRANCIS",
+    "REZZ",
     "YELLOW CLAW"
    ]
   },
@@ -24469,7 +24474,7 @@
    "top": [
     "MACEO PLEX",
     "TAME IMPALA",
-    "EROL ALKAN"
+    "HELENA HAUFF"
    ]
   },
   {
@@ -25805,8 +25810,8 @@
    },
    "top": [
     "Loco Dice",
-    "Dj Snake",
-    "Richie Hawtin"
+    "Richie Hawtin",
+    "Dj Snake"
    ]
   },
   {
