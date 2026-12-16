@@ -2232,6 +2232,7 @@ function setActiveFestivalAndReload(id, opts) {
       var q = new URLSearchParams();
       q.set("f", id);
       if (opts.tab && opts.tab !== "home") q.set("tab", opts.tab);
+      if (opts.tab === "past" && opts.edition) q.set("edition", opts.edition);
       var url = window.location.pathname + "?" + q.toString();
       if (typeof window.plurskyNavPush === "function") window.plurskyNavPush(url);else window.history.pushState(null, "", url);
     } catch {}

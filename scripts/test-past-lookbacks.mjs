@@ -41,7 +41,7 @@ const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8")
 // the generator: a Wayback capture is "archived"; an official_sources edition
 // can date from a re-hosted graphic's publish date, so it says "latest source".
 // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
-const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "Festival timetable read" : "Unofficial source read", app: "source read" }
+const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "Festival timetable read" : "Source read", app: "source read" }
   : ed.provenance?.extractionMethod === "official_sources"
   ? { page: "Latest official source", app: "latest source" } : { page: "Official source archived", app: "source archived" };
 // A live_dataset edition is the schedule the app itself showed during the
@@ -55,8 +55,8 @@ const live = ed => ed.provenance?.extractionMethod === "live_dataset" ? (() => {
   return { official: s.official === true, site, read };
 })() : null;
 // An unofficial schedule names its source (historical.jsx _histUnofficialTag).
-const unofficialTag = src => src.kind === "festival_site" ? `from ${sourceShort(src)}` : `unofficial, from ${sourceShort(src)}`;
-const frozenLabel = (ed, year) => { const l = live(ed); return ed.provenance?.unofficial ? `${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"} · ${unofficialTag(ed.provenance.source)}` : l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}, not the festival's own`}` : `Official ${year} schedule · archived`; };
+const unofficialTag = src => `from ${sourceShort(src)}`;
+const frozenLabel = (ed, year) => { const l = live(ed); return ed.provenance?.unofficial ? `${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"} · ${unofficialTag(ed.provenance.source)}` : l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}`}` : `Official ${year} schedule · archived`; };
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const dateLabel = iso => { const [y, m, d] = iso.split("-").map(Number); return `${MON[m - 1]} ${d}, ${y}`; };
 const INDEX = H("index.json");
@@ -108,7 +108,7 @@ for (const f of REG) {
   ok(section.includes(`<span class="chip chip-past">Past edition</span>${lb.name}`), `/f/${id}/ look-back does not name ${lb.name} as a Past edition`);
   ok(section.includes(`href="/?tab=past&amp;edition=${lb.id}"`), `/f/${id}/ look-back does not link to ${lb.id}`);
   const lbEd = H(`editions/${lb.id}.json`), lv = live(lbEd), src = sourceDate(lbEd);
-  const want = lv ? `the schedule Plursky showed during the festival, read from ${lv.official ? "the festival's own schedule" : `${lv.site}, not the festival's own pages`}.`
+  const want = lv ? `the schedule Plursky showed during the festival, read from ${lv.official ? "the festival's own schedule" : lv.site}.`
     : src && `${wording(lbEd).page} ${dateLabel(src.date)}.`;
   ok(!!want && section.includes(want), `/f/${id}/ look-back does not say "${want}" for its source`);
   if (lv) ok(!/archived|Official source/.test(section), `/f/${id}/ look-back calls a schedule read during the festival archived or official`);
