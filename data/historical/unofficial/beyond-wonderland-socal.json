@@ -102,5 +102,41 @@
         "Saturday"
       ]
     ]
+  },
+  "beyond-wonderland-socal-2025": {
+    "festivalId": "beyond-wonderland-socal",
+    "name": "Beyond Wonderland SoCal 2025",
+    "year": 2025,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2025-03-28",
+        "Friday"
+      ],
+      [
+        "2025-03-29",
+        "Saturday"
+      ]
+    ]
+  },
+  "beyond-wonderland-socal-2022": {
+    "festivalId": "beyond-wonderland-socal",
+    "name": "Beyond Wonderland SoCal 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2022-03-25",
+        "Friday"
+      ],
+      [
+        "2022-03-26",
+        "Saturday"
+      ]
+    ]
   }
 }

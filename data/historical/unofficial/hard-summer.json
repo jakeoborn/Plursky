@@ -145,5 +145,31 @@
         "Saturday"
       ]
     ]
+  },
+  "hard-summer-2022": {
+    "festivalId": "hard-summer",
+    "name": "HARD Summer 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2022-07-29",
+        "Friday"
+      ],
+      [
+        "2022-07-30",
+        "Saturday"
+      ],
+      [
+        "2022-07-31",
+        "Sunday"
+      ]
+    ],
+    "billingSpellings": {
+      "Valntino Khan": "Valentino Khan"
+    },
+    "billingSpellingsWhy": "The page drops a letter from Valentino Khan, whom the official lineup bills as spelled here."
   }
 }

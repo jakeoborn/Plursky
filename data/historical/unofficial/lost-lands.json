@@ -177,7 +177,7 @@
     "year": 2018,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-09-14",
@@ -191,7 +191,11 @@
         "2018-09-16",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "BTSM": "Black Tiger Sex Machine"
+    },
+    "billingSpellingsWhy": "The page prints the initials of Black Tiger Sex Machine, whom the lineup bills in full."
   },
   "lost-lands-2017": {
     "festivalId": "lost-lands",
