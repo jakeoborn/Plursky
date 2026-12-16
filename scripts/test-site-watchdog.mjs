@@ -56,6 +56,7 @@ const check = (ok, msg, out = '') => { checks++; if (!ok) { failed++; console.lo
 
 site = clean();
 let r = await run();
+check(!/origin blips/.test(r.out), 'positive control: no origin blips on a clean site', r.out);
 check(r.code === 0 && /✓ site watchdog: 3 sitemap URL\(s\) from 2 sitemap\(s\)/.test(r.out), 'positive control: clean site passes, both sitemaps walked, script-string href and /cdn-cgi/ ignored', r.out);
 
 const cases = [
@@ -83,6 +84,7 @@ for (const [name, mutate, re] of cases) {
 site = clean(); flaky = { '/b/': 1 };
 r = await run();
 check(r.code === 0, 'one transient 503 on a sitemap URL is retried, not reported', r.out);
+check(/origin blips: 1 request[\s\S]*\/b\/ 503 -> 200/.test(r.out), 'the retried 503 is counted as an origin blip', r.out);
 site = clean(); flaky = { '/b/': 99 };
 r = await run();
 check(r.code !== 0 && /\/b\/ 503/.test(r.out), 'a 503 that holds is reported', r.out);
@@ -96,4 +98,4 @@ check(r.code === 0, 'icon-less page passes when /favicon.ico is served', r.out);
 
 server.close();
 if (failed) { console.log(`✗ site watchdog: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ site watchdog: ${checks} checks (clean site passes; ${cases.length}/${cases.length} planted defects caught and named; favicon rule conditional; transient 503 retried, persistent 503 reported)`);
+console.log(`✓ site watchdog: ${checks} checks (clean site passes; ${cases.length}/${cases.length} planted defects caught and named; favicon rule conditional; transient 503 retried and counted as a blip, persistent 503 reported)`);
