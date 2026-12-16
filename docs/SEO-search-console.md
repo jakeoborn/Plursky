@@ -155,8 +155,9 @@ What to do:
   Cloudflare's `invalidate_cache` with `purge_everything` 60 s after the deploy
   (`purge_cache` if invalidate is not offered). It needs the repo secrets
   `CLOUDFLARE_API_TOKEN` (custom token, Zone > Cache Purge > Purge, plursky.com
-  only) and `CLOUDFLARE_ZONE_ID` (plursky.com Overview, API box); without them it
-  skips with a notice. A failed refresh fails the job after the deploy, so a red
+  only) and `CLOUDFLARE_ZONE_ID` (plursky.com Overview, API box); the repo has
+  them saved as `CLOUDFARE_API_TOKEN` and `CLOUDFARE_ZONE_ID`, and the step reads
+  either spelling. Without them it skips with a notice. A failed refresh fails the job after the deploy, so a red
   `pages` run with "Cloudflare's cached copy was not refreshed" means visitors may
   see the previous version until the Edge TTL runs out.
 - The Cache Rule (Caching > Cache Rules): hostname equals plursky.com, Eligible
