@@ -310,10 +310,7 @@ const out = build();
     'das-energi-2021:d2:synergy-station:2100:fury-mc-dino',
     'electric-forest-2019:d2:tripolee:1400:fury-mc-dino',
     'escape-halloween-2018:d1:ghoul-s-graveyard:1600:nightstalker-mc-xyz',
-<<<<<<< HEAD
     'electric-forest-2017:d2:tripolee:1330:fury-mc-dino',
-=======
->>>>>>> origin/main
     'tomorrowland-2025:d1:elixir-hosted-by-mc-rim:2100:flo-windey-ft-skyve',
     'ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot',
     'ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize',
