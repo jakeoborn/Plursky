@@ -166,5 +166,23 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-brasil-2014": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2014",
+    "year": 2014,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2014-04-05",
+        "Saturday"
+      ],
+      [
+        "2014-04-06",
+        "Sunday"
+      ]
+    ]
   }
 }

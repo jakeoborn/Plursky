@@ -5706,6 +5706,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "edc-lv:discoveryproject",
+     "names": [
+      {
+       "printed": "discoveryPROJECT",
+       "editions": [
+        "edc-las-vegas-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10245,6 +10258,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-argentina:main-stage-1",
+     "names": [
+      {
+       "printed": "Main Stage 1",
+       "editions": [
+        "lollapalooza-argentina-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-argentina:main-stage-2",
+     "names": [
+      {
+       "printed": "Main Stage 2",
+       "editions": [
+        "lollapalooza-argentina-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10478,6 +10517,19 @@
        "printed": "Skol",
        "editions": [
         "lollapalooza-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:interlagos",
+     "names": [
+      {
+       "printed": "Interlagos",
+       "editions": [
+        "lollapalooza-brasil-2014"
        ]
       }
      ],
@@ -10742,6 +10794,71 @@
        "printed": "Kidzapalooza",
        "editions": [
         "lollapalooza-chile-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:claro",
+     "names": [
+      {
+       "printed": "Claro",
+       "editions": [
+        "lollapalooza-chile-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:coca-cola",
+     "names": [
+      {
+       "printed": "Coca-Cola",
+       "editions": [
+        "lollapalooza-chile-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:lg-g2",
+     "names": [
+      {
+       "printed": "LG G2",
+       "editions": [
+        "lollapalooza-chile-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:paris",
+     "names": [
+      {
+       "printed": "Paris",
+       "editions": [
+        "lollapalooza-chile-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:playstation",
+     "names": [
+      {
+       "printed": "PlayStation",
+       "editions": [
+        "lollapalooza-chile-2014"
        ]
       }
      ],

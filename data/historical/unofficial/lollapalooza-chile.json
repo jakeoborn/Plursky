@@ -240,5 +240,23 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-chile-2014": {
+    "festivalId": "lollapalooza-chile",
+    "name": "Lollapalooza Chile 2014",
+    "year": 2014,
+    "timezone": "America/Santiago",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2014-03-29",
+        "Saturday"
+      ],
+      [
+        "2014-03-30",
+        "Sunday"
+      ]
+    ]
   }
 }

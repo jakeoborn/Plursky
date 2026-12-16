@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Argentina/Buenos_Aires",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,6 +20,10 @@
  ],
  "stages": [
   {
+   "id": "lollapalooza-argentina-2014:alternative",
+   "name": "Alternative"
+  },
+  {
    "id": "lollapalooza-argentina-2014:main-stage-1",
    "name": "Main Stage 1"
   },
@@ -28,237 +32,17 @@
    "name": "Main Stage 2"
   },
   {
-   "id": "lollapalooza-argentina-2014:alternative",
-   "name": "Alternative"
-  },
-  {
-   "id": "lollapalooza-argentina-2014:perry-s-stage",
-   "name": "Perry's Stage"
+   "id": "lollapalooza-argentina-2014:perry-s",
+   "name": "Perry's"
   }
  ],
  "artists": [
   {
-   "id": "lollapalooza-argentina-2014:arcade-fire",
-   "name": "Arcade Fire",
-   "key": "arcade-fire",
+   "id": "lollapalooza-argentina-2014:aloe",
+   "name": "Aloe",
+   "key": "aloe",
    "performers": [
-    "arcade-fire"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:phoenix",
-   "name": "Phoenix",
-   "key": "phoenix",
-   "performers": [
-    "phoenix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:julian-casablancas",
-   "name": "Julian Casablancas",
-   "key": "julian-casablancas",
-   "performers": [
-    "julian-casablancas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:capital-cities",
-   "name": "Capital Cities",
-   "key": "capital-cities",
-   "performers": [
-    "capital-cities"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:onda-vaga",
-   "name": "Onda Vaga",
-   "key": "onda-vaga",
-   "performers": [
-    "onda-vaga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:intrepidos-navegantes",
-   "name": "Intrépidos Navegantes",
-   "key": "intrepidos-navegantes",
-   "performers": [
-    "intrepidos-navegantes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:nine-inch-nails",
-   "name": "Nine Inch Nails",
-   "key": "nine-inch-nails",
-   "performers": [
-    "nine-inch-nails"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:imagine-dragons",
-   "name": "Imagine Dragons",
-   "key": "imagine-dragons",
-   "performers": [
-    "imagine-dragons"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:cage-the-elephant",
-   "name": "Cage The Elephant",
-   "key": "cage-the-elephant",
-   "performers": [
-    "cage-the-elephant"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:juana-molina",
-   "name": "Juana Molina",
-   "key": "juana-molina",
-   "performers": [
-    "juana-molina"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:sig-ragga",
-   "name": "Sig Ragga",
-   "key": "sig-ragga",
-   "performers": [
-    "sig-ragga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:walter-dominguez",
-   "name": "Walter Dominguez",
-   "key": "walter-dominguez",
-   "performers": [
-    "walter-dominguez"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:new-order",
-   "name": "New Order",
-   "key": "new-order",
-   "performers": [
-    "new-order"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:lorde",
-   "name": "Lorde",
-   "key": "lorde",
-   "performers": [
-    "lorde"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:jake-bugg",
-   "name": "Jake Bugg",
-   "key": "jake-bugg",
-   "performers": [
-    "jake-bugg"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:portugal-the-man",
-   "name": "Portugal. The Man",
-   "key": "portugal-the-man",
-   "performers": [
-    "portugal-the-man"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
+    "aloe"
    ]
   },
   {
@@ -267,124 +51,134 @@
    "key": "nacao-zumbi",
    "performers": [
     "nacao-zumbi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:aloe",
-   "name": "Aloe",
-   "key": "aloe",
+   "id": "lollapalooza-argentina-2014:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
    "performers": [
-    "aloe"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
+    "portugal-the-man"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:zedd",
-   "name": "Zedd",
-   "key": "zedd",
+   "id": "lollapalooza-argentina-2014:jake-bugg",
+   "name": "Jake Bugg",
+   "key": "jake-bugg",
    "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "jake-bugg"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:kid-cudi",
-   "name": "Kid Cudi",
-   "key": "kid-cudi",
+   "id": "lollapalooza-argentina-2014:lorde",
+   "name": "Lorde",
+   "key": "lorde",
    "performers": [
-    "kid-cudi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "lorde"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:wolfgang-gartner",
-   "name": "Wolfgang Gartner",
-   "key": "wolfgang-gartner",
+   "id": "lollapalooza-argentina-2014:new-order",
+   "name": "New Order",
+   "key": "new-order",
    "performers": [
-    "wolfgang-gartner"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "new-order"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
+   "id": "lollapalooza-argentina-2014:intrepidos-navegantes",
+   "name": "Intrépidos Navegantes",
+   "key": "intrepidos-navegantes",
    "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "intrepidos-navegantes"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:flume",
-   "name": "Flume",
-   "key": "flume",
+   "id": "lollapalooza-argentina-2014:onda-vaga",
+   "name": "Onda Vaga",
+   "key": "onda-vaga",
    "performers": [
-    "flume"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "onda-vaga"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:nairobi",
-   "name": "Nairobi",
-   "key": "nairobi",
+   "id": "lollapalooza-argentina-2014:capital-cities",
+   "name": "Capital Cities",
+   "key": "capital-cities",
    "performers": [
-    "nairobi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "capital-cities"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:dietrich",
-   "name": "Dietrich",
-   "key": "dietrich",
+   "id": "lollapalooza-argentina-2014:julian-casablancas",
+   "name": "Julian Casablancas",
+   "key": "julian-casablancas",
    "performers": [
-    "dietrich"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "julian-casablancas"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
+   "performers": [
+    "phoenix"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:arcade-fire",
+   "name": "Arcade Fire",
+   "key": "arcade-fire",
+   "performers": [
+    "arcade-fire"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:walter-dominguez",
+   "name": "Walter Dominguez",
+   "key": "walter-dominguez",
+   "performers": [
+    "walter-dominguez"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:sig-ragga",
+   "name": "Sig Ragga",
+   "key": "sig-ragga",
+   "performers": [
+    "sig-ragga"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:juana-molina",
+   "name": "Juana Molina",
+   "key": "juana-molina",
+   "performers": [
+    "juana-molina"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:cage-the-elephant",
+   "name": "Cage The Elephant",
+   "key": "cage-the-elephant",
+   "performers": [
+    "cage-the-elephant"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
+   "performers": [
+    "imagine-dragons"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:nine-inch-nails",
+   "name": "Nine Inch Nails",
+   "key": "nine-inch-nails",
+   "performers": [
+    "nine-inch-nails"
    ]
   },
   {
@@ -393,222 +187,62 @@
    "key": "franco-v",
    "performers": [
     "franco-v"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:red-hot-chili-peppers",
-   "name": "Red Hot Chili Peppers",
-   "key": "red-hot-chili-peppers",
+   "id": "lollapalooza-argentina-2014:dietrich",
+   "name": "Dietrich",
+   "key": "dietrich",
    "performers": [
-    "red-hot-chili-peppers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
+    "dietrich"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:pixies",
-   "name": "Pixies",
-   "key": "pixies",
+   "id": "lollapalooza-argentina-2014:nairobi",
+   "name": "Nairobi",
+   "key": "nairobi",
    "performers": [
-    "pixies"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
+    "nairobi"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:ellie-goulding",
-   "name": "Ellie Goulding",
-   "key": "ellie-goulding",
+   "id": "lollapalooza-argentina-2014:flume",
+   "name": "Flume",
+   "key": "flume",
    "performers": [
-    "ellie-goulding"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
+    "flume"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:lorenzo-jovanotti-cherubini",
-   "name": "Lorenzo Jovanotti Cherubini",
-   "key": "lorenzo-jovanotti-cherubini",
+   "id": "lollapalooza-argentina-2014:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
    "performers": [
-    "lorenzo-jovanotti-cherubini"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
+    "flux-pavilion"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:airbag",
-   "name": "Airbag",
-   "key": "airbag",
+   "id": "lollapalooza-argentina-2014:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
    "performers": [
-    "airbag"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
+    "wolfgang-gartner"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:la-armada-cosmica",
-   "name": "La Armada Cósmica",
-   "key": "la-armada-cosmica",
+   "id": "lollapalooza-argentina-2014:kid-cudi",
+   "name": "Kid Cudi",
+   "key": "kid-cudi",
    "performers": [
-    "la-armada-cosmica"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-1"
-    }
+    "kid-cudi"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:soundgarden",
-   "name": "Soundgarden",
-   "key": "soundgarden",
+   "id": "lollapalooza-argentina-2014:zedd",
+   "name": "Zedd",
+   "key": "zedd",
    "performers": [
-    "soundgarden"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:vampire-weekend",
-   "name": "Vampire Weekend",
-   "key": "vampire-weekend",
-   "performers": [
-    "vampire-weekend"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:johnny-marr",
-   "name": "Johnny Marr",
-   "key": "johnny-marr",
-   "performers": [
-    "johnny-marr"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:el-mato-a-un-policia-motorizado",
-   "name": "El mató a un policía motorizado",
-   "key": "el-mato-a-un-policia-motorizado",
-   "performers": [
-    "el-mato-a-un-policia-motorizado"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:la-bomba-de-tiempo",
-   "name": "La bomba de tiempo",
-   "key": "la-bomba-de-tiempo",
-   "performers": [
-    "la-bomba-de-tiempo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:main-stage-2"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:ikv",
-   "name": "IKV",
-   "key": "ikv",
-   "performers": [
-    "ikv"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:afi",
-   "name": "AFI",
-   "key": "afi",
-   "performers": [
-    "afi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:pez",
-   "name": "Pez",
-   "key": "pez",
-   "performers": [
-    "pez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:savages",
-   "name": "Savages",
-   "key": "savages",
-   "performers": [
-    "savages"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
+    "zedd"
    ]
   },
   {
@@ -617,54 +251,158 @@
    "key": "detonantes",
    "performers": [
     "detonantes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:alternative"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:axwell",
-   "name": "Axwell",
-   "key": "axwell",
+   "id": "lollapalooza-argentina-2014:savages",
+   "name": "Savages",
+   "key": "savages",
    "performers": [
-    "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "savages"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:the-bloody-beetroots",
-   "name": "The Bloody Beetroots",
-   "key": "the-bloody-beetroots",
+   "id": "lollapalooza-argentina-2014:pez-ar",
+   "name": "Pez (AR)",
+   "key": "pez-ar",
    "performers": [
-    "the-bloody-beetroots"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "pez-ar"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:krewella",
-   "name": "Krewella",
-   "key": "krewella",
+   "id": "lollapalooza-argentina-2014:afi",
+   "name": "AFI",
+   "key": "afi",
    "performers": [
-    "krewella"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "afi"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:illya-kuryaki-and-the-valderramas",
+   "name": "Illya Kuryaki & The Valderramas",
+   "key": "illya-kuryaki-and-the-valderramas",
+   "performers": [
+    "illya-kuryaki-and-the-valderramas"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:la-armada-cosmica",
+   "name": "La Armada Cósmica",
+   "key": "la-armada-cosmica",
+   "performers": [
+    "la-armada-cosmica"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:airbag",
+   "name": "Airbag",
+   "key": "airbag",
+   "performers": [
+    "airbag"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:jovanotti",
+   "name": "Jovanotti",
+   "key": "jovanotti",
+   "performers": [
+    "jovanotti"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:ellie-goulding",
+   "name": "Ellie Goulding",
+   "key": "ellie-goulding",
+   "performers": [
+    "ellie-goulding"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:pixies",
+   "name": "Pixies",
+   "key": "pixies",
+   "performers": [
+    "pixies"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:red-hot-chili-peppers",
+   "name": "Red Hot Chili Peppers",
+   "key": "red-hot-chili-peppers",
+   "performers": [
+    "red-hot-chili-peppers"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:la-bomba-de-tiempo",
+   "name": "La Bomba de Tiempo",
+   "key": "la-bomba-de-tiempo",
+   "performers": [
+    "la-bomba-de-tiempo"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:el-mato-a-un-policia-motorizado",
+   "name": "El Mató a un Policía Motorizado",
+   "key": "el-mato-a-un-policia-motorizado",
+   "performers": [
+    "el-mato-a-un-policia-motorizado"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:johnny-marr",
+   "name": "Johnny Marr",
+   "key": "johnny-marr",
+   "performers": [
+    "johnny-marr"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:vampire-weekend",
+   "name": "Vampire Weekend",
+   "key": "vampire-weekend",
+   "performers": [
+    "vampire-weekend"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:soundgarden",
+   "name": "Soundgarden",
+   "key": "soundgarden",
+   "performers": [
+    "soundgarden"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:bulgara",
+   "name": "Búlgara",
+   "key": "bulgara",
+   "performers": [
+    "bulgara"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:rvsb",
+   "name": "RVSB",
+   "key": "rvsb",
+   "performers": [
+    "rvsb"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:dj-paul-ar",
+   "name": "DJ Paul (AR)",
+   "key": "dj-paul-ar",
+   "performers": [
+    "dj-paul-ar"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2014:perryetty",
+   "name": "PerryEtty",
+   "key": "perryetty",
+   "performers": [
+    "perryetty"
    ]
   },
   {
@@ -673,94 +411,456 @@
    "key": "baauer",
    "performers": [
     "baauer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:perry-etty",
-   "name": "Perry Etty",
-   "key": "perry-etty",
+   "id": "lollapalooza-argentina-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
    "performers": [
-    "perry-etty"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "krewella"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:dj-paul",
-   "name": "DJ Paul",
-   "key": "dj-paul",
+   "id": "lollapalooza-argentina-2014:the-bloody-beetroots",
+   "name": "The Bloody Beetroots",
+   "key": "the-bloody-beetroots",
    "performers": [
-    "dj-paul"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "the-bloody-beetroots"
    ]
   },
   {
-   "id": "lollapalooza-argentina-2014:rvsbmusic",
-   "name": "Rvsbmusic",
-   "key": "rvsbmusic",
+   "id": "lollapalooza-argentina-2014:axwell",
+   "name": "Axwell",
+   "key": "axwell",
    "performers": [
-    "rvsbmusic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2014:bulgara",
-   "name": "Bulgara",
-   "key": "bulgara",
-   "performers": [
-    "bulgara"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2014:perry-s-stage"
-    }
+    "axwell"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-argentina-2014:d1:alternative:1200:aloe",
+   "artistId": "lollapalooza-argentina-2014:aloe",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:alternative:1300:nacao-zumbi",
+   "artistId": "lollapalooza-argentina-2014:nacao-zumbi",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:alternative:1400:portugal-the-man",
+   "artistId": "lollapalooza-argentina-2014:portugal-the-man",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:alternative:1600:jake-bugg",
+   "artistId": "lollapalooza-argentina-2014:jake-bugg",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:alternative:1815:lorde",
+   "artistId": "lollapalooza-argentina-2014:lorde",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:alternative:2030:new-order",
+   "artistId": "lollapalooza-argentina-2014:new-order",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-1:1230:intrepidos-navegantes",
+   "artistId": "lollapalooza-argentina-2014:intrepidos-navegantes",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-1:1330:onda-vaga",
+   "artistId": "lollapalooza-argentina-2014:onda-vaga",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-1:1500:capital-cities",
+   "artistId": "lollapalooza-argentina-2014:capital-cities",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-1:1700:julian-casablancas",
+   "artistId": "lollapalooza-argentina-2014:julian-casablancas",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-1:1915:phoenix",
+   "artistId": "lollapalooza-argentina-2014:phoenix",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-1:2200:arcade-fire",
+   "artistId": "lollapalooza-argentina-2014:arcade-fire",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-2:1200:walter-dominguez",
+   "artistId": "lollapalooza-argentina-2014:walter-dominguez",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-2:1300:sig-ragga",
+   "artistId": "lollapalooza-argentina-2014:sig-ragga",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-2:1400:juana-molina",
+   "artistId": "lollapalooza-argentina-2014:juana-molina",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-2:1600:cage-the-elephant",
+   "artistId": "lollapalooza-argentina-2014:cage-the-elephant",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-2:1800:imagine-dragons",
+   "artistId": "lollapalooza-argentina-2014:imagine-dragons",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:main-stage-2:2030:nine-inch-nails",
+   "artistId": "lollapalooza-argentina-2014:nine-inch-nails",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:1215:franco-v",
+   "artistId": "lollapalooza-argentina-2014:franco-v",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:1330:dietrich",
+   "artistId": "lollapalooza-argentina-2014:dietrich",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:1445:nairobi",
+   "artistId": "lollapalooza-argentina-2014:nairobi",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:1545:flume",
+   "artistId": "lollapalooza-argentina-2014:flume",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:1700:flux-pavilion",
+   "artistId": "lollapalooza-argentina-2014:flux-pavilion",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:1830:wolfgang-gartner",
+   "artistId": "lollapalooza-argentina-2014:wolfgang-gartner",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:2015:kid-cudi",
+   "artistId": "lollapalooza-argentina-2014:kid-cudi",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d1:perry-s:2145:zedd",
+   "artistId": "lollapalooza-argentina-2014:zedd",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:alternative:1230:detonantes",
+   "artistId": "lollapalooza-argentina-2014:detonantes",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:alternative:1400:savages",
+   "artistId": "lollapalooza-argentina-2014:savages",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:alternative:1545:pez-ar",
+   "artistId": "lollapalooza-argentina-2014:pez-ar",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:alternative:1745:afi",
+   "artistId": "lollapalooza-argentina-2014:afi",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:alternative:2015:illya-kuryaki-and-the-valderramas",
+   "artistId": "lollapalooza-argentina-2014:illya-kuryaki-and-the-valderramas",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:alternative",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-1:1200:la-armada-cosmica",
+   "artistId": "lollapalooza-argentina-2014:la-armada-cosmica",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-1:1315:airbag",
+   "artistId": "lollapalooza-argentina-2014:airbag",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-1:1445:jovanotti",
+   "artistId": "lollapalooza-argentina-2014:jovanotti",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-1:1645:ellie-goulding",
+   "artistId": "lollapalooza-argentina-2014:ellie-goulding",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-1:1900:pixies",
+   "artistId": "lollapalooza-argentina-2014:pixies",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-1:2145:red-hot-chili-peppers",
+   "artistId": "lollapalooza-argentina-2014:red-hot-chili-peppers",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-1",
+   "start": "21:45",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-2:1230:la-bomba-de-tiempo",
+   "artistId": "lollapalooza-argentina-2014:la-bomba-de-tiempo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-2:1400:el-mato-a-un-policia-motorizado",
+   "artistId": "lollapalooza-argentina-2014:el-mato-a-un-policia-motorizado",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-2:1545:johnny-marr",
+   "artistId": "lollapalooza-argentina-2014:johnny-marr",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-2:1745:vampire-weekend",
+   "artistId": "lollapalooza-argentina-2014:vampire-weekend",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:main-stage-2:2015:soundgarden",
+   "artistId": "lollapalooza-argentina-2014:soundgarden",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:main-stage-2",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:1215:bulgara",
+   "artistId": "lollapalooza-argentina-2014:bulgara",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:1315:rvsb",
+   "artistId": "lollapalooza-argentina-2014:rvsb",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:1430:dj-paul-ar",
+   "artistId": "lollapalooza-argentina-2014:dj-paul-ar",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:1545:perryetty",
+   "artistId": "lollapalooza-argentina-2014:perryetty",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:1700:baauer",
+   "artistId": "lollapalooza-argentina-2014:baauer",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:1815:krewella",
+   "artistId": "lollapalooza-argentina-2014:krewella",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:2000:the-bloody-beetroots",
+   "artistId": "lollapalooza-argentina-2014:the-bloody-beetroots",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2014:d2:perry-s:2145:axwell",
+   "artistId": "lollapalooza-argentina-2014:axwell",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2014:perry-s",
+   "start": "21:45",
+   "end": "23:15"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "lanacion.com.ar",
-   "url": "https://www.lanacion.com.ar/espectaculos/lollapalooza-argentina-el-line-up-de-cada-fecha-nid1663166/",
-   "title": "Lollapalooza Argentina: el line-up de cada fecha",
-   "publisher": "La Nación",
-   "published": "2014-02-11",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lollapalooza-argentina-2014",
+   "title": "Lollapalooza Argentina 2014 Set Times & Lineup — April 1 - 2, 2014 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "5bd8a03c4c3ea983b2f9fddc3b0ce2fecb0914c036b921c3978daee56c6ad2f0",
-   "bytes": 2488
+   "sha256": "283b175de8163919c1a6db441412cbb52738ab53bdb09b91e969c4b699f10430",
+   "bytes": 10379
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.lanacion.com.ar/espectaculos/lollapalooza-argentina-el-line-up-de-cada-fecha-nid1663166/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "5bd8a03c4c3ea983b2f9fddc3b0ce2fecb0914c036b921c3978daee56c6ad2f0"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lollapalooza-argentina-2014",
+    "fetchedAt": "2026-12-16",
+    "sha256": "283b175de8163919c1a6db441412cbb52738ab53bdb09b91e969c4b699f10430"
    }
   ]
  }

@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Mexico_City",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,241 +20,117 @@
  ],
  "stages": [
   {
-   "id": "edc-mexico-2014:kinetic-field",
-   "name": "Kinetic Field"
+   "id": "edc-mexico-2014:the-mayan-warrior",
+   "name": "The Mayan Warrior"
   },
   {
-   "id": "edc-mexico-2014:circuit-grounds",
-   "name": "Circuit Grounds"
+   "id": "edc-mexico-2014:circuitgrounds",
+   "name": "circuitGROUNDS"
   },
   {
-   "id": "edc-mexico-2014:neon-garden",
-   "name": "Neon Garden"
+   "id": "edc-mexico-2014:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-mexico-2014:neongarden",
+   "name": "neonGARDEN"
   }
  ],
  "artists": [
   {
-   "id": "edc-mexico-2014:axwell",
-   "name": "Axwell",
-   "key": "axwell",
+   "id": "edc-mexico-2014:rodnoiz-vs-ruller",
+   "name": "Rodnoiz vs Ruller",
+   "key": "rodnoiz-vs-ruller",
    "performers": [
-    "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "rodnoiz-vs-ruller"
    ]
   },
   {
-   "id": "edc-mexico-2014:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
+   "id": "edc-mexico-2014:elias-malpica",
+   "name": "Elias Malpica",
+   "key": "elias-malpica",
    "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "elias-malpica"
    ]
   },
   {
-   "id": "edc-mexico-2014:bingo-players",
-   "name": "Bingo Players",
-   "key": "bingo-players",
+   "id": "edc-mexico-2014:yumiko",
+   "name": "Yumiko",
+   "key": "yumiko",
    "performers": [
-    "bingo-players"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "yumiko"
    ]
   },
   {
-   "id": "edc-mexico-2014:showtek",
-   "name": "Showtek",
-   "key": "showtek",
+   "id": "edc-mexico-2014:teen-flirt",
+   "name": "Teen Flirt",
+   "key": "teen-flirt",
    "performers": [
-    "showtek"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "teen-flirt"
    ]
   },
   {
-   "id": "edc-mexico-2014:cazzette",
-   "name": "Cazzette",
-   "key": "cazzette",
+   "id": "edc-mexico-2014:zaa",
+   "name": "Zaa",
+   "key": "zaa",
    "performers": [
-    "cazzette"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "zaa"
    ]
   },
   {
-   "id": "edc-mexico-2014:borgore",
-   "name": "Borgore",
-   "key": "borgore",
+   "id": "edc-mexico-2014:marco-almanza",
+   "name": "Marco Almanza",
+   "key": "marco-almanza",
    "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "marco-almanza"
    ]
   },
   {
-   "id": "edc-mexico-2014:audien",
-   "name": "Audien",
-   "key": "audien",
+   "id": "edc-mexico-2014:tom-and-collins",
+   "name": "Tom & Collins",
+   "key": "tom-and-collins",
    "performers": [
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "tom-and-collins"
    ]
   },
   {
-   "id": "edc-mexico-2014:michael-brun",
-   "name": "Michael Brun",
-   "key": "michael-brun",
+   "id": "edc-mexico-2014:dj-gooz",
+   "name": "DJ Gooz",
+   "key": "dj-gooz",
    "performers": [
-    "michael-brun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "dj-gooz"
    ]
   },
   {
-   "id": "edc-mexico-2014:dj-breazy",
-   "name": "DJ Breazy",
-   "key": "dj-breazy",
+   "id": "edc-mexico-2014:rossell",
+   "name": "Rossell",
+   "key": "rossell",
    "performers": [
-    "dj-breazy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "rossell"
    ]
   },
   {
-   "id": "edc-mexico-2014:the-bloody-beetroots-live",
-   "name": "The Bloody Beetroots Live",
-   "key": "the-bloody-beetroots-live",
+   "id": "edc-mexico-2014:jorge-nava",
+   "name": "Jorge Nava",
+   "key": "jorge-nava",
    "performers": [
-    "the-bloody-beetroots-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "jorge-nava"
    ]
   },
   {
-   "id": "edc-mexico-2014:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
+   "id": "edc-mexico-2014:club-303",
+   "name": "Club 303",
+   "key": "club-303",
    "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "club-303"
    ]
   },
   {
-   "id": "edc-mexico-2014:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
+   "id": "edc-mexico-2014:jose-spinnin-cortes",
+   "name": "Jose Spinnin Cortes",
+   "key": "jose-spinnin-cortes",
    "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2014:destructo",
-   "name": "Destructo",
-   "key": "destructo",
-   "performers": [
-    "destructo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2014:cajmere",
-   "name": "Cajmere",
-   "key": "cajmere",
-   "performers": [
-    "cajmere"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2014:alex-metric",
-   "name": "Alex Metric",
-   "key": "alex-metric",
-   "performers": [
-    "alex-metric"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2014:gorgon-city",
-   "name": "Gorgon City",
-   "key": "gorgon-city",
-   "performers": [
-    "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "jose-spinnin-cortes"
    ]
   },
   {
@@ -263,96 +139,134 @@
    "key": "wax-motif",
    "performers": [
     "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
    ]
   },
   {
-   "id": "edc-mexico-2014:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
+   "id": "edc-mexico-2014:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
    "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "gorgon-city"
    ]
   },
   {
-   "id": "edc-mexico-2014:the-martinez-brothers",
-   "name": "The Martinez Brothers",
-   "key": "the-martinez-brothers",
+   "id": "edc-mexico-2014:alex-metric",
+   "name": "Alex Metric",
+   "key": "alex-metric",
    "performers": [
-    "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "alex-metric"
    ]
   },
   {
-   "id": "edc-mexico-2014:joseph-capriatti",
-   "name": "Joseph Capriatti",
-   "key": "joseph-capriatti",
+   "id": "edc-mexico-2014:cajmere",
+   "name": "Cajmere",
+   "key": "cajmere",
    "performers": [
-    "joseph-capriatti"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "cajmere"
    ]
   },
   {
-   "id": "edc-mexico-2014:stefano-noferini",
-   "name": "Stefano Noferini",
-   "key": "stefano-noferini",
+   "id": "edc-mexico-2014:destructo",
+   "name": "Destructo",
+   "key": "destructo",
    "performers": [
-    "stefano-noferini"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "destructo"
    ]
   },
   {
-   "id": "edc-mexico-2014:sian",
-   "name": "Sian",
-   "key": "sian",
+   "id": "edc-mexico-2014:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
    "performers": [
-    "sian"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "a-trak"
    ]
   },
   {
-   "id": "edc-mexico-2014:mar-t",
-   "name": "Mar-T",
-   "key": "mar-t",
+   "id": "edc-mexico-2014:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
    "performers": [
-    "mar-t"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "flux-pavilion"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:the-bloody-beetroots-live",
+   "name": "The Bloody Beetroots (Live)",
+   "key": "the-bloody-beetroots-live",
+   "performers": [
+    "the-bloody-beetroots-live"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:breeazy",
+   "name": "Breeazy",
+   "key": "breeazy",
+   "performers": [
+    "breeazy"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:michael-brun",
+   "name": "Michaël Brun",
+   "key": "michael-brun",
+   "performers": [
+    "michael-brun"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:cazzette",
+   "name": "CAZZETTE",
+   "key": "cazzette",
+   "performers": [
+    "cazzette"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:axwell",
+   "name": "Axwell",
+   "key": "axwell",
+   "performers": [
+    "axwell"
    ]
   },
   {
@@ -361,236 +275,118 @@
    "key": "sam-koen",
    "performers": [
     "sam-koen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
    ]
   },
   {
-   "id": "edc-mexico-2014:avicii",
-   "name": "Avicii",
-   "key": "avicii",
+   "id": "edc-mexico-2014:mar-t",
+   "name": "Mar-T",
+   "key": "mar-t",
    "performers": [
-    "avicii"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "mar-t"
    ]
   },
   {
-   "id": "edc-mexico-2014:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
+   "id": "edc-mexico-2014:sian",
+   "name": "Sian",
+   "key": "sian",
    "performers": [
-    "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "sian"
    ]
   },
   {
-   "id": "edc-mexico-2014:krewella",
-   "name": "Krewella",
-   "key": "krewella",
+   "id": "edc-mexico-2014:stefano-noferini",
+   "name": "Stefano Noferini",
+   "key": "stefano-noferini",
    "performers": [
-    "krewella"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "stefano-noferini"
    ]
   },
   {
-   "id": "edc-mexico-2014:sunnery-james-and-ryan-marciano",
-   "name": "Sunnery James & Ryan Marciano",
-   "key": "sunnery-james-and-ryan-marciano",
+   "id": "edc-mexico-2014:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
    "performers": [
-    "sunnery-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "joseph-capriati"
    ]
   },
   {
-   "id": "edc-mexico-2014:mat-zo",
-   "name": "Mat Zo",
-   "key": "mat-zo",
+   "id": "edc-mexico-2014:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
    "performers": [
-    "mat-zo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "the-martinez-brothers"
    ]
   },
   {
-   "id": "edc-mexico-2014:headhunterz",
-   "name": "Headhunterz",
-   "key": "headhunterz",
+   "id": "edc-mexico-2014:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
    "performers": [
-    "headhunterz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "loco-dice"
    ]
   },
   {
-   "id": "edc-mexico-2014:tjr",
-   "name": "TJR",
-   "key": "tjr",
+   "id": "edc-mexico-2014:dani-shuk",
+   "name": "Dani Shuk",
+   "key": "dani-shuk",
    "performers": [
-    "tjr"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "dani-shuk"
    ]
   },
   {
-   "id": "edc-mexico-2014:stafford-brothers",
-   "name": "Stafford Brothers",
-   "key": "stafford-brothers",
+   "id": "edc-mexico-2014:mura",
+   "name": "Mura",
+   "key": "mura",
    "performers": [
-    "stafford-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "mura"
    ]
   },
   {
-   "id": "edc-mexico-2014:will-sparks",
-   "name": "Will Sparks",
-   "key": "will-sparks",
+   "id": "edc-mexico-2014:biolunaticks",
+   "name": "Biolunaticks",
+   "key": "biolunaticks",
    "performers": [
-    "will-sparks"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:kinetic-field"
-    }
+    "biolunaticks"
    ]
   },
   {
-   "id": "edc-mexico-2014:boys-noize",
-   "name": "Boys Noize",
-   "key": "boys-noize",
+   "id": "edc-mexico-2014:jcl",
+   "name": "JCL",
+   "key": "jcl",
    "performers": [
-    "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "jcl"
    ]
   },
   {
-   "id": "edc-mexico-2014:zeds-dead",
-   "name": "Zeds Dead",
-   "key": "zeds-dead",
+   "id": "edc-mexico-2014:chaser-mx",
+   "name": "Chaser (MX)",
+   "key": "chaser-mx",
    "performers": [
-    "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "chaser-mx"
    ]
   },
   {
-   "id": "edc-mexico-2014:baauer",
-   "name": "Baauer",
-   "key": "baauer",
+   "id": "edc-mexico-2014:icarus-fly",
+   "name": "Icarus Fly",
+   "key": "icarus-fly",
    "performers": [
-    "baauer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "icarus-fly"
    ]
   },
   {
-   "id": "edc-mexico-2014:clockwork",
-   "name": "Clockwork",
-   "key": "clockwork",
+   "id": "edc-mexico-2014:bassnoise",
+   "name": "Bassnoise",
+   "key": "bassnoise",
    "performers": [
-    "clockwork"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "bassnoise"
    ]
   },
   {
-   "id": "edc-mexico-2014:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
+   "id": "edc-mexico-2014:tuffkds",
+   "name": "TUFFKDS",
+   "key": "tuffkds",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2014:aarabmusik",
-   "name": "Aarabmusik",
-   "key": "aarabmusik",
-   "performers": [
-    "aarabmusik"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2014:branchez",
-   "name": "Branchez",
-   "key": "branchez",
-   "performers": [
-    "branchez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
+    "tuffkds"
    ]
   },
   {
@@ -599,96 +395,134 @@
    "key": "cory-enemy",
    "performers": [
     "cory-enemy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:circuit-grounds"
-    }
    ]
   },
   {
-   "id": "edc-mexico-2014:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
+   "id": "edc-mexico-2014:branchez",
+   "name": "Branchez",
+   "key": "branchez",
    "performers": [
-    "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "branchez"
    ]
   },
   {
-   "id": "edc-mexico-2014:mark-knight",
-   "name": "Mark Knight",
-   "key": "mark-knight",
+   "id": "edc-mexico-2014:araabmuzik",
+   "name": "AraabMuzik",
+   "key": "araabmuzik",
    "performers": [
-    "mark-knight"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "araabmuzik"
    ]
   },
   {
-   "id": "edc-mexico-2014:tiga",
-   "name": "Tiga",
-   "key": "tiga",
+   "id": "edc-mexico-2014:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
    "performers": [
-    "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "dj-snake"
    ]
   },
   {
-   "id": "edc-mexico-2014:huxley",
-   "name": "Huxley",
-   "key": "huxley",
+   "id": "edc-mexico-2014:clockwork",
+   "name": "Clockwork",
+   "key": "clockwork",
    "performers": [
-    "huxley"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "clockwork"
    ]
   },
   {
-   "id": "edc-mexico-2014:pig-and-dan",
-   "name": "Pig&Dan",
-   "key": "pig-and-dan",
+   "id": "edc-mexico-2014:baauer",
+   "name": "Baauer",
+   "key": "baauer",
    "performers": [
-    "pig-and-dan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "baauer"
    ]
   },
   {
-   "id": "edc-mexico-2014:dj-melee",
-   "name": "DJ Melee",
-   "key": "dj-melee",
+   "id": "edc-mexico-2014:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
    "performers": [
-    "dj-melee"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+    "zeds-dead"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:will-sparks",
+   "name": "Will Sparks",
+   "key": "will-sparks",
+   "performers": [
+    "will-sparks"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:stafford-brothers",
+   "name": "Stafford Brothers",
+   "key": "stafford-brothers",
+   "performers": [
+    "stafford-brothers"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:tjr",
+   "name": "TJR",
+   "key": "tjr",
+   "performers": [
+    "tjr"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:mat-zo",
+   "name": "Mat Zo",
+   "key": "mat-zo",
+   "performers": [
+    "mat-zo"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
+   "performers": [
+    "krewella"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:avicii",
+   "name": "Avicii",
+   "key": "avicii",
+   "performers": [
+    "avicii"
    ]
   },
   {
@@ -697,38 +531,624 @@
    "key": "moose-and-bear",
    "performers": [
     "moose-and-bear"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2014:neon-garden"
-    }
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:dj-melee",
+   "name": "DJ Melee",
+   "key": "dj-melee",
+   "performers": [
+    "dj-melee"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:pig-and-dan",
+   "name": "Pig & Dan",
+   "key": "pig-and-dan",
+   "performers": [
+    "pig-and-dan"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:huxley",
+   "name": "Huxley",
+   "key": "huxley",
+   "performers": [
+    "huxley"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:mark-knight",
+   "name": "Mark Knight",
+   "key": "mark-knight",
+   "performers": [
+    "mark-knight"
+   ]
+  },
+  {
+   "id": "edc-mexico-2014:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:1400:rodnoiz-vs-ruller",
+   "artistId": "edc-mexico-2014:rodnoiz-vs-ruller",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:1500:elias-malpica",
+   "artistId": "edc-mexico-2014:elias-malpica",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:1600:yumiko",
+   "artistId": "edc-mexico-2014:yumiko",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:1700:teen-flirt",
+   "artistId": "edc-mexico-2014:teen-flirt",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:1800:zaa",
+   "artistId": "edc-mexico-2014:zaa",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:1900:marco-almanza",
+   "artistId": "edc-mexico-2014:marco-almanza",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:2000:tom-and-collins",
+   "artistId": "edc-mexico-2014:tom-and-collins",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:2100:dj-gooz",
+   "artistId": "edc-mexico-2014:dj-gooz",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:2200:rossell",
+   "artistId": "edc-mexico-2014:rossell",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:2300:jorge-nava",
+   "artistId": "edc-mexico-2014:jorge-nava",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:0000:club-303",
+   "artistId": "edc-mexico-2014:club-303",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:the-mayan-warrior:0100:jose-spinnin-cortes",
+   "artistId": "edc-mexico-2014:jose-spinnin-cortes",
+   "day": 1,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:1400:wax-motif",
+   "artistId": "edc-mexico-2014:wax-motif",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:1530:gorgon-city",
+   "artistId": "edc-mexico-2014:gorgon-city",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:1700:alex-metric",
+   "artistId": "edc-mexico-2014:alex-metric",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:1830:cajmere",
+   "artistId": "edc-mexico-2014:cajmere",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:2000:destructo",
+   "artistId": "edc-mexico-2014:destructo",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:2130:a-trak",
+   "artistId": "edc-mexico-2014:a-trak",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "21:30",
+   "end": "23:15"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:2315:flux-pavilion",
+   "artistId": "edc-mexico-2014:flux-pavilion",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "23:15",
+   "end": "00:45"
+  },
+  {
+   "id": "edc-mexico-2014:d1:circuitgrounds:0110:the-bloody-beetroots-live",
+   "artistId": "edc-mexico-2014:the-bloody-beetroots-live",
+   "day": 1,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "01:10",
+   "end": "02:10"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:1400:breeazy",
+   "artistId": "edc-mexico-2014:breeazy",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:1500:michael-brun",
+   "artistId": "edc-mexico-2014:michael-brun",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:1615:audien",
+   "artistId": "edc-mexico-2014:audien",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:1730:borgore",
+   "artistId": "edc-mexico-2014:borgore",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:1845:cazzette",
+   "artistId": "edc-mexico-2014:cazzette",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:2000:showtek",
+   "artistId": "edc-mexico-2014:showtek",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:2115:bingo-players",
+   "artistId": "edc-mexico-2014:bingo-players",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:2300:kaskade",
+   "artistId": "edc-mexico-2014:kaskade",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:kineticfield:0030:axwell",
+   "artistId": "edc-mexico-2014:axwell",
+   "day": 1,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:1400:sam-koen",
+   "artistId": "edc-mexico-2014:sam-koen",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:1530:mar-t",
+   "artistId": "edc-mexico-2014:mar-t",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:1700:sian",
+   "artistId": "edc-mexico-2014:sian",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:1830:stefano-noferini",
+   "artistId": "edc-mexico-2014:stefano-noferini",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:2000:joseph-capriati",
+   "artistId": "edc-mexico-2014:joseph-capriati",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:2200:the-martinez-brothers",
+   "artistId": "edc-mexico-2014:the-martinez-brothers",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2014:d1:neongarden:0000:loco-dice",
+   "artistId": "edc-mexico-2014:loco-dice",
+   "day": 1,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:1400:dani-shuk",
+   "artistId": "edc-mexico-2014:dani-shuk",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:1530:mura",
+   "artistId": "edc-mexico-2014:mura",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:1700:biolunaticks",
+   "artistId": "edc-mexico-2014:biolunaticks",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:1830:jcl",
+   "artistId": "edc-mexico-2014:jcl",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:2000:chaser-mx",
+   "artistId": "edc-mexico-2014:chaser-mx",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:2130:icarus-fly",
+   "artistId": "edc-mexico-2014:icarus-fly",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:2300:bassnoise",
+   "artistId": "edc-mexico-2014:bassnoise",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:the-mayan-warrior:0030:tuffkds",
+   "artistId": "edc-mexico-2014:tuffkds",
+   "day": 2,
+   "stageId": "edc-mexico-2014:the-mayan-warrior",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:1400:cory-enemy",
+   "artistId": "edc-mexico-2014:cory-enemy",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:1530:branchez",
+   "artistId": "edc-mexico-2014:branchez",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:1700:araabmuzik",
+   "artistId": "edc-mexico-2014:araabmuzik",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:1830:dj-snake",
+   "artistId": "edc-mexico-2014:dj-snake",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:2000:clockwork",
+   "artistId": "edc-mexico-2014:clockwork",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:2130:baauer",
+   "artistId": "edc-mexico-2014:baauer",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:2300:zeds-dead",
+   "artistId": "edc-mexico-2014:zeds-dead",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:circuitgrounds:0030:boys-noize",
+   "artistId": "edc-mexico-2014:boys-noize",
+   "day": 2,
+   "stageId": "edc-mexico-2014:circuitgrounds",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:1445:will-sparks",
+   "artistId": "edc-mexico-2014:will-sparks",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "14:45",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:1600:stafford-brothers",
+   "artistId": "edc-mexico-2014:stafford-brothers",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:1715:tjr",
+   "artistId": "edc-mexico-2014:tjr",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:1830:headhunterz",
+   "artistId": "edc-mexico-2014:headhunterz",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:1945:mat-zo",
+   "artistId": "edc-mexico-2014:mat-zo",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:2100:sunnery-james-and-ryan-marciano",
+   "artistId": "edc-mexico-2014:sunnery-james-and-ryan-marciano",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:2215:krewella",
+   "artistId": "edc-mexico-2014:krewella",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:2330:steve-angello",
+   "artistId": "edc-mexico-2014:steve-angello",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "edc-mexico-2014:d2:kineticfield:0045:avicii",
+   "artistId": "edc-mexico-2014:avicii",
+   "day": 2,
+   "stageId": "edc-mexico-2014:kineticfield",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:1400:moose-and-bear",
+   "artistId": "edc-mexico-2014:moose-and-bear",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:1530:dj-melee",
+   "artistId": "edc-mexico-2014:dj-melee",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:1700:pig-and-dan",
+   "artistId": "edc-mexico-2014:pig-and-dan",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:1830:huxley",
+   "artistId": "edc-mexico-2014:huxley",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:2000:tiga",
+   "artistId": "edc-mexico-2014:tiga",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:2200:mark-knight",
+   "artistId": "edc-mexico-2014:mark-knight",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2014:d2:neongarden:0000:john-digweed",
+   "artistId": "edc-mexico-2014:john-digweed",
+   "day": 2,
+   "stageId": "edc-mexico-2014:neongarden",
+   "start": "00:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "mehaceruido.com",
-   "url": "https://www.mehaceruido.com/2014/03/cartel-del-electric-daisy-carnival-2014-en-mexico/",
-   "title": "Horarios del Electric Daisy Carnival 2014 en México",
-   "publisher": "Me hace ruido",
-   "published": "2014-03-01",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/edc-mexico-2014",
+   "title": "EDC Mexico 2014 Set Times & Lineup — March 15 - 16, 2014 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "d7ab3ba62fb0c1a14580217d2d40b437040e955626439e3f9557e543f479c4fe",
-   "bytes": 1826
+   "sha256": "6a5c7c70086c0ff7d6d9f22b97765acfb47a7e6175a091643a0ba74fc245ebf1",
+   "bytes": 11861
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.mehaceruido.com/2014/03/cartel-del-electric-daisy-carnival-2014-en-mexico/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "d7ab3ba62fb0c1a14580217d2d40b437040e955626439e3f9557e543f479c4fe"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2014",
+    "fetchedAt": "2026-12-16",
+    "sha256": "6a5c7c70086c0ff7d6d9f22b97765acfb47a7e6175a091643a0ba74fc245ebf1"
    }
   ]
  }

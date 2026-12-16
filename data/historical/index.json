@@ -6603,8 +6603,8 @@
    },
    "top": [
     "John Summit",
-    "Boys Noize",
-    "Claude Vonstroke"
+    "Claude Vonstroke",
+    "Boys Noize"
    ]
   },
   {
@@ -8714,8 +8714,8 @@
    },
    "top": [
     "Coone",
-    "D-Block & S-te-Fan",
-    "DJ Isaac"
+    "DJ Isaac",
+    "D-Block & S-te-Fan"
    ]
   },
   {
@@ -10636,10 +10636,10 @@
    "name": "EDC Las Vegas 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronic.vegas",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -10660,14 +10660,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 179,
-    "sets": 0
+    "stages": 8,
+    "artists": 222,
+    "sets": 227
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiesto"
+    "Tiësto"
    ]
   },
   {
@@ -11211,10 +11211,10 @@
    "name": "EDC Mexico 2014",
    "year": 2014,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "mehaceruido.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11230,9 +11230,9 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 48,
-    "sets": 0
+    "stages": 4,
+    "artists": 68,
+    "sets": 68
    },
    "top": [
     "Loco Dice",
@@ -15482,10 +15482,10 @@
    "name": "HARD Summer 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "festivalsherpa.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -15501,14 +15501,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 94,
-    "sets": 0
+    "stages": 5,
+    "artists": 98,
+    "sets": 98
    },
    "top": [
-    "TIESTO",
-    "MARTIN GARRIX",
-    "DJ SNAKE"
+    "Tiësto",
+    "Martin Garrix",
+    "DJ Snake"
    ]
   },
   {
@@ -18881,10 +18881,10 @@
    "name": "Lollapalooza Argentina 2014",
    "year": 2014,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lanacion.com.ar",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -18902,7 +18902,7 @@
    "counts": {
     "stages": 4,
     "artists": 50,
-    "sets": 0
+    "sets": 50
    },
    "top": [
     "Zedd",
@@ -19292,7 +19292,12 @@
    "name": "Lollapalooza Brasil 2014",
    "year": 2014,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19306,14 +19311,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 5,
+    "artists": 48,
+    "sets": 48
    },
    "top": [
     "Flux Pavilion",
     "Krewella",
-    "Flume"
+    "Disclosure"
    ]
   },
   {
@@ -19785,7 +19790,12 @@
    "name": "Lollapalooza Chile 2014",
    "year": 2014,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19799,9 +19809,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 6,
     "artists": 66,
-    "sets": 0
+    "sets": 67
    },
    "top": [
     "Zedd",
