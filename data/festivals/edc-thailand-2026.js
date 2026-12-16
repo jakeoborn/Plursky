@@ -37,15 +37,15 @@
   const AMENITIES = [];
   const SCHEDULE = {
     // SCHEDULE:BEGIN edc-thailand-2026
-    // source: https://thailand.edc.com/en/set-times/ · imported 2026-12-13 · 127 of 127 acts
+    // source: https://thailand.edc.com/en/set-times/ · imported 2026-12-16 · 127 of 127 acts
     "edcth-hanky": ["kinetic-field", "16:00", "17:09"],  // Hanky
     "edcth-sabai": ["kinetic-field", "17:09", "18:09"],  // SABAI
     "edcth-wujackers": ["kinetic-field", "18:09", "19:09"],  // Wujackers
     "edcth-funk-tribu": ["kinetic-field", "19:09", "20:09"],  // Funk Tribu
     "edcth-above-and-beyond": ["kinetic-field", "20:09", "21:24"],  // Above & Beyond
     "edcth-dom-dolla": ["kinetic-field", "21:24", "22:54"],  // Dom Dolla
-    "edcth-charlotte-de-witte": ["kinetic-field", "23:00", "00:30"],  // Charlotte de Witte
-    "edcth-nghtshift": ["circuit-grounds", "16:00", "17:05"],  // Nghtshift
+    "edcth-charlotte-de-witte": ["kinetic-field", "23:02", "00:32"],  // Charlotte de Witte
+    "edcth-nghtshift": ["circuit-grounds", "15:30", "17:05"],  // Nghtshift
     "edcth-kamiko": ["circuit-grounds", "17:05", "18:10"],  // Kamiko
     "edcth-dennett": ["circuit-grounds", "18:10", "19:10"],  // Dennett
     "edcth-basstripper": ["circuit-grounds", "19:10", "20:10"],  // Basstripper
@@ -53,20 +53,20 @@
     "edcth-andy-c": ["circuit-grounds", "21:10", "22:10"],  // Andy C
     "edcth-atliens": ["circuit-grounds", "22:10", "23:10"],  // ATLiens
     "edcth-leveltronics-subtronics-b2b-level-up": ["circuit-grounds", "23:15", "00:30"],  // Leveltronics (Subtronics B2B Level Up)
-    "edcth-ana-rova": ["neon-garden", "16:00", "17:15"],  // Ana Rova
+    "edcth-ana-rova": ["neon-garden", "15:30", "17:15"],  // Ana Rova
     "edcth-baggi": ["neon-garden", "17:15", "18:30"],  // Baggi
     "edcth-and-friends": ["neon-garden", "18:30", "20:00"],  // &friends
     "edcth-whomadewho-hybrid-dj-set": ["neon-garden", "20:00", "21:30"],  // WhoMadeWho (Hybrid DJ Set)
     "edcth-camelphat": ["neon-garden", "21:30", "23:00"],  // CamelPhat
     "edcth-vintage-culture": ["neon-garden", "23:00", "00:30"],  // Vintage Culture
-    "edcth-guide": ["stereo-bloom", "16:00", "17:00"],  // Guide
+    "edcth-guide": ["stereo-bloom", "15:30", "17:00"],  // Guide
     "edcth-coop": ["stereo-bloom", "17:00", "18:00"],  // Coop
     "edcth-jackie-hollander": ["stereo-bloom", "18:00", "19:15"],  // Jackie Hollander
     "edcth-omnom": ["stereo-bloom", "19:15", "20:30"],  // OMNOM
     "edcth-kream": ["stereo-bloom", "20:30", "21:45"],  // KREAM
     "edcth-korolova": ["stereo-bloom", "21:45", "23:00"],  // Korolova
     "edcth-odd-mob": ["stereo-bloom", "23:00", "00:30"],  // Odd Mob
-    "edcth-jwp": ["bionic-jungle", "16:00", "17:15"],  // JWP.
+    "edcth-jwp": ["bionic-jungle", "15:30", "17:15"],  // JWP.
     "edcth-pnny-collective": ["bionic-jungle", "17:15", "18:30"],  // Pnny Collective
     "edcth-peterblue": ["bionic-jungle", "18:30", "20:00"],  // PETERBLUE
     "edcth-barbara-lago": ["bionic-jungle", "20:00", "21:30"],  // Barbara Lago
@@ -80,14 +80,14 @@
     "edcth-l33": ["boombox-stage", "21:30", "22:30"],  // l33
     "edcth-siren-th": ["boombox-stage", "22:30", "23:30"],  // Siren (TH)
     "edcth-tini-space": ["boombox-stage", "23:30", "00:30"],  // Tini Space
-    "edcth-am-not-joy": ["kinetic-field", "16:00", "17:15"],  // Am Not Joy
+    "edcth-am-not-joy": ["kinetic-field", "15:30", "17:15"],  // Am Not Joy
     "edcth-kikie": ["kinetic-field", "17:15", "18:30"],  // Kikie
     "edcth-subtronics-sunset-set": ["kinetic-field", "18:30", "19:30"],  // Subtronics (Sunset Set)
     "edcth-kaskade": ["kinetic-field", "19:35", "20:39"],  // Kaskade
     "edcth-james-hype": ["kinetic-field", "20:39", "21:39"],  // James Hype
     "edcth-mau-p": ["kinetic-field", "21:44", "23:04"],  // Mau P
-    "edcth-martin-garrix": ["kinetic-field", "23:10", "00:30"],  // Martin Garrix
-    "edcth-jaidee": ["circuit-grounds", "16:00", "17:00"],  // Jaidee
+    "edcth-martin-garrix": ["kinetic-field", "23:12", "00:32"],  // Martin Garrix
+    "edcth-jaidee": ["circuit-grounds", "15:30", "17:00"],  // Jaidee
     "edcth-kaku": ["circuit-grounds", "17:00", "18:15"],  // Kaku
     "edcth-taiki-nulight": ["circuit-grounds", "18:15", "19:15"],  // Taiki Nulight
     "edcth-space-92-x-popof-present-turbulences": ["circuit-grounds", "19:15", "20:30"],  // Space 92 x Popof Present: Turbulences
@@ -100,7 +100,7 @@
     "edcth-horsegiirl": ["neon-garden", "20:00", "21:30"],  // horsegiirL
     "edcth-vtss": ["neon-garden", "21:30", "23:00"],  // VTSS
     "edcth-afem-syko-b2b-funk-tribu": ["neon-garden", "23:00", "00:30"],  // Afem Syko B2B Funk Tribu
-    "edcth-thanac": ["stereo-bloom", "16:00", "17:00"],  // Thanac
+    "edcth-thanac": ["stereo-bloom", "15:30", "17:00"],  // Thanac
     "edcth-daxson": ["stereo-bloom", "17:00", "18:00"],  // Daxson
     "edcth-alpha-9": ["stereo-bloom", "18:00", "19:00"],  // ALPHA 9
     "edcth-giuseppe-ottaviani": ["stereo-bloom", "19:00", "20:00"],  // Giuseppe Ottaviani
@@ -108,11 +108,11 @@
     "edcth-paul-van-dyk": ["stereo-bloom", "21:00", "22:00"],  // Paul van Dyk
     "edcth-hannah-laing": ["stereo-bloom", "22:00", "23:15"],  // Hannah Laing
     "edcth-marlo": ["stereo-bloom", "23:15", "00:30"],  // MaRLo
-    "edcth-ekanan": ["bionic-jungle", "16:00", "17:15"],  // Ekanan
+    "edcth-ekanan": ["bionic-jungle", "15:30", "17:15"],  // Ekanan
     "edcth-gudfella": ["bionic-jungle", "17:15", "18:30"],  // GUDFELLA
     "edcth-omri": ["bionic-jungle", "18:30", "20:00"],  // OMRI.
     "edcth-alex-wann": ["bionic-jungle", "20:00", "21:30"],  // Alex Wann
-    "edcth-rafael": ["bionic-jungle", "21:30", "22:00"],  // Rafael
+    "edcth-rafael": ["bionic-jungle", "21:30", "23:00"],  // Rafael
     "edcth-chasewest": ["bionic-jungle", "23:00", "00:30"],  // ChaseWest
     "edcth-lee-on": ["boombox-stage", "16:00", "17:10"],  // LEE:ON
     "edcth-n-sense": ["boombox-stage", "17:10", "18:05"],  // NØ Sense
@@ -123,27 +123,27 @@
     "edcth-lisitsyn": ["boombox-stage", "21:45", "22:40"],  // Lisitsyn
     "edcth-yann-lawyer": ["boombox-stage", "22:40", "23:35"],  // Yann Lawyer
     "edcth-sam-linden": ["boombox-stage", "23:35", "00:30"],  // Sam Linden
-    "edcth-bravery": ["kinetic-field", "16:00", "17:10"],  // Bravery
+    "edcth-bravery": ["kinetic-field", "15:30", "17:10"],  // Bravery
     "edcth-juntaro": ["kinetic-field", "17:10", "18:24"],  // Juntaro
     "edcth-carta": ["kinetic-field", "18:24", "19:24"],  // Carta
     "edcth-miss-monique": ["kinetic-field", "19:24", "20:24"],  // Miss Monique
     "edcth-worship": ["kinetic-field", "20:24", "21:39"],  // Worship
     "edcth-green-velvet-b2b-steve-angello": ["kinetic-field", "21:39", "23:09"],  // Green Velvet B2B Steve Angello
-    "edcth-dj-snake": ["kinetic-field", "23:15", "00:30"],  // DJ Snake
-    "edcth-sundaysundae": ["circuit-grounds", "16:00", "17:00"],  // SundaySundae
+    "edcth-dj-snake": ["kinetic-field", "23:17", "00:32"],  // DJ Snake
+    "edcth-sundaysundae": ["circuit-grounds", "15:30", "17:00"],  // SundaySundae
     "edcth-osmosis-jones": ["circuit-grounds", "17:00", "18:15"],  // Osmosis Jones
     "edcth-roz": ["circuit-grounds", "18:15", "19:30"],  // RØZ
     "edcth-hamdi": ["circuit-grounds", "19:30", "20:45"],  // Hamdi
     "edcth-sofi-tukker": ["circuit-grounds", "20:45", "22:00"],  // Sofi Tukker
     "edcth-max-styler": ["circuit-grounds", "22:00", "23:15"],  // Max Styler
     "edcth-tiesto": ["circuit-grounds", "23:15", "00:30"],  // Tiësto
-    "edcth-mr-sour-b2b-sacha-muki": ["neon-garden", "16:00", "17:15"],  // Mr. Sour B2B Sacha Muki
+    "edcth-mr-sour-b2b-sacha-muki": ["neon-garden", "15:30", "17:15"],  // Mr. Sour B2B Sacha Muki
     "edcth-fifi": ["neon-garden", "17:15", "18:30"],  // FIFI
     "edcth-dean-turnley": ["neon-garden", "18:30", "20:00"],  // Dean Turnley
     "edcth-omar-plus": ["neon-garden", "20:00", "21:30"],  // Omar+
     "edcth-loco-dice": ["neon-garden", "21:30", "23:00"],  // Loco Dice
     "edcth-jamie-jones": ["neon-garden", "23:00", "00:30"],  // Jamie Jones
-    "edcth-sihk": ["stereo-bloom", "16:00", "17:15"],  // Sihk
+    "edcth-sihk": ["stereo-bloom", "15:30", "17:15"],  // Sihk
     "edcth-anderex": ["stereo-bloom", "17:15", "18:30"],  // Anderex
     "edcth-coone": ["stereo-bloom", "18:30", "19:30"],  // Coone
     "edcth-showtek-hardstyle-set": ["stereo-bloom", "19:30", "20:30"],  // Showtek Hardstyle Set (printed bare; set tag lifted by ruling)
@@ -151,7 +151,7 @@
     "edcth-sickmode": ["stereo-bloom", "21:30", "22:30"],  // Sickmode
     "edcth-da-tweekaz": ["stereo-bloom", "22:30", "23:30"],  // Da Tweekaz
     "edcth-lil-texas": ["stereo-bloom", "23:30", "00:30"],  // Lil Texas
-    "edcth-oxyboy": ["bionic-jungle", "16:00", "17:15"],  // Oxyboy
+    "edcth-oxyboy": ["bionic-jungle", "15:30", "17:15"],  // Oxyboy
     "edcth-genji": ["bionic-jungle", "17:15", "18:30"],  // Genji
     "edcth-bella-claxton-b2b-kyle-starkey": ["bionic-jungle", "18:30", "20:00"],  // Bella Claxton B2B Kyle Starkey
     "edcth-quest": ["bionic-jungle", "20:00", "21:30"],  // Quest
