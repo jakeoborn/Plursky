@@ -27,6 +27,7 @@
 // 2026-09-19T23:00Z). So they are read in UTC and never converted to local.
 
 import { readFileSync, writeFileSync } from "node:fs";
+import { freshFetch } from "./lib/fresh-fetch.mjs";
 
 const argv = process.argv.slice(2);
 const flag  = k => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null; };
@@ -84,7 +85,7 @@ if (isMain) {
     if (!base || !n) die("usage: fetch-insomniac-settimes.mjs <set-times-url> --days N [--first-day K] [--out sheet.tsv] | --html FILE…", 2);
     for (let d = 1; d <= n; d++) {
       const url = `${base.replace(/\/+$/, "")}/day-${d}/`;
-      const r = await fetch(url, { headers: { "user-agent": "Mozilla/5.0 (Macintosh) Plursky schedule import" }, redirect: "follow" });
+      const r = await freshFetch(url, { headers: { "user-agent": "Mozilla/5.0 (Macintosh) Plursky schedule import" }, redirect: "follow" });
       if (r.status === 404) die(`${url} is not published yet (404)`, 3);
       if (!r.ok) die(`${url} → HTTP ${r.status}`);
       pages.push({ day: first + d - 1, url, html: await r.text() });
