@@ -15518,10 +15518,10 @@
    "name": "HARD Summer 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "Dancing Astronaut",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -15537,14 +15537,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 57,
-    "sets": 0
+    "stages": 4,
+    "artists": 64,
+    "sets": 65
    },
    "top": [
-    "ZEDD",
-    "DILLON FRANCIS",
-    "JUSTIN MARTIN"
+    "Zedd",
+    "Dillon Francis",
+    "Justin Martin"
    ]
   },
   {
@@ -19328,10 +19328,10 @@
    "name": "Lollapalooza Brasil 2013",
    "year": 2013,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "rollingstone.com.br",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19352,9 +19352,9 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 62,
-    "sets": 0
+    "stages": 6,
+    "artists": 69,
+    "sets": 74
    },
    "top": [
     "Steve Aoki",

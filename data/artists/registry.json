@@ -727,11 +727,12 @@
   "projects": [],
   "billings": [
    "governors-ball-2018:d2:honda-stage:1645:2-chainz",
+   "hard-summer-2013:d1:hard-stage:1755:2-chainz",
    "hard-summer-2021:d2:hard:1935:2-chainz",
    "lollapalooza-2013:d3:the-grove:1915:2-chainz",
    "movement-2022:d1:waterfront-stage:2200:2-chainz"
   ],
-  "firstSeen": "2013-08-04",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2022-05-28",
   "photo": null,
   "links": []
@@ -3667,7 +3668,8 @@
   "billings": [
    "coachella-2018:d3:outdoor-theatre:2150:a-perfect-circle",
    "coachella-2018:d6:outdoor-theatre:2150:a-perfect-circle",
-   "lollapalooza-2011:d1:music-unlimited:1800:a-perfect-circle"
+   "lollapalooza-2011:d1:music-unlimited:1800:a-perfect-circle",
+   "lollapalooza-brasil-2013:d2:butanta:2000:a-perfect-circle"
   ],
   "firstSeen": "2011-08-05",
   "lastSeen": "2018-04-22",
@@ -9349,6 +9351,21 @@
   "links": []
  },
  {
+  "key": "agridoce",
+  "name": "Agridoce",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:cidade-jardim:1415:agridoce"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "agudelo888",
   "name": "Agudelo888",
   "aliases": [
@@ -10917,6 +10934,7 @@
    "coachella-2015:d1:outdoor:1900:alabama-shakes",
    "coachella-2015:d4:outdoor:1855:alabama-shakes",
    "lollapalooza-2015:d1:samsung-galaxy:1745:alabama-shakes",
+   "lollapalooza-brasil-2013:d2:alternative:1730:alabama-shakes",
    "lollapalooza-brasil-2016:d2:chevrolet:1645:alabama-shakes",
    "outside-lands-2012:d2:sutro-lindley-meadow:1550:alabama-shakes"
   ],
@@ -13127,6 +13145,7 @@
    "edc-mexico-2014:d1:circuitgrounds:1700:alex-metric",
    "electric-forest-2014:d4:tripolee:1815:alex-metric",
    "hard-summer-2012:d1:hard-stage:1725:alex-metric",
+   "hard-summer-2013:d1:underground-stage:2130:alex-metric",
    "hard-summer-2014:d1:purple-stage:1715:alex-metric",
    "movement-2016:d2:underground:1900:alex-metric",
    "sunset-on-the-river-2014:d2:sunshine-stage:1930:alex-metric",
@@ -17015,6 +17034,7 @@
    "edc-las-vegas-2013:d1:cosmicmeadow:2045:alvin-risk",
    "electric-forest-2012:d2:tripolee:2000:alvin-risk",
    "hard-summer-2012:d2:owsla-tent:2110:alvin-risk",
+   "hard-summer-2013:d1:summer-stage:1945:alvin-risk",
    "lollapalooza-2013:d3:perry-s:1300:alvin-risk",
    "ultra-miami-2016:d1:stage-7:2300:alvin-risk"
   ],
@@ -34322,6 +34342,7 @@
    "coachella-2015:d1:coachella:1700:azealia-banks",
    "coachella-2015:d4:coachella:1655:azealia-banks",
    "governors-ball-2013:d2:skyy-vodka-tent:1800:azealia-banks",
+   "hard-summer-2013:d2:harder-stage:1825:azealia-banks",
    "ultra-miami-2018:d1:live-stage:1830:azealia-banks"
   ],
   "firstSeen": "2012-04-14",
@@ -35428,6 +35449,7 @@
    "electric-forest-2013:d2:tripolee:2100:baauer",
    "escape-halloween-2017:d2:chopping-block:2215:baauer",
    "escape-halloween-2021:d2:psycho-circus:1945:baauer",
+   "hard-summer-2013:d2:harder-stage:2215:baauer",
    "hard-summer-2014:d1:harder-stage:1905:baauer",
    "hard-summer-2016:d1:harder-stage:1900:baauer",
    "hard-summer-2017:d2:hard-stage:1745:baauer",
@@ -36979,6 +37001,21 @@
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2026-08-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "baia",
+  "name": "Baia",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:cidade-jardim:1230:baia"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -40003,6 +40040,7 @@
    "electric-forest-2018:d3:ranch-arena:0030:bassnectar",
    "electric-forest-2018:d8:ranch-arena:2330:bassnectar",
    "electric-forest-2019:d3:ranch-arena:0030:bassnectar",
+   "hard-summer-2013:d2:hard-stage:2300:bassnectar",
    "hard-summer-2017:d2:harder-stage:2200:bassnectar",
    "lightning-in-a-bottle-2017:d5:lightning:0030:bassnectar",
    "lights-all-night-2017:d1:supernova:0015:bassnectar",
@@ -54224,6 +54262,8 @@
    "edc-las-vegas-2025:d2:blacklight-bar:2200:bones",
    "escape-halloween-2018:d2:ghoul-s-graveyard:1600:bones",
    "escape-halloween-2022:d2:sanitarium:1600:bones",
+   "hard-summer-2013:d1:summer-stage:1400:bones",
+   "hard-summer-2013:d2:hard-stage:1230:bones",
    "hard-summer-2014:d2:green-stage:1200:bones",
    "nocturnal-wonderland-2012:d1:wide-awake-art-car:1815:bones",
    "nocturnal-wonderland-2017:d1:sunken-garden:1700:bones"
@@ -55635,6 +55675,21 @@
   ],
   "firstSeen": "2012-07-28",
   "lastSeen": "2012-07-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "boss-in-drama",
+  "name": "Boss in Drama",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:perry-s:1315:boss-in-drama"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
   "photo": null,
   "links": []
  },
@@ -57504,9 +57559,10 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2015:d1:cosmicmeadow:1930:breach",
+   "hard-summer-2013:d2:underground-stage:1700:breach",
    "hard-summer-2014:d2:pink-stage:1935:breach"
   ],
-  "firstSeen": "2014-08-03",
+  "firstSeen": "2013-08-04",
   "lastSeen": "2015-06-19",
   "photo": null,
   "links": []
@@ -57725,6 +57781,7 @@
    "electric-forest-2017:d4:ranch-arena:1900:breakbot",
    "electric-forest-2017:d7:sherwood-court:2115:breakbot",
    "hard-summer-2012:d1:rbma-discotheque:2145:breakbot",
+   "hard-summer-2013:d2:summer-stage:1815:breakbot-live",
    "tomorrowland-2011:d2:format:1500:breakbot"
   ],
   "firstSeen": "2011-07-23",
@@ -59674,6 +59731,7 @@
    "crssd-fall-2016:d1:city-steps:1600:brodinski",
    "electric-forest-2015:d1:jubilee:2115:brodinski",
    "hard-summer-2012:d2:rbma-discotheque:2220:brodinski",
+   "hard-summer-2013:d2:summer-stage:1600:brodinski",
    "hard-summer-2014:d2:green-stage:2145:brodinski",
    "hard-summer-2015:d1:pink-stage:1915:brodinski",
    "hard-summer-2016:d2:pink-stage:1915:brodinski",
@@ -60916,6 +60974,21 @@
   ],
   "firstSeen": "2026-06-07",
   "lastSeen": "2026-06-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bruno-barudi",
+  "name": "Bruno Barudi",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:perry-s:1200:bruno-barudi"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
   "photo": null,
   "links": []
  },
@@ -62824,6 +62897,7 @@
    "coachella-2018:d2:yuma:1600:busy-p",
    "coachella-2018:d5:yuma:1600:busy-p",
    "crssd-fall-2016:d2:the-palms:1815:destructo-b2b-busy-p",
+   "hard-summer-2013:d2:summer-stage:2110:busy-p",
    "hard-summer-2017:d1:harder-stage:1500:busy-p",
    "kappa-futurfestival-2026:d1:futur:1730:diplo-b2b-busy-p-b2b-tatyana-jane",
    "lollapalooza-2011:d3:perry-s:1800:busy-p",
@@ -64257,9 +64331,10 @@
   "projects": [],
   "billings": [
    "bumbershoot-2015:d1:fisher:2000:cake",
+   "lollapalooza-brasil-2013:d1:butanta:1715:cake",
    "summerfest-2025:d5:bmo-pavilion:2130:cake"
   ],
-  "firstSeen": "2015-09-05",
+  "firstSeen": "2013-03-29",
   "lastSeen": "2025-06-27",
   "photo": null,
   "links": []
@@ -68889,6 +68964,7 @@
    "crssd-fall-2016:d1:ocean-view:2045:cashmere-cat",
    "electric-forest-2014:d4:tripolee:2200:cashmere-cat",
    "electric-forest-2017:d5:sherwood-court:2215:cashmere-cat",
+   "hard-summer-2013:d2:hard-stage:1435:cashmere-cat",
    "hard-summer-2014:d2:purple-stage:2130:cashmere-cat",
    "hard-summer-2017:d1:harder-stage:1720:cashmere-cat",
    "iii-points-2014:d2:skatespace:2330:cashmere-cat",
@@ -68898,7 +68974,7 @@
    "sunset-on-the-river-2015:d1:horizon-stage:1930:cashmere-cat",
    "ultra-miami-2015:d3:ultra-worldwide:1900:cashmere-cat"
   ],
-  "firstSeen": "2014-06-29",
+  "firstSeen": "2013-08-04",
   "lastSeen": "2017-08-05",
   "photo": null,
   "links": []
@@ -79662,6 +79738,21 @@
   "links": []
  },
  {
+  "key": "classic",
+  "name": "Classic",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:perry-s:1300:classic"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "classics-by-surprise",
   "name": "Classics by Surprise",
   "aliases": [],
@@ -79815,6 +79906,7 @@
    "escape-halloween-2016:d2:cannibals-tea-party:2300:claude-vonstroke",
    "escape-halloween-2018:d2:cannibals-tea-party:2100:claude-vonstroke",
    "hard-summer-2012:d2:rbma-discotheque:2320:claude-vonstroke",
+   "hard-summer-2013:d2:underground-stage:2145:claude-vonstroke",
    "hard-summer-2016:d1:pink-stage:2145:claude-vonstroke",
    "hard-summer-2017:d2:pink-stage:2045:claude-vonstroke",
    "hard-summer-2019:d2:harder-stage:1950:claude-vonstroke",
@@ -80524,6 +80616,7 @@
    "edc-las-vegas-2014:d3:circuitgrounds:2130:clockwork",
    "edc-mexico-2014:d2:circuitgrounds:2000:clockwork",
    "electric-forest-2013:d2:tripolee:2215:clockwork",
+   "hard-summer-2013:d2:harder-stage:1635:clockwork",
    "hard-summer-2014:d2:harder-stage:1725:clockwork",
    "tomorrowland-2012:d1:dim-mak-fight-club:1500:clockwork"
   ],
@@ -84843,6 +84936,21 @@
   "links": []
  },
  {
+  "key": "copacabana-club",
+  "name": "Copacabana Club",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:alternative:1515:copacabana-club"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "copan",
   "name": "Copan",
   "aliases": [],
@@ -85409,10 +85517,11 @@
   "billings": [
    "edc-las-vegas-2014:d3:cosmicmeadow:1900:cory-enemy",
    "edc-mexico-2014:d2:circuitgrounds:1400:cory-enemy",
+   "hard-summer-2013:d2:harder-stage:1415:cory-enemy",
    "hard-summer-2014:d2:harder-stage:1225:cory-enemy",
    "hard-summer-2015:d2:hard-stage:1200:cory-enemy"
   ],
-  "firstSeen": "2014-03-16",
+  "firstSeen": "2013-08-04",
   "lastSeen": "2015-08-02",
   "photo": null,
   "links": []
@@ -87246,6 +87355,21 @@
   "links": []
  },
  {
+  "key": "criolo",
+  "name": "Criolo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:alternative:2015:criolo"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "criolo-amaro-e-dino",
   "name": "CRIOLO, AMARO E DINO",
   "aliases": [],
@@ -88309,9 +88433,11 @@
    "coachella-2017:d1:sahara:1800:crystal-castles",
    "coachella-2017:d4:sahara:1800:crystal-castles",
    "governors-ball-2013:d1:skyy-vodka-tent:1745:crystal-castles",
+   "hard-summer-2013:d2:hard-stage:1705:crystal-castles",
    "lollapalooza-2011:d1:sony:1915:crystal-castles",
    "lollapalooza-2013:d1:red-bull-sound-select:1615:crystal-castles",
    "lollapalooza-2017:d2:pepsi:2100:crystal-castles",
+   "lollapalooza-brasil-2013:d1:alternative:1715:crystal-castles",
    "sziget-2011:d4:a38-wan2-stage:2010:crystal-castles-can",
    "ultra-miami-2016:d2:live-stage:2000:crystal-castles"
   ],
@@ -94244,6 +94370,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "hard-summer-2013:d1:hard-stage:1530:daniel-avery",
    "iii-points-2017:d3:s3ctor-3:0000:daniel-avery",
    "iii-points-2023:d2:s3quenc3:0100:daniel-avery-b2b-danny-daze",
    "movement-2014:d3:red-bull:1300:daniel-avery",
@@ -94251,7 +94378,7 @@
    "primavera-sound-2022:d6:tous-bits:0330:daniel-avery-live",
    "sonar-2019:d2:sonarpub-by-thunder-bitch:0225:daniel-avery"
   ],
-  "firstSeen": "2014-05-26",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2023-10-21",
   "photo": null,
   "links": []
@@ -96966,6 +97093,21 @@
   "links": []
  },
  {
+  "key": "database",
+  "name": "Database",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:perry-s:1400:database"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "datashader",
   "name": "Datashader",
   "aliases": [],
@@ -99527,6 +99669,21 @@
   "links": []
  },
  {
+  "key": "dazantiga",
+  "name": "Dazantiga",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:kidzapalooza:1515:dazantiga"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "daze-off",
   "name": "DAZE OFF",
   "aliases": [],
@@ -100570,6 +100727,7 @@
    "governors-ball-2015:d2:govballnyc-stage:2130:deadmau5",
    "lights-all-night-2021:d1:supernova:2030:deadmau5",
    "lollapalooza-2011:d3:bud-light:2030:deadmau5",
+   "lollapalooza-brasil-2013:d1:butanta:2000:deadmau5",
    "nocturnal-wonderland-2021:d1:wolves-den:2300:deadmau5",
    "outside-lands-2011:d3:twin-peaks:2000:deadmau5",
    "sonar-2012:d3:sonarclub:0300:deadmau5",
@@ -105541,6 +105699,7 @@
    "edc-las-vegas-2014:d2:cosmicmeadow:2155:destructo",
    "edc-mexico-2014:d1:circuitgrounds:2000:destructo",
    "electric-forest-2014:d3:tripolee:2130:destructo",
+   "hard-summer-2013:d1:hard-stage:1630:destructo",
    "hard-summer-2014:d2:green-stage:1930:destructo",
    "hard-summer-2015:d1:pink-stage:1800:destructo",
    "hard-summer-2016:d1:hard-stage:1705:destructo",
@@ -108274,6 +108433,7 @@
    "escape-halloween-2019:d1:the-grimm:2315:dillon-francis",
    "governors-ball-2013:d1:hondastage:1645:dillon-francis",
    "hard-summer-2012:d2:owsla-tent:2210:dillon-francis",
+   "hard-summer-2013:d2:harder-stage:2045:dillon-francis",
    "hard-summer-2014:d2:hard-stage:1900:dillon-francis",
    "hard-summer-2015:d1:hard-stage:2200:dillon-francis",
    "hard-summer-2016:d2:hard-stage:2005:dillon-francis",
@@ -109774,6 +109934,21 @@
   "links": []
  },
  {
+  "key": "dirtyloud",
+  "name": "Dirtyloud",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:perry-s:1430:dirtyloud"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dirtyphonics",
   "name": "Dirtyphonics",
   "aliases": [],
@@ -109882,6 +110057,21 @@
   ],
   "firstSeen": "2023-06-03",
   "lastSeen": "2023-06-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dis-moi",
+  "name": "Dis Moi",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:kidzapalooza:1715:dis-moi"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -110073,6 +110263,7 @@
    "electric-forest-2025:d3:tripolee:0100:disclosure-b2b-daphni",
    "electric-forest-2025:d3:tripolee:0300:disclosure",
    "governors-ball-2014:d2:honda-stage:1645:disclosure",
+   "hard-summer-2013:d1:underground-stage:1850:disclosure",
    "hard-summer-2014:d2:hard-stage:2030:disclosure",
    "hard-summer-2024:d1:hard-stage:2130:disclosure",
    "iii-points-2024:d1:mind-melt:0045:disclosure",
@@ -114576,6 +114767,21 @@
   "links": []
  },
  {
+  "key": "dj-green-lantern",
+  "name": "DJ Green Lantern",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d1:harder-stage:1400:dj-green-lantern"
+  ],
+  "firstSeen": "2013-08-03",
+  "lastSeen": "2013-08-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-guapis",
   "name": "DJ Guapis",
   "aliases": [],
@@ -116714,6 +116920,21 @@
   ],
   "firstSeen": "2011-04-16",
   "lastSeen": "2024-10-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-marky-and-bid",
+  "name": "DJ Marky & BiD",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:perry-s:1900:dj-marky-and-bid"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
   "photo": null,
   "links": []
  },
@@ -122390,6 +122611,7 @@
   "billings": [
    "portola-2026:pt1-dog-blood-skrillex-boys-noize",
    "edc-las-vegas-2013:d2:cosmicmeadow:0210:dog-blood",
+   "hard-summer-2013:d1:harder-stage:1920:dog-blood",
    "hard-summer-2017:d2:hard-stage:2015:dog-blood",
    "lollapalooza-2013:d3:perry-s:1745:dog-blood",
    "movement-2015:d2:movement-stage:2230:dog-blood",
@@ -128391,6 +128613,7 @@
    "edc-las-vegas-2022:d2:cosmic-meadow:2315:duck-sauce",
    "governors-ball-2012:d1:honda-stage:1925:duck-sauce",
    "governors-ball-2021:d3:honda-stage:1600:duck-sauce",
+   "hard-summer-2013:d1:hard-stage:2125:duck-sauce",
    "movement-2022:d3:waterfront-stage:1815:duck-sauce",
    "outside-lands-2014:d2:twin-peaks:1855:duck-sauce",
    "tomorrowland-2022:d5:the-library:2230:duck-sauce",
@@ -128681,6 +128904,7 @@
    "escape-halloween-2016:d2:slaughterhouse:2000:duke-dumont",
    "escape-halloween-2017:d2:slaughterhouse:2300:duke-dumont",
    "escape-halloween-2019:d1:the-grimm:2145:duke-dumont",
+   "hard-summer-2013:d1:underground-stage:1700:duke-dumont",
    "hard-summer-2019:d2:hard-stage:1800:duke-dumont",
    "iii-points-2014:d1:mainframe:0145:duke-dumont",
    "lollapalooza-2014:d2:perry-s:1515:duke-dumont",
@@ -129549,6 +129773,7 @@
    "tomorrowland-thailand-2026:tmlth-dvbbs",
    "edc-las-vegas-2014:d3:cosmicmeadow:0430:dvbbs",
    "electric-forest-2013:d3:forest-stage:2145:dvbbs",
+   "hard-summer-2013:d1:summer-stage:1300:dvbbs",
    "lollapalooza-2017:d4:perry-s:1900:dvbbs",
    "lollapalooza-chile-2018:d2:perry-s:2030:dvbbs",
    "parookaville-2018:d1:mainstage:1915:dvbbs",
@@ -131038,6 +131263,7 @@
    "edc-las-vegas-2019:d1:neongarden:0400:eats-everything-b2b-patrick-topping",
    "edc-orlando-2015:d2:neongarden:1705:eats-everything",
    "edc-orlando-2023:d3:neon-garden:1600:eats-everything",
+   "hard-summer-2013:d2:underground-stage:1830:eats-everything",
    "movement-2015:d1:red-bull-stage:2100:eats-everything",
    "movement-2026:d1:pyramid-stage:1930:eats-everything",
    "nocturnal-wonderland-2022:d1:sunken-garden:2000:eats-everything",
@@ -137680,6 +137906,7 @@
    "electric-forest-2013:d3:ranch-arena:0045:empire-of-the-sun",
    "governors-ball-2011:d1:big-apple-stage:2000:empire-of-the-sun",
    "governors-ball-2014:d3:gotham-tent:2015:empire-of-the-sun",
+   "hard-summer-2013:d2:hard-stage:2010:empire-of-the-sun",
    "lightning-in-a-bottle-2026:d5:lightning:0030:empire-of-the-sun",
    "lollapalooza-brasil-2025:d1:bud:1905:empire-of-the-sun",
    "outside-lands-2010:d2:twin-peaks:2025:empire-of-the-sun",
@@ -146188,6 +146415,21 @@
   "links": []
  },
  {
+  "key": "feadz",
+  "name": "Feadz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d2:summer-stage:1430:feadz"
+  ],
+  "firstSeen": "2013-08-04",
+  "lastSeen": "2013-08-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "feadz-and-kito",
   "name": "Feadz & Kito",
   "aliases": [],
@@ -146496,6 +146738,7 @@
    "decadence-colorado-2019:d1:evolutionary-arena:2245:feed-me",
    "edc-las-vegas-2012:d2:neongarden:2315:feed-me",
    "lollapalooza-2011:d1:perry-s:1545:feed-me",
+   "lollapalooza-brasil-2013:d1:perry-s:1545:feed-me",
    "lost-lands-2018:d3:prehistoric-paradox:1620:feed-me",
    "tomorrowland-2022:d6:youphoria:2230:feed-me",
    "ultra-miami-2017:d1:worldwide-stage:2100:feed-me"
@@ -146780,6 +147023,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-brasil-2013:d3:perry-s:1645:felguk",
    "tomorrowland-2012:d2:v-sessions:1730:felguk",
    "tomorrowland-2013:d2:v-sessions:1900:felguk",
    "tomorrowland-2014:d2:lotto:2000:felguk"
@@ -151012,6 +151256,7 @@
    "electric-forest-2013:d3:tripolee:2330:flosstradamus",
    "escape-halloween-2017:d1:ghouls-graveyard:0100:flosstradamus",
    "escape-halloween-2022:d2:feeding-grounds:2245:flosstradamus",
+   "hard-summer-2013:d2:harder-stage:1915:flosstradamus",
    "hard-summer-2014:d1:hard-stage:1800:flosstradamus",
    "hard-summer-2016:d1:hard-stage:2200:flosstradamus",
    "hard-summer-2019:d1:hard-stage:1845:flosstradamus-b2b-4b",
@@ -151429,6 +151674,7 @@
    "edc-las-vegas-2018:d1:basspod:0230:flux-pavilion-b2b-doctor-p",
    "edc-mexico-2014:d1:circuitgrounds:2315:flux-pavilion",
    "edc-orlando-2015:d1:circuitgrounds:2300:flux-pavilion",
+   "hard-summer-2013:d1:hard-stage:2005:flux-pavilion",
    "hard-summer-2019:d2:green-tent:2200:flux-pavilion-b2b-netsky",
    "lollapalooza-2025:d3:perry-s:1530:flux-pavilion",
    "lollapalooza-argentina-2014:d1:perry-s:1700:flux-pavilion",
@@ -151586,6 +151832,7 @@
    "crssd-fall-2021:d1:ocean-view:2030:flying-lotus",
    "electric-forest-2014:d3:sherwood-court:2130:flying-lotus",
    "governors-ball-2015:d3:gotham-tent:2000:flying-lotus",
+   "hard-summer-2013:d1:harder-stage:2225:flying-lotus",
    "iii-points-2014:d1:mainframe:2315:flying-lotus",
    "lightning-in-a-bottle-2019:d3:lightning:0045:flying-lotus-3d",
    "lollapalooza-2015:d1:pepsi:2100:flying-lotus",
@@ -151726,6 +151973,7 @@
    "lollapalooza-2013:d2:petrillo:untimed:foals",
    "lollapalooza-2016:d2:samsung:1600:foals",
    "lollapalooza-2023:d2:tito-s-handmade-vodka:1800:foals",
+   "lollapalooza-brasil-2013:d3:butanta:1515:foals",
    "outside-lands-2013:d3:lands-end:1450:foals",
    "outside-lands-2016:d1:sutro:1550:foals"
   ],
@@ -153935,10 +154183,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "electric-forest-2012:d3:tripolee:1430:franki-chan"
+   "electric-forest-2012:d3:tripolee:1430:franki-chan",
+   "hard-summer-2013:d1:harder-stage:1300:franki-chan"
   ],
   "firstSeen": "2012-06-30",
-  "lastSeen": "2012-06-30",
+  "lastSeen": "2013-08-03",
   "photo": null,
   "links": []
  },
@@ -154316,7 +154565,9 @@
  {
   "key": "franz-ferdinand",
   "name": "Franz Ferdinand",
-  "aliases": [],
+  "aliases": [
+   "FRANZ FERDINAND"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -154325,6 +154576,7 @@
    "governors-ball-2017:d3:big-apple:1745:franz-ferdinand",
    "lollapalooza-2012:d2:bud-light:1930:franz-ferdinand",
    "lollapalooza-2018:d1:grant-park:untimed:franz-ferdinand",
+   "lollapalooza-brasil-2013:d2:butanta:1730:franz-ferdinand",
    "outside-lands-2012:d3:lands-end-polo-field:1440:franz-ferdinand",
    "primavera-sound-2012:d1:escenario-san-miguel:0145:franz-ferdinand"
   ],
@@ -155127,6 +155379,21 @@
   ],
   "firstSeen": "2024-08-10",
   "lastSeen": "2024-08-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "french-fries",
+  "name": "French Fries",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d2:underground-stage:1430:french-fries"
+  ],
+  "firstSeen": "2013-08-04",
+  "lastSeen": "2013-08-04",
   "photo": null,
   "links": []
  },
@@ -159930,6 +160197,7 @@
    "lollapalooza-2012:d3:playstation:1515:gary-clark-jr",
    "lollapalooza-2015:d1:sprint:1845:gary-clark-jr",
    "lollapalooza-2019:d3:t-mobile:untimed:gary-clark-jr",
+   "lollapalooza-brasil-2013:d2:alternative:1530:gary-clark-jr",
    "outside-lands-2013:d2:lands-end:1420:gary-clark-jr",
    "summerfest-2025:d1:miller-lite-oasis-stage:2215:gary-clark-jr"
   ],
@@ -161926,6 +162194,7 @@
    "edc-las-vegas-2025:d2:cosmic-meadow:0048:gesaffelstein",
    "governors-ball-2019:d1:honda-stage:2045:gesaffelstein",
    "hard-summer-2012:d1:harder-stage:2230:gesaffelstein",
+   "hard-summer-2013:d2:hard-stage:1825:gesaffelstein-live",
    "hard-summer-2025:d2:purple-stage:2049:gesaffelstein",
    "lollapalooza-2014:d3:perry-s:1615:gesaffelstein",
    "movement-2013:d2:electric-forest:2200:gesaffelstein",
@@ -164669,6 +164938,7 @@
    "edc-las-vegas-2014:d1:stage-7:0000:gladiator",
    "edc-las-vegas-2015:d3:cosmicmeadow:2025:gladiator",
    "edc-las-vegas-2016:d1:upsidedownhouse:0000:gladiator",
+   "hard-summer-2013:d2:harder-stage:1315:gladiator",
    "ultra-miami-2016:d3:umf-radio:1700:gladiator"
   ],
   "firstSeen": "2012-06-10",
@@ -167273,6 +167543,7 @@
    "electric-forest-2019:d2:the-observatory:0045:gorgon-city-dj-set",
    "escape-halloween-2019:d2:psycho-circus:2100:gorgon-city-b2b-nora-en-pure",
    "governors-ball-2015:d1:gotham-tent:1415:gorgon-city-live",
+   "hard-summer-2013:d2:hard-stage:1325:gorgon-city",
    "hard-summer-2014:d2:pink-stage:1835:gorgon-city",
    "hard-summer-2015:d1:harder-stage:1710:gorgon-city-live",
    "iii-points-2023:d2:rc-cola:2215:gorgon-city",
@@ -167291,7 +167562,7 @@
    "tomorrowland-2026:d5:the-great-library:2245:gorgon-city",
    "ultra-miami-2015:d2:live-stage:1610:gorgon-city"
   ],
-  "firstSeen": "2014-03-15",
+  "firstSeen": "2013-08-04",
   "lastSeen": "2026-12-30",
   "photo": null,
   "links": []
@@ -168180,6 +168451,21 @@
   ],
   "firstSeen": "2023-05-20",
   "lastSeen": "2026-07-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "graforreia-xilarmonica",
+  "name": "Graforréia Xilarmônica",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:butanta:1330:graforreia-xilarmonica"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
   "photo": null,
   "links": []
  },
@@ -179886,6 +180172,21 @@
   "links": []
  },
  {
+  "key": "holger",
+  "name": "Holger",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:butanta:1315:holger"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "holi",
   "name": "Holi",
   "aliases": [],
@@ -181415,6 +181716,7 @@
    "governors-ball-2015:d3:big-apple-stage:2000:hot-chip",
    "lollapalooza-2013:d1:lake-shore:1925:hot-chip",
    "lollapalooza-2015:d1:bud-light:1630:hot-chip",
+   "lollapalooza-brasil-2013:d3:alternative:1915:hot-chip",
    "outside-lands-2015:d3:lands-end:1620:hot-chip",
    "sonar-2012:d3:sonarpub:0130:hot-chip"
   ],
@@ -191241,6 +191543,7 @@
    "edc-las-vegas-2016:d1:neongarden:0400:j-phlip",
    "edc-mexico-2015:d1:neongarden:1700:j-phlip",
    "electric-forest-2014:d1:tripolee:1930:j-phlip",
+   "hard-summer-2013:d2:underground-stage:1545:j-phlip",
    "hard-summer-2014:d1:pink-stage:1605:j-phlip",
    "movement-2013:d2:electric-forest:1600:j-phlip",
    "movement-2016:d3:red-bull-music-academy:1900:j-phlip",
@@ -199924,6 +200227,21 @@
   ],
   "firstSeen": "2025-06-20",
   "lastSeen": "2026-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "jerome-lol",
+  "name": "Jerome LOL",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d1:underground-stage:1430:jerome-lol"
+  ],
+  "firstSeen": "2013-08-03",
+  "lastSeen": "2013-08-03",
   "photo": null,
   "links": []
  },
@@ -211077,6 +211395,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2014:d2:cosmicmeadow:2040:julio-bashmore",
+   "hard-summer-2013:d1:underground-stage:2015:julio-bashmore",
    "hard-summer-2014:d2:pink-stage:2035:julio-bashmore",
    "movement-2014:d2:moog:1930:julio-bashmore",
    "sonar-2012:d3:sonarlab:0545:julio-bashmore"
@@ -211933,6 +212252,7 @@
   "billings": [
    "edc-las-vegas-2013:d1:basspod:2035:just-blaze",
    "electric-forest-2013:d3:tripolee:2115:just-blaze",
+   "hard-summer-2013:d1:harder-stage:1600:just-blaze",
    "movement-2014:d1:moog:2030:just-blaze"
   ],
   "firstSeen": "2013-06-21",
@@ -212113,6 +212433,7 @@
    "coachella-2024:d1:outdoor:2215:justice",
    "coachella-2024:d4:outdoor:2215:justice",
    "electric-forest-2025:d1:ranch-arena:2345:justice",
+   "hard-summer-2013:d2:summer-stage:2230:justice-dj-set",
    "hard-summer-2017:d1:harder-stage:2045:justice-dj-set",
    "iii-points-2024:d2:mind-melt:2345:justice",
    "lollapalooza-2012:d3:bud-light:2030:justice",
@@ -212369,6 +212690,7 @@
    "electric-forest-2018:d6:the-observatory:2230:justin-jay",
    "escape-halloween-2024:d2:the-cauldron:2045:justin-jay",
    "escape-halloween-2025:d1:the-warehouse:2330:justin-jay",
+   "hard-summer-2013:d2:underground-stage:1230:justin-jay",
    "hard-summer-2014:d1:pink-stage:1505:justin-jay",
    "hard-summer-2016:d1:pink-stage:1700:justin-jay",
    "lightning-in-a-bottle-2016:d3:the-woogie:1330:justin-jay",
@@ -212456,6 +212778,7 @@
    "edc-orlando-2022:d2:stereo-bloom:2130:justin-martin",
    "electric-forest-2014:d1:tripolee:2200:justin-martin",
    "hard-summer-2012:d2:rbma-discotheque:2120:justin-martin",
+   "hard-summer-2013:d2:underground-stage:2000:justin-martin",
    "hard-summer-2014:d1:pink-stage:1905:justin-martin",
    "hard-summer-2016:d1:pink-stage:1915:justin-martin",
    "hard-summer-2017:d2:pink-stage:1825:justin-martin",
@@ -214150,10 +214473,11 @@
   "billings": [
    "coachella-2012:d2:main-stage:1710:kaiser-chiefs",
    "coachella-2012:d5:main-stage:1710:kaiser-chiefs",
+   "lollapalooza-brasil-2013:d3:butanta:1715:kaiser-chiefs",
    "sziget-2011:d6:pop-rock-main-stage:1945:kaiser-chiefs-uk"
   ],
   "firstSeen": "2011-08-13",
-  "lastSeen": "2012-04-21",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -216471,6 +216795,7 @@
    "lollapalooza-2015:d1:perry-s:2030:kaskade",
    "lollapalooza-2017:d3:perry-s:2030:kaskade",
    "lollapalooza-2022:d3:solana-x-perry-s:2030:kaskade",
+   "lollapalooza-brasil-2013:d3:perry-s:2130:kaskade",
    "lollapalooza-brasil-2016:d1:perry-s:2130:kaskade",
    "nocturnal-wonderland-2011:d2:alice-s-house:0000:kaskade",
    "outside-lands-2013:d3:twin-peaks:2025:kaskade",
@@ -217782,10 +218107,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "hard-summer-2013:d1:summer-stage:1500:kaz-james",
    "hard-summer-2015:d1:harder-stage:1200:kaz-james",
    "tomorrowland-2014:d2:lotto:1200:kaz-james"
   ],
-  "firstSeen": "2014-07-19",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2015-08-01",
   "photo": null,
   "links": []
@@ -220394,6 +220720,7 @@
    "edc-orlando-2016:d1:circuitgrounds:2155:keys-n-krates",
    "electric-forest-2013:d4:tripolee:0030:tripolee-closing-party-w-keys-n-krates",
    "electric-forest-2018:d1:sherwood-court:2115:keys-n-krates",
+   "hard-summer-2013:d1:summer-stage:1625:keys-n-krates",
    "lollapalooza-2013:d1:perry-s:1300:keys-n-krates",
    "lost-lands-2022:d3:the-forest-stage:2000:keys-n-krates",
    "nocturnal-wonderland-2017:d2:labyrinth:0100:keys-n-krates",
@@ -222060,6 +222387,7 @@
    "edc-las-vegas-2018:d3:basspod:0130:12th-planet-b2b-kill-the-noise",
    "edc-mexico-2018:d1:wasteland:2330:kill-the-noise",
    "electric-forest-2013:d2:tripolee:2330:kill-the-noise",
+   "hard-summer-2013:d1:summer-stage:2100:kill-the-noise",
    "hard-summer-2014:d1:purple-stage:2030:kill-the-noise",
    "hard-summer-2016:d2:hard-stage:1655:kill-the-noise",
    "hard-summer-2017:d2:green-stage:2125:kill-the-noise",
@@ -224823,7 +225151,9 @@
    "edc-las-vegas-2021:d3:cosmicmeadow:0345:knife-party",
    "edc-mexico-2020:d2:circuit-grounds:2330:knife-party",
    "electric-forest-2013:d3:sherwood-court:0115:knife-party",
+   "hard-summer-2013:d1:hard-stage:2230:knife-party",
    "lollapalooza-2013:d3:perry-s:2025:knife-party",
+   "lollapalooza-brasil-2013:d1:perry-s:2130:knife-party",
    "lost-lands-2022:d2:prehistoric-evolution:2145:knife-party",
    "tomorrowland-2013:d2:mainstage:1915:knife-party",
    "tomorrowland-2014:d2:super-you-and-me:2215:knife-party",
@@ -237470,6 +237800,21 @@
   "links": []
  },
  {
+  "key": "lennox",
+  "name": "Lennox",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:perry-s:1530:lennox"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "lenny",
   "name": "Lenny",
   "aliases": [],
@@ -241839,6 +242184,21 @@
   ],
   "firstSeen": "2023-02-24",
   "lastSeen": "2023-02-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lirinha-b2b-eddie-br",
+  "name": "Lirinha B2B Eddie (BR)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:cidade-jardim:1415:lirinha-b2b-eddie-br"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -249807,6 +250167,21 @@
   "links": []
  },
  {
+  "key": "ludov",
+  "name": "Ludov",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:alternative:1330:ludov"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "luella-and-the-sun",
   "name": "Luella and the Sun",
   "aliases": [],
@@ -254148,6 +254523,7 @@
    "lights-all-night-2021:d2:supernova:1815:madeon-dj-set",
    "lollapalooza-2012:d1:perry-s:1630:madeon",
    "lollapalooza-2019:d3:american-eagle:untimed:madeon",
+   "lollapalooza-brasil-2013:d2:perry-s:2000:madeon",
    "lollapalooza-india-2023:d1:nexa-stage:1930:madeon",
    "lost-lands-2022:d2:wompy-woods:2250:madeon-dj-set",
    "sonar-2012:d3:sonarclub:0200:madeon",
@@ -256057,6 +256433,7 @@
    "hard-summer-2024:d2:purple-stage:2100:major-lazer",
    "lollapalooza-2013:d3:perry-s:1900:major-lazer",
    "lollapalooza-2016:d2:bud-light:2030:major-lazer",
+   "lollapalooza-brasil-2013:d3:perry-s:1945:major-lazer",
    "outside-lands-2011:d3:twin-peaks:1640:major-lazer",
    "outside-lands-2016:d3:lands-end:1825:major-lazer",
    "primavera-sound-2010:d2:pitchfork:0130:major-lazer",
@@ -279807,6 +280184,21 @@
   "links": []
  },
  {
+  "key": "mixhell",
+  "name": "Mixhell",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:perry-s:1515:mixhell"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mixotic",
   "name": "Mixotic",
   "aliases": [],
@@ -286172,9 +286564,10 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2014:d2:cosmicmeadow:0430:mr-oizo",
+   "hard-summer-2013:d2:summer-stage:1920:mr-oizo",
    "hard-summer-2015:d2:green-stage:1530:mr-oizo"
   ],
-  "firstSeen": "2014-06-21",
+  "firstSeen": "2013-08-04",
   "lastSeen": "2015-08-02",
   "photo": null,
   "links": []
@@ -291083,6 +291476,25 @@
   "links": []
  },
  {
+  "key": "name-the-band",
+  "name": "Name the Band",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:acesso:1215:name-the-band",
+   "lollapalooza-brasil-2013:d1:acesso:1615:name-the-band",
+   "lollapalooza-brasil-2013:d2:acesso:1215:name-the-band",
+   "lollapalooza-brasil-2013:d2:acesso:1615:name-the-band",
+   "lollapalooza-brasil-2013:d3:acesso:1615:name-the-band"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "namgar",
   "name": "Namgar",
   "aliases": [],
@@ -291753,9 +292165,10 @@
    "governors-ball-2013:d2:hondastage:2130:nas",
    "governors-ball-2019:d3:govballnyc-stage:2020:nas",
    "lollapalooza-2014:d2:palladia:1745:nas",
+   "lollapalooza-brasil-2013:d2:perry-s:1830:nas",
    "primavera-sound-2019:d2:ray-ban:2220:nas"
   ],
-  "firstSeen": "2013-06-08",
+  "firstSeen": "2013-03-30",
   "lastSeen": "2019-06-02",
   "photo": null,
   "links": []
@@ -294024,6 +294437,22 @@
   ],
   "firstSeen": "2024-08-03",
   "lastSeen": "2024-08-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "nem-liminha-ouviu",
+  "name": "Nem Liminha Ouviu",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:acesso:1415:nem-liminha-ouviu",
+   "lollapalooza-brasil-2013:d3:acesso:1215:nem-liminha-ouviu"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -296796,6 +297225,7 @@
   "projects": [],
   "billings": [
    "hard-summer-2012:d2:owsla-tent:1730:nick-thayer",
+   "hard-summer-2013:d1:summer-stage:1745:nick-thayer",
    "shambhala-2011:d2:fractal-forest:2330:nick-thayer",
    "shambhala-2013:d2:fractal-forest:2330:nick-thayer"
   ],
@@ -306053,6 +306483,7 @@
    "governors-ball-2013:d1:gov-ball-nyc-stage:1645:of-monsters-and-men",
    "lollapalooza-2012:d3:google-play:1800:of-monsters-and-men",
    "lollapalooza-2015:d3:samsung-galaxy:1915:of-monsters-and-men",
+   "lollapalooza-brasil-2013:d1:butanta:1515:of-monsters-and-men",
    "lollapalooza-brasil-2016:d1:chevrolet:1715:of-monsters-and-men",
    "outside-lands-2012:d1:sutro-lindley-meadow:1740:of-monsters-and-men"
   ],
@@ -307143,6 +307574,7 @@
    "edc-las-vegas-2014:d1:cosmicmeadow:2100:oliver",
    "electric-forest-2013:d3:tripolee:2215:oliver",
    "hard-summer-2012:d1:rbma-discotheque:2030:oliver",
+   "hard-summer-2013:d1:underground-stage:2245:oliver",
    "hard-summer-2014:d1:green-stage:1800:oliver",
    "tomorrowland-2014:d5:desperados:1800:oliver"
   ],
@@ -314615,6 +315047,7 @@
    "electric-forest-2012:d2:sherwood-court:2200:paper-diamond",
    "electric-forest-2014:d1:ranch-arena:2030:paper-diamond",
    "governors-ball-2013:d2:hondastage:1500:paper-diamond",
+   "hard-summer-2013:d2:harder-stage:1515:paper-diamond",
    "lightning-in-a-bottle-2017:d5:thunder:2130:paper-diamond",
    "lollapalooza-2017:d1:perry-s:1430:paper-diamond",
    "movement-2013:d3:electric-forest:1920:paper-diamond",
@@ -316375,6 +316808,7 @@
    "governors-ball-2011:d1:gotham-stage:1330:passion-pit-dj-set",
    "governors-ball-2012:d1:hype-machine-stage:2030:passion-pit",
    "lollapalooza-2012:d1:bud-light:1800:passion-pit",
+   "lollapalooza-brasil-2013:d1:alternative:2000:passion-pit",
    "outside-lands-2012:d2:twin-peaks-hellman-hollow:1850:passion-pit"
   ],
   "firstSeen": "2010-04-16",
@@ -318846,9 +319280,10 @@
    "acl-2014:d3:samsung-galaxy:2000:pearl-jam",
    "acl-2014:d6:samsung-galaxy:2000:pearl-jam",
    "bottlerock-2024:d2:jam-cellars-stage:1945:pearl-jam",
+   "lollapalooza-brasil-2013:d3:cidade-jardim:2045:pearl-jam",
    "lollapalooza-chile-2018:d1:vtr:2130:pearl-jam"
   ],
-  "firstSeen": "2014-10-05",
+  "firstSeen": "2013-03-31",
   "lastSeen": "2024-05-25",
   "photo": null,
   "links": []
@@ -320142,6 +320577,21 @@
   ],
   "firstSeen": "2015-05-28",
   "lastSeen": "2015-05-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "perrosky",
+  "name": "Perrosky",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:cidade-jardim:1230:perrosky"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
   "photo": null,
   "links": []
  },
@@ -321745,6 +322195,21 @@
   ],
   "firstSeen": "2018-07-22",
   "lastSeen": "2023-07-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "phil-kieran",
+  "name": "Phil Kieran",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d1:hard-stage:1430:phil-kieran"
+  ],
+  "firstSeen": "2013-08-03",
+  "lastSeen": "2013-08-03",
   "photo": null,
   "links": []
  },
@@ -324515,9 +324980,10 @@
   "projects": [],
   "billings": [
    "lollapalooza-2013:d2:bud-light:untimed:planet-hemp",
+   "lollapalooza-brasil-2013:d3:butanta:1915:planet-hemp",
    "lollapalooza-brasil-2016:d2:axe:2045:planet-hemp"
   ],
-  "firstSeen": "2013-08-03",
+  "firstSeen": "2013-03-31",
   "lastSeen": "2016-03-13",
   "photo": null,
   "links": []
@@ -326696,6 +327162,7 @@
    "lights-all-night-2025:d2:the-metroplex:2340:porter-robinson",
    "lollapalooza-2012:d1:perry-s:1745:porter-robinson",
    "lollapalooza-2017:d1:perry-s:2030:porter-robinson",
+   "lollapalooza-brasil-2013:d1:perry-s:1700:porter-robinson",
    "nocturnal-wonderland-2013:d1:labyrinth:0100:porter-robinson",
    "outside-lands-2015:d1:twin-peaks:1850:porter-robinson",
    "shambhala-2012:d4:pagoda:0030:porter-robinson",
@@ -330269,6 +330736,21 @@
   "links": []
  },
  {
+  "key": "puscifer",
+  "name": "Puscifer",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:cidade-jardim:1615:puscifer"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "push",
   "name": "Push",
   "aliases": [
@@ -331258,9 +331740,10 @@
    "acl-2013:d4:bud-light:1930:queens-of-the-stone-age",
    "bottlerock-2024:d3:verizon-stage:2000:queens-of-the-stone-age",
    "coachella-2014:d2:coachella:2140:queens-of-the-stone-age",
-   "coachella-2014:d5:coachella:2135:queens-of-the-stone-age"
+   "coachella-2014:d5:coachella:2135:queens-of-the-stone-age",
+   "lollapalooza-brasil-2013:d2:cidade-jardim:1845:queens-of-the-stone-age"
   ],
-  "firstSeen": "2013-10-04",
+  "firstSeen": "2013-03-30",
   "lastSeen": "2027-03-20",
   "photo": null,
   "links": []
@@ -337860,6 +338343,7 @@
   "projects": [],
   "billings": [
    "lollapalooza-2012:d3:bmi:1200:red-oblivion",
+   "lollapalooza-brasil-2013:d3:acesso:1415:red-oblivion",
    "lollapalooza-brasil-2014:d1:interlagos:1245:red-oblivion",
    "lollapalooza-chile-2014:d2:playstation:1300:red-oblivion"
   ],
@@ -339705,6 +340189,21 @@
   "links": []
  },
  {
+  "key": "republica",
+  "name": "República",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:alternative:1515:republica"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "requake-ft-mc-justizz",
   "name": "Requake ft. Mc Justizz",
   "aliases": [],
@@ -340427,6 +340926,21 @@
   ],
   "firstSeen": "2023-06-23",
   "lastSeen": "2024-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "revoltzsp",
+  "name": "RevoltzSP",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:kidzapalooza:1715:revoltzsp"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
   "photo": null,
   "links": []
  },
@@ -343715,6 +344229,7 @@
    "escape-halloween-2019:d2:the-grimm:2300:rl-grime",
    "escape-halloween-2025:d2:sewer-district:0045:rl-grime",
    "forbidden-kingdom-2025:d2:cyberian-stage:2200:rl-grime",
+   "hard-summer-2013:d1:harder-stage:1700:rl-grime",
    "hard-summer-2015:d2:hard-stage:1940:rl-grime",
    "hard-summer-2019:d2:harder-stage:2200:rl-grime",
    "hard-summer-2021:d1:hard:2100:rl-grime-b2b-baauer",
@@ -349242,11 +349757,12 @@
    "coachella-2014:d6:mojave:1645:rudimental",
    "escape-halloween-2016:d2:the-chopping-block:2245:rudimental-dj-set",
    "governors-ball-2015:d1:big-apple-stage:1545:rudimental",
+   "hard-summer-2013:d2:hard-stage:1550:rudimental",
    "hard-summer-2014:d2:hard-stage:1510:rudimental",
    "lollapalooza-2014:d1:the-grove:1800:rudimental",
    "outside-lands-2013:d3:twin-peaks:1405:rudimental"
   ],
-  "firstSeen": "2013-08-11",
+  "firstSeen": "2013-08-04",
   "lastSeen": "2016-10-29",
   "photo": null,
   "links": []
@@ -350040,6 +350556,7 @@
    "edc-orlando-2022:d2:circuit-grounds:1800:rusko",
    "forbidden-kingdom-2022:d2:forbidden-stage:1800:rusko",
    "lollapalooza-2018:d2:perry-s:untimed:rusko",
+   "lollapalooza-brasil-2013:d3:perry-s:1815:rusko",
    "lost-lands-2018:d2:prehistoric-paradox:2100:rusko",
    "lost-lands-2019:d1:wompy-woods:2300:rusko",
    "lost-lands-2021:d2:forest-stage:2200:rusko",
@@ -350892,9 +351409,10 @@
   "billings": [
    "coachella-2015:d1:mojave:1805:ryan-hemsworth",
    "coachella-2015:d4:mojave:1805:ryan-hemsworth",
+   "hard-summer-2013:d1:harder-stage:1500:ryan-hemsworth",
    "movement-2014:d3:moog:1700:ryan-hemsworth"
   ],
-  "firstSeen": "2014-05-26",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2015-04-17",
   "photo": null,
   "links": []
@@ -354665,10 +355183,11 @@
   "projects": [],
   "billings": [
    "electric-forest-2013:d3:forest-stage:2300:samo-sound-boy",
+   "hard-summer-2013:d1:underground-stage:1300:samo-sound-boy",
    "movement-2013:d2:electric-forest:2000:samo-sound-boy"
   ],
   "firstSeen": "2013-05-26",
-  "lastSeen": "2013-06-29",
+  "lastSeen": "2013-08-03",
   "photo": null,
   "links": []
  },
@@ -356626,6 +357145,21 @@
   "links": []
  },
  {
+  "key": "sarah-messias",
+  "name": "Sarah Messias",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:kidzapalooza:1515:sarah-messias"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sarah-stenzel",
   "name": "Sarah Stenzel",
   "aliases": [],
@@ -358046,6 +358580,7 @@
    "coachella-2015:d2:mojave:2250:sbtrkt",
    "coachella-2015:d5:mojave:2250:sbtrkt",
    "governors-ball-2015:d2:gotham-tent:2015:sbtrkt",
+   "hard-summer-2013:d1:harder-stage:1800:sbtrkt-dj-set",
    "iii-points-2023:d2:sector-3:2125:sbtrkt",
    "lightning-in-a-bottle-2015:d2:lightning-stage:0030:sbtrkt",
    "lollapalooza-2012:d1:google-play:1645:sbtrkt",
@@ -371839,6 +372374,21 @@
   "links": []
  },
  {
+  "key": "sl-dakota",
+  "name": "SL Dakota",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:kidzapalooza:1315:sl-dakota"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sl-steez",
   "name": "SL Steez",
   "aliases": [],
@@ -374661,6 +375211,21 @@
   ],
   "firstSeen": "2025-06-28",
   "lastSeen": "2025-06-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "so-me",
+  "name": "So Me",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d2:summer-stage:1300:so-me"
+  ],
+  "firstSeen": "2013-08-04",
+  "lastSeen": "2013-08-04",
   "photo": null,
   "links": []
  },
@@ -384140,6 +384705,7 @@
    "electric-love-2023:d3:mainstage:2035:steve-aoki",
    "lollapalooza-2013:d1:perry-s:2045:steve-aoki",
    "lollapalooza-2021:d1:solana-x-perry-s:2030:steve-aoki",
+   "lollapalooza-brasil-2013:d2:perry-s:2130:steve-aoki",
    "medusa-2022:d1:circus-of-madness:2030:steve-aoki",
    "parookaville-2018:d2:mainstage:2315:steve-aoki",
    "parookaville-2019:d2:mainstage:0045:steve-aoki",
@@ -385615,9 +386181,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-brasil-2013:d2:cidade-jardim:1230:stop-play-moon",
    "lollapalooza-brasil-2024:d2:palco-perry:1200:stop-play-moon"
   ],
-  "firstSeen": "2024-03-23",
+  "firstSeen": "2013-03-30",
   "lastSeen": "2024-03-23",
   "photo": null,
   "links": []
@@ -397956,6 +398523,21 @@
   "links": []
  },
  {
+  "key": "tereza",
+  "name": "Tereza",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:acesso:1415:tereza"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "terminal-velocity",
   "name": "TERMINAL VELOCITY",
   "aliases": [],
@@ -400342,6 +400924,7 @@
    "coachella-2012:d4:main-stage:2145:the-black-keys",
    "governors-ball-2015:d3:govballnyc-stage:2115:the-black-keys",
    "lollapalooza-2012:d1:red-bull-soundstage:2030:the-black-keys",
+   "lollapalooza-brasil-2013:d2:cidade-jardim:2130:the-black-keys",
    "outside-lands-2011:d2:lands-end:1815:the-black-keys",
    "outside-lands-2015:d2:lands-end:2025:the-black-keys",
    "primavera-sound-2015:d2:primavera:2345:the-black-keys"
@@ -403316,9 +403899,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-brasil-2013:d1:cidade-jardim:1830:the-flaming-lips",
    "outside-lands-2014:d3:lands-end:1810:the-flaming-lips"
   ],
-  "firstSeen": "2014-08-10",
+  "firstSeen": "2013-03-29",
   "lastSeen": "2014-08-10",
   "photo": null,
   "links": []
@@ -404703,10 +405287,11 @@
   "billings": [
    "coachella-2012:d3:main-stage:1805:the-hives",
    "coachella-2012:d6:main-stage:1805:the-hives",
+   "lollapalooza-brasil-2013:d3:cidade-jardim:1815:the-hives",
    "sziget-2010:d3:main-stage:1945:the-hives-s"
   ],
   "firstSeen": "2010-08-11",
-  "lastSeen": "2012-04-22",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -405520,12 +406105,13 @@
    "lollapalooza-2013:d1:red-bull-sound-select:2025:the-killers",
    "lollapalooza-2017:d2:grant-park:2045:the-killers",
    "lollapalooza-2024:d3:t-mobile:2045:the-killers",
+   "lollapalooza-brasil-2013:d1:cidade-jardim:2130:the-killers",
    "lollapalooza-chile-2018:d3:vtr:2200:the-killers",
    "outside-lands-2014:d3:lands-end:2005:the-killers",
    "outside-lands-2024:d1:lands-end:2025:the-killers",
    "summerfest-2025:d5:american-family-insurance-amphitheater:1930:the-killers"
   ],
-  "firstSeen": "2013-08-02",
+  "firstSeen": "2013-03-29",
   "lastSeen": "2027-03-20",
   "photo": null,
   "links": []
@@ -411621,6 +412207,7 @@
    "outside-lands-2026:os112",
    "coachella-2010:d2:outdoor:1600:the-temper-trap",
    "lollapalooza-2014:d2:lake-shore:1515:the-temper-trap",
+   "lollapalooza-brasil-2013:d1:cidade-jardim:1615:the-temper-trap",
    "outside-lands-2010:d2:lands-end:1415:the-temper-trap"
   ],
   "firstSeen": "2010-04-17",
@@ -413111,11 +413698,12 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2015:d1:cosmicmeadow:1900:thee-mike-b",
+   "hard-summer-2013:d1:hard-stage:1230:thee-mike-b",
    "hard-summer-2021:d2:purple:1655:thee-mike-b",
    "hard-summer-2022:d2:purple:1730:thee-mike-b",
    "portola-2022:d1:ship-tent:1300:thee-mike-b"
   ],
-  "firstSeen": "2015-06-19",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2022-09-24",
   "photo": null,
   "links": []
@@ -417606,10 +418194,11 @@
    "das-energi-2016:d1:energi-field-temple-of-boom:2200:tjr",
    "edc-las-vegas-2016:d1:circuitgrounds:2130:tjr",
    "edc-mexico-2014:d2:kineticfield:1715:tjr",
+   "hard-summer-2013:d1:summer-stage:1845:tjr",
    "shambhala-2014:d2:pagoda:0130:tjr",
    "sunset-on-the-river-2015:d1:sunset-stage:1800:tjr"
   ],
-  "firstSeen": "2014-03-16",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2016-08-12",
   "photo": null,
   "links": []
@@ -417771,6 +418360,21 @@
   ],
   "firstSeen": "2017-07-29",
   "lastSeen": "2017-07-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tnght",
+  "name": "TNGHT",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "hard-summer-2013:d1:harder-stage:2055:tnght"
+  ],
+  "firstSeen": "2013-08-03",
+  "lastSeen": "2013-08-03",
   "photo": null,
   "links": []
  },
@@ -418572,6 +419176,21 @@
   "links": []
  },
  {
+  "key": "tokyo-savannah",
+  "name": "Tokyo Savannah",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d1:alternative:1315:tokyo-savannah"
+  ],
+  "firstSeen": "2013-03-29",
+  "lastSeen": "2013-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "tokyonotjapan",
   "name": "TokyoNotJapan",
   "aliases": [],
@@ -419364,6 +419983,21 @@
   "links": []
  },
  {
+  "key": "tomahawk",
+  "name": "Tomahawk",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:butanta:1530:tomahawk"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "tomahawk-bang-and-notorious-cree",
   "name": "Tomahawk Bang & Notorious Cree",
   "aliases": [],
@@ -419913,6 +420547,7 @@
    "edc-las-vegas-2017:d2:circuitgrounds:2130:tommy-trash",
    "edc-mexico-2015:d2:kineticfield:1958:tommy-trash",
    "electric-forest-2013:d4:tripolee:2200:tommy-trash",
+   "hard-summer-2013:d1:hard-stage:1850:tommy-trash",
    "hard-summer-2014:d1:hard-stage:1645:tommy-trash",
    "sunset-on-the-river-2014:d2:sunset-stage:2030:tommy-trash",
    "tomorrowland-2012:d3:pearl:1730:tommy-trash",
@@ -421348,6 +421983,7 @@
    "lightning-in-a-bottle-2019:d5:lightning:2300:toro-y-moi",
    "lollapalooza-2012:d3:sony:1700:toro-y-moi",
    "lollapalooza-2015:d2:palladia:1545:toro-y-moi",
+   "lollapalooza-brasil-2013:d2:cidade-jardim:1430:toro-y-moi",
    "outside-lands-2011:d1:twin-peaks:1550:toro-y-moi",
    "outside-lands-2015:d2:twin-peaks:1715:toro-y-moi",
    "outside-lands-2019:d3:sutro:1810:toro-y-moi",
@@ -426721,7 +427357,8 @@
    "coachella-2017:d5:coachella:1805:two-door-cinema-club",
    "lollapalooza-2011:d1:sony:1700:two-door-cinema-club",
    "lollapalooza-2016:d3:bud-light:1845:two-door-cinema-club",
-   "lollapalooza-2024:d4:ihg-hotels-and-resorts:1945:two-door-cinema-club"
+   "lollapalooza-2024:d4:ihg-hotels-and-resorts:1945:two-door-cinema-club",
+   "lollapalooza-brasil-2013:d2:cidade-jardim:1630:two-door-cinema-club"
   ],
   "firstSeen": "2011-04-16",
   "lastSeen": "2024-08-04",
@@ -431912,6 +432549,21 @@
   "links": []
  },
  {
+  "key": "vanguart",
+  "name": "Vanguart",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:alternative:1715:vanguart"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vani",
   "name": "Vâni",
   "aliases": [],
@@ -436261,6 +436913,21 @@
   "links": []
  },
  {
+  "key": "vivendo-do-ocio",
+  "name": "Vivendo do Ócio",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:butanta:1315:vivendo-do-ocio"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vivi-piti-mycore-morning-dance",
   "name": "Vivi Piti - Mycore - Morning Dance",
   "aliases": [],
@@ -438905,6 +439572,21 @@
   "links": []
  },
  {
+  "key": "wannabe-jalva",
+  "name": "Wannabe Jalva",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:alternative:1315:wannabe-jalva"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "wannes-lenaers",
   "name": "Wannes Lenaers",
   "aliases": [],
@@ -440738,6 +441420,21 @@
   ],
   "firstSeen": "2024-07-27",
   "lastSeen": "2026-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "wehbba",
+  "name": "Wehbba",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d3:perry-s:1245:wehbba"
+  ],
+  "firstSeen": "2013-03-31",
+  "lastSeen": "2013-03-31",
   "photo": null,
   "links": []
  },
@@ -443645,6 +444342,21 @@
   ],
   "firstSeen": "2026-11-08",
   "lastSeen": "2026-11-08",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "william-naraine",
+  "name": "William Naraine",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2013:d2:perry-s:1415:william-naraine"
+  ],
+  "firstSeen": "2013-03-30",
+  "lastSeen": "2013-03-30",
   "photo": null,
   "links": []
  },
@@ -447612,10 +448324,11 @@
   "projects": [],
   "billings": [
    "coachella-2017:d6:do-lab:2130:xxyyxx",
+   "hard-summer-2013:d1:underground-stage:1600:xxyyxx",
    "iii-points-2015:d3:main-frame:1930:xxyyxx",
    "shambhala-2016:d4:grove:0300:xxyyxx"
   ],
-  "firstSeen": "2015-10-11",
+  "firstSeen": "2013-08-03",
   "lastSeen": "2017-04-23",
   "photo": null,
   "links": []
@@ -452955,6 +453668,7 @@
    "escape-halloween-2021:d2:the-grimm:0045:zedd",
    "escape-halloween-2023:d2:the-grimm:2330:zedd",
    "hard-summer-2012:d2:owsla-tent:2325:zedd",
+   "hard-summer-2013:d2:hard-stage:2130:zedd",
    "lollapalooza-2012:d1:perry-s:1515:zedd",
    "lollapalooza-2014:d1:perry-s:2030:zedd",
    "lollapalooza-2018:d3:perry-s:untimed:zedd",
@@ -453044,6 +453758,7 @@
    "lollapalooza-2012:d3:perry-s:1900:zeds-dead",
    "lollapalooza-2017:d4:perry-s:2030:zeds-dead",
    "lollapalooza-2024:d4:perry-s:2045:zeds-dead",
+   "lollapalooza-brasil-2013:d2:perry-s:1700:zeds-dead",
    "lollapalooza-brasil-2016:d2:perry-s:1800:zeds-dead",
    "lost-lands-2017:d2:prehistoric-stage:2300:zeds-dead",
    "lost-lands-2019:d1:prehistoric-stage:2100:zeds-dead",
