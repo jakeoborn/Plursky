@@ -3290,6 +3290,41 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "lollapalooza-chile-2011:d1:lg:1200:ital-cl",
+  "printed": "Ital (CL)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "lollapalooza-chile-2011:d1:tech:1245:astro-cl",
+  "printed": "Astro (CL)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "lollapalooza-chile-2011:d2:claro:1730:sublime-with-rome",
+  "printed": "Sublime with Rome",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lollapalooza-chile-2011:d2:kidzapalooza:1245:cuchara-cl",
+  "printed": "Cuchara (CL)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "lollapalooza-chile-2011:d2:tech:1200:mundano-cl",
+  "printed": "Mundano (CL)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "lollapalooza-chile-2012:d1:alternative:1900:crosses",
   "printed": "✝✝✝ (Crosses)",
   "reason": "parenthetical is not a known set tag",
@@ -5271,6 +5306,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "ultra-miami-2010:d1:day-glow-arena:2230:svast-and-stellar-miami",
+  "printed": "Svast & Stellar (Miami)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "ultra-miami-2012:d2:bao-dome:2200:sultan-shepard",
   "printed": "Sultan + Shepard",
   "reason": "\"+\" billing",
@@ -6125,6 +6167,13 @@
   "why": "Short name billed at Primavera Sound 2012 and Coachella 2015 (each on its own official timetable). Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
+  "id": "key:css",
+  "printed": "CSS",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:nas",
   "printed": "Nas",
   "reason": "very short name billed at more than one festival brand",
@@ -6575,6 +6624,13 @@
  {
   "id": "key:due",
   "printed": "Due",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:311",
+  "printed": "311",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
