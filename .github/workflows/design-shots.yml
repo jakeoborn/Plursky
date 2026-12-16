@@ -28,3 +28,15 @@ jobs:
         run: node scripts/design-shots.mjs
         env:
           DESIGN_SHOTS: ${{ runner.temp }}/design-shots
+      - name: Design gates
+        # The browser gates this branch's screens touch, so a failure shows in
+        # minutes instead of at the end of the full sanity run.
+        if: always()
+        run: |
+          rc=0
+          for t in artist-career landing-routing festival-art today-print appearance wide-layout get-app-banner memories-a11y; do
+            echo "▸ $t"
+            node scripts/test-$t.mjs > /tmp/gate.log 2>&1 || { rc=1; echo "✗ $t"; }
+            grep -E "✗" /tmp/gate.log | head -40 || true
+          done
+          exit $rc
