@@ -1,19 +1,18 @@
 {
   "id": "bottlerock-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "variety.com",
-    "url": "https://variety.com/2019/music/news/bottlerock-napa-valley-festival-neil-young-imagine-dragons-mumford-sons-1203101201/",
-    "title": "BottleRock Taps Neil Young, Imagine Dragons, Mumford, Pharrell as 2019 Headliners",
-    "publisher": "Variety",
-    "published": "2019-01-07",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bottlerock-napa-valley-2019",
+    "title": "BottleRock Napa Valley 2019 Set Times & Lineup — May 24 - 26, 2019 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "624e554ffa2b36fdfa9f5105547565845955746a4ca2a07f7622ee74dfe4ee3d",
-    "bytes": 2253
+    "sha256": "44f846c5c8c8af8377e5faaf7b37fbfae4dfaf3506cb72f3e2ad4a7d5dff3d92",
+    "bytes": 44227
   },
   "printed": {
     "days": {
@@ -31,11 +30,19 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-04T05:11:56Z rev 1383690942"
   },
-  "note": "Variety's copy of the full daily lineup announced on 7 January 2019; later changes are not shown. Text saved from Exa's search extract of the article. Acts billed \"(Silent Disco)\" are left out under the Silent Disco ruling (not part of the historical lineup in any form).",
+  "note": "116 sets on 6 stages (Bai Stage, Firefox Stage, JaM Cellars Stage, JaMPad, Lagunitas Stage, VIP Acoustic Stage); per day {1: 38, 2: 40, 3: 38}. Day, stage, start and end read from the page's embedded schedule data; every billing is printed in source.txt. Left out: no artist (14).",
   "verified": {
-    "billings": 79,
-    "inSourceText": true
+    "billings": 83,
+    "inSourceText": true,
+    "sets": 116
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Bai Stage",
+    "Firefox Stage",
+    "JaM Cellars Stage",
+    "JaMPad",
+    "Lagunitas Stage",
+    "VIP Acoustic Stage"
+  ],
   "dropped": []
 }

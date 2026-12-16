@@ -534,6 +534,13 @@ export const EDITIONS = {
     dates: [["2011-06-30", "Thursday"], ["2011-07-01", "Friday"], ["2011-07-02", "Saturday"], ["2011-07-03", "Sunday"]],
     notes: [{ asOf: "2026-11-27", text: "The festival's own lineup page printed no days and no stages, so this is who was billed, as that page listed them the day after the festival, not when or where each act played.",
       source: "https://web.archive.org/web/20110704150422/http://electricforestfestival.com/lineup/artists" }] },
+  // Coachella's own lineup page (coachella.com/lineup/): one card per act
+  // with each set's date, start and stage, and no end time, so every set is
+  // open-ended. 2016's page prints both weekends; 2014's and 2015's print
+  // one weekend per view (?weekend=1, ?weekend=2; the default view is the
+  // weekend the site last showed).
+  // 2012's page prints each act's sets in a hidden overlay (format
+  // "coachella-overlays"), start times only.
   "electric-forest-2016": { festivalId: "electric-forest", name: "Electric Forest 2016", year: 2016,
     timezone: "America/Detroit", rolloverHour: 6, method: "official_lineup_html", undated: true,
     dates: [["2016-06-23", "Thursday"], ["2016-06-24", "Friday"], ["2016-06-25", "Saturday"], ["2016-06-26", "Sunday"]],
@@ -780,9 +787,6 @@ export const EDITIONS = {
   "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
-  "lollapalooza-brasil-2016": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2016", year: 2016,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-03-12", "Saturday"], ["2016-03-13", "Sunday"]] },
   "lollapalooza-brasil-2017": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2017", year: 2017,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2017-03-25", "Saturday"], ["2017-03-26", "Sunday"]] },
@@ -1007,9 +1011,6 @@ export const EDITIONS = {
   "edc-las-vegas-2017": { festivalId: "edc-lv", name: "EDC Las Vegas 2017", year: 2017,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2017-06-16", "Friday"], ["2017-06-17", "Saturday"], ["2017-06-18", "Sunday"]] },
-  "edc-orlando-2018": { festivalId: "edc-orlando", name: "EDC Orlando 2018", year: 2018,
-    timezone: "America/New_York", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2018-11-09", "Friday"], ["2018-11-10", "Saturday"]] },
   "edc-mexico-2020": { festivalId: "edc-mexico", name: "EDC Mexico 2020", year: 2020,
     timezone: "America/Mexico_City", rolloverHour: 6, method: "official_sources",
     dates: [["2020-02-28", "Friday"], ["2020-02-29", "Saturday"], ["2020-03-01", "Sunday"]] },

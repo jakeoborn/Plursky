@@ -564,6 +564,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "arc:the-arc-car",
+     "names": [
+      {
+       "printed": "The ARC Car",
+       "editions": [
+        "arc-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1784,6 +1797,71 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "bottlerock:bai-stage",
+     "names": [
+      {
+       "printed": "Bai Stage",
+       "editions": [
+        "bottlerock-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bottlerock:firefox-stage",
+     "names": [
+      {
+       "printed": "Firefox Stage",
+       "editions": [
+        "bottlerock-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bottlerock:jampad",
+     "names": [
+      {
+       "printed": "JaMPad",
+       "editions": [
+        "bottlerock-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bottlerock:lagunitas-stage",
+     "names": [
+      {
+       "printed": "Lagunitas Stage",
+       "editions": [
+        "bottlerock-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bottlerock:vip-acoustic-stage",
+     "names": [
+      {
+       "printed": "VIP Acoustic Stage",
+       "editions": [
+        "bottlerock-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1887,6 +1965,32 @@
        "printed": "KEXP",
        "editions": [
         "bumbershoot-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:keyarena",
+     "names": [
+      {
+       "printed": "KeyArena",
+       "editions": [
+        "bumbershoot-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:memorial-stadium",
+     "names": [
+      {
+       "printed": "Memorial Stadium",
+       "editions": [
+        "bumbershoot-2016"
        ]
       }
      ],
@@ -2334,6 +2438,58 @@
        "printed": "The Nebula",
        "editions": [
         "countdown-nye-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "countdown-nye:continuum-stage",
+     "names": [
+      {
+       "printed": "Continuum Stage",
+       "editions": [
+        "countdown-nye-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "countdown-nye:mothership-stage",
+     "names": [
+      {
+       "printed": "Mothership Stage",
+       "editions": [
+        "countdown-nye-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "countdown-nye:nebula-stage",
+     "names": [
+      {
+       "printed": "Nebula Stage",
+       "editions": [
+        "countdown-nye-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "countdown-nye:twilight-zone-stage",
+     "names": [
+      {
+       "printed": "Twilight Zone Stage",
+       "editions": [
+        "countdown-nye-2018"
        ]
       }
      ],
@@ -3331,6 +3487,84 @@
        "printed": "Ruby Courtyard",
        "editions": [
         "decadence-arizona-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:bass-face",
+     "names": [
+      {
+       "printed": "Bass Face",
+       "editions": [
+        "decadence-arizona-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:grand-pavilion",
+     "names": [
+      {
+       "printed": "Grand Pavilion",
+       "editions": [
+        "decadence-arizona-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:rbdeep",
+     "names": [
+      {
+       "printed": "RBDeep",
+       "editions": [
+        "decadence-arizona-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:royal-circus",
+     "names": [
+      {
+       "printed": "Royal Circus",
+       "editions": [
+        "decadence-arizona-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:weird-and-wonderful",
+     "names": [
+      {
+       "printed": "Weird & Wonderful",
+       "editions": [
+        "decadence-arizona-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:jester-s-court",
+     "names": [
+      {
+       "printed": "Jester's Court",
+       "editions": [
+        "decadence-arizona-2021"
        ]
       }
      ],
@@ -5840,6 +6074,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "edc-mexico:parliament-art-car",
+     "names": [
+      {
+       "printed": "Parliament Art Car",
+       "editions": [
+        "edc-mexico-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "edc-mexico:upside-downhouse",
+     "names": [
+      {
+       "printed": "Upside-downHOUSE",
+       "editions": [
+        "edc-mexico-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6853,6 +7113,32 @@
        "printed": "Village Stage",
        "editions": [
         "forbidden-kingdom-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:main-stage",
+     "names": [
+      {
+       "printed": "Main Stage",
+       "editions": [
+        "forbidden-kingdom-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:new-kingdom-stage",
+     "names": [
+      {
+       "printed": "New Kingdom Stage",
+       "editions": [
+        "forbidden-kingdom-2021"
        ]
       }
      ],
@@ -8882,6 +9168,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lightning-in-a-bottle:pagoda",
+     "names": [
+      {
+       "printed": "Pagoda",
+       "editions": [
+        "lightning-in-a-bottle-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -8959,6 +9258,89 @@
        "printed": "LONESTAR",
        "editions": [
         "lights-all-night-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:satellite",
+     "names": [
+      {
+       "printed": "Satellite",
+       "editions": [
+        "lights-all-night-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:supernova",
+     "names": [
+      {
+       "printed": "Supernova",
+       "editions": [
+        "lights-all-night-2017",
+        "lights-all-night-2018",
+        "lights-all-night-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:galaxy-disco",
+     "names": [
+      {
+       "printed": "Galaxy Disco",
+       "editions": [
+        "lights-all-night-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:intergalactic",
+     "names": [
+      {
+       "printed": "Intergalactic",
+       "editions": [
+        "lights-all-night-2018",
+        "lights-all-night-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:planet-prime",
+     "names": [
+      {
+       "printed": "Planet Prime",
+       "editions": [
+        "lights-all-night-2018",
+        "lights-all-night-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lights-all-night:space-station",
+     "names": [
+      {
+       "printed": "Space Station",
+       "editions": [
+        "lights-all-night-2018",
+        "lights-all-night-2021"
        ]
       }
      ],
@@ -9945,6 +10327,71 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:axe",
+     "names": [
+      {
+       "printed": "AXE",
+       "editions": [
+        "lollapalooza-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:chevrolet",
+     "names": [
+      {
+       "printed": "Chevrolet",
+       "editions": [
+        "lollapalooza-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:kidzapalooza",
+     "names": [
+      {
+       "printed": "Kidzapalooza",
+       "editions": [
+        "lollapalooza-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:perry-s-2",
+     "names": [
+      {
+       "printed": "Perry's",
+       "editions": [
+        "lollapalooza-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:skol",
+     "names": [
+      {
+       "printed": "Skol",
+       "editions": [
+        "lollapalooza-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10672,6 +11119,58 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lost-lands:cave-of-souls",
+     "names": [
+      {
+       "printed": "Cave of Souls",
+       "editions": [
+        "lost-lands-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:takeover-stage",
+     "names": [
+      {
+       "printed": "Takeover Stage",
+       "editions": [
+        "lost-lands-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:the-pit",
+     "names": [
+      {
+       "printed": "The Pit",
+       "editions": [
+        "lost-lands-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lost-lands:wooky-woods",
+     "names": [
+      {
+       "printed": "Wooky Woods",
+       "editions": [
+        "lost-lands-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -11156,6 +11655,32 @@
        "printed": "Moog",
        "editions": [
         "movement-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:made-in-detroit-stage",
+     "names": [
+      {
+       "printed": "Made In Detroit Stage",
+       "editions": [
+        "movement-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "movement:red-bull-stage",
+     "names": [
+      {
+       "printed": "Red Bull Stage",
+       "editions": [
+        "movement-2017"
        ]
       }
      ],

@@ -1,21 +1,24 @@
 {
   "id": "dreamstate-socal-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/dreamstate-socal-2017",
-    "title": "Dreamstate SoCal 2017 Lineup - Nov 24 - 25, 2017",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/dreamstate-socal-2017",
+    "title": "Dreamstate SoCal 2017 Set Times & Lineup — November 24 - 25, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0db029685b2ad405e62d223242182bbe57a2464015aa6289d4401ccee2a5c528",
-    "bytes": 2054
+    "sha256": "f2c5af1afb9a4cb2e3247f786ac0dc132499609c427f7f7a9cfc5c4a4899c396",
+    "bytes": 13142
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday, November 24",
+      "2": "Saturday, November 25"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +29,27 @@
     "evidence": "https://web.archive.org/web/20191117004730/https://socal.dreamstateusa.com/past-highlights/socal-2017-lineup/",
     "published": "2019-11-17"
   },
-  "note": "JamBase's festival listing for the edition, which prints the full lineup without days (so the edition is undated) and names back-to-back sets as separate artists; one line reads \"Jordan Suckley 3fect\" and is kept as printed. The page carries no publication date.",
+  "note": "69 sets on 4 stages (The Dream, The Sequence, The Vision, Timeless); per day {1: 35, 2: 34}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 68,
-    "inSourceText": true
+    "billings": 69,
+    "inSourceText": true,
+    "sets": 69
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "The Dream",
+    "The Sequence",
+    "The Vision",
+    "Timeless"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "The Sequence",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Coming Soon!!!",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

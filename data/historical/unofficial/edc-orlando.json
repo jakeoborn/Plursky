@@ -90,5 +90,23 @@
         "Saturday"
       ]
     ]
+  },
+  "edc-orlando-2018": {
+    "festivalId": "edc-orlando",
+    "name": "EDC Orlando 2018",
+    "year": 2018,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2018-11-09",
+        "Friday"
+      ],
+      [
+        "2018-11-10",
+        "Saturday"
+      ]
+    ]
   }
 }

@@ -211,8 +211,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-05-24",
@@ -233,10 +232,6 @@
       [
         "2017-05-28",
         "Sunday"
-      ],
-      [
-        "2017-05-29",
-        "Monday"
       ]
     ]
   },
