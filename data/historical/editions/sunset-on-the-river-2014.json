@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,188 +18,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "sunset-on-the-river-2014:sunset-stage",
+   "name": "Sunset Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2014:sunrise-stage",
+   "name": "Sunrise Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2014:sunshine-stage",
+   "name": "Sunshine Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "sunset-on-the-river-2014:zedd",
-   "name": "Zedd",
-   "key": "zedd",
+   "id": "sunset-on-the-river-2014:doco",
+   "name": "Doco",
+   "key": "doco",
    "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "doco"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:benny-bennassi",
-   "name": "Benny Bennassi",
-   "key": "benny-bennassi",
+   "id": "sunset-on-the-river-2014:morten",
+   "name": "Morten",
+   "key": "morten",
    "performers": [
-    "benny-bennassi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:paul-van-dyk",
-   "name": "Paul van Dyk",
-   "key": "paul-van-dyk",
-   "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
-   "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:aly-and-fila",
-   "name": "Aly & Fila",
-   "key": "aly-and-fila",
-   "performers": [
-    "aly-and-fila"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:andrew-rayel",
-   "name": "Andrew Rayel",
-   "key": "andrew-rayel",
-   "performers": [
-    "andrew-rayel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:arnej",
-   "name": "Arnej",
-   "key": "arnej",
-   "performers": [
-    "arnej"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:ben-nicky",
-   "name": "Ben Nicky",
-   "key": "ben-nicky",
-   "performers": [
-    "ben-nicky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:brillz",
-   "name": "Brillz",
-   "key": "brillz",
-   "performers": [
-    "brillz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:candyland",
-   "name": "Candyland",
-   "key": "candyland",
-   "performers": [
-    "candyland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:the-chainsmokers",
-   "name": "The Chainsmokers",
-   "key": "the-chainsmokers",
-   "performers": [
-    "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
-   "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:deorro",
-   "name": "Deorro",
-   "key": "deorro",
-   "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "morten"
    ]
   },
   {
@@ -208,24 +55,14 @@
    "key": "digital-lab",
    "performers": [
     "digital-lab"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:dvbbs",
-   "name": "DVBBS",
-   "key": "dvbbs",
+   "id": "sunset-on-the-river-2014:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
    "performers": [
-    "dvbbs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "the-chainsmokers"
    ]
   },
   {
@@ -234,63 +71,22 @@
    "key": "firebeatz",
    "performers": [
     "firebeatz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:headhunterz",
-   "name": "Headhunterz",
-   "key": "headhunterz",
+   "id": "sunset-on-the-river-2014:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
    "performers": [
-    "headhunterz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dvbbs"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:luminox",
-   "name": "Luminox",
-   "key": "luminox",
+   "id": "sunset-on-the-river-2014:deorro",
+   "name": "Deorro",
+   "key": "deorro",
    "performers": [
-    "luminox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:orjan-nilsen",
-   "name": "Orjan Nilsen",
-   "key": "orjan-nilsen",
-   "performers": [
-    "orjan-nilsen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:sied-van-riel",
-   "name": "Sied Van Riel",
-   "key": "sied-van-riel",
-   "performers": [
-    "sied-van-riel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "deorro"
    ]
   },
   {
@@ -299,11 +95,142 @@
    "key": "w-and-w",
    "performers": [
     "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:luccio",
+   "name": "Luccio",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:dosvec",
+   "name": "DOSVEC",
+   "key": "dosvec",
+   "performers": [
+    "dosvec"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:ben-nicky",
+   "name": "Ben Nicky",
+   "key": "ben-nicky",
+   "performers": [
+    "ben-nicky"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:arnej",
+   "name": "Arnej",
+   "key": "arnej",
+   "performers": [
+    "arnej"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:sied-van-riel",
+   "name": "Sied Van Riel",
+   "key": "sied-van-riel",
+   "performers": [
+    "sied-van-riel"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:orjan-nilsen",
+   "name": "Orjan Nilsen",
+   "key": "orjan-nilsen",
+   "performers": [
+    "orjan-nilsen"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:tommy-rize",
+   "name": "Tommy Rize",
+   "key": "tommy-rize",
+   "performers": [
+    "tommy-rize"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:mr-saturn",
+   "name": "Mr. Saturn",
+   "key": "mr-saturn",
+   "performers": [
+    "mr-saturn"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:nerd-rage",
+   "name": "Nerd Rage",
+   "key": "nerd-rage",
+   "performers": [
+    "nerd-rage"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:luminox",
+   "name": "Luminox",
+   "key": "luminox",
+   "performers": [
+    "luminox"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:brillz",
+   "name": "Brillz",
+   "key": "brillz",
+   "performers": [
+    "brillz"
    ]
   },
   {
@@ -312,102 +239,54 @@
    "key": "yellow-claw",
    "performers": [
     "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
+   "id": "sunset-on-the-river-2014:candyland",
+   "name": "Candyland",
+   "key": "candyland",
    "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "candyland"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:krewella",
-   "name": "Krewella",
-   "key": "krewella",
+   "id": "sunset-on-the-river-2014:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
    "performers": [
-    "krewella"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "headhunterz"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:alex-metric",
-   "name": "Alex Metric",
-   "key": "alex-metric",
+   "id": "sunset-on-the-river-2014:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
    "performers": [
-    "alex-metric"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "adventure-club"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:blasterjaxx",
-   "name": "Blasterjaxx",
-   "key": "blasterjaxx",
+   "id": "sunset-on-the-river-2014:borgore",
+   "name": "Borgore",
+   "key": "borgore",
    "performers": [
-    "blasterjaxx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "borgore"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:brodinski",
-   "name": "Brodinski",
-   "key": "brodinski",
+   "id": "sunset-on-the-river-2014:basomatik",
+   "name": "Basomatik",
+   "key": "basomatik",
    "performers": [
-    "brodinski"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "basomatik"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:cash-cash",
-   "name": "Cash Cash",
-   "key": "cash-cash",
+   "id": "sunset-on-the-river-2014:john-anthony",
+   "name": "John Anthony",
+   "key": "john-anthony",
    "performers": [
-    "cash-cash"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:cookie-monsta",
-   "name": "Cookie Monsta",
-   "key": "cookie-monsta",
-   "performers": [
-    "cookie-monsta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "john-anthony"
    ]
   },
   {
@@ -416,37 +295,6 @@
    "key": "the-crystal-method",
    "performers": [
     "the-crystal-method"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:dannic",
-   "name": "Dannic",
-   "key": "dannic",
-   "performers": [
-    "dannic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:david-heartbreak",
-   "name": "David Heartbreak",
-   "key": "david-heartbreak",
-   "performers": [
-    "david-heartbreak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -455,115 +303,30 @@
    "key": "david-solano",
    "performers": [
     "david-solano"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:dirtyphonics",
-   "name": "Dirtyphonics",
-   "key": "dirtyphonics",
+   "id": "sunset-on-the-river-2014:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
    "performers": [
-    "dirtyphonics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "blasterjaxx"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:funtcase",
-   "name": "Funtcase",
-   "key": "funtcase",
+   "id": "sunset-on-the-river-2014:cash-cash",
+   "name": "Cash Cash",
+   "key": "cash-cash",
    "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cash-cash"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:etc-etc",
-   "name": "ETC!ETC!",
-   "key": "etc-etc",
+   "id": "sunset-on-the-river-2014:dannic",
+   "name": "Dannic",
+   "key": "dannic",
    "performers": [
-    "etc-etc"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:kill-paris",
-   "name": "Kill Paris",
-   "key": "kill-paris",
-   "performers": [
-    "kill-paris"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:koan-sound",
-   "name": "Koan Sound",
-   "key": "koan-sound",
-   "performers": [
-    "koan-sound"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:let-s-be-friends",
-   "name": "Let’s Be Friends",
-   "key": "let-s-be-friends",
-   "performers": [
-    "let-s-be-friends"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:m4sonic",
-   "name": "M4SONIC",
-   "key": "m4sonic",
-   "performers": [
-    "m4sonic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "sunset-on-the-river-2014:tchami",
-   "name": "Tchami",
-   "key": "tchami",
-   "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dannic"
    ]
   },
   {
@@ -572,50 +335,95 @@
    "key": "tommy-trash",
    "performers": [
     "tommy-trash"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:treasure-fingers",
-   "name": "Treasure Fingers",
-   "key": "treasure-fingers",
+   "id": "sunset-on-the-river-2014:krewella",
+   "name": "Krewella",
+   "key": "krewella",
    "performers": [
-    "treasure-fingers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "krewella"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
+   "id": "sunset-on-the-river-2014:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hardwell"
    ]
   },
   {
-   "id": "sunset-on-the-river-2014:solidisco",
-   "name": "Solidisco",
-   "key": "solidisco",
+   "id": "sunset-on-the-river-2014:winta",
+   "name": "Winta",
+   "key": "winta",
    "performers": [
-    "solidisco"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "winta"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:beardsace-cartel",
+   "name": "Beardsace Cartel",
+   "key": "beardsace-cartel",
+   "performers": [
+    "beardsace-cartel"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:m4sonic",
+   "name": "M4SONIC",
+   "key": "m4sonic",
+   "performers": [
+    "m4sonic"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:let-s-be-friends",
+   "name": "Let's Be Friends",
+   "key": "let-s-be-friends",
+   "performers": [
+    "let-s-be-friends"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:etc-etc",
+   "name": "ETC!ETC!",
+   "key": "etc-etc",
+   "performers": [
+    "etc-etc"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:koan-sound",
+   "name": "Koan Sound",
+   "key": "koan-sound",
+   "performers": [
+    "koan-sound"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:kill-paris",
+   "name": "Kill Paris",
+   "key": "kill-paris",
+   "performers": [
+    "kill-paris"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:cookie-monsta-b2b-funtcase",
+   "name": "Cookie Monsta b2b Funtcase",
+   "key": "cookie-monsta-b2b-funtcase",
+   "performers": [
+    "cookie-monsta",
+    "funtcase"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:dirtyphonics",
+   "name": "Dirtyphonics",
+   "key": "dirtyphonics",
+   "performers": [
+    "dirtyphonics"
    ]
   },
   {
@@ -624,36 +432,577 @@
    "key": "zomboy",
    "performers": [
     "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:corporate-slackers",
+   "name": "Corporate Slackers",
+   "key": "corporate-slackers",
+   "performers": [
+    "corporate-slackers"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:pat-o-brien",
+   "name": "Pat O'Brien",
+   "key": "pat-o-brien",
+   "performers": [
+    "pat-o-brien"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:solidisco",
+   "name": "Solidisco",
+   "key": "solidisco",
+   "performers": [
+    "solidisco"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:david-heartbreak",
+   "name": "David Heartbreak",
+   "key": "david-heartbreak",
+   "performers": [
+    "david-heartbreak"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:treasure-fingers",
+   "name": "Treasure Fingers",
+   "key": "treasure-fingers",
+   "performers": [
+    "treasure-fingers"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:alex-metric",
+   "name": "Alex Metric",
+   "key": "alex-metric",
+   "performers": [
+    "alex-metric"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:brodinski",
+   "name": "Brodinski",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2014:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1400:doco",
+   "artistId": "sunset-on-the-river-2014:doco",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1430:morten",
+   "artistId": "sunset-on-the-river-2014:morten",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1530:digital-lab",
+   "artistId": "sunset-on-the-river-2014:digital-lab",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1630:the-chainsmokers",
+   "artistId": "sunset-on-the-river-2014:the-chainsmokers",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1730:firebeatz",
+   "artistId": "sunset-on-the-river-2014:firebeatz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1830:dvbbs",
+   "artistId": "sunset-on-the-river-2014:dvbbs",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:1930:deorro",
+   "artistId": "sunset-on-the-river-2014:deorro",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:2030:w-and-w",
+   "artistId": "sunset-on-the-river-2014:w-and-w",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:2130:benny-benassi",
+   "artistId": "sunset-on-the-river-2014:benny-benassi",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunset-stage:2230:zedd",
+   "artistId": "sunset-on-the-river-2014:zedd",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1400:luccio",
+   "artistId": "sunset-on-the-river-2014:luccio",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1445:dosvec",
+   "artistId": "sunset-on-the-river-2014:dosvec",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1530:ben-nicky",
+   "artistId": "sunset-on-the-river-2014:ben-nicky",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1630:arnej",
+   "artistId": "sunset-on-the-river-2014:arnej",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1730:sied-van-riel",
+   "artistId": "sunset-on-the-river-2014:sied-van-riel",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1830:andrew-rayel",
+   "artistId": "sunset-on-the-river-2014:andrew-rayel",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:1930:orjan-nilsen",
+   "artistId": "sunset-on-the-river-2014:orjan-nilsen",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:2030:aly-and-fila",
+   "artistId": "sunset-on-the-river-2014:aly-and-fila",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:2130:cosmic-gate",
+   "artistId": "sunset-on-the-river-2014:cosmic-gate",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunrise-stage:2230:paul-van-dyk",
+   "artistId": "sunset-on-the-river-2014:paul-van-dyk",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1400:tommy-rize",
+   "artistId": "sunset-on-the-river-2014:tommy-rize",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1445:mr-saturn",
+   "artistId": "sunset-on-the-river-2014:mr-saturn",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1530:nerd-rage",
+   "artistId": "sunset-on-the-river-2014:nerd-rage",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1630:luminox",
+   "artistId": "sunset-on-the-river-2014:luminox",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1730:brillz",
+   "artistId": "sunset-on-the-river-2014:brillz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1830:yellow-claw",
+   "artistId": "sunset-on-the-river-2014:yellow-claw",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:1930:candyland",
+   "artistId": "sunset-on-the-river-2014:candyland",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:2030:headhunterz",
+   "artistId": "sunset-on-the-river-2014:headhunterz",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:2130:adventure-club",
+   "artistId": "sunset-on-the-river-2014:adventure-club",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d1:sunshine-stage:2245:borgore",
+   "artistId": "sunset-on-the-river-2014:borgore",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1400:basomatik",
+   "artistId": "sunset-on-the-river-2014:basomatik",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1445:john-anthony",
+   "artistId": "sunset-on-the-river-2014:john-anthony",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1530:the-crystal-method",
+   "artistId": "sunset-on-the-river-2014:the-crystal-method",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1630:david-solano",
+   "artistId": "sunset-on-the-river-2014:david-solano",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1730:blasterjaxx",
+   "artistId": "sunset-on-the-river-2014:blasterjaxx",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1830:cash-cash",
+   "artistId": "sunset-on-the-river-2014:cash-cash",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:1930:dannic",
+   "artistId": "sunset-on-the-river-2014:dannic",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:2030:tommy-trash",
+   "artistId": "sunset-on-the-river-2014:tommy-trash",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:2130:krewella",
+   "artistId": "sunset-on-the-river-2014:krewella",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunset-stage:2230:hardwell",
+   "artistId": "sunset-on-the-river-2014:hardwell",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunset-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1400:winta",
+   "artistId": "sunset-on-the-river-2014:winta",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1445:beardsace-cartel",
+   "artistId": "sunset-on-the-river-2014:beardsace-cartel",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1530:m4sonic",
+   "artistId": "sunset-on-the-river-2014:m4sonic",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1630:let-s-be-friends",
+   "artistId": "sunset-on-the-river-2014:let-s-be-friends",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1730:etc-etc",
+   "artistId": "sunset-on-the-river-2014:etc-etc",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1830:koan-sound",
+   "artistId": "sunset-on-the-river-2014:koan-sound",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:1930:kill-paris",
+   "artistId": "sunset-on-the-river-2014:kill-paris",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:2030:cookie-monsta-b2b-funtcase",
+   "artistId": "sunset-on-the-river-2014:cookie-monsta-b2b-funtcase",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:2130:dirtyphonics",
+   "artistId": "sunset-on-the-river-2014:dirtyphonics",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunrise-stage:2245:zomboy",
+   "artistId": "sunset-on-the-river-2014:zomboy",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunrise-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:1400:corporate-slackers",
+   "artistId": "sunset-on-the-river-2014:corporate-slackers",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:1530:pat-o-brien",
+   "artistId": "sunset-on-the-river-2014:pat-o-brien",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:1630:solidisco",
+   "artistId": "sunset-on-the-river-2014:solidisco",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:1730:david-heartbreak",
+   "artistId": "sunset-on-the-river-2014:david-heartbreak",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:1830:treasure-fingers",
+   "artistId": "sunset-on-the-river-2014:treasure-fingers",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:1930:alex-metric",
+   "artistId": "sunset-on-the-river-2014:alex-metric",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:2030:tchami",
+   "artistId": "sunset-on-the-river-2014:tchami",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:2130:brodinski",
+   "artistId": "sunset-on-the-river-2014:brodinski",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2014:d2:sunshine-stage:2245:dj-snake",
+   "artistId": "sunset-on-the-river-2014:dj-snake",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2014:sunshine-stage",
+   "start": "22:45",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "thatdrop.com",
-   "url": "https://thatdrop.com/sunset-music-festival-announces-daily-schedules/",
-   "title": "Sunset Music Festival Announces Daily Schedules",
-   "publisher": "ThatDrop",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/smf2014/",
+   "title": "Sunset Music Festival 2014 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2014-05-20",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ebd499c784b367089374967267c5bdafa1c02d367eecc9b502e1bdbc082e74be",
-   "bytes": 1144
+   "sha256": "7388e35d6d8bd0108949ca36cff62135b6d05f1559b55d55ab6e25006b19e559",
+   "bytes": 4209
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://thatdrop.com/sunset-music-festival-announces-daily-schedules/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "ebd499c784b367089374967267c5bdafa1c02d367eecc9b502e1bdbc082e74be"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/smf2014/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "7388e35d6d8bd0108949ca36cff62135b6d05f1559b55d55ab6e25006b19e559"
    }
   ]
  }

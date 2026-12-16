@@ -1,25 +1,33 @@
 {
   "id": "iii-points-2016",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/iii-points-announces-2016-set-times-8805353/",
-    "title": "III Points Miami 2016 Set Times and Lineup",
-    "publisher": "Miami New Times",
-    "published": "2016-09-27",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/iiipoints2016cgibb/",
+    "title": "III Points 2016 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2016-10-03",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b0771f4413529440314d0de890d432e80bb1ab3335eca3fa82db3bc2fa3f0785",
-    "bytes": 6512
+    "sha256": "fd592e38a61888be9469fd654471e81092f57cdc669928ead002bf8a444775b9",
+    "bytes": 7437
   },
   "printed": {
-    "days": {
-      "1": "Friday, October 7",
-      "2": "Saturday, October 8",
-      "3": "Sunday, October 9"
+    "title": "III Points 2016",
+    "days": [
+      "10/7/16",
+      "10/8/16",
+      "10/9/16"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "977fb06341a08b14a874af8189dc352915d6ec3b9a884380e3ab0b41f0b01ff5",
+      "sets": 186,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -31,10 +39,11 @@
     "evidence": "https://www.miaminewtimes.com/music/iii-points-announces-2016-set-times-8805353/",
     "published": "2016-09-27"
   },
-  "note": "Set times by day and stage for all six stages, released on 27 September 2016, with the article's later update applied: LCD Soundsystem and Oneohtrix Point Never canceled and are left out, and Machinedrum moved from Friday to Sunday (no stage given). Also left out: the HaIIIleen performance-art slots, names the saved text breaks or misprints (\"Ltenght\", \"Early Sweatshirt\", \"Nike JAvan\"), and the \"AKA Freebase\" tag on Poshtronaut & Poshgod, who are listed separately like Loft305 & Ruben Slikk. Set types such as \"(Live)\" are dropped. Text saved from Exa's search extract of the article.",
+  "note": "186 sets on 6 stages.",
   "verified": {
-    "billings": 181,
-    "inSourceText": true
+    "billings": 183,
+    "inSourceText": true,
+    "sets": 186
   },
   "stageOrder": [
     "Mind Melt",

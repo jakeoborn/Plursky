@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,19 +18,211 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "das-energi-2017:galactic-flats",
+   "name": "Galactic Flats"
+  },
+  {
+   "id": "das-energi-2017:synergy-station",
+   "name": "Synergy Station"
+  },
+  {
+   "id": "das-energi-2017:energi-field-temple-of-boom",
+   "name": "Energi Field: Temple of Boom"
+  }
+ ],
  "artists": [
   {
-   "id": "das-energi-2017:zedd",
-   "name": "Zedd",
-   "key": "zedd",
+   "id": "das-energi-2017:canyon-cain",
+   "name": "Canyon Cain",
+   "key": "canyon-cain",
    "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "canyon-cain"
+   ]
+  },
+  {
+   "id": "das-energi-2017:aot",
+   "name": "AOT",
+   "key": "aot",
+   "performers": [
+    "aot"
+   ]
+  },
+  {
+   "id": "das-energi-2017:yoko",
+   "name": "Yoko",
+   "key": "yoko",
+   "performers": [
+    "yoko"
+   ]
+  },
+  {
+   "id": "das-energi-2017:morzfeen",
+   "name": "Morzfeen",
+   "key": "morzfeen",
+   "performers": [
+    "morzfeen"
+   ]
+  },
+  {
+   "id": "das-energi-2017:jorgen-odegard",
+   "name": "Jorgen Odegard",
+   "key": "jorgen-odegard",
+   "performers": [
+    "jorgen-odegard"
+   ]
+  },
+  {
+   "id": "das-energi-2017:x-and-g",
+   "name": "X&G",
+   "key": "x-and-g",
+   "performers": [
+    "x-and-g"
+   ]
+  },
+  {
+   "id": "das-energi-2017:headphone-activist",
+   "name": "Headphone Activist",
+   "key": "headphone-activist",
+   "performers": [
+    "headphone-activist"
+   ]
+  },
+  {
+   "id": "das-energi-2017:stylust-beats",
+   "name": "Stylust Beats",
+   "key": "stylust-beats",
+   "performers": [
+    "stylust-beats"
+   ]
+  },
+  {
+   "id": "das-energi-2017:protohype",
+   "name": "Protohype",
+   "key": "protohype",
+   "performers": [
+    "protohype"
+   ]
+  },
+  {
+   "id": "das-energi-2017:funkt-on",
+   "name": "Funkt!on",
+   "key": "funkt-on",
+   "performers": [
+    "funkt-on"
+   ]
+  },
+  {
+   "id": "das-energi-2017:toothpick",
+   "name": "Toothpick",
+   "key": "toothpick",
+   "performers": [
+    "toothpick"
+   ]
+  },
+  {
+   "id": "das-energi-2017:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ]
+  },
+  {
+   "id": "das-energi-2017:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ]
+  },
+  {
+   "id": "das-energi-2017:jaykode",
+   "name": "Jaykode",
+   "key": "jaykode",
+   "performers": [
+    "jaykode"
+   ]
+  },
+  {
+   "id": "das-energi-2017:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
+   "performers": [
+    "dieselboy"
+   ]
+  },
+  {
+   "id": "das-energi-2017:skism",
+   "name": "Skism",
+   "key": "skism",
+   "performers": [
+    "skism"
+   ]
+  },
+  {
+   "id": "das-energi-2017:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ]
+  },
+  {
+   "id": "das-energi-2017:zomboy",
+   "name": "Zomboy",
+   "key": "zomboy",
+   "performers": [
+    "zomboy"
+   ]
+  },
+  {
+   "id": "das-energi-2017:in2gr8",
+   "name": "IN2GR8",
+   "key": "in2gr8",
+   "performers": [
+    "in2gr8"
+   ]
+  },
+  {
+   "id": "das-energi-2017:z-and-z",
+   "name": "Z&Z",
+   "key": "z-and-z",
+   "performers": [
+    "z-and-z"
+   ]
+  },
+  {
+   "id": "das-energi-2017:tydi",
+   "name": "Tydi",
+   "key": "tydi",
+   "performers": [
+    "tydi"
+   ]
+  },
+  {
+   "id": "das-energi-2017:bijou",
+   "name": "Bijou",
+   "key": "bijou",
+   "performers": [
+    "bijou"
+   ]
+  },
+  {
+   "id": "das-energi-2017:ephwurd",
+   "name": "Ephwurd",
+   "key": "ephwurd",
+   "performers": [
+    "ephwurd"
+   ]
+  },
+  {
+   "id": "das-energi-2017:feed-me",
+   "name": "Feed Me",
+   "key": "feed-me",
+   "performers": [
+    "feed-me"
    ]
   },
   {
@@ -39,37 +231,167 @@
    "key": "knife-party",
    "performers": [
     "knife-party"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "das-energi-2017:diplo",
-   "name": "Diplo",
-   "key": "diplo",
+   "id": "das-energi-2017:zedd",
+   "name": "Zedd",
+   "key": "zedd",
    "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "zedd"
    ]
   },
   {
-   "id": "das-energi-2017:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
+   "id": "das-energi-2017:darkside",
+   "name": "Darkside",
+   "key": "darkside",
    "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "darkside"
+   ]
+  },
+  {
+   "id": "das-energi-2017:gried",
+   "name": "Gried",
+   "key": "gried",
+   "performers": [
+    "gried"
+   ]
+  },
+  {
+   "id": "das-energi-2017:mikfix",
+   "name": "Mikfix",
+   "key": "mikfix",
+   "performers": [
+    "mikfix"
+   ]
+  },
+  {
+   "id": "das-energi-2017:atl",
+   "name": "ATL",
+   "key": "atl",
+   "performers": [
+    "atl"
+   ]
+  },
+  {
+   "id": "das-energi-2017:fuju",
+   "name": "Fuju",
+   "key": "fuju",
+   "performers": [
+    "fuju"
+   ]
+  },
+  {
+   "id": "das-energi-2017:everettz",
+   "name": "Everettz",
+   "key": "everettz",
+   "performers": [
+    "everettz"
+   ]
+  },
+  {
+   "id": "das-energi-2017:william-black",
+   "name": "William Black",
+   "key": "william-black",
+   "performers": [
+    "william-black"
+   ]
+  },
+  {
+   "id": "das-energi-2017:decadon",
+   "name": "Decadon",
+   "key": "decadon",
+   "performers": [
+    "decadon"
+   ]
+  },
+  {
+   "id": "das-energi-2017:dubloadz",
+   "name": "Dubloadz",
+   "key": "dubloadz",
+   "performers": [
+    "dubloadz"
+   ]
+  },
+  {
+   "id": "das-energi-2017:nvia-b2b-nema515",
+   "name": "Nvia B2B Nema515",
+   "key": "nvia-b2b-nema515",
+   "performers": [
+    "nvia",
+    "nema515"
+   ]
+  },
+  {
+   "id": "das-energi-2017:nate-lowpass",
+   "name": "Nate Lowpass",
+   "key": "nate-lowpass",
+   "performers": [
+    "nate-lowpass"
+   ]
+  },
+  {
+   "id": "das-energi-2017:billy-kenny",
+   "name": "Billy Kenny",
+   "key": "billy-kenny",
+   "performers": [
+    "billy-kenny"
+   ]
+  },
+  {
+   "id": "das-energi-2017:blackgummy",
+   "name": "Blackgummy",
+   "key": "blackgummy",
+   "performers": [
+    "blackgummy"
+   ]
+  },
+  {
+   "id": "das-energi-2017:stanton-warriors",
+   "name": "Stanton Warriors",
+   "key": "stanton-warriors",
+   "performers": [
+    "stanton-warriors"
+   ]
+  },
+  {
+   "id": "das-energi-2017:mija",
+   "name": "Mija",
+   "key": "mija",
+   "performers": [
+    "mija"
+   ]
+  },
+  {
+   "id": "das-energi-2017:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ]
+  },
+  {
+   "id": "das-energi-2017:claude-vonstroke",
+   "name": "Claude Vonstroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ]
+  },
+  {
+   "id": "das-energi-2017:cyb3r-bulli3s",
+   "name": "Cyb3r Bulli3s",
+   "key": "cyb3r-bulli3s",
+   "performers": [
+    "cyb3r-bulli3s"
+   ]
+  },
+  {
+   "id": "das-energi-2017:meaux-green",
+   "name": "Meaux Green",
+   "key": "meaux-green",
+   "performers": [
+    "meaux-green"
    ]
   },
   {
@@ -78,179 +400,7 @@
    "key": "armnhmr",
    "performers": [
     "armnhmr"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:bijou",
-   "name": "Bijou",
-   "key": "bijou",
-   "performers": [
-    "bijou"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:billy-kenny",
-   "name": "Billy Kenny",
-   "key": "billy-kenny",
-   "performers": [
-    "billy-kenny"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:blackgummy",
-   "name": "BlackGummy",
-   "key": "blackgummy",
-   "performers": [
-    "blackgummy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:claude-vonstroke",
-   "name": "Claude VonStroke",
-   "key": "claude-vonstroke",
-   "performers": [
-    "claude-vonstroke"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:diesel-boy",
-   "name": "Diesel Boy",
-   "key": "diesel-boy",
-   "performers": [
-    "diesel-boy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:dubladz",
-   "name": "Dubladz",
-   "key": "dubladz",
-   "performers": [
-    "dubladz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:ephwurd",
-   "name": "Ephwurd",
-   "key": "ephwurd",
-   "performers": [
-    "ephwurd"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:feed-me",
-   "name": "Feed Me",
-   "key": "feed-me",
-   "performers": [
-    "feed-me"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:fransis-derelle",
-   "name": "Fransis Derelle",
-   "key": "fransis-derelle",
-   "performers": [
-    "fransis-derelle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:getter",
-   "name": "Getter",
-   "key": "getter",
-   "performers": [
-    "getter"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:headphone-activist",
-   "name": "Headphone Activist",
-   "key": "headphone-activist",
-   "performers": [
-    "headphone-activist"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:herobust",
-   "name": "HeRobust",
-   "key": "herobust",
-   "performers": [
-    "herobust"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:jaykode",
-   "name": "JayKode",
-   "key": "jaykode",
-   "performers": [
-    "jaykode"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:jorgen-odegard",
-   "name": "Jorgen Odegard",
-   "key": "jorgen-odegard",
-   "performers": [
-    "jorgen-odegard"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
-   "performers": [
-    "jstjr"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:meaux-green",
-   "name": "Meaux Green",
-   "key": "meaux-green",
-   "performers": [
-    "meaux-green"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:mija",
-   "name": "Mija",
-   "key": "mija",
-   "performers": [
-    "mija"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:protohype",
-   "name": "Protohype",
-   "key": "protohype",
-   "performers": [
-    "protohype"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:rezz",
-   "name": "Rezz",
-   "key": "rezz",
-   "performers": [
-    "rezz"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "das-energi-2017:said-the-sky",
@@ -258,8 +408,15 @@
    "key": "said-the-sky",
    "performers": [
     "said-the-sky"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "das-energi-2017:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ]
   },
   {
    "id": "das-energi-2017:slushii",
@@ -267,176 +424,457 @@
    "key": "slushii",
    "performers": [
     "slushii"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "das-energi-2017:stanton-warriors",
-   "name": "Stanton Warriors",
-   "key": "stanton-warriors",
+   "id": "das-energi-2017:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
    "performers": [
-    "stanton-warriors"
-   ],
-   "appearances": []
+    "adventure-club"
+   ]
   },
   {
-   "id": "das-energi-2017:stylist-beats",
-   "name": "Stylist Beats",
-   "key": "stylist-beats",
+   "id": "das-energi-2017:diplo",
+   "name": "Diplo",
+   "key": "diplo",
    "performers": [
-    "stylist-beats"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:tydi",
-   "name": "tyDi",
-   "key": "tydi",
-   "performers": [
-    "tydi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:william-black",
-   "name": "William Black",
-   "key": "william-black",
-   "performers": [
-    "william-black"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:zomboy",
-   "name": "Zomboy",
-   "key": "zomboy",
-   "performers": [
-    "zomboy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:darkside",
-   "name": "Darkside",
-   "key": "darkside",
-   "performers": [
-    "darkside"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:canyon-cain",
-   "name": "Canyon Cain",
-   "key": "canyon-cain",
-   "performers": [
-    "canyon-cain"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:everettz",
-   "name": "Everettz",
-   "key": "everettz",
-   "performers": [
-    "everettz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:fuju",
-   "name": "Fuju",
-   "key": "fuju",
-   "performers": [
-    "fuju"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:gried",
-   "name": "Gried",
-   "key": "gried",
-   "performers": [
-    "gried"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:in2gr8",
-   "name": "In2gr8",
-   "key": "in2gr8",
-   "performers": [
-    "in2gr8"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:mikfix",
-   "name": "Mikfix",
-   "key": "mikfix",
-   "performers": [
-    "mikfix"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:nate-lowpass",
-   "name": "Nate Lowpass",
-   "key": "nate-lowpass",
-   "performers": [
-    "nate-lowpass"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:nema515",
-   "name": "Nema515",
-   "key": "nema515",
-   "performers": [
-    "nema515"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:toothpick",
-   "name": "Toothpick",
-   "key": "toothpick",
-   "performers": [
-    "toothpick"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "das-energi-2017:yoko",
-   "name": "Yoko",
-   "key": "yoko",
-   "performers": [
-    "yoko"
-   ],
-   "appearances": []
+    "diplo"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "das-energi-2017:d1:galactic-flats:1700:canyon-cain",
+   "artistId": "das-energi-2017:canyon-cain",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:1800:aot",
+   "artistId": "das-energi-2017:aot",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:1900:yoko",
+   "artistId": "das-energi-2017:yoko",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:2000:morzfeen",
+   "artistId": "das-energi-2017:morzfeen",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:2100:jorgen-odegard",
+   "artistId": "das-energi-2017:jorgen-odegard",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:2200:x-and-g",
+   "artistId": "das-energi-2017:x-and-g",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:2300:headphone-activist",
+   "artistId": "das-energi-2017:headphone-activist",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:0000:stylust-beats",
+   "artistId": "das-energi-2017:stylust-beats",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "das-energi-2017:d1:galactic-flats:0100:protohype",
+   "artistId": "das-energi-2017:protohype",
+   "day": 1,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:1700:funkt-on",
+   "artistId": "das-energi-2017:funkt-on",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "17:00",
+   "end": "17:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:1730:toothpick",
+   "artistId": "das-energi-2017:toothpick",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:1830:fransis-derelle",
+   "artistId": "das-energi-2017:fransis-derelle",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:1930:jstjr",
+   "artistId": "das-energi-2017:jstjr",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:2030:jaykode",
+   "artistId": "das-energi-2017:jaykode",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:2130:dieselboy",
+   "artistId": "das-energi-2017:dieselboy",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:2230:skism",
+   "artistId": "das-energi-2017:skism",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:2330:getter",
+   "artistId": "das-energi-2017:getter",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "das-energi-2017:d1:synergy-station:0045:zomboy",
+   "artistId": "das-energi-2017:zomboy",
+   "day": 1,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:1700:in2gr8",
+   "artistId": "das-energi-2017:in2gr8",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:1800:z-and-z",
+   "artistId": "das-energi-2017:z-and-z",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:1900:tydi",
+   "artistId": "das-energi-2017:tydi",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:2000:bijou",
+   "artistId": "das-energi-2017:bijou",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:2100:ephwurd",
+   "artistId": "das-energi-2017:ephwurd",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:2200:feed-me",
+   "artistId": "das-energi-2017:feed-me",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:2315:knife-party",
+   "artistId": "das-energi-2017:knife-party",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "das-energi-2017:d1:energi-field-temple-of-boom:0030:zedd",
+   "artistId": "das-energi-2017:zedd",
+   "day": 1,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:1700:darkside",
+   "artistId": "das-energi-2017:darkside",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:1800:gried",
+   "artistId": "das-energi-2017:gried",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:1900:mikfix",
+   "artistId": "das-energi-2017:mikfix",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:2000:atl",
+   "artistId": "das-energi-2017:atl",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:2100:fuju",
+   "artistId": "das-energi-2017:fuju",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:2200:everettz",
+   "artistId": "das-energi-2017:everettz",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:2300:william-black",
+   "artistId": "das-energi-2017:william-black",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:0000:decadon",
+   "artistId": "das-energi-2017:decadon",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "das-energi-2017:d2:galactic-flats:0100:dubloadz",
+   "artistId": "das-energi-2017:dubloadz",
+   "day": 2,
+   "stageId": "das-energi-2017:galactic-flats",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:1700:nvia-b2b-nema515",
+   "artistId": "das-energi-2017:nvia-b2b-nema515",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:1800:nate-lowpass",
+   "artistId": "das-energi-2017:nate-lowpass",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:1900:billy-kenny",
+   "artistId": "das-energi-2017:billy-kenny",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:2000:blackgummy",
+   "artistId": "das-energi-2017:blackgummy",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:2100:stanton-warriors",
+   "artistId": "das-energi-2017:stanton-warriors",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:2200:mija",
+   "artistId": "das-energi-2017:mija",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:2315:rezz",
+   "artistId": "das-energi-2017:rezz",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "das-energi-2017:d2:synergy-station:0030:claude-vonstroke",
+   "artistId": "das-energi-2017:claude-vonstroke",
+   "day": 2,
+   "stageId": "das-energi-2017:synergy-station",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:1700:cyb3r-bulli3s",
+   "artistId": "das-energi-2017:cyb3r-bulli3s",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:1800:meaux-green",
+   "artistId": "das-energi-2017:meaux-green",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:1900:armnhmr",
+   "artistId": "das-energi-2017:armnhmr",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:2000:said-the-sky",
+   "artistId": "das-energi-2017:said-the-sky",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:2100:herobust",
+   "artistId": "das-energi-2017:herobust",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:2200:slushii",
+   "artistId": "das-energi-2017:slushii",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:2315:adventure-club",
+   "artistId": "das-energi-2017:adventure-club",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "das-energi-2017:d2:energi-field-temple-of-boom:0030:diplo",
+   "artistId": "das-energi-2017:diplo",
+   "day": 2,
+   "stageId": "das-energi-2017:energi-field-temple-of-boom",
+   "start": "00:30",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/das-energi-2017",
-   "title": "Das Energi 2017 Lineup - Aug 18 - 19, 2017",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/de2017/",
+   "title": "Das Energi 2017 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2017-08-17",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "4f4f5a61747375641ca631768ede5f1c16db32d962ceba641cb846c98c6a2fc0",
-   "bytes": 1040
+   "sha256": "8013640105f08470516d20b05247ed19f467e18d0a963239d775e5cde3755279",
+   "bytes": 4047
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/das-energi-2017",
-    "fetchedAt": "2026-12-02",
-    "sha256": "4f4f5a61747375641ca631768ede5f1c16db32d962ceba641cb846c98c6a2fc0"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/de2017/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "8013640105f08470516d20b05247ed19f467e18d0a963239d775e5cde3755279"
    }
   ]
  }

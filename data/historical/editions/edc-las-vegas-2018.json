@@ -5,7 +5,7 @@
  "year": 2018,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,630 +23,79 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "edc-las-vegas-2018:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-las-vegas-2018:cosmicmeadow",
+   "name": "cosmicMEADOW"
+  },
+  {
+   "id": "edc-las-vegas-2018:circuitgrounds",
+   "name": "circuitGROUNDS"
+  },
+  {
+   "id": "edc-las-vegas-2018:neongarden",
+   "name": "neonGARDEN"
+  },
+  {
+   "id": "edc-las-vegas-2018:basspod",
+   "name": "bassPOD"
+  },
+  {
+   "id": "edc-las-vegas-2018:wasteland",
+   "name": "wasteLAND"
+  },
+  {
+   "id": "edc-las-vegas-2018:quantumvalley",
+   "name": "quantumVALLEY"
+  },
+  {
+   "id": "edc-las-vegas-2018:stereobloom",
+   "name": "stereoBLOOM"
+  },
+  {
+   "id": "edc-las-vegas-2018:wide-awake-art-car",
+   "name": "Wide Awake Art Car"
+  },
+  {
+   "id": "edc-las-vegas-2018:parliament-art-car",
+   "name": "Parliament Art Car"
+  },
+  {
+   "id": "edc-las-vegas-2018:wench-art-car",
+   "name": "Wench Art Car"
+  },
+  {
+   "id": "edc-las-vegas-2018:boombox-art-car",
+   "name": "Boombox Art Car"
+  },
+  {
+   "id": "edc-las-vegas-2018:kalliope-art-car",
+   "name": "Kalliope Art Car"
+  },
+  {
+   "id": "edc-las-vegas-2018:corona-electric-beach",
+   "name": "Corona Electric Beach"
+  }
+ ],
  "artists": [
-  {
-   "id": "edc-las-vegas-2018:adin",
-   "name": "Adin",
-   "key": "adin",
-   "performers": [
-    "adin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:adrenalize",
-   "name": "Adrenalize",
-   "key": "adrenalize",
-   "performers": [
-    "adrenalize"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
-   "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:alpha-9",
-   "name": "ALPHA 9",
-   "key": "alpha-9",
-   "performers": [
-    "alpha-9"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:angerfist",
-   "name": "Angerfist",
-   "key": "angerfist",
-   "performers": [
-    "angerfist"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:animato",
-   "name": "Animato",
-   "key": "animato",
-   "performers": [
-    "animato"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:astrix",
-   "name": "Astrix",
-   "key": "astrix",
-   "performers": [
-    "astrix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:avalon",
-   "name": "Avalon",
-   "key": "avalon",
-   "performers": [
-    "avalon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:boogie-t-b2b-squnto",
-   "name": "Boogie T b2b Squnto",
-   "key": "boogie-t-b2b-squnto",
-   "performers": [
-    "boogie-t",
-    "squnto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
-   "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:calyx-and-teebee-b2b-break",
-   "name": "Calyx & Teebee b2b Break",
-   "key": "calyx-and-teebee-b2b-break",
-   "performers": [
-    "calyx-and-teebee",
-    "break"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:charlie",
-   "name": "Charlie",
-   "key": "charlie",
-   "performers": [
-    "charlie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:chris-lorenzo",
-   "name": "Chris Lorenzo",
-   "key": "chris-lorenzo",
-   "performers": [
-    "chris-lorenzo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:christofi",
-   "name": "Christofi",
-   "key": "christofi",
-   "performers": [
-    "christofi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:cirez-d",
-   "name": "Cirez D",
-   "key": "cirez-d",
-   "performers": [
-    "cirez-d"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:claude-vonstroke",
-   "name": "Claude VonStroke",
-   "key": "claude-vonstroke",
-   "performers": [
-    "claude-vonstroke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:cold-blue",
-   "name": "Cold Blue",
-   "key": "cold-blue",
-   "performers": [
-    "cold-blue"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:da-tweekaz",
-   "name": "Da Tweekaz",
-   "key": "da-tweekaz",
-   "performers": [
-    "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:dash-berlin-classics-set",
-   "name": "Dash Berlin (Classics Set)",
-   "key": "dash-berlin-classics-set",
-   "performers": [
-    "dash-berlin-classics-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:dateless",
-   "name": "Dateless",
-   "key": "dateless",
-   "performers": [
-    "dateless"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:digital-punk",
-   "name": "Digital Punk",
-   "key": "digital-punk",
-   "performers": [
-    "digital-punk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
-   "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:diplo",
-   "name": "Diplo",
-   "key": "diplo",
-   "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:dj-stephanie-b2b-lady-faith",
-   "name": "DJ Stephanie b2b Lady Faith",
-   "key": "dj-stephanie-b2b-lady-faith",
-   "performers": [
-    "dj-stephanie",
-    "lady-faith"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
   {
    "id": "edc-las-vegas-2018:dombresky",
    "name": "Dombresky",
    "key": "dombresky",
    "performers": [
     "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dr-phunk",
-   "name": "Dr Phunk",
-   "key": "dr-phunk",
+   "id": "edc-las-vegas-2018:firebeatz-vs-dubvision",
+   "name": "Firebeatz vs. DubVision",
+   "key": "firebeatz-vs-dubvision",
    "performers": [
-    "dr-phunk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:eptic",
-   "name": "Eptic",
-   "key": "eptic",
-   "performers": [
-    "eptic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:firebeatz-b2b-dubvision",
-   "name": "Firebeatz b2b DubVision",
-   "key": "firebeatz-b2b-dubvision",
-   "performers": [
-    "firebeatz",
-    "dubvision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:flux-pavilion-b2b-doctor-p",
-   "name": "Flux Pavilion b2b Doctor P",
-   "key": "flux-pavilion-b2b-doctor-p",
-   "performers": [
-    "flux-pavilion",
-    "doctor-p"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:fury-b2b-fallen",
-   "name": "Fury b2b Fallen",
-   "key": "fury-b2b-fallen",
-   "performers": [
-    "fury",
-    "fallen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:g-jones-b2b-eprom",
-   "name": "G Jones b2b Eprom",
-   "key": "g-jones-b2b-eprom",
-   "performers": [
-    "g-jones",
-    "eprom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:ganesh",
-   "name": "Ganesh",
-   "key": "ganesh",
-   "performers": [
-    "ganesh"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:getter",
-   "name": "Getter",
-   "key": "getter",
-   "performers": [
-    "getter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:gg-magree",
-   "name": "GG Magree",
-   "key": "gg-magree",
-   "performers": [
-    "gg-magree"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:griffin-stoller",
-   "name": "Griffin Stoller",
-   "key": "griffin-stoller",
-   "performers": [
-    "griffin-stoller"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:gryffin-dj-set",
-   "name": "Gryffin (DJ Set)",
-   "key": "gryffin-dj-set",
-   "performers": [
-    "gryffin-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:herobust",
-   "name": "Herobust",
-   "key": "herobust",
-   "performers": [
-    "herobust"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:ivy-lab",
-   "name": "Ivy Lab",
-   "key": "ivy-lab",
-   "performers": [
-    "ivy-lab"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jace-mek",
-   "name": "Jace Mek",
-   "key": "jace-mek",
-   "performers": [
-    "jace-mek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jack-beats",
-   "name": "Jack Beats",
-   "key": "jack-beats",
-   "performers": [
-    "jack-beats"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jai-wolf",
-   "name": "Jai Wolf",
-   "key": "jai-wolf",
-   "performers": [
-    "jai-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jamie-jones-presents-paradise",
-   "name": "Jamie Jones presents Paradise",
-   "key": "jamie-jones-presents-paradise",
-   "performers": [
-    "jamie-jones-presents-paradise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:john-00-fleming",
-   "name": "John 00 Fleming",
-   "key": "john-00-fleming",
-   "performers": [
-    "john-00-fleming"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jordan-suckley-presents-3fect",
-   "name": "Jordan Suckley presents 3fect",
-   "key": "jordan-suckley-presents-3fect",
-   "performers": [
-    "jordan-suckley-presents-3fect"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "firebeatz-vs-dubvision"
    ]
   },
   {
@@ -655,11 +104,14 @@
    "key": "joyryde",
    "performers": [
     "joyryde"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
    ]
   },
   {
@@ -668,301 +120,14 @@
    "key": "kaskade",
    "performers": [
     "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:keiji",
-   "name": "Keiji",
-   "key": "keiji",
+   "id": "edc-las-vegas-2018:diplo",
+   "name": "Diplo",
+   "key": "diplo",
    "performers": [
-    "keiji"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:latmun",
-   "name": "Latmun",
-   "key": "latmun",
-   "performers": [
-    "latmun"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:lauren-lane",
-   "name": "Lauren Lane",
-   "key": "lauren-lane",
-   "performers": [
-    "lauren-lane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:lee-foss",
-   "name": "Lee Foss",
-   "key": "lee-foss",
-   "performers": [
-    "lee-foss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:lo-99",
-   "name": "Lo’99",
-   "key": "lo-99",
-   "performers": [
-    "lo-99"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:lost-frequencies",
-   "name": "Lost Frequencies",
-   "key": "lost-frequencies",
-   "performers": [
-    "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:loudpvck",
-   "name": "Loudpvck",
-   "key": "loudpvck",
-   "performers": [
-    "loudpvck"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mc-dino",
-   "name": "MC Dino",
-   "key": "mc-dino",
-   "performers": [
-    "mc-dino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mija",
-   "name": "Mija",
-   "key": "mija",
-   "performers": [
-    "mija"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mike-will-made-it",
-   "name": "Mike Will Made-It",
-   "key": "mike-will-made-it",
-   "performers": [
-    "mike-will-made-it"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mister-blaqk",
-   "name": "Mister Blaqk",
-   "key": "mister-blaqk",
-   "performers": [
-    "mister-blaqk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mk",
-   "name": "MK",
-   "key": "mk",
-   "performers": [
-    "mk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:nghtmre-and-slander-present-gud-vibrations",
-   "name": "NGHTMRE & SLANDER present Gud Vibrations",
-   "key": "nghtmre-and-slander-present-gud-vibrations",
-   "performers": [
-    "nghtmre-and-slander-present-gud-vibrations"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:parker",
-   "name": "Parker",
-   "key": "parker",
-   "performers": [
-    "parker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:pendulum-dj-set",
-   "name": "Pendulum (DJ Set)",
-   "key": "pendulum-dj-set",
-   "performers": [
-    "pendulum-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:pulsatorz",
-   "name": "Pulsatorz",
-   "key": "pulsatorz",
-   "performers": [
-    "pulsatorz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:redlight",
-   "name": "Redlight",
-   "key": "redlight",
-   "performers": [
-    "redlight"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:robotokai",
-   "name": "Robotokai",
-   "key": "robotokai",
-   "performers": [
-    "robotokai"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:sam-jones",
-   "name": "Sam Jones",
-   "key": "sam-jones",
-   "performers": [
-    "sam-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:san-holo",
-   "name": "San Holo",
-   "key": "san-holo",
-   "performers": [
-    "san-holo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:shmitty-b2b-no-requests",
-   "name": "Shmitty b2b No Requests",
-   "key": "shmitty-b2b-no-requests",
-   "performers": [
-    "shmitty",
-    "no-requests"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:sinden",
-   "name": "Sinden",
-   "key": "sinden",
-   "performers": [
-    "sinden"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "diplo"
    ]
   },
   {
@@ -971,63 +136,47 @@
    "key": "slushii",
    "performers": [
     "slushii"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:snails",
-   "name": "Snails",
-   "key": "snails",
+   "id": "edc-las-vegas-2018:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
    "performers": [
-    "snails"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "alan-walker"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:sub-zero-project",
-   "name": "Sub Zero Project",
-   "key": "sub-zero-project",
+   "id": "edc-las-vegas-2018:adin",
+   "name": "ADIN",
+   "key": "adin",
    "performers": [
-    "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "adin"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:subset",
-   "name": "Subset",
-   "key": "subset",
+   "id": "edc-las-vegas-2018:chris-lake-b2b-chris-lorenzo",
+   "name": "Chris Lake B2B Chris Lorenzo",
+   "key": "chris-lake-b2b-chris-lorenzo",
    "performers": [
-    "subset"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chris-lake",
+    "chris-lorenzo"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:virtual-self",
-   "name": "Virtual Self",
-   "key": "virtual-self",
+   "id": "edc-las-vegas-2018:parker",
+   "name": "Parker",
+   "key": "parker",
    "performers": [
-    "virtual-self"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "parker"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
    ]
   },
   {
@@ -1036,11 +185,479 @@
    "key": "whethan",
    "performers": [
     "whethan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:mike-will-made-it",
+   "name": "Mike WiLL Made-It",
+   "key": "mike-will-made-it",
+   "performers": [
+    "mike-will-made-it"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:loudpvck",
+   "name": "Loudpvck",
+   "key": "loudpvck",
+   "performers": [
+    "loudpvck"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:robotaki",
+   "name": "Robotaki",
+   "key": "robotaki",
+   "performers": [
+    "robotaki"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:gryffin-dj-set",
+   "name": "Gryffin (DJ Set)",
+   "key": "gryffin-dj-set",
+   "performers": [
+    "gryffin-dj-set"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:virtual-self",
+   "name": "Virtual Self",
+   "key": "virtual-self",
+   "performers": [
+    "virtual-self"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:nghtmre-and-slander-present-gud-vibrations",
+   "name": "NGHTMRE & SLANDER present Gud Vibrations",
+   "key": "nghtmre-and-slander-present-gud-vibrations",
+   "performers": [
+    "nghtmre-and-slander-present-gud-vibrations"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:mija",
+   "name": "Mija",
+   "key": "mija",
+   "performers": [
+    "mija"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:shmitty-b2b-no-requests",
+   "name": "Shmitty B2B No Requests",
+   "key": "shmitty-b2b-no-requests",
+   "performers": [
+    "shmitty",
+    "no-requests"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:lauren-lane",
+   "name": "Lauren Lane",
+   "key": "lauren-lane",
+   "performers": [
+    "lauren-lane"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:latmun",
+   "name": "Latmun",
+   "key": "latmun",
+   "performers": [
+    "latmun"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:cirez-d",
+   "name": "Cirez D",
+   "key": "cirez-d",
+   "performers": [
+    "cirez-d"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:fury-b2b-fallen",
+   "name": "Fury B2B Fallen",
+   "key": "fury-b2b-fallen",
+   "performers": [
+    "fury",
+    "fallen"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:yheti-b2b-toadface",
+   "name": "Yheti B2B Toadface",
+   "key": "yheti-b2b-toadface",
+   "performers": [
+    "yheti",
+    "toadface"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:calyx-and-teebee-b2b-break",
+   "name": "Calyx & TeeBee B2B Break",
+   "key": "calyx-and-teebee-b2b-break",
+   "performers": [
+    "calyx-and-teebee",
+    "break"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:boogie-t-b2b-squnto",
+   "name": "Boogie T B2B Squnto",
+   "key": "boogie-t-b2b-squnto",
+   "performers": [
+    "boogie-t",
+    "squnto"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:herobust",
+   "name": "Herobust",
+   "key": "herobust",
+   "performers": [
+    "herobust"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:g-jones-b2b-eprom",
+   "name": "G Jones B2B Eprom",
+   "key": "g-jones-b2b-eprom",
+   "performers": [
+    "g-jones",
+    "eprom"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:flux-pavilion-b2b-doctor-p",
+   "name": "Flux Pavilion B2B Doctor P",
+   "key": "flux-pavilion-b2b-doctor-p",
+   "performers": [
+    "flux-pavilion",
+    "doctor-p"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:pendulum-dj-set",
+   "name": "Pendulum (DJ Set)",
+   "key": "pendulum-dj-set",
+   "performers": [
+    "pendulum-dj-set"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:eptic",
+   "name": "Eptic",
+   "key": "eptic",
+   "performers": [
+    "eptic"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:keiji",
+   "name": "Keiji",
+   "key": "keiji",
+   "performers": [
+    "keiji"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:pulsatorz",
+   "name": "Pulsatorz",
+   "key": "pulsatorz",
+   "performers": [
+    "pulsatorz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dr-phunk",
+   "name": "Dr Phunk",
+   "key": "dr-phunk",
+   "performers": [
+    "dr-phunk"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:adrenalize",
+   "name": "Adrenalize",
+   "key": "adrenalize",
+   "performers": [
+    "adrenalize"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dj-stephanie-b2b-lady-faith",
+   "name": "DJ Stephanie B2B Lady Faith",
+   "key": "dj-stephanie-b2b-lady-faith",
+   "performers": [
+    "dj-stephanie",
+    "lady-faith"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
+   "performers": [
+    "angerfist"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:digital-punk",
+   "name": "Digital Punk",
+   "key": "digital-punk",
+   "performers": [
+    "digital-punk"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ganesh",
+   "name": "Ganesh",
+   "key": "ganesh",
+   "performers": [
+    "ganesh"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sam-jones",
+   "name": "Sam Jones",
+   "key": "sam-jones",
+   "performers": [
+    "sam-jones"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:animato",
+   "name": "Animato",
+   "key": "animato",
+   "performers": [
+    "animato"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jordan-suckley-presents-3fect",
+   "name": "Jordan Suckley presents 3FECT",
+   "key": "jordan-suckley-presents-3fect",
+   "performers": [
+    "jordan-suckley-presents-3fect"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:cold-blue",
+   "name": "Cold Blue",
+   "key": "cold-blue",
+   "performers": [
+    "cold-blue"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:alpha-9",
+   "name": "ALPHA 9",
+   "key": "alpha-9",
+   "performers": [
+    "alpha-9"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dash-berlin-classics-set",
+   "name": "Dash Berlin (Classics Set)",
+   "key": "dash-berlin-classics-set",
+   "performers": [
+    "dash-berlin-classics-set"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:john-00-fleming",
+   "name": "John 00 Fleming",
+   "key": "john-00-fleming",
+   "performers": [
+    "john-00-fleming"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:avalon",
+   "name": "Avalon",
+   "key": "avalon",
+   "performers": [
+    "avalon"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:mister-blaqk",
+   "name": "Mister Blaqk",
+   "key": "mister-blaqk",
+   "performers": [
+    "mister-blaqk"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dateless",
+   "name": "Dateless",
+   "key": "dateless",
+   "performers": [
+    "dateless"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sinden-b2b-lo-99",
+   "name": "Sinden B2B LO'99",
+   "key": "sinden-b2b-lo-99",
+   "performers": [
+    "sinden",
+    "lo-99"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jack-beats",
+   "name": "Jack Beats",
+   "key": "jack-beats",
+   "performers": [
+    "jack-beats"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:redlight",
+   "name": "Redlight",
+   "key": "redlight",
+   "performers": [
+    "redlight"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
    ]
   },
   {
@@ -1049,11 +666,14 @@
    "key": "will-clarke",
    "performers": [
     "will-clarke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
+   "performers": [
+    "chris-lorenzo"
    ]
   },
   {
@@ -1062,11 +682,111 @@
    "key": "wongo",
    "performers": [
     "wongo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jace-mek",
+   "name": "Jace Mek",
+   "key": "jace-mek",
+   "performers": [
+    "jace-mek"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jason-woo",
+   "name": "Jason Woo",
+   "key": "jason-woo",
+   "performers": [
+    "jason-woo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:soon-ish",
+   "name": "Soon(ish)",
+   "key": "soon-ish",
+   "performers": [
+    "soon-ish"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sean-lamb",
+   "name": "Sean Lamb",
+   "key": "sean-lamb",
+   "performers": [
+    "sean-lamb"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:530",
+   "name": "530",
+   "key": "530",
+   "performers": [
+    "530"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:subset",
+   "name": "Subset",
+   "key": "subset",
+   "performers": [
+    "subset"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:astronomar",
+   "name": "Astronomar",
+   "key": "astronomar",
+   "performers": [
+    "astronomar"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:mk-b2b-will-clarke",
+   "name": "MK B2B Will Clarke",
+   "key": "mk-b2b-will-clarke",
+   "performers": [
+    "mk",
+    "will-clarke"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:subrhythmic",
+   "name": "Subrhythmic",
+   "key": "subrhythmic",
+   "performers": [
+    "subrhythmic"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:r3ll",
+   "name": "R3LL",
+   "key": "r3ll",
+   "performers": [
+    "r3ll"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:charlie",
+   "name": "Charlie",
+   "key": "charlie",
+   "performers": [
+    "charlie"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:griffin-stoller",
+   "name": "Griffin Stoller",
+   "key": "griffin-stoller",
+   "performers": [
+    "griffin-stoller"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:yuuki-yoshiyama",
+   "name": "Yuuki Yoshiyama",
+   "key": "yuuki-yoshiyama",
+   "performers": [
+    "yuuki-yoshiyama"
    ]
   },
   {
@@ -1075,863 +795,280 @@
    "key": "xie",
    "performers": [
     "xie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:yeti-b2b-toadface",
-   "name": "Yeti b2b Toadface",
-   "key": "yeti-b2b-toadface",
+   "id": "edc-las-vegas-2018:purge",
+   "name": "Purge",
+   "key": "purge",
    "performers": [
-    "yeti",
-    "toadface"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "purge"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:4b",
-   "name": "4B",
-   "key": "4b",
+   "id": "edc-las-vegas-2018:christofi",
+   "name": "Christofi",
+   "key": "christofi",
    "performers": [
-    "4b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "christofi"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
+   "id": "edc-las-vegas-2018:maximus-c",
+   "name": "Maximus C",
+   "key": "maximus-c",
    "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "maximus-c"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:andrew-bayer",
-   "name": "Andrew Bayer",
-   "key": "andrew-bayer",
+   "id": "edc-las-vegas-2018:kaskade-presents-strobelite-seduction",
+   "name": "Kaskade presents: Strobelite Seduction",
+   "key": "kaskade-presents-strobelite-seduction",
    "performers": [
-    "andrew-bayer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kaskade-presents-strobelite-seduction"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:andy-c",
-   "name": "Andy C",
-   "key": "andy-c",
+   "id": "edc-las-vegas-2018:mr-brooks",
+   "name": "Mr. Brooks",
+   "key": "mr-brooks",
    "performers": [
-    "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mr-brooks"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
+   "id": "edc-las-vegas-2018:niko-zografos",
+   "name": "Niko Zografos",
+   "key": "niko-zografos",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "niko-zografos"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:atmozfears",
-   "name": "Atmozfears",
-   "key": "atmozfears",
+   "id": "edc-las-vegas-2018:michael-bricker",
+   "name": "Michael Bricker",
+   "key": "michael-bricker",
    "performers": [
-    "atmozfears"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "michael-bricker"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:bijou",
-   "name": "BIJOU",
-   "key": "bijou",
+   "id": "edc-las-vegas-2018:etc-etc",
+   "name": "ETC!ETC!",
+   "key": "etc-etc",
    "performers": [
-    "bijou"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "etc-etc"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:blankface",
-   "name": "Blankface",
-   "key": "blankface",
+   "id": "edc-las-vegas-2018:hami",
+   "name": "HAMi",
+   "key": "hami",
    "performers": [
-    "blankface"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "hami"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:bloodthinnerz",
-   "name": "Bloodthinnerz",
-   "key": "bloodthinnerz",
+   "id": "edc-las-vegas-2018:cult-classique",
+   "name": "Cult Classique",
+   "key": "cult-classique",
    "performers": [
-    "bloodthinnerz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cult-classique"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:carmada",
-   "name": "Carmada",
-   "key": "carmada",
+   "id": "edc-las-vegas-2018:speaker-honey-b2b-roswell",
+   "name": "Speaker Honey B2B Roswell",
+   "key": "speaker-honey-b2b-roswell",
    "performers": [
-    "carmada"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "speaker-honey",
+    "roswell"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:cheat-codes",
-   "name": "Cheat Codes",
-   "key": "cheat-codes",
+   "id": "edc-las-vegas-2018:chris-jay",
+   "name": "Chris Jay",
+   "key": "chris-jay",
    "performers": [
-    "cheat-codes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chris-jay"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
+   "id": "edc-las-vegas-2018:flashgang",
+   "name": "FlashGang",
+   "key": "flashgang",
    "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "flashgang"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:code-black",
-   "name": "Code Black",
-   "key": "code-black",
+   "id": "edc-las-vegas-2018:phill-rollins",
+   "name": "Phill Rollins",
+   "key": "phill-rollins",
    "performers": [
-    "code-black"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "phill-rollins"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:crankdat-b2b-dirty-audio",
-   "name": "Crankdat b2b Dirty Audio",
-   "key": "crankdat-b2b-dirty-audio",
+   "id": "edc-las-vegas-2018:wood-holly",
+   "name": "Wood Holly",
+   "key": "wood-holly",
    "performers": [
-    "crankdat",
-    "dirty-audio"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wood-holly"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dabin",
-   "name": "Dabin",
-   "key": "dabin",
+   "id": "edc-las-vegas-2018:brandon-elliot",
+   "name": "Brandon Elliot",
+   "key": "brandon-elliot",
    "performers": [
-    "dabin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "brandon-elliot"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:darksiderz-b2b-mekanikal",
-   "name": "Darksiderz b2b Mekanikal",
-   "key": "darksiderz-b2b-mekanikal",
+   "id": "edc-las-vegas-2018:freefall",
+   "name": "FreeFall",
+   "key": "freefall",
    "performers": [
-    "darksiderz",
-    "mekanikal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "freefall"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:daren-styles",
-   "name": "Daren Styles",
-   "key": "daren-styles",
+   "id": "edc-las-vegas-2018:morelia-b2b-sang-froyd",
+   "name": "Morelia B2B Sang Froyd",
+   "key": "morelia-b2b-sang-froyd",
    "performers": [
-    "daren-styles"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "morelia",
+    "sang-froyd"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:datsik",
-   "name": "Datsik",
-   "key": "datsik",
+   "id": "edc-las-vegas-2018:assembly",
+   "name": "Assembly",
+   "key": "assembly",
    "performers": [
-    "datsik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "assembly"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:definitive",
-   "name": "Definitive",
-   "key": "definitive",
+   "id": "edc-las-vegas-2018:wavedash",
+   "name": "Wavedash",
+   "key": "wavedash",
    "performers": [
-    "definitive"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "wavedash"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:detlev",
-   "name": "Detlev",
-   "key": "detlev",
+   "id": "edc-las-vegas-2018:sharps",
+   "name": "Sharps",
+   "key": "sharps",
    "performers": [
-    "detlev"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sharps"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dr-fresch",
-   "name": "Dr. Fresch",
-   "key": "dr-fresch",
+   "id": "edc-las-vegas-2018:cazztek",
+   "name": "Cazztek",
+   "key": "cazztek",
    "performers": [
-    "dr-fresch"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cazztek"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dr-rude",
-   "name": "Dr. Rude",
-   "key": "dr-rude",
+   "id": "edc-las-vegas-2018:swage",
+   "name": "Swage",
+   "key": "swage",
    "performers": [
-    "dr-rude"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "swage"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:droeloe",
-   "name": "Droeloe",
-   "key": "droeloe",
+   "id": "edc-las-vegas-2018:jayceeoh",
+   "name": "Jayceeoh",
+   "key": "jayceeoh",
    "performers": [
-    "droeloe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jayceeoh"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:ekali",
-   "name": "Ekali",
-   "key": "ekali",
+   "id": "edc-las-vegas-2018:sam-f",
+   "name": "Sam F",
+   "key": "sam-f",
    "performers": [
-    "ekali"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sam-f"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:fisher",
-   "name": "Fisher",
-   "key": "fisher",
+   "id": "edc-las-vegas-2018:kayoh",
+   "name": "Kayoh",
+   "key": "kayoh",
    "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kayoh"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:gabriel-and-dresden",
-   "name": "Gabriel & Dresden",
-   "key": "gabriel-and-dresden",
+   "id": "edc-las-vegas-2018:benda",
+   "name": "Benda",
+   "key": "benda",
    "performers": [
-    "gabriel-and-dresden"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "benda"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:genix-b2b-sunny-lax",
-   "name": "Genix b2b Sunny Lax",
-   "key": "genix-b2b-sunny-lax",
+   "id": "edc-las-vegas-2018:bawsfyte",
+   "name": "BawsFyte",
+   "key": "bawsfyte",
    "performers": [
-    "genix",
-    "sunny-lax"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bawsfyte"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:gentlemens-club",
-   "name": "Gentlemens Club",
-   "key": "gentlemens-club",
+   "id": "edc-las-vegas-2018:primal-luxe",
+   "name": "Primal Luxe",
+   "key": "primal-luxe",
    "performers": [
-    "gentlemens-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "primal-luxe"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:gorgon-city",
-   "name": "Gorgon City",
-   "key": "gorgon-city",
+   "id": "edc-las-vegas-2018:choppa-dunks",
+   "name": "Choppa Dunks",
+   "key": "choppa-dunks",
    "performers": [
-    "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "choppa-dunks"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:green-velvet-presents-la-la-land",
-   "name": "Green Velvet presents La La Land",
-   "key": "green-velvet-presents-la-la-land",
+   "id": "edc-las-vegas-2018:ilo-ilo",
+   "name": "ilo ilo",
+   "key": "ilo-ilo",
    "performers": [
-    "green-velvet-presents-la-la-land"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ilo-ilo"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:grum",
-   "name": "Grum",
-   "key": "grum",
+   "id": "edc-las-vegas-2018:bones",
+   "name": "Bones",
+   "key": "bones",
    "performers": [
-    "grum"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bones"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:gta",
-   "name": "GTA",
-   "key": "gta",
+   "id": "edc-las-vegas-2018:ldru",
+   "name": "LDRU",
+   "key": "ldru",
    "performers": [
-    "gta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ldru"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:habstrakt",
-   "name": "Habstrakt",
-   "key": "habstrakt",
+   "id": "edc-las-vegas-2018:yahtzel",
+   "name": "Yahtzel",
+   "key": "yahtzel",
    "performers": [
-    "habstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
-   "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:ilan-bluestone",
-   "name": "Ilan Bluestone",
-   "key": "ilan-bluestone",
-   "performers": [
-    "ilan-bluestone"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:illenium",
-   "name": "Illenium",
-   "key": "illenium",
-   "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jason-ross",
-   "name": "Jason Ross",
-   "key": "jason-ross",
-   "performers": [
-    "jason-ross"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jauz",
-   "name": "Jauz",
-   "key": "jauz",
-   "performers": [
-    "jauz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
-   "performers": [
-    "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:kittens",
-   "name": "Kittens",
-   "key": "kittens",
-   "performers": [
-    "kittens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:kshmr",
-   "name": "KSHMR",
-   "key": "kshmr",
-   "performers": [
-    "kshmr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:kygo",
-   "name": "Kygo",
-   "key": "kygo",
-   "performers": [
-    "kygo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:loadstar-b2b-mind-vortex",
-   "name": "Loadstar b2b Mind Vortex",
-   "key": "loadstar-b2b-mind-vortex",
-   "performers": [
-    "loadstar",
-    "mind-vortex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:london-on-da-track",
-   "name": "London On Da Track",
-   "key": "london-on-da-track",
-   "performers": [
-    "london-on-da-track"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mariana-bo",
-   "name": "Mariana Bo",
-   "key": "mariana-bo",
-   "performers": [
-    "mariana-bo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:marshmello",
-   "name": "marshmello",
-   "key": "marshmello",
-   "performers": [
-    "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:master-of-the-people",
-   "name": "Master Of The People",
-   "key": "master-of-the-people",
-   "performers": [
-    "master-of-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:matt-medved",
-   "name": "Matt Medved",
-   "key": "matt-medved",
-   "performers": [
-    "matt-medved"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:maze",
-   "name": "Maze",
-   "key": "maze",
-   "performers": [
-    "maze"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:mele",
-   "name": "Mele",
-   "key": "mele",
-   "performers": [
-    "mele"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:moksi",
-   "name": "Moksi",
-   "key": "moksi",
-   "performers": [
-    "moksi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:notorious-two",
-   "name": "Notorious Two",
-   "key": "notorious-two",
-   "performers": [
-    "notorious-two"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:oliver-smith",
-   "name": "Oliver Smith",
-   "key": "oliver-smith",
-   "performers": [
-    "oliver-smith"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:ookay-live",
-   "name": "Ookay (Live)",
-   "key": "ookay-live",
-   "performers": [
-    "ookay-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:sage-armstrong",
-   "name": "Sage Armstrong",
-   "key": "sage-armstrong",
-   "performers": [
-    "sage-armstrong"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:saymyname",
-   "name": "SAYMYNAME",
-   "key": "saymyname",
-   "performers": [
-    "saymyname"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:shimon-b2b-benny-l",
-   "name": "Shimon b2b Benny L",
-   "key": "shimon-b2b-benny-l",
-   "performers": [
-    "shimon",
-    "benny-l"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:satin",
-   "name": "Satin",
-   "key": "satin",
-   "performers": [
-    "satin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:snavs",
-   "name": "Snavs",
-   "key": "snavs",
-   "performers": [
-    "snavs"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:solardo-b2b-camelphat",
-   "name": "Solardo b2b Camelphat",
-   "key": "solardo-b2b-camelphat",
-   "performers": [
-    "solardo",
-    "camelphat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:space-jesus",
-   "name": "Space Jesus",
-   "key": "space-jesus",
-   "performers": [
-    "space-jesus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:spencer-brown",
-   "name": "Spencer Brown",
-   "key": "spencer-brown",
-   "performers": [
-    "spencer-brown"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "yahtzel"
    ]
   },
   {
@@ -1940,63 +1077,62 @@
    "key": "strange-club",
    "performers": [
     "strange-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:suae",
-   "name": "Suae",
-   "key": "suae",
+   "id": "edc-las-vegas-2018:moksi",
+   "name": "Moksi",
+   "key": "moksi",
    "performers": [
-    "suae"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "moksi"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jauz",
+   "name": "Jauz",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
    ]
   },
   {
    "id": "edc-las-vegas-2018:tiesto",
-   "name": "Tiesto",
+   "name": "Tiësto",
    "key": "tiesto",
    "performers": [
     "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:tnt-aka-technoboy-n-tuneboy",
-   "name": "TNT aka Technoboy N Tuneboy",
-   "key": "tnt-aka-technoboy-n-tuneboy",
+   "id": "edc-las-vegas-2018:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
    "performers": [
-    "tnt-aka-technoboy-n-tuneboy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "marshmello"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:toneshifterz",
-   "name": "Toneshifterz",
-   "key": "toneshifterz",
+   "id": "edc-las-vegas-2018:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
    "performers": [
-    "toneshifterz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "nghtmre"
    ]
   },
   {
@@ -2005,76 +1141,70 @@
    "key": "vini-vici",
    "performers": [
     "vini-vici"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:volac",
-   "name": "Volac",
-   "key": "volac",
+   "id": "edc-las-vegas-2018:bix-king",
+   "name": "Bix King",
+   "key": "bix-king",
    "performers": [
-    "volac"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bix-king"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:wasted-penguinz",
-   "name": "Wasted Penguinz",
-   "key": "wasted-penguinz",
+   "id": "edc-las-vegas-2018:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
    "performers": [
-    "wasted-penguinz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ac-slater"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:yellow-claw",
-   "name": "Yellow Claw",
-   "key": "yellow-claw",
+   "id": "edc-las-vegas-2018:dabin",
+   "name": "Dabin",
+   "key": "dabin",
    "performers": [
-    "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dabin"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:yultron",
-   "name": "Yultron",
-   "key": "yultron",
+   "id": "edc-las-vegas-2018:kittens",
+   "name": "Kittens",
+   "key": "kittens",
    "performers": [
-    "yultron"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kittens"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:yuki-yoshiyama",
-   "name": "Yuki Yoshiyama",
-   "key": "yuki-yoshiyama",
+   "id": "edc-las-vegas-2018:london-on-da-track",
+   "name": "London On Da Track",
+   "key": "london-on-da-track",
    "performers": [
-    "yuki-yoshiyama"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "london-on-da-track"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ookay-live",
+   "name": "Ookay (Live)",
+   "key": "ookay-live",
+   "performers": [
+    "ookay-live"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ekali",
+   "name": "Ekali",
+   "key": "ekali",
+   "performers": [
+    "ekali"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
    ]
   },
   {
@@ -2083,627 +1213,843 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:12th-planet-b2b-kill-the-noise",
-   "name": "12th Planet b2b Kill The Noise",
-   "key": "12th-planet-b2b-kill-the-noise",
+   "id": "edc-las-vegas-2018:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
    "performers": [
-    "12th-planet",
-    "kill-the-noise"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kayzo"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
+   "id": "edc-las-vegas-2018:yultron",
+   "name": "Yultron",
+   "key": "yultron",
    "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yultron"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:adriatique",
-   "name": "Adriatique",
-   "key": "adriatique",
+   "id": "edc-las-vegas-2018:habstrakt",
+   "name": "Habstrakt",
+   "key": "habstrakt",
    "performers": [
-    "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "habstrakt"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:afk-b2b-svdden-death",
-   "name": "AFK b2b SVDDEN DEATH",
-   "key": "afk-b2b-svdden-death",
+   "id": "edc-las-vegas-2018:mariana-bo",
+   "name": "Mariana Bo",
+   "key": "mariana-bo",
    "performers": [
-    "afk",
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mariana-bo"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "edc-las-vegas-2018:droeloe",
+   "name": "Droeloe",
+   "key": "droeloe",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "droeloe"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:anime-b2b-mad-dog",
-   "name": "Anime b2b Mad Dog",
-   "key": "anime-b2b-mad-dog",
+   "id": "edc-las-vegas-2018:4b",
+   "name": "4B",
+   "key": "4b",
    "performers": [
-    "anime",
-    "mad-dog"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "4b"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:arkham-knights",
-   "name": "Arkham Knights",
-   "key": "arkham-knights",
+   "id": "edc-las-vegas-2018:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
    "performers": [
-    "arkham-knights"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hardwell"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:atb",
-   "name": "ATB",
-   "key": "atb",
+   "id": "edc-las-vegas-2018:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
    "performers": [
-    "atb"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "armin-van-buuren"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:big-wild",
-   "name": "Big Wild",
-   "key": "big-wild",
+   "id": "edc-las-vegas-2018:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
    "performers": [
-    "big-wild"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yellow-claw"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:the-binches-dotcom-kayzo-ookay-yultron",
-   "name": "The Binches (Dotcom, Kayzo, Ookay, Yultron)",
-   "key": "the-binches-dotcom-kayzo-ookay-yultron",
+   "id": "edc-las-vegas-2018:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
    "performers": [
-    "the-binches-dotcom-kayzo-ookay-yultron"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kshmr"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
+   "id": "edc-las-vegas-2018:cheat-codes",
+   "name": "Cheat Codes",
+   "key": "cheat-codes",
    "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cheat-codes"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:blackgummy",
-   "name": "Blackgummy",
-   "key": "blackgummy",
+   "id": "edc-las-vegas-2018:mele",
+   "name": "Melé",
+   "key": "mele",
    "performers": [
-    "blackgummy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mele"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:blastoyz",
-   "name": "Blastoyz",
-   "key": "blastoyz",
+   "id": "edc-las-vegas-2018:detlef",
+   "name": "Detlef",
+   "key": "detlef",
    "performers": [
-    "blastoyz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "detlef"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:borgeous",
-   "name": "Borgeous",
-   "key": "borgeous",
+   "id": "edc-las-vegas-2018:solardo-b2b-camelphat",
+   "name": "Solardo B2B CamelPhat",
+   "key": "solardo-b2b-camelphat",
    "performers": [
-    "borgeous"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "solardo",
+    "camelphat"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:born-dirty",
-   "name": "Born Dirty",
-   "key": "born-dirty",
+   "id": "edc-las-vegas-2018:tiga",
+   "name": "Tiga",
+   "key": "tiga",
    "performers": [
-    "born-dirty"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tiga"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:boys-noize",
-   "name": "Boys Noize",
-   "key": "boys-noize",
+   "id": "edc-las-vegas-2018:the-black-madonna-b2b-tiga",
+   "name": "The Black Madonna B2B Tiga",
+   "key": "the-black-madonna-b2b-tiga",
    "performers": [
-    "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-black-madonna",
+    "tiga"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:caspa",
-   "name": "Caspa",
-   "key": "caspa",
+   "id": "edc-las-vegas-2018:the-black-madonna",
+   "name": "The Black Madonna",
+   "key": "the-black-madonna",
    "performers": [
-    "caspa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-black-madonna"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
+   "id": "edc-las-vegas-2018:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
    "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gorgon-city"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:conrank",
-   "name": "Conrank",
-   "key": "conrank",
+   "id": "edc-las-vegas-2018:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
    "performers": [
-    "conrank"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "green-velvet"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:coone",
-   "name": "Coone",
-   "key": "coone",
+   "id": "edc-las-vegas-2018:green-velvet-b2b-gorgon-city-b2b-detlef",
+   "name": "Green Velvet B2B Gorgon City B2B Detlef",
+   "key": "green-velvet-b2b-gorgon-city-b2b-detlef",
    "performers": [
-    "coone"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "green-velvet",
+    "gorgon-city",
+    "detlef"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
+   "id": "edc-las-vegas-2018:blankface-b2b-svgmaze-b2b-bloodthinnerz-b2b-definitive",
+   "name": "Blankface B2B Svgmaze B2B BloodThinnerz B2B Definitive",
+   "key": "blankface-b2b-svgmaze-b2b-bloodthinnerz-b2b-definitive",
    "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "blankface",
+    "svgmaze",
+    "bloodthinnerz",
+    "definitive"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:crime-family",
-   "name": "Crime Family",
-   "key": "crime-family",
+   "id": "edc-las-vegas-2018:shimon-b2b-benny-l",
+   "name": "Shimon B2B Benny L",
+   "key": "shimon-b2b-benny-l",
    "performers": [
-    "crime-family"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "shimon",
+    "benny-l"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dash-berlin",
-   "name": "Dash Berlin",
-   "key": "dash-berlin",
+   "id": "edc-las-vegas-2018:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
    "performers": [
-    "dash-berlin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "space-jesus"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dirt-monkey",
-   "name": "Dirt Monkey",
-   "key": "dirt-monkey",
+   "id": "edc-las-vegas-2018:loadstar-b2b-mind-vortex",
+   "name": "Loadstar B2B Mind Vortex",
+   "key": "loadstar-b2b-mind-vortex",
    "performers": [
-    "dirt-monkey"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "loadstar",
+    "mind-vortex"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dj-hype-b2b-hazard",
-   "name": "DJ Hype b2b Hazard",
-   "key": "dj-hype-b2b-hazard",
+   "id": "edc-las-vegas-2018:crankdat-b2b-dirty-audio",
+   "name": "Crankdat B2B Dirty Audio",
+   "key": "crankdat-b2b-dirty-audio",
    "performers": [
-    "dj-hype",
-    "hazard"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "crankdat",
+    "dirty-audio"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dj-isaac",
-   "name": "DJ Isaac",
-   "key": "dj-isaac",
+   "id": "edc-las-vegas-2018:saymyname",
+   "name": "SayMyName",
+   "key": "saymyname",
    "performers": [
-    "dj-isaac"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "saymyname"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dj-mustard",
-   "name": "DJ Mustard",
-   "key": "dj-mustard",
+   "id": "edc-las-vegas-2018:gta",
+   "name": "GTA",
+   "key": "gta",
    "performers": [
-    "dj-mustard"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gta"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:don-diablo",
-   "name": "Don Diablo",
-   "key": "don-diablo",
+   "id": "edc-las-vegas-2018:excision-detox-set",
+   "name": "Excision (Detox Set)",
+   "key": "excision-detox-set",
    "performers": [
-    "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "excision-detox-set"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:drumsound-and-bassline-smith",
-   "name": "Drumsound & Bassline Smith",
-   "key": "drumsound-and-bassline-smith",
+   "id": "edc-las-vegas-2018:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
    "performers": [
-    "drumsound-and-bassline-smith"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "andy-c"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:dubloadz-b2b-monxx",
-   "name": "Dubloadz b2b Monxx",
-   "key": "dubloadz-b2b-monxx",
+   "id": "edc-las-vegas-2018:gentlemens-club",
+   "name": "Gentlemens Club",
+   "key": "gentlemens-club",
    "performers": [
-    "dubloadz",
-    "monxx"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gentlemens-club"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:elephante",
-   "name": "Elephante",
-   "key": "elephante",
+   "id": "edc-las-vegas-2018:suae",
+   "name": "Suae",
+   "key": "suae",
    "performers": [
-    "elephante"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "suae"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:eric-prydz",
-   "name": "Eric Prydz",
-   "key": "eric-prydz",
+   "id": "edc-las-vegas-2018:darksiderz-b2b-mekanikal",
+   "name": "Darksiderz B2B Mekanikal",
+   "key": "darksiderz-b2b-mekanikal",
    "performers": [
-    "eric-prydz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "darksiderz",
+    "mekanikal"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:ferry-corsten",
-   "name": "Ferry Corsten",
-   "key": "ferry-corsten",
+   "id": "edc-las-vegas-2018:dr-rude",
+   "name": "Dr. Rude",
+   "key": "dr-rude",
    "performers": [
-    "ferry-corsten"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dr-rude"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:gammer",
-   "name": "Gammer",
-   "key": "gammer",
+   "id": "edc-las-vegas-2018:toneshifterz",
+   "name": "Toneshifterz",
+   "key": "toneshifterz",
    "performers": [
+    "toneshifterz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:atmozfears",
+   "name": "Atmozfears",
+   "key": "atmozfears",
+   "performers": [
+    "atmozfears"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:wasted-penguinz",
+   "name": "Wasted Penguinz",
+   "key": "wasted-penguinz",
+   "performers": [
+    "wasted-penguinz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:tnt",
+   "name": "TNT",
+   "key": "tnt",
+   "performers": [
+    "tnt"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:code-black",
+   "name": "Code Black",
+   "key": "code-black",
+   "performers": [
+    "code-black"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:notorious-two",
+   "name": "Notorious Two",
+   "key": "notorious-two",
+   "performers": [
+    "notorious-two"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:spencer-brown",
+   "name": "Spencer Brown",
+   "key": "spencer-brown",
+   "performers": [
+    "spencer-brown"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:oliver-smith",
+   "name": "Oliver Smith",
+   "key": "oliver-smith",
+   "performers": [
+    "oliver-smith"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:gabriel-and-dresden",
+   "name": "Gabriel & Dresden",
+   "key": "gabriel-and-dresden",
+   "performers": [
+    "gabriel-and-dresden"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:grum",
+   "name": "Grum",
+   "key": "grum",
+   "performers": [
+    "grum"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:andrew-bayer",
+   "name": "Andrew Bayer",
+   "key": "andrew-bayer",
+   "performers": [
+    "andrew-bayer"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jason-ross",
+   "name": "Jason Ross",
+   "key": "jason-ross",
+   "performers": [
+    "jason-ross"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:genix-b2b-sunny-lax",
+   "name": "Genix B2B Sunny Lax",
+   "key": "genix-b2b-sunny-lax",
+   "performers": [
+    "genix",
+    "sunny-lax"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sage-armstrong",
+   "name": "Sage Armstrong",
+   "key": "sage-armstrong",
+   "performers": [
+    "sage-armstrong"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:bijou",
+   "name": "Bijou",
+   "key": "bijou",
+   "performers": [
+    "bijou"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dr-fresch",
+   "name": "Dr. Fresch",
+   "key": "dr-fresch",
+   "performers": [
+    "dr-fresch"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:carmada",
+   "name": "Carmada",
+   "key": "carmada",
+   "performers": [
+    "carmada"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:volac",
+   "name": "Volac",
+   "key": "volac",
+   "performers": [
+    "volac"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:mahalo",
+   "name": "Mahalo",
+   "key": "mahalo",
+   "performers": [
+    "mahalo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:thomas-garcia",
+   "name": "Thomas Garcia",
+   "key": "thomas-garcia",
+   "performers": [
+    "thomas-garcia"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:drexler",
+   "name": "Drexler",
+   "key": "drexler",
+   "performers": [
+    "drexler"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:tristan-wells",
+   "name": "Tristan Wells",
+   "key": "tristan-wells",
+   "performers": [
+    "tristan-wells"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:lukas-rieger-x-johnny-doe",
+   "name": "Lukas Rieger x Johnny Doe",
+   "key": "lukas-rieger-x-johnny-doe",
+   "performers": [
+    "lukas-rieger-x-johnny-doe"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:master-of-the-people",
+   "name": "Master Of The People",
+   "key": "master-of-the-people",
+   "performers": [
+    "master-of-the-people"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:matt-medved",
+   "name": "Matt Medved",
+   "key": "matt-medved",
+   "performers": [
+    "matt-medved"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:double-dare",
+   "name": "Double Dare",
+   "key": "double-dare",
+   "performers": [
+    "double-dare"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:plvydvte",
+   "name": "Plvydvte",
+   "key": "plvydvte",
+   "performers": [
+    "plvydvte"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:landis",
+   "name": "Landis",
+   "key": "landis",
+   "performers": [
+    "landis"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:william-black",
+   "name": "William Black",
+   "key": "william-black",
+   "performers": [
+    "william-black"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:bkaye",
+   "name": "BKAYE",
+   "key": "bkaye",
+   "performers": [
+    "bkaye"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:fairlane",
+   "name": "Fairlane",
+   "key": "fairlane",
+   "performers": [
+    "fairlane"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:slumberjack",
+   "name": "Slumberjack",
+   "key": "slumberjack",
+   "performers": [
+    "slumberjack"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:drezo",
+   "name": "Drezo",
+   "key": "drezo",
+   "performers": [
+    "drezo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:far-out",
+   "name": "Far Out",
+   "key": "far-out",
+   "performers": [
+    "far-out"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ekali-b2b-dr-fresch",
+   "name": "Ekali B2B Dr. Fresch",
+   "key": "ekali-b2b-dr-fresch",
+   "performers": [
+    "ekali",
+    "dr-fresch"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:king-kavalier",
+   "name": "King Kavalier",
+   "key": "king-kavalier",
+   "performers": [
+    "king-kavalier"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:whereisalex",
+   "name": "whereisalex",
+   "key": "whereisalex",
+   "performers": [
+    "whereisalex"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:subshockers-b2b-xtroben",
+   "name": "SUBshockers B2B Xtroben",
+   "key": "subshockers-b2b-xtroben",
+   "performers": [
+    "subshockers",
+    "xtroben"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:cassio",
+   "name": "Cassio",
+   "key": "cassio",
+   "performers": [
+    "cassio"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:zoofunktion",
+   "name": "ZooFunktion",
+   "key": "zoofunktion",
+   "performers": [
+    "zoofunktion"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:geo",
+   "name": "Geo",
+   "key": "geo",
+   "performers": [
+    "geo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:bailo",
+   "name": "Bailo",
+   "key": "bailo",
+   "performers": [
+    "bailo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:wenzday-b2b-hami",
+   "name": "Wenzday B2B HAMi",
+   "key": "wenzday-b2b-hami",
+   "performers": [
+    "wenzday",
+    "hami"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dack-janiels-and-friends",
+   "name": "Dack Janiels & Friends",
+   "key": "dack-janiels-and-friends",
+   "performers": [
+    "dack-janiels-and-friends"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:harsh-records-takeover",
+   "name": "Harsh Records Takeover",
+   "key": "harsh-records-takeover",
+   "performers": [
+    "harsh-records-takeover"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:real-deal-montiel",
+   "name": "Real Deal Montiel",
+   "key": "real-deal-montiel",
+   "performers": [
+    "real-deal-montiel"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:johnny-darko",
+   "name": "Johnny Darko",
+   "key": "johnny-darko",
+   "performers": [
+    "johnny-darko"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sammy-legs-feat-tchilt",
+   "name": "Sammy Legs feat. TCHiLT",
+   "key": "sammy-legs-feat-tchilt",
+   "performers": [
+    "sammy-legs-feat-tchilt"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ruff-hauser",
+   "name": "Ruff Hauser",
+   "key": "ruff-hauser",
+   "performers": [
+    "ruff-hauser"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:roy-wilkins",
+   "name": "Roy Wilkins",
+   "key": "roy-wilkins",
+   "performers": [
+    "roy-wilkins"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:hush",
+   "name": "Hush",
+   "key": "hush",
+   "performers": [
+    "hush"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:olymp-us",
+   "name": "Olymp.us",
+   "key": "olymp-us",
+   "performers": [
+    "olymp-us"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:orri-and-friends",
+   "name": "Orri & Friends",
+   "key": "orri-and-friends",
+   "performers": [
+    "orri-and-friends"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:conro",
+   "name": "Conro",
+   "key": "conro",
+   "performers": [
+    "conro"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:grant",
+   "name": "Grant",
+   "key": "grant",
+   "performers": [
+    "grant"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:snavs",
+   "name": "Snavs",
+   "key": "snavs",
+   "performers": [
+    "snavs"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:lil-hank-and-friends",
+   "name": "Lil Hank & Friends",
+   "key": "lil-hank-and-friends",
+   "performers": [
+    "lil-hank-and-friends"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:seven-lions-b2b-dimibo",
+   "name": "Seven Lions B2B Dimibo",
+   "key": "seven-lions-b2b-dimibo",
+   "performers": [
+    "seven-lions",
+    "dimibo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:modestep-b2b-fox-stevenson-b2b-eliminate-b2b-myro",
+   "name": "Modestep B2B Fox Stevenson B2B Eliminate B2B Myro",
+   "key": "modestep-b2b-fox-stevenson-b2b-eliminate-b2b-myro",
+   "performers": [
+    "modestep",
+    "fox-stevenson",
+    "eliminate",
+    "myro"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:pegboard-nerds",
+   "name": "Pegboard Nerds",
+   "key": "pegboard-nerds",
+   "performers": [
+    "pegboard-nerds"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:darren-styles-b2b-gammer",
+   "name": "Darren Styles B2B Gammer",
+   "key": "darren-styles-b2b-gammer",
+   "performers": [
+    "darren-styles",
     "gammer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:gravedgr",
-   "name": "Gravedgr",
-   "key": "gravedgr",
+   "id": "edc-las-vegas-2018:birthdayy-partyy",
+   "name": "Birthdayy Partyy",
+   "key": "birthdayy-partyy",
    "performers": [
-    "gravedgr"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "birthdayy-partyy"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:headhunterz",
-   "name": "Headhunterz",
-   "key": "headhunterz",
+   "id": "edc-las-vegas-2018:wongo-b2b-jace-mek",
+   "name": "Wongo B2B Jace Mek",
+   "key": "wongo-b2b-jace-mek",
    "performers": [
-    "headhunterz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "wongo",
+    "jace-mek"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:hekler",
-   "name": "Hekler",
-   "key": "hekler",
+   "id": "edc-las-vegas-2018:brownies-and-lemonade",
+   "name": "Brownies & Lemonade",
+   "key": "brownies-and-lemonade",
    "performers": [
-    "hekler"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "brownies-and-lemonade"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:honey-soundystem",
-   "name": "Honey Soundystem",
-   "key": "honey-soundystem",
+   "id": "edc-las-vegas-2018:spaceprodigi",
+   "name": "spaceprodigi",
+   "key": "spaceprodigi",
    "performers": [
-    "honey-soundystem"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jessica-audiffred",
-   "name": "Jessica Audiffred",
-   "key": "jessica-audiffred",
-   "performers": [
-    "jessica-audiffred"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
-   "performers": [
-    "jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:junkie-kid",
-   "name": "Junkie Kid",
-   "key": "junkie-kid",
-   "performers": [
-    "junkie-kid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:k-d",
-   "name": "k?d",
-   "key": "k-d",
-   "performers": [
-    "k-d"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:khalid",
-   "name": "Khalid",
-   "key": "khalid",
-   "performers": [
-    "khalid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:maceo-plex",
-   "name": "Maceo Plex",
-   "key": "maceo-plex",
-   "performers": [
-    "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:markus-schulz",
-   "name": "Markus Schulz",
-   "key": "markus-schulz",
-   "performers": [
-    "markus-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "spaceprodigi"
    ]
   },
   {
@@ -2712,11 +2058,255 @@
    "key": "mercer",
    "performers": [
     "mercer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:slander",
+   "name": "SLANDER",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:chris-lake-b2b-fisher",
+   "name": "Chris Lake B2B Fisher",
+   "key": "chris-lake-b2b-fisher",
+   "performers": [
+    "chris-lake",
+    "fisher"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:alyx-ander",
+   "name": "Alyx Ander",
+   "key": "alyx-ander",
+   "performers": [
+    "alyx-ander"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:born-dirty",
+   "name": "Born Dirty",
+   "key": "born-dirty",
+   "performers": [
+    "born-dirty"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:big-wild",
+   "name": "Big Wild",
+   "key": "big-wild",
+   "performers": [
+    "big-wild"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:post-malone",
+   "name": "Post Malone",
+   "key": "post-malone",
+   "performers": [
+    "post-malone"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:tchami-x-malaa-no-redemption",
+   "name": "Tchami X Malaa [No Redemption]",
+   "key": "tchami-x-malaa-no-redemption",
+   "performers": [
+    "tchami-x-malaa-no-redemption"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dj-mustard",
+   "name": "DJ Mustard",
+   "key": "dj-mustard",
+   "performers": [
+    "dj-mustard"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:the-binches-dotcom-kayzo-ookay-and-yultron",
+   "name": "The Binches (Dotcom, Kayzo, Ookay & Yultron)",
+   "key": "the-binches-dotcom-kayzo-ookay-and-yultron",
+   "performers": [
+    "the-binches-dotcom-kayzo-ookay-and-yultron"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:elephante",
+   "name": "Elephante",
+   "key": "elephante",
+   "performers": [
+    "elephante"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:borgeous",
+   "name": "Borgeous",
+   "key": "borgeous",
+   "performers": [
+    "borgeous"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:k-d",
+   "name": "k?d",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:blackgummy",
+   "name": "BlackGummy",
+   "key": "blackgummy",
+   "performers": [
+    "blackgummy"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:honey-soundsystem",
+   "name": "Honey Soundsystem",
+   "key": "honey-soundsystem",
+   "performers": [
+    "honey-soundsystem"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:paul-woolford",
+   "name": "Paul Woolford",
+   "key": "paul-woolford",
+   "performers": [
+    "paul-woolford"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
    ]
   },
   {
@@ -2726,194 +2316,33 @@
    "performers": [
     "nightstalker",
     "soothsayer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:omair",
-   "name": "Omair",
-   "key": "omair",
+   "id": "edc-las-vegas-2018:drumsound-and-bassline-smith-b2b-tantrum-desire",
+   "name": "Drumsound & Bassline Smith B2B Tantrum Desire",
+   "key": "drumsound-and-bassline-smith-b2b-tantrum-desire",
    "performers": [
-    "omair"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "drumsound-and-bassline-smith",
+    "tantrum-desire"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:paul-van-dyk",
-   "name": "Paul Van Dyk",
-   "key": "paul-van-dyk",
+   "id": "edc-las-vegas-2018:afk-b2b-svdden-death",
+   "name": "AFK B2B Svdden Death",
+   "key": "afk-b2b-svdden-death",
    "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:paul-woolford",
-   "name": "Paul Woolford",
-   "key": "paul-woolford",
-   "performers": [
-    "paul-woolford"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:the-pitcher",
-   "name": "The Pitcher",
-   "key": "the-pitcher",
-   "performers": [
-    "the-pitcher"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "afk",
+    "svdden-death"
    ]
   },
   {
    "id": "edc-las-vegas-2018:the-prototypes-b2b-tc",
-   "name": "The Prototypes b2b TC",
+   "name": "The Prototypes B2B TC",
    "key": "the-prototypes-b2b-tc",
    "performers": [
     "the-prototypes",
     "tc"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:r3hab",
-   "name": "R3hab",
-   "key": "r3hab",
-   "performers": [
-    "r3hab"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:rawtek",
-   "name": "Rawtek",
-   "key": "rawtek",
-   "performers": [
-    "rawtek"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:rell-the-soundbender",
-   "name": "Rell The Soundbender",
-   "key": "rell-the-soundbender",
-   "performers": [
-    "rell-the-soundbender"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:rezz",
-   "name": "REZZ",
-   "key": "rezz",
-   "performers": [
-    "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:roger-shah-live",
-   "name": "Roger Shah (Live)",
-   "key": "roger-shah-live",
-   "performers": [
-    "roger-shah-live"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
-   "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:slander",
-   "name": "SLANDER",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:spaceprodigi",
-   "name": "Spaceprodigi",
-   "key": "spaceprodigi",
-   "performers": [
-    "spaceprodigi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -2922,89 +2351,23 @@
    "key": "spag-heddy",
    "performers": [
     "spag-heddy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "edc-las-vegas-2018:tantrum-desire",
-   "name": "Tantrum Desire",
-   "key": "tantrum-desire",
+   "id": "edc-las-vegas-2018:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
    "performers": [
-    "tantrum-desire"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "black-tiger-sex-machine"
    ]
   },
   {
-   "id": "edc-las-vegas-2018:tchami-x-malaa-no-redemption",
-   "name": "Tchami x Malaa (No Redemption)",
-   "key": "tchami-x-malaa-no-redemption",
+   "id": "edc-las-vegas-2018:12th-planet-b2b-kill-the-noise",
+   "name": "12th Planet B2B Kill The Noise",
+   "key": "12th-planet-b2b-kill-the-noise",
    "performers": [
-    "tchami-x-malaa-no-redemption"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:warface",
-   "name": "Warface",
-   "key": "warface",
-   "performers": [
-    "warface"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:yookie",
-   "name": "Yookie",
-   "key": "yookie",
-   "performers": [
-    "yookie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "edc-las-vegas-2018:zeke-beats",
-   "name": "ZEKE BEATS",
-   "key": "zeke-beats",
-   "performers": [
-    "zeke-beats"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "12th-planet",
+    "kill-the-noise"
    ]
   },
   {
@@ -3013,37 +2376,3615 @@
    "key": "zomboy",
    "performers": [
     "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dj-hype-b2b-hazard",
+   "name": "DJ Hype B2B Hazard",
+   "key": "dj-hype-b2b-hazard",
+   "performers": [
+    "dj-hype",
+    "hazard"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dubloadz-b2b-monxx",
+   "name": "Dubloadz B2B Monxx",
+   "key": "dubloadz-b2b-monxx",
+   "performers": [
+    "dubloadz",
+    "monxx"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:crime-family",
+   "name": "Crime Family",
+   "key": "crime-family",
+   "performers": [
+    "crime-family"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:gravedgr",
+   "name": "GRAVEDGR",
+   "key": "gravedgr",
+   "performers": [
+    "gravedgr"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:the-pitcher",
+   "name": "The Pitcher",
+   "key": "the-pitcher",
+   "performers": [
+    "the-pitcher"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:gammer",
+   "name": "Gammer",
+   "key": "gammer",
+   "performers": [
+    "gammer"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dj-isaac",
+   "name": "DJ Isaac",
+   "key": "dj-isaac",
+   "performers": [
+    "dj-isaac"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:junkie-kid",
+   "name": "Junkie Kid",
+   "key": "junkie-kid",
+   "performers": [
+    "junkie-kid"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:warface",
+   "name": "Warface",
+   "key": "warface",
+   "performers": [
+    "warface"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:anime-b2b-mad-dog",
+   "name": "AniMe B2B Mad Dog",
+   "key": "anime-b2b-mad-dog",
+   "performers": [
+    "anime",
+    "mad-dog"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:omair",
+   "name": "OMAIR",
+   "key": "omair",
+   "performers": [
+    "omair"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:arkham-knights",
+   "name": "Arkham Knights",
+   "key": "arkham-knights",
+   "performers": [
+    "arkham-knights"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:roger-shah-live",
+   "name": "Roger Shah (Live)",
+   "key": "roger-shah-live",
+   "performers": [
+    "roger-shah-live"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jessica-audiffred",
+   "name": "Jessica Audiffred",
+   "key": "jessica-audiffred",
+   "performers": [
+    "jessica-audiffred"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:conrank",
+   "name": "Conrank",
+   "key": "conrank",
+   "performers": [
+    "conrank"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:zeke-beats",
+   "name": "ZEKE BEATS",
+   "key": "zeke-beats",
+   "performers": [
+    "zeke-beats"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:dirt-monkey",
+   "name": "Dirt Monkey",
+   "key": "dirt-monkey",
+   "performers": [
+    "dirt-monkey"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:yookie",
+   "name": "YOOKiE",
+   "key": "yookie",
+   "performers": [
+    "yookie"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:rell-the-soundbender-b2b-rawtek",
+   "name": "Rell The Soundbender B2B Rawtek",
+   "key": "rell-the-soundbender-b2b-rawtek",
+   "performers": [
+    "rell-the-soundbender",
+    "rawtek"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:hekler",
+   "name": "Hekler",
+   "key": "hekler",
+   "performers": [
+    "hekler"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ronaissance",
+   "name": "Ronaissance",
+   "key": "ronaissance",
+   "performers": [
+    "ronaissance"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:gladez",
+   "name": "Gladez",
+   "key": "gladez",
+   "performers": [
+    "gladez"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:corporate-slackrs",
+   "name": "Corporate Slackrs",
+   "key": "corporate-slackrs",
+   "performers": [
+    "corporate-slackrs"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:nonsens",
+   "name": "Nonsens",
+   "key": "nonsens",
+   "performers": [
+    "nonsens"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:nitti-gritti",
+   "name": "Nitti Gritti",
+   "key": "nitti-gritti",
+   "performers": [
+    "nitti-gritti"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:1080p",
+   "name": "1080p",
+   "key": "1080p",
+   "performers": [
+    "1080p"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:kandy",
+   "name": "Kandy",
+   "key": "kandy",
+   "performers": [
+    "kandy"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:revel",
+   "name": "Revel",
+   "key": "revel",
+   "performers": [
+    "revel"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:sheen-boogie",
+   "name": "Sheen Boogie",
+   "key": "sheen-boogie",
+   "performers": [
+    "sheen-boogie"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:taylor-kade",
+   "name": "Taylor Kade",
+   "key": "taylor-kade",
+   "performers": [
+    "taylor-kade"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:xcrpt",
+   "name": "XCRPT",
+   "key": "xcrpt",
+   "performers": [
+    "xcrpt"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:don-criminals",
+   "name": "Don Criminals",
+   "key": "don-criminals",
+   "performers": [
+    "don-criminals"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:veniice",
+   "name": "Veniice",
+   "key": "veniice",
+   "performers": [
+    "veniice"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:eclipse",
+   "name": "Eclipse",
+   "key": "eclipse",
+   "performers": [
+    "eclipse"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:damaged-goods",
+   "name": "Damaged Goods",
+   "key": "damaged-goods",
+   "performers": [
+    "damaged-goods"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:riggi-and-piros",
+   "name": "Riggi & Piros",
+   "key": "riggi-and-piros",
+   "performers": [
+    "riggi-and-piros"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:whipped-cream",
+   "name": "Whipped Cream",
+   "key": "whipped-cream",
+   "performers": [
+    "whipped-cream"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:tatiana",
+   "name": "Tatiana",
+   "key": "tatiana",
+   "performers": [
+    "tatiana"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:trouble",
+   "name": "Trouble",
+   "key": "trouble",
+   "performers": [
+    "trouble"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:simfonik",
+   "name": "Simfonik",
+   "key": "simfonik",
+   "performers": [
+    "simfonik"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:victor-arellano",
+   "name": "Victor Arellano",
+   "key": "victor-arellano",
+   "performers": [
+    "victor-arellano"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:neon-black",
+   "name": "Neon Black",
+   "key": "neon-black",
+   "performers": [
+    "neon-black"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:missy-b",
+   "name": "Missy B",
+   "key": "missy-b",
+   "performers": [
+    "missy-b"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:josh-billings",
+   "name": "Josh Billings",
+   "key": "josh-billings",
+   "performers": [
+    "josh-billings"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:nonfiction",
+   "name": "Nonfiction",
+   "key": "nonfiction",
+   "performers": [
+    "nonfiction"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ghostea",
+   "name": "Ghostea",
+   "key": "ghostea",
+   "performers": [
+    "ghostea"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:fantom-freq-b2b-eric-mark",
+   "name": "Fantom Freq B2B Eric Mark",
+   "key": "fantom-freq-b2b-eric-mark",
+   "performers": [
+    "fantom-freq",
+    "eric-mark"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:moni",
+   "name": "Moni",
+   "key": "moni",
+   "performers": [
+    "moni"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:virtu",
+   "name": "Virtu",
+   "key": "virtu",
+   "performers": [
+    "virtu"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:one-more-time",
+   "name": "One More Time",
+   "key": "one-more-time",
+   "performers": [
+    "one-more-time"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:justin-caruso",
+   "name": "Justin Caruso",
+   "key": "justin-caruso",
+   "performers": [
+    "justin-caruso"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:ekali-b2b-medasin",
+   "name": "Ekali B2B Medasin",
+   "key": "ekali-b2b-medasin",
+   "performers": [
+    "ekali",
+    "medasin"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:crankdat",
+   "name": "Crankdat",
+   "key": "crankdat",
+   "performers": [
+    "crankdat"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:autograf-dj-set",
+   "name": "Autograf (DJ Set)",
+   "key": "autograf-dj-set",
+   "performers": [
+    "autograf-dj-set"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:leon-lour",
+   "name": "Leon Lour",
+   "key": "leon-lour",
+   "performers": [
+    "leon-lour"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:slumdogg-trillionaire",
+   "name": "Slumdogg Trillionaire",
+   "key": "slumdogg-trillionaire",
+   "performers": [
+    "slumdogg-trillionaire"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:rell-the-soundbender",
+   "name": "Rell The Soundbender",
+   "key": "rell-the-soundbender",
+   "performers": [
+    "rell-the-soundbender"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:yookie-special-set",
+   "name": "YOOKiE (Special Set)",
+   "key": "yookie-special-set",
+   "performers": [
+    "yookie-special-set"
+   ]
+  },
+  {
+   "id": "edc-las-vegas-2018:nukid",
+   "name": "NuKid",
+   "key": "nukid",
+   "performers": [
+    "nukid"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:1900:dombresky",
+   "artistId": "edc-las-vegas-2018:dombresky",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "19:00",
+   "end": "20:13"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:2013:firebeatz-vs-dubvision",
+   "artistId": "edc-las-vegas-2018:firebeatz-vs-dubvision",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "20:13",
+   "end": "21:25"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:2125:joyryde",
+   "artistId": "edc-las-vegas-2018:joyryde",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "21:25",
+   "end": "22:37"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:2243:dimitri-vegas-and-like-mike",
+   "artistId": "edc-las-vegas-2018:dimitri-vegas-and-like-mike",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "22:43",
+   "end": "23:55"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:2358:kaskade",
+   "artistId": "edc-las-vegas-2018:kaskade",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "23:58",
+   "end": "01:25"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:0135:diplo",
+   "artistId": "edc-las-vegas-2018:diplo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "01:35",
+   "end": "03:02"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:0304:slushii",
+   "artistId": "edc-las-vegas-2018:slushii",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "03:04",
+   "end": "04:16"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kineticfield:0418:alan-walker",
+   "artistId": "edc-las-vegas-2018:alan-walker",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "04:18",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:1600:adin",
+   "artistId": "edc-las-vegas-2018:adin",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:1700:chris-lake-b2b-chris-lorenzo",
+   "artistId": "edc-las-vegas-2018:chris-lake-b2b-chris-lorenzo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "17:00",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:1900:parker",
+   "artistId": "edc-las-vegas-2018:parker",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:2000:gg-magree",
+   "artistId": "edc-las-vegas-2018:gg-magree",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:2100:whethan",
+   "artistId": "edc-las-vegas-2018:whethan",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:2200:mike-will-made-it",
+   "artistId": "edc-las-vegas-2018:mike-will-made-it",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:2300:jai-wolf",
+   "artistId": "edc-las-vegas-2018:jai-wolf",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:0000:san-holo",
+   "artistId": "edc-las-vegas-2018:san-holo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:0100:snails",
+   "artistId": "edc-las-vegas-2018:snails",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "01:00",
+   "end": "02:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:0215:borgore",
+   "artistId": "edc-las-vegas-2018:borgore",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "02:15",
+   "end": "03:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:0315:loudpvck",
+   "artistId": "edc-las-vegas-2018:loudpvck",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "03:15",
+   "end": "04:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:cosmicmeadow:0415:getter",
+   "artistId": "edc-las-vegas-2018:getter",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:1900:robotaki",
+   "artistId": "edc-las-vegas-2018:robotaki",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:2030:lost-frequencies",
+   "artistId": "edc-las-vegas-2018:lost-frequencies",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:2145:gryffin-dj-set",
+   "artistId": "edc-las-vegas-2018:gryffin-dj-set",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:2245:claude-vonstroke",
+   "artistId": "edc-las-vegas-2018:claude-vonstroke",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:0000:virtual-self",
+   "artistId": "edc-las-vegas-2018:virtual-self",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:0130:nghtmre-and-slander-present-gud-vibrations",
+   "artistId": "edc-las-vegas-2018:nghtmre-and-slander-present-gud-vibrations",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:0300:excision",
+   "artistId": "edc-las-vegas-2018:excision",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "03:00",
+   "end": "04:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:circuitgrounds:0415:mija",
+   "artistId": "edc-las-vegas-2018:mija",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:1900:shmitty-b2b-no-requests",
+   "artistId": "edc-las-vegas-2018:shmitty-b2b-no-requests",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:2000:lauren-lane",
+   "artistId": "edc-las-vegas-2018:lauren-lane",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:2115:latmun",
+   "artistId": "edc-las-vegas-2018:latmun",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:2230:lee-foss",
+   "artistId": "edc-las-vegas-2018:lee-foss",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:0000:hot-since-82",
+   "artistId": "edc-las-vegas-2018:hot-since-82",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:0200:jamie-jones",
+   "artistId": "edc-las-vegas-2018:jamie-jones",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:neongarden:0400:cirez-d",
+   "artistId": "edc-las-vegas-2018:cirez-d",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:1900:fury-b2b-fallen",
+   "artistId": "edc-las-vegas-2018:fury-b2b-fallen",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:2030:ivy-lab",
+   "artistId": "edc-las-vegas-2018:ivy-lab",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:2130:yheti-b2b-toadface",
+   "artistId": "edc-las-vegas-2018:yheti-b2b-toadface",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:2230:calyx-and-teebee-b2b-break",
+   "artistId": "edc-las-vegas-2018:calyx-and-teebee-b2b-break",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:2330:boogie-t-b2b-squnto",
+   "artistId": "edc-las-vegas-2018:boogie-t-b2b-squnto",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:0030:herobust",
+   "artistId": "edc-las-vegas-2018:herobust",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:0130:g-jones-b2b-eprom",
+   "artistId": "edc-las-vegas-2018:g-jones-b2b-eprom",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:0230:flux-pavilion-b2b-doctor-p",
+   "artistId": "edc-las-vegas-2018:flux-pavilion-b2b-doctor-p",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:0330:pendulum-dj-set",
+   "artistId": "edc-las-vegas-2018:pendulum-dj-set",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:basspod:0430:eptic",
+   "artistId": "edc-las-vegas-2018:eptic",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:1900:keiji",
+   "artistId": "edc-las-vegas-2018:keiji",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:2030:pulsatorz",
+   "artistId": "edc-las-vegas-2018:pulsatorz",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:2130:dr-phunk",
+   "artistId": "edc-las-vegas-2018:dr-phunk",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:2230:adrenalize",
+   "artistId": "edc-las-vegas-2018:adrenalize",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:2330:brennan-heart",
+   "artistId": "edc-las-vegas-2018:brennan-heart",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:0030:da-tweekaz",
+   "artistId": "edc-las-vegas-2018:da-tweekaz",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:0130:dj-stephanie-b2b-lady-faith",
+   "artistId": "edc-las-vegas-2018:dj-stephanie-b2b-lady-faith",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:0230:sub-zero-project",
+   "artistId": "edc-las-vegas-2018:sub-zero-project",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:0330:angerfist",
+   "artistId": "edc-las-vegas-2018:angerfist",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wasteland:0430:digital-punk",
+   "artistId": "edc-las-vegas-2018:digital-punk",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:1900:ganesh",
+   "artistId": "edc-las-vegas-2018:ganesh",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:2000:sam-jones",
+   "artistId": "edc-las-vegas-2018:sam-jones",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:2100:animato",
+   "artistId": "edc-las-vegas-2018:animato",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:2200:jordan-suckley-presents-3fect",
+   "artistId": "edc-las-vegas-2018:jordan-suckley-presents-3fect",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:2300:cold-blue",
+   "artistId": "edc-las-vegas-2018:cold-blue",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:0000:alpha-9",
+   "artistId": "edc-las-vegas-2018:alpha-9",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:0100:dash-berlin-classics-set",
+   "artistId": "edc-las-vegas-2018:dash-berlin-classics-set",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:0230:astrix",
+   "artistId": "edc-las-vegas-2018:astrix",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:0330:john-00-fleming",
+   "artistId": "edc-las-vegas-2018:john-00-fleming",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:quantumvalley:0430:avalon",
+   "artistId": "edc-las-vegas-2018:avalon",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:1900:mister-blaqk",
+   "artistId": "edc-las-vegas-2018:mister-blaqk",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:2000:dateless",
+   "artistId": "edc-las-vegas-2018:dateless",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:2100:sinden-b2b-lo-99",
+   "artistId": "edc-las-vegas-2018:sinden-b2b-lo-99",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:2215:jack-beats",
+   "artistId": "edc-las-vegas-2018:jack-beats",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:2315:redlight",
+   "artistId": "edc-las-vegas-2018:redlight",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "23:15",
+   "end": "00:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:0015:mk",
+   "artistId": "edc-las-vegas-2018:mk",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "00:15",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:0115:will-clarke",
+   "artistId": "edc-las-vegas-2018:will-clarke",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:0215:chris-lorenzo",
+   "artistId": "edc-las-vegas-2018:chris-lorenzo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "02:15",
+   "end": "03:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:0315:wongo",
+   "artistId": "edc-las-vegas-2018:wongo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "03:15",
+   "end": "04:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:stereobloom:0415:jace-mek",
+   "artistId": "edc-las-vegas-2018:jace-mek",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:1900:jason-woo",
+   "artistId": "edc-las-vegas-2018:jason-woo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:2000:soon-ish",
+   "artistId": "edc-las-vegas-2018:soon-ish",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:2100:sean-lamb",
+   "artistId": "edc-las-vegas-2018:sean-lamb",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:2200:530",
+   "artistId": "edc-las-vegas-2018:530",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:0000:subset",
+   "artistId": "edc-las-vegas-2018:subset",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:0115:astronomar",
+   "artistId": "edc-las-vegas-2018:astronomar",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:0230:mk-b2b-will-clarke",
+   "artistId": "edc-las-vegas-2018:mk-b2b-will-clarke",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wide-awake-art-car:0430:dateless",
+   "artistId": "edc-las-vegas-2018:dateless",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:1900:subrhythmic",
+   "artistId": "edc-las-vegas-2018:subrhythmic",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:2000:r3ll",
+   "artistId": "edc-las-vegas-2018:r3ll",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:2100:charlie",
+   "artistId": "edc-las-vegas-2018:charlie",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:2200:griffin-stoller",
+   "artistId": "edc-las-vegas-2018:griffin-stoller",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:0000:yuuki-yoshiyama",
+   "artistId": "edc-las-vegas-2018:yuuki-yoshiyama",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:0100:xie",
+   "artistId": "edc-las-vegas-2018:xie",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:0200:purge",
+   "artistId": "edc-las-vegas-2018:purge",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:0300:christofi",
+   "artistId": "edc-las-vegas-2018:christofi",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "03:00",
+   "end": "03:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:0345:maximus-c",
+   "artistId": "edc-las-vegas-2018:maximus-c",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "03:45",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:parliament-art-car:0430:kaskade-presents-strobelite-seduction",
+   "artistId": "edc-las-vegas-2018:kaskade-presents-strobelite-seduction",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:1900:mr-brooks",
+   "artistId": "edc-las-vegas-2018:mr-brooks",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:2100:ganesh",
+   "artistId": "edc-las-vegas-2018:ganesh",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:2200:niko-zografos",
+   "artistId": "edc-las-vegas-2018:niko-zografos",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:0000:michael-bricker",
+   "artistId": "edc-las-vegas-2018:michael-bricker",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:0200:etc-etc",
+   "artistId": "edc-las-vegas-2018:etc-etc",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:0300:hami",
+   "artistId": "edc-las-vegas-2018:hami",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:wench-art-car:0400:cult-classique",
+   "artistId": "edc-las-vegas-2018:cult-classique",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:1900:speaker-honey-b2b-roswell",
+   "artistId": "edc-las-vegas-2018:speaker-honey-b2b-roswell",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:2000:chris-jay",
+   "artistId": "edc-las-vegas-2018:chris-jay",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:2100:flashgang",
+   "artistId": "edc-las-vegas-2018:flashgang",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:2200:phill-rollins",
+   "artistId": "edc-las-vegas-2018:phill-rollins",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:0100:wood-holly",
+   "artistId": "edc-las-vegas-2018:wood-holly",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "01:00",
+   "end": "02:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:0215:brandon-elliot",
+   "artistId": "edc-las-vegas-2018:brandon-elliot",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "02:15",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:0330:freefall",
+   "artistId": "edc-las-vegas-2018:freefall",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:boombox-art-car:0430:morelia-b2b-sang-froyd",
+   "artistId": "edc-las-vegas-2018:morelia-b2b-sang-froyd",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:1900:assembly",
+   "artistId": "edc-las-vegas-2018:assembly",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:2000:wavedash",
+   "artistId": "edc-las-vegas-2018:wavedash",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:2100:sharps",
+   "artistId": "edc-las-vegas-2018:sharps",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:2200:cazztek",
+   "artistId": "edc-las-vegas-2018:cazztek",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:2300:swage",
+   "artistId": "edc-las-vegas-2018:swage",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:0000:jayceeoh",
+   "artistId": "edc-las-vegas-2018:jayceeoh",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:0115:sam-f",
+   "artistId": "edc-las-vegas-2018:sam-f",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:0230:kayoh",
+   "artistId": "edc-las-vegas-2018:kayoh",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:0330:benda",
+   "artistId": "edc-las-vegas-2018:benda",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:kalliope-art-car:0430:bawsfyte",
+   "artistId": "edc-las-vegas-2018:bawsfyte",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:1900:primal-luxe",
+   "artistId": "edc-las-vegas-2018:primal-luxe",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:2000:choppa-dunks",
+   "artistId": "edc-las-vegas-2018:choppa-dunks",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:2100:ilo-ilo",
+   "artistId": "edc-las-vegas-2018:ilo-ilo",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:2200:bones",
+   "artistId": "edc-las-vegas-2018:bones",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:0000:ldru",
+   "artistId": "edc-las-vegas-2018:ldru",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:0100:yahtzel",
+   "artistId": "edc-las-vegas-2018:yahtzel",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:0200:dateless",
+   "artistId": "edc-las-vegas-2018:dateless",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d1:corona-electric-beach:0300:strange-club",
+   "artistId": "edc-las-vegas-2018:strange-club",
+   "day": 1,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:1900:moksi",
+   "artistId": "edc-las-vegas-2018:moksi",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "19:00",
+   "end": "20:13"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:2013:chris-lake",
+   "artistId": "edc-las-vegas-2018:chris-lake",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "20:13",
+   "end": "21:25"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:2125:jauz",
+   "artistId": "edc-las-vegas-2018:jauz",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "21:25",
+   "end": "22:37"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:2243:kygo",
+   "artistId": "edc-las-vegas-2018:kygo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "22:43",
+   "end": "23:55"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:2358:tiesto",
+   "artistId": "edc-las-vegas-2018:tiesto",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "23:58",
+   "end": "01:25"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:0135:marshmello",
+   "artistId": "edc-las-vegas-2018:marshmello",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "01:35",
+   "end": "03:02"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:0304:nghtmre",
+   "artistId": "edc-las-vegas-2018:nghtmre",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "03:04",
+   "end": "04:16"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kineticfield:0418:vini-vici",
+   "artistId": "edc-las-vegas-2018:vini-vici",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "04:18",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:1600:bix-king",
+   "artistId": "edc-las-vegas-2018:bix-king",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:1700:ac-slater",
+   "artistId": "edc-las-vegas-2018:ac-slater",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "17:00",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:1900:dabin",
+   "artistId": "edc-las-vegas-2018:dabin",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:2000:kittens",
+   "artistId": "edc-las-vegas-2018:kittens",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:2100:london-on-da-track",
+   "artistId": "edc-las-vegas-2018:london-on-da-track",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "21:00",
+   "end": "21:55"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:2200:ookay-live",
+   "artistId": "edc-las-vegas-2018:ookay-live",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:2305:ekali",
+   "artistId": "edc-las-vegas-2018:ekali",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "23:05",
+   "end": "00:05"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:0020:illenium",
+   "artistId": "edc-las-vegas-2018:illenium",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "00:20",
+   "end": "01:20"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:0130:zeds-dead",
+   "artistId": "edc-las-vegas-2018:zeds-dead",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:0230:kayzo",
+   "artistId": "edc-las-vegas-2018:kayzo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:0330:yultron",
+   "artistId": "edc-las-vegas-2018:yultron",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:cosmicmeadow:0430:habstrakt",
+   "artistId": "edc-las-vegas-2018:habstrakt",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:1900:mariana-bo",
+   "artistId": "edc-las-vegas-2018:mariana-bo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:2015:droeloe",
+   "artistId": "edc-las-vegas-2018:droeloe",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:2130:4b",
+   "artistId": "edc-las-vegas-2018:4b",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:2245:hardwell",
+   "artistId": "edc-las-vegas-2018:hardwell",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:0000:armin-van-buuren",
+   "artistId": "edc-las-vegas-2018:armin-van-buuren",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:0130:yellow-claw",
+   "artistId": "edc-las-vegas-2018:yellow-claw",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "01:30",
+   "end": "02:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:0245:kshmr",
+   "artistId": "edc-las-vegas-2018:kshmr",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "02:45",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:circuitgrounds:0400:cheat-codes",
+   "artistId": "edc-las-vegas-2018:cheat-codes",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:1900:mele",
+   "artistId": "edc-las-vegas-2018:mele",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:2000:detlef",
+   "artistId": "edc-las-vegas-2018:detlef",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "20:00",
+   "end": "21:10"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:2110:solardo-b2b-camelphat",
+   "artistId": "edc-las-vegas-2018:solardo-b2b-camelphat",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "21:10",
+   "end": "22:40"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:2240:tiga",
+   "artistId": "edc-las-vegas-2018:tiga",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "22:40",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:2330:the-black-madonna-b2b-tiga",
+   "artistId": "edc-las-vegas-2018:the-black-madonna-b2b-tiga",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "23:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:0000:the-black-madonna",
+   "artistId": "edc-las-vegas-2018:the-black-madonna",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:0100:gorgon-city",
+   "artistId": "edc-las-vegas-2018:gorgon-city",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:0230:green-velvet",
+   "artistId": "edc-las-vegas-2018:green-velvet",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "02:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:neongarden:0430:green-velvet-b2b-gorgon-city-b2b-detlef",
+   "artistId": "edc-las-vegas-2018:green-velvet-b2b-gorgon-city-b2b-detlef",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:1900:blankface-b2b-svgmaze-b2b-bloodthinnerz-b2b-definitive",
+   "artistId": "edc-las-vegas-2018:blankface-b2b-svgmaze-b2b-bloodthinnerz-b2b-definitive",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:2030:shimon-b2b-benny-l",
+   "artistId": "edc-las-vegas-2018:shimon-b2b-benny-l",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:2130:space-jesus",
+   "artistId": "edc-las-vegas-2018:space-jesus",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:2230:loadstar-b2b-mind-vortex",
+   "artistId": "edc-las-vegas-2018:loadstar-b2b-mind-vortex",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:2330:crankdat-b2b-dirty-audio",
+   "artistId": "edc-las-vegas-2018:crankdat-b2b-dirty-audio",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:0030:saymyname",
+   "artistId": "edc-las-vegas-2018:saymyname",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:0130:gta",
+   "artistId": "edc-las-vegas-2018:gta",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:0230:excision-detox-set",
+   "artistId": "edc-las-vegas-2018:excision-detox-set",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:0330:andy-c",
+   "artistId": "edc-las-vegas-2018:andy-c",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:basspod:0430:gentlemens-club",
+   "artistId": "edc-las-vegas-2018:gentlemens-club",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:1900:suae",
+   "artistId": "edc-las-vegas-2018:suae",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:2030:darksiderz-b2b-mekanikal",
+   "artistId": "edc-las-vegas-2018:darksiderz-b2b-mekanikal",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:2130:dr-rude",
+   "artistId": "edc-las-vegas-2018:dr-rude",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:2230:toneshifterz",
+   "artistId": "edc-las-vegas-2018:toneshifterz",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:2330:atmozfears",
+   "artistId": "edc-las-vegas-2018:atmozfears",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:0030:wasted-penguinz",
+   "artistId": "edc-las-vegas-2018:wasted-penguinz",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:0130:tnt",
+   "artistId": "edc-las-vegas-2018:tnt",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:0230:darren-styles",
+   "artistId": "edc-las-vegas-2018:darren-styles",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:0330:code-black",
+   "artistId": "edc-las-vegas-2018:code-black",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wasteland:0430:notorious-two",
+   "artistId": "edc-las-vegas-2018:notorious-two",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:1900:spencer-brown",
+   "artistId": "edc-las-vegas-2018:spencer-brown",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:2100:oliver-smith",
+   "artistId": "edc-las-vegas-2018:oliver-smith",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:2200:gabriel-and-dresden",
+   "artistId": "edc-las-vegas-2018:gabriel-and-dresden",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:2300:grum",
+   "artistId": "edc-las-vegas-2018:grum",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:0000:andrew-bayer",
+   "artistId": "edc-las-vegas-2018:andrew-bayer",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:0130:ilan-bluestone",
+   "artistId": "edc-las-vegas-2018:ilan-bluestone",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:0300:jason-ross",
+   "artistId": "edc-las-vegas-2018:jason-ross",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:quantumvalley:0430:genix-b2b-sunny-lax",
+   "artistId": "edc-las-vegas-2018:genix-b2b-sunny-lax",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:1900:strange-club",
+   "artistId": "edc-las-vegas-2018:strange-club",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:2000:sage-armstrong",
+   "artistId": "edc-las-vegas-2018:sage-armstrong",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:2115:bijou",
+   "artistId": "edc-las-vegas-2018:bijou",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:2230:dombresky",
+   "artistId": "edc-las-vegas-2018:dombresky",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:2345:fisher",
+   "artistId": "edc-las-vegas-2018:fisher",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:0100:dr-fresch",
+   "artistId": "edc-las-vegas-2018:dr-fresch",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "01:00",
+   "end": "02:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:0215:carmada",
+   "artistId": "edc-las-vegas-2018:carmada",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "02:15",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:0330:volac",
+   "artistId": "edc-las-vegas-2018:volac",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:stereobloom:0430:mahalo",
+   "artistId": "edc-las-vegas-2018:mahalo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:1900:thomas-garcia",
+   "artistId": "edc-las-vegas-2018:thomas-garcia",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:2000:drexler",
+   "artistId": "edc-las-vegas-2018:drexler",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:2100:tristan-wells",
+   "artistId": "edc-las-vegas-2018:tristan-wells",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:2200:lukas-rieger-x-johnny-doe",
+   "artistId": "edc-las-vegas-2018:lukas-rieger-x-johnny-doe",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:0000:master-of-the-people",
+   "artistId": "edc-las-vegas-2018:master-of-the-people",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:0115:matt-medved",
+   "artistId": "edc-las-vegas-2018:matt-medved",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:0230:double-dare",
+   "artistId": "edc-las-vegas-2018:double-dare",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:0330:plvydvte",
+   "artistId": "edc-las-vegas-2018:plvydvte",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wide-awake-art-car:0430:landis",
+   "artistId": "edc-las-vegas-2018:landis",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:2030:william-black",
+   "artistId": "edc-las-vegas-2018:william-black",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "20:30",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:2100:bkaye",
+   "artistId": "edc-las-vegas-2018:bkaye",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "21:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:2130:fairlane",
+   "artistId": "edc-las-vegas-2018:fairlane",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "21:30",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:2200:robotaki",
+   "artistId": "edc-las-vegas-2018:robotaki",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "22:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:2230:slumberjack",
+   "artistId": "edc-las-vegas-2018:slumberjack",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "22:30",
+   "end": "23:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:2315:drezo",
+   "artistId": "edc-las-vegas-2018:drezo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:0145:far-out",
+   "artistId": "edc-las-vegas-2018:far-out",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "01:45",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:0230:ekali-b2b-dr-fresch",
+   "artistId": "edc-las-vegas-2018:ekali-b2b-dr-fresch",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "02:30",
+   "end": "03:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:0315:king-kavalier",
+   "artistId": "edc-las-vegas-2018:king-kavalier",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "03:15",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:parliament-art-car:0400:whereisalex",
+   "artistId": "edc-las-vegas-2018:whereisalex",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "04:00",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:1900:subshockers-b2b-xtroben",
+   "artistId": "edc-las-vegas-2018:subshockers-b2b-xtroben",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:2000:cassio",
+   "artistId": "edc-las-vegas-2018:cassio",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:2100:zoofunktion",
+   "artistId": "edc-las-vegas-2018:zoofunktion",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:2200:geo",
+   "artistId": "edc-las-vegas-2018:geo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:0000:bailo",
+   "artistId": "edc-las-vegas-2018:bailo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:0115:wenzday-b2b-hami",
+   "artistId": "edc-las-vegas-2018:wenzday-b2b-hami",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:0230:dack-janiels-and-friends",
+   "artistId": "edc-las-vegas-2018:dack-janiels-and-friends",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:wench-art-car:0430:harsh-records-takeover",
+   "artistId": "edc-las-vegas-2018:harsh-records-takeover",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:1900:real-deal-montiel",
+   "artistId": "edc-las-vegas-2018:real-deal-montiel",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:2000:johnny-darko",
+   "artistId": "edc-las-vegas-2018:johnny-darko",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:2100:sammy-legs-feat-tchilt",
+   "artistId": "edc-las-vegas-2018:sammy-legs-feat-tchilt",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:2200:ruff-hauser",
+   "artistId": "edc-las-vegas-2018:ruff-hauser",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:0100:roy-wilkins",
+   "artistId": "edc-las-vegas-2018:roy-wilkins",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:0200:eli-brown",
+   "artistId": "edc-las-vegas-2018:eli-brown",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:0300:hush",
+   "artistId": "edc-las-vegas-2018:hush",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:boombox-art-car:0400:olymp-us",
+   "artistId": "edc-las-vegas-2018:olymp-us",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:1900:orri-and-friends",
+   "artistId": "edc-las-vegas-2018:orri-and-friends",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:2000:conro",
+   "artistId": "edc-las-vegas-2018:conro",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:2100:grant",
+   "artistId": "edc-las-vegas-2018:grant",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:2200:snavs",
+   "artistId": "edc-las-vegas-2018:snavs",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:2300:lil-hank-and-friends",
+   "artistId": "edc-las-vegas-2018:lil-hank-and-friends",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:0000:seven-lions-b2b-dimibo",
+   "artistId": "edc-las-vegas-2018:seven-lions-b2b-dimibo",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:0115:modestep-b2b-fox-stevenson-b2b-eliminate-b2b-myro",
+   "artistId": "edc-las-vegas-2018:modestep-b2b-fox-stevenson-b2b-eliminate-b2b-myro",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:0230:atmozfears",
+   "artistId": "edc-las-vegas-2018:atmozfears",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:0330:pegboard-nerds",
+   "artistId": "edc-las-vegas-2018:pegboard-nerds",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:kalliope-art-car:0430:darren-styles-b2b-gammer",
+   "artistId": "edc-las-vegas-2018:darren-styles-b2b-gammer",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:1900:birthdayy-partyy",
+   "artistId": "edc-las-vegas-2018:birthdayy-partyy",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:2000:matt-medved",
+   "artistId": "edc-las-vegas-2018:matt-medved",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:2100:wongo-b2b-jace-mek",
+   "artistId": "edc-las-vegas-2018:wongo-b2b-jace-mek",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:2200:volac",
+   "artistId": "edc-las-vegas-2018:volac",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:2300:brownies-and-lemonade",
+   "artistId": "edc-las-vegas-2018:brownies-and-lemonade",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:0000:brownies-and-lemonade",
+   "artistId": "edc-las-vegas-2018:brownies-and-lemonade",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:0100:brownies-and-lemonade",
+   "artistId": "edc-las-vegas-2018:brownies-and-lemonade",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:0200:brownies-and-lemonade",
+   "artistId": "edc-las-vegas-2018:brownies-and-lemonade",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d2:corona-electric-beach:0300:brownies-and-lemonade",
+   "artistId": "edc-las-vegas-2018:brownies-and-lemonade",
+   "day": 2,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:1900:spaceprodigi",
+   "artistId": "edc-las-vegas-2018:spaceprodigi",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "19:00",
+   "end": "20:11"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:2011:mercer",
+   "artistId": "edc-las-vegas-2018:mercer",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "20:11",
+   "end": "21:23"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:2123:don-diablo",
+   "artistId": "edc-las-vegas-2018:don-diablo",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "21:23",
+   "end": "22:35"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:2241:slander",
+   "artistId": "edc-las-vegas-2018:slander",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "22:41",
+   "end": "23:53"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:2356:zedd",
+   "artistId": "edc-las-vegas-2018:zedd",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "23:56",
+   "end": "01:08"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:0111:dash-berlin",
+   "artistId": "edc-las-vegas-2018:dash-berlin",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "01:11",
+   "end": "02:09"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:0216:seven-lions",
+   "artistId": "edc-las-vegas-2018:seven-lions",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "02:16",
+   "end": "03:14"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:0316:afrojack",
+   "artistId": "edc-las-vegas-2018:afrojack",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "03:16",
+   "end": "04:14"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kineticfield:0416:chris-lake-b2b-fisher",
+   "artistId": "edc-las-vegas-2018:chris-lake-b2b-fisher",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kineticfield",
+   "start": "04:16",
+   "end": "05:28"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:1600:alyx-ander",
+   "artistId": "edc-las-vegas-2018:alyx-ander",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:1700:mk",
+   "artistId": "edc-las-vegas-2018:mk",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "17:00",
+   "end": "18:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:1900:born-dirty",
+   "artistId": "edc-las-vegas-2018:born-dirty",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:2000:jack-beats",
+   "artistId": "edc-las-vegas-2018:jack-beats",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:2100:shiba-san",
+   "artistId": "edc-las-vegas-2018:shiba-san",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:2200:big-wild",
+   "artistId": "edc-las-vegas-2018:big-wild",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:2300:post-malone",
+   "artistId": "edc-las-vegas-2018:post-malone",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "23:00",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption",
+   "artistId": "edc-las-vegas-2018:tchami-x-malaa-no-redemption",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:0115:boys-noize",
+   "artistId": "edc-las-vegas-2018:boys-noize",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "01:15",
+   "end": "02:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:0215:a-trak",
+   "artistId": "edc-las-vegas-2018:a-trak",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "02:15",
+   "end": "03:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:0315:dj-mustard",
+   "artistId": "edc-las-vegas-2018:dj-mustard",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "03:15",
+   "end": "04:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:cosmicmeadow:0415:the-binches-dotcom-kayzo-ookay-and-yultron",
+   "artistId": "edc-las-vegas-2018:the-binches-dotcom-kayzo-ookay-and-yultron",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:cosmicmeadow",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:1900:elephante",
+   "artistId": "edc-las-vegas-2018:elephante",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:2015:borgeous",
+   "artistId": "edc-las-vegas-2018:borgeous",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:2130:r3hab",
+   "artistId": "edc-las-vegas-2018:r3hab",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:2245:rezz",
+   "artistId": "edc-las-vegas-2018:rezz",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:0000:eric-prydz",
+   "artistId": "edc-las-vegas-2018:eric-prydz",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:0130:martin-garrix",
+   "artistId": "edc-las-vegas-2018:martin-garrix",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:0300:k-d",
+   "artistId": "edc-las-vegas-2018:k-d",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "03:00",
+   "end": "04:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:circuitgrounds:0415:blackgummy",
+   "artistId": "edc-las-vegas-2018:blackgummy",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:circuitgrounds",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:neongarden:1900:honey-soundsystem",
+   "artistId": "edc-las-vegas-2018:honey-soundsystem",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:neongarden:2030:paul-woolford",
+   "artistId": "edc-las-vegas-2018:paul-woolford",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:neongarden:2200:adriatique",
+   "artistId": "edc-las-vegas-2018:adriatique",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:neongarden:0000:maceo-plex",
+   "artistId": "edc-las-vegas-2018:maceo-plex",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:neongarden:0200:loco-dice",
+   "artistId": "edc-las-vegas-2018:loco-dice",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:neongarden:0400:charlotte-de-witte",
+   "artistId": "edc-las-vegas-2018:charlotte-de-witte",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:neongarden",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:1900:nightstalker-b2b-soothsayer",
+   "artistId": "edc-las-vegas-2018:nightstalker-b2b-soothsayer",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:2030:drumsound-and-bassline-smith-b2b-tantrum-desire",
+   "artistId": "edc-las-vegas-2018:drumsound-and-bassline-smith-b2b-tantrum-desire",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:2130:afk-b2b-svdden-death",
+   "artistId": "edc-las-vegas-2018:afk-b2b-svdden-death",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:2230:the-prototypes-b2b-tc",
+   "artistId": "edc-las-vegas-2018:the-prototypes-b2b-tc",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:2330:spag-heddy",
+   "artistId": "edc-las-vegas-2018:spag-heddy",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:0030:black-tiger-sex-machine",
+   "artistId": "edc-las-vegas-2018:black-tiger-sex-machine",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:0130:12th-planet-b2b-kill-the-noise",
+   "artistId": "edc-las-vegas-2018:12th-planet-b2b-kill-the-noise",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:0230:zomboy",
+   "artistId": "edc-las-vegas-2018:zomboy",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:0330:dj-hype-b2b-hazard",
+   "artistId": "edc-las-vegas-2018:dj-hype-b2b-hazard",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:basspod:0430:dubloadz-b2b-monxx",
+   "artistId": "edc-las-vegas-2018:dubloadz-b2b-monxx",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:basspod",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:1900:crime-family",
+   "artistId": "edc-las-vegas-2018:crime-family",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:2030:gravedgr",
+   "artistId": "edc-las-vegas-2018:gravedgr",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:2130:the-pitcher",
+   "artistId": "edc-las-vegas-2018:the-pitcher",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:2230:gammer",
+   "artistId": "edc-las-vegas-2018:gammer",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:2330:headhunterz",
+   "artistId": "edc-las-vegas-2018:headhunterz",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:0030:coone",
+   "artistId": "edc-las-vegas-2018:coone",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:0130:dj-isaac",
+   "artistId": "edc-las-vegas-2018:dj-isaac",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:0230:junkie-kid",
+   "artistId": "edc-las-vegas-2018:junkie-kid",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:0330:warface",
+   "artistId": "edc-las-vegas-2018:warface",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wasteland:0430:anime-b2b-mad-dog",
+   "artistId": "edc-las-vegas-2018:anime-b2b-mad-dog",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wasteland",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:1900:omair",
+   "artistId": "edc-las-vegas-2018:omair",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:2015:arkham-knights",
+   "artistId": "edc-las-vegas-2018:arkham-knights",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:2130:roger-shah-live",
+   "artistId": "edc-las-vegas-2018:roger-shah-live",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:2300:cosmic-gate",
+   "artistId": "edc-las-vegas-2018:cosmic-gate",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:0000:atb",
+   "artistId": "edc-las-vegas-2018:atb",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:0130:ferry-corsten",
+   "artistId": "edc-las-vegas-2018:ferry-corsten",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:0230:paul-van-dyk",
+   "artistId": "edc-las-vegas-2018:paul-van-dyk",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:0330:markus-schulz",
+   "artistId": "edc-las-vegas-2018:markus-schulz",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:quantumvalley:0430:blastoyz",
+   "artistId": "edc-las-vegas-2018:blastoyz",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:quantumvalley",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:1900:jessica-audiffred",
+   "artistId": "edc-las-vegas-2018:jessica-audiffred",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:2015:conrank",
+   "artistId": "edc-las-vegas-2018:conrank",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:2130:zeke-beats",
+   "artistId": "edc-las-vegas-2018:zeke-beats",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:2230:dirt-monkey",
+   "artistId": "edc-las-vegas-2018:dirt-monkey",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:2345:caspa",
+   "artistId": "edc-las-vegas-2018:caspa",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:0100:yookie",
+   "artistId": "edc-las-vegas-2018:yookie",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:0200:jstjr",
+   "artistId": "edc-las-vegas-2018:jstjr",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "02:00",
+   "end": "03:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:0315:rell-the-soundbender-b2b-rawtek",
+   "artistId": "edc-las-vegas-2018:rell-the-soundbender-b2b-rawtek",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "03:15",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:stereobloom:0430:hekler",
+   "artistId": "edc-las-vegas-2018:hekler",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:stereobloom",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:1900:ronaissance",
+   "artistId": "edc-las-vegas-2018:ronaissance",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:2000:gladez",
+   "artistId": "edc-las-vegas-2018:gladez",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:2100:corporate-slackrs",
+   "artistId": "edc-las-vegas-2018:corporate-slackrs",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:2200:nonsens",
+   "artistId": "edc-las-vegas-2018:nonsens",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:0000:nitti-gritti",
+   "artistId": "edc-las-vegas-2018:nitti-gritti",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:0115:1080p",
+   "artistId": "edc-las-vegas-2018:1080p",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:0230:kandy",
+   "artistId": "edc-las-vegas-2018:kandy",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:0330:revel",
+   "artistId": "edc-las-vegas-2018:revel",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wide-awake-art-car:0430:sheen-boogie",
+   "artistId": "edc-las-vegas-2018:sheen-boogie",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wide-awake-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:parliament-art-car:1900:taylor-kade",
+   "artistId": "edc-las-vegas-2018:taylor-kade",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:parliament-art-car:2000:xcrpt",
+   "artistId": "edc-las-vegas-2018:xcrpt",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:parliament-art-car:2100:jstjr",
+   "artistId": "edc-las-vegas-2018:jstjr",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:parliament-art-car:2200:timmy-trumpet",
+   "artistId": "edc-las-vegas-2018:timmy-trumpet",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:parliament-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:1900:don-criminals",
+   "artistId": "edc-las-vegas-2018:don-criminals",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:2000:veniice",
+   "artistId": "edc-las-vegas-2018:veniice",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:2100:eclipse",
+   "artistId": "edc-las-vegas-2018:eclipse",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:2200:damaged-goods",
+   "artistId": "edc-las-vegas-2018:damaged-goods",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:0000:riggi-and-piros",
+   "artistId": "edc-las-vegas-2018:riggi-and-piros",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:0115:whipped-cream",
+   "artistId": "edc-las-vegas-2018:whipped-cream",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "01:15",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:0230:tatiana",
+   "artistId": "edc-las-vegas-2018:tatiana",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:0330:trouble",
+   "artistId": "edc-las-vegas-2018:trouble",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:wench-art-car:0430:simfonik",
+   "artistId": "edc-las-vegas-2018:simfonik",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:wench-art-car",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:1900:victor-arellano",
+   "artistId": "edc-las-vegas-2018:victor-arellano",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:2000:neon-black",
+   "artistId": "edc-las-vegas-2018:neon-black",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:2100:missy-b",
+   "artistId": "edc-las-vegas-2018:missy-b",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:2200:josh-billings",
+   "artistId": "edc-las-vegas-2018:josh-billings",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:0100:nonfiction",
+   "artistId": "edc-las-vegas-2018:nonfiction",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:0200:ghostea",
+   "artistId": "edc-las-vegas-2018:ghostea",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:0300:fantom-freq-b2b-eric-mark",
+   "artistId": "edc-las-vegas-2018:fantom-freq-b2b-eric-mark",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:boombox-art-car:0400:moni",
+   "artistId": "edc-las-vegas-2018:moni",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:boombox-art-car",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:1900:christofi",
+   "artistId": "edc-las-vegas-2018:christofi",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:2000:virtu",
+   "artistId": "edc-las-vegas-2018:virtu",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:2100:one-more-time",
+   "artistId": "edc-las-vegas-2018:one-more-time",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:2145:justin-caruso",
+   "artistId": "edc-las-vegas-2018:justin-caruso",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "21:45",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:2230:elephante",
+   "artistId": "edc-las-vegas-2018:elephante",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:2330:r3hab",
+   "artistId": "edc-las-vegas-2018:r3hab",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:0030:ekali-b2b-medasin",
+   "artistId": "edc-las-vegas-2018:ekali-b2b-medasin",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:0130:crankdat",
+   "artistId": "edc-las-vegas-2018:crankdat",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:0230:autograf-dj-set",
+   "artistId": "edc-las-vegas-2018:autograf-dj-set",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:0430:leon-lour",
+   "artistId": "edc-las-vegas-2018:leon-lour",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "04:30",
+   "end": "05:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:kalliope-art-car:0500:k-d",
+   "artistId": "edc-las-vegas-2018:k-d",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:kalliope-art-car",
+   "start": "05:00",
+   "end": "05:30"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:1900:alyx-ander",
+   "artistId": "edc-las-vegas-2018:alyx-ander",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:2000:slumdogg-trillionaire",
+   "artistId": "edc-las-vegas-2018:slumdogg-trillionaire",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:2100:rell-the-soundbender",
+   "artistId": "edc-las-vegas-2018:rell-the-soundbender",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:2200:yookie-special-set",
+   "artistId": "edc-las-vegas-2018:yookie-special-set",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:2300:jayceeoh",
+   "artistId": "edc-las-vegas-2018:jayceeoh",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:0000:saymyname",
+   "artistId": "edc-las-vegas-2018:saymyname",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:0100:sam-f",
+   "artistId": "edc-las-vegas-2018:sam-f",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:0200:nukid",
+   "artistId": "edc-las-vegas-2018:nukid",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "edc-las-vegas-2018:d3:corona-electric-beach:0300:sharps",
+   "artistId": "edc-las-vegas-2018:sharps",
+   "day": 3,
+   "stageId": "edc-las-vegas-2018:corona-electric-beach",
+   "start": "03:00",
+   "end": "04:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "orangecountyedm.com",
-   "url": "https://orangecountyedm.com/2018/02/15/edc-las-vegas-2018-lineup/",
-   "title": "EDC Las Vegas 2018 Lineup",
-   "publisher": "Orange County EDM",
-   "published": "2018-02-15",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/edcvegas2018/",
+   "title": "Electric Daisy Carnival - Las Vegas 2018 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2018-05-16",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "73804beee5206fb1f5766a401027204e5235abe77304c1844741ddc5c6df2ec8",
-   "bytes": 5668
+   "sha256": "052fe9e3cf330684008f7ba06cd557f4762333555d7f5c0793984571f1d4f1ff",
+   "bytes": 15171
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://orangecountyedm.com/2018/02/15/edc-las-vegas-2018-lineup/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "73804beee5206fb1f5766a401027204e5235abe77304c1844741ddc5c6df2ec8"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/edcvegas2018/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "052fe9e3cf330684008f7ba06cd557f4762333555d7f5c0793984571f1d4f1ff"
    }
   ]
  }

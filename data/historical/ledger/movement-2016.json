@@ -1,26 +1,28 @@
 {
   "id": "movement-2016",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "freep.com",
-    "url": "https://www.freep.com/story/entertainment/music/2016/04/07/movement-2016-full-daily-stage-schedule/82735142/",
-    "title": "Movement schedule set; Kraftwerk tops opening night",
-    "publisher": "Detroit Free Press",
-    "published": "2016-04-07",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/movement2016/",
+    "title": "Movement 2016 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2016-05-25",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "be50a82a11f6e79d49a50588ae85649d9e66234de65ca91ca27df9b65dfc1ffc",
-    "bytes": 5760
+    "sha256": "1b7f4d008b6ac240cc74a75ce57defd7dd69520b09b30ee6e71ed39aa8dcd5f7",
+    "bytes": 6812
   },
   "printed": {
-    "days": {
-      "1": "Saturday, May 28",
-      "2": "Sunday, May 29",
-      "3": "Monday, May 30"
-    }
+    "title": "Movement 2016",
+    "days": [
+      "Saturday 28th May",
+      "Sunday 29th May",
+      "Monday 30th May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,18 +33,42 @@
     "evidence": "https://www.nytimes.com/2016/06/01/arts/music/movement-music-festival-trip-metal-detroit.html",
     "published": "2016-05-31"
   },
-  "note": "The lineup by day and stage as announced on 7 April 2016; later changes are not shown. The article prints set times, which are not used; showcase titles are left out.",
+  "note": "127 sets on 6 stages.",
+  "billingSpellings": {
+    "Eddie Fowleks": "Eddie Fowlkes",
+    "Slink": "Sliink"
+  },
+  "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Eddie Fowlkes and Sliink.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Opportunity Detroit",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Movement Yoga (Presented by Detroit Yoga Lab)",
+      "why": "A morning yoga class, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Opportunity Detroit",
+      "start": "12:30",
+      "end": "13:30",
+      "billing": "Movement Yoga (Presented by Detroit Yoga Lab)",
+      "why": "A morning yoga class, not a billed set."
+    }
+  ],
   "verified": {
-    "billings": 123,
-    "inSourceText": true
+    "billings": 125,
+    "inSourceText": true,
+    "sets": 125
   },
   "stageOrder": [
     "Movement Main Stage",
-    "Red Bull Music Academy Stage",
-    "Beatport Stage",
-    "Made In Detroit Stage presented by THUMP",
-    "Underground Stage",
-    "Opportunity Detroit Stage"
+    "Red Bull Music Academy",
+    "Beatport",
+    "Thump",
+    "Underground",
+    "Opportunity Detroit"
   ],
   "dropped": []
 }

@@ -99,8 +99,7 @@
     "year": 2014,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-05-24",
@@ -144,7 +143,7 @@
     "year": 2016,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-05-28",
@@ -158,7 +157,18 @@
         "2016-05-30",
         "Monday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Eddie Fowleks": "Eddie Fowlkes",
+      "Slink": "Sliink"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Eddie Fowlkes and Sliink.",
+    "exclude": {
+      "billings": [
+        "Movement Yoga (Presented by Detroit Yoga Lab)"
+      ],
+      "why": "A morning yoga class, not a billed set."
+    }
   },
   "movement-2017": {
     "festivalId": "movement",

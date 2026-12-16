@@ -77,7 +77,7 @@
     "year": 2018,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-03-16",
@@ -91,7 +91,11 @@
         "2018-03-18",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Shoot de Radio": "Shoot The Radio"
+    },
+    "billingSpellingsWhy": "The timetable misspells Shoot The Radio, as the lineup bills the act."
   },
   "lollapalooza-chile-2019": {
     "festivalId": "lollapalooza-chile",

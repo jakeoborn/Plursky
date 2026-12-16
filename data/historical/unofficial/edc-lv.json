@@ -72,7 +72,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-05-18",
@@ -86,7 +86,23 @@
         "2018-05-20",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Nightstalker B2B Soothslayer": "Nightstalker b2b Soothsayer"
+    },
+    "billingSpellingsWhy": "The timetable misspells Soothsayer in the Nightstalker back-to-back, as the lineup bills it.",
+    "exclude": {
+      "billings": [
+        "Special Guests",
+        "kineticFIELD Opening Ceremony",
+        "kineticFIELD Closing Ceremony",
+        "kineticFIELD Ceremony: Intermezzo Asia",
+        "kineticFIELD Ceremony: Intermezzo Greece",
+        "kineticFIELD Ceremony: Intermezzo Middle East",
+        "kineticFIELD Ceremony: Intermezzo Sci-Fi Egypt"
+      ],
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    }
   },
   "edc-las-vegas-2021": {
     "festivalId": "edc-lv",
