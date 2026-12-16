@@ -3138,11 +3138,11 @@
    "name": "Beyond Wonderland SoCal 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -3152,14 +3152,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 7,
-    "sets": 0
+    "stages": 5,
+    "artists": 33,
+    "sets": 33
    },
    "top": [
     "Paul van Dyk",
-    "Sander van Doorn",
-    "Caspa"
+    "12th Planet",
+    "Sander van Doorn"
    ]
   },
   {
@@ -13462,10 +13462,10 @@
    "name": "Escape Halloween 2011",
    "year": 2011,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "music.mxdwn.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -13476,12 +13476,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 35,
-    "sets": 0
+    "stages": 5,
+    "artists": 41,
+    "sets": 41
    },
    "top": [
-    "Afrojack",
+    "AFROJACK",
     "Dimitri Vegas & Like Mike",
     "Marco Carola"
    ]
@@ -13735,7 +13735,7 @@
    "top": [
     "Excision",
     "Rezz",
-    "Liquid Stranger"
+    "12th Planet"
    ]
   },
   {
@@ -21955,11 +21955,11 @@
    "name": "Nocturnal Wonderland 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "Consequence",
-    "scope": "partial"
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -21969,14 +21969,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 30,
-    "sets": 0
+    "stages": 6,
+    "artists": 51,
+    "sets": 51
    },
    "top": [
+    "Green Velvet",
     "Markus Schulz",
-    "Ferry Corsten",
-    "Steve Angello"
+    "Ferry Corsten"
    ]
   },
   {

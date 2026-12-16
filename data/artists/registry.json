@@ -371,6 +371,7 @@
   "projects": [],
   "billings": [
    "bass-canyon-2021:d2:main-stage:2150:12th-planet-b2b-riot-ten",
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2200:12th-planet",
    "coachella-2011:d1:sahara:1330:12th-planet",
    "coachella-2018:d1:heineken-house:1945:12th-planet",
    "coachella-2018:d4:heineken-house:1945:12th-planet",
@@ -407,6 +408,7 @@
    "lost-lands-2018:d2:wompy-woods:2330:12th-planet-b2b-virtual-riot",
    "lost-lands-2019:d2:prehistoric-stage:2145:12th-planet",
    "lost-lands-2021:d3:wompy-woods:2145:12th-planet",
+   "nocturnal-wonderland-2010:d1:upside-down-room:2000:12th-planet",
    "nocturnal-wonderland-2011:d1:sunken-garden:0100:12th-planet",
    "nocturnal-wonderland-2012:d2:sunken-garden:2330:12th-planet",
    "nocturnal-wonderland-2021:d1:labyrinth:2100:12th-planet",
@@ -415,7 +417,7 @@
    "ultra-miami-2012:d2:midpark-arena:1700:12th-planet",
    "ultra-miami-2015:d1:ultra-worldwide:1900:12th-planet"
   ],
-  "firstSeen": "2011-04-15",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2023-07-29",
   "photo": null,
   "links": []
@@ -716,6 +718,21 @@
   ],
   "firstSeen": "2020-02-29",
   "lastSeen": "2020-02-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "2-cent",
+  "name": "2 Cent",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:1900:2-cent"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
   "photo": null,
   "links": []
  },
@@ -5425,6 +5442,7 @@
   "billings": [
    "escape-halloween-2026:esc-ac-slater-d2",
    "beyond-wonderland-gorge-2024:d2:caterpillar-s-garden:0030:ac-slater",
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:0015:ac-slater",
    "beyond-wonderland-socal-2025:d2:queens-domain:2050:ac-slater",
    "coachella-2016:d3:yuma:1300:ac-slater",
    "coachella-2016:d6:yuma:1300:ac-slater",
@@ -5457,7 +5475,7 @@
    "ultra-miami-2016:d2:umf-radio:1800:ac-slater-b2b-chris-lorenzo",
    "ultra-miami-2019:d1:worldwide-stage:2215:ac-slater"
   ],
-  "firstSeen": "2015-03-29",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-10-31",
   "photo": null,
   "links": []
@@ -8712,6 +8730,7 @@
    "edc-orlando-2021:d1:kinetic-field:2111:afrojack-b2b-r3hab",
    "edc-orlando-2022:d1:kinetic-field:1950:afrojack",
    "edc-thailand-2025:d1:kinetic-field:2030:afrojack",
+   "escape-halloween-2011:d1:ghouls-graveyard:2300:afrojack",
    "escape-halloween-2017:d2:slaughterhouse:2145:afrojack",
    "escape-halloween-2023:d1:the-grimm:2000:afrojack",
    "lollapalooza-2011:d1:perry-s:1915:afrojack",
@@ -10543,9 +10562,10 @@
   "billings": [
    "edc-orlando-2011:d2:basspod:1800:ak1200",
    "edc-orlando-2012:d1:circuitgrounds:1430:ak1200",
-   "edc-orlando-2023:d2:anniversary-art-car:2245:ak1200"
+   "edc-orlando-2023:d2:anniversary-art-car:2245:ak1200",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:2300:ak1200"
   ],
-  "firstSeen": "2011-05-28",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2023-11-11",
   "photo": null,
   "links": []
@@ -19942,6 +19962,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "escape-halloween-2011:d1:slaughterhouse:2000:an21-b2b-max-vangeli",
    "tomorrowland-2010:d2:smash-the-house:1930:an21",
    "tomorrowland-2012:d3:mainstage:1500:an21",
    "tomorrowland-2014:d1:cafeina:1745:an21",
@@ -21944,10 +21965,11 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2011:d1:chess-village:1500:android-cartel",
-   "edc-las-vegas-2011:d1:heinekendomes:2000:android-cartel"
+   "edc-las-vegas-2011:d1:heinekendomes:2000:android-cartel",
+   "escape-halloween-2011:d1:cannibals-tea-party:1600:android-cartel"
   ],
   "firstSeen": "2011-03-19",
-  "lastSeen": "2011-06-24",
+  "lastSeen": "2011-10-29",
   "photo": null,
   "links": []
  },
@@ -30750,7 +30772,9 @@
    "edc-mexico-2018:d1:kineticfield:1850:atb",
    "edc-orlando-2022:d1:stereo-bloom:2200:atb",
    "edc-orlando-2024:d3:stereo-bloom:2245:atb",
+   "escape-halloween-2011:d1:ghouls-graveyard:1915:atb",
    "medusa-2024:d2:hathor:2130:atb",
+   "nocturnal-wonderland-2010:d1:labyrinth:2300:atb",
    "nocturnal-wonderland-2012:d2:alice-s-house:2300:atb",
    "parookaville-2019:d3:cloud-factory:2130:atb",
    "parookaville-2022:d1:bill-s-factory:0200:atb",
@@ -33058,6 +33082,21 @@
   ],
   "firstSeen": "2021-08-22",
   "lastSeen": "2021-08-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "autokratz",
+  "name": "autoKratz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:2005:autokratz"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
   "photo": null,
   "links": []
  },
@@ -37471,6 +37510,21 @@
   "links": []
  },
  {
+  "key": "bailey",
+  "name": "Bailey",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:2200:bailey"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bailo",
   "name": "Bailo",
   "aliases": [],
@@ -39428,13 +39482,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:queen-s-domain:2330:bart-b-more",
    "edc-las-vegas-2011:d2:neongarden:0000:bart-b-more",
    "parookaville-2018:d2:jagermeister-superkuhlhaus:2200:bart-b-more",
    "tomorrowland-2010:d1:versuz-invites-martin-solveig-and-friends:2030:bart-b-more",
    "tomorrowland-2011:d2:format:1630:bart-b-more",
    "tomorrowland-2019:d1:lotus:1445:bart-b-more"
   ],
-  "firstSeen": "2010-07-24",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
@@ -45288,6 +45343,7 @@
    "edc-orlando-2011:d2:kineticfield:2100:benny-benassi",
    "edc-orlando-2024:d1:kinetic-field:1853:oliver-heldens-b2b-benny-benassi",
    "electric-forest-2013:d1:ranch-arena:0000:benny-benassi",
+   "escape-halloween-2011:d1:slaughterhouse:2200:benny-benassi",
    "escape-halloween-2016:d1:slaughterhouse:1830:benny-benassi",
    "escape-halloween-2021:d2:the-grimm:2045:benny-benassi",
    "nocturnal-wonderland-2012:d2:labyrinth:2230:benny-benassi",
@@ -48676,6 +48732,7 @@
    "edc-las-vegas-2014:d2:circuitgrounds:0230:bingo-players",
    "edc-las-vegas-2015:d3:kineticfield:2200:bingo-players",
    "edc-mexico-2014:d1:kineticfield:2115:bingo-players",
+   "nocturnal-wonderland-2010:d1:alice-s-house:2000:bingo-players",
    "nocturnal-wonderland-2013:d1:labyrinth:2300:bingo-players",
    "parookaville-2019:d1:time-lab:1730:bingo-players",
    "parookaville-2023:d2:time-lab:1800:bingo-players",
@@ -48689,7 +48746,7 @@
    "tomorrowland-2025:d3:planaxis:1700:bingo-players",
    "ultra-miami-2012:d3:main-stage:1400:bingo-players"
   ],
-  "firstSeen": "2011-06-26",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2025-07-20",
   "photo": null,
   "links": []
@@ -48974,9 +49031,10 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2011:d1:neongarden:0230:bird-peterson",
+   "nocturnal-wonderland-2010:d1:upside-down-room:1600:bird-peterson",
    "shambhala-2011:d2:fractal-forest:0130:bird-peterson"
   ],
-  "firstSeen": "2011-06-24",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2011-08-05",
   "photo": null,
   "links": []
@@ -53900,10 +53958,11 @@
   "billings": [
    "edc-las-vegas-2012:d1:discoverystage:0200:bobby-burns",
    "edc-orlando-2012:d2:circuitgrounds:1500:bobby-burns",
+   "escape-halloween-2011:d1:ghouls-graveyard:2215:bobby-burns",
    "tomorrowland-2013:d1:jacked:1600:bobby-burns-b2b-leroy-styles",
    "ultra-miami-2017:d3:umf-radio:1200:bobby-burns"
   ],
-  "firstSeen": "2012-06-08",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2017-03-26",
   "photo": null,
   "links": []
@@ -54028,6 +54087,21 @@
   ],
   "firstSeen": "2026-05-22",
   "lastSeen": "2026-05-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bobina",
+  "name": "Bobina",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:2045:bobina"
+  ],
+  "firstSeen": "2011-10-29",
+  "lastSeen": "2011-10-29",
   "photo": null,
   "links": []
  },
@@ -55983,6 +56057,7 @@
    "edc-orlando-2012:d1:circuitgrounds:2245:borgore",
    "electric-forest-2012:d1:ranch-arena:2030:borgore",
    "electric-love-2022:d2:club-circus:2300:borgore",
+   "escape-halloween-2011:d1:chopping-block:0100:borgore",
    "escape-halloween-2016:d1:the-chopping-block:2100:borgore",
    "escape-halloween-2019:d1:psycho-circus:0000:borgore",
    "forbidden-kingdom-2025:d2:forbidden-stage:1830:borgore",
@@ -60410,6 +60485,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:0130:brodinski",
    "coachella-2017:d2:sahara:1555:brodinski",
    "coachella-2017:d5:sahara:1555:brodinski",
    "crssd-fall-2016:d1:city-steps:1600:brodinski",
@@ -60427,7 +60503,7 @@
    "tomorrowland-2011:d2:format:1930:brodinski",
    "ultra-miami-2012:d2:worldwide-stage:1800:brodinski"
   ],
-  "firstSeen": "2011-07-23",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2017-08-11",
   "photo": null,
   "links": []
@@ -60901,10 +60977,11 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2016:d3:basspod:0430:brookes-brothers-b2b-cyantific-b2b-insideinfo-b2b-the-prototypes",
+   "escape-halloween-2011:d1:chopping-block:2000:brookes-brothers",
    "tomorrowland-2013:d2:star-warz:2300:brookes-brothers",
    "tomorrowland-2015:d2:star-warz:2200:brookes-brothers"
   ],
-  "firstSeen": "2013-07-27",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2016-06-19",
   "photo": null,
   "links": []
@@ -69838,6 +69915,7 @@
   "projects": [],
   "billings": [
    "lost-lands-2026:llw3",
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2300:caspa",
    "coachella-2011:d3:sahara:1500:caspa",
    "edc-las-vegas-2016:d2:basspod:0030:caspa-b2b-rusko",
    "edc-las-vegas-2018:d3:stereobloom:2345:caspa",
@@ -69846,11 +69924,12 @@
    "edc-orlando-2025:d3:stereobloom:1730:caspa-sunset-set",
    "electric-forest-2019:d2:tripolee:2300:caspa",
    "lost-lands-2024:d3:wompy-woods:1830:caspa-b2b-rusko",
+   "nocturnal-wonderland-2010:d1:sunken-garden:0000:caspa",
    "shambhala-2025:d3:amp:2300:caspa",
    "tomorrowland-2012:d1:untitled-invites-dub-police:2200:caspa-ft-mc-rod-azlan",
    "ultra-miami-2010:d2:biscayne:1735:caspa"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-09-16",
   "photo": null,
   "links": []
@@ -70238,6 +70317,7 @@
    "coachella-2016:d3:yuma:1510:cassy",
    "coachella-2016:d6:yuma:1510:cassy",
    "crssd-fall-2021:d1:city-steps:1500:dennis-ferrer-b2b-cassy",
+   "escape-halloween-2011:d1:cannibals-tea-party:2200:cassy",
    "movement-2017:d1:stargate-stage:1700:cassy",
    "movement-2023:d2:waterfront:1730:cassy",
    "tomorrowland-2010:d1:cafe-d-anvers-invites-cocoon:1700:cassy",
@@ -71266,6 +71346,7 @@
    "edc-las-vegas-2014:d1:kineticfield:2130:cedric-gervais",
    "edc-orlando-2012:d2:kineticfield:1900:cedric-gervais",
    "edc-orlando-2024:d3:kinetic-field:1532:cedric-gervais",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:1945:cedric-gervais",
    "nocturnal-wonderland-2012:d1:labyrinth:1915:cedric-gervais",
    "sunset-on-the-river-2015:d1:sunset-stage:1900:cedric-gervais",
    "tomorrowland-2017:d1:v-sessions:1900:cedric-gervais",
@@ -74178,6 +74259,7 @@
    "lollapalooza-2014:d2:perry-s:1900:chase-and-status",
    "lollapalooza-2025:d3:perry-s:1930:chase-and-status",
    "movement-2025:d3:waterfront:2100:chase-and-status",
+   "nocturnal-wonderland-2010:d1:upside-down-room:2300:chase-and-status",
    "portola-2024:d2:crane-stage:1840:chase-and-status",
    "shambhala-2023:d2:amp:0000:chase-and-status",
    "tomorrowland-2026:d3:freedom-by-bud:2000:chase-and-status-dj-set",
@@ -74187,7 +74269,7 @@
    "ultra-miami-2024:d2:worldwide-stage:2130:chase-and-status",
    "ultra-miami-2025:d1:live-stage:2010:chase-and-status"
   ],
-  "firstSeen": "2011-04-17",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2027-04-11",
   "photo": null,
   "links": []
@@ -78327,12 +78409,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:2200:christopher-lawrence",
    "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:2045:christopher-lawrence",
    "dreamstate-socal-2016:d2:the-vision:1900:christopher-lawrence",
    "edc-las-vegas-2011:d1:circuitgrounds:2200:christopher-lawrence",
    "edc-las-vegas-2023:d1:parliament-2-0-30th-anniversary-art-car:0300:christopher-lawrence"
   ],
-  "firstSeen": "2011-03-19",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2023-05-19",
   "photo": null,
   "links": []
@@ -88499,9 +88582,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:2100:crissy-criss",
    "nocturnal-wonderland-2021:d1:owloch-grove:1930:crissy-criss-mc-dino"
   ],
-  "firstSeen": "2021-09-18",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2021-09-18",
   "photo": null,
   "links": []
@@ -88746,6 +88830,7 @@
    "edc-orlando-2017:d1:circuitgrounds:1900:crizzly",
    "electric-forest-2012:d2:wagon-wheel:0315:crizzly",
    "electric-forest-2017:d2:tripolee:2230:crizzly",
+   "escape-halloween-2011:d1:chopping-block:1800:crizzly",
    "forbidden-kingdom-2021:d1:forbidden-stage:1400:crizzly",
    "lollapalooza-2014:d3:perry-s:1400:crizzly",
    "lollapalooza-2019:d3:tito-s-handmade-vodka:untimed:crizzly",
@@ -92177,15 +92262,18 @@
  },
  {
   "key": "d-ramirez",
-  "name": "D.Ramirez",
-  "aliases": [],
+  "name": "D. Ramirez",
+  "aliases": [
+   "D.Ramirez"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2010:d1:alice-s-house:2200:d-ramirez",
    "nocturnal-wonderland-2011:d1:alice-s-house:1800:d-ramirez"
   ],
-  "firstSeen": "2011-09-23",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2011-09-23",
   "photo": null,
   "links": []
@@ -93249,6 +93337,7 @@
    "edc-las-vegas-2016:d1:kineticfield:0305:dada-life",
    "electric-forest-2012:d3:tripolee:0015:dada-life",
    "lollapalooza-2013:d2:perry-s:untimed:dada-life",
+   "nocturnal-wonderland-2010:d1:alice-s-house:2100:dada-life",
    "tomorrowland-2010:d1:mainstage:1830:dada-life",
    "tomorrowland-2011:d3:dim-mak:2030:dada-life",
    "tomorrowland-2014:d1:mainstage:1800:dada-life",
@@ -94691,6 +94780,21 @@
   ],
   "firstSeen": "2026-10-16",
   "lastSeen": "2026-10-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dan-oh",
+  "name": "Dan Oh",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:upside-down-room:1500:dan-oh"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
   "photo": null,
   "links": []
  },
@@ -98150,6 +98254,7 @@
    "edc-las-vegas-2018:d1:quantumvalley:0100:dash-berlin-classics-set",
    "edc-las-vegas-2018:d3:kineticfield:0111:dash-berlin",
    "edc-orlando-2016:d2:kineticfield:1857:dash-berlin",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:2245:dash-berlin",
    "escape-halloween-2016:d2:ghouls-graveyard:0030:dash-berlin",
    "medusa-2024:d2:hathor:2230:dash-berlin",
    "nocturnal-wonderland-2012:d2:alice-s-house:0030:dash-berlin",
@@ -102879,11 +102984,12 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2012:d2:basspod:1900:deco",
+   "nocturnal-wonderland-2010:d1:sunken-garden:1600:deco",
    "nocturnal-wonderland-2011:d1:sunken-garden:1630:deco",
    "nocturnal-wonderland-2012:d2:sunken-garden:1600:deco",
    "tomorrowland-2026:d4:crystal-garden:1200:deco"
   ],
-  "firstSeen": "2011-09-23",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-07-24",
   "photo": null,
   "links": []
@@ -110224,6 +110330,7 @@
    "edc-orlando-2017:d2:kineticfield:2002:dimitri-vegas-and-like-mike",
    "electric-love-2022:d3:mainstage:0100:dimitri-vegas-and-like-mike",
    "electric-love-2023:d3:mainstage:0000:dimitri-vegas-and-like-mike",
+   "escape-halloween-2011:d1:ghouls-graveyard:2045:dimitri-vegas-and-like-mike",
    "nocturnal-wonderland-2012:d2:queen-s-grounds:1730:dimitri-vegas-and-like-mike",
    "parookaville-2019:d1:mainstage:2330:dimitri-vegas-and-like-mike",
    "parookaville-2022:d1:mainstage:0000:dimitri-vegas-and-like-mike",
@@ -114119,6 +114226,21 @@
   "links": []
  },
  {
+  "key": "dj-bunny",
+  "name": "DJ Bunny",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:lagoon-stage:2000:dj-bunny"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-bus-replacement-service",
   "name": "DJ Bus Replacement Service",
   "aliases": [],
@@ -114739,6 +114861,7 @@
    "edc-las-vegas-2016:d3:upsidedownhouse:2230:dj-dan",
    "edc-las-vegas-2023:d1:parliament-2-0-30th-anniversary-art-car:0130:dj-dan",
    "edc-orlando-2011:d1:circuitgrounds:1730:dj-dan",
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:2115:dj-dan",
    "nocturnal-wonderland-2021:d1:owloch-grove:1600:charles-feelgood-b2b-dj-dan",
    "outside-lands-2010:d1:inspire:1930:dj-dan",
    "shambhala-2012:d2:pagoda:0300:dj-dan",
@@ -115901,10 +116024,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1610:dj-fury"
+   "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1610:dj-fury",
+   "escape-halloween-2011:d1:chopping-block:1630:dj-fury"
   ],
   "firstSeen": "2011-03-19",
-  "lastSeen": "2011-03-19",
+  "lastSeen": "2011-10-29",
   "photo": null,
   "links": []
  },
@@ -121674,6 +121798,21 @@
   "links": []
  },
  {
+  "key": "dj-ss",
+  "name": "DJ SS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:2300:dj-ss"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-stakxx",
   "name": "DJ STAKXX",
   "aliases": [],
@@ -125628,14 +125767,16 @@
   "projects": [],
   "billings": [
    "nocturnal-wonderland-2026:nw-donald-glaude-b2b-thee-o",
+   "beyond-wonderland-socal-2010:d1:lagoon-stage:2200:donald-glaude",
    "beyond-wonderland-socal-2011:d1:cheshire-woods:2000:donald-glaude",
    "das-energi-2021:d1:synergy-station:2300:donald-glaude",
    "edc-las-vegas-2011:d3:heinekendomes:0000:donald-glaude",
+   "nocturnal-wonderland-2010:d1:alice-s-house:1900:donald-glaude",
    "outside-lands-2010:d2:inspire:1930:donald-glaude",
    "shambhala-2014:d3:amphitheatre:0030:donald-glaude",
    "ultra-miami-2010:d2:day-glow-arena:2300:donald-glaude"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-09-20",
   "photo": null,
   "links": []
@@ -129349,10 +129490,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "escape-halloween-2011:d1:cannibals-tea-party:1700:drumcell",
    "movement-2013:d3:underground:1800:drumcell",
    "movement-2017:d3:underground-stage:2000:drumcell"
   ],
-  "firstSeen": "2013-05-27",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2017-05-29",
   "photo": null,
   "links": []
@@ -131451,6 +131593,21 @@
   ],
   "firstSeen": "2014-05-26",
   "lastSeen": "2014-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dusty-kid",
+  "name": "Dusty Kid",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:1725:dusty-kid"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
   "photo": null,
   "links": []
  },
@@ -133951,9 +134108,10 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-eddie-halliwell-and-judge-jules",
-   "edc-las-vegas-2011:d3:cosmicmeadow:0500:eddie-halliwell"
+   "edc-las-vegas-2011:d3:cosmicmeadow:0500:eddie-halliwell",
+   "nocturnal-wonderland-2010:d1:alice-s-house:0100:eddie-halliwell"
   ],
-  "firstSeen": "2011-06-26",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-11-21",
   "photo": null,
   "links": []
@@ -149031,12 +149189,13 @@
   "billings": [
    "edc-las-vegas-2011:d3:neongarden:0020:felguk",
    "lollapalooza-brasil-2013:d3:perry-s:1645:felguk",
+   "nocturnal-wonderland-2010:d1:upside-down-room:1800:felguk",
    "tomorrowland-2012:d2:v-sessions:1730:felguk",
    "tomorrowland-2013:d2:v-sessions:1900:felguk",
    "tomorrowland-2014:d2:lotto:2000:felguk",
    "ultra-miami-2012:d2:bao-dome:2300:felguk"
   ],
-  "firstSeen": "2011-06-26",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2014-07-19",
   "photo": null,
   "links": []
@@ -149289,6 +149448,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2012:d2:discoverystage:2300:felix-krocher",
+   "nocturnal-wonderland-2010:d1:labyrinth:1730:felix-krocher",
    "parookaville-2018:d3:dessert-valley-stage:1730:felix-krocher",
    "parookaville-2019:d1:power-plant:1830:felix-krocher",
    "parookaville-2022:d1:time-lab:1630:felix-krocher",
@@ -149300,7 +149460,7 @@
    "world-club-dome-2026:d3:bembel-stage:2000:felix-krocher",
    "world-club-dome-2026:d3:techno-bus:1700:felix-krocher"
   ],
-  "firstSeen": "2012-06-09",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-06-07",
   "photo": null,
   "links": []
@@ -149917,6 +150077,7 @@
    "edc-orlando-2015:d1:neongarden:1830:ferry-corsten",
    "edc-orlando-2022:d1:stereo-bloom:2030:ferry-corsten",
    "medusa-2023:d1:main:2245:ferry-corsten",
+   "nocturnal-wonderland-2010:d1:labyrinth:0030:ferry-corsten",
    "parookaville-2019:d3:cloud-factory:1800:ferry-corsten",
    "parookaville-2022:d3:cloud-factory:1900:ferry-corsten",
    "tomorrowland-2011:d1:tranceaddict:2200:ferry-corsten",
@@ -149934,7 +150095,7 @@
    "ultra-miami-2023:d1:worldwide-stage:2000:armin-van-buuren-b2b-ferry-corsten",
    "ultra-miami-2023:d1:worldwide-stage:1900:ferry-corsten"
   ],
-  "firstSeen": "2011-05-28",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-12-11",
   "photo": null,
   "links": []
@@ -157261,9 +157422,10 @@
    "coachella-2015:d1:yuma:1300:freddy-be",
    "coachella-2015:d4:yuma:1300:freddy-be",
    "edc-las-vegas-2016:d1:boomboxartcar:2215:freddy-be",
-   "lightning-in-a-bottle-2017:d4:favela:2300:freddy-be"
+   "lightning-in-a-bottle-2017:d4:favela:2300:freddy-be",
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:1500:freddy-be"
   ],
-  "firstSeen": "2015-04-10",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2017-05-27",
   "photo": null,
   "links": []
@@ -159549,6 +159711,7 @@
    "edc-las-vegas-2023:d1:basspod:2230:funtcase",
    "edc-orlando-2015:d1:circuitgrounds:1700:funtcase",
    "electric-forest-2017:d6:tripolee:1730:funtcase",
+   "escape-halloween-2011:d1:chopping-block:2100:funtcase",
    "escape-halloween-2021:d1:psycho-circus:2300:doctor-p-b2b-funtcase",
    "forbidden-kingdom-2019:d2:main-stage:1645:funtcase",
    "forbidden-kingdom-2021:d1:forbidden-stage:2030:doctor-p-b2b-funtcase",
@@ -159567,7 +159730,7 @@
    "sunset-on-the-river-2014:d2:sunrise-stage:2030:cookie-monsta-b2b-funtcase",
    "tomorrowland-2023:d1:the-rose-garden:2200:funtcase"
   ],
-  "firstSeen": "2012-06-08",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2026-09-18",
   "photo": null,
   "links": []
@@ -159710,9 +159873,10 @@
    "electric-forest-2019:d2:tripolee:1400:fury-mc-dino",
    "electric-forest-2022:d2:tripolee:1400:fury-mc-dino",
    "forbidden-kingdom-2021:d1:village-stage:1515:fury-b2b-mc-dino",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:1700:fury",
    "nocturnal-wonderland-2012:d1:sunken-garden:1700:fury"
   ],
-  "firstSeen": "2012-03-17",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-11-07",
   "photo": null,
   "links": []
@@ -168839,6 +169003,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:0300:goldie",
    "movement-2022:d3:waterfront-stage:2100:goldie-b2b-ltj-bukem-ft-armanni-reign",
    "movement-2025:d2:waterfront:2230:goldie-b2b-phootek-ft-armanni-reign",
    "primavera-sound-2022:d6:dice-fka-lotus-bits:0430:goldie",
@@ -168847,7 +169012,7 @@
    "tomorrowland-2014:d2:star-warz:0000:goldie",
    "tomorrowland-2014:d5:star-warz:0000:goldie"
   ],
-  "firstSeen": "2012-07-28",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2025-05-25",
   "photo": null,
   "links": []
@@ -171607,6 +171772,7 @@
    "movement-2014:d1:beatport:2100:green-velvet",
    "movement-2023:d2:pyramid:2230:green-velvet",
    "movement-2026:d3:movement-stage:1820:green-velvet",
+   "nocturnal-wonderland-2010:d1:upside-down-room:0030:green-velvet",
    "nocturnal-wonderland-2011:d2:upside-down-room:2030:green-velvet",
    "nocturnal-wonderland-2013:d1:alice-s-house:2130:green-velvet",
    "outside-lands-2014:d3:the-house-by-heineken:1730:green-velvet",
@@ -172905,6 +173071,7 @@
   "billings": [
    "crssd-fall-2026:crssd-groove-armada-dj-set",
    "portola-2026:pt1-groove-armada",
+   "beyond-wonderland-socal-2010:d1:queen-s-domain:0230:groove-armada",
    "coachella-2026:d1:yuma:1545:groove-armada",
    "coachella-2026:d4:yuma:1545:groove-armada",
    "tomorrowland-2023:d2:rise-by-coke-studio:2100:groove-armada",
@@ -172912,7 +173079,7 @@
    "ultra-miami-2010:d2:main-stage:1610:groove-armada-dj-set",
    "ultra-miami-2012:d1:midpark-arena:2120:groove-armada-dj-set"
   ],
-  "firstSeen": "2010-03-26",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-09-27",
   "photo": null,
   "links": []
@@ -177898,6 +178065,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2100:harvard-bass",
    "edc-las-vegas-2011:d3:neongarden:2230:harvard-bass",
    "edc-las-vegas-2012:d2:neongarden:0430:harvard-bass",
    "edc-las-vegas-2025:d2:metaphoenix:2130:harvard-bass-b2b-shaded",
@@ -177906,7 +178074,7 @@
    "ultra-europe-2015:d2:resistance:2000:harvard-bass",
    "ultra-miami-2016:d3:resistance:1330:harvard-bass"
   ],
-  "firstSeen": "2011-05-28",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2025-05-17",
   "photo": null,
   "links": []
@@ -178547,9 +178715,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2017:d2:basspod:1900:hazen-b2b-nightstalker"
+   "edc-las-vegas-2017:d2:basspod:1900:hazen-b2b-nightstalker",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:1500:hazen"
   ],
-  "firstSeen": "2017-06-17",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2017-06-17",
   "photo": null,
   "links": []
@@ -179500,6 +179669,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "escape-halloween-2011:d1:cannibals-tea-party:2100:heidi",
    "movement-2014:d3:beatport:1500:heidi",
    "movement-2016:d2:beatport:1745:heidi",
    "movement-2017:d2:stargate-stage:1630:heidi",
@@ -179509,7 +179679,7 @@
    "tomorrowland-2013:d3:dave-clarke-presents:1400:heidi",
    "tomorrowland-2014:d3:dave-clarke-presents:1400:heidi"
   ],
-  "firstSeen": "2013-07-28",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2023-05-29",
   "photo": null,
   "links": []
@@ -182269,9 +182439,10 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2011:d2:basspod:2040:hive",
-   "edc-orlando-2011:d1:basspod:1800:hive"
+   "edc-orlando-2011:d1:basspod:1800:hive",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:1830:hive"
   ],
-  "firstSeen": "2011-05-27",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2011-06-25",
   "photo": null,
   "links": []
@@ -185269,11 +185440,12 @@
    "coachella-2016:d6:mojave:1650:hudson-mohawke",
    "hard-summer-2015:d2:purple-stage:1915:hudson-mohawke",
    "movement-2015:d2:red-bull-stage:1900:hudson-mohawke",
+   "nocturnal-wonderland-2010:d1:upside-down-room:1700:hudson-mohawke",
    "primavera-sound-2016:d2:pitchfork:0410:hudson-mohawke-dj-set",
    "primavera-sound-2023:d1:plenitude:0415:hudson-mohawke",
    "sziget-2011:d4:a38-wan2-stage:0100:hudson-mohawke-uk"
   ],
-  "firstSeen": "2011-08-11",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2023-06-01",
   "photo": null,
   "links": []
@@ -188562,9 +188734,10 @@
    "bubble-up-live"
   ],
   "billings": [
+   "nocturnal-wonderland-2010:d1:sunken-garden:1800:ikonika",
    "primavera-sound-2024:d1:warehouse-x-dice-by-hyperdub:0115:ikonika"
   ],
-  "firstSeen": "2024-05-30",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2024-05-30",
   "photo": null,
   "links": []
@@ -199023,9 +199196,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2023:d1:parliament-2-0-30th-anniversary-art-car:2245:jason-blakemore"
+   "beyond-wonderland-socal-2010:d1:queen-s-domain:1900:jason-blakemore",
+   "edc-las-vegas-2023:d1:parliament-2-0-30th-anniversary-art-car:2245:jason-blakemore",
+   "nocturnal-wonderland-2010:d1:alice-s-house:1500:jason-blakemore"
   ],
-  "firstSeen": "2023-05-19",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2023-05-19",
   "photo": null,
   "links": []
@@ -204313,6 +204488,21 @@
   "links": []
  },
  {
+  "key": "jfk",
+  "name": "JFK",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:upside-down-room:2200:jfk"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jfuse",
   "name": "JFUSE",
   "aliases": [],
@@ -206003,16 +206193,18 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:1900:joaquin-bamaca",
    "beyond-wonderland-socal-2013:d1:queen-s-domain:1600:joaquin-bamaca",
    "beyond-wonderland-socal-2015:d1:mad-hatter-s-castle:1600:joaquin-bamaca",
    "edc-las-vegas-2011:d1:cosmicmeadow:2000:joaquin-bamaca",
    "edc-las-vegas-2013:d3:wide-awake-art-car:2245:joaquin-bamaca",
    "edc-las-vegas-2015:d3:circuitgrounds:1900:joaquin-bamaca",
    "edc-orlando-2011:d1:kineticfield:1600:joaquin-bamaca",
+   "nocturnal-wonderland-2010:d1:labyrinth:1630:joaquin-bamaca",
    "nocturnal-wonderland-2011:d2:labyrinth:1500:joaquin-bamaca",
    "nocturnal-wonderland-2012:d1:labyrinth:1700:joaquin-bamaca"
   ],
-  "firstSeen": "2011-05-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2015-06-21",
   "photo": null,
   "links": []
@@ -206131,6 +206323,7 @@
    "edc-las-vegas-2012:d2:circuitgrounds:2145:jochen-miller",
    "edc-mexico-2015:d2:circuitgrounds:1700:jochen-miller",
    "edc-orlando-2018:d1:boombox-art-car:2130:jochen-miller",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:0015:jochen-miller",
    "tomorrowland-2014:d2:ferry-corsten-pr-full-on:1230:jochen-miller",
    "tomorrowland-2014:d5:ferry-corsten-pr-full-on:1230:jochen-miller",
    "tomorrowland-2015:d2:ferry-corsten-pr-full-on:1345:jochen-miller",
@@ -206138,7 +206331,7 @@
    "ultra-miami-2012:d3:midpark-arena:1400:jochen-miller",
    "ultra-miami-2015:d2:stage-7:1915:jochen-miller"
   ],
-  "firstSeen": "2012-03-25",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2018-11-09",
   "photo": null,
   "links": []
@@ -207723,20 +207916,21 @@
  },
  {
   "key": "john-dahlback",
-  "name": "John Dahlback",
+  "name": "John Dahlbäck",
   "aliases": [
-   "John Dahlbäck"
+   "John Dahlback"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:queen-s-domain:2030:john-dahlback",
    "nocturnal-wonderland-2012:d2:labyrinth:1930:john-dahlback",
    "tomorrowland-2010:d2:mainstage:1900:john-dahlback",
    "tomorrowland-2011:d2:versuz:2300:john-dahlback",
    "tomorrowland-2017:d3:versuz:1930:john-dahlback"
   ],
-  "firstSeen": "2010-07-25",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2017-07-23",
   "photo": null,
   "links": []
@@ -211239,6 +211433,21 @@
   ],
   "firstSeen": "2022-10-15",
   "lastSeen": "2023-08-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "josh-gallahan",
+  "name": "Josh Gallahan",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:labyrinth:1530:josh-gallahan"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
   "photo": null,
   "links": []
  },
@@ -220617,6 +220826,21 @@
   "links": []
  },
  {
+  "key": "kavinsky",
+  "name": "Kavinsky",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:upside-down-room:1900:kavinsky"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kavya",
   "name": "Kavya",
   "aliases": [],
@@ -223050,6 +223274,21 @@
   ],
   "firstSeen": "2014-10-10",
   "lastSeen": "2014-10-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kether",
+  "name": "Kether",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:sunken-garden:1500:kether"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
   "photo": null,
   "links": []
  },
@@ -231660,6 +231899,21 @@
   "links": []
  },
  {
+  "key": "kry-lon",
+  "name": "Kry-Lon",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:1900:kry-lon"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kry-wolf",
   "name": "Kry Wolf",
   "aliases": [],
@@ -234432,9 +234686,10 @@
   "billings": [
    "coachella-2012:d1:sahara:1215:la-riots",
    "coachella-2012:d4:sahara:1215:la-riots",
-   "edc-las-vegas-2011:d2:neongarden:0100:la-riots"
+   "edc-las-vegas-2011:d2:neongarden:0100:la-riots",
+   "nocturnal-wonderland-2010:d1:upside-down-room:2100:la-riots"
   ],
-  "firstSeen": "2011-06-25",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2012-04-20",
   "photo": null,
   "links": []
@@ -239023,6 +239278,7 @@
   "projects": [],
   "billings": [
    "electric-forest-2013:d4:tripolee:2045:le-castle-vania",
+   "escape-halloween-2011:d1:ghouls-graveyard:1815:le-castle-vania",
    "ultra-miami-2010:d2:live-stage:1310:le-castle-vania"
   ],
   "firstSeen": "2010-03-27",
@@ -241062,6 +241318,21 @@
   ],
   "firstSeen": "2016-06-19",
   "lastSeen": "2026-09-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lenny-vega",
+  "name": "Lenny Vega",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:lagoon-stage:1900:lenny-vega"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
   "photo": null,
   "links": []
  },
@@ -246930,11 +247201,12 @@
    "edc-las-vegas-2021:d1:basspod:0230:delta-heavy-b2b-loadstar",
    "edc-orlando-2017:d1:circuitgrounds:1800:dc-breaks-b2b-loadstar",
    "electric-forest-2019:d2:tripolee:2030:loadstar-b2b-dc-breaks",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:0030:loadstar",
    "nocturnal-wonderland-2011:d2:sunken-garden:2230:loadstar",
    "nocturnal-wonderland-2019:d2:labyrinth:1645:loadstar",
    "shambhala-2013:d3:village:0200:loadstar"
   ],
-  "firstSeen": "2011-06-26",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2021-10-22",
   "photo": null,
   "links": []
@@ -262390,6 +262662,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:lagoon-stage:0200:manufactured-superstars",
    "beyond-wonderland-socal-2011:d1:queen-s-domain:1900:manufactured-superstars",
    "edc-las-vegas-2011:d1:kineticfield:2115:manufactured-superstars",
    "edc-las-vegas-2012:d2:kineticfield:1950:manufactured-superstars",
@@ -262398,7 +262671,7 @@
    "nocturnal-wonderland-2012:d1:labyrinth:1715:manufactured-superstars",
    "ultra-miami-2010:d2:heineken-dome:2200:manufactured-superstars"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2013-06-21",
   "photo": null,
   "links": []
@@ -263444,6 +263717,7 @@
    "edc-mexico-2024:d3:neongarden:0030:marco-carola",
    "edc-mexico-2025:d2:neongarden:0000:cloonee-b2b-marco-carola",
    "edc-orlando-2023:d1:neon-garden:2000:marco-carola",
+   "escape-halloween-2011:d1:cannibals-tea-party:0030:marco-carola",
    "escape-halloween-2022:d1:sewer-district:0030:marco-carola",
    "medusa-2023:d2:techno:0400:marco-carola",
    "medusa-2023:d2:techno:0600:paco-osuna-b2b-marco-carola",
@@ -266278,6 +266552,8 @@
    "edc-orlando-2016:d1:neongarden:2230:markus-schulz",
    "edc-orlando-2021:d2:stereo-bloom:2245:markus-schulz",
    "electric-forest-2022:d1:the-observatory:2345:markus-schulz",
+   "escape-halloween-2011:d1:ghouls-graveyard:0030:markus-schulz",
+   "nocturnal-wonderland-2010:d1:labyrinth:2130:markus-schulz",
    "nocturnal-wonderland-2013:d1:sunken-garden:0000:markus-schulz",
    "parookaville-2022:d3:cloud-factory:2100:markus-schulz",
    "tomorrowland-2010:d2:a-state-of-trance:1930:markus-schulz",
@@ -267150,11 +267426,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "escape-halloween-2011:d1:cannibals-tea-party:2000:martin-buttrich-live",
    "hard-summer-2016:d2:pink-stage:1600:martin-buttrich",
    "movement-2014:d2:beatport:1630:martin-buttrich-live",
    "ultra-miami-2015:d3:resistance:1500:martin-buttrich"
   ],
-  "firstSeen": "2014-05-25",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2016-07-31",
   "photo": null,
   "links": []
@@ -271441,9 +271718,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "escape-halloween-2011:d1:slaughterhouse:2000:an21-b2b-max-vangeli",
    "tomorrowland-2014:d4:cafeina:1745:max-vangeli"
   ],
-  "firstSeen": "2014-07-25",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2014-07-25",
   "photo": null,
   "links": []
@@ -275447,9 +275725,9 @@
  },
  {
   "key": "menno-de-jong",
-  "name": "Menno De Jong",
+  "name": "Menno de Jong",
   "aliases": [
-   "Menno de Jong"
+   "Menno De Jong"
   ],
   "kind": "performer",
   "parents": [],
@@ -275457,6 +275735,7 @@
   "billings": [
    "dreamstate-socal-2016:d2:the-vision:2300:menno-de-jong",
    "dreamstate-socal-2017:d1:the-vision:0100:menno-de-jong",
+   "nocturnal-wonderland-2010:d1:labyrinth:1830:menno-de-jong",
    "tomorrowland-2010:d2:a-state-of-trance:1315:menno-de-jong",
    "tomorrowland-2014:d1:tranceaddict:2100:menno-de-jong",
    "tomorrowland-2014:d4:tranceaddict:1500:menno-de-jong",
@@ -285263,6 +285542,7 @@
   "billings": [
    "beyond-wonderland-socal-2012:d1:caterpillars-garden:1730:moguai",
    "edc-las-vegas-2011:d3:circuitgrounds:2000:moguai",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:2145:moguai",
    "parookaville-2018:d1:bill-s-factory:1700:moguai",
    "parookaville-2019:d1:bill-s-factory:1715:moguai",
    "parookaville-2022:d1:bill-s-factory:1800:moguai",
@@ -293990,6 +294270,21 @@
   "links": []
  },
  {
+  "key": "mystical-influence",
+  "name": "Mystical Influence",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:bassrush-arena:1530:mystical-influence"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mystical-influence-and-sniper",
   "name": "Mystical Influence & Sniper",
   "aliases": [],
@@ -299096,6 +299391,7 @@
    "edc-las-vegas-2013:d3:circuitgrounds:2330:nervo",
    "edc-orlando-2018:d2:kineticfield:1609:nervo-b2b-alok",
    "electric-forest-2013:d4:tripolee:2315:nervo",
+   "escape-halloween-2011:d1:ghouls-graveyard:1645:nervo",
    "medusa-2023:d3:main:0130:nervo",
    "medusa-2024:d2:hathor:0010:nervo",
    "parookaville-2019:d1:mainstage:2000:nervo",
@@ -299427,6 +299723,21 @@
   ],
   "firstSeen": "2024-05-23",
   "lastSeen": "2026-09-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "neuropunk",
+  "name": "Neuropunk",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "escape-halloween-2011:d1:chopping-block:1600:neuropunk"
+  ],
+  "firstSeen": "2011-10-29",
+  "lastSeen": "2011-10-29",
   "photo": null,
   "links": []
  },
@@ -306007,6 +306318,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:0200:noisia",
    "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:2300:noisia",
    "countdown-nye-2017:d2:continuum-stage:2300:noisia",
    "edc-las-vegas-2012:d3:basspod:0130:noisia",
@@ -306020,9 +306332,10 @@
    "escape-halloween-2021:d1:psycho-circus:2200:noisia",
    "hard-summer-2011:d1:harder-stage:2220:noisia",
    "movement-2013:d1:electric-forest:2130:noisia",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:2130:noisia",
    "ultra-europe-2015:d1:megastructure:0200:noisia"
   ],
-  "firstSeen": "2011-03-19",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2021-10-29",
   "photo": null,
   "links": []
@@ -317712,6 +318025,7 @@
    "edc-orlando-2018:d1:neongarden:2000:paco-osuna",
    "edc-orlando-2018:d1:neongarden:2300:nicole-moudaber-b2b-paco-osuna",
    "edc-orlando-2023:d1:neon-garden:1830:paco-osuna",
+   "escape-halloween-2011:d1:cannibals-tea-party:2300:paco-osuna",
    "escape-halloween-2017:d2:cannibals-tea-party:1830:paco-osuna",
    "escape-halloween-2019:d1:sewer-district:2310:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
    "kappa-futurfestival-2022:d3:latz-stage:2230:paco-osuna",
@@ -322341,6 +322655,7 @@
   "billings": [
    "edc-lv-2026:q9",
    "edc-thailand-2026:edcth-paul-van-dyk",
+   "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:0200:paul-van-dyk",
    "beyond-wonderland-socal-2022:d1:catepillar-s-garden:0000:paul-van-dyk",
    "beyond-wonderland-socal-2025:d2:cheshire-woods:2300:paul-van-dyk",
    "coachella-2011:d2:sahara:2215:paul-van-dyk",
@@ -322379,7 +322694,7 @@
    "ultra-europe-2015:d3:megastructure:0030:paul-van-dyk",
    "ultra-miami-2015:d3:a-state-of-trance:2200:paul-van-dyk"
   ],
-  "firstSeen": "2011-04-16",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-12-19",
   "photo": null,
   "links": []
@@ -323973,10 +324288,12 @@
   "projects": [],
   "billings": [
    "bass-canyon-2023:d2:hilltop-stage:2350:pendulum",
+   "beyond-wonderland-socal-2010:d1:chess-village:0100:pendulum",
    "edc-las-vegas-2016:d3:basspod:0330:pendulum-dj-set-w-mc-verse",
    "edc-las-vegas-2018:d1:basspod:0330:pendulum-dj-set",
    "edc-orlando-2018:d1:circuitgrounds:2040:pendulum-dj-set",
    "electric-forest-2017:d2:tripolee:2115:pendulum-dj-set",
+   "escape-halloween-2011:d1:chopping-block:2330:pendulum",
    "lost-lands-2022:d2:the-forest-stage:2300:pendulum-dj-set",
    "parookaville-2026:d1:power-plant:2130:pendulum-dj-set",
    "tomorrowland-2012:d2:star-warz-presents-shogun-audio:2200:pendulum-dj-set-ft-mc-verse",
@@ -323987,7 +324304,7 @@
    "ultra-miami-2025:d1:live-stage:2140:pendulum-live",
    "ultra-miami-2025:d2:worldwide-stage:2245:deadmau5-b2b-pendulum-dj-set"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-07-17",
   "photo": null,
   "links": []
@@ -329444,10 +329761,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2010:d1:sunken-garden:2100:plastician",
    "shambhala-2016:d3:amphitheatre:1930:plastician",
    "tomorrowland-2012:d3:daily-dubstep-invites-wheel-and-deal:1900:plastician"
   ],
-  "firstSeen": "2012-07-29",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2016-08-06",
   "photo": null,
   "links": []
@@ -329963,6 +330281,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:2225:plump-djs",
    "shambhala-2013:d4:fractal-forest:0230:plump-djs",
    "ultra-miami-2010:d1:biscayne:2300:plump-djs",
    "ultra-miami-2012:d1:umf-radio-stage:2100:plump-djs"
@@ -332334,6 +332653,7 @@
    "lollapalooza-2011:d2:perry-s:2030:pretty-lights",
    "lollapalooza-brasil-2012:d2:perry-s:1615:pretty-lights",
    "lollapalooza-chile-2012:d1:perry-s:1730:pretty-lights",
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:0100:pretty-lights",
    "nocturnal-wonderland-2012:d2:labyrinth:2330:pretty-lights",
    "outside-lands-2010:d1:sutro:1415:pretty-lights",
    "outside-lands-2013:d1:twin-peaks:2040:pretty-lights",
@@ -336957,6 +337277,7 @@
    "edc-orlando-2019:d3:kineticfield:1819:r3hab",
    "edc-orlando-2021:d1:kinetic-field:2111:afrojack-b2b-r3hab",
    "edc-thailand-2025:d3:kinetic-field:1910:r3hab",
+   "escape-halloween-2011:d1:ghouls-graveyard:2130:r3hab",
    "escape-halloween-2017:d2:ghouls-graveyard:1915:r3hab",
    "escape-halloween-2025:d2:the-big-top:2100:kshmr-b2b-r3hab",
    "nocturnal-wonderland-2012:d2:labyrinth:2030:r3hab",
@@ -337141,10 +337462,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:2335:rabbit-live",
    "ultra-miami-2010:d2:umf-radio-stage:1430:rabbit"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2010-03-27",
+  "lastSeen": "2010-09-25",
   "photo": null,
   "links": []
  },
@@ -339136,11 +339458,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "escape-halloween-2011:d1:cannibals-tea-party:1900:ramon-tapia",
    "tomorrowland-2019:d6:atmosphere:1230:ramon-tapia",
    "tomorrowland-2022:d6:atmosphere:1530:ramon-tapia",
    "tomorrowland-2023:d2:atmosphere:1730:ramon-tapia"
   ],
-  "firstSeen": "2019-07-28",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2023-07-22",
   "photo": null,
   "links": []
@@ -349290,11 +349613,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:queen-s-domain:0100:robbie-rivera",
    "edc-las-vegas-2011:d3:cosmicmeadow:2220:robbie-rivera",
    "edc-orlando-2023:d1:anniversary-art-car:2200:robbie-rivera",
    "ultra-miami-2010:d2:day-glow-arena:2045:robbie-rivera"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2023-11-10",
   "photo": null,
   "links": []
@@ -360328,6 +360652,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:queen-s-domain:2200:sander-kleinenberg",
    "coachella-2011:d2:sahara:1515:sander-kleinenberg",
    "coachella-2014:d2:yuma:1345:sander-kleinenberg",
    "coachella-2014:d5:yuma:1345:sander-kleinenberg",
@@ -360338,7 +360663,7 @@
    "ultra-miami-2010:d2:umf-brazil-arena:2000:sander-kleinenberg",
    "ultra-miami-2017:d2:worldwide-stage:1600:sander-kleinenberg"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2019-04-13",
   "photo": null,
   "links": []
@@ -360358,6 +360683,7 @@
    "purple-haze"
   ],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:0000:sander-van-doorn",
    "dwp-2025:d2:cosmic-station:0030:sander-van-doorn",
    "edc-las-vegas-2011:d1:kineticfield:0430:sander-van-doorn",
    "edc-las-vegas-2012:d2:kineticfield:2020:sander-van-doorn",
@@ -360386,7 +360712,7 @@
    "ultra-miami-2012:d3:midpark-arena:1700:sander-van-doorn",
    "ultra-miami-2022:d1:worldwide-stage:1650:sander-van-doorn"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-07-25",
   "photo": null,
   "links": []
@@ -373077,12 +373403,13 @@
    "lost-lands-2026:llf45",
    "creamfields-2026:d3:sub-aural:2100:sigma",
    "edc-las-vegas-2015:d1:basspod:0015:sigma",
+   "nocturnal-wonderland-2010:d1:bassrush-arena:2000:sigma",
    "nocturnal-wonderland-2011:d2:sunken-garden:1930:sigma",
    "shambhala-2012:d3:village:0100:sigma",
    "shambhala-2026:d2:village:0130:sigma",
    "untold-2026:d1:alchemy:0035:sigma"
   ],
-  "firstSeen": "2011-09-24",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-09-18",
   "photo": null,
   "links": []
@@ -374080,13 +374407,14 @@
    "edc-orlando-2016:d1:neongarden:1900:simon-patterson",
    "edc-orlando-2017:d1:neongarden:2000:simon-patterson",
    "edc-orlando-2019:d3:stereobloom:2245:simon-patterson",
+   "nocturnal-wonderland-2010:d1:labyrinth:2000:simon-patterson",
    "nocturnal-wonderland-2011:d2:labyrinth:2130:simon-patterson",
    "nocturnal-wonderland-2012:d2:alice-s-house:1900:simon-patterson",
    "tomorrowland-2011:d1:tranceaddict:2030:simon-patterson",
    "tomorrowland-2017:d5:tranceaddict:0000:simon-patterson",
    "tomorrowland-2018:d6:arch:1830:simon-patterson"
   ],
-  "firstSeen": "2011-03-19",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2019-11-10",
   "photo": null,
   "links": []
@@ -376569,9 +376897,10 @@
   "billings": [
    "edc-las-vegas-2011:d1:basspod:0130:skream-and-benga",
    "lollapalooza-2012:d2:perry-s:1830:skream-and-benga",
+   "nocturnal-wonderland-2010:d1:sunken-garden:2200:skream-and-benga",
    "ultra-miami-2012:d2:midpark-arena:1500:skream-and-benga"
   ],
-  "firstSeen": "2011-06-24",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2012-08-04",
   "photo": null,
   "links": []
@@ -387721,9 +388050,10 @@
   "billings": [
    "nocturnal-wonderland-2026:nw-star-eyes",
    "hard-summer-2026:hs2-bianca-oblivion-b2b-star-eyes",
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2000:star-eyes",
    "sonar-2017:d4:sonardome:2045:star-eyes-b2b-jubilee"
   ],
-  "firstSeen": "2017-06-17",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-09-20",
   "photo": null,
   "links": []
@@ -389461,7 +389791,9 @@
    "edc-las-vegas-2015:d1:kineticfield:0329:steve-angello",
    "edc-mexico-2014:d2:kineticfield:2330:steve-angello",
    "electric-forest-2014:d3:ranch-arena:0030:steve-angello",
+   "escape-halloween-2011:d1:slaughterhouse:0000:steve-angello",
    "lollapalooza-2013:d2:perry-s:untimed:steve-angello",
+   "nocturnal-wonderland-2010:d1:alice-s-house:2300:steve-angello",
    "tomorrowland-2011:d3:versuz-invites-size-matters:2200:steve-angello",
    "tomorrowland-2013:d3:mainstage:1900:steve-angello",
    "tomorrowland-2014:d3:mainstage:1915:steve-angello",
@@ -389484,7 +389816,7 @@
    "ultra-miami-2016:d2:ultra-main-stage:1810:steve-angello",
    "world-club-dome-2026:d3:360-mainstage:1800:steve-angello"
   ],
-  "firstSeen": "2011-04-16",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2026-12-20",
   "photo": null,
   "links": []
@@ -392284,6 +392616,7 @@
    "edc-lv-2026:k12",
    "arc-2025:d3:area-909:1900:sub-focus",
    "beyond-wonderland-gorge-2026:d1:queen-s-valley:2130:sub-focus",
+   "beyond-wonderland-socal-2010:d1:chess-village:0000:sub-focus",
    "beyond-wonderland-socal-2015:d2:mad-hatter-s-castle:2300:sub-focus",
    "coachella-2012:d2:mojave:2340:sub-focus",
    "coachella-2012:d5:mojave:2340:sub-focus",
@@ -392298,6 +392631,7 @@
    "electric-forest-2017:d6:tripolee:2000:sub-focus",
    "electric-forest-2025:d1:sherwood-court:2230:sub-focus",
    "electric-forest-2025:d2:tripolee:0215:sub-focus-b2b-dimension-b2b-culture-shock-b2b-1991",
+   "escape-halloween-2011:d1:chopping-block:2200:sub-focus",
    "hard-summer-2014:d2:harder-stage:1825:sub-focus",
    "hard-summer-2022:d2:green:2330:sub-focus-b2b-zeds-dead",
    "hard-summer-2024:d1:green-stage:2100:sub-focus",
@@ -392313,7 +392647,7 @@
    "ultra-miami-2010:d2:biscayne:1410:sub-focus",
    "ultra-miami-2018:d3:ultra-worldwide:1900:sub-focus-dj-set"
   ],
-  "firstSeen": "2010-03-27",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2026-08-15",
   "photo": null,
   "links": []
@@ -392747,6 +393081,21 @@
   ],
   "firstSeen": "2024-08-16",
   "lastSeen": "2025-09-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "subflo",
+  "name": "Subflo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "beyond-wonderland-socal-2010:d1:chess-village:2000:subflo"
+  ],
+  "firstSeen": "2010-03-20",
+  "lastSeen": "2010-03-20",
   "photo": null,
   "links": []
  },
@@ -393905,11 +394254,12 @@
    "edc-las-vegas-2022:d1:parliament-art-car:0100:sultan-shepard",
    "edc-las-vegas-2023:d3:quantum-valley:0100:sultan-shepard",
    "edc-mexico-2026:d1:stereobloom-hosted-by-interstellar:2100:sultan-shepard",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:1645:sultan-shepard",
    "lightning-in-a-bottle-2025:d5:woogie:1800:sultan-shepard",
    "lights-all-night-2023:d1:the-lonestar:2330:sultan-shepard",
    "ultra-miami-2012:d2:bao-dome:2200:sultan-shepard"
   ],
-  "firstSeen": "2012-03-24",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2026-08-08",
   "photo": null,
   "links": []
@@ -395778,10 +396128,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:0300:surkin",
    "hard-summer-2012:d1:harder-stage:2020:surkin",
    "tomorrowland-2012:d3:forma-t:1430:surkin"
   ],
-  "firstSeen": "2012-07-29",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2012-08-03",
   "photo": null,
   "links": []
@@ -398761,9 +399112,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2025:d3:purple:2000:t-m-o"
+   "defqon1-2025:d3:purple:2000:t-m-o",
+   "escape-halloween-2011:d1:ghouls-graveyard:1600:t-m-o"
   ],
-  "firstSeen": "2025-06-28",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2025-06-28",
   "photo": null,
   "links": []
@@ -419671,6 +420023,7 @@
    "creamfields-2024:d3:zenless-stage:2100:third-party",
    "creamfields-2025:d3:arc:1715:third-party",
    "dwp-2025:d2:garuda-land:2355:dubvision-b3b-matisse-and-sadko-b3b-third-party",
+   "escape-halloween-2011:d1:slaughterhouse:1600:third-party",
    "medusa-2023:d1:main:2130:third-party",
    "tomorrowland-2011:d3:versuz-invites-size-matters:1730:third-party",
    "tomorrowland-2017:d1:v-sessions:1700:third-party",
@@ -419999,6 +420352,7 @@
    "edc-las-vegas-2012:d1:cosmicmeadow:2315:thomas-gold",
    "edc-las-vegas-2013:d1:circuitgrounds:2300:thomas-gold",
    "edc-las-vegas-2015:d2:circuitgrounds:2030:thomas-gold",
+   "escape-halloween-2011:d1:slaughterhouse:1800:thomas-gold",
    "nocturnal-wonderland-2013:d1:sunken-garden:2200:thomas-gold",
    "tomorrowland-2011:d3:mainstage:1300:thomas-gold",
    "tomorrowland-2012:d1:mainstage:1745:thomas-gold",
@@ -423982,10 +424336,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:lagoon-stage:0000:tocadisco",
+   "nocturnal-wonderland-2010:d1:alice-s-house:1800:tocadisco",
    "parookaville-2018:d2:east-shelter:1600:tocadisco",
    "world-club-dome-2014:d1:neonsplash-music-tent:2030:tocadisco"
   ],
-  "firstSeen": "2014-05-31",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
@@ -428829,10 +429185,11 @@
    "decadence-arizona-2018:d2:sapphire-ballroom:2010:treasure-fingers",
    "edc-las-vegas-2017:d3:upside-downhouse:2115:treasure-fingers",
    "electric-forest-2013:d3:tripolee:1730:treasure-fingers",
+   "nocturnal-wonderland-2010:d1:alice-s-house:1630:treasure-fingers",
    "sunset-on-the-river-2014:d2:sunshine-stage:1830:treasure-fingers",
    "ultra-miami-2012:d1:worldwide-stage:2000:treasure-fingers"
   ],
-  "firstSeen": "2012-03-17",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2018-12-31",
   "photo": null,
   "links": []
@@ -428979,9 +429336,11 @@
    "edc-las-vegas-2011:d2:heinekendomes:0200:trent-cantrelle",
    "edc-las-vegas-2014:d2:neongarden:1900:trent-cantrelle",
    "edc-las-vegas-2015:d3:neongarden:1900:trent-cantrelle",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:1600:trent-cantrelle",
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:1600:trent-cantrelle",
    "nocturnal-wonderland-2011:d1:alice-s-house:1500:trent-cantrelle"
   ],
-  "firstSeen": "2011-06-24",
+  "firstSeen": "2010-09-25",
   "lastSeen": "2016-03-18",
   "photo": null,
   "links": []
@@ -430135,7 +430494,9 @@
    "edc-las-vegas-2022:d3:quantum-valley:2300:tritonal",
    "edc-mexico-2022:d2:kineticfield:1857:tritonal",
    "edc-orlando-2012:d2:kineticfield:2100:tritonal",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:1745:tritonal",
    "lollapalooza-2017:d1:perry-s:1630:tritonal",
+   "nocturnal-wonderland-2010:d1:labyrinth:1500:tritonal",
    "tomorrowland-2012:d3:tranceaddict:1730:tritonal",
    "ultra-miami-2010:d2:umf-radio-stage:1530:tritonal",
    "ultra-miami-2012:d3:midpark-arena:1500:tritonal"
@@ -434128,6 +434489,21 @@
   "links": []
  },
  {
+  "key": "uberzone",
+  "name": "Uberzone",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2010:d1:queen-s-grounds:1845:uberzone"
+  ],
+  "firstSeen": "2010-09-25",
+  "lastSeen": "2010-09-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ubur",
   "name": "Ubur",
   "aliases": [
@@ -434667,6 +435043,7 @@
    "edc-las-vegas-2015:d3:neongarden:0230:umek",
    "edc-las-vegas-2016:d2:neongarden:0400:umek",
    "edc-las-vegas-2016:d2:smirnoff-house:0200:umek",
+   "escape-halloween-2011:d1:cannibals-tea-party:1800:umek",
    "nocturnal-wonderland-2013:d1:sunken-garden:1900:umek",
    "tomorrowland-2012:d1:carl-cox-and-friends:2130:umek",
    "tomorrowland-2014:d4:carl-cox-and-friends:1830:umek",
@@ -444753,6 +445130,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul113",
+   "escape-halloween-2011:d1:mad-hatter-s-hospital:1845:wally-lopez",
    "tomorrowland-2010:d1:versuz-invites-martin-solveig-and-friends:1900:wally-lopez"
   ],
   "firstSeen": "2010-07-24",
@@ -449373,6 +449751,7 @@
    "edc-orlando-2025:d3:stereobloom:2115:wilkinson",
    "electric-forest-2014:d2:tripolee:1930:wilkinson",
    "electric-forest-2026:d2:tripolee:2145:wilkinson",
+   "escape-halloween-2011:d1:chopping-block:1900:wilkinson",
    "escape-halloween-2023:d1:feeding-grounds:2100:wilkinson",
    "shambhala-2023:d2:village:0045:wilkinson",
    "tomorrowland-2017:d6:star-warz-invites-ram-records:2200:wilkinson-ft-mc-ad-apt",
@@ -449383,7 +449762,7 @@
    "ultra-miami-2025:d2:worldwide-stage:1630:wilkinson",
    "untold-2019:d3:alchemy:0200:subfocus-b2b-wilkinson"
   ],
-  "firstSeen": "2012-06-10",
+  "firstSeen": "2011-10-29",
   "lastSeen": "2026-07-25",
   "photo": null,
   "links": []
@@ -450499,11 +450878,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:2000:wippenberg",
    "edc-las-vegas-2011:d1:circuitgrounds:2000:wippenberg",
    "edc-orlando-2012:d2:kineticfield:1800:wippenberg",
    "nocturnal-wonderland-2011:d2:alice-s-house:1615:wippenberg"
   ],
-  "firstSeen": "2011-06-24",
+  "firstSeen": "2010-03-20",
   "lastSeen": "2012-11-10",
   "photo": null,
   "links": []
