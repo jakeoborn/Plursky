@@ -96,7 +96,7 @@ jobs:
                 -H "Content-Type: application/json" \
                 --data '{"purge_everything":true}') || code=000
               if [ "$code" = 200 ] && grep -q '"success": *true' /tmp/cf.json; then
-                echo "cloudflare $endpoint: ok"
+                echo "::notice title=cloudflare cache::cloudflare $endpoint: ok"
                 exit 0
               fi
               echo "cloudflare $endpoint try $try: HTTP $code"
