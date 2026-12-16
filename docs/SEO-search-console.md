@@ -150,4 +150,16 @@ What to do:
 - To stop them reaching Google at all, Cloudflare has to cache HTML: a cache
   served page is answered stale when the origin returns 5xx. That needs a Cache
   Rule on the zone plus a cache refresh after each Pages deploy, or pages would
-  stay old after a push. Not set up as of 2026-12-15.
+  stay old after a push.
+- The refresh is the last step of `.github/workflows/pages.yml` (#744): it calls
+  Cloudflare's `invalidate_cache` with `purge_everything` 60 s after the deploy
+  (`purge_cache` if invalidate is not offered). It needs the repo secrets
+  `CLOUDFLARE_API_TOKEN` (custom token, Zone > Cache Purge > Purge, plursky.com
+  only) and `CLOUDFLARE_ZONE_ID` (plursky.com Overview, API box); without them it
+  skips with a notice. A failed refresh fails the job after the deploy, so a red
+  `pages` run with "Cloudflare's cached copy was not refreshed" means visitors may
+  see the previous version until the Edge TTL runs out.
+- The Cache Rule (Caching > Cache Rules): hostname equals plursky.com, Eligible
+  for cache, Edge TTL ignoring cache-control at 1 day, Browser TTL respecting the
+  origin. Turn it on only once a `pages` run shows `cloudflare invalidate_cache:
+  ok`. Check with `curl -sI https://plursky.com/` twice: `cf-cache-status: HIT`.
