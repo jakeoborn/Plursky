@@ -106,7 +106,9 @@ try {
     const want = (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`);
     ok(await page.getByText(want, { exact: true }).count() >= 1, `library row for ${e.id} does not read "${want}"`);
   }
-  ok(await page.getByText("3 acts · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");
+  // Scoped to the fixture's own tile: real editions can also read
+  // "3 acts · lineup only" now that no row carries an "unofficial" suffix.
+  ok(await (await page.locator('[data-library-edition="fixture-fest-2024"] .hist-tile-line').allInnerTexts()).join("|") === "3 acts · lineup only", "the lineup_only row does not say it is lineup only");
   // Each tile leads with its year's biggest names, in the order its poster does.
   {
     const e = INDEX.editions.find(x => x.top && x.top.length >= 2);
