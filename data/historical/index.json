@@ -602,8 +602,8 @@
    },
    "top": [
     "FISHER",
-    "RL Grime",
-    "TroyBoi"
+    "TroyBoi",
+    "RL Grime"
    ]
   },
   {
@@ -2597,7 +2597,7 @@
    "top": [
     "DJ Snake",
     "Timmy Trumpet",
-    "Slander"
+    "NGHTMRE"
    ]
   },
   {
@@ -2746,7 +2746,12 @@
    "name": "Beyond Wonderland SoCal 2025",
    "year": 2025,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -2761,13 +2766,13 @@
    ],
    "counts": {
     "stages": 7,
-    "artists": 131,
-    "sets": 0
+    "artists": 130,
+    "sets": 130
    },
    "top": [
-    "Excision",
-    "Zeds Dead",
-    "Da Tweekaz"
+    "EXCISION",
+    "ZEDS DEAD",
+    "DA TWEEKAZ"
    ]
   },
   {
@@ -2844,7 +2849,12 @@
    "name": "Beyond Wonderland SoCal 2022",
    "year": 2022,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -2858,9 +2868,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 83,
-    "sets": 0
+    "stages": 5,
+    "artists": 84,
+    "sets": 84
    },
    "top": [
     "Zedd",
@@ -5009,7 +5019,7 @@
    "top": [
     "Richie Hawtin",
     "The Martinez Brothers",
-    "SLANDER"
+    "Tchami"
    ]
   },
   {
@@ -5593,7 +5603,12 @@
    "name": "Countdown NYE 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -5609,12 +5624,12 @@
    "counts": {
     "stages": 5,
     "artists": 88,
-    "sets": 0
+    "sets": 88
    },
    "top": [
-    "Tiësto",
-    "Adam Beyer",
-    "Oliver Heldens"
+    "TIËSTO",
+    "ADAM BEYER",
+    "OLIVER HELDENS"
    ]
   },
   {
@@ -5644,8 +5659,8 @@
    },
    "top": [
     "Zedd",
-    "SLANDER",
-    "Vini Vici"
+    "Vini Vici",
+    "Yellow Claw"
    ]
   },
   {
@@ -7144,11 +7159,11 @@
    "name": "Das Energi 2019",
    "year": 2019,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -7163,9 +7178,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 20,
-    "sets": 0
+    "stages": 3,
+    "artists": 50,
+    "sets": 50
    },
    "top": [
     "Zeds Dead",
@@ -11581,7 +11596,12 @@
    "name": "EDC Orlando 2015",
    "year": 2015,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -11595,12 +11615,12 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 60,
-    "sets": 0
+    "stages": 3,
+    "artists": 58,
+    "sets": 58
    },
    "top": [
-    "Tiësto",
+    "Tiesto",
     "Excision",
     "DJ Snake"
    ]
@@ -15210,7 +15230,12 @@
    "name": "HARD Summer 2022",
    "year": 2022,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -15229,9 +15254,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 126,
-    "sets": 0
+    "stages": 6,
+    "artists": 127,
+    "sets": 130
    },
    "top": [
     "Alison Wonderland",
@@ -20076,8 +20101,8 @@
     "sets": 206
    },
    "top": [
-    "Slander",
     "Nghtmre",
+    "Slander",
     "Borgore"
    ]
   },
@@ -20282,8 +20307,8 @@
    },
    "top": [
     "Excision",
-    "Slander",
-    "NGHTMRE"
+    "NGHTMRE",
+    "Slander"
    ]
   },
   {
@@ -20334,10 +20359,10 @@
    "name": "Lost Lands 2018",
    "year": 2018,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "edm.fandom.com (fan-made)",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -20358,13 +20383,13 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 79,
-    "sets": 0
+    "stages": 7,
+    "artists": 94,
+    "sets": 98
    },
    "top": [
     "Excision",
-    "REZZ",
+    "Rezz",
     "Illenium"
    ]
   },
@@ -28880,7 +28905,12 @@
    "name": "Time Warp Germany 2018",
    "year": 2018,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -28889,14 +28919,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 6,
+    "artists": 42,
+    "sets": 43
    },
    "top": [
-    "Jamie Jones",
-    "Adam Beyer",
-    "Loco Dice"
+    "JAMIE JONES",
+    "ADAM BEYER",
+    "LOCO DICE"
    ]
   },
   {
@@ -30622,7 +30652,7 @@
    "top": [
     "Zeds Dead",
     "Chris Lake",
-    "SLANDER"
+    "Borgore"
    ]
   },
   {

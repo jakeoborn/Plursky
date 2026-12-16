@@ -72,5 +72,23 @@
       ]
     ],
     "undated": true
+  },
+  "edc-orlando-2015": {
+    "festivalId": "edc-orlando",
+    "name": "EDC Orlando 2015",
+    "year": 2015,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2015-11-06",
+        "Friday"
+      ],
+      [
+        "2015-11-07",
+        "Saturday"
+      ]
+    ]
   }
 }

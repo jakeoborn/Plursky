@@ -518,6 +518,13 @@
   "why": "Left as printed, one act: the parenthetical names the people or crew behind the billing, but no first-party page says how it splits. Renders as its own billing until one rules it."
  },
  {
+  "id": "beyond-wonderland-socal-2025:d1:caterpillar-s-garden:1600:with-love",
+  "printed": "WITH LOVE",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "beyond-wonderland-socal-2026:d2:caterpillar-s-garden:1900:tinzo-jojo",
   "printed": "Tinzo + Jojo",
   "reason": "\"+\" billing",
@@ -814,6 +821,13 @@
  {
   "id": "countdown-nye-2016:d2:resolution:1700:bonnie-x-clyde",
   "printed": "Bonnie X Clyde",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "countdown-nye-2023:d1:nebula:1900:bonnie-x-clyde",
+  "printed": "BONNIE X CLYDE",
   "reason": "\"x\" billing whose sides are not both known acts",
   "pending": true,
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
@@ -2086,6 +2100,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "edc-orlando-2015:d1:circuitgrounds:1600:ed-rush-and-optical-the-upbeats",
+  "printed": "Ed Rush & Optical + The Upbeats",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "edc-orlando-2016:d2:circuitgrounds:1500:bonnie-x-clyde",
   "printed": "Bonnie X Clyde",
   "reason": "\"x\" billing whose sides are not both known acts",
@@ -2487,6 +2508,27 @@
  {
   "id": "hard-summer-2019:d2:pink-tent:1735:amok-will-clarke-sian",
   "printed": "AMOK (Will Clarke + Sian)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "hard-summer-2022:d1:green:1900:craze-drum-and-bass-set",
+  "printed": "Craze (Drum & Bass Set)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "hard-summer-2022:d2:corona-electric-beach:1915:frosttop-dnb",
+  "printed": "Frosttop (DnB)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "hard-summer-2022:d2:corona-electric-beach:2345:isoknock-isoxo-b2b-knock2",
+  "printed": "Isoknock (Isoxo b2b Knock2)",
   "reason": "parenthetical names people",
   "pending": true,
   "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
@@ -5803,6 +5845,34 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:4b",
+  "printed": "4B",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:geo",
+  "printed": "Geo",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:jia",
+  "printed": "Jia",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:b",
+  "printed": "b.",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:ceu",
   "printed": "Ceu",
   "reason": "very short name billed at more than one festival brand",
@@ -5971,13 +6041,6 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:4b",
-  "printed": "4B",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
   "id": "key:dot",
   "printed": "Dot",
   "reason": "very short name billed at more than one festival brand",
@@ -6113,13 +6176,6 @@
  {
   "id": "key:noa",
   "printed": "NOA",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:geo",
-  "printed": "Geo",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."

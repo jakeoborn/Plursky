@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -21,811 +21,49 @@
  "stages": [
   {
    "id": "countdown-nye-2023:mothership",
-   "name": "Mothership"
-  },
-  {
-   "id": "countdown-nye-2023:nebula",
-   "name": "Nebula"
+   "name": "MOTHERSHIP"
   },
   {
    "id": "countdown-nye-2023:area-51",
-   "name": "Area 51"
+   "name": "AREA 51"
   },
   {
    "id": "countdown-nye-2023:twilight-zone",
-   "name": "Twilight Zone"
+   "name": "TWILIGHT ZONE"
   },
   {
    "id": "countdown-nye-2023:galactik-gate",
-   "name": "Galactik Gate"
+   "name": "GALACTIK GATE"
+  },
+  {
+   "id": "countdown-nye-2023:nebula",
+   "name": "NEBULA"
   }
  ],
  "artists": [
   {
-   "id": "countdown-nye-2023:4b-x-jstjr",
-   "name": "4B x JSTJR",
-   "key": "4b-x-jstjr",
-   "performers": [
-    "4b-x-jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:airglo",
-   "name": "Airglo",
-   "key": "airglo",
-   "performers": [
-    "airglo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:alrt",
-   "name": "ALRT",
-   "key": "alrt",
-   "performers": [
-    "alrt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:apashe",
-   "name": "Apashe",
-   "key": "apashe",
-   "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:audien",
-   "name": "Audien",
-   "key": "audien",
-   "performers": [
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:audien-house-set",
-   "name": "Audien (House Set)",
-   "key": "audien-house-set",
-   "performers": [
-    "audien-house-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:beastboi",
-   "name": "beastboi.",
-   "key": "beastboi",
-   "performers": [
-    "beastboi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:bec",
-   "name": "BEC",
-   "key": "bec",
-   "performers": [
-    "bec"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:benda",
-   "name": "Benda",
-   "key": "benda",
-   "performers": [
-    "benda"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:black-v-neck",
-   "name": "Black V Neck",
-   "key": "black-v-neck",
-   "performers": [
-    "black-v-neck"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:blossom",
-   "name": "Blossom",
-   "key": "blossom",
-   "performers": [
-    "blossom"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:bonnie-x-clyde",
-   "name": "BONNIE X CLYDE",
-   "key": "bonnie-x-clyde",
-   "performers": [
-    "bonnie-x-clyde"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:the-chainsmokers",
-   "name": "The Chainsmokers",
-   "key": "the-chainsmokers",
-   "performers": [
-    "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:deadmau5",
-   "name": "deadmau5",
-   "key": "deadmau5",
-   "performers": [
-    "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:delta-heavy",
-   "name": "Delta Heavy",
-   "key": "delta-heavy",
-   "performers": [
-    "delta-heavy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:deorro",
-   "name": "Deorro",
-   "key": "deorro",
-   "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:devault",
-   "name": "Devault",
-   "key": "devault",
-   "performers": [
-    "devault"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:doc-martin",
-   "name": "Doc Martin",
-   "key": "doc-martin",
-   "performers": [
-    "doc-martin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:eazybaked",
-   "name": "EAZYBAKED",
-   "key": "eazybaked",
-   "performers": [
-    "eazybaked"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:egzod",
-   "name": "Egzod",
-   "key": "egzod",
-   "performers": [
-    "egzod"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:eli-brown",
-   "name": "Eli Brown",
-   "key": "eli-brown",
-   "performers": [
-    "eli-brown"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:fish-scale",
-   "name": "Fish Scale",
-   "key": "fish-scale",
-   "performers": [
-    "fish-scale"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:fisher",
-   "name": "Fisher",
-   "key": "fisher",
-   "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:frosttop",
-   "name": "FrostTop",
-   "key": "frosttop",
-   "performers": [
-    "frosttop"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:g-jones",
-   "name": "G Jones",
-   "key": "g-jones",
-   "performers": [
-    "g-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:gem-and-tauri",
-   "name": "Gem & Tauri",
-   "key": "gem-and-tauri",
-   "performers": [
-    "gem-and-tauri"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:gentlemens-club",
-   "name": "Gentlemens Club",
-   "key": "gentlemens-club",
-   "performers": [
-    "gentlemens-club"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:grabbitz",
-   "name": "Grabbitz",
-   "key": "grabbitz",
-   "performers": [
-    "grabbitz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:gryffin",
-   "name": "Gryffin",
-   "key": "gryffin",
-   "performers": [
-    "gryffin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:gudfella",
-   "name": "GUDFELLA",
-   "key": "gudfella",
-   "performers": [
-    "gudfella"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:habstrakt-presents-distorted-reality",
-   "name": "Habstrakt presents: Distorted Reality",
-   "key": "habstrakt-presents-distorted-reality",
-   "performers": [
-    "habstrakt-presents-distorted-reality"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:j-worra-b2b-miane",
-   "name": "J. Worra B2B Miane",
-   "key": "j-worra-b2b-miane",
-   "performers": [
-    "j-worra",
-    "miane"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:joyryde-b2b-habstrakt",
-   "name": "JOYRYDE B2B Habstrakt",
-   "key": "joyryde-b2b-habstrakt",
-   "performers": [
-    "joyryde",
-    "habstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:juuku",
-   "name": "Juuku",
-   "key": "juuku",
-   "performers": [
-    "juuku"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:kaspikc",
-   "name": "KaspikC",
-   "key": "kaspikc",
-   "performers": [
-    "kaspikc"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:klaxx",
-   "name": "KLAXX",
-   "key": "klaxx",
-   "performers": [
-    "klaxx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:layton-giordani",
-   "name": "Layton Giordani",
-   "key": "layton-giordani",
-   "performers": [
-    "layton-giordani"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:lizzy-jane",
-   "name": "Lizzy Jane",
-   "key": "lizzy-jane",
-   "performers": [
-    "lizzy-jane"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:lyny",
-   "name": "LYNY",
-   "key": "lyny",
-   "performers": [
-    "lyny"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:maddy-o-neal",
-   "name": "Maddy O'Neal",
-   "key": "maddy-o-neal",
-   "performers": [
-    "maddy-o-neal"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
    "id": "countdown-nye-2023:malixe",
-   "name": "Malixe",
+   "name": "MALIXE",
    "key": "malixe",
    "performers": [
     "malixe"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:manila-killa-b2b-myrne",
-   "name": "Manila Killa B2B Myrne",
-   "key": "manila-killa-b2b-myrne",
-   "performers": [
-    "manila-killa",
-    "myrne"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:mary-droppinz",
-   "name": "Mary Droppinz",
-   "key": "mary-droppinz",
-   "performers": [
-    "mary-droppinz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:matroda",
-   "name": "Matroda",
-   "key": "matroda",
-   "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:matt-sassari",
-   "name": "Matt Sassari",
-   "key": "matt-sassari",
-   "performers": [
-    "matt-sassari"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:mau-p",
-   "name": "Mau P",
-   "key": "mau-p",
-   "performers": [
-    "mau-p"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
    ]
   },
   {
    "id": "countdown-nye-2023:max-styler",
-   "name": "Max Styler",
+   "name": "MAX STYLER",
    "key": "max-styler",
    "performers": [
     "max-styler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
    ]
   },
   {
-   "id": "countdown-nye-2023:memba",
-   "name": "MEMBA",
-   "key": "memba",
+   "id": "countdown-nye-2023:manila-killa-b2b-myrne",
+   "name": "MANILA KILLA B2B MYRNE",
+   "key": "manila-killa-b2b-myrne",
    "performers": [
-    "memba"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:michael-sparks",
-   "name": "Michael Sparks",
-   "key": "michael-sparks",
-   "performers": [
-    "michael-sparks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:miss-dre",
-   "name": "MISS DRE",
-   "key": "miss-dre",
-   "performers": [
-    "miss-dre"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:modapit",
-   "name": "Modapit",
-   "key": "modapit",
-   "performers": [
-    "modapit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:moksi",
-   "name": "Moksi",
-   "key": "moksi",
-   "performers": [
-    "moksi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
+    "manila-killa",
+    "myrne"
    ]
   },
   {
@@ -834,378 +72,70 @@
    "key": "morten",
    "performers": [
     "morten"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
    ]
   },
   {
-   "id": "countdown-nye-2023:nero-dj-set",
-   "name": "NERO (DJ Set)",
-   "key": "nero-dj-set",
+   "id": "countdown-nye-2023:fisher",
+   "name": "FISHER",
+   "key": "fisher",
    "performers": [
-    "nero-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
+    "fisher"
    ]
   },
   {
-   "id": "countdown-nye-2023:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
+   "id": "countdown-nye-2023:mau-p",
+   "name": "MAU P",
+   "key": "mau-p",
    "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
+    "mau-p"
    ]
   },
   {
-   "id": "countdown-nye-2023:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
+   "id": "countdown-nye-2023:alison-wonderland",
+   "name": "ALISON WONDERLAND",
+   "key": "alison-wonderland",
    "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
+    "alison-wonderland"
    ]
   },
   {
-   "id": "countdown-nye-2023:noizu-b2b-joshwa",
-   "name": "Noizu B2B Joshwa",
-   "key": "noizu-b2b-joshwa",
+   "id": "countdown-nye-2023:gryffin",
+   "name": "GRYFFIN",
+   "key": "gryffin",
    "performers": [
-    "noizu",
-    "joshwa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:osyris",
-   "name": "Osyris",
-   "key": "osyris",
-   "performers": [
-    "osyris"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:patrick-topping",
-   "name": "Patrick Topping",
-   "key": "patrick-topping",
-   "performers": [
-    "patrick-topping"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:pauline-herr",
-   "name": "Pauline Herr",
-   "key": "pauline-herr",
-   "performers": [
-    "pauline-herr"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:porter-robinson-dj-set",
-   "name": "Porter Robinson (DJ Set)",
-   "key": "porter-robinson-dj-set",
-   "performers": [
-    "porter-robinson-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:ray-volpe-b2b-crankdat",
-   "name": "Ray Volpe B2B Crankdat",
-   "key": "ray-volpe-b2b-crankdat",
-   "performers": [
-    "ray-volpe",
-    "crankdat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
-   "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:sabai",
-   "name": "SABAI",
-   "key": "sabai",
-   "performers": [
-    "sabai"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
-   "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:slushii",
-   "name": "Slushii",
-   "key": "slushii",
-   "performers": [
-    "slushii"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:sofi-tukker-dj-set",
-   "name": "Sofi Tukker (DJ Set)",
-   "key": "sofi-tukker-dj-set",
-   "performers": [
-    "sofi-tukker-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:space-laces",
-   "name": "Space Laces",
-   "key": "space-laces",
-   "performers": [
-    "space-laces"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:super-future",
-   "name": "Super Future",
-   "key": "super-future",
-   "performers": [
-    "super-future"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:svdden-death",
-   "name": "Svdden Death",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:syence",
-   "name": "Syence",
-   "key": "syence",
-   "performers": [
-    "syence"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:synymata",
-   "name": "Synymata",
-   "key": "synymata",
-   "performers": [
-    "synymata"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:telykast",
-   "name": "TELYKAST",
-   "key": "telykast",
-   "performers": [
-    "telykast"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:mothership"
-    }
+    "gryffin"
    ]
   },
   {
    "id": "countdown-nye-2023:tiesto",
-   "name": "Tiësto",
+   "name": "TIËSTO",
    "key": "tiesto",
    "performers": [
     "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:mothership"
-    }
    ]
   },
   {
-   "id": "countdown-nye-2023:tong",
-   "name": "TONG",
-   "key": "tong",
+   "id": "countdown-nye-2023:beastboi",
+   "name": "BEASTBOI",
+   "key": "beastboi",
    "performers": [
-    "tong"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
+    "beastboi"
    ]
   },
   {
-   "id": "countdown-nye-2023:township-rebellion",
-   "name": "Township Rebellion",
-   "key": "township-rebellion",
+   "id": "countdown-nye-2023:lyny",
+   "name": "LYNY",
+   "key": "lyny",
    "performers": [
-    "township-rebellion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:twilight-zone"
-    }
+    "lyny"
    ]
   },
   {
-   "id": "countdown-nye-2023:trivecta",
-   "name": "Trivecta",
-   "key": "trivecta",
+   "id": "countdown-nye-2023:benda",
+   "name": "BENDA",
+   "key": "benda",
    "performers": [
-    "trivecta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:valentino-khan",
-   "name": "Valentino Khan",
-   "key": "valentino-khan",
-   "performers": [
-    "valentino-khan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:nebula"
-    }
+    "benda"
    ]
   },
   {
@@ -1214,40 +144,14 @@
    "key": "vampa",
    "performers": [
     "vampa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
    ]
   },
   {
-   "id": "countdown-nye-2023:ydg",
-   "name": "YDG",
-   "key": "ydg",
+   "id": "countdown-nye-2023:grabbitz",
+   "name": "GRABBITZ",
+   "key": "grabbitz",
    "performers": [
-    "ydg"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2023:yetep-throwback-set",
-   "name": "yetep (Throwback Set)",
-   "key": "yetep-throwback-set",
-   "performers": [
-    "yetep-throwback-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:galactik-gate"
-    }
+    "grabbitz"
    ]
   },
   {
@@ -1256,39 +160,1325 @@
    "key": "zeke-beats",
    "performers": [
     "zeke-beats"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "countdown-nye-2023:area-51"
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:delta-heavy",
+   "name": "DELTA HEAVY",
+   "key": "delta-heavy",
+   "performers": [
+    "delta-heavy"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:riot-ten",
+   "name": "RIOT TEN",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:g-jones",
+   "name": "G JONES",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:bec",
+   "name": "BEC",
+   "key": "bec",
+   "performers": [
+    "bec"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:doc-martin",
+   "name": "DOC MARTIN",
+   "key": "doc-martin",
+   "performers": [
+    "doc-martin"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:township-rebellion",
+   "name": "TOWNSHIP REBELLION",
+   "key": "township-rebellion",
+   "performers": [
+    "township-rebellion"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:layton-giordani",
+   "name": "LAYTON GIORDANI",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:nicole-moudaber",
+   "name": "NICOLE MOUDABER",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:patrick-topping",
+   "name": "PATRICK TOPPING",
+   "key": "patrick-topping",
+   "performers": [
+    "patrick-topping"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:adam-beyer",
+   "name": "ADAM BEYER",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:fish-scale",
+   "name": "FISH SCALE",
+   "key": "fish-scale",
+   "performers": [
+    "fish-scale"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:michael-sparks",
+   "name": "MICHAEL SPARKS",
+   "key": "michael-sparks",
+   "performers": [
+    "michael-sparks"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:mary-droppinz",
+   "name": "MARY DROPPINZ",
+   "key": "mary-droppinz",
+   "performers": [
+    "mary-droppinz"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:habstrakt-presents-distorted-reality",
+   "name": "HABSTRAKT PRESENTS: DISTORTED REALITY",
+   "key": "habstrakt-presents-distorted-reality",
+   "performers": [
+    "habstrakt-presents-distorted-reality"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:blossom",
+   "name": "BLOSSOM",
+   "key": "blossom",
+   "performers": [
+    "blossom"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:alrt",
+   "name": "ALRT",
+   "key": "alrt",
+   "performers": [
+    "alrt"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:gentlemens-club",
+   "name": "GENTLEMENS CLUB",
+   "key": "gentlemens-club",
+   "performers": [
+    "gentlemens-club"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:moksi",
+   "name": "MOKSI",
+   "key": "moksi",
+   "performers": [
+    "moksi"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:super-future",
+   "name": "SUPER FUTURE",
+   "key": "super-future",
+   "performers": [
+    "super-future"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:lizzy-jane",
+   "name": "LIZZY JANE",
+   "key": "lizzy-jane",
+   "performers": [
+    "lizzy-jane"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:modapit",
+   "name": "MODAPIT",
+   "key": "modapit",
+   "performers": [
+    "modapit"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:bonnie-x-clyde",
+   "name": "BONNIE X CLYDE",
+   "key": "bonnie-x-clyde",
+   "performers": [
+    "bonnie-x-clyde"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:memba",
+   "name": "MEMBA",
+   "key": "memba",
+   "performers": [
+    "memba"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:joyryde-b2b-habstrakt",
+   "name": "JOYRYDE B2B HABSTRAKT",
+   "key": "joyryde-b2b-habstrakt",
+   "performers": [
+    "joyryde",
+    "habstrakt"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:nero",
+   "name": "NERO",
+   "key": "nero",
+   "performers": [
+    "nero"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:4b-x-jstjr",
+   "name": "4B X JSTJR",
+   "key": "4b-x-jstjr",
+   "performers": [
+    "4b-x-jstjr"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:kayzo",
+   "name": "KAYZO",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:gudfella",
+   "name": "GUDFELLA",
+   "key": "gudfella",
+   "performers": [
+    "gudfella"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:telykast",
+   "name": "TELYKAST",
+   "key": "telykast",
+   "performers": [
+    "telykast"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:the-chainsmokers",
+   "name": "THE CHAINSMOKERS",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:oliver-heldens",
+   "name": "OLIVER HELDENS",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:deadmau5",
+   "name": "DEADMAU5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:matroda",
+   "name": "MATRODA",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:porter-robinson",
+   "name": "PORTER ROBINSON",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:deorro",
+   "name": "DEORRO",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:osyris",
+   "name": "OSYRIS",
+   "key": "osyris",
+   "performers": [
+    "osyris"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:airglo",
+   "name": "AIRGLO",
+   "key": "airglo",
+   "performers": [
+    "airglo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:ydg",
+   "name": "YDG",
+   "key": "ydg",
+   "performers": [
+    "ydg"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:maddy-o-neal",
+   "name": "MADDY O'NEAL",
+   "key": "maddy-o-neal",
+   "performers": [
+    "maddy-o-neal"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:eazybaked",
+   "name": "EAZYBAKED",
+   "key": "eazybaked",
+   "performers": [
+    "eazybaked"
    ]
   },
   {
    "id": "countdown-nye-2023:zingara",
-   "name": "Zingara",
+   "name": "ZINGARA",
    "key": "zingara",
    "performers": [
     "zingara"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "countdown-nye-2023:area-51"
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:apashe",
+   "name": "APASHE",
+   "key": "apashe",
+   "performers": [
+    "apashe"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:space-laces",
+   "name": "SPACE LACES",
+   "key": "space-laces",
+   "performers": [
+    "space-laces"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:ray-volpe-b2b-crankdat",
+   "name": "RAY VOLPE B2B CRANKDAT",
+   "key": "ray-volpe-b2b-crankdat",
+   "performers": [
+    "ray-volpe",
+    "crankdat"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:borgore",
+   "name": "BORGORE",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:tong",
+   "name": "TONG",
+   "key": "tong",
+   "performers": [
+    "tong"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:miss-dre",
+   "name": "MISS DRE",
+   "key": "miss-dre",
+   "performers": [
+    "miss-dre"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:black-v-neck",
+   "name": "BLACK V NECK",
+   "key": "black-v-neck",
+   "performers": [
+    "black-v-neck"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:matt-sassari",
+   "name": "MATT SASSARI",
+   "key": "matt-sassari",
+   "performers": [
+    "matt-sassari"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:j-worra-b2b-miane",
+   "name": "J. WORRA B2B MIANE",
+   "key": "j-worra-b2b-miane",
+   "performers": [
+    "j-worra",
+    "miane"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:noizu-b2b-joshwa",
+   "name": "NOIZU B2B JOSHWA",
+   "key": "noizu-b2b-joshwa",
+   "performers": [
+    "noizu",
+    "joshwa"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:eli-brown",
+   "name": "ELI BROWN",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:kaspikc",
+   "name": "KASPIKC",
+   "key": "kaspikc",
+   "performers": [
+    "kaspikc"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:juuku",
+   "name": "JUUKU",
+   "key": "juuku",
+   "performers": [
+    "juuku"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:syence",
+   "name": "SYENCE",
+   "key": "syence",
+   "performers": [
+    "syence"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:synymata",
+   "name": "SYNYMATA",
+   "key": "synymata",
+   "performers": [
+    "synymata"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:sabai",
+   "name": "SABAI",
+   "key": "sabai",
+   "performers": [
+    "sabai"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:yetep-throwback-set",
+   "name": "YETEP (THROWBACK SET)",
+   "key": "yetep-throwback-set",
+   "performers": [
+    "yetep-throwback-set"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:pauline-herr",
+   "name": "PAULINE HERR",
+   "key": "pauline-herr",
+   "performers": [
+    "pauline-herr"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:audien-house-set",
+   "name": "AUDIEN (HOUSE SET)",
+   "key": "audien-house-set",
+   "performers": [
+    "audien-house-set"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:klaxx",
+   "name": "KLAXX",
+   "key": "klaxx",
+   "performers": [
+    "klaxx"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:egzod",
+   "name": "EGZOD",
+   "key": "egzod",
+   "performers": [
+    "egzod"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:gem-and-tauri",
+   "name": "GEM & TAURI",
+   "key": "gem-and-tauri",
+   "performers": [
+    "gem-and-tauri"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:frosttop",
+   "name": "FROSTTOP",
+   "key": "frosttop",
+   "performers": [
+    "frosttop"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:devault",
+   "name": "DEVAULT",
+   "key": "devault",
+   "performers": [
+    "devault"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:trivecta",
+   "name": "TRIVECTA",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:slushii",
+   "name": "SLUSHII",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:audien",
+   "name": "AUDIEN",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:valentino-khan",
+   "name": "VALENTINO KHAN",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ]
+  },
+  {
+   "id": "countdown-nye-2023:seven-lions",
+   "name": "SEVEN LIONS",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "countdown-nye-2023:d1:mothership:1600:malixe",
+   "artistId": "countdown-nye-2023:malixe",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "16:00",
+   "end": "16:40"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:1640:max-styler",
+   "artistId": "countdown-nye-2023:max-styler",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "16:40",
+   "end": "17:40"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:1740:manila-killa-b2b-myrne",
+   "artistId": "countdown-nye-2023:manila-killa-b2b-myrne",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "17:40",
+   "end": "18:40"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:1840:morten",
+   "artistId": "countdown-nye-2023:morten",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:1940:fisher",
+   "artistId": "countdown-nye-2023:fisher",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "19:40",
+   "end": "20:55"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:2055:mau-p",
+   "artistId": "countdown-nye-2023:mau-p",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:2210:alison-wonderland",
+   "artistId": "countdown-nye-2023:alison-wonderland",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "22:10",
+   "end": "23:25"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:2325:gryffin",
+   "artistId": "countdown-nye-2023:gryffin",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "23:25",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2023:d1:mothership:0045:tiesto",
+   "artistId": "countdown-nye-2023:tiesto",
+   "day": 1,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:1600:beastboi",
+   "artistId": "countdown-nye-2023:beastboi",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:1700:lyny",
+   "artistId": "countdown-nye-2023:lyny",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:1800:benda",
+   "artistId": "countdown-nye-2023:benda",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:1900:vampa",
+   "artistId": "countdown-nye-2023:vampa",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:2000:grabbitz",
+   "artistId": "countdown-nye-2023:grabbitz",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:2100:zeke-beats",
+   "artistId": "countdown-nye-2023:zeke-beats",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:2200:delta-heavy",
+   "artistId": "countdown-nye-2023:delta-heavy",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:2300:riot-ten",
+   "artistId": "countdown-nye-2023:riot-ten",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:0000:nghtmre",
+   "artistId": "countdown-nye-2023:nghtmre",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:area-51:0100:g-jones",
+   "artistId": "countdown-nye-2023:g-jones",
+   "day": 1,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:1600:bec",
+   "artistId": "countdown-nye-2023:bec",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:1715:doc-martin",
+   "artistId": "countdown-nye-2023:doc-martin",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:1830:township-rebellion",
+   "artistId": "countdown-nye-2023:township-rebellion",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:2000:layton-giordani",
+   "artistId": "countdown-nye-2023:layton-giordani",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:2130:nicole-moudaber",
+   "artistId": "countdown-nye-2023:nicole-moudaber",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:2300:patrick-topping",
+   "artistId": "countdown-nye-2023:patrick-topping",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "countdown-nye-2023:d1:twilight-zone:0030:adam-beyer",
+   "artistId": "countdown-nye-2023:adam-beyer",
+   "day": 1,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:1600:fish-scale",
+   "artistId": "countdown-nye-2023:fish-scale",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:1700:michael-sparks",
+   "artistId": "countdown-nye-2023:michael-sparks",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:1800:mary-droppinz",
+   "artistId": "countdown-nye-2023:mary-droppinz",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:1930:habstrakt-presents-distorted-reality",
+   "artistId": "countdown-nye-2023:habstrakt-presents-distorted-reality",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:2030:blossom",
+   "artistId": "countdown-nye-2023:blossom",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:2145:alrt",
+   "artistId": "countdown-nye-2023:alrt",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:2315:gentlemens-club",
+   "artistId": "countdown-nye-2023:gentlemens-club",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "23:15",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2023:d1:galactik-gate:0045:moksi",
+   "artistId": "countdown-nye-2023:moksi",
+   "day": 1,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:1600:super-future",
+   "artistId": "countdown-nye-2023:super-future",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:1700:lizzy-jane",
+   "artistId": "countdown-nye-2023:lizzy-jane",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:1800:modapit",
+   "artistId": "countdown-nye-2023:modapit",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:1900:bonnie-x-clyde",
+   "artistId": "countdown-nye-2023:bonnie-x-clyde",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:2000:memba",
+   "artistId": "countdown-nye-2023:memba",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:2100:joyryde-b2b-habstrakt",
+   "artistId": "countdown-nye-2023:joyryde-b2b-habstrakt",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:2215:nero",
+   "artistId": "countdown-nye-2023:nero",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:2330:4b-x-jstjr",
+   "artistId": "countdown-nye-2023:4b-x-jstjr",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2023:d1:nebula:0045:kayzo",
+   "artistId": "countdown-nye-2023:kayzo",
+   "day": 1,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:1600:gudfella",
+   "artistId": "countdown-nye-2023:gudfella",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:1645:telykast",
+   "artistId": "countdown-nye-2023:telykast",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:1745:sofi-tukker",
+   "artistId": "countdown-nye-2023:sofi-tukker",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "17:45",
+   "end": "18:40"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:1840:the-chainsmokers",
+   "artistId": "countdown-nye-2023:the-chainsmokers",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "18:40",
+   "end": "19:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:1955:oliver-heldens",
+   "artistId": "countdown-nye-2023:oliver-heldens",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:2055:deadmau5",
+   "artistId": "countdown-nye-2023:deadmau5",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:2210:matroda",
+   "artistId": "countdown-nye-2023:matroda",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "22:10",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:2330:porter-robinson",
+   "artistId": "countdown-nye-2023:porter-robinson",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2023:d2:mothership:0045:deorro",
+   "artistId": "countdown-nye-2023:deorro",
+   "day": 2,
+   "stageId": "countdown-nye-2023:mothership",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:1600:osyris",
+   "artistId": "countdown-nye-2023:osyris",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:1700:airglo",
+   "artistId": "countdown-nye-2023:airglo",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:1800:ydg",
+   "artistId": "countdown-nye-2023:ydg",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:1900:maddy-o-neal",
+   "artistId": "countdown-nye-2023:maddy-o-neal",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:2000:eazybaked",
+   "artistId": "countdown-nye-2023:eazybaked",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:2100:zingara",
+   "artistId": "countdown-nye-2023:zingara",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:2200:apashe",
+   "artistId": "countdown-nye-2023:apashe",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:2300:space-laces",
+   "artistId": "countdown-nye-2023:space-laces",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "23:00",
+   "end": "23:59"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:2359:ray-volpe-b2b-crankdat",
+   "artistId": "countdown-nye-2023:ray-volpe-b2b-crankdat",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "23:59",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:area-51:0100:borgore",
+   "artistId": "countdown-nye-2023:borgore",
+   "day": 2,
+   "stageId": "countdown-nye-2023:area-51",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:1600:tong",
+   "artistId": "countdown-nye-2023:tong",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:1715:miss-dre",
+   "artistId": "countdown-nye-2023:miss-dre",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:1830:black-v-neck",
+   "artistId": "countdown-nye-2023:black-v-neck",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:1945:matt-sassari",
+   "artistId": "countdown-nye-2023:matt-sassari",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:2100:j-worra-b2b-miane",
+   "artistId": "countdown-nye-2023:j-worra-b2b-miane",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:2230:noizu-b2b-joshwa",
+   "artistId": "countdown-nye-2023:noizu-b2b-joshwa",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "22:30",
+   "end": "23:58"
+  },
+  {
+   "id": "countdown-nye-2023:d2:twilight-zone:2358:eli-brown",
+   "artistId": "countdown-nye-2023:eli-brown",
+   "day": 2,
+   "stageId": "countdown-nye-2023:twilight-zone",
+   "start": "23:58",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:1600:kaspikc",
+   "artistId": "countdown-nye-2023:kaspikc",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:1700:juuku",
+   "artistId": "countdown-nye-2023:juuku",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:1800:syence",
+   "artistId": "countdown-nye-2023:syence",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:1900:synymata",
+   "artistId": "countdown-nye-2023:synymata",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:2015:sabai",
+   "artistId": "countdown-nye-2023:sabai",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:2130:yetep-throwback-set",
+   "artistId": "countdown-nye-2023:yetep-throwback-set",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:2230:pauline-herr",
+   "artistId": "countdown-nye-2023:pauline-herr",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:2330:audien-house-set",
+   "artistId": "countdown-nye-2023:audien-house-set",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2023:d2:galactik-gate:0045:klaxx",
+   "artistId": "countdown-nye-2023:klaxx",
+   "day": 2,
+   "stageId": "countdown-nye-2023:galactik-gate",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:1600:egzod",
+   "artistId": "countdown-nye-2023:egzod",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:1655:gem-and-tauri",
+   "artistId": "countdown-nye-2023:gem-and-tauri",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:1755:frosttop",
+   "artistId": "countdown-nye-2023:frosttop",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "17:55",
+   "end": "18:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:1855:devault",
+   "artistId": "countdown-nye-2023:devault",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:1955:trivecta",
+   "artistId": "countdown-nye-2023:trivecta",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:2055:slushii",
+   "artistId": "countdown-nye-2023:slushii",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:2155:audien",
+   "artistId": "countdown-nye-2023:audien",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:2255:valentino-khan",
+   "artistId": "countdown-nye-2023:valentino-khan",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "22:55",
+   "end": "23:55"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:2355:svdden-death",
+   "artistId": "countdown-nye-2023:svdden-death",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "23:55",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2023:d2:nebula:0100:seven-lions",
+   "artistId": "countdown-nye-2023:seven-lions",
+   "day": 2,
+   "stageId": "countdown-nye-2023:nebula",
+   "start": "01:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://countdownnye.com/lineup/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/countdown23/",
+   "title": "countdown 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-12-26",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "443212a00b8ae8d3d59f3c5a39062e233ae6333ad6b9a26265428b1286c8165f",
+   "bytes": 4888
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20240104235746/https://countdownnye.com/lineup/",
-    "captureTimestamp": "20240104235746",
-    "sha256": "042b36a78e1e5c301c0334a9e100ffb5a03d143334633adf885b10d001c1b12b"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/countdown23/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "443212a00b8ae8d3d59f3c5a39062e233ae6333ad6b9a26265428b1286c8165f"
    }
   ]
  }
