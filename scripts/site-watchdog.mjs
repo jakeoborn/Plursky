@@ -38,14 +38,21 @@ const UA = 'plursky-site-watchdog/1 (+https://plursky.com/)';
 
 const findings = [];
 const add = (kind, url, detail) => findings.push({ kind, url, detail });
+// Origin blips: a 429/5xx that answered 200 on a retry. Not a finding (the job
+// stays green), but Googlebot does not retry the way this script does: it
+// records the 5xx, and Search Console then reports "Server error (5xx)" for the
+// page (2026-12-14 notice). Counting them keeps that rate visible here.
+const blips = [];
 
 async function get(url, { redirect = 'follow', tries = 3 } = {}) {
+  const shed = [];
   for (let i = 1; ; i++) {
     try {
       const res = await fetch(url, { redirect, headers: { 'user-agent': UA }, signal: AbortSignal.timeout(30000) });
       // 429/5xx is the edge shedding load, not a missing page: the first live run
       // got four 503s that answered 200 a minute later. Retry; report if it holds.
-      if ((res.status === 429 || res.status >= 500) && i < tries) { await res.arrayBuffer(); await new Promise(r => setTimeout(r, 1500 * i)); continue; }
+      if ((res.status === 429 || res.status >= 500) && i < tries) { shed.push(res.status); await res.arrayBuffer(); await new Promise(r => setTimeout(r, 1500 * i)); continue; }
+      if (shed.length && res.status < 400) blips.push({ url, statuses: shed, then: res.status });
       const type = res.headers.get('content-type') || '';
       const body = /html|xml|text|json/.test(type) ? await res.text() : (await res.arrayBuffer(), '');
       return { status: res.status, type, body, location: res.headers.get('location') };
@@ -166,8 +173,15 @@ await pool(refList, async (ref) => {
 // ── report ─────────────────────────────────────────────────────────────
 const byKind = {};
 for (const f of findings) (byKind[f.kind] ||= []).push(f);
-if (JSON_OUT) writeFileSync(JSON_OUT, JSON.stringify({ origin: ORIGIN, sitemaps, pages: pages.length, refs: refList.length, findings }, null, 2) + '\n');
+if (JSON_OUT) writeFileSync(JSON_OUT, JSON.stringify({ origin: ORIGIN, sitemaps, pages: pages.length, refs: refList.length, findings, blips }, null, 2) + '\n');
 const summary = `${pages.length} sitemap URL(s) from ${sitemaps.length} sitemap(s), ${refList.length} other internal link(s)/asset(s)`;
+if (blips.length) {
+  const msg = `origin blips: ${blips.length} request(s) answered 429/5xx, then answered on a retry (Googlebot would have logged the error)`;
+  console.log(`⚠ ${msg}`);
+  for (const b of blips.slice(0, 25)) console.log(`    ⚠ ${b.url} ${b.statuses.join(',')} -> ${b.then}`);
+  if (blips.length > 25) console.log(`    … ${blips.length - 25} more (--json for all)`);
+  if (process.env.GITHUB_ACTIONS) console.log(`::warning title=site watchdog::${msg}`);
+}
 if (!findings.length) { console.log(`✓ site watchdog: ${summary}, all 200, every indexable page has title, description, canonical and og:image`); process.exit(0); }
 console.log(`✗ site watchdog: ${findings.length} finding(s) over ${summary}`);
 for (const [k, list] of Object.entries(byKind)) {

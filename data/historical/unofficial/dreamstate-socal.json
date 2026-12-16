@@ -23,7 +23,7 @@
     "year": 2021,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-11-19",
@@ -59,8 +59,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-11-24",

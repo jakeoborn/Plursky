@@ -50,6 +50,13 @@ const FEST_PAGES = new Set(loadRegistry(ROOT).REG.map(e => e.config.id));
 const PAGED = pastPageIds(ROOT, FEST_PAGES);
 const CAREERS = readJson(path.join(ROOT, 'data', 'artists', 'careers.json'));
 const ARTIST_PAGES = new Set(artistPageKeys(CAREERS));
+// Keep these billings visible, but do not infer performer identity from the slug.
+// Boom 2010 names a French psytrance act; EDC's NOON has no identity metadata.
+// Beyond 2023 confirms the Kaku billing without a matching artist identifier.
+const UNVERIFIED_HISTORICAL_ARTIST_LINKS = new Map([
+  ['boom-festival-2010', 'noon'],
+  ['beyond-wonderland-socal-2023', 'kaku'],
+]);
 const _hist = new Map();
 const historyOf = fid => {
   if (!_hist.has(fid)) { const f = path.join(HIST, 'history', `${fid}.json`); _hist.set(fid, existsSync(f) ? readJson(f) : { artists: {} }); }
@@ -199,7 +206,8 @@ function editionPage(row) {
   const url = `${ORIGIN}/past/${row.id}/`;
   const stageName = new Map(ed.stages.map(s => [s.id, s.name]));
   const actById = new Map(ed.artists.map(a => [a.id, a]));
-  const actLink = a => (a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0]))
+  const actLink = a => (a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0])
+    && UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(row.id) !== a.performers[0])
     ? `<a href="/artists/${encodeURIComponent(a.performers[0])}/">${esc(a.name)}</a>` : esc(a.name);
   // An act's other years at THIS festival, from the history file (one
   // performer only: a b2b's years are each performer's own).

@@ -1,22 +1,27 @@
 {
   "id": "das-energi-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2019/05/21/das-energi-2019-lineup/",
-    "title": "Das Energi Festival Delivers Explosive Lineup for 2019 Edition",
-    "publisher": "EDM Identity",
-    "published": "2019-05-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "7f9917928278a75602a57ec5cf7008ef1737d899b6d556f0e3cfc8cede938d88",
-    "bytes": 1539
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/de2019/",
+    "title": "Das Energi 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-08-14",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "8024c4254a6ca69ba4850a4240e4249076d1b5cfaf754553fb6f40bda8082cdd",
+    "bytes": 3934
   },
   "printed": {
-    "days": null
+    "title": "Das Energi 2019",
+    "days": [
+      "8/16/2019",
+      "8/17/2019"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +32,26 @@
     "evidence": "https://relentlessbeats.com/2019/08/highlights-of-das-energi-festival-2019/",
     "published": "2019-08-26"
   },
-  "note": "EDM Identity's report of the lineup announced on 21 May 2019; the full lineup was a graphic, so only the headliners and the undercard acts named in the text are listed (NGHTMRE and SLANDER as their Gud Vibrations set, RL Grime from the subheading), with no days.",
+  "note": "51 sets on 3 stages.",
   "verified": {
-    "billings": 20,
-    "inSourceText": true
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 51
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Energi Field",
+    "Synergy Station",
+    "Galactic Flats"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Synergy Station",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

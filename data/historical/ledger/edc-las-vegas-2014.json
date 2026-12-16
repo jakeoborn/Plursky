@@ -1,25 +1,24 @@
 {
   "id": "edc-las-vegas-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "electronic.vegas",
-    "url": "https://electronic.vegas/news/edc-las-vegas-2014-lineup-revealed/",
-    "title": "EDC Las Vegas 2014 lineup revealed",
-    "publisher": "Electronic Vegas",
-    "published": "2014-05-27",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-las-vegas-2014",
+    "title": "EDC Las Vegas 2014 Set Times & Lineup — June 20 - 22, 2014 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "bd953ee08cf85593cdb9cb9c4eb4ad6410ef3ae8c4956640a18b79b5bc0f8ac5",
-    "bytes": 3236
+    "sha256": "22ee44779034624acdd56aaae703b35fed16dac552347fdbe36b0588af50f82d",
+    "bytes": 32143
   },
   "printed": {
     "days": {
-      "1": "FRIDAY",
-      "2": "SATURDAY",
-      "3": "SUNDAY"
+      "1": "Friday, June 20",
+      "2": "Saturday, June 21",
+      "3": "Sunday, June 22"
     }
   },
   "datesFrom": {
@@ -31,11 +30,47 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The day-by-day lineup as announced on 27 May 2014, about three weeks before the festival; later changes are not shown, spellings are kept as printed (e.g. Oliver Helden, Claud Vonstroke), and the one unnamed Sunday slot printed as \"TBC\" is left out.",
+  "note": "230 sets on 8 stages (Stage 7, bassCON, bassPOD, circuitGROUNDS, cosmicMEADOW, discoveryPROJECT, kineticFIELD, neonGARDEN); per day {1: 76, 2: 76, 3: 78}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Stage 7",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "?????",
+      "why": "no billing printed"
+    },
+    {
+      "day": 2,
+      "stage": "bassPOD",
+      "start": "03:00",
+      "end": "03:45",
+      "billing": "?????",
+      "why": "no billing printed"
+    },
+    {
+      "day": 2,
+      "stage": "circuitGROUNDS",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "?????",
+      "why": "no billing printed"
+    }
+  ],
   "verified": {
-    "billings": 179,
-    "inSourceText": true
+    "billings": 222,
+    "inSourceText": true,
+    "sets": 227
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Stage 7",
+    "bassCON",
+    "bassPOD",
+    "circuitGROUNDS",
+    "cosmicMEADOW",
+    "discoveryPROJECT",
+    "kineticFIELD",
+    "neonGARDEN"
+  ],
   "dropped": []
 }

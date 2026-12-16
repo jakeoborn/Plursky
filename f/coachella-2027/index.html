@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -551,7 +566,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "Fetty Wap"
+      "name": "Fetty Wap",
+      "url": "https://plursky.com/artists/fetty-wap/"
     },
     {
       "@type": "MusicGroup",
@@ -1169,7 +1185,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Coachella 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Coachella<span class="loc"> · Indio</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/coachella/1.webp" width="960" height="720" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Coachella<span class="loc"> · Indio</span></span></div>
    <div class="poster-copy">
   <h1>Coachella 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Apr 9–11 &amp; 16–18, 2027 · Empire Polo Club · Indio, CA</p>
@@ -1183,16 +1199,27 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Coachella 2027</h2>
     <p class="bill-row bill-xl"><a href="/artists/tiesto/">Tiësto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/martin-garrix/">Martin Garrix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vintage-culture/">Vintage Culture</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dom-dolla/">DOM DOLLA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boris-brejcha/">Boris Brejcha</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cloonee/">Cloonee</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peggy-gou/">Peggy Gou</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chase-and-status/">Chase &amp; Status</a></p>
-    <p class="bill-row bill-md"><a href="/artists/four-tet/">Four Tet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/odd-mob/">Odd Mob</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/solomun/">Solomun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/beltran/">Beltran</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mathame/">Mathame</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kygo/">Kygo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/empire-of-the-sun/">Empire of the Sun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tame-impala/">Tame Impala</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/barry-can-t-swim/">Barry Can&#39;t Swim</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/brutalismus-3000/">Brutalismus 3000</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/franky-rizardo/">Franky Rizardo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jackie-hollander/">Jackie Hollander</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dom-dolla/">DOM DOLLA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boris-brejcha/">Boris Brejcha</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cloonee/">Cloonee</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chase-and-status/">Chase &amp; Status</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peggy-gou/">Peggy Gou</a></p>
+    <p class="bill-row bill-md"><a href="/artists/four-tet/">Four Tet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kygo/">Kygo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/solomun/">Solomun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mathame/">Mathame</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/odd-mob/">Odd Mob</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/beltran/">Beltran</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/empire-of-the-sun/">Empire of the Sun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tame-impala/">Tame Impala</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/barry-can-t-swim/">Barry Can&#39;t Swim</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/franky-rizardo/">Franky Rizardo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/brutalismus-3000/">Brutalismus 3000</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jackie-hollander/">Jackie Hollander</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 134 acts more in the full lineup</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Coachella</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/coachella/1.webp" width="960" height="720" loading="lazy" decoding="async" alt="Coachella 2015 ferris wheel from field"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Coachella_2015_ferris_wheel_from_field.jpg" rel="noopener">David Jones</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/coachella/2.webp" width="960" height="720" loading="lazy" decoding="async" alt="Coachella 2006 Sunset"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Coachella_2006_Sunset.jpg" rel="noopener">Scott Penner</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/coachella/3.webp" width="960" height="720" loading="lazy" decoding="async" alt="The crowd on day 1, Coachella (2009)"><figcaption><a href="https://commons.wikimedia.org/wiki/File:The_crowd_on_day_1,_Coachella_(2009).jpg" rel="noopener">musicisentropy</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/coachella/4.webp" width="960" height="638" loading="lazy" decoding="async" alt="Coachella photo 4 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Savin-Nature-Claw-Machine-2017.jpg" rel="noopener">Maureen.gi</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/coachella/5.webp" width="960" height="640" loading="lazy" decoding="async" alt="Coachella photo 5 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Energy-Playground-Coachella.jpg" rel="noopener">Maureen.gi</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -1342,7 +1369,7 @@ two.parentNode.insertBefore(twenty, two);
         <li><span class="act">Enigma</span> <span class="slots">Weekend 1 · Sat, Apr 10; Weekend 2 · Sat, Apr 17</span></li>
         <li><span class="act">EsDeeKid</span> <span class="slots">Weekend 1 · Sun, Apr 11; Weekend 2 · Sun, Apr 18</span></li>
         <li><a class="act" href="/artists/fat-dog/">Fat Dog</a> <span class="slots">Weekend 1 · Sun, Apr 11; Weekend 2 · Sun, Apr 18</span></li>
-        <li><span class="act">Fetty Wap</span> <span class="slots">Weekend 1 · Fri, Apr 9; Weekend 2 · Fri, Apr 16</span></li>
+        <li><a class="act" href="/artists/fetty-wap/">Fetty Wap</a> <span class="slots">Weekend 1 · Fri, Apr 9; Weekend 2 · Fri, Apr 16</span></li>
         <li><span class="act">First Day Back</span> <span class="slots">Weekend 1 · Sat, Apr 10; Weekend 2 · Sat, Apr 17</span></li>
         <li><a class="act" href="/artists/florence-road/">Florence Road</a> <span class="slots">Weekend 1 · Sun, Apr 11; Weekend 2 · Sun, Apr 18</span></li>
         <li><a class="act" href="/artists/four-tet/">Four Tet</a> <span class="slots">Weekend 1 · Sun, Apr 11; Weekend 2 · Sun, Apr 18</span></li>
@@ -1575,7 +1602,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Lineup: <a href="https://www.coachella.com/lineup" rel="noopener">https://www.coachella.com/lineup</a> (official, read 2026-11-13)</li>
       <li>Map: <a href="https://www.coachella.com/maps" rel="noopener">https://www.coachella.com/maps</a> (official, checked 2026-09-24)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-16">2026-12-16</time>.</p>
   </section>
 
   <footer>

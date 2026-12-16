@@ -5,8 +5,7 @@
  "year": 2014,
  "timezone": "America/Detroit",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -24,169 +23,36 @@
    "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "movement-2014:red-bull",
+   "name": "Red Bull"
+  },
+  {
+   "id": "movement-2014:beatport",
+   "name": "Beatport"
+  },
+  {
+   "id": "movement-2014:made-in-detroit",
+   "name": "Made in Detroit"
+  },
+  {
+   "id": "movement-2014:moog",
+   "name": "Moog"
+  },
+  {
+   "id": "movement-2014:underground",
+   "name": "Underground"
+  }
+ ],
  "artists": [
   {
-   "id": "movement-2014:amp-fiddler-live",
-   "name": "Amp Fiddler – live",
-   "key": "amp-fiddler-live",
+   "id": "movement-2014:shadowbox-live",
+   "name": "Shadowbox (live)",
+   "key": "shadowbox-live",
    "performers": [
-    "amp-fiddler-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:appian",
-   "name": "Appian",
-   "key": "appian",
-   "performers": [
-    "appian"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:aran-daniels",
-   "name": "Aran Daniels",
-   "key": "aran-daniels",
-   "performers": [
-    "aran-daniels"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:asher-perkins",
-   "name": "Asher Perkins",
-   "key": "asher-perkins",
-   "performers": [
-    "asher-perkins"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:ben-negative",
-   "name": "Ben Negative",
-   "key": "ben-negative",
-   "performers": [
-    "ben-negative"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:benoit-and-sergio-live",
-   "name": "Benoit & Sergio – live",
-   "key": "benoit-and-sergio-live",
-   "performers": [
-    "benoit-and-sergio-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:christopher-jarvis",
-   "name": "Christopher Jarvis",
-   "key": "christopher-jarvis",
-   "performers": [
-    "christopher-jarvis"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:cold-english-live",
-   "name": "Cold English – live",
-   "key": "cold-english-live",
-   "performers": [
-    "cold-english-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:deadbeat",
-   "name": "Deadbeat",
-   "key": "deadbeat",
-   "performers": [
-    "deadbeat"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-marky",
-   "name": "DJ Marky",
-   "key": "dj-marky",
-   "performers": [
-    "dj-marky"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:exhale",
-   "name": "Exhale",
-   "key": "exhale",
-   "performers": [
-    "exhale"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:gabi",
-   "name": "Gabi",
-   "key": "gabi",
-   "performers": [
-    "gabi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:heathered-pearls",
-   "name": "Heathered Pearls",
-   "key": "heathered-pearls",
-   "performers": [
-    "heathered-pearls"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:heidi",
-   "name": "Heidi",
-   "key": "heidi",
-   "performers": [
-    "heidi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:lee-foss",
-   "name": "Lee Foss",
-   "key": "lee-foss",
-   "performers": [
-    "lee-foss"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:max-cooper",
-   "name": "Max Cooper",
-   "key": "max-cooper",
-   "performers": [
-    "max-cooper"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:may-roosevelt",
-   "name": "May Roosevelt",
-   "key": "may-roosevelt",
-   "performers": [
-    "may-roosevelt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:monty-luke",
-   "name": "Monty Luke",
-   "key": "monty-luke",
-   "performers": [
-    "monty-luke"
-   ],
-   "appearances": []
+    "shadowbox-live"
+   ]
   },
   {
    "id": "movement-2014:moritz-von-oswald",
@@ -194,657 +60,23 @@
    "key": "moritz-von-oswald",
    "performers": [
     "moritz-von-oswald"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "movement-2014:nightwave",
-   "name": "Nightwave",
-   "key": "nightwave",
+   "id": "movement-2014:benoit-and-sergio-live",
+   "name": "Benoit & Sergio (live)",
+   "key": "benoit-and-sergio-live",
    "performers": [
-    "nightwave"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:rai-knight",
-   "name": "Rai Knight",
-   "key": "rai-knight",
-   "performers": [
-    "rai-knight"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:secrets-live",
-   "name": "Secrets – live",
-   "key": "secrets-live",
-   "performers": [
-    "secrets-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:seth-troxler",
-   "name": "Seth Troxler",
-   "key": "seth-troxler",
-   "performers": [
-    "seth-troxler"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:shackleton-live",
-   "name": "Shackleton – live",
-   "key": "shackleton-live",
-   "performers": [
-    "shackleton-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:shadowbox",
-   "name": "Shadowbox",
-   "key": "shadowbox",
-   "performers": [
-    "shadowbox"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:shaun-reeves",
-   "name": "Shaun Reeves",
-   "key": "shaun-reeves",
-   "performers": [
-    "shaun-reeves"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:skream",
-   "name": "Skream",
-   "key": "skream",
-   "performers": [
-    "skream"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:ur-presents-timeline-live",
-   "name": "UR Presents: Timeline – live",
-   "key": "ur-presents-timeline-live",
-   "performers": [
-    "ur-presents-timeline-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:action-bronson",
-   "name": "Action Bronson",
-   "key": "action-bronson",
-   "performers": [
-    "action-bronson"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:adam-x-live",
-   "name": "Adam X – live",
-   "key": "adam-x-live",
-   "performers": [
-    "adam-x-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:adriatique",
-   "name": "Adriatique",
-   "key": "adriatique",
-   "performers": [
-    "adriatique"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:altstadt-echo",
-   "name": "Altstadt Echo",
-   "key": "altstadt-echo",
-   "performers": [
-    "altstadt-echo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:andres",
-   "name": "Andrés",
-   "key": "andres",
-   "performers": [
-    "andres"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:anthony-shake-shakir",
-   "name": "Anthony “Shake” Shakir",
-   "key": "anthony-shake-shakir",
-   "performers": [
-    "anthony-shake-shakir"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:baauer",
-   "name": "Baauer",
-   "key": "baauer",
-   "performers": [
-    "baauer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:bicep",
-   "name": "Bicep",
-   "key": "bicep",
-   "performers": [
-    "bicep"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:black-asteroid-live",
-   "name": "Black Asteroid – live",
-   "key": "black-asteroid-live",
-   "performers": [
-    "black-asteroid-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:bmg",
-   "name": "BMG",
-   "key": "bmg",
-   "performers": [
-    "bmg"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:bonobo-dj-set",
-   "name": "Bonobo – DJ set",
-   "key": "bonobo-dj-set",
-   "performers": [
-    "bonobo-dj-set"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:boys-noize",
-   "name": "Boys Noize",
-   "key": "boys-noize",
-   "performers": [
-    "boys-noize"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:brian-sanhaji-live",
-   "name": "Brian Sanhaji – live",
-   "key": "brian-sanhaji-live",
-   "performers": [
-    "brian-sanhaji-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:carl-cox",
-   "name": "Carl Cox",
-   "key": "carl-cox",
-   "performers": [
-    "carl-cox"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:carl-craig",
-   "name": "Carl Craig",
-   "key": "carl-craig",
-   "performers": [
-    "carl-craig"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:chris-liebing",
-   "name": "Chris Liebing",
-   "key": "chris-liebing",
-   "performers": [
-    "chris-liebing"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:claude-vonstroke",
-   "name": "Claude VonStroke",
-   "key": "claude-vonstroke",
-   "performers": [
-    "claude-vonstroke"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:damian-lazarus",
-   "name": "Damian Lazarus",
-   "key": "damian-lazarus",
-   "performers": [
-    "damian-lazarus"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:daniel-avery",
-   "name": "Daniel Avery",
-   "key": "daniel-avery",
-   "performers": [
-    "daniel-avery"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dantiez-saunderson",
-   "name": "Dantiez Saunderson",
-   "key": "dantiez-saunderson",
-   "performers": [
-    "dantiez-saunderson"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dbx-live",
-   "name": "DBX – live",
-   "key": "dbx-live",
-   "performers": [
-    "dbx-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:delano-smith",
-   "name": "Delano Smith",
-   "key": "delano-smith",
-   "performers": [
-    "delano-smith"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dixon",
-   "name": "Dixon",
-   "key": "dixon",
-   "performers": [
-    "dixon"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-3000",
-   "name": "DJ 3000",
-   "key": "dj-3000",
-   "performers": [
-    "dj-3000"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-godfather-b2b-dj-zebo-feat-mc-flipside",
-   "name": "DJ Godfather b2b DJ Zebo; feat. MC Flipside",
-   "key": "dj-godfather-b2b-dj-zebo-feat-mc-flipside",
-   "performers": [
-    "dj-godfather",
-    "dj-zebo-feat-mc-flipside"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-hyperactive",
-   "name": "DJ Hyperactive",
-   "key": "dj-hyperactive",
-   "performers": [
-    "dj-hyperactive"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-minx",
-   "name": "DJ Minx",
-   "key": "dj-minx",
-   "performers": [
-    "dj-minx"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-psycho",
-   "name": "DJ Psycho",
-   "key": "dj-psycho",
-   "performers": [
-    "dj-psycho"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dj-sneak",
-   "name": "DJ Sneak",
-   "key": "dj-sneak",
-   "performers": [
-    "dj-sneak"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:donor",
-   "name": "Donor",
-   "key": "donor",
-   "performers": [
-    "donor"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dtm-2-4-dj-seoul-and-t-linder",
-   "name": "DTM 2×4 DJ Seoul & T. Linder",
-   "key": "dtm-2-4-dj-seoul-and-t-linder",
-   "performers": [
-    "dtm-2-4-dj-seoul-and-t-linder"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:dustin-zahn",
-   "name": "Dustin Zahn",
-   "key": "dustin-zahn",
-   "performers": [
-    "dustin-zahn"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:ed-rush-and-optical",
-   "name": "Ed Rush & Optical",
-   "key": "ed-rush-and-optical",
-   "performers": [
-    "ed-rush-and-optical"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:eddie-fowlkes",
-   "name": "Eddie Fowlkes",
-   "key": "eddie-fowlkes",
-   "performers": [
-    "eddie-fowlkes"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:escort-live",
-   "name": "Escort – live",
-   "key": "escort-live",
-   "performers": [
-    "escort-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:function-live",
-   "name": "Function – live",
-   "key": "function-live",
-   "performers": [
-    "function-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:golf-clap",
-   "name": "Golf Clap",
-   "key": "golf-clap",
-   "performers": [
-    "golf-clap"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:green-velvet",
-   "name": "Green Velvet",
-   "key": "green-velvet",
-   "performers": [
-    "green-velvet"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:jacques-greene-live",
-   "name": "Jacques Greene – live",
-   "key": "jacques-greene-live",
-   "performers": [
-    "jacques-greene-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:jeff-mills",
-   "name": "Jeff Mills",
-   "key": "jeff-mills",
-   "performers": [
-    "jeff-mills"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:jimmy-edgar",
-   "name": "Jimmy Edgar",
-   "key": "jimmy-edgar",
-   "performers": [
-    "jimmy-edgar"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
-   "performers": [
-    "john-digweed"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:julio-bashmore",
-   "name": "Julio Bashmore",
-   "key": "julio-bashmore",
-   "performers": [
-    "julio-bashmore"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:just-blaze",
-   "name": "Just Blaze",
-   "key": "just-blaze",
-   "performers": [
-    "just-blaze"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:justin-martin",
-   "name": "Justin Martin",
-   "key": "justin-martin",
-   "performers": [
-    "justin-martin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:keith-kemp",
-   "name": "Keith Kemp",
-   "key": "keith-kemp",
-   "performers": [
-    "keith-kemp"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:kenny-larkin",
-   "name": "Kenny Larkin",
-   "key": "kenny-larkin",
-   "performers": [
-    "kenny-larkin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:kevin-reynolds-live",
-   "name": "Kevin Reynolds – live",
-   "key": "kevin-reynolds-live",
-   "performers": [
-    "kevin-reynolds-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:kevin-saunderson-presents-origins",
-   "name": "Kevin Saunderson Presents: ORIGINS",
-   "key": "kevin-saunderson-presents-origins",
-   "performers": [
-    "kevin-saunderson-presents-origins"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:kode9",
-   "name": "Kode9",
-   "key": "kode9",
-   "performers": [
-    "kode9"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:konkrete-jungle-detroit",
-   "name": "Konkrete Jungle Detroit",
-   "key": "konkrete-jungle-detroit",
-   "performers": [
-    "konkrete-jungle-detroit"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": []
+    "benoit-and-sergio-live"
+   ]
   },
   {
    "id": "movement-2014:los-hermanos-live",
-   "name": "Los Hermanos – live",
+   "name": "Los Hermanos (live)",
    "key": "los-hermanos-live",
    "performers": [
     "los-hermanos-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:luis-flores",
-   "name": "Luis Flores",
-   "key": "luis-flores",
-   "performers": [
-    "luis-flores"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:maceo-plex",
-   "name": "Maceo Plex",
-   "key": "maceo-plex",
-   "performers": [
-    "maceo-plex"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:malik-alston-live",
-   "name": "Malik Alston – live",
-   "key": "malik-alston-live",
-   "performers": [
-    "malik-alston-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:martin-buttrich-live",
-   "name": "Martin Buttrich – live",
-   "key": "martin-buttrich-live",
-   "performers": [
-    "martin-buttrich-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:marques-wyatt",
-   "name": "Marques Wyatt",
-   "key": "marques-wyatt",
-   "performers": [
-    "marques-wyatt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:metro-area-live",
-   "name": "Metro Area – live",
-   "key": "metro-area-live",
-   "performers": [
-    "metro-area-live"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "movement-2014:michael-mayer",
@@ -852,188 +84,15 @@
    "key": "michael-mayer",
    "performers": [
     "michael-mayer"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "movement-2014:miguel-migs",
-   "name": "Miguel Migs",
-   "key": "miguel-migs",
+   "id": "movement-2014:metro-area-live",
+   "name": "Metro Area (live)",
+   "key": "metro-area-live",
    "performers": [
-    "miguel-migs"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:mike-huckaby",
-   "name": "Mike Huckaby",
-   "key": "mike-huckaby",
-   "performers": [
-    "mike-huckaby"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:monoloc",
-   "name": "Monoloc",
-   "key": "monoloc",
-   "performers": [
-    "monoloc"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:moon-boots",
-   "name": "Moon Boots",
-   "key": "moon-boots",
-   "performers": [
-    "moon-boots"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:move-d",
-   "name": "Move D",
-   "key": "move-d",
-   "performers": [
-    "move-d"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:niko-marks-live",
-   "name": "Niko Marks – live",
-   "key": "niko-marks-live",
-   "performers": [
-    "niko-marks-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:octave-one-live",
-   "name": "Octave One – live",
-   "key": "octave-one-live",
-   "performers": [
-    "octave-one-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:orphx-live",
-   "name": "Orphx – live",
-   "key": "orphx-live",
-   "performers": [
-    "orphx-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:oscar-mulero",
-   "name": "Oscar Mulero",
-   "key": "oscar-mulero",
-   "performers": [
-    "oscar-mulero"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:perseus",
-   "name": "Perseus",
-   "key": "perseus",
-   "performers": [
-    "perseus"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:pete-tong",
-   "name": "Pete Tong",
-   "key": "pete-tong",
-   "performers": [
-    "pete-tong"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:project-313-live",
-   "name": "Project 313 – live",
-   "key": "project-313-live",
-   "performers": [
-    "project-313-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:raiz",
-   "name": "Raíz",
-   "key": "raiz",
-   "performers": [
-    "raiz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
-   "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:riff-raff",
-   "name": "RiFF RAFF",
-   "key": "riff-raff",
-   "performers": [
-    "riff-raff"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:robert-hood-live",
-   "name": "Robert Hood – live",
-   "key": "robert-hood-live",
-   "performers": [
-    "robert-hood-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:sean-deason",
-   "name": "Sean Deason",
-   "key": "sean-deason",
-   "performers": [
-    "sean-deason"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:simian-mobile-disco",
-   "name": "Simian Mobile Disco",
-   "key": "simian-mobile-disco",
-   "performers": [
-    "simian-mobile-disco"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:stacey-hotwaxx-hale",
-   "name": "Stacey “Hotwaxx” Hale",
-   "key": "stacey-hotwaxx-hale",
-   "performers": [
-    "stacey-hotwaxx-hale"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "movement-2014:stacey-pullen",
-   "name": "Stacey Pullen",
-   "key": "stacey-pullen",
-   "performers": [
-    "stacey-pullen"
-   ],
-   "appearances": []
+    "metro-area-live"
+   ]
   },
   {
    "id": "movement-2014:tale-of-us",
@@ -1041,35 +100,31 @@
    "key": "tale-of-us",
    "performers": [
     "tale-of-us"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "movement-2014:terrence-dixon",
-   "name": "Terrence Dixon",
-   "key": "terrence-dixon",
+   "id": "movement-2014:ur-presents-timeline-live",
+   "name": "UR presents: Timeline (live)",
+   "key": "ur-presents-timeline-live",
    "performers": [
-    "terrence-dixon"
-   ],
-   "appearances": []
+    "ur-presents-timeline-live"
+   ]
   },
   {
-   "id": "movement-2014:the-martinez-brothers",
-   "name": "The Martinez Brothers",
-   "key": "the-martinez-brothers",
+   "id": "movement-2014:deadbeat",
+   "name": "Deadbeat",
+   "key": "deadbeat",
    "performers": [
-    "the-martinez-brothers"
-   ],
-   "appearances": []
+    "deadbeat"
+   ]
   },
   {
-   "id": "movement-2014:tiga",
-   "name": "Tiga",
-   "key": "tiga",
+   "id": "movement-2014:monty-luke",
+   "name": "Monty Luke",
+   "key": "monty-luke",
    "performers": [
-    "tiga"
-   ],
-   "appearances": []
+    "monty-luke"
+   ]
   },
   {
    "id": "movement-2014:tini",
@@ -1077,60 +132,1883 @@
    "key": "tini",
    "performers": [
     "tini"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "movement-2014:tourist-live",
-   "name": "Tourist – live",
-   "key": "tourist-live",
+   "id": "movement-2014:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
    "performers": [
-    "tourist-live"
-   ],
-   "appearances": []
+    "justin-martin"
+   ]
+  },
+  {
+   "id": "movement-2014:simian-mobile-disco-dj-set",
+   "name": "Simian Mobile Disco (dj set)",
+   "key": "simian-mobile-disco-dj-set",
+   "performers": [
+    "simian-mobile-disco-dj-set"
+   ]
+  },
+  {
+   "id": "movement-2014:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ]
+  },
+  {
+   "id": "movement-2014:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ]
+  },
+  {
+   "id": "movement-2014:claude-vonstroke",
+   "name": "Claude Vonstroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ]
+  },
+  {
+   "id": "movement-2014:aran-daniels",
+   "name": "Aran Daniels",
+   "key": "aran-daniels",
+   "performers": [
+    "aran-daniels"
+   ]
+  },
+  {
+   "id": "movement-2014:asher-perkins",
+   "name": "Asher Perkins",
+   "key": "asher-perkins",
+   "performers": [
+    "asher-perkins"
+   ]
+  },
+  {
+   "id": "movement-2014:sean-deason",
+   "name": "Sean Deason",
+   "key": "sean-deason",
+   "performers": [
+    "sean-deason"
+   ]
+  },
+  {
+   "id": "movement-2014:keith-kemp",
+   "name": "Keith Kemp",
+   "key": "keith-kemp",
+   "performers": [
+    "keith-kemp"
+   ]
+  },
+  {
+   "id": "movement-2014:anthony-shake-shakir",
+   "name": "Anthony \"Shake\" Shakir",
+   "key": "anthony-shake-shakir",
+   "performers": [
+    "anthony-shake-shakir"
+   ]
+  },
+  {
+   "id": "movement-2014:terrence-dixon",
+   "name": "Terrence Dixon",
+   "key": "terrence-dixon",
+   "performers": [
+    "terrence-dixon"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-minx",
+   "name": "DJ Minx",
+   "key": "dj-minx",
+   "performers": [
+    "dj-minx"
+   ]
+  },
+  {
+   "id": "movement-2014:bmg",
+   "name": "BMG",
+   "key": "bmg",
+   "performers": [
+    "bmg"
+   ]
+  },
+  {
+   "id": "movement-2014:dbx-live",
+   "name": "DBX (live)",
+   "key": "dbx-live",
+   "performers": [
+    "dbx-live"
+   ]
+  },
+  {
+   "id": "movement-2014:stacey-pullen",
+   "name": "Stacey Pullen",
+   "key": "stacey-pullen",
+   "performers": [
+    "stacey-pullen"
+   ]
+  },
+  {
+   "id": "movement-2014:cold-english-live",
+   "name": "Cold English (live)",
+   "key": "cold-english-live",
+   "performers": [
+    "cold-english-live"
+   ]
+  },
+  {
+   "id": "movement-2014:konkrete-jungle-detroit",
+   "name": "Konkrete Jungle Detroit",
+   "key": "konkrete-jungle-detroit",
+   "performers": [
+    "konkrete-jungle-detroit"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-godfather-b2b-dj-zebo-feat-mc-flipside",
+   "name": "DJ Godfather b2b DJ Zebo feat. MC Flipside",
+   "key": "dj-godfather-b2b-dj-zebo-feat-mc-flipside",
+   "performers": [
+    "dj-godfather",
+    "dj-zebo-feat-mc-flipside"
+   ]
+  },
+  {
+   "id": "movement-2014:riff-raff-w-lil-debbie",
+   "name": "RiFF RAFF w/ Lil Debbie",
+   "key": "riff-raff-w-lil-debbie",
+   "performers": [
+    "riff-raff-w-lil-debbie"
+   ]
+  },
+  {
+   "id": "movement-2014:action-bronson",
+   "name": "Action Bronson",
+   "key": "action-bronson",
+   "performers": [
+    "action-bronson"
+   ]
+  },
+  {
+   "id": "movement-2014:just-blaze",
+   "name": "Just Blaze",
+   "key": "just-blaze",
+   "performers": [
+    "just-blaze"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-marky",
+   "name": "DJ Marky",
+   "key": "dj-marky",
+   "performers": [
+    "dj-marky"
+   ]
+  },
+  {
+   "id": "movement-2014:ed-rush-and-optical-w-mc-armanni-reign",
+   "name": "Ed Rush & Optical w/ MC Armanni Reign",
+   "key": "ed-rush-and-optical-w-mc-armanni-reign",
+   "performers": [
+    "ed-rush-and-optical-w-mc-armanni-reign"
+   ]
+  },
+  {
+   "id": "movement-2014:altstadt-echo",
+   "name": "Altstadt Echo",
+   "key": "altstadt-echo",
+   "performers": [
+    "altstadt-echo"
+   ]
+  },
+  {
+   "id": "movement-2014:project-313-live",
+   "name": "Project 313 (live)",
+   "key": "project-313-live",
+   "performers": [
+    "project-313-live"
+   ]
+  },
+  {
+   "id": "movement-2014:monoloc",
+   "name": "Monoloc",
+   "key": "monoloc",
+   "performers": [
+    "monoloc"
+   ]
+  },
+  {
+   "id": "movement-2014:brian-sanhaji-live",
+   "name": "Brian Sanhaji (live)",
+   "key": "brian-sanhaji-live",
+   "performers": [
+    "brian-sanhaji-live"
+   ]
+  },
+  {
+   "id": "movement-2014:black-asteroid-live",
+   "name": "Black Asteroid (live)",
+   "key": "black-asteroid-live",
+   "performers": [
+    "black-asteroid-live"
+   ]
+  },
+  {
+   "id": "movement-2014:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ]
+  },
+  {
+   "id": "movement-2014:nightwave",
+   "name": "Nightwave",
+   "key": "nightwave",
+   "performers": [
+    "nightwave"
+   ]
+  },
+  {
+   "id": "movement-2014:may-roosevelt",
+   "name": "May Roosevelt",
+   "key": "may-roosevelt",
+   "performers": [
+    "may-roosevelt"
+   ]
+  },
+  {
+   "id": "movement-2014:amp-fiddler-live",
+   "name": "Amp Fiddler (live)",
+   "key": "amp-fiddler-live",
+   "performers": [
+    "amp-fiddler-live"
+   ]
+  },
+  {
+   "id": "movement-2014:jimmy-edgar",
+   "name": "Jimmy Edgar",
+   "key": "jimmy-edgar",
+   "performers": [
+    "jimmy-edgar"
+   ]
+  },
+  {
+   "id": "movement-2014:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "movement-2014:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "movement-2014:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ]
+  },
+  {
+   "id": "movement-2014:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "movement-2014:heathered-pearls",
+   "name": "Heathered Pearls",
+   "key": "heathered-pearls",
+   "performers": [
+    "heathered-pearls"
+   ]
+  },
+  {
+   "id": "movement-2014:max-cooper",
+   "name": "Max Cooper",
+   "key": "max-cooper",
+   "performers": [
+    "max-cooper"
+   ]
+  },
+  {
+   "id": "movement-2014:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "movement-2014:martin-buttrich-live",
+   "name": "Martin Buttrich (live)",
+   "key": "martin-buttrich-live",
+   "performers": [
+    "martin-buttrich-live"
+   ]
+  },
+  {
+   "id": "movement-2014:the-martinez-brothers",
+   "name": "The Martinez Brothers",
+   "key": "the-martinez-brothers",
+   "performers": [
+    "the-martinez-brothers"
+   ]
+  },
+  {
+   "id": "movement-2014:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ]
+  },
+  {
+   "id": "movement-2014:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
+   "performers": [
+    "maceo-plex"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-sneak",
+   "name": "DJ Sneak",
+   "key": "dj-sneak",
+   "performers": [
+    "dj-sneak"
+   ]
+  },
+  {
+   "id": "movement-2014:gabi",
+   "name": "Gabi",
+   "key": "gabi",
+   "performers": [
+    "gabi"
+   ]
+  },
+  {
+   "id": "movement-2014:golf-clap",
+   "name": "Golf Clap",
+   "key": "golf-clap",
+   "performers": [
+    "golf-clap"
+   ]
+  },
+  {
+   "id": "movement-2014:stacey-hotwaxx-hale",
+   "name": "Stacey \"Hotwaxx\" Hale",
+   "key": "stacey-hotwaxx-hale",
+   "performers": [
+    "stacey-hotwaxx-hale"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-psycho",
+   "name": "DJ Psycho",
+   "key": "dj-psycho",
+   "performers": [
+    "dj-psycho"
+   ]
+  },
+  {
+   "id": "movement-2014:malik-alston-live",
+   "name": "Malik Alston (live)",
+   "key": "malik-alston-live",
+   "performers": [
+    "malik-alston-live"
+   ]
+  },
+  {
+   "id": "movement-2014:kevin-reynolds-live",
+   "name": "Kevin Reynolds (live)",
+   "key": "kevin-reynolds-live",
+   "performers": [
+    "kevin-reynolds-live"
+   ]
+  },
+  {
+   "id": "movement-2014:shaun-reeves",
+   "name": "Shaun Reeves",
+   "key": "shaun-reeves",
+   "performers": [
+    "shaun-reeves"
+   ]
+  },
+  {
+   "id": "movement-2014:andres",
+   "name": "Andrés",
+   "key": "andres",
+   "performers": [
+    "andres"
+   ]
+  },
+  {
+   "id": "movement-2014:delano-smith",
+   "name": "Delano Smith",
+   "key": "delano-smith",
+   "performers": [
+    "delano-smith"
+   ]
+  },
+  {
+   "id": "movement-2014:mike-huckaby",
+   "name": "Mike Huckaby",
+   "key": "mike-huckaby",
+   "performers": [
+    "mike-huckaby"
+   ]
+  },
+  {
+   "id": "movement-2014:rai-knight",
+   "name": "Rai Knight",
+   "key": "rai-knight",
+   "performers": [
+    "rai-knight"
+   ]
+  },
+  {
+   "id": "movement-2014:secrets-live",
+   "name": "Secrets (live)",
+   "key": "secrets-live",
+   "performers": [
+    "secrets-live"
+   ]
+  },
+  {
+   "id": "movement-2014:move-d",
+   "name": "Move D",
+   "key": "move-d",
+   "performers": [
+    "move-d"
+   ]
+  },
+  {
+   "id": "movement-2014:bicep",
+   "name": "Bicep",
+   "key": "bicep",
+   "performers": [
+    "bicep"
+   ]
+  },
+  {
+   "id": "movement-2014:julio-bashmore",
+   "name": "Julio Bashmore",
+   "key": "julio-bashmore",
+   "performers": [
+    "julio-bashmore"
+   ]
+  },
+  {
+   "id": "movement-2014:kode9",
+   "name": "Kode9",
+   "key": "kode9",
+   "performers": [
+    "kode9"
+   ]
+  },
+  {
+   "id": "movement-2014:baauer",
+   "name": "Baauer",
+   "key": "baauer",
+   "performers": [
+    "baauer"
+   ]
+  },
+  {
+   "id": "movement-2014:orphx-live",
+   "name": "Orphx (live)",
+   "key": "orphx-live",
+   "performers": [
+    "orphx-live"
+   ]
   },
   {
    "id": "movement-2014:voices-from-the-lake-live",
-   "name": "Voices from the Lake – live",
+   "name": "Voices from the Lake (live)",
    "key": "voices-from-the-lake-live",
    "performers": [
     "voices-from-the-lake-live"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "movement-2014:zeitgeber-speedy-j-and-lucy-live",
-   "name": "Zeitgeber (Speedy J & Lucy) – live",
-   "key": "zeitgeber-speedy-j-and-lucy-live",
+   "id": "movement-2014:luis-flores-live",
+   "name": "Luis Flores (live)",
+   "key": "luis-flores-live",
    "performers": [
-    "zeitgeber-speedy-j-and-lucy-live"
-   ],
-   "appearances": []
+    "luis-flores-live"
+   ]
+  },
+  {
+   "id": "movement-2014:zeitgeber-speedy-j-and-lucy",
+   "name": "Zeitgeber (Speedy J & Lucy)",
+   "key": "zeitgeber-speedy-j-and-lucy",
+   "performers": [
+    "zeitgeber-speedy-j-and-lucy"
+   ]
+  },
+  {
+   "id": "movement-2014:function-live",
+   "name": "Function (live)",
+   "key": "function-live",
+   "performers": [
+    "function-live"
+   ]
+  },
+  {
+   "id": "movement-2014:oscar-mulero",
+   "name": "Oscar Mulero",
+   "key": "oscar-mulero",
+   "performers": [
+    "oscar-mulero"
+   ]
+  },
+  {
+   "id": "movement-2014:robert-hood-live",
+   "name": "Robert Hood (live)",
+   "key": "robert-hood-live",
+   "performers": [
+    "robert-hood-live"
+   ]
+  },
+  {
+   "id": "movement-2014:daniel-avery",
+   "name": "Daniel Avery",
+   "key": "daniel-avery",
+   "performers": [
+    "daniel-avery"
+   ]
+  },
+  {
+   "id": "movement-2014:marques-wyatt",
+   "name": "Marques Wyatt",
+   "key": "marques-wyatt",
+   "performers": [
+    "marques-wyatt"
+   ]
+  },
+  {
+   "id": "movement-2014:miguel-migs",
+   "name": "Miguel Migs",
+   "key": "miguel-migs",
+   "performers": [
+    "miguel-migs"
+   ]
+  },
+  {
+   "id": "movement-2014:carl-craig",
+   "name": "Carl Craig",
+   "key": "carl-craig",
+   "performers": [
+    "carl-craig"
+   ]
+  },
+  {
+   "id": "movement-2014:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "movement-2014:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "movement-2014:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ]
+  },
+  {
+   "id": "movement-2014:christopher-jarvis",
+   "name": "Christopher Jarvis",
+   "key": "christopher-jarvis",
+   "performers": [
+    "christopher-jarvis"
+   ]
+  },
+  {
+   "id": "movement-2014:ben-negative",
+   "name": "Ben Negative",
+   "key": "ben-negative",
+   "performers": [
+    "ben-negative"
+   ]
+  },
+  {
+   "id": "movement-2014:heidi",
+   "name": "Heidi",
+   "key": "heidi",
+   "performers": [
+    "heidi"
+   ]
+  },
+  {
+   "id": "movement-2014:skream",
+   "name": "Skream",
+   "key": "skream",
+   "performers": [
+    "skream"
+   ]
+  },
+  {
+   "id": "movement-2014:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ]
+  },
+  {
+   "id": "movement-2014:pete-tong",
+   "name": "Pete Tong",
+   "key": "pete-tong",
+   "performers": [
+    "pete-tong"
+   ]
+  },
+  {
+   "id": "movement-2014:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ]
+  },
+  {
+   "id": "movement-2014:boys-noize",
+   "name": "Boys Noize",
+   "key": "boys-noize",
+   "performers": [
+    "boys-noize"
+   ]
+  },
+  {
+   "id": "movement-2014:appian",
+   "name": "Appian",
+   "key": "appian",
+   "performers": [
+    "appian"
+   ]
+  },
+  {
+   "id": "movement-2014:exhale",
+   "name": "Exhale",
+   "key": "exhale",
+   "performers": [
+    "exhale"
+   ]
+  },
+  {
+   "id": "movement-2014:dantiez-saunderson",
+   "name": "Dantiez Saunderson",
+   "key": "dantiez-saunderson",
+   "performers": [
+    "dantiez-saunderson"
+   ]
+  },
+  {
+   "id": "movement-2014:niko-marks-live",
+   "name": "Niko Marks (live)",
+   "key": "niko-marks-live",
+   "performers": [
+    "niko-marks-live"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-3000",
+   "name": "DJ 3000",
+   "key": "dj-3000",
+   "performers": [
+    "dj-3000"
+   ]
+  },
+  {
+   "id": "movement-2014:dtm-2x4-dj-seoul-and-t-linder",
+   "name": "DTM 2x4 DJ Seoul & T. Linder",
+   "key": "dtm-2x4-dj-seoul-and-t-linder",
+   "performers": [
+    "dtm-2x4-dj-seoul-and-t-linder"
+   ]
+  },
+  {
+   "id": "movement-2014:kenny-larkin",
+   "name": "Kenny Larkin",
+   "key": "kenny-larkin",
+   "performers": [
+    "kenny-larkin"
+   ]
+  },
+  {
+   "id": "movement-2014:eddie-fowlkes",
+   "name": "Eddie Fowlkes",
+   "key": "eddie-fowlkes",
+   "performers": [
+    "eddie-fowlkes"
+   ]
+  },
+  {
+   "id": "movement-2014:kevin-saunderson-origins",
+   "name": "Kevin Saunderson: Origins",
+   "key": "kevin-saunderson-origins",
+   "performers": [
+    "kevin-saunderson-origins"
+   ]
+  },
+  {
+   "id": "movement-2014:kevin-saunderson-b2b-seth-troxler",
+   "name": "Kevin Saunderson b2b Seth Troxler",
+   "key": "kevin-saunderson-b2b-seth-troxler",
+   "performers": [
+    "kevin-saunderson",
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "movement-2014:octave-one-live",
+   "name": "Octave One (live)",
+   "key": "octave-one-live",
+   "performers": [
+    "octave-one-live"
+   ]
+  },
+  {
+   "id": "movement-2014:perseus",
+   "name": "Perseus",
+   "key": "perseus",
+   "performers": [
+    "perseus"
+   ]
+  },
+  {
+   "id": "movement-2014:moon-boots",
+   "name": "Moon Boots",
+   "key": "moon-boots",
+   "performers": [
+    "moon-boots"
+   ]
+  },
+  {
+   "id": "movement-2014:tourist",
+   "name": "Tourist",
+   "key": "tourist",
+   "performers": [
+    "tourist"
+   ]
+  },
+  {
+   "id": "movement-2014:jacques-greene-live",
+   "name": "Jacques Greene (live)",
+   "key": "jacques-greene-live",
+   "performers": [
+    "jacques-greene-live"
+   ]
+  },
+  {
+   "id": "movement-2014:ryan-hemsworth",
+   "name": "Ryan Hemsworth",
+   "key": "ryan-hemsworth",
+   "performers": [
+    "ryan-hemsworth"
+   ]
+  },
+  {
+   "id": "movement-2014:escort-live",
+   "name": "Escort (live)",
+   "key": "escort-live",
+   "performers": [
+    "escort-live"
+   ]
+  },
+  {
+   "id": "movement-2014:bonobo-dj-set",
+   "name": "Bonobo (dj set)",
+   "key": "bonobo-dj-set",
+   "performers": [
+    "bonobo-dj-set"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "movement-2014:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "movement-2014:donor",
+   "name": "Donor",
+   "key": "donor",
+   "performers": [
+    "donor"
+   ]
+  },
+  {
+   "id": "movement-2014:raiz",
+   "name": "Raíz",
+   "key": "raiz",
+   "performers": [
+    "raiz"
+   ]
+  },
+  {
+   "id": "movement-2014:dj-hyperactive",
+   "name": "DJ Hyperactive",
+   "key": "dj-hyperactive",
+   "performers": [
+    "dj-hyperactive"
+   ]
+  },
+  {
+   "id": "movement-2014:dustin-zahn",
+   "name": "Dustin Zahn",
+   "key": "dustin-zahn",
+   "performers": [
+    "dustin-zahn"
+   ]
+  },
+  {
+   "id": "movement-2014:adam-x-live",
+   "name": "Adam X (live)",
+   "key": "adam-x-live",
+   "performers": [
+    "adam-x-live"
+   ]
+  },
+  {
+   "id": "movement-2014:jeff-mills",
+   "name": "Jeff Mills",
+   "key": "jeff-mills",
+   "performers": [
+    "jeff-mills"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "movement-2014:d1:red-bull:1400:shadowbox-live",
+   "artistId": "movement-2014:shadowbox-live",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:1500:moritz-von-oswald",
+   "artistId": "movement-2014:moritz-von-oswald",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:1630:benoit-and-sergio-live",
+   "artistId": "movement-2014:benoit-and-sergio-live",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:1730:los-hermanos-live",
+   "artistId": "movement-2014:los-hermanos-live",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:1830:michael-mayer",
+   "artistId": "movement-2014:michael-mayer",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:2000:metro-area-live",
+   "artistId": "movement-2014:metro-area-live",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:2100:tale-of-us",
+   "artistId": "movement-2014:tale-of-us",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d1:red-bull:2230:ur-presents-timeline-live",
+   "artistId": "movement-2014:ur-presents-timeline-live",
+   "day": 1,
+   "stageId": "movement-2014:red-bull",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d1:beatport:1200:deadbeat",
+   "artistId": "movement-2014:deadbeat",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "movement-2014:d1:beatport:1330:monty-luke",
+   "artistId": "movement-2014:monty-luke",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d1:beatport:1500:tini",
+   "artistId": "movement-2014:tini",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2014:d1:beatport:1630:justin-martin",
+   "artistId": "movement-2014:justin-martin",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d1:beatport:1800:simian-mobile-disco-dj-set",
+   "artistId": "movement-2014:simian-mobile-disco-dj-set",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d1:beatport:1930:damian-lazarus",
+   "artistId": "movement-2014:damian-lazarus",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d1:beatport:2100:green-velvet",
+   "artistId": "movement-2014:green-velvet",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d1:beatport:2230:claude-vonstroke",
+   "artistId": "movement-2014:claude-vonstroke",
+   "day": 1,
+   "stageId": "movement-2014:beatport",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1200:aran-daniels",
+   "artistId": "movement-2014:aran-daniels",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1400:asher-perkins",
+   "artistId": "movement-2014:asher-perkins",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1500:sean-deason",
+   "artistId": "movement-2014:sean-deason",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1600:keith-kemp",
+   "artistId": "movement-2014:keith-kemp",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1700:anthony-shake-shakir",
+   "artistId": "movement-2014:anthony-shake-shakir",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1800:terrence-dixon",
+   "artistId": "movement-2014:terrence-dixon",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:1900:dj-minx",
+   "artistId": "movement-2014:dj-minx",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:2000:bmg",
+   "artistId": "movement-2014:bmg",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:2100:dbx-live",
+   "artistId": "movement-2014:dbx-live",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2014:d1:made-in-detroit:2200:stacey-pullen",
+   "artistId": "movement-2014:stacey-pullen",
+   "day": 1,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "movement-2014:d1:moog:1300:cold-english-live",
+   "artistId": "movement-2014:cold-english-live",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d1:moog:1400:konkrete-jungle-detroit",
+   "artistId": "movement-2014:konkrete-jungle-detroit",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "14:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2014:d1:moog:1700:dj-godfather-b2b-dj-zebo-feat-mc-flipside",
+   "artistId": "movement-2014:dj-godfather-b2b-dj-zebo-feat-mc-flipside",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2014:d1:moog:1830:riff-raff-w-lil-debbie",
+   "artistId": "movement-2014:riff-raff-w-lil-debbie",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d1:moog:1930:action-bronson",
+   "artistId": "movement-2014:action-bronson",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2014:d1:moog:2030:just-blaze",
+   "artistId": "movement-2014:just-blaze",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2014:d1:moog:2130:dj-marky",
+   "artistId": "movement-2014:dj-marky",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d1:moog:2230:ed-rush-and-optical-w-mc-armanni-reign",
+   "artistId": "movement-2014:ed-rush-and-optical-w-mc-armanni-reign",
+   "day": 1,
+   "stageId": "movement-2014:moog",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "movement-2014:d1:underground:1400:altstadt-echo",
+   "artistId": "movement-2014:altstadt-echo",
+   "day": 1,
+   "stageId": "movement-2014:underground",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d1:underground:1500:project-313-live",
+   "artistId": "movement-2014:project-313-live",
+   "day": 1,
+   "stageId": "movement-2014:underground",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2014:d1:underground:1630:monoloc",
+   "artistId": "movement-2014:monoloc",
+   "day": 1,
+   "stageId": "movement-2014:underground",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d1:underground:1800:brian-sanhaji-live",
+   "artistId": "movement-2014:brian-sanhaji-live",
+   "day": 1,
+   "stageId": "movement-2014:underground",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d1:underground:1930:black-asteroid-live",
+   "artistId": "movement-2014:black-asteroid-live",
+   "day": 1,
+   "stageId": "movement-2014:underground",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d1:underground:2100:chris-liebing",
+   "artistId": "movement-2014:chris-liebing",
+   "day": 1,
+   "stageId": "movement-2014:underground",
+   "start": "21:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:1300:nightwave",
+   "artistId": "movement-2014:nightwave",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:1400:may-roosevelt",
+   "artistId": "movement-2014:may-roosevelt",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:1500:amp-fiddler-live",
+   "artistId": "movement-2014:amp-fiddler-live",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:1600:jimmy-edgar",
+   "artistId": "movement-2014:jimmy-edgar",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:1730:seth-troxler",
+   "artistId": "movement-2014:seth-troxler",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:1900:marco-carola",
+   "artistId": "movement-2014:marco-carola",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:2030:john-digweed",
+   "artistId": "movement-2014:john-digweed",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2014:d2:red-bull:2200:richie-hawtin",
+   "artistId": "movement-2014:richie-hawtin",
+   "day": 2,
+   "stageId": "movement-2014:red-bull",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d2:beatport:1200:heathered-pearls",
+   "artistId": "movement-2014:heathered-pearls",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "movement-2014:d2:beatport:1330:max-cooper",
+   "artistId": "movement-2014:max-cooper",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d2:beatport:1500:adriatique",
+   "artistId": "movement-2014:adriatique",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2014:d2:beatport:1630:martin-buttrich-live",
+   "artistId": "movement-2014:martin-buttrich-live",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d2:beatport:1800:the-martinez-brothers",
+   "artistId": "movement-2014:the-martinez-brothers",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d2:beatport:1930:dixon",
+   "artistId": "movement-2014:dixon",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d2:beatport:2100:maceo-plex",
+   "artistId": "movement-2014:maceo-plex",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d2:beatport:2230:dj-sneak",
+   "artistId": "movement-2014:dj-sneak",
+   "day": 2,
+   "stageId": "movement-2014:beatport",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1200:gabi",
+   "artistId": "movement-2014:gabi",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1400:golf-clap",
+   "artistId": "movement-2014:golf-clap",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1500:stacey-hotwaxx-hale",
+   "artistId": "movement-2014:stacey-hotwaxx-hale",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1600:dj-psycho",
+   "artistId": "movement-2014:dj-psycho",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1700:malik-alston-live",
+   "artistId": "movement-2014:malik-alston-live",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1800:kevin-reynolds-live",
+   "artistId": "movement-2014:kevin-reynolds-live",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:1900:shaun-reeves",
+   "artistId": "movement-2014:shaun-reeves",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:2000:andres",
+   "artistId": "movement-2014:andres",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:2100:delano-smith",
+   "artistId": "movement-2014:delano-smith",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2014:d2:made-in-detroit:2200:mike-huckaby",
+   "artistId": "movement-2014:mike-huckaby",
+   "day": 2,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "movement-2014:d2:moog:1400:rai-knight",
+   "artistId": "movement-2014:rai-knight",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d2:moog:1500:secrets-live",
+   "artistId": "movement-2014:secrets-live",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d2:moog:1600:move-d",
+   "artistId": "movement-2014:move-d",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d2:moog:1800:bicep",
+   "artistId": "movement-2014:bicep",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d2:moog:1930:julio-bashmore",
+   "artistId": "movement-2014:julio-bashmore",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d2:moog:2100:kode9",
+   "artistId": "movement-2014:kode9",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "movement-2014:d2:moog:2230:baauer",
+   "artistId": "movement-2014:baauer",
+   "day": 2,
+   "stageId": "movement-2014:moog",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:1400:orphx-live",
+   "artistId": "movement-2014:orphx-live",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:1500:voices-from-the-lake-live",
+   "artistId": "movement-2014:voices-from-the-lake-live",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:1600:luis-flores-live",
+   "artistId": "movement-2014:luis-flores-live",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:1800:zeitgeber-speedy-j-and-lucy",
+   "artistId": "movement-2014:zeitgeber-speedy-j-and-lucy",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:2000:function-live",
+   "artistId": "movement-2014:function-live",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:2100:oscar-mulero",
+   "artistId": "movement-2014:oscar-mulero",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2014:d2:underground:2300:robert-hood-live",
+   "artistId": "movement-2014:robert-hood-live",
+   "day": 2,
+   "stageId": "movement-2014:underground",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:1300:daniel-avery",
+   "artistId": "movement-2014:daniel-avery",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:1500:marques-wyatt",
+   "artistId": "movement-2014:marques-wyatt",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:1630:miguel-migs",
+   "artistId": "movement-2014:miguel-migs",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:1800:carl-craig",
+   "artistId": "movement-2014:carl-craig",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:1930:jamie-jones",
+   "artistId": "movement-2014:jamie-jones",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:2100:loco-dice",
+   "artistId": "movement-2014:loco-dice",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d3:red-bull:2230:carl-cox",
+   "artistId": "movement-2014:carl-cox",
+   "day": 3,
+   "stageId": "movement-2014:red-bull",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d3:beatport:1300:christopher-jarvis",
+   "artistId": "movement-2014:christopher-jarvis",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d3:beatport:1400:ben-negative",
+   "artistId": "movement-2014:ben-negative",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d3:beatport:1500:heidi",
+   "artistId": "movement-2014:heidi",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2014:d3:beatport:1630:skream",
+   "artistId": "movement-2014:skream",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d3:beatport:1800:lee-foss",
+   "artistId": "movement-2014:lee-foss",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2014:d3:beatport:1930:pete-tong",
+   "artistId": "movement-2014:pete-tong",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d3:beatport:2100:tiga",
+   "artistId": "movement-2014:tiga",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d3:beatport:2230:boys-noize",
+   "artistId": "movement-2014:boys-noize",
+   "day": 3,
+   "stageId": "movement-2014:beatport",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1200:appian",
+   "artistId": "movement-2014:appian",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1400:exhale",
+   "artistId": "movement-2014:exhale",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1500:dantiez-saunderson",
+   "artistId": "movement-2014:dantiez-saunderson",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1600:niko-marks-live",
+   "artistId": "movement-2014:niko-marks-live",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1700:dj-3000",
+   "artistId": "movement-2014:dj-3000",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1800:dtm-2x4-dj-seoul-and-t-linder",
+   "artistId": "movement-2014:dtm-2x4-dj-seoul-and-t-linder",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:1900:kenny-larkin",
+   "artistId": "movement-2014:kenny-larkin",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:2000:eddie-fowlkes",
+   "artistId": "movement-2014:eddie-fowlkes",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:2100:kevin-saunderson-origins",
+   "artistId": "movement-2014:kevin-saunderson-origins",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:2145:kevin-saunderson-b2b-seth-troxler",
+   "artistId": "movement-2014:kevin-saunderson-b2b-seth-troxler",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "21:45",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d3:made-in-detroit:2230:octave-one-live",
+   "artistId": "movement-2014:octave-one-live",
+   "day": 3,
+   "stageId": "movement-2014:made-in-detroit",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d3:moog:1300:perseus",
+   "artistId": "movement-2014:perseus",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2014:d3:moog:1400:moon-boots",
+   "artistId": "movement-2014:moon-boots",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2014:d3:moog:1500:tourist",
+   "artistId": "movement-2014:tourist",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2014:d3:moog:1600:jacques-greene-live",
+   "artistId": "movement-2014:jacques-greene-live",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2014:d3:moog:1700:ryan-hemsworth",
+   "artistId": "movement-2014:ryan-hemsworth",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2014:d3:moog:1800:escort-live",
+   "artistId": "movement-2014:escort-live",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "18:00",
+   "end": "19:45"
+  },
+  {
+   "id": "movement-2014:d3:moog:2000:bonobo-dj-set",
+   "artistId": "movement-2014:bonobo-dj-set",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2014:d3:moog:2130:dj-snake",
+   "artistId": "movement-2014:dj-snake",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2014:d3:moog:2230:flosstradamus",
+   "artistId": "movement-2014:flosstradamus",
+   "day": 3,
+   "stageId": "movement-2014:moog",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2014:d3:underground:1400:donor",
+   "artistId": "movement-2014:donor",
+   "day": 3,
+   "stageId": "movement-2014:underground",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2014:d3:underground:1530:raiz",
+   "artistId": "movement-2014:raiz",
+   "day": 3,
+   "stageId": "movement-2014:underground",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2014:d3:underground:1700:dj-hyperactive",
+   "artistId": "movement-2014:dj-hyperactive",
+   "day": 3,
+   "stageId": "movement-2014:underground",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2014:d3:underground:1830:dustin-zahn",
+   "artistId": "movement-2014:dustin-zahn",
+   "day": 3,
+   "stageId": "movement-2014:underground",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2014:d3:underground:2000:adam-x-live",
+   "artistId": "movement-2014:adam-x-live",
+   "day": 3,
+   "stageId": "movement-2014:underground",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2014:d3:underground:2100:jeff-mills",
+   "artistId": "movement-2014:jeff-mills",
+   "day": 3,
+   "stageId": "movement-2014:underground",
+   "start": "21:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "ihouseu.com",
-   "url": "https://ihouseu.com/movement-festival-detroit-announces-phase-three-artist-lineup/",
-   "title": "MOVEMENT FESTIVAL DETROIT ANNOUNCES PHASE THREE ARTIST LINEUP",
-   "publisher": "IhouseU",
-   "published": "2014-04-02",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/mvmt2014/",
+   "title": "Movement 2014 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2014-05-18",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "d6fe7dcdacf67260653ac6f6646f733158f15076c2c2689d3e9a52a8dd17b173",
-   "bytes": 3753
+   "sha256": "a55c1c49c4c2119fd56ce213df6593ab4117695375a7b497d9b79828821dc8c2",
+   "bytes": 6654
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://ihouseu.com/movement-festival-detroit-announces-phase-three-artist-lineup/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "d6fe7dcdacf67260653ac6f6646f733158f15076c2c2689d3e9a52a8dd17b173"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/mvmt2014/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "a55c1c49c4c2119fd56ce213df6593ab4117695375a7b497d9b79828821dc8c2"
    }
   ]
  }

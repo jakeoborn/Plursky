@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -2345,7 +2360,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Summerfest 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Summerfest<span class="loc"> · Henry Maier Festival Park</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/summerfest/1.webp" width="960" height="608" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Summerfest<span class="loc"> · Henry Maier Festival Park</span></span></div>
    <div class="poster-copy">
   <h1>Summerfest 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026 · Henry Maier Festival Park · Milwaukee, WI</p>
@@ -2357,16 +2372,28 @@
  </div>
 </div>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#photos-h">Photos</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Summerfest 2026</h2>
-    <p class="bill-row bill-xl"><a href="/artists/subtronics/">Subtronics</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/school-of-rock/">School of Rock</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/elderbrook/">Elderbrook</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/big-wild/">Big Wild</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/father-john-misty/">Father John Misty</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/grabbitz/">Grabbitz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/grouplove/">Grouplove</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/passion-pit/">Passion Pit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/amyl-and-the-sniffers/">Amyl and the Sniffers</a></p>
-    <p class="bill-row bill-md"><a href="/artists/borns/">BØRNS</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/flipturn/">flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/holly-humberstone/">Holly Humberstone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/post-malone/">Post Malone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/spoon/">Spoon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-revivalists/">The Revivalists</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jessie-murph/">Jessie Murph</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/muse/">Muse</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sudan-archives/">Sudan Archives</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/julia-wolf/">Julia Wolf</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/st-paul-and-the-broken-bones/">St. Paul And The Broken Bones</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/subtronics/">Subtronics</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/school-of-rock/">School of Rock</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/big-wild/">Big Wild</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/elderbrook/">Elderbrook</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/father-john-misty/">Father John Misty</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/grabbitz/">Grabbitz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/passion-pit/">Passion Pit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/post-malone/">Post Malone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/spoon/">Spoon</a></p>
+    <p class="bill-row bill-md"><a href="/artists/borns/">BØRNS</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/grouplove/">Grouplove</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-revivalists/">The Revivalists</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/amyl-and-the-sniffers/">Amyl and the Sniffers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/flipturn/">flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/holly-humberstone/">Holly Humberstone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/muse/">Muse</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jessie-murph/">Jessie Murph</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sudan-archives/">Sudan Archives</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/two-feet/">Two Feet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-jazzy-jeff/">DJ Jazzy Jeff</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 363 acts more in the full lineup</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Summerfest</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/summerfest/1.webp" width="960" height="608" loading="lazy" decoding="async" alt="Summerfest photo 1 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Summerfest_(48208791887).jpg" rel="noopener">Ryan Dickey</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/summerfest/2.webp" width="960" height="720" loading="lazy" decoding="async" alt="Summerfest photo 2 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Summerfest_2025_24.jpg" rel="noopener">Michael Barera</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/summerfest/3.webp" width="960" height="720" loading="lazy" decoding="async" alt="Sun City Carnival Tour Summerfest Milwaukee"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Sun_City_Carnival_Tour_Summerfest_Milwaukee.jpg" rel="noopener">Adam Sonnett</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/summerfest/4.webp" width="960" height="720" loading="lazy" decoding="async" alt="Summerfest photo 4 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Summerfest_2025_23.jpg" rel="noopener">Michael Barera</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/summerfest/5.webp" width="960" height="533" loading="lazy" decoding="async" alt="Harley-Davidson Roadhouse Stage during &quot;Bleachers&quot; concert"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Roadhouse_Stage_during_%22Bleachers%22_concert.jpg" rel="noopener">SidewalkMD</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/summerfest/6.webp" width="960" height="720" loading="lazy" decoding="async" alt="Third Eye Blind concent, U.S. Cellular Connection Stage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Third_Eye_Blind_concent,_U.S._Cellular_Connection_Stage.jpg" rel="noopener">SidewalkMD</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
@@ -3689,7 +3716,7 @@
       <li>Set times: <a href="https://summerfest.com/lineup" rel="noopener">https://summerfest.com/lineup</a> (official, checked 2026-08-28)</li>
       <li>Map: <a href="https://www.summerfest.com/about/" rel="noopener">https://www.summerfest.com/about/</a> (official, checked 2026-09-24)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-16">2026-12-16</time>.</p>
   </section>
 
   <footer>

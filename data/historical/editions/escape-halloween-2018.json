@@ -5,7 +5,7 @@
  "year": 2018,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,318 +18,39 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "escape-halloween-2018:slaughterhouse",
+   "name": "Slaughterhouse"
+  },
+  {
+   "id": "escape-halloween-2018:ghoul-s-graveyard",
+   "name": "Ghoul's Graveyard"
+  },
+  {
+   "id": "escape-halloween-2018:the-chopping-block",
+   "name": "The Chopping Block"
+  },
+  {
+   "id": "escape-halloween-2018:cannibals-tea-party",
+   "name": "Cannibals Tea Party"
+  }
+ ],
  "artists": [
   {
-   "id": "escape-halloween-2018:andy-c",
-   "name": "Andy C",
-   "key": "andy-c",
+   "id": "escape-halloween-2018:ducka-shan",
+   "name": "Ducka Shan",
+   "key": "ducka-shan",
    "performers": [
-    "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ducka-shan"
    ]
   },
   {
-   "id": "escape-halloween-2018:angerfist",
-   "name": "Angerfist",
-   "key": "angerfist",
+   "id": "escape-halloween-2018:phantoms",
+   "name": "Phantoms",
+   "key": "phantoms",
    "performers": [
-    "angerfist"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:anna",
-   "name": "ANNA",
-   "key": "anna",
-   "performers": [
-    "anna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
-   "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:digital-ethos",
-   "name": "Digital Ethos",
-   "key": "digital-ethos",
-   "performers": [
-    "digital-ethos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:geo",
-   "name": "Geo",
-   "key": "geo",
-   "performers": [
-    "geo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:gta",
-   "name": "GTA",
-   "key": "gta",
-   "performers": [
-    "gta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:jamie-jones-presents-paradise",
-   "name": "Jamie Jones Presents Paradise",
-   "key": "jamie-jones-presents-paradise",
-   "performers": [
-    "jamie-jones-presents-paradise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:joyryde",
-   "name": "Joyryde",
-   "key": "joyryde",
-   "performers": [
-    "joyryde"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:junkie-kid",
-   "name": "Junkie Kid",
-   "key": "junkie-kid",
-   "performers": [
-    "junkie-kid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:kai-wachi",
-   "name": "Kai Wachi",
-   "key": "kai-wachi",
-   "performers": [
-    "kai-wachi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:lady-faith",
-   "name": "Lady Faith",
-   "key": "lady-faith",
-   "performers": [
-    "lady-faith"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:moksi",
-   "name": "Moksi",
-   "key": "moksi",
-   "performers": [
-    "moksi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:moody-good",
-   "name": "Moody Good",
-   "key": "moody-good",
-   "performers": [
-    "moody-good"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:mrotek",
-   "name": "Mrotek",
-   "key": "mrotek",
-   "performers": [
-    "mrotek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:nightstalker-mc-xyz",
-   "name": "Nightstalker + MC XYZ",
-   "key": "nightstalker-mc-xyz",
-   "performers": [
-    "nightstalker-mc-xyz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:noisia",
-   "name": "Noisia",
-   "key": "noisia",
-   "performers": [
-    "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:phantoms-dj-set",
-   "name": "Phantoms (DJ set)",
-   "key": "phantoms-dj-set",
-   "performers": [
-    "phantoms-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:richy-ahmed",
-   "name": "Richy Ahmed",
-   "key": "richy-ahmed",
-   "performers": [
-    "richy-ahmed"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "phantoms"
    ]
   },
   {
@@ -338,50 +59,14 @@
    "key": "salvatore-ganacci",
    "performers": [
     "salvatore-ganacci"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "escape-halloween-2018:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
+   "id": "escape-halloween-2018:moksi",
+   "name": "Moksi",
+   "key": "moksi",
    "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:shiverz",
-   "name": "Shiverz",
-   "key": "shiverz",
-   "performers": [
-    "shiverz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:shmitty",
-   "name": "Shmitty",
-   "key": "shmitty",
-   "performers": [
-    "shmitty"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "moksi"
    ]
   },
   {
@@ -390,25 +75,176 @@
    "key": "w-and-w",
    "performers": [
     "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "escape-halloween-2018:wasted-penguinz-b2b-crisis-era",
-   "name": "Wasted Penguinz b2b Crisis Era",
-   "key": "wasted-penguinz-b2b-crisis-era",
+   "id": "escape-halloween-2018:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:nightstalker-mc-xyz",
+   "name": "Nightstalker + MC XYZ",
+   "key": "nightstalker-mc-xyz",
+   "performers": [
+    "nightstalker-mc-xyz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:ethos",
+   "name": "Ethos",
+   "key": "ethos",
+   "performers": [
+    "ethos"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:shiverz",
+   "name": "Shiverz",
+   "key": "shiverz",
+   "performers": [
+    "shiverz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:moody-good",
+   "name": "Moody Good",
+   "key": "moody-good",
+   "performers": [
+    "moody-good"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:joyryde",
+   "name": "Joyryde",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:crime-family",
+   "name": "Crime Family",
+   "key": "crime-family",
+   "performers": [
+    "crime-family"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:geo",
+   "name": "Geo",
+   "key": "geo",
+   "performers": [
+    "geo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:mrotek",
+   "name": "Mrotek",
+   "key": "mrotek",
+   "performers": [
+    "mrotek"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:lady-faith",
+   "name": "Lady Faith",
+   "key": "lady-faith",
+   "performers": [
+    "lady-faith"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:lady-faith-b2b-junkie-kid",
+   "name": "Lady Faith B2B Junkie Kid",
+   "key": "lady-faith-b2b-junkie-kid",
+   "performers": [
+    "lady-faith",
+    "junkie-kid"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:junkie-kid",
+   "name": "Junkie Kid",
+   "key": "junkie-kid",
+   "performers": [
+    "junkie-kid"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:wasted-penguinz-b2b-crisis",
+   "name": "Wasted Penguinz B2B Crisis",
+   "key": "wasted-penguinz-b2b-crisis",
    "performers": [
     "wasted-penguinz",
-    "crisis-era"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "crisis"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
    ]
   },
   {
@@ -417,248 +253,71 @@
    "key": "zatox",
    "performers": [
     "zatox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "escape-halloween-2018:a-trak-b2b-yehme2",
-   "name": "A-Trak b2b YehMe2",
-   "key": "a-trak-b2b-yehme2",
+   "id": "escape-halloween-2018:angerfist",
+   "name": "Angerfist",
+   "key": "angerfist",
    "performers": [
-    "a-trak",
-    "yehme2"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "angerfist"
    ]
   },
   {
-   "id": "escape-halloween-2018:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
+   "id": "escape-halloween-2018:shmitty",
+   "name": "Shmitty",
+   "key": "shmitty",
    "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "shmitty"
    ]
   },
   {
-   "id": "escape-halloween-2018:bones",
-   "name": "Bones",
-   "key": "bones",
+   "id": "escape-halloween-2018:richy-ahmed",
+   "name": "Richy Ahmed",
+   "key": "richy-ahmed",
    "performers": [
-    "bones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "richy-ahmed"
    ]
   },
   {
-   "id": "escape-halloween-2018:camelphat",
-   "name": "Camelphat",
-   "key": "camelphat",
+   "id": "escape-halloween-2018:anna",
+   "name": "Anna",
+   "key": "anna",
    "performers": [
-    "camelphat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anna"
    ]
   },
   {
-   "id": "escape-halloween-2018:champagne-drip",
-   "name": "Champagne Drip",
-   "key": "champagne-drip",
+   "id": "escape-halloween-2018:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
    "performers": [
-    "champagne-drip"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "loco-dice"
    ]
   },
   {
-   "id": "escape-halloween-2018:detlef-b2b-latmun",
-   "name": "Detlef b2b Latmun",
-   "key": "detlef-b2b-latmun",
+   "id": "escape-halloween-2018:joseph-capriatti",
+   "name": "Joseph Capriatti",
+   "key": "joseph-capriatti",
    "performers": [
-    "detlef",
-    "latmun"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "joseph-capriatti"
    ]
   },
   {
-   "id": "escape-halloween-2018:diplo",
-   "name": "Diplo",
-   "key": "diplo",
+   "id": "escape-halloween-2018:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
    "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jamie-jones"
    ]
   },
   {
-   "id": "escape-halloween-2018:dombresky",
-   "name": "Dombresky",
-   "key": "dombresky",
+   "id": "escape-halloween-2018:jamie-jones-b2b-joseph-capriatti",
+   "name": "Jamie Jones B2B Joseph Capriatti",
+   "key": "jamie-jones-b2b-joseph-capriatti",
    "performers": [
-    "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:dubfire-b2b-tiga",
-   "name": "Dubfire b2b Tiga",
-   "key": "dubfire-b2b-tiga",
-   "performers": [
-    "dubfire",
-    "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:eric-prydz",
-   "name": "Eric Prydz",
-   "key": "eric-prydz",
-   "performers": [
-    "eric-prydz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:franky-rizardo",
-   "name": "Franky Rizardo",
-   "key": "franky-rizardo",
-   "performers": [
-    "franky-rizardo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:green-velvet-presents-la-la-land",
-   "name": "Green Velvet Presents La La Land",
-   "key": "green-velvet-presents-la-la-land",
-   "performers": [
-    "green-velvet-presents-la-la-land"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:kshmr",
-   "name": "KSHMR",
-   "key": "kshmr",
-   "performers": [
-    "kshmr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:lane-8",
-   "name": "Lane 8",
-   "key": "lane-8",
-   "performers": [
-    "lane-8"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:mercer",
-   "name": "Mercer",
-   "key": "mercer",
-   "performers": [
-    "mercer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:no-requests",
-   "name": "No Requests",
-   "key": "no-requests",
-   "performers": [
-    "no-requests"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jamie-jones",
+    "joseph-capriatti"
    ]
   },
   {
@@ -667,89 +326,6 @@
    "key": "omair",
    "performers": [
     "omair"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:quix",
-   "name": "Quix",
-   "key": "quix",
-   "performers": [
-    "quix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:rick-trainor",
-   "name": "Rick Trainor",
-   "key": "rick-trainor",
-   "performers": [
-    "rick-trainor"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:saymyname",
-   "name": "SayMyName",
-   "key": "saymyname",
-   "performers": [
-    "saymyname"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:snakehips",
-   "name": "Snakehips",
-   "key": "snakehips",
-   "performers": [
-    "snakehips"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:solardo",
-   "name": "Solardo",
-   "key": "solardo",
-   "performers": [
-    "solardo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "escape-halloween-2018:tchami-x-malaa-no-redemption",
-   "name": "Tchami x Malaa (No Redemption)",
-   "key": "tchami-x-malaa-no-redemption",
-   "performers": [
-    "tchami-x-malaa-no-redemption"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -758,11 +334,30 @@
    "key": "tinlicker",
    "performers": [
     "tinlicker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:camelphat",
+   "name": "CamelPhat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:lane-8",
+   "name": "Lane 8",
+   "key": "lane-8",
+   "performers": [
+    "lane-8"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
    ]
   },
   {
@@ -771,11 +366,135 @@
    "key": "yellow-claw",
    "performers": [
     "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:bones",
+   "name": "Bones",
+   "key": "bones",
+   "performers": [
+    "bones"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:franky-rizardo",
+   "name": "Franky Rizardo",
+   "key": "franky-rizardo",
+   "performers": [
+    "franky-rizardo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:mercer",
+   "name": "Mercer",
+   "key": "mercer",
+   "performers": [
+    "mercer"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:no-redemption",
+   "name": "No Redemption",
+   "key": "no-redemption",
+   "performers": [
+    "no-redemption"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:rick-trainor",
+   "name": "Rick Trainor",
+   "key": "rick-trainor",
+   "performers": [
+    "rick-trainor"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:champagne-drip",
+   "name": "Champagne Drip",
+   "key": "champagne-drip",
+   "performers": [
+    "champagne-drip"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:quix",
+   "name": "Quix",
+   "key": "quix",
+   "performers": [
+    "quix"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
+   "performers": [
+    "dombresky"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:saymyname",
+   "name": "SAYMYNAME",
+   "key": "saymyname",
+   "performers": [
+    "saymyname"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:a-trak-b2b-yehme2",
+   "name": "A-Trak B2B YehMe2",
+   "key": "a-trak-b2b-yehme2",
+   "performers": [
+    "a-trak",
+    "yehme2"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:snakehips",
+   "name": "Snakehips",
+   "key": "snakehips",
+   "performers": [
+    "snakehips"
    ]
   },
   {
@@ -784,37 +503,611 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:no-requests",
+   "name": "No Requests",
+   "key": "no-requests",
+   "performers": [
+    "no-requests"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:detlef-b2b-latmun",
+   "name": "Detlef B2B Latmun",
+   "key": "detlef-b2b-latmun",
+   "performers": [
+    "detlef",
+    "latmun"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:solardo",
+   "name": "Solardo",
+   "key": "solardo",
+   "performers": [
+    "solardo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:dubfire-b2b-tiga",
+   "name": "Dubfire B2B Tiga",
+   "key": "dubfire-b2b-tiga",
+   "performers": [
+    "dubfire",
+    "tiga"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
+   ]
+  },
+  {
+   "id": "escape-halloween-2018:green-velvet-b2b-surprise-guest",
+   "name": "Green Velvet B2B Surprise Guest",
+   "key": "green-velvet-b2b-surprise-guest",
+   "performers": [
+    "green-velvet"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:1600:ducka-shan",
+   "artistId": "escape-halloween-2018:ducka-shan",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:1700:phantoms",
+   "artistId": "escape-halloween-2018:phantoms",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:1800:salvatore-ganacci",
+   "artistId": "escape-halloween-2018:salvatore-ganacci",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:1915:moksi",
+   "artistId": "escape-halloween-2018:moksi",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:2030:w-and-w",
+   "artistId": "escape-halloween-2018:w-and-w",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "20:30",
+   "end": "21:40"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:2145:martin-garrix",
+   "artistId": "escape-halloween-2018:martin-garrix",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:2315:seven-lions",
+   "artistId": "escape-halloween-2018:seven-lions",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2018:d1:slaughterhouse:0030:kaskade",
+   "artistId": "escape-halloween-2018:kaskade",
+   "day": 1,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:1600:nightstalker-mc-xyz",
+   "artistId": "escape-halloween-2018:nightstalker-mc-xyz",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:1700:ethos",
+   "artistId": "escape-halloween-2018:ethos",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:1800:shiverz",
+   "artistId": "escape-halloween-2018:shiverz",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:1900:moody-good",
+   "artistId": "escape-halloween-2018:moody-good",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:2000:kai-wachi",
+   "artistId": "escape-halloween-2018:kai-wachi",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:2100:noisia",
+   "artistId": "escape-halloween-2018:noisia",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:2200:andy-c",
+   "artistId": "escape-halloween-2018:andy-c",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:2300:joyryde",
+   "artistId": "escape-halloween-2018:joyryde",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:0000:gta",
+   "artistId": "escape-halloween-2018:gta",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:ghoul-s-graveyard:0100:excision",
+   "artistId": "escape-halloween-2018:excision",
+   "day": 1,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:1600:crime-family",
+   "artistId": "escape-halloween-2018:crime-family",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:1730:geo",
+   "artistId": "escape-halloween-2018:geo",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:1900:mrotek",
+   "artistId": "escape-halloween-2018:mrotek",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:2000:lady-faith",
+   "artistId": "escape-halloween-2018:lady-faith",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:2045:lady-faith-b2b-junkie-kid",
+   "artistId": "escape-halloween-2018:lady-faith-b2b-junkie-kid",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "20:45",
+   "end": "21:15"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:2115:junkie-kid",
+   "artistId": "escape-halloween-2018:junkie-kid",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:2200:wasted-penguinz-b2b-crisis",
+   "artistId": "escape-halloween-2018:wasted-penguinz-b2b-crisis",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:2300:brennan-heart",
+   "artistId": "escape-halloween-2018:brennan-heart",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:0000:zatox",
+   "artistId": "escape-halloween-2018:zatox",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:the-chopping-block:0100:angerfist",
+   "artistId": "escape-halloween-2018:angerfist",
+   "day": 1,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "01:00",
+   "end": "02:05"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:1555:shmitty",
+   "artistId": "escape-halloween-2018:shmitty",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "15:55",
+   "end": "17:30"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:1730:richy-ahmed",
+   "artistId": "escape-halloween-2018:richy-ahmed",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:1900:anna",
+   "artistId": "escape-halloween-2018:anna",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:2030:loco-dice",
+   "artistId": "escape-halloween-2018:loco-dice",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:2200:joseph-capriatti",
+   "artistId": "escape-halloween-2018:joseph-capriatti",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:2330:jamie-jones",
+   "artistId": "escape-halloween-2018:jamie-jones",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2018:d1:cannibals-tea-party:0100:jamie-jones-b2b-joseph-capriatti",
+   "artistId": "escape-halloween-2018:jamie-jones-b2b-joseph-capriatti",
+   "day": 1,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:1600:omair",
+   "artistId": "escape-halloween-2018:omair",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:1700:tinlicker",
+   "artistId": "escape-halloween-2018:tinlicker",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:1800:camelphat",
+   "artistId": "escape-halloween-2018:camelphat",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:1915:lane-8",
+   "artistId": "escape-halloween-2018:lane-8",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:2030:kayzo",
+   "artistId": "escape-halloween-2018:kayzo",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:2145:yellow-claw",
+   "artistId": "escape-halloween-2018:yellow-claw",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:2310:galantis",
+   "artistId": "escape-halloween-2018:galantis",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "23:10",
+   "end": "00:25"
+  },
+  {
+   "id": "escape-halloween-2018:d2:slaughterhouse:0030:diplo",
+   "artistId": "escape-halloween-2018:diplo",
+   "day": 2,
+   "stageId": "escape-halloween-2018:slaughterhouse",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:1600:bones",
+   "artistId": "escape-halloween-2018:bones",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:1700:franky-rizardo",
+   "artistId": "escape-halloween-2018:franky-rizardo",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:1830:mercer",
+   "artistId": "escape-halloween-2018:mercer",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:2000:alan-walker",
+   "artistId": "escape-halloween-2018:alan-walker",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:2115:kshmr",
+   "artistId": "escape-halloween-2018:kshmr",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "21:15",
+   "end": "22:25"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:2230:no-redemption",
+   "artistId": "escape-halloween-2018:no-redemption",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:ghoul-s-graveyard:0000:eric-prydz",
+   "artistId": "escape-halloween-2018:eric-prydz",
+   "day": 2,
+   "stageId": "escape-halloween-2018:ghoul-s-graveyard",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:1600:rick-trainor",
+   "artistId": "escape-halloween-2018:rick-trainor",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:1700:champagne-drip",
+   "artistId": "escape-halloween-2018:champagne-drip",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:1800:quix",
+   "artistId": "escape-halloween-2018:quix",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:1930:dombresky",
+   "artistId": "escape-halloween-2018:dombresky",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:2100:saymyname",
+   "artistId": "escape-halloween-2018:saymyname",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:2215:a-trak-b2b-yehme2",
+   "artistId": "escape-halloween-2018:a-trak-b2b-yehme2",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "22:15",
+   "end": "23:45"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:2345:snakehips",
+   "artistId": "escape-halloween-2018:snakehips",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "escape-halloween-2018:d2:the-chopping-block:0045:zeds-dead",
+   "artistId": "escape-halloween-2018:zeds-dead",
+   "day": 2,
+   "stageId": "escape-halloween-2018:the-chopping-block",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:1600:no-requests",
+   "artistId": "escape-halloween-2018:no-requests",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:1700:detlef-b2b-latmun",
+   "artistId": "escape-halloween-2018:detlef-b2b-latmun",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:1815:solardo",
+   "artistId": "escape-halloween-2018:solardo",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:1930:dubfire-b2b-tiga",
+   "artistId": "escape-halloween-2018:dubfire-b2b-tiga",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:2100:claude-vonstroke",
+   "artistId": "escape-halloween-2018:claude-vonstroke",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:2300:green-velvet",
+   "artistId": "escape-halloween-2018:green-velvet",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2018:d2:cannibals-tea-party:0100:green-velvet-b2b-surprise-guest",
+   "artistId": "escape-halloween-2018:green-velvet-b2b-surprise-guest",
+   "day": 2,
+   "stageId": "escape-halloween-2018:cannibals-tea-party",
+   "start": "01:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "edmidentity.com",
-   "url": "https://edmidentity.com/2018/08/30/escape-psycho-circus-2018-daily-lineup/",
-   "title": "Daily Lineups & Tickets Released For Escape: Psycho Circus 2018",
-   "publisher": "EDM Identity",
-   "published": "2018-08-30",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/escape2018/",
+   "title": "Escape Halloween 2018 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2018-10-24",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "c0f2e71f249830e88250b562e09bfa21a189f19f02c604a00013fac23240831f",
-   "bytes": 2436
+   "sha256": "35281b379722511dd8aa0eac0e96e36833203c7bb986e6ff775ce978991ff4dd",
+   "bytes": 4381
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://edmidentity.com/2018/08/30/escape-psycho-circus-2018-daily-lineup/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "c0f2e71f249830e88250b562e09bfa21a189f19f02c604a00013fac23240831f"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/escape2018/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "35281b379722511dd8aa0eac0e96e36833203c7bb986e6ff775ce978991ff4dd"
    }
   ]
  }

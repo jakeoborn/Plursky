@@ -5,8 +5,7 @@
     "year": 2021,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-07-31",
@@ -24,7 +23,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-05",
@@ -34,7 +33,13 @@
         "2017-08-06",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Qiron": "Qrion",
+      "Sita Abbelan": "Sita Abellan",
+      "LA Lakers": "LA Leakers"
+    },
+    "billingSpellingsWhy": "The timetable misspells three acts that the lineup bills as Qrion, Sita Abellan and LA Leakers."
   },
   "hard-summer-2016": {
     "festivalId": "hard-summer",
@@ -42,7 +47,7 @@
     "year": 2016,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-07-30",
@@ -52,7 +57,12 @@
         "2016-07-31",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Boys Noise": "Boys Noize",
+      "Reid Stefan": "Reid Steffan"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Boys Noize and Reid Steffan."
   },
   "hard-summer-2015": {
     "festivalId": "hard-summer",
@@ -60,7 +70,7 @@
     "year": 2015,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-08-01",
@@ -78,7 +88,7 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-08-02",
@@ -88,7 +98,11 @@
         "2014-08-03",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Alex Perez": "ALIX PEREZ"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Alex Perez\" for the act the lineup bills as ALIX PEREZ; the page changes one letter."
   },
   "hard-summer-2013": {
     "festivalId": "hard-summer",
@@ -96,7 +110,7 @@
     "year": 2013,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-08-03",
@@ -114,7 +128,7 @@
     "year": 2011,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-08-06",
@@ -135,5 +149,31 @@
         "Saturday"
       ]
     ]
+  },
+  "hard-summer-2022": {
+    "festivalId": "hard-summer",
+    "name": "HARD Summer 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2022-07-29",
+        "Friday"
+      ],
+      [
+        "2022-07-30",
+        "Saturday"
+      ],
+      [
+        "2022-07-31",
+        "Sunday"
+      ]
+    ],
+    "billingSpellings": {
+      "Valntino Khan": "Valentino Khan"
+    },
+    "billingSpellingsWhy": "The page drops a letter from Valentino Khan, whom the official lineup bills as spelled here."
   }
 }

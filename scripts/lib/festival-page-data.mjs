@@ -191,6 +191,14 @@ export const editionHours = cfg => (cfg && hoursMatchEdition(cfg.hours, cfg.date
 // cfg.print, so the stamp cannot claim a check that did not happen. A
 // festival with no recorded read gets no stamp.
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+// Organizer schedule links are separate from ingested scheduleSource data.
+// The edition key prevents a rolling organizer URL from wiring other years.
+export function officialScheduleLink(id) {
+  return id === 'edc-thailand-2026'
+    ? { url: 'https://thailand.edc.com/en/set-times/', observedAt: '2026-12-13' }
+    : null;
+}
+
 export function checkedOn(cfg) {
   if (!cfg) return null;
   // Only a source the page lists (it has a link) counts, so the stamp's date
@@ -252,7 +260,16 @@ export function pageStatus(dates, eventDays, today, dayBuckets) {
   }
   if (days.includes(today) || (!days.length && today >= dates.start)) return 'live';
   const next = days.find(d => d > today) || dates.start;
-  return (Date.parse(next) - Date.parse(today)) / _DAY_MS <= 6 ? 'soon' : 'upcoming';
+  // "This weekend" stays truthful twice over: the next festival day falls
+  // inside the current week (this Sunday or earlier - a fixed N-day horizon
+  // lies at the edge, calling next Friday "This weekend" on a Saturday; #726,
+  // EDC Thailand on Dec 12 for Dec 18), AND that day is itself a weekend-ish
+  // start. Thursday counts, the same call the Countdown NYE pin already makes;
+  // a Monday-Wednesday start never reads "This weekend".
+  const t = Date.parse(today), n = Date.parse(next);
+  const sunday = t + ((7 - new Date(t).getUTCDay()) % 7) * _DAY_MS;
+  const dow = new Date(n).getUTCDay();
+  return n <= sunday && (dow === 0 || dow >= 4) ? 'soon' : 'upcoming';
 }
 
 // Official stage/day billings separate from timed app acts. A running order

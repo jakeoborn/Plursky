@@ -1,25 +1,27 @@
 {
   "id": "world-club-dome-2014",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "stadtleben.de",
-    "url": "https://stadtleben.de/deutschland/news/2014/05/30/bigcitybeats-world-club-dome-timetable/",
-    "title": "BigCityBeats World Club Dome: Timetable",
-    "publisher": "Stadtleben",
-    "published": "2014-05-30",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "b52c9353640dd6d5d5b480810c26708f6294c8ea4758c34d9dd3922bfac12371",
-    "bytes": 1436
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/wcd2014/",
+    "title": "Big City Beats World Club Dome 2014 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2014-05-30",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "fa230de4d9c2d4bc01b297392f4ccef5dc3d36ef3681193a945c68cf29f0089e",
+    "bytes": 3514
   },
   "printed": {
-    "days": {
-      "1": "Samstag, 31.05.",
-      "2": "Sonntag, 01.06."
-    }
+    "title": "Big City Beats World Club Dome 2014",
+    "days": [
+      "Saturday 31st May",
+      "Sunday 1st June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,13 +32,16 @@
     "evidence": "https://www.onelastpicture.com/world-club-dome-picture-2014",
     "published": "2014-06-03"
   },
-  "note": "The mainstage timetable for both days as published the day before the festival (the date is the one in the article's address); the other floors are not shown, and the changeovers, the surprise slot and the fireworks shows are left out.",
+  "note": "28 sets on 3 stages.",
   "verified": {
-    "billings": 15,
-    "inSourceText": true
+    "billings": 28,
+    "inSourceText": true,
+    "sets": 28
   },
   "stageOrder": [
-    "Mainstage"
+    "Main Stage",
+    "Neonsplash @ Music Tent",
+    "Dubstep Floor @ Music Tent"
   ],
   "dropped": []
 }

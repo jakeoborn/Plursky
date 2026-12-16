@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -400,7 +415,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">BottleRock Napa Valley 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">BottleRock Napa Valley<span class="loc"> · Napa Valley Expo</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/bottlerock/1.webp" width="960" height="640" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">BottleRock Napa Valley<span class="loc"> · Napa Valley Expo</span></span></div>
    <div class="poster-copy">
   <h1>BottleRock Napa Valley 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>May 28–30, 2027 · Napa Valley Expo · Napa, CA</p>
@@ -414,17 +429,25 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played BottleRock Napa Valley 2026</h2>
     <p class="note">BottleRock Napa Valley 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
     <p class="bill-row bill-xl"><a href="/artists/zedd/">Zedd</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lorde/">Lorde</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lcd-soundsystem/">LCD Soundsystem</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cut-copy/">Cut Copy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/del-water-gap/">Del Water Gap</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/flipturn/">Flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/foo-fighters/">Foo Fighters</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mt-joy/">Mt. Joy</a></p>
-    <p class="bill-row bill-md"><a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bigxthaplug/">BigXThaPlug</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lil-wayne/">Lil Wayne</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sombr/">Sombr</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/teddy-swims/">Teddy Swims</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-beths/">The Beths</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/almost-monday/">Almost Monday</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/good-neighbours/">Good Neighbours</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-warning/">The Warning</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/busta-rhymes/">Busta Rhymes</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ludacris/">Ludacris</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/foo-fighters/">Foo Fighters</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cut-copy/">Cut Copy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mt-joy/">Mt. Joy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/del-water-gap/">Del Water Gap</a></p>
+    <p class="bill-row bill-md"><a href="/artists/flipturn/">Flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bigxthaplug/">BigXThaPlug</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lil-wayne/">Lil Wayne</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sombr/">Sombr</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/teddy-swims/">Teddy Swims</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-alive/">The Alive</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-beths/">The Beths</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/almost-monday/">Almost Monday</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/good-neighbours/">Good Neighbours</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-warning/">The Warning</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/busta-rhymes/">Busta Rhymes</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=bottlerock-2026">Open BottleRock Napa Valley 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from BottleRock Napa Valley</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/bottlerock/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="BottleRock Napa Valley photo 1 of 2"><figcaption><a href="https://commons.wikimedia.org/wiki/File:BottleRock_2016.jpg" rel="noopener">JasaNic</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/bottlerock/2.webp" width="960" height="695" loading="lazy" decoding="async" alt="Avett Brothers Bottlerock"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Avett_Brothers_Bottlerock_2013.jpg" rel="noopener">Trevor Bolliger</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -467,11 +490,11 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at BottleRock Napa Valley in the most years Plursky has, 2013 to 2026. These are past performers, not BottleRock Napa Valley 2027's lineup.</p>
     <ol class="regulars">
-      <li><span class="rank" aria-hidden="true">01</span><span class="who">Moonalice<span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/moonalice/">Moonalice</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/napa-valley-youth-symphony/">Napa Valley Youth Symphony</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/the-alive/">The Alive</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/the-silverado-pickups/">The Silverado Pickups</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2018, 2019, 2022, 2023, 2024, 2025, 2026"><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">05</span><span class="who">Michael Franti and Spearhead<span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2016, 2017, 2018, 2019, 2022"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2016, 2017, 2018, 2019, 2022"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/con-brio/">Con Brio</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2019, 2024"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who">Silverado Pickups<span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2021"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/chevy-metal/">Chevy Metal</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2024, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
@@ -493,7 +516,7 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="yr" aria-hidden="true">2022</span><a href="/past/bottlerock-2022/">BottleRock Napa Valley 2022</a><span class="sep"> — </span>May 27–29, 2022, 77 acts, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2021</span><a href="/past/bottlerock-2021/">BottleRock Napa Valley 2021</a><span class="sep"> — </span>Sep 3–5, 2021, 81 acts, lineup from napavalleyregister.com, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">BottleRock Napa Valley 2020</span> <a class="src" href="https://www.cbsnews.com/sanfrancisco/news/coronavirus-napa-bottlerock-festival-postponed-2021/" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/bottlerock-2019/">BottleRock Napa Valley 2019</a><span class="sep"> — </span>May 24–26, 2019, 79 acts, lineup from variety.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/bottlerock-2019/">BottleRock Napa Valley 2019</a><span class="sep"> — </span>May 24–26, 2019, 83 acts, 116 sets, set times from tryhumble.com</li>
       <li><span class="yr" aria-hidden="true">2018</span><a href="/past/bottlerock-2018/">BottleRock Napa Valley 2018</a><span class="sep"> — </span>May 25–27, 2018, 86 acts, lineup from napavalleyregister.com, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2017</span><a href="/past/bottlerock-2017/">BottleRock Napa Valley 2017</a><span class="sep"> — </span>May 26–28, 2017, 85 acts, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2016</span><a href="/past/bottlerock-2016/">BottleRock Napa Valley 2016</a><span class="sep"> — </span>May 27–29, 2016, 78 acts, lineup from Billboard, set times not verified</li>
@@ -507,7 +530,7 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="numbers-h">BottleRock Napa Valley in numbers</h2>
     <div class="stats">
       <p><b>13</b><span>years on Plursky, 2013 to 2026</span></p>
-      <p><b>877</b><span>different artists billed</span></p>
+      <p><b>881</b><span>different artists billed</span></p>
       <p><b>86</b><span>acts in 2018, the biggest lineup</span></p>
       <p><b>10</b><span>years for Moonalice, the most of any act</span></p>
     </div>
@@ -519,7 +542,7 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--p:0.907"><a href="/past/bottlerock-2016/" aria-label="BottleRock Napa Valley 2016: 78 acts"><span class="v">78</span><span class="b"></span><span class="y">’16</span></a></li>
       <li style="--p:0.988"><a href="/past/bottlerock-2017/" aria-label="BottleRock Napa Valley 2017: 85 acts"><span class="v">85</span><span class="b"></span><span class="y">’17</span></a></li>
       <li style="--p:1.000"><a href="/past/bottlerock-2018/" aria-label="BottleRock Napa Valley 2018: 86 acts"><span class="v">86</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.919"><a href="/past/bottlerock-2019/" aria-label="BottleRock Napa Valley 2019: 79 acts"><span class="v">79</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.965"><a href="/past/bottlerock-2019/" aria-label="BottleRock Napa Valley 2019: 83 acts"><span class="v">83</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li style="--p:0.942"><a href="/past/bottlerock-2021/" aria-label="BottleRock Napa Valley 2021: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’21</span></a></li>
       <li style="--p:0.895"><a href="/past/bottlerock-2022/" aria-label="BottleRock Napa Valley 2022: 77 acts"><span class="v">77</span><span class="b"></span><span class="y">’22</span></a></li>
@@ -577,7 +600,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.bottlerocknapavalley.com/" rel="noopener">https://www.bottlerocknapavalley.com/</a> (read 2026-11-15)</li>
       <li>Tickets: <a href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener">https://www.bottlerocknapavalley.com/tickets/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-16">2026-12-16</time>.</p>
   </section>
 
   <footer>

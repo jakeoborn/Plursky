@@ -1,26 +1,28 @@
 {
   "id": "governors-ball-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "avclub.com",
-    "url": "https://www.avclub.com/new-york-citys-governors-ball-announces-lineup-and-new-1846818936",
-    "title": "New York City's Governors Ball announces lineup and new venue",
-    "publisher": "The A.V. Club",
-    "published": "2021-05-04",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/governorsball2021sep/",
+    "title": "Governor's Ball 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-09-01",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6aa170e172e48cd152b0033cf7907d537fe53ebb1957adea3746d04c7448c38e",
-    "bytes": 1584
+    "sha256": "8bbbbf89537fff05e6c749408d6a45145294272854726ed754bdb5ed9443808c",
+    "bytes": 5216
   },
   "printed": {
-    "days": {
-      "1": "Friday, September 24",
-      "2": "Saturday, September 25",
-      "3": "Sunday, September 26"
-    }
+    "title": "Governor's Ball 2021",
+    "days": [
+      "Friday 24th September",
+      "Saturday 25th September",
+      "Sunday 26th September"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,18 @@
     "evidence": "https://web.archive.org/web/20210504150526/http://www.governorsballmusicfestival.com/",
     "published": "2021-05-04"
   },
-  "note": "The A.V. Club's copy of the full lineup by day as announced on 4 May 2021; later changes (DaBaby, for one, was dropped before the festival) are not shown.",
+  "note": "68 sets on 5 stages. The September 2021 dates; other versions (governorsball2021, govball2021) not compared; fantasy June line-ups skipped.",
   "verified": {
-    "billings": 60,
-    "inSourceText": true
+    "billings": 63,
+    "inSourceText": true,
+    "sets": 68
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "GOVBALLNYC (Main stage)",
+    "Honda Stage",
+    "Bacardi Stage",
+    "Grubhub stage",
+    "Bud Light Seltzer Sessions"
+  ],
   "dropped": []
 }

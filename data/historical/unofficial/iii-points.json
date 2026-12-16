@@ -28,7 +28,7 @@
     "year": 2015,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-10-09",
@@ -50,7 +50,7 @@
     "year": 2016,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-10-07",
@@ -72,7 +72,7 @@
     "year": 2017,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-10-13",
@@ -86,7 +86,12 @@
         "2017-10-15",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Jailai": "Jaialai",
+      "Santiago Cabellero": "Santiago Caballero"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Jaialai and Santiago Caballero."
   },
   "iii-points-2019": {
     "festivalId": "iii-points",
@@ -94,7 +99,7 @@
     "year": 2019,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-02-15",

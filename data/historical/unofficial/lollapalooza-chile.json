@@ -5,7 +5,7 @@
     "year": 2011,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-04-02",
@@ -23,7 +23,7 @@
     "year": 2012,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-03-31",
@@ -77,7 +77,7 @@
     "year": 2018,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-03-16",
@@ -91,7 +91,11 @@
         "2018-03-18",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Shoot de Radio": "Shoot The Radio"
+    },
+    "billingSpellingsWhy": "The timetable misspells Shoot The Radio, as the lineup bills the act."
   },
   "lollapalooza-chile-2019": {
     "festivalId": "lollapalooza-chile",
@@ -233,6 +237,24 @@
       ],
       [
         "2026-03-15",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-chile-2014": {
+    "festivalId": "lollapalooza-chile",
+    "name": "Lollapalooza Chile 2014",
+    "year": 2014,
+    "timezone": "America/Santiago",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2014-03-29",
+        "Saturday"
+      ],
+      [
+        "2014-03-30",
         "Sunday"
       ]
     ]

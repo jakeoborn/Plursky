@@ -5,7 +5,7 @@
  "year": 2010,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,357 +13,47 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "nocturnal-wonderland-2010:alice-s-house",
+   "name": "Alice's House"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:bassrush-arena",
+   "name": "Bassrush Arena"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:labyrinth",
+   "name": "Labyrinth"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:queen-s-grounds",
+   "name": "Queen's Grounds"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:sunken-garden",
+   "name": "Sunken Garden"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:upside-down-room",
+   "name": "Upside-Down Room"
+  }
+ ],
  "artists": [
   {
-   "id": "nocturnal-wonderland-2010:ak1200",
-   "name": "AK1200",
-   "key": "ak1200",
+   "id": "nocturnal-wonderland-2010:jason-blakemore",
+   "name": "Jason Blakemore",
+   "key": "jason-blakemore",
    "performers": [
-    "ak1200"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jason-blakemore"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2010:atb",
-   "name": "ATB",
-   "key": "atb",
+   "id": "nocturnal-wonderland-2010:treasure-fingers",
+   "name": "Treasure Fingers",
+   "key": "treasure-fingers",
    "performers": [
-    "atb"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:benga-and-skream",
-   "name": "Benga & Skream",
-   "key": "benga-and-skream",
-   "performers": [
-    "benga-and-skream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:bingo-players",
-   "name": "Bingo Players",
-   "key": "bingo-players",
-   "performers": [
-    "bingo-players"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:caspa",
-   "name": "Caspa",
-   "key": "caspa",
-   "performers": [
-    "caspa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:chase-and-status",
-   "name": "Chase & Status",
-   "key": "chase-and-status",
-   "performers": [
-    "chase-and-status"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:d-ramirez",
-   "name": "D. Ramirez",
-   "key": "d-ramirez",
-   "performers": [
-    "d-ramirez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:dada-life",
-   "name": "Dada Life",
-   "key": "dada-life",
-   "performers": [
-    "dada-life"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:donald-glaude",
-   "name": "Donald Glaude",
-   "key": "donald-glaude",
-   "performers": [
-    "donald-glaude"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:felguk",
-   "name": "Felguk",
-   "key": "felguk",
-   "performers": [
-    "felguk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:ferry-corsten",
-   "name": "Ferry Corsten",
-   "key": "ferry-corsten",
-   "performers": [
-    "ferry-corsten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:hive",
-   "name": "Hive",
-   "key": "hive",
-   "performers": [
-    "hive"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:ikonika",
-   "name": "Ikonika",
-   "key": "ikonika",
-   "performers": [
-    "ikonika"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:jfk-of-mstrkrft",
-   "name": "JFK (of MSTRKRFT)",
-   "key": "jfk-of-mstrkrft",
-   "performers": [
-    "jfk-of-mstrkrft"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:joaquin-bamaca",
-   "name": "Joaquin Bamaca",
-   "key": "joaquin-bamaca",
-   "performers": [
-    "joaquin-bamaca"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:kavinsky",
-   "name": "Kavinsky",
-   "key": "kavinsky",
-   "performers": [
-    "kavinsky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:la-riots",
-   "name": "LA Riots",
-   "key": "la-riots",
-   "performers": [
-    "la-riots"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:markus-schulz",
-   "name": "Markus Schulz",
-   "key": "markus-schulz",
-   "performers": [
-    "markus-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:menno-de-jong",
-   "name": "Menno de Jong",
-   "key": "menno-de-jong",
-   "performers": [
-    "menno-de-jong"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:noisia",
-   "name": "Noisia",
-   "key": "noisia",
-   "performers": [
-    "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:plastician",
-   "name": "Plastician",
-   "key": "plastician",
-   "performers": [
-    "plastician"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:plump-djs",
-   "name": "Plump DJs",
-   "key": "plump-djs",
-   "performers": [
-    "plump-djs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:pretty-lights",
-   "name": "Pretty Lights",
-   "key": "pretty-lights",
-   "performers": [
-    "pretty-lights"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:rabbit",
-   "name": "Rabbit",
-   "key": "rabbit",
-   "performers": [
-    "rabbit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:sigma",
-   "name": "Sigma",
-   "key": "sigma",
-   "performers": [
-    "sigma"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:simon-patterson",
-   "name": "Simon Patterson",
-   "key": "simon-patterson",
-   "performers": [
-    "simon-patterson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2010:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
-   "performers": [
-    "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "treasure-fingers"
    ]
   },
   {
@@ -372,11 +62,214 @@
    "key": "tocadisco",
    "performers": [
     "tocadisco"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:donald-glaude",
+   "name": "Donald Glaude",
+   "key": "donald-glaude",
+   "performers": [
+    "donald-glaude"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
+   "performers": [
+    "bingo-players"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d-ramirez",
+   "name": "D. Ramirez",
+   "key": "d-ramirez",
+   "performers": [
+    "d-ramirez"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:eddie-halliwell",
+   "name": "Eddie Halliwell",
+   "key": "eddie-halliwell",
+   "performers": [
+    "eddie-halliwell"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:hazen",
+   "name": "Hazen",
+   "key": "hazen",
+   "performers": [
+    "hazen"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:mystical-influence",
+   "name": "Mystical Influence",
+   "key": "mystical-influence",
+   "performers": [
+    "mystical-influence"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:fury",
+   "name": "Fury",
+   "key": "fury",
+   "performers": [
+    "fury"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:hive",
+   "name": "Hive",
+   "key": "hive",
+   "performers": [
+    "hive"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:ak1200",
+   "name": "AK1200",
+   "key": "ak1200",
+   "performers": [
+    "ak1200"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:loadstar",
+   "name": "LOADSTAR",
+   "key": "loadstar",
+   "performers": [
+    "loadstar"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
+   "performers": [
+    "tritonal"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:josh-gallahan",
+   "name": "Josh Gallahan",
+   "key": "josh-gallahan",
+   "performers": [
+    "josh-gallahan"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:joaquin-bamaca",
+   "name": "Joaquin Bamaca",
+   "key": "joaquin-bamaca",
+   "performers": [
+    "joaquin-bamaca"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
+   "performers": [
+    "felix-krocher"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:menno-de-jong",
+   "name": "Menno de Jong",
+   "key": "menno-de-jong",
+   "performers": [
+    "menno-de-jong"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:freddy-be",
+   "name": "Freddy Be",
+   "key": "freddy-be",
+   "performers": [
+    "freddy-be"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:trent-cantrelle",
+   "name": "Trent Cantrelle",
+   "key": "trent-cantrelle",
+   "performers": [
+    "trent-cantrelle"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:dusty-kid",
+   "name": "Dusty Kid",
+   "key": "dusty-kid",
+   "performers": [
+    "dusty-kid"
    ]
   },
   {
@@ -385,50 +278,608 @@
    "key": "uberzone",
    "performers": [
     "uberzone"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2010:xample",
-   "name": "Xample",
-   "key": "xample",
+   "id": "nocturnal-wonderland-2010:autokratz",
+   "name": "autoKratz",
+   "key": "autokratz",
    "performers": [
-    "xample"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "autokratz"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:dj-dan",
+   "name": "DJ Dan",
+   "key": "dj-dan",
+   "performers": [
+    "dj-dan"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:plump-djs",
+   "name": "Plump DJs",
+   "key": "plump-djs",
+   "performers": [
+    "plump-djs"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:rabbit-live",
+   "name": "Rabbit (Live)",
+   "key": "rabbit-live",
+   "performers": [
+    "rabbit-live"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:kether",
+   "name": "Kether",
+   "key": "kether",
+   "performers": [
+    "kether"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:deco",
+   "name": "Deco",
+   "key": "deco",
+   "performers": [
+    "deco"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:ikonika",
+   "name": "Ikonika",
+   "key": "ikonika",
+   "performers": [
+    "ikonika"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:plastician",
+   "name": "Plastician",
+   "key": "plastician",
+   "performers": [
+    "plastician"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:skream-and-benga",
+   "name": "Skream & Benga",
+   "key": "skream-and-benga",
+   "performers": [
+    "skream-and-benga"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:caspa",
+   "name": "CASPA",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:dan-oh",
+   "name": "Dan Oh",
+   "key": "dan-oh",
+   "performers": [
+    "dan-oh"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:bird-peterson",
+   "name": "Bird Peterson",
+   "key": "bird-peterson",
+   "performers": [
+    "bird-peterson"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:hudson-mohawke",
+   "name": "Hudson Mohawke",
+   "key": "hudson-mohawke",
+   "performers": [
+    "hudson-mohawke"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:felguk",
+   "name": "Felguk",
+   "key": "felguk",
+   "performers": [
+    "felguk"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:kavinsky",
+   "name": "Kavinsky",
+   "key": "kavinsky",
+   "performers": [
+    "kavinsky"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
+   "performers": [
+    "12th-planet"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:la-riots",
+   "name": "LA Riots",
+   "key": "la-riots",
+   "performers": [
+    "la-riots"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:jfk",
+   "name": "JFK",
+   "key": "jfk",
+   "performers": [
+    "jfk"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2010:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:1500:jason-blakemore",
+   "artistId": "nocturnal-wonderland-2010:jason-blakemore",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:1630:treasure-fingers",
+   "artistId": "nocturnal-wonderland-2010:treasure-fingers",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:1800:tocadisco",
+   "artistId": "nocturnal-wonderland-2010:tocadisco",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:1900:donald-glaude",
+   "artistId": "nocturnal-wonderland-2010:donald-glaude",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:2000:bingo-players",
+   "artistId": "nocturnal-wonderland-2010:bingo-players",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:2100:dada-life",
+   "artistId": "nocturnal-wonderland-2010:dada-life",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:2200:d-ramirez",
+   "artistId": "nocturnal-wonderland-2010:d-ramirez",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:2300:steve-angello",
+   "artistId": "nocturnal-wonderland-2010:steve-angello",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:alice-s-house:0100:eddie-halliwell",
+   "artistId": "nocturnal-wonderland-2010:eddie-halliwell",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:alice-s-house",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:1500:hazen",
+   "artistId": "nocturnal-wonderland-2010:hazen",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:1530:mystical-influence",
+   "artistId": "nocturnal-wonderland-2010:mystical-influence",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:1700:fury",
+   "artistId": "nocturnal-wonderland-2010:fury",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:1830:hive",
+   "artistId": "nocturnal-wonderland-2010:hive",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:2000:sigma",
+   "artistId": "nocturnal-wonderland-2010:sigma",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:2130:noisia",
+   "artistId": "nocturnal-wonderland-2010:noisia",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:2300:ak1200",
+   "artistId": "nocturnal-wonderland-2010:ak1200",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:bassrush-arena:0030:loadstar",
+   "artistId": "nocturnal-wonderland-2010:loadstar",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:bassrush-arena",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:1500:tritonal",
+   "artistId": "nocturnal-wonderland-2010:tritonal",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:1530:josh-gallahan",
+   "artistId": "nocturnal-wonderland-2010:josh-gallahan",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:1630:joaquin-bamaca",
+   "artistId": "nocturnal-wonderland-2010:joaquin-bamaca",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:1730:felix-krocher",
+   "artistId": "nocturnal-wonderland-2010:felix-krocher",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:1830:menno-de-jong",
+   "artistId": "nocturnal-wonderland-2010:menno-de-jong",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:2000:simon-patterson",
+   "artistId": "nocturnal-wonderland-2010:simon-patterson",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:2130:markus-schulz",
+   "artistId": "nocturnal-wonderland-2010:markus-schulz",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:2300:atb",
+   "artistId": "nocturnal-wonderland-2010:atb",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:labyrinth:0030:ferry-corsten",
+   "artistId": "nocturnal-wonderland-2010:ferry-corsten",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:labyrinth",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:1500:freddy-be",
+   "artistId": "nocturnal-wonderland-2010:freddy-be",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:1600:trent-cantrelle",
+   "artistId": "nocturnal-wonderland-2010:trent-cantrelle",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "16:00",
+   "end": "17:20"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:1725:dusty-kid",
+   "artistId": "nocturnal-wonderland-2010:dusty-kid",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "17:25",
+   "end": "18:40"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:1845:uberzone",
+   "artistId": "nocturnal-wonderland-2010:uberzone",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "18:45",
+   "end": "19:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:2005:autokratz",
+   "artistId": "nocturnal-wonderland-2010:autokratz",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "20:05",
+   "end": "21:05"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:2115:dj-dan",
+   "artistId": "nocturnal-wonderland-2010:dj-dan",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:2225:plump-djs",
+   "artistId": "nocturnal-wonderland-2010:plump-djs",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "22:25",
+   "end": "23:25"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:2335:rabbit-live",
+   "artistId": "nocturnal-wonderland-2010:rabbit-live",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "23:35",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:queen-s-grounds:0100:pretty-lights",
+   "artistId": "nocturnal-wonderland-2010:pretty-lights",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:queen-s-grounds",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:sunken-garden:1500:kether",
+   "artistId": "nocturnal-wonderland-2010:kether",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:sunken-garden",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:sunken-garden:1600:deco",
+   "artistId": "nocturnal-wonderland-2010:deco",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:sunken-garden",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:sunken-garden:1800:ikonika",
+   "artistId": "nocturnal-wonderland-2010:ikonika",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:sunken-garden",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:sunken-garden:2100:plastician",
+   "artistId": "nocturnal-wonderland-2010:plastician",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:sunken-garden",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:sunken-garden:2200:skream-and-benga",
+   "artistId": "nocturnal-wonderland-2010:skream-and-benga",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:sunken-garden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:sunken-garden:0000:caspa",
+   "artistId": "nocturnal-wonderland-2010:caspa",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:sunken-garden",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:1500:dan-oh",
+   "artistId": "nocturnal-wonderland-2010:dan-oh",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:1600:bird-peterson",
+   "artistId": "nocturnal-wonderland-2010:bird-peterson",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:1700:hudson-mohawke",
+   "artistId": "nocturnal-wonderland-2010:hudson-mohawke",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:1800:felguk",
+   "artistId": "nocturnal-wonderland-2010:felguk",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:1900:kavinsky",
+   "artistId": "nocturnal-wonderland-2010:kavinsky",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:2000:12th-planet",
+   "artistId": "nocturnal-wonderland-2010:12th-planet",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:2100:la-riots",
+   "artistId": "nocturnal-wonderland-2010:la-riots",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:2200:jfk",
+   "artistId": "nocturnal-wonderland-2010:jfk",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:2300:chase-and-status",
+   "artistId": "nocturnal-wonderland-2010:chase-and-status",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2010:d1:upside-down-room:0030:green-velvet",
+   "artistId": "nocturnal-wonderland-2010:green-velvet",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2010:upside-down-room",
+   "start": "00:30",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "consequence.net",
-   "url": "https://consequence.net/festival/nocturnal-festival-2010/",
-   "title": "Nocturnal Festival 2010",
-   "publisher": "Consequence",
-   "published": "2010-09-05",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "ffe2c9cfd3db2fe1d9faba7d2f4bb5d542605e7bcf56be4d83c69e945d82e8c7",
-   "bytes": 972
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/nocturnal-wonderland-2010",
+   "title": "Nocturnal Wonderland 2010 Set Times & Lineup — September 25, 2010 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "00d08b66b5ed1442c4b8f9fcf385ae2b4460f9511324772bed8b07095b4f5041",
+   "bytes": 14079
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://consequence.net/festival/nocturnal-festival-2010/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "ffe2c9cfd3db2fe1d9faba7d2f4bb5d542605e7bcf56be4d83c69e945d82e8c7"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/nocturnal-wonderland-2010",
+    "fetchedAt": "2026-12-16",
+    "sha256": "00d08b66b5ed1442c4b8f9fcf385ae2b4460f9511324772bed8b07095b4f5041"
    }
   ]
  }

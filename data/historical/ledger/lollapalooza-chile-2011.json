@@ -1,24 +1,23 @@
 {
   "id": "lollapalooza-chile-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2011",
-    "title": "Lollapalooza Chile 2011",
-    "publisher": "Wikipedia (Spanish)",
-    "published": "2025-06-24",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2011",
+    "title": "Lollapalooza Chile 2011 Set Times & Lineup — April 2 - 3, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "63189f5f496c76275e59f4c2c1b1f3d7619dc44dac56fdf98b013f7c9148f32b",
-    "bytes": 3953
+    "sha256": "83ad8d8d3c01b50aa5078f3d746eaedf54c3c49ce128083c21314d6ace0fdd10",
+    "bytes": 10779
   },
   "printed": {
     "days": {
-      "1": "Sábado 2 de abril",
-      "2": "Domingo 3 de abril"
+      "1": "Saturday, April 2",
+      "2": "Sunday, April 3"
     }
   },
   "datesFrom": {
@@ -30,16 +29,18 @@
     "evidence": "https://rollingstone.com.br/noticia/lollapalooza-chile/",
     "published": "2011-04-04"
   },
-  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 24 June 2025), which omits the cancelled Yeah Yeah Yeahs; the article's disambiguation tag (banda) is dropped from James and Empire of the Sun, and the Kidzapalooza children's stage is left out.",
+  "note": "60 sets on 5 stages (Claro, Coca-Cola, Kidzapalooza, LG, Tech); per day {1: 30, 2: 30}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 51,
-    "inSourceText": true
+    "billings": 58,
+    "inSourceText": true,
+    "sets": 60
   },
   "stageOrder": [
-    "Coca Cola Zero Stage",
-    "Claro Stage",
-    "LG Stage",
-    "Tech Stage"
+    "Claro",
+    "Coca-Cola",
+    "Kidzapalooza",
+    "LG",
+    "Tech"
   ],
   "dropped": []
 }

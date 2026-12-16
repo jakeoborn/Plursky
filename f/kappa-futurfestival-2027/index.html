@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -399,7 +414,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Kappa FuturFestival 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Kappa FuturFestival<span class="loc"> · Parco Dora</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/kappa-futurfestival/1.webp" width="960" height="720" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Kappa FuturFestival<span class="loc"> · Parco Dora</span></span></div>
    <div class="poster-copy">
   <h1>Kappa FuturFestival 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jul 2–4, 2027 · Parco Dora · Turin, Italy</p>
@@ -413,17 +428,28 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played Kappa FuturFestival 2026</h2>
     <p class="note">Kappa FuturFestival 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
-    <p class="bill-row bill-xl"><a href="/artists/armin-van-buuren/">Armin Van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte De Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/amelie-lens/">Amelie Lens</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/chris-lake/">Chris Lake</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/maceo-plex/">Maceo Plex</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/seth-troxler/">Seth Troxler</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peggy-gou/">Peggy Gou</a></p>
-    <p class="bill-row bill-md"><a href="/artists/mochakk/">Mochakk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/four-tet/">Four Tet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/solomun/">Solomun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sven-vath/">Sven Väth</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/argy/">Argy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/interplanetary-criminal/">Interplanetary Criminal</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/novah/">Novah</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/massano/">Massano</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/avalon-emerson/">Avalon Emerson</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ki-ki/">KI/KI</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mad-dog/">Mad Dog</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/armin-van-buuren/">Armin Van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte De Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-lake/">Chris Lake</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/maceo-plex/">Maceo Plex</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/seth-troxler/">Seth Troxler</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/amelie-lens/">Amelie Lens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/peggy-gou/">Peggy Gou</a></p>
+    <p class="bill-row bill-md"><a href="/artists/mochakk/">Mochakk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/four-tet/">Four Tet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/solomun/">Solomun</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sven-vath/">Sven Väth</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/argy/">Argy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/interplanetary-criminal/">Interplanetary Criminal</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/novah/">Novah</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mad-dog/">Mad Dog</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/massano/">Massano</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/avalon-emerson/">Avalon Emerson</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ki-ki/">KI/KI</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=kappa-futurfestival-2026">Open Kappa FuturFestival 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Kappa FuturFestival</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/kappa-futurfestival/1.webp" width="960" height="720" loading="lazy" decoding="async" alt="Kappa Futur Festival 2025 - Esibizione di Boris Brejcha"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Esibizione_di_Boris_Brejcha.jpg" rel="noopener">MadBob</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/kappa-futurfestival/2.webp" width="960" height="720" loading="lazy" decoding="async" alt="Kappa Futur Festival 2025 - Futur Stage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Futur_Stage.jpg" rel="noopener">MadBob</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/kappa-futurfestival/3.webp" width="960" height="720" loading="lazy" decoding="async" alt="Kappa Futur Festival 2025 - Solar Stage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Solar_Stage.jpg" rel="noopener">MadBob</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/kappa-futurfestival/4.webp" width="960" height="720" loading="lazy" decoding="async" alt="Kappa Futur Festival 2025 - Kosmo Stage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Kosmo_Stage.jpg" rel="noopener">MadBob</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/kappa-futurfestival/5.webp" width="960" height="720" loading="lazy" decoding="async" alt="Kappa Futur Festival 2025 - Esibizione di Kevin de Vries"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Kappa_Futur_Festival_2025_-_Esibizione_di_Kevin_de_Vries.jpg" rel="noopener">MadBob</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -578,7 +604,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.kappafuturfestival.it/" rel="noopener">https://www.kappafuturfestival.it/</a> (read 2026-11-11)</li>
       <li>Tickets: <a href="https://www.kappafuturfestival.it/events/kappa-futurfestival-2027-b39b/tickets" rel="noopener">https://www.kappafuturfestival.it/events/kappa-futurfestival-2027-b39b/tickets</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-11">2026-12-11</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-16">2026-12-16</time>.</p>
   </section>
 
   <footer>

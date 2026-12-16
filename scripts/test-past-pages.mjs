@@ -89,6 +89,22 @@ for (const id of [...want].sort()) {
   if (!sample && byId.get(id).unofficialSource && byId.get(id).completeness !== 'lineup_only') sample = [byId.get(id), html];
 }
 
+// Ambiguous historical billings stay visible as text, even if a same-slug
+// artist page goes live. A verified historical billing can still link normally.
+for (const [edition, key, billedName] of [
+  ['boom-festival-2010', 'noon', 'Noon'],
+  ['beyond-wonderland-socal-2023', 'kaku', 'Kaku'],
+]) {
+  const html = readFileSync(join(ROOT, 'past', edition, 'index.html'), 'utf8');
+  check(html.includes(`<li>${billedName}</li>`) && !html.includes(`href="/artists/${key}/"`),
+    `${edition}: ${billedName} must be visible without an unverified artist link`);
+}
+{
+  const html = readFileSync(join(ROOT, 'past', 'edc-thailand-2025', 'index.html'), 'utf8');
+  const links = [...html.matchAll(/<a href="\/artists\/lisitsyn\/">Lisitsyn<\/a>/g)];
+  check(links.length === 2, 'edc-thailand-2025: verified Lisitsyn links in both schedule and lineup');
+}
+
 // The index links every edition: a page when it has one, the app otherwise.
 const index = readFileSync(join(ROOT, 'past/index.html'), 'utf8');
 for (const e of idx) check(index.includes(`href="/past/${e.id}/"`) || index.includes(`href="/f/${e.id}/"`) || index.includes(`href="/f/${e.festivalId}-${e.year}/"`) || index.includes(`href="/?tab=past&amp;edition=${e.id}"`), `/past/ does not link ${e.id}`);
