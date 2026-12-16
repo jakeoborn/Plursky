@@ -23,7 +23,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-03-16",
@@ -33,7 +33,11 @@
         "2018-03-17",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Kurro": "KUURO"
+    },
+    "billingSpellingsWhy": "The timetable misspells KUURO, as the lineup bills the act."
   },
   "beyond-wonderland-socal-2017": {
     "festivalId": "beyond-wonderland-socal",

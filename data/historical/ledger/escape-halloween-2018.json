@@ -1,24 +1,32 @@
 {
   "id": "escape-halloween-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2018/08/30/escape-psycho-circus-2018-daily-lineup/",
-    "title": "Daily Lineups & Tickets Released For Escape: Psycho Circus 2018",
-    "publisher": "EDM Identity",
-    "published": "2018-08-30",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/escape2018/",
+    "title": "Escape Halloween 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-10-24",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c0f2e71f249830e88250b562e09bfa21a189f19f02c604a00013fac23240831f",
-    "bytes": 2436
+    "sha256": "35281b379722511dd8aa0eac0e96e36833203c7bb986e6ff775ce978991ff4dd",
+    "bytes": 4381
   },
   "printed": {
-    "days": {
-      "1": "Friday, October 26",
-      "2": "Saturday, October 27"
+    "title": "Escape Halloween 2018",
+    "days": [
+      "26/10/18",
+      "27/10/18"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "cfe0a4d2924820a92ebefc4e9c7657090659b69d1134b7a98000cff193879986",
+      "sets": 65,
+      "pageOffset": -25200
     }
   },
   "datesFrom": {
@@ -30,11 +38,17 @@
     "evidence": "https://edmidentity.com/2018/08/30/escape-psycho-circus-2018-daily-lineup/",
     "published": "2018-08-30"
   },
-  "note": "The daily lineups as released on 30 August 2018, without stages; later changes are not shown. The Discovery Project billing is left out, as is the list of stage hosts.",
+  "note": "65 sets on 4 stages. 12-hour times, source.html saved from the same fetch. Edited two days before the festival.",
   "verified": {
-    "billings": 59,
-    "inSourceText": true
+    "billings": 65,
+    "inSourceText": true,
+    "sets": 65
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Slaughterhouse",
+    "Ghoul's Graveyard",
+    "The Chopping Block",
+    "Cannibals Tea Party"
+  ],
   "dropped": []
 }

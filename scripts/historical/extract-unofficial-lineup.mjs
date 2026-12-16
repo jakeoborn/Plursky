@@ -343,7 +343,10 @@ export function extract(id) {
   // misspelling must be printed in the timetable, the spelling must be a
   // billing in the edition's lineup sheet (sheets/<id>.lineup.tsv), and the
   // two must differ by at most two letters, so it corrects a typo and never
-  // swaps one act for another. The ledger lists them.
+  // swaps one act for another. A timetable that prints an act by its
+  // initials ("SCI" for String Cheese Incident) may also be read under the
+  // lineup's name, when the printing is exactly the first letter of each of
+  // that name's words. The ledger lists them.
   const billingSpellings = ed.billingSpellings || {};
   if (Object.keys(billingSpellings).length) {
     const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
@@ -354,7 +357,8 @@ export function extract(id) {
       if (!rows.some(r => r.artist === from)) throw new Error(`${id}: billing spelling "${from}" is not in the source rows`);
       if (!lineup.has(to)) throw new Error(`${id}: billing spelling "${from}" maps to "${to}", which the lineup sheet does not bill`);
       if (lineup.has(from) || slug(from) === slug(to)) throw new Error(`${id}: billing spelling "${from}" is not a misspelling of "${to}"`);
-      if (editDistance(slug(from), slug(to)) > 2) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}"`);
+      const initials = to.split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(w => w[0]).join("").toLowerCase();
+      if (editDistance(slug(from), slug(to)) > 2 && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
     }
     for (const r of rows) if (billingSpellings[r.artist]) r.artist = billingSpellings[r.artist];
   }

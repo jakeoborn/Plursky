@@ -1,26 +1,28 @@
 {
   "id": "ultra-europe-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "journal.hr",
-    "url": "https://www.journal.hr/lifestyle/park-mladezi-ultra-europe-2019/",
-    "title": "Park Mladeži spremno otvara vrata u petak",
-    "publisher": "Journal.hr",
-    "published": "2019-07-11",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "f007e58116085308bc6be7a146440e0040848f9ae071c3f61fd5468a3ccb31e2",
-    "bytes": 3828
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/ultraeurope2019/",
+    "title": "ultra europe 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-07-05",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "431b40c37ba69af43372141f0bc6657fcd2a29fce1ea2f97bfbb9cf9c45c26d0",
+    "bytes": 4911
   },
   "printed": {
-    "days": {
-      "1": "petak",
-      "2": "Subota",
-      "3": "nedjelju 14. srpnja 2019"
-    }
+    "title": "ultra europe 2019",
+    "days": [
+      "Friday 12th July",
+      "Saturday 13th July",
+      "Sunday 14th July"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,14 +33,16 @@
     "evidence": "https://weraveyou.com/2019/07/ultra-europe-2019-breaks-attendance-records-in-park-mladezi/",
     "published": "2019-07-18"
   },
-  "note": "A Croatian magazine's preview the day before the festival, naming the main stage and RESISTANCE acts for each day and some UMF Radio Stage acts without days; names the Croatian text gives only in a declined form (such as DJ Snakea or Carl Coxa) are left out, and other names are kept as printed.",
+  "note": "75 sets on 3 stages. Edited a week before the festival.",
   "verified": {
-    "billings": 38,
-    "inSourceText": true
+    "billings": 75,
+    "inSourceText": true,
+    "sets": 75
   },
   "stageOrder": [
-    "RESISTANCE",
-    "UMF Radio Stage"
+    "Ultra Main Stage",
+    "Resistance",
+    "UMF Radio"
   ],
   "dropped": []
 }

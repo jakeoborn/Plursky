@@ -108,8 +108,8 @@
     "name": "Untold 2019",
     "year": 2019,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-08-01",
@@ -127,7 +127,11 @@
         "2019-08-04",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Boris Berjcha": "Boris Brejcha"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Boris Berjcha\" for the set the lineup bills as Boris Brejcha; two letters are swapped."
   },
   "untold-2018": {
     "festivalId": "untold",
