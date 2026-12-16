@@ -792,7 +792,6 @@ ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
 // Plursky, never about the festival (the same rule faqItems follows).
 const FACT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return `${FACT_MONTHS[m - 1]} ${dd}, ${y}`; };
-// A fact read off a page about another edition says which.
 // The ticket reading the offers markup carries, said on the page in the same
 // terms: the pass, its price and what the price covers, or that it was sold
 // out, with the day and the page it was read on. Nothing when there is none.
@@ -800,6 +799,7 @@ const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
   ? ` <span class="sub">Sold out when <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`
   : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`;
+// A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
   const cfg = entry.config;
