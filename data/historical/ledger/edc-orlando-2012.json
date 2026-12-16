@@ -1,24 +1,23 @@
 {
   "id": "edc-orlando-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "savepleasureisland.blogspot.com",
-    "url": "https://savepleasureisland.blogspot.com/2012/10/edc-update-djs-announced-today.html",
-    "title": "EDC Update: DJ's Announced Today!!",
-    "publisher": "Save Pleasure Island (Orlando blog)",
-    "published": "2012-10-10",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-orlando-2012",
+    "title": "EDC Orlando 2012 Set Times & Lineup — November 9 - 10, 2012 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5ee4c477385f2804c55c64a0f49cfce8fba271d10abbaed865ce89fd9fa3c3bb",
-    "bytes": 2378
+    "sha256": "2d75363fb0ed6926bec75d7f8fe12a6420707e5d825fc8d5c0dc2ccc42c10525",
+    "bytes": 10793
   },
   "printed": {
     "days": {
-      "1": "FRIDAY",
-      "2": "SATURDAY"
+      "1": "Friday, November 9",
+      "2": "Saturday, November 10"
     }
   },
   "datesFrom": {
@@ -30,11 +29,16 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "An Orlando local blog's list of the lineup as announced on 10 October 2012, later updated with each act's day; later additions are not shown, spellings are kept as printed (e.g. Cedric Gervias), and the stage-host \"Bassrush\" and the \"Discovery Project DJ's\" billing are left out.",
+  "note": "58 sets on 3 stages (circuitGROUNDS, kineticFIELD, neonGARDEN); per day {1: 28, 2: 30}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 49,
-    "inSourceText": true
+    "billings": 58,
+    "inSourceText": true,
+    "sets": 58
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN"
+  ],
   "dropped": []
 }
