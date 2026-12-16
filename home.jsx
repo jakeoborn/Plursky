@@ -1717,8 +1717,10 @@ function HomeScreen({ state, setState }) {
       <NpHead online={online} offline={offline} onToggleOffline={() => setOffline(o => !o)}
         unread={unread} onAlerts={() => setAlertsOpen(true)} onSearch={() => window.plurskyOpenSearch?.()} />
 
+      {/* After the festival the full poster stays (photo, stamp, rail), so an
+          ended festival looks like every other festival, not a stub. */}
       {isPostFestival
-        ? <NpStrip status="ENDED" fold="THAT'S A WRAP" foldRight={FESTIVAL_CONFIG.dates} />
+        ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
         : isLive
           ? <NpStrip status={duoNightLabel().toUpperCase()} fold="YOUR NIGHT IS ON" foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
           : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
@@ -3045,7 +3047,7 @@ function npBarcode(id) {
   }
   return `linear-gradient(90deg, ${stops.join(", ")})`;
 }
-function NpPoster({ countdown, stampText, fold, foldRight }) {
+function NpPoster({ countdown, stampText, fold, foldRight, status }) {
   const sk = npAccent();
   const words = npWords(FESTIVAL_CONFIG.name);
   const tone = sk ? { "--np-rule": sk.acc } : {};
@@ -3058,7 +3060,7 @@ function NpPoster({ countdown, stampText, fold, foldRight }) {
     <section className="np-poster" data-np-poster data-np-accent={sk ? sk.acc : "none"} style={tone}>
       <div className="np-meta">
         <span {...meta}>EDITION {FESTIVAL_CONFIG.year || ""}</span>
-        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"}</span>
+        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")}</span>
       </div>
       <div className="np-titlebox">
         {(FESTIVAL_CONFIG.locationShort || city) && <div ref={railRef} className="np-rot np-mono" aria-hidden="true" data-np-rail={rail ? (rail.text ? "on" : "off") : "measuring"} style={rail && !rail.text ? { visibility: "hidden" } : undefined} />}

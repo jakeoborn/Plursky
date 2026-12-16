@@ -3215,9 +3215,6 @@ function FestivalSwitcher({
     archive = (Array.isArray(raw) ? raw : Object.values(raw || {})).filter(a => a && typeof a === "object");
   } catch {}
   var caught = archive.reduce((n, a) => n + (a.totalAttended || 0), 0);
-  var eyebrow = {
-    margin: "0 0 4px"
-  };
   var rowStyle = dim => ({
     width: "100%",
     display: "flex",
@@ -3331,194 +3328,201 @@ function FestivalSwitcher({
   var group = (label, kids) => React.createElement("section", {
     key: label,
     style: {
-      marginTop: 16
+      marginTop: 22
     }
   }, React.createElement("h3", {
-    className: "duo-sect",
-    style: eyebrow
+    className: "lp-gh"
   }, label), kids);
-  return React.createElement(FieldSheet, {
-    title: "Choose your sky.",
-    onClose: onClose
-  }, React.createElement("p", {
-    style: {
-      margin: "-4px 0 14px",
-      color: "var(--ink-2)",
-      font: "400 15px/1.4 var(--f-ui)"
-    }
-  }, "Live, next and remembered."), React.createElement("div", {
-    role: "group",
-    "aria-label": "Festival view",
-    className: "duo-seg",
-    style: {
-      marginBottom: 12,
-      background: "var(--s2)"
-    }
-  }, ["grid", "list"].map(mode => React.createElement("button", {
-    key: mode,
-    onClick: () => chooseView(mode),
-    "aria-pressed": viewMode === mode,
-    style: {
-      textTransform: "capitalize"
-    }
-  }, mode))), React.createElement("div", {
-    className: viewMode === "grid" ? "midnight-festival-grid" : undefined
-  }, live.map(row), months.flatMap(g => g.fests.map(row)), tba.map(row)), viewMode === "list" && React.createElement("div", {
-    className: "duo-data-s duo-ink3",
-    style: {
-      marginTop: 8
-    }
-  }, "ORDERED BY FESTIVAL DATE"), (past.length > 0 || archive.length > 0) && group("Past", React.createElement(React.Fragment, null, React.createElement("button", {
-    onClick: () => setPastOpen(o => !o),
-    "aria-expanded": pastOpen,
-    style: {
-      ...rowStyle(false),
-      cursor: "pointer"
-    }
-  }, React.createElement(FestivalThumb, {
-    entry: past[0] || null
-  }), React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    style: {
-      fontSize: 17,
-      lineHeight: "22px",
-      fontWeight: 600
-    }
-  }, "Memories"), React.createElement("div", {
-    style: {
-      fontSize: 13,
-      lineHeight: "18px",
-      color: "var(--text-2)",
-      fontVariantNumeric: "tabular-nums"
-    }
-  }, Math.max(past.length, archive.length), " past ", Math.max(past.length, archive.length) === 1 ? "festival" : "festivals", caught ? ` · ${caught} sets caught` : "")), React.createElement("svg", {
-    "aria-hidden": "true",
-    width: "16",
-    height: "16",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "var(--text-3)",
-    strokeWidth: "2",
-    strokeLinecap: "round",
-    strokeLinejoin: "round",
-    style: {
-      transform: pastOpen ? "rotate(90deg)" : "none",
-      transition: "transform 180ms ease"
-    }
-  }, React.createElement("path", {
-    d: "M9 6 L15 12 L9 18"
-  }))), pastOpen && React.createElement(React.Fragment, null, past.map(row), React.createElement("button", {
-    onClick: () => {
-      onClose();
-      (window._pushNav || (() => {}))({
-        tab: "recap",
-        artist: null
-      });
-    },
-    style: {
-      ...fieldIconBtn,
-      width: "auto",
-      padding: "0 4px",
-      color: "var(--text-2)",
-      fontSize: 15,
-      fontWeight: 500
-    }
-  }, "Open recap")))), React.createElement("button", {
-    onClick: () => {
-      onClose();
-      (window._pushNav || (() => {}))({
-        tab: "past",
-        pastEdition: null,
-        pastBefore: null,
-        artist: null
-      });
-    },
-    style: {
-      ...rowStyle(false),
-      cursor: "pointer",
-      marginTop: 8
-    }
-  }, React.createElement("div", {
-    "aria-hidden": "true",
-    style: {
-      width: 44,
-      height: 44,
-      flexShrink: 0,
-      borderRadius: 12,
-      background: "var(--paper-3)",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center"
-    }
-  }, React.createElement("svg", {
-    width: "22",
-    height: "22",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "var(--text-2)",
-    strokeWidth: "1.8",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
-  }, React.createElement("rect", {
-    x: "4",
-    y: "5",
-    width: "16",
-    height: "15",
-    rx: "2"
-  }), React.createElement("path", {
-    d: "M4 10 H20 M8 3 V7 M16 3 V7"
-  }))), React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    style: {
-      fontSize: 17,
-      lineHeight: "22px",
-      fontWeight: 600
-    }
-  }, "Past festivals"), React.createElement("div", {
-    style: {
-      fontSize: 13,
-      lineHeight: "18px",
-      color: "var(--text-2)"
-    }
-  }, "Official lineups and set times, archived")), chevron), React.createElement("p", {
-    style: {
-      margin: "16px 0",
-      fontSize: 13,
-      lineHeight: "18px",
-      color: "var(--text-2)"
-    }
-  }, "Switching reloads the app with that festival's lineup and map.", festivalPhotoCredits().length > 0 && React.createElement(React.Fragment, null, " ", React.createElement("button", {
-    "data-photo-credits-open": "1",
-    onClick: () => setCreditsOpen(true),
-    style: {
-      background: "none",
-      border: 0,
-      padding: 0,
-      font: "inherit",
-      color: "inherit",
-      textDecoration: "underline",
-      textUnderlineOffset: 2,
-      cursor: "pointer"
-    }
-  }, "Photo credits"))), creditsOpen && React.createElement(PhotoCreditsSheet, {
-    onClose: () => setCreditsOpen(false)
-  }), React.createElement(FieldButton, {
-    onClick: () => {
-      onClose();
-      (window._pushNav || (() => {}))({
-        tab: "lineup",
-        artist: null
-      });
-    }
-  }, "Build plan"));
+  return (React.createElement("div", {
+      className: "np",
+      "data-switcher-print": true,
+      style: {
+        display: "contents"
+      }
+    }, React.createElement(FieldSheet, {
+      title: "Pick a festival.",
+      eyebrow: "PLURSKY® · EVERY FESTIVAL",
+      onClose: onClose
+    }, React.createElement("p", {
+      style: {
+        margin: "-4px 0 14px",
+        color: "var(--ink-2)",
+        font: "400 15px/1.45 var(--f-ui)"
+      }
+    }, "Live now, coming up, and every one you've been to. Each opens with the same four steps: your people, your night, your playlist, your gallery."), React.createElement("div", {
+      role: "group",
+      "aria-label": "Festival view",
+      className: "duo-seg",
+      style: {
+        marginBottom: 12,
+        background: "var(--s2)"
+      }
+    }, ["grid", "list"].map(mode => React.createElement("button", {
+      key: mode,
+      onClick: () => chooseView(mode),
+      "aria-pressed": viewMode === mode,
+      style: {
+        textTransform: "capitalize"
+      }
+    }, mode))), React.createElement("div", {
+      className: viewMode === "grid" ? "midnight-festival-grid" : undefined
+    }, live.map(row), months.flatMap(g => g.fests.map(row)), tba.map(row)), viewMode === "list" && React.createElement("div", {
+      className: "duo-data-s duo-ink3",
+      style: {
+        marginTop: 8
+      }
+    }, "ORDERED BY FESTIVAL DATE"), (past.length > 0 || archive.length > 0) && group("Past", React.createElement(React.Fragment, null, React.createElement("button", {
+      onClick: () => setPastOpen(o => !o),
+      "aria-expanded": pastOpen,
+      style: {
+        ...rowStyle(false),
+        cursor: "pointer"
+      }
+    }, React.createElement(FestivalThumb, {
+      entry: past[0] || null
+    }), React.createElement("div", {
+      style: {
+        flex: 1,
+        minWidth: 0
+      }
+    }, React.createElement("div", {
+      style: {
+        fontSize: 17,
+        lineHeight: "22px",
+        fontWeight: 600
+      }
+    }, "Memories"), React.createElement("div", {
+      style: {
+        fontSize: 13,
+        lineHeight: "18px",
+        color: "var(--text-2)",
+        fontVariantNumeric: "tabular-nums"
+      }
+    }, Math.max(past.length, archive.length), " past ", Math.max(past.length, archive.length) === 1 ? "festival" : "festivals", caught ? ` · ${caught} sets caught` : "")), React.createElement("svg", {
+      "aria-hidden": "true",
+      width: "16",
+      height: "16",
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "var(--text-3)",
+      strokeWidth: "2",
+      strokeLinecap: "round",
+      strokeLinejoin: "round",
+      style: {
+        transform: pastOpen ? "rotate(90deg)" : "none",
+        transition: "transform 180ms ease"
+      }
+    }, React.createElement("path", {
+      d: "M9 6 L15 12 L9 18"
+    }))), pastOpen && React.createElement(React.Fragment, null, past.map(row), React.createElement("button", {
+      onClick: () => {
+        onClose();
+        (window._pushNav || (() => {}))({
+          tab: "recap",
+          artist: null
+        });
+      },
+      style: {
+        ...fieldIconBtn,
+        width: "auto",
+        padding: "0 4px",
+        color: "var(--text-2)",
+        fontSize: 15,
+        fontWeight: 500
+      }
+    }, "Open recap")))), React.createElement("button", {
+      onClick: () => {
+        onClose();
+        (window._pushNav || (() => {}))({
+          tab: "past",
+          pastEdition: null,
+          pastBefore: null,
+          artist: null
+        });
+      },
+      style: {
+        ...rowStyle(false),
+        cursor: "pointer",
+        marginTop: 8
+      }
+    }, React.createElement("div", {
+      "aria-hidden": "true",
+      style: {
+        width: 44,
+        height: 44,
+        flexShrink: 0,
+        borderRadius: 12,
+        background: "var(--paper-3)",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center"
+      }
+    }, React.createElement("svg", {
+      width: "22",
+      height: "22",
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "var(--text-2)",
+      strokeWidth: "1.8",
+      strokeLinecap: "round",
+      strokeLinejoin: "round"
+    }, React.createElement("rect", {
+      x: "4",
+      y: "5",
+      width: "16",
+      height: "15",
+      rx: "2"
+    }), React.createElement("path", {
+      d: "M4 10 H20 M8 3 V7 M16 3 V7"
+    }))), React.createElement("div", {
+      style: {
+        flex: 1,
+        minWidth: 0
+      }
+    }, React.createElement("div", {
+      style: {
+        fontSize: 17,
+        lineHeight: "22px",
+        fontWeight: 600
+      }
+    }, "Past festivals"), React.createElement("div", {
+      style: {
+        fontSize: 13,
+        lineHeight: "18px",
+        color: "var(--text-2)"
+      }
+    }, "Official lineups and set times, archived")), chevron), React.createElement("p", {
+      style: {
+        margin: "16px 0",
+        fontSize: 13,
+        lineHeight: "18px",
+        color: "var(--text-2)"
+      }
+    }, "Switching reloads the app with that festival's lineup and map.", festivalPhotoCredits().length > 0 && React.createElement(React.Fragment, null, " ", React.createElement("button", {
+      "data-photo-credits-open": "1",
+      onClick: () => setCreditsOpen(true),
+      style: {
+        background: "none",
+        border: 0,
+        padding: 0,
+        font: "inherit",
+        color: "inherit",
+        textDecoration: "underline",
+        textUnderlineOffset: 2,
+        cursor: "pointer"
+      }
+    }, "Photo credits"))), creditsOpen && React.createElement(PhotoCreditsSheet, {
+      onClose: () => setCreditsOpen(false)
+    }), React.createElement(FieldButton, {
+      onClick: () => {
+        onClose();
+        (window._pushNav || (() => {}))({
+          tab: "lineup",
+          artist: null
+        });
+      }
+    }, "Build plan")))
+  );
 }
 var BATTERY_SAVER_KEY = "battery_saver_mode";
 var _BS = window._BS = window._BS || {

@@ -791,6 +791,111 @@
   .np .duo-clock{font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
   .np .duo-stage{font-weight:500;letter-spacing:-.02em}
   .np .duo-plan{border-width:1px}
+  /* Career in our records (artists.jsx _CareerLadder, 2026-12-16): three
+     headline numbers, then one timeline across every year from the first
+     billing to the last (a gap year shows as a gap), each festival on its own
+     line beside its sets, and a sets-a-year bar under it. */
+  .cr-card{padding:16px 16px 10px;margin-bottom:12px}
+  .cr-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .cr-stats>div{min-width:0}
+  .cr-stats>div+div{padding-left:12px;border-left:1px solid var(--line)}
+  .cr-stats dt{font:600 11px/1.3 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+  .cr-stats dd{margin:5px 0 0;font:700 28px/1 var(--f-ui);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .cr-card[data-cr-layout=side] :is(.cr-axis,.cr-row){display:grid;grid-template-columns:minmax(72px,32%) minmax(0,1fr);column-gap:12px;align-items:center}
+  .cr-axis-years{display:grid;padding-bottom:6px}
+  .cr-axis-years>span{font:600 11px/1.2 var(--f-ui);text-align:center;white-space:nowrap;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .cr-axis-years>span.on{color:var(--ink)}
+  .cr-row{padding:9px 0;border-top:1px solid var(--line)}
+  .cr-name{min-width:0;font:600 14px/1.25 var(--f-ui);overflow-wrap:anywhere;color:var(--ink)}
+  .cr-card[data-cr-layout=stack] .cr-name{margin-bottom:4px}
+  .cr-track{position:relative;display:grid;align-items:center;min-height:26px}
+  .cr-line{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--line-2);border-radius:1px}
+  .cr-cell{position:relative;display:flex;justify-content:center;gap:2px}
+  .cr-move{grid-column:1/-1;margin-top:4px;font:400 13px/1.4 var(--f-ui);color:var(--ink-2);overflow-wrap:anywhere}
+  .cr-bars-k{font:600 11px/1.3 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+  .cr-bars{display:grid;align-items:end;height:46px}
+  .cr-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;height:100%}
+  .cr-bar>b{font:600 10px/1 var(--f-ui);color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .cr-bar>i{display:block;width:min(14px,64%);background:var(--ink-2);border-radius:2px 2px 0 0}
+  .cr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font:500 12px/1.4 var(--f-ui);color:var(--ink-3)}
+  .cr-legend>span{display:inline-flex;align-items:center;gap:5px}
+  .cr-toggle{min-height:44px;padding:0;margin-top:2px;background:none;border:0;color:var(--ink);font:600 13px/1.3 var(--f-ui);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .cr-facts{margin:0 0 4px}
+  .cr-fact{position:relative;margin:0;padding:10px 0 10px 16px;border-top:1px solid var(--line);font:400 14px/1.45 var(--f-ui);color:var(--ink)}
+  .cr-fact:first-child{border-top:0}
+  .cr-fact::before{content:"";position:absolute;left:1px;top:17px;width:6px;height:6px;border-radius:50%;background:var(--ink-2)}
+  /* General Home (landing.jsx, 2026-12-16): the front door in the print's
+     own language, so the landing, every festival's Today and the picker read
+     as one app. One sheet, ink rules between sections, Sora display type;
+     the next festival is a ticket cut from the same stock as its poster. */
+  .lp-sheet{max-width:1120px;margin:0 auto}
+  .lp-head{border-bottom:1px solid var(--np-ink)}
+  .lp-mark{margin:0;font-weight:600;letter-spacing:.08em}
+  .lp-mark>span{font-weight:400;margin-left:1px}
+  .lp-count{min-width:0;padding-right:10px;color:var(--np-ink-2);text-align:right}
+  .lp-hero{padding:16px 18px 28px}
+  .lp-hero>.np-meta>*{color:var(--np-ink-2)}
+  .lp-word{font-family:var(--np-display);font-weight:600;font-size:clamp(54px,18vw,120px);line-height:.9;letter-spacing:-.07em;text-transform:uppercase;margin:34px 0 0 -.04em;overflow-wrap:normal}
+  .lp-word>span{display:block}
+  .lp-lede{margin-top:18px;max-width:40ch;color:var(--np-ink-2)}
+  .lp-ticket{margin:0 18px 30px;border:1px solid var(--np-ink);border-top:3px solid var(--np-rule,var(--np-ink))}
+  .lp-tname{font-family:var(--np-display);font-weight:600;font-size:clamp(34px,11vw,54px);line-height:1;letter-spacing:-.055em;text-transform:uppercase;margin:28px 0 12px;overflow-wrap:normal}
+  .lp-tname>span{display:inline-block}
+  .lp-tname .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700}
+  .lp-tmeta{color:var(--np-ink-2);margin-bottom:20px}
+  .lp-cells{margin:0 0 18px}
+  .lp-cells dd{font-size:clamp(30px,10vw,46px)}
+  .lp-tphoto{aspect-ratio:2/1}
+  .lp-go{width:calc(100% + 36px);box-sizing:border-box;min-height:56px;border-left:0;border-right:0;border-bottom:0;cursor:pointer;text-align:left;font:600 13px/1.3 var(--f-data);letter-spacing:.05em;text-transform:uppercase}
+  .lp-go>span{font-size:22px;line-height:1}
+  .lp-go:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  :root[data-fest-pop] .lp .np-cut{background:var(--np-ink);color:var(--np-paper);border-top-color:var(--np-paper)}
+  :root[data-fest-pop] .lp .np-cut>b{color:var(--np-paper)}
+  .lp-sect{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:8px 0 0;padding:16px 18px 6px;border-top:1px solid var(--np-ink)}
+  .lp-sect>h2{margin:0;min-width:0;font:600 21px/1.15 var(--np-display);letter-spacing:-.035em;text-transform:uppercase}
+  .lp-sect>.np-mono{flex:none;max-width:55%;color:var(--np-ink-2);text-align:right}
+  .lp-four{margin-top:0}
+  .lp-four>.lp-sect{margin-top:0}
+  .lp-pad{padding:0 18px}
+  .lp-app{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:14px 18px 0;padding:14px 44px 14px 16px;border:1px solid var(--np-ink);border-radius:2px;background:var(--np-paper);color:var(--np-ink)}
+  .lp-app-t{margin:0;font:600 17px/1.25 var(--np-display);letter-spacing:-.02em}
+  .lp-app-s{margin:4px 0 0;font:400 13px/1.45 var(--f-ui);color:var(--np-ink-2)}
+  .lp-app-go{flex:0 0 auto;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:2px;background:var(--np-ink);color:var(--np-paper);font:600 12px/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+  .lp-app-x{position:absolute;top:0;right:0;width:44px;height:44px;padding:0;background:none;border:0;color:var(--np-ink-2);font-size:22px;line-height:1;cursor:pointer}
+  .lp-spot{margin-top:22px}
+  .lp-spot .spot-rail{padding:12px 18px 6px;scroll-padding:0 18px}
+  .lp .spot-card{border-radius:2px;box-shadow:none}
+  .lp .spot-name{font:600 30px/1 var(--np-display);letter-spacing:-.05em;text-shadow:none}
+  .lp .spot-name.long{font-size:24px;line-height:1.02}
+  .lp .spot-when{border-radius:2px;font:500 10px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
+  .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
+  .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
+  .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}
+  .lp-world{margin-top:12px;border:1px solid var(--np-line-2);border-radius:2px}
+  .lp-search{display:block;width:100%;box-sizing:border-box;margin:14px 0 2px;min-height:48px;padding:0 14px;border:0;border-bottom:1px solid var(--np-ink);border-radius:0;background:var(--np-well);color:var(--np-ink);font:400 16px/1 var(--f-ui);outline:none}
+  .lp-search:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  .lp-chip{min-height:44px;padding:0 14px;border-radius:2px;border:1px solid var(--np-ink);background:none;color:var(--np-ink);font:600 14px/1 var(--f-ui);cursor:pointer}
+  .lp-group{margin-top:26px}
+  .lp-gh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:0 0 8px;border-bottom:2px solid var(--np-ink);font:600 15px/1.2 var(--np-display);letter-spacing:-.01em;text-transform:uppercase}
+  .lp-gh>.np-mono{color:var(--np-ink-2)}
+  .lp-month{display:flex;justify-content:space-between;gap:12px;padding:18px 0 6px;color:var(--np-ink-2);border-bottom:1px solid var(--np-line-2)}
+  .lp-row{transition:background-color .15s ease}
+  @media (hover:hover){.lp-row:not(:disabled):hover{background:var(--np-well)!important}}
+  .lp-row:focus-visible{outline:2px solid var(--np-ink);outline-offset:-2px}
+  .lp-foot{padding:40px 18px 18px;align-items:center}
+  .lp-foot .np-barcode{margin-top:0}
+  .lp-foot>.np-mono{color:var(--np-ink-3)}
+  @media (min-width:900px){
+    .lp-top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0 28px;align-items:start;padding:0 18px}
+    .lp-top>.lp-hero{padding:16px 0 28px}
+    .lp-top>.lp-ticket{margin:22px 0 30px}
+    .lp-word{font-size:clamp(64px,7.6vw,104px)}
+    .lp-tname{font-size:clamp(30px,3.6vw,44px)}
+    .lp-four .np-journey{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:stretch}
+    .lp-four .np-j3{margin-top:0}
+    .lp-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+    .lp-rows>.lp-month{grid-column:1/-1}
+  }
   /* Accent pops (Item 3, option B): only under <html data-fest-pop>, which
      festivalPops() in home.jsx sets from the festival's print ledger row
      (print.pops), with --fp-acc / --fp-acc2 (the ledger's hexes) and --fp-on

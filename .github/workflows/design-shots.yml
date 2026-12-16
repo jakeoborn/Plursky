@@ -1,0 +1,30 @@
+name: design-shots
+
+# Screenshots of the landing, an ended festival, the picker and the artist
+# career card, printed into the job log (scripts/design-shots.mjs). Runs on
+# design branches only, so a look can be reviewed before a PR is opened.
+on:
+  push:
+    branches: ['claude/pro-landing-*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        run: npm ci
+      - name: Build
+        run: node scripts/build.mjs
+      - name: Shots
+        run: node scripts/design-shots.mjs
+        env:
+          DESIGN_SHOTS: ${{ runner.temp }}/design-shots

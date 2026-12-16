@@ -2549,7 +2549,6 @@ function FestivalSwitcher({ onClose }) {
   } catch {}
   const caught = archive.reduce((n, a) => n + (a.totalAttended || 0), 0);
 
-  const eyebrow = { margin: "0 0 4px" };
   const rowStyle = (dim) => ({
     width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 72, padding: "8px 0",
     background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
@@ -2593,14 +2592,18 @@ function FestivalSwitcher({ onClose }) {
     );
   };
   const group = (label, kids) => (
-    <section key={label} style={{ marginTop: 16 }}>
-      <h3 className="duo-sect" style={eyebrow}>{label}</h3>
+    <section key={label} style={{ marginTop: 22 }}>
+      <h3 className="lp-gh">{label}</h3>
       {kids}
     </section>
   );
   return (
-    <FieldSheet title="Choose your sky." onClose={onClose}>
-      <p style={{ margin: "-4px 0 14px", color: "var(--ink-2)", font: "400 15px/1.4 var(--f-ui)" }}>Live, next and remembered.</p>
+    // The picker is printed on the same stock as the landing and every
+    // festival's Today (.np), wherever it opens from, so picking a festival
+    // never looks like a different app.
+    <div className="np" data-switcher-print style={{ display: "contents" }}>
+    <FieldSheet title="Pick a festival." eyebrow="PLURSKY® · EVERY FESTIVAL" onClose={onClose}>
+      <p style={{ margin: "-4px 0 14px", color: "var(--ink-2)", font: "400 15px/1.45 var(--f-ui)" }}>Live now, coming up, and every one you've been to. Each opens with the same four steps: your people, your night, your playlist, your gallery.</p>
       <div role="group" aria-label="Festival view" className="duo-seg" style={{ marginBottom: 12, background: "var(--s2)" }}>
         {["grid", "list"].map(mode => <button key={mode} onClick={() => chooseView(mode)} aria-pressed={viewMode === mode} style={{ textTransform: "capitalize" }}>{mode}</button>)}
       </div>
@@ -2645,6 +2648,7 @@ function FestivalSwitcher({ onClose }) {
       {creditsOpen && <PhotoCreditsSheet onClose={() => setCreditsOpen(false)} />}
       <FieldButton onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "lineup", artist: null }); }}>Build plan</FieldButton>
     </FieldSheet>
+    </div>
   );
 }
 
