@@ -1164,9 +1164,7 @@ function GeneralLandingScreen({
     className: "np-head lp-head"
   }, React.createElement("h1", {
     className: "np-mono-m lp-mark"
-  }, "Plursky", React.createElement("span", {
-    "aria-hidden": "true"
-  }, "®")), React.createElement("span", {
+  }, "Plursky"), React.createElement("span", {
     className: "np-mono lp-count"
   }, registry.length, " festivals", upcomingCount ? ` · ${upcomingCount} coming up` : "")), React.createElement(GetTheAppCard, null), React.createElement("div", {
     className: "lp-top"

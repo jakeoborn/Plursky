@@ -921,7 +921,7 @@ function GeneralLandingScreen({ state, setState }) {
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
         <div className="lp-sheet">
         <header className="np-head lp-head">
-          <h1 className="np-mono-m lp-mark">Plursky<span aria-hidden="true">®</span></h1>
+          <h1 className="np-mono-m lp-mark">Plursky</h1>
           <span className="np-mono lp-count">{registry.length} festivals{upcomingCount ? ` · ${upcomingCount} coming up` : ""}</span>
         </header>
         <GetTheAppCard />

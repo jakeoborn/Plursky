@@ -4998,10 +4998,14 @@ function NpJourney({
       minWidth: 0
     }
   }, React.createElement("h3", {
-    className: "np-jt duo-name"
-  }, s.title.map((t, k) => React.createElement(React.Fragment, {
-    key: k
-  }, k ? React.createElement("br", null) : null, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
+    className: "np-jt"
+  }, s.title.map((t, k) => React.createElement("span", {
+    key: k,
+    className: "np-jt-l",
+    "data-fit-words": true,
+    "data-fit-min": "16",
+    "data-fit-group": "npjt"
+  }, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
     className: "np-arrow",
     "aria-hidden": "true"
   }, "↗"));

@@ -546,6 +546,8 @@
   .np-strip-word{font-family:var(--np-display);font-weight:600;font-size:clamp(26px,9vw,29px);line-height:1.08;letter-spacing:-.045em;text-transform:uppercase;margin:0;overflow-wrap:normal}
   .np-claim{font-family:var(--np-display);font-weight:600;font-size:clamp(36px,11.3vw,44px);line-height:1.05;letter-spacing:-.055em;margin:0;overflow-wrap:normal}
   .np-jt{font-family:var(--np-display);font-weight:600;font-size:clamp(27px,8.5vw,33px);line-height:1.1;letter-spacing:-.045em;margin:0;overflow-wrap:normal}
+  /* Each title line fits on its own; the group keeps a step's lines, and the four steps, one size. */
+  .np-jt-l{display:block}
   .np-mono{font:500 10px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-mono-m{font:500 12px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-idx{font:500 14px/1 var(--f-data);letter-spacing:.04em;font-variant-numeric:tabular-nums}
@@ -831,7 +833,7 @@
   .lp-sheet{max-width:1120px;margin:0 auto}
   .lp-head{border-bottom:1px solid var(--np-ink)}
   .lp-mark{margin:0;font-weight:600;letter-spacing:.08em}
-  .lp-mark>span{font-weight:400;margin-left:1px}
+  .lp-mark::after{content:"®";font-weight:400;margin-left:1px}
   /* At large text sizes a meta line, the count and the steps' grid wrap instead of panning. */
   .lp .np-meta{flex-wrap:wrap;gap:2px 12px}
   .lp .np-meta>*,.lp-count{min-width:auto}

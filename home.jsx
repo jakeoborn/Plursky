@@ -3194,7 +3194,7 @@ function NpJourney({ steps }) {
     <>
       <span className="np-idx" aria-hidden="true">0{i + 1}</span>
       <span style={{ minWidth: 0 }}>
-        <h3 className="np-jt duo-name">{s.title.map((t, k) => <React.Fragment key={k}>{k ? <br /> : null}{t}</React.Fragment>)}</h3>
+        <h3 className="np-jt">{s.title.map((t, k) => <span key={k} className="np-jt-l" data-fit-words data-fit-min="16" data-fit-group="npjt">{t}</span>)}</h3>
         <p>{s.sub}</p>
       </span>
       <span className="np-arrow" aria-hidden="true">↗</span>
