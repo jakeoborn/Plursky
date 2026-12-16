@@ -70,7 +70,7 @@
     "year": 2015,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-08-01",
@@ -88,7 +88,7 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-08-02",
@@ -98,7 +98,11 @@
         "2014-08-03",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Alex Perez": "ALIX PEREZ"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Alex Perez\" for the act the lineup bills as ALIX PEREZ; the page changes one letter."
   },
   "hard-summer-2013": {
     "festivalId": "hard-summer",
@@ -106,7 +110,7 @@
     "year": 2013,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-08-03",
@@ -124,7 +128,7 @@
     "year": 2011,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-08-06",

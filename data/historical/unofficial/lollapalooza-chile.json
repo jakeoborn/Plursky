@@ -5,7 +5,7 @@
     "year": 2011,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-04-02",
@@ -23,7 +23,7 @@
     "year": 2012,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-03-31",
@@ -237,6 +237,24 @@
       ],
       [
         "2026-03-15",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-chile-2014": {
+    "festivalId": "lollapalooza-chile",
+    "name": "Lollapalooza Chile 2014",
+    "year": 2014,
+    "timezone": "America/Santiago",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2014-03-29",
+        "Saturday"
+      ],
+      [
+        "2014-03-30",
         "Sunday"
       ]
     ]

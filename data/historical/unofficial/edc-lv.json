@@ -4,8 +4,8 @@
     "name": "EDC Las Vegas 2011",
     "year": 2011,
     "timezone": "America/Los_Angeles",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-06-24",
@@ -19,8 +19,7 @@
         "2011-06-26",
         "Sunday"
       ]
-    ],
-    "undated": true
+    ]
   },
   "edc-las-vegas-2014": {
     "festivalId": "edc-lv",
@@ -28,7 +27,7 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-06-20",
@@ -50,7 +49,7 @@
     "year": 2015,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-06-19",
