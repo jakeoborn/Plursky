@@ -1,77 +1,55 @@
 {
   "id": "countdown-nye-2023",
-  "method": "official_lineup_html",
-  "official": "https://countdownnye.com/lineup/",
-  "chosen": "20240104235746",
-  "archivedUrl": "https://web.archive.org/web/20240104235746/https://countdownnye.com/lineup/",
-  "sha256": "042b36a78e1e5c301c0334a9e100ffb5a03d143334633adf885b10d001c1b12b",
-  "title": "Lineup – Countdown NYE 2023",
-  "relayedVia": "firecrawl",
-  "tabs": [
-    "Alphabetical 88",
-    "By Day 88",
-    "By Stage 88"
-  ],
-  "stageOrder": [
-    "Mothership",
-    "Nebula",
-    "Area 51",
-    "Twilight Zone",
-    "Galactik Gate"
-  ],
-  "crossTab": [],
-  "considered": [
-    {
-      "captureTimestamp": "20231106142033",
-      "archivedUrl": "https://web.archive.org/web/20231106142033/https://countdownnye.com/lineup/",
-      "sha256": "c24405452d1a015d1847ec158b77f5a0d0bd1c6bdc2731b2398533692ba0fe53",
-      "bytes": 92896,
-      "via": "firecrawl",
-      "title": "Lineup – Countdown NYE 2023",
-      "valid": false,
-      "titled": true,
-      "dated": false,
-      "days": [],
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20231204090329",
-      "archivedUrl": "https://web.archive.org/web/20231204090329/https://countdownnye.com/lineup/",
-      "sha256": "3e51ecd7aaf888cf5527693644a063aa3ee01171653cbcbd08e7005dbf553869",
-      "bytes": 121111,
-      "via": "firecrawl",
-      "title": "Lineup – Countdown NYE 2023",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Saturday, December 30",
-        "Sunday, December 31"
-      ],
-      "billings": 87,
-      "diffVsChosen": [
-        "added by the final: Audien (House Set)",
-        "added by the final: Malixe",
-        "removed by the final: Discovery Project"
-      ]
-    },
-    {
-      "captureTimestamp": "20240104235746",
-      "archivedUrl": "https://web.archive.org/web/20240104235746/https://countdownnye.com/lineup/",
-      "sha256": "042b36a78e1e5c301c0334a9e100ffb5a03d143334633adf885b10d001c1b12b",
-      "bytes": 149622,
-      "via": "firecrawl",
-      "title": "Lineup – Countdown NYE 2023",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Saturday, December 30",
-        "Sunday, December 31"
-      ],
-      "billings": 88,
-      "diffVsChosen": []
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/countdown23/",
+    "title": "countdown 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-12-26",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "443212a00b8ae8d3d59f3c5a39062e233ae6333ad6b9a26265428b1286c8165f",
+    "bytes": 4888
+  },
+  "printed": {
+    "title": "countdown 2023",
+    "days": [
+      "12/30/23",
+      "12/31/23"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "13b13b78d0a5cd1d3739baa60e891b0447523feaf2b23cb6fbe28981073fede5",
+      "sets": 88,
+      "pageOffset": -28800
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "countdown-nye",
+    "year": 2023,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2023-12-30..2023-12-31",
+    "evidence": "https://edmidentity.com/2023/12/26/countdown-nye-2023-essentials/",
+    "published": ""
+  },
+  "note": "88 sets on 5 stages.",
+  "verified": {
+    "billings": 88,
+    "inSourceText": true,
+    "sets": 88
+  },
+  "stageOrder": [
+    "MOTHERSHIP",
+    "AREA 51",
+    "TWILIGHT ZONE",
+    "GALACTIK GATE",
+    "NEBULA"
   ],
   "dropped": []
 }

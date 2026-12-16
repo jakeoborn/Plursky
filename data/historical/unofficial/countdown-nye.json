@@ -77,5 +77,23 @@
         "Wednesday"
       ]
     ]
+  },
+  "countdown-nye-2023": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2023",
+    "year": 2023,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2023-12-30",
+        "Saturday"
+      ],
+      [
+        "2023-12-31",
+        "Sunday"
+      ]
+    ]
   }
 }

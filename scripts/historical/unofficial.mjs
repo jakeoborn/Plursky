@@ -198,7 +198,9 @@ export function parseClashfinder(md) {
     if ((m = /^(\d{1,2}:\d{2}) - (\d{1,2}:\d{2})\s*(.+)$/.exec(l))) {
       if (!/^\d{2}:/.test(m[1]) || !/^\d{2}:/.test(m[2])) twelveHour = true;
       if (!stage) throw new Error(`set "${l}" outside a stage`);
-      stage.acts.push({ start: m[1], end: m[2], act: unescape(m[3].trim()) });
+      // A stray comma after a name ("LAURENT GARNIER,") is the page's
+      // punctuation, not part of the billing.
+      stage.acts.push({ start: m[1], end: m[2], act: unescape(m[3].trim()).replace(/\s*,$/, "") });
     }
   }
   if (!title) throw new Error("no title");
