@@ -1408,16 +1408,119 @@ function _histAlsoLine(years, year) {
   if (other.length <= 4) return `Also here ${[...other].sort((a, b) => a - b).join(" · ")}`;
   return `Also here ${other.length} other years · ${Math.min(...other)}–${Math.max(...other)}`;
 }
+function _histClosers(edition) {
+  var out = new Map();
+  if (!edition || !edition.sets) return out;
+  var at = t => /^\d{1,2}:\d{2}/.test(t || "") ? _histMinutes(t, edition.rolloverHour) : null;
+  var rows = [];
+  for (var s of edition.sets) {
+    var st = at(s.start);
+    if (st == null) continue;
+    var en = s.end ? at(s.end) : null;
+    if (en != null && en <= st) en += 1440;
+    rows.push({
+      s,
+      st,
+      en
+    });
+  }
+  var lastOn = new Map(),
+    lastDay = new Map(),
+    lens = new Map();
+  for (var {
+    s: _s2,
+    st: _st,
+    en: _en
+  } of rows) {
+    var k = `${_s2.day}|${_s2.stageId}`;
+    lastOn.set(k, Math.max(lastOn.has(k) ? lastOn.get(k) : -Infinity, _st));
+    lastDay.set(_s2.day, Math.max(lastDay.has(_s2.day) ? lastDay.get(_s2.day) : -Infinity, _st));
+    if (_en != null) {
+      if (!lens.has(_s2.stageId)) lens.set(_s2.stageId, []);
+      lens.get(_s2.stageId).push(_en - _st);
+    }
+  }
+  var median = xs => {
+    var v = [...xs].sort((a, b) => a - b),
+      i = v.length >> 1;
+    return v.length % 2 ? v[i] : (v[i - 1] + v[i]) / 2;
+  };
+  var byStageDay = new Map(),
+    gaps = new Map();
+  for (var r of rows) {
+    var _k = `${r.s.day}|${r.s.stageId}`;
+    if (!byStageDay.has(_k)) byStageDay.set(_k, []);
+    byStageDay.get(_k).push(r);
+  }
+  for (var list of byStageDay.values()) {
+    list.sort((a, b) => a.st - b.st);
+    for (var i = 1; i < list.length; i++) {
+      if (list[i - 1].en == null) continue;
+      var id = list[i].s.stageId;
+      if (!gaps.has(id)) gaps.set(id, []);
+      gaps.get(id).push(list[i].st - list[i - 1].en);
+    }
+  }
+  var slots = [],
+    headLens = new Map();
+  for (var {
+    s: _s3,
+    st: _st2,
+    en: _en2
+  } of rows) {
+    if (_st2 !== lastOn.get(`${_s3.day}|${_s3.stageId}`) || _st2 < lastDay.get(_s3.day) - 120) continue;
+    var usual = lens.has(_s3.stageId) ? median(lens.get(_s3.stageId)) : 0;
+    var changeover = gaps.has(_s3.stageId) ? median(gaps.get(_s3.stageId)) : 0;
+    var len = _en2 != null ? _en2 - _st2 : 90;
+    var head = _st2 < 1440 && usual > 0 && changeover >= 10 && len / usual >= 1.35;
+    if (head) {
+      if (!headLens.has(_s3.stageId)) headLens.set(_s3.stageId, []);
+      headLens.get(_s3.stageId).push(len);
+    }
+    slots.push({
+      s: _s3,
+      head,
+      changeover
+    });
+  }
+  var nights = lastDay.size;
+  var size = (id, changeover) => {
+    var ls = headLens.get(id) || [];
+    if (ls.length * 2 < nights) return 0;
+    return Math.min(9999, Math.round(ls.reduce((x, y) => x + y, 0) / ls.length)) * 100 + Math.min(99, Math.round(changeover));
+  };
+  for (var {
+    s: _s4,
+    head: slot,
+    changeover: _changeover
+  } of slots) {
+    var stage = slot ? size(_s4.stageId, _changeover) : 0,
+      _head = stage > 0;
+    var was = out.get(_s4.artistId) || {
+      head: false,
+      stage: 0
+    };
+    out.set(_s4.artistId, {
+      head: _head || was.head,
+      stage: Math.max(was.stage, stage)
+    });
+  }
+  return out;
+}
 function _histBill(edition, hist) {
   if (!edition || !hist) return null;
+  var closers = _histClosers(edition);
   var ranked = edition.artists.filter(a => _histKeys(a).length === 1).map(a => {
-    var r = _histReach(hist, a);
+    var r = _histReach(hist, a),
+      c = closers.get(a.id);
     return {
       a,
+      head: c && c.head ? 1 : 0,
+      stage: c ? c.stage : 0,
       n: r.n,
       here: (r.years || []).length
     };
-  }).filter(x => x.n > 0).sort((x, y) => y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
+  }).filter(x => x.n > 0).sort((x, y) => y.head - x.head || y.stage - x.stage || y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
   if (!ranked.length) return null;
   var top = ranked.slice(0, 21);
   var most = ranked.reduce((m, x) => x.here > (m ? m.here : 0) ? x : m, null);
@@ -1426,7 +1529,8 @@ function _histBill(edition, hist) {
     l: top.slice(3, 9),
     m: top.slice(9, 21),
     more: edition.artists.length - top.length,
-    most
+    most,
+    byNight: ranked.some(x => x.head)
   };
 }
 function _HistCover({
@@ -1504,7 +1608,7 @@ function _HistCover({
     className: "np-mono hist-bill-more"
   }, "+ ", bill.more.toLocaleString("en-US"), " more below"), React.createElement("p", {
     className: "hist-bill-note"
-  }, "Sized by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
+  }, bill.byNight ? "The acts that closed each night on the biggest stages lead. The rest are sized" : "Sized", " by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
     className: "hist-bill-most",
     "data-edition-most": true
   }, React.createElement("span", {
