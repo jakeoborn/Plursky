@@ -409,53 +409,88 @@ function _CareerNode({ x, fests }) {
   );
 }
 
-// A long career squeezes 15+ year columns into a phone width, where full
-// years ran into each other. Past 6 columns the axis reads '10 '11, and past
-// 10 it labels every other year plus the last. The stage-by-year lines sit
-// behind one toggle: shown by default they buried the card in text.
+// The timeline runs every year from the first billing to the last, so a gap
+// year reads as a gap instead of vanishing. A short span (8 years or fewer)
+// puts each festival's name in a left column on the same line as its sets;
+// a longer one gives the track the full width and the name sits above it, so
+// a long career never squeezes its dots into each other. Axis labels: past 6
+// columns '10 '11, past 10 every other year plus the last.
 const _crAxisLabel = (y, i, n) => (n > 10 && i % 2 === 1 && i !== n - 1) ? "" : (n > 6 ? `’${y.slice(2)}` : y);
+function _crSpan(years) {
+  const a = +years[0], z = +years[years.length - 1];
+  if (!(a > 0) || !(z >= a) || z - a > 40) return years.slice();
+  const out = [];
+  for (let y = a; y <= z; y++) out.push(String(y));
+  return out;
+}
 function _CareerLadder({ m, fests }) {
-  const n = m.years.length, cols = `repeat(${n}, minmax(0, 1fr))`;
+  const axis = _crSpan(m.years), n = axis.length, cols = `repeat(${n}, minmax(0, 1fr))`;
+  const side = n <= 8;
   const [showMoves, setShowMoves] = React.useState(false);
   const moveCount = m.ladder.reduce((t, r) => t + r.moves.length, 0);
-  return (
-    <div data-career-ladder className="duo-card" style={{ padding: "12px 14px", marginBottom: 10 }}>
-      <div aria-hidden="true" style={{ display: "grid", gridTemplateColumns: cols, marginBottom: 4 }}>
-        {m.years.map((y, i) => <span key={y} data-axis-year={y} className="duo-data-s duo-ink3" style={{ textAlign: "center", whiteSpace: "nowrap", overflow: "visible" }}>{_crAxisLabel(y, i, n)}</span>)}
+  const cellsOf = row => axis.map(y => { const i = m.years.indexOf(y); return i >= 0 ? row.cells[i] : []; });
+  const all = m.ladder.flatMap(r => r.cells.flat());
+  const perYear = axis.map(y => { const i = m.years.indexOf(y); return i >= 0 ? m.ladder.reduce((t, r) => t + r.cells[i].length, 0) : 0; });
+  const peak = Math.max(1, ...perYear);
+  const track = (row) => {
+    const cells = cellsOf(row);
+    const on = cells.map((c, i) => c.length ? i : -1).filter(i => i >= 0);
+    const a = on[0], z = on[on.length - 1];
+    return (
+      <div className="cr-track" style={{ gridTemplateColumns: cols }}>
+        {z > a && <span aria-hidden="true" className="cr-line" style={{ left: `${(a + 0.5) / n * 100}%`, right: `${(n - z - 0.5) / n * 100}%` }} />}
+        {cells.map((c, i) => (
+          <span key={i} className="cr-cell">
+            {c.map(x => <_CareerNode key={x[0]} x={x} fests={fests} />)}
+          </span>
+        ))}
       </div>
-      {m.ladder.map(row => {
-        const on = row.cells.map((c, i) => c.length ? i : -1).filter(i => i >= 0);
-        const a = on[0], z = on[on.length - 1];
-        return (
-          <div key={row.br} data-ladder-row={row.br} style={{ padding: "6px 0", borderTop: "1px solid var(--line)" }}>
-            <div className="duo-body-s" style={{ fontWeight: 600, overflowWrap: "anywhere" }}>{row.label}</div>
-            <div style={{ position: "relative", display: "grid", gridTemplateColumns: cols, alignItems: "center", minHeight: 24 }}>
-              {z > a && <span aria-hidden="true" style={{ position: "absolute", top: "50%", height: 2, marginTop: -1, background: "var(--line-2)",
-                left: `${(a + 0.5) / n * 100}%`, right: `${(n - z - 0.5) / n * 100}%` }} />}
-              {row.cells.map((c, i) => (
-                <span key={i} style={{ position: "relative", display: "flex", justifyContent: "center", gap: 2 }}>
-                  {c.map(x => <_CareerNode key={x[0]} x={x} fests={fests} />)}
-                </span>
-              ))}
-            </div>
+    );
+  };
+  return (
+    <div data-career-ladder className="duo-card cr-card" data-cr-layout={side ? "side" : "stack"}>
+      <dl className="cr-stats" data-claim="stat" data-billings={all.map(x => x[0]).join(" ")}>
+        <div><dt>Sets</dt><dd>{all.length}</dd></div>
+        <div><dt>{m.ladder.length === 1 ? "Festival" : "Festivals"}</dt><dd>{m.ladder.length}</dd></div>
+        <div><dt>Since</dt><dd>{m.years[0]}</dd></div>
+      </dl>
+      <div className="cr-grid">
+        <div aria-hidden="true" className="cr-axis">
+          {side && <span />}
+          <div className="cr-axis-years" style={{ gridTemplateColumns: cols }}>
+            {axis.map((y, i) => <span key={y} data-axis-year={y} className={m.years.includes(y) ? "on" : undefined}>{_crAxisLabel(y, i, n)}</span>)}
+          </div>
+        </div>
+        {m.ladder.map(row => (
+          <div key={row.br} data-ladder-row={row.br} className="cr-row">
+            <div className="cr-name">{row.label}</div>
+            {track(row)}
             {row.moves.map(mv => (
-              <div key={mv.ids.join(" ")} data-claim="move" data-billings={mv.ids.join(" ")} className="duo-body-s duo-ink2" style={{ fontWeight: 400, overflowWrap: "anywhere", display: showMoves ? "block" : "none" }}>{mv.text}</div>
+              <div key={mv.ids.join(" ")} data-claim="move" data-billings={mv.ids.join(" ")} className="cr-move" style={{ display: showMoves ? "block" : "none" }}>{mv.text}</div>
             ))}
           </div>
-        );
-      })}
+        ))}
+        {n > 1 && (
+          <div aria-hidden="true" className="cr-row cr-bars-row">
+            <div className="cr-name cr-bars-k">Sets a year</div>
+            <div className="cr-bars" style={{ gridTemplateColumns: cols }}>
+              {perYear.map((v, i) => <span key={i} className="cr-bar">{v ? <b>{v}</b> : null}<i style={{ height: v ? Math.max(5, Math.round(v / peak * 30)) : 0 }} /></span>)}
+            </div>
+          </div>
+        )}
+      </div>
+      <div className="cr-legend">
+        <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="var(--ink-2)" /></svg>a set</span>
+        <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4" fill="var(--ink-3)" /></svg>time TBA</span>
+        {all.some(x => x[9] === true) && <span style={{ color: "var(--signal-ink)" }}><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="var(--signal)" /></svg>main stage</span>}
+        {all.some(x => x[8] === true) && <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="var(--signal)" strokeWidth="2.5" /></svg>closed the stage</span>}
+        {all.some(x => x[4] && _crIsPartnerRole(x) && x[10].length) && <span>⊘ B2B</span>}
+      </div>
       {moveCount > 0 && (
-        <button data-career-moves-toggle aria-expanded={showMoves} onClick={() => setShowMoves(v => !v)} className="duo-body-s"
-          style={{ minHeight: 44, padding: 0, marginTop: 2, background: "transparent", border: "none", color: "var(--ink)", fontFamily: "inherit", fontWeight: 600, cursor: "pointer", textDecoration: "underline", textUnderlineOffset: 3 }}>
+        <button data-career-moves-toggle aria-expanded={showMoves} onClick={() => setShowMoves(v => !v)} className="cr-toggle">
           {showMoves ? "Hide stage by year" : "Show stage by year"}
         </button>
       )}
-      <div className="duo-body-s duo-ink3" style={{ fontWeight: 400, marginTop: 6, display: "flex", flexWrap: "wrap", columnGap: 12 }}>
-        <span>● a set</span><span>• time TBA</span>
-        {m.ladder.some(r => r.cells.some(c => c.some(x => x[9] === true))) && <span style={{ color: "var(--signal-ink)" }}>● main stage</span>}
-        {m.ladder.some(r => r.cells.some(c => c.some(x => x[8] === true))) && <span>◯ closed the stage</span>}
-        {m.ladder.some(r => r.cells.some(c => c.some(x => x[4] && _crIsPartnerRole(x) && x[10].length))) && <span>⊘ B2B</span>}
-      </div>
     </div>
   );
 }
@@ -506,7 +541,9 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
             </div>
           : <>
               <_CareerLadder m={m} fests={fests} />
-              {m.facts.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="duo-body-s" style={{ margin: "0 0 4px", fontWeight: 400 }}>{f.text}</p>)}
+              <div className="cr-facts">
+                {m.facts.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
+              </div>
             </>}
       </section>
     );
