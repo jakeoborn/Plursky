@@ -1,23 +1,32 @@
 {
   "id": "beyond-wonderland-socal-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/beyond-wonderland-socal-2023",
-    "title": "Beyond Wonderland SoCal 2023 Lineup - Mar 24 - 25, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/bw2023/",
+    "title": "Beyond Wonderland 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-03-14",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "53aaed28611478d69d7a65f6c2da8c0dc085135ca10e5cfb030ebedfdd18d79a",
-    "bytes": 2292
+    "sha256": "3f55cc70621ca7e1db25f93726b87abeffb31860d57f5a78d3c0f57e76298f1b",
+    "bytes": 5049
   },
   "printed": {
-    "days": {
-      "1": "Mar 24, 2023",
-      "2": "Mar 25, 2023"
+    "title": "Beyond Wonderland 2023",
+    "days": [
+      "Friday 24th Mar",
+      "Saturday 25th Mar"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "aa0df41b807a62b80148766f260fbf371c18f3ec163d0a82b9440bc82c89e967",
+      "sets": 100,
+      "pageOffset": -25200
     }
   },
   "datesFrom": {
@@ -29,11 +38,18 @@
     "evidence": "https://www.digitalmusicnews.com/2023/01/05/beyond-wonderland-socal-2023-lineup/",
     "published": "2023-01-05"
   },
-  "note": "JamBase's festival listing page, which prints the lineup by day; no publication date. JSTJR is listed on both days as printed.",
+  "note": "100 sets on 6 stages.",
   "verified": {
-    "billings": 102,
-    "inSourceText": true
+    "billings": 100,
+    "inSourceText": true,
+    "sets": 100
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Queen's Domain",
+    "Mad Hatter's Castle",
+    "Caterpillar's Garden",
+    "Cheshire Woods",
+    "The Looking Glass",
+    "Sea Of Wonder"
+  ]
 }

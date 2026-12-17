@@ -947,9 +947,6 @@ export const EDITIONS = {
   // Lineup only: these editions' set-times pages were never archived, so the
   // library carries their official lineup page (billing, and the day and
   // stage it printed) and no times (extract-insomniac-lineup.mjs).
-  "nocturnal-wonderland-2025": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2025", year: 2025,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-09-13", "Saturday"], ["2025-09-14", "Sunday"]] },
   "beyond-wonderland-socal-2024": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2024", year: 2024,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2024-03-22", "Friday"], ["2024-03-23", "Saturday"]] },

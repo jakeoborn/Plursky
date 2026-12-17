@@ -165,8 +165,11 @@ export function extract(id) {
   if (meta.format === "clashfinder") {
     const pages = [{ name: null, dir, text, url: source.url }, ...parts.map(pt => ({ name: pt.name, dir: pt.dir, text: pt.text, url: pt.source.url }))];
     for (const pg of pages) if (!/^https:\/\/clashfinder\.com\/m\/[\w-]+\/$/.test(pg.url) || hostOf(pg.url) !== "clashfinder.com") throw new Error(`${id}: a Clashfinder source must be a line-up view (clashfinder.com/m/<event>/)`);
-    const read = pages.map(pg => ({ ...pg, page: parseClashfinder(pg.text) }));
-    for (const { page: pp } of read) if (!pp.title.includes(String(ed.year)) && !pp.title.includes(`'${String(ed.year).slice(2)}`)) throw new Error(`${id}: the timetable's title "${pp.title}" does not name ${ed.year}`);
+    const read = pages.map(pg => { const hf = join(pg.dir, "source.html"); return { ...pg, page: parseClashfinder(pg.text, existsSync(hf) ? readFileSync(hf, "utf8") : "") }; });
+    // A title may give the year as two digits ("Lollapalooza Chile 25") when
+    // the page's own address names it in full (/m/lollapaloozachile2025/).
+    const namesYear = (t, url) => t.includes(String(ed.year)) || t.includes(`'${String(ed.year).slice(2)}`) || (new RegExp(`(^|\\s)${String(ed.year).slice(2)}$`).test(t.replace(/ Line-Up$/, "")) && url.includes(`${ed.year}/`));
+    for (const { page: pp, url } of read) if (!namesYear(pp.title, url)) throw new Error(`${id}: the timetable's title "${pp.title}" does not name ${ed.year}`);
     const page = { title: read[0].page.title, days: read.flatMap(r => r.page.days), twelveHour: read.some(r => r.page.twelveHour) };
     const headings = page.days.map(d => d.heading);
     if (new Set(headings).size !== headings.length) throw new Error(`${id}: two pages print the same day heading`);
@@ -351,7 +354,9 @@ export function extract(id) {
   // swaps one act for another. A timetable that prints an act by its
   // initials ("SCI" for String Cheese Incident) may also be read under the
   // lineup's name, when the printing is exactly the first letter of each of
-  // that name's words. The ledger lists them.
+  // that name's words. A timetable sorted by name may print a "The" band
+  // library-style ("Funk Hunters, The"); that printing is read under the
+  // lineup's "The Funk Hunters" too. The ledger lists them.
   const billingSpellings = ed.billingSpellings || {};
   if (Object.keys(billingSpellings).length) {
     const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
@@ -363,7 +368,8 @@ export function extract(id) {
       if (!lineup.has(to)) throw new Error(`${id}: billing spelling "${from}" maps to "${to}", which the lineup sheet does not bill`);
       if (lineup.has(from) || slug(from) === slug(to)) throw new Error(`${id}: billing spelling "${from}" is not a misspelling of "${to}"`);
       const initials = to.split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(w => w[0]).join("").toLowerCase();
-      if (editDistance(slug(from), slug(to)) > 2 && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
+      const inverted = /^The \S/.test(to) && from === `${to.slice(4)}, The`;
+      if (editDistance(slug(from), slug(to)) > 2 && !inverted && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
     }
     for (const r of rows) if (billingSpellings[r.artist]) r.artist = billingSpellings[r.artist];
   }

@@ -1,25 +1,24 @@
 {
   "id": "lollapalooza-chile-2024",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2024",
-    "title": "Lollapalooza Chile 2024",
-    "publisher": "Wikipedia (Spanish)",
-    "published": "2025-04-25",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2024",
+    "title": "Lollapalooza Chile 2024 Set Times & Lineup — March 15 - 17, 2024 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8caaef22bc8ce4c8f9568e45bcd2c9076ad71c2e40662a4122e3436b36a02ee9",
-    "bytes": 4128
+    "sha256": "ae02d5790aedc4b8e0c80de4bfe3ee241413ca9ed523e403b6489b9ab36304b1",
+    "bytes": 15168
   },
   "printed": {
     "days": {
-      "1": "Viernes 15 de marzo",
-      "2": "Sábado 16 de marzo",
-      "3": "Domingo 17 de marzo"
+      "1": "Friday, March 15",
+      "2": "Saturday, March 16",
+      "3": "Sunday, March 17"
     }
   },
   "datesFrom": {
@@ -31,17 +30,18 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-18T21:18:06Z rev 1386491244"
   },
-  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 25 April 2025), after the late cancellations and replacements; the Kidzapalooza children's stage is left out.",
+  "note": "108 sets on 6 stages (Alternative, Banco de Chile, Cenco Malls, Kidzapalooza, Lotus, Perry's); per day {1: 35, 2: 34, 3: 39}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (2).",
   "verified": {
-    "billings": 96,
-    "inSourceText": true
+    "billings": 107,
+    "inSourceText": true,
+    "sets": 108
   },
   "stageOrder": [
-    "Cenco Malls Stage",
-    "Banco de Chile Stage",
-    "Alternative Stage",
-    "Perry's Stage by Cenco Malls",
-    "Lotus Stage"
-  ],
-  "dropped": []
+    "Alternative",
+    "Banco de Chile",
+    "Cenco Malls",
+    "Kidzapalooza",
+    "Lotus",
+    "Perry's"
+  ]
 }

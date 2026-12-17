@@ -1,24 +1,24 @@
 {
   "id": "ultra-europe-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "fan_timetable",
-    "site": "festtimetable.com",
-    "url": "https://festtimetable.com/zh-CN/events/ultra-europe-2025/day-1/",
-    "title": "Ultra Europe 2025｜第1天时间表－7月11日(五)",
-    "publisher": "FestTimetable",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-europe-2025",
+    "title": "Ultra Europe 2025 Set Times & Lineup — July 11 - 13, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "82831c73d98cda4d347890c2f93245cda584c26596670a3640bb66d19396686b",
-    "bytes": 3495
+    "sha256": "8d66a3a492942b5f35485b97970146d738ab6355db5317d78f010795808d040f",
+    "bytes": 13649
   },
   "printed": {
     "days": {
-      "1": "7月11日(五)",
-      "2": "7月12日(六)",
-      "3": "7月13日(日)"
+      "1": "Friday, July 11",
+      "2": "Saturday, July 12",
+      "3": "Sunday, July 13"
     }
   },
   "datesFrom": {
@@ -30,16 +30,16 @@
     "evidence": "https://www.glasistre.hr/hrvatska/2025/07/14/bez-incidenata-zavrsila-ultra-u-splitu-part-se-nastavlja-na-otocima-1011876",
     "published": "2025-07-14"
   },
-  "note": "An independent timetable site's day-by-day running order by stage (Chinese-language pages; days 2 and 3 are the /day-2/ and /day-3/ pages beside this one, saved with it); the pages carry no date, set times are not used, and late changes may not be shown.",
+  "note": "81 sets on 4 stages (Main Stage, Oasis Stage, Resistance, UMF Radio Stage); per day {1: 28, 2: 27, 3: 26}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
     "billings": 81,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 81
   },
   "stageOrder": [
-    "ULTRA MAIN STAGE",
-    "RESISTANCE",
-    "UMF RADIO",
-    "OASIS"
-  ],
-  "dropped": []
+    "Main Stage",
+    "Oasis Stage",
+    "Resistance",
+    "UMF Radio Stage"
+  ]
 }

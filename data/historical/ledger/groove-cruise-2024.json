@@ -1,22 +1,29 @@
 {
   "id": "groove-cruise-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mp3-mag.com",
-    "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
-    "title": "Groove Cruise Celebrates 20 Years with Star-Studded Lineup Including John Summit, Diplo & More",
-    "publisher": "MP3 MAG",
-    "published": "2023-04-14",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/groovecruise2024/",
+    "title": "Groove Cruise 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-01-19",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e",
-    "bytes": 2306
+    "sha256": "ad4b56f8340222735555017b427e08ddda3bea92dc238fdc0c04ac105e3307bc",
+    "bytes": 16891
   },
   "printed": {
-    "days": null
+    "title": "Groove Cruise 2024",
+    "days": [
+      "Wednesday 24th January",
+      "Thursday 25th January",
+      "Friday 26th January",
+      "Saturday 27th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +34,33 @@
     "evidence": "https://uproxx.com/life/groove-cruise-20-anniversary-review/",
     "published": "2024-02-09"
   },
-  "note": "Full A-Z lineup (headliners, support, additional support) as announced in April 2023, with no days. Names are printed in capitals and are given in ordinary case with spelling as printed ('Tiesto', 'Pig&Dan'); 'Diplo presents Higher Ground' and 'John Summit presents Off The Grid' are kept as Diplo and John Summit (the takeovers are their own sets). Marie Vaunt and Max Styler are printed in two tiers and counted once. 'CЯISPY' is left out because it is billed with a Cyrillic look-alike letter. Saved text trimmed of an embedded social post and site navigation.",
+  "note": "320 sets on 18 stages.",
+  "emptyDays": [
+    "2024-01-28"
+  ],
   "verified": {
-    "billings": 70,
-    "inSourceText": true
+    "billings": 218,
+    "inSourceText": true,
+    "sets": 320
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Main Pool Deck 16 Artists",
+    "Theatre Deck 7 Artists",
+    "Atrium Deck 6 Artists",
+    "The Social Deck 6 Artists",
+    "The Cavern Deck 8 Artists",
+    "Q Texas Smokehouse Deck 6 Artists",
+    "Casino Deck 7 Artists",
+    "Laser Tag Silent Disco Deck 18 Artists",
+    "A-List Deck 8 Artists",
+    "Observation Lounge Deck 15 Artists and Activities",
+    "Deck 6 Activities",
+    "Casino Deck 7 Activities",
+    "Main Pool Deck 16 Activities",
+    "Le Bistro Deck 17 Activities",
+    "Deck 18 Activities",
+    "Deck 8 Activities",
+    "Great Stirrup Cay Stage 1",
+    "Great Stirrup Cay Stage 2"
+  ]
 }

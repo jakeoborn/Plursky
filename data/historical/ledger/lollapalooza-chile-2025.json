@@ -1,25 +1,24 @@
 {
   "id": "lollapalooza-chile-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2025",
-    "title": "Lollapalooza Chile 2025",
-    "publisher": "Wikipedia (Spanish)",
-    "published": "2026-03-05",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2025",
+    "title": "Lollapalooza Chile 2025 Set Times & Lineup — March 21 - 23, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8e15aa6e6b021ebae40bb5da6631e94cfea071d7ffe0a03052d3d24c46125881",
-    "bytes": 3810
+    "sha256": "fab71f62bc5568457babb2a920c24729e67037656a7960f8309801f22140f85f",
+    "bytes": 12491
   },
   "printed": {
     "days": {
-      "1": "Viernes 21 de marzo",
-      "2": "Sábado 22 de marzo",
-      "3": "Domingo 23 de marzo"
+      "1": "Friday, March 21",
+      "2": "Saturday, March 22",
+      "3": "Sunday, March 23"
     }
   },
   "datesFrom": {
@@ -31,16 +30,16 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-18T21:18:06Z rev 1386491244"
   },
-  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 5 March 2026), with Claudio Narea in place of Fontaines D.C.; the Kidzapalooza children's stage is left out.",
+  "note": "77 sets on 4 stages (Banco de Chile, Cenco Malls, Perry's, Smart Fit); per day {1: 25, 2: 26, 3: 26}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
     "billings": 77,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 77
   },
   "stageOrder": [
-    "Cenco Malls Stage",
-    "Banco de Chile Stage",
-    "Smart Fit Stage",
-    "Perry's Stage by Cenco Malls"
-  ],
-  "dropped": []
+    "Banco de Chile",
+    "Cenco Malls",
+    "Perry's",
+    "Smart Fit"
+  ]
 }

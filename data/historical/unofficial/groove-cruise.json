@@ -347,8 +347,7 @@
     "year": 2023,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-01-19",
@@ -365,10 +364,6 @@
       [
         "2023-01-22",
         "Sunday"
-      ],
-      [
-        "2023-01-23",
-        "Monday"
       ]
     ]
   },
@@ -378,8 +373,7 @@
     "year": 2024,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-01-24",
@@ -396,10 +390,6 @@
       [
         "2024-01-27",
         "Saturday"
-      ],
-      [
-        "2024-01-28",
-        "Sunday"
       ]
     ]
   },
@@ -496,8 +486,7 @@
     "year": 2026,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-01-22",
@@ -514,10 +503,6 @@
       [
         "2026-01-25",
         "Sunday"
-      ],
-      [
-        "2026-01-26",
-        "Monday"
       ]
     ]
   }

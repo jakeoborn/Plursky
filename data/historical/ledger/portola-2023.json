@@ -1,23 +1,23 @@
 {
   "id": "portola-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/portola-2023",
-    "title": "Portola 2023 Lineup - Sep 30 - Oct 1, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/portola-2023",
+    "title": "Portola 2023 Set Times & Lineup — Sep 30 - Oct 1, 2023 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "08795c84775f16e630a7ddab355258131b79b6cafe50c449b2d381f81636b166",
-    "bytes": 1264
+    "sha256": "320514552bcd29d87da3f161e774b0f90be5f069a66f2a600a77734556477838",
+    "bytes": 12656
   },
   "printed": {
     "days": {
-      "1": "Sep 30, 2023",
-      "2": "Oct 1, 2023"
+      "1": "Saturday, September 30",
+      "2": "Sunday, October 1"
     }
   },
   "datesFrom": {
@@ -29,11 +29,16 @@
     "evidence": "https://web.archive.org/web/20230925230633/https://portolamusicfestival.com/set-times/",
     "published": "2023-09-25"
   },
-  "note": "JamBase's festival listing, which prints the lineup under each date and names back-to-back sets as their separate artists (Chris Lake and Armand Van Helden played together); the page carries no publication date and later changes are not shown. Text saved from Exa's search extract of the page.",
+  "note": "63 sets on 4 stages (Crane Stage, Pier Stage, Ship Tent, Warehouse); per day {1: 32, 2: 31}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 62,
-    "inSourceText": true
+    "billings": 61,
+    "inSourceText": true,
+    "sets": 63
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Crane Stage",
+    "Pier Stage",
+    "Ship Tent",
+    "Warehouse"
+  ]
 }
