@@ -11,8 +11,9 @@
 // 2026-lightsallnight-com.imgix.net/2026/12/dac358a4-lan-lineup-day-locals-sizes-v4lan-lineup-11x17-1.jpg
 // Headings "WEDNESDAY DECEMBER 30TH" and "THURSDAY DECEMBER 31ST"; "ARTIST IN
 // ABC ORDER", so poster order is not billing rank and tier stays flat. Each
-// main act below carries the night the poster prints it under. The poster's
-// local-support rows are not added here. WTCHCRFT (from the earlier EDMTunes
+// main act below carries the night the poster prints it under. Eight of the
+// poster's local-support acts are listed (tier 1, the opener tier); its other 17 local slots
+// are held for identity review. WTCHCRFT (from the earlier EDMTunes
 // press relay, 2026-07-09) is absent from the organizer's current poster, so
 // it is not listed; absent, not cancelled. /schedule and /set-times return
 // 404 (read 2026-12-15).
@@ -47,9 +48,9 @@
     return { ...rest, stage: s[0], start: s[1], end: s[2], day: s[3] ?? act.day,
       bio: "Playing Lights All Night 2026." };
   };
-  const mk = (id, name, day) => scheduled({
+  const mk = (id, name, day, tier = 2) => scheduled({
     id, name, genre: "—", country: "—",
-    stage: null, day, start: "", end: "", tier: 2,
+    stage: null, day, start: "", end: "", tier,
     img: "linear-gradient(135deg, #f59e0b, #07031a)",
     bio: "Playing Lights All Night 2026. Stage and set time are not " +
          "published yet.",
@@ -95,6 +96,17 @@
     mk("lan-william-black", "William Black", 1),
     mk("lan-ydg", "YDG", 2),
     mk("lan-yousuke-yuk1matsu", "YØU$UKE YUK1MAT$U", 2),
+    // Local support (poster’s locals rows), tier 1 (the opener tier). Only acts with no existing
+    // artist record, no reviewed photo and no app photo-proxy match are listed;
+    // the poster’s other 17 local slots are held for identity review.
+    mk("lan-cjfnctn", "CJFNCTN", 1, 1),
+    mk("lan-digital-dre", "DIGITAL DRE", 1, 1),
+    mk("lan-director", "DIRECTOR.", 1, 1),
+    mk("lan-dj-foxy-b", "DJ FOXY B", 1, 1),
+    mk("lan-wu-tsu", "WU-TSU", 1, 1),
+    mk("lan-aminal", "AMINAL", 2, 1),
+    mk("lan-kuan", "KUAN.", 2, 1),
+    mk("lan-project-0mn1", "PROJECT 0MN1", 2, 1),
   ];
 
   const CONFIG = {
