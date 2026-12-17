@@ -1937,13 +1937,13 @@ function App() {
   return React.createElement(IOSDevice, {
     dark: statusBarStyle === "light"
   }, React.createElement("div", {
-    className: [state.tab === "home" && !state.artist ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
+    className: [state.tab === "home" && !state.artist || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
     style: {
       position: "absolute",
       inset: 0,
       display: "flex",
       flexDirection: "column",
-      paddingTop: state.tab === "home" && !state.artist ? 0 : "var(--top-pad, 54px)"
+      paddingTop: state.tab === "home" && !state.artist || state.tab === "landing" ? 0 : "var(--top-pad, 54px)"
     }
   }, !(state.tab === "home" && !state.artist) && state.tab !== "landing" && React.createElement(StatusStrip, null), React.createElement("div", {
     style: {
