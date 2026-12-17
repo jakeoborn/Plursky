@@ -399,8 +399,35 @@ const editEvent = (html, fn) => html.replace(/(<script type="application\/ld\+js
 const eventOf = (id) => { const m = pageOf(id).match(/<script type="application\/ld\+json">\s*(\{[\s\S]*?"MusicEvent"[\s\S]*?\})\s*<\/script>/); try { return m ? JSON.parse(m[1]) : null; } catch { return null; } };
 const withOffers = REG.find(e => eventOf(e.config.id)?.offers);
 const withOffersNoReading = REG.find(e => eventOf(e.config.id)?.offers && !festivalFacts(e.config.id)?.offer);
-const withReading = REG.find(e => eventOf(e.config.id)?.offers?.price);
-const withSoldOut = REG.find(e => eventOf(e.config.id)?.offers?.availability === 'https://schema.org/SoldOut');
+// The offer mutations need a page that shows a reading. Published readings
+// expire after OFFER_DAYS, so when none is current the fixture is a page with
+// a recorded reading put back in, in the generator's own wording.
+const fixturePages = new Map();
+const fixtureDay = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
+function showReading(html, rec) {
+  const fields = rec.availability === 'SoldOut' ? '' : `,\n$2"price": ${JSON.stringify(rec.price)},\n$2"priceCurrency": ${JSON.stringify(rec.currency)}`;
+  const line = rec.availability === 'SoldOut'
+    ? ` <span class="sub">Sold out when <a href="${esc(rec.url)}" rel="noopener">checked ${fixtureDay(rec.checked)}</a></span>`
+    : ` <span class="sub">${esc(rec.pass)}: ${esc(offerPriceText(rec))}, ${OFFER_FEES[rec.fees]}, <a href="${esc(rec.url)}" rel="noopener">checked ${fixtureDay(rec.checked)}</a></span>`;
+  return html
+    .replace(/("@type": "Offer",\n(\s*)"url": "[^"]+")/, `$1${fields},\n$2"availability": "https://schema.org/${rec.availability}"`)
+    .replace(/(<div><dt>Tickets<\/dt><dd><a [^>]*>Official tickets<\/a>)(<\/dd>)/, `$1${line}$2`);
+}
+function offerFixture(availability) {
+  const shown = REG.find(e => { const o = eventOf(e.config.id)?.offers; return availability === 'SoldOut' ? o?.availability === 'https://schema.org/SoldOut' : !!o?.price; });
+  if (shown) return shown;
+  const entry = REG.find(e => { const o = eventOf(e.config.id)?.offers; const rec = festivalFacts(e.config.id)?.offer; return o && !('availability' in o) && rec?.availability === availability; });
+  if (!entry) return null;
+  const html = showReading(pageOf(entry.config.id), festivalFacts(entry.config.id).offer);
+  const problems = checkPage(entry, html, { verified: verifiedIds.has(entry.config.id) });
+  if (problems.length) { fail(`offer fixture ${entry.config.id}: the reading put back in is flagged: ${problems[0]}`); return null; }
+  ok();
+  fixturePages.set(entry.config.id, html);
+  return entry;
+}
+const withReading = offerFixture('InStock');
+const withSoldOut = offerFixture('SoldOut');
 const withOrgUrl = REG.find(e => eventOf(e.config.id)?.organizer?.url);
 const endedWithTickets = REG.find(e => {
   const t = e.config.officialEvent && e.config.officialEvent.tickets, d = eventDates(e.config);
@@ -464,7 +491,7 @@ const mutants = [
 for (const [label, entry, mutate, shouldPass] of mutants) {
   if (!entry) { fail(`mutation "${label}": no fixture festival — the mutation cannot run`); continue; }
   const id = entry.config.id;
-  const base = pageOf(id);
+  const base = fixturePages.get(id) ?? pageOf(id);
   const mutated = mutate(base);
   if (mutated === base) { fail(`mutation "${label}" did not land on ${id}`); continue; }
   const problems = checkPage(byId(id), mutated, { verified: verifiedIds.has(id) });
