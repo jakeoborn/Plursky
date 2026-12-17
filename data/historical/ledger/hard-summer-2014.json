@@ -1,24 +1,23 @@
 {
   "id": "hard-summer-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "festivalsherpa.com",
-    "url": "https://www.festivalsherpa.com/hard-summer-2014-announces-complete-blockbuster-roster/",
-    "title": "HARD Summer 2014 Announces Complete Blockbuster Roster!",
-    "publisher": "Festival Sherpa",
-    "published": "2014-04-23",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/hard-summer-2014",
+    "title": "Hard Summer 2014 Set Times & Lineup — August 2 - 3, 2014 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6eb06a79f64ba673705f440d2943a3de06dcff75991371b9ad5024b96c616f93",
-    "bytes": 2306
+    "sha256": "c1fe185b0a27fc77438f3772de3a5ee13a0316ef156d31092d5b571706ef03e0",
+    "bytes": 16655
   },
   "printed": {
     "days": {
-      "1": "2 nd August, Saturday",
-      "2": "3 rd August, Sunday"
+      "1": "Saturday, August 2",
+      "2": "Sunday, August 3"
     }
   },
   "datesFrom": {
@@ -30,11 +29,22 @@
     "evidence": "https://www.billboard.com/music/music-news/the-beat-hard-summer-los-angeles-on-aug-2-3-6214153/",
     "published": "2014-08-08"
   },
-  "note": "Festival Sherpa's daily lineup as announced on 23 April 2014; later changes are not shown.",
-  "verified": {
-    "billings": 94,
-    "inSourceText": true
+  "note": "98 sets on 5 stages (Green Stage, HARD Stage, HARDER Stage, Pink Stage, Purple Stage); per day {1: 49, 2: 49}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billingSpellings": {
+    "Alex Perez": "ALIX PEREZ"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The timetable prints \"Alex Perez\" for the act the lineup bills as ALIX PEREZ; the page changes one letter.",
+  "verified": {
+    "billings": 98,
+    "inSourceText": true,
+    "sets": 98
+  },
+  "stageOrder": [
+    "Green Stage",
+    "HARD Stage",
+    "HARDER Stage",
+    "Pink Stage",
+    "Purple Stage"
+  ],
   "dropped": []
 }

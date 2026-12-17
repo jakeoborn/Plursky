@@ -1,26 +1,28 @@
 {
   "id": "outside-lands-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "riffmagazine.com",
-    "url": "https://riffmagazine.com/festivals/outside-lands-2021-daily-lineups/",
-    "title": "Outside Lands reveals daily lineups, 1-day tickets on sale Thursday",
-    "publisher": "RIFF Magazine",
-    "published": "2021-04-27",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sfoutsidelands2021/",
+    "title": "Outside Lands 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-10-21",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "96e492df92d60e883545ae0d46a353e2f2bc0a212c7c8938b3324dfbeb97f553",
-    "bytes": 1774
+    "sha256": "bb0d4f4d2163d7be810ca929d767b1311a8c4130a831240d0838d091813733a3",
+    "bytes": 7939
   },
   "printed": {
-    "days": {
-      "1": "Friday, Oct. 29",
-      "2": "Saturday, Oct. 30",
-      "3": "Sunday, Oct. 31"
-    }
+    "title": "Outside Lands 2021",
+    "days": [
+      "10/29/2021",
+      "10/30/2021",
+      "10/31/2021"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +33,381 @@
     "evidence": "https://web.archive.org/web/20211024181324/http://www.sfoutsidelands.com/",
     "published": "2021-10-24"
   },
-  "note": "RIFF Magazine's copy of the daily lineups as announced on 27 April 2021; later changes are not shown.",
+  "note": "154 sets on 9 stages. October 2021 dates; not outsidelands2021, which carries the old August dates.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Gastromagic",
+      "start": "14:10",
+      "end": "14:40",
+      "billing": "DRAMA & Melissa King",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Gastromagic",
+      "start": "15:30",
+      "end": "16:00",
+      "billing": "Wine & Cheese Burger Live Presented by Thrillist",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Gastromagic",
+      "start": "16:50",
+      "end": "17:20",
+      "billing": "EARTHGANG & Lauren Von Der Pool",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Gastromagic",
+      "start": "18:10",
+      "end": "18:40",
+      "billing": "Freestyle Verses with Crowns & Hops",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Grass Lands",
+      "start": "14:05",
+      "end": "14:35",
+      "billing": "The Soul Rebels",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Grass Lands",
+      "start": "15:20",
+      "end": "15:50",
+      "billing": "Where's the Kief? with Vanessa Lavorato",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Grass Lands",
+      "start": "16:40",
+      "end": "17:10",
+      "billing": "Brigadeiro It On! with Vanessa Lavorato",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Grass Lands",
+      "start": "18:00",
+      "end": "18:30",
+      "billing": "Salami Rose Joe Louis",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "12:00",
+      "end": "13:50",
+      "billing": "Roaming Magic",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "14:00",
+      "end": "14:20",
+      "billing": "Cocktail Demo with Mike Meehan as The 1970s Guy",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "15:05",
+      "end": "16:05",
+      "billing": "Jon Armstrong & Friends",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "16:25",
+      "end": "16:55",
+      "billing": "Bartees Strange",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "17:55",
+      "end": "18:10",
+      "billing": "Buttery Tipple Cocktail Demo",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "18:15",
+      "end": "18:40",
+      "billing": "Jon Armstrong & Friends",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 1,
+      "stage": "Cocktail Magic",
+      "start": "19:25",
+      "end": "20:25",
+      "billing": "Vandelux",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Gastromagic",
+      "start": "13:25",
+      "end": "13:55",
+      "billing": "Albert Hammond Jr. & Elizabeth Falkner",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Gastromagic",
+      "start": "14:40",
+      "end": "15:10",
+      "billing": "Preeti Mistry",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Gastromagic",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Beignets & Bounce with Katey Red and Brenda's Soul Food",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Gastromagic",
+      "start": "17:20",
+      "end": "17:50",
+      "billing": "Roy Choi",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Grass Lands",
+      "start": "12:40",
+      "end": "13:10",
+      "billing": "Banksia",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Grass Lands",
+      "start": "13:55",
+      "end": "14:25",
+      "billing": "Jazz Mafia",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Grass Lands",
+      "start": "15:10",
+      "end": "15:40",
+      "billing": "Solonje Burnett - Achieving Homeostasis with Special Guests",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Grass Lands",
+      "start": "16:30",
+      "end": "17:00",
+      "billing": "Doug Benson",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Grass Lands",
+      "start": "17:50",
+      "end": "18:30",
+      "billing": "Nancy Whang",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "Roaming Magic",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "12:45",
+      "end": "13:05",
+      "billing": "Silver Girls Cocktail Demo",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "13:50",
+      "end": "14:20",
+      "billing": "Jon Armstrong & Friends",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "15:05",
+      "end": "15:25",
+      "billing": "Cocktails with The(Drag) Golden Girls",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "16:20",
+      "end": "17:05",
+      "billing": "AMORPHOUS",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "17:55",
+      "end": "18:25",
+      "billing": "Jon Armstrong & Friends",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 2,
+      "stage": "Cocktail Magic",
+      "start": "19:30",
+      "end": "20:25",
+      "billing": "ZEBUEL",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Gastromagic",
+      "start": "13:25",
+      "end": "13:55",
+      "billing": "Scarypoolparty & Eitan Bernath",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Gastromagic",
+      "start": "15:55",
+      "end": "16:25",
+      "billing": "Kwame Onwuachi",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Gastromagic",
+      "start": "17:10",
+      "end": "17:40",
+      "billing": "Hard French and Humphry Solocombe: Sunday Sundae",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Grass Lands",
+      "start": "13:30",
+      "end": "14:00",
+      "billing": "Jazz Mafi",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Grass Lands",
+      "start": "14:45",
+      "end": "15:15",
+      "billing": "Ngaio Bealum",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Grass Lands",
+      "start": "16:05",
+      "end": "16:35",
+      "billing": "Resistance Revival Chorus",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Grass Lands",
+      "start": "17:35",
+      "end": "18:05",
+      "billing": "The Gateway Show",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Roaming Magic",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "13:05",
+      "end": "13:25",
+      "billing": "Cocktail Demo with Mike Meehan as Frankenstein's Monster",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "14:20",
+      "end": "14:50",
+      "billing": "Jon Armstrong & Friends",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "15:45",
+      "end": "16:15",
+      "billing": "Neal Francis",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "17:10",
+      "end": "17:40",
+      "billing": "Jon Armstrong & Friends",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "17:55",
+      "end": "18:15",
+      "billing": "Frank & Vlad's Cocktail Demo",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    },
+    {
+      "day": 3,
+      "stage": "Cocktail Magic",
+      "start": "18:25",
+      "end": "19:25",
+      "billing": "ZEBUEL",
+      "why": "GastroMagic and Cocktail Magic are the festival's food-and-drink stages and Grass Lands its cannabis-themed stage; their timetables mix cooking and cocktail demos, talks and comedy with the odd music set, so they are left out as not music stages"
+    }
+  ],
   "verified": {
-    "billings": 76,
-    "inSourceText": true
+    "billings": 109,
+    "inSourceText": true,
+    "sets": 109
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Lands End",
+    "Twin Peaks",
+    "Sutro",
+    "Panhandle",
+    "Soma Tent",
+    "The House by Heineken"
+  ],
   "dropped": []
 }

@@ -5,7 +5,7 @@
  "year": 2021,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,318 +18,31 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "countdown-nye-2021:the-mothership",
+   "name": "The Mothership"
+  },
+  {
+   "id": "countdown-nye-2021:the-nebula",
+   "name": "The Nebula"
+  },
+  {
+   "id": "countdown-nye-2021:area-51",
+   "name": "Area 51"
+  },
+  {
+   "id": "countdown-nye-2021:twilight-zone",
+   "name": "Twilight Zone"
+  }
+ ],
  "artists": [
   {
-   "id": "countdown-nye-2021:4b",
-   "name": "4B",
-   "key": "4b",
+   "id": "countdown-nye-2021:tsu-nami",
+   "name": "Tsu Nami",
+   "key": "tsu-nami",
    "performers": [
-    "4b"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
-   "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:acraze",
-   "name": "ACRAZE",
-   "key": "acraze",
-   "performers": [
-    "acraze"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
-   "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:ardalan",
-   "name": "Ardalan",
-   "key": "ardalan",
-   "performers": [
-    "ardalan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:audien",
-   "name": "Audien",
-   "key": "audien",
-   "performers": [
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:black-v-neck",
-   "name": "Black V Neck",
-   "key": "black-v-neck",
-   "performers": [
-    "black-v-neck"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:boogie-t",
-   "name": "Boogie T",
-   "key": "boogie-t",
-   "performers": [
-    "boogie-t"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:dirt-monkey",
-   "name": "Dirt Monkey",
-   "key": "dirt-monkey",
-   "performers": [
-    "dirt-monkey"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:corrupt-uk",
-   "name": "Corrupt (UK)",
-   "key": "corrupt-uk",
-   "performers": [
-    "corrupt-uk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:dack-janiels",
-   "name": "Dack Janiels",
-   "key": "dack-janiels",
-   "performers": [
-    "dack-janiels"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:dion-timmer",
-   "name": "Dion Timmer",
-   "key": "dion-timmer",
-   "performers": [
-    "dion-timmer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:effin",
-   "name": "Effin",
-   "key": "effin",
-   "performers": [
-    "effin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:kai-wachi",
-   "name": "Kai Wachi",
-   "key": "kai-wachi",
-   "performers": [
-    "kai-wachi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:lil-texas",
-   "name": "Lil Texas",
-   "key": "lil-texas",
-   "performers": [
-    "lil-texas"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:lp-giobbi",
-   "name": "LP Giobbi",
-   "key": "lp-giobbi",
-   "performers": [
-    "lp-giobbi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:luke-andy",
-   "name": "Luke Andy",
-   "key": "luke-andy",
-   "performers": [
-    "luke-andy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:matroda",
-   "name": "Matroda",
-   "key": "matroda",
-   "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:mitis",
-   "name": "MitiS",
-   "key": "mitis",
-   "performers": [
-    "mitis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:nala",
-   "name": "Nala",
-   "key": "nala",
-   "performers": [
-    "nala"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:party-favor",
-   "name": "Party Favor",
-   "key": "party-favor",
-   "performers": [
-    "party-favor"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:pauline-herr",
-   "name": "Pauline Herr",
-   "key": "pauline-herr",
-   "performers": [
-    "pauline-herr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tsu-nami"
    ]
   },
   {
@@ -338,128 +51,6 @@
    "key": "phonon",
    "performers": [
     "phonon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
-   "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:rl-grime",
-   "name": "RL Grime",
-   "key": "rl-grime",
-   "performers": [
-    "rl-grime"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:rome-in-silver",
-   "name": "Rome in Silver",
-   "key": "rome-in-silver",
-   "performers": [
-    "rome-in-silver"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:sage-armstrong",
-   "name": "Sage Armstrong",
-   "key": "sage-armstrong",
-   "performers": [
-    "sage-armstrong"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:saymyname",
-   "name": "SayMyName",
-   "key": "saymyname",
-   "performers": [
-    "saymyname"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:secret-recipe",
-   "name": "Secret Recipe",
-   "key": "secret-recipe",
-   "performers": [
-    "secret-recipe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:so-tuff-so-cute",
-   "name": "So Tuff So Cute",
-   "key": "so-tuff-so-cute",
-   "performers": [
-    "so-tuff-so-cute"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:subdocta",
-   "name": "SubDocta",
-   "key": "subdocta",
-   "performers": [
-    "subdocta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
-   "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -468,63 +59,6 @@
    "key": "syence",
    "performers": [
     "syence"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
-   "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:tsu-nami",
-   "name": "Tsu Nami",
-   "key": "tsu-nami",
-   "performers": [
-    "tsu-nami"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:wax-motif",
-   "name": "Wax Motif",
-   "key": "wax-motif",
-   "performers": [
-    "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -533,11 +67,78 @@
    "key": "william-black",
    "performers": [
     "william-black"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:acraze",
+   "name": "Acraze",
+   "key": "acraze",
+   "performers": [
+    "acraze"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:4b",
+   "name": "4B",
+   "key": "4b",
+   "performers": [
+    "4b"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:nghtmre",
+   "name": "Nghtmre",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:pauline-herr",
+   "name": "Pauline Herr",
+   "key": "pauline-herr",
+   "performers": [
+    "pauline-herr"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:rome-in-silver",
+   "name": "Rome In Silver",
+   "key": "rome-in-silver",
+   "performers": [
+    "rome-in-silver"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:effin",
+   "name": "Effin",
+   "key": "effin",
+   "performers": [
+    "effin"
    ]
   },
   {
@@ -546,76 +147,215 @@
    "key": "wuki",
    "performers": [
     "wuki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "countdown-nye-2021:3lau",
-   "name": "3LAU",
-   "key": "3lau",
+   "id": "countdown-nye-2021:so-tuff-so-cute",
+   "name": "So Tuff So Cute",
+   "key": "so-tuff-so-cute",
    "performers": [
-    "3lau"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "so-tuff-so-cute"
    ]
   },
   {
-   "id": "countdown-nye-2021:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
+   "id": "countdown-nye-2021:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
    "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "party-favor"
    ]
   },
   {
-   "id": "countdown-nye-2021:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "countdown-nye-2021:mitis",
+   "name": "Mitis",
+   "key": "mitis",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mitis"
    ]
   },
   {
-   "id": "countdown-nye-2021:blunts-and-blondes",
-   "name": "Blunts & Blondes",
-   "key": "blunts-and-blondes",
+   "id": "countdown-nye-2021:saymyname",
+   "name": "Saymyname",
+   "key": "saymyname",
    "performers": [
-    "blunts-and-blondes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "saymyname"
    ]
   },
   {
-   "id": "countdown-nye-2021:borgore",
-   "name": "Borgore",
-   "key": "borgore",
+   "id": "countdown-nye-2021:troyboi",
+   "name": "Troyboi",
+   "key": "troyboi",
    "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "troyboi"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:secret-recipe",
+   "name": "Secret Recipe",
+   "key": "secret-recipe",
+   "performers": [
+    "secret-recipe"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:dack-janiels",
+   "name": "Dack Janiels",
+   "key": "dack-janiels",
+   "performers": [
+    "dack-janiels"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:subdocta",
+   "name": "Subdocta",
+   "key": "subdocta",
+   "performers": [
+    "subdocta"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:lil-texas",
+   "name": "Lil Texas",
+   "key": "lil-texas",
+   "performers": [
+    "lil-texas"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:dion-timmer",
+   "name": "Dion Timmer",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:boogie-t-b2b-dirt-monkey",
+   "name": "Boogie T b2b Dirt Monkey",
+   "key": "boogie-t-b2b-dirt-monkey",
+   "performers": [
+    "boogie-t",
+    "dirt-monkey"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:luke-andy",
+   "name": "Luke Andy",
+   "key": "luke-andy",
+   "performers": [
+    "luke-andy"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:nala",
+   "name": "Nala",
+   "key": "nala",
+   "performers": [
+    "nala"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:black-v-neck",
+   "name": "Black V Neck",
+   "key": "black-v-neck",
+   "performers": [
+    "black-v-neck"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:corrupt-uk",
+   "name": "Corrupt UK",
+   "key": "corrupt-uk",
+   "performers": [
+    "corrupt-uk"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:sage-armstrong",
+   "name": "Sage Armstrong",
+   "key": "sage-armstrong",
+   "performers": [
+    "sage-armstrong"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:ardalan",
+   "name": "Ardalan",
+   "key": "ardalan",
+   "performers": [
+    "ardalan"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
    ]
   },
   {
@@ -624,50 +364,6 @@
    "key": "capozzi",
    "performers": [
     "capozzi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:chee",
-   "name": "Chee",
-   "key": "chee",
-   "performers": [
-    "chee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:chomppa",
-   "name": "Chomppa",
-   "key": "chomppa",
-   "performers": [
-    "chomppa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:claptone",
-   "name": "Claptone",
-   "key": "claptone",
-   "performers": [
-    "claptone"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -676,180 +372,6 @@
    "key": "crystal-skies",
    "performers": [
     "crystal-skies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:deadmau5",
-   "name": "deadmau5",
-   "key": "deadmau5",
-   "performers": [
-    "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:diplo",
-   "name": "Diplo",
-   "key": "diplo",
-   "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:dot",
-   "name": "dot",
-   "key": "dot",
-   "performers": [
-    "dot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
-   "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:g-jones",
-   "name": "G Jones",
-   "key": "g-jones",
-   "performers": [
-    "g-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:hint-of-lavender",
-   "name": "Hint of Lavender",
-   "key": "hint-of-lavender",
-   "performers": [
-    "hint-of-lavender"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:jason-ross",
-   "name": "Jason Ross",
-   "key": "jason-ross",
-   "performers": [
-    "jason-ross"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:j-worra",
-   "name": "J. Worra",
-   "key": "j-worra",
-   "performers": [
-    "j-worra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:kaivon",
-   "name": "Kaivon",
-   "key": "kaivon",
-   "performers": [
-    "kaivon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:lee-foss",
-   "name": "Lee Foss",
-   "key": "lee-foss",
-   "performers": [
-    "lee-foss"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
-   "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -858,128 +380,14 @@
    "key": "lost-kings",
    "performers": [
     "lost-kings"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "countdown-nye-2021:lsdream",
-   "name": "LSDREAM",
-   "key": "lsdream",
+   "id": "countdown-nye-2021:3lau",
+   "name": "3Lau",
+   "key": "3lau",
    "performers": [
-    "lsdream"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:lucati",
-   "name": "Lucati",
-   "key": "lucati",
-   "performers": [
-    "lucati"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:major-lazer",
-   "name": "Major Lazer",
-   "key": "major-lazer",
-   "performers": [
-    "major-lazer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:manila-killa",
-   "name": "Manila Killa",
-   "key": "manila-killa",
-   "performers": [
-    "manila-killa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:meen",
-   "name": "MEEN",
-   "key": "meen",
-   "performers": [
-    "meen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:nurko",
-   "name": "Nurko",
-   "key": "nurko",
-   "performers": [
-    "nurko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:of-the-trees",
-   "name": "Of The Trees",
-   "key": "of-the-trees",
-   "performers": [
-    "of-the-trees"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:reaper",
-   "name": "Reaper",
-   "key": "reaper",
-   "performers": [
-    "reaper"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2021:rezz",
-   "name": "Rezz",
-   "key": "rezz",
-   "performers": [
-    "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "3lau"
    ]
   },
   {
@@ -988,24 +396,206 @@
    "key": "showtek",
    "performers": [
     "showtek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "countdown-nye-2021:sidepiece",
-   "name": "SIDEPIECE",
-   "key": "sidepiece",
+   "id": "countdown-nye-2021:jason-ross",
+   "name": "Jason Ross",
+   "key": "jason-ross",
    "performers": [
-    "sidepiece"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jason-ross"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:deadmau5",
+   "name": "Deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:zookeper",
+   "name": "Zookeper",
+   "key": "zookeper",
+   "performers": [
+    "zookeper"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:dot",
+   "name": "Dot",
+   "key": "dot",
+   "performers": [
+    "dot"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:nurko",
+   "name": "Nurko",
+   "key": "nurko",
+   "performers": [
+    "nurko"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:kaivon",
+   "name": "Kaivon",
+   "key": "kaivon",
+   "performers": [
+    "kaivon"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:manila-killa",
+   "name": "Manila Killa",
+   "key": "manila-killa",
+   "performers": [
+    "manila-killa"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:rezz",
+   "name": "Rezz",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:chomppa",
+   "name": "Chomppa",
+   "key": "chomppa",
+   "performers": [
+    "chomppa"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:reaper",
+   "name": "Reaper",
+   "key": "reaper",
+   "performers": [
+    "reaper"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:chee",
+   "name": "Chee",
+   "key": "chee",
+   "performers": [
+    "chee"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:of-the-trees",
+   "name": "Of The Trees",
+   "key": "of-the-trees",
+   "performers": [
+    "of-the-trees"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:lsdream",
+   "name": "LSDream",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:hint-of-lavender",
+   "name": "Hint of Lavender",
+   "key": "hint-of-lavender",
+   "performers": [
+    "hint-of-lavender"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:meen",
+   "name": "Meen",
+   "key": "meen",
+   "performers": [
+    "meen"
    ]
   },
   {
@@ -1014,49 +604,697 @@
    "key": "westend",
    "performers": [
     "westend"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "countdown-nye-2021:zookeper",
-   "name": "Zookëper",
-   "key": "zookeper",
+   "id": "countdown-nye-2021:lucati",
+   "name": "Lucati",
+   "key": "lucati",
    "performers": [
-    "zookeper"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lucati"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:sidepiece",
+   "name": "Sidepiece",
+   "key": "sidepiece",
+   "performers": [
+    "sidepiece"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:lee-foss",
+   "name": "Lee Foss",
+   "key": "lee-foss",
+   "performers": [
+    "lee-foss"
+   ]
+  },
+  {
+   "id": "countdown-nye-2021:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:1600:tsu-nami",
+   "artistId": "countdown-nye-2021:tsu-nami",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "16:00",
+   "end": "16:55"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:1655:phonon",
+   "artistId": "countdown-nye-2021:phonon",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:1755:syence",
+   "artistId": "countdown-nye-2021:syence",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "17:55",
+   "end": "18:50"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:1850:william-black",
+   "artistId": "countdown-nye-2021:william-black",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "18:50",
+   "end": "19:45"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:1945:acraze",
+   "artistId": "countdown-nye-2021:acraze",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:2045:audien",
+   "artistId": "countdown-nye-2021:audien",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:2145:4b",
+   "artistId": "countdown-nye-2021:4b",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:2245:nghtmre",
+   "artistId": "countdown-nye-2021:nghtmre",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:0001:alan-walker",
+   "artistId": "countdown-nye-2021:alan-walker",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "00:01",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-mothership:0100:tiesto",
+   "artistId": "countdown-nye-2021:tiesto",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:1600:pauline-herr",
+   "artistId": "countdown-nye-2021:pauline-herr",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:1700:rome-in-silver",
+   "artistId": "countdown-nye-2021:rome-in-silver",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:1800:effin",
+   "artistId": "countdown-nye-2021:effin",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:1900:wuki",
+   "artistId": "countdown-nye-2021:wuki",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:2000:so-tuff-so-cute",
+   "artistId": "countdown-nye-2021:so-tuff-so-cute",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:2100:party-favor",
+   "artistId": "countdown-nye-2021:party-favor",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:2200:mitis",
+   "artistId": "countdown-nye-2021:mitis",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:2300:saymyname",
+   "artistId": "countdown-nye-2021:saymyname",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:0001:troyboi",
+   "artistId": "countdown-nye-2021:troyboi",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "00:01",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:the-nebula:0100:rl-grime",
+   "artistId": "countdown-nye-2021:rl-grime",
+   "day": 1,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:1600:secret-recipe",
+   "artistId": "countdown-nye-2021:secret-recipe",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:1700:dack-janiels",
+   "artistId": "countdown-nye-2021:dack-janiels",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:1800:level-up",
+   "artistId": "countdown-nye-2021:level-up",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:1900:subdocta",
+   "artistId": "countdown-nye-2021:subdocta",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:2000:lil-texas",
+   "artistId": "countdown-nye-2021:lil-texas",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:2100:dion-timmer",
+   "artistId": "countdown-nye-2021:dion-timmer",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:2200:kai-wachi",
+   "artistId": "countdown-nye-2021:kai-wachi",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:2300:boogie-t-b2b-dirt-monkey",
+   "artistId": "countdown-nye-2021:boogie-t-b2b-dirt-monkey",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:0001:riot-ten",
+   "artistId": "countdown-nye-2021:riot-ten",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "00:01",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:area-51:0100:subtronics",
+   "artistId": "countdown-nye-2021:subtronics",
+   "day": 1,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:1600:luke-andy",
+   "artistId": "countdown-nye-2021:luke-andy",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:1700:nala",
+   "artistId": "countdown-nye-2021:nala",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:1800:black-v-neck",
+   "artistId": "countdown-nye-2021:black-v-neck",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:1900:corrupt-uk",
+   "artistId": "countdown-nye-2021:corrupt-uk",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:2000:sage-armstrong",
+   "artistId": "countdown-nye-2021:sage-armstrong",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:2100:lp-giobbi",
+   "artistId": "countdown-nye-2021:lp-giobbi",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:2200:matroda",
+   "artistId": "countdown-nye-2021:matroda",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:2300:ardalan",
+   "artistId": "countdown-nye-2021:ardalan",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:0000:wax-motif",
+   "artistId": "countdown-nye-2021:wax-motif",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d1:twilight-zone:0100:ac-slater",
+   "artistId": "countdown-nye-2021:ac-slater",
+   "day": 1,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:1700:capozzi",
+   "artistId": "countdown-nye-2021:capozzi",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:1800:crystal-skies",
+   "artistId": "countdown-nye-2021:crystal-skies",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:1900:lost-kings",
+   "artistId": "countdown-nye-2021:lost-kings",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:2000:3lau",
+   "artistId": "countdown-nye-2021:3lau",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:2100:showtek",
+   "artistId": "countdown-nye-2021:showtek",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:2200:jason-ross",
+   "artistId": "countdown-nye-2021:jason-ross",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:2300:afrojack",
+   "artistId": "countdown-nye-2021:afrojack",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:0000:major-lazer",
+   "artistId": "countdown-nye-2021:major-lazer",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-mothership:0100:deadmau5",
+   "artistId": "countdown-nye-2021:deadmau5",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-mothership",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:1600:zookeper",
+   "artistId": "countdown-nye-2021:zookeper",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:1700:dot",
+   "artistId": "countdown-nye-2021:dot",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:1800:nurko",
+   "artistId": "countdown-nye-2021:nurko",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:1900:kaivon",
+   "artistId": "countdown-nye-2021:kaivon",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:2000:manila-killa",
+   "artistId": "countdown-nye-2021:manila-killa",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:2100:flosstradamus",
+   "artistId": "countdown-nye-2021:flosstradamus",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:2200:a-trak",
+   "artistId": "countdown-nye-2021:a-trak",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:2300:flux-pavilion",
+   "artistId": "countdown-nye-2021:flux-pavilion",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:0000:kayzo",
+   "artistId": "countdown-nye-2021:kayzo",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:the-nebula:0100:rezz",
+   "artistId": "countdown-nye-2021:rezz",
+   "day": 2,
+   "stageId": "countdown-nye-2021:the-nebula",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:1600:chomppa",
+   "artistId": "countdown-nye-2021:chomppa",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:1715:reaper",
+   "artistId": "countdown-nye-2021:reaper",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:1830:chee",
+   "artistId": "countdown-nye-2021:chee",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:1945:of-the-trees",
+   "artistId": "countdown-nye-2021:of-the-trees",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:2100:lsdream",
+   "artistId": "countdown-nye-2021:lsdream",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:2200:blunts-and-blondes",
+   "artistId": "countdown-nye-2021:blunts-and-blondes",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:2300:g-jones",
+   "artistId": "countdown-nye-2021:g-jones",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:0000:borgore",
+   "artistId": "countdown-nye-2021:borgore",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:area-51:0100:liquid-stranger",
+   "artistId": "countdown-nye-2021:liquid-stranger",
+   "day": 2,
+   "stageId": "countdown-nye-2021:area-51",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:1600:hint-of-lavender",
+   "artistId": "countdown-nye-2021:hint-of-lavender",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:1715:meen",
+   "artistId": "countdown-nye-2021:meen",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:1815:westend",
+   "artistId": "countdown-nye-2021:westend",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:1915:lucati",
+   "artistId": "countdown-nye-2021:lucati",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:2015:j-worra",
+   "artistId": "countdown-nye-2021:j-worra",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:2115:sidepiece",
+   "artistId": "countdown-nye-2021:sidepiece",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:2215:diplo",
+   "artistId": "countdown-nye-2021:diplo",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:2330:lee-foss",
+   "artistId": "countdown-nye-2021:lee-foss",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2021:d2:twilight-zone:0045:claptone",
+   "artistId": "countdown-nye-2021:claptone",
+   "day": 2,
+   "stageId": "countdown-nye-2021:twilight-zone",
+   "start": "00:45",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/countdown-nye-2021",
-   "title": "Countdown NYE 2021 Lineup - Dec 31, 2021 - Jan 1, 2022",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/countdown2021/",
+   "title": "Countdown NYE 2021 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2021-12-27",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "e6808d949ca77a76439d77ec886df8dd76059275d88cbe790c0c993cd8287bfc",
-   "bytes": 1594
+   "sha256": "8b7552b10f7fcb7737269003b838241848bec464bc00f7c17938a5544f3477ea",
+   "bytes": 4803
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/countdown-nye-2021",
-    "fetchedAt": "2026-12-03",
-    "sha256": "e6808d949ca77a76439d77ec886df8dd76059275d88cbe790c0c993cd8287bfc"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/countdown2021/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "8b7552b10f7fcb7737269003b838241848bec464bc00f7c17938a5544f3477ea"
    }
   ]
  }

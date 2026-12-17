@@ -5,7 +5,7 @@
  "year": 2010,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,71 +13,139 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "name": "Caterpillar's Garden"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:chess-village",
+   "name": "Chess Village"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:lagoon-stage",
+   "name": "Lagoon Stage"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:madhatter-s-big-top-tent",
+   "name": "Madhatter's Big Top Tent"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:queen-s-domain",
+   "name": "Queen's Domain"
+  }
+ ],
  "artists": [
   {
-   "id": "beyond-wonderland-socal-2010:sander-van-doorn",
-   "name": "Sander van Doorn",
-   "key": "sander-van-doorn",
+   "id": "beyond-wonderland-socal-2010:kry-lon",
+   "name": "Kry-Lon",
+   "key": "kry-lon",
    "performers": [
-    "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kry-lon"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2010:paul-van-dyk",
-   "name": "Paul van Dyk",
-   "key": "paul-van-dyk",
+   "id": "beyond-wonderland-socal-2010:star-eyes",
+   "name": "Star Eyes",
+   "key": "star-eyes",
    "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "star-eyes"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2010:groove-armada",
-   "name": "Groove Armada",
-   "key": "groove-armada",
+   "id": "beyond-wonderland-socal-2010:harvard-bass",
+   "name": "Harvard Bass",
+   "key": "harvard-bass",
    "performers": [
-    "groove-armada"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "harvard-bass"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2010:robbie-rivera",
-   "name": "Robbie Rivera",
-   "key": "robbie-rivera",
+   "id": "beyond-wonderland-socal-2010:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
    "performers": [
-    "robbie-rivera"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "12th-planet"
    ]
   },
   {
    "id": "beyond-wonderland-socal-2010:caspa",
-   "name": "Caspa",
+   "name": "CASPA",
    "key": "caspa",
    "performers": [
     "caspa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:ac-slater",
+   "name": "AC Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:brodinski",
+   "name": "Brodinski",
+   "key": "brodinski",
+   "performers": [
+    "brodinski"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:surkin",
+   "name": "Surkin",
+   "key": "surkin",
+   "performers": [
+    "surkin"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:2-cent",
+   "name": "2 Cent",
+   "key": "2-cent",
+   "performers": [
+    "2-cent"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:subflo",
+   "name": "Subflo",
+   "key": "subflo",
+   "performers": [
+    "subflo"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:crissy-criss",
+   "name": "Crissy Criss",
+   "key": "crissy-criss",
+   "performers": [
+    "crissy-criss"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:bailey",
+   "name": "Bailey",
+   "key": "bailey",
+   "performers": [
+    "bailey"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:dj-ss",
+   "name": "DJ SS",
+   "key": "dj-ss",
+   "performers": [
+    "dj-ss"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
    ]
   },
   {
@@ -86,11 +154,70 @@
    "key": "pendulum",
    "performers": [
     "pendulum"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:noisia",
+   "name": "Noisia",
+   "key": "noisia",
+   "performers": [
+    "noisia"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:goldie",
+   "name": "Goldie",
+   "key": "goldie",
+   "performers": [
+    "goldie"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:lenny-vega",
+   "name": "Lenny Vega",
+   "key": "lenny-vega",
+   "performers": [
+    "lenny-vega"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:dj-bunny",
+   "name": "DJ Bunny",
+   "key": "dj-bunny",
+   "performers": [
+    "dj-bunny"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:donald-glaude",
+   "name": "Donald Glaude",
+   "key": "donald-glaude",
+   "performers": [
+    "donald-glaude"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:tocadisco",
+   "name": "Tocadisco",
+   "key": "tocadisco",
+   "performers": [
+    "tocadisco"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:manufactured-superstars",
+   "name": "Manufactured Superstars",
+   "key": "manufactured-superstars",
+   "performers": [
+    "manufactured-superstars"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:joaquin-bamaca",
+   "name": "Joaquin Bamaca",
+   "key": "joaquin-bamaca",
+   "performers": [
+    "joaquin-bamaca"
    ]
   },
   {
@@ -99,37 +226,368 @@
    "key": "wippenberg",
    "performers": [
     "wippenberg"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:christopher-lawrence",
+   "name": "Christopher Lawrence",
+   "key": "christopher-lawrence",
+   "performers": [
+    "christopher-lawrence"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:sander-van-doorn",
+   "name": "Sander van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:jason-blakemore",
+   "name": "Jason Blakemore",
+   "key": "jason-blakemore",
+   "performers": [
+    "jason-blakemore"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:john-dahlback",
+   "name": "John Dahlbäck",
+   "key": "john-dahlback",
+   "performers": [
+    "john-dahlback"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:sander-kleinenberg",
+   "name": "Sander Kleinenberg",
+   "key": "sander-kleinenberg",
+   "performers": [
+    "sander-kleinenberg"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:bart-b-more",
+   "name": "Bart B More",
+   "key": "bart-b-more",
+   "performers": [
+    "bart-b-more"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:robbie-rivera",
+   "name": "Robbie Rivera",
+   "key": "robbie-rivera",
+   "performers": [
+    "robbie-rivera"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:groove-armada",
+   "name": "Groove Armada",
+   "key": "groove-armada",
+   "performers": [
+    "groove-armada"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:1900:kry-lon",
+   "artistId": "beyond-wonderland-socal-2010:kry-lon",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2000:star-eyes",
+   "artistId": "beyond-wonderland-socal-2010:star-eyes",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2100:harvard-bass",
+   "artistId": "beyond-wonderland-socal-2010:harvard-bass",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2200:12th-planet",
+   "artistId": "beyond-wonderland-socal-2010:12th-planet",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:2300:caspa",
+   "artistId": "beyond-wonderland-socal-2010:caspa",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "23:00",
+   "end": "00:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:0015:ac-slater",
+   "artistId": "beyond-wonderland-socal-2010:ac-slater",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "00:15",
+   "end": "01:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:0130:brodinski",
+   "artistId": "beyond-wonderland-socal-2010:brodinski",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:caterpillar-s-garden:0300:surkin",
+   "artistId": "beyond-wonderland-socal-2010:surkin",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:caterpillar-s-garden",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:1900:2-cent",
+   "artistId": "beyond-wonderland-socal-2010:2-cent",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:2000:subflo",
+   "artistId": "beyond-wonderland-socal-2010:subflo",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:2100:crissy-criss",
+   "artistId": "beyond-wonderland-socal-2010:crissy-criss",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:2200:bailey",
+   "artistId": "beyond-wonderland-socal-2010:bailey",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:2300:dj-ss",
+   "artistId": "beyond-wonderland-socal-2010:dj-ss",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:0000:sub-focus",
+   "artistId": "beyond-wonderland-socal-2010:sub-focus",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:0100:pendulum",
+   "artistId": "beyond-wonderland-socal-2010:pendulum",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:0200:noisia",
+   "artistId": "beyond-wonderland-socal-2010:noisia",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:chess-village:0300:goldie",
+   "artistId": "beyond-wonderland-socal-2010:goldie",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:chess-village",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:lagoon-stage:1900:lenny-vega",
+   "artistId": "beyond-wonderland-socal-2010:lenny-vega",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:lagoon-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:lagoon-stage:2000:dj-bunny",
+   "artistId": "beyond-wonderland-socal-2010:dj-bunny",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:lagoon-stage",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:lagoon-stage:2200:donald-glaude",
+   "artistId": "beyond-wonderland-socal-2010:donald-glaude",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:lagoon-stage",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:lagoon-stage:0000:tocadisco",
+   "artistId": "beyond-wonderland-socal-2010:tocadisco",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:lagoon-stage",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:lagoon-stage:0200:manufactured-superstars",
+   "artistId": "beyond-wonderland-socal-2010:manufactured-superstars",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:lagoon-stage",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:1900:joaquin-bamaca",
+   "artistId": "beyond-wonderland-socal-2010:joaquin-bamaca",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:madhatter-s-big-top-tent",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:2000:wippenberg",
+   "artistId": "beyond-wonderland-socal-2010:wippenberg",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:madhatter-s-big-top-tent",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:2200:christopher-lawrence",
+   "artistId": "beyond-wonderland-socal-2010:christopher-lawrence",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:madhatter-s-big-top-tent",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:0000:sander-van-doorn",
+   "artistId": "beyond-wonderland-socal-2010:sander-van-doorn",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:madhatter-s-big-top-tent",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:madhatter-s-big-top-tent:0200:paul-van-dyk",
+   "artistId": "beyond-wonderland-socal-2010:paul-van-dyk",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:madhatter-s-big-top-tent",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:queen-s-domain:1900:jason-blakemore",
+   "artistId": "beyond-wonderland-socal-2010:jason-blakemore",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:queen-s-domain",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:queen-s-domain:2030:john-dahlback",
+   "artistId": "beyond-wonderland-socal-2010:john-dahlback",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:queen-s-domain",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:queen-s-domain:2200:sander-kleinenberg",
+   "artistId": "beyond-wonderland-socal-2010:sander-kleinenberg",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:queen-s-domain",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:queen-s-domain:2330:bart-b-more",
+   "artistId": "beyond-wonderland-socal-2010:bart-b-more",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:queen-s-domain",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:queen-s-domain:0100:robbie-rivera",
+   "artistId": "beyond-wonderland-socal-2010:robbie-rivera",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:queen-s-domain",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2010:d1:queen-s-domain:0230:groove-armada",
+   "artistId": "beyond-wonderland-socal-2010:groove-armada",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2010:queen-s-domain",
+   "start": "02:30",
+   "end": "04:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "en.wikipedia.org",
-   "url": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
-   "title": "Beyond Wonderland",
-   "publisher": "Wikipedia",
-   "published": "2026-11-04",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "51ceec1bf6951d8cd3584d7d8be04b5da6a85e7d4303896edeca9275c040cf35",
-   "bytes": 2047
+   "kind": "press",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2010",
+   "title": "Beyond Wonderland SoCal 2010 Set Times & Lineup — March 20, 2010 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "451e8e780b891693ff2790e9f1edfd700a944d95c34542ebb6ed015a4c882906",
+   "bytes": 8627
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
-    "fetchedAt": "2026-12-03",
-    "sha256": "51ceec1bf6951d8cd3584d7d8be04b5da6a85e7d4303896edeca9275c040cf35"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2010",
+    "fetchedAt": "2026-12-16",
+    "sha256": "451e8e780b891693ff2790e9f1edfd700a944d95c34542ebb6ed015a4c882906"
    }
   ]
  }

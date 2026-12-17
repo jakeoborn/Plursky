@@ -1,24 +1,23 @@
 {
   "id": "lollapalooza-argentina-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "lanacion.com.ar",
-    "url": "https://www.lanacion.com.ar/espectaculos/lollapalooza-argentina-el-line-up-de-cada-fecha-nid1663166/",
-    "title": "Lollapalooza Argentina: el line-up de cada fecha",
-    "publisher": "La Nación",
-    "published": "2014-02-11",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-argentina-2014",
+    "title": "Lollapalooza Argentina 2014 Set Times & Lineup — April 1 - 2, 2014 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5bd8a03c4c3ea983b2f9fddc3b0ce2fecb0914c036b921c3978daee56c6ad2f0",
-    "bytes": 2488
+    "sha256": "283b175de8163919c1a6db441412cbb52738ab53bdb09b91e969c4b699f10430",
+    "bytes": 10379
   },
   "printed": {
     "days": {
-      "1": "1 de ABRIL",
-      "2": "2 de ABRIL"
+      "1": "Tuesday, April 1",
+      "2": "Wednesday, April 2"
     }
   },
   "datesFrom": {
@@ -30,16 +29,17 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Argentina&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-18T21:19:32Z rev 1386491469"
   },
-  "note": "La Nación's day-by-day lineup by stage as announced on 11 February 2014, seven weeks before the festival (set times not kept; the article lists each stage headliner first, kept in that order); later changes are not shown. Acts are named as printed: IKV is Illya Kuryaki and the Valderramas, Lorenzo Jovanotti Cherubini is Jovanotti, Rvsbmusic is RVSB. Kidzapalooza is not listed.",
+  "note": "50 sets on 4 stages (Alternative, Main Stage 1, Main Stage 2, Perry's); per day {1: 26, 2: 24}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
     "billings": 50,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 50
   },
   "stageOrder": [
+    "Alternative",
     "Main Stage 1",
     "Main Stage 2",
-    "Alternative",
-    "Perry's Stage"
+    "Perry's"
   ],
   "dropped": []
 }

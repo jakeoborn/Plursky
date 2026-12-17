@@ -1582,7 +1582,7 @@ function LineupScreen({ state, setState }) {
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
             <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              The full lineup is here. Save the acts you want and the schedule fills itself in as soon as {FESTIVAL_CONFIG.shortName || "the festival"} publishes it.
+              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want and the schedule fills itself in as soon as {FESTIVAL_CONFIG.shortName || "the festival"} publishes it.
             </div>
           </div>
         )}
@@ -1954,7 +1954,7 @@ function ScheduleWatch({ saved }) {
         width: 40, height: 40, borderRadius: 20, border: "none", background: "transparent", color: "var(--ink)", fontSize: 18, cursor: "pointer", flexShrink: 0,
       }}>×</button>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
@@ -2124,7 +2124,7 @@ function ScheduleReviewSheet({ saved, onClose }) {
         {plusOpen && <PlusSheet feature="schedule alerts" onClose={() => setPlusOpen(false)} />}
       </div>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
@@ -3639,17 +3639,17 @@ function ShareLineupButton({ state, weekend }) {
             </div>
           </>
         );
-        return untimed ? ReactDOM.createPortal(menu, document.body) : menu;
+        return untimed ? ReactDOM.createPortal(menu, document.body /* portal: viewport-anchored */) : menu;
       })()}
       {/* Portaled like the menu above: inside this screen the sheet's footer
           (CREATE LINK) sat under the tab bar. */}
       {cardOpen && typeof SetTimesCardSheet === "function" && ReactDOM.createPortal(
         <SetTimesCardSheet saved={state.saved} onClose={() => setCardOpen(false)}
           onDone={(k) => { setCardOpen(false); setDone(k); setTimeout(() => setDone(null), 1800); }} />,
-        document.body)}
+        sheetHost())}
       {PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(
         <PlanShareLinkSheet saved={savedInLineup(state.saved)} onClose={() => setLinkOpen(false)} />,
-        document.body)}
+        sheetHost())}
     </div>
   );
 }

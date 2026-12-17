@@ -1,19 +1,18 @@
 {
   "id": "beyond-wonderland-socal-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "orangecountyedm.com",
-    "url": "https://orangecountyedm.com/2015/02/07/beyond-wonderland-2015-lineup-march-20-21-san-manuel-amphitheater-san-bernardino/",
-    "title": "Beyond Wonderland 2015 Lineup - March 20 & 21 (San Manuel Amphitheater, San Bernardino)",
-    "publisher": "Orange County EDM",
-    "published": "2015-02-07",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2015",
+    "title": "Beyond Wonderland SoCal 2015 Set Times & Lineup — March 20 - 21, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "833b3907bcffc6b3999ada61691ae5e723b224c090875f7f697f2e6cacee0085",
-    "bytes": 2210
+    "sha256": "6e2c2be855972f10f9358b2e1924610f009f4c9b924efb6e7ffda495dbe65553",
+    "bytes": 12801
   },
   "printed": {
     "days": {
@@ -30,11 +29,17 @@
     "evidence": "https://orangecountyedm.com/2015/02/07/beyond-wonderland-2015-lineup-march-20-21-san-manuel-amphitheater-san-bernardino/",
     "published": "2015-02-07"
   },
-  "note": "The Friday and Saturday lineups as printed on 7 February 2015, without stages; later changes are not shown. The Discovery Project billing and the Bassrush Experience showcase, which name no act, are left out. Carl Cox & Friends, Graham Funke and Z-Trip are listed on both days; the Saturday list prints \"Funkadeic Lounge\", kept as printed, where Friday has Funkadelic Lounge.",
+  "note": "65 sets on 4 stages (Cheshire Woods, Mad Hatter's Castle, Queen's Domain, The Funk House); per day {1: 32, 2: 33}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 59,
-    "inSourceText": true
+    "billings": 61,
+    "inSourceText": true,
+    "sets": 65
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Cheshire Woods",
+    "Mad Hatter's Castle",
+    "Queen's Domain",
+    "The Funk House"
+  ],
   "dropped": []
 }

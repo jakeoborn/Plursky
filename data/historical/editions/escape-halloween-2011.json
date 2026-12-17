@@ -5,8 +5,7 @@
  "year": 2011,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -14,241 +13,52 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "escape-halloween-2011:cannibals-tea-party",
+   "name": "Cannibals' Tea Party"
+  },
+  {
+   "id": "escape-halloween-2011:chopping-block",
+   "name": "Chopping Block"
+  },
+  {
+   "id": "escape-halloween-2011:ghouls-graveyard",
+   "name": "Ghouls' Graveyard"
+  },
+  {
+   "id": "escape-halloween-2011:mad-hatter-s-hospital",
+   "name": "Mad Hatter's Hospital"
+  },
+  {
+   "id": "escape-halloween-2011:slaughterhouse",
+   "name": "Slaughterhouse"
+  }
+ ],
  "artists": [
   {
-   "id": "escape-halloween-2011:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "escape-halloween-2011:android-cartel",
+   "name": "Android Cartel",
+   "key": "android-cartel",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": []
+    "android-cartel"
+   ]
   },
   {
-   "id": "escape-halloween-2011:an21",
-   "name": "AN21",
-   "key": "an21",
+   "id": "escape-halloween-2011:drumcell",
+   "name": "Drumcell",
+   "key": "drumcell",
    "performers": [
-    "an21"
-   ],
-   "appearances": []
+    "drumcell"
+   ]
   },
   {
-   "id": "escape-halloween-2011:atb",
-   "name": "ATB",
-   "key": "atb",
+   "id": "escape-halloween-2011:umek",
+   "name": "UMEK",
+   "key": "umek",
    "performers": [
-    "atb"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:benny-benassi",
-   "name": "Benny Benassi",
-   "key": "benny-benassi",
-   "performers": [
-    "benny-benassi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:bobina",
-   "name": "Bobina",
-   "key": "bobina",
-   "performers": [
-    "bobina"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:bobby-burns",
-   "name": "Bobby Burns",
-   "key": "bobby-burns",
-   "performers": [
-    "bobby-burns"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:brookes-brothers",
-   "name": "Brookes Brothers",
-   "key": "brookes-brothers",
-   "performers": [
-    "brookes-brothers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:cassy",
-   "name": "Cassy",
-   "key": "cassy",
-   "performers": [
-    "cassy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:cedric-gervais",
-   "name": "Cedric Gervais",
-   "key": "cedric-gervais",
-   "performers": [
-    "cedric-gervais"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:crizzly",
-   "name": "Crizzly",
-   "key": "crizzly",
-   "performers": [
-    "crizzly"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:dash-berlin",
-   "name": "Dash Berlin",
-   "key": "dash-berlin",
-   "performers": [
-    "dash-berlin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
-   "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:doctor-p",
-   "name": "Doctor P",
-   "key": "doctor-p",
-   "performers": [
-    "doctor-p"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:funtcase",
-   "name": "Funtcase",
-   "key": "funtcase",
-   "performers": [
-    "funtcase"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:heidi",
-   "name": "Heidi",
-   "key": "heidi",
-   "performers": [
-    "heidi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:jochen-miller",
-   "name": "Jochen Miller",
-   "key": "jochen-miller",
-   "performers": [
-    "jochen-miller"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:le-castle-vania",
-   "name": "Le Castle Vania",
-   "key": "le-castle-vania",
-   "performers": [
-    "le-castle-vania"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:markus-schulz",
-   "name": "Markus Schulz",
-   "key": "markus-schulz",
-   "performers": [
-    "markus-schulz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:martin-buttrich-live",
-   "name": "Martin Buttrich live",
-   "key": "martin-buttrich-live",
-   "performers": [
-    "martin-buttrich-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:max-vangeli",
-   "name": "Max Vangeli",
-   "key": "max-vangeli",
-   "performers": [
-    "max-vangeli"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:moguai",
-   "name": "Moguai",
-   "key": "moguai",
-   "performers": [
-    "moguai"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:paco-osuna",
-   "name": "Paco Osuna",
-   "key": "paco-osuna",
-   "performers": [
-    "paco-osuna"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:pendulum-with-mc-verse",
-   "name": "Pendulum with MC Verse",
-   "key": "pendulum-with-mc-verse",
-   "performers": [
-    "pendulum-with-mc-verse"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:r3hab",
-   "name": "R3hab",
-   "key": "r3hab",
-   "performers": [
-    "r3hab"
-   ],
-   "appearances": []
+    "umek"
+   ]
   },
   {
    "id": "escape-halloween-2011:ramon-tapia",
@@ -256,44 +66,207 @@
    "key": "ramon-tapia",
    "performers": [
     "ramon-tapia"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "escape-halloween-2011:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
+   "id": "escape-halloween-2011:martin-buttrich-live",
+   "name": "Martin Buttrich (Live)",
+   "key": "martin-buttrich-live",
    "performers": [
-    "steve-angello"
-   ],
-   "appearances": []
+    "martin-buttrich-live"
+   ]
   },
   {
-   "id": "escape-halloween-2011:subfocus-with-mc-id",
-   "name": "Subfocus with MC ID",
-   "key": "subfocus-with-mc-id",
+   "id": "escape-halloween-2011:heidi",
+   "name": "Heidi",
+   "key": "heidi",
    "performers": [
-    "subfocus-with-mc-id"
-   ],
-   "appearances": []
+    "heidi"
+   ]
   },
   {
-   "id": "escape-halloween-2011:sultan-and-ned-sheppard",
-   "name": "Sultan & Ned Sheppard",
-   "key": "sultan-and-ned-sheppard",
+   "id": "escape-halloween-2011:cassy",
+   "name": "Cassy",
+   "key": "cassy",
    "performers": [
-    "sultan-and-ned-sheppard"
-   ],
-   "appearances": []
+    "cassy"
+   ]
   },
   {
-   "id": "escape-halloween-2011:thomas-gold",
-   "name": "Thomas Gold",
-   "key": "thomas-gold",
+   "id": "escape-halloween-2011:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
    "performers": [
-    "thomas-gold"
-   ],
-   "appearances": []
+    "paco-osuna"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:neuropunk",
+   "name": "Neuropunk",
+   "key": "neuropunk",
+   "performers": [
+    "neuropunk"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:dj-fury",
+   "name": "DJ Fury",
+   "key": "dj-fury",
+   "performers": [
+    "dj-fury"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:wilkinson",
+   "name": "Wilkinson",
+   "key": "wilkinson",
+   "performers": [
+    "wilkinson"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:brookes-brothers",
+   "name": "Brookes Brothers",
+   "key": "brookes-brothers",
+   "performers": [
+    "brookes-brothers"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:funtcase",
+   "name": "FUNTCASE",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:pendulum",
+   "name": "Pendulum",
+   "key": "pendulum",
+   "performers": [
+    "pendulum"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:t-m-o",
+   "name": "T.M.O",
+   "key": "t-m-o",
+   "performers": [
+    "t-m-o"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:le-castle-vania",
+   "name": "Le Castle Vania",
+   "key": "le-castle-vania",
+   "performers": [
+    "le-castle-vania"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:atb",
+   "name": "ATB",
+   "key": "atb",
+   "performers": [
+    "atb"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:r3hab",
+   "name": "R3HAB",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:bobby-burns",
+   "name": "Bobby Burns",
+   "key": "bobby-burns",
+   "performers": [
+    "bobby-burns"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:trent-cantrelle",
+   "name": "Trent Cantrelle",
+   "key": "trent-cantrelle",
+   "performers": [
+    "trent-cantrelle"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:sultan-shepard",
+   "name": "Sultan + Shepard",
+   "key": "sultan-shepard",
+   "performers": [
+    "sultan-shepard"
+   ]
   },
   {
    "id": "escape-halloween-2011:tritonal",
@@ -301,17 +274,7 @@
    "key": "tritonal",
    "performers": [
     "tritonal"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "escape-halloween-2011:umek",
-   "name": "Umek",
-   "key": "umek",
-   "performers": [
-    "umek"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "escape-halloween-2011:wally-lopez",
@@ -319,42 +282,441 @@
    "key": "wally-lopez",
    "performers": [
     "wally-lopez"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "escape-halloween-2011:wilkinson-with-armanni-reign",
-   "name": "Wilkinson with Armanni Reign",
-   "key": "wilkinson-with-armanni-reign",
+   "id": "escape-halloween-2011:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
    "performers": [
-    "wilkinson-with-armanni-reign"
-   ],
-   "appearances": []
+    "cedric-gervais"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:bobina",
+   "name": "Bobina",
+   "key": "bobina",
+   "performers": [
+    "bobina"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:moguai",
+   "name": "MOGUAI",
+   "key": "moguai",
+   "performers": [
+    "moguai"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:dash-berlin",
+   "name": "Dash Berlin",
+   "key": "dash-berlin",
+   "performers": [
+    "dash-berlin"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:jochen-miller",
+   "name": "Jochen Miller",
+   "key": "jochen-miller",
+   "performers": [
+    "jochen-miller"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:third-party",
+   "name": "Third Party",
+   "key": "third-party",
+   "performers": [
+    "third-party"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:an21-b2b-max-vangeli",
+   "name": "AN21 B2B Max Vangeli",
+   "key": "an21-b2b-max-vangeli",
+   "performers": [
+    "an21",
+    "max-vangeli"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ]
+  },
+  {
+   "id": "escape-halloween-2011:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:1600:android-cartel",
+   "artistId": "escape-halloween-2011:android-cartel",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:1700:drumcell",
+   "artistId": "escape-halloween-2011:drumcell",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:1800:umek",
+   "artistId": "escape-halloween-2011:umek",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:1900:ramon-tapia",
+   "artistId": "escape-halloween-2011:ramon-tapia",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:2000:martin-buttrich-live",
+   "artistId": "escape-halloween-2011:martin-buttrich-live",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:2100:heidi",
+   "artistId": "escape-halloween-2011:heidi",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:2200:cassy",
+   "artistId": "escape-halloween-2011:cassy",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:2300:paco-osuna",
+   "artistId": "escape-halloween-2011:paco-osuna",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2011:d1:cannibals-tea-party:0030:marco-carola",
+   "artistId": "escape-halloween-2011:marco-carola",
+   "day": 1,
+   "stageId": "escape-halloween-2011:cannibals-tea-party",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:1600:neuropunk",
+   "artistId": "escape-halloween-2011:neuropunk",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:1630:dj-fury",
+   "artistId": "escape-halloween-2011:dj-fury",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:1800:crizzly",
+   "artistId": "escape-halloween-2011:crizzly",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:1900:wilkinson",
+   "artistId": "escape-halloween-2011:wilkinson",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:2000:brookes-brothers",
+   "artistId": "escape-halloween-2011:brookes-brothers",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:2100:funtcase",
+   "artistId": "escape-halloween-2011:funtcase",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:2200:sub-focus",
+   "artistId": "escape-halloween-2011:sub-focus",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:2330:pendulum",
+   "artistId": "escape-halloween-2011:pendulum",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:chopping-block:0100:borgore",
+   "artistId": "escape-halloween-2011:borgore",
+   "day": 1,
+   "stageId": "escape-halloween-2011:chopping-block",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:1600:t-m-o",
+   "artistId": "escape-halloween-2011:t-m-o",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:1645:nervo",
+   "artistId": "escape-halloween-2011:nervo",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "16:45",
+   "end": "18:15"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:1815:le-castle-vania",
+   "artistId": "escape-halloween-2011:le-castle-vania",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:1915:atb",
+   "artistId": "escape-halloween-2011:atb",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "19:15",
+   "end": "20:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:2045:dimitri-vegas-and-like-mike",
+   "artistId": "escape-halloween-2011:dimitri-vegas-and-like-mike",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "20:45",
+   "end": "21:30"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:2130:r3hab",
+   "artistId": "escape-halloween-2011:r3hab",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "21:30",
+   "end": "22:15"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:2215:bobby-burns",
+   "artistId": "escape-halloween-2011:bobby-burns",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "22:15",
+   "end": "23:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:2300:afrojack",
+   "artistId": "escape-halloween-2011:afrojack",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "escape-halloween-2011:d1:ghouls-graveyard:0030:markus-schulz",
+   "artistId": "escape-halloween-2011:markus-schulz",
+   "day": 1,
+   "stageId": "escape-halloween-2011:ghouls-graveyard",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:1600:trent-cantrelle",
+   "artistId": "escape-halloween-2011:trent-cantrelle",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:1645:sultan-shepard",
+   "artistId": "escape-halloween-2011:sultan-shepard",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:1745:tritonal",
+   "artistId": "escape-halloween-2011:tritonal",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:1845:wally-lopez",
+   "artistId": "escape-halloween-2011:wally-lopez",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:1945:cedric-gervais",
+   "artistId": "escape-halloween-2011:cedric-gervais",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:2045:bobina",
+   "artistId": "escape-halloween-2011:bobina",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:2145:moguai",
+   "artistId": "escape-halloween-2011:moguai",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:2245:dash-berlin",
+   "artistId": "escape-halloween-2011:dash-berlin",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "22:45",
+   "end": "00:15"
+  },
+  {
+   "id": "escape-halloween-2011:d1:mad-hatter-s-hospital:0015:jochen-miller",
+   "artistId": "escape-halloween-2011:jochen-miller",
+   "day": 1,
+   "stageId": "escape-halloween-2011:mad-hatter-s-hospital",
+   "start": "00:15",
+   "end": "02:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:slaughterhouse:1600:third-party",
+   "artistId": "escape-halloween-2011:third-party",
+   "day": 1,
+   "stageId": "escape-halloween-2011:slaughterhouse",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:slaughterhouse:1800:thomas-gold",
+   "artistId": "escape-halloween-2011:thomas-gold",
+   "day": 1,
+   "stageId": "escape-halloween-2011:slaughterhouse",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:slaughterhouse:2000:an21-b2b-max-vangeli",
+   "artistId": "escape-halloween-2011:an21-b2b-max-vangeli",
+   "day": 1,
+   "stageId": "escape-halloween-2011:slaughterhouse",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:slaughterhouse:2200:benny-benassi",
+   "artistId": "escape-halloween-2011:benny-benassi",
+   "day": 1,
+   "stageId": "escape-halloween-2011:slaughterhouse",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "escape-halloween-2011:d1:slaughterhouse:0000:steve-angello",
+   "artistId": "escape-halloween-2011:steve-angello",
+   "day": 1,
+   "stageId": "escape-halloween-2011:slaughterhouse",
+   "start": "00:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "music.mxdwn.com",
-   "url": "https://music.mxdwn.com/2011/09/05/news/escape-from-wonderland-lineup-announced/",
-   "title": "Escape From Wonderland Lineup Announced",
-   "publisher": "mxdwn Music",
-   "published": "2011-09-05",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/escape-halloween-2011",
+   "title": "Escape Halloween 2011 Set Times & Lineup — October 29, 2011 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "6eb02a668486052bb4ed277b32b37ed2152df53bd404bb59aac5cb81b426ca3c",
-   "bytes": 1308
+   "sha256": "eaa11c12f5ba13cc602b84e828cb95e3d0f1a10d64c142ed51631149e531efad",
+   "bytes": 12642
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://music.mxdwn.com/2011/09/05/news/escape-from-wonderland-lineup-announced/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "6eb02a668486052bb4ed277b32b37ed2152df53bd404bb59aac5cb81b426ca3c"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/escape-halloween-2011",
+    "fetchedAt": "2026-12-16",
+    "sha256": "eaa11c12f5ba13cc602b84e828cb95e3d0f1a10d64c142ed51631149e531efad"
    }
   ]
  }

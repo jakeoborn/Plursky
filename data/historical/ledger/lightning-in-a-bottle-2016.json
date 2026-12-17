@@ -1,22 +1,29 @@
 {
   "id": "lightning-in-a-bottle-2016",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "laweekly.com",
-    "url": "https://www.laweekly.com/lightning-in-a-bottle-2016-lineup-revealed-grimes-jamie-xx-chet-faker-headline/",
-    "title": "Lightning in a Bottle 2016 Lineup Revealed: Grimes, Jamie xx, Chet Faker Headline",
-    "publisher": "LA Weekly",
-    "published": "2016-01-20",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lightninginabottle2016/",
+    "title": "Lightning in a Bottle 2016 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2016-05-18",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6e9a0ce5b8aae2ce84fb477d4798593d1a3d75a35784671bb6cbbd8b77c2d7d5",
-    "bytes": 2385
+    "sha256": "a3c5ffd7313d773608efccb6a50cf9c4d798f6a56e5d9e1ce317bd540cb9fe6c",
+    "bytes": 12280
   },
   "printed": {
-    "days": null
+    "title": "Lightning in a Bottle 2016",
+    "days": [
+      "Friday 27th May 2016",
+      "Saturday 28th May 2016",
+      "Sunday 29th May 2016",
+      "Thursday 26th May 2016"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,15 +34,564 @@
     "evidence": "https://pasoroblesdailynews.com/lightning-bottle-festival-draws-20000/56013/",
     "published": "2016-06-06"
   },
-  "note": "The full lineup of the three music stages as announced on 20 January 2016, with no days; later changes are not shown.",
+  "note": "229 sets on 7 stages.",
+  "emptyDays": [
+    "2016-05-25",
+    "2016-05-30"
+  ],
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "08:30",
+      "end": "10:00",
+      "billing": "Erina Love",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "10:00",
+      "end": "11:45",
+      "billing": "Jo Tastula - Get Your Mmm On! w/ DJ Tasha Blank",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "11:45",
+      "end": "13:30",
+      "billing": "Mark Whitwell - Promise of Tantra: Access Bliss, Power, & Beauty",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "13:30",
+      "end": "15:15",
+      "billing": "Zoe Jakes - Fusion Belly Dance",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "15:15",
+      "end": "16:45",
+      "billing": "Shawni - Connecting to Essence Through Yoga & Meditation",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "16:45",
+      "end": "18:30",
+      "billing": "Ashley Klein - Dancing Freedom w Live Music by Porangui",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "18:30",
+      "end": "20:30",
+      "billing": "Stuart Watkins - Clearing the BS of Spiritual Materialism",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "20:30",
+      "end": "21:25",
+      "billing": "Slita Devi - Contact Improve w/ DJ CUTTaRugg",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Om",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "Dj CUTTaRUGG - Ecstatic Dance",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "08:30",
+      "end": "10:00",
+      "billing": "Dominic Mineo - Dhurva Yoga: Slow Flow",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "10:00",
+      "end": "11:15",
+      "billing": "Gianna De La Torre - Ignite the Cove",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "11:15",
+      "end": "13:00",
+      "billing": "Mark Morford - Surya Morning Reverie",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "13:00",
+      "end": "14:15",
+      "billing": "Heidi Hong feat. DJ Mental Physix - Yoga of Trust: Acro Yoga",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "14:15",
+      "end": "15:30",
+      "billing": "Parashakti - Dance of Liberation",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Mark Whitwell - Promise of Tantra: Advance Your Practice, Teach Others",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Rebekah Hillebrand & Easter Hillebrand - Movement Exploration",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 3,
+      "stage": "Yoga Namaste",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Scott Schwenk - Ecstatic Breathwork: Freedom to Soar",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "08:30",
+      "end": "10:00",
+      "billing": "Guru Jagat and John Wineland - Aquarian Relationships: The ultimate Creative ACt",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "10:00",
+      "end": "11:30",
+      "billing": "Mark Morford - Absolution Flow",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "11:30",
+      "end": "13:15",
+      "billing": "Crist Christensen -",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "13:15",
+      "end": "15:00",
+      "billing": "Rochelle Schieck - Qoya Dance: Movement as Prayer",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "15:00",
+      "end": "16:45",
+      "billing": "Deena Robertson - Transforming: Pain to Power to PLay",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "16:45",
+      "end": "18:30",
+      "billing": "Danni G - Laughing Ninjas: Acrobatics for All Levels",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "18:30",
+      "end": "20:30",
+      "billing": "Juju Namjal - Maya Vinyasa: Solar Charged Flow w/ DJ Sabo",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "Raina Satori - Contact Improv Ecstatic Dance w/ DJ",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Om",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "DJ Tasha Blank",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "08:00",
+      "end": "09:15",
+      "billing": "Ryan Weiss - WAKE THE FUCK UP",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "09:15",
+      "end": "11:00",
+      "billing": "Brian Campbell - Forest Yoga: Questing for Pleasure",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "11:00",
+      "end": "12:30",
+      "billing": "Andres Salcedo - All the Glitter is Gold: Anandamaya Kosha",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "12:30",
+      "end": "14:15",
+      "billing": "Suzanne Sterling - Awakening the Feathered Serpent",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "14:15",
+      "end": "15:30",
+      "billing": "Cheri Rae - Fuck Yea Yoga!",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Whakapaingia and Sara - Foundations of Flight: Acro Yoga Playshop",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Denise Whaling - Ceremony Yoga w/ Hang by James Hood",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 4,
+      "stage": "Yoga Namaste",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Datza & DJ Recess - Ground Control: Davie Bowie Tribute Flow",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "08:00",
+      "end": "10:00",
+      "billing": "Yoga of Bass - Subpac Sound Healing",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "10:00",
+      "end": "12:00",
+      "billing": "Guru Singh - Kundalini Yoga & Meditation: Be Magical in a Logical World",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Nature - Sridaiva: Bow Spring Yoga",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "13:30",
+      "end": "15:15",
+      "billing": "Szilvia & Brian Campbell - Life Force LiBeration: Pelvic & Heart Connection",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "15:15",
+      "end": "16:45",
+      "billing": "Fernando Bright Feathers - Belonging: Shamanic Dance Workshop",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "16:45",
+      "end": "18:30",
+      "billing": "Whakapaingia & Sara - Acropeutic Yoga: Change Heart & Mind",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "18:30",
+      "end": "20:30",
+      "billing": "Kishan Shah with DJ Dakini - Resonant Heart Vinyasa Flow",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "20:30",
+      "end": "21:25",
+      "billing": "Raina Satori - Contact Improve Ecstatic Dance w/ DJ",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Om",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "Ryan Herr - Ecstatic Dance w/ Live Music",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "08:00",
+      "end": "09:15",
+      "billing": "Frank Angiuli - Finding the Seat of Your Soul",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "09:15",
+      "end": "11:00",
+      "billing": "Dan Ward - Summon the Sun's Energy & Align w/ Nature",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "11:00",
+      "end": "12:30",
+      "billing": "Deena Roberston - Mantra Movement Medicine",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "12:30",
+      "end": "14:15",
+      "billing": "Jeffrey Boynton - 5Rhythms: Integrate",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "14:15",
+      "end": "15:30",
+      "billing": "The Liberators - Yoga Freedom X",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Satya Shiva - Tibetan Yoga of the Yogic Medicine Institute",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Rhea Mehta - Soca Light: Afro-Caribbean Dance",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 5,
+      "stage": "Yoga Namaste",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Jennifer Shields - Being Human Together",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "09:00",
+      "end": "10:30",
+      "billing": "Niyada & Lilelle - Shamanic Yoaga: Awakening Love & Inner Power",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "10:35",
+      "end": "12:00",
+      "billing": "Lara Catone & Emily Athena - Original Groove: Liberate the Nectar of Pleasure",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Danni G - Laughing Ninjas: Acrobatics - All Levels",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "13:30",
+      "end": "15:00",
+      "billing": "Angelic Tanatzin - Sacred Movement Temple: Yoga, Dance, Breath",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Andres Salcedo: Golden Glow: Anahata Yoga",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "16:30",
+      "end": "18:15",
+      "billing": "Jacqui Lalita - Core Healing: Belly Dance Empowerment",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "18:15",
+      "end": "19:30",
+      "billing": "Guru Jagat - Electrical Spine: Awakening Through Kundalini & Meditation",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Dan Ward - Light of the Moon: Ardhachandrasana",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "Daniel Mollner - Art of Play",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Om",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "Shamans Dream: Ecstatic Dance",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Namaste",
+      "start": "15:30",
+      "end": "17:00",
+      "billing": "Erina Love - Aligned Life Tai Chi: Principles & Practice",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Namaste",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "JuJu Namjai - Electric Prana: Activated Vinyasa",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    },
+    {
+      "day": 2,
+      "stage": "Yoga Namaste",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Rochelle Schieck - Qoya Dance: Wise, Wild & Free",
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    }
+  ],
   "verified": {
-    "billings": 70,
-    "inSourceText": true
+    "billings": 161,
+    "inSourceText": true,
+    "sets": 165
   },
   "stageOrder": [
-    "Lightning",
-    "Thunder",
-    "Woogie"
+    "Lightning Stage",
+    "Thunder Stage",
+    "The Woogie",
+    "Pagoda Bar",
+    "Favela Bar"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "Pagoda Bar",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Pagoda Bar",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "Pagoda Bar",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

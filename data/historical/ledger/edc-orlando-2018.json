@@ -1,36 +1,45 @@
 {
   "id": "edc-orlando-2018",
-  "method": "official_lineup_html",
-  "official": "https://orlando.electricdaisycarnival.com/lineup/",
-  "chosen": "20181217100647",
-  "archivedUrl": "https://web.archive.org/web/20181217100647/https://orlando.electricdaisycarnival.com/lineup/",
-  "sha256": "6e0491e57302e8871a9d519838161cf68192549c59d5a198611d4be27a6f58bf",
-  "title": "Lineup – EDC Orlando 2018",
-  "relayedVia": "firecrawl",
-  "tabs": [
-    "Alphabetical 77",
-    "By Day 78"
-  ],
-  "stageOrder": [],
-  "crossTab": [],
-  "considered": [
-    {
-      "captureTimestamp": "20181217100647",
-      "archivedUrl": "https://web.archive.org/web/20181217100647/https://orlando.electricdaisycarnival.com/lineup/",
-      "sha256": "6e0491e57302e8871a9d519838161cf68192549c59d5a198611d4be27a6f58bf",
-      "bytes": 103395,
-      "via": "firecrawl",
-      "title": "Lineup – EDC Orlando 2018",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Friday, November 09",
-        "Saturday, November 10"
-      ],
-      "billings": 77,
-      "diffVsChosen": []
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-orlando-2018",
+    "title": "EDC Orlando 2018 Set Times & Lineup — November 9 - 10, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "591323f49cd9a8ad17fb159392d38f7fe257c09c7922dd00c2f2ae3c8141e90b",
+    "bytes": 14516
+  },
+  "printed": {
+    "days": {
+      "1": "Friday, November 9",
+      "2": "Saturday, November 10"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "edc-orlando",
+    "year": 2018,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2018-11-09..2018-11-10",
+    "evidence": "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/8/2018/11/05142608/edc_orlando_2018_od_set_times_8.5x11_r01_9mb.pdf",
+    "published": ""
+  },
+  "note": "75 sets on 4 stages (Boombox Art Car, circuitGROUNDS, kineticFIELD, neonGARDEN); per day {1: 38, 2: 37}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "verified": {
+    "billings": 75,
+    "inSourceText": true,
+    "sets": 75
+  },
+  "stageOrder": [
+    "Boombox Art Car",
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN"
   ],
   "dropped": []
 }

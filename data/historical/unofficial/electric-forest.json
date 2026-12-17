@@ -146,7 +146,7 @@
     "year": 2019,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-06-27",
@@ -164,7 +164,18 @@
         "2019-06-30",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "SCI": "String Cheese Incident"
+    },
+    "billingSpellingsWhy": "The timetable prints the String Cheese Incident by its initials, \"SCI\", for the three nights the lineup bills it.",
+    "exclude": {
+      "billings": [
+        "GATES OPEN",
+        "YOGA"
+      ],
+      "why": "\"GATES OPEN\" marks when the gates open and \"YOGA\" is the morning yoga class on the Tripolee stage; neither is a billed set."
+    }
   },
   "electric-forest-2017": {
     "festivalId": "electric-forest",
@@ -172,8 +183,7 @@
     "year": 2017,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-06-22",
@@ -217,7 +227,18 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "billingSpellings": {
+      "Eryn Allen Kaye": "Eryn Allen Kane"
+    },
+    "billingSpellingsWhy": "The timetable misspells Eryn Allen Kane, as the lineup bills the act.",
+    "exclude": {
+      "billings": [
+        "Secret Guest",
+        "Yoga w/ Hannah Muse"
+      ],
+      "why": "An unnamed guest slot and a morning yoga class are not billed sets."
+    }
   },
   "electric-forest-2018": {
     "festivalId": "electric-forest",
@@ -225,7 +246,7 @@
     "year": 2018,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-06-21",
@@ -269,6 +290,12 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "B2B2B2B2B"
+      ],
+      "why": "A back-to-back slot that names none of its acts, not a billed set by a named act."
+    }
   }
 }

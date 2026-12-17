@@ -1,21 +1,27 @@
 {
   "id": "decadence-arizona-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "musicfestivalwizard.com",
-    "url": "https://www.musicfestivalwizard.com/festivals/decadence-arizona-2018/",
-    "title": "Decadence Arizona 2018",
-    "publisher": "Music Festival Wizard",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/decadenceaz2018/",
+    "title": "Decadence AZ 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-12-26",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c2f01b0dff54dd8698a6400fc7cdeb0df91b472ccb9f3c9c94288e651d09fed9",
-    "bytes": 542
+    "sha256": "48df21f1e2e61666c6860b76edd9e074cac12b34ea5d4637b45f64f80c069179",
+    "bytes": 4341
   },
   "printed": {
-    "days": null
+    "title": "Decadence AZ 2018",
+    "days": [
+      "Sunday 30th December",
+      "Monday 31st December"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +32,21 @@
     "evidence": "https://www.electricfeels.com/2019/01/11/2019-1-11-decadence-az-2018-recap/",
     "published": "2019-01-11"
   },
-  "note": "Music Festival Wizard festival listing page (no publication date) with the 2018 artist lineup, not split by day.",
-  "verified": {
-    "billings": 28,
-    "inSourceText": true
+  "note": "58 sets on 3 stages. Edited four days before the festival.",
+  "billingSpellings": {
+    "Christoph": "Cristoph",
+    "Valentino Kahn": "Valentino Khan"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Cristoph and Valentino Khan.",
+  "verified": {
+    "billings": 58,
+    "inSourceText": true,
+    "sets": 58
+  },
+  "stageOrder": [
+    "Diamond Atrium",
+    "Sapphire Ballroom",
+    "Ruby Courtyard"
+  ],
   "dropped": []
 }

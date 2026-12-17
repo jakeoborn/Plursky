@@ -141,6 +141,10 @@ for (const [label, build] of [
     const k = Object.keys(dd)[0];
     return cfgPatch(e, { dayDates: { ...dd, [k]: { ...dd[k], name: 'Mutantday' } } });
   }],
+  ['cfg.stageScope', () => {
+    const e = withCfg('stageScope');
+    return cfgPatch(e, { stageScope: 'in its MUTANT timetable' });
+  }],
   ['cfg.setTimesProvisional', () => {
     const e = withCfg('setTimesProvisional');
     return cfgPatch(e, { setTimesProvisional: !e.config.setTimesProvisional });

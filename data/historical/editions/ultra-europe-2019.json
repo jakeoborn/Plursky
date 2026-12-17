@@ -5,7 +5,7 @@
  "year": 2019,
  "timezone": "Europe/Zagreb",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,12 +25,16 @@
  ],
  "stages": [
   {
-   "id": "ultra-europe-2019:resistance",
-   "name": "RESISTANCE"
+   "id": "ultra-europe-2019:ultra-main-stage",
+   "name": "Ultra Main Stage"
   },
   {
-   "id": "ultra-europe-2019:umf-radio-stage",
-   "name": "UMF Radio Stage"
+   "id": "ultra-europe-2019:resistance",
+   "name": "Resistance"
+  },
+  {
+   "id": "ultra-europe-2019:umf-radio",
+   "name": "UMF Radio"
   }
  ],
  "artists": [
@@ -40,11 +44,6 @@
    "key": "lucky-z",
    "performers": [
     "lucky-z"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -53,11 +52,6 @@
    "key": "plastik-funk",
    "performers": [
     "plastik-funk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -66,24 +60,6 @@
    "key": "david-guetta",
    "performers": [
     "david-guetta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:gud-vibrations",
-   "name": "Gud Vibrations",
-   "key": "gud-vibrations",
-   "performers": [
-    "gud-vibrations"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -92,11 +68,22 @@
    "key": "nicky-romero",
    "performers": [
     "nicky-romero"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:nghtmre-slander",
+   "name": "NGHTMRE + SLANDER",
+   "key": "nghtmre-slander",
+   "performers": [
+    "nghtmre-slander"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
    ]
   },
   {
@@ -105,141 +92,14 @@
    "key": "the-chainsmokers",
    "performers": [
     "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "ultra-europe-2019:armin-van-buuren",
-   "name": "Armin van Buuren",
+   "name": "Armin Van Buuren",
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:lost-kingd",
-   "name": "Lost Kingd",
-   "key": "lost-kingd",
-   "performers": [
-    "lost-kingd"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:no-redemtion",
-   "name": "No Redemtion",
-   "key": "no-redemtion",
-   "performers": [
-    "no-redemtion"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:moe",
-   "name": "Moe",
-   "key": "moe",
-   "performers": [
-    "moe"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:vanillaz",
-   "name": "Vanillaz",
-   "key": "vanillaz",
-   "performers": [
-    "vanillaz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:cheat-codes",
-   "name": "Cheat Codes",
-   "key": "cheat-codes",
-   "performers": [
-    "cheat-codes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:rezz",
-   "name": "Rezz",
-   "key": "rezz",
-   "performers": [
-    "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
-   "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:jeffrey-sotorius",
-   "name": "Jeffrey Sotorius",
-   "key": "jeffrey-sotorius",
-   "performers": [
-    "jeffrey-sotorius"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:swedish-house-mafia",
-   "name": "Swedish House Mafia",
-   "key": "swedish-house-mafia",
-   "performers": [
-    "swedish-house-mafia"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -248,12 +108,6 @@
    "key": "rory-lynam",
    "performers": [
     "rory-lynam"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2019:resistance"
-    }
    ]
   },
   {
@@ -262,12 +116,6 @@
    "key": "steve-fidelak",
    "performers": [
     "steve-fidelak"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2019:resistance"
-    }
    ]
   },
   {
@@ -276,27 +124,15 @@
    "key": "patrice-baumel",
    "performers": [
     "patrice-baumel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2019:resistance"
-    }
    ]
   },
   {
    "id": "ultra-europe-2019:sasha-b2b-nic-fanciulli",
-   "name": "Sasha b2b Nic Fanciulli",
+   "name": "Sasha B2B Nic Fanciulli",
    "key": "sasha-b2b-nic-fanciulli",
    "performers": [
     "sasha",
     "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2019:resistance"
-    }
    ]
   },
   {
@@ -305,12 +141,6 @@
    "key": "maceo-plex",
    "performers": [
     "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2019:resistance"
-    }
    ]
   },
   {
@@ -319,124 +149,6 @@
    "key": "adam-beyer",
    "performers": [
     "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:danceelecricphilipe",
-   "name": "DanceElecricPhilipe",
-   "key": "danceelecricphilipe",
-   "performers": [
-    "danceelecricphilipe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:elio-riso",
-   "name": "Elio Riso",
-   "key": "elio-riso",
-   "performers": [
-    "elio-riso"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:art-department",
-   "name": "Art Department",
-   "key": "art-department",
-   "performers": [
-    "art-department"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
-   "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:sk-y",
-   "name": "Sk!y",
-   "key": "sk-y",
-   "performers": [
-    "sk-y"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2019:resistance"
-    }
-   ]
-  },
-  {
-   "id": "ultra-europe-2019:dubfire",
-   "name": "Dubfire",
-   "key": "dubfire",
-   "performers": [
-    "dubfire"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2019:resistance"
-    }
    ]
   },
   {
@@ -445,11 +157,30 @@
    "key": "richard-lowe",
    "performers": [
     "richard-lowe"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:diskov3r-and-javi-guzman",
+   "name": "Diskov3r & Javi Guzman",
+   "key": "diskov3r-and-javi-guzman",
+   "performers": [
+    "diskov3r-and-javi-guzman"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:jp-candela",
+   "name": "JP Candela",
+   "key": "jp-candela",
+   "performers": [
+    "jp-candela"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:wags",
+   "name": "WAGS",
+   "key": "wags",
+   "performers": [
+    "wags"
    ]
   },
   {
@@ -458,11 +189,6 @@
    "key": "miss-faith",
    "performers": [
     "miss-faith"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
    ]
   },
   {
@@ -471,24 +197,14 @@
    "key": "kosta-radman",
    "performers": [
     "kosta-radman"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2019:mike-and-me",
-   "name": "Mike & Me",
-   "key": "mike-and-me",
+   "id": "ultra-europe-2019:oliver-ingrosso",
+   "name": "Oliver Ingrosso",
+   "key": "oliver-ingrosso",
    "performers": [
-    "mike-and-me"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
+    "oliver-ingrosso"
    ]
   },
   {
@@ -497,11 +213,150 @@
    "key": "iris-santo",
    "performers": [
     "iris-santo"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:kevu",
+   "name": "Kevu",
+   "key": "kevu",
+   "performers": [
+    "kevu"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:mariana-bo",
+   "name": "Mariana Bo",
+   "key": "mariana-bo",
+   "performers": [
+    "mariana-bo"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:felix-and-dean",
+   "name": "Felix & Dean",
+   "key": "felix-and-dean",
+   "performers": [
+    "felix-and-dean"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:justin-oh",
+   "name": "Justin Oh",
+   "key": "justin-oh",
+   "performers": [
+    "justin-oh"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:kryoman",
+   "name": "Kryoman",
+   "key": "kryoman",
+   "performers": [
+    "kryoman"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:lost-kings",
+   "name": "Lost Kings",
+   "key": "lost-kings",
+   "performers": [
+    "lost-kings"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:tchami-x-malaa",
+   "name": "Tchami x Malaa",
+   "key": "tchami-x-malaa",
+   "performers": [
+    "tchami-x-malaa"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:danceelectricphilipe",
+   "name": "DANCEElectricPHILIPE",
+   "key": "danceelectricphilipe",
+   "performers": [
+    "danceelectricphilipe"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:elio-riso",
+   "name": "Elio Riso",
+   "key": "elio-riso",
+   "performers": [
+    "elio-riso"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:danko",
+   "name": "Danko",
+   "key": "danko",
+   "performers": [
+    "danko"
    ]
   },
   {
@@ -510,63 +365,905 @@
    "key": "lorenzo",
    "performers": [
     "lorenzo"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:mike-and-me",
+   "name": "Mike & Me",
+   "key": "mike-and-me",
+   "performers": [
+    "mike-and-me"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:divolly-and-markward",
+   "name": "Divolly & Markward",
+   "key": "divolly-and-markward",
+   "performers": [
+    "divolly-and-markward"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:clay-clemens",
+   "name": "Clay Clemens",
+   "key": "clay-clemens",
+   "performers": [
+    "clay-clemens"
    ]
   },
   {
    "id": "ultra-europe-2019:drumelody",
-   "name": "Drumelody",
+   "name": "dRUMELODY",
    "key": "drumelody",
    "performers": [
     "drumelody"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2019:vatra",
-   "name": "Vatra",
-   "key": "vatra",
+   "id": "ultra-europe-2019:vatra-and-radiology",
+   "name": "Vatra & Radiology",
+   "key": "vatra-and-radiology",
    "performers": [
-    "vatra"
-   ],
-   "appearances": [
-    {
-     "stageId": "ultra-europe-2019:umf-radio-stage"
-    }
+    "vatra-and-radiology"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:rewire-and-varski",
+   "name": "Rewire & Varski",
+   "key": "rewire-and-varski",
+   "performers": [
+    "rewire-and-varski"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:adam-de-great",
+   "name": "Adam De Great",
+   "key": "adam-de-great",
+   "performers": [
+    "adam-de-great"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:joe2shine",
+   "name": "Joe2Shine",
+   "key": "joe2shine",
+   "performers": [
+    "joe2shine"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:cuebrick",
+   "name": "Cuebrick",
+   "key": "cuebrick",
+   "performers": [
+    "cuebrick"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:moe",
+   "name": "Moe",
+   "key": "moe",
+   "performers": [
+    "moe"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:vanillaz",
+   "name": "Vanillaz",
+   "key": "vanillaz",
+   "performers": [
+    "vanillaz"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:cheat-codes",
+   "name": "Cheat Codes",
+   "key": "cheat-codes",
+   "performers": [
+    "cheat-codes"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:rezz",
+   "name": "REZZ",
+   "key": "rezz",
+   "performers": [
+    "rezz"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:swedish-house-mafia",
+   "name": "Swedish House Mafia",
+   "key": "swedish-house-mafia",
+   "performers": [
+    "swedish-house-mafia"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:jeffrey-sutorius",
+   "name": "Jeffrey Sutorius",
+   "key": "jeffrey-sutorius",
+   "performers": [
+    "jeffrey-sutorius"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:skiy",
+   "name": "SKIY",
+   "key": "skiy",
+   "performers": [
+    "skiy"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:pero-fullhouse",
+   "name": "Pero Fullhouse",
+   "key": "pero-fullhouse",
+   "performers": [
+    "pero-fullhouse"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:jon-rundell",
+   "name": "Jon Rundell",
+   "key": "jon-rundell",
+   "performers": [
+    "jon-rundell"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:dj-bee",
+   "name": "DJ Bee",
+   "key": "dj-bee",
+   "performers": [
+    "dj-bee"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:dj-ace",
+   "name": "DJ ACE",
+   "key": "dj-ace",
+   "performers": [
+    "dj-ace"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:dave-caffrey",
+   "name": "Dave Caffrey",
+   "key": "dave-caffrey",
+   "performers": [
+    "dave-caffrey"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:gormley-and-woods",
+   "name": "Gormley & Woods",
+   "key": "gormley-and-woods",
+   "performers": [
+    "gormley-and-woods"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:groot-g",
+   "name": "Groot G",
+   "key": "groot-g",
+   "performers": [
+    "groot-g"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:jenil",
+   "name": "Jenil",
+   "key": "jenil",
+   "performers": [
+    "jenil"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:wahlstedt",
+   "name": "Wahlstedt",
+   "key": "wahlstedt",
+   "performers": [
+    "wahlstedt"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:aryue",
+   "name": "ARYUE",
+   "key": "aryue",
+   "performers": [
+    "aryue"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:7-grams",
+   "name": "7 Grams",
+   "key": "7-grams",
+   "performers": [
+    "7-grams"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:jean-marie",
+   "name": "Jean Marie",
+   "key": "jean-marie",
+   "performers": [
+    "jean-marie"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:greg-katona",
+   "name": "Greg Katona",
+   "key": "greg-katona",
+   "performers": [
+    "greg-katona"
+   ]
+  },
+  {
+   "id": "ultra-europe-2019:kiei-and-aoy",
+   "name": "Kiei & Aoy",
+   "key": "kiei-and-aoy",
+   "performers": [
+    "kiei-and-aoy"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:1900:lucky-z",
+   "artistId": "ultra-europe-2019:lucky-z",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:2000:plastik-funk",
+   "artistId": "ultra-europe-2019:plastik-funk",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:2105:david-guetta",
+   "artistId": "ultra-europe-2019:david-guetta",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "21:05",
+   "end": "22:35"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:2240:nicky-romero",
+   "artistId": "ultra-europe-2019:nicky-romero",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "22:40",
+   "end": "23:40"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:2345:nghtmre-slander",
+   "artistId": "ultra-europe-2019:nghtmre-slander",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:0050:steve-aoki",
+   "artistId": "ultra-europe-2019:steve-aoki",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "00:50",
+   "end": "02:05"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:0220:the-chainsmokers",
+   "artistId": "ultra-europe-2019:the-chainsmokers",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "02:20",
+   "end": "03:20"
+  },
+  {
+   "id": "ultra-europe-2019:d1:ultra-main-stage:0330:armin-van-buuren",
+   "artistId": "ultra-europe-2019:armin-van-buuren",
+   "day": 1,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:resistance:1900:rory-lynam",
+   "artistId": "ultra-europe-2019:rory-lynam",
+   "day": 1,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:resistance:2000:steve-fidelak",
+   "artistId": "ultra-europe-2019:steve-fidelak",
+   "day": 1,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:resistance:2100:patrice-baumel",
+   "artistId": "ultra-europe-2019:patrice-baumel",
+   "day": 1,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:resistance:2300:sasha-b2b-nic-fanciulli",
+   "artistId": "ultra-europe-2019:sasha-b2b-nic-fanciulli",
+   "day": 1,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:resistance:0100:maceo-plex",
+   "artistId": "ultra-europe-2019:maceo-plex",
+   "day": 1,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:resistance:0300:adam-beyer",
+   "artistId": "ultra-europe-2019:adam-beyer",
+   "day": 1,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:1900:richard-lowe",
+   "artistId": "ultra-europe-2019:richard-lowe",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:1930:diskov3r-and-javi-guzman",
+   "artistId": "ultra-europe-2019:diskov3r-and-javi-guzman",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:2000:jp-candela",
+   "artistId": "ultra-europe-2019:jp-candela",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:2100:wags",
+   "artistId": "ultra-europe-2019:wags",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:2200:miss-faith",
+   "artistId": "ultra-europe-2019:miss-faith",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:2300:kosta-radman",
+   "artistId": "ultra-europe-2019:kosta-radman",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:0000:oliver-ingrosso",
+   "artistId": "ultra-europe-2019:oliver-ingrosso",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:0100:iris-santo",
+   "artistId": "ultra-europe-2019:iris-santo",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:0200:kevu",
+   "artistId": "ultra-europe-2019:kevu",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:0300:mariana-bo",
+   "artistId": "ultra-europe-2019:mariana-bo",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2019:d1:umf-radio:0400:felix-and-dean",
+   "artistId": "ultra-europe-2019:felix-and-dean",
+   "day": 1,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:1900:justin-oh",
+   "artistId": "ultra-europe-2019:justin-oh",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:2000:kryoman",
+   "artistId": "ultra-europe-2019:kryoman",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:2105:lost-kings",
+   "artistId": "ultra-europe-2019:lost-kings",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "21:05",
+   "end": "22:05"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:2210:dj-snake",
+   "artistId": "ultra-europe-2019:dj-snake",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "22:10",
+   "end": "23:25"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:2330:sunnery-james-and-ryan-marciano",
+   "artistId": "ultra-europe-2019:sunnery-james-and-ryan-marciano",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:0050:tchami-x-malaa",
+   "artistId": "ultra-europe-2019:tchami-x-malaa",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "00:50",
+   "end": "01:50"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:0155:afrojack",
+   "artistId": "ultra-europe-2019:afrojack",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "01:55",
+   "end": "03:25"
+  },
+  {
+   "id": "ultra-europe-2019:d2:ultra-main-stage:0330:alesso",
+   "artistId": "ultra-europe-2019:alesso",
+   "day": 2,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:resistance:1900:danceelectricphilipe",
+   "artistId": "ultra-europe-2019:danceelectricphilipe",
+   "day": 2,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:resistance:2000:elio-riso",
+   "artistId": "ultra-europe-2019:elio-riso",
+   "day": 2,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:resistance:2100:art-department",
+   "artistId": "ultra-europe-2019:art-department",
+   "day": 2,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:resistance:2300:jamie-jones",
+   "artistId": "ultra-europe-2019:jamie-jones",
+   "day": 2,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:resistance:0100:richie-hawtin",
+   "artistId": "ultra-europe-2019:richie-hawtin",
+   "day": 2,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:resistance:0300:marco-carola",
+   "artistId": "ultra-europe-2019:marco-carola",
+   "day": 2,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:1900:danko",
+   "artistId": "ultra-europe-2019:danko",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:1930:lorenzo",
+   "artistId": "ultra-europe-2019:lorenzo",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:2000:mike-and-me",
+   "artistId": "ultra-europe-2019:mike-and-me",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:2100:divolly-and-markward",
+   "artistId": "ultra-europe-2019:divolly-and-markward",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:2200:clay-clemens",
+   "artistId": "ultra-europe-2019:clay-clemens",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:2300:drumelody",
+   "artistId": "ultra-europe-2019:drumelody",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:0000:vatra-and-radiology",
+   "artistId": "ultra-europe-2019:vatra-and-radiology",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:0100:rewire-and-varski",
+   "artistId": "ultra-europe-2019:rewire-and-varski",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:0200:adam-de-great",
+   "artistId": "ultra-europe-2019:adam-de-great",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:0300:joe2shine",
+   "artistId": "ultra-europe-2019:joe2shine",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2019:d2:umf-radio:0400:cuebrick",
+   "artistId": "ultra-europe-2019:cuebrick",
+   "day": 2,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:1900:moe",
+   "artistId": "ultra-europe-2019:moe",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:2000:vanillaz",
+   "artistId": "ultra-europe-2019:vanillaz",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:2105:cheat-codes",
+   "artistId": "ultra-europe-2019:cheat-codes",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "21:05",
+   "end": "22:20"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:2225:rezz",
+   "artistId": "ultra-europe-2019:rezz",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "22:25",
+   "end": "23:25"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:2330:above-and-beyond",
+   "artistId": "ultra-europe-2019:above-and-beyond",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:0130:swedish-house-mafia",
+   "artistId": "ultra-europe-2019:swedish-house-mafia",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:ultra-main-stage:0330:jeffrey-sutorius",
+   "artistId": "ultra-europe-2019:jeffrey-sutorius",
+   "day": 3,
+   "stageId": "ultra-europe-2019:ultra-main-stage",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:resistance:1900:skiy",
+   "artistId": "ultra-europe-2019:skiy",
+   "day": 3,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:resistance:2000:pero-fullhouse",
+   "artistId": "ultra-europe-2019:pero-fullhouse",
+   "day": 3,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:resistance:2100:jon-rundell",
+   "artistId": "ultra-europe-2019:jon-rundell",
+   "day": 3,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "ultra-europe-2019:d3:resistance:2230:dubfire",
+   "artistId": "ultra-europe-2019:dubfire",
+   "day": 3,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:resistance:0000:joseph-capriati",
+   "artistId": "ultra-europe-2019:joseph-capriati",
+   "day": 3,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:resistance:0200:carl-cox",
+   "artistId": "ultra-europe-2019:carl-cox",
+   "day": 3,
+   "stageId": "ultra-europe-2019:resistance",
+   "start": "02:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:1900:dj-bee",
+   "artistId": "ultra-europe-2019:dj-bee",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:1930:dj-ace",
+   "artistId": "ultra-europe-2019:dj-ace",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:2000:dave-caffrey",
+   "artistId": "ultra-europe-2019:dave-caffrey",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:2100:gormley-and-woods",
+   "artistId": "ultra-europe-2019:gormley-and-woods",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:2200:groot-g",
+   "artistId": "ultra-europe-2019:groot-g",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:2300:jenil",
+   "artistId": "ultra-europe-2019:jenil",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:0000:wahlstedt",
+   "artistId": "ultra-europe-2019:wahlstedt",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:0100:aryue",
+   "artistId": "ultra-europe-2019:aryue",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:0200:7-grams",
+   "artistId": "ultra-europe-2019:7-grams",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:0300:jean-marie",
+   "artistId": "ultra-europe-2019:jean-marie",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:0400:greg-katona",
+   "artistId": "ultra-europe-2019:greg-katona",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "04:00",
+   "end": "04:30"
+  },
+  {
+   "id": "ultra-europe-2019:d3:umf-radio:0430:kiei-and-aoy",
+   "artistId": "ultra-europe-2019:kiei-and-aoy",
+   "day": 3,
+   "stageId": "ultra-europe-2019:umf-radio",
+   "start": "04:30",
+   "end": "05:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "journal.hr",
-   "url": "https://www.journal.hr/lifestyle/park-mladezi-ultra-europe-2019/",
-   "title": "Park Mladeži spremno otvara vrata u petak",
-   "publisher": "Journal.hr",
-   "published": "2019-07-11",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "f007e58116085308bc6be7a146440e0040848f9ae071c3f61fd5468a3ccb31e2",
-   "bytes": 3828
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/ultraeurope2019/",
+   "title": "ultra europe 2019 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2019-07-05",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "431b40c37ba69af43372141f0bc6657fcd2a29fce1ea2f97bfbb9cf9c45c26d0",
+   "bytes": 4911
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.journal.hr/lifestyle/park-mladezi-ultra-europe-2019/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "f007e58116085308bc6be7a146440e0040848f9ae071c3f61fd5468a3ccb31e2"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/ultraeurope2019/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "431b40c37ba69af43372141f0bc6657fcd2a29fce1ea2f97bfbb9cf9c45c26d0"
    }
   ]
  }

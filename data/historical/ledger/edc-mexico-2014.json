@@ -1,24 +1,23 @@
 {
   "id": "edc-mexico-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "mehaceruido.com",
-    "url": "https://www.mehaceruido.com/2014/03/cartel-del-electric-daisy-carnival-2014-en-mexico/",
-    "title": "Horarios del Electric Daisy Carnival 2014 en México",
-    "publisher": "Me hace ruido",
-    "published": "2014-03-01",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2014",
+    "title": "EDC Mexico 2014 Set Times & Lineup — March 15 - 16, 2014 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d7ab3ba62fb0c1a14580217d2d40b437040e955626439e3f9557e543f479c4fe",
-    "bytes": 1826
+    "sha256": "6a5c7c70086c0ff7d6d9f22b97765acfb47a7e6175a091643a0ba74fc245ebf1",
+    "bytes": 11861
   },
   "printed": {
     "days": {
-      "1": "SÁBADO 15 DE MARZO",
-      "2": "DOMINGO 16 DE MARZO"
+      "1": "Saturday, March 15",
+      "2": "Sunday, March 16"
     }
   },
   "datesFrom": {
@@ -30,15 +29,17 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The lineup by day and stage as printed two weeks before the first edition, each stage as one run of names; the names are split at their boundaries without changing a letter, spellings are kept as printed, and Aarabmusik is the post's own update replacing What So Not.",
+  "note": "68 sets on 4 stages (The Mayan Warrior, circuitGROUNDS, kineticFIELD, neonGARDEN); per day {1: 36, 2: 32}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 48,
-    "inSourceText": true
+    "billings": 68,
+    "inSourceText": true,
+    "sets": 68
   },
   "stageOrder": [
-    "Kinetic Field",
-    "Circuit Grounds",
-    "Neon Garden"
+    "The Mayan Warrior",
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN"
   ],
   "dropped": []
 }

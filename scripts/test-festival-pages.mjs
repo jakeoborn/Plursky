@@ -119,7 +119,7 @@ function checkPage(entry, html, { verified }) {
   // lines may not be printed as "artists", and its number is re-derived here.
   // "full" claims hold only when the data backs them on THIS page.
   if (/\b\d+ artists\b/.test(text)) out.push(`counts billing lines as "${text.match(/\b\d+ artists\b/)[0]}"`);
-  const announced = text.match(/(\d+) acts? announced\./);
+  const announced = text.match(/(\d+) (?:acts?|billed sets?) announced\./);
   if (names.length && (!announced || +announced[1] !== names.length)) out.push(`lineup count says ${announced ? announced[1] : 'nothing'}, the data has ${names.length} acts`);
   if (/full lineup is in/i.test(text)) out.push('says "the full lineup is in", which no data field records');
   const allTimed = names.length > 0 && names.every(n => scheduleActs(DS[id]?.artists).some(a => a.name === n && a.start));

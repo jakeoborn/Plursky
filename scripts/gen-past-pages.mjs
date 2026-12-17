@@ -50,6 +50,13 @@ const FEST_PAGES = new Set(loadRegistry(ROOT).REG.map(e => e.config.id));
 const PAGED = pastPageIds(ROOT, FEST_PAGES);
 const CAREERS = readJson(path.join(ROOT, 'data', 'artists', 'careers.json'));
 const ARTIST_PAGES = new Set(artistPageKeys(CAREERS));
+// Keep these billings visible, but do not infer performer identity from the slug.
+// Boom 2010 names a French psytrance act; EDC's NOON has no identity metadata.
+// Beyond 2023 confirms the Kaku billing without a matching artist identifier.
+const UNVERIFIED_HISTORICAL_ARTIST_LINKS = new Map([
+  ['boom-festival-2010', 'noon'],
+  ['beyond-wonderland-socal-2023', 'kaku'],
+]);
 const _hist = new Map();
 const historyOf = fid => {
   if (!_hist.has(fid)) { const f = path.join(HIST, 'history', `${fid}.json`); _hist.set(fid, existsSync(f) ? readJson(f) : { artists: {} }); }
@@ -95,11 +102,11 @@ function sourceSentence(row, ed) {
   const lineupOnly = row.completeness === 'lineup_only';
   const un = row.unofficialSource;
   if (lineupOnly) return un
-    ? `The lineup is from an unofficial source, ${esc(un.name)}, because Plursky has no official lineup for that year. Set times were not verified for this edition.`
+    ? `The lineup is from ${esc(un.name)}. Set times were not verified for this edition.`
     : `The lineup is from the festival's official lineup. Set times were not verified for this edition.`;
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
-  if (un) return `The day, stage and time of each set are from an unofficial source, ${esc(un.name)}, because Plursky has no official schedule for that year.`;
-  if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : `${esc(row.liveSource.site)}, not the festival's own pages`}.`;
+  if (un) return `The day, stage and time of each set are from ${esc(un.name)}.`;
+  if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : esc(row.liveSource.site)}.`;
   if (!(ed.sets || []).some(s => s.start)) return `The day and stage of each set are as the festival's official schedule printed them, without set times.`;
   const miss = row.missingStages?.length ? ` Selected stages: the official schedule also listed ${listJoin(row.missingStages.map(m => `${esc(m.stage)} (${esc(m.when)})`))}, not included yet.` : '';
   return `The day, stage and time of each set are as the festival's official schedule printed them.${miss}`;
@@ -199,7 +206,8 @@ function editionPage(row) {
   const url = `${ORIGIN}/past/${row.id}/`;
   const stageName = new Map(ed.stages.map(s => [s.id, s.name]));
   const actById = new Map(ed.artists.map(a => [a.id, a]));
-  const actLink = a => (a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0]))
+  const actLink = a => (a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0])
+    && UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(row.id) !== a.performers[0])
     ? `<a href="/artists/${encodeURIComponent(a.performers[0])}/">${esc(a.name)}</a>` : esc(a.name);
   // An act's other years at THIS festival, from the history file (one
   // performer only: a b2b's years are each performer's own).
