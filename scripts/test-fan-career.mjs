@@ -143,7 +143,7 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
 {
   const { existsSync } = await import("node:fs");
   const hist = vm.createContext({});
-  vm.runInContext([...["_histKeys", "_histReach", "_histBill"].map(n => lift(H, n)), "Object.assign(globalThis, { _histBill });"].join("\n"), hist);
+  vm.runInContext([...["_histMinutes", "_histKeys", "_histReach", "_histClosers", "_histBill"].map(n => lift(H, n)), "Object.assign(globalThis, { _histBill });"].join("\n"), hist);
   const D = f => new URL(`../data/historical/${f}`, import.meta.url);
   const index = JSON.parse(read("data/historical/index.json")).editions;
   ok(index.every(e => !e.top || (e.top.length >= 1 && e.top.length <= 3)), "a tile names more than three acts");
@@ -155,6 +155,75 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
     const want = bill ? bill.xl.map(x => x.a.name) : [];
     ok(JSON.stringify(m.top || []) === JSON.stringify(want), `${m.id}: the tile names ${JSON.stringify(m.top)}, its poster leads with ${JSON.stringify(want)}`);
   }
+
+  // ── the bill leads with each night's headline slots (2026-12-16) ──
+  // Jake: ACL 2025 led with Zeds Dead over Sabrina Carpenter and Hozier,
+  // because archive bookings favour DJs. The set times say who closed.
+  vm.runInContext(["_histClosers"].map(n => lift(H, n)).join("\n") + "\nObject.assign(globalThis, { _histClosers });", hist);
+  const { nightClosers } = await import("./historical/night-closers.mjs");
+  const S = (artistId, day, stageId, start, end) => ({ artistId, day, stageId, start, end });
+  const fx = { rolloverHour: 6, sets: [
+    S("a", 1, "main", "18:00", "19:00"), S("b", 1, "main", "19:15", "20:15"), S("head", 1, "main", "20:30", "22:15"),
+    S("tent1", 1, "tent", "19:00", "20:00"), S("tentclose", 1, "tent", "21:00", "22:00"),
+    S("early", 1, "kids", "15:00", "16:00"),
+    S("dj1", 1, "dj", "20:00", "21:00"), S("dj2", 1, "dj", "21:00", "22:00"), S("sunrise", 1, "dj", "22:00", "01:00"),
+    S("late", 2, "main", "23:00", "01:00"), S("x", 2, "main", "20:30", "21:30"), S("y", 2, "main", "21:45", "22:45"),
+    S("open", 3, "main", "20:00", null), S("z", 3, "main", "18:45", "19:45"),
+    S("blank", 3, "main", "", ""), S("nostart", 3, "tent", null, null),
+  ] };
+  const app = hist._histClosers(fx), node = nightClosers(fx);
+  ok(app.get("head") && app.get("head").head, "a long last set on its stage is not a headline slot");
+  ok(app.get("tentclose") && !app.get("tentclose").head, "a stage's closer at its usual length is a headline slot, or not a closer");
+  ok(!app.has("early"), "a stage that shut at dinner counts as closing the night");
+  ok(!app.has("a") && !app.has("b") && !app.has("tent1"), "an earlier set counts as closing the night");
+  ok(app.get("late") && app.get("late").head, "a set past midnight (before the rollover) is not the night's close");
+  ok(app.has("open") && app.get("open").head, "a closing set with no end time on a band stage is not a headline slot");
+  ok(app.get("sunrise") && !app.get("sunrise").head, "a long closing set on a back-to-back DJ stage reads as a headline slot");
+  ok(!app.has("blank") && !app.has("nostart"), "a set with a blank start time reads as midnight and closes the night");
+  ok(JSON.stringify([...app]) === JSON.stringify([...node]), `the app and the tiles read closers differently: ${JSON.stringify([...app])} vs ${JSON.stringify([...node])}`);
+  ok(hist._histClosers({ sets: [] }).size === 0 && hist._histClosers({ artists: [] }).size === 0, "a year without set times has closers");
+  // Every year: the app's rule and the build's rule agree.
+  for (const m of index) {
+    if (!existsSync(D(`editions/${m.id}.json`))) continue;
+    const ed = JSON.parse(readFileSync(D(`editions/${m.id}.json`), "utf8"));
+    ok(JSON.stringify([...hist._histClosers(ed)]) === JSON.stringify([...nightClosers(ed)]), `${m.id}: the app and the tiles read its closers differently`);
+  }
+  // The case Jake raised: ACL 2025's headliners lead its bill, Zeds Dead does not.
+  if (existsSync(D("editions/acl-2025.json")) && existsSync(D("history/acl.json"))) {
+    const bill = hist._histBill(JSON.parse(readFileSync(D("editions/acl-2025.json"), "utf8")), JSON.parse(readFileSync(D("history/acl.json"), "utf8")));
+    const big = [...bill.xl, ...bill.l].map(x => x.a.name);
+    ok(["SABRINA CARPENTER", "HOZIER", "THE STROKES", "THE KILLERS", "LUKE COMBS", "JOHN SUMMIT"].every(n => big.includes(n)), `ACL 2025's headliners are not its two biggest rows: ${big.join(", ")}`);
+    ok(!bill.xl.some(x => x.a.name === "ZEDS DEAD"), "ACL 2025 still leads with Zeds Dead");
+    ok(bill.byNight === true, "a year with headline slots does not say they lead its bill");
+  }
+  // The review's cases (2026-12-17): main stage first, and a dance festival
+  // whose stages all close at sunrise keeps its archive order.
+  const top = id => (index.find(e => e.id === id) || {}).top || null;
+  const has = (id, names) => { const t = top(id); if (t) ok(names.every(n => t.includes(n)), `${id} leads with ${t.join(", ")}, not ${names.join(", ")}`); };
+  has("coachella-2023", ["Bad Bunny", "Frank Ocean"]);
+  has("outside-lands-2024", ["The Killers", "Sabrina Carpenter"]);
+  has("edc-las-vegas-2025", ["Armin van Buuren", "Tiësto"]);
+  if (existsSync(D("editions/edc-las-vegas-2025.json")) && existsSync(D("history/edc-lv.json")))
+    ok(hist._histBill(JSON.parse(readFileSync(D("editions/edc-las-vegas-2025.json"), "utf8")), JSON.parse(readFileSync(D("history/edc-lv.json"), "utf8"))).byNight === false, "EDC 2025, with no headline slot, says headline slots lead its bill");
+  // A tent's headline slot ranks below the main stage's.
+  const fx2 = { rolloverHour: 6, sets: [
+    S("m0", 1, "main", "16:00", "16:45"), S("m1", 1, "main", "17:30", "18:15"), S("mHead", 1, "main", "20:00", "22:00"),
+    S("t0", 1, "tent", "17:00", "17:45"), S("t1", 1, "tent", "18:00", "18:45"), S("tHead", 1, "tent", "20:00", "21:15"),
+  ] };
+  const c2 = hist._histClosers(fx2);
+  ok(c2.get("mHead").head && c2.get("tHead").head && c2.get("mHead").stage > c2.get("tHead").stage, `the main stage's headliner does not outrank the tent's: ${JSON.stringify([...c2])}`);
+  ok(JSON.stringify([...c2]) === JSON.stringify([...nightClosers(fx2)]), "the app and the tiles size stages differently");
+  // A tent's one-off long closer (one night of three) and an after-midnight
+  // slot lift no one.
+  const fx3 = { rolloverHour: 6, sets: [1, 2, 3].flatMap(d => [
+    S(`m0${d}`, d, "main", "17:00", "17:45"), S(`m1${d}`, d, "main", "18:30", "19:15"), S(`mh${d}`, d, "main", "22:00", "00:00"),
+    S(`t0${d}`, d, "tent", "17:00", "17:45"), S(`t1${d}`, d, "tent", "18:30", "19:15"), S(`th${d}`, d, "tent", "22:00", d === 1 ? "01:00" : "22:45"),
+  ]).concat([S("after0", 1, "club", "21:30", "22:30"), S("after1", 1, "club", "22:45", "23:45"), S("after", 1, "club", "00:00", "02:00")]) };
+  const c3 = hist._histClosers(fx3);
+  ok(c3.get("mh1").head && c3.get("mh2").head && c3.get("mh3").head, "the main stage's nightly headliners are not headline slots");
+  ok(!c3.get("th1").head, "a tent's one-off long closer is a headline slot");
+  ok(c3.has("after") && !c3.get("after").head, "an after-midnight closer is a headline slot");
+  ok(JSON.stringify([...c3]) === JSON.stringify([...nightClosers(fx3)]), "the app and the tiles read a one-off slot differently");
 }
 
 if (fails.length) {

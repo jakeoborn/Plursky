@@ -204,17 +204,18 @@ try {
 
   // ── the year cover: a poster per year, the bill, the years ribbon, Also here ──
   {
-    const HIST = H("history/edc-lv.json");
-    const reach = a => Math.max(0, ...(a.performers?.length ? a.performers : [a.key]).map(k => HIST.artists[k]?.n || 0));
-    const keys = a => a.performers?.length ? a.performers : a.key ? [a.key] : [];
-    const here = a => keys(a).length === 1 ? (HIST.artists[keys(a)[0]]?.y || []).length : 0;
-    const want = edc.artists.filter(a => keys(a).length === 1).map(a => ({ a, n: reach(a), h: here(a) })).filter(x => x.n > 0)
-      .sort((x, y) => y.n - x.n || y.h - x.h || x.a.name.localeCompare(y.a.name)).slice(0, 3).map(x => x.a.name);
+    // The bill leads with headline slots, main stage first, then archive
+    // bookings (night-closers.mjs); the index's top acts are that order, and
+    // test-fan-career checks the rule itself on every year.
+    const want = INDEX.editions.find(e => e.id === "edc-las-vegas-2025").top || [];
     ok(await page.locator('[data-edition-cover="edc-las-vegas-2025"]').count() === 1, "EDC 2025 opens with no year cover");
     ok(await page.getByRole("heading", { level: 1, name: "EDC Las Vegas 2025" }).count() === 1, "the cover's heading does not name the festival and the year");
     await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
     const xl = await page.locator(".hist-bill-xl > span").allTextContents();
-    ok(JSON.stringify(xl) === JSON.stringify(want), `the bill's top line is ${xl.join(", ")}, the archive's most-booked acts are ${want.join(", ")}`);
+    ok(want.length === 3 && JSON.stringify(xl) === JSON.stringify(want), `the bill's top line is ${xl.join(", ")}, its tile names ${want.join(", ")}`);
+    // EDC's stages all close at sunrise with no changeovers, so no headline
+    // slot leads and the note says the bill is sized by the archive alone.
+    ok(/^Sized by how many of the [\d,]+ festival years in Plursky list each act\.$/.test(await page.locator(".hist-bill-note").textContent()), "EDC 2025's bill claims headline slots lead it");
     const yrs = INDEX.editions.filter(e => e.festivalId === "edc-lv");
     ok(await page.locator("[data-edition-years] .hist-y").count() === yrs.length, `the years ribbon shows ${await page.locator("[data-edition-years] .hist-y").count()} years, the library has ${yrs.length}`);
     ok((await page.locator('[data-edition-years] [aria-current="page"]').textContent()).includes("2025"), "the years ribbon does not mark 2025 as this page");
@@ -241,6 +242,7 @@ try {
       await page.locator(`[data-edition-cover="${lineup.id}"]`).waitFor({ timeout: 10000 });
       await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
       ok(await page.locator('[data-edition-stamp]').getAttribute("aria-label") === "Lineup", `${lineup.id}'s stamp does not say Lineup`);
+      ok(/^Sized by how many of the [\d,]+ festival years in Plursky list each act\.$/.test(await page.locator(".hist-bill-note").textContent()), `${lineup.id}, a lineup-only year, claims headline slots lead its bill`);
       ok(await page.getByText(/\d:\d\d [AP]M/).count() === 0, `${lineup.id}, a lineup-only year, shows a time`);
       await noSideScroll(`${lineup.id} cover`);
       await shot(`3c-${lineup.id}-lineup-cover`);
