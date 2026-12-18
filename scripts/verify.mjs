@@ -2465,6 +2465,19 @@ for (const [script, label] of [
   }
 }
 
+// ── 1z-a1b. Set clock: measured clock re-places cues, fails closed ────────
+{
+  console.log("▸ Set clock gate — SYNCED only on the measured recording, away from cues, after 0:00");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-set-clock.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`set clock regression failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-a2. setlist.fm fallback fails closed ───────────────────────────────
 // A setlist counts only on the requested festival's own day dates at a venue
 // its own metadata names; no other festival's venue, no first-row default.
