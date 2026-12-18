@@ -41,7 +41,7 @@
     "year": 2016,
     "timezone": "America/Mexico_City",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
     "dates": [
       [
         "2016-02-27",
@@ -51,13 +51,7 @@
         "2016-02-28",
         "Sunday"
       ]
-    ],
-    "billedWithoutTime": {
-      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
-      "sameAs": {
-        "Métrika (Live)": "Metrika (MX) (Live)"
-      }
-    }
+    ]
   },
   "edc-mexico-2017": {
     "festivalId": "edc-mexico",
@@ -65,7 +59,7 @@
     "year": 2017,
     "timezone": "America/Mexico_City",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
     "dates": [
       [
         "2017-02-25",
@@ -75,13 +69,7 @@
         "2017-02-26",
         "Sunday"
       ]
-    ],
-    "billedWithoutTime": {
-      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
-      "sameAs": {
-        "Nava & Lemaroy": "Jorge Nava & Lemarroy"
-      }
-    }
+    ]
   },
   "edc-mexico-2018": {
     "festivalId": "edc-mexico",

@@ -1,32 +1,29 @@
 {
   "id": "sziget-2019",
-  "method": "unofficial_schedule",
-  "format": "clashfinder",
+  "method": "unofficial_lineup",
+  "format": "rows",
   "source": {
-    "kind": "fan_timetable",
-    "site": "clashfinder.com",
-    "url": "https://clashfinder.com/m/sziget2019/",
-    "title": "Sziget Festival 2019 Line-Up",
-    "publisher": "Clashfinder (fan-made)",
-    "edited": "2019-08-05",
-    "fetchedAt": "2026-12-17",
-    "fetchedVia": "firecrawl",
-    "scope": "full",
-    "sha256": "a545d98b55b9a313db2b26b878609406694b96c31c974f7e1e7f7e458c404367",
-    "bytes": 26823
+    "kind": "press",
+    "site": "jambase.com",
+    "url": "https://www.jambase.com/festival/sziget-festival-2019",
+    "title": "Sziget Festival 2019 Lineup - Aug 7 - 13, 2019",
+    "publisher": "JamBase",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "6169cc510bbaf1ae0a461fc94f92d2f897bf130caae2b2c4f39ac10afee33047",
+    "bytes": 2504
   },
   "printed": {
-    "title": "Sziget Festival 2019",
-    "days": [
-      "Wednesday 7th August",
-      "Thursday 8th August",
-      "Friday 9th August",
-      "Saturday 10th August",
-      "Sunday 11th August",
-      "Monday 12th August",
-      "Tuesday 13th August"
-    ],
-    "clock": "24-hour"
+    "days": {
+      "1": "Aug 7, 2019",
+      "2": "Aug 8, 2019",
+      "3": "Aug 9, 2019",
+      "4": "Aug 10, 2019",
+      "5": "Aug 11, 2019",
+      "6": "Aug 12, 2019",
+      "7": "Aug 13, 2019"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -37,121 +34,11 @@
     "evidence": "http://www.xinhuanet.com/english/2019-08/15/c_138309365.htm",
     "published": "2019-08-15"
   },
-  "note": "612 sets on 21 stages.",
-  "excluded": [
-    {
-      "day": 2,
-      "stage": "Music Box",
-      "start": "18:30",
-      "end": "19:40",
-      "billing": "[TBA]",
-      "why": "no performer was billed"
-    },
-    {
-      "day": 2,
-      "stage": "Music Box",
-      "start": "20:00",
-      "end": "21:30",
-      "billing": "[TBA]",
-      "why": "no performer was billed"
-    },
-    {
-      "day": 4,
-      "stage": "Music Box",
-      "start": "18:30",
-      "end": "19:40",
-      "billing": "[TBA]",
-      "why": "no performer was billed"
-    },
-    {
-      "day": 4,
-      "stage": "Music Box",
-      "start": "20:00",
-      "end": "21:30",
-      "billing": "[TBA]",
-      "why": "no performer was billed"
-    },
-    {
-      "day": 5,
-      "stage": "Music Box",
-      "start": "20:00",
-      "end": "21:30",
-      "billing": "[TBA]",
-      "why": "no performer was billed"
-    },
-    {
-      "day": 6,
-      "stage": "Music Box",
-      "start": "17:00",
-      "end": "18:10",
-      "billing": "[TBA}",
-      "why": "no performer was billed"
-    }
-  ],
-  "billedWithoutTime": {
-    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
-    "sameAs": {
-      "Kahn of Finland": "Khan of Finland live"
-    },
-    "lineup": {
-      "source": {
-        "kind": "press",
-        "site": "jambase.com",
-        "url": "https://www.jambase.com/festival/sziget-festival-2019",
-        "title": "Sziget Festival 2019 Lineup - Aug 7 - 13, 2019",
-        "publisher": "JamBase",
-        "fetchedAt": "2026-11-27",
-        "fetchedVia": "exa",
-        "scope": "partial",
-        "sha256": "6169cc510bbaf1ae0a461fc94f92d2f897bf130caae2b2c4f39ac10afee33047",
-        "bytes": 2504
-      },
-      "dates": "2019-08-07..2019-08-13",
-      "sheetSha256": "7ac8d2d84ad73ca1ad2ebc8834f058d3d855426471dc382e1f8c0d3b9862aca1"
-    },
-    "acts": [
-      {
-        "billing": "Gang of Youths",
-        "day": 3
-      },
-      {
-        "billing": "IAMDDB",
-        "day": 5
-      },
-      {
-        "billing": "Yellow Days",
-        "day": 6
-      }
-    ]
-  },
+  "note": "JamBase festival listing split by day, with no publication date; it leaves out some late additions (for example Macklemore and 6LACK), so it is part of the lineup.",
   "verified": {
-    "billings": 465,
-    "inSourceText": true,
-    "sets": 606
+    "billings": 132,
+    "inSourceText": true
   },
-  "stageOrder": [
-    "Main Stage",
-    "A38",
-    "Colosseum",
-    "Europe Stage",
-    "Tekelom Volt Stage",
-    "Tribute Stage",
-    "Global Village",
-    "Music Box",
-    "Slager FM Greatest Hits Stage",
-    "Magic Mirror",
-    "FullDome presented by Marie Claire",
-    "Giant Street Theatre",
-    "Luminarium - Daedalum",
-    "Shared Studios: The Sziget Portal",
-    "Theatre and Dance Tent (Grass)",
-    "Theatre and Dance Tent (Outdoor)",
-    "Bacardi Arena",
-    "Cirque du Sziget (Big Top Tent)",
-    "Cirque du Sziget (Outdoor Stage)",
-    "Theatre and Dance Tent (Tent)",
-    "Light Stage",
-    "No set time found"
-  ],
+  "stageOrder": [],
   "dropped": []
 }

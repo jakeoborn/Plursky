@@ -2037,6 +2037,22 @@ const MONTH = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST"
     ["SAT 11.17.23", "2023-11-17", 2023, DS23, false], ["FRI 10.17.23", "2023-11-17", 2023, DS23, false], ["FRIDAY NOV 12", "2022-11-11", 2022, ORL22, false]])
     ok(graphicPrints(printed, date, year, dates) === want, `graphic header "${printed}" should ${want ? "" : "not "}print ${date}`);
 }
+// A timetable whose editor entered every date a day or two off (the ledger's
+// printed.dayShift, checked against the dated lineup by the extractor) names
+// the census run moved back by that shift; its headings must name exactly that.
+const shiftDate = (x, n) => new Date(Date.parse(x + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+function printedRunOf(led, full) {
+  const sh = led.printed?.dayShift;
+  if (!sh) return full;
+  const moved = full.map(x => shiftDate(x, -sh.by));
+  return sh.printedDates?.every(x => moved.includes(x)) ? moved : [];
+}
+{
+  const led = { printed: { dayShift: { by: -1, printedDates: ["2017-12-31", "2018-01-01"] } } }, full = ["2017-12-30", "2017-12-31"];
+  ok(clashfinderDay("12/31/17", printedRunOf(led, full)) === 1 && clashfinderDay("1/1/18", printedRunOf(led, full)) === 2
+    && printedRunOf({ printed: { dayShift: { by: 1, printedDates: ["2017-12-31"] } } }, full).length === 0 && clashfinderDay("1/1/18", full) === null,
+    "dayShift: a heading names the census date moved by the recorded shift, and only that");
+}
 for (const [id, e] of Object.entries(editions)) {
   const led = JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")), rev = reviewFor(id);
   for (const d of e.days) {
@@ -2055,7 +2071,7 @@ for (const [id, e] of Object.entries(editions)) {
       ok(led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.dates === led.datesFrom.dates
         && ["occurred", "scheduled_unverified", "partly_canceled"].includes(cen?.lifecycle) && run.length === e.days.length && run[d.day - 1] === d.date
         && (cr.weekends > 1 ? d.label === cr.labels[full.indexOf(d.date)] : !/^Weekend /.test(d.label))
-        && (led.format !== "clashfinder" || led.printed.days.some(h => clashfinderDay(h, full) === full.indexOf(d.date) + 1)),
+        && (led.format !== "clashfinder" || led.printed.days.some(h => clashfinderDay(h, printedRunOf(led, full)) === full.indexOf(d.date) + 1)),
         `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}), its label "${d.label}" is not that day's, or no timetable day heading names it`);
     } else if (led.method === "official_lineup_html" && led.format === "ef-lineup") {
       // Electric Forest's lineup page prints no days. The dates are the run
@@ -2998,6 +3014,27 @@ for (const [printed, date, year, dates, want] of [
   const two = dayCandidates([{ captureTimestamp: "1", images: ["https://x.test/SAT.jpg?v=1", "https://x.test/SAT.jpg?v=2", "https://x.test/SAT2.jpg"] }], /SAT/);
   ok(/ambiguous: 2 graphics/.test(two.blocked || ""), "two different files for one day stay ambiguous, two queries of one file do not");
   ok(dayCandidates(seen, /nothing/).blocked === "no capture embeds an official graphic for this day", "a day with no graphic is blocked");
+}
+
+// A billed act the timetable never printed (billedWithoutTime): kept with no
+// time under "No set time found", named by the lineup source, never a set.
+{
+  const bw = editions["bumbershoot-2017"];
+  ok(bw && bw.provenance?.billedWithoutTime?.acts === bw.sets.filter(s => s.billedOnly).length && bw.sets.some(s => s.billedOnly),
+    "Bumbershoot 2017 keeps the lineup's acts its timetable leaves out, counted in its provenance");
+  if (bw) {
+    const st = bw.stages.find(x => x.name === "No set time found");
+    ok(st && bw.sets.filter(s => s.stageId === st.id).every(s => s.billedOnly && s.start === null && s.end === null),
+      "every row under \"No set time found\" is billed-only with no time");
+    const idx = JSON.parse(readFileSync(H("index.json"), "utf8"));
+    const row = (idx.editions || idx).find(x => x.id === bw.id);
+    ok(row && row.counts.sets === bw.sets.filter(s => !s.billedOnly).length && row.counts.billedOnly === bw.provenance.billedWithoutTime.acts
+      && row.counts.stages === bw.stages.length - 1, "a billed-only row is not a set or a stage in the index counts");
+    mustFail("a billed-only row with a time", m => { const s = m.sets.find(x => x.billedOnly); s.start = "20:00"; s.end = "21:00"; }, bw, () => {}, /billed-only row carries a time/);
+    mustFail("billed-only rows with no lineup source", m => { delete m.provenance.billedWithoutTime; }, bw, () => {}, /names no lineup source/);
+    mustFail("the lineup source counts other acts", m => { m.provenance.billedWithoutTime.acts++; }, bw, () => {}, /source note counts/);
+    mustFail("a billed-only act that also has a timed set", m => { const s = m.sets.find(x => x.billedOnly); s.artistId = m.sets.find(x => !x.billedOnly).artistId; }, bw, () => {}, /also has a timed set/);
+  }
 }
 
 // Own process: it isolates the cache dir and stubs fetch.

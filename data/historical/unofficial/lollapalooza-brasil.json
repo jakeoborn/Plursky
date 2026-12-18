@@ -45,7 +45,7 @@
     "year": 2022,
     "timezone": "America/Sao_Paulo",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
     "dates": [
       [
         "2022-03-25",
@@ -59,10 +59,7 @@
         "2022-03-27",
         "Sunday"
       ]
-    ],
-    "billedWithoutTime": {
-      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
-    }
+    ]
   },
   "lollapalooza-brasil-2023": {
     "festivalId": "lollapalooza-brasil",

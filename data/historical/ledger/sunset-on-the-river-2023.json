@@ -1,24 +1,22 @@
 {
   "id": "sunset-on-the-river-2023",
-  "method": "unofficial_schedule",
+  "method": "unofficial_lineup",
   "format": "rows",
   "source": {
-    "kind": "festival_site",
-    "site": "web.archive.org",
-    "url": "https://web.archive.org/web/20230524011302/https://smftampa.com/lineup",
-    "title": "Lineup - Sunset Music Festival 2023",
-    "publisher": "Sunset Music Festival (smftampa.com), Wayback Machine capture of 2023-05-24",
-    "fetchedAt": "2026-12-09",
-    "fetchedVia": "firecrawl",
-    "scope": "full",
-    "sha256": "e04df30dff27eed9687a3fba92ad9f6137c240487b6b8ae024532278f2b7c84a",
-    "bytes": 36989
+    "kind": "press",
+    "site": "dgspeaks.com",
+    "url": "https://dgspeaks.com/get-ready-to-groove-the-11th-annual-sunset-music-festival-is-here-2/",
+    "title": "Get Ready to Groove: The 11th Annual Sunset Music Festival is Here!",
+    "publisher": "DG Speaks",
+    "published": "2023-03-28",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "49e8d3c0fcb68f4bf6f7c649c7db2ebb79336deae56865f46546f1594ba31394",
+    "bytes": 3720
   },
   "printed": {
-    "days": {
-      "1": "Day 1 Saturday",
-      "2": "Day 2 Sunday"
-    }
+    "days": null
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,37 +27,11 @@
     "evidence": "https://mp3-mag.com/mp3-takes-sunset-music-festival-2023/",
     "published": "2023-05-30"
   },
-  "note": "The festival's own 2023 lineup page, captured 3 days before the festival, with its 'View Schedule' set times: 47 sets on 3 stages (Sunset Stage, Eclipse Stage, Horizon Stage), Sat 27 May (24) and Sun 28 May (23). Times printed as 12-hour (e.g. '10:45 PM - 12:00 AM'); converted to 24-hour, closers ending at 12:00 AM recorded as end 00:00 on the same day. No Clashfinder for Sunset 2023 in the full Clashfinder list; Humble (tryhumble.com/festivals/sunset-music-festival-2023) returned 'Festival Not Found' and no Festival Dust 2023 page was found. The festival is now branded Sunset On The River (the 2023.smftampa.com guide redirects to sunsetotr.com).",
-  "billedWithoutTime": {
-    "why": "The fan timetable leaves out some billed acts; they are kept from the official lineup with no set time.",
-    "lineup": {
-      "source": {
-        "kind": "press",
-        "site": "dgspeaks.com",
-        "url": "https://dgspeaks.com/get-ready-to-groove-the-11th-annual-sunset-music-festival-is-here-2/",
-        "title": "Get Ready to Groove: The 11th Annual Sunset Music Festival is Here!",
-        "publisher": "DG Speaks",
-        "published": "2023-03-28",
-        "fetchedAt": "2026-12-02",
-        "fetchedVia": "exa",
-        "scope": "partial",
-        "sha256": "49e8d3c0fcb68f4bf6f7c649c7db2ebb79336deae56865f46546f1594ba31394",
-        "bytes": 3720
-      },
-      "dates": "2023-05-27..2023-05-28",
-      "sheetSha256": "461b81406ec8ba6b0124a8bde1df0242452a0e8fc1c1e23a32eb1e34e0a59b28"
-    },
-    "acts": []
-  },
+  "note": "The lineup as printed after the phase-two announcement of 28 March 2023, without days; later changes are not shown. Its list leaves out some billed acts (Rezz and MYR are added from the article's own text; Zomboy, Nitti and Veil are not in it), and its line \"EFFIN EPTIC B2B SPACE LACES\" is read as two billings, Effin and Eptic b2b Space Laces.",
   "verified": {
-    "billings": 47,
-    "inSourceText": true,
-    "sets": 47
+    "billings": 44,
+    "inSourceText": true
   },
-  "stageOrder": [
-    "Sunset Stage",
-    "Eclipse Stage",
-    "Horizon Stage"
-  ],
+  "stageOrder": [],
   "dropped": []
 }

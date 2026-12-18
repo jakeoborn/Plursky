@@ -5,7 +5,8 @@
     "year": 2023,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
+    "undated": true,
     "dates": [
       [
         "2023-05-27",

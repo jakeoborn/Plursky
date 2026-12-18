@@ -1,24 +1,25 @@
 {
   "id": "lollapalooza-brasil-2022",
-  "method": "unofficial_schedule",
+  "method": "unofficial_lineup",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "tryhumble.com",
-    "url": "https://tryhumble.com/festivals/lollapalooza-brasil-2022",
-    "title": "Lollapalooza Brasil 2022 Set Times & Lineup — March 25 - 27, 2022 • Humble",
-    "publisher": "Humble (tryhumble.com)",
-    "fetchedAt": "2026-12-16",
-    "fetchedVia": "firecrawl",
+    "site": "g1.globo.com",
+    "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2022/noticia/2022/03/10/lollapalooza-brasil-2022-programacao-completa-e-horarios-de-shows-do-festival.ghtml",
+    "title": "Lollapalooza Brasil 2022 anuncia programação completa e horários de shows do festival",
+    "publisher": "g1",
+    "published": "2022-03-10",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
     "scope": "full",
-    "sha256": "ad1df5aacaf7ceae67303872acdb85d14802157c8da2be89445ce283ba191956",
-    "bytes": 11338
+    "sha256": "30d196619296e1ef9c8240fd4e2f11680b5bf4d0009fc5a14cc43c42472d3d55",
+    "bytes": 6636
   },
   "printed": {
     "days": {
-      "1": "Friday, March 25",
-      "2": "Saturday, March 26",
-      "3": "Sunday, March 27"
+      "1": "Sexta-feira (25)",
+      "2": "Sábado (26)",
+      "3": "Domingo (27)"
     }
   },
   "datesFrom": {
@@ -30,64 +31,16 @@
     "evidence": "https://g1.globo.com/pop-arte/musica/lollapalooza/2022/noticia/2022/03/28/lolla-2022-teve-publico-total-de-302-mil-pessoas-nos-tres-dias-veja-o-que-deu-certo-e-o-que-deu-errado.ghtml",
     "published": "2022-03-28"
   },
-  "note": "70 sets on 4 stages (Budweiser, Chevrolet, Perry's, adidas); per day {1: 23, 2: 24, 3: 23}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
-  "billedWithoutTime": {
-    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
-    "lineup": {
-      "source": {
-        "kind": "press",
-        "site": "g1.globo.com",
-        "url": "https://g1.globo.com/pop-arte/musica/lollapalooza/2022/noticia/2022/03/10/lollapalooza-brasil-2022-programacao-completa-e-horarios-de-shows-do-festival.ghtml",
-        "title": "Lollapalooza Brasil 2022 anuncia programação completa e horários de shows do festival",
-        "publisher": "g1",
-        "published": "2022-03-10",
-        "fetchedAt": "2026-12-02",
-        "fetchedVia": "exa",
-        "scope": "full",
-        "sha256": "30d196619296e1ef9c8240fd4e2f11680b5bf4d0009fc5a14cc43c42472d3d55",
-        "bytes": 6636
-      },
-      "dates": "2022-03-25..2022-03-27",
-      "sheetSha256": "34912cee938d1bdc5d6e7e61ddc14f9123bdf34074218b872b92840ebac8ee50"
-    },
-    "acts": [
-      {
-        "billing": "Kevin o Chris",
-        "day": 2
-      },
-      {
-        "billing": "Haikaiss",
-        "day": 2
-      },
-      {
-        "billing": "PK",
-        "day": 2
-      },
-      {
-        "billing": "Felp 22",
-        "day": 2
-      },
-      {
-        "billing": "MC TH",
-        "day": 2
-      },
-      {
-        "billing": "Hyperanhas",
-        "day": 2
-      }
-    ]
-  },
+  "note": "g1's day-by-day schedule by stage as published on 10 March 2022 and updated for Two Feet (in for King Gizzard & the Lizard Wizard) and The Libertines (in for Jane's Addiction); set times not kept. Foo Fighters, printed as the Sunday Budweiser headliner, are left out: their show was cancelled after their drummer died two days before, and this article names no replacement. The Friday Onix opening slot, printed only as the radio station 89 FM with no act named, is left out. Shared Perry's slots are split into separate acts: WC No Beat and Kevin o Chris + Haikaiss + PK + Felp 22 + MC TH + Hyperanhas into seven, FractaLL x Rocksted into two. The stage printed as Palco adidas is kept as printed.",
   "verified": {
-    "billings": 70,
-    "inSourceText": true,
-    "sets": 70
+    "billings": 76,
+    "inSourceText": true
   },
   "stageOrder": [
-    "Budweiser",
-    "Chevrolet",
-    "Perry's",
-    "adidas",
-    "No set time found"
+    "Palco Budweiser",
+    "Palco Onix",
+    "Palco adidas",
+    "Palco Perry’s by Doritos"
   ],
   "dropped": []
 }
