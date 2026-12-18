@@ -110,9 +110,45 @@ export function nightClosers(edition) {
 }
 
 // Sort order shared by the tile and the poster: headline slots first, the
-// biggest stage's first among them, then archive bookings,
-// years here, name. A closer that is no headline slot (every stage of a dance
+// biggest stage's first among them, then (a lineup-only year) headline
+// slots in other years, then archive bookings, years here, name. A closer that is no headline slot (every stage of a dance
 // festival shuts at sunrise) gets no lift: those years keep the archive count.
 export function billOrder(x, y) {
-  return (y.head - x.head) || (y.stage - x.stage) || (y.n - x.n) || (y.here - x.here) || x.name.localeCompare(y.name);
+  return (y.head - x.head) || (y.stage - x.stage) || ((y.h || 0) - (x.h || 0)) || (y.n - x.n) || (y.here - x.here) || x.name.localeCompare(y.name);
 }
+
+// A lineup-only year has no set times to read its headliners from, and sizing
+// by archive bookings alone led ACL 2010 with deadmau5 over The Strokes. Its
+// acts lead instead by how many years, within NEAR of its own, gave them a
+// headline slot (the rule above) at any festival in Plursky, then archive
+// bookings. Near years only, so a band that grew into a headliner later
+// (Mumford & Sons, small at Lollapalooza 2010) doesn't lead its early bills;
+// one per year, so three sister festivals in one year count once. ACL 2010
+// opens deadmau5, The Strokes, The Black Keys; Lollapalooza 2010 The Strokes,
+// Arcade Fire, The Black Keys; Sziget 2022 RÜFÜS DU SOL, Dua Lipa, Calvin Harris.
+export const NEAR = 2;
+const soloKey = a => (a.performers && a.performers.length ? (a.performers.length === 1 ? a.performers[0] : null) : a.key || null);
+// performer key → the years it played a headline slot, newest first.
+export function headYears(editions) {
+  const out = new Map();
+  for (const e of editions) {
+    if (e.status === "canceled" || e.completeness === "lineup_only") continue;
+    const closers = nightClosers(e);
+    for (const a of e.artists || []) {
+      const k = soloKey(a), c = closers.get(a.id);
+      if (!k || !c || !c.head || notAct(a.name)) continue;
+      if (!out.has(k)) out.set(k, new Set());
+      out.get(k).add(e.year);
+    }
+  }
+  return new Map([...out].map(([k, ys]) => [k, [...ys].sort((x, y) => y - x)]));
+}
+// How many of those years fall within NEAR of the year shown.
+export const headsNear = (years, year) => (years || []).filter(y => Math.abs(y - year) <= NEAR).length;
+
+// Programming that a schedule lists in a performer's slot but no one billed:
+// a surprise slot, a ceremony, a game, a festival's own bar or area. Kept in
+// the full schedule; never sized on a bill or a tile. Exact names only, so a
+// real act (Bingo Players, Ceremony, Silent Servant) is never caught.
+const NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
+export const notAct = name => NOT_ACTS.test(String(name || "").trim());
