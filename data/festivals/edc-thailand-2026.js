@@ -128,7 +128,7 @@
     "edcth-carta": ["kinetic-field", "18:24", "19:24"],  // Carta
     "edcth-miss-monique": ["kinetic-field", "19:24", "20:24"],  // Miss Monique
     "edcth-worship": ["kinetic-field", "20:24", "21:39"],  // Worship
-    "edcth-green-velvet-b2b-steve-angello": ["kinetic-field", "21:39", "23:09"],  // Green Velvet B2B Steve Angello
+    "edcth-green-velvet-b2b-steve-angello": ["kinetic-field", "21:39", "23:09"],  // Steve Angello (was Green Velvet B2B Steve Angello)
     "edcth-dj-snake": ["kinetic-field", "23:17", "00:32"],  // DJ Snake
     "edcth-sundaysundae": ["circuit-grounds", "15:30", "17:00"],  // SundaySundae
     "edcth-osmosis-jones": ["circuit-grounds", "17:00", "18:15"],  // Osmosis Jones
@@ -284,7 +284,13 @@
     mk("edcth-dj-snake", "DJ Snake", 3),
     mk("edcth-fifi", "FIFI", 3),
     mk("edcth-genji", "Genji", 3),
-    mk("edcth-green-velvet-b2b-steve-angello", "Green Velvet B2B Steve Angello", 3),
+    // RE-READ 2026-12-18 (festival live): the organizer's lineup and day-3
+    // set times now bill this Kinetic Field slot (Sun 21:39-23:09, unchanged)
+    // as Steve Angello alone; Green Velvet is on neither page. The id is kept
+    // so saved picks carry over (same rule as III Points #318). Pages saved at
+    // ~/Plursky-private/instinct/edc-thailand-2026-12-18/ (set times sha256
+    // ff482af2, lineup 878a769b). Not a cancellation claim for Green Velvet.
+    mk("edcth-green-velvet-b2b-steve-angello", "Steve Angello", 3),
     mk("edcth-hamdi", "Hamdi", 3),
     mk("edcth-jamie-jones", "Jamie Jones", 3),
     mk("edcth-jojoh", "Jojoh", 3),
