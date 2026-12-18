@@ -2632,7 +2632,7 @@ function ArtistScreen({
         alignItems: "center",
         justifyContent: "space-between"
       }
-    }, "LIVE SET", React.createElement("a", {
+    }, "Live set", YOUTUBE_KEY && ytVideo ? React.createElement("a", {
       href: ytSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
@@ -2643,7 +2643,7 @@ function ArtistScreen({
         color: "var(--ink-2)",
         textDecoration: "none"
       }
-    }, "SEARCH YOUTUBE ↗")), YOUTUBE_KEY && ytVideo === undefined && React.createElement("div", {
+    }, "SEARCH YOUTUBE ↗") : null), YOUTUBE_KEY && ytVideo === undefined && React.createElement("div", {
       style: {
         borderRadius: 16,
         overflow: "hidden",
@@ -2773,67 +2773,30 @@ function ArtistScreen({
       },
       allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
       allowFullScreen: true
-    })), YOUTUBE_KEY && ytVideo === null && React.createElement("div", {
-      style: {
-        padding: "16px 14px",
-        borderRadius: "var(--rad-md)",
-        background: "var(--s2)",
-        boxShadow: "var(--e1)",
-        border: "none",
-        textAlign: "center"
-      }
-    }, React.createElement("div", {
-      "aria-hidden": "true",
-      style: {
-        fontSize: 20,
-        opacity: 0.3,
-        marginBottom: 4
-      }
-    }, "▶"), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        letterSpacing: 1.2,
-        color: "var(--ink-2)"
-      }
-    }, "FIND A LIVE SET ON YOUTUBE"), React.createElement("a", {
+    })), (!YOUTUBE_KEY || ytVideo === null) && React.createElement("a", {
       href: ytSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
-      className: "mono",
-      style: {
-        display: "inline-block",
-        marginTop: 8,
-        padding: "6px 14px",
-        borderRadius: 999,
-        background: "var(--s3)",
-        border: "none",
-        color: "var(--ink-2)",
-        fontSize: 9,
-        letterSpacing: 1.2,
-        fontWeight: 700,
-        textDecoration: "none"
-      }
-    }, "SEARCH YOUTUBE ↗")), !YOUTUBE_KEY && React.createElement("a", {
-      href: ytSearchUrl,
-      target: "_blank",
-      rel: "noopener noreferrer",
+      "data-liveset-search": true,
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 10,
+        gap: 12,
+        minHeight: 52,
         background: "var(--s2)",
         boxShadow: "var(--e1)",
         border: "none",
         borderRadius: "var(--rad-md)",
-        padding: "12px 14px",
-        textDecoration: "none"
+        padding: "10px 14px",
+        textDecoration: "none",
+        color: "var(--ink)"
       }
-    }, React.createElement("div", {
+    }, React.createElement("span", {
+      "aria-hidden": "true",
       style: {
-        width: 36,
-        height: 36,
-        borderRadius: 36,
+        width: 32,
+        height: 32,
+        borderRadius: 32,
         background: "var(--alert)",
         display: "flex",
         alignItems: "center",
@@ -2841,33 +2804,29 @@ function ArtistScreen({
         flexShrink: 0
       }
     }, React.createElement("svg", {
-      width: "14",
-      height: "14",
+      width: "12",
+      height: "12",
       viewBox: "0 0 24 24",
-      fill: "var(--ink)"
+      fill: "#fff"
     }, React.createElement("path", {
       d: "M8 5 L19 12 L8 19 Z"
-    }))), React.createElement("div", null, React.createElement("div", {
+    }))), React.createElement("span", {
       style: {
-        fontSize: 13,
-        color: "var(--ink)",
-        fontWeight: 500
+        flex: 1,
+        minWidth: 0,
+        fontSize: 15,
+        fontWeight: 600,
+        lineHeight: 1.3
       }
-    }, "Watch on YouTube"), React.createElement("div", {
+    }, "Find ", activeName, "'s live sets"), React.createElement("span", {
       className: "mono",
       style: {
+        flexShrink: 0,
         fontSize: 9,
         letterSpacing: 1.1,
-        color: "var(--ink-2)",
-        marginTop: 2
+        color: "var(--ink-2)"
       }
-    }, activeName.toUpperCase(), " LIVE SET · ", (FESTIVAL_CONFIG.brand || "FESTIVAL").toUpperCase())), React.createElement("div", {
-      style: {
-        marginLeft: "auto",
-        color: "var(--ink-2)",
-        fontSize: 14
-      }
-    }, "↗")));
+    }, "YOUTUBE ↗")));
   })(), (() => {
     var mcSearchUrl = `https://www.mixcloud.com/search/?q=${encodeURIComponent(lookupName + " " + (FESTIVAL_CONFIG.brand || "festival"))}`;
     return React.createElement("div", {

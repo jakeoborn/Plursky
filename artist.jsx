@@ -1951,11 +1951,13 @@ function ArtistScreen({ state, setState }) {
               <div className="duo-sect" style={{ marginBottom: 10,
                 display: "flex", alignItems: "center", justifyContent: "space-between",
               }}>
-                LIVE SET
-                <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" style={{
-                  fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
-                  color: "var(--ink-2)", textDecoration: "none",
-                }}>SEARCH YOUTUBE ↗</a>
+                Live set
+                {YOUTUBE_KEY && ytVideo ? (
+                  <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" style={{
+                    fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
+                    color: "var(--ink-2)", textDecoration: "none",
+                  }}>SEARCH YOUTUBE ↗</a>
+                ) : null}
               </div>
 
               {/* Loading */}
@@ -2045,50 +2047,23 @@ function ArtistScreen({ state, setState }) {
                 </div>
               )}
 
-              {/* No result — show error retry or fallback search link */}
-              {YOUTUBE_KEY && ytVideo === null && (
-                <div style={{
-                  padding: "16px 14px", borderRadius: "var(--rad-md)",
+              {/* No video found, or no key: one link row in the same shape as
+                  Listen's play row. It was a boxed "▶ FIND A LIVE SET" card
+                  holding the same search link the header already had. */}
+              {(!YOUTUBE_KEY || ytVideo === null) && (
+                <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" data-liveset-search style={{
+                  display: "flex", alignItems: "center", gap: 12, minHeight: 52,
                   background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                  textAlign: "center",
+                  borderRadius: "var(--rad-md)", padding: "10px 14px", textDecoration: "none", color: "var(--ink)",
                 }}>
-                  <div aria-hidden="true" style={{ fontSize: 20, opacity: 0.3, marginBottom: 4 }}>▶</div>
-                  {/* A failed or empty lookup offers the YouTube search
-                      either way, never an error code. */}
-                  <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--ink-2)" }}>
-                    FIND A LIVE SET ON YOUTUBE
-                  </div>
-                  {(
-                    <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" className="mono" style={{
-                      display: "inline-block", marginTop: 8, padding: "6px 14px", borderRadius: 999,
-                      background: "var(--s3)", border: "none",
-                      color: "var(--ink-2)", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-                      textDecoration: "none",
-                    }}>SEARCH YOUTUBE ↗</a>
-                  )}
-                </div>
-              )}
-
-              {/* No API key — just show the search link as a button */}
-              {!YOUTUBE_KEY && (
-                <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" style={{
-                  display: "flex", alignItems: "center", gap: 10,
-                  background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                  borderRadius: "var(--rad-md)", padding: "12px 14px", textDecoration: "none",
-                }}>
-                  <div style={{
-                    width: 36, height: 36, borderRadius: 36, background: "var(--alert)",
+                  <span aria-hidden="true" style={{
+                    width: 32, height: 32, borderRadius: 32, background: "var(--alert)",
                     display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
                   }}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--ink)"><path d="M8 5 L19 12 L8 19 Z"/></svg>
-                  </div>
-                  <div>
-                    <div style={{ fontSize: 13, color: "var(--ink)", fontWeight: 500 }}>Watch on YouTube</div>
-                    <div className="mono" style={{ fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)", marginTop: 2 }}>
-                      {activeName.toUpperCase()} LIVE SET · {(FESTIVAL_CONFIG.brand || "FESTIVAL").toUpperCase()}
-                    </div>
-                  </div>
-                  <div style={{ marginLeft: "auto", color: "var(--ink-2)", fontSize: 14 }}>↗</div>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5 L19 12 L8 19 Z"/></svg>
+                  </span>
+                  <span style={{ flex: 1, minWidth: 0, fontSize: 15, fontWeight: 600, lineHeight: 1.3 }}>Find {activeName}'s live sets</span>
+                  <span className="mono" style={{ flexShrink: 0, fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)" }}>YOUTUBE ↗</span>
                 </a>
               )}
             </div>
