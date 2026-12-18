@@ -436,10 +436,12 @@ function landingOpenFestivalPage(id) {
 // Summerfest's three blocks still fit a 320px phone. The year stays
 // with its range ("May 28–30, 2027", never "2027" alone on a line).
 function landingKeepDates(dates) {
+  // A range across months ("Apr 30 – May 1, 2027") may break after its dash,
+  // never before it: glued whole, two full dates outgrow a phone at large text.
   return String(dates)
     .replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")
     .replace(/, (\d{4})/g, ",\u00a0$1")
-    .replace(/ – /g, "\u00a0\u2013\u00a0")
+    .replace(/ – /g, "\u00a0\u2013 ")
     .replace(/–/g, "\u2060\u2013\u2060");
 }
 

@@ -3182,7 +3182,8 @@ function FestivalThumb({
     fill: "currentColor",
     letterSpacing: mark.length > 3 ? 1 : 3,
     style: {
-      fontFamily: "var(--f-display)"
+      fontFamily: "var(--f-display)",
+      overflow: "hidden"
     },
     ...(mark.length > 3 ? {
       textLength: 78,
@@ -3198,7 +3199,8 @@ function FestivalThumb({
     fillOpacity: "0.72",
     letterSpacing: "1.5",
     style: {
-      fontFamily: "var(--f-data)"
+      fontFamily: "var(--f-data)",
+      overflow: "hidden"
     }
   }, year)));
 }

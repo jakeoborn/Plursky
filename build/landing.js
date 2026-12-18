@@ -530,7 +530,7 @@ function landingOpenFestivalPage(id) {
   if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");else window.location.assign(`/f/${id}/`);
 }
 function landingKeepDates(dates) {
-  return String(dates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/, (\d{4})/g, ",\u00a0$1").replace(/ – /g, "\u00a0\u2013\u00a0").replace(/–/g, "\u2060\u2013\u2060");
+  return String(dates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/, (\d{4})/g, ",\u00a0$1").replace(/ – /g, "\u00a0\u2013 ").replace(/–/g, "\u2060\u2013\u2060");
 }
 function _LandingFestivalCard({
   entry,
