@@ -233,7 +233,11 @@ function _landingFestivalState(entry, now, plus) {
   // chip: how the row's state chip draws (Item 6). "fill" = open to walk
   // into, "accent" = in, with something still to come, "neutral" = closed
   // or over.
-  if (!entry.available && !entry.previewOnly) return { label: "Not open yet", tone: "muted", locked: true, chip: "neutral" };
+  // Not enterable yet, but never a dead row: every listed festival has its
+  // own page (/f/<id>/: dates, who played last year, photos, every past
+  // year), so the row opens that (preview) instead of greying out. Two in
+  // three upcoming rows were disabled before this.
+  if (!entry.available && !entry.previewOnly) return { label: "Lineup soon", tone: "muted", locked: true, preview: true, chip: "neutral" };
   if (!entry.available && entry.previewOnly) {
     return plus
       ? { label: "Early access", tone: "signal", chip: "fill" }
@@ -409,20 +413,39 @@ function _landingCountdownTarget(ordered, savedIds, now, plus) {
   return any ? { entry: any, kind: "next" } : null;
 }
 
+// A festival that is listed but not open in the app yet opens its own page.
+// The pages are not in the iOS bundle, so the app opens the site's copy.
+function landingOpenFestivalPage(id) {
+  if (!/^[a-z0-9-]+$/.test(String(id || ""))) return;
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");
+  else window.location.assign(`/f/${id}/`);
+}
+
+// One date range never splits across lines ("Dec 18–" / "20, 2026" read as
+// broken); a row can still break between ranges, at ", " or " & ", so
+// Summerfest's three blocks still fit a 320px phone.
+function landingKeepDates(dates) {
+  return String(dates)
+    .replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")
+    .replace(/ – /g, "\u00a0\u2013\u00a0")
+    .replace(/–/g, "\u2060\u2013\u2060");
+}
+
 function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, plus }) {
   const now = Date.now();
   const st = _landingFestivalState(entry, now, plus);
   const c = entry.config;
   // An upsell row is locked as a DESTINATION and live as an OFFER: disabling
   // it is what made the row a dead end with nothing to tap.
-  const dead = st.locked && !st.upsell;
+  const dead = st.locked && !st.upsell && !st.preview;
   return (
     <button
-      onClick={() => { if (st.upsell) onUpsell?.(c.id, entry); else if (!st.locked) onEnter(c.id); }}
+      onClick={() => { if (st.upsell) onUpsell?.(c.id, entry); else if (st.preview) landingOpenFestivalPage(c.id); else if (!st.locked) onEnter(c.id); }}
       disabled={dead}
       data-landing-row={c.id}
       className="lp-row"
-      aria-label={`${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`}
+      aria-label={`${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${st.preview ? " Opens its festival page." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`}
       style={{
         width: "100%", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px 12px",
         minHeight: 72, padding: "10px 0",
@@ -452,7 +475,7 @@ function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, pl
           )}
         </div>
         <div data-fit-words data-fit-min="11" style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)", minWidth: 0 }}>
-          {c.location}{c.dates ? " · " : ""}{c.dates || null}
+          {c.location}{c.dates ? " · " : ""}{c.dates ? landingKeepDates(c.dates) : null}
         </div>
         {/* EXACT-festival count only. Absent means "none for this festival",
             never "none anywhere" and never another festival's total. */}
@@ -1013,6 +1036,17 @@ function GeneralLandingScreen({ state, setState }) {
           ))}
         </div>
         <footer className="np-foot lp-foot">
+          {/* The front door ends like a real product's: where to read the
+              rules, how to reach a person, and the app. */}
+          <nav className="lp-links" aria-label="About Plursky">
+            <a href="https://plursky.com/welcome/" target="_blank" rel="noopener">Festival guides</a>
+            {!window.Capacitor?.isNativePlatform?.() && (
+              <a href={typeof PLURSKY_APP_STORE_URL === "string" ? PLURSKY_APP_STORE_URL : "https://apps.apple.com/us/app/plursky-live/id6768888507"} target="_blank" rel="noopener">iPhone app</a>
+            )}
+            <a href="https://plursky.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
+            <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer">Terms</a>
+            <a href="mailto:hello@plursky.com">Contact</a>
+          </nav>
           <span className="np-mono">Plursky · every festival, one look</span>
           <span className="np-barcode" aria-hidden="true" style={typeof npBarcode === "function" ? { background: npBarcode("plursky-landing") } : undefined} />
         </footer>
@@ -1083,25 +1117,12 @@ function FestivalSaveRow({ festivalId, name }) {
   React.useEffect(() => { setSaved(isFestivalSaved(festivalId)); }, [festivalId]);
   const label = saved ? `Saved — ${name || "this festival"} is on your home screen` : `Save ${name || "this festival"} to your home screen`;
   return (
-    <button
+    <MeRow
       onClick={() => { toggleSavedFestival(festivalId); setSaved(isFestivalSaved(festivalId)); }}
       aria-pressed={saved}
       aria-label={label}
-      className="duo-card"
-      style={{
-        width: "100%", minHeight: 52, marginBottom: 14, padding: "10px 16px",
-        display: "flex", alignItems: "center", gap: 12, border: "none",
-        color: "var(--ink)", cursor: "pointer", textAlign: "left", fontFamily: "inherit",
-      }}>
-      <span aria-hidden="true" style={{ fontSize: 16, color: saved ? "var(--signal-ink)" : "var(--text-2)" }}>
-        {saved ? "★" : "☆"}
-      </span>
-      {/* Title over its line: side by side, a narrow phone squeezed the
-          title to one word per line. */}
-      <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
-        <span style={{ fontSize: 15, lineHeight: 1.33, fontWeight: 600 }}>{saved ? "Saved" : "Save this festival"}</span>
-        <span style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>{saved ? "Tap to remove" : "Keep it on your home screen"}</span>
-      </span>
-    </button>
+      icon={saved ? "starFill" : "star"} accent={saved} chevron={false}
+      title={saved ? "Saved" : "Save this festival"}
+      sub={saved ? "Tap to remove" : "Keep it on your home screen"} />
   );
 }

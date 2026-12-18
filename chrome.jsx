@@ -2387,6 +2387,40 @@ function festivalArtFor(id) {
   const rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
+// One row shape for Me's list (Save, All festivals, Artists, Music): a
+// round icon well, the title over its line, a chevron. The rows had grown
+// three looks, two of them a bare text glyph (☆, ⌂) beside drawn icons.
+const ME_ROW_ICONS = {
+  star: <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>,
+  starFill: <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor"/>,
+  grid: <g><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></g>,
+  people: <g><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.8" cy="9.5" r="2.5"/><path d="M15.5 14.3c2.6-.3 4.5 1.3 5 4.2"/></g>,
+};
+function MeRow({ icon, title, sub, onClick, accent = false, chevron = true, ...rest }) {
+  return (
+    <button onClick={onClick} className="duo-card" {...rest} style={{
+      width: "100%", minHeight: 64, marginBottom: 12, padding: "12px 16px",
+      display: "flex", alignItems: "center", gap: 12, border: "none",
+      color: "var(--ink)", cursor: "pointer", textAlign: "left", fontFamily: "inherit",
+    }}>
+      <span aria-hidden="true" style={{
+        width: 40, height: 40, borderRadius: 40, flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center",
+        background: accent ? "var(--acc)" : "var(--s3)", color: accent ? "var(--on-acc)" : "var(--ink)",
+      }}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{ME_ROW_ICONS[icon] || null}</svg>
+      </span>
+      <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
+        <span className="duo-headline">{title}</span>
+        {sub ? <span className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>{sub}</span> : null}
+      </span>
+      {chevron && (
+        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+          <path d="M9 18 L15 12 L9 6"/>
+        </svg>
+      )}
+    </button>
+  );
+}
 function FestivalThumb({ entry, size = 56, editorial = false }) {
   // editorial: the switcher's grid card, the ledger's full frame when it has
   // one. Compact (list rows): the ledger's 168 px tile, cover-fit on a
@@ -2399,8 +2433,14 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   // The brand when it is already a code (EDC, ACL, CRSSD); else the
   // initials of the name's words, the year left out.
   const brand = String(entry?.config?.brand || "").trim();
-  const mark = (/^[A-Za-z0-9]{2,6}$/.test(brand) ? brand
-    : String(entry?.config?.name || name).split(/\s+/).filter(w => w && !/^\d+$/.test(w)).slice(0, 3).map(x => x[0]).join("")).toUpperCase();
+  // A name that opens with its own code (FVDED in the Park, EDC Orlando)
+  // keeps that word; initials skip the small words, so "FVDED in the Park"
+  // is FVDED, never "FIT".
+  const words = String(entry?.config?.name || name).split(/\s+/).filter(w => w && !/^\d+$/.test(w));
+  const lead = /^[A-Z0-9]{2,6}$/.test(words[0] || "") ? words[0] : "";
+  const mark = (/^[A-Za-z0-9]{2,6}$/.test(brand) ? brand : lead
+    || words.filter(w => !/^(in|the|of|at|and|on|&|de|la|le)$/i.test(w)).slice(0, 3).map(x => x[0]).join("")).toUpperCase();
+  const year = (String(entry?.config?.id || "").match(/-(20\d\d)$/) || [])[1] || "";
   // No art: the festival's initials on a well tinted with its OWN registry
   // accent (never another palette); the letters stay ink so they read in
   // both modes.
@@ -2417,7 +2457,16 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
       // ~1.2 line box grows past the tile at 200% text and is clipped.
       lineHeight: 1,
     }}>
-      {art ? <img src={`./${art}`} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : mark}
+      {art ? <img src={`./${art}`} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : (
+        // No photo cleared for reuse yet: a set wordmark over its edition
+        // year, like a ticket stub, not a bare monogram.
+        <span style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: Math.round(size * 0.07), maxWidth: "100%" }}>
+          <span style={{ fontWeight: 600, letterSpacing: mark.length > 3 ? "0.02em" : "0.08em", fontSize: mark.length > 3 && !editorial ? Math.max(11, Math.round(size * 0.19)) : undefined }}>{mark}</span>
+          {year && size >= 48 && (
+            <span style={{ fontFamily: "var(--f-data)", fontSize: Math.max(9, Math.round(size * 0.15)), letterSpacing: "0.08em", opacity: 0.72 }}>{year}</span>
+          )}
+        </span>
+      )}
     </div>
   );
 }

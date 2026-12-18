@@ -22,6 +22,15 @@ async function fetchSetlists(artistName) {
         "Accept": "application/json"
       }
     });
+    if (res.status === 404) {
+      try {
+        localStorage.setItem(cacheKey, JSON.stringify({
+          data: [],
+          fetchedAt: Date.now()
+        }));
+      } catch {}
+      return [];
+    }
     if (!res.ok) {
       var e = new Error("api");
       e._retry = true;
@@ -3325,7 +3334,7 @@ function ArtistScreen({
       alignItems: "center",
       gap: 8
     }
-  }, "SETLIST HISTORY"), setlists === undefined && React.createElement("div", {
+  }, "Setlist history"), setlists === undefined && React.createElement("div", {
     style: {
       display: "flex",
       flexDirection: "column",
@@ -3381,29 +3390,16 @@ function ArtistScreen({
       height: 13
     }
   }))))))), setlists !== undefined && setlists !== null && setlists.length === 0 && React.createElement("div", {
+    "data-setlists-empty": slError ? "error" : "none",
+    className: "duo-body-s duo-ink2",
     style: {
-      padding: "16px 14px",
-      borderRadius: "var(--rad-md)",
-      background: "var(--s2)",
-      boxShadow: "var(--e1)",
-      border: "none",
-      textAlign: "center"
+      display: "flex",
+      alignItems: "center",
+      flexWrap: "wrap",
+      gap: "6px 12px",
+      lineHeight: 1.45
     }
-  }, React.createElement("div", {
-    "aria-hidden": "true",
-    style: {
-      fontSize: 20,
-      color: "var(--ink-2)",
-      marginBottom: 4
-    }
-  }, "♫"), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.2,
-      color: "var(--ink-2)"
-    }
-  }, slError ? "COULDN'T LOAD SETLISTS" : "NO DOCUMENTED SETLISTS"), slError && React.createElement("button", {
+  }, React.createElement("span", null, slError ? "Setlists didn't load." : "No setlists documented yet."), slError && React.createElement("button", {
     onClick: () => {
       setSlError(false);
       setSetlists(undefined);
@@ -3412,20 +3408,19 @@ function ArtistScreen({
         setSlError(true);
       });
     },
-    className: "mono",
     style: {
-      marginTop: 8,
-      padding: "6px 14px",
+      minHeight: 32,
+      padding: "0 12px",
       borderRadius: 999,
       background: "var(--s3)",
       border: "none",
       color: "var(--ink)",
-      fontSize: 9,
-      letterSpacing: 1.2,
-      fontWeight: 700,
+      fontSize: 13,
+      fontWeight: 600,
+      fontFamily: "inherit",
       cursor: "pointer"
     }
-  }, "↻ RETRY")), Array.isArray(setlists) && _slNewestFirst(setlists).map((sl, idx) => {
+  }, "Try again")), Array.isArray(setlists) && _slNewestFirst(setlists).map((sl, idx) => {
     var songs = (sl.sets?.set || []).flatMap(s => s.song || []);
     var isOpen = !!slExpanded[idx];
     var displaySongs = isOpen ? songs : songs.slice(0, 5);

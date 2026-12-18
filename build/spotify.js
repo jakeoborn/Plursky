@@ -93,7 +93,7 @@ function SpotifyScreen({
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
-      padding: "8px 20px"
+      padding: "8px 0"
     }
   }, React.createElement(TopBar, {
     title: "Music",
@@ -12159,7 +12159,7 @@ function Collapsible({
       color: "var(--ink)"
     }
   }, React.createElement("span", {
-    className: "duo-label"
+    className: "duo-headline"
   }, title), React.createElement("svg", {
     "aria-hidden": "true",
     width: "13",
@@ -12268,7 +12268,7 @@ function MeScreen({
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
-      padding: "8px 20px"
+      padding: "8px 0"
     }
   }, React.createElement(TopBar, {
     title: "Me",
@@ -12641,53 +12641,16 @@ function MeScreen({
   }, typeof FestivalSaveRow === "function" && React.createElement(FestivalSaveRow, {
     festivalId: FESTIVAL_CONFIG?.id,
     name: FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name
-  }), React.createElement("button", {
+  }), React.createElement(MeRow, {
     onClick: () => setState(s => ({
       ...s,
       tab: "landing",
       artist: null
     })),
-    className: "duo-card",
-    style: {
-      width: "100%",
-      minHeight: 52,
-      marginBottom: 14,
-      padding: "10px 16px",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      border: "none",
-      color: "var(--ink)",
-      cursor: "pointer",
-      textAlign: "left",
-      fontFamily: "inherit"
-    }
-  }, React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      fontSize: 16,
-      color: "var(--ink-2)"
-    }
-  }, "⌂"), React.createElement("span", {
-    style: {
-      flex: 1,
-      minWidth: 0,
-      display: "flex",
-      flexDirection: "column"
-    }
-  }, React.createElement("span", {
-    style: {
-      fontSize: 15,
-      lineHeight: 1.33,
-      fontWeight: 600
-    }
-  }, "All festivals"), React.createElement("span", {
-    style: {
-      fontSize: 13,
-      lineHeight: 1.38,
-      color: "var(--text-2)"
-    }
-  }, "Your plan is kept"))), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
+    icon: "grid",
+    title: "All festivals",
+    sub: "Your plan is kept"
+  }), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
     state: state,
     setState: setState
   }), React.createElement("div", {
@@ -12697,7 +12660,7 @@ function MeScreen({
   }), React.createElement("div", {
     id: "plursky-badges-anchor"
   }), React.createElement(Collapsible, {
-    title: "BADGES"
+    title: "Badges"
   }, React.createElement(BadgesSection, {
     state: state
   })), React.createElement("div", {
@@ -12917,7 +12880,7 @@ function MeScreen({
       minHeight: 44
     }
   }, "Personalize Plursky")))), _mePostFest ? React.createElement(Collapsible, {
-    title: "SAFETY & CARE"
+    title: "Safety & care"
   }, React.createElement(SafetyCards, null)) : React.createElement(React.Fragment, null, React.createElement("h2", {
     className: "duo-sect",
     style: {

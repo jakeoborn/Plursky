@@ -59,6 +59,13 @@ async function fetchSetlists(artistName) {
       `${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`,
       { headers: { "Accept": "application/json" } }
     );
+    // setlist.fm answers 404 for an artist it has no setlists for, and the
+    // proxy passes that through. That is "none documented", not a failure:
+    // every newer act on a lineup showed COULDN'T LOAD with a retry button.
+    if (res.status === 404) {
+      try { localStorage.setItem(cacheKey, JSON.stringify({ data: [], fetchedAt: Date.now() })); } catch {}
+      return [];
+    }
     if (!res.ok) { const e = new Error("api"); e._retry = true; throw e; }
     const json = await res.json();
     // Prefer setlists with songs (they're more useful), but accept gig-only
@@ -2337,7 +2344,7 @@ function ArtistScreen({ state, setState }) {
         {SETLISTS_PROXY_URL && (
           <div style={{ marginBottom: 18 }}>
             <div className="duo-sect" style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
-              SETLIST HISTORY
+              Setlist history
             </div>
 
             {setlists === undefined && (
@@ -2359,23 +2366,19 @@ function ArtistScreen({ state, setState }) {
               </div>
             )}
 
+            {/* Empty is a line, not a card: most dance acts have no
+                fan-transcribed setlists, and a boxed "♫ NO DOCUMENTED
+                SETLISTS" read as a broken widget on nearly every artist. */}
             {setlists !== undefined && setlists !== null && setlists.length === 0 && (
-              <div style={{
-                padding: "16px 14px", borderRadius: "var(--rad-md)",
-                background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                textAlign: "center",
-              }}>
-                <div aria-hidden="true" style={{ fontSize: 20, color: "var(--ink-2)", marginBottom: 4 }}>♫</div>
-                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--ink-2)" }}>
-                  {slError ? "COULDN'T LOAD SETLISTS" : "NO DOCUMENTED SETLISTS"}
-                </div>
+              <div data-setlists-empty={slError ? "error" : "none"} className="duo-body-s duo-ink2" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "6px 12px", lineHeight: 1.45 }}>
+                <span>{slError ? "Setlists didn't load." : "No setlists documented yet."}</span>
                 {slError && (
-                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} className="mono" style={{
-                    marginTop: 8, padding: "6px 14px", borderRadius: 999,
+                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} style={{
+                    minHeight: 32, padding: "0 12px", borderRadius: 999,
                     background: "var(--s3)", border: "none",
-                    color: "var(--ink)", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
+                    color: "var(--ink)", fontSize: 13, fontWeight: 600, fontFamily: "inherit",
                     cursor: "pointer",
-                  }}>↻ RETRY</button>
+                  }}>Try again</button>
                 )}
               </div>
             )}
