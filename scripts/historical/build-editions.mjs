@@ -21,7 +21,7 @@ import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
-import { nightClosers, billOrder } from "./night-closers.mjs";
+import { nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -210,13 +210,13 @@ export function topActs(editions) {
       here.get(hk).add(e.year);
     }
   }
-  const out = new Map();
+  const out = new Map(), heads = headYears(editions);
   for (const e of editions.filter(listedEdition)) {
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
-    const closers = nightClosers(e);
-    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1).map(a => {
+    const closers = nightClosers(e), lineupOnly = e.completeness === "lineup_only";
+    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1 && !notAct(a.name)).map(a => {
       const k = keysOf(a)[0], c = closers.get(a.id);
-      return { name: a.name, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
+      return { name: a.name, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, h: lineupOnly ? headsNear(heads.get(k), e.year) : 0, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
     }).filter(x => x.n > 0).sort(billOrder);
     out.set(e.id, ranked.slice(0, 3).map(x => x.name));
   }
