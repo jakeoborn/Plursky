@@ -124,6 +124,11 @@ ok(empty.years.length === 0 && empty.top.length === 0 && !empty.first && !empty.
 const wk = _histThisWeek(EDITIONS, new Date(2026, 4, 15));
 ok(JSON.stringify(wk.map(e => e.id)) === '["edc-las-vegas-2019"]', `this week (May 15, 2026): ${wk.map(e => e.id).join(", ")} (the 2026 edition is this year, not history)`);
 ok(_histThisWeek(EDITIONS, new Date(2026, 6, 1)).length === 0, "this week picks a festival months away");
+{ // One year per festival first: three DWP Decembers don't fill the row.
+  const dec = (id, name, y) => ({ ...EDITIONS[0], id, festivalName: name, year: y, days: [day(1, `${y}-12-07`)] });
+  const w = _histThisWeek([dec("dwp-2024", "DWP", 2024), dec("dwp-2019", "DWP", 2019), dec("dwp-2017", "DWP", 2017), dec("x-2015", "Other", 2015)], new Date(2026, 11, 7));
+  ok(JSON.stringify(w.map(e => e.id)) === '["dwp-2024","x-2015","dwp-2019","dwp-2017"]', `this week repeats a festival before showing another: ${w.map(e => e.id).join(", ")}`);
+}
 const ny = [{ ...EDITIONS[0], id: "nye-2019", year: 2019, days: [day(1, "2019-12-31")] }];
 ok(_histThisWeek(ny, new Date(2026, 0, 2)).length === 1, "this week does not wrap across New Year");
 ok(_histShortRange(EDITIONS[0].days) === "May 17–18", `short range: ${_histShortRange(EDITIONS[0].days)}`);
@@ -143,7 +148,7 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
 {
   const { existsSync } = await import("node:fs");
   const hist = vm.createContext({});
-  vm.runInContext([...["_histMinutes", "_histKeys", "_histReach", "_histClosers", "_histBill"].map(n => lift(H, n)), "Object.assign(globalThis, { _histBill });"].join("\n"), hist);
+  vm.runInContext([...["_histMinutes", "_histKeys", "_histReach", "_histClosers", "_HIST_NOT_ACTS", "_histNotAct", "_histBill"].map(n => lift(H, n)), "Object.assign(globalThis, { _histNotAct });", "Object.assign(globalThis, { _histBill });"].join("\n"), hist);
   const D = f => new URL(`../data/historical/${f}`, import.meta.url);
   const index = JSON.parse(read("data/historical/index.json")).editions;
   ok(index.every(e => !e.top || (e.top.length >= 1 && e.top.length <= 3)), "a tile names more than three acts");
@@ -151,7 +156,7 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
   // Every row, so a tile can never drift from its poster.
   for (const m of index) {
     if (!existsSync(D(`editions/${m.id}.json`)) || !existsSync(D(`history/${m.festivalId}.json`))) continue;
-    const bill = hist._histBill(JSON.parse(readFileSync(D(`editions/${m.id}.json`), "utf8")), JSON.parse(readFileSync(D(`history/${m.festivalId}.json`), "utf8")));
+    const bill = hist._histBill(JSON.parse(readFileSync(D(`editions/${m.id}.json`), "utf8")), JSON.parse(readFileSync(D(`history/${m.festivalId}.json`), "utf8")), m.completeness === "lineup_only");
     const want = bill ? bill.xl.map(x => x.a.name) : [];
     ok(JSON.stringify(m.top || []) === JSON.stringify(want), `${m.id}: the tile names ${JSON.stringify(m.top)}, its poster leads with ${JSON.stringify(want)}`);
   }
@@ -203,6 +208,21 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
   has("coachella-2023", ["Bad Bunny", "Frank Ocean"]);
   has("outside-lands-2024", ["The Killers", "Sabrina Carpenter"]);
   has("edc-las-vegas-2025", ["Armin van Buuren", "Tiësto"]);
+  // A lineup-only year leads with acts that headlined other years (2026-12-17):
+  // archive bookings alone led ACL 2010 with deadmau5 over The Strokes.
+  has("acl-2010", ["The Strokes", "The Black Keys"]);
+  has("lollapalooza-argentina-2016", ["Mumford & Sons", "Eminem"]);
+  // Festival attractions and placeholders are never acts on a bill.
+  for (const n of ["Donavan's Yard", "Psychedelic Friendship Bingo", "Special Guest", "TBA", "Silent Disco"]) ok(hist._histNotAct(n), `${n} reads as an act`);
+  for (const n of ["Bingo Players", "Ceremony", "Silent Servant", "Special Request", "Closing Time"]) ok(!hist._histNotAct(n), `${n} reads as not an act`);
+  if (existsSync(D("editions/coachella-2023.json")) && existsSync(D("history/coachella.json"))) {
+    const b = hist._histBill(JSON.parse(readFileSync(D("editions/coachella-2023.json"), "utf8")), JSON.parse(readFileSync(D("history/coachella.json"), "utf8")), false);
+    ok(![...b.xl, ...b.l, ...b.m].some(x => /donavan/i.test(x.a.name)), "Coachella 2023's bill lists Donavan's Yard");
+  }
+  {
+    const nc = await import("./historical/night-closers.mjs");
+    for (const n of ["Donavan's Yard", "Bingo Players", "special guest: x", "MKE Live Groove: Friday", "Ceremony"]) ok(nc.notAct(n) === hist._histNotAct(n), `the app and the tiles disagree on whether ${n} is an act`);
+  }
   if (existsSync(D("editions/edc-las-vegas-2025.json")) && existsSync(D("history/edc-lv.json")))
     ok(hist._histBill(JSON.parse(readFileSync(D("editions/edc-las-vegas-2025.json"), "utf8")), JSON.parse(readFileSync(D("history/edc-lv.json"), "utf8"))).byNight === false, "EDC 2025, with no headline slot, says headline slots lead its bill");
   // A tent's headline slot ranks below the main stage's.

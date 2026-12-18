@@ -27,7 +27,7 @@ import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 import { pastPageIds } from './lib/past-pages.mjs';
-import { nightClosers } from './historical/night-closers.mjs';
+import { nightClosers, notAct } from './historical/night-closers.mjs';
 import { loadGallery, galleryFor, licenseLabel } from './lib/festival-gallery.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -403,13 +403,26 @@ function actHtml(n, e) {
 // performer with an artist page is ranked, so every name on the wall is a
 // link into the artist graph. The full A-Z lineup below stays the record.
 const BILL_SIZES = [[0, 3, 'xl'], [3, 9, 'lg'], [9, 21, 'md']];
+// Years each performer played a headline slot, archive-wide (the h counts in
+// data/historical/history, from night-closers.mjs). Without set times to say
+// who closed the night (a lineup, or a lineup-only past year) these acts lead,
+// as the app's covers do.
+const HEADS = (() => {
+  const dir = path.join(root, 'data/historical/history'), out = new Map();
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter(f => f.endsWith('.json'))) {
+    for (const [k, v] of Object.entries(JSON.parse(readFileSync(path.join(dir, f), 'utf8')).artists || {})) if (v.h) out.set(k, v.h);
+  }
+  return out;
+})();
+const headsOf = k => HEADS.get(k) || 0;
 const editionCount = k => new Set(CAREERS.artists[k].b.map(r => r[1])).size;
 function billSection(entry, names, editions) {
   const cfg = entry.config;
-  let acts, own = true, past = null, byNight = false;
+  let acts, own = true, past = null, byNight = false, timed = false;
   if (names.length) {
     const keysByName = artistKeysByName(cfg);
-    acts = names.map(n => ({ n, k: soloKey(keysByName.get(n)) }));
+    acts = names.filter(n => !notAct(n)).map(n => ({ n, k: soloKey(keysByName.get(n)) }));
   } else {
     // No lineup yet: the newest past edition's bill, said plainly as that year's.
     past = editions.find(e => !e.datesOnly && existsSync(path.join(root, 'data/historical/editions', `${e.id}.json`)));
@@ -418,7 +431,8 @@ function billSection(entry, names, editions) {
     // A past year with set times leads with its headline slots, main stage
     // first, as its poster in the app does (night-closers.mjs).
     const closers = nightClosers(ed);
-    acts = (ed.artists || []).map(a => ({ n: a.name, k: a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0]) ? a.performers[0] : null, head: closers.get(a.id)?.head ? 1 : 0, stage: closers.get(a.id)?.stage || 0 }));
+    timed = ed.completeness !== 'lineup_only';
+    acts = (ed.artists || []).filter(a => !notAct(a.name)).map(a => ({ n: a.name, k: a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0]) ? a.performers[0] : null, head: closers.get(a.id)?.head ? 1 : 0, stage: closers.get(a.id)?.stage || 0 }));
     own = false;
   }
   // One entry per performer; a performer listed twice keeps its best slot.
@@ -427,9 +441,10 @@ function billSection(entry, names, editions) {
     const was = byKey.get(x.k);
     byKey.set(x.k, was ? { ...was, head: Math.max(was.head || 0, x.head || 0), stage: Math.max(was.stage || 0, x.stage || 0) } : x);
   }
-  const ranked = [...byKey.values()].map(x => ({ ...x, c: editionCount(x.k) }))
-    .sort((a, b) => (b.head || 0) - (a.head || 0) || (b.stage || 0) - (a.stage || 0) || b.c - a.c || a.n.localeCompare(b.n));
+  const ranked = [...byKey.values()].map(x => ({ ...x, h: timed ? 0 : headsOf(x.k), c: editionCount(x.k) }))
+    .sort((a, b) => (b.head || 0) - (a.head || 0) || (b.stage || 0) - (a.stage || 0) || b.h - a.h || b.c - a.c || a.n.localeCompare(b.n));
   byNight = ranked.slice(0, 21).some(x => x.head);
+  const byHeads = !byNight && ranked.slice(0, 21).some(x => x.h);
   if (ranked.length < 6) return '';
   const rows = BILL_SIZES.map(([a, b]) => ranked.slice(a, b)).filter(r => r.length);
   const more = own ? names.length - rows.flat().length : 0;
@@ -437,7 +452,7 @@ function billSection(entry, names, editions) {
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">${own ? `Who's playing ${esc(cfg.name)}` : `Who played ${esc(nameNoYear(cfg))} ${past.year}`}</h2>
 ${own ? '' : `    <p class="note">${esc(cfg.name)}'s lineup is not on Plursky yet. These acts played the ${past.year} edition.</p>\n`}${rows.map((r, i) => `    <p class="bill-row bill-${BILL_SIZES[i][2]}">${r.map(x => `<a href="${artistHref(x.k)}">${esc(x.n)}</a>`).join('&nbsp;<span class="dot" aria-hidden="true">●</span> ')}</p>`).join('\n')}
-${more > 0 ? `    <p class="bill-more"><a href="#lineup-h">+ ${billedN(cfg, more)} more in the full lineup</a></p>\n` : ''}${!own ? `    <p class="bill-more"><a href="${editionHref(past)}">Open ${esc(past.name)} in Plursky</a></p>\n` : ''}    <p class="note">${byNight ? 'The acts that closed each night on the biggest stages lead. The rest are sized' : 'Sized'} by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+${more > 0 ? `    <p class="bill-more"><a href="#lineup-h">+ ${billedN(cfg, more)} more in the full lineup</a></p>\n` : ''}${!own ? `    <p class="bill-more"><a href="${editionHref(past)}">Open ${esc(past.name)} in Plursky</a></p>\n` : ''}    <p class="note">${byNight ? 'The acts that closed each night on the biggest stages lead. The rest are sized' : byHeads ? 'Acts that headlined other festival years on Plursky lead. The rest are sized' : 'Sized'} by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>`;
 }
 

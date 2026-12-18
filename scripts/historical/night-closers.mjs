@@ -110,9 +110,38 @@ export function nightClosers(edition) {
 }
 
 // Sort order shared by the tile and the poster: headline slots first, the
-// biggest stage's first among them, then archive bookings,
-// years here, name. A closer that is no headline slot (every stage of a dance
+// biggest stage's first among them, then (a lineup-only year) headline
+// slots in other years, then archive bookings, years here, name. A closer that is no headline slot (every stage of a dance
 // festival shuts at sunrise) gets no lift: those years keep the archive count.
 export function billOrder(x, y) {
-  return (y.head - x.head) || (y.stage - x.stage) || (y.n - x.n) || (y.here - x.here) || x.name.localeCompare(y.name);
+  return (y.head - x.head) || (y.stage - x.stage) || ((y.h || 0) - (x.h || 0)) || (y.n - x.n) || (y.here - x.here) || x.name.localeCompare(y.name);
 }
+
+// A lineup-only year has no set times to read its headliners from, and sizing
+// by archive bookings alone led ACL 2010 with deadmau5 over The Strokes. Its
+// acts lead by how many festival years in Plursky gave them a headline slot
+// (the rule above), then by archive bookings: ACL 2010 opens The Strokes,
+// The Black Keys, deadmau5; Lollapalooza Argentina 2016 Mumford & Sons,
+// Eminem, Zedd. Uncapped: a cap of 2 let DJs booked 100 times outrank
+// six-time headliners.
+const soloKey = a => (a.performers && a.performers.length ? (a.performers.length === 1 ? a.performers[0] : null) : a.key || null);
+export function headCounts(editions) {
+  const out = new Map();
+  for (const e of editions) {
+    if (e.status === "canceled" || e.completeness === "lineup_only") continue;
+    const closers = nightClosers(e), seen = new Set();
+    for (const a of e.artists || []) {
+      const k = soloKey(a), c = closers.get(a.id);
+      if (k && c && c.head && notAct(a.name) === false) seen.add(k);
+    }
+    for (const k of seen) out.set(k, (out.get(k) || 0) + 1);
+  }
+  return out;
+}
+
+// Programming that a schedule lists in a performer's slot but no one billed:
+// a surprise slot, a ceremony, a game, a festival's own bar or area. Kept in
+// the full schedule; never sized on a bill or a tile. Exact names only, so a
+// real act (Bingo Players, Ceremony, Silent Servant) is never caught.
+const NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|plug in performer showcase|special guest:.*)$/i;
+export const notAct = name => NOT_ACTS.test(String(name || "").trim());
