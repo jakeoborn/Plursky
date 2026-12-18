@@ -140,7 +140,7 @@ try {
         const img = thumb?.querySelector("img");
         const cs = chip ? getComputedStyle(chip) : null;
         return {
-          id, art: thumb?.getAttribute("data-art"), imgOk: !!img && img.complete && img.naturalWidth === 168,
+          id, disabled: row.disabled, art: thumb?.getAttribute("data-art"), imgOk: !!img && img.complete && img.naturalWidth === 168,
           src: img?.getAttribute("src") || "", tileW: tb ? Math.round(tb.width) : 0,
           radius: thumb ? getComputedStyle(thumb).borderTopLeftRadius : "",
           chip: chip?.getAttribute("data-landing-chip"), chipText: chip?.textContent || "",
@@ -161,7 +161,8 @@ try {
     check(!res.hscroll, `${tag}: no sideways pan`);
     for (const r of res.rows) {
       kindsSeen.add(r.chip);
-      check(r.tileW === 56 && r.radius === "12px", `${tag}: ${r.id}: 56 px tile, 12 px radius (${r.tileW}, ${r.radius})`);
+      // The landing's list is in the ticket's print: square (2 px) photos.
+      check(r.tileW === 56 && r.radius === "2px", `${tag}: ${r.id}: 56 px tile, 2 px print corner (${r.tileW}, ${r.radius})`);
       if (r.hasLedger) check(r.art === "ledger" && r.imgOk && r.src.includes(`tiles/${r.id}.webp`), `${tag}: ${r.id}: shows its ledger tile (${r.art}, ${r.src})`);
       else check(r.art === (r.accent ? "tinted" : "plain"), `${tag}: ${r.id}: no art, so the tile is tinted in its own accent (${r.art})`);
       check(["fill", "accent", "neutral"].includes(r.chip) && r.chipText.length > 0, `${tag}: ${r.id}: has a state chip (${r.chip} "${r.chipText}")`);
@@ -175,7 +176,8 @@ try {
     }
     const st = (chip) => res.rows.find(r => r.chip === chip);
     check(res.rows.some(r => r.chipText === "Lineup out" && r.chip === "accent"), `${tag}: "Lineup out" draws as the accent outline`);
-    check(res.rows.some(r => r.chipText === "Not open yet" && r.chip === "neutral"), `${tag}: "Not open yet" draws neutral`);
+    check(res.rows.some(r => r.chipText === "Lineup soon" && r.chip === "neutral"), `${tag}: "Lineup soon" draws neutral`);
+    check(res.rows.every(r => !r.disabled), `${tag}: no row is a dead end (a festival not open yet opens its own page)`);
     check(!errors.length, `${tag}: no page errors (${errors.slice(0, 2).join(" | ")})`);
     await ctx.close();
   }
