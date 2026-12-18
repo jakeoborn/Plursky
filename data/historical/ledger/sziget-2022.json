@@ -1,29 +1,31 @@
 {
   "id": "sziget-2022",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "eska.pl",
-    "url": "https://www.eska.pl/news/sziget-festival-2022-line-up-bilety-data-aa-uQvx-oB4d-Vxqw.html",
-    "title": "Sziget Festival 2022 - LINE-UP, BILETY, DATA",
-    "publisher": "ESKA.pl",
-    "published": "2022-04-16",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sziget2022/",
+    "title": "Sziget 2022 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2022-08-15",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ff363edb28f6f46a91f210d672733707a46560dfc2a79e541d302330c405e9f0",
-    "bytes": 2791
+    "sha256": "7553db6ea198a729e4422d8775600aed37a2bd9826ede4d750aea0a49a73b0a9",
+    "bytes": 12374
   },
   "printed": {
-    "days": {
-      "1": "10 SIERPNIA",
-      "2": "11 SIERPNIA",
-      "3": "12 SIERPNIA",
-      "4": "13 SIERPNIA",
-      "5": "14 SIERPNIA",
-      "6": "15 SIERPNIA"
-    }
+    "title": "Sziget 2022",
+    "days": [
+      "Wednesday 10th August",
+      "Thursday 11th August",
+      "Friday 12th August",
+      "Saturday 13th August",
+      "Sunday 14th August",
+      "Monday 15th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,11 +36,73 @@
     "evidence": "https://news.pollstar.com/2022/08/16/450000-across-six-days-at-sziget-hungary/",
     "published": "2022-08-16"
   },
-  "note": "The daily lineup as ESKA.pl printed it on 16 April 2022, misspellings included; later changes are not shown.",
-  "verified": {
-    "billings": 101,
-    "inSourceText": true
+  "note": "311 sets on 9 stages.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "eska.pl",
+        "url": "https://www.eska.pl/news/sziget-festival-2022-line-up-bilety-data-aa-uQvx-oB4d-Vxqw.html",
+        "title": "Sziget Festival 2022 - LINE-UP, BILETY, DATA",
+        "publisher": "ESKA.pl",
+        "published": "2022-04-16",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "ff363edb28f6f46a91f210d672733707a46560dfc2a79e541d302330c405e9f0",
+        "bytes": 2791
+      },
+      "dates": "2022-08-10..2022-08-15",
+      "sheetSha256": "b5257239d53f91f578448ee99469aa78f792a1b17768753eb3d92f603317ffae"
+    },
+    "acts": [
+      {
+        "billing": "Yves Tumor & Its Band",
+        "day": 1
+      },
+      {
+        "billing": "Cate Le Bon",
+        "day": 1
+      },
+      {
+        "billing": "Yung Lean",
+        "day": 2
+      },
+      {
+        "billing": "Giant Rooks",
+        "day": 2
+      },
+      {
+        "billing": "Lauren Sanderson",
+        "day": 2
+      },
+      {
+        "billing": "Viagra Boys",
+        "day": 3
+      },
+      {
+        "billing": "Sam Fender",
+        "day": 6
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 302,
+    "inSourceText": true,
+    "sets": 311
+  },
+  "stageOrder": [
+    "Main Stage",
+    "FreeDome",
+    "Party Arena",
+    "Colosseum",
+    "dropYard",
+    "Europe Stage",
+    "Petöfi Stage",
+    "Music Box",
+    "Tribute Stage",
+    "No set time found"
+  ],
   "dropped": []
 }

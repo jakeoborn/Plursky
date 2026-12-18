@@ -5,7 +5,7 @@
     "year": 2025,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-08-06",
@@ -31,7 +31,10 @@
         "2025-08-11",
         "Monday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "sziget-2024": {
     "festivalId": "sziget",
@@ -107,7 +110,7 @@
     "year": 2022,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-08-10",
@@ -133,7 +136,10 @@
         "2022-08-15",
         "Monday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "sziget-2019": {
     "festivalId": "sziget",
@@ -141,7 +147,7 @@
     "year": 2019,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-08-07",
@@ -171,7 +177,13 @@
         "2019-08-13",
         "Tuesday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "Kahn of Finland": "Khan of Finland live"
+      }
+    }
   },
   "sziget-2018": {
     "festivalId": "sziget",
@@ -221,7 +233,7 @@
     "year": 2017,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-09",
@@ -251,7 +263,10 @@
         "2017-08-15",
         "Tuesday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "sziget-2016": {
     "festivalId": "sziget",

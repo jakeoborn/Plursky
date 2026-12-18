@@ -1,29 +1,31 @@
 {
   "id": "sziget-2025",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "youbeat.it",
-    "url": "https://www.youbeat.it/en/sziget-festival-2025/",
-    "title": "Sziget Festival: Big News and Lineup for the 2025 Edition",
-    "publisher": "youBEAT",
-    "published": "2025-06-09",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sziget2025/",
+    "title": "Sziget 2025 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2025-08-05",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0251872171beedf2d057cd4d11398500acb2941ec143dd4701b710f25513ebcc",
-    "bytes": 1985
+    "sha256": "3e7daf494fe40a73b2718219c2a5da5e1a927092bd17f4be259180ff4e9a782e",
+    "bytes": 13846
   },
   "printed": {
-    "days": {
-      "1": "August 6",
-      "2": "August 7",
-      "3": "August 8",
-      "4": "August 9",
-      "5": "August 10",
-      "6": "August 11"
-    }
+    "title": "Sziget 2025",
+    "days": [
+      "Wednesday 6th August",
+      "Thursday 7th August",
+      "Friday 8th August",
+      "Saturday 9th August",
+      "Sunday 10th August",
+      "Monday 11th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,11 +36,82 @@
     "evidence": "https://news.pollstar.com/2025/08/14/uk-euro-festivals-picture-perfect-boardmasters-szigets-11-millionth-visitor-untold-raises-cancer-awareness-monumental-reggae-land/",
     "published": "2025-08-14"
   },
-  "note": "The daily lineup as youBEAT printed it on 9 June 2025; later changes (A$AP Rocky withdrew, Kid Cudi replaced him) are not shown, and the billing printed as \"Дeva feat. Napfonat\" is left out because it mixes Cyrillic and Latin letters.",
-  "verified": {
-    "billings": 137,
-    "inSourceText": true
+  "note": "339 sets on 10 stages.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "youbeat.it",
+        "url": "https://www.youbeat.it/en/sziget-festival-2025/",
+        "title": "Sziget Festival: Big News and Lineup for the 2025 Edition",
+        "publisher": "youBEAT",
+        "published": "2025-06-09",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "0251872171beedf2d057cd4d11398500acb2941ec143dd4701b710f25513ebcc",
+        "bytes": 1985
+      },
+      "dates": "2025-08-06..2025-08-11",
+      "sheetSha256": "ddb43b07c2b8975483eef773eb52be9d706da7383f39f2dbf6904735fce0c2da"
+    },
+    "acts": [
+      {
+        "billing": "Sio",
+        "day": 2
+      },
+      {
+        "billing": "A$AP Rocky",
+        "day": 3
+      },
+      {
+        "billing": "Michael Kiwanuka",
+        "day": 3
+      },
+      {
+        "billing": "Dixon",
+        "day": 4
+      },
+      {
+        "billing": "Elefánt",
+        "day": 4
+      },
+      {
+        "billing": "SAMA’ Abdulhadi",
+        "day": 5
+      },
+      {
+        "billing": "Holi",
+        "day": 6
+      },
+      {
+        "billing": "Hunee",
+        "day": 6
+      },
+      {
+        "billing": "Kneecap",
+        "day": 6
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 325,
+    "inSourceText": true,
+    "sets": 339
+  },
+  "stageOrder": [
+    "Main Stage",
+    "Revolut Stage",
+    "Bolt Party Arena",
+    "Yettel Colosseum",
+    "The Club by Don Julio",
+    "Sziget Beach",
+    "The Buzz",
+    "dropYard",
+    "Jukebox",
+    "Lightstage",
+    "No set time found"
+  ],
   "dropped": []
 }
