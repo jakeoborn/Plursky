@@ -1,0 +1,26 @@
+# One-off: turn on Cloudflare "Always Use HTTPS" for plursky.com, so plain
+# http visits move to https and Google stops seeing two copies of each page.
+# Runs only on pushes to this branch; never merged to main.
+name: cf-always-https
+on:
+  push:
+    branches: [ops/always-use-https]
+permissions:
+  contents: read
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Turn on Always Use HTTPS
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFARE_API_TOKEN }}
+          CF_ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID || secrets.CLOUDFARE_ZONE_ID }}
+        run: |
+          api="https://api.cloudflare.com/client/v4/zones/$CF_ZONE/settings/always_use_https"
+          code=$(curl -sS -o /tmp/get.json -w '%{http_code}' "$api" -H "Authorization: Bearer $CF_TOKEN")
+          echo "read: HTTP $code"; jq -c '{success, value: .result.value, errors}' /tmp/get.json || true
+          code=$(curl -sS -o /tmp/set.json -w '%{http_code}' -X PATCH "$api" \
+            -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
+            --data '{"value":"on"}')
+          echo "change: HTTP $code"; jq -c '{success, value: .result.value, errors}' /tmp/set.json || true
+          [ "$code" = 200 ] && grep -q '"success": *true' /tmp/set.json
