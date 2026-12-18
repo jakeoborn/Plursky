@@ -3919,8 +3919,9 @@ function _statusClock(ms, tz) {
       }
     } catch { /* unknown zone: keep the device clock */ }
   }
-  const h12 = h === 0 ? 12 : (h > 12 ? h - 12 : h);
-  return { day: _STATUS_DAYS[wd], clock: `${h12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`, away };
+  // 24-hour, like a phone's status bar: a 12-hour "9:57 PM" up here would
+  // read as a set time on lineup-only and TBA screens.
+  return { day: _STATUS_DAYS[wd], clock: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`, away };
 }
 
 function StatusStrip() {
@@ -3931,8 +3932,8 @@ function StatusStrip() {
   // The festival's own clock, the one every set time is printed in. The
   // phone's clock put "FRI · 14:57" over a lineup whose NOW rule read
   // 9:56 PM for anyone not standing in the festival's time zone (planning
-  // from home, or a phone left on home time), and in 24-hour form beside a
-  // 12-hour lineup. When the two clocks differ the strip says whose it is.
+  // from home, or a phone left on home time). When the two clocks differ the
+  // strip says whose it is.
   const { day, clock, away } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
 
   return (

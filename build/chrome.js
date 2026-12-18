@@ -5336,10 +5336,9 @@ function _statusClock(ms, tz) {
       }
     } catch {}
   }
-  var h12 = h === 0 ? 12 : h > 12 ? h - 12 : h;
   return {
     day: _STATUS_DAYS[wd],
-    clock: `${h12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`,
+    clock: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`,
     away
   };
 }

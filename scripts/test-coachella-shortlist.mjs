@@ -80,7 +80,7 @@ async function boot(ctx, q, fid = FID) {
   await p.waitForTimeout(1000); return p;
 }
 // Body text minus the device status line ("FRI · 07:06" is the clock, not a set time).
-// The status strip's clock (festival time, e.g. "FRI · 9:57 PM · FESTIVAL TIME") is the device chrome, not the lineup: leave it out.
+// The status strip's clock (festival time, e.g. "FRI · 21:57 · FESTIVAL TIME") is the device chrome, not the lineup: leave it out.
 const txt = p => p.evaluate(() => document.body.innerText.replace(/^[A-Z]{3} · \d{1,2}:\d{2}( [AP]M)?( · FESTIVAL TIME)?$/gm, ""));
 const noOverflow = p => p.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 const shot = (p, tag, n) => SHOTS ? p.screenshot({ path: join(SHOTS, `${tag}-${n}.png`) }) : null;
