@@ -1132,7 +1132,7 @@ function LandingNextUp({ target, onEnter }) {
 function FestivalSaveRow({ festivalId, name }) {
   const [saved, setSaved] = React.useState(() => isFestivalSaved(festivalId));
   React.useEffect(() => { setSaved(isFestivalSaved(festivalId)); }, [festivalId]);
-  const label = saved ? `Saved — ${name || "this festival"} is on your home screen` : `Save ${name || "this festival"} to your home screen`;
+  const label = saved ? `Saved: ${name || "this festival"} is in your saved festivals` : `Save ${name || "this festival"} to your saved festivals`;
   return (
     <MeRow
       onClick={() => { toggleSavedFestival(festivalId); setSaved(isFestivalSaved(festivalId)); }}
