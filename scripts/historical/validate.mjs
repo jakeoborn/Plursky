@@ -402,7 +402,7 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
 
   if (lineupOnly) return p.concat(validateLineup(e, { expected, dropped }, stageIds));
 
-  const ids = new Set(), slots = new Set(), used = new Set();
+  const ids = new Set(), slots = new Set(), used = new Set(), billedOnly = [];
   for (const s of e.sets) {
     const tag = `${e.id} ${s.id}`;
     if (ids.has(s.id)) p.push(`${tag}: duplicate set id`);
@@ -411,6 +411,14 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     if (!Number.isInteger(s.day) || s.day < 1 || s.day > e.days.length) p.push(`${tag}: day ${s.day} is not an edition day`);
     if (!stageIds.has(s.stageId)) p.push(`${tag}: unknown stage ${s.stageId}`);
     if (!artistIds.has(s.artistId)) p.push(`${tag}: unknown artist ${s.artistId}`);
+    // A billed act the timetable source never placed: kept from the official
+    // lineup with no time and no real stage, never a guessed one.
+    if (s.billedOnly) {
+      if (!e.provenance?.billedWithoutTime) p.push(`${tag}: billed-only row but the edition names no lineup source for it`);
+      if (s.start !== null || s.end !== null || s.openEnd) p.push(`${tag}: a billed-only row carries a time`);
+      billedOnly.push(s);
+      continue;
+    }
     // An untimed day's set carries no time at all, never a placeholder.
     if (e.days.find(d => d.day === s.day)?.untimed) {
       if (s.start !== null || s.end !== null || s.openEnd) p.push(`${tag}: a set on an untimed day carries a time`);
@@ -434,6 +442,17 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
       used.add(s.artistId);
     }
   }
+  if (billedOnly.length) {
+    const bw = e.provenance?.billedWithoutTime;
+    if (bw && bw.acts !== billedOnly.length) p.push(`${e.id}: ${billedOnly.length} billed-only rows but the source note counts ${bw.acts}`);
+    const seen = new Set();
+    for (const s of billedOnly) {
+      if (used.has(s.artistId)) p.push(`${e.id} ${s.id}: billed-only act also has a timed set`);
+      if (seen.has(`${s.artistId}|${s.day}`)) p.push(`${e.id} ${s.id}: billed-only act listed twice on one day`);
+      seen.add(`${s.artistId}|${s.day}`);
+    }
+    for (const s of billedOnly) used.add(s.artistId);
+  } else if (e.provenance?.billedWithoutTime) p.push(`${e.id}: names a lineup source for billed acts but has none`);
   for (const a of e.artists) if (!used.has(a.id)) p.push(`${e.id}: artist ${a.name} has no set`);
   // OCR can return a look-alike letter from another script (Lolla's
   // "ОTОBOKE BEAVER" came back with Cyrillic О). It renders identically and

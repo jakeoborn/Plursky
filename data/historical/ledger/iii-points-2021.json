@@ -1,23 +1,23 @@
 {
   "id": "iii-points-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/iii-points-2021",
-    "title": "III Points 2021 Lineup - Oct 22 - 23, 2021",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/iii-points-2021",
+    "title": "III Points 2021 Set Times & Lineup — October 22 - 23, 2021 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6b5076f0dec164ff21fce7113161e66b89ba16b751c208170d71811c5d525eff",
-    "bytes": 2577
+    "sha256": "381fff7138c807dbf733f1c642e6f9ee487909ad6d5d44ce366e75f9d638ebd9",
+    "bytes": 20454
   },
   "printed": {
     "days": {
-      "1": "Oct 22, 2021",
-      "2": "Oct 23, 2021"
+      "1": "Friday, October 22",
+      "2": "Saturday, October 23"
     }
   },
   "datesFrom": {
@@ -29,11 +29,82 @@
     "evidence": "https://i.redd.it/a07wvludrwu71.jpg",
     "published": ""
   },
-  "note": "JamBase's festival listing for the edition moved from spring to October 2021, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date. Text saved from Exa's search extract of the page.",
-  "verified": {
-    "billings": 151,
-    "inSourceText": true
+  "note": "163 sets on 11 stages (Door IV, Isotropic, Le Rouge, Main Frame, Mind Melt, Music Den, Parts Unknown, RC Cola, S3quenc3, Sector 3, VIP East); per day {1: 80, 2: 83}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "jambase.com",
+        "url": "https://www.jambase.com/festival/iii-points-2021",
+        "title": "III Points 2021 Lineup - Oct 22 - 23, 2021",
+        "publisher": "JamBase",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "6b5076f0dec164ff21fce7113161e66b89ba16b751c208170d71811c5d525eff",
+        "bytes": 2577
+      },
+      "dates": "2021-10-22..2021-10-23",
+      "sheetSha256": "ce30b8b91d551d976c8dbe255ef48ce62694a4ce6a4ee97ff5134ce954c20a45"
+    },
+    "acts": [
+      {
+        "billing": "Sama' Abdulhadi",
+        "day": 1
+      },
+      {
+        "billing": "William Basinski",
+        "day": 1
+      },
+      {
+        "billing": "Mount Kimbie",
+        "day": 1
+      },
+      {
+        "billing": "Tara Long",
+        "day": 1
+      },
+      {
+        "billing": "Marc Rebillet",
+        "day": 2
+      },
+      {
+        "billing": "Special Request",
+        "day": 2
+      },
+      {
+        "billing": "Manfredas",
+        "day": 2
+      },
+      {
+        "billing": "Partiboi69",
+        "day": 2
+      },
+      {
+        "billing": "Zenker Brothers",
+        "day": 2
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 160,
+    "inSourceText": true,
+    "sets": 163
+  },
+  "stageOrder": [
+    "Door IV",
+    "Isotropic",
+    "Le Rouge",
+    "Main Frame",
+    "Mind Melt",
+    "Music Den",
+    "Parts Unknown",
+    "RC Cola",
+    "S3quenc3",
+    "Sector 3",
+    "VIP East",
+    "No set time found"
+  ],
   "dropped": []
 }

@@ -1,24 +1,23 @@
 {
   "id": "beyond-wonderland-socal-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2017/02/23/beyond-wonderland-socal-2017-stage-lineup/",
-    "title": "Beyond Wonderland SoCal 2017 || Stage by Stage Lineups & Trailer",
-    "publisher": "EDM Identity",
-    "published": "2017-02-23",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2017",
+    "title": "Beyond Wonderland SoCal 2017 Set Times & Lineup — March 24 - 25, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "9fdf072d4e855aec3084f6532e806e8b25a66bf6047574132abc3706df5af82b",
-    "bytes": 3659
+    "sha256": "6ae94f86ad9511d39cd3604802e7c03412e408ba763c09526e76d4fdd4d684a6",
+    "bytes": 15014
   },
   "printed": {
     "days": {
-      "1": "Friday, March 24th",
-      "2": "Saturday, March 25th"
+      "1": "Friday, March 24",
+      "2": "Saturday, March 25"
     }
   },
   "datesFrom": {
@@ -30,17 +29,53 @@
     "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
     "published": "2026-11-04T04:47:33Z rev 1383688412"
   },
-  "note": "The stage-by-stage lineups by day as printed on 23 February 2017; later changes are not shown. The list heading spells the third stage \"Chesire Cove\"; the article's own text calls it Cheshire Cove, which is the name used here.",
+  "note": "76 sets on 5 stages (Cheshire Cove, Outer Realm, Queen's Domain, The Aquarium, Upside-Down Room); per day {1: 38, 2: 38}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "edmidentity.com",
+        "url": "https://edmidentity.com/2017/02/23/beyond-wonderland-socal-2017-stage-lineup/",
+        "title": "Beyond Wonderland SoCal 2017 || Stage by Stage Lineups & Trailer",
+        "publisher": "EDM Identity",
+        "published": "2017-02-23",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "9fdf072d4e855aec3084f6532e806e8b25a66bf6047574132abc3706df5af82b",
+        "bytes": 3659
+      },
+      "dates": "2017-03-24..2017-03-25",
+      "sheetSha256": "001329f94daf8d579ad6cbcf0d9552a27188da508b39a6467fedb163482f0e40"
+    },
+    "acts": [
+      {
+        "billing": "MC Dino",
+        "day": 2
+      },
+      {
+        "billing": "Wongo",
+        "day": 1
+      },
+      {
+        "billing": "Go Freek",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 74,
-    "inSourceText": true
+    "billings": 76,
+    "inSourceText": true,
+    "sets": 76
   },
   "stageOrder": [
-    "Queen’s Domain",
-    "The Outer Realm",
     "Cheshire Cove",
-    "Upside Down House",
-    "The Aquarium"
+    "Outer Realm",
+    "Queen's Domain",
+    "The Aquarium",
+    "Upside-Down Room",
+    "No set time found"
   ],
   "dropped": []
 }
