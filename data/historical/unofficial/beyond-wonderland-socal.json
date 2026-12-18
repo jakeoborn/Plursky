@@ -45,7 +45,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-03-24",
@@ -55,7 +55,10 @@
         "2017-03-25",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "beyond-wonderland-socal-2015": {
     "festivalId": "beyond-wonderland-socal",

@@ -1228,6 +1228,9 @@ export const PRINTED_NON_LATIN = {
   "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],
+  // The artists' own Hangul and Greek lambda, as III Points 2021's Humble
+  // timetable printed them.
+  "iii-points-2021": ["박혜진 Park Hye Jin", "PARIΛH"],
   // The duo's own Greek lambda, in the page's artist_data list.
   "edc-las-vegas-2016": ["Axwell Λ Ingrosso"],
   "edc-las-vegas-2017": ["Axwell Λ Ingrosso"],

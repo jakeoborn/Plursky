@@ -105,7 +105,11 @@ function sourceSentence(row, ed) {
     ? `The lineup is from ${esc(un.name)}. Set times were not verified for this edition.`
     : `The lineup is from the festival's official lineup. Set times were not verified for this edition.`;
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
-  if (un) return `The day, stage and time of each set are from ${esc(un.name)}.`;
+  if (un) {
+    const b = pv.billedWithoutTime, ls = b?.lineupSource || {};
+    const more = b ? ` ${b.acts === 1 ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${b.acts === 1 ? 'is' : 'are'} not on that timetable, so ${b.acts === 1 ? 'it is' : 'they are'} listed under “No set time found”.` : '';
+    return `The day, stage and time of each set are from ${esc(un.name)}.${more}`;
+  }
   if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : esc(row.liveSource.site)}.`;
   if (!(ed.sets || []).some(s => s.start)) return `The day and stage of each set are as the festival's official schedule printed them, without set times.`;
   const miss = row.missingStages?.length ? ` Selected stages: the official schedule also listed ${listJoin(row.missingStages.map(m => `${esc(m.stage)} (${esc(m.when)})`))}, not included yet.` : '';
@@ -119,6 +123,7 @@ function sourceLinks(ed) {
   if (pv.source?.url) add(pv.source.url, pv.source.title || pv.source.publisher || pv.source.site);
   for (const c of pv.captures || []) add(c.archivedUrl || c.url || c.pageUrl, c.archivedUrl ? 'Archived official page' : 'Source page');
   if (typeof pv.official === 'string') add(pv.official, 'Official site');
+  if (pv.billedWithoutTime?.lineupSource?.url) add(pv.billedWithoutTime.lineupSource.url, pv.billedWithoutTime.lineupSource.title || 'Lineup source');
   return [...out].slice(0, 12);
 }
 
@@ -202,6 +207,10 @@ function editionPage(row) {
   // capture is from before the festival) is a day-and-stage list, never
   // titled "set times".
   const anyTime = timed && ed.sets.some(s => s.start);
+  // A billed act the timetable never placed is listed, but it is not a set
+  // and its "No set time found" heading is not a stage.
+  const nSets = ed.sets.filter(s => !s.billedOnly).length;
+  const nStages = ed.stages.filter(st => { const on = ed.sets.filter(s => s.stageId === st.id); return !on.length || !on.every(s => s.billedOnly); }).length;
   const hist = historyOf(fid).artists || {};
   const url = `${ORIGIN}/past/${row.id}/`;
   const stageName = new Map(ed.stages.map(s => [s.id, s.name]));
@@ -227,7 +236,7 @@ function editionPage(row) {
     schedule = `
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">${esc(fest)} ${year} ${anyTime ? 'set times' : 'by day and stage'}</h2>
-    <p class="note">${ed.sets.length} sets on ${ed.stages.length} stage${ed.stages.length === 1 ? '' : 's'}. All times local${ed.timezone ? ` (${esc(ed.timezone.split('/').pop().replace(/_/g, ' '))} time)` : ''}.</p>
+    <p class="note">${nSets} sets on ${nStages} stage${nStages === 1 ? '' : 's'}. All times local${ed.timezone ? ` (${esc(ed.timezone.split('/').pop().replace(/_/g, ' '))} time)` : ''}.</p>
 ${ed.days.map(d => {
       const sets = ed.sets.filter(s => s.day === d.day);
       if (!sets.length) return '';
@@ -292,7 +301,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
 
   const top = ed.artists.filter(a => (row.top || []).includes(a.name)).map(a => a.name);
   const lead = timed
-    ? `${ed.sets.length} sets on ${ed.stages.length} stage${ed.stages.length === 1 ? '' : 's'}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}.`
+    ? `${nSets} sets on ${nStages} stage${nStages === 1 ? '' : 's'}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}.`
     : `${actsN(ed.artists.length)}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}.`;
   const body = `<main>
 <div class="hero"><div class="wrap">
@@ -310,7 +319,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
 
   const title = anyTime ? `${fest} ${year} Set Times & Lineup · Plursky` : `${fest} ${year} Lineup · Plursky`;
   const desc = timed
-    ? `${fest} ${year} ${anyTime ? 'set times' : 'lineup by day and stage'}: ${ed.sets.length} sets on ${ed.stages.length} stages${venue ? ` at ${venue}` : ''}, ${when}. Every day and stage${top.length ? `, with ${listJoin(top)}` : ''}.`
+    ? `${fest} ${year} ${anyTime ? 'set times' : 'lineup by day and stage'}: ${nSets} sets on ${nStages} stages${venue ? ` at ${venue}` : ''}, ${when}. Every day and stage${top.length ? `, with ${listJoin(top)}` : ''}.`
     : `${fest} ${year} lineup: ${actsN(ed.artists.length)}${venue ? ` at ${venue}` : ''}, ${when}${top.length ? `, with ${listJoin(top)}` : ''}.`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
