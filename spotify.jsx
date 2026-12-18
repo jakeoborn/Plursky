@@ -2286,7 +2286,9 @@ function _festWallClockMs(takenAt, cfg) {
 }
 // What a song estimate says about itself. Only an audio match or the user's
 // own pick is EXACT; a tracklist cue against the scheduled start is LIKELY.
-const _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "likely" ? "LIKELY" : "~EST";
+// SYNCED: the set's real clock was measured from crowd clips (setClocks), so the
+// cue is placed against when the set actually played, not when it was scheduled.
+const _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "synced" ? "SYNCED" : c === "likely" ? "LIKELY" : "~EST";
 
 async function _getSupabaseTracklist(artistName, festId) {
   try {
@@ -2383,15 +2385,34 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   if (elapsedMs < 0) return null;
 
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
-    let matched = trackData.tracks[0];
-    for (const t of trackData.tracks) {
-      if (t.timeMs <= elapsedMs) matched = t;
-      else break;
+    const tracks = trackData.tracks;
+    const cueAt = ms => {
+      let i = 0;
+      for (let k = 0; k < tracks.length; k++) { if (tracks[k].timeMs <= ms) i = k; else break; }
+      return i;
+    };
+    const show = t => t.artist ? `${t.artist} — ${t.title}` : t.title;
+    // SET CLOCK: crowd clips aligned to this set's recording measured the wall
+    // time of the recording's 0:00 (offline engine, see the clock's `method`).
+    // Cues are positions in THAT recording, so a clock counts only when it was
+    // measured against the same tracklist page; anything else falls through.
+    const clock = CFG.setClocks?.[artist.id];
+    if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
+      const pos = photoMs - clock.wallZeroMs;
+      const last = tracks[tracks.length - 1].timeMs;
+      if (pos >= 0 && pos <= last + 8 * 60000) {
+        const i = cueAt(pos);
+        // Cues are hand-placed and a DJ blends for 10-30 s, so within 15 s of a
+        // cue the song is genuinely ambiguous: the clock is right, the label
+        // is not certain. Say LIKELY there, SYNCED everywhere else.
+        const nearCue = [tracks[i], tracks[i + 1]].some(t => t && Math.abs(t.timeMs - pos) < 15000);
+        return { song: show(tracks[i]), source: "1001tracklists", confidence: nearCue ? "likely" : "synced",
+                 url: trackData.url, posMs: pos };
+      }
     }
-    const display = matched.artist ? `${matched.artist} — ${matched.title}` : matched.title;
     // A cue position measured from the SCHEDULED start: sets run late, so this
     // is a good guess, never a confirmed song.
-    return { song: display, source: "1001tracklists", confidence: "likely", url: trackData.url };
+    return { song: show(tracks[cueAt(elapsedMs)]), source: "1001tracklists", confidence: "likely", url: trackData.url };
   }
 
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {

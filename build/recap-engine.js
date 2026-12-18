@@ -968,7 +968,7 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
       if (song.confidence !== "exact") {
         ctx.fillStyle = "rgba(255,255,255,0.45)";
         ctx.font = "700 12px 'Geist Mono', monospace";
-        ctx.fillText(song.confidence === "likely" ? "LIKELY · TRACKLIST" : "SETLIST ESTIMATE", 60, H - safe - 88);
+        ctx.fillText(song.confidence === "synced" ? "SYNCED · SET CLOCK" : song.confidence === "likely" ? "LIKELY · TRACKLIST" : "SETLIST ESTIMATE", 60, H - safe - 88);
       }
     }
     if (stage) {
