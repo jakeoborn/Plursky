@@ -4526,7 +4526,7 @@ function NpSaveTool() {
   if (!can) return null;
   var name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return React.createElement(NpTool, {
-    label: saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`,
+    label: saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`,
     pressed: saved,
     onClick: () => {
       toggleSavedFestival(id);

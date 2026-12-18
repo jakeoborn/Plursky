@@ -5311,6 +5311,38 @@ function useOnlineStatus() {
   return online;
 }
 var _STATUS_DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+function _statusClock(ms, tz) {
+  var d = new Date(ms);
+  var wd = d.getDay(),
+    h = d.getHours(),
+    m = d.getMinutes(),
+    away = false;
+  if (tz && typeof Intl !== "undefined") {
+    try {
+      var p = {};
+      for (var x of new Intl.DateTimeFormat("en-US", {
+        timeZone: tz,
+        hourCycle: "h23",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit"
+      }).formatToParts(d)) p[x.type] = x.value;
+      var fwd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
+      if (fwd >= 0 && p.hour != null && p.minute != null) {
+        away = fwd !== wd || +p.hour !== h || +p.minute !== m;
+        wd = fwd;
+        h = +p.hour % 24;
+        m = +p.minute;
+      }
+    } catch {}
+  }
+  var h12 = h === 0 ? 12 : h > 12 ? h - 12 : h;
+  return {
+    day: _STATUS_DAYS[wd],
+    clock: `${h12}:${String(m).padStart(2, "0")} ${h < 12 ? "AM" : "PM"}`,
+    away
+  };
+}
 function StatusStrip() {
   _useTickMs(30000);
   var online = useOnlineStatus();
@@ -5318,10 +5350,11 @@ function StatusStrip() {
     active: bsActive,
     lowSignal
   } = useBatterySaver();
-  var now = new Date();
-  var day = _STATUS_DAYS[now.getDay()];
-  var hh = String(now.getHours()).padStart(2, "0");
-  var mm = String(now.getMinutes()).padStart(2, "0");
+  var {
+    day,
+    clock,
+    away
+  } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
   return (React.createElement("div", {
       style: {
         flexShrink: 0,
@@ -5338,7 +5371,14 @@ function StatusStrip() {
         fontVariantNumeric: "tabular-nums",
         color: "var(--text-2)"
       }
-    }, React.createElement("span", null, day, " · ", hh, ":", mm), React.createElement("span", {
+    }, React.createElement("span", {
+      "data-status-clock": "1",
+      style: {
+        minWidth: 0,
+        flex: "1 1 auto",
+        padding: "3px 0"
+      }
+    }, day, " · ", clock, away ? " · FESTIVAL TIME" : ""), React.createElement("span", {
       style: {
         display: "flex",
         alignItems: "center",
