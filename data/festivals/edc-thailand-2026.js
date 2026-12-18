@@ -287,9 +287,10 @@
     // RE-READ 2026-12-18 (festival live): the organizer's lineup and day-3
     // set times now bill this Kinetic Field slot (Sun 21:39-23:09, unchanged)
     // as Steve Angello alone; Green Velvet is on neither page. The id is kept
-    // so saved picks carry over (same rule as III Points #318). Pages saved at
-    // ~/Plursky-private/instinct/edc-thailand-2026-12-18/ (set times sha256
-    // ff482af2, lineup 878a769b). Not a cancellation claim for Green Velvet.
+    // so saved picks carry over (same rule as III Points #318).
+    // https://thailand.edc.com/en/lineup/
+    // https://thailand.edc.com/en/set-times/day-3/
+    // Not a cancellation claim for Green Velvet.
     mk("edcth-green-velvet-b2b-steve-angello", "Steve Angello", 3),
     mk("edcth-hamdi", "Hamdi", 3),
     mk("edcth-jamie-jones", "Jamie Jones", 3),
