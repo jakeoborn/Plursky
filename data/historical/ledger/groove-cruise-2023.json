@@ -1,29 +1,22 @@
 {
   "id": "groove-cruise-2023",
-  "method": "unofficial_schedule",
-  "format": "clashfinder",
+  "method": "unofficial_lineup",
+  "format": "rows",
   "source": {
-    "kind": "fan_timetable",
-    "site": "clashfinder.com",
-    "url": "https://clashfinder.com/m/groovecruise2023/",
-    "title": "Groove Cruise 2023 Line-Up",
-    "publisher": "Clashfinder (fan-made)",
-    "edited": "2023-01-18",
-    "fetchedAt": "2026-12-17",
-    "fetchedVia": "firecrawl",
-    "scope": "full",
-    "sha256": "53883b2ba7280250f909618f14f64dd10b61f3316695663781c7f2b605a45658",
-    "bytes": 17225
+    "kind": "press",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2022/09/15/groove-cruise-miami-2023-lineup/",
+    "title": "Groove Cruise Miami Reveals Lineup For 2023 Sailing",
+    "publisher": "EDM Identity",
+    "published": "2022-09-15",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "a0b54b505ff2963b6044013b0cce8bd83645d7b5a8ae58f4ea0d15260afdc92e",
+    "bytes": 2043
   },
   "printed": {
-    "title": "Groove Cruise 2023",
-    "days": [
-      "Thursday 19th Jan",
-      "Friday 20th Jan",
-      "Saturday 21st Jan",
-      "Sunday 22nd Jan"
-    ],
-    "clock": "24-hour"
+    "days": null
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,44 +27,11 @@
     "evidence": "https://exronmusic.com/2023/01/27/groove-cruise-premiere-rave-charter-20th-anniversary/",
     "published": "2023-01-27"
   },
-  "note": "354 sets on 29 stages.",
-  "emptyDays": [
-    "2023-01-23"
-  ],
+  "note": "Lineup announcement naming the headliners and part of the undercard in running text, with no days; the full lineup was published only as a poster image, so this is a partial list. Saved text trimmed of the activities and discount-code paragraphs.",
   "verified": {
-    "billings": 233,
-    "inSourceText": true,
-    "sets": 354
+    "billings": 23,
+    "inSourceText": true
   },
-  "stageOrder": [
-    "CRUISE TERMINAL",
-    "DECK 04 - FORTUNE'S CASINO",
-    "DECK 04 - GRAND FOYER",
-    "DECK 04 - MARTINI BAR",
-    "DECK 04 - RENDEZVOUS",
-    "DECK 04/05/06 - THEATRE",
-    "DECK 05 - CELLAR MASTERS",
-    "DECK 05 - SUSHI ON FIVE",
-    "DECK 10 - MAIN POOL",
-    "DECK 10 - MAIN POOL ACTIVITY",
-    "DECK 10 - SOLARIUM",
-    "DECK 11 - SKY LOUNGE",
-    "DECK 11 - SKY LOUNGE ACTIVITY",
-    "DECK 12 - ROOFTOP TERRACE",
-    "DECK 12 - SUNDECK AT RETREAT",
-    "DAILY THEMES",
-    "DECK 03 - TUSCAN GRILLE",
-    "DECK 04 - RENDEZVOUS ACTIVITY",
-    "DECK 10 - SUNSET BAR",
-    "DECK 11 - LE PETIT CHEF",
-    "DECK 12 - ROOFTOP TERRACE ACTIVITY",
-    "DECK 12 - SPORTS COURT",
-    "DECK 12 - SUNDECK AT RETREAT ACTIVITY",
-    "DECK 03 - WHET FOUNDATION",
-    "DECK 04 - CASINO",
-    "LABADEE",
-    "LABADEE - ADRENALINE BEACH - RISING TIDES STAGE",
-    "LABADEE - NELLIE'S BEACH - ABYSS MAIN STAGE",
-    "NFL Divisional Round"
-  ]
+  "stageOrder": [],
+  "dropped": []
 }

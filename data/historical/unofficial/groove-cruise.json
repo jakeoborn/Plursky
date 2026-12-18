@@ -347,7 +347,8 @@
     "year": 2023,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
+    "undated": true,
     "dates": [
       [
         "2023-01-19",
@@ -364,6 +365,10 @@
       [
         "2023-01-22",
         "Sunday"
+      ],
+      [
+        "2023-01-23",
+        "Monday"
       ]
     ]
   },
@@ -373,7 +378,8 @@
     "year": 2024,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
+    "undated": true,
     "dates": [
       [
         "2024-01-24",
@@ -390,6 +396,10 @@
       [
         "2024-01-27",
         "Saturday"
+      ],
+      [
+        "2024-01-28",
+        "Sunday"
       ]
     ]
   },
@@ -485,7 +495,7 @@
     "name": "Groove Cruise Miami 2026",
     "year": 2026,
     "timezone": "America/New_York",
-    "rolloverHour": 6,
+    "rolloverHour": 8,
     "method": "unofficial_schedule",
     "dates": [
       [

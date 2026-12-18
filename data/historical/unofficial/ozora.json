@@ -5,8 +5,13 @@
     "year": 2026,
     "timezone": "Europe/Budapest",
     "rolloverHour": 6,
-    "method": "unofficial_schedule",
+    "method": "unofficial_lineup",
+    "undated": true,
     "dates": [
+      [
+        "2026-07-24",
+        "Friday"
+      ],
       [
         "2026-07-25",
         "Saturday"
@@ -46,6 +51,10 @@
       [
         "2026-08-03",
         "Monday"
+      ],
+      [
+        "2026-08-04",
+        "Tuesday"
       ]
     ]
   },

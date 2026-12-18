@@ -1,32 +1,29 @@
 {
   "id": "boom-festival-2023",
-  "method": "unofficial_schedule",
-  "format": "clashfinder",
+  "method": "unofficial_lineup",
+  "format": "rows",
   "source": {
-    "kind": "fan_timetable",
-    "site": "clashfinder.com",
-    "url": "https://clashfinder.com/m/boom2023/",
-    "title": "Boom Festival 2023 Line-Up",
-    "publisher": "Clashfinder (fan-made)",
-    "edited": "2023-08-01",
-    "fetchedAt": "2026-12-17",
-    "fetchedVia": "firecrawl",
-    "scope": "full",
-    "sha256": "8ef5d152805887f24fc4ca2e9c5c48b6e0e904e38b64ce4e574ac597788f5e79",
-    "bytes": 5562
+    "kind": "press",
+    "site": "raveradar.com.br",
+    "url": "https://www.raveradar.com.br/pt/events/boom-festival-2023",
+    "title": "Boom Festival 2023 — Rave Radar",
+    "publisher": "Rave Radar",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "eb9c2636caeb453b8e8149c930f6cf9129fef3aefdf294c5f3838c59d7623fdc",
+    "bytes": 3042
   },
   "printed": {
-    "title": "Boom Festival 2023",
-    "days": [
-      "Friday 21st July",
-      "Saturday 22nd July",
-      "Sunday 23rd July",
-      "Monday 24th July",
-      "Tuesday 25th July",
-      "Wednesday 26th July",
-      "Thursday 20th July"
-    ],
-    "clock": "24-hour"
+    "days": {
+      "1": "Qui 20 Jul",
+      "2": "Sex 21 Jul",
+      "3": "Sáb 22 Jul",
+      "4": "Dom 23 Jul",
+      "5": "Seg 24 Jul",
+      "6": "Ter 25 Jul",
+      "7": "Qua 26 Jul"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -37,18 +34,18 @@
     "evidence": "https://www.jn.pt/justica/artigo/detidas-112-pessoas-e-apreendidas-milhares-de-doses-de-droga-durante-o-boom-festival/17763287",
     "published": "2023-08-01"
   },
-  "note": "113 sets on 3 stages.",
+  "note": "A Brazilian event listing's timetable by stage and day (set times are not kept), with no publication date on the page, taken from the search excerpt Exa returned; the excerpt leaves out some sets and most of the Sacred Fire and The Gardens, flags are dropped, and \"Eat Static Live by Eat Static\" and \"GMS & Dickster by G.M.S b2b Dickster\" are listed as Eat Static and GMS & Dickster.",
   "emptyDays": [
     "2023-07-27"
   ],
   "verified": {
-    "billings": 106,
-    "inSourceText": true,
-    "sets": 113
+    "billings": 81,
+    "inSourceText": true
   },
   "stageOrder": [
     "Dance Temple",
     "Alchemy Circle",
-    "The Gardens"
-  ]
+    "Sacred Fire"
+  ],
+  "dropped": []
 }

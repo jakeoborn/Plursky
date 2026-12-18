@@ -101,7 +101,14 @@
         "2023-06-25",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Wally Talks: ft. The Festival Dad",
+        "Energy Alchemy w/ Ayurveda & Sacred Sound"
+      ],
+      "why": "A talk and a wellness session, not billed music sets."
+    }
   },
   "electric-forest-2022": {
     "festivalId": "electric-forest",

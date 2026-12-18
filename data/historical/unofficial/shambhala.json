@@ -30,7 +30,7 @@
     "name": "Shambhala 2022",
     "year": 2022,
     "timezone": "America/Vancouver",
-    "rolloverHour": 10,
+    "rolloverHour": 11,
     "method": "unofficial_schedule",
     "dates": [
       [
@@ -56,7 +56,14 @@
           "heading": "Thursday 21st Jul",
           "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
         }
-      ]
+      ],
+      "billings": [
+        "Yoga Flow w/ Momentom Collective",
+        "Acro Yoga w/ Momentom Collective",
+        "Alchemy of Breath w/ Danya Buac",
+        "Arise Soundscape Journey w/ Danya Buac"
+      ],
+      "why": "Yoga, breathwork and a guided sound journey on the wellness programme, not billed music sets."
     },
     "billingSpellings": {
       "Funk Hunters, The": "The Funk Hunters",

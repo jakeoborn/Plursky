@@ -219,12 +219,44 @@
       "end": "02:00",
       "billing": "Greg Wilson",
       "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+    },
+    {
+      "day": 2,
+      "stage": "Cedar Lounge",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Alchemy of Breath w/ Danya Buac",
+      "why": "Yoga, breathwork and a guided sound journey on the wellness programme, not billed music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Cedar Lounge",
+      "start": "13:30",
+      "end": "15:00",
+      "billing": "Yoga Flow w/ Momentom Collective",
+      "why": "Yoga, breathwork and a guided sound journey on the wellness programme, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Cedar Lounge",
+      "start": "13:00",
+      "end": "14:30",
+      "billing": "Arise Soundscape Journey w/ Danya Buac",
+      "why": "Yoga, breathwork and a guided sound journey on the wellness programme, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Cedar Lounge",
+      "start": "14:30",
+      "end": "16:00",
+      "billing": "Acro Yoga w/ Momentom Collective",
+      "why": "Yoga, breathwork and a guided sound journey on the wellness programme, not billed music sets."
     }
   ],
   "verified": {
-    "billings": 219,
+    "billings": 215,
     "inSourceText": true,
-    "sets": 221
+    "sets": 217
   },
   "stageOrder": [
     "Cedar Lounge",
@@ -234,5 +266,34 @@
     "Grove",
     "Living Room",
     "Pagoda"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Cedar Lounge",
+      "start": "15:00",
+      "end": "16:30",
+      "billing": "Church of Central Raving",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Grove",
+      "start": "21:45",
+      "end": "22:00",
+      "billing": "Circus Acts Insomniacs",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Fractal Forest",
+      "start": "14:00",
+      "end": "19:00",
+      "billing": "Fractal Funk Jam",
+      "category": "event-block",
+      "reason": "a curated event printed as one block (an event title with several acts and extras), not one billed performance"
+    }
   ]
 }
