@@ -23,8 +23,14 @@ async function fetchSetlists(artistName) {
     var res = await fetch(`${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`, {
       headers: {
         "Accept": "application/json"
-      }
+      },
+      redirect: "error"
     });
+    if (res.redirected || res.type === "opaqueredirect") {
+      var e = new Error("redirect");
+      e._retry = true;
+      throw e;
+    }
     if (res.status === 404) {
       var body = null;
       try {
@@ -41,9 +47,9 @@ async function fetchSetlists(artistName) {
       }
     }
     if (!res.ok) {
-      var e = new Error("api");
-      e._retry = true;
-      throw e;
+      var _e = new Error("api");
+      _e._retry = true;
+      throw _e;
     }
     var json = await res.json();
     var all = json.setlist || [];

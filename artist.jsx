@@ -67,8 +67,13 @@ async function fetchSetlists(artistName) {
   try {
     const res = await fetch(
       `${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`,
-      { headers: { "Accept": "application/json" } }
+      // redirect: "error" — the proxy never redirects; a redirected answer
+      // (a moved route, a captive portal, a login page) must not reach the
+      // 404 branch and be cached as a genuine empty. It rejects as a
+      // TypeError, which the catch below rethrows as retryable.
+      { headers: { "Accept": "application/json" }, redirect: "error" }
     );
+    if (res.redirected || res.type === "opaqueredirect") { const e = new Error("redirect"); e._retry = true; throw e; }
     // setlist.fm answers 404 for an artist it has no setlists for, and the
     // proxy passes that through. That is "none documented", not a failure:
     // every newer act on a lineup showed COULDN'T LOAD with a retry button.

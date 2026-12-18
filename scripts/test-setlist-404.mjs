@@ -40,7 +40,7 @@ try {
     const name=(new URL(route.request().url()).searchParams.get('artistName')||'').toLowerCase();
     hits[name]=(hits[name]||0)+1;
     const s=STUBS[name]; if(!s) return route.fulfill({status:500,body:'unstubbed'});
-    return route.fulfill({status:s.status,contentType:s.contentType||'application/json',body:s.body});
+    return route.fulfill({status:s.status,contentType:s.contentType||'application/json',body:s.body||'',...(s.headers?{headers:s.headers}:{})});
   });
   const page=await ctx.newPage();
   await page.goto(`http://127.0.0.1:${PORT}/index.html`,{waitUntil:'domcontentloaded'});
@@ -57,19 +57,44 @@ try {
     for(const n of ['Case Empty','Case Route']){
       try{await fetchSetlists(n);}catch{}
     }
+    // Redirects. Playwright cannot serve a followed redirect from route.fulfill,
+    // so window.fetch is stubbed for these two names only:
+    // (a) the request must ask the browser to reject redirects; when it does,
+    //     the stub rejects the way Chrome does (TypeError), else it hands back
+    //     setlist.fm's empty body as if a redirect had been followed;
+    // (b) a response marked redirected must not cache even if the option were lost.
+    const realFetch=window.fetch, EMPTY=JSON.stringify({code:404,status:'Not Found',message:'not found'});
+    const redirected=()=>{const r=new Response(EMPTY,{status:404,headers:{'content-type':'application/json'}});Object.defineProperty(r,'redirected',{value:true});return r;};
+    out.redirectOpt=[];
+    window.fetch=async(url,init)=>{
+      const u=String(url);
+      if(u.includes('Case%20Redirect%20A')){out.redirectOpt.push(init&&init.redirect);if(init&&init.redirect==='error')throw new TypeError('Failed to fetch');return redirected();}
+      if(u.includes('Case%20Redirect%20B'))return redirected();
+      return realFetch(url,init);
+    };
+    for(const n of ['Case Redirect A','Case Redirect B']){
+      const key=`setlist_${n.toLowerCase().replace(/\W+/g,'_')}_v4`;
+      let res,err=null;
+      try{res=await fetchSetlists(n);}catch(e){err=e&&e._retry?'retry':String(e&&e.name||e);}
+      out[n]={len:Array.isArray(res)?res.length:null,err,cached:localStorage.getItem(key)!==null};
+    }
+    window.fetch=realFetch;
     return out;
   },['Case Empty','Case Route','Case Html','Case Down','Case Ok','Case Stale']);
   await browser.close();
   const p=[];
-  const e=r['Case Empty'],rt=r['Case Route'],h=r['Case Html'],d=r['Case Down'],ok=r['Case Ok'],st=r['Case Stale'];
+  const e=r['Case Empty'],rt=r['Case Route'],h=r['Case Html'],d=r['Case Down'],ok=r['Case Ok'],st=r['Case Stale'],ra=r['Case Redirect A'],rb=r['Case Redirect B'];
   if(!(e.len===0&&!e.err&&e.cached))p.push(`setlist.fm's own no-result 404 is not a cached empty: ${JSON.stringify(e)}`);
   if(!(rt.err==='retry'&&!rt.cached))p.push(`a missing proxy route (404 NOT_FOUND) was not a retryable, uncached error: ${JSON.stringify(rt)}`);
   if(!(h.err==='retry'&&!h.cached))p.push(`a non-JSON 404 was not a retryable, uncached error: ${JSON.stringify(h)}`);
   if(!(d.err==='retry'&&!d.cached))p.push(`a 503 was not a retryable, uncached error: ${JSON.stringify(d)}`);
   if(!(ok.len===1&&!ok.err&&ok.cached))p.push(`a 200 with a setlist did not load and cache: ${JSON.stringify(ok)}`);
   if(!(st.len===1&&!st.err))p.push(`an old cached v3 empty masked the fix: ${JSON.stringify(st)}`);
+  if(!(r.redirectOpt.length===1&&r.redirectOpt[0]==='error'))p.push(`the setlist request does not ask the browser to reject redirects (redirect: ${JSON.stringify(r.redirectOpt)})`);
+  if(!(ra.err&&ra.len===null&&!ra.cached))p.push(`a redirected request was not rejected (or wrote a v4 entry): ${JSON.stringify(ra)}`);
+  if(!(rb.err&&rb.len===null&&!rb.cached))p.push(`a response marked redirected with setlist.fm's empty body was cached as a genuine empty: ${JSON.stringify(rb)}`);
   if(hits['case empty']!==1)p.push(`a confirmed empty was refetched instead of read from cache (${hits['case empty']} requests)`);
   if(hits['case route']!==2)p.push(`a route-missing 404 was cached instead of retried (${hits['case route']} requests)`);
   if(p.length){console.error('✗ setlist 404 handling:\n  '+p.join('\n  '));process.exit(1);}
-  console.log('✓ setlist 404s: only setlist.fm\'s own no-result body caches as empty; a missing route, a non-JSON 404 and a 503 stay retryable and uncached; old v3 empties are not read');
+  console.log('✓ setlist 404s: only setlist.fm\'s own no-result body caches as empty; a missing route, a non-JSON 404 and a 503 stay retryable and uncached; a redirect is rejected uncached; old v3 empties are not read');
 } finally {server.kill('SIGTERM');}
