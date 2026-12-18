@@ -74,9 +74,9 @@ try {
   // Main's data replaced the lineup-only Dreamstate and Escape 2025 editions
   // with complete schedules, so no real edition still prints days without
   // stages, or a billing without a day. Those two shapes are served as
-  // variants of the real Nocturnal 2025 file.
+  // variants of the real Untold 2025 file (Nocturnal 2025 now has set times).
   let nocVariant = null;
-  await ctx.route("**/data/historical/editions/nocturnal-wonderland-2025.json", async r => {
+  await ctx.route("**/data/historical/editions/untold-2025.json", async r => {
     if (!nocVariant) return r.fallback();
     const resp = await r.fetch(); await r.fulfill({ response: resp, json: nocVariant(await resp.json()) });
   });
@@ -356,7 +356,7 @@ try {
   // ── real lineup_only editions: the day and stage the official lineup printed, no times ──
   const openEdition = async (name, id) => {
     await page.getByRole("button", { name: "Back", exact: true }).click();
-    await page.evaluate(() => { for (const k of Object.keys(_histCache)) if (k.includes("nocturnal-wonderland-2025")) delete _histCache[k]; });
+    await page.evaluate(() => { for (const k of Object.keys(_histCache)) if (k.includes("untold-2025")) delete _histCache[k]; });
     await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
       .getByRole("button", { name: new RegExp(`^${name}`) }).click();
     await page.getByText(`Official ${ED[id].year} lineup · archived`, { exact: true }).waitFor({ timeout: 10000 });
@@ -364,18 +364,18 @@ try {
   };
   const onDay = (e, d) => e.artists.filter(a => a.appearances.some(x => x.day === d));
   {
-    const noc = ED["nocturnal-wonderland-2025"];
-    await openEdition("Nocturnal Wonderland", noc.id);
+    const noc = ED["untold-2025"];
+    await openEdition("Untold", noc.id);
     ok(await page.getByRole("button", { pressed: true }).count() === 1 && await page.locator("[aria-pressed]").count() === noc.days.length + 1,
-      `Nocturnal shows ${await page.locator("[aria-pressed]").count()} tabs, want ${noc.days.length} days + All`);
+      `Untold shows ${await page.locator("[aria-pressed]").count()} tabs, want ${noc.days.length} days + All`);
     const d1Stages = noc.stages.filter(st => noc.artists.some(a => a.appearances.some(x => x.day === 1 && x.stageId === st.id)));
-    ok(JSON.stringify(await page.locator("[data-stage] h2").allTextContents()) === JSON.stringify(d1Stages.map(s => s.name)), "Nocturnal day 1 stage sections are not the printed stages in printed order");
+    ok(JSON.stringify(await page.locator("[data-stage] h2").allTextContents()) === JSON.stringify(d1Stages.map(s => s.name)), "Untold day 1 stage sections are not the printed stages in printed order");
     const d1Rows = noc.artists.reduce((n, a) => n + a.appearances.filter(x => x.day === 1).length, 0);
-    ok(await page.locator("[data-stage] li").count() === d1Rows, `Nocturnal day 1 renders ${await page.locator("[data-stage] li").count()} rows, data has ${d1Rows}`);
+    ok(await page.locator("[data-stage] li").count() === d1Rows, `Untold day 1 renders ${await page.locator("[data-stage] li").count()} rows, data has ${d1Rows}`);
     ok(await page.getByText(/\d:\d\d ?[AP]M/).count() === 0, "a lineup-only edition shows a time");
     ok(await page.getByText("Days and stages are as the official lineup printed them.", { exact: false }).count() === 1, "the lineup note does not say where days and stages come from");
-    await noSideScroll("Nocturnal day 1");
-    await shot("7-lineup-nocturnal-day1");
+    await noSideScroll("Untold day 1");
+    await shot("7-lineup-untold-day1");
     await page.getByRole("button", { name: "The whole lineup" }).click();
     ok(await page.getByRole("list", { name: "Lineup" }).getByRole("listitem").count() === noc.artists.length, "the All tab does not list every artist");
     const sample = noc.artists.find(a => a.appearances.length === 1 && a.appearances[0].stageId);
@@ -389,8 +389,8 @@ try {
   {
     // Days but no stages printed (was Dreamstate 2025's lineup page).
     nocVariant = e => ({ ...e, stages: [], artists: e.artists.map(a => ({ ...a, appearances: a.appearances.filter(x => x.day).map(({ day }) => ({ day })) })) });
-    const ds = nocVariant(ED["nocturnal-wonderland-2025"]);
-    await openEdition("Nocturnal Wonderland", ds.id);
+    const ds = nocVariant(ED["untold-2025"]);
+    await openEdition("Untold", ds.id);
     ok(await page.locator("[data-stage] h2").count() === 0, "a lineup with no printed stages shows stage headers");
     ok(await page.locator("[data-stage] li").count() === onDay(ds, 1).length, `no-stage day 1 renders ${await page.locator("[data-stage] li").count()} artists, data has ${onDay(ds, 1).length}`);
     ok(await page.getByText("Days are as the official lineup printed them.", { exact: false }).count() === 1, "the no-stage note claims stages");
@@ -405,8 +405,8 @@ try {
       if (!x) return a;
       moved = a.name; return { ...a, appearances: [{ stageId: x.stageId }] };
     }) });
-    const esc = nocVariant(ED["nocturnal-wonderland-2025"]);
-    await openEdition("Nocturnal Wonderland", esc.id);
+    const esc = nocVariant(ED["untold-2025"]);
+    await openEdition("Untold", esc.id);
     const dayless = esc.artists.filter(a => !a.appearances.some(x => x.day));
     ok(dayless.length > 0, "control: the variant has no billing printed without a day");
     await page.getByRole("button", { name: "The whole lineup" }).click();

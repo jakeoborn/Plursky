@@ -1,25 +1,24 @@
 {
   "id": "tomorrowland-brasil-2025",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "veja.abril.com.br",
-    "url": "https://veja.abril.com.br/coluna/o-som-e-a-furia/tomorrowland-brasil-2025-saiba-horarios-de-todos-os-shows-e-onde-assistir/",
-    "title": "Tomorrowland Brasil 2025: saiba horários de todos os shows e onde assistir",
-    "publisher": "VEJA",
-    "published": "2025-10-10",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "4d32a7da58a0531217d9649c0047a9562b38268e041143e2b4dc6b496abe128f",
-    "bytes": 3780
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/tomorrowland-brasil-2025",
+    "title": "Tomorrowland Brasil 2025 Set Times & Lineup — October 10 - 12, 2025 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "d331cb41aaa4b4c1ec6d7e3616fc80a84123a6ab5fc5b10b12761dfe581c8724",
+    "bytes": 17678
   },
   "printed": {
     "days": {
-      "1": "10 de outubro (sexta-feira)",
-      "2": "11 de outubro (sábado)",
-      "3": "12 de outubro (domingo)"
+      "1": "Friday, October 10",
+      "2": "Saturday, October 11",
+      "3": "Sunday, October 12"
     }
   },
   "datesFrom": {
@@ -31,16 +30,17 @@
     "evidence": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2025/10/13/alok-da-show-no-ceu-com-drones-durante-apresentacao-no-tomorrowland-veja.ghtml",
     "published": "2025-10-13"
   },
-  "note": "VEJA's column printed the timetable stage by stage on the opening morning; only the acts are kept, without their times. The text is the article body as Exa's search returned it. Its Palco Morpho heading for Friday 10 October prints no acts, so that stage's Friday lineup is missing and the scope is partial. b2b sets are kept as one billing each, as printed; Laidback Luke's set is listed under his own name, without the Super YOU&ME show name.",
+  "note": "122 sets on 5 stages (Core, Crystal Garden, Freedom, Mainstage, Morpho); per day {1: 42, 2: 41, 3: 39}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 111,
-    "inSourceText": true
+    "billings": 122,
+    "inSourceText": true,
+    "sets": 122
   },
   "stageOrder": [
-    "Mainstage",
-    "Crystal Garden",
     "Core",
-    "Freedom by Bud",
+    "Crystal Garden",
+    "Freedom",
+    "Mainstage",
     "Morpho"
   ],
   "dropped": []

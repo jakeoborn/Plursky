@@ -1,27 +1,29 @@
 {
   "id": "electric-forest-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "grooveist.com",
-    "url": "https://grooveist.com/news/electric-forest-2023-lineup-announced/",
-    "title": "Electric Forest 2023 Lineup Announced",
-    "publisher": "Grooveist",
-    "published": "2022-12-02",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "da3800877d41be82b0d36711baddeae576574e18c913c4ce149ba50887d5df04",
-    "bytes": 1191
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/electricforest23/",
+    "title": " electric forest 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-06-17",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "cc1b6537be5b174cea283a9009ebf18b1f395aed328b67047a155e2bd8fe1ca2",
+    "bytes": 10194
   },
   "printed": {
-    "days": {
-      "1": "Thursday:",
-      "2": "Friday:",
-      "3": "Saturday:",
-      "4": "Sunday:"
-    }
+    "title": "electric forest 2023",
+    "days": [
+      "Thursday 22nd June",
+      "Friday 23rd June",
+      "Saturday 24th June",
+      "Sunday 25th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,11 +34,545 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
     "published": "2026-11-04T04:09:15Z rev 1383684089"
   },
-  "note": "Grooveist's report of the initial lineup (2 December 2022, updated 31 March 2023), which gives each day's headliners and a short list of other acts with no day; the full undercard and later changes are not shown.",
-  "verified": {
-    "billings": 28,
-    "inSourceText": true
+  "note": "238 sets on 9 stages.",
+  "spellings": {
+    "Candl": "CANDL"
   },
-  "stageOrder": [],
-  "dropped": []
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "The Brainery",
+      "start": "13:30",
+      "end": "14:00",
+      "billing": "Wally Talks: ft. The Festival Dad",
+      "why": "A talk and a wellness session, not billed music sets."
+    },
+    {
+      "day": 3,
+      "stage": "Carousel Club",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Tripolee",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "Carousel Club",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "The Brainery",
+      "start": "09:30",
+      "end": "10:15",
+      "billing": "Energy Alchemy w/ Ayurveda & Sacred Sound",
+      "why": "A talk and a wellness session, not billed music sets."
+    }
+  ],
+  "verified": {
+    "billings": 189,
+    "inSourceText": true,
+    "sets": 233
+  },
+  "stageOrder": [
+    "Carousel Club",
+    "Honeycomb",
+    "Ranch Arena",
+    "Sherwood Court",
+    "Silent Disco (Blue Channel)",
+    "Silent Disco (Green Channel)",
+    "The Brainery",
+    "The Observatory",
+    "Tripolee"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Seoul City",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "White Owl",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Sam White",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Mekington",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Ayoo",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Xonic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Tsunami",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "Golden Goddess",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "20:15",
+      "end": "21:30",
+      "billing": "Chayu",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "21:30",
+      "end": "22:30",
+      "billing": "CANDL",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "22:30",
+      "end": "23:30",
+      "billing": "Michael Milano",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "23:30",
+      "end": "00:45",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "00:45",
+      "end": "02:00",
+      "billing": "Puma Thurman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "QURL",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Alex Wood",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Vourteque",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Celestica",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Bish Plz",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "CANDL",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Michael Milano",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Tombz",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Discovery Project",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Stack",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Puma Thurman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "22:00",
+      "end": "23:15",
+      "billing": "Motion Potiom",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "23:15",
+      "end": "00:30",
+      "billing": "Keith KacKenzie",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "00:30",
+      "end": "01:45",
+      "billing": "Teddy Beats",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "01:45",
+      "end": "03:00",
+      "billing": "Krushendo",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "Josh Brooks",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Zenas White",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Arvi Mala",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "CRYBB",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Alex Kislov",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "DJ Cross",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Goodsex",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "19:00",
+      "end": "21:15",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "21:15",
+      "end": "22:15",
+      "billing": "Mekington",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "22:15",
+      "end": "23:15",
+      "billing": "Ayoo",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "23:15",
+      "end": "00:15",
+      "billing": "Puma Thurman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "THE GAFF",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "01:30",
+      "end": "03:00",
+      "billing": "Keith MacKenzie",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Sam White",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Stack",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "21:00",
+      "end": "22:15",
+      "billing": "White Owl",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "22:15",
+      "end": "23:15",
+      "billing": "Tsunami",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "23:15",
+      "end": "00:15",
+      "billing": "Tombz",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Blue Channel)",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "Xonic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "Chayu",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "20:15",
+      "end": "21:15",
+      "billing": "Jugoe",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "21:15",
+      "end": "22:30",
+      "billing": "Golden Goddess",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "22:30",
+      "end": "00:00",
+      "billing": "Puma Thurman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco (Green Channel)",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Tripolee",
+      "start": "17:00",
+      "end": "18:15",
+      "billing": "Discovery Project",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

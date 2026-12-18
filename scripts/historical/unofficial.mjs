@@ -162,9 +162,15 @@ export function clashfinderTimes(html) {
 // "HH:MM" of a timestamp in a time zone.
 export const localHHMM = (ms, tz) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(ms));
 const unescape = s => s.replace(/\\([\\`*_{}\[\]()#+\-.!|])/g, "$1");
-export function parseClashfinder(md) {
+// The line-up view's own heading (<h1 id="festName">) in the HTML saved from
+// the same fetch: newer reads of the page leave it out of the text.
+export function clashfinderHeading(html) {
+  const m = /<h1 id="festName">([^<]*)</.exec(html || "");
+  return m ? decode(m[1]).replace(ZW, "").trim() : "";
+}
+export function parseClashfinder(md, html) {
   const lines = md.replace(/\r/g, "").split("\n").map(l => l.replace(ZW, "").trim()).filter(Boolean);
-  const title = unescape((lines.find(l => /^# /.test(l)) || "").slice(2).trim());
+  const title = unescape((lines.find(l => /^# /.test(l)) || "").slice(2).trim()) || clashfinderHeading(html);
   // Stage-major when more "###" headings than "##" headings read as days (a
   // day-first page may open on a warm-up night whose heading is not a date).
   const daysAt = re => lines.filter(l => re.test(l) && isDayHeading(l.replace(/^#+ /, ""))).length;
