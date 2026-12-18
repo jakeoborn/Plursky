@@ -2395,6 +2395,8 @@ const ME_ROW_ICONS = {
   starFill: <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor"/>,
   grid: <g><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></g>,
   people: <g><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.8" cy="9.5" r="2.5"/><path d="M15.5 14.3c2.6-.3 4.5 1.3 5 4.2"/></g>,
+  badge: <g><circle cx="12" cy="9.5" r="5.5"/><path d="M8.8 14 L7.5 20.5 L12 18.2 L16.5 20.5 L15.2 14"/></g>,
+  shield: <g><path d="M12 3.5l7 2.6v5.2c0 4.4-2.9 7.9-7 9.2-4.1-1.3-7-4.8-7-9.2V6.1z"/><path d="M9.2 12.2l2 2 3.6-3.8"/></g>,
 };
 function MeRow({ icon, title, sub, onClick, accent = false, chevron = true, ...rest }) {
   return (

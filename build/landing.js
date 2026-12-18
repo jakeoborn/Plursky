@@ -320,7 +320,19 @@ function _festivalMonthKey(entry) {
   var s = w && w.startMs || entry?.config?.startMs;
   if (!s) return null;
   var d = new Date(s);
-  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+  var y = d.getUTCFullYear(),
+    m = d.getUTCMonth();
+  var printed = _MONTH_SHORT.indexOf((String(entry?.config?.dates || "").match(/^([A-Z][a-z]{2})\b/) || [])[1]);
+  if (printed >= 0 && printed !== m) {
+    if (printed === 11 && m === 0) {
+      y -= 1;
+      m = 11;
+    } else if (printed === 0 && m === 11) {
+      y += 1;
+      m = 0;
+    } else if (Math.abs(printed - m) === 1) m = printed;
+  }
+  return `${y}-${String(m + 1).padStart(2, "0")}`;
 }
 var _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 function LandingFinder({
@@ -518,7 +530,7 @@ function landingOpenFestivalPage(id) {
   if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");else window.location.assign(`/f/${id}/`);
 }
 function landingKeepDates(dates) {
-  return String(dates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/ – /g, "\u00a0\u2013\u00a0").replace(/–/g, "\u2060\u2013\u2060");
+  return String(dates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/, (\d{4})/g, ",\u00a0$1").replace(/ – /g, "\u00a0\u2013\u00a0").replace(/–/g, "\u2060\u2013\u2060");
 }
 function _LandingFestivalCard({
   entry,
@@ -585,7 +597,7 @@ function _LandingFestivalCard({
       lineHeight: 1.29,
       fontWeight: 600,
       minWidth: 0,
-      color: st.locked ? "var(--ink-2)" : undefined
+      color: dead || st.upsell ? "var(--ink-2)" : undefined
     }
   }, c.name), saved && React.createElement("span", {
     "aria-hidden": "true",

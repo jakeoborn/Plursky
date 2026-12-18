@@ -3027,6 +3027,18 @@ var ME_ROW_ICONS = {
     r: "2.5"
   }), React.createElement("path", {
     d: "M15.5 14.3c2.6-.3 4.5 1.3 5 4.2"
+  })),
+  badge: React.createElement("g", null, React.createElement("circle", {
+    cx: "12",
+    cy: "9.5",
+    r: "5.5"
+  }), React.createElement("path", {
+    d: "M8.8 14 L7.5 20.5 L12 18.2 L16.5 20.5 L15.2 14"
+  })),
+  shield: React.createElement("g", null, React.createElement("path", {
+    d: "M12 3.5l7 2.6v5.2c0 4.4-2.9 7.9-7 9.2-4.1-1.3-7-4.8-7-9.2V6.1z"
+  }), React.createElement("path", {
+    d: "M9.2 12.2l2 2 3.6-3.8"
   }))
 };
 function MeRow({

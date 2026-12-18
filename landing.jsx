@@ -291,14 +291,23 @@ function _festivalRegion(entry) {
 }
 // The calendar month a festival starts in, as "2027-01". The start comes from
 // _festivalWindow, the same window the phase rules read, so a dates-only stub
-// ("Aug 10–14, 2027", no startMs) gets its month too. UTC is fine for a month
-// bucket: no festival starts within hours of a month boundary.
+// ("Aug 10–14, 2027", no startMs) gets its month too. The month the festival
+// itself prints wins over UTC: a New Year's show that opens on the evening of
+// Dec 31 in California is already Jan 1 in UTC, and filed under January.
 function _festivalMonthKey(entry) {
   const w = typeof _festivalWindow === "function" ? _festivalWindow(entry?.config) : null;
   const s = (w && w.startMs) || entry?.config?.startMs;
   if (!s) return null;
   const d = new Date(s);
-  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+  let y = d.getUTCFullYear(), m = d.getUTCMonth();
+  const printed = _MONTH_SHORT.indexOf((String(entry?.config?.dates || "").match(/^([A-Z][a-z]{2})\b/) || [])[1]);
+  // Only a neighbouring month counts, so a stray word never moves a festival far.
+  if (printed >= 0 && printed !== m) {
+    if (printed === 11 && m === 0) { y -= 1; m = 11; }
+    else if (printed === 0 && m === 11) { y += 1; m = 0; }
+    else if (Math.abs(printed - m) === 1) m = printed;
+  }
+  return `${y}-${String(m + 1).padStart(2, "0")}`;
 }
 const _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -424,10 +433,12 @@ function landingOpenFestivalPage(id) {
 
 // One date range never splits across lines ("Dec 18–" / "20, 2026" read as
 // broken); a row can still break between ranges, at ", " or " & ", so
-// Summerfest's three blocks still fit a 320px phone.
+// Summerfest's three blocks still fit a 320px phone. The year stays
+// with its range ("May 28–30, 2027", never "2027" alone on a line).
 function landingKeepDates(dates) {
   return String(dates)
     .replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")
+    .replace(/, (\d{4})/g, ",\u00a0$1")
     .replace(/ – /g, "\u00a0\u2013\u00a0")
     .replace(/–/g, "\u2060\u2013\u2060");
 }
@@ -469,7 +480,7 @@ function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, pl
             one unbreakable 234px date string in a 192px column was the entire
             42px overflow. A date range that wraps beats a card that pans. */}
         <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexWrap: "wrap", minWidth: 0 }}>
-          <span data-fit-words data-fit-min="13" style={{ fontSize: 17, lineHeight: 1.29, fontWeight: 600, minWidth: 0, color: st.locked ? "var(--ink-2)" : undefined }}>{c.name}</span>
+          <span data-fit-words data-fit-min="13" style={{ fontSize: 17, lineHeight: 1.29, fontWeight: 600, minWidth: 0, color: dead || st.upsell ? "var(--ink-2)" : undefined }}>{c.name}</span>
           {saved && (
             <span aria-hidden="true" title="Saved" style={{ flexShrink: 0, fontSize: 12, color: "var(--signal-ink)" }}>★</span>
           )}

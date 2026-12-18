@@ -987,12 +987,14 @@ function HistoryRecordsSection({ state, setState }) {
                   </span>
                   {n.isLive && typeof DuoLive === "function" && <DuoLive />}
                 </div>
-                <div className="duo-data-s duo-ink2" style={{ marginTop: 3, display: "flex", gap: 6, flexWrap: "wrap" }}>
+                {n.count === 0 ? (
+                  <div className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>No sets saved yet</div>
+                ) : <div className="duo-data-s duo-ink2" style={{ marginTop: 3, display: "flex", gap: 6, flexWrap: "wrap" }}>
                   <span>{n.count} {n.count === 1 ? "set" : "sets"}</span>
                   {n.totalMin > 0 && (
                     <span>· {Math.floor(n.totalMin / 60) ? `${Math.floor(n.totalMin / 60)}h ` : ""}{n.totalMin % 60}m</span>
                   )}
-                </div>
+                </div>}
                 {n.topStage && <div className="duo-body-s duo-ink2" style={{ marginTop: 1, fontWeight: 400 }}>Mostly {n.topStage.name}</div>}
               </div>
               <span className="duo-label" style={{
@@ -8202,16 +8204,25 @@ function AttendanceReview({ night, savedNightArtists }) {
 // Collapsible section — used to tuck away during-festival surfaces (badges,
 // safety) once the festival is over, so the post-fest Me tab leads with what
 // still matters. Tap the header to expand.
-function Collapsible({ title, defaultOpen = false, children }) {
+function Collapsible({ title, sub, icon, defaultOpen = false, children }) {
   const [open, setOpen] = React.useState(defaultOpen);
   return (
     <div style={{ marginTop: 20 }}>
       <button onClick={() => setOpen(o => !o)} aria-expanded={open} className="duo-card" style={{
         display: "flex", alignItems: "center", justifyContent: "space-between",
-        width: "100%", border: "none", minHeight: 52,
-        padding: "12px 16px", cursor: "pointer", color: "var(--ink)",
+        width: "100%", border: "none", minHeight: 64,
+        padding: "12px 16px", cursor: "pointer", color: "var(--ink)", fontFamily: "inherit",
       }}>
-        <span className="duo-headline">{title}</span>
+        {/* Same icon well and type as every other Me row (MeRow). */}
+        {icon && typeof ME_ROW_ICONS === "object" && (
+          <span aria-hidden="true" style={{ width: 40, height: 40, borderRadius: 40, flexShrink: 0, marginRight: 12, display: "flex", alignItems: "center", justifyContent: "center", background: "var(--s3)", color: "var(--ink)" }}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{ME_ROW_ICONS[icon] || null}</svg>
+          </span>
+        )}
+        <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", textAlign: "left" }}>
+          <span className="duo-headline">{title}</span>
+          {sub ? <span className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>{sub}</span> : null}
+        </span>
         <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
           style={{ flexShrink: 0, transition: "transform 0.25s var(--ease-spring)", transform: open ? "rotate(90deg)" : "rotate(0deg)" }}>
           <path d="M9 18 L15 12 L9 6"/>
@@ -8545,7 +8556,7 @@ function MeScreen({ state, setState }) {
               <div id="plursky-badges-anchor"/>
               {/* v227: always collapsed by default — 13 rows of badges per
                   festival is a wall; the grid card already shows the count */}
-              <Collapsible title="Badges"><BadgesSection state={state} /></Collapsible>
+              <Collapsible title="Badges" icon="badge" sub="What you've earned this festival"><BadgesSection state={state} /></Collapsible>
               <div style={{ marginTop: 14 }}/>
               <button
                 onClick={() => setState({ ...state, tab: "spotify" })}
@@ -8659,7 +8670,7 @@ function MeScreen({ state, setState }) {
         {/* Safety & Wellness — harm-reduction one tap away. Collapses
             post-festival (on-site teams aren't relevant once it's over). */}
         {_mePostFest ? (
-          <Collapsible title="Safety & care"><SafetyCards /></Collapsible>
+          <Collapsible title="Safety & care" icon="shield"><SafetyCards /></Collapsible>
         ) : (<>
           <h2 className="duo-sect" style={{ marginTop: 24 }}>Safety &amp; care</h2>
           <div className="duo-body-s duo-ink2" style={{ marginTop: 4, marginBottom: 12 }}>

@@ -2847,7 +2847,7 @@ function ArtistScreen({
         alignItems: "center",
         gap: 6
       }
-    }, "MIXCLOUD SETS"), React.createElement("a", {
+    }, "Mixcloud sets"), Array.isArray(mcTracks) && mcTracks.length > 0 && React.createElement("a", {
       href: mcSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
@@ -3038,56 +3038,56 @@ function ArtistScreen({
       href: mcSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
+      "data-mixcloud-search": true,
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 10,
+        gap: 12,
+        minHeight: 52,
         background: "var(--s2)",
         boxShadow: "var(--e1)",
         border: "none",
         borderRadius: "var(--rad-md)",
-        padding: "12px 14px",
-        textDecoration: "none"
+        padding: "10px 14px",
+        textDecoration: "none",
+        color: "var(--ink)"
       }
-    }, React.createElement("div", {
+    }, React.createElement("span", {
+      "aria-hidden": "true",
       style: {
-        width: 36,
-        height: 36,
-        borderRadius: 36,
-        background: "var(--signal)",
+        width: 32,
+        height: 32,
+        borderRadius: 32,
+        background: "#5000FF",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
         flexShrink: 0
       }
     }, React.createElement("svg", {
-      width: "14",
-      height: "14",
+      width: "12",
+      height: "12",
       viewBox: "0 0 24 24",
-      fill: "var(--ink)"
+      fill: "#fff"
     }, React.createElement("path", {
       d: "M8 5 L19 12 L8 19 Z"
-    }))), React.createElement("div", null, React.createElement("div", {
+    }))), React.createElement("span", {
       style: {
-        fontSize: 13,
-        color: "var(--ink)",
-        fontWeight: 500
+        flex: 1,
+        minWidth: 0,
+        fontSize: 15,
+        fontWeight: 600,
+        lineHeight: 1.3
       }
-    }, "Search on Mixcloud"), React.createElement("div", {
+    }, "Find ", activeName, "'s mixes"), React.createElement("span", {
       className: "mono",
       style: {
+        flexShrink: 0,
         fontSize: 9,
         letterSpacing: 1.1,
-        color: "var(--ink-2)",
-        marginTop: 2
+        color: "var(--ink-2)"
       }
-    }, activeName.toUpperCase(), " · SETS & MIXES")), React.createElement("div", {
-      style: {
-        marginLeft: "auto",
-        color: "var(--ink-2)",
-        fontSize: 14
-      }
-    }, "↗")));
+    }, "MIXCLOUD ↗")));
   })(), React.createElement("div", {
     id: "artist-section-upcoming"
   }), TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0) && React.createElement("div", {

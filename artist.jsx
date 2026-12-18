@@ -2079,12 +2079,14 @@ function ArtistScreen({ state, setState }) {
                 display: "flex", alignItems: "center", justifyContent: "space-between",
               }}>
                 <span style={{ display: "flex", alignItems: "center", gap: 6 }}>
-                  MIXCLOUD SETS
+                  Mixcloud sets
                 </span>
-                <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
+                {/* The header link only when there are sets above it; an empty
+                    section's one row is already the search. */}
+                {Array.isArray(mcTracks) && mcTracks.length > 0 && <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
                   fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
                   color: "var(--ink-2)", textDecoration: "none",
-                }}>SEARCH ↗</a>
+                }}>SEARCH ↗</a>}
               </div>
 
               {/* Skeleton */}
@@ -2185,26 +2187,21 @@ function ArtistScreen({ state, setState }) {
                 </div>
               ))}
 
-              {/* No results */}
+              {/* No results: the same one-line row as Live set's search. */}
               {Array.isArray(mcTracks) && mcTracks.length === 0 && (
-                <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
-                  display: "flex", alignItems: "center", gap: 10,
+                <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" data-mixcloud-search style={{
+                  display: "flex", alignItems: "center", gap: 12, minHeight: 52,
                   background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                  borderRadius: "var(--rad-md)", padding: "12px 14px", textDecoration: "none",
+                  borderRadius: "var(--rad-md)", padding: "10px 14px", textDecoration: "none", color: "var(--ink)",
                 }}>
-                  <div style={{
-                    width: 36, height: 36, borderRadius: 36, background: "var(--signal)",
+                  <span aria-hidden="true" style={{
+                    width: 32, height: 32, borderRadius: 32, background: "#5000FF",
                     display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
                   }}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--ink)"><path d="M8 5 L19 12 L8 19 Z"/></svg>
-                  </div>
-                  <div>
-                    <div style={{ fontSize: 13, color: "var(--ink)", fontWeight: 500 }}>Search on Mixcloud</div>
-                    <div className="mono" style={{ fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)", marginTop: 2 }}>
-                      {activeName.toUpperCase()} · SETS & MIXES
-                    </div>
-                  </div>
-                  <div style={{ marginLeft: "auto", color: "var(--ink-2)", fontSize: 14 }}>↗</div>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5 L19 12 L8 19 Z"/></svg>
+                  </span>
+                  <span style={{ flex: 1, minWidth: 0, fontSize: 15, fontWeight: 600, lineHeight: 1.3 }}>Find {activeName}'s mixes</span>
+                  <span className="mono" style={{ flexShrink: 0, fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)" }}>MIXCLOUD ↗</span>
                 </a>
               )}
             </div>
