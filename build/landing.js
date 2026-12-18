@@ -529,8 +529,12 @@ function landingOpenFestivalPage(id) {
   var native = !!window.Capacitor?.isNativePlatform?.();
   if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");else window.location.assign(`/f/${id}/`);
 }
-function landingKeepDates(dates) {
-  return String(dates).replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/, (\d{4})/g, ",\u00a0$1").replace(/ – /g, "\u00a0\u2013 ").replace(/–/g, "\u2060\u2013\u2060");
+function landingKeepDates(dates, name) {
+  var s = String(dates);
+  var years = s.match(/\b20\d\d\b/g) || [];
+  var tail = s.match(/,\s*(20\d\d)\s*$/);
+  if (years.length === 1 && tail && new RegExp(`\\b${tail[1]}\\s*$`).test(String(name || ""))) s = s.slice(0, tail.index);
+  return s.replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/ – /g, "\u00a0\u2013 ").replace(/–/g, "\u2060\u2013\u2060");
 }
 function _LandingFestivalCard({
   entry,
@@ -616,7 +620,7 @@ function _LandingFestivalCard({
       color: "var(--text-2)",
       minWidth: 0
     }
-  }, c.location, c.dates ? " · " : "", c.dates ? landingKeepDates(c.dates) : null), memoryCount > 0 && React.createElement("div", {
+  }, c.location, c.dates ? " · " : "", c.dates ? landingKeepDates(c.dates, c.name) : null), memoryCount > 0 && React.createElement("div", {
     style: {
       marginTop: 2,
       fontSize: 13,

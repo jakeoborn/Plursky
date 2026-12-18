@@ -2467,11 +2467,11 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
         <svg viewBox="0 0 100 100" width="100%" height="100%" style={{ display: "block" }}>
           <text x="50" y={year && size >= 48 ? 42 : 50} textAnchor="middle" dominantBaseline="central"
             fontSize={mark.length > 3 ? 30 : 38} fontWeight="600" fill="currentColor"
-            letterSpacing={mark.length > 3 ? 1 : 3} style={{ fontFamily: "var(--f-display)", overflow: "hidden" }}
+            letterSpacing={mark.length > 3 ? 1 : 3} style={{ fontFamily: "var(--f-display)", overflow: "hidden", whiteSpace: "normal" }}
             {...(mark.length > 3 ? { textLength: 78, lengthAdjust: "spacingAndGlyphs" } : {})}>{mark}</text>
           {year && size >= 48 && (
             <text x="50" y="73" textAnchor="middle" dominantBaseline="central" fontSize="19" fill="currentColor"
-              fillOpacity="0.72" letterSpacing="1.5" style={{ fontFamily: "var(--f-data)", overflow: "hidden" }}>{year}</text>
+              fillOpacity="0.72" letterSpacing="1.5" style={{ fontFamily: "var(--f-data)", overflow: "hidden", whiteSpace: "normal" }}>{year}</text>
           )}
         </svg>
       )}

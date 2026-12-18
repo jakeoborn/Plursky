@@ -433,14 +433,18 @@ function landingOpenFestivalPage(id) {
 
 // One date range never splits across lines ("Dec 18–" / "20, 2026" read as
 // broken); a row can still break between ranges, at ", " or " & ", so
-// Summerfest's three blocks still fit a 320px phone. The year stays
-// with its range ("May 28–30, 2027", never "2027" alone on a line).
-function landingKeepDates(dates) {
-  // A range across months ("Apr 30 – May 1, 2027") may break after its dash,
-  // never before it: glued whole, two full dates outgrow a phone at large text.
-  return String(dates)
+// Summerfest's three blocks still fit a 320px phone. The row's name already
+// ends in its year ("BottleRock Napa Valley 2027"), so a date line inside
+// one year drops it: shorter, and no "2027" left alone on a line.
+function landingKeepDates(dates, name) {
+  let s = String(dates);
+  const years = s.match(/\b20\d\d\b/g) || [];
+  const tail = s.match(/,\s*(20\d\d)\s*$/);
+  if (years.length === 1 && tail && new RegExp(`\\b${tail[1]}\\s*$`).test(String(name || ""))) s = s.slice(0, tail.index);
+  // A range across months ("Apr 30 – May 1") may break after its dash,
+  // never before it.
+  return s
     .replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")
-    .replace(/, (\d{4})/g, ",\u00a0$1")
     .replace(/ – /g, "\u00a0\u2013 ")
     .replace(/–/g, "\u2060\u2013\u2060");
 }
@@ -488,7 +492,7 @@ function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, pl
           )}
         </div>
         <div data-fit-words data-fit-min="11" style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)", minWidth: 0 }}>
-          {c.location}{c.dates ? " · " : ""}{c.dates ? landingKeepDates(c.dates) : null}
+          {c.location}{c.dates ? " · " : ""}{c.dates ? landingKeepDates(c.dates, c.name) : null}
         </div>
         {/* EXACT-festival count only. Absent means "none for this festival",
             never "none anywhere" and never another festival's total. */}

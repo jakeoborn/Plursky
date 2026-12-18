@@ -3183,7 +3183,8 @@ function FestivalThumb({
     letterSpacing: mark.length > 3 ? 1 : 3,
     style: {
       fontFamily: "var(--f-display)",
-      overflow: "hidden"
+      overflow: "hidden",
+      whiteSpace: "normal"
     },
     ...(mark.length > 3 ? {
       textLength: 78,
@@ -3200,7 +3201,8 @@ function FestivalThumb({
     letterSpacing: "1.5",
     style: {
       fontFamily: "var(--f-data)",
-      overflow: "hidden"
+      overflow: "hidden",
+      whiteSpace: "normal"
     }
   }, year)));
 }
