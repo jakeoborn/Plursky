@@ -3378,7 +3378,7 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
     if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
       var pos = photoMs - clock.wallZeroMs;
       var last = tracks[tracks.length - 1].timeMs;
-      if (pos >= 0 && pos <= last + 8 * 60000) {
+      if (pos >= 0 && pos >= tracks[0].timeMs && pos <= last + 8 * 60000) {
         var i = cueAt(pos);
         var nearCue = [tracks[i], tracks[i + 1]].some(t => t && Math.abs(t.timeMs - pos) < 15000);
         return {
