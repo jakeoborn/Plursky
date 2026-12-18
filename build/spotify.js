@@ -3276,7 +3276,7 @@ function _festWallClockMs(takenAt, cfg) {
   if (cfg && typeof cfg.utcOffsetHours === "number") return naive - cfg.utcOffsetHours * 3600000;
   return Date.parse(String(takenAt).replace(" ", "T"));
 }
-var _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "likely" ? "LIKELY" : "~EST";
+var _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "synced" ? "SYNCED" : c === "likely" ? "LIKELY" : "~EST";
 async function _getSupabaseTracklist(artistName, festId) {
   try {
     festId = festId || window.FESTIVAL_CONFIG?.id || "edc-lv-2026";
@@ -3362,20 +3362,43 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   var photoMs = _festWallClockMs(photoTakenAt, CFG);
   if (isNaN(photoMs)) return null;
   var elapsedMs = photoMs - setStartMs;
-  if (elapsedMs < 0) return null;
+  var clockApplies = !!(CFG.setClocks?.[artist.id] && CFG.setClocks[artist.id].tracklistUrl === trackData.url);
+  if (elapsedMs < 0 && !clockApplies) return null;
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
-    var matched = trackData.tracks[0];
-    for (var t of trackData.tracks) {
-      if (t.timeMs <= elapsedMs) matched = t;else break;
+    var tracks = trackData.tracks;
+    var cueAt = ms => {
+      var i = 0;
+      for (var k = 0; k < tracks.length; k++) {
+        if (tracks[k].timeMs <= ms) i = k;else break;
+      }
+      return i;
+    };
+    var show = t => t.artist ? `${t.artist} — ${t.title}` : t.title;
+    var clock = CFG.setClocks?.[artist.id];
+    if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
+      var pos = photoMs - clock.wallZeroMs;
+      var last = tracks[tracks.length - 1].timeMs;
+      if (pos >= 0 && pos <= last + 8 * 60000) {
+        var i = cueAt(pos);
+        var nearCue = [tracks[i], tracks[i + 1]].some(t => t && Math.abs(t.timeMs - pos) < 15000);
+        return {
+          song: show(tracks[i]),
+          source: "1001tracklists",
+          confidence: nearCue ? "likely" : "synced",
+          url: trackData.url,
+          posMs: pos
+        };
+      }
     }
-    var display = matched.artist ? `${matched.artist} — ${matched.title}` : matched.title;
+    if (elapsedMs < 0) return null;
     return {
-      song: display,
+      song: show(tracks[cueAt(elapsedMs)]),
       source: "1001tracklists",
       confidence: "likely",
       url: trackData.url
     };
   }
+  if (elapsedMs < 0) return null;
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {
     var setEndMs = _wallMs(dm, artist.end, CFG.tz);
     if (setEndMs == null) return null;
