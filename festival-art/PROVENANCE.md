@@ -106,3 +106,12 @@ Four festivals whose card is key art were searched again for an official festiva
 | Das Energi | No festival photo on the site; the official aftermovie is a 640px letterboxed upload. |
 | iLESONIQ | No festival photo on the site; the aftermovie's cover frame is an artist close-up, not the festival. |
 | Ubbi Dubbi | No festival photo on the site. |
+
+## FVDED and EDC Orlando 2027 (2026-12-18)
+
+Jake chose the festival site art for both on 2026-12-18, after a search found no reuse-licensed photo of either festival.
+
+| File | Official source page | Notes |
+|---|---|---|
+| `tiles/fvded-2027.webp`, `fvded-2027.webp` | https://www.fvdedinthepark.com/ | 2027 key art (`FVDED2027_LabelBG.png`), no text. The site serves no festival photo. |
+| `tiles/edc-orlando-2027.webp` | https://orlando.edc.com/ | Same site photo as the 2026 tile; the card reuses `edc-orlando-2026.webp`. |
