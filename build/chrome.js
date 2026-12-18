@@ -3153,26 +3153,40 @@ function FestivalThumb({
       height: "100%",
       objectFit: "cover"
     }
-  }) : React.createElement("span", {
+  }) : React.createElement("svg", {
+    viewBox: "0 0 100 100",
+    width: "100%",
+    height: "100%",
     style: {
-      display: "flex",
-      flexDirection: "column",
-      alignItems: "center",
-      gap: Math.round(size * 0.07),
-      maxWidth: "100%"
+      display: "block"
     }
-  }, React.createElement("span", {
+  }, React.createElement("text", {
+    x: "50",
+    y: year && size >= 48 ? 42 : 50,
+    textAnchor: "middle",
+    dominantBaseline: "central",
+    fontSize: mark.length > 3 ? 30 : 38,
+    fontWeight: "600",
+    fill: "currentColor",
+    letterSpacing: mark.length > 3 ? 1 : 3,
     style: {
-      fontWeight: 600,
-      letterSpacing: mark.length > 3 ? "0.02em" : "0.08em",
-      fontSize: mark.length > 3 && !editorial ? Math.max(11, Math.round(size * 0.19)) : undefined
-    }
-  }, mark), year && size >= 48 && React.createElement("span", {
+      fontFamily: "var(--f-display)"
+    },
+    ...(mark.length > 3 ? {
+      textLength: 78,
+      lengthAdjust: "spacingAndGlyphs"
+    } : {})
+  }, mark), year && size >= 48 && React.createElement("text", {
+    x: "50",
+    y: "73",
+    textAnchor: "middle",
+    dominantBaseline: "central",
+    fontSize: "19",
+    fill: "currentColor",
+    fillOpacity: "0.72",
+    letterSpacing: "1.5",
     style: {
-      fontFamily: "var(--f-data)",
-      fontSize: Math.max(9, Math.round(size * 0.15)),
-      letterSpacing: "0.08em",
-      opacity: 0.72
+      fontFamily: "var(--f-data)"
     }
   }, year)));
 }

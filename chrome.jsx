@@ -2460,12 +2460,18 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
       {art ? <img src={`./${art}`} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : (
         // No photo cleared for reuse yet: a set wordmark over its edition
         // year, like a ticket stub, not a bare monogram.
-        <span style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: Math.round(size * 0.07), maxWidth: "100%" }}>
-          <span style={{ fontWeight: 600, letterSpacing: mark.length > 3 ? "0.02em" : "0.08em", fontSize: mark.length > 3 && !editorial ? Math.max(11, Math.round(size * 0.19)) : undefined }}>{mark}</span>
+        // Drawn as SVG in the tile's own units, so the wordmark always fits
+        // its square: larger system text can't push it past the edge.
+        <svg viewBox="0 0 100 100" width="100%" height="100%" style={{ display: "block" }}>
+          <text x="50" y={year && size >= 48 ? 42 : 50} textAnchor="middle" dominantBaseline="central"
+            fontSize={mark.length > 3 ? 30 : 38} fontWeight="600" fill="currentColor"
+            letterSpacing={mark.length > 3 ? 1 : 3} style={{ fontFamily: "var(--f-display)" }}
+            {...(mark.length > 3 ? { textLength: 78, lengthAdjust: "spacingAndGlyphs" } : {})}>{mark}</text>
           {year && size >= 48 && (
-            <span style={{ fontFamily: "var(--f-data)", fontSize: Math.max(9, Math.round(size * 0.15)), letterSpacing: "0.08em", opacity: 0.72 }}>{year}</span>
+            <text x="50" y="73" textAnchor="middle" dominantBaseline="central" fontSize="19" fill="currentColor"
+              fillOpacity="0.72" letterSpacing="1.5" style={{ fontFamily: "var(--f-data)" }}>{year}</text>
           )}
-        </span>
+        </svg>
       )}
     </div>
   );
