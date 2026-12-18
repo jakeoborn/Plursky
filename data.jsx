@@ -327,6 +327,28 @@ const FESTIVAL_CONFIG = {
       source: "jake-edc2026-batch2" },
   ],
 
+  // ── Set clocks ──
+  // When each set's RECORDING actually began, measured, so a tracklist cue
+  // (a position in that recording) lands on the right photo: SYNCED, not
+  // LIKELY (spotify.jsx _matchSongAtTime). Keyed by artist id, and bound to
+  // the tracklist page whose cues were timed against that recording.
+  // Measured offline (~/Plursky-private/set-clock) by aligning crowd clips to
+  // the official upload: a Shazam prior narrows each clip to +/-90 s, then
+  // onset + spectral-shape correlation places it. Shipping rule: >= 3 clips
+  // from different parts of the set agreeing within 1.5 s, AND Shazam's own
+  // song for each clip falls under the matching cue on this clock.
+  setClocks: {
+    // Charlotte de Witte, kineticFIELD night 1. Four clips (04:39 to 05:25)
+    // agree on 04:13:51.3 PDT to 0.76 s; Shazam heard Hi-Gate, Overdrive and
+    // GALLO, each inside its 1001tracklists cue window on this clock (3/3).
+    // Crowd-to-PA sound delay is NOT corrected (no surveyed PA position):
+    // every vote runs late by the same ~0.3-0.5 s, far below a song's length.
+    k9: { wallZeroMs: 1778930031265, spreadMs: 760, n: 4,
+          recording: "https://www.youtube.com/watch?v=is834eCbUD4",
+          tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+          measuredAt: "2026-12-18", source: "jake-edc2026-clips" },
+  },
+
   // ── Weather ──
   // NWS endpoint for US festivals (free, keyless). For non-US
   // festivals, swap to OpenWeatherMap or another provider and the
