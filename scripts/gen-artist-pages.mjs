@@ -94,6 +94,36 @@ for (const k of keys) {
 }
 const onSite = new Set(pages);
 
+// Lineup mates: who else with a page is billed at the same edition. Bigger
+// careers (more editions) first, then name, so the pick is stable between
+// builds. Gives each page links to its neighbours, for visitors and crawlers.
+const MATES_PER_ED = 8, MATES_EDS = 3;
+const edCount = new Map(pages.map(k => [k, new Set(careers.artists[k].b.map(r => r[1])).size]));
+const byEdition = new Map();
+for (const k of pages) for (const r of careers.artists[k].b) {
+  const f = careers.festivals[r[1]]; if (!f) continue;
+  if (!byEdition.has(f.id)) byEdition.set(f.id, new Set());
+  byEdition.get(f.id).add(k);
+}
+const rankMates = (x, y) => edCount.get(y) - edCount.get(x) || nameOf(x).localeCompare(nameOf(y)) || (x < y ? -1 : 1);
+function matesOf(key, fests, skip) {
+  const out = [], seen = new Set([key, ...skip]);
+  for (const f of fests) {
+    if (out.length >= MATES_EDS) break;
+    const ks = [...(byEdition.get(f.id) || [])].filter(k => !seen.has(k)).sort(rankMates).slice(0, MATES_PER_ED);
+    if (!ks.length) continue;
+    ks.forEach(k => seen.add(k));
+    out.push({ fest: f, ks });
+  }
+  return out;
+}
+// A title names at most three festivals, so Google shows it whole.
+const TITLE_FESTS = 3;
+const festList = fs => {
+  const names = fs.map(f => f.name.replace(/ 2026$/, ''));
+  return names.length > TITLE_FESTS ? `${names.slice(0, TITLE_FESTS).join(', ')} & ${names.length - TITLE_FESTS} more` : names.join(', ');
+};
+
 function photoFor(key) {
   const p = PHOTOS[key];
   return p && p.license && p.licenseUrl && p.author && p.sourceUrl && p.asset ? p : null;
@@ -116,7 +146,7 @@ function artistPage(key) {
   const timed26 = now.some(b => b.start);
   const label26 = timed26 ? '2026 set times' : '2026 lineup';
   const title = fest26.length
-    ? `${name} ${timed26 ? 'set times 2026' : '2026 lineup'}: ${fest26.map(f => f.name.replace(/ 2026$/, '')).join(', ')} · Plursky`
+    ? `${name} ${timed26 ? 'set times 2026' : '2026 lineup'}: ${festList(fest26)} · Plursky`
     : `${name} festival history · Plursky`;
   const eds = new Set(bs.map(b => b.fest.id)).size;
   const pastEds = new Set(past.map(b => b.fest.id)).size, laterEds = new Set(later.map(b => b.fest.id)).size;
@@ -166,6 +196,16 @@ ${byYear.get(y).map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLab
   const partners = [...pc].sort((x, y) => y[1] - x[1] || nameOf(x[0]).localeCompare(nameOf(y[0])));
   const also = [...(r.parents || []), ...(r.projects || [])].filter(k => k !== key);
 
+  // Lineup mates: 2026 editions first, then upcoming, then the past, newest first.
+  const edOrder = [...new Map([...now, ...later, ...[...past].sort((x, y) => y.fest.year - x.fest.year || (y.date > x.date ? 1 : -1))]
+    .map(b => [b.fest.id, b.fest])).values()];
+  const mates = matesOf(key, edOrder, [...partners.map(([k]) => k), ...also]);
+  const matesHtml = mates.length ? `  <section aria-labelledby="mates-h">
+    <h2 id="mates-h">Also on these lineups</h2>
+${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · ${m.ks.map(link).join(', ')}</p>`).join('\n')}
+  </section>
+` : '';
+
   const L = lookback(a.b, careers.festivals, AS_OF);
   const look = lookbackHtml(name, L);
 
@@ -208,7 +248,7 @@ ${heroStats(L, bs)}${also.length ? `  <p class="note">Also billed as ${also.map(
   </div></div>
 </div></div>
 <div class="wrap">
-${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
   return { title, desc: intro, url, ld: [ld, crumbs], body };
