@@ -42,7 +42,7 @@
    "top": [
     "MAU P",
     "I HATE MODELS",
-    "CLOONEE"
+    "CHASE & STATUS"
    ]
   },
   {
@@ -205,8 +205,8 @@
    },
    "top": [
     "Richie Hawtin",
-    "Carl Cox",
-    "Joseph Capriati"
+    "Joseph Capriati",
+    "Carl Cox"
    ]
   },
   {
@@ -1904,9 +1904,9 @@
     "sets": 199
    },
    "top": [
+    "VNSSA",
     "The Librarian",
-    "The Funk Hunters",
-    "VNSSA"
+    "The Funk Hunters"
    ]
   },
   {
@@ -2028,8 +2028,8 @@
    },
    "top": [
     "Justin Martin",
-    "The Librarian",
-    "Hamdi"
+    "Hamdi",
+    "The Librarian"
    ]
   },
   {
@@ -2643,10 +2643,10 @@
    "name": "Beyond Wonderland at The Gorge 2022",
    "year": 2022,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM Identity",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -2662,14 +2662,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 53,
-    "sets": 0
+    "stages": 3,
+    "artists": 56,
+    "sets": 56
    },
    "top": [
-    "FISHER",
-    "John Summit",
-    "Alesso"
+    "Alesso",
+    "Kaskade",
+    "Zeds Dead"
    ]
   },
   {
@@ -2813,10 +2813,10 @@
    "name": "Beyond Wonderland SoCal 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -2832,14 +2832,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 102,
-    "sets": 0
+    "stages": 6,
+    "artists": 99,
+    "sets": 99
    },
    "top": [
-    "Deorro",
-    "Tiësto",
-    "Excision"
+    "Tiesto",
+    "Excision",
+    "Kaskade"
    ]
   },
   {
@@ -2978,7 +2978,7 @@
    "top": [
     "Hardwell",
     "REZZ",
-    "Chris Lake"
+    "Vini Vici"
    ]
   },
   {
@@ -3009,7 +3009,7 @@
    "top": [
     "Alesso",
     "Deorro",
-    "Chris Lake"
+    "Vini Vici"
    ]
   },
   {
@@ -6568,7 +6568,7 @@
    "top": [
     "Mochakk",
     "Boys Noize",
-    "I Hate Models"
+    "Chris Lorenzo"
    ]
   },
   {
@@ -7323,8 +7323,8 @@
    },
    "top": [
     "Kaskade",
-    "Illenium",
-    "Seven Lions"
+    "Seven Lions",
+    "Illenium"
    ]
   },
   {
@@ -7881,11 +7881,11 @@
    "name": "Decadence Arizona 2023",
    "year": 2023,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "melophilemedia.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -7900,14 +7900,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
+    "stages": 4,
+    "artists": 54,
+    "sets": 54
    },
    "top": [
-    "John Summit",
-    "Chris Lake",
-    "Slander"
+    "Steve Aoki",
+    "Oliver Heldens",
+    "Cosmic Gate"
    ]
   },
   {
@@ -8714,8 +8714,8 @@
    },
    "top": [
     "Coone",
-    "DJ Isaac",
-    "D-Block & S-te-Fan"
+    "D-Block & S-te-Fan",
+    "DJ Isaac"
    ]
   },
   {
@@ -11914,11 +11914,11 @@
    "name": "Electric Forest 2024",
    "year": 2024,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "upnorthlive.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -11943,14 +11943,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 15,
-    "sets": 0
+    "stages": 6,
+    "artists": 130,
+    "sets": 145
    },
    "top": [
-    "John Summit",
-    "Pretty Lights",
-    "Knock2"
+    "Excision",
+    "Vini Vici",
+    "Green Velvet"
    ]
   },
   {
@@ -11960,11 +11960,11 @@
    "name": "Electric Forest 2023",
    "year": 2023,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "grooveist.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -11989,14 +11989,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 28,
-    "sets": 0
+    "stages": 7,
+    "artists": 154,
+    "sets": 180
    },
    "top": [
-    "Jamie xx",
-    "Chris Lake",
-    "ILLENIUM"
+    "Zeds Dead",
+    "Above & Beyond",
+    "Rezz"
    ]
   },
   {
@@ -12261,7 +12261,7 @@
    "top": [
     "BASSNECTAR",
     "Major Lazer",
-    "SLANDER"
+    "NGHTMRE"
    ]
   },
   {
@@ -12476,11 +12476,11 @@
    "name": "Electric Love 2026",
    "year": 2026,
    "timezone": "Europe/Vienna",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "dance-charts.de",
-    "scope": "partial"
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -12500,13 +12500,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 10,
-    "sets": 0
+    "stages": 8,
+    "artists": 175,
+    "sets": 176
    },
    "top": [
-    "Swedish House Mafia",
     "Armin van Buuren",
+    "Sub Zero Project",
     "KSHMR"
    ]
   },
@@ -12589,7 +12589,7 @@
    "top": [
     "Armin van Buuren",
     "Boris Brejcha",
-    "Meduza"
+    "Chase & Status"
    ]
   },
   {
@@ -13601,10 +13601,10 @@
    "name": "Forbidden Kingdom 2023",
    "year": 2023,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -13620,9 +13620,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 107,
-    "sets": 0
+    "stages": 6,
+    "artists": 103,
+    "sets": 103
    },
    "top": [
     "Excision",
@@ -13735,7 +13735,7 @@
    "top": [
     "Excision",
     "Rezz",
-    "12th Planet"
+    "Liquid Stranger"
    ]
   },
   {
@@ -14331,11 +14331,11 @@
    "name": "Groove Cruise Miami 2026",
    "year": 2026,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "stagehoppers.com",
-    "scope": "partial"
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -14357,22 +14357,17 @@
      "day": 4,
      "date": "2026-01-25",
      "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2026-01-26",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 11,
-    "sets": 0
+    "stages": 11,
+    "artists": 118,
+    "sets": 156
    },
    "top": [
-    "John Summit",
-    "Markus Schulz",
-    "Cloonee"
+    "Vini Vici",
+    "Green Velvet",
+    "Markus Schulz"
    ]
   },
   {
@@ -15131,8 +15126,8 @@
    },
    "top": [
     "Vintage Culture",
-    "Charlotte de Witte",
-    "Maceo Plex"
+    "Maceo Plex",
+    "Charlotte de Witte"
    ]
   },
   {
@@ -15204,7 +15199,12 @@
    "name": "HARD Summer 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -15219,12 +15219,12 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 80,
-    "sets": 0
+    "artists": 79,
+    "sets": 82
    },
    "top": [
-    "Deorro",
     "Loco Dice",
+    "Deorro",
     "Dillon Francis"
    ]
   },
@@ -16298,7 +16298,7 @@
    "top": [
     "Jamie Jones",
     "Seth Troxler",
-    "Carl Cox"
+    "Joseph Capriati"
    ]
   },
   {
@@ -16405,8 +16405,8 @@
    },
    "top": [
     "Jamie Jones",
-    "Carl Cox",
-    "Joseph Capriati"
+    "Joseph Capriati",
+    "Carl Cox"
    ]
   },
   {
@@ -16549,8 +16549,8 @@
    },
    "top": [
     "Richie Hawtin",
-    "Carl Cox",
-    "Joseph Capriati"
+    "Joseph Capriati",
+    "Carl Cox"
    ]
   },
   {
@@ -16789,8 +16789,8 @@
    },
    "top": [
     "Rezz",
-    "Diplo",
-    "Liquid Stranger"
+    "Liquid Stranger",
+    "Diplo"
    ]
   },
   {
@@ -18532,7 +18532,7 @@
    "top": [
     "Skrillex",
     "Peggy Gou",
-    "Kygo"
+    "Hamdi"
    ]
   },
   {
@@ -19446,10 +19446,10 @@
    "name": "Lollapalooza Chile 2025",
    "year": 2025,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19472,12 +19472,12 @@
    "counts": {
     "stages": 4,
     "artists": 77,
-    "sets": 0
+    "sets": 77
    },
    "top": [
-    "Rüfüs Du Sol",
-    "Zedd",
-    "Parcels"
+    "Shawn Mendes",
+    "Olivia Rodrigo",
+    "Alanis Morissette"
    ]
   },
   {
@@ -19487,10 +19487,10 @@
    "name": "Lollapalooza Chile 2024",
    "year": 2024,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19511,14 +19511,14 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 96,
-    "sets": 0
+    "stages": 6,
+    "artists": 107,
+    "sets": 108
    },
    "top": [
-    "Dom Dolla",
-    "SZA",
-    "Hozier"
+    "blink-182",
+    "Feid",
+    "Above & Beyond"
    ]
   },
   {
@@ -21542,7 +21542,12 @@
    "name": "Nocturnal Wonderland 2025",
    "year": 2025,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -21557,13 +21562,13 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 80,
-    "sets": 0
+    "artists": 79,
+    "sets": 79
    },
    "top": [
     "Zedd",
-    "DJ Mandy",
-    "Oliver Heldens"
+    "Oliver Heldens",
+    "Eric Prydz"
    ]
   },
   {
@@ -24038,10 +24043,10 @@
    "name": "Portola 2023",
    "year": 2023,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -24057,14 +24062,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 62,
-    "sets": 0
+    "stages": 4,
+    "artists": 61,
+    "sets": 63
    },
    "top": [
-    "Dom Dolla",
-    "Polo & Pan",
-    "Labrinth"
+    "Eric Prydz",
+    "Skrillex",
+    "Charlotte de Witte"
    ]
   },
   {
@@ -24770,8 +24775,8 @@
    },
    "top": [
     "Excision",
-    "Justin Martin",
-    "Seven Lions"
+    "Seven Lions",
+    "Justin Martin"
    ]
   },
   {
@@ -24909,10 +24914,10 @@
    "name": "Shambhala 2022",
    "year": 2022,
    "timezone": "America/Vancouver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24938,13 +24943,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 213,
-    "sets": 0
+    "stages": 7,
+    "artists": 212,
+    "sets": 214
    },
    "top": [
     "Chris Lake",
-    "SLANDER",
+    "Slander",
     "Subtronics"
    ]
   },
@@ -26020,8 +26025,8 @@
    },
    "top": [
     "Deorro",
-    "Bolo",
-    "Kali Uchis"
+    "Kali Uchis",
+    "Bolo"
    ]
   },
   {
@@ -27992,8 +27997,8 @@
     "sets": 0
    },
    "top": [
-    "Dom Dolla",
     "Skrillex",
+    "Dom Dolla",
     "Halsey"
    ]
   },
@@ -29869,11 +29874,11 @@
    "name": "Tomorrowland Brasil 2025",
    "year": 2025,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "veja.abril.com.br",
-    "scope": "partial"
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -29894,13 +29899,13 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 111,
-    "sets": 0
+    "artists": 122,
+    "sets": 122
    },
    "top": [
     "Armin van Buuren",
-    "Meduza",
-    "Steve Aoki"
+    "Steve Aoki",
+    "Alesso"
    ]
   },
   {
@@ -30718,10 +30723,10 @@
    "name": "Ultra Europe 2025",
    "year": 2025,
    "timezone": "Europe/Zagreb",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "festtimetable.com (fan-made)",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -30744,12 +30749,12 @@
    "counts": {
     "stages": 4,
     "artists": 81,
-    "sets": 0
+    "sets": 81
    },
    "top": [
-    "JOHN SUMMIT",
     "Armin van Buuren",
-    "Carl Cox"
+    "Tiësto",
+    "AFROJACK"
    ]
   },
   {
