@@ -1,27 +1,29 @@
 {
   "id": "electric-forest-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "upnorthlive.com",
-    "url": "https://upnorthlive.com/news/local/lineup-announced-for-2024-electric-forest-music-festival",
-    "title": "Lineup announced for 2024 Electric Forest music festival",
-    "publisher": "UpNorthLive (WPBN/WGTU)",
-    "published": "2023-12-05",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "490735eca3e1f5338cd315173c6c4e7108ae6176b4f2b79d0ef863a242a8813d",
-    "bytes": 1140
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/elecfor24/",
+    "title": "electric Forest 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-06-26",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "9b9484353f5c39708e78c8f15edf5939ce73b9457e7b5dd63a3e2de166b286f0",
+    "bytes": 6875
   },
   "printed": {
-    "days": {
-      "1": "June 20:",
-      "2": "June 21:",
-      "3": "June 22:",
-      "4": "June 23:"
-    }
+    "title": "electric Forest 2024",
+    "days": [
+      "Thursday 20th June",
+      "Friday 21st June",
+      "Saturday 22nd June",
+      "Sunday 23rd June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -32,11 +34,29 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
     "published": "2026-11-04T04:09:15Z rev 1383684089"
   },
-  "note": "A northern-Michigan TV station's report of the initial lineup on 5 December 2023, listing only each day's headliners; the undercard and later changes are not shown, and names are kept as the station printed them (e.g. Subtonics).",
+  "note": "146 sets on 6 stages.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "The Observatory",
+      "start": "23:00",
+      "end": "00:05",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
   "verified": {
-    "billings": 15,
-    "inSourceText": true
+    "billings": 130,
+    "inSourceText": true,
+    "sets": 145
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Tripolee",
+    "Ranch Arena",
+    "The Observatory",
+    "Honeycomb",
+    "Sherwood Court",
+    "Carousel Club"
+  ],
   "dropped": []
 }

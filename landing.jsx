@@ -233,7 +233,11 @@ function _landingFestivalState(entry, now, plus) {
   // chip: how the row's state chip draws (Item 6). "fill" = open to walk
   // into, "accent" = in, with something still to come, "neutral" = closed
   // or over.
-  if (!entry.available && !entry.previewOnly) return { label: "Not open yet", tone: "muted", locked: true, chip: "neutral" };
+  // Not enterable yet, but never a dead row: every listed festival has its
+  // own page (/f/<id>/: dates, who played last year, photos, every past
+  // year), so the row opens that (preview) instead of greying out. Two in
+  // three upcoming rows were disabled before this.
+  if (!entry.available && !entry.previewOnly) return { label: "Lineup soon", tone: "muted", locked: true, preview: true, chip: "neutral" };
   if (!entry.available && entry.previewOnly) {
     return plus
       ? { label: "Early access", tone: "signal", chip: "fill" }
@@ -287,14 +291,23 @@ function _festivalRegion(entry) {
 }
 // The calendar month a festival starts in, as "2027-01". The start comes from
 // _festivalWindow, the same window the phase rules read, so a dates-only stub
-// ("Aug 10–14, 2027", no startMs) gets its month too. UTC is fine for a month
-// bucket: no festival starts within hours of a month boundary.
+// ("Aug 10–14, 2027", no startMs) gets its month too. The month the festival
+// itself prints wins over UTC: a New Year's show that opens on the evening of
+// Dec 31 in California is already Jan 1 in UTC, and filed under January.
 function _festivalMonthKey(entry) {
   const w = typeof _festivalWindow === "function" ? _festivalWindow(entry?.config) : null;
   const s = (w && w.startMs) || entry?.config?.startMs;
   if (!s) return null;
   const d = new Date(s);
-  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+  let y = d.getUTCFullYear(), m = d.getUTCMonth();
+  const printed = _MONTH_SHORT.indexOf((String(entry?.config?.dates || "").match(/^([A-Z][a-z]{2})\b/) || [])[1]);
+  // Only a neighbouring month counts, so a stray word never moves a festival far.
+  if (printed >= 0 && printed !== m) {
+    if (printed === 11 && m === 0) { y -= 1; m = 11; }
+    else if (printed === 0 && m === 11) { y += 1; m = 0; }
+    else if (Math.abs(printed - m) === 1) m = printed;
+  }
+  return `${y}-${String(m + 1).padStart(2, "0")}`;
 }
 const _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -409,20 +422,47 @@ function _landingCountdownTarget(ordered, savedIds, now, plus) {
   return any ? { entry: any, kind: "next" } : null;
 }
 
+// A festival that is listed but not open in the app yet opens its own page.
+// The pages are not in the iOS bundle, so the app opens the site's copy.
+function landingOpenFestivalPage(id) {
+  if (!/^[a-z0-9-]+$/.test(String(id || ""))) return;
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");
+  else window.location.assign(`/f/${id}/`);
+}
+
+// One date range never splits across lines ("Dec 18–" / "20, 2026" read as
+// broken); a row can still break between ranges, at ", " or " & ", so
+// Summerfest's three blocks still fit a 320px phone. The row's name already
+// ends in its year ("BottleRock Napa Valley 2027"), so a date line inside
+// one year drops it: shorter, and no "2027" left alone on a line.
+function landingKeepDates(dates, name) {
+  let s = String(dates);
+  const years = s.match(/\b20\d\d\b/g) || [];
+  const tail = s.match(/,\s*(20\d\d)\s*$/);
+  if (years.length === 1 && tail && new RegExp(`\\b${tail[1]}\\s*$`).test(String(name || ""))) s = s.slice(0, tail.index);
+  // A range across months ("Apr 30 – May 1") may break after its dash,
+  // never before it.
+  return s
+    .replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")
+    .replace(/ – /g, "\u00a0\u2013 ")
+    .replace(/–/g, "\u2060\u2013\u2060");
+}
+
 function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, plus }) {
   const now = Date.now();
   const st = _landingFestivalState(entry, now, plus);
   const c = entry.config;
   // An upsell row is locked as a DESTINATION and live as an OFFER: disabling
   // it is what made the row a dead end with nothing to tap.
-  const dead = st.locked && !st.upsell;
+  const dead = st.locked && !st.upsell && !st.preview;
   return (
     <button
-      onClick={() => { if (st.upsell) onUpsell?.(c.id, entry); else if (!st.locked) onEnter(c.id); }}
+      onClick={() => { if (st.upsell) onUpsell?.(c.id, entry); else if (st.preview) landingOpenFestivalPage(c.id); else if (!st.locked) onEnter(c.id); }}
       disabled={dead}
       data-landing-row={c.id}
       className="lp-row"
-      aria-label={`${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`}
+      aria-label={`${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${st.preview ? " Opens its festival page." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`}
       style={{
         width: "100%", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px 12px",
         minHeight: 72, padding: "10px 0",
@@ -446,13 +486,13 @@ function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, pl
             one unbreakable 234px date string in a 192px column was the entire
             42px overflow. A date range that wraps beats a card that pans. */}
         <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexWrap: "wrap", minWidth: 0 }}>
-          <span data-fit-words data-fit-min="13" style={{ fontSize: 17, lineHeight: 1.29, fontWeight: 600, minWidth: 0, color: st.locked ? "var(--ink-2)" : undefined }}>{c.name}</span>
+          <span data-fit-words data-fit-min="13" style={{ fontSize: 17, lineHeight: 1.29, fontWeight: 600, minWidth: 0, color: dead || st.upsell ? "var(--ink-2)" : undefined }}>{c.name}</span>
           {saved && (
             <span aria-hidden="true" title="Saved" style={{ flexShrink: 0, fontSize: 12, color: "var(--signal-ink)" }}>★</span>
           )}
         </div>
         <div data-fit-words data-fit-min="11" style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)", minWidth: 0 }}>
-          {c.location}{c.dates ? " · " : ""}{c.dates || null}
+          {c.location}{c.dates ? " · " : ""}{c.dates ? landingKeepDates(c.dates, c.name) : null}
         </div>
         {/* EXACT-festival count only. Absent means "none for this festival",
             never "none anywhere" and never another festival's total. */}
@@ -1013,6 +1053,17 @@ function GeneralLandingScreen({ state, setState }) {
           ))}
         </div>
         <footer className="np-foot lp-foot">
+          {/* The front door ends like a real product's: where to read the
+              rules, how to reach a person, and the app. */}
+          <nav className="lp-links" aria-label="About Plursky">
+            <a href="https://plursky.com/welcome/" target="_blank" rel="noopener">Festival guides</a>
+            {!window.Capacitor?.isNativePlatform?.() && (
+              <a href={typeof PLURSKY_APP_STORE_URL === "string" ? PLURSKY_APP_STORE_URL : "https://apps.apple.com/us/app/plursky-live/id6768888507"} target="_blank" rel="noopener">iPhone app</a>
+            )}
+            <a href="https://plursky.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
+            <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer">Terms</a>
+            <a href="mailto:hello@plursky.com">Contact</a>
+          </nav>
           <span className="np-mono">Plursky · every festival, one look</span>
           <span className="np-barcode" aria-hidden="true" style={typeof npBarcode === "function" ? { background: npBarcode("plursky-landing") } : undefined} />
         </footer>
@@ -1083,25 +1134,12 @@ function FestivalSaveRow({ festivalId, name }) {
   React.useEffect(() => { setSaved(isFestivalSaved(festivalId)); }, [festivalId]);
   const label = saved ? `Saved — ${name || "this festival"} is on your home screen` : `Save ${name || "this festival"} to your home screen`;
   return (
-    <button
+    <MeRow
       onClick={() => { toggleSavedFestival(festivalId); setSaved(isFestivalSaved(festivalId)); }}
       aria-pressed={saved}
       aria-label={label}
-      className="duo-card"
-      style={{
-        width: "100%", minHeight: 52, marginBottom: 14, padding: "10px 16px",
-        display: "flex", alignItems: "center", gap: 12, border: "none",
-        color: "var(--ink)", cursor: "pointer", textAlign: "left", fontFamily: "inherit",
-      }}>
-      <span aria-hidden="true" style={{ fontSize: 16, color: saved ? "var(--signal-ink)" : "var(--text-2)" }}>
-        {saved ? "★" : "☆"}
-      </span>
-      {/* Title over its line: side by side, a narrow phone squeezed the
-          title to one word per line. */}
-      <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
-        <span style={{ fontSize: 15, lineHeight: 1.33, fontWeight: 600 }}>{saved ? "Saved" : "Save this festival"}</span>
-        <span style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>{saved ? "Tap to remove" : "Keep it on your home screen"}</span>
-      </span>
-    </button>
+      icon={saved ? "starFill" : "star"} accent={saved} chevron={false}
+      title={saved ? "Saved" : "Save this festival"}
+      sub={saved ? "Tap to remove" : "Keep it on your home screen"} />
   );
 }

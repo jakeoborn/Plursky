@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Detroit",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -28,19 +28,128 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "electric-forest-2024:tripolee",
+   "name": "Tripolee"
+  },
+  {
+   "id": "electric-forest-2024:ranch-arena",
+   "name": "Ranch Arena"
+  },
+  {
+   "id": "electric-forest-2024:the-observatory",
+   "name": "The Observatory"
+  },
+  {
+   "id": "electric-forest-2024:honeycomb",
+   "name": "Honeycomb"
+  },
+  {
+   "id": "electric-forest-2024:sherwood-court",
+   "name": "Sherwood Court"
+  },
+  {
+   "id": "electric-forest-2024:carousel-club",
+   "name": "Carousel Club"
+  }
+ ],
  "artists": [
   {
-   "id": "electric-forest-2024:everything-always-dom-dolla-john-summit",
-   "name": "Everything Always (Dom Dolla + John Summit)",
-   "key": "everything-always-dom-dolla-john-summit",
+   "id": "electric-forest-2024:maesonic",
+   "name": "Maesonic",
+   "key": "maesonic",
    "performers": [
-    "everything-always-dom-dolla-john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "maesonic"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:chaos-in-the-cbd",
+   "name": "Chaos in the CBD",
+   "key": "chaos-in-the-cbd",
+   "performers": [
+    "chaos-in-the-cbd"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:vnssa-b2b-nala",
+   "name": "VNSSA b2b Nala",
+   "key": "vnssa-b2b-nala",
+   "performers": [
+    "vnssa",
+    "nala"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:tsha",
+   "name": "TSHA",
+   "key": "tsha",
+   "performers": [
+    "tsha"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:sultan-shepard",
+   "name": "Sultan + Shepard",
+   "key": "sultan-shepard",
+   "performers": [
+    "sultan-shepard"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:cassian",
+   "name": "Cassian",
+   "key": "cassian",
+   "performers": [
+    "cassian"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:le-youth",
+   "name": "Le Youth",
+   "key": "le-youth",
+   "performers": [
+    "le-youth"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ben-bohmer",
+   "name": "Ben Bohmer",
+   "key": "ben-bohmer",
+   "performers": [
+    "ben-bohmer"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:brandi-cyrus",
+   "name": "Brandi Cyrus",
+   "key": "brandi-cyrus",
+   "performers": [
+    "brandi-cyrus"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:westend",
+   "name": "Westend",
+   "key": "westend",
+   "performers": [
+    "westend"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:drama",
+   "name": "Drama",
+   "key": "drama",
+   "performers": [
+    "drama"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:green-velvet",
+   "name": "Green Velvet",
+   "key": "green-velvet",
+   "performers": [
+    "green-velvet"
    ]
   },
   {
@@ -49,11 +158,142 @@
    "key": "nelly-furtado",
    "performers": [
     "nelly-furtado"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:everything-always",
+   "name": "Everything Always",
+   "key": "everything-always",
+   "performers": [
+    "everything-always"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:dixon-s-violin",
+   "name": "Dixon's Violin",
+   "key": "dixon-s-violin",
+   "performers": [
+    "dixon-s-violin"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:redrum",
+   "name": "Redrum",
+   "key": "redrum",
+   "performers": [
+    "redrum"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:zen-selecta",
+   "name": "Zen Selecta",
+   "key": "zen-selecta",
+   "performers": [
+    "zen-selecta"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:super-future",
+   "name": "Super Future",
+   "key": "super-future",
+   "performers": [
+    "super-future"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:tripp-st",
+   "name": "Tripp St.",
+   "key": "tripp-st",
+   "performers": [
+    "tripp-st"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:zingara",
+   "name": "Zingara",
+   "key": "zingara",
+   "performers": [
+    "zingara"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:marsh",
+   "name": "Marsh",
+   "key": "marsh",
+   "performers": [
+    "marsh"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:h-and-rry",
+   "name": "H&RRY",
+   "key": "h-and-rry",
+   "performers": [
+    "h-and-rry"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:moontricks",
+   "name": "Moontricks",
+   "key": "moontricks",
+   "performers": [
+    "moontricks"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:equanimous",
+   "name": "Equanimous",
+   "key": "equanimous",
+   "performers": [
+    "equanimous"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:levity",
+   "name": "Levity",
+   "key": "levity",
+   "performers": [
+    "levity"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:swaylo",
+   "name": "SWAYLO",
+   "key": "swaylo",
+   "performers": [
+    "swaylo"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:paperwater",
+   "name": "Paperwater",
+   "key": "paperwater",
+   "performers": [
+    "paperwater"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:politik",
+   "name": "Politik",
+   "key": "politik",
+   "performers": [
+    "politik"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:maddy-o-neal",
+   "name": "Maddy O'Neal",
+   "key": "maddy-o-neal",
+   "performers": [
+    "maddy-o-neal"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:eggy",
+   "name": "Eggy",
+   "key": "eggy",
+   "performers": [
+    "eggy"
    ]
   },
   {
@@ -62,63 +302,126 @@
    "key": "the-disco-biscuits",
    "performers": [
     "the-disco-biscuits"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "electric-forest-2024:ben-bohmer",
-   "name": "Ben Böhmer",
-   "key": "ben-bohmer",
+   "id": "electric-forest-2024:knock-2",
+   "name": "Knock 2",
+   "key": "knock-2",
    "performers": [
-    "ben-bohmer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "knock-2"
    ]
   },
   {
-   "id": "electric-forest-2024:knock2",
-   "name": "Knock2",
-   "key": "knock2",
+   "id": "electric-forest-2024:dumpstaphunk",
+   "name": "Dumpstaphunk",
+   "key": "dumpstaphunk",
    "performers": [
-    "knock2"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dumpstaphunk"
    ]
   },
   {
-   "id": "electric-forest-2024:pretty-lights",
-   "name": "Pretty Lights",
-   "key": "pretty-lights",
+   "id": "electric-forest-2024:lettuce",
+   "name": "Lettuce",
+   "key": "lettuce",
    "performers": [
-    "pretty-lights"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lettuce"
    ]
   },
   {
-   "id": "electric-forest-2024:ludacris",
-   "name": "Ludacris",
-   "key": "ludacris",
+   "id": "electric-forest-2024:goodboys",
+   "name": "Goodboys",
+   "key": "goodboys",
    "performers": [
-    "ludacris"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "goodboys"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:emo-nite",
+   "name": "Emo Nite",
+   "key": "emo-nite",
+   "performers": [
+    "emo-nite"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:yoga",
+   "name": "Yoga",
+   "key": "yoga",
+   "performers": [
+    "yoga"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:canabliss",
+   "name": "Canabliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:alleycvt",
+   "name": "Alleycvt",
+   "key": "alleycvt",
+   "performers": [
+    "alleycvt"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:boogie-t",
+   "name": "Boogie T",
+   "key": "boogie-t",
+   "performers": [
+    "boogie-t"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:dimension",
+   "name": "Dimension",
+   "key": "dimension",
+   "performers": [
+    "dimension"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:atliens",
+   "name": "ATLiens",
+   "key": "atliens",
+   "performers": [
+    "atliens"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
    ]
   },
   {
@@ -127,24 +430,231 @@
    "key": "black-tiger-sex-machine",
    "performers": [
     "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "electric-forest-2024:subtonics",
-   "name": "Subtonics",
-   "key": "subtonics",
+   "id": "electric-forest-2024:ludacris",
+   "name": "Ludacris",
+   "key": "ludacris",
    "performers": [
-    "subtonics"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ludacris"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:the-string-cheese-incident",
+   "name": "The String Cheese Incident",
+   "key": "the-string-cheese-incident",
+   "performers": [
+    "the-string-cheese-incident"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:baggi",
+   "name": "Baggi",
+   "key": "baggi",
+   "performers": [
+    "baggi"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:pretty-pink",
+   "name": "Pretty Pink",
+   "key": "pretty-pink",
+   "performers": [
+    "pretty-pink"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:layton-giordani",
+   "name": "Layton Giordani",
+   "key": "layton-giordani",
+   "performers": [
+    "layton-giordani"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:humanity-circle",
+   "name": "Humanity Circle",
+   "key": "humanity-circle",
+   "performers": [
+    "humanity-circle"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:rumble-in-the-bumble",
+   "name": "Rumble in the Bumble",
+   "key": "rumble-in-the-bumble",
+   "performers": [
+    "rumble-in-the-bumble"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:boogie-t-rio",
+   "name": "Boogie T.Rio",
+   "key": "boogie-t-rio",
+   "performers": [
+    "boogie-t-rio"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:sultan-shepard-b2b-le-youth",
+   "name": "Sultan + Shepard b2b Le Youth",
+   "key": "sultan-shepard-b2b-le-youth",
+   "performers": [
+    "sultan-shepard",
+    "le-youth"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:dj-susan",
+   "name": "DJ Susan",
+   "key": "dj-susan",
+   "performers": [
+    "dj-susan"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:dj-brownie",
+   "name": "DJ Brownie",
+   "key": "dj-brownie",
+   "performers": [
+    "dj-brownie"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:rawayana",
+   "name": "Rawayana",
+   "key": "rawayana",
+   "performers": [
+    "rawayana"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:cannons",
+   "name": "Cannons",
+   "key": "cannons",
+   "performers": [
+    "cannons"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:whyte-fang",
+   "name": "Whyte Fang",
+   "key": "whyte-fang",
+   "performers": [
+    "whyte-fang"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:neoma",
+   "name": "Neoma",
+   "key": "neoma",
+   "performers": [
+    "neoma"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:jjuujjuu",
+   "name": "jjuujjuu",
+   "key": "jjuujjuu",
+   "performers": [
+    "jjuujjuu"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:oden-and-fatzo",
+   "name": "Oden & Fatzo",
+   "key": "oden-and-fatzo",
+   "performers": [
+    "oden-and-fatzo"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:it-s-murph",
+   "name": "It's Murph",
+   "key": "it-s-murph",
+   "performers": [
+    "it-s-murph"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:cardio",
+   "name": "Cardio",
+   "key": "cardio",
+   "performers": [
+    "cardio"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:luci",
+   "name": "Luci",
+   "key": "luci",
+   "performers": [
+    "luci"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:will-clarke",
+   "name": "Will Clarke",
+   "key": "will-clarke",
+   "performers": [
+    "will-clarke"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:sammy-virji",
+   "name": "Sammy Virji",
+   "key": "sammy-virji",
+   "performers": [
+    "sammy-virji"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
    ]
   },
   {
@@ -153,63 +663,262 @@
    "key": "john-summit",
    "performers": [
     "john-summit"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "electric-forest-2024:psyren-clozee-lsdream",
-   "name": "Psyren (Clozee + LSDREAM)",
-   "key": "psyren-clozee-lsdream",
+   "id": "electric-forest-2024:kenny-beats",
+   "name": "Kenny Beats",
+   "key": "kenny-beats",
    "performers": [
-    "psyren-clozee-lsdream"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kenny-beats"
    ]
   },
   {
-   "id": "electric-forest-2024:excision",
-   "name": "Excision",
-   "key": "excision",
+   "id": "electric-forest-2024:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
    "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "subtronics"
    ]
   },
   {
-   "id": "electric-forest-2024:charlotte-de-witte",
-   "name": "Charlotte de Witte",
-   "key": "charlotte-de-witte",
+   "id": "electric-forest-2024:rayben",
+   "name": "RAYBEN",
+   "key": "rayben",
    "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "rayben"
    ]
   },
   {
-   "id": "electric-forest-2024:gigantic-nghtmre",
-   "name": "Gigantic NGHTMRE",
-   "key": "gigantic-nghtmre",
+   "id": "electric-forest-2024:kiltro",
+   "name": "Kiltro",
+   "key": "kiltro",
    "performers": [
-    "gigantic-nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "kiltro"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:cuco-dj-set",
+   "name": "Cuco (DJ Set)",
+   "key": "cuco-dj-set",
+   "performers": [
+    "cuco-dj-set"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:calussa",
+   "name": "Calussa",
+   "key": "calussa",
+   "performers": [
+    "calussa"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:michael-brun",
+   "name": "Michael Brun",
+   "key": "michael-brun",
+   "performers": [
+    "michael-brun"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:major-league-djz",
+   "name": "Major League DJz",
+   "key": "major-league-djz",
+   "performers": [
+    "major-league-djz"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ak-sports",
+   "name": "AK Sports",
+   "key": "ak-sports",
+   "performers": [
+    "ak-sports"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:jenna-shaw",
+   "name": "Jenna Shaw",
+   "key": "jenna-shaw",
+   "performers": [
+    "jenna-shaw"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:sara-landry",
+   "name": "Sara Landry",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:femme-identifying-circle",
+   "name": "Femme Identifying Circle",
+   "key": "femme-identifying-circle",
+   "performers": [
+    "femme-identifying-circle"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:mascolo",
+   "name": "Mascolo",
+   "key": "mascolo",
+   "performers": [
+    "mascolo"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:mojave-grey",
+   "name": "Mojave Grey",
+   "key": "mojave-grey",
+   "performers": [
+    "mojave-grey"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:lp-giobbi-dead-house-set",
+   "name": "LP Giobbi (Dead House Set)",
+   "key": "lp-giobbi-dead-house-set",
+   "performers": [
+    "lp-giobbi-dead-house-set"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:polyrhythmics",
+   "name": "Polyrhythmics",
+   "key": "polyrhythmics",
+   "performers": [
+    "polyrhythmics"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:juelz",
+   "name": "Juelz",
+   "key": "juelz",
+   "performers": [
+    "juelz"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:barclay-crenshaw",
+   "name": "Barclay Crenshaw",
+   "key": "barclay-crenshaw",
+   "performers": [
+    "barclay-crenshaw"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:lszee-clozee-lsdream",
+   "name": "LSZEE (CloZee + LSDream)",
+   "key": "lszee-clozee-lsdream",
+   "performers": [
+    "lszee-clozee-lsdream"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:unusual-demont",
+   "name": "Unusual Demont",
+   "key": "unusual-demont",
+   "performers": [
+    "unusual-demont"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:libianca",
+   "name": "Libianca",
+   "key": "libianca",
+   "performers": [
+    "libianca"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:peach-tree-rascals",
+   "name": "Peach Tree Rascals",
+   "key": "peach-tree-rascals",
+   "performers": [
+    "peach-tree-rascals"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:neil-frances",
+   "name": "Neil Frances",
+   "key": "neil-frances",
+   "performers": [
+    "neil-frances"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:hiatus-kaiyote",
+   "name": "Hiatus Kaiyote",
+   "key": "hiatus-kaiyote",
+   "performers": [
+    "hiatus-kaiyote"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:ayybo",
+   "name": "Ayybo",
+   "key": "ayybo",
+   "performers": [
+    "ayybo"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:coco-and-breezy",
+   "name": "Coco & Breezy",
+   "key": "coco-and-breezy",
+   "performers": [
+    "coco-and-breezy"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:odd-mob-and-omnom-present-hyperbeam",
+   "name": "Odd Mob & Omnom present Hyperbeam",
+   "key": "odd-mob-and-omnom-present-hyperbeam",
+   "performers": [
+    "odd-mob-and-omnom-present-hyperbeam"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:acraze",
+   "name": "acraze",
+   "key": "acraze",
+   "performers": [
+    "acraze"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:closing-party",
+   "name": "Closing Party",
+   "key": "closing-party",
+   "performers": [
+    "closing-party"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:dirtwire",
+   "name": "Dirtwire",
+   "key": "dirtwire",
+   "performers": [
+    "dirtwire"
    ]
   },
   {
@@ -218,37 +927,1361 @@
    "key": "umphrey-s-mcgee",
    "performers": [
     "umphrey-s-mcgee"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+   ]
+  },
+  {
+   "id": "electric-forest-2024:gigantic-nghtmre",
+   "name": "Gigantic NGHTMRE",
+   "key": "gigantic-nghtmre",
+   "performers": [
+    "gigantic-nghtmre"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:shae-district",
+   "name": "Shae District",
+   "key": "shae-district",
+   "performers": [
+    "shae-district"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:thought-process",
+   "name": "Thought Process",
+   "key": "thought-process",
+   "performers": [
+    "thought-process"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:lyny",
+   "name": "LYNY",
+   "key": "lyny",
+   "performers": [
+    "lyny"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:venbee",
+   "name": "Venbee",
+   "key": "venbee",
+   "performers": [
+    "venbee"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:hamdi",
+   "name": "Hamdi",
+   "key": "hamdi",
+   "performers": [
+    "hamdi"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:proxima-parada",
+   "name": "Proxima Parada",
+   "key": "proxima-parada",
+   "performers": [
+    "proxima-parada"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:jason-leech",
+   "name": "Jason Leech",
+   "key": "jason-leech",
+   "performers": [
+    "jason-leech"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:kallaghan",
+   "name": "Kallaghan",
+   "key": "kallaghan",
+   "performers": [
+    "kallaghan"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:lightcode-by-lsdream",
+   "name": "Lightcode by LSDream",
+   "key": "lightcode-by-lsdream",
+   "performers": [
+    "lightcode-by-lsdream"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:little-stranger",
+   "name": "Little Stranger",
+   "key": "little-stranger",
+   "performers": [
+    "little-stranger"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:inzo",
+   "name": "Inzo",
+   "key": "inzo",
+   "performers": [
+    "inzo"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:charlotte-de-witte-presents-overdrive",
+   "name": "Charlotte De Witte presents Overdrive",
+   "key": "charlotte-de-witte-presents-overdrive",
+   "performers": [
+    "charlotte-de-witte-presents-overdrive"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:exclusive-6-in-the-forest",
+   "name": "Exclusive: 6 in the Forest",
+   "key": "exclusive-6-in-the-forest",
+   "performers": [
+    "exclusive-6-in-the-forest"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:pride-party",
+   "name": "Pride Party",
+   "key": "pride-party",
+   "performers": [
+    "pride-party"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:only-fire",
+   "name": "Only Fire",
+   "key": "only-fire",
+   "performers": [
+    "only-fire"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:shaun-ross",
+   "name": "Shaun Ross",
+   "key": "shaun-ross",
+   "performers": [
+    "shaun-ross"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:slayyyter",
+   "name": "Slayyyter",
+   "key": "slayyyter",
+   "performers": [
+    "slayyyter"
+   ]
+  },
+  {
+   "id": "electric-forest-2024:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "electric-forest-2024:d1:tripolee:1430:maesonic",
+   "artistId": "electric-forest-2024:maesonic",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:1630:chaos-in-the-cbd",
+   "artistId": "electric-forest-2024:chaos-in-the-cbd",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:1745:vnssa-b2b-nala",
+   "artistId": "electric-forest-2024:vnssa-b2b-nala",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:1900:tsha",
+   "artistId": "electric-forest-2024:tsha",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:2015:sultan-shepard",
+   "artistId": "electric-forest-2024:sultan-shepard",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:2130:cassian",
+   "artistId": "electric-forest-2024:cassian",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:2245:le-youth",
+   "artistId": "electric-forest-2024:le-youth",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:tripolee:0000:ben-bohmer",
+   "artistId": "electric-forest-2024:ben-bohmer",
+   "day": 1,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:ranch-arena:1500:brandi-cyrus",
+   "artistId": "electric-forest-2024:brandi-cyrus",
+   "day": 1,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:ranch-arena:1630:westend",
+   "artistId": "electric-forest-2024:westend",
+   "day": 1,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:ranch-arena:1800:drama",
+   "artistId": "electric-forest-2024:drama",
+   "day": 1,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:ranch-arena:1945:green-velvet",
+   "artistId": "electric-forest-2024:green-velvet",
+   "day": 1,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:ranch-arena:2130:nelly-furtado",
+   "artistId": "electric-forest-2024:nelly-furtado",
+   "day": 1,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:ranch-arena:2330:everything-always",
+   "artistId": "electric-forest-2024:everything-always",
+   "day": 1,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:1630:dixon-s-violin",
+   "artistId": "electric-forest-2024:dixon-s-violin",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:1800:redrum",
+   "artistId": "electric-forest-2024:redrum",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:1900:zen-selecta",
+   "artistId": "electric-forest-2024:zen-selecta",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:2000:super-future",
+   "artistId": "electric-forest-2024:super-future",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:2100:tripp-st",
+   "artistId": "electric-forest-2024:tripp-st",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:2200:zingara",
+   "artistId": "electric-forest-2024:zingara",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:the-observatory:0030:marsh",
+   "artistId": "electric-forest-2024:marsh",
+   "day": 1,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:1530:h-and-rry",
+   "artistId": "electric-forest-2024:h-and-rry",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:1700:moontricks",
+   "artistId": "electric-forest-2024:moontricks",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:1815:equanimous",
+   "artistId": "electric-forest-2024:equanimous",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "18:15",
+   "end": "19:10"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:1930:levity",
+   "artistId": "electric-forest-2024:levity",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:2100:swaylo",
+   "artistId": "electric-forest-2024:swaylo",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:2230:paperwater",
+   "artistId": "electric-forest-2024:paperwater",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:2345:politik",
+   "artistId": "electric-forest-2024:politik",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:honeycomb:0100:brandi-cyrus",
+   "artistId": "electric-forest-2024:brandi-cyrus",
+   "day": 1,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:sherwood-court:1700:maddy-o-neal",
+   "artistId": "electric-forest-2024:maddy-o-neal",
+   "day": 1,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:sherwood-court:1845:eggy",
+   "artistId": "electric-forest-2024:eggy",
+   "day": 1,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:sherwood-court:2130:the-disco-biscuits",
+   "artistId": "electric-forest-2024:the-disco-biscuits",
+   "day": 1,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:sherwood-court:0045:knock-2",
+   "artistId": "electric-forest-2024:knock-2",
+   "day": 1,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:carousel-club:1800:dumpstaphunk",
+   "artistId": "electric-forest-2024:dumpstaphunk",
+   "day": 1,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "electric-forest-2024:d1:carousel-club:1945:lettuce",
+   "artistId": "electric-forest-2024:lettuce",
+   "day": 1,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "electric-forest-2024:d1:carousel-club:2215:goodboys",
+   "artistId": "electric-forest-2024:goodboys",
+   "day": 1,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "electric-forest-2024:d1:carousel-club:0030:emo-nite",
+   "artistId": "electric-forest-2024:emo-nite",
+   "day": 1,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:1200:yoga",
+   "artistId": "electric-forest-2024:yoga",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "12:00",
+   "end": "13:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:1600:canabliss",
+   "artistId": "electric-forest-2024:canabliss",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:1700:alleycvt",
+   "artistId": "electric-forest-2024:alleycvt",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:1815:level-up",
+   "artistId": "electric-forest-2024:level-up",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:1915:ivy-lab",
+   "artistId": "electric-forest-2024:ivy-lab",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:2030:caspa",
+   "artistId": "electric-forest-2024:caspa",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:2130:boogie-t",
+   "artistId": "electric-forest-2024:boogie-t",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:2230:dimension",
+   "artistId": "electric-forest-2024:dimension",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:2345:atliens",
+   "artistId": "electric-forest-2024:atliens",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:0045:wooli",
+   "artistId": "electric-forest-2024:wooli",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "00:45",
+   "end": "01:50"
+  },
+  {
+   "id": "electric-forest-2024:d2:tripolee:0200:black-tiger-sex-machine",
+   "artistId": "electric-forest-2024:black-tiger-sex-machine",
+   "day": 2,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "02:00",
+   "end": "03:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:ranch-arena:1900:ludacris",
+   "artistId": "electric-forest-2024:ludacris",
+   "day": 2,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:ranch-arena:2100:the-string-cheese-incident",
+   "artistId": "electric-forest-2024:the-string-cheese-incident",
+   "day": 2,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:ranch-arena:0000:pretty-lights",
+   "artistId": "electric-forest-2024:pretty-lights",
+   "day": 2,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:the-observatory:1915:baggi",
+   "artistId": "electric-forest-2024:baggi",
+   "day": 2,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:the-observatory:2015:swaylo",
+   "artistId": "electric-forest-2024:swaylo",
+   "day": 2,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:the-observatory:2130:pretty-pink",
+   "artistId": "electric-forest-2024:pretty-pink",
+   "day": 2,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "electric-forest-2024:d2:the-observatory:2245:vini-vici",
+   "artistId": "electric-forest-2024:vini-vici",
+   "day": 2,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "22:45",
+   "end": "00:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:the-observatory:0015:blastoyz",
+   "artistId": "electric-forest-2024:blastoyz",
+   "day": 2,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "00:15",
+   "end": "01:45"
+  },
+  {
+   "id": "electric-forest-2024:d2:the-observatory:0200:layton-giordani",
+   "artistId": "electric-forest-2024:layton-giordani",
+   "day": 2,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "02:00",
+   "end": "03:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:1430:humanity-circle",
+   "artistId": "electric-forest-2024:humanity-circle",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:1605:rumble-in-the-bumble",
+   "artistId": "electric-forest-2024:rumble-in-the-bumble",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "16:05",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:1900:boogie-t-rio",
+   "artistId": "electric-forest-2024:boogie-t-rio",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:2045:westend",
+   "artistId": "electric-forest-2024:westend",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:2230:sultan-shepard-b2b-le-youth",
+   "artistId": "electric-forest-2024:sultan-shepard-b2b-le-youth",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:0015:dj-susan",
+   "artistId": "electric-forest-2024:dj-susan",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "00:15",
+   "end": "01:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:honeycomb:0145:dj-brownie",
+   "artistId": "electric-forest-2024:dj-brownie",
+   "day": 2,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "01:45",
+   "end": "02:55"
+  },
+  {
+   "id": "electric-forest-2024:d2:sherwood-court:1815:rawayana",
+   "artistId": "electric-forest-2024:rawayana",
+   "day": 2,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:sherwood-court:2015:cannons",
+   "artistId": "electric-forest-2024:cannons",
+   "day": 2,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:sherwood-court:2245:whyte-fang",
+   "artistId": "electric-forest-2024:whyte-fang",
+   "day": 2,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "electric-forest-2024:d2:sherwood-court:0200:seven-lions",
+   "artistId": "electric-forest-2024:seven-lions",
+   "day": 2,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:carousel-club:1730:neoma",
+   "artistId": "electric-forest-2024:neoma",
+   "day": 2,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:carousel-club:1900:jjuujjuu",
+   "artistId": "electric-forest-2024:jjuujjuu",
+   "day": 2,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "electric-forest-2024:d2:carousel-club:2030:dj-susan",
+   "artistId": "electric-forest-2024:dj-susan",
+   "day": 2,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d2:carousel-club:2200:oden-and-fatzo",
+   "artistId": "electric-forest-2024:oden-and-fatzo",
+   "day": 2,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "electric-forest-2024:d2:carousel-club:0200:it-s-murph",
+   "artistId": "electric-forest-2024:it-s-murph",
+   "day": 2,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "02:00",
+   "end": "03:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:1200:yoga",
+   "artistId": "electric-forest-2024:yoga",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "12:00",
+   "end": "13:10"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:1700:cardio",
+   "artistId": "electric-forest-2024:cardio",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:1800:ranger-trucco",
+   "artistId": "electric-forest-2024:ranger-trucco",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:1915:luci",
+   "artistId": "electric-forest-2024:luci",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:2030:it-s-murph",
+   "artistId": "electric-forest-2024:it-s-murph",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:2145:will-clarke",
+   "artistId": "electric-forest-2024:will-clarke",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:2300:sammy-virji",
+   "artistId": "electric-forest-2024:sammy-virji",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "23:00",
+   "end": "00:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:0015:mau-p",
+   "artistId": "electric-forest-2024:mau-p",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "00:15",
+   "end": "01:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:tripolee:0145:john-summit",
+   "artistId": "electric-forest-2024:john-summit",
+   "day": 3,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "01:45",
+   "end": "03:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:ranch-arena:1730:kenny-beats",
+   "artistId": "electric-forest-2024:kenny-beats",
+   "day": 3,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:ranch-arena:1930:the-string-cheese-incident",
+   "artistId": "electric-forest-2024:the-string-cheese-incident",
+   "day": 3,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "19:30",
+   "end": "23:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:ranch-arena:0015:subtronics",
+   "artistId": "electric-forest-2024:subtronics",
+   "day": 3,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "00:15",
+   "end": "01:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:1700:rayben",
+   "artistId": "electric-forest-2024:rayben",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:1830:kiltro",
+   "artistId": "electric-forest-2024:kiltro",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:1945:cuco-dj-set",
+   "artistId": "electric-forest-2024:cuco-dj-set",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:2045:calussa",
+   "artistId": "electric-forest-2024:calussa",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:2145:michael-brun",
+   "artistId": "electric-forest-2024:michael-brun",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:2245:major-league-djz",
+   "artistId": "electric-forest-2024:major-league-djz",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:2345:ak-sports",
+   "artistId": "electric-forest-2024:ak-sports",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:0100:jenna-shaw",
+   "artistId": "electric-forest-2024:jenna-shaw",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:the-observatory:0200:sara-landry",
+   "artistId": "electric-forest-2024:sara-landry",
+   "day": 3,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "02:00",
+   "end": "03:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:honeycomb:1530:femme-identifying-circle",
+   "artistId": "electric-forest-2024:femme-identifying-circle",
+   "day": 3,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:honeycomb:1700:rumble-in-the-bumble",
+   "artistId": "electric-forest-2024:rumble-in-the-bumble",
+   "day": 3,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:honeycomb:1915:dixon-s-violin",
+   "artistId": "electric-forest-2024:dixon-s-violin",
+   "day": 3,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:honeycomb:2130:mascolo",
+   "artistId": "electric-forest-2024:mascolo",
+   "day": 3,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:honeycomb:2300:mojave-grey",
+   "artistId": "electric-forest-2024:mojave-grey",
+   "day": 3,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:honeycomb:0030:lp-giobbi-dead-house-set",
+   "artistId": "electric-forest-2024:lp-giobbi-dead-house-set",
+   "day": 3,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "00:30",
+   "end": "02:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:sherwood-court:1715:polyrhythmics",
+   "artistId": "electric-forest-2024:polyrhythmics",
+   "day": 3,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:sherwood-court:1915:juelz",
+   "artistId": "electric-forest-2024:juelz",
+   "day": 3,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:sherwood-court:2130:barclay-crenshaw",
+   "artistId": "electric-forest-2024:barclay-crenshaw",
+   "day": 3,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:sherwood-court:2300:g-jones",
+   "artistId": "electric-forest-2024:g-jones",
+   "day": 3,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "23:00",
+   "end": "00:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:sherwood-court:0145:lszee-clozee-lsdream",
+   "artistId": "electric-forest-2024:lszee-clozee-lsdream",
+   "day": 3,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "01:45",
+   "end": "03:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:sherwood-court:0345:unusual-demont",
+   "artistId": "electric-forest-2024:unusual-demont",
+   "day": 3,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "03:45",
+   "end": "04:30"
+  },
+  {
+   "id": "electric-forest-2024:d3:carousel-club:1800:libianca",
+   "artistId": "electric-forest-2024:libianca",
+   "day": 3,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:carousel-club:1930:peach-tree-rascals",
+   "artistId": "electric-forest-2024:peach-tree-rascals",
+   "day": 3,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "electric-forest-2024:d3:carousel-club:2115:unusual-demont",
+   "artistId": "electric-forest-2024:unusual-demont",
+   "day": 3,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "electric-forest-2024:d3:carousel-club:2300:neil-frances",
+   "artistId": "electric-forest-2024:neil-frances",
+   "day": 3,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "electric-forest-2024:d3:carousel-club:0030:hiatus-kaiyote",
+   "artistId": "electric-forest-2024:hiatus-kaiyote",
+   "day": 3,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:1200:yoga",
+   "artistId": "electric-forest-2024:yoga",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "12:00",
+   "end": "13:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:1815:ayybo",
+   "artistId": "electric-forest-2024:ayybo",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:1930:coco-and-breezy",
+   "artistId": "electric-forest-2024:coco-and-breezy",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:2045:odd-mob-and-omnom-present-hyperbeam",
+   "artistId": "electric-forest-2024:odd-mob-and-omnom-present-hyperbeam",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:2200:acraze",
+   "artistId": "electric-forest-2024:acraze",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:2300:matroda",
+   "artistId": "electric-forest-2024:matroda",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "23:00",
+   "end": "00:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:tripolee:0030:closing-party",
+   "artistId": "electric-forest-2024:closing-party",
+   "day": 4,
+   "stageId": "electric-forest-2024:tripolee",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:ranch-arena:1700:dirtwire",
+   "artistId": "electric-forest-2024:dirtwire",
+   "day": 4,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:ranch-arena:1845:umphrey-s-mcgee",
+   "artistId": "electric-forest-2024:umphrey-s-mcgee",
+   "day": 4,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "18:45",
+   "end": "20:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:ranch-arena:2115:gigantic-nghtmre",
+   "artistId": "electric-forest-2024:gigantic-nghtmre",
+   "day": 4,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:ranch-arena:2330:excision",
+   "artistId": "electric-forest-2024:excision",
+   "day": 4,
+   "stageId": "electric-forest-2024:ranch-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:1645:shae-district",
+   "artistId": "electric-forest-2024:shae-district",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:1815:thought-process",
+   "artistId": "electric-forest-2024:thought-process",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:1930:levity",
+   "artistId": "electric-forest-2024:levity",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:2045:lyny",
+   "artistId": "electric-forest-2024:lyny",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:2200:venbee",
+   "artistId": "electric-forest-2024:venbee",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "22:00",
+   "end": "22:55"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:2315:hamdi",
+   "artistId": "electric-forest-2024:hamdi",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:the-observatory:0100:dixon-s-violin",
+   "artistId": "electric-forest-2024:dixon-s-violin",
+   "day": 4,
+   "stageId": "electric-forest-2024:the-observatory",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:honeycomb:1745:proxima-parada",
+   "artistId": "electric-forest-2024:proxima-parada",
+   "day": 4,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:honeycomb:1915:jason-leech",
+   "artistId": "electric-forest-2024:jason-leech",
+   "day": 4,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:honeycomb:2030:maddy-o-neal",
+   "artistId": "electric-forest-2024:maddy-o-neal",
+   "day": 4,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:honeycomb:2200:kallaghan",
+   "artistId": "electric-forest-2024:kallaghan",
+   "day": 4,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:honeycomb:0100:acraze",
+   "artistId": "electric-forest-2024:acraze",
+   "day": 4,
+   "stageId": "electric-forest-2024:honeycomb",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:sherwood-court:1530:lightcode-by-lsdream",
+   "artistId": "electric-forest-2024:lightcode-by-lsdream",
+   "day": 4,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "15:30",
+   "end": "16:45"
+  },
+  {
+   "id": "electric-forest-2024:d4:sherwood-court:1730:little-stranger",
+   "artistId": "electric-forest-2024:little-stranger",
+   "day": 4,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:sherwood-court:2015:inzo",
+   "artistId": "electric-forest-2024:inzo",
+   "day": 4,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:sherwood-court:2200:chase-and-status",
+   "artistId": "electric-forest-2024:chase-and-status",
+   "day": 4,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:sherwood-court:0000:charlotte-de-witte-presents-overdrive",
+   "artistId": "electric-forest-2024:charlotte-de-witte-presents-overdrive",
+   "day": 4,
+   "stageId": "electric-forest-2024:sherwood-court",
+   "start": "00:00",
+   "end": "01:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:carousel-club:1300:exclusive-6-in-the-forest",
+   "artistId": "electric-forest-2024:exclusive-6-in-the-forest",
+   "day": 4,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:carousel-club:1630:pride-party",
+   "artistId": "electric-forest-2024:pride-party",
+   "day": 4,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:carousel-club:1800:only-fire",
+   "artistId": "electric-forest-2024:only-fire",
+   "day": 4,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "electric-forest-2024:d4:carousel-club:1945:shaun-ross",
+   "artistId": "electric-forest-2024:shaun-ross",
+   "day": 4,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "electric-forest-2024:d4:carousel-club:2130:slayyyter",
+   "artistId": "electric-forest-2024:slayyyter",
+   "day": 4,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "electric-forest-2024:d4:carousel-club:2300:lp-giobbi",
+   "artistId": "electric-forest-2024:lp-giobbi",
+   "day": 4,
+   "stageId": "electric-forest-2024:carousel-club",
+   "start": "23:00",
+   "end": "00:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "upnorthlive.com",
-   "url": "https://upnorthlive.com/news/local/lineup-announced-for-2024-electric-forest-music-festival",
-   "title": "Lineup announced for 2024 Electric Forest music festival",
-   "publisher": "UpNorthLive (WPBN/WGTU)",
-   "published": "2023-12-05",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "490735eca3e1f5338cd315173c6c4e7108ae6176b4f2b79d0ef863a242a8813d",
-   "bytes": 1140
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/elecfor24/",
+   "title": "electric Forest 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2024-06-26",
+   "fetchedAt": "2026-12-17",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "9b9484353f5c39708e78c8f15edf5939ce73b9457e7b5dd63a3e2de166b286f0",
+   "bytes": 6875
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://upnorthlive.com/news/local/lineup-announced-for-2024-electric-forest-music-festival",
-    "fetchedAt": "2026-11-27",
-    "sha256": "490735eca3e1f5338cd315173c6c4e7108ae6176b4f2b79d0ef863a242a8813d"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/elecfor24/",
+    "fetchedAt": "2026-12-17",
+    "sha256": "9b9484353f5c39708e78c8f15edf5939ce73b9457e7b5dd63a3e2de166b286f0"
    }
   ]
  }

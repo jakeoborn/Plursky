@@ -5,7 +5,7 @@
  "year": 2023,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,386 +18,39 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "beyond-wonderland-socal-2023:queen-s-domain",
+   "name": "Queen's Domain"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "name": "Mad Hatter's Castle"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "name": "Caterpillar's Garden"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:cheshire-woods",
+   "name": "Cheshire Woods"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:the-looking-glass",
+   "name": "The Looking Glass"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "name": "Sea Of Wonder"
+  }
+ ],
  "artists": [
   {
-   "id": "beyond-wonderland-socal-2023:audien",
-   "name": "Audien",
-   "key": "audien",
+   "id": "beyond-wonderland-socal-2023:redtape",
+   "name": "Redtape",
+   "key": "redtape",
    "performers": [
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:charles-d",
-   "name": "Charles D",
-   "key": "charles-d",
-   "performers": [
-    "charles-d"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:codeko",
-   "name": "Codeko",
-   "key": "codeko",
-   "performers": [
-    "codeko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:cristoph",
-   "name": "Cristoph",
-   "key": "cristoph",
-   "performers": [
-    "cristoph"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:darren-styles",
-   "name": "Darren Styles",
-   "key": "darren-styles",
-   "performers": [
-    "darren-styles"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:dem2",
-   "name": "Dem2",
-   "key": "dem2",
-   "performers": [
-    "dem2"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:deorro",
-   "name": "Deorro",
-   "key": "deorro",
-   "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:dj-isaac",
-   "name": "DJ Isaac",
-   "key": "dj-isaac",
-   "performers": [
-    "dj-isaac"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:elephante",
-   "name": "Elephante",
-   "key": "elephante",
-   "performers": [
-    "elephante"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:friendzone",
-   "name": "Friendzone",
-   "key": "friendzone",
-   "performers": [
-    "friendzone"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:gene-farris",
-   "name": "Gene Farris",
-   "key": "gene-farris",
-   "performers": [
-    "gene-farris"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:giorgia-angiuli",
-   "name": "Giorgia Angiuli",
-   "key": "giorgia-angiuli",
-   "performers": [
-    "giorgia-angiuli"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
-   "performers": [
-    "jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:kaivon",
-   "name": "Kaivon",
-   "key": "kaivon",
-   "performers": [
-    "kaivon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:kaku",
-   "name": "Kaku",
-   "key": "kaku",
-   "performers": [
-    "kaku"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:kreation",
-   "name": "Kreation",
-   "key": "kreation",
-   "performers": [
-    "kreation"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:lil-texas",
-   "name": "Lil Texas",
-   "key": "lil-texas",
-   "performers": [
-    "lil-texas"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:must-die",
-   "name": "MUST DIE!",
-   "key": "must-die",
-   "performers": [
-    "must-die"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:london-bridge",
-   "name": "London Bridge",
-   "key": "london-bridge",
-   "performers": [
-    "london-bridge"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
-   "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:lucati",
-   "name": "Lucati",
-   "key": "lucati",
-   "performers": [
-    "lucati"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:lucille-croft",
-   "name": "Lucille Croft",
-   "key": "lucille-croft",
-   "performers": [
-    "lucille-croft"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:martin-ikin",
-   "name": "Martin Ikin",
-   "key": "martin-ikin",
-   "performers": [
-    "martin-ikin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:max-styler",
-   "name": "Max Styler",
-   "key": "max-styler",
-   "performers": [
-    "max-styler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:merakii",
-   "name": "Merakii",
-   "key": "merakii",
-   "performers": [
-    "merakii"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:n-ll",
-   "name": "nøll",
-   "key": "n-ll",
-   "performers": [
-    "n-ll"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "redtape"
    ]
   },
   {
@@ -406,193 +59,14 @@
    "key": "nostalgix",
    "performers": [
     "nostalgix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:pauline-herr",
-   "name": "Pauline Herr",
-   "key": "pauline-herr",
+   "id": "beyond-wonderland-socal-2023:audien",
+   "name": "Audien",
+   "key": "audien",
    "performers": [
-    "pauline-herr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:reaper",
-   "name": "Reaper",
-   "key": "reaper",
-   "performers": [
-    "reaper"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:rebelion",
-   "name": "Rebelion",
-   "key": "rebelion",
-   "performers": [
-    "rebelion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:redtape",
-   "name": "REDTAPE",
-   "key": "redtape",
-   "performers": [
-    "redtape"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:san-holo",
-   "name": "San Holo",
-   "key": "san-holo",
-   "performers": [
-    "san-holo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:shei",
-   "name": "SHEI",
-   "key": "shei",
-   "performers": [
-    "shei"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:slushii",
-   "name": "Slushii",
-   "key": "slushii",
-   "performers": [
-    "slushii"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:sound-rush",
-   "name": "Sound Rush",
-   "key": "sound-rush",
-   "performers": [
-    "sound-rush"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:space-motion",
-   "name": "Space Motion",
-   "key": "space-motion",
-   "performers": [
-    "space-motion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:space-yacht",
-   "name": "Space Yacht",
-   "key": "space-yacht",
-   "performers": [
-    "space-yacht"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:stephan-bodzin",
-   "name": "Stephan Bodzin",
-   "key": "stephan-bodzin",
-   "performers": [
-    "stephan-bodzin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:sub-zero-project",
-   "name": "Sub Zero Project",
-   "key": "sub-zero-project",
-   "performers": [
-    "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:trivecta",
-   "name": "Trivecta",
-   "key": "trivecta",
-   "performers": [
-    "trivecta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "audien"
    ]
   },
   {
@@ -601,24 +75,62 @@
    "key": "wax-motif",
    "performers": [
     "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:wenzday",
-   "name": "Wenzday",
-   "key": "wenzday",
+   "id": "beyond-wonderland-socal-2023:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
    "performers": [
-    "wenzday"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tiesto"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:merakii",
+   "name": "MERAKII",
+   "key": "merakii",
+   "performers": [
+    "merakii"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:lucille-croft",
+   "name": "Lucille Croft",
+   "key": "lucille-croft",
+   "performers": [
+    "lucille-croft"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:reaper",
+   "name": "Reaper",
+   "key": "reaper",
+   "performers": [
+    "reaper"
    ]
   },
   {
@@ -627,11 +139,6 @@
    "key": "whipped-cream",
    "performers": [
     "whipped-cream"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -640,37 +147,22 @@
    "key": "wilkinson",
    "performers": [
     "wilkinson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:will-clarke",
-   "name": "Will Clarke",
-   "key": "will-clarke",
+   "id": "beyond-wonderland-socal-2023:borgore",
+   "name": "Borgore",
+   "key": "borgore",
    "performers": [
-    "will-clarke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "borgore"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:yosuf",
-   "name": "Yosuf",
-   "key": "yosuf",
+   "id": "beyond-wonderland-socal-2023:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
    "performers": [
-    "yosuf"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jstjr"
    ]
   },
   {
@@ -679,76 +171,279 @@
    "key": "zomboy",
    "performers": [
     "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:ac-slater",
-   "name": "AC Slater",
-   "key": "ac-slater",
+   "id": "beyond-wonderland-socal-2023:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
    "performers": [
-    "ac-slater"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dillon-francis"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
+   "id": "beyond-wonderland-socal-2023:noll",
+   "name": "noll",
+   "key": "noll",
    "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "noll"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:alok",
-   "name": "Alok",
-   "key": "alok",
+   "id": "beyond-wonderland-socal-2023:friendzone",
+   "name": "Friendzone",
+   "key": "friendzone",
    "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "friendzone"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:andrew-bayer",
-   "name": "Andrew Bayer",
-   "key": "andrew-bayer",
+   "id": "beyond-wonderland-socal-2023:codeko",
+   "name": "Codeko",
+   "key": "codeko",
    "performers": [
-    "andrew-bayer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "codeko"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2023:andy-c",
-   "name": "Andy C",
-   "key": "andy-c",
+   "id": "beyond-wonderland-socal-2023:pauline-herr",
+   "name": "Pauline Herr",
+   "key": "pauline-herr",
    "performers": [
-    "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pauline-herr"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:kaivon",
+   "name": "Kaivon",
+   "key": "kaivon",
+   "performers": [
+    "kaivon"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:slushii",
+   "name": "SLUSHII",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:elephante",
+   "name": "Elephante",
+   "key": "elephante",
+   "performers": [
+    "elephante"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:kreation",
+   "name": "Kreation",
+   "key": "kreation",
+   "performers": [
+    "kreation"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:shei",
+   "name": "Shei",
+   "key": "shei",
+   "performers": [
+    "shei"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:yosuf",
+   "name": "Yosuf",
+   "key": "yosuf",
+   "performers": [
+    "yosuf"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:rebelion",
+   "name": "Rebelion",
+   "key": "rebelion",
+   "performers": [
+    "rebelion"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:sound-rush",
+   "name": "Sound Rush",
+   "key": "sound-rush",
+   "performers": [
+    "sound-rush"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:lil-texas-b2b-must-die",
+   "name": "Lil Texas B2B Must Die!",
+   "key": "lil-texas-b2b-must-die",
+   "performers": [
+    "lil-texas",
+    "must-die"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:dj-isaac",
+   "name": "DJ Isaac",
+   "key": "dj-isaac",
+   "performers": [
+    "dj-isaac"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:charles-d",
+   "name": "Charles D",
+   "key": "charles-d",
+   "performers": [
+    "charles-d"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:space-motion",
+   "name": "Space Motion",
+   "key": "space-motion",
+   "performers": [
+    "space-motion"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:giorgia-angiuli",
+   "name": "Giorgia Angiuli",
+   "key": "giorgia-angiuli",
+   "performers": [
+    "giorgia-angiuli"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:cristoph",
+   "name": "Cristoph",
+   "key": "cristoph",
+   "performers": [
+    "cristoph"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:will-clarke",
+   "name": "Will Clarke",
+   "key": "will-clarke",
+   "performers": [
+    "will-clarke"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:stephan-bodzin",
+   "name": "Stephan Bodzin",
+   "key": "stephan-bodzin",
+   "performers": [
+    "stephan-bodzin"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:kaku",
+   "name": "Kaku",
+   "key": "kaku",
+   "performers": [
+    "kaku"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:dem2",
+   "name": "DEM2",
+   "key": "dem2",
+   "performers": [
+    "dem2"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:londonbridge",
+   "name": "LondonBridge",
+   "key": "londonbridge",
+   "performers": [
+    "londonbridge"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:wenzday",
+   "name": "Wenzday",
+   "key": "wenzday",
+   "performers": [
+    "wenzday"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:lucati",
+   "name": "Lucati",
+   "key": "lucati",
+   "performers": [
+    "lucati"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:martin-ikin",
+   "name": "Martin Ikin",
+   "key": "martin-ikin",
+   "performers": [
+    "martin-ikin"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:dj-adam-auburn",
+   "name": "DJ Adam Auburn",
+   "key": "dj-adam-auburn",
+   "performers": [
+    "dj-adam-auburn"
    ]
   },
   {
@@ -757,570 +452,6 @@
    "key": "blanke",
    "performers": [
     "blanke"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:chris-liebing",
-   "name": "Chris Liebing",
-   "key": "chris-liebing",
-   "performers": [
-    "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:cid",
-   "name": "Cid",
-   "key": "cid",
-   "performers": [
-    "cid"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
-   "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:craze",
-   "name": "Craze",
-   "key": "craze",
-   "performers": [
-    "craze"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:david-forbes",
-   "name": "David Forbes",
-   "key": "david-forbes",
-   "performers": [
-    "david-forbes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:dj-diesel-shaquille-o-neal",
-   "name": "DJ Diesel (Shaquille O'Neal)",
-   "key": "dj-diesel-shaquille-o-neal",
-   "performers": [
-    "dj-diesel-shaquille-o-neal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:sourmilk",
-   "name": "Sourmilk",
-   "key": "sourmilk",
-   "performers": [
-    "sourmilk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:adam-auburn",
-   "name": "Adam Auburn",
-   "key": "adam-auburn",
-   "performers": [
-    "adam-auburn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:eliminate",
-   "name": "Eliminate",
-   "key": "eliminate",
-   "performers": [
-    "eliminate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:ellen-allien",
-   "name": "Ellen Allien",
-   "key": "ellen-allien",
-   "performers": [
-    "ellen-allien"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:felix-da-housecat",
-   "name": "Felix da Housecat",
-   "key": "felix-da-housecat",
-   "performers": [
-    "felix-da-housecat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:dj-felli-fel",
-   "name": "DJ Felli Fel",
-   "key": "dj-felli-fel",
-   "performers": [
-    "dj-felli-fel"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:ferry-corsten",
-   "name": "Ferry Corsten",
-   "key": "ferry-corsten",
-   "performers": [
-    "ferry-corsten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:fredy-lane",
-   "name": "Fredy Lane",
-   "key": "fredy-lane",
-   "performers": [
-    "fredy-lane"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:grafix",
-   "name": "Grafix",
-   "key": "grafix",
-   "performers": [
-    "grafix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:grlskout",
-   "name": "Grlskout",
-   "key": "grlskout",
-   "performers": [
-    "grlskout"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:j-worra",
-   "name": "J. Worra",
-   "key": "j-worra",
-   "performers": [
-    "j-worra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:john-o-callaghan",
-   "name": "John O'Callaghan",
-   "key": "john-o-callaghan",
-   "performers": [
-    "john-o-callaghan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:joshwa",
-   "name": "Joshwa",
-   "key": "joshwa",
-   "performers": [
-    "joshwa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:mat-zo",
-   "name": "Mat Zo",
-   "key": "mat-zo",
-   "performers": [
-    "mat-zo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:matroda",
-   "name": "Matroda",
-   "key": "matroda",
-   "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:mau-p",
-   "name": "MAU P",
-   "key": "mau-p",
-   "performers": [
-    "mau-p"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:midnight-tyrannosaurus",
-   "name": "Midnight Tyrannosaurus",
-   "key": "midnight-tyrannosaurus",
-   "performers": [
-    "midnight-tyrannosaurus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:mr-brooks",
-   "name": "Mr. Brooks",
-   "key": "mr-brooks",
-   "performers": [
-    "mr-brooks"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
-   "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:paco-osuna",
-   "name": "Paco Osuna",
-   "key": "paco-osuna",
-   "performers": [
-    "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:nifra",
-   "name": "Nifra",
-   "key": "nifra",
-   "performers": [
-    "nifra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:noizu",
-   "name": "Noizu",
-   "key": "noizu",
-   "performers": [
-    "noizu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:remk",
-   "name": "RemK",
-   "key": "remk",
-   "performers": [
-    "remk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:rinaly",
-   "name": "Rinaly",
-   "key": "rinaly",
-   "performers": [
-    "rinaly"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:riot-ten",
-   "name": "Riot Ten",
-   "key": "riot-ten",
-   "performers": [
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:robert-hood",
-   "name": "Robert Hood",
-   "key": "robert-hood",
-   "performers": [
-    "robert-hood"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:rusko",
-   "name": "Rusko",
-   "key": "rusko",
-   "performers": [
-    "rusko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:sam-paganini",
-   "name": "Sam Paganini",
-   "key": "sam-paganini",
-   "performers": [
-    "sam-paganini"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:san-pacho",
-   "name": "San Pacho",
-   "key": "san-pacho",
-   "performers": [
-    "san-pacho"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:steller",
-   "name": "Steller",
-   "key": "steller",
-   "performers": [
-    "steller"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:svdden-death",
-   "name": "SVDDEN DEATH",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
-   "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:truncate",
-   "name": "Truncate",
-   "key": "truncate",
-   "performers": [
-    "truncate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2023:twonski",
-   "name": "TWONSKi",
-   "key": "twonski",
-   "performers": [
-    "twonski"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -1329,11 +460,359 @@
    "key": "wuki",
    "performers": [
     "wuki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:ac-slater",
+   "name": "Ac Slater",
+   "key": "ac-slater",
+   "performers": [
+    "ac-slater"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:twonski",
+   "name": "TWONSKI",
+   "key": "twonski",
+   "performers": [
+    "twonski"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:steller",
+   "name": "Steller",
+   "key": "steller",
+   "performers": [
+    "steller"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:eliminate",
+   "name": "Eliminate",
+   "key": "eliminate",
+   "performers": [
+    "eliminate"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:rusko",
+   "name": "Rusko",
+   "key": "rusko",
+   "performers": [
+    "rusko"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:midnight-tyrannosaurus",
+   "name": "Midnight Tyrannosaurus",
+   "key": "midnight-tyrannosaurus",
+   "performers": [
+    "midnight-tyrannosaurus"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:riot-ten",
+   "name": "Riot Ten",
+   "key": "riot-ten",
+   "performers": [
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:nghtmre",
+   "name": "NGHTMRE",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:svdden-death",
+   "name": "Svdden Death",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:fredy-lane",
+   "name": "FREDY LANE",
+   "key": "fredy-lane",
+   "performers": [
+    "fredy-lane"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:mau-p",
+   "name": "Mau P",
+   "key": "mau-p",
+   "performers": [
+    "mau-p"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:cid",
+   "name": "CID",
+   "key": "cid",
+   "performers": [
+    "cid"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:felix-da-housecat",
+   "name": "Felix Da Housecat",
+   "key": "felix-da-housecat",
+   "performers": [
+    "felix-da-housecat"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:noizu",
+   "name": "Noizu",
+   "key": "noizu",
+   "performers": [
+    "noizu"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:mr-brooks",
+   "name": "Mr. Brooks",
+   "key": "mr-brooks",
+   "performers": [
+    "mr-brooks"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:rinaly",
+   "name": "Rinaly",
+   "key": "rinaly",
+   "performers": [
+    "rinaly"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:david-forbes",
+   "name": "David Forbes",
+   "key": "david-forbes",
+   "performers": [
+    "david-forbes"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:john-o-callaghan",
+   "name": "John O' Callaghan",
+   "key": "john-o-callaghan",
+   "performers": [
+    "john-o-callaghan"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:mat-zo",
+   "name": "Mat Zo",
+   "key": "mat-zo",
+   "performers": [
+    "mat-zo"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:andrew-bayer",
+   "name": "Andrew Bayer",
+   "key": "andrew-bayer",
+   "performers": [
+    "andrew-bayer"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:truncate",
+   "name": "Truncate",
+   "key": "truncate",
+   "performers": [
+    "truncate"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:robert-hood",
+   "name": "Robert Hood",
+   "key": "robert-hood",
+   "performers": [
+    "robert-hood"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:ellen-allien",
+   "name": "Ellen Allien",
+   "key": "ellen-allien",
+   "performers": [
+    "ellen-allien"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:sam-paganini",
+   "name": "Sam Paganini",
+   "key": "sam-paganini",
+   "performers": [
+    "sam-paganini"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:nicole-moudaber-b2b-paco-osuna",
+   "name": "Nicole Moudaber B2B paco Osuna",
+   "key": "nicole-moudaber-b2b-paco-osuna",
+   "performers": [
+    "nicole-moudaber",
+    "paco-osuna"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:grlskout",
+   "name": "Grlskout",
+   "key": "grlskout",
+   "performers": [
+    "grlskout"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:felli-fel",
+   "name": "Felli Fel",
+   "key": "felli-fel",
+   "performers": [
+    "felli-fel"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:dj-sourmilk",
+   "name": "DJ Sourmilk",
+   "key": "dj-sourmilk",
+   "performers": [
+    "dj-sourmilk"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:remk",
+   "name": "RemK",
+   "key": "remk",
+   "performers": [
+    "remk"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:grafix",
+   "name": "Grafix",
+   "key": "grafix",
+   "performers": [
+    "grafix"
    ]
   },
   {
@@ -1342,36 +821,842 @@
    "key": "yetep",
    "performers": [
     "yetep"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:craze",
+   "name": "Craze",
+   "key": "craze",
+   "performers": [
+    "craze"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:jstjr-b2b-wuki",
+   "name": "JSTJR B2b Wuki",
+   "key": "jstjr-b2b-wuki",
+   "performers": [
+    "jstjr",
+    "wuki"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:1800:redtape",
+   "artistId": "beyond-wonderland-socal-2023:redtape",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:1900:nostalgix",
+   "artistId": "beyond-wonderland-socal-2023:nostalgix",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:2000:audien",
+   "artistId": "beyond-wonderland-socal-2023:audien",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:2100:wax-motif",
+   "artistId": "beyond-wonderland-socal-2023:wax-motif",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:2200:tiesto",
+   "artistId": "beyond-wonderland-socal-2023:tiesto",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:2300:loud-luxury",
+   "artistId": "beyond-wonderland-socal-2023:loud-luxury",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:0000:deorro",
+   "artistId": "beyond-wonderland-socal-2023:deorro",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:queen-s-domain:0100:excision",
+   "artistId": "beyond-wonderland-socal-2023:excision",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:1700:merakii",
+   "artistId": "beyond-wonderland-socal-2023:merakii",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:1800:lucille-croft",
+   "artistId": "beyond-wonderland-socal-2023:lucille-croft",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:1900:reaper",
+   "artistId": "beyond-wonderland-socal-2023:reaper",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:2000:whipped-cream",
+   "artistId": "beyond-wonderland-socal-2023:whipped-cream",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:2100:wilkinson",
+   "artistId": "beyond-wonderland-socal-2023:wilkinson",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:2200:borgore",
+   "artistId": "beyond-wonderland-socal-2023:borgore",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:2300:jstjr",
+   "artistId": "beyond-wonderland-socal-2023:jstjr",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:0000:zomboy",
+   "artistId": "beyond-wonderland-socal-2023:zomboy",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:mad-hatter-s-castle:0100:dillon-francis",
+   "artistId": "beyond-wonderland-socal-2023:dillon-francis",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:1700:noll",
+   "artistId": "beyond-wonderland-socal-2023:noll",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "17:00",
+   "end": "17:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:1750:friendzone",
+   "artistId": "beyond-wonderland-socal-2023:friendzone",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "17:50",
+   "end": "18:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:1850:codeko",
+   "artistId": "beyond-wonderland-socal-2023:codeko",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "18:50",
+   "end": "19:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:1950:pauline-herr",
+   "artistId": "beyond-wonderland-socal-2023:pauline-herr",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "19:50",
+   "end": "20:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:2050:trivecta",
+   "artistId": "beyond-wonderland-socal-2023:trivecta",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:2150:kaivon",
+   "artistId": "beyond-wonderland-socal-2023:kaivon",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "21:50",
+   "end": "22:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:2250:slushii",
+   "artistId": "beyond-wonderland-socal-2023:slushii",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:2350:elephante",
+   "artistId": "beyond-wonderland-socal-2023:elephante",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:0100:san-holo",
+   "artistId": "beyond-wonderland-socal-2023:san-holo",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:1700:kreation",
+   "artistId": "beyond-wonderland-socal-2023:kreation",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:1800:shei",
+   "artistId": "beyond-wonderland-socal-2023:shei",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:1900:yosuf",
+   "artistId": "beyond-wonderland-socal-2023:yosuf",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:2000:rebelion",
+   "artistId": "beyond-wonderland-socal-2023:rebelion",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:2100:sound-rush",
+   "artistId": "beyond-wonderland-socal-2023:sound-rush",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:2200:sub-zero-project",
+   "artistId": "beyond-wonderland-socal-2023:sub-zero-project",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:2300:darren-styles",
+   "artistId": "beyond-wonderland-socal-2023:darren-styles",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:0000:lil-texas-b2b-must-die",
+   "artistId": "beyond-wonderland-socal-2023:lil-texas-b2b-must-die",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:cheshire-woods:0100:dj-isaac",
+   "artistId": "beyond-wonderland-socal-2023:dj-isaac",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:the-looking-glass:1700:charles-d",
+   "artistId": "beyond-wonderland-socal-2023:charles-d",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:the-looking-glass:1830:space-motion",
+   "artistId": "beyond-wonderland-socal-2023:space-motion",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:the-looking-glass:2000:giorgia-angiuli",
+   "artistId": "beyond-wonderland-socal-2023:giorgia-angiuli",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:the-looking-glass:2130:cristoph",
+   "artistId": "beyond-wonderland-socal-2023:cristoph",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:the-looking-glass:2300:will-clarke",
+   "artistId": "beyond-wonderland-socal-2023:will-clarke",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:the-looking-glass:0030:stephan-bodzin",
+   "artistId": "beyond-wonderland-socal-2023:stephan-bodzin",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:1700:kaku",
+   "artistId": "beyond-wonderland-socal-2023:kaku",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:1800:dem2",
+   "artistId": "beyond-wonderland-socal-2023:dem2",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:1900:londonbridge",
+   "artistId": "beyond-wonderland-socal-2023:londonbridge",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:2000:wenzday",
+   "artistId": "beyond-wonderland-socal-2023:wenzday",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:2100:max-styler",
+   "artistId": "beyond-wonderland-socal-2023:max-styler",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "21:00",
+   "end": "22:10"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:2210:lucati",
+   "artistId": "beyond-wonderland-socal-2023:lucati",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "22:10",
+   "end": "23:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:2330:gene-farris",
+   "artistId": "beyond-wonderland-socal-2023:gene-farris",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d1:sea-of-wonder:0045:martin-ikin",
+   "artistId": "beyond-wonderland-socal-2023:martin-ikin",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:1700:dj-adam-auburn",
+   "artistId": "beyond-wonderland-socal-2023:dj-adam-auburn",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:1800:blanke",
+   "artistId": "beyond-wonderland-socal-2023:blanke",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:1900:wuki",
+   "artistId": "beyond-wonderland-socal-2023:wuki",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:2000:flosstradamus",
+   "artistId": "beyond-wonderland-socal-2023:flosstradamus",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:2100:ac-slater",
+   "artistId": "beyond-wonderland-socal-2023:ac-slater",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:2200:alok",
+   "artistId": "beyond-wonderland-socal-2023:alok",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:2300:troyboi",
+   "artistId": "beyond-wonderland-socal-2023:troyboi",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:0000:alan-walker",
+   "artistId": "beyond-wonderland-socal-2023:alan-walker",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:queen-s-domain:0100:kaskade",
+   "artistId": "beyond-wonderland-socal-2023:kaskade",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:queen-s-domain",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:1700:twonski",
+   "artistId": "beyond-wonderland-socal-2023:twonski",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:1800:steller",
+   "artistId": "beyond-wonderland-socal-2023:steller",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:1900:eliminate",
+   "artistId": "beyond-wonderland-socal-2023:eliminate",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:2000:rusko",
+   "artistId": "beyond-wonderland-socal-2023:rusko",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:2100:andy-c",
+   "artistId": "beyond-wonderland-socal-2023:andy-c",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:2200:midnight-tyrannosaurus",
+   "artistId": "beyond-wonderland-socal-2023:midnight-tyrannosaurus",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:2300:riot-ten",
+   "artistId": "beyond-wonderland-socal-2023:riot-ten",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:0000:nghtmre",
+   "artistId": "beyond-wonderland-socal-2023:nghtmre",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:mad-hatter-s-castle:0100:svdden-death",
+   "artistId": "beyond-wonderland-socal-2023:svdden-death",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:mad-hatter-s-castle",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:1700:fredy-lane",
+   "artistId": "beyond-wonderland-socal-2023:fredy-lane",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:1800:san-pacho",
+   "artistId": "beyond-wonderland-socal-2023:san-pacho",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:1900:mau-p",
+   "artistId": "beyond-wonderland-socal-2023:mau-p",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:2000:joshwa",
+   "artistId": "beyond-wonderland-socal-2023:joshwa",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:2100:cid",
+   "artistId": "beyond-wonderland-socal-2023:cid",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:2200:felix-da-housecat",
+   "artistId": "beyond-wonderland-socal-2023:felix-da-housecat",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:2300:j-worra",
+   "artistId": "beyond-wonderland-socal-2023:j-worra",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:0000:noizu",
+   "artistId": "beyond-wonderland-socal-2023:noizu",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:caterpillar-s-garden:0100:matroda",
+   "artistId": "beyond-wonderland-socal-2023:matroda",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:caterpillar-s-garden",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:1700:mr-brooks",
+   "artistId": "beyond-wonderland-socal-2023:mr-brooks",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:1800:rinaly",
+   "artistId": "beyond-wonderland-socal-2023:rinaly",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:1900:nifra",
+   "artistId": "beyond-wonderland-socal-2023:nifra",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:2000:david-forbes",
+   "artistId": "beyond-wonderland-socal-2023:david-forbes",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:2100:john-o-callaghan",
+   "artistId": "beyond-wonderland-socal-2023:john-o-callaghan",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:2200:mat-zo",
+   "artistId": "beyond-wonderland-socal-2023:mat-zo",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:2300:andrew-bayer",
+   "artistId": "beyond-wonderland-socal-2023:andrew-bayer",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:0000:cosmic-gate",
+   "artistId": "beyond-wonderland-socal-2023:cosmic-gate",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:cheshire-woods:0100:ferry-corsten",
+   "artistId": "beyond-wonderland-socal-2023:ferry-corsten",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:cheshire-woods",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:the-looking-glass:1700:truncate",
+   "artistId": "beyond-wonderland-socal-2023:truncate",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:the-looking-glass:1830:robert-hood",
+   "artistId": "beyond-wonderland-socal-2023:robert-hood",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:the-looking-glass:2000:ellen-allien",
+   "artistId": "beyond-wonderland-socal-2023:ellen-allien",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:the-looking-glass:2130:sam-paganini",
+   "artistId": "beyond-wonderland-socal-2023:sam-paganini",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:the-looking-glass:2300:chris-liebing",
+   "artistId": "beyond-wonderland-socal-2023:chris-liebing",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:the-looking-glass:0030:nicole-moudaber-b2b-paco-osuna",
+   "artistId": "beyond-wonderland-socal-2023:nicole-moudaber-b2b-paco-osuna",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:the-looking-glass",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:1700:grlskout",
+   "artistId": "beyond-wonderland-socal-2023:grlskout",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:1800:felli-fel",
+   "artistId": "beyond-wonderland-socal-2023:felli-fel",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:1900:dj-sourmilk",
+   "artistId": "beyond-wonderland-socal-2023:dj-sourmilk",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:2000:remk",
+   "artistId": "beyond-wonderland-socal-2023:remk",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:2100:grafix",
+   "artistId": "beyond-wonderland-socal-2023:grafix",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:2200:yetep",
+   "artistId": "beyond-wonderland-socal-2023:yetep",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:2300:craze",
+   "artistId": "beyond-wonderland-socal-2023:craze",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2023:d2:sea-of-wonder:0000:jstjr-b2b-wuki",
+   "artistId": "beyond-wonderland-socal-2023:jstjr-b2b-wuki",
+   "day": 2,
+   "stageId": "beyond-wonderland-socal-2023:sea-of-wonder",
+   "start": "00:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/beyond-wonderland-socal-2023",
-   "title": "Beyond Wonderland SoCal 2023 Lineup - Mar 24 - 25, 2023",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/bw2023/",
+   "title": "Beyond Wonderland 2023 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2023-03-14",
+   "fetchedAt": "2026-12-17",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "53aaed28611478d69d7a65f6c2da8c0dc085135ca10e5cfb030ebedfdd18d79a",
-   "bytes": 2292
+   "sha256": "3f55cc70621ca7e1db25f93726b87abeffb31860d57f5a78d3c0f57e76298f1b",
+   "bytes": 5049
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/beyond-wonderland-socal-2023",
-    "fetchedAt": "2026-12-03",
-    "sha256": "53aaed28611478d69d7a65f6c2da8c0dc085135ca10e5cfb030ebedfdd18d79a"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/bw2023/",
+    "fetchedAt": "2026-12-17",
+    "sha256": "3f55cc70621ca7e1db25f93726b87abeffb31860d57f5a78d3c0f57e76298f1b"
    }
   ]
  }

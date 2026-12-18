@@ -71,7 +71,7 @@ try {
   const LAND = { plursky_landing_migrated_v1: '1' };
 
   // ── The landing ─────────────────────────────────────────────────────────
-  for (const [scheme, stops] of [['dark', [0, 1, 2, 3, 4]], ['light', [0, 1, 2]]]) {
+  for (const [scheme, stops] of [['dark', [0, 1, 2, 3, 4]], ['light', [0, 1, 2, 3, 4, 5, 6, 7]]]) {
     const { ctx, page } = await open(browser, BASE, { width: 393, height: 852, scheme, init: LAND });
     if (!(await page.$('[data-landing-print]'))) { bad++; console.log(`  ✗ landing ${scheme}: did not mount`); }
     for (const i of stops) { await scrollTo(page, '[data-landing-print]', i * 760); await shot(page, `landing-393-${scheme}-${i}`); }
@@ -99,6 +99,30 @@ try {
       else { bad++; console.log('  ✗ picker: no switch title'); }
     }
     await ctx.close();
+  }
+
+  // ── Me, and a whole artist page (a newer act: no photo, no setlists) ────
+  for (const scheme of ['dark', 'light']) {
+    const init = { active_festival_id: 'edc-thailand-2026', active_festival_explicit: '1', plursky_landing_migrated_v1: '1' };
+    {
+      const { ctx, page } = await open(browser, `${BASE}?f=edc-thailand-2026&tab=me`, { width: 393, height: 852, scheme, init });
+      await shot(page, `me-393-${scheme}-0`);
+      await page.evaluate(() => { const els = [...document.querySelectorAll('*')].filter(e => e.scrollHeight > e.clientHeight + 40 && /auto|scroll/.test(getComputedStyle(e).overflowY)); const el = els.sort((a, b) => b.scrollHeight - a.scrollHeight)[0]; if (el) el.scrollTop = 640; });
+      await sleep(500); await shot(page, `me-393-${scheme}-1`);
+      await ctx.close();
+    }
+    {
+      const { ctx, page } = await open(browser, `${BASE}index.html?f=edc-thailand-2026&artist=edcth-ana-rova`, { width: 393, height: 852, scheme, init });
+      await page.route('**/proxy-setlist**', r => r.fulfill({ status: 404, contentType: 'application/json', body: '{"code":404,"status":"Not Found","message":"not found"}' }));
+      await page.reload({ waitUntil: 'domcontentloaded' });
+      await page.waitForSelector('#root > *', { timeout: 45000 }).catch(() => {});
+      await page.clock.runFor(1500); await sleep(1200);
+      for (const i of [0, 1, 2, 3]) {
+        await page.evaluate((y) => { const els = [...document.querySelectorAll('*')].filter(e => e.scrollHeight > e.clientHeight + 40 && /auto|scroll/.test(getComputedStyle(e).overflowY)); const el = els.sort((a, b) => b.scrollHeight - a.scrollHeight)[0]; if (el) el.scrollTop = y; }, i * 760);
+        await sleep(500); await shot(page, `artist-393-${scheme}-${i}`);
+      }
+      await ctx.close();
+    }
   }
 
   // ── Artist career ───────────────────────────────────────────────────────

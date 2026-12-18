@@ -1965,12 +1965,12 @@ if (base && edc) {
 // An edition that is valid as lineup_only must be accepted without times.
 if (base) {
   // A lineup page with no By Stage tab (Dreamstate, EDC Orlando): days, no stages.
-  const noc = editions["nocturnal-wonderland-2025"];
+  const noc = editions["beyond-wonderland-socal-2024"];
   if (noc) {
     const lo = clone(noc);
     lo.stages = []; lo.artists.forEach(a => a.appearances.forEach(x => delete x.stageId));
     const exp = { ...expected[noc.id], stages: 0 };
-    const p = validateEdition(lo, { expected: exp, dropped: [] });
+    const p = validateEdition(lo, { expected: exp, dropped: droppedFor(noc.id) });
     ok(p.length === 0, `a clean lineup_only edition without stages was rejected: ${p.join("; ")}`);
   }
 }
@@ -2393,13 +2393,13 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
 // ── 3b. lineup-only editions (official lineup page, no times) ──
 {
   const lineups = Object.values(editions).filter(e => e.completeness === "lineup_only");
-  // Nocturnal 2025 survives only as a lineup page (Beyond SoCal 2025 has since
-  // gained a fan timetable's set times). Escape, EDC Orlando and Dreamstate
-  // 2025 have complete official schedules (#368/#369/#371); a lineup page must
-  // never replace them.
+  // Beyond SoCal 2024 survives only as a lineup page (Nocturnal and Beyond
+  // SoCal 2025 have since gained a fan timetable's set times). Escape, EDC
+  // Orlando and Dreamstate 2025 have complete official schedules
+  // (#368/#369/#371); a lineup page must never replace them.
   // Every other lineup edition is one registered as official_lineup_html in
   // editions.mjs (the 2010-2025 backfill); nothing else may be lineup_only.
-  const LINEUP_2025 = ["nocturnal-wonderland-2025"];
+  const LINEUP_2025 = ["beyond-wonderland-socal-2024"];
   const LINEUP_ALL = Object.keys(EDITIONS).filter(id => ["official_lineup_html", UNOFFICIAL_METHOD].includes(EDITIONS[id].method) && editions[id]).sort();
   for (const id of LINEUP_2025) ok(LINEUP_ALL.includes(id), `${id}: no longer a lineup edition`);
   ok(JSON.stringify(lineups.map(e => e.id).sort()) === JSON.stringify(LINEUP_ALL), `expected the lineup editions ${LINEUP_ALL.join(", ")}, found ${lineups.map(e => e.id).join(", ") || "none"}`);
@@ -2418,9 +2418,9 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     } else ok(led.chosen === led.considered.filter(c => c.valid && c.billings).at(-1)?.captureTimestamp, `${e.id}: the chosen capture is not the latest one that proves the edition`);
     ok(JSON.stringify(e.stages.map(s => s.name)) === JSON.stringify(led.stageOrder || []), `${e.id}: stages are not in the order the By Stage tab printed (${e.stages.map(s => s.name).join(", ")})`);
   }
-  const noc = editions["nocturnal-wonderland-2025"];
+  const noc = editions["beyond-wonderland-socal-2024"];
   if (noc) {
-    mustFail("a lineup edition gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0].id, start: "20:00", end: "21:00" }); }, noc, undefined, /no sets/);
+    mustFail("a lineup edition gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0]?.id ?? `${m.id}:main`, start: "20:00", end: "21:00" }); }, noc, undefined, /no sets/);
     mustFail("a lineup appearance gains a time", m => { m.artists[0].appearances[0].start = "20:00"; }, noc, undefined, /other than a day and a stage/);
     mustFail("a lineup appearance on a day the edition does not have", m => { m.artists[0].appearances[0].day = 3; }, noc, undefined, /not an edition day/);
     mustFail("a lineup appearance on an unknown stage", m => { m.artists[0].appearances[0].stageId = `${m.id}:nowhere`; }, noc, undefined, /unknown stage/);
@@ -2428,8 +2428,8 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     mustFail("a lineup artist removed", m => { m.artists.pop(); }, noc, undefined, /artists, locked/);
     mustFail("a lineup day's appearance removed", m => { const a = m.artists.find(x => x.appearances.some(y => y.day === 2)); a.appearances = a.appearances.filter(y => y.day !== 2); }, noc, undefined, /appearances per day/);
     mustFail("a lineup page promoted to a complete schedule", m => { m.completeness = "complete_schedule"; }, noc, undefined, /cannot make a complete_schedule/);
-    mustFail("a lineup capture from a non-official host", m => { m.provenance.captures[0].archivedUrl = "https://web.archive.org/web/20250912223717/https://www.clashfinder.com/s/nw2025/"; }, noc, undefined, /not an official/);
-    mustFail("a lineup capture from the wrong year", m => { m.provenance.captures[0].archivedUrl = m.provenance.captures[0].archivedUrl.replace("/web/2025", "/web/2024"); }, noc, undefined, /not from 2025/);
+    mustFail("a lineup capture from a non-official host", m => { m.provenance.captures[0].archivedUrl = "https://web.archive.org/web/20240325035054/https://www.clashfinder.com/s/bw2024/"; }, noc, undefined, /not an official/);
+    mustFail("a lineup capture from the wrong year", m => { m.provenance.captures[0].archivedUrl = m.provenance.captures[0].archivedUrl.replace("/web/2024", "/web/2023"); }, noc, undefined, /not from 2024/);
     mustFail("Special Guest back in a lineup", m => { m.artists.push({ id: `${m.id}:special-guest`, name: "Special Guest", key: "special-guest", performers: ["special-guest"], appearances: [{ day: 1 }] }); }, noc, undefined, /: dropped /);
   }
 
