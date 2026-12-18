@@ -1094,7 +1094,18 @@ function _HistProvenance({
         margin: 0,
         color: "var(--text-2)"
       }
-    }, "Lineup from ", from, ".", _s.scope === "partial" ? " It names only part of the lineup." : "", edition.undated ? " It prints no days, so acts are not split by day." : "", " Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out."), (p.cancelledDays || []).map(c => React.createElement("p", {
+    }, "Lineup from ", from, ".", _s.scope === "partial" ? " It names only part of the lineup." : "", edition.undated ? " It prints no days, so acts are not split by day." : "", " Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out."), timed && p.billedWithoutTime && (() => {
+      var b = p.billedWithoutTime,
+        ls = b.lineupSource || {},
+        lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+      return React.createElement("p", {
+        "data-billed-without-time": true,
+        style: {
+          margin: 0,
+          color: "var(--text-2)"
+        }
+      }, b.acts === 1 ? "One act" : `${b.acts} acts`, " on the lineup from ", lsite || "another source", " ", b.acts === 1 ? "is" : "are", " not on that timetable, so ", b.acts === 1 ? "it is" : "they are", " listed under “No set time found”.");
+    })(), (p.cancelledDays || []).map(c => React.createElement("p", {
       key: c.date,
       "data-cancelled-day": c.date,
       style: {
@@ -1122,7 +1133,29 @@ function _HistProvenance({
         fontSize: 13,
         color: "var(--text-2)"
       }
-    }, [_site, _s.published && `published ${day(_s.published)}`, _s.fetchedAt && `read ${day(_s.fetchedAt)}`].filter(Boolean).join(" · ")))));
+    }, [_site, _s.published && `published ${day(_s.published)}`, _s.fetchedAt && `read ${day(_s.fetchedAt)}`].filter(Boolean).join(" · "))), timed && p.billedWithoutTime?.lineupSource?.url && (() => {
+      var ls = p.billedWithoutTime.lineupSource,
+        lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+      return React.createElement("div", {
+        "data-lineup-source": true
+      }, React.createElement("div", {
+        style: {
+          fontSize: 13,
+          color: "var(--text-2)",
+          marginBottom: 4
+        }
+      }, "Lineup source"), React.createElement("a", {
+        href: ls.url,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        style: link
+      }, ls.title || lsite), React.createElement("div", {
+        style: {
+          fontSize: 13,
+          color: "var(--text-2)"
+        }
+      }, [lsite, ls.published && `published ${day(ls.published)}`, ls.fetchedAt && `read ${day(ls.fetchedAt)}`].filter(Boolean).join(" · ")));
+    })()));
   }
   return React.createElement(FieldSheet, {
     title: "About this schedule",
@@ -1718,7 +1751,7 @@ function _HistEdition({
     if (!e) return null;
     var artist = Object.fromEntries(e.artists.map(a => [a.id, a]));
     var stage = Object.fromEntries(e.stages.map(s => [s.id, s]));
-    var byTime = (a, b) => a.start == null || b.start == null ? 0 : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
+    var byTime = (a, b) => a.start == null || b.start == null ? (a.start == null) - (b.start == null) : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
     return {
       artist,
       stage,

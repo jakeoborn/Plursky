@@ -734,6 +734,14 @@ function _HistProvenance({ edition, onClose }) {
               Lineup from {from}.{s.scope === "partial" ? " It names only part of the lineup." : ""}{edition.undated ? " It prints no days, so acts are not split by day." : ""} Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out.
             </p>
           )}
+          {timed && p.billedWithoutTime && (() => {
+            const b = p.billedWithoutTime, ls = b.lineupSource || {}, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+            return (
+              <p data-billed-without-time style={{ margin: 0, color: "var(--text-2)" }}>
+                {b.acts === 1 ? "One act" : `${b.acts} acts`} on the lineup from {lsite || "another source"} {b.acts === 1 ? "is" : "are"} not on that timetable, so {b.acts === 1 ? "it is" : "they are"} listed under “No set time found”.
+              </p>
+            );
+          })()}
           {(p.cancelledDays || []).map(c => (
             <p key={c.date} data-cancelled-day={c.date} style={{ margin: 0, color: "var(--text-2)" }}>
               {c.weekday}, {day(c.date)} was cancelled ({c.reason}), so the acts billed for it are left out. <a href={c.source?.url} target="_blank" rel="noopener noreferrer" style={link}>{c.source?.publisher || c.source?.site}</a>{c.source?.published ? `, ${day(c.source.published)}` : ""}
@@ -744,6 +752,16 @@ function _HistProvenance({ edition, onClose }) {
             <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{s.title || site}</a>
             <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`, s.fetchedAt && `read ${day(s.fetchedAt)}`].filter(Boolean).join(" · ")}</div>
           </div>
+          {timed && p.billedWithoutTime?.lineupSource?.url && (() => {
+            const ls = p.billedWithoutTime.lineupSource, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+            return (
+              <div data-lineup-source>
+                <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Lineup source</div>
+                <a href={ls.url} target="_blank" rel="noopener noreferrer" style={link}>{ls.title || lsite}</a>
+                <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[lsite, ls.published && `published ${day(ls.published)}`, ls.fetchedAt && `read ${day(ls.fetchedAt)}`].filter(Boolean).join(" · ")}</div>
+              </div>
+            );
+          })()}
         </div>
       </FieldSheet>
     );
@@ -1137,8 +1155,8 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
     if (!e) return null;
     const artist = Object.fromEntries(e.artists.map(a => [a.id, a]));
     const stage = Object.fromEntries(e.stages.map(s => [s.id, s]));
-    // Untimed sets keep the order the page printed them in.
-    const byTime = (a, b) => a.start == null || b.start == null ? 0 : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
+    // Untimed sets keep the order the page printed them in, after any timed ones.
+    const byTime = (a, b) => a.start == null || b.start == null ? (a.start == null) - (b.start == null) : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
     return { artist, stage, byTime };
   }, [e]);
 
