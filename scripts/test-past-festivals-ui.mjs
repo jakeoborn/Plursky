@@ -243,7 +243,7 @@ try {
       await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
       ok(await page.locator('[data-edition-stamp]').getAttribute("aria-label") === "Lineup", `${lineup.id}'s stamp does not say Lineup`);
       // No set times, so no night's closer: past headliners may lead, said so.
-      ok(/^(?:Sized|Acts that headlined other festival years in Plursky lead\. The rest are sized) by how many of the [\d,]+ festival years in Plursky list each act\.$/.test(await page.locator(".hist-bill-note").textContent()), `${lineup.id}, a lineup-only year, claims headline slots lead its bill`);
+      ok(/^(?:Sized|Acts that headlined festivals in Plursky within two years of this one lead\. The rest are sized) by how many of the [\d,]+ festival years in Plursky list each act\.$/.test(await page.locator(".hist-bill-note").textContent()), `${lineup.id}, a lineup-only year, claims headline slots lead its bill`);
       ok(await page.getByText(/\d:\d\d [AP]M/).count() === 0, `${lineup.id}, a lineup-only year, shows a time`);
       await noSideScroll(`${lineup.id} cover`);
       await shot(`3c-${lineup.id}-lineup-cover`);

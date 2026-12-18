@@ -119,29 +119,36 @@ export function billOrder(x, y) {
 
 // A lineup-only year has no set times to read its headliners from, and sizing
 // by archive bookings alone led ACL 2010 with deadmau5 over The Strokes. Its
-// acts lead by how many festival years in Plursky gave them a headline slot
-// (the rule above), then by archive bookings: ACL 2010 opens The Strokes,
-// The Black Keys, deadmau5; Lollapalooza Argentina 2016 Mumford & Sons,
-// Eminem, Zedd. Uncapped: a cap of 2 let DJs booked 100 times outrank
-// six-time headliners.
+// acts lead instead by how many years, within NEAR of its own, gave them a
+// headline slot (the rule above) at any festival in Plursky, then archive
+// bookings. Near years only, so a band that grew into a headliner later
+// (Mumford & Sons, small at Lollapalooza 2010) doesn't lead its early bills;
+// one per year, so three sister festivals in one year count once. ACL 2010
+// opens deadmau5, The Strokes, The Black Keys; Lollapalooza 2010 The Strokes,
+// Arcade Fire, The Black Keys; Sziget 2022 RÜFÜS DU SOL, Dua Lipa, Calvin Harris.
+export const NEAR = 2;
 const soloKey = a => (a.performers && a.performers.length ? (a.performers.length === 1 ? a.performers[0] : null) : a.key || null);
-export function headCounts(editions) {
+// performer key → the years it played a headline slot, newest first.
+export function headYears(editions) {
   const out = new Map();
   for (const e of editions) {
     if (e.status === "canceled" || e.completeness === "lineup_only") continue;
-    const closers = nightClosers(e), seen = new Set();
+    const closers = nightClosers(e);
     for (const a of e.artists || []) {
       const k = soloKey(a), c = closers.get(a.id);
-      if (k && c && c.head && notAct(a.name) === false) seen.add(k);
+      if (!k || !c || !c.head || notAct(a.name)) continue;
+      if (!out.has(k)) out.set(k, new Set());
+      out.get(k).add(e.year);
     }
-    for (const k of seen) out.set(k, (out.get(k) || 0) + 1);
   }
-  return out;
+  return new Map([...out].map(([k, ys]) => [k, [...ys].sort((x, y) => y - x)]));
 }
+// How many of those years fall within NEAR of the year shown.
+export const headsNear = (years, year) => (years || []).filter(y => Math.abs(y - year) <= NEAR).length;
 
 // Programming that a schedule lists in a performer's slot but no one billed:
 // a surprise slot, a ceremony, a game, a festival's own bar or area. Kept in
 // the full schedule; never sized on a bill or a tile. Exact names only, so a
 // real act (Bingo Players, Ceremony, Silent Servant) is never caught.
-const NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|plug in performer showcase|special guest:.*)$/i;
+const NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
 export const notAct = name => NOT_ACTS.test(String(name || "").trim());

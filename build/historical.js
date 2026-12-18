@@ -550,7 +550,10 @@ function _histThisWeek(editions, today = new Date()) {
   var seen = new Set(),
     first = [],
     rest = [];
-  for (var e of hits) (seen.has(e.festivalName) ? rest : (seen.add(e.festivalName), first)).push(e);
+  for (var e of hits) {
+    var f = e.festivalId || e.festivalName;
+    (seen.has(f) ? rest : (seen.add(f), first)).push(e);
+  }
   return [...first, ...rest].slice(0, 12);
 }
 function _histShortRange(days) {
@@ -927,7 +930,7 @@ function _HistLibrary({
     className: "hist-browse"
   }, shown.length > 0 && React.createElement("p", {
     className: "np-mono hist-browse-note"
-  }, "Big names: headliners first, from the set times or other years, then the most-booked acts"), !shown.length && React.createElement("p", {
+  }, "Big names: each night's main-stage closers, or for a lineup, acts headlining festivals around then, then the most-booked acts"), !shown.length && React.createElement("p", {
     className: "np-body",
     style: {
       padding: "24px 0",
@@ -1402,11 +1405,11 @@ function _histReach(hist, a) {
   var keys = _histKeys(a);
   var n = Math.max(0, ...keys.map(k => hist.artists[k] && hist.artists[k].n || 0));
   var years = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].y : null;
-  var h = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].h || 0 : 0;
+  var heads = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].hy || [] : [];
   return {
     n,
     years,
-    h
+    heads
   };
 }
 function _histAlsoLine(years, year) {
@@ -1514,9 +1517,11 @@ function _histClosers(edition) {
   }
   return out;
 }
-var _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|plug in performer showcase|special guest:.*)$/i;
+var _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
 var _histNotAct = name => _HIST_NOT_ACTS.test(String(name || "").trim());
-function _histBill(edition, hist, lineupOnly) {
+var _HIST_NEAR = 2;
+var _histHeadsNear = (years, year) => (years || []).filter(y => Math.abs(y - year) <= _HIST_NEAR).length;
+function _histBill(edition, hist, lineupOnly, year) {
   if (!edition || !hist) return null;
   var closers = _histClosers(edition);
   var ranked = edition.artists.filter(a => _histKeys(a).length === 1 && !_histNotAct(a.name)).map(a => {
@@ -1526,7 +1531,7 @@ function _histBill(edition, hist, lineupOnly) {
       a,
       head: c && c.head ? 1 : 0,
       stage: c ? c.stage : 0,
-      h: lineupOnly ? r.h : 0,
+      h: lineupOnly ? _histHeadsNear(r.heads, year) : 0,
       n: r.n,
       here: (r.years || []).length
     };
@@ -1557,7 +1562,7 @@ function _HistCover({
   var no = order.findIndex(e => e.id === meta.id) + 1;
   var range = _histDateRange(meta.days);
   var stats = [meta.days.length > 1 && [meta.days.length, "Days"], meta.counts.stages > 0 && [meta.counts.stages, meta.counts.stages === 1 ? "Stage" : "Stages"], lineupOnly || !meta.counts.sets ? [meta.counts.artists, "Acts"] : [meta.counts.sets, "Sets"]].filter(Boolean);
-  var bill = _histBill(edition, hist, lineupOnly);
+  var bill = _histBill(edition, hist, lineupOnly, meta.year);
   var name = a => a.name;
   var barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
   return React.createElement("div", {
@@ -1619,7 +1624,7 @@ function _HistCover({
     className: "np-mono hist-bill-more"
   }, "+ ", bill.more.toLocaleString("en-US"), " more below"), React.createElement("p", {
     className: "hist-bill-note"
-  }, bill.byNight ? "The acts that closed each night on the biggest stages lead. The rest are sized" : bill.byHeads ? "Acts that headlined other festival years in Plursky lead. The rest are sized" : "Sized", " by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
+  }, bill.byNight ? "The acts that closed each night on the biggest stages lead. The rest are sized" : bill.byHeads ? "Acts that headlined festivals in Plursky within two years of this one lead. The rest are sized" : "Sized", " by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
     className: "hist-bill-most",
     "data-edition-most": true
   }, React.createElement("span", {

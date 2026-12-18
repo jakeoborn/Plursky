@@ -6,14 +6,14 @@
 // Writes data/historical/history/<festivalId>.json:
 //   { festivalId, years: [2026, 2025, …],
 //     artists: { <performer key>: { y: [years at this festival], n: bookings in the whole archive,
-//                                   h: years it played a headline slot, archive-wide (left out when 0) } } }
+//                                   hy: years it played a headline slot at any festival (left out when none) } } }
 //
 // The past-edition page reads it for two things only: the "Also here" years
 // under each act (y, other years of the same festival that Plursky holds), and
 // how large an act is set on the year's poster bill (n, how many editions
 // across every festival in the archive list that performer). Both are counts
-// of what the archive holds, never a claim about a debut or a headline slot:
-// many years are partial lineups. h (headline slots read from set times, see
+// of what the archive holds, never a claim about a debut: many years are
+// partial lineups. hy (headline slots read from set times, see
 // night-closers.mjs) leads a lineup-only year's bill, where no set times say
 // who closed the night. Generated, so a hand edit fails --check.
 // build-editions.mjs runs this after it writes the editions, so a new year
@@ -22,7 +22,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, unlinkSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { headCounts } from "./night-closers.mjs";
+import { headYears } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -45,11 +45,11 @@ export function buildHistory(editions) {
     }
     for (const k of seen) total.set(k, (total.get(k) || 0) + 1);
   }
-  const heads = headCounts(editions);
+  const heads = headYears(editions);
   const out = {};
   for (const [fid, f] of [...byFest].sort((a, b) => a[0].localeCompare(b[0]))) {
     const artists = {};
-    for (const k of [...f.keys.keys()].sort()) artists[k] = { y: [...f.keys.get(k)].sort((a, b) => b - a), n: total.get(k), ...(heads.get(k) && { h: heads.get(k) }) };
+    for (const k of [...f.keys.keys()].sort()) artists[k] = { y: [...f.keys.get(k)].sort((a, b) => b - a), n: total.get(k), ...(heads.has(k) && { hy: heads.get(k) }) };
     out[fid] = { festivalId: fid, years: [...f.years].sort((a, b) => b - a), artists };
   }
   return out;
