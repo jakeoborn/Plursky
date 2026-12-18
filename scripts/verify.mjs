@@ -2480,6 +2480,20 @@ for (const [script, label] of [
   }
 }
 
+// ── 1z-a2a. setlist 404s: only setlist.fm's own empty is cached ─────────────
+// A missing or unavailable proxy route is a 404 too; it stays retryable.
+{
+  console.log("▸ setlist 404 gate — upstream no-result cached, route-missing retryable");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-setlist-404.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`setlist 404 regression failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-a2b. Apple Music playlists use credited songs only ─────────────────
 // The real createAppleMusicPlaylist against a stubbed Apple API: a song is
 // used only when the catalog credits the act (or the moment's artist and
