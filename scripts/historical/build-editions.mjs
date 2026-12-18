@@ -21,6 +21,7 @@ import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
+import { nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -190,11 +191,11 @@ export function liveSourceOf(pv) {
   return { official: s.official === true, site };
 }
 
-// A tile's top line in the Past Festivals grid: up to three solo acts, most
-// booked across the whole archive first, ties by years at this festival,
-// then name — the same order as the top of the year poster's bill
-// (_histBill in historical.jsx), so the tile and its cover agree. A count of
-// what the archive holds, never a headline claim.
+// A tile's top line in the Past Festivals grid: up to three solo acts,
+// headline slots first (night-closers.mjs: headline-length closing sets, main
+// stage first), then most booked across the whole archive, ties by
+// years at this festival, then name — the same order as the top of the year
+// poster's bill (_histBill in historical.jsx), so the tile and its cover agree.
 export function topActs(editions) {
   const keysOf = a => (a.performers && a.performers.length ? a.performers : a.key ? [a.key] : []);
   const total = new Map(), here = new Map();      // performer key → editions listing it; festivalId|key → years
@@ -209,13 +210,14 @@ export function topActs(editions) {
       here.get(hk).add(e.year);
     }
   }
-  const out = new Map();
+  const out = new Map(), heads = headYears(editions);
   for (const e of editions.filter(listedEdition)) {
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
-    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1).map(a => {
-      const k = keysOf(a)[0];
-      return { name: a.name, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
-    }).filter(x => x.n > 0).sort((x, y) => y.n - x.n || y.here - x.here || x.name.localeCompare(y.name));
+    const closers = nightClosers(e), lineupOnly = e.completeness === "lineup_only";
+    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1 && !notAct(a.name)).map(a => {
+      const k = keysOf(a)[0], c = closers.get(a.id);
+      return { name: a.name, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, h: lineupOnly ? headsNear(heads.get(k), e.year) : 0, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
+    }).filter(x => x.n > 0).sort(billOrder);
     out.set(e.id, ranked.slice(0, 3).map(x => x.name));
   }
   return out;

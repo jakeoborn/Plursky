@@ -151,9 +151,10 @@ function writeFestivalView(festivalId, patch) {
 function _landingFestivalState(entry, now, plus) {
   var phase = typeof _festivalPhase === "function" ? _festivalPhase(entry, now) : "upcoming";
   if (!entry.available && !entry.previewOnly) return {
-    label: "Not open yet",
+    label: "Lineup soon",
     tone: "muted",
     locked: true,
+    preview: true,
     chip: "neutral"
   };
   if (!entry.available && entry.previewOnly) {
@@ -319,7 +320,19 @@ function _festivalMonthKey(entry) {
   var s = w && w.startMs || entry?.config?.startMs;
   if (!s) return null;
   var d = new Date(s);
-  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+  var y = d.getUTCFullYear(),
+    m = d.getUTCMonth();
+  var printed = _MONTH_SHORT.indexOf((String(entry?.config?.dates || "").match(/^([A-Z][a-z]{2})\b/) || [])[1]);
+  if (printed >= 0 && printed !== m) {
+    if (printed === 11 && m === 0) {
+      y -= 1;
+      m = 11;
+    } else if (printed === 0 && m === 11) {
+      y += 1;
+      m = 0;
+    } else if (Math.abs(printed - m) === 1) m = printed;
+  }
+  return `${y}-${String(m + 1).padStart(2, "0")}`;
 }
 var _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 function LandingFinder({
@@ -511,6 +524,18 @@ function _landingCountdownTarget(ordered, savedIds, now, plus) {
     kind: "next"
   } : null;
 }
+function landingOpenFestivalPage(id) {
+  if (!/^[a-z0-9-]+$/.test(String(id || ""))) return;
+  var native = !!window.Capacitor?.isNativePlatform?.();
+  if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");else window.location.assign(`/f/${id}/`);
+}
+function landingKeepDates(dates, name) {
+  var s = String(dates);
+  var years = s.match(/\b20\d\d\b/g) || [];
+  var tail = s.match(/,\s*(20\d\d)\s*$/);
+  if (years.length === 1 && tail && new RegExp(`\\b${tail[1]}\\s*$`).test(String(name || ""))) s = s.slice(0, tail.index);
+  return s.replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2").replace(/ – /g, "\u00a0\u2013 ").replace(/–/g, "\u2060\u2013\u2060");
+}
 function _LandingFestivalCard({
   entry,
   saved,
@@ -522,15 +547,15 @@ function _LandingFestivalCard({
   var now = Date.now();
   var st = _landingFestivalState(entry, now, plus);
   var c = entry.config;
-  var dead = st.locked && !st.upsell;
+  var dead = st.locked && !st.upsell && !st.preview;
   return React.createElement("button", {
     onClick: () => {
-      if (st.upsell) onUpsell?.(c.id, entry);else if (!st.locked) onEnter(c.id);
+      if (st.upsell) onUpsell?.(c.id, entry);else if (st.preview) landingOpenFestivalPage(c.id);else if (!st.locked) onEnter(c.id);
     },
     disabled: dead,
     "data-landing-row": c.id,
     className: "lp-row",
-    "aria-label": `${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`,
+    "aria-label": `${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${st.preview ? " Opens its festival page." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`,
     style: {
       width: "100%",
       display: "flex",
@@ -576,7 +601,7 @@ function _LandingFestivalCard({
       lineHeight: 1.29,
       fontWeight: 600,
       minWidth: 0,
-      color: st.locked ? "var(--ink-2)" : undefined
+      color: dead || st.upsell ? "var(--ink-2)" : undefined
     }
   }, c.name), saved && React.createElement("span", {
     "aria-hidden": "true",
@@ -595,7 +620,7 @@ function _LandingFestivalCard({
       color: "var(--text-2)",
       minWidth: 0
     }
-  }, c.location, c.dates ? " · " : "", c.dates || null), memoryCount > 0 && React.createElement("div", {
+  }, c.location, c.dates ? " · " : "", c.dates ? landingKeepDates(c.dates, c.name) : null), memoryCount > 0 && React.createElement("div", {
     style: {
       marginTop: 2,
       fontSize: 13,
@@ -1285,7 +1310,28 @@ function GeneralLandingScreen({
     className: "lp-rows"
   }, rowsFor(g))))), React.createElement("footer", {
     className: "np-foot lp-foot"
-  }, React.createElement("span", {
+  }, React.createElement("nav", {
+    className: "lp-links",
+    "aria-label": "About Plursky"
+  }, React.createElement("a", {
+    href: "https://plursky.com/welcome/",
+    target: "_blank",
+    rel: "noopener"
+  }, "Festival guides"), !window.Capacitor?.isNativePlatform?.() && React.createElement("a", {
+    href: typeof PLURSKY_APP_STORE_URL === "string" ? PLURSKY_APP_STORE_URL : "https://apps.apple.com/us/app/plursky-live/id6768888507",
+    target: "_blank",
+    rel: "noopener"
+  }, "iPhone app"), React.createElement("a", {
+    href: "https://plursky.com/privacy",
+    target: "_blank",
+    rel: "noopener noreferrer"
+  }, "Privacy"), React.createElement("a", {
+    href: "https://plursky.com/terms",
+    target: "_blank",
+    rel: "noopener noreferrer"
+  }, "Terms"), React.createElement("a", {
+    href: "mailto:hello@plursky.com"
+  }, "Contact")), React.createElement("span", {
     className: "np-mono"
   }, "Plursky · every festival, one look"), React.createElement("span", {
     className: "np-barcode",
@@ -1391,52 +1437,17 @@ function FestivalSaveRow({
     setSaved(isFestivalSaved(festivalId));
   }, [festivalId]);
   var label = saved ? `Saved — ${name || "this festival"} is on your home screen` : `Save ${name || "this festival"} to your home screen`;
-  return React.createElement("button", {
+  return React.createElement(MeRow, {
     onClick: () => {
       toggleSavedFestival(festivalId);
       setSaved(isFestivalSaved(festivalId));
     },
     "aria-pressed": saved,
     "aria-label": label,
-    className: "duo-card",
-    style: {
-      width: "100%",
-      minHeight: 52,
-      marginBottom: 14,
-      padding: "10px 16px",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      border: "none",
-      color: "var(--ink)",
-      cursor: "pointer",
-      textAlign: "left",
-      fontFamily: "inherit"
-    }
-  }, React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      fontSize: 16,
-      color: saved ? "var(--signal-ink)" : "var(--text-2)"
-    }
-  }, saved ? "★" : "☆"), React.createElement("span", {
-    style: {
-      flex: 1,
-      minWidth: 0,
-      display: "flex",
-      flexDirection: "column"
-    }
-  }, React.createElement("span", {
-    style: {
-      fontSize: 15,
-      lineHeight: 1.33,
-      fontWeight: 600
-    }
-  }, saved ? "Saved" : "Save this festival"), React.createElement("span", {
-    style: {
-      fontSize: 13,
-      lineHeight: 1.38,
-      color: "var(--text-2)"
-    }
-  }, saved ? "Tap to remove" : "Keep it on your home screen")));
+    icon: saved ? "starFill" : "star",
+    accent: saved,
+    chevron: false,
+    title: saved ? "Saved" : "Save this festival",
+    sub: saved ? "Tap to remove" : "Keep it on your home screen"
+  });
 }

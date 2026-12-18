@@ -366,8 +366,13 @@ function _histThisWeek(editions, today = new Date()) {
   const doy = (mo, d) => Math.round((Date.UTC(2001, mo, d) - Date.UTC(2001, 0, 1)) / 864e5);
   const t = doy(today.getMonth(), today.getDate());
   const near = ymd => { const n = doy(+ymd.slice(5, 7) - 1, +ymd.slice(8, 10)); const d = Math.abs(n - t); return Math.min(d, 365 - d) <= 3; };
-  return editions.filter(e => e.year < today.getFullYear() && (e.days || []).some(d => d.date && near(d.date)))
-    .sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName)).slice(0, 12);
+  const hits = editions.filter(e => e.year < today.getFullYear() && (e.days || []).some(d => d.date && near(d.date)))
+    .sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName));
+  // One year per festival first (its latest), then the earlier years, so a
+  // single festival with many archived Decembers doesn't fill the row.
+  const seen = new Set(), first = [], rest = [];
+  for (const e of hits) { const f = e.festivalId || e.festivalName; (seen.has(f) ? rest : (seen.add(f), first)).push(e); }
+  return [...first, ...rest].slice(0, 12);
 }
 
 // A tile's date: "Oct 4–13" with the year left to its section.
@@ -613,7 +618,7 @@ function _HistLibrary({ state, setState }) {
                   )}
                 </div>
                 <div className="hist-browse">
-                  {shown.length > 0 && <p className="np-mono hist-browse-note">Big names: each year's three most-booked acts in Plursky</p>}
+                  {shown.length > 0 && <p className="np-mono hist-browse-note">Big names: each night's main-stage closers, or for a lineup, acts headlining festivals around then, then the most-booked acts</p>}
                   {!shown.length && <p className="np-body" style={{ padding: "24px 0", color: "var(--np-ink-2)" }}>{q.trim() ? <>No festival years match “{q.trim()}”.</> : "No festival years in this filter."}</p>}
                   {years.map(y => {
                     const row = shown.filter(e => e.year === y).sort((a, b) => a.festivalName.localeCompare(b.festivalName));
@@ -889,7 +894,8 @@ function _HistCalendarYear({ id, back }) {
 // Each past edition opens as a poster in the Home print's language (paper,
 // ink rules, Sora display caps, the stamp and the fold), so a year reads as
 // an event, not a spreadsheet. Everything on it is a count of what the
-// library holds: the dates and totals from the edition, the bill sized by
+// library holds: the dates and totals from the edition, the bill led by the
+// acts that closed each night (_histClosers) and then sized by
 // how many festival years in the whole archive list each act (history/
 // <festivalId>.json, built by scripts/historical/build-artist-history.mjs),
 // and the ribbon of this festival's years. Nothing claims a headline slot or
@@ -908,7 +914,8 @@ function _histReach(hist, a) {
   const keys = _histKeys(a);
   const n = Math.max(0, ...keys.map(k => (hist.artists[k] && hist.artists[k].n) || 0));
   const years = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].y : null;
-  return { n, years };
+  const heads = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].hy || [] : [];
+  return { n, years, heads };
 }
 
 // "Also here 2013 · 2015 · 2019", or past four years "Also here 11 other
@@ -920,21 +927,106 @@ function _histAlsoLine(years, year) {
   return `Also here ${other.length} other years · ${Math.min(...other)}–${Math.max(...other)}`;
 }
 
-// The bill: up to 21 solo acts in three sizes (3, 6, 12), most-booked first, ties
-// by years at this festival, then name. A thin lineup keeps every act.
-function _histBill(edition, hist) {
+// Which acts closed a night, from the set times (2026-12-16). Plursky holds no
+// billing tiers, and sizing by archive bookings alone put DJs who play every
+// dance festival above a rock festival's headliners. A set closes a night when
+// it is the last to start on its stage that day and starts within two hours of
+// that day's last start; it is a headline slot when it also runs 1.35 times its
+// stage's median set length on a stage with changeovers (a median gap of 10
+// minutes or more, as a band stage has; a back-to-back DJ stage's long sunrise
+// set is not a headliner's), and a set starting after midnight is an
+// after-hours slot. No end time counts as 90 minutes. A stage with headline
+// slots on fewer than half the nights (a one-off closing party) lifts no one,
+// and stage sizes the rest (headline sets' average length ×100, then the
+// changeover), so the main stage's headliners lead. The same rule
+// as scripts/historical/night-closers.mjs, which ranks the tiles.
+function _histClosers(edition) {
+  const out = new Map();
+  if (!edition || !edition.sets) return out;
+  // A blank time is no time ("" would read as midnight).
+  const at = t => /^\d{1,2}:\d{2}/.test(t || "") ? _histMinutes(t, edition.rolloverHour) : null;
+  const rows = [];
+  for (const s of edition.sets) {
+    const st = at(s.start);
+    if (st == null) continue;
+    let en = s.end ? at(s.end) : null;
+    if (en != null && en <= st) en += 1440;
+    rows.push({ s, st, en });
+  }
+  const lastOn = new Map(), lastDay = new Map(), lens = new Map();
+  for (const { s, st, en } of rows) {
+    const k = `${s.day}|${s.stageId}`;
+    lastOn.set(k, Math.max(lastOn.has(k) ? lastOn.get(k) : -Infinity, st));
+    lastDay.set(s.day, Math.max(lastDay.has(s.day) ? lastDay.get(s.day) : -Infinity, st));
+    if (en != null) { if (!lens.has(s.stageId)) lens.set(s.stageId, []); lens.get(s.stageId).push(en - st); }
+  }
+  const median = xs => { const v = [...xs].sort((a, b) => a - b), i = v.length >> 1; return v.length % 2 ? v[i] : (v[i - 1] + v[i]) / 2; };
+  const byStageDay = new Map(), gaps = new Map();
+  for (const r of rows) { const k = `${r.s.day}|${r.s.stageId}`; if (!byStageDay.has(k)) byStageDay.set(k, []); byStageDay.get(k).push(r); }
+  for (const list of byStageDay.values()) {
+    list.sort((a, b) => a.st - b.st);
+    for (let i = 1; i < list.length; i++) {
+      if (list[i - 1].en == null) continue;
+      const id = list[i].s.stageId;
+      if (!gaps.has(id)) gaps.set(id, []);
+      gaps.get(id).push(list[i].st - list[i - 1].en);
+    }
+  }
+  const slots = [], headLens = new Map();
+  for (const { s, st, en } of rows) {
+    if (st !== lastOn.get(`${s.day}|${s.stageId}`) || st < lastDay.get(s.day) - 120) continue;
+    const usual = lens.has(s.stageId) ? median(lens.get(s.stageId)) : 0;
+    const changeover = gaps.has(s.stageId) ? median(gaps.get(s.stageId)) : 0;
+    const len = en != null ? en - st : 90;
+    const head = st < 1440 && usual > 0 && changeover >= 10 && len / usual >= 1.35;
+    if (head) { if (!headLens.has(s.stageId)) headLens.set(s.stageId, []); headLens.get(s.stageId).push(len); }
+    slots.push({ s, head, changeover });
+  }
+  // A headline stage has a headline slot on at least half the nights; then
+  // its headline slots' average length ×100, plus its changeover.
+  const nights = lastDay.size;
+  const size = (id, changeover) => {
+    const ls = headLens.get(id) || [];
+    if (ls.length * 2 < nights) return 0;
+    return Math.min(9999, Math.round(ls.reduce((x, y) => x + y, 0) / ls.length)) * 100 + Math.min(99, Math.round(changeover));
+  };
+  for (const { s, head: slot, changeover } of slots) {
+    const stage = slot ? size(s.stageId, changeover) : 0, head = stage > 0;
+    const was = out.get(s.artistId) || { head: false, stage: 0 };
+    out.set(s.artistId, { head: head || was.head, stage: Math.max(was.stage, stage) });
+  }
+  return out;
+}
+
+// Lineup rows that are not acts: placeholders and festival attractions
+// ("Donavan's Yard", a bingo tent). Mirrors NOT_ACTS in
+// scripts/historical/night-closers.mjs; keep the two in step.
+const _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
+const _histNotAct = name => _HIST_NOT_ACTS.test(String(name || "").trim());
+// A lineup-only year has no set times to say who closed the night, so acts
+// lead by how many years within two of it gave them a headline slot at any
+// festival (hy in the history file; NEAR and headsNear in night-closers.mjs).
+const _HIST_NEAR = 2;
+const _histHeadsNear = (years, year) => (years || []).filter(y => Math.abs(y - year) <= _HIST_NEAR).length;
+
+// The bill: up to 21 solo acts in three sizes (3, 6, 12). Headline slots lead
+// (main stage first); in a lineup-only year, acts that headlined other years;
+// then most-booked across the archive, ties by years at this festival, then
+// name. A thin lineup keeps every act.
+function _histBill(edition, hist, lineupOnly, year) {
   if (!edition || !hist) return null;
+  const closers = _histClosers(edition);
   // Solo acts only: a pairing ("A B2B B") would be sized by its bigger name
   // and print that name twice. Pairings stay in the full list below.
-  const ranked = edition.artists.filter(a => _histKeys(a).length === 1).map(a => {
-    const r = _histReach(hist, a);
-    return { a, n: r.n, here: (r.years || []).length };
+  const ranked = edition.artists.filter(a => _histKeys(a).length === 1 && !_histNotAct(a.name)).map(a => {
+    const r = _histReach(hist, a), c = closers.get(a.id);
+    return { a, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, h: lineupOnly ? _histHeadsNear(r.heads, year) : 0, n: r.n, here: (r.years || []).length };
   }).filter(x => x.n > 0)
-    .sort((x, y) => y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
+    .sort((x, y) => (y.head - x.head) || (y.stage - x.stage) || (y.h - x.h) || y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
   if (!ranked.length) return null;
   const top = ranked.slice(0, 21);
   const most = ranked.reduce((m, x) => (x.here > (m ? m.here : 0) ? x : m), null);
-  return { xl: top.slice(0, 3), l: top.slice(3, 9), m: top.slice(9, 21), more: edition.artists.length - top.length, most };
+  return { xl: top.slice(0, 3), l: top.slice(3, 9), m: top.slice(9, 21), more: edition.artists.length - top.length, most, byNight: ranked.some(x => x.head), byHeads: ranked.some(x => x.h > 0) };
 }
 
 function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
@@ -947,7 +1039,7 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
     meta.counts.stages > 0 && [meta.counts.stages, meta.counts.stages === 1 ? "Stage" : "Stages"],
     lineupOnly || !meta.counts.sets ? [meta.counts.artists, "Acts"] : [meta.counts.sets, "Sets"],
   ].filter(Boolean);
-  const bill = _histBill(edition, hist);
+  const bill = _histBill(edition, hist, lineupOnly, meta.year);
   const name = a => a.name;
   const barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
   return (
@@ -977,7 +1069,7 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
             {bill.l.length > 0 && <p className="hist-bill-l">{bill.l.map((x, i) => <React.Fragment key={x.a.id}>{i > 0 && <i aria-hidden="true"> / </i>}<span>{name(x.a)}</span></React.Fragment>)}</p>}
             {bill.m.length > 0 && <p className="hist-bill-m">{bill.m.map((x, i) => <React.Fragment key={x.a.id}>{i > 0 && <i aria-hidden="true"> · </i>}<span>{name(x.a)}</span></React.Fragment>)}</p>}
             {bill.more > 0 && <p className="np-mono hist-bill-more">+ {bill.more.toLocaleString("en-US")} more below</p>}
-            <p className="hist-bill-note">Sized by how many of the {archiveSize.toLocaleString("en-US")} festival years in Plursky list each act.</p>
+            <p className="hist-bill-note">{bill.byNight ? "The acts that closed each night on the biggest stages lead. The rest are sized" : bill.byHeads ? "Acts that headlined festivals in Plursky within two years of this one lead. The rest are sized" : "Sized"} by how many of the {archiveSize.toLocaleString("en-US")} festival years in Plursky list each act.</p>
             {bill.most && bill.most.here >= 3 && years.length >= 3 && (
               <p className="hist-bill-most" data-edition-most>
                 <span className="np-mono">Most years here</span>
