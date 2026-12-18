@@ -55,6 +55,10 @@ try {
       otherPage:run({...late,tracklistUrl:'https://example.test/another-recording'},startMs+15*MIN),
       nearCue:run(late,startMs+7*MIN+10*MIN-5000),
       before:run(late,startMs+5*MIN),
+      // The set went on 2 minutes EARLY: a photo 1 minute before the scheduled
+      // start is 1 minute into the recording. Before the fix this was null.
+      early:run({...late,wallZeroMs:startMs-2*MIN},startMs-1*MIN),
+      earlyNoClock:run(null,startMs-1*MIN),
       label:_songConfidenceLabel('synced'),
       activeHasNoClock:!(window.FESTIVAL_CONFIG.setClocks&&window.FESTIVAL_CONFIG.setClocks[a.id]),
     };
@@ -62,14 +66,15 @@ try {
     return out;
   },{FEST,TL,MIN});
   await browser.close();
-  const want={none:['Ten','likely'],synced:['Opener','synced'],otherPage:['Ten','likely'],nearCue:['Opener','likely'],before:['Opener','likely']};
+  const want={none:['Ten','likely'],synced:['Opener','synced'],otherPage:['Ten','likely'],nearCue:['Opener','likely'],before:['Opener','likely'],early:['Opener','synced']};
   const problems=[];
   for(const [k,[song,conf]] of Object.entries(want)){
     const g=r[k];
     if(!g||g.song!==song||g.confidence!==conf)problems.push(`${k}: got ${JSON.stringify(g)}, expected ${song} / ${conf}`);
   }
+  if(r.earlyNoClock!==null)problems.push(`earlyNoClock: got ${JSON.stringify(r.earlyNoClock)}, expected null (no clock, before the scheduled start)`);
   if(r.label!=='SYNCED')problems.push(`label for "synced" reads ${r.label}, must read SYNCED`);
   if(!r.activeHasNoClock)problems.push('the clock leaked into the ACTIVE festival config');
   if(problems.length){console.error(`✗ set clock [${r.artist}]:\n  `+problems.join('\n  '));process.exit(1);}
-  console.log(`✓ set clock: a measured clock re-places cues (SYNCED), and it is ignored for another recording, near a cue, before 0:00 and when absent (5 cases, ${r.artist})`);
+  console.log(`✓ set clock: a measured clock re-places cues (SYNCED), and it is ignored for another recording, near a cue, before 0:00 and when absent (7 cases, ${r.artist})`);
 } finally {server.kill('SIGTERM');}

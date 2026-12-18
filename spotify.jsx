@@ -2382,7 +2382,11 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   const photoMs = _festWallClockMs(photoTakenAt, CFG);
   if (isNaN(photoMs)) return null;
   const elapsedMs = photoMs - setStartMs;
-  if (elapsedMs < 0) return null;
+  // Before the SCHEDULED start there is nothing to estimate, unless a measured
+  // clock says the set had already begun (sets do start early): that case is
+  // decided inside the tracklist branch, so the guard waits for it.
+  const clockApplies = !!(CFG.setClocks?.[artist.id] && CFG.setClocks[artist.id].tracklistUrl === trackData.url);
+  if (elapsedMs < 0 && !clockApplies) return null;
 
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
     const tracks = trackData.tracks;
@@ -2410,11 +2414,13 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
                  url: trackData.url, posMs: pos };
       }
     }
+    if (elapsedMs < 0) return null;
     // A cue position measured from the SCHEDULED start: sets run late, so this
     // is a good guess, never a confirmed song.
     return { song: show(tracks[cueAt(elapsedMs)]), source: "1001tracklists", confidence: "likely", url: trackData.url };
   }
 
+  if (elapsedMs < 0) return null;
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {
     const setEndMs = _wallMs(dm, artist.end, CFG.tz);
     if (setEndMs == null) return null;

@@ -3362,7 +3362,8 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   var photoMs = _festWallClockMs(photoTakenAt, CFG);
   if (isNaN(photoMs)) return null;
   var elapsedMs = photoMs - setStartMs;
-  if (elapsedMs < 0) return null;
+  var clockApplies = !!(CFG.setClocks?.[artist.id] && CFG.setClocks[artist.id].tracklistUrl === trackData.url);
+  if (elapsedMs < 0 && !clockApplies) return null;
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
     var tracks = trackData.tracks;
     var cueAt = ms => {
@@ -3389,6 +3390,7 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
         };
       }
     }
+    if (elapsedMs < 0) return null;
     return {
       song: show(tracks[cueAt(elapsedMs)]),
       source: "1001tracklists",
@@ -3396,6 +3398,7 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
       url: trackData.url
     };
   }
+  if (elapsedMs < 0) return null;
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {
     var setEndMs = _wallMs(dm, artist.end, CFG.tz);
     if (setEndMs == null) return null;
