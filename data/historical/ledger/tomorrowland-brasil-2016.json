@@ -1,25 +1,24 @@
 {
   "id": "tomorrowland-brasil-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "itu.com.br",
-    "url": "https://www.itu.com.br/entretenimento/noticia/tomorrowland-brasil-divulga-line-up-completo-para-a-edicao-2016-20160301",
-    "title": "Tomorrowland Brasil divulga line up completo para a edição 2016",
-    "publisher": "Itu.com.br",
-    "published": "2016-03-01",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/tomorrowland-brasil-2016",
+    "title": "Tomorrowland Brasil 2016 Set Times & Lineup — April 21 - 23, 2016 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "088cbf07a5d08b9d3a0d62bf1608c8fe0af4c7c3b51ad2214fd70467ce6b2e65",
-    "bytes": 4984
+    "sha256": "f97c4f610af8f348b0b46f401f2114c82d0e7adc368134872e7252d11afce175",
+    "bytes": 21344
   },
   "printed": {
     "days": {
-      "1": "Dia 21 de abril (quinta-feira)",
-      "2": "Dia 22 de abril (sexta-feira)",
-      "3": "Dia 23 de abril (sábado)"
+      "1": "Thursday, April 21",
+      "2": "Friday, April 22",
+      "3": "Saturday, April 23"
     }
   },
   "datesFrom": {
@@ -31,14 +30,70 @@
     "evidence": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Tomorrowland_Brasil&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-10-25T22:56:10Z rev 73292673"
   },
-  "note": "The local news site's copy of the lineup as announced on 1 March 2016, split by day in alphabetical order with no stages; names run together in one paragraph per day and are split here at each act. Featured MCs printed in brackets (DJ Marky and Patife, each feat. Stamina MC) are kept as Stamina MC's own billing, which the day also lists alone; one garbled name printed as \"L_Cio\" is left out. Spellings are kept as printed (Sickddlliz, Armin Van Buuren). Exa reports the page date as 3 January 2016, a day-month swap of the printed 1 March.",
-  "spellings": {
-    "Aka Aka Feat. Thalstroem": "Aka Aka Feat Thalstroem"
+  "note": "148 sets on 14 stages (ALOK presents Brazilian Bass, DJ Marky and Friends, Diynamic, Ferry Corsten pr. Full On, Fusion Pool Stage, Luv n' Beats, Mainstage, Protocol Records hosted by Green Valley, Psytrance, Q-Dance, Smash The House, Super You & Me, V Sessions hosted by Anzu, Warung); per day {1: 47, 2: 54, 3: 47}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "itu.com.br",
+        "url": "https://www.itu.com.br/entretenimento/noticia/tomorrowland-brasil-divulga-line-up-completo-para-a-edicao-2016-20160301",
+        "title": "Tomorrowland Brasil divulga line up completo para a edição 2016",
+        "publisher": "Itu.com.br",
+        "published": "2016-03-01",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "088cbf07a5d08b9d3a0d62bf1608c8fe0af4c7c3b51ad2214fd70467ce6b2e65",
+        "bytes": 4984
+      },
+      "dates": "2016-04-21..2016-04-23",
+      "sheetSha256": "71ceb3c6d6d2647a7b51e46aa173eb648690f770cdfbc769e231d3145422995e"
+    },
+    "acts": [
+      {
+        "billing": "Sickddlliz",
+        "day": 1
+      },
+      {
+        "billing": "Mc Stretch",
+        "day": 1
+      },
+      {
+        "billing": "Mc Villain",
+        "day": 1
+      },
+      {
+        "billing": "Smash The House Family",
+        "day": 2
+      },
+      {
+        "billing": "Stamina Mc",
+        "day": 3
+      }
+    ]
   },
   "verified": {
-    "billings": 135,
-    "inSourceText": true
+    "billings": 134,
+    "inSourceText": true,
+    "sets": 148
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ferry Corsten pr. Full On",
+    "Fusion Pool Stage",
+    "Mainstage",
+    "Q-Dance",
+    "Super You & Me",
+    "Warung",
+    "ALOK presents Brazilian Bass",
+    "Protocol Records hosted by Green Valley",
+    "Psytrance",
+    "Smash The House",
+    "DJ Marky and Friends",
+    "Diynamic",
+    "Luv n' Beats",
+    "V Sessions hosted by Anzu",
+    "No set time found"
+  ],
   "dropped": []
 }

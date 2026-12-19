@@ -2956,7 +2956,7 @@ function NpSaveTool() {
   if (!can) return null;
   const name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return (
-    <NpTool label={saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`}
+    <NpTool label={saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`}
       pressed={saved} onClick={() => { toggleSavedFestival(id); setSaved(isFestivalSaved(id)); }}>
       <svg data-np-save={saved ? "on" : "off"} width="22" height="22" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"/></svg>
     </NpTool>

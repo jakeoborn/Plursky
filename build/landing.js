@@ -1436,7 +1436,7 @@ function FestivalSaveRow({
   React.useEffect(() => {
     setSaved(isFestivalSaved(festivalId));
   }, [festivalId]);
-  var label = saved ? `Saved — ${name || "this festival"} is on your home screen` : `Save ${name || "this festival"} to your home screen`;
+  var label = saved ? `Saved: ${name || "this festival"} is in your saved festivals` : `Save ${name || "this festival"} to your saved festivals`;
   return React.createElement(MeRow, {
     onClick: () => {
       toggleSavedFestival(festivalId);

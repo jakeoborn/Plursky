@@ -3902,16 +3902,39 @@ function useOnlineStatus() {
 }
 
 const _STATUS_DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+// Weekday and 12-hour time on the festival's wall clock (tz an IANA zone),
+// and whether that differs from the device's own clock right now. No tz, or
+// an engine without Intl zones: the device clock, as before.
+function _statusClock(ms, tz) {
+  const d = new Date(ms);
+  let wd = d.getDay(), h = d.getHours(), m = d.getMinutes(), away = false;
+  if (tz && typeof Intl !== "undefined") {
+    try {
+      const p = {};
+      for (const x of new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", weekday: "short", hour: "2-digit", minute: "2-digit" }).formatToParts(d)) p[x.type] = x.value;
+      const fwd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
+      if (fwd >= 0 && p.hour != null && p.minute != null) {
+        away = fwd !== wd || +p.hour !== h || +p.minute !== m;
+        wd = fwd; h = +p.hour % 24; m = +p.minute;
+      }
+    } catch { /* unknown zone: keep the device clock */ }
+  }
+  // 24-hour, like a phone's status bar: a 12-hour "9:57 PM" up here would
+  // read as a set time on lineup-only and TBA screens.
+  return { day: _STATUS_DAYS[wd], clock: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`, away };
+}
 
 function StatusStrip() {
   _useTickMs(30000);
   const online = useOnlineStatus();
   const { active: bsActive, lowSignal } = useBatterySaver();
 
-  const now = new Date();
-  const day = _STATUS_DAYS[now.getDay()];
-  const hh = String(now.getHours()).padStart(2, "0");
-  const mm = String(now.getMinutes()).padStart(2, "0");
+  // The festival's own clock, the one every set time is printed in. The
+  // phone's clock put "FRI · 14:57" over a lineup whose NOW rule read
+  // 9:56 PM for anyone not standing in the festival's time zone (planning
+  // from home, or a phone left on home time). When the two clocks differ the
+  // strip says whose it is.
+  const { day, clock, away } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
 
   return (
     // Field Mode: quiet 12pt status in tabular figures, on the shell colour.
@@ -3928,7 +3951,7 @@ function StatusStrip() {
       fontSize: 12, lineHeight: 1.33, fontWeight: 500, fontVariantNumeric: "tabular-nums",
       color: "var(--text-2)",
     }}>
-      <span>{day} · {hh}:{mm}</span>
+      <span data-status-clock="1" style={{ minWidth: 0, flex: "1 1 auto", padding: "3px 0" }}>{day} · {clock}{away ? " · FESTIVAL TIME" : ""}</span>
       <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
         {bsActive && (
           <span style={{ display: "inline-flex", alignItems: "center", gap: 4, color: "var(--flare)" }}>

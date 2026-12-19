@@ -525,6 +525,13 @@
   "why": "Left as printed, one act: the parenthetical names the people or crew behind the billing, but no first-party page says how it splits. Renders as its own billing until one rules it."
  },
  {
+  "id": "beyond-wonderland-socal-2017:d2:the-aquarium:1700:truth-x-lies",
+  "printed": "Truth X Lies",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "beyond-wonderland-socal-2025:d1:caterpillar-s-garden:1600:with-love",
   "printed": "WITH LOVE",
   "reason": "feat / with billing",
@@ -5411,6 +5418,13 @@
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "tomorrowland-brasil-2015:d2:warung-savage:1830:leozinho-conti",
+  "printed": "Leozinho × Conti",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "tomorrowland-brasil-2024:d2:youphoria:2100:tchami-and-malaa-no-redemption",
   "printed": "Tchami & Malaa (No Redemption)",
   "reason": "parenthetical is not a known set tag",
@@ -6279,6 +6293,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:bot",
+  "printed": "Bot",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:i-o",
   "printed": "i_o",
   "reason": "very short name billed at more than one festival brand",
@@ -6328,6 +6349,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:e-40",
+  "printed": "E-40",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:rac",
   "printed": "RAC",
   "reason": "very short name billed at more than one festival brand",
@@ -6337,6 +6365,13 @@
  {
   "id": "key:yg",
   "printed": "YG",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:xie",
+  "printed": "Xie",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -6407,13 +6442,6 @@
  {
   "id": "key:nav",
   "printed": "NAV",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:xie",
-  "printed": "Xie",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -6638,13 +6666,6 @@
  {
   "id": "key:eco",
   "printed": "Eco",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:bot",
-  "printed": "Bot",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
