@@ -347,6 +347,16 @@ const FESTIVAL_CONFIG = {
           recording: "https://www.youtube.com/watch?v=is834eCbUD4",
           tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
           measuredAt: "2026-12-18", source: "jake-edc2026-clips" },
+    // The Chainsmokers, kineticFIELD night 1. Four clips (01:20 to 01:24)
+    // agree on 00:31:59.8 PDT to 0.88 s, each decisive on its own (z 25-75,
+    // onset and spectral shape agree); Shazam heard b2b, Choosin' Texas and
+    // Roses, each inside its 1001tracklists cue window on this clock (3/3).
+    // The upload ends 1:08:25 in, before the set did: a 01:40 clip has no
+    // match and is (correctly) not placed. Sound delay as k9: not corrected.
+    k6: { wallZeroMs: 1778916719810, spreadMs: 880, n: 4,
+          recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+          tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+          measuredAt: "2026-12-18", source: "jake-edc2026-clips" },
   },
 
   // ── Weather ──

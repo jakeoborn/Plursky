@@ -212,6 +212,15 @@ var FESTIVAL_CONFIG = {
       tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
       measuredAt: "2026-12-18",
       source: "jake-edc2026-clips"
+    },
+    k6: {
+      wallZeroMs: 1778916719810,
+      spreadMs: 880,
+      n: 4,
+      recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
     }
   },
   weatherEndpoint: "https://api.weather.gov/points/36.27,-115.01",
