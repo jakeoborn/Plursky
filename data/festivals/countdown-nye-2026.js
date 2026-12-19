@@ -165,7 +165,7 @@
     // hours above). Add one only with a `dated` block for this edition.
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
-    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-11-08", official: true },
+    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-19", official: true },
     name: "Countdown NYE 2026",
     shortName: "Countdown",
     brand: "Countdown",
@@ -190,10 +190,14 @@
     utcOffsetHours: -8,
     // Night split from countdownnye.com/lineup/ "By Day", read 2026-11-08:
     // 35 acts on Thursday, December 31 and 35 on Friday, January 01.
+    // name is the WEEKDAY, as every other festival: the page generator prints
+    // "<name[0:3]>, <Mon> <D>" and the app shows it as the night ("gates open
+    // Thursday", lineup and map headers, recap). Dates made "Jan, Jan 1".
+    // The organizer's headings: "Thursday, December 31", "Friday, January 01".
     dayDates: {
-      1: { y: 2026, m: 11, d: 31, name: "Dec 31", short: "NYE",
+      1: { y: 2026, m: 11, d: 31, name: "Thursday", short: "NYE",
            midnightUtc: Date.UTC(2026, 11, 31, 8, 0, 0) },
-      2: { y: 2027, m: 0, d: 1, name: "Jan 1", short: "FRI",
+      2: { y: 2027, m: 0, d: 1, name: "Friday", short: "FRI",
            midnightUtc: Date.UTC(2027, 0, 1, 8, 0, 0) },
     },
     // api.sunrise-sunset.org at the surveyed venue centroid, read 2026-11-08.
