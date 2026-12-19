@@ -185,7 +185,7 @@
     "year": 2025,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-05-23",
@@ -199,7 +199,10 @@
         "2025-05-25",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "bottlerock-2026": {
     "festivalId": "bottlerock",
