@@ -41,6 +41,20 @@
 // SOURCE venue geometry: OpenStreetMap way 563078901, legal name "National
 // Orange Show & Event Center". The same surveyed venue data already used by
 // Escape 2026 is reused here; no festival layout is inferred from it.
+// RE-READ 2026-12-17 (countdownnye.com/lineup/, cache-busted): 79 acts,
+// "Thursday, December 31" 41 and "Friday, January 01" 38, none on both
+// nights. All 69 rows here sit on the night the page gives them. New on the
+// page: Awsumo, Baauer, Cardo, CHVPMAN, ELLA, JRuiz, Lyøn, NAR, Ronald,
+// Valentina Soto. Added: Baauer (the registry's Baauer, billed at Countdown
+// NYE 2016) and Lyøn (no artist record, no exact-name Spotify artist).
+// HELD, listed here so the gap stays visible: the app looks up a face by
+// name for every act, and nothing ties these names to the profile it would
+// show. Awsumo, Cardo, CHVPMAN, JRuiz, Valentina Soto: an exact-name Spotify
+// artist; ELLA, NAR, Ronald: common names (NAR would also join III Points
+// 2019's "Nar"). Add each once a source ties the act to an identity.
+// The page now also lists acts by stage; those rows land separately.
+// RE-READ 2026-12-19 (cache-busted): the same 10 new names and 33 Below
+// still absent; nothing else changed since Dec 17.
 //
 // NOT PUBLISHED: stage assignments, set times, 2026 stage names, stage
 // positions and 2026 map. Every act sits on its night, unplaced and untimed.
@@ -68,6 +82,9 @@
   });
 
   const ARTISTS = [
+    // 33 Below: not on the organizer's lineup as of Dec 17, 2026 (neither
+    // night nor any stage list). Kept: a name leaving the page is not a
+    // cancellation; remove only when the organizer or the act confirms.
     mk("cdny-33-below", "33 Below", 2),
     mk("cdny-acraze", "ACRAZE", 1),
     mk("cdny-ahee", "AHEE", 1),
@@ -75,6 +92,7 @@
     mk("cdny-archie-hamilton", "Archie Hamilton", 2),
     mk("cdny-arlo", "Arlo", 2),
     mk("cdny-aych", "AYCH", 2),
+    mk("cdny-baauer", "Baauer", 2),
     mk("cdny-blaise-bracic", "Blaise Bracic", 2),
     mk("cdny-borne", "borne", 2),
     mk("cdny-brandon", "Brandon", 1),
@@ -111,6 +129,7 @@
     mk("cdny-loud-luxury", "Loud Luxury", 2),
     mk("cdny-lucky", "Lucky", 1),
     mk("cdny-lyny-b2b-peekaboo", "LYNY B2B Peekaboo", 2),
+    mk("cdny-lyon", "Lyøn", 2),
     mk("cdny-madvktm", "MADVKTM", 2),
     mk("cdny-marshmello", "Marshmello", 2),
     mk("cdny-matroda", "Matroda", 1),

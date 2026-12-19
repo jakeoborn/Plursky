@@ -63040,6 +63040,30 @@
   "mainStage": null
  },
  {
+  "id": "countdown-nye-2026:cdny-baauer",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Baauer",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "baauer",
+    "role": "performer"
+   }
+  ],
+  "act": "baauer",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
   "id": "countdown-nye-2026:cdny-blaise-bracic",
   "source": "live",
   "festivalId": "countdown-nye-2026",
@@ -63907,6 +63931,30 @@
    }
   ],
   "act": "lyny-b2b-peekaboo",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-lyon",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Lyøn",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lyon",
+    "role": "performer"
+   }
+  ],
+  "act": "lyon",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
