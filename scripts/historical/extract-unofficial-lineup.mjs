@@ -42,7 +42,7 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { EDITIONS, dropReason } from "./editions.mjs";
+import { EDITIONS, setDropReason, assertPublicationExclusions } from "./editions.mjs";
 import { sha256 } from "./wayback.mjs";
 import { censusRow, CENSUS } from "./extract-creamfields.mjs";
 import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
@@ -524,11 +524,12 @@ export function extract(id) {
 
 // The expected-counts line of a schedule: stages kept, sets kept and printed
 // rows dropped per day (editions.mjs drop rules), as build-editions keeps them.
-export function scheduleCounts(rows, days) {
-  const kept = rows.filter(r => !dropReason(r.artist, r.stage));
+export function scheduleCounts(rows, days, id) {
+  assertPublicationExclusions(id, rows);
+  const kept = rows.filter(r => !setDropReason(id, r));
   return { stages: new Set(kept.map(r => r.stage)).size,
     setsPerDay: Array.from({ length: days }, (_, i) => kept.filter(r => r.day === i + 1).length),
-    droppedPerDay: Array.from({ length: days }, (_, i) => rows.filter(r => r.day === i + 1 && dropReason(r.artist, r.stage)).length) };
+    droppedPerDay: Array.from({ length: days }, (_, i) => rows.filter(r => r.day === i + 1 && setDropReason(id, r)).length) };
 }
 
 function lockCounts(file, id, c, relock) {
@@ -567,7 +568,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     // or end, marked untimed.
     const untimedCol = rows.some(r => r.untimed);
     writeFileSync(H(`sheets/${id}.tsv`), [`day\tstage\tstart\tend\tartist\topenEnd${untimedCol ? "\tuntimed" : ""}`, ...rows.map(r => `${r.day}\t${r.stage}\t${r.start}\t${r.end}\t${r.artist}\t${r.end || r.untimed ? "" : "1"}${untimedCol ? `\t${r.untimed ? "1" : ""}` : ""}`)].join("\n") + "\n");
-    const c = scheduleCounts(rows, EDITIONS[id].dates.length);
+    const c = scheduleCounts(rows, EDITIONS[id].dates.length, id);
     lockCounts(H("expected-counts.json"), id, c, process.argv.includes("--relock"));
     writeFileSync(H(`ledger/${id}.json`), JSON.stringify(ledger, null, 2) + "\n");
     console.log(`${id}: ${ledger.verified.billings} acts, ${ledger.verified.sets} sets, ${ledger.stageOrder.length} stages, from ${ledger.source.site} · sets/day ${c.setsPerDay.join(",")} · dropped/day ${c.droppedPerDay.join(",")}${ledger.billedWithoutTime ? ` · ${ledger.billedWithoutTime.acts.length} billed with no set time` : ""}`);
