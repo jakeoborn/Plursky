@@ -70451,19 +70451,15 @@
   "stage": "Kinetic Field",
   "start": "21:39",
   "end": "23:09",
-  "printed": "Green Velvet B2B Steve Angello",
+  "printed": "Steve Angello",
   "setTag": null,
   "performers": [
    {
-    "key": "green-velvet",
-    "role": "b2b"
-   },
-   {
     "key": "steve-angello",
-    "role": "b2b"
+    "role": "performer"
    }
   ],
-  "act": "green-velvet-b2b-steve-angello",
+  "act": "steve-angello",
   "closing": false,
   "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
