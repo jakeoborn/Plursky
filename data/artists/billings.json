@@ -68173,7 +68173,7 @@
   "day": 1,
   "stage": "Neon Garden",
   "start": "15:30",
-  "end": "17:15",
+  "end": "18:30",
   "printed": "Ana Rova",
   "setTag": null,
   "performers": [
@@ -68261,30 +68261,6 @@
   "act": "b-set-b2b-ex-dee",
   "closing": false,
   "stageLineage": "edc-thailand:boombox-stage",
-  "mainStage": null
- },
- {
-  "id": "edc-thailand-2026:edcth-baggi",
-  "source": "live",
-  "festivalId": "edc-thailand-2026",
-  "festivalBrand": "edc-thailand",
-  "year": 2026,
-  "date": "2026-12-18",
-  "day": 1,
-  "stage": "Neon Garden",
-  "start": "17:15",
-  "end": "18:30",
-  "printed": "Baggi",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "baggi",
-    "role": "performer"
-   }
-  ],
-  "act": "baggi",
-  "closing": false,
-  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -68417,7 +68393,7 @@
   "day": 1,
   "stage": "Kinetic Field",
   "start": "23:02",
-  "end": "00:32",
+  "end": "00:30",
   "printed": "Charlotte de Witte",
   "setTag": null,
   "performers": [
@@ -68560,7 +68536,7 @@
   "date": "2026-12-18",
   "day": 1,
   "stage": "Kinetic Field",
-  "start": "16:00",
+  "start": "15:30",
   "end": "17:09",
   "printed": "Hanky",
   "setTag": null,
@@ -69037,30 +69013,6 @@
   "mainStage": null
  },
  {
-  "id": "edc-thailand-2026:edcth-vintage-culture",
-  "source": "live",
-  "festivalId": "edc-thailand-2026",
-  "festivalBrand": "edc-thailand",
-  "year": 2026,
-  "date": "2026-12-18",
-  "day": 1,
-  "stage": "Neon Garden",
-  "start": "23:00",
-  "end": "00:30",
-  "printed": "Vintage Culture",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "vintage-culture",
-    "role": "performer"
-   }
-  ],
-  "act": "vintage-culture",
-  "closing": true,
-  "stageLineage": "edc-thailand:neon-garden",
-  "mainStage": null
- },
- {
   "id": "edc-thailand-2026:edcth-whomadewho-hybrid-dj-set",
   "source": "live",
   "festivalId": "edc-thailand-2026",
@@ -69069,8 +69021,8 @@
   "date": "2026-12-18",
   "day": 1,
   "stage": "Neon Garden",
-  "start": "20:00",
-  "end": "21:30",
+  "start": "20:30",
+  "end": "21:00",
   "printed": "WhoMadeWho (Hybrid DJ Set)",
   "setTag": "Hybrid DJ Set",
   "performers": [
@@ -69081,6 +69033,34 @@
   ],
   "act": "whomadewho",
   "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-whomadewho-b2b-rafael",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Neon Garden",
+  "start": "23:00",
+  "end": "02:00",
+  "printed": "WhoMadeWho B2B Rafael",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "whomadewho",
+    "role": "b2b"
+   },
+   {
+    "key": "rafael",
+    "role": "b2b"
+   }
+  ],
+  "act": "whomadewho-b2b-rafael",
+  "closing": true,
   "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
@@ -69726,7 +69706,7 @@
   "day": 2,
   "stage": "Kinetic Field",
   "start": "23:12",
-  "end": "00:32",
+  "end": "00:30",
   "printed": "Martin Garrix",
   "setTag": null,
   "performers": [
@@ -69797,7 +69777,7 @@
   "date": "2026-12-19",
   "day": 2,
   "stage": "Neon Garden",
-  "start": "16:00",
+  "start": "15:30",
   "end": "17:15",
   "printed": "NOON",
   "setTag": null,
@@ -70426,7 +70406,7 @@
   "day": 3,
   "stage": "Kinetic Field",
   "start": "23:17",
-  "end": "00:32",
+  "end": "00:30",
   "printed": "DJ Snake",
   "setTag": null,
   "performers": [

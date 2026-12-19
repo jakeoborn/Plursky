@@ -37,14 +37,14 @@
   const AMENITIES = [];
   const SCHEDULE = {
     // SCHEDULE:BEGIN edc-thailand-2026
-    // source: https://thailand.edc.com/en/set-times/ · imported 2026-12-16 · 127 of 127 acts
-    "edcth-hanky": ["kinetic-field", "16:00", "17:09"],  // Hanky
+    // source: https://thailand.edc.com/en/set-times/ · imported 2026-12-19 · 126 of 126 acts
+    "edcth-hanky": ["kinetic-field", "15:30", "17:09"],  // Hanky
     "edcth-sabai": ["kinetic-field", "17:09", "18:09"],  // SABAI
     "edcth-wujackers": ["kinetic-field", "18:09", "19:09"],  // Wujackers
     "edcth-funk-tribu": ["kinetic-field", "19:09", "20:09"],  // Funk Tribu
     "edcth-above-and-beyond": ["kinetic-field", "20:09", "21:24"],  // Above & Beyond
     "edcth-dom-dolla": ["kinetic-field", "21:24", "22:54"],  // Dom Dolla
-    "edcth-charlotte-de-witte": ["kinetic-field", "23:02", "00:32"],  // Charlotte de Witte
+    "edcth-charlotte-de-witte": ["kinetic-field", "23:02", "00:30"],  // Charlotte de Witte
     "edcth-nghtshift": ["circuit-grounds", "15:30", "17:05"],  // Nghtshift
     "edcth-kamiko": ["circuit-grounds", "17:05", "18:10"],  // Kamiko
     "edcth-dennett": ["circuit-grounds", "18:10", "19:10"],  // Dennett
@@ -53,12 +53,11 @@
     "edcth-andy-c": ["circuit-grounds", "21:10", "22:10"],  // Andy C
     "edcth-atliens": ["circuit-grounds", "22:10", "23:10"],  // ATLiens
     "edcth-leveltronics-subtronics-b2b-level-up": ["circuit-grounds", "23:15", "00:30"],  // Leveltronics (Subtronics B2B Level Up)
-    "edcth-ana-rova": ["neon-garden", "15:30", "17:15"],  // Ana Rova
-    "edcth-baggi": ["neon-garden", "17:15", "18:30"],  // Baggi
+    "edcth-ana-rova": ["neon-garden", "15:30", "18:30"],  // Ana Rova
     "edcth-and-friends": ["neon-garden", "18:30", "20:00"],  // &friends
-    "edcth-whomadewho-hybrid-dj-set": ["neon-garden", "20:00", "21:30"],  // WhoMadeWho (Hybrid DJ Set)
+    "edcth-whomadewho-hybrid-dj-set": ["neon-garden", "20:30", "21:00"],  // WhoMadeWho (Hybrid DJ Set)
     "edcth-camelphat": ["neon-garden", "21:30", "23:00"],  // CamelPhat
-    "edcth-vintage-culture": ["neon-garden", "23:00", "00:30"],  // Vintage Culture
+    "edcth-whomadewho-b2b-rafael": ["neon-garden", "23:00", "02:00"],  // WhoMadeWho B2B Rafael
     "edcth-guide": ["stereo-bloom", "15:30", "17:00"],  // Guide
     "edcth-coop": ["stereo-bloom", "17:00", "18:00"],  // Coop
     "edcth-jackie-hollander": ["stereo-bloom", "18:00", "19:15"],  // Jackie Hollander
@@ -86,7 +85,7 @@
     "edcth-kaskade": ["kinetic-field", "19:35", "20:39"],  // Kaskade
     "edcth-james-hype": ["kinetic-field", "20:39", "21:39"],  // James Hype
     "edcth-mau-p": ["kinetic-field", "21:44", "23:04"],  // Mau P
-    "edcth-martin-garrix": ["kinetic-field", "23:12", "00:32"],  // Martin Garrix
+    "edcth-martin-garrix": ["kinetic-field", "23:12", "00:30"],  // Martin Garrix
     "edcth-jaidee": ["circuit-grounds", "15:30", "17:00"],  // Jaidee
     "edcth-kaku": ["circuit-grounds", "17:00", "18:15"],  // Kaku
     "edcth-taiki-nulight": ["circuit-grounds", "18:15", "19:15"],  // Taiki Nulight
@@ -94,7 +93,7 @@
     "edcth-kanine-b2b-sota": ["circuit-grounds", "20:30", "21:45"],  // Kanine B2B Sota
     "edcth-restricted": ["circuit-grounds", "21:45", "23:00"],  // Restricted
     "edcth-i-hate-models": ["circuit-grounds", "23:00", "00:30"],  // I Hate Models
-    "edcth-noon": ["neon-garden", "16:00", "17:15"],  // NOON
+    "edcth-noon": ["neon-garden", "15:30", "17:15"],  // NOON
     "edcth-nakadia": ["neon-garden", "17:15", "18:30"],  // Nakadia
     "edcth-supergloss": ["neon-garden", "18:30", "20:00"],  // Supergloss
     "edcth-horsegiirl": ["neon-garden", "20:00", "21:30"],  // horsegiirL
@@ -128,8 +127,8 @@
     "edcth-carta": ["kinetic-field", "18:24", "19:24"],  // Carta
     "edcth-miss-monique": ["kinetic-field", "19:24", "20:24"],  // Miss Monique
     "edcth-worship": ["kinetic-field", "20:24", "21:39"],  // Worship
-    "edcth-green-velvet-b2b-steve-angello": ["kinetic-field", "21:39", "23:09"],  // Steve Angello (was Green Velvet B2B Steve Angello)
-    "edcth-dj-snake": ["kinetic-field", "23:17", "00:32"],  // DJ Snake
+    "edcth-green-velvet-b2b-steve-angello": ["kinetic-field", "21:39", "23:09"],  // Steve Angello
+    "edcth-dj-snake": ["kinetic-field", "23:17", "00:30"],  // DJ Snake
     "edcth-sundaysundae": ["circuit-grounds", "15:30", "17:00"],  // SundaySundae
     "edcth-osmosis-jones": ["circuit-grounds", "17:00", "18:15"],  // Osmosis Jones
     "edcth-roz": ["circuit-grounds", "18:15", "19:30"],  // RØZ
@@ -146,7 +145,7 @@
     "edcth-sihk": ["stereo-bloom", "15:30", "17:15"],  // Sihk
     "edcth-anderex": ["stereo-bloom", "17:15", "18:30"],  // Anderex
     "edcth-coone": ["stereo-bloom", "18:30", "19:30"],  // Coone
-    "edcth-showtek-hardstyle-set": ["stereo-bloom", "19:30", "20:30"],  // Showtek Hardstyle Set (printed bare; set tag lifted by ruling)
+    "edcth-showtek-hardstyle-set": ["stereo-bloom", "19:30", "20:30"],  // Showtek Hardstyle Set
     "edcth-darren-styles": ["stereo-bloom", "20:30", "21:30"],  // Darren Styles
     "edcth-sickmode": ["stereo-bloom", "21:30", "22:30"],  // Sickmode
     "edcth-da-tweekaz": ["stereo-bloom", "22:30", "23:30"],  // Da Tweekaz
@@ -192,7 +191,6 @@
     mk("edcth-andy-c", "Andy C", 1),
     mk("edcth-atliens", "ATLiens", 1),
     mk("edcth-b-set-b2b-ex-dee", "B-Set B2B Ex-Dee", 1),
-    mk("edcth-baggi", "Baggi", 1),
     mk("edcth-baiyia", "Baiyia", 1),
     mk("edcth-barbara-lago", "Barbara Lago", 1),
     mk("edcth-basstripper", "Basstripper", 1),
@@ -224,8 +222,13 @@
     mk("edcth-sean-fortune", "Sean Fortune", 1),
     mk("edcth-siren-th", "Siren (TH)", 1),
     mk("edcth-tini-space", "Tini Space", 1),
-    mk("edcth-vintage-culture", "Vintage Culture", 1),
     mk("edcth-whomadewho-hybrid-dj-set", "WhoMadeWho (Hybrid DJ Set)", 1),
+    // RE-READ 2026-12-19 (festival live, cache-busted): the organizer's day-1
+    // set times bill Neon Garden 23:00-02:00 as "WhoMadeWho B2B Rafael", one
+    // act. Plursky had no row for it. Rafael's solo day-2 Bionic Jungle set is
+    // unchanged.
+    // https://thailand.edc.com/en/set-times/day-1/
+    mk("edcth-whomadewho-b2b-rafael", "WhoMadeWho B2B Rafael", 1),
     mk("edcth-wujackers", "Wujackers", 1),
     mk("edcth-afem-syko-b2b-funk-tribu", "Afem Syko B2B Funk Tribu", 2),
     mk("edcth-alex-wann", "Alex Wann", 2),
@@ -309,6 +312,8 @@
     mk("edcth-oxyboy", "Oxyboy", 3),
     mk("edcth-quest", "Quest", 3),
     mk("edcth-roz", "RØZ", 3),
+    // Showtek: the organizer prints this set bare; the "Hardstyle Set" tag in
+    // the id and name was lifted by ruling (kept as the stable id).
     mk("edcth-showtek-hardstyle-set", "Showtek Hardstyle Set", 3),
     mk("edcth-sickmode", "Sickmode", 3),
     mk("edcth-sihk", "Sihk", 3),
@@ -377,9 +382,23 @@
     setTimesProvisional: false,
   };
 
+  // Acts the organizer billed and then dropped. Both were on the day-1 set
+  // times when Plursky imported them on 2026-12-16; the cache-busted re-read
+  // on 2026-12-19 lists neither on the lineup or any set-times day. Day 1
+  // Neon Garden now runs Ana Rova 15:30-18:30, then WhoMadeWho B2B Rafael
+  // from 23:00. Kept OUT of ARTISTS so no screen, count or search shows them;
+  // kept HERE so a re-bill is a one-line re-add with the same id, which
+  // brings any saved pick back with it. Not a cancellation claim.
+  const SETTIMES_D1 = "https://thailand.edc.com/en/set-times/day-1/";
+  const REMOVED_FROM_LINEUP = [
+    { id: "edcth-baggi", name: "Baggi", lastSeen: "2026-12-16", removedFrom: { url: SETTIMES_D1, observedAt: "2026-12-19", evidence: "Day-1 Neon Garden 17:15-18:30 now part of Ana Rova's 15:30-18:30; also absent from https://thailand.edc.com/en/lineup/" } },
+    { id: "edcth-vintage-culture", name: "Vintage Culture", lastSeen: "2026-12-16", removedFrom: { url: SETTIMES_D1, observedAt: "2026-12-19", evidence: "Day-1 Neon Garden 23:00 slot now billed WhoMadeWho B2B Rafael; also absent from https://thailand.edc.com/en/lineup/" } },
+  ].map(r => ({ ...r, reAdd: `mk("${r.id}", "${r.name}", 1)` }));
+
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["edc-thailand-2026"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
+    removedFromLineup: REMOVED_FROM_LINEUP,
     registry: { available: true, scheduleTBA: false, accent: "#2dd4bf", emoji: "🏝️", region: "Asia" },
   };
 })();
