@@ -2,7 +2,7 @@
 // Returns a list of problems; empty means valid. Used by the verify gate
 // (scripts/test-historical-editions.mjs) and by the build during review.
 
-import { EDITIONS, KEPT_STAGES, PRINTED_LONG_SETS, PRINTED_NON_LATIN, dropReason } from "./editions.mjs";
+import { EDITIONS, KEPT_STAGES, PRINTED_LONG_SETS, PRINTED_NON_LATIN, dropReason, setDropReason } from "./editions.mjs";
 import { printedDate as govBallDate } from "./govball-wp-schedule.mjs";
 import { tabDate as primaveraDate } from "./primavera-horarios-schedule.mjs";
 import { tabRun as primaveraRun } from "./primavera-completos-schedule.mjs";
@@ -396,7 +396,8 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   // set's own stage, so each set's billing is tried on the stage it plays.
   const stageName = new Map(e.stages.map(s => [s.id, s.name])), artistName = new Map(e.artists.map(a => [a.id, a.name]));
   for (const s of e.sets) {
-    const billing = s.billing || artistName.get(s.artistId) || "", why = dropReason(billing, stageName.get(s.stageId) || "");
+    const billing = s.billing || artistName.get(s.artistId) || "";
+    const why = setDropReason(e.id, { day: s.day, stage: stageName.get(s.stageId) || "", start: s.start, artist: billing });
     if (why && !hit.has(billing)) { hit.add(billing); p.push(`${e.id}: dropped ${why.category} "${billing}" appears in the edition`); }
   }
 
