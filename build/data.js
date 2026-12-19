@@ -203,6 +203,17 @@ var FESTIVAL_CONFIG = {
     measuredAt: "2026-08-29",
     source: "jake-edc2026-batch2"
   }],
+  setClocks: {
+    k9: {
+      wallZeroMs: 1778930031265,
+      spreadMs: 760,
+      n: 4,
+      recording: "https://www.youtube.com/watch?v=is834eCbUD4",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    }
+  },
   weatherEndpoint: "https://api.weather.gov/points/36.27,-115.01",
   mainStageId: "kinetic",
   mapImage: "edc-map-2026.jpg",
@@ -2232,6 +2243,7 @@ function setActiveFestivalAndReload(id, opts) {
       var q = new URLSearchParams();
       q.set("f", id);
       if (opts.tab && opts.tab !== "home") q.set("tab", opts.tab);
+      if (opts.tab === "past" && opts.edition) q.set("edition", opts.edition);
       var url = window.location.pathname + "?" + q.toString();
       if (typeof window.plurskyNavPush === "function") window.plurskyNavPush(url);else window.history.pushState(null, "", url);
     } catch {}

@@ -1,58 +1,46 @@
 {
   "id": "lollapalooza-brasil-2016",
-  "method": "official_lineup_html",
-  "format": "lollabr-por-dia",
-  "official": "http://www.lollapaloozabr.com/lineup-por-dia/",
-  "window": [
-    "20160101",
-    "20160313"
-  ],
-  "chosen": "20160309185854",
-  "archivedUrl": "https://web.archive.org/web/20160309185854/http://www.lollapaloozabr.com/lineup-por-dia/",
-  "sha256": "bf4904990c4ea22c757b8e53aba37f38d42488e7eac92dd2314b7008305df90b",
-  "title": "Lineup por dia | Lollapalooza Brasil",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20160117015100",
-      "notFiled": "relay: capture 20160117015100 of http://www.lollapaloozabr.com/lineup-por-dia/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160225092417",
-      "notFiled": "relay: capture 20160225092417 of http://www.lollapaloozabr.com/lineup-por-dia/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160304085827",
-      "notFiled": "relay: capture 20160304085827 of http://www.lollapaloozabr.com/lineup-por-dia/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160309185854",
-      "archivedUrl": "https://web.archive.org/web/20160309185854/http://www.lollapaloozabr.com/lineup-por-dia/",
-      "sha256": "bf4904990c4ea22c757b8e53aba37f38d42488e7eac92dd2314b7008305df90b",
-      "bytes": 118460,
-      "via": "firecrawl",
-      "title": "Lineup por dia | Lollapalooza Brasil",
-      "valid": true,
-      "days": [
-        "Saturday 12 March 2016",
-        "Sunday 13 March 2016"
-      ],
-      "printed": {
-        "dates": "12 e 13 de março de 2016 - Autódromo de Interlagos",
-        "lists": [
-          "Sábado, 12 de março",
-          "Domingo, 13 de março"
-        ]
-      },
-      "billings": 52
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-brasil-2016",
+    "title": "Lollapalooza Brasil 2016 Set Times & Lineup — March 12 - 13, 2016 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "c833ce32ee922703eca87929d619e9cab0fba6719d62d48361e904aea587c996",
+    "bytes": 10569
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, March 12",
+      "2": "Sunday, March 13"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-03-12..2016-03-13",
+    "evidence": "https://oglobo.globo.com/cultura/musica/lollapalooza-volta-acertar-ao-trazer-novos-trabalhos-de-nomes-relevantes-18871832",
+    "published": "2016-03-14"
+  },
+  "note": "52 sets on 5 stages (AXE, Chevrolet, Kidzapalooza, Perry's, Skol); per day {1: 27, 2: 25}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (2).",
+  "verified": {
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 52
+  },
+  "stageOrder": [
+    "AXE",
+    "Chevrolet",
+    "Kidzapalooza",
+    "Perry's",
+    "Skol"
   ],
   "dropped": []
 }

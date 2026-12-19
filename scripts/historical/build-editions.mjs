@@ -21,6 +21,7 @@ import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
+import { nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -65,12 +66,17 @@ export function buildEdition(id, rows, ledger) {
     if (dropReason(r.artist, r.stage)) continue;
     const day = +r.day, stage = stageId(r.stage);
     // An untimed day's sets (ACL 2017 W2) carry no start or end at all.
-    const untimed = (ed.untimedDays || []).includes(day);
+    // A billed act the timetable printed no time for (extract-unofficial-
+    // lineup.mjs, billedWithoutTime) carries no start or end either, and says
+    // it was billed only.
+    const billedOnly = r.untimed === "1";
+    if (billedOnly && (r.start || r.end || ed.method !== SCHEDULE_METHOD || !ed.billedWithoutTime)) throw new Error(`${id}: ${r.artist} is marked billed with no set time, which only an unofficial schedule with billedWithoutTime may carry, without a time`);
+    const untimed = billedOnly || (ed.untimedDays || []).includes(day);
     if (untimed && (r.start || r.end)) throw new Error(`${id}: day ${day} is untimed but ${r.artist} carries ${r.start}-${r.end}`);
-    const base = untimed ? { day, stageId: stage, start: null, end: null } : { day, stageId: stage, start: r.start, end: r.end || null };
+    const base = untimed ? { day, stageId: stage, start: null, end: null, ...(billedOnly && { billedOnly: true }) } : { day, stageId: stage, start: r.start, end: r.end || null };
     if (r.openEnd === "1") base.openEnd = true;
     const a = artistId(r.artist);
-    sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
+    sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${billedOnly ? "billed" : untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
   }
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
     ...((ed.untimedDays || []).includes(i + 1) && { untimed: true }) }));
@@ -126,7 +132,10 @@ function unofficialProvenance(ed, ledger) {
     // One capture per page the timetable was read from (a weekend each).
     captures: [ledger.source, ...(ledger.source.parts || [])].map(s => ({ page: ed.method === SCHEDULE_METHOD ? "schedule" : "lineup", url: s.url, fetchedAt: s.fetchedAt, sha256: s.sha256 })),
     // A day the festival cancelled: left out of `days`, its billings dropped.
-    ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }) };
+    ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }),
+    // Acts the edition's own lineup billed that the timetable printed no time
+    // for: kept with no time, the lineup's source named beside the timetable's.
+    ...(ledger.billedWithoutTime && { billedWithoutTime: { lineupSource: ledger.billedWithoutTime.lineup.source, acts: ledger.billedWithoutTime.acts.length } }) };
 }
 
 // A lineup sheet (extract-insomniac-lineup.mjs: one row per billing and
@@ -190,11 +199,11 @@ export function liveSourceOf(pv) {
   return { official: s.official === true, site };
 }
 
-// A tile's top line in the Past Festivals grid: up to three solo acts, most
-// booked across the whole archive first, ties by years at this festival,
-// then name — the same order as the top of the year poster's bill
-// (_histBill in historical.jsx), so the tile and its cover agree. A count of
-// what the archive holds, never a headline claim.
+// A tile's top line in the Past Festivals grid: up to three solo acts,
+// headline slots first (night-closers.mjs: headline-length closing sets, main
+// stage first), then most booked across the whole archive, ties by
+// years at this festival, then name — the same order as the top of the year
+// poster's bill (_histBill in historical.jsx), so the tile and its cover agree.
 export function topActs(editions) {
   const keysOf = a => (a.performers && a.performers.length ? a.performers : a.key ? [a.key] : []);
   const total = new Map(), here = new Map();      // performer key → editions listing it; festivalId|key → years
@@ -209,13 +218,14 @@ export function topActs(editions) {
       here.get(hk).add(e.year);
     }
   }
-  const out = new Map();
+  const out = new Map(), heads = headYears(editions);
   for (const e of editions.filter(listedEdition)) {
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
-    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1).map(a => {
-      const k = keysOf(a)[0];
-      return { name: a.name, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
-    }).filter(x => x.n > 0).sort((x, y) => y.n - x.n || y.here - x.here || x.name.localeCompare(y.name));
+    const closers = nightClosers(e), lineupOnly = e.completeness === "lineup_only";
+    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1 && !notAct(a.name)).map(a => {
+      const k = keysOf(a)[0], c = closers.get(a.id);
+      return { name: a.name, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, h: lineupOnly ? headsNear(heads.get(k), e.year) : 0, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
+    }).filter(x => x.n > 0).sort(billOrder);
     out.set(e.id, ranked.slice(0, 3).map(x => x.name));
   }
   return out;
@@ -234,7 +244,10 @@ export function editionIndex(editions) {
       // list, and whether that schedule came from the festival's own pages.
       ...(e.provenance?.extractionMethod === "live_dataset" && { liveSource: liveSourceOf(e.provenance) }),
       days: e.days.map(d => ({ day: d.day, date: d.date, label: d.label })),
-      counts: { stages: e.stages.length, artists: e.artists.length, sets: e.sets.length },
+      // A billed act with no set time (billedOnly) is counted apart: it is
+      // not a set, and its "No set time found" heading is not a stage.
+      counts: { stages: e.stages.filter(st => { const on = e.sets.filter(x => x.stageId === st.id); return !on.length || !on.every(x => x.billedOnly); }).length, artists: e.artists.length, sets: e.sets.filter(x => !x.billedOnly).length,
+        ...(e.sets.some(x => x.billedOnly) && { billedOnly: e.sets.filter(x => x.billedOnly).length }) },
       ...(top.get(e.id)?.length && { top: top.get(e.id) }),
     })).sort((a, b) => a.festivalName.localeCompare(b.festivalName) || b.year - a.year),
   };

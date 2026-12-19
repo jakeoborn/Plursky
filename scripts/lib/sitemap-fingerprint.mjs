@@ -19,7 +19,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { plateFor, pastEditionsFor, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts } from './festival-page-data.mjs';
+import { plateFor, pastEditionsFor, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink } from './festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedFingerprintInput, embedWindowStart } from './official-embeds.mjs';
 import { loadDayAfter, selectDayAfter, dayAfterFingerprintInput } from './day-after.mjs';
 
@@ -109,6 +109,7 @@ export const FINGERPRINTED_CONFIG_FIELDS = [
   'weekendStartMs',  // weekend headings, per-weekend rows and the weekends answer
   'officialEvent',   // the official-site link in Sources and on a no-lineup page
   'lineupSource',    // the Lineup row in Sources
+  'stageScope',      // qualifies the stage-count answer (published-timetable scope)
 ];
 
 // Top-level registry-entry fields that reach rendered output.
@@ -192,6 +193,8 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     weekendStartMs: cfg.weekendStartMs || null,
     officialEvent: cfg.officialEvent || null,
     lineupSource: cfg.lineupSource || null,
+    // Qualifies the stage-count answer; only a festival that sets it adds the key.
+    ...(cfg.stageScope ? { stageScope: cfg.stageScope } : {}),
     // Page sections fed from outside the registry, through the SAME helpers
     // the generator renders with (scripts/lib/festival-page-data.mjs).
     plate: (() => { const p = plateFor(cfg); return p ? [p.file, p.w, p.h, fp(p.svg)] : null; })(),
@@ -199,6 +202,7 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     // The year ribbon's stamped years, the regulars and the numbers.
     story: festivalStory(cfg.id),
     facts: festivalFacts(cfg.id),
+    ...(officialScheduleLink(cfg.id) ? { officialScheduleLink: officialScheduleLink(cfg.id) } : {}),
     // Only festivals with programming add the key, so the rest keep their fp.
     ...(stageProgrammingFor(cfg.id) ? { stageProgramming: stageProgrammingFor(cfg.id) } : {}),
     amenities: amenitySummary(DS, cfg.id, !!entry.available),

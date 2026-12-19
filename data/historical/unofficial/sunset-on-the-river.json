@@ -150,8 +150,7 @@
     "year": 2015,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-05-23",
@@ -161,7 +160,14 @@
         "2015-05-24",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Meet & Greet Schedule",
+        "Stage 1"
+      ],
+      "why": "Both rows are the timetable's meet-and-greet slots (15 minutes each), not sets: Saturday's are headed Meet & Greet Schedule and Sunday's Stage 1."
+    }
   },
   "sunset-on-the-river-2014": {
     "festivalId": "sunset-on-the-river",
@@ -169,7 +175,7 @@
     "year": 2014,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-05-24",

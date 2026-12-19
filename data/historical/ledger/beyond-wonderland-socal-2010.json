@@ -1,23 +1,22 @@
 {
   "id": "beyond-wonderland-socal-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
-    "title": "Beyond Wonderland",
-    "publisher": "Wikipedia",
-    "published": "2026-11-04",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "51ceec1bf6951d8cd3584d7d8be04b5da6a85e7d4303896edeca9275c040cf35",
-    "bytes": 2047
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2010",
+    "title": "Beyond Wonderland SoCal 2010 Set Times & Lineup — March 20, 2010 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "451e8e780b891693ff2790e9f1edfd700a944d95c34542ebb6ed015a4c882906",
+    "bytes": 8627
   },
   "printed": {
     "days": {
-      "1": "March 20, 2010"
+      "1": "Saturday, March 20"
     }
   },
   "datesFrom": {
@@ -29,11 +28,18 @@
     "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
     "published": "2026-11-04T04:47:33Z rev 1383688412"
   },
-  "note": "The notable artists Wikipedia names for the one-day 2010 edition (revision of 4 November 2026), not the complete lineup. The saved text keeps the article's lead and its 2010 and 2011 sections.",
+  "note": "33 sets on 5 stages (Caterpillar's Garden, Chess Village, Lagoon Stage, Madhatter's Big Top Tent, Queen's Domain); per day {1: 33}. Day, stage, start and end read from the page's embedded schedule data; every billing is printed in source.txt.",
   "verified": {
-    "billings": 7,
-    "inSourceText": true
+    "billings": 33,
+    "inSourceText": true,
+    "sets": 33
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Caterpillar's Garden",
+    "Chess Village",
+    "Lagoon Stage",
+    "Madhatter's Big Top Tent",
+    "Queen's Domain"
+  ],
   "dropped": []
 }

@@ -102,12 +102,26 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     credit: "Photo served by the festival's own site", retrieved: "2026-09-30",
     license: "Official festival site; reuse terms not granted. Jake-requested card art 2026-09-30 (#273).",
   },
+  "edc-orlando-2027": {
+    tile: "festival-art/tiles/edc-orlando-2027.webp", card: "festival-art/edc-orlando-2026.webp", width: 168, height: 168,
+    kind: "photo", sourcePage: "https://orlando.edc.com/",
+    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/44/2019/03/05080659/EDCORL2018_1109_203907-0508_ALIVECOVERAGE-AGP-social.jpg",
+    credit: "Photo served by the festival's own site", retrieved: "2026-09-30",
+    license: "Official festival site; reuse terms not granted. Same photo as the 2026 edition; Jake chose the festival site photo for 2027 on 2026-12-18.",
+  },
   "escape-halloween-2026": {
     tile: "festival-art/tiles/escape-halloween-2026.webp", card: "festival-art/escape-halloween-2026.webp", width: 168, height: 168,
     kind: "photo", sourcePage: "https://escapehalloween.com/",
     assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/52/2023/06/02160021/ESCAPE2022_1028_224323-05751_IME_540x240.jpg",
     credit: "Photo served by the festival's own site", retrieved: "2026-09-30",
     license: "Official festival site; reuse terms not granted. Jake-requested card art 2026-09-30 (#273).",
+  },
+  "fvded-2027": {
+    tile: "festival-art/tiles/fvded-2027.webp", card: "festival-art/fvded-2027.webp", width: 168, height: 168,
+    kind: "key-art", sourcePage: "https://www.fvdedinthepark.com/",
+    assetUrl: "https://images.squarespace-cdn.com/content/v1/5f8e0f0d544a8d74e3ab6ded/dbe2191a-f9f9-4837-9ec0-bf0e7c865a7f/FVDED2027_LabelBG.png",
+    credit: "FVDED 2027 key art from the festival's own site: a green-haired figure on the Holland Park hills (no text)", retrieved: "2026-12-18",
+    license: "Official festival site; reuse terms not granted. Jake chose the festival site art on 2026-12-18. The site serves key art only, no festival photo (checked 2026-12-18).",
   },
   "governors-ball-2026": {
     tile: "festival-art/tiles/governors-ball-2026.webp", card: "festival-art/governors-ball-2026.webp", width: 168, height: 168,
@@ -584,12 +598,5 @@ window.PLURSKY_FESTIVAL_ART = Object.freeze({
     credit: "The Q-dance stage at Mysteryland 2019, Haarlemmermeer. Photo by Gerard.koymans, Wikimedia Commons", retrieved: "2026-12-13",
     license: "CC BY-SA 4.0 (Wikimedia Commons). Picked for the festival photo gallery 2026-12-13; the official 2027 art was never fetched.",
     author: "Gerard.koymans", licenseId: "CC-BY-SA-4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", changes: "Cropped",
-  },
-  "edc-orlando-2027": {
-    tile: "festival-art/tiles/edc-orlando-2027.webp", card: "festival-art/edc-orlando-2027.webp", width: 168, height: 168,
-    kind: "photo", sourcePage: "https://orlando.edc.com/",
-    assetUrl: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/44/2019/03/05080659/EDCORL2018_1109_203907-0508_ALIVECOVERAGE-AGP-social.jpg",
-    credit: "Photo served by the festival's own site (the 2026 card, same frame)", retrieved: "2026-12-13",
-    license: "Official festival site; reuse terms not granted. Same interim card art as edc-orlando-2026 (Jake-requested 2026-09-30, #273); in-app only, never on /f/ pages. Wikimedia Commons has no EDC Orlando photo (checked 2026-12-11).",
   },
 });

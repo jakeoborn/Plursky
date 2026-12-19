@@ -811,128 +811,167 @@ function _CareerNode({
   }));
 }
 var _crAxisLabel = (y, i, n) => n > 10 && i % 2 === 1 && i !== n - 1 ? "" : n > 6 ? `’${y.slice(2)}` : y;
+function _crSpan(years) {
+  var a = +years[0],
+    z = +years[years.length - 1];
+  if (!(a > 0) || !(z >= a) || z - a > 40) return years.slice();
+  var out = [];
+  for (var y = a; y <= z; y++) out.push(String(y));
+  return out;
+}
 function _CareerLadder({
   m,
   fests
 }) {
-  var n = m.years.length,
+  var axis = _crSpan(m.years),
+    n = axis.length,
     cols = `repeat(${n}, minmax(0, 1fr))`;
+  var side = n <= 8;
   var [showMoves, setShowMoves] = React.useState(false);
   var moveCount = m.ladder.reduce((t, r) => t + r.moves.length, 0);
-  return React.createElement("div", {
-    "data-career-ladder": true,
-    className: "duo-card",
-    style: {
-      padding: "12px 14px",
-      marginBottom: 10
-    }
-  }, React.createElement("div", {
-    "aria-hidden": "true",
-    style: {
-      display: "grid",
-      gridTemplateColumns: cols,
-      marginBottom: 4
-    }
-  }, m.years.map((y, i) => React.createElement("span", {
-    key: y,
-    "data-axis-year": y,
-    className: "duo-data-s duo-ink3",
-    style: {
-      textAlign: "center",
-      whiteSpace: "nowrap",
-      overflow: "visible"
-    }
-  }, _crAxisLabel(y, i, n)))), m.ladder.map(row => {
-    var on = row.cells.map((c, i) => c.length ? i : -1).filter(i => i >= 0);
+  var cellsOf = row => axis.map(y => {
+    var i = m.years.indexOf(y);
+    return i >= 0 ? row.cells[i] : [];
+  });
+  var all = m.ladder.flatMap(r => r.cells.flat());
+  var perYear = axis.map(y => {
+    var i = m.years.indexOf(y);
+    return i >= 0 ? m.ladder.reduce((t, r) => t + r.cells[i].length, 0) : 0;
+  });
+  var peak = Math.max(1, ...perYear);
+  var track = row => {
+    var cells = cellsOf(row);
+    var on = cells.map((c, i) => c.length ? i : -1).filter(i => i >= 0);
     var a = on[0],
       z = on[on.length - 1];
     return React.createElement("div", {
-      key: row.br,
-      "data-ladder-row": row.br,
+      className: "cr-track",
       style: {
-        padding: "6px 0",
-        borderTop: "1px solid var(--line)"
-      }
-    }, React.createElement("div", {
-      className: "duo-body-s",
-      style: {
-        fontWeight: 600,
-        overflowWrap: "anywhere"
-      }
-    }, row.label), React.createElement("div", {
-      style: {
-        position: "relative",
-        display: "grid",
-        gridTemplateColumns: cols,
-        alignItems: "center",
-        minHeight: 24
+        gridTemplateColumns: cols
       }
     }, z > a && React.createElement("span", {
       "aria-hidden": "true",
+      className: "cr-line",
       style: {
-        position: "absolute",
-        top: "50%",
-        height: 2,
-        marginTop: -1,
-        background: "var(--line-2)",
         left: `${(a + 0.5) / n * 100}%`,
         right: `${(n - z - 0.5) / n * 100}%`
       }
-    }), row.cells.map((c, i) => React.createElement("span", {
+    }), cells.map((c, i) => React.createElement("span", {
       key: i,
-      style: {
-        position: "relative",
-        display: "flex",
-        justifyContent: "center",
-        gap: 2
-      }
+      className: "cr-cell"
     }, c.map(x => React.createElement(_CareerNode, {
       key: x[0],
       x: x,
       fests: fests
-    }))))), row.moves.map(mv => React.createElement("div", {
-      key: mv.ids.join(" "),
-      "data-claim": "move",
-      "data-billings": mv.ids.join(" "),
-      className: "duo-body-s duo-ink2",
-      style: {
-        fontWeight: 400,
-        overflowWrap: "anywhere",
-        display: showMoves ? "block" : "none"
-      }
-    }, mv.text)));
-  }), moveCount > 0 && React.createElement("button", {
-    "data-career-moves-toggle": true,
-    "aria-expanded": showMoves,
-    onClick: () => setShowMoves(v => !v),
-    className: "duo-body-s",
+    })))));
+  };
+  return React.createElement("div", {
+    "data-career-ladder": true,
+    className: "duo-card cr-card",
+    "data-cr-layout": side ? "side" : "stack"
+  }, React.createElement("dl", {
+    className: "cr-stats",
+    "data-claim": "stat",
+    "data-billings": all.map(x => x[0]).join(" ")
+  }, React.createElement("div", null, React.createElement("dt", null, "Sets"), React.createElement("dd", null, all.length)), React.createElement("div", null, React.createElement("dt", null, m.ladder.length === 1 ? "Festival" : "Festivals"), React.createElement("dd", null, m.ladder.length)), React.createElement("div", null, React.createElement("dt", null, "Since"), React.createElement("dd", null, m.years[0]))), React.createElement("div", {
+    className: "cr-grid"
+  }, React.createElement("div", {
+    "aria-hidden": "true",
+    className: "cr-axis"
+  }, side && React.createElement("span", null), React.createElement("div", {
+    className: "cr-axis-years",
     style: {
-      minHeight: 44,
-      padding: 0,
-      marginTop: 2,
-      background: "transparent",
-      border: "none",
-      color: "var(--ink)",
-      fontFamily: "inherit",
-      fontWeight: 600,
-      cursor: "pointer",
-      textDecoration: "underline",
-      textUnderlineOffset: 3
+      gridTemplateColumns: cols
     }
-  }, showMoves ? "Hide stage by year" : "Show stage by year"), React.createElement("div", {
-    className: "duo-body-s duo-ink3",
+  }, axis.map((y, i) => React.createElement("span", {
+    key: y,
+    "data-axis-year": y,
+    className: m.years.includes(y) ? "on" : undefined
+  }, _crAxisLabel(y, i, n))))), m.ladder.map(row => React.createElement("div", {
+    key: row.br,
+    "data-ladder-row": row.br,
+    className: "cr-row"
+  }, React.createElement("div", {
+    className: "cr-name"
+  }, row.label), track(row), row.moves.map(mv => React.createElement("div", {
+    key: mv.ids.join(" "),
+    "data-claim": "move",
+    "data-billings": mv.ids.join(" "),
+    className: "cr-move",
     style: {
-      fontWeight: 400,
-      marginTop: 6,
-      display: "flex",
-      flexWrap: "wrap",
-      columnGap: 12
+      display: showMoves ? "block" : "none"
     }
-  }, React.createElement("span", null, "● a set"), React.createElement("span", null, "• time TBA"), m.ladder.some(r => r.cells.some(c => c.some(x => x[9] === true))) && React.createElement("span", {
+  }, mv.text)))), n > 1 && React.createElement("div", {
+    "aria-hidden": "true",
+    className: "cr-row cr-bars-row"
+  }, React.createElement("div", {
+    className: "cr-name cr-bars-k"
+  }, "Sets a year"), React.createElement("div", {
+    className: "cr-bars",
+    style: {
+      gridTemplateColumns: cols
+    }
+  }, perYear.map((v, i) => React.createElement("span", {
+    key: i,
+    className: "cr-bar"
+  }, v ? React.createElement("b", null, v) : null, React.createElement("i", {
+    style: {
+      height: v ? Math.max(5, Math.round(v / peak * 30)) : 0
+    }
+  })))))), React.createElement("div", {
+    className: "cr-legend"
+  }, React.createElement("span", null, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "10",
+    height: "10",
+    viewBox: "0 0 20 20"
+  }, React.createElement("circle", {
+    cx: "10",
+    cy: "10",
+    r: "7",
+    fill: "var(--ink-2)"
+  })), "a set"), React.createElement("span", null, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "10",
+    height: "10",
+    viewBox: "0 0 20 20"
+  }, React.createElement("circle", {
+    cx: "10",
+    cy: "10",
+    r: "4",
+    fill: "var(--ink-3)"
+  })), "time TBA"), all.some(x => x[9] === true) && React.createElement("span", {
     style: {
       color: "var(--signal-ink)"
     }
-  }, "● main stage"), m.ladder.some(r => r.cells.some(c => c.some(x => x[8] === true))) && React.createElement("span", null, "◯ closed the stage"), m.ladder.some(r => r.cells.some(c => c.some(x => x[4] && _crIsPartnerRole(x) && x[10].length))) && React.createElement("span", null, "⊘ B2B")));
+  }, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "10",
+    height: "10",
+    viewBox: "0 0 20 20"
+  }, React.createElement("circle", {
+    cx: "10",
+    cy: "10",
+    r: "7",
+    fill: "var(--signal)"
+  })), "main stage"), all.some(x => x[8] === true) && React.createElement("span", null, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "10",
+    height: "10",
+    viewBox: "0 0 20 20"
+  }, React.createElement("circle", {
+    cx: "10",
+    cy: "10",
+    r: "8",
+    fill: "none",
+    stroke: "var(--signal)",
+    strokeWidth: "2.5"
+  })), "closed the stage"), all.some(x => x[4] && _crIsPartnerRole(x) && x[10].length) && React.createElement("span", null, "⊘ B2B")), moveCount > 0 && React.createElement("button", {
+    "data-career-moves-toggle": true,
+    "aria-expanded": showMoves,
+    onClick: () => setShowMoves(v => !v),
+    className: "cr-toggle"
+  }, showMoves ? "Hide stage by year" : "Show stage by year"));
 }
 function _CareerYear({
   y,
@@ -1050,16 +1089,14 @@ function ArtistCareer({
     }, m.facts[0].text)) : React.createElement(React.Fragment, null, React.createElement(_CareerLadder, {
       m: m,
       fests: fests
-    }), m.facts.map(f => React.createElement("p", {
+    }), React.createElement("div", {
+      className: "cr-facts"
+    }, m.facts.map(f => React.createElement("p", {
       key: f.text,
       "data-claim": "fact",
       "data-billings": f.ids.join(" "),
-      className: "duo-body-s",
-      style: {
-        margin: "0 0 4px",
-        fontWeight: 400
-      }
-    }, f.text))));
+      className: "cr-fact"
+    }, f.text)))));
   }
   var row = (x, i) => {
     var f = fests[x[1]],
@@ -1271,37 +1308,14 @@ function ArtistCareer({
   }, n, " festivals together")))), sheetEl);
 }
 function ArtistsDirectoryRow() {
-  return React.createElement("button", {
+  return React.createElement(MeRow, {
     "data-artists-entry": true,
     onClick: () => (window._pushNav || (() => {}))({
       tab: "artists",
       artist: null
     }),
-    className: "duo-card",
-    style: {
-      width: "100%",
-      minHeight: 52,
-      marginBottom: 14,
-      padding: "10px 16px",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      border: "none",
-      color: "var(--ink)",
-      cursor: "pointer",
-      textAlign: "left",
-      fontFamily: "inherit"
-    }
-  }, React.createElement("span", {
-    className: "duo-headline",
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, "Artists"), React.createElement("span", {
-    className: "duo-body-s duo-ink2",
-    style: {
-      flexShrink: 0
-    }
-  }, "Every festival"));
+    icon: "people",
+    title: "Artists",
+    sub: "Every festival"
+  });
 }

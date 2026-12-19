@@ -5,8 +5,7 @@
  "year": 2015,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -19,205 +18,52 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "sunset-on-the-river-2015:sunset-stage",
+   "name": "Sunset Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2015:horizon-stage",
+   "name": "Horizon Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2015:eclipse-stage",
+   "name": "Eclipse Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "sunset-on-the-river-2015:tiesto",
-   "name": "TIËSTO",
-   "key": "tiesto",
+   "id": "sunset-on-the-river-2015:john-anthony",
+   "name": "John Anthony",
+   "key": "john-anthony",
    "performers": [
-    "tiesto"
-   ],
-   "appearances": []
+    "john-anthony"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:skrillex",
-   "name": "SKRILLEX",
-   "key": "skrillex",
+   "id": "sunset-on-the-river-2015:peking-duk",
+   "name": "Peking Duk",
+   "key": "peking-duk",
    "performers": [
-    "skrillex"
-   ],
-   "appearances": []
+    "peking-duk"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:armin-van-buuren",
-   "name": "ARMIN VAN BUUREN",
-   "key": "armin-van-buuren",
+   "id": "sunset-on-the-river-2015:mako",
+   "name": "Mako",
+   "key": "mako",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": []
+    "mako"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:flosstradamus",
-   "name": "FLOSSTRADAMUS",
-   "key": "flosstradamus",
+   "id": "sunset-on-the-river-2015:moti",
+   "name": "MOTi",
+   "key": "moti",
    "performers": [
-    "flosstradamus"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:porter-robinson-live",
-   "name": "PORTER ROBINSON (LIVE)",
-   "key": "porter-robinson-live",
-   "performers": [
-    "porter-robinson-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:showtek",
-   "name": "SHOWTEK",
-   "key": "showtek",
-   "performers": [
-    "showtek"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:andrew-rayel",
-   "name": "ANDREW RAYEL",
-   "key": "andrew-rayel",
-   "performers": [
-    "andrew-rayel"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:audien",
-   "name": "AUDIEN",
-   "key": "audien",
-   "performers": [
-    "audien"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:cashmere-cat",
-   "name": "CASHMERE CAT",
-   "key": "cashmere-cat",
-   "performers": [
-    "cashmere-cat"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:cedric-gervais",
-   "name": "CEDRIC GERVAIS",
-   "key": "cedric-gervais",
-   "performers": [
-    "cedric-gervais"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:the-chainsmokers",
-   "name": "THE CHAINSMOKERS",
-   "key": "the-chainsmokers",
-   "performers": [
-    "the-chainsmokers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:don-diablo",
-   "name": "DON DIABLO",
-   "key": "don-diablo",
-   "performers": [
-    "don-diablo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:duke-dumont",
-   "name": "DUKE DUMONT",
-   "key": "duke-dumont",
-   "performers": [
-    "duke-dumont"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:dvbbs",
-   "name": "DVBBS",
-   "key": "dvbbs",
-   "performers": [
-    "dvbbs"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:headhunterz",
-   "name": "HEADHUNTERZ",
-   "key": "headhunterz",
-   "performers": [
-    "headhunterz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:keys-n-krates",
-   "name": "KEYS N KRATES",
-   "key": "keys-n-krates",
-   "performers": [
-    "keys-n-krates"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:noisecontrollers",
-   "name": "NOISECONTROLLERS",
-   "key": "noisecontrollers",
-   "performers": [
-    "noisecontrollers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:oliver-heldens",
-   "name": "OLIVER HELDENS",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:robin-schulz",
-   "name": "ROBIN SCHULZ",
-   "key": "robin-schulz",
-   "performers": [
-    "robin-schulz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:sub-focus",
-   "name": "SUB FOCUS",
-   "key": "sub-focus",
-   "performers": [
-    "sub-focus"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:tchami",
-   "name": "TCHAMI",
-   "key": "tchami",
-   "performers": [
-    "tchami"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:thomas-jack",
-   "name": "THOMAS JACK",
-   "key": "thomas-jack",
-   "performers": [
-    "thomas-jack"
-   ],
-   "appearances": []
+    "moti"
+   ]
   },
   {
    "id": "sunset-on-the-river-2015:tjr",
@@ -225,206 +71,63 @@
    "key": "tjr",
    "performers": [
     "tjr"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:arctic-moon",
-   "name": "ARCTIC MOON",
-   "key": "arctic-moon",
+   "id": "sunset-on-the-river-2015:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
    "performers": [
-    "arctic-moon"
-   ],
-   "appearances": []
+    "cedric-gervais"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:astrix",
-   "name": "ASTRIX",
-   "key": "astrix",
+   "id": "sunset-on-the-river-2015:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
    "performers": [
-    "astrix"
-   ],
-   "appearances": []
+    "oliver-heldens"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:bixel-boys",
-   "name": "BIXEL BOYS",
-   "key": "bixel-boys",
+   "id": "sunset-on-the-river-2015:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
    "performers": [
-    "bixel-boys"
-   ],
-   "appearances": []
+    "skrillex"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:botnek",
-   "name": "BOTNEK",
-   "key": "botnek",
+   "id": "sunset-on-the-river-2015:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
    "performers": [
-    "botnek"
-   ],
-   "appearances": []
+    "tiesto"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:claptone",
-   "name": "CLAPTONE",
-   "key": "claptone",
+   "id": "sunset-on-the-river-2015:winta",
+   "name": "Winta",
+   "key": "winta",
    "performers": [
-    "claptone"
-   ],
-   "appearances": []
+    "winta"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2015:destructo",
-   "name": "DESTRUCTO",
-   "key": "destructo",
+   "id": "sunset-on-the-river-2015:nasty-nat3",
+   "name": "Nasty Nat3",
+   "key": "nasty-nat3",
    "performers": [
-    "destructo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:duelle",
-   "name": "DUELLE",
-   "key": "duelle",
-   "performers": [
-    "duelle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:ferry-tayle",
-   "name": "FERRY TAYLE",
-   "key": "ferry-tayle",
-   "performers": [
-    "ferry-tayle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:hunter-siegel",
-   "name": "HUNTER SIEGEL",
-   "key": "hunter-siegel",
-   "performers": [
-    "hunter-siegel"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:jordan-suckley",
-   "name": "JORDAN SUCKLEY",
-   "key": "jordan-suckley",
-   "performers": [
-    "jordan-suckley"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:kove",
-   "name": "KOVE",
-   "key": "kove",
-   "performers": [
-    "kove"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:mako",
-   "name": "MAKO",
-   "key": "mako",
-   "performers": [
-    "mako"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:mark-sixma",
-   "name": "MARK SIXMA",
-   "key": "mark-sixma",
-   "performers": [
-    "mark-sixma"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:marlo",
-   "name": "MARLO",
-   "key": "marlo",
-   "performers": [
-    "marlo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:meaux-green",
-   "name": "MEAUX GREEN",
-   "key": "meaux-green",
-   "performers": [
-    "meaux-green"
-   ],
-   "appearances": []
+    "nasty-nat3"
+   ]
   },
   {
    "id": "sunset-on-the-river-2015:mija",
-   "name": "MIJA",
+   "name": "Mija",
    "key": "mija",
    "performers": [
     "mija"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:morten",
-   "name": "MORTEN",
-   "key": "morten",
-   "performers": [
-    "morten"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:moti",
-   "name": "MOTI",
-   "key": "moti",
-   "performers": [
-    "moti"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:peking-duk",
-   "name": "PEKING DUK",
-   "key": "peking-duk",
-   "performers": [
-    "peking-duk"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:route-94",
-   "name": "ROUTE 94",
-   "key": "route-94",
-   "performers": [
-    "route-94"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:sam-feldt",
-   "name": "SAM FELDT",
-   "key": "sam-feldt",
-   "performers": [
-    "sam-feldt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:slander",
-   "name": "SLANDER",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "sunset-on-the-river-2015:snbrn",
@@ -432,60 +135,841 @@
    "key": "snbrn",
    "performers": [
     "snbrn"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2015:solarstone",
-   "name": "SOLARSTONE",
-   "key": "solarstone",
-   "performers": [
-    "solarstone"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "sunset-on-the-river-2015:trippy-turtle",
-   "name": "TRIPPY TURTLE",
+   "name": "Trippy Turtle",
    "key": "trippy-turtle",
    "performers": [
     "trippy-turtle"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:bixel-boys",
+   "name": "Bixel Boys",
+   "key": "bixel-boys",
+   "performers": [
+    "bixel-boys"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:cashmere-cat",
+   "name": "Cashmere Cat",
+   "key": "cashmere-cat",
+   "performers": [
+    "cashmere-cat"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:luccio",
+   "name": "Luccio",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:morten",
+   "name": "Morten",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:ferry-tayle",
+   "name": "Ferry Tayle",
+   "key": "ferry-tayle",
+   "performers": [
+    "ferry-tayle"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:jordan-suckley",
+   "name": "Jordan Suckley",
+   "key": "jordan-suckley",
+   "performers": [
+    "jordan-suckley"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:mark-sixma",
+   "name": "Mark Sixma",
+   "key": "mark-sixma",
+   "performers": [
+    "mark-sixma"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:arctic-moon",
+   "name": "Arctic Moon",
+   "key": "arctic-moon",
+   "performers": [
+    "arctic-moon"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:solarstone",
+   "name": "Solarstone",
+   "key": "solarstone",
+   "performers": [
+    "solarstone"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:marlo",
+   "name": "MaRLo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:astrix",
+   "name": "Astrix",
+   "key": "astrix",
+   "performers": [
+    "astrix"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:kapachino",
+   "name": "Kapachino",
+   "key": "kapachino",
+   "performers": [
+    "kapachino"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:basomatik",
+   "name": "Basomatik",
+   "key": "basomatik",
+   "performers": [
+    "basomatik"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:botnek",
+   "name": "Botnek",
+   "key": "botnek",
+   "performers": [
+    "botnek"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:audien",
+   "name": "Audien",
+   "key": "audien",
+   "performers": [
+    "audien"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:shanta",
+   "name": "Shanta",
+   "key": "shanta",
+   "performers": [
+    "shanta"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:hunter-siegel",
+   "name": "Hunter Siegel",
+   "key": "hunter-siegel",
+   "performers": [
+    "hunter-siegel"
+   ]
   },
   {
    "id": "sunset-on-the-river-2015:viceroy",
-   "name": "VICEROY",
+   "name": "Viceroy",
    "key": "viceroy",
    "performers": [
     "viceroy"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:sam-feldt",
+   "name": "Sam Feldt",
+   "key": "sam-feldt",
+   "performers": [
+    "sam-feldt"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:route-94",
+   "name": "Route 94",
+   "key": "route-94",
+   "performers": [
+    "route-94"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:christian-alexander",
+   "name": "Christian Alexander",
+   "key": "christian-alexander",
+   "performers": [
+    "christian-alexander"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:duelle",
+   "name": "Duelle",
+   "key": "duelle",
+   "performers": [
+    "duelle"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:meaux-green",
+   "name": "Meaux Green",
+   "key": "meaux-green",
+   "performers": [
+    "meaux-green"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:kove",
+   "name": "Kove",
+   "key": "kove",
+   "performers": [
+    "kove"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:noisecontrollers",
+   "name": "Noisecontrollers",
+   "key": "noisecontrollers",
+   "performers": [
+    "noisecontrollers"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
+   "performers": [
+    "keys-n-krates"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:headhunterz",
+   "name": "Headhunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2015:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:1400:john-anthony",
+   "artistId": "sunset-on-the-river-2015:john-anthony",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:1500:peking-duk",
+   "artistId": "sunset-on-the-river-2015:peking-duk",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:1600:mako",
+   "artistId": "sunset-on-the-river-2015:mako",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:1700:moti",
+   "artistId": "sunset-on-the-river-2015:moti",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:1800:tjr",
+   "artistId": "sunset-on-the-river-2015:tjr",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:1900:cedric-gervais",
+   "artistId": "sunset-on-the-river-2015:cedric-gervais",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:2000:oliver-heldens",
+   "artistId": "sunset-on-the-river-2015:oliver-heldens",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:2110:skrillex",
+   "artistId": "sunset-on-the-river-2015:skrillex",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "21:10",
+   "end": "22:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:sunset-stage:2230:tiesto",
+   "artistId": "sunset-on-the-river-2015:tiesto",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1400:winta",
+   "artistId": "sunset-on-the-river-2015:winta",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1445:nasty-nat3",
+   "artistId": "sunset-on-the-river-2015:nasty-nat3",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1530:mija",
+   "artistId": "sunset-on-the-river-2015:mija",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1630:snbrn",
+   "artistId": "sunset-on-the-river-2015:snbrn",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1730:trippy-turtle",
+   "artistId": "sunset-on-the-river-2015:trippy-turtle",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1830:bixel-boys",
+   "artistId": "sunset-on-the-river-2015:bixel-boys",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:1930:cashmere-cat",
+   "artistId": "sunset-on-the-river-2015:cashmere-cat",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:2035:destructo",
+   "artistId": "sunset-on-the-river-2015:destructo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "20:35",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:2130:tchami",
+   "artistId": "sunset-on-the-river-2015:tchami",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "21:30",
+   "end": "22:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:horizon-stage:2230:duke-dumont",
+   "artistId": "sunset-on-the-river-2015:duke-dumont",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1400:luccio",
+   "artistId": "sunset-on-the-river-2015:luccio",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1430:morten",
+   "artistId": "sunset-on-the-river-2015:morten",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1530:ferry-tayle",
+   "artistId": "sunset-on-the-river-2015:ferry-tayle",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1630:jordan-suckley",
+   "artistId": "sunset-on-the-river-2015:jordan-suckley",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1730:mark-sixma",
+   "artistId": "sunset-on-the-river-2015:mark-sixma",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1830:arctic-moon",
+   "artistId": "sunset-on-the-river-2015:arctic-moon",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:1930:solarstone",
+   "artistId": "sunset-on-the-river-2015:solarstone",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:2035:marlo",
+   "artistId": "sunset-on-the-river-2015:marlo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "20:35",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:2130:andrew-rayel",
+   "artistId": "sunset-on-the-river-2015:andrew-rayel",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d1:eclipse-stage:2245:astrix",
+   "artistId": "sunset-on-the-river-2015:astrix",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1400:kapachino",
+   "artistId": "sunset-on-the-river-2015:kapachino",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "14:00",
+   "end": "14:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1430:basomatik",
+   "artistId": "sunset-on-the-river-2015:basomatik",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1500:botnek",
+   "artistId": "sunset-on-the-river-2015:botnek",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1600:don-diablo",
+   "artistId": "sunset-on-the-river-2015:don-diablo",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1700:slander",
+   "artistId": "sunset-on-the-river-2015:slander",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1800:audien",
+   "artistId": "sunset-on-the-river-2015:audien",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:1900:the-chainsmokers",
+   "artistId": "sunset-on-the-river-2015:the-chainsmokers",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:2000:dvbbs",
+   "artistId": "sunset-on-the-river-2015:dvbbs",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:2110:showtek",
+   "artistId": "sunset-on-the-river-2015:showtek",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "21:10",
+   "end": "22:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:sunset-stage:2230:armin-van-buuren",
+   "artistId": "sunset-on-the-river-2015:armin-van-buuren",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:sunset-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:1400:shanta",
+   "artistId": "sunset-on-the-river-2015:shanta",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "14:00",
+   "end": "15:20"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:1520:hunter-siegel",
+   "artistId": "sunset-on-the-river-2015:hunter-siegel",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "15:20",
+   "end": "16:20"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:1625:viceroy",
+   "artistId": "sunset-on-the-river-2015:viceroy",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "16:25",
+   "end": "17:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:1725:sam-feldt",
+   "artistId": "sunset-on-the-river-2015:sam-feldt",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "17:25",
+   "end": "18:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:1825:route-94",
+   "artistId": "sunset-on-the-river-2015:route-94",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "18:25",
+   "end": "19:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:1925:claptone",
+   "artistId": "sunset-on-the-river-2015:claptone",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:2025:thomas-jack",
+   "artistId": "sunset-on-the-river-2015:thomas-jack",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "20:25",
+   "end": "21:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:2125:robin-schulz",
+   "artistId": "sunset-on-the-river-2015:robin-schulz",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "21:25",
+   "end": "22:40"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:horizon-stage:2300:porter-robinson",
+   "artistId": "sunset-on-the-river-2015:porter-robinson",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:horizon-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:1400:christian-alexander",
+   "artistId": "sunset-on-the-river-2015:christian-alexander",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:1500:duelle",
+   "artistId": "sunset-on-the-river-2015:duelle",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:1600:meaux-green",
+   "artistId": "sunset-on-the-river-2015:meaux-green",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:1700:kove",
+   "artistId": "sunset-on-the-river-2015:kove",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:1815:noisecontrollers",
+   "artistId": "sunset-on-the-river-2015:noisecontrollers",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:1925:keys-n-krates",
+   "artistId": "sunset-on-the-river-2015:keys-n-krates",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:2030:sub-focus",
+   "artistId": "sunset-on-the-river-2015:sub-focus",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:2130:headhunterz",
+   "artistId": "sunset-on-the-river-2015:headhunterz",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2015:d2:eclipse-stage:2245:flosstradamus",
+   "artistId": "sunset-on-the-river-2015:flosstradamus",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2015:eclipse-stage",
+   "start": "22:45",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "mor-tv.com",
-   "url": "https://www.mor-tv.com/article/price-increase-alert/8360027",
-   "title": "PRICE INCREASE ALERT",
-   "publisher": "WMOR",
-   "published": "2015-04-01",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/smf15/",
+   "title": "Sunset Music Festival 2015 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2015-05-21",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "7d32d4ebd5f41c0635aae089831823982f5f3cadebadd09a5661451176f58061",
-   "bytes": 1684
+   "sha256": "51abd154f8d39c8959ed8c6b4667ef23b48e14f62a1328c56567304ec985cbac",
+   "bytes": 4645
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.mor-tv.com/article/price-increase-alert/8360027",
-    "fetchedAt": "2026-12-02",
-    "sha256": "7d32d4ebd5f41c0635aae089831823982f5f3cadebadd09a5661451176f58061"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/smf15/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "51abd154f8d39c8959ed8c6b4667ef23b48e14f62a1328c56567304ec985cbac"
    }
   ]
  }

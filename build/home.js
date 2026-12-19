@@ -2273,10 +2273,12 @@ function HomeScreen({
     unread: unread,
     onAlerts: () => setAlertsOpen(true),
     onSearch: () => window.plurskyOpenSearch?.()
-  }), isPostFestival ? React.createElement(NpStrip, {
+  }), isPostFestival ? React.createElement(NpPoster, {
+    countdown: null,
     status: "ENDED",
+    stampText: `ENDED ${FESTIVAL_CONFIG.year || ""}`.trim(),
     fold: "THAT'S A WRAP",
-    foldRight: FESTIVAL_CONFIG.dates
+    foldRight: npNoBreak(FESTIVAL_CONFIG.dates)
   }) : isLive ? React.createElement(NpStrip, {
     status: duoNightLabel().toUpperCase(),
     fold: "YOUR NIGHT IS ON",
@@ -4532,7 +4534,7 @@ function NpSaveTool() {
   if (!can) return null;
   var name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return React.createElement(NpTool, {
-    label: saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`,
+    label: saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`,
     pressed: saved,
     onClick: () => {
       toggleSavedFestival(id);
@@ -4730,7 +4732,8 @@ function NpPoster({
   countdown,
   stampText,
   fold,
-  foldRight
+  foldRight,
+  status
 }) {
   var sk = npAccent();
   var words = npWords(FESTIVAL_CONFIG.name);
@@ -4751,7 +4754,7 @@ function NpPoster({
     className: "np-meta"
   }, React.createElement("span", meta, "EDITION ", FESTIVAL_CONFIG.year || ""), React.createElement("span", npMeta(sk, {
     whiteSpace: "nowrap"
-  }), countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")), React.createElement("div", {
+  }), status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"))), React.createElement("div", {
     className: "np-titlebox"
   }, (FESTIVAL_CONFIG.locationShort || city) && React.createElement("div", {
     ref: railRef,
@@ -5003,12 +5006,13 @@ function NpJourney({
       minWidth: 0
     }
   }, React.createElement("h3", {
-    className: "np-jt duo-name"
+    className: "np-jt"
   }, s.title.map((t, k) => React.createElement("span", {
     key: k,
-    style: {
-      display: "block"
-    }
+    className: "np-jt-l",
+    "data-fit-words": true,
+    "data-fit-min": "16",
+    "data-fit-group": "npjt"
   }, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
     className: "np-arrow",
     "aria-hidden": "true"

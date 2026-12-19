@@ -152,8 +152,7 @@
     "year": 2015,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-05-21",
@@ -170,10 +169,6 @@
       [
         "2015-05-24",
         "Sunday"
-      ],
-      [
-        "2015-05-25",
-        "Monday"
       ]
     ]
   },
@@ -183,13 +178,8 @@
     "year": 2016,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
-      [
-        "2016-05-25",
-        "Wednesday"
-      ],
       [
         "2016-05-26",
         "Thursday"
@@ -205,12 +195,15 @@
       [
         "2016-05-29",
         "Sunday"
-      ],
-      [
-        "2016-05-30",
-        "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "stages": [
+        "Yoga Namaste",
+        "Yoga Om"
+      ],
+      "why": "the timetable's two yoga stages list classes, talks and workshops, not music sets"
+    }
   },
   "lightning-in-a-bottle-2017": {
     "festivalId": "lightning-in-a-bottle",
@@ -218,8 +211,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-05-24",
@@ -240,10 +232,6 @@
       [
         "2017-05-28",
         "Sunday"
-      ],
-      [
-        "2017-05-29",
-        "Monday"
       ]
     ]
   },

@@ -5,13 +5,14 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-4398244972619715">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>Plursky · Festival Companion</title>
-<meta name="description" content="Your festival companion — lineup, map, crew, and vibes for EDC, ACL, and more.">
-<meta property="og:title" content="Plursky · Festival Companion">
-<meta property="og:description" content="Lineup builder, live map, crew meetups and artist discovery — built for the festival.">
+<title>Plursky · Festival Set Times &amp; Lineups</title>
+<meta name="description" content="Set times and lineups for 80+ festivals, from EDC and Coachella to Tomorrowland and Ultra. Build your schedule, find your crew and look back on every year.">
+<meta property="og:title" content="Plursky · Festival Set Times &amp; Lineups">
+<meta property="og:description" content="Set times and lineups for 80+ festivals, from EDC and Coachella to Tomorrowland and Ultra. Build your schedule, find your crew and look back on every year.">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta property="og:url" content="https://plursky.com">
 <meta property="og:type" content="website">
@@ -27,7 +28,7 @@
       "@id": "https://plursky.com/#website",
       "url": "https://plursky.com/",
       "name": "Plursky",
-      "description": "Festival companion app — lineup builder, live map, crew meetups and shareable recaps.",
+      "description": "Festival set times and lineups for 80+ festivals, with a schedule builder, crew meetups and every past year.",
       "publisher": { "@id": "https://plursky.com/#org" },
       "inLanguage": "en"
     },
@@ -42,8 +43,8 @@
 }
 </script>
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Plursky · Festival Companion">
-<meta name="twitter:description" content="Lineup, map, crew, vibes. Built for the festival.">
+<meta name="twitter:title" content="Plursky · Festival Set Times &amp; Lineups">
+<meta name="twitter:description" content="Set times and lineups for 80+ festivals, from EDC and Coachella to Tomorrowland and Ultra. Build your schedule, find your crew and look back on every year.">
 <meta name="twitter:image" content="https://plursky.com/og-card.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -545,6 +546,8 @@
   .np-strip-word{font-family:var(--np-display);font-weight:600;font-size:clamp(26px,9vw,29px);line-height:1.08;letter-spacing:-.045em;text-transform:uppercase;margin:0;overflow-wrap:normal}
   .np-claim{font-family:var(--np-display);font-weight:600;font-size:clamp(36px,11.3vw,44px);line-height:1.05;letter-spacing:-.055em;margin:0;overflow-wrap:normal}
   .np-jt{font-family:var(--np-display);font-weight:600;font-size:clamp(27px,8.5vw,33px);line-height:1.1;letter-spacing:-.045em;margin:0;overflow-wrap:normal}
+  /* Each title line fits on its own; the group keeps a step's lines, and the four steps, one size. */
+  .np-jt-l{display:block}
   .np-mono{font:500 10px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-mono-m{font:500 12px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-idx{font:500 14px/1 var(--f-data);letter-spacing:.04em;font-variant-numeric:tabular-nums}
@@ -598,7 +601,7 @@
   .hist-bill i{font-style:normal;color:var(--np-ink-3)}
   .hist-bill-xl{display:grid;gap:2px;font:600 clamp(26px,8vw,34px)/1.05 var(--np-display);letter-spacing:-.045em;text-transform:uppercase}
   .hist-bill .hist-bill-l{margin-top:12px;font:600 19px/1.3 var(--np-display);letter-spacing:-.025em;text-transform:uppercase}
-  .hist-bill .hist-bill-m{margin-top:10px;font:500 13px/1.5 var(--f-ui);color:var(--np-ink-2)}
+  .hist-bill .hist-bill-m{margin-top:10px;font:500 13px/1.5 var(--f-ui);color:var(--np-ink-2);text-transform:uppercase;letter-spacing:.02em}
   .hist-bill .hist-bill-more{margin-top:10px;color:var(--np-ink-2)}
   .hist-bill .hist-bill-note{margin-top:14px;font:400 12px/1.45 var(--f-ui);color:var(--np-ink-2);max-width:42ch}
   .hist-bill .hist-bill-most{margin-top:14px;padding-top:12px;border-top:1px solid var(--np-line-2);font:400 13px/1.45 var(--f-ui)}
@@ -790,6 +793,129 @@
   .np .duo-clock{font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
   .np .duo-stage{font-weight:500;letter-spacing:-.02em}
   .np .duo-plan{border-width:1px}
+  /* Career in our records (artists.jsx _CareerLadder, 2026-12-16): three
+     headline numbers, then one timeline across every year from the first
+     billing to the last (a gap year shows as a gap), each festival on its own
+     line beside its sets, and a sets-a-year bar under it. */
+  .cr-card{padding:16px 16px 10px;margin-bottom:12px}
+  .cr-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .cr-stats>div{min-width:0}
+  .cr-stats>div+div{padding-left:10px;border-left:1px solid var(--line)}
+  .cr-stats dt{font:600 11px/1.3 var(--f-ui);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3)}
+  .cr-stats dd{margin:5px 0 0;font:600 clamp(22px,7vw,28px)/1 var(--f-ui);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .cr-card[data-cr-layout=side] :is(.cr-axis,.cr-row){display:grid;grid-template-columns:minmax(72px,37%) minmax(0,1fr);column-gap:12px;align-items:center}
+  .cr-axis-years{display:grid;padding-bottom:6px}
+  .cr-axis-years>span{font:600 11px/1.2 var(--f-ui);text-align:center;white-space:nowrap;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .cr-axis-years>span.on{color:var(--ink)}
+  .cr-row{padding:9px 0;border-top:1px solid var(--line)}
+  .cr-name{min-width:0;font:600 14px/1.25 var(--f-ui);overflow-wrap:break-word;hyphens:auto;color:var(--ink)}
+  .cr-card[data-cr-layout=stack] .cr-name{margin-bottom:4px}
+  .cr-track{position:relative;display:grid;align-items:center;min-height:26px}
+  .cr-line{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--line-2);border-radius:1px}
+  .cr-cell{position:relative;display:flex;justify-content:center;gap:2px}
+  .cr-move{grid-column:1/-1;margin-top:4px;font:400 13px/1.4 var(--f-ui);color:var(--ink-2);overflow-wrap:anywhere}
+  .cr-bars-k{font:600 11px/1.3 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+  .cr-bars{display:grid;align-items:end;height:46px}
+  .cr-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;height:100%}
+  .cr-bar>b{font:600 10px/1 var(--f-ui);color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .cr-bar>i{display:block;width:min(14px,64%);background:var(--ink-2);border-radius:2px 2px 0 0}
+  .cr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font:500 12px/1.4 var(--f-ui);color:var(--ink-3)}
+  .cr-legend>span{display:inline-flex;align-items:center;gap:5px}
+  .cr-toggle{min-height:44px;padding:0;margin-top:2px;background:none;border:0;color:var(--ink);font:600 13px/1.3 var(--f-ui);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .cr-facts{margin:0 0 4px}
+  .cr-fact{position:relative;margin:0;padding:10px 0 10px 16px;border-top:1px solid var(--line);font:400 14px/1.45 var(--f-ui);color:var(--ink)}
+  .cr-fact:first-child{border-top:0}
+  .cr-fact::before{content:"";position:absolute;left:1px;top:17px;width:6px;height:6px;border-radius:50%;background:var(--ink-2)}
+  /* General Home (landing.jsx, 2026-12-16): the front door in the print's
+     own language, so the landing, every festival's Today and the picker read
+     as one app. One sheet, ink rules between sections, Sora display type;
+     the next festival is a ticket cut from the same stock as its poster. */
+  .lp-sheet{max-width:1120px;margin:0 auto}
+  .lp-head{border-bottom:1px solid var(--np-ink)}
+  .lp-mark{margin:0;font-weight:600;letter-spacing:.08em}
+  .lp-mark::after{content:"®";font-weight:400;margin-left:1px}
+  /* At large text sizes a meta line, the count and the steps' grid wrap instead of panning. */
+  .lp .np-meta{flex-wrap:wrap;gap:2px 12px}
+  .lp .np-meta>*,.lp-count{min-width:auto}
+  .lp-head{flex-wrap:wrap}
+  .lp .np-j{grid-template-columns:auto minmax(0,1fr) auto}
+  /* Step 3's plate bleeds 8px each side as paint, not layout, so a 320px phone cannot pan it. */
+  .lp .np-j3>.np-j3-plate{inset:0;box-shadow:-8px 0 0 var(--np-ink),8px 0 0 var(--np-ink)}
+  .lp-count{min-width:0;padding-right:10px;color:var(--np-ink-2);text-align:right}
+  .lp-hero{padding:16px 18px 28px}
+  .lp-hero>.np-meta>*{color:var(--np-ink-2)}
+  /* One face for the whole landing: the rows and chips inherit, so without this they fell to the system font beside the print's Sora. */
+  .lp{font-family:var(--font-ui)}
+  /* The picker in the same print: square segment and square photos. */
+  [data-switcher-print]{--rad-pill:2px}
+  html [data-switcher-print] .midnight-festival-grid>button>div:first-child{border-radius:2px!important}
+  .lp-word{font-family:var(--np-display);font-weight:600;font-size:clamp(54px,18vw,120px);line-height:1.02;letter-spacing:-.07em;text-transform:uppercase;margin:34px 0 0 -.04em;overflow-wrap:normal}
+  .lp-lede{margin-top:18px;max-width:40ch;color:var(--np-ink-2)}
+  .lp-ticket{margin:0 18px 30px;border:1px solid var(--np-ink);border-top:3px solid var(--np-rule,var(--np-ink))}
+  .lp-tname{font-family:var(--np-display);font-weight:600;font-size:clamp(34px,11vw,54px);line-height:1;letter-spacing:-.055em;text-transform:uppercase;margin:28px 0 12px;overflow-wrap:normal}
+  .lp-tname .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700}
+  .lp-tmeta{color:var(--np-ink-2);margin-bottom:20px}
+  .lp-cells{display:flex!important;flex-wrap:wrap;margin:0 0 18px}.lp-cells>div{flex:1 0 auto}
+  .lp-cells dd{font-size:clamp(30px,10vw,46px)}
+  .lp-tphoto{aspect-ratio:2/1}
+  .lp-go{width:calc(100% + 36px);box-sizing:border-box;min-height:56px;border-left:0;border-right:0;border-bottom:0;cursor:pointer;text-align:left;font:600 13px/1.3 var(--f-data);letter-spacing:.05em;text-transform:uppercase}
+  .lp-go>span{flex:none;font-size:22px;line-height:1}
+  .lp-go:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  :root[data-fest-pop] .lp .np-cut{background:var(--np-ink);color:var(--np-paper);border-top-color:var(--np-paper)}
+  :root[data-fest-pop] .lp .np-cut>b{color:var(--np-paper)}
+  .lp-sect{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin:8px 0 0;padding:16px 18px 6px;border-top:1px solid var(--np-ink)}
+  .lp-sect>h2{flex:1 1 auto;margin:0;min-width:0;font:600 21px/1.15 var(--np-display);letter-spacing:-.035em;text-transform:uppercase}
+  .lp-sect>.np-mono{flex:0 1 auto;color:var(--np-ink-2);text-align:right}
+  .lp-four{margin-top:0}
+  .lp-four>.lp-sect{margin-top:0}
+  .lp-pad{padding:0 18px}
+  .lp-app{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:14px 18px 0;padding:14px 44px 14px 16px;border:1px solid var(--np-ink);border-radius:2px;background:var(--np-paper);color:var(--np-ink)}
+  .lp-app-t{margin:0;font:600 17px/1.25 var(--np-display);letter-spacing:-.02em}
+  .lp-app-s{margin:4px 0 0;font:400 13px/1.45 var(--f-ui);color:var(--np-ink-2)}
+  .lp-app-go{flex:0 1 auto;max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:2px;background:var(--np-ink);color:var(--np-paper);font:600 12px/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+  .lp-app-x{position:absolute;top:0;right:0;width:44px;height:44px;padding:0;background:none;border:0;color:var(--np-ink-2);font-size:22px;line-height:1;cursor:pointer}
+  .lp-spot{margin-top:22px}
+  .lp-spot .spot-rail{padding:12px 18px 6px;scroll-padding:0 18px}
+  .lp .spot-card{border-radius:2px;box-shadow:none}
+  .lp .spot-name{font:600 30px/1 var(--np-display);letter-spacing:-.05em;text-shadow:none}
+  .lp .spot-name.long{font-size:24px;line-height:1.02}
+  .lp .spot-when{border-radius:2px;font:500 10px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
+  .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
+  .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
+  .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}
+  .lp-world{margin-top:12px;border:1px solid var(--np-line-2);border-radius:2px}
+  .lp-search{display:block;width:100%;box-sizing:border-box;margin:14px 0 2px;min-height:48px;padding:0 14px;border:0;border-bottom:1px solid var(--np-ink);border-radius:0;background:var(--np-well);color:var(--np-ink);font:400 16px/1 var(--f-ui);outline:none}
+  .lp-search:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  .lp-chip{min-height:44px;padding:0 14px;border-radius:2px;border:1px solid var(--np-ink);background:none;color:var(--np-ink);font:600 14px/1 var(--f-ui);cursor:pointer}
+  .lp-group{margin-top:26px}
+  .lp-gh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:0 0 8px;border-bottom:2px solid var(--np-ink);font:600 15px/1.2 var(--np-display);letter-spacing:-.01em;text-transform:uppercase}
+  .lp-gh>.np-mono{color:var(--np-ink-2)}
+  .lp-month{display:flex;justify-content:space-between;gap:12px;padding:18px 0 6px;color:var(--np-ink-2);border-bottom:1px solid var(--np-line-2)}
+  .lp-row{transition:background-color .15s ease}
+  @media (hover:hover){.lp-row:not(:disabled):hover{background:var(--np-well)!important}}
+  .lp-row:focus-visible{outline:2px solid var(--np-ink);outline-offset:-2px}
+  .lp-foot{padding:40px 18px 18px;align-items:center}
+  .lp-foot .np-barcode{margin-top:0}
+  .lp-foot>.np-mono{color:var(--np-ink-3)}
+  .lp-foot{flex-wrap:wrap;row-gap:10px}
+  .lp-links{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:0 18px;padding-bottom:8px;border-bottom:1px solid var(--np-line-2)}
+  .lp-links>a{display:inline-flex;align-items:center;min-height:44px;color:var(--np-ink);font:500 12px/1.3 var(--f-data);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+  .lp-links>a:hover{text-decoration:underline;text-underline-offset:3px}
+  .lp-links>a:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  /* The list in the same print as the ticket: square photos, square chips. */
+  .lp [data-festival-thumb]{border-radius:2px!important}
+  .lp .landing-chip{border-radius:2px}
+  @media (min-width:900px){
+    .lp-top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0 28px;align-items:start;padding:0 18px}
+    .lp-top>.lp-hero{padding:16px 0 28px}
+    .lp-top>.lp-ticket{margin:22px 0 30px}
+    .lp-word{font-size:clamp(64px,7.6vw,104px)}
+    .lp-tname{font-size:clamp(30px,3.6vw,44px)}
+    .lp-four .np-journey{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:stretch}
+    .lp-four .np-j3{margin-top:0}
+    .lp-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+    .lp-rows>.lp-month{grid-column:1/-1}
+  }
   /* Accent pops (Item 3, option B): only under <html data-fest-pop>, which
      festivalPops() in home.jsx sets from the festival's print ledger row
      (print.pops), with --fp-acc / --fp-acc2 (the ledger's hexes) and --fp-on
@@ -1093,7 +1219,7 @@
         <li><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026 lineup</a> — Dec 30–31, 2026 · Phoenix Raceway · Avondale, AZ</li>
         <li><a href="/f/sunset-on-the-river-2027/">Sunset On The River 2027 lineup</a> — Feb 20–21, 2027 · Julian B. Lane Riverfront Park · Tampa, FL</li>
         <li><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026 lineup</a> — Dec 11–13, 2026 · JIExpo Kemayoran · Jakarta, Indonesia</li>
-        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 lineup</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
+        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 set times</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
         <li><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026 set times</a> — Dec 11–13, 2026 · Wisdom Valley · Chon Buri, Thailand</li>
         <li><a href="/f/groove-cruise-2027/">Groove Cruise Miami 2027 lineup</a> — Jan 21–25, 2027 · Allure of the Seas · Miami, FL</li>
         <li><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027 lineup</a> — Jan 9, 2027 · Tulum, Mexico</li>
@@ -1186,7 +1312,7 @@
         <li><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026 lineup</a> — Dec 30–31, 2026 · Phoenix Raceway · Avondale, AZ</li>
         <li><a href="/f/sunset-on-the-river-2027/">Sunset On The River 2027 lineup</a> — Feb 20–21, 2027 · Julian B. Lane Riverfront Park · Tampa, FL</li>
         <li><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026 lineup</a> — Dec 11–13, 2026 · JIExpo Kemayoran · Jakarta, Indonesia</li>
-        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 lineup</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
+        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 set times</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
         <li><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026 set times</a> — Dec 11–13, 2026 · Wisdom Valley · Chon Buri, Thailand</li>
         <li><a href="/f/groove-cruise-2027/">Groove Cruise Miami 2027 lineup</a> — Jan 21–25, 2027 · Allure of the Seas · Miami, FL</li>
         <li><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027 lineup</a> — Jan 9, 2027 · Tulum, Mexico</li>

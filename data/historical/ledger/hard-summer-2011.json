@@ -1,23 +1,22 @@
 {
   "id": "hard-summer-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "music.mxdwn.com",
-    "url": "https://music.mxdwn.com/2011/04/20/news/hard-summer-music-fest-announces-lineup/",
-    "title": "HARD Summer Music Fest Announces Lineup",
-    "publisher": "mxdwn Music",
-    "published": "2011-04-20",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/hard-summer-2011",
+    "title": "Hard Summer 2011 Set Times & Lineup — August 6, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c5fe9315d3178c5e8384889c5fa535479cdf3f0bb09eb707d12b63f3f16fb206",
-    "bytes": 1124
+    "sha256": "15103c7d496137bef70bd1085646276fd08a3b6aa32bc60d27d3b45b32245ece",
+    "bytes": 9101
   },
   "printed": {
     "days": {
-      "1": "August 6"
+      "1": "Saturday, August 6"
     }
   },
   "datesFrom": {
@@ -29,16 +28,17 @@
     "evidence": "https://en.wikipedia.org/wiki/Hard_(music_festival)",
     "published": "2026-11-04T04:39:46Z rev 1383687522"
   },
-  "note": "mxdwn's complete list of performers by stage as announced on 20 April 2011; names run together without separators and are split at each act; the DFA Tent's opening words are kept as one billing as printed. Later changes are not shown.",
+  "note": "27 sets on 4 stages (DFA Tent, HARD Stage, HARDER Stage, Summer Stage); per day {1: 27}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
     "billings": 26,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 27
   },
   "stageOrder": [
-    "Hard Stage",
-    "Harder Stage",
-    "Summer Stage",
-    "DFA Tent"
+    "DFA Tent",
+    "HARD Stage",
+    "HARDER Stage",
+    "Summer Stage"
   ],
   "dropped": []
 }

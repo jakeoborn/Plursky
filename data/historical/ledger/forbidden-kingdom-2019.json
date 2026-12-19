@@ -1,24 +1,23 @@
 {
   "id": "forbidden-kingdom-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "exronmusic.com",
-    "url": "https://exronmusic.com/2019/02/21/forbidden-kingdom-brought-the-heat-to-south-florida/",
-    "title": "Forbidden Kingdom Brought The Heat To South Florida",
-    "publisher": "Exron",
-    "published": "2019-02-21",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/forbidden-kingdom-2019",
+    "title": "Forbidden Kingdom 2019 Set Times & Lineup — February 16 - 17, 2019 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a6d5629b64faab6c6b769610e82c1bb51ef93ccfceb4510815819c89d168637c",
-    "bytes": 2667
+    "sha256": "28c88165b46513f489ef6ba5c968059d01dd38b8035ae3f0782c5c0aa1087a6b",
+    "bytes": 21677
   },
   "printed": {
     "days": {
-      "1": "Saturday",
-      "2": "Sunday"
+      "1": "Saturday, February 16",
+      "2": "Sunday, February 17"
     }
   },
   "datesFrom": {
@@ -30,11 +29,14 @@
     "evidence": "https://www.thenocturnaltimes.com/bass-filled-fun-for-first-time-festival-forbidden-kingdom/",
     "published": "2019-02-23"
   },
-  "note": "Exron's review of the first edition, published after the festival, which names every main-stage act in running order for Saturday and Sunday; the local acts it names at the lakeside silent disco are left out.",
+  "note": "22 sets on 1 stages (Main Stage); per day {1: 10, 2: 12}. Day, stage, start and end read from the page's embedded schedule data; every billing is printed in source.txt.",
   "verified": {
-    "billings": 20,
-    "inSourceText": true
+    "billings": 22,
+    "inSourceText": true,
+    "sets": 22
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Stage"
+  ],
   "dropped": []
 }

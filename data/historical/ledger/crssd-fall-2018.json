@@ -1,21 +1,24 @@
 {
   "id": "crssd-fall-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-    "title": "CRSSD Festival",
-    "publisher": "Wikipedia (en)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
-    "bytes": 9519
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/crssd-fall-2018",
+    "title": "CRSSD Festival Fall 2018 Set Times & Lineup — September 29 - 30, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "188e2e4b945f874d3ef0ff1ff539881a7fb83de9c7dbe48858b5e21d5fd3bc25",
+    "bytes": 10072
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, September 29",
+      "2": "Sunday, September 30"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +29,16 @@
     "evidence": "https://web.archive.org/web/20180903203714/https://www.crssdfest.com/",
     "published": "2018-09-03"
   },
-  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read.",
+  "note": "51 sets on 3 stages (City Steps, Ocean View, The Palms); per day {1: 25, 2: 26}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 44,
-    "inSourceText": true
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 51
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "City Steps",
+    "Ocean View",
+    "The Palms"
+  ],
   "dropped": []
 }

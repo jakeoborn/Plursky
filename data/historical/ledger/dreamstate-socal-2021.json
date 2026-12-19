@@ -1,24 +1,27 @@
 {
   "id": "dreamstate-socal-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/dreamstate-socal-2021",
-    "title": "Dreamstate SoCal 2021 Lineup - Nov 19 - 20, 2021",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dreamstatesocal2021/",
+    "title": "Dreamstate 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-11-18",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "64cb88a4b8ed8d6137d8e865f27deeb7b5435c362ba134cb372cd58e749db3e7",
-    "bytes": 1600
+    "sha256": "17fbd94b337403ad36c3adf66fe7ece3aa07d7b53927aabb0fbb59e03b1d7c46",
+    "bytes": 4789
   },
   "printed": {
-    "days": {
-      "1": "Nov 19, 2021",
-      "2": "Nov 20, 2021"
-    }
+    "title": "Dreamstate 2021",
+    "days": [
+      "Friday 19th November",
+      "Saturday 20th November"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +32,17 @@
     "evidence": "https://www.jambase.com/festival/dreamstate-socal-2021",
     "published": ""
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "70 sets on 4 stages.",
   "verified": {
-    "billings": 71,
-    "inSourceText": true
+    "billings": 70,
+    "inSourceText": true,
+    "sets": 70
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "The Dream",
+    "The Vision",
+    "The Sequence",
+    "The Void"
+  ],
   "dropped": []
 }

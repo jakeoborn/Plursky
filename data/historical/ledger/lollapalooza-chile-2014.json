@@ -1,76 +1,47 @@
 {
   "id": "lollapalooza-chile-2014",
-  "method": "official_lineup_html",
-  "format": "lollacl-por-dia",
-  "official": "http://www.lollapaloozacl.com/lineup-diario",
-  "window": [
-    "20140101",
-    "20140330"
-  ],
-  "chosen": "20140329110002",
-  "archivedUrl": "https://web.archive.org/web/20140329110002/http://www.lollapaloozacl.com/lineup-diario",
-  "sha256": "65ac3cac6990c41edb46e191daa7892edf1092b59328c67a9e1b73511600a0ce",
-  "title": "LineUp Diario | Lollapalooza Chile | Santiago – 29 y 30 de Marzo 2014",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20140108183326",
-      "notFiled": "relay: capture 20140108183326 of http://www.lollapaloozacl.com/lineup-diario was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20140118000824",
-      "notFiled": "relay: capture 20140118000824 of http://www.lollapaloozacl.com/lineup-diario was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20140201092536",
-      "notFiled": "relay: capture 20140201092536 of http://www.lollapaloozacl.com/lineup-diario was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20140212232730",
-      "notFiled": "relay: capture 20140212232730 of http://www.lollapaloozacl.com/lineup-diario was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20140314131723",
-      "notFiled": "relay: capture 20140314131723 of http://www.lollapaloozacl.com/lineup-diario was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20140316032204",
-      "notFiled": "relay: capture 20140316032204 of http://www.lollapaloozacl.com/lineup-diario was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20140329110002",
-      "archivedUrl": "https://web.archive.org/web/20140329110002/http://www.lollapaloozacl.com/lineup-diario",
-      "sha256": "65ac3cac6990c41edb46e191daa7892edf1092b59328c67a9e1b73511600a0ce",
-      "bytes": 165511,
-      "via": "firecrawl",
-      "title": "LineUp Diario | Lollapalooza Chile | Santiago – 29 y 30 de Marzo 2014",
-      "valid": true,
-      "days": [
-        "Saturday 29 March 2014",
-        "Sunday 30 March 2014"
-      ],
-      "printed": {
-        "dates": "29 y 30 de Marzo - Parque O'Higgins",
-        "lists": [
-          "Sábado 29",
-          "Domingo 30"
-        ]
-      },
-      "billings": 66
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2014",
+    "title": "Lollapalooza Chile 2014 Set Times & Lineup — March 29 - 30, 2014 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "dace510fb25307707966244297f22f8e1759642ec1b5b47da50c3ba1a4f0d032",
+    "bytes": 12096
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, March 29",
+      "2": "Sunday, March 30"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2014,
+    "lifecycle": "occurred",
+    "dates": "2014-03-29..2014-03-30",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "67 sets on 6 stages (Claro, Coca-Cola, Kidzapalooza, LG G2, Paris, PlayStation); per day {1: 34, 2: 33}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
+  "verified": {
+    "billings": 66,
+    "inSourceText": true,
+    "sets": 67
+  },
+  "stageOrder": [
+    "Claro",
+    "Coca-Cola",
+    "Kidzapalooza",
+    "LG G2",
+    "Paris",
+    "PlayStation"
   ],
   "dropped": []
 }

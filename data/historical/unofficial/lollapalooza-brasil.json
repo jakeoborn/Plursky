@@ -5,7 +5,7 @@
     "year": 2012,
     "timezone": "America/Sao_Paulo",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-04-07",
@@ -23,7 +23,7 @@
     "year": 2013,
     "timezone": "America/Sao_Paulo",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-03-29",
@@ -145,6 +145,42 @@
       ],
       [
         "2026-03-22",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-brasil-2016": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2016",
+    "year": 2016,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2016-03-12",
+        "Saturday"
+      ],
+      [
+        "2016-03-13",
+        "Sunday"
+      ]
+    ]
+  },
+  "lollapalooza-brasil-2014": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2014",
+    "year": 2014,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2014-04-05",
+        "Saturday"
+      ],
+      [
+        "2014-04-06",
         "Sunday"
       ]
     ]

@@ -323,14 +323,24 @@ function OnboardingModal({ onDone, setState, state }) {
   // festival called onDone() over a state whose tab was already "landing"
   // (a first launch has no deep link), so dismissing the modal revealed the
   // chooser too. Either way the user picked a festival and got asked again.
-  const finish = (festId, tab = "home") => {
+  // A visitor who arrived on a deep link (a /past/ page's "Open in Plursky",
+  // a lineup or crew link) goes on to the screen the link named once they
+  // finish, not to Today: finishing used to drop ?tab=past on the floor.
+  // The past edition rides along even into another festival, since the Past
+  // library is the same whichever festival is open. A shared artist stays
+  // open only on the festival it was shared from: artist ids are per lineup.
+  const arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
+  const arrivedEdition = React.useRef(state && state.tab === "past" ? state.pastEdition || null : null);
+  const arrivedArtist = React.useRef(state ? state.artist || null : null);
+  const finish = (festId, tab = arrivedAt.current || "home") => {
     try { localStorage.setItem("onboarded", ONBOARD_VERSION); } catch {}
+    const asArrived = tab === (arrivedAt.current || "home");
     if (festId && festId !== FESTIVAL_CONFIG.id) {
       try { sessionStorage.setItem("plursky_landing_entered", festId); } catch {}
-      setActiveFestivalAndReload(festId, { tab });
+      setActiveFestivalAndReload(festId, { tab, edition: asArrived ? arrivedEdition.current : null });
       return;
     }
-    setState(s => ({ ...s, tab, artist: null }));
+    setState(s => ({ ...s, tab, artist: asArrived ? arrivedArtist.current : null }));
     onDone();
   };
   // The scan found past festivals: Memories imports them (it takes the
@@ -1378,7 +1388,7 @@ function App() {
           own live/offline status, so it skips the top inset and the strip. */}
       {/* On Today the frame carries the print scope, so the tab bar takes the sheet
           (cream / ink, an ink rule and indicator) instead of the board's chrome. */}
-      <div className={[state.tab === "home" && !state.artist ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" ")} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: state.tab === "home" && !state.artist ? 0 : "var(--top-pad, 54px)" }}>
+      <div className={[(state.tab === "home" && !state.artist) || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" ")} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: (state.tab === "home" && !state.artist) || state.tab === "landing" ? 0 : "var(--top-pad, 54px)" }}>
         {/* StatusStrip reads the ACTIVE festival's live/offline state, so it
             is festival-scoped chrome and stays off General Home. */}
         {!(state.tab === "home" && !state.artist) && state.tab !== "landing" && <StatusStrip />}

@@ -1729,8 +1729,10 @@ function HomeScreen({ state, setState }) {
       <NpHead online={online} offline={offline} onToggleOffline={() => setOffline(o => !o)}
         unread={unread} onAlerts={() => setAlertsOpen(true)} onSearch={() => window.plurskyOpenSearch?.()} />
 
+      {/* After the festival the full poster stays (photo, stamp, rail), so an
+          ended festival looks like every other festival, not a stub. */}
       {isPostFestival
-        ? <NpStrip status="ENDED" fold="THAT'S A WRAP" foldRight={FESTIVAL_CONFIG.dates} />
+        ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
         : isLive
           ? <NpStrip status={duoNightLabel().toUpperCase()} fold="YOUR NIGHT IS ON" foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
           : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
@@ -2966,7 +2968,7 @@ function NpSaveTool() {
   if (!can) return null;
   const name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return (
-    <NpTool label={saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`}
+    <NpTool label={saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`}
       pressed={saved} onClick={() => { toggleSavedFestival(id); setSaved(isFestivalSaved(id)); }}>
       <svg data-np-save={saved ? "on" : "off"} width="22" height="22" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"/></svg>
     </NpTool>
@@ -3057,7 +3059,7 @@ function npBarcode(id) {
   }
   return `linear-gradient(90deg, ${stops.join(", ")})`;
 }
-function NpPoster({ countdown, stampText, fold, foldRight }) {
+function NpPoster({ countdown, stampText, fold, foldRight, status }) {
   const sk = npAccent();
   const words = npWords(FESTIVAL_CONFIG.name);
   const tone = sk ? { "--np-rule": sk.acc } : {};
@@ -3070,7 +3072,7 @@ function NpPoster({ countdown, stampText, fold, foldRight }) {
     <section className="np-poster" data-np-poster data-np-accent={sk ? sk.acc : "none"} style={tone}>
       <div className="np-meta">
         <span {...meta}>EDITION {FESTIVAL_CONFIG.year || ""}</span>
-        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"}</span>
+        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")}</span>
       </div>
       <div className="np-titlebox">
         {(FESTIVAL_CONFIG.locationShort || city) && <div ref={railRef} className="np-rot np-mono" aria-hidden="true" data-np-rail={rail ? (rail.text ? "on" : "off") : "measuring"} style={rail && !rail.text ? { visibility: "hidden" } : undefined} />}
@@ -3204,7 +3206,7 @@ function NpJourney({ steps }) {
     <>
       <span className="np-idx" aria-hidden="true">0{i + 1}</span>
       <span style={{ minWidth: 0 }}>
-        <h3 className="np-jt duo-name">{s.title.map((t, k) => <span key={k} style={{ display: "block" }}>{t}</span>)}</h3>
+        <h3 className="np-jt">{s.title.map((t, k) => <span key={k} className="np-jt-l" data-fit-words data-fit-min="16" data-fit-group="npjt">{t}</span>)}</h3>
         <p>{s.sub}</p>
       </span>
       <span className="np-arrow" aria-hidden="true">↗</span>
