@@ -3,7 +3,7 @@
 // (scripts/find-commons-photos.mjs), offline. A wrong face is worse than
 // initials, so each rule has a case that must be refused.
 import assert from 'node:assert/strict';
-import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag } from './find-commons-photos.mjs';
+import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, parseArgs } from './find-commons-photos.mjs';
 
 let checks = 0;
 const ok = (v, m) => { checks++; assert.ok(v, m); };
@@ -99,6 +99,25 @@ for (const page of [
   pg('Evan GIIA performing in Montreal (cropped).jpg', ['Information', 'Extracted from', 'Self'], ['CC-BY-SA-4.0', 'Extracted images', 'Files with broken file links', 'Self-published work']),
 ]) eq(commonsFlag(page), null, `clean: ${page.title}`);
 eq(commonsFlag(undefined), null, 'no page read: no claim (the caller skips it as unread)');
+// A mistyped flag must stop the run: "--dry" once fell through to a WRITING recheck.
+checks++; assert.throws(() => parseArgs(['--recheck', '--dry']), /unknown option --dry/, '--dry (for --dry-run) is refused');
+eq(parseArgs(['--recheck', '--dry-run']).dry, true, '--dry-run still parses');
+// Rule 6: a logo or an app icon is not a portrait. The three pages the Nov 11
+// run imported as portraits (live Commons metadata, read Dec 20 2026); each
+// must be refused, and each by a different door.
+for (const [page, why] of [
+  [pg('Adventure Club.jpg', [], ['Logos of Montreal', 'Logos of musical groups from Canada'], { description: 'Logo For Montreal Dubstep Duo Adventure Club' }), 'category + description'],
+  [pg('Binary Finary Logo 2013-11-13 09-10.png', [], ['Logos of musical groups from the United Kingdom'], { description: 'Binary Finary Logo' }), 'file name'],
+  [pg('TopRadio.png', [], ['Disc jockeys from Belgium'], { description: 'App icon from TopRadio' }), 'description only'],
+  [pg('Plain name.jpg', [], ['Logos of musical groups']), 'category only'],
+  [pg('Some Act Logo 2014.png'), 'file name only'],
+  [pg('Plain name.jpg', [], [], { description: 'Binary Finary Logo' }), 'description ending in Logo'],
+]) eq(commonsFlag(page)?.reason, 'commons-not-a-portrait', `refused (not a portrait, ${why}): ${page.title}`);
+// …and a photo of the act that merely MENTIONS a logo or icon stays.
+for (const page of [
+  pg('Skrillex at Mothership.jpg', [], ['Skrillex', 'Iconic venues'], { description: 'Skrillex performing in front of the festival logo' }),
+  pg('Act live.jpg', [], ['Musicians from Canada'], { description: 'An icon of Canadian dance music on stage at Osheaga' }),
+]) eq(commonsFlag(page), null, `clean (mentions, not is): ${page.title}`);
 
 // Credits: text only, never cut mid-name, never longer than 32.
 eq(cleanAuthor('<a href="//commons.wikimedia.org/wiki/User:Jane">Jane Doe</a>'), 'Jane Doe', 'link text');

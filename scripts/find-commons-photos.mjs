@@ -28,7 +28,13 @@
 //      from a file Commons has deleted. The license field can read clean while
 //      the page says the file is going away (#419, Nov 2026: Gallant, R3hab,
 //      Fujii Kaze, KATSEYE; Evan Giia was dropped by ruling, not by a flag). --recheck drops any ledger row whose
-//      file has picked up a flag since, hand-reviewed rows included.
+//      file has picked up a flag since, hand-reviewed rows included;
+//   6. the file is a picture of the act, not a logo or an icon, by Commons' own
+//      record of it (notPortrait below): a Logos/Icons/Wordmarks category, a
+//      file name that says logo/icon, or a description that IS one ("Logo for
+//      …", "… Logo", "App icon from …"). Dec 2026: the Nov 11 run had imported
+//      logos as the portraits of Adventure Club, Binary Finary and DJ Mandy
+//      (a TopRadio app icon); a Vision face scan of all 1,196 rows found them.
 // Each row records the Wikidata item it came from, so any match can be
 // re-checked by hand, and the run report lists every skip and its reason.
 //
@@ -126,12 +132,32 @@ const FLAG_CATEGORIES = [
   // crop) or a stray link (Evan Giia's "TestPhoto2.jpg"). A deleted SOURCE is
   // the "Extracted from deleted" template above.
 ];
+// Rule 6, from the three live pages above (Dec 2026), not guessed. The
+// description test is anchored: "performing in front of the festival logo" is
+// a photo of the act and stays.
+const NOT_PORTRAIT_TITLE = /\b(logo|logos|logotype|wordmark|icon|app[ _-]?icon|emblem)\b/i;
+const NOT_PORTRAIT_CATEGORY = /^Category:(.*\b)?(Logos?|Logotypes?|Wordmarks?|Icons?|App icons?)\b/i;
+// "Icon" alone is a compliment ("an icon of Canadian dance music"), so only
+// "app icon" counts in a description.
+const NOT_PORTRAIT_DESC = /^\s*(the\s+)?(official\s+)?(logo|logotype|wordmark|app icon)\b|\b(logo|wordmark|app icon) (for|of|from)\b/i;
+// "Binary Finary Logo" is a label; "Skrillex performing in front of the festival
+// logo" is a sentence about a photo. Ending in "logo" counts only for a label.
+const LABEL_ENDING = /\b(logo|wordmark|app icon)\s*\.?\s*$/i;
+export function notPortrait(page) {
+  if (!page) return null;
+  const file = (page.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' ');
+  if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title };
+  for (const c of page.categories || []) if (NOT_PORTRAIT_CATEGORY.test(c.title)) return { reason: 'commons-not-a-portrait', detail: c.title };
+  const d = page.description || '';
+  if (d && (NOT_PORTRAIT_DESC.test(d) || (LABEL_ENDING.test(d) && d.split(/\s+/).length <= 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80) };
+  return null;
+}
 export function commonsFlag(page) {
   if (!page) return null;
   if (page.missing !== undefined) return { reason: 'commons-file-missing', detail: page.title || '' };
   for (const t of page.templates || []) for (const [re, reason] of FLAG_TEMPLATES) if (re.test(t.title)) return { reason, detail: t.title };
   for (const c of page.categories || []) for (const [re, reason] of FLAG_CATEGORIES) if (re.test(c.title)) return { reason, detail: c.title };
-  return null;
+  return notPortrait(page);
 }
 // Templates and categories for up to 50 file titles per request, following
 // the API's continuation (one busy page can spill the 500-row limit).
@@ -140,13 +166,15 @@ async function flagPages(titles) {
   for (let i = 0; i < titles.length; i += 50) {
     let cont = {};
     for (let n = 0; n < 20; n++) {
-      const j = await api(COMMONS, { action: 'query', titles: titles.slice(i, i + 50).join('|'), prop: 'templates|categories', tllimit: 'max', cllimit: 'max', ...cont });
+      const j = await api(COMMONS, { action: 'query', titles: titles.slice(i, i + 50).join('|'), prop: 'templates|categories|imageinfo', iiprop: 'extmetadata', iiextmetadatafilter: 'ImageDescription', iiextmetadatalanguage: 'en', tllimit: 'max', cllimit: 'max', ...cont });
       const norm = new Map((j.query?.normalized || []).map(x => [x.to, x.from]));
       for (const p of Object.values(j.query?.pages || {})) {
         const key = (norm.get(p.title) || p.title).replace(/^File:/, '').replace(/_/g, ' ');
         const have = out.get(key) || { title: p.title, templates: [], categories: [] };
         if (p.missing !== undefined) have.missing = '';
         have.templates.push(...(p.templates || [])); have.categories.push(...(p.categories || []));
+        const d = p.imageinfo?.[0]?.extmetadata?.ImageDescription?.value;
+        if (typeof d === 'string' && !have.description) have.description = d.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
         out.set(key, have);
       }
       if (!j.continue) break;
@@ -269,7 +297,7 @@ function loadArtists(args) {
   return reg.filter(r => r.kind === 'performer').map(r => ({ key: r.key, name: r.name, aliases: r.aliases || [] }));
 }
 
-function parseArgs(argv) {
+export function parseArgs(argv) {
   const a = { width: 480 };
   for (let i = 0; i < argv.length; i++) {
     const v = argv[i];
@@ -283,6 +311,9 @@ function parseArgs(argv) {
     else if (v === '--report') a.report = argv[++i];
     else if (v === '--recheck') a.recheck = true;
     else if (v === '--names') a.names = argv[++i];
+    // An unknown flag is an error, never ignored: "--dry" for "--dry-run" once
+    // started a recheck that would have WRITTEN the ledger (Dec 2026).
+    else throw new Error('unknown option ' + v + ' (see the usage at the top of this file)');
   }
   if (!a.all && !a.festival && !a.recheck && !a.names) throw new Error('pass --all, --festival <id>, --names <report.json> or --recheck');
   return a;

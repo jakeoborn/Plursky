@@ -1265,22 +1265,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "wikidata": "Q24005919",
     "url": "./artist-photos/adia-victoria.webp"
   },
-  "adventure-club": {
-    "artist": "Adventure Club",
-    "author": "Adventure Club",
-    "source": "commons",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adventure_Club.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:21:17.338Z",
-    "allowExport": false,
-    "asset": "artist-photos/adventure-club.webp",
-    "sha256": "01af796c4d0cbe2926f9a008bac493f6693581df94e76acce80d43f78c5ed40e",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q549196",
-    "url": "./artist-photos/adventure-club.webp"
-  },
   "afi": {
     "artist": "AFI",
     "author": "SomewhatDamaged2",
@@ -2944,22 +2928,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q52004084",
     "url": "./artist-photos/billy-strings.webp"
-  },
-  "binary-finary": {
-    "artist": "Binary Finary",
-    "author": "Binary Finary",
-    "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Binary_Finary_Logo_2013-11-13_09-10.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:33:12.652Z",
-    "allowExport": false,
-    "asset": "artist-photos/binary-finary.webp",
-    "sha256": "21dfabd9965c03f25594b6800b0c2836c66808542bb35dfb80bf07af40b3d881",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q863504",
-    "url": "./artist-photos/binary-finary.webp"
   },
   "bishop-briggs": {
     "artist": "Bishop Briggs",
@@ -5440,22 +5408,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2530924",
     "url": "./artist-photos/dj-isaac.webp"
-  },
-  "dj-mandy": {
-    "artist": "DJ Mandy",
-    "author": "Vdkdamian",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TopRadio.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:50:39.605Z",
-    "allowExport": false,
-    "asset": "artist-photos/dj-mandy.webp",
-    "sha256": "314b0e00e68197dc06ead714f9adcfcd01f6721e190506f314418e5130c5253d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q67088038",
-    "url": "./artist-photos/dj-mandy.webp"
   },
   "dj-minx": {
     "artist": "DJ Minx",
