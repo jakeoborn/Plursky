@@ -184,8 +184,11 @@ const NOT_PORTRAIT_DESC = { test: leadingLabel };
 export function notPortrait(page) {
   if (!page) return null;
   const file = (page.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' ');
-  if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title, heuristic: true };
+  // Commons' own Logos category FIRST: it is a fact, and a mixed signal (a
+  // logo-like file name too) must drop, not hide behind the heuristic
+  // (Instinct's fourth #784 review and Codex P2 on 9f98f106f).
   for (const c of page.categories || []) if (NOT_PORTRAIT_CATEGORY.test(c.title)) return { reason: 'commons-not-a-portrait', detail: c.title };
+  if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title, heuristic: true };
   const d = page.description || '';
   if (d && (NOT_PORTRAIT_DESC.test(d) || terminalLabel(d, 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80), heuristic: true };
   return null;

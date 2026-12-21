@@ -146,6 +146,18 @@ eq(recheckAction(commonsFlag(pg('Plain name.jpg', [], ['Logos of musical groups'
 eq(recheckAction(commonsFlag(pg('Binary Finary Logo 2013-11-13 09-10.png'))), 'review', 'recheck only reviews a file-name match');
 eq(recheckAction(commonsFlag(pg('TopRadio.png', [], [], { description: 'App icon from TopRadio' }))), 'review', 'recheck only reviews a caption match');
 eq(recheckAction(null), 'keep', 'recheck keeps a clean row');
+// Mixed signals: Commons' own Logos category wins over either heuristic, so the
+// row drops (the exact case Instinct ran live, and the live Binary Finary page).
+for (const page of [
+  pg('Some Act Logo 2014.png', [], ['Logos of musical groups']),
+  pg('Binary Finary Logo 2013-11-13 09-10.png', [], ['Logos of musical groups from the United Kingdom'], { description: 'Binary Finary Logo' }),
+  pg('Plain name.jpg', [], ['Logos of Montreal'], { description: 'Logo For Montreal Dubstep Duo Adventure Club' }),
+]) {
+  eq(recheckAction(commonsFlag(page)), 'drop', `mixed signal drops on the category: ${page.title}`);
+  const row = { artist: 'Mixed', asset: 'artist-photos/mixed.webp', reviewedBy: 'Commons pipeline: Wikidata match', page };
+  const { dropped } = partitionCommonsRows([row], r => r.page);
+  eq(recheckRemovals([row], dropped).unlink, ['artist-photos/mixed.webp'], `mixed signal is removed end to end: ${page.title}`);
+}
 // The rule's known limits, pinned: these captions and file name (Instinct's,
 // exact) are photos the import heuristic still refuses. That costs a missed
 // photo at import; on an existing row it is review-only, so nothing is removed.
