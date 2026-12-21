@@ -2679,10 +2679,10 @@
    "name": "Beyond Wonderland at The Gorge 2021",
    "year": 2021,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -2698,14 +2698,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 3,
     "artists": 75,
-    "sets": 0
+    "sets": 66,
+    "billedOnly": 9
    },
    "top": [
-    "Claptone",
     "Steve Aoki",
-    "Tiësto"
+    "Tiësto",
+    "Rezz"
    ]
   },
   {
@@ -2952,10 +2953,10 @@
    "name": "Beyond Wonderland SoCal 2017",
    "year": 2017,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "EDM Identity",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -2972,12 +2973,13 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 74,
-    "sets": 0
+    "artists": 79,
+    "sets": 76,
+    "billedOnly": 3
    },
    "top": [
     "Hardwell",
-    "REZZ",
+    "Rezz",
     "Vini Vici"
    ]
   },
@@ -3738,10 +3740,10 @@
    "name": "BottleRock Napa Valley 2025",
    "year": 2025,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "napavalleyregister.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -3762,14 +3764,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 4,
     "artists": 79,
-    "sets": 0
+    "sets": 75,
+    "billedOnly": 4
    },
    "top": [
-    "KALEO",
-    "Green Day",
-    "Flo Rida"
+    "Mon Laferte",
+    "Robby Krieger",
+    "Noah Kahan"
    ]
   },
   {
@@ -4009,8 +4012,8 @@
    },
    "top": [
     "The Killers",
-    "Michael Franti & Spearhead",
-    "Billy Idol"
+    "The Chainsmokers",
+    "Michael Franti & Spearhead"
    ]
   },
   {
@@ -4046,7 +4049,7 @@
    "top": [
     "Foo Fighters",
     "Michael Franti & Spearhead",
-    "Macklemore & Ryan Lewis"
+    "The Roots"
    ]
   },
   {
@@ -4405,10 +4408,10 @@
    "name": "Bumbershoot 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "beyondthestagemagazine.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -4429,14 +4432,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 99,
-    "sets": 0
+    "stages": 5,
+    "artists": 106,
+    "sets": 106,
+    "billedOnly": 3
    },
    "top": [
-    "RL Grime",
-    "Phoenix",
-    "J. Cole"
+    "The Chainsmokers",
+    "J. Cole",
+    "Chromeo"
    ]
   },
   {
@@ -4446,10 +4450,10 @@
    "name": "Bumbershoot 2017",
    "year": 2017,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -4470,14 +4474,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 89,
-    "sets": 0
+    "stages": 5,
+    "artists": 95,
+    "sets": 90,
+    "billedOnly": 5
    },
    "top": [
-    "Dillon Francis",
+    "ODESZA",
     "Flume",
-    "Gucci Mane"
+    "Lorde"
    ]
   },
   {
@@ -6266,7 +6271,7 @@
    "top": [
     "Above & Beyond",
     "Dillon Francis",
-    "deadmau5"
+    "The Chainsmokers"
    ]
   },
   {
@@ -6312,7 +6317,7 @@
    "top": [
     "Tiësto",
     "Above & Beyond",
-    "Jack Ü"
+    "Deorro"
    ]
   },
   {
@@ -6854,9 +6859,9 @@
     "sets": 0
    },
    "top": [
+    "Chromeo",
     "Richie Hawtin",
-    "Chris Lake",
-    "Hot Since 82"
+    "Chris Lake"
    ]
   },
   {
@@ -8061,10 +8066,10 @@
    "name": "Decadence Arizona 2017",
    "year": 2017,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -8080,14 +8085,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 34,
-    "sets": 0
+    "stages": 3,
+    "artists": 49,
+    "sets": 49
    },
    "top": [
-    "Zedd",
-    "Zeds Dead",
-    "Zhu"
+    "Armin Van Buuren",
+    "Steve Aoki",
+    "Zedd"
    ]
   },
   {
@@ -8159,7 +8164,7 @@
    "top": [
     "Pretty Lights",
     "Above & Beyond",
-    "Knife Party"
+    "ODESZA"
    ]
   },
   {
@@ -8442,7 +8447,7 @@
    "top": [
     "Zeds Dead",
     "Above & Beyond",
-    "Marshmello"
+    "Deorro"
    ]
   },
   {
@@ -8550,7 +8555,7 @@
    "top": [
     "deadmau5",
     "Bassnectar",
-    "Jack Ü"
+    "ODESZA"
    ]
   },
   {
@@ -11128,8 +11133,8 @@
    },
    "top": [
     "Major Lazer",
-    "Marshmello",
-    "Alesso"
+    "The Chainsmokers",
+    "Marshmello"
    ]
   },
   {
@@ -11990,8 +11995,8 @@
    ],
    "counts": {
     "stages": 7,
-    "artists": 154,
-    "sets": 180
+    "artists": 151,
+    "sets": 175
    },
    "top": [
     "Zeds Dead",
@@ -12261,7 +12266,7 @@
    "top": [
     "BASSNECTAR",
     "Major Lazer",
-    "NGHTMRE"
+    "Lane 8"
    ]
   },
   {
@@ -12792,9 +12797,9 @@
     "sets": 0
    },
    "top": [
-    "Marshmello",
-    "Armin van Buuren",
-    "Steve Aoki"
+    "Deorro",
+    "The Chainsmokers",
+    "Marshmello"
    ]
   },
   {
@@ -12874,9 +12879,9 @@
     "sets": 0
    },
    "top": [
-    "Jack Ü",
-    "Armin van Buuren",
-    "Afrojack"
+    "Deorro",
+    "The Chainsmokers",
+    "Jack Ü"
    ]
   },
   {
@@ -14155,8 +14160,8 @@
    },
    "top": [
     "The Killers",
-    "Jamie xx",
-    "The Strokes"
+    "The Strokes",
+    "Jamie xx"
    ]
   },
   {
@@ -15826,10 +15831,10 @@
    "name": "III Points 2021",
    "year": 2021,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -15845,14 +15850,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 151,
-    "sets": 0
+    "stages": 11,
+    "artists": 169,
+    "sets": 163,
+    "billedOnly": 9
    },
    "top": [
-    "Zhu",
-    "The Strokes",
-    "Kaytranada"
+    "Eric Prydz",
+    "Maceo Plex",
+    "Patrick Topping"
    ]
   },
   {
@@ -16476,9 +16482,9 @@
     "sets": 0
    },
    "top": [
+    "Die Antwoord",
     "Jamie Jones",
-    "Seth Troxler",
-    "Joseph Capriati"
+    "Seth Troxler"
    ]
   },
   {
@@ -17530,9 +17536,9 @@
     "sets": 0
    },
    "top": [
+    "Tritonal",
     "Skrillex",
-    "Kayzo",
-    "Bassnectar"
+    "Kayzo"
    ]
   },
   {
@@ -18737,7 +18743,7 @@
    "top": [
     "Zhu",
     "RL Grime",
-    "Rüfus Du Sol"
+    "Odesza"
    ]
   },
   {
@@ -18783,10 +18789,10 @@
    "name": "Lollapalooza Argentina 2017",
    "year": 2017,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mdzol.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -18803,13 +18809,14 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 54,
-    "sets": 0
+    "artists": 56,
+    "sets": 52,
+    "billedOnly": 4
    },
    "top": [
+    "The Strokes",
     "Metallica",
-    "The Weeknd",
-    "Marshmello"
+    "Steve Aoki"
    ]
   },
   {
@@ -19148,7 +19155,7 @@
    "top": [
     "ZHU",
     "RL Grime",
-    "RÜFÜS DU SOL"
+    "ODESZA"
    ]
   },
   {
@@ -19214,8 +19221,8 @@
    },
    "top": [
     "Metallica",
-    "The Weeknd",
-    "Marshmello"
+    "The Strokes",
+    "The Weeknd"
    ]
   },
   {
@@ -19641,7 +19648,7 @@
    "top": [
     "Zhu",
     "RL Grime",
-    "Rüfüs Du Sol"
+    "Odesza"
    ]
   },
   {
@@ -19717,8 +19724,8 @@
    },
    "top": [
     "Metallica",
-    "The Weeknd",
-    "Marshmello"
+    "The Strokes",
+    "The Weeknd"
    ]
   },
   {
@@ -19826,10 +19833,10 @@
    "name": "Lollapalooza Chile 2013",
    "year": 2013,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19845,14 +19852,15 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 55,
-    "sets": 0
+    "stages": 6,
+    "artists": 61,
+    "sets": 61,
+    "billedOnly": 1
    },
    "top": [
+    "Pearl Jam",
     "deadmau5",
-    "The Black Keys",
-    "Pearl Jam"
+    "Steve Aoki"
    ]
   },
   {
@@ -21789,8 +21797,8 @@
    },
    "top": [
     "Above & Beyond",
-    "Bassnectar",
-    "Oliver Heldens"
+    "Deorro",
+    "Bassnectar"
    ]
   },
   {
@@ -25784,8 +25792,8 @@
    },
    "top": [
     "skrillex",
-    "the chemical brothers",
-    "jamie jones"
+    "die antwoord",
+    "the chemical brothers"
    ]
   },
   {
@@ -26765,9 +26773,9 @@
     "sets": 0
    },
    "top": [
+    "J. Cole",
     "Marshmello",
-    "The Weeknd",
-    "Imagine Dragons"
+    "Chromeo"
    ]
   },
   {
@@ -26852,8 +26860,8 @@
    },
    "top": [
     "Red Hot Chili Peppers",
-    "Flume",
-    "Slightly Stoopid"
+    "The Chainsmokers",
+    "Flume"
    ]
   },
   {
@@ -26939,7 +26947,7 @@
    "top": [
     "Death Cab for Cutie",
     "Michael Franti & Spearhead",
-    "Billy Idol"
+    "The Roots"
    ]
   },
   {
@@ -27700,9 +27708,9 @@
     "sets": 0
    },
    "top": [
+    "The Chainsmokers",
     "Marshmello",
-    "Jack Ü",
-    "Hardwell"
+    "Lane 8"
    ]
   },
   {
@@ -28298,8 +28306,8 @@
    },
    "top": [
     "Major Lazer",
-    "Flume",
-    "Mac DeMarco"
+    "The Chainsmokers",
+    "Flume"
    ]
   },
   {
@@ -28360,7 +28368,7 @@
    "top": [
     "Zedd",
     "Dillon Francis",
-    "Muse"
+    "Die Antwoord"
    ]
   },
   {
@@ -29992,10 +30000,10 @@
    "name": "Tomorrowland Brasil 2016",
    "year": 2016,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "itu.com.br",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -30016,14 +30024,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 135,
-    "sets": 0
+    "stages": 14,
+    "artists": 139,
+    "sets": 148,
+    "billedOnly": 5
    },
    "top": [
-    "Axwell /\\ Ingrosso",
-    "Armin Van Buuren",
-    "Afrojack"
+    "Armin van Buuren",
+    "AFROJACK",
+    "Alesso"
    ]
   },
   {
@@ -30033,10 +30042,10 @@
    "name": "Tomorrowland Brasil 2015",
    "year": 2015,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "guiadasemana.com.br",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -30057,14 +30066,15 @@
     }
    ],
    "counts": {
-    "stages": 18,
-    "artists": 157,
-    "sets": 0
+    "stages": 19,
+    "artists": 170,
+    "sets": 177,
+    "billedOnly": 10
    },
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Afrojack"
+    "AFROJACK"
    ]
   },
   {
@@ -30567,9 +30577,9 @@
     "sets": 0
    },
    "top": [
+    "Kaskade",
     "Deorro",
-    "SLANDER",
-    "Kaskade"
+    "SLANDER"
    ]
   },
   {
@@ -30958,8 +30968,8 @@
    },
    "top": [
     "DJ Snake",
-    "Marshmello",
-    "Armin van Buuren"
+    "The Chainsmokers",
+    "Marshmello"
    ]
   },
   {
@@ -31533,10 +31543,10 @@
    "name": "Ultra Miami 2014",
    "year": 2014,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "miaminewtimes.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -31557,14 +31567,15 @@
     }
    ],
    "counts": {
-    "stages": 10,
-    "artists": 191,
-    "sets": 0
+    "stages": 8,
+    "artists": 195,
+    "sets": 197,
+    "billedOnly": 1
    },
    "top": [
-    "Zedd",
-    "Kaskade",
-    "Deadmau5"
+    "Armin van Buuren",
+    "Tiësto",
+    "AFROJACK"
    ]
   },
   {
@@ -31922,8 +31933,8 @@
     "sets": 0
    },
    "top": [
-    "Martin Garrix",
     "The Chainsmokers",
+    "Martin Garrix",
     "Black Coffee"
    ]
   },
@@ -32440,9 +32451,9 @@
     "sets": 0
    },
    "top": [
+    "THE CHAINSMOKERS",
     "KYGO",
-    "The Glitch Mob",
-    "ARMIN VAN BUUREN"
+    "The Glitch Mob"
    ]
   },
   {
@@ -32865,9 +32876,9 @@
     "sets": 0
    },
    "top": [
+    "DEORRO",
     "STEVE AOKI",
-    "TIËSTO",
-    "AFROJACK"
+    "TIËSTO"
    ]
   },
   {

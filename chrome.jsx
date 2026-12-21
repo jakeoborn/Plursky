@@ -407,9 +407,11 @@ function _artistImageShowable(rec, now = Date.now()) {
 // promote an arbitrary URL to permanent artwork.
 function getPermanentArtistImage(name) {
   const rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
-  if (!rec || !["commons", "press-kit"].includes(rec.source) ||
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
-      !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
+      !rec.author || !rec.sourceUrl) return null;
+  // An official publication has no licence (the page is not a grant); every other source does.
+  if (rec.source === "official" ? !rec.publisher : (!rec.license || !rec.licenseUrl)) return null;
   return rec;
 }
 
@@ -2479,8 +2481,9 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   );
 }
 // ── Photo credits (one path for every licensed photo) ──
-// A Commons or press-kit photo is shown with its credit: the author linked to
-// the source page, the licence linked to its deed, and what was changed.
+// A Commons, press-kit or official photo is shown with its credit: the author
+// linked to the source page, the licence linked to its deed (for an official
+// publication, the publishing page itself), and what was changed.
 // Artist heroes, onboarding portraits and festival art all call this, so the
 // credit reads the same everywhere. Share cards export plain (no credit line).
 // "CC-BY-SA-3.0" → "CC BY-SA 3.0": the ledger's SPDX-style id, as printed.
@@ -2488,8 +2491,34 @@ function photoLicenseLabel(id) {
   return String(id || "").replace(/^CC-/, "CC ").replace(/-(\d)/, " $1").replace(/-DE$/, " DE").replace(/^(Public|Press)-/, "$1 ");
 }
 const _photoCreditLink = { color: "inherit", textDecoration: "underline", textUnderlineOffset: 2 };
-// credit: { author, sourceUrl, license (id), licenseUrl, changes }
+// The credit for one reviewed artist photo, built in ONE place for every door
+// that shows it (artist hero, onboarding/recap card). An official publication
+// carries no licence: it names the photographer when the source does
+// ("Photo: Jane Doe · via Label"), else the publisher as the SOURCE
+// ("Source: Label"), never the publisher as photographer (Instinct, Dec 20).
+function artistPhotoCredit(rec, changes = "Cropped") {
+  if (!rec || !rec.author || !rec.sourceUrl) return null;
+  if (rec.source === "official") return rec.publisher ? { official: true, author: rec.author, sourceUrl: rec.sourceUrl, via: rec.photographer ? rec.publisher : null, changes } : null;
+  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
+  return { author: rec.author, sourceUrl: rec.sourceUrl, license: rec.license, licenseUrl: rec.licenseUrl, changes };
+}
+// credit: { author, sourceUrl, license (id), licenseUrl, changes } or, for an
+// official publication, { official, author, sourceUrl, via, changes }.
 function PhotoCredit({ credit, style, ...rest }) {
+  if (credit && credit.official && credit.author && credit.sourceUrl) {
+    const changes = credit.changes || "";
+    const label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
+    return (
+      <div aria-label={label + (changes ? ", " + changes.toLowerCase() : "")} {...rest} style={{
+        fontSize: "var(--fs-label)", lineHeight: "16px", color: "var(--text-3)", ...style,
+      }}>
+        {credit.via ? null : "Source: "}
+        <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" style={_photoCreditLink}>{credit.author}</a>
+        {credit.via ? " · via " + credit.via : ""}
+        {changes ? " · " + changes : ""}
+      </div>
+    );
+  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   const lic = photoLicenseLabel(credit.license), changes = credit.changes || "";
   return (
@@ -3902,16 +3931,39 @@ function useOnlineStatus() {
 }
 
 const _STATUS_DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+// Weekday and 12-hour time on the festival's wall clock (tz an IANA zone),
+// and whether that differs from the device's own clock right now. No tz, or
+// an engine without Intl zones: the device clock, as before.
+function _statusClock(ms, tz) {
+  const d = new Date(ms);
+  let wd = d.getDay(), h = d.getHours(), m = d.getMinutes(), away = false;
+  if (tz && typeof Intl !== "undefined") {
+    try {
+      const p = {};
+      for (const x of new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", weekday: "short", hour: "2-digit", minute: "2-digit" }).formatToParts(d)) p[x.type] = x.value;
+      const fwd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
+      if (fwd >= 0 && p.hour != null && p.minute != null) {
+        away = fwd !== wd || +p.hour !== h || +p.minute !== m;
+        wd = fwd; h = +p.hour % 24; m = +p.minute;
+      }
+    } catch { /* unknown zone: keep the device clock */ }
+  }
+  // 24-hour, like a phone's status bar: a 12-hour "9:57 PM" up here would
+  // read as a set time on lineup-only and TBA screens.
+  return { day: _STATUS_DAYS[wd], clock: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`, away };
+}
 
 function StatusStrip() {
   _useTickMs(30000);
   const online = useOnlineStatus();
   const { active: bsActive, lowSignal } = useBatterySaver();
 
-  const now = new Date();
-  const day = _STATUS_DAYS[now.getDay()];
-  const hh = String(now.getHours()).padStart(2, "0");
-  const mm = String(now.getMinutes()).padStart(2, "0");
+  // The festival's own clock, the one every set time is printed in. The
+  // phone's clock put "FRI · 14:57" over a lineup whose NOW rule read
+  // 9:56 PM for anyone not standing in the festival's time zone (planning
+  // from home, or a phone left on home time). When the two clocks differ the
+  // strip says whose it is.
+  const { day, clock, away } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
 
   return (
     // Field Mode: quiet 12pt status in tabular figures, on the shell colour.
@@ -3928,7 +3980,7 @@ function StatusStrip() {
       fontSize: 12, lineHeight: 1.33, fontWeight: 500, fontVariantNumeric: "tabular-nums",
       color: "var(--text-2)",
     }}>
-      <span>{day} · {hh}:{mm}</span>
+      <span data-status-clock="1" style={{ minWidth: 0, flex: "1 1 auto", padding: "3px 0" }}>{day} · {clock}{away ? " · FESTIVAL TIME" : ""}</span>
       <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
         {bsActive && (
           <span style={{ display: "inline-flex", alignItems: "center", gap: 4, color: "var(--flare)" }}>

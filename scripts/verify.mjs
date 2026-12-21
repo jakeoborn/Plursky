@@ -69,6 +69,7 @@ execFileSync(process.execPath, ["scripts/test-analytics.mjs"], { cwd: ROOT, stdi
 execFileSync(process.execPath, ["scripts/test-content-readiness.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-tm-affiliate.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-get-app-banner.mjs"], { cwd: ROOT, stdio: "inherit" });
+execFileSync(process.execPath, ["scripts/test-weather-endpoint.mjs"], { cwd: ROOT, stdio: "inherit" });
 
 // ── 0. Tracked-symlink gate ────────────────────────────────────────────────
 // A symlink committed at the repo root killed the GitHub Pages deploy on
@@ -2462,6 +2463,19 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`song estimate regression failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-a1b. Set clock: measured clock re-places cues, fails closed ────────
+{
+  console.log("▸ Set clock gate — SYNCED only on the measured recording, away from cues, after 0:00");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-set-clock.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`set clock regression failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

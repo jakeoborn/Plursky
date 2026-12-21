@@ -1228,6 +1228,9 @@ export const PRINTED_NON_LATIN = {
   "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],
+  // The artists' own Hangul and Greek lambda, as III Points 2021's Humble
+  // timetable printed them.
+  "iii-points-2021": ["박혜진 Park Hye Jin", "PARIΛH"],
   // The duo's own Greek lambda, in the page's artist_data list.
   "edc-las-vegas-2016": ["Axwell Λ Ingrosso"],
   "edc-las-vegas-2017": ["Axwell Λ Ingrosso"],
@@ -1337,4 +1340,29 @@ export function dropReason(billing, stage = "") {
   if (k && Object.values(PROGRAMME).flat().some(a => slug(a) === k)) return { category: "activity", reason: PROGRAMME_REASON };
   if (k && Object.values(EVENT_BLOCKS).flat().some(a => slug(a) === k)) return { category: "event-block", reason: EVENT_BLOCK_REASON };
   return null;
+}
+
+// Exact reviewed occurrences, removed at publication rather than extraction so
+// the printed rows remain in the source sheet. Never match a billing globally.
+const matchesPublicationSet = (r, s) => +r.day === s.day && r.stage === s.stage && r.start === s.start && r.artist === s.billing;
+
+export function assertPublicationExclusions(id, rows) {
+  const ex = EDITIONS[id]?.publicationExclusions;
+  if (!ex) return;
+  const keys = new Set();
+  if (!ex.why || !ex.sets?.length) throw new Error(`${id}: missing reviewed publication exclusions or rationale`);
+  for (const s of ex.sets) {
+    const key = JSON.stringify([s.day, s.stage, s.start, s.billing]);
+    if (keys.has(key) || rows.filter(r => matchesPublicationSet(r, s)).length !== 1) {
+      throw new Error(`${id}: publication exclusion does not identify exactly one distinct printed row: ${key}`);
+    }
+    keys.add(key);
+  }
+}
+
+export function setDropReason(id, row) {
+  const ex = EDITIONS[id]?.publicationExclusions;
+  return ex?.sets.some(s => matchesPublicationSet(row, s))
+    ? { category: "activity", reason: ex.why }
+    : dropReason(row.artist, row.stage);
 }

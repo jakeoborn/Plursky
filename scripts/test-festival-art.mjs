@@ -28,10 +28,7 @@ const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 540 * 1024;   // 80 tiles at ~6.7 
 // Every listed festival carries art (Jake 2026-10-18: "a visual based app,
 // lots of photos"). A festival allowed the tinted letter tile goes here, with
 // why.
-const FALLBACK = {
-  "fvded-2027": "official art not fetched yet; tile owed before the flip",
-  "edc-orlando-2027": "letter tile: the official-site photo has no reuse grant (Jake 2026-12-13); the 2026 card stays in-app only",
-};
+const FALLBACK = {};   // 2026-12-18: FVDED and EDC Orlando 2027 got festival-site art on Jake's pick
 // Sat Oct 17, 4 pm ET: III Points is live, so all three chip kinds are on the page.
 const AT = "2026-10-17T20:00:00Z";
 

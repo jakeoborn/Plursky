@@ -515,7 +515,8 @@ function _artistImageShowable(rec, now = Date.now()) {
 }
 function getPermanentArtistImage(name) {
   var rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
-  if (!rec || !["commons", "press-kit"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
+  if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   return rec;
 }
 function getArtistImage(name, now = Date.now()) {
@@ -3214,11 +3215,48 @@ var _photoCreditLink = {
   textDecoration: "underline",
   textUnderlineOffset: 2
 };
+function artistPhotoCredit(rec, changes = "Cropped") {
+  if (!rec || !rec.author || !rec.sourceUrl) return null;
+  if (rec.source === "official") return rec.publisher ? {
+    official: true,
+    author: rec.author,
+    sourceUrl: rec.sourceUrl,
+    via: rec.photographer ? rec.publisher : null,
+    changes
+  } : null;
+  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
+  return {
+    author: rec.author,
+    sourceUrl: rec.sourceUrl,
+    license: rec.license,
+    licenseUrl: rec.licenseUrl,
+    changes
+  };
+}
 function PhotoCredit({
   credit,
   style,
   ...rest
 }) {
+  if (credit && credit.official && credit.author && credit.sourceUrl) {
+    var _changes = credit.changes || "";
+    var label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
+    return React.createElement("div", {
+      "aria-label": label + (_changes ? ", " + _changes.toLowerCase() : ""),
+      ...rest,
+      style: {
+        fontSize: "var(--fs-label)",
+        lineHeight: "16px",
+        color: "var(--text-3)",
+        ...style
+      }
+    }, credit.via ? null : "Source: ", React.createElement("a", {
+      href: credit.sourceUrl,
+      target: "_blank",
+      rel: "noopener noreferrer",
+      style: _photoCreditLink
+    }, credit.author), credit.via ? " · via " + credit.via : "", _changes ? " · " + _changes : "");
+  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   var lic = photoLicenseLabel(credit.license),
     changes = credit.changes || "";
@@ -5311,6 +5349,37 @@ function useOnlineStatus() {
   return online;
 }
 var _STATUS_DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+function _statusClock(ms, tz) {
+  var d = new Date(ms);
+  var wd = d.getDay(),
+    h = d.getHours(),
+    m = d.getMinutes(),
+    away = false;
+  if (tz && typeof Intl !== "undefined") {
+    try {
+      var p = {};
+      for (var x of new Intl.DateTimeFormat("en-US", {
+        timeZone: tz,
+        hourCycle: "h23",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit"
+      }).formatToParts(d)) p[x.type] = x.value;
+      var fwd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
+      if (fwd >= 0 && p.hour != null && p.minute != null) {
+        away = fwd !== wd || +p.hour !== h || +p.minute !== m;
+        wd = fwd;
+        h = +p.hour % 24;
+        m = +p.minute;
+      }
+    } catch {}
+  }
+  return {
+    day: _STATUS_DAYS[wd],
+    clock: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`,
+    away
+  };
+}
 function StatusStrip() {
   _useTickMs(30000);
   var online = useOnlineStatus();
@@ -5318,10 +5387,11 @@ function StatusStrip() {
     active: bsActive,
     lowSignal
   } = useBatterySaver();
-  var now = new Date();
-  var day = _STATUS_DAYS[now.getDay()];
-  var hh = String(now.getHours()).padStart(2, "0");
-  var mm = String(now.getMinutes()).padStart(2, "0");
+  var {
+    day,
+    clock,
+    away
+  } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
   return (React.createElement("div", {
       style: {
         flexShrink: 0,
@@ -5338,7 +5408,14 @@ function StatusStrip() {
         fontVariantNumeric: "tabular-nums",
         color: "var(--text-2)"
       }
-    }, React.createElement("span", null, day, " · ", hh, ":", mm), React.createElement("span", {
+    }, React.createElement("span", {
+      "data-status-clock": "1",
+      style: {
+        minWidth: 0,
+        flex: "1 1 auto",
+        padding: "3px 0"
+      }
+    }, day, " · ", clock, away ? " · FESTIVAL TIME" : ""), React.createElement("span", {
       style: {
         display: "flex",
         alignItems: "center",

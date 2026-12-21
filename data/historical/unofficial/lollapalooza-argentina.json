@@ -23,7 +23,7 @@
     "year": 2017,
     "timezone": "America/Argentina/Buenos_Aires",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-03-31",
@@ -33,7 +33,10 @@
         "2017-04-01",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "lollapalooza-argentina-2018": {
     "festivalId": "lollapalooza-argentina",

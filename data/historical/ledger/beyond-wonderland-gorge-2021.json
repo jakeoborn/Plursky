@@ -1,23 +1,23 @@
 {
   "id": "beyond-wonderland-gorge-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2021",
-    "title": "Beyond Wonderland at The Gorge 2021 Lineup - Oct 1 - 2, 2021",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-gorge-2021",
+    "title": "Beyond Wonderland at the Gorge 2021 Set Times & Lineup — October 1 - 2, 2021 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ae872b0bd30b5dd9bc7b18d0e804bfdbf00ed9f2d6fef57df4865badce021677",
-    "bytes": 1648
+    "sha256": "6b2fedbe3ffb4f11f7435db10216eb242fc199297a5fb6e0fcbe3ffb181dd52f",
+    "bytes": 13513
   },
   "printed": {
     "days": {
-      "1": "Oct 1, 2021",
-      "2": "Oct 2, 2021"
+      "1": "Friday, October 1",
+      "2": "Saturday, October 2"
     }
   },
   "datesFrom": {
@@ -29,11 +29,74 @@
     "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
     "published": "2026-11-04T04:47:33Z rev 1383688412"
   },
-  "note": "JamBase's festival listing page, which prints the lineup by day for the October 2021 debut (moved from June); no publication date. Rohry is listed on both days as printed.",
-  "verified": {
-    "billings": 75,
-    "inSourceText": true
+  "note": "66 sets on 3 stages (Caterpillar's Garden, Cheshire Woods, Fractal Valley); per day {1: 33, 2: 33}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "jambase.com",
+        "url": "https://www.jambase.com/festival/beyond-wonderland-at-the-gorge-2021",
+        "title": "Beyond Wonderland at The Gorge 2021 Lineup - Oct 1 - 2, 2021",
+        "publisher": "JamBase",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "ae872b0bd30b5dd9bc7b18d0e804bfdbf00ed9f2d6fef57df4865badce021677",
+        "bytes": 1648
+      },
+      "dates": "2021-10-01..2021-10-02",
+      "sheetSha256": "e24d7139e7d84acd0baf5d463399dcff18f64cf023f06e5fe833328a6add4e70"
+    },
+    "acts": [
+      {
+        "billing": "Subset",
+        "day": 1
+      },
+      {
+        "billing": "Jaderade",
+        "day": 1
+      },
+      {
+        "billing": "MATSU",
+        "day": 1
+      },
+      {
+        "billing": "Askim",
+        "day": 1
+      },
+      {
+        "billing": "Petey Clicks",
+        "day": 2
+      },
+      {
+        "billing": "Phoseph",
+        "day": 2
+      },
+      {
+        "billing": "Minor",
+        "day": 2
+      },
+      {
+        "billing": "James Gatz",
+        "day": 2
+      },
+      {
+        "billing": "Elkheart",
+        "day": 2
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 66,
+    "inSourceText": true,
+    "sets": 66
+  },
+  "stageOrder": [
+    "Caterpillar's Garden",
+    "Cheshire Woods",
+    "Fractal Valley",
+    "No set time found"
+  ],
   "dropped": []
 }

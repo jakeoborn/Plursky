@@ -40,15 +40,25 @@ function fmtCountdown(ms) {
 // Two endpoints: forecast (6 daily/12hr periods) for at-a-glance Tonight
 // card; forecastHourly (next 7 days at 1h granularity) for the festival
 // day curve. Both cached for 1h.
+// api.weather.gov covers the US only, so festivals abroad carry
+// weatherEndpoint: null. Without this check fetch(null) asked the site for
+// "/null" and got a 404 on every open (EDC Thailand, Day Zero Tulum, DWP).
+function _nwsEndpoint() {
+  const u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
+
 async function fetchEdcForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points) return null;
@@ -69,13 +79,15 @@ async function fetchEdcForecast() {
 // doesn't get reset by hourly fetches.
 async function fetchHourlyForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points?.properties?.forecastHourly) return null;
@@ -2956,7 +2968,7 @@ function NpSaveTool() {
   if (!can) return null;
   const name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return (
-    <NpTool label={saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`}
+    <NpTool label={saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`}
       pressed={saved} onClick={() => { toggleSavedFestival(id); setSaved(isFestivalSaved(id)); }}>
       <svg data-np-save={saved ? "on" : "off"} width="22" height="22" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"/></svg>
     </NpTool>

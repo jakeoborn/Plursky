@@ -1,19 +1,18 @@
 {
   "id": "bumbershoot-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "beyondthestagemagazine.com",
-    "url": "https://www.beyondthestagemagazine.com/seattles-bumbershoot-announces-day-by-day-lineup/",
-    "title": "Seattle’s Bumbershoot Announces Day by Day Lineup",
-    "publisher": "Beyond The Stage Magazine",
-    "published": "2018-06-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/bumbershoot-2018",
+    "title": "Bumbershoot 2018 Set Times & Lineup — Aug 31 - Sep 2, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d5b0813ecff64e969995a4f5a61da977bc36e8e3550f62fe44a662ee4faa1f03",
-    "bytes": 2295
+    "sha256": "7973d10620943426b0f5ac6a4db1d53d2a9d32a9b6f5f2928379a1aa8b2b27b6",
+    "bytes": 14402
   },
   "printed": {
     "days": {
@@ -31,11 +30,56 @@
     "evidence": "https://www.seattleweekly.com/2018/09/04/a-look-back-at-bumbershoot-2018/",
     "published": "2018-09-04"
   },
-  "note": "The daily music lineup as announced on 21 June 2018; later changes are not shown. The source names the year only as the date of the article and the 48th annual edition.",
-  "verified": {
-    "billings": 99,
-    "inSourceText": true
+  "note": "106 sets on 5 stages (Exhibition Hall, Fisher, KEXP, Memorial Stadium, Mural); per day {1: 34, 2: 36, 3: 36}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Sasha Sloan": "Sasha Alex Sloan"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "beyondthestagemagazine.com",
+        "url": "https://www.beyondthestagemagazine.com/seattles-bumbershoot-announces-day-by-day-lineup/",
+        "title": "Seattle’s Bumbershoot Announces Day by Day Lineup",
+        "publisher": "Beyond The Stage Magazine",
+        "published": "2018-06-21",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "d5b0813ecff64e969995a4f5a61da977bc36e8e3550f62fe44a662ee4faa1f03",
+        "bytes": 2295
+      },
+      "dates": "2018-08-31..2018-09-02",
+      "sheetSha256": "0c9528d822b6034f12cc4696ffbbe24830385b4a91a39f89bd22f92143c121ec"
+    },
+    "acts": [
+      {
+        "billing": "Dr. Octagon",
+        "day": 2
+      },
+      {
+        "billing": "Nothing,Nowhere.",
+        "day": 2
+      },
+      {
+        "billing": "Mikky Ekko",
+        "day": 2
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 103,
+    "inSourceText": true,
+    "sets": 106
+  },
+  "stageOrder": [
+    "Exhibition Hall",
+    "Fisher",
+    "KEXP",
+    "Memorial Stadium",
+    "Mural",
+    "No set time found"
+  ],
   "dropped": []
 }
