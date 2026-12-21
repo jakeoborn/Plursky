@@ -132,17 +132,24 @@ const FLAG_CATEGORIES = [
   // crop) or a stray link (Evan Giia's "TestPhoto2.jpg"). A deleted SOURCE is
   // the "Extracted from deleted" template above.
 ];
-// Rule 6, from the three live pages above (Dec 2026), not guessed. The
-// description test is anchored: "performing in front of the festival logo" is
-// a photo of the act and stays.
-const NOT_PORTRAIT_TITLE = /\b(logo|logos|logotype|wordmark|icon|app[ _-]?icon|emblem)\b/i;
-const NOT_PORTRAIT_CATEGORY = /^Category:(.*\b)?(Logos?|Logotypes?|Wordmarks?|Icons?|App icons?)\b/i;
-// "Icon" alone is a compliment ("an icon of Canadian dance music"), so only
-// "app icon" counts in a description.
-const NOT_PORTRAIT_DESC = /^\s*(the\s+)?(official\s+)?(logo|logotype|wordmark|app icon)\b|\b(logo|wordmark|app icon) (for|of|from)\b/i;
-// "Binary Finary Logo" is a label; "Skrillex performing in front of the festival
-// logo" is a sentence about a photo. Ending in "logo" counts only for a label.
-const LABEL_ENDING = /\b(logo|wordmark|app icon)\s*\.?\s*$/i;
+// Rule 6, from the three live pages above (Dec 2026), not guessed. Every test
+// is ANCHORED to a label, never a word anywhere in a sentence: "performing
+// below the logo of the festival", "beside a logo for the venue" (Instinct's
+// #784 review), a venue or band called Icon, and a file named "… in front of
+// the logo at EDC 2019" are photos and stay. --recheck deletes rows and files,
+// so a false flag here is a wrongful removal.
+const LABEL = '(logo|logotype|wordmark|app icon|favicon)';
+// A file name that IS a label: starts "Logo …" or ends "… Logo" (a trailing
+// date or number allowed: "Binary Finary Logo 2013-11-13 09-10").
+const NOT_PORTRAIT_TITLE = new RegExp(`^\\s*(the\\s+)?(official\\s+)?${LABEL}\\b|\\b${LABEL}([\\s_-]*[\\d.:-]+)*\\s*$`, 'i');
+// A category that is ABOUT logos: "Logos of Montreal", "Logos of musical groups
+// from Canada", "App icons", "Icons of …"; not "Icon (band)", not "Iconic venues".
+const NOT_PORTRAIT_CATEGORY = /^Category:(SVG |PNG )?(Logos|Logotypes|Wordmarks|App icons)\b|^Category:Icons of\b/i;
+// A description that IS a label: leading ("Logo For Montreal Dubstep Duo
+// Adventure Club", "App icon from TopRadio"), or a short label ending in one
+// ("Binary Finary Logo"). "Icon" alone is a compliment, so only "app icon".
+const NOT_PORTRAIT_DESC = new RegExp(`^\\s*(the\\s+)?(official\\s+)?${LABEL}\\b`, 'i');
+const LABEL_ENDING = new RegExp(`\\b${LABEL}\\s*\\.?\\s*$`, 'i');
 export function notPortrait(page) {
   if (!page) return null;
   const file = (page.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' ');

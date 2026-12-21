@@ -111,12 +111,23 @@ for (const [page, why] of [
   [pg('TopRadio.png', [], ['Disc jockeys from Belgium'], { description: 'App icon from TopRadio' }), 'description only'],
   [pg('Plain name.jpg', [], ['Logos of musical groups']), 'category only'],
   [pg('Some Act Logo 2014.png'), 'file name only'],
+  [pg('Logo of Some Act.png'), 'file name starting with the label'],
+  [pg('Some Act app icon.png'), 'file name ending in app icon'],
+  [pg('Plain name.jpg', [], [], { description: 'Official logo of Some Act' }), 'leading label in the description'],
+  [pg('Plain name.jpg', [], ['App icons']), 'App icons category'],
   [pg('Plain name.jpg', [], [], { description: 'Binary Finary Logo' }), 'description ending in Logo'],
 ]) eq(commonsFlag(page)?.reason, 'commons-not-a-portrait', `refused (not a portrait, ${why}): ${page.title}`);
 // …and a photo of the act that merely MENTIONS a logo or icon stays.
 for (const page of [
   pg('Skrillex at Mothership.jpg', [], ['Skrillex', 'Iconic venues'], { description: 'Skrillex performing in front of the festival logo' }),
   pg('Act live.jpg', [], ['Musicians from Canada'], { description: 'An icon of Canadian dance music on stage at Osheaga' }),
+  // Instinct's #784 review: a logo mentioned MID-sentence is a photo, not a logo (exact text).
+  pg('DJ at festival.jpg', [], ['Disc jockeys'], { description: 'A photo of the DJ performing below the logo of the festival' }),
+  pg('Artist portrait.jpg', [], ['Musicians'], { description: 'A real artist photo beside a logo for the venue' }),
+  pg('Act wordmark wall.jpg', [], [], { description: 'The duo posing in front of the wordmark from their tour' }),
+  // a band or venue called Icon, and a file name that mentions a logo mid-way
+  pg('Icon Club stage 2019.jpg', [], ['Icon (band)', 'Iconic venues']),
+  pg('Skrillex in front of the logo at EDC 2019.jpg', [], ['Skrillex']),
 ]) eq(commonsFlag(page), null, `clean (mentions, not is): ${page.title}`);
 
 // Credits: text only, never cut mid-name, never longer than 32.
