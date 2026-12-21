@@ -113,7 +113,7 @@
     "year": 2013,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-03-15",
@@ -147,7 +147,10 @@
       "Weekend 2 · Friday",
       "Weekend 2 · Saturday",
       "Weekend 2 · Sunday"
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "ultra-miami-2012": {
     "festivalId": "ultra-miami",

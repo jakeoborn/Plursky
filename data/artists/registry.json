@@ -433,6 +433,8 @@
    "shambhala-2012:d4:village:0130:12th-planet",
    "tomorrowland-2023:d5:youphoria:2300:12th-planet",
    "ultra-miami-2012:d2:midpark-arena:1700:12th-planet",
+   "ultra-miami-2013:d3:ultra-worldwide:1500:12th-planet",
+   "ultra-miami-2013:d5:ultra-worldwide:1500:12th-planet",
    "ultra-miami-2014:d1:umf-radio-stage:2100:12th-planet",
    "ultra-miami-2015:d1:ultra-worldwide:1900:12th-planet"
   ],
@@ -5180,6 +5182,8 @@
    "ultra-europe-2019:d3:ultra-main-stage:2330:above-and-beyond",
    "ultra-europe-2022:d3:main-stage:2245:above-and-beyond",
    "ultra-miami-2010:d2:umf-brazil-arena:2100:above-and-beyond",
+   "ultra-miami-2013:d3:main-stage:2055:above-and-beyond",
+   "ultra-miami-2013:d6:megastructure:1800:above-and-beyond",
    "ultra-miami-2014:d2:main-stage:2035:above-and-beyond",
    "ultra-miami-2017:d2:ultra-main-stage:2050:above-and-beyond",
    "ultra-miami-2025:d3:live-stage:2100:above-and-beyond"
@@ -6524,6 +6528,7 @@
    "ultra-europe-2025:d3:resistance:0000:adam-beyer-b2b-maul-p",
    "ultra-europe-2026:d1:resistance:0100:adam-beyer",
    "ultra-miami-2012:d3:carl-cox-and-friends:2200:adam-beyer",
+   "ultra-miami-2013:d4:megastructure:1900:adam-beyer",
    "ultra-miami-2017:d2:arcadia-the-spider:2255:adam-beyer",
    "ultra-miami-2018:d1:carl-cox-megastructure:2030:adam-beyer",
    "ultra-miami-2019:d1:megastructure:2200:adam-beyer",
@@ -7884,7 +7889,8 @@
    "beyond-wonderland-socal-2011:d1:queen-s-domain:1645:adrian-lux",
    "edc-las-vegas-2013:d1:circuitgrounds:1900:adrian-lux",
    "tomorrowland-2012:d2:v-sessions:1430:adrian-lux",
-   "tomorrowland-2014:d5:ferry-corsten-pr-full-on:1515:adrian-lux"
+   "tomorrowland-2014:d5:ferry-corsten-pr-full-on:1515:adrian-lux",
+   "ultra-miami-2013:d5:main-stage:1300:adrian-lux"
   ],
   "firstSeen": "2011-03-19",
   "lastSeen": "2014-07-26",
@@ -8270,6 +8276,8 @@
    "sunset-on-the-river-2014:d1:sunshine-stage:2130:adventure-club",
    "tomorrowland-2023:d2:youphoria:2300:adventure-club",
    "ubbi-dubbi-2025:d1:ubbi-s-stage:2000:adventure-club",
+   "ultra-miami-2013:d3:ultra-worldwide:1400:adventure-club",
+   "ultra-miami-2013:d5:ultra-worldwide:1300:adventure-club",
    "ultra-miami-2014:d1:worldwide-stage:2100:adventure-club",
    "ultra-miami-2017:d1:worldwide-stage:2200:adventure-club"
   ],
@@ -8767,6 +8775,8 @@
    "ultra-miami-2010:d2:live-stage:2245:afrobeta",
    "ultra-miami-2012:d1:live-stage:1640:afrobeta",
    "ultra-miami-2012:d3:umf-radio-stage:2000:afrobeta",
+   "ultra-miami-2013:d3:eco-village:2100:afrobeta",
+   "ultra-miami-2013:d5:live-stage:1200:afrobeta",
    "ultra-miami-2014:d2:live-stage:1200:afrobeta",
    "ultra-miami-2015:d2:live-stage:1250:afrobeta",
    "ultra-miami-2016:d2:live-stage:1400:afrobeta",
@@ -8974,6 +8984,8 @@
    "ultra-europe-2026:d1:ultra-mainstage:0050:afrojack",
    "ultra-miami-2010:d1:main-stage:1905:afrojack",
    "ultra-miami-2012:d1:main-stage:1945:afrojack",
+   "ultra-miami-2013:d1:main-stage:2100:afrojack",
+   "ultra-miami-2013:d4:ultra-worldwide:2300:afrojack",
    "ultra-miami-2014:d3:main-stage:1830:afrojack",
    "ultra-miami-2015:d1:main-stage:1945:afrojack",
    "ultra-miami-2016:d2:ultra-main-stage:2050:afrojack",
@@ -10675,6 +10687,22 @@
   ],
   "firstSeen": "2017-10-08",
   "lastSeen": "2026-05-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ajsc-the-dj",
+  "name": "AJSC The DJ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:megastructure:1700:ajsc-the-dj",
+   "ultra-miami-2013:d6:main-stage:2130:ajsc-the-dj"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -12832,10 +12860,11 @@
   "projects": [],
   "billings": [
    "ultra-miami-2010:d2:umf-radio-stage:1600:aleksus-sanchez",
-   "ultra-miami-2012:d1:eco-village:2245:aleksus-sanchez"
+   "ultra-miami-2012:d1:eco-village:2245:aleksus-sanchez",
+   "ultra-miami-2013:d6:eco-village:2000:aleksus-sanchez"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2012-03-23",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -13113,6 +13142,7 @@
    "ultra-europe-2022:d2:main-stage:0035:alesso",
    "ultra-europe-2023:d3:ultra-mainstage:0345:alesso",
    "ultra-europe-2025:d1:main-stage:0155:alesso",
+   "ultra-miami-2013:d3:megastructure:1500:alesso",
    "ultra-miami-2014:d2:main-stage:1930:alesso",
    "ultra-miami-2015:d1:main-stage:2050:alesso",
    "ultra-miami-2017:d1:ultra-main-stage:2035:alesso",
@@ -13465,10 +13495,11 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2012:d1:madhatter-s-castle:1930:alex-gaudino",
-   "ultra-miami-2010:d2:day-glow-arena:1645:alex-gaudino"
+   "ultra-miami-2010:d2:day-glow-arena:1645:alex-gaudino",
+   "ultra-miami-2013:d1:eco-village:1800:alex-gaudino"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2012-03-17",
+  "lastSeen": "2013-03-15",
   "photo": null,
   "links": []
  },
@@ -13688,7 +13719,8 @@
    "tomorrowland-2013:d1:tape:2115:alex-metric",
    "ultra-miami-2010:d1:biscayne:1800:alex-metric",
    "ultra-miami-2012:d1:live-stage:1940:alex-metric",
-   "ultra-miami-2012:d2:main-stage:1245:alex-metric"
+   "ultra-miami-2012:d2:main-stage:1245:alex-metric",
+   "ultra-miami-2013:d2:umf-radio:1500:alex-metric"
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2016-05-29",
@@ -17531,9 +17563,10 @@
    "lightning-in-a-bottle-2015:d1:pagoda-bar:1900:alvaro",
    "tomorrowland-2013:d2:samsung-secret-forest:2100:alvaro",
    "tomorrowland-2014:d3:smash-the-house:1600:alvaro-ft-mc-kc-jones",
+   "ultra-miami-2013:d3:no-set-time-found:billed:alvaro",
    "ultra-miami-2015:d1:stage-7:2300:alvaro"
   ],
-  "firstSeen": "2013-07-27",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2015-05-21",
   "photo": null,
   "links": []
@@ -17643,6 +17676,7 @@
    "hard-summer-2013:d1:summer-stage:1945:alvin-risk",
    "lollapalooza-2013:d3:perry-s:1300:alvin-risk",
    "ultra-miami-2012:d1:worldwide-stage:1900:alvin-risk",
+   "ultra-miami-2013:d2:umf-radio:2230:alvin-risk",
    "ultra-miami-2014:d1:umf-radio-stage:2200:alvin-risk",
    "ultra-miami-2016:d1:stage-7:2300:alvin-risk"
   ],
@@ -22339,10 +22373,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d1:eco-village:2030:andrew-parsons"
+   "ultra-miami-2012:d1:eco-village:2030:andrew-parsons",
+   "ultra-miami-2013:d6:eco-village:1415:andrew-parsons"
   ],
   "firstSeen": "2012-03-23",
-  "lastSeen": "2012-03-23",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -22674,6 +22709,7 @@
    "tomorrowland-2025:d4:the-rose-garden:2300:andy-c",
    "ultra-europe-2015:d1:megastructure:0000:andy-c",
    "ultra-miami-2012:d2:midpark-arena:2100:andy-c",
+   "ultra-miami-2013:d5:ultra-worldwide:1700:andy-c",
    "ultra-miami-2014:d1:worldwide-stage:1800:andy-c",
    "ultra-miami-2015:d1:ultra-worldwide:2100:andy-c",
    "ultra-miami-2018:d3:ultra-worldwide:1700:andy-c",
@@ -24674,9 +24710,10 @@
    "hard-summer-2019:d2:hard-stage:1550:anna-lunoe",
    "lollapalooza-2014:d2:perry-s:1200:anna-lunoe",
    "outside-lands-2022:d2:twin-peaks:1555:anna-lunoe",
-   "tomorrowland-2018:d4:arch:1830:anna-lunoe"
+   "tomorrowland-2018:d4:arch:1830:anna-lunoe",
+   "ultra-miami-2013:d5:bayfront-stage:1255:anna-lunoe"
   ],
-  "firstSeen": "2014-04-13",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
@@ -27114,6 +27151,7 @@
   "name": "AraabMuzik",
   "aliases": [
    "AraabMUZIK",
+   "Araabmuzik",
    "ARAABMUZIK"
   ],
   "kind": "performer",
@@ -27126,7 +27164,8 @@
    "edc-las-vegas-2013:d3:cosmicmeadow:2100:araabmuzik",
    "edc-mexico-2014:d2:circuitgrounds:1700:araabmuzik",
    "hard-summer-2012:d1:fool-s-gold-clubhouse:2240:araabmuzik",
-   "primavera-sound-2012:d2:escenario-pitchfork:0245:araabmuzik"
+   "primavera-sound-2012:d2:escenario-pitchfork:0245:araabmuzik",
+   "ultra-miami-2013:d1:live-stage:1800:araabmuzik"
   ],
   "firstSeen": "2011-06-26",
   "lastSeen": "2014-03-16",
@@ -28785,6 +28824,8 @@
    "ultra-miami-2010:d2:main-stage:1950:armin-van-buuren",
    "ultra-miami-2012:d3:main-stage:2200:armin-van-buuren",
    "ultra-miami-2012:d3:midpark-arena:2200:armin-van-buuren",
+   "ultra-miami-2013:d3:main-stage:2200:armin-van-buuren",
+   "ultra-miami-2013:d6:megastructure:1930:armin-van-buuren",
    "ultra-miami-2014:d2:main-stage:2140:armin-van-buuren",
    "ultra-miami-2015:d2:main-stage:2050:armin-van-buuren",
    "ultra-miami-2015:d3:a-state-of-trance:2030:armin-van-buuren",
@@ -29311,6 +29352,8 @@
    "tomorrowland-brasil-2015:d3:awakenings:2200:art-department",
    "ultra-europe-2019:d2:resistance:2100:art-department",
    "ultra-miami-2012:d3:worldwide-stage:1900:art-department",
+   "ultra-miami-2013:d3:bayfront-stage:1800:art-department",
+   "ultra-miami-2013:d6:bayfront-stage:2100:art-department",
    "ultra-miami-2014:d1:bayfront-stage:2100:art-department",
    "ultra-miami-2015:d3:resistance:2100:art-department",
    "ultra-miami-2016:d3:resistance:1830:art-department",
@@ -29946,7 +29989,8 @@
    "nocturnal-wonderland-2011:d1:labyrinth:2130:arty",
    "nocturnal-wonderland-2012:d2:labyrinth:2130:arty",
    "tomorrowland-2013:d1:mainstage:1600:arty",
-   "tomorrowland-2015:d3:mainstage:1450:arty"
+   "tomorrowland-2015:d3:mainstage:1450:arty",
+   "ultra-miami-2013:d3:main-stage:1445:arty"
   ],
   "firstSeen": "2011-09-23",
   "lastSeen": "2021-10-24",
@@ -31452,6 +31496,8 @@
    "ultra-europe-2015:d3:megastructure:0200:atb",
    "ultra-miami-2010:d2:umf-brazil-arena:2200:atb",
    "ultra-miami-2012:d3:midpark-arena:2100:atb",
+   "ultra-miami-2013:d1:ultra-worldwide:2200:atb",
+   "ultra-miami-2013:d6:megastructure:1500:atb",
    "untold-2019:d3:fortune:0030:atb"
   ],
   "firstSeen": "2010-03-27",
@@ -32748,6 +32794,7 @@
    "movement-2015:d3:pyramid-stage:1500:audiofly",
    "tomorrowland-2011:d3:la-rocca-invites-we-love:1600:audiofly",
    "tomorrowland-2018:d5:leaf-by-jbl:2100:audiofly",
+   "ultra-miami-2013:d4:bayfront-stage:1900:audiofly",
    "untold-2019:d1:daydreaming:2100:audiofly"
   ],
   "firstSeen": "2011-07-24",
@@ -34540,6 +34587,7 @@
    "tomorrowland-2014:d4:mainstage:2000:avicii",
    "tomorrowland-2015:d1:mainstage:2245:avicii",
    "ultra-miami-2012:d2:main-stage:2300:avicii",
+   "ultra-miami-2013:d3:megastructure:1830:avicii",
    "ultra-miami-2015:d1:main-stage:2155:avicii",
    "ultra-miami-2016:d2:ultra-main-stage:2155:avicii"
   ],
@@ -35479,7 +35527,9 @@
   "projects": [],
   "billings": [
    "movement-2013:d3:red-bull-music-academy:1730:azari-and-iii-live",
-   "sonar-2012:d3:sonarlab:0215:azari-and-iii"
+   "sonar-2012:d3:sonarlab:0215:azari-and-iii",
+   "ultra-miami-2013:d2:live-stage:1350:azari-and-iii",
+   "ultra-miami-2013:d5:live-stage:1450:azari-and-iii"
   ],
   "firstSeen": "2012-06-16",
   "lastSeen": "2013-05-27",
@@ -35502,6 +35552,8 @@
    "coachella-2015:d4:coachella:1655:azealia-banks",
    "governors-ball-2013:d2:skyy-vodka-tent:1800:azealia-banks",
    "hard-summer-2013:d2:harder-stage:1825:azealia-banks",
+   "ultra-miami-2013:d3:live-stage:1650:azealia-banks",
+   "ultra-miami-2013:d6:live-stage:1640:azealia-banks",
    "ultra-miami-2018:d1:live-stage:1830:azealia-banks"
   ],
   "firstSeen": "2012-04-14",
@@ -36656,9 +36708,10 @@
    "lollapalooza-brasil-2014:d2:perry-s:1615:baauer",
    "lollapalooza-chile-2014:d1:lg-g2:1645:baauer",
    "movement-2014:d2:moog:2230:baauer",
-   "outside-lands-2013:d2:twin-peaks:1715:baauer"
+   "outside-lands-2013:d2:twin-peaks:1715:baauer",
+   "ultra-miami-2013:d5:umf-radio:2100:baauer"
   ],
-  "firstSeen": "2013-06-22",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2027-01-01",
   "photo": null,
   "links": []
@@ -36783,9 +36836,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2013:d1:eco-village:2100:baby-anne",
+   "ultra-miami-2013:d4:eco-village:2100:baby-anne",
    "ultra-miami-2015:d1:stage-7:1815:baby-anne"
   ],
-  "firstSeen": "2015-03-27",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2015-03-27",
   "photo": null,
   "links": []
@@ -38504,6 +38559,21 @@
   "links": []
  },
  {
+  "key": "bakermat-16-the-dj",
+  "name": "Bakermat 16 The DJ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:main-stage:2230:bakermat-16-the-dj"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-15",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bakke",
   "name": "Bakke",
   "aliases": [
@@ -39007,9 +39077,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lightning-in-a-bottle-2024:d4:lighthouse:2130:bambi"
+   "lightning-in-a-bottle-2024:d4:lighthouse:2130:bambi",
+   "ultra-miami-2013:d4:ultra-worldwide:1700:bambi"
   ],
-  "firstSeen": "2024-05-25",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2024-05-25",
   "photo": null,
   "links": []
@@ -40899,6 +40970,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2012:d2:eco-village:1900:bass-control",
+   "ultra-miami-2013:d3:eco-village:1600:bass-control",
    "ultra-miami-2015:d2:the-oasis:1905:bass-control",
    "ultra-miami-2016:d2:oasis:2000:bass-control",
    "ultra-miami-2017:d1:oasis:2100:bass-control",
@@ -41319,6 +41391,7 @@
    "tomorrowland-winter-2025:d5:mainstage:2010:bassjackers",
    "tomorrowland-winter-2025:d7:reflection-of-love:1600:bassjackers",
    "ultra-miami-2012:d2:bao-dome:1300:bassjackers",
+   "ultra-miami-2013:d4:umf-radio:1745:bassjackers",
    "ultra-miami-2016:d1:umf-radio:2100:bassjackers",
    "ultra-miami-2017:d3:umf-radio:2200:bassjackers",
    "ultra-miami-2018:d3:umf-radio-jacked:1900:bassjackers"
@@ -41456,6 +41529,8 @@
    "tomorrowland-2014:d5:super-you-and-me:2345:bassnectar",
    "ultra-miami-2010:d2:biscayne:2045:bassnectar",
    "ultra-miami-2012:d3:live-stage:2200:bassnectar",
+   "ultra-miami-2013:d3:main-stage:1950:bassnectar",
+   "ultra-miami-2013:d5:ultra-worldwide:2200:bassnectar",
    "ultra-miami-2015:d2:live-stage:2300:bassnectar"
   ],
   "firstSeen": "2010-03-27",
@@ -41927,6 +42002,21 @@
   ],
   "firstSeen": "2012-07-28",
   "lastSeen": "2012-07-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bastounm33",
+  "name": "Bastounm33",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:main-stage:2000:bastounm33"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -44837,10 +44927,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d2:umf-radio-stage:2200:beltek"
+   "ultra-miami-2012:d2:umf-radio-stage:2200:beltek",
+   "ultra-miami-2013:d5:eco-village:2000:beltek"
   ],
   "firstSeen": "2012-03-24",
-  "lastSeen": "2012-03-24",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -46354,6 +46445,8 @@
    "tomorrowland-2019:d5:freedom-stage-by-budweiser:1830:benny-benassi",
    "ultra-miami-2010:d2:main-stage:1720:benny-benassi",
    "ultra-miami-2012:d1:main-stage:1840:benny-benassi",
+   "ultra-miami-2013:d2:ultra-worldwide:2300:benny-benassi",
+   "ultra-miami-2013:d5:main-stage:1745:benny-benassi",
    "ultra-miami-2018:d2:ultra-worldwide:2100:benny-benassi"
   ],
   "firstSeen": "2010-03-27",
@@ -48206,6 +48299,21 @@
   "links": []
  },
  {
+  "key": "big-bad-nose",
+  "name": "Big Bad Nose",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:ultra-worldwide:1200:big-bad-nose"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "big-bang-boom",
   "name": "Big Bang Boom",
   "aliases": [],
@@ -49802,7 +49910,9 @@
    "tomorrowland-2022:d3:rose-garden:1700:bingo-players",
    "tomorrowland-2024:d3:planaxis:1600:bingo-players",
    "tomorrowland-2025:d3:planaxis:1700:bingo-players",
-   "ultra-miami-2012:d3:main-stage:1400:bingo-players"
+   "ultra-miami-2012:d3:main-stage:1400:bingo-players",
+   "ultra-miami-2013:d2:ultra-worldwide:1800:bingo-players",
+   "ultra-miami-2013:d6:main-stage:1700:bingo-players"
   ],
   "firstSeen": "2010-09-25",
   "lastSeen": "2025-07-20",
@@ -50196,16 +50306,19 @@
  },
  {
   "key": "birdy-nam-nam",
-  "name": "BIRDY NAM NAM",
-  "aliases": [],
+  "name": "Birdy Nam Nam",
+  "aliases": [
+   "BIRDY NAM NAM"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "hard-summer-2012:d2:owsla-tent:1945:birdy-nam-nam"
+   "hard-summer-2012:d2:owsla-tent:1945:birdy-nam-nam",
+   "ultra-miami-2013:d2:umf-radio:1830:birdy-nam-nam"
   ],
   "firstSeen": "2012-08-04",
-  "lastSeen": "2012-08-04",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -50400,10 +50513,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d3:eco-village:1900:bishope-magnetic"
+   "ultra-miami-2012:d3:eco-village:1900:bishope-magnetic",
+   "ultra-miami-2013:d6:eco-village:1600:bishope-magnetic"
   ],
   "firstSeen": "2012-03-25",
-  "lastSeen": "2012-03-25",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -51571,9 +51685,10 @@
    "edc-las-vegas-2017:d1:basspod:0330:black-sun-empire-b2b-the-upbeats",
    "edc-mexico-2018:d1:wasteland:1915:black-sun-empire-b2b-the-upbeats",
    "escape-halloween-2021:d1:psycho-circus:1900:black-sun-empire",
-   "lost-lands-2019:d1:the-asteroid:0100:black-sun-empire"
+   "lost-lands-2019:d1:the-asteroid:0100:black-sun-empire",
+   "ultra-miami-2013:d1:umf-radio:1900:black-sun-empire"
   ],
-  "firstSeen": "2014-06-28",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2021-10-29",
   "photo": null,
   "links": []
@@ -53673,9 +53788,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "hard-summer-2014:d2:purple-stage:1500:blood-diamonds"
+   "hard-summer-2014:d2:purple-stage:1500:blood-diamonds",
+   "ultra-miami-2013:d2:umf-radio:1200:blood-diamonds"
   ],
-  "firstSeen": "2014-08-03",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2014-08-03",
   "photo": null,
   "links": []
@@ -53844,7 +53960,8 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul38",
-   "hard-summer-2012:d2:hard-stage:2125:bloody-beetroots"
+   "hard-summer-2012:d2:hard-stage:2125:bloody-beetroots",
+   "ultra-miami-2013:d4:live-stage:2300:bloody-beetroots"
   ],
   "firstSeen": "2012-08-04",
   "lastSeen": "2026-03-27",
@@ -55107,6 +55224,7 @@
    "edc-orlando-2012:d2:circuitgrounds:1500:bobby-burns",
    "escape-halloween-2011:d1:ghouls-graveyard:2215:bobby-burns",
    "tomorrowland-2013:d1:jacked:1600:bobby-burns-b2b-leroy-styles",
+   "ultra-miami-2013:d4:umf-radio:2100:bobby-burns",
    "ultra-miami-2017:d3:umf-radio:1200:bobby-burns"
   ],
   "firstSeen": "2011-10-29",
@@ -56691,6 +56809,22 @@
   "links": []
  },
  {
+  "key": "booka-shade-live",
+  "name": "Booka Shade LIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:live-stage:2200:booka-shade-live",
+   "ultra-miami-2013:d5:live-stage:2010:booka-shade-live"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "booker-t-jones",
   "name": "Booker T. Jones",
   "aliases": [],
@@ -57272,6 +57406,8 @@
    "tomorrowland-brasil-2015:d2:dim-mak-fight-club:2100:borgore",
    "ubbi-dubbi-2025:d2:dubbi-s-stage:1900:borgore",
    "ultra-miami-2012:d2:midpark-arena:2300:borgore",
+   "ultra-miami-2013:d2:main-stage:1450:borgore",
+   "ultra-miami-2013:d5:ultra-worldwide:2300:borgore",
    "ultra-miami-2014:d1:worldwide-stage:2200:borgore",
    "untold-2019:d2:alchemy:0100:borgore",
    "untold-2023:d1:alchemy:0135:borgore"
@@ -58465,15 +58601,19 @@
  },
  {
   "key": "boys-noize-live",
-  "name": "Boys Noize Live",
-  "aliases": [],
+  "name": "Boys Noize LIVE",
+  "aliases": [
+   "Boys Noize Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2026:ul89"
+   "ultra-miami-2026:ul89",
+   "ultra-miami-2013:d1:live-stage:2020:boys-noize-live",
+   "ultra-miami-2013:d4:live-stage:2120:boys-noize-live"
   ],
-  "firstSeen": "2026-03-28",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2026-03-28",
   "photo": null,
   "links": []
@@ -59475,6 +59615,21 @@
   ],
   "firstSeen": "2024-03-24",
   "lastSeen": "2024-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "brazen",
+  "name": "Brazen",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d4:eco-village:1800:brazen"
+  ],
+  "firstSeen": "2013-03-22",
+  "lastSeen": "2013-03-22",
   "photo": null,
   "links": []
  },
@@ -61684,11 +61839,12 @@
    "lollapalooza-2016:d2:perry-s:1645:bro-safari",
    "lost-lands-2018:d3:wompy-woods:2015:bro-safari",
    "nocturnal-wonderland-2013:d1:queen-s-grounds:2000:bro-safari",
+   "ultra-miami-2013:d5:umf-radio:1700:bro-safari",
    "ultra-miami-2014:d2:worldwide-stage:1800:bro-safari",
    "ultra-miami-2017:d1:worldwide-stage:1800:bro-safari",
    "ultra-miami-2019:d1:worldwide-stage:1730:bro-safari"
   ],
-  "firstSeen": "2013-06-21",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2019-03-29",
   "photo": null,
   "links": []
@@ -65035,9 +65191,10 @@
    "parookaville-2018:d1:cloud-factory:2000:butch",
    "tomorrowland-2018:d3:core:2230:butch",
    "tomorrowland-2019:d3:core:1600:butch",
-   "tomorrowland-winter-2019:d7:eden:1900:butch"
+   "tomorrowland-winter-2019:d7:eden:1900:butch",
+   "ultra-miami-2013:d3:umf-radio:1830:butch"
   ],
-  "firstSeen": "2018-07-20",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
@@ -67214,10 +67371,26 @@
    "tomorrowland-2026:d5:mainstage:2345:calvin-harris",
    "ultra-europe-2026:d2:ultra-mainstage:0155:calvin-harris",
    "ultra-miami-2010:d2:main-stage:1345:calvin-harris-dj-set",
+   "ultra-miami-2013:d3:megastructure:1730:calvin-harris",
    "ultra-miami-2024:d3:ultra-main-stage:2100:calvin-harris"
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2026-08-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "calvin-harrison",
+  "name": "Calvin Harrison",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:main-stage:2000:calvin-harrison"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -67826,10 +67999,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2013:d2:ultra-worldwide:1300:camilo-franco",
    "ultra-miami-2015:d3:resistance:1300:camilo-franco",
    "ultra-miami-2016:d2:resistance:1200:camilo-franco"
   ],
-  "firstSeen": "2015-03-29",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2016-03-19",
   "photo": null,
   "links": []
@@ -68529,9 +68703,10 @@
    "lollapalooza-argentina-2014:d1:main-stage-1:1500:capital-cities",
    "lollapalooza-brasil-2014:d1:skol:1400:capital-cities",
    "lollapalooza-chile-2014:d1:playstation:1530:capital-cities",
-   "outside-lands-2014:d2:twin-peaks:1715:capital-cities"
+   "outside-lands-2014:d2:twin-peaks:1715:capital-cities",
+   "ultra-miami-2013:d4:live-stage:1700:capital-cities"
   ],
-  "firstSeen": "2014-03-29",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2017-08-03",
   "photo": null,
   "links": []
@@ -69489,6 +69664,10 @@
    "ultra-miami-2010:d2:carl-cox-and-friends:2100:carl-cox",
    "ultra-miami-2012:d1:carl-cox-and-friends:2200:carl-cox",
    "ultra-miami-2012:d2:carl-cox-and-friends:1930:carl-cox",
+   "ultra-miami-2013:d1:no-set-time-found:billed:carl-cox",
+   "ultra-miami-2013:d2:no-set-time-found:billed:carl-cox",
+   "ultra-miami-2013:d4:no-set-time-found:billed:carl-cox",
+   "ultra-miami-2013:d5:no-set-time-found:billed:carl-cox",
    "ultra-miami-2014:d1:carl-cox-and-friends:2230:carl-cox",
    "ultra-miami-2014:d2:carl-cox-and-friends:1700:nic-fanciulli-b2b-carl-cox",
    "ultra-miami-2014:d2:carl-cox-and-friends:2200:carl-cox",
@@ -69683,7 +69862,8 @@
    "movement-2022:d1:stargate-stage:2130:carl-craig",
    "movement-2024:d1:pyramid:2230:carl-craig",
    "movement-2025:d1:stargate:2200:carl-craig-b2b-moodmann-ft-mike-banks",
-   "movement-2026:d1:stargate-stage:2135:carl-craig-b2b-cajmere"
+   "movement-2026:d1:stargate-stage:2135:carl-craig-b2b-cajmere",
+   "ultra-miami-2013:d4:bayfront-stage:2300:carl-craig"
   ],
   "firstSeen": "2012-11-09",
   "lastSeen": "2026-05-23",
@@ -69792,6 +69972,22 @@
   ],
   "firstSeen": "2022-07-17",
   "lastSeen": "2022-07-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "carl-the-cat",
+  "name": "Carl The Cat",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:megastructure:1900:carl-the-cat",
+   "ultra-miami-2013:d5:megastructure:2000:carl-the-cat"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -70098,11 +70294,12 @@
    "edc-mexico-2015:d2:neongarden:1500:carlo-lio",
    "escape-halloween-2017:d1:cannibals-tea-party:1915:nathan-barato-b2b-carlo-lio",
    "escape-halloween-2021:d1:sewer-district:1745:carlo-lio",
+   "ultra-miami-2013:d1:bayfront-stage:2200:carlo-lio",
    "ultra-miami-2018:d2:resistance:1625:carlo-lio-b2b-marco-bailey",
    "ultra-miami-2019:d3:arrival:0030:technasia-b2b-carlo-lio",
    "ultra-miami-2022:d3:the-cove:1330:technasia-b3b-hector-b3b-carlo-lio"
   ],
-  "firstSeen": "2015-03-01",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2022-03-27",
   "photo": null,
   "links": []
@@ -70493,10 +70690,11 @@
    "tomorrowland-2014:d5:mainstage:1500:carnage",
    "tomorrowland-2015:d3:smash-the-house:1800:carnage",
    "tomorrowland-2019:d4:kara-savi:2300:carnage",
+   "ultra-miami-2013:d5:umf-radio:1400:carnage",
    "ultra-miami-2014:d1:worldwide-stage:2300:carnage",
    "ultra-miami-2016:d3:ultra-main-stage:1820:carnage"
   ],
-  "firstSeen": "2013-06-22",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2019-07-26",
   "photo": null,
   "links": []
@@ -71810,7 +72008,8 @@
    "movement-2023:d2:waterfront:1730:cassy",
    "tomorrowland-2010:d1:cafe-d-anvers-invites-cocoon:1700:cassy",
    "tomorrowland-2014:d1:carl-cox-and-friends:1530:cassy",
-   "ultra-miami-2012:d2:carl-cox-and-friends:1500:cassy"
+   "ultra-miami-2012:d2:carl-cox-and-friends:1500:cassy",
+   "ultra-miami-2013:d1:no-set-time-found:billed:cassy"
   ],
   "firstSeen": "2010-07-24",
   "lastSeen": "2023-09-01",
@@ -72513,6 +72712,7 @@
    "tomorrowland-2013:d3:smash-the-house-vs-dirty-dutch:1600:cazzette",
    "tomorrowland-2015:d1:cafeina:1815:cazzette",
    "ultra-miami-2012:d3:main-stage:1500:cazzette",
+   "ultra-miami-2013:d4:ultra-worldwide:1900:cazzette",
    "ultra-miami-2014:d2:umf-radio-stage:2300:cazzette",
    "ultra-miami-2015:d3:main-stage:1430:cazzette"
   ],
@@ -72862,6 +73062,7 @@
    "tomorrowland-2018:d4:garden-of-madness:1630:cedric-gervais",
    "tomorrowland-2019:d6:rose-garden:1730:cedric-gervais",
    "ultra-miami-2012:d3:main-stage:1300:cedric-gervais",
+   "ultra-miami-2013:d5:main-stage:1345:cedric-gervais",
    "ultra-miami-2014:d3:worldwide-stage:2000:cedric-gervais",
    "ultra-miami-2015:d2:ultra-worldwide:2300:cedric-gervais",
    "ultra-miami-2016:d2:worldwide-stage:2100:cedric-gervais",
@@ -79681,11 +79882,12 @@
   "billings": [
    "edc-mexico-2019:d2:neongarden:1715:christian-smith",
    "lightning-in-a-bottle-2017:d5:woogie:2200:christian-smith",
+   "ultra-miami-2013:d2:bayfront-stage:2130:christian-smith",
    "ultra-miami-2018:d2:resistance:1525:christian-smith-b2b-b-traits",
    "ultra-miami-2019:d1:arrival:1400:christian-smith",
    "ultra-miami-2022:d2:the-cove:1500:christian-smith-b2b-cristian-varela"
   ],
-  "firstSeen": "2017-05-28",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2022-03-26",
   "photo": null,
   "links": []
@@ -80029,6 +80231,7 @@
    "ultra-miami-2026:ul132",
    "ultra-miami-2012:d2:eco-village:1645:christopher-james",
    "ultra-miami-2012:d3:worldwide-stage:1200:christopher-james",
+   "ultra-miami-2013:d2:bayfront-stage:1200:christopher-james",
    "ultra-miami-2018:d3:arrival:1500:christopher-james",
    "ultra-miami-2019:d2:oasis:2300:christopher-james",
    "ultra-miami-2023:d3:oasis:1600:christopher-james",
@@ -80554,7 +80757,9 @@
    "tomorrowland-2024:d6:planaxis:2200:chuckie",
    "tomorrowland-2026:d6:planaxis:2300:chuckie",
    "tomorrowland-brasil-2016:d2:smash-the-house:2200:chuckie",
-   "ultra-miami-2010:d2:heineken-dome:1830:chuckie"
+   "ultra-miami-2010:d2:heineken-dome:1830:chuckie",
+   "ultra-miami-2013:d2:ultra-worldwide:1700:chuckie",
+   "ultra-miami-2013:d5:main-stage:1545:chuckie"
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2027-03-26",
@@ -80712,9 +80917,10 @@
    "edc-orlando-2016:d2:neongarden:1930:mark-knight-b2b-chus-and-ceballos",
    "tomorrowland-2017:d1:toolroom-live:1700:chus-and-ceballos",
    "tomorrowland-2019:d1:l-orangerie:1400:chus-and-ceballos",
+   "ultra-miami-2013:d3:umf-radio:1930:chus-and-ceballos",
    "ultra-miami-2015:d2:resistance:1400:chus-and-ceballos"
   ],
-  "firstSeen": "2015-03-28",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2019-07-19",
   "photo": null,
   "links": []
@@ -81690,9 +81896,10 @@
    "escape-halloween-2021:d2:sewer-district:2200:cirez-d",
    "tomorrowland-2017:d1:drumcode:2330:cirez-d",
    "tomorrowland-2019:d6:atmosphere:1900:cirez-d",
+   "ultra-miami-2013:d5:megastructure:1600:cirez-d",
    "ultra-miami-2014:d3:bayfront-stage:2100:cirez-d"
   ],
-  "firstSeen": "2014-03-30",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2025-08-29",
   "photo": null,
   "links": []
@@ -82572,9 +82779,10 @@
    "governors-ball-2014:d2:honda-stage:1500:classixx",
    "lollapalooza-2016:d4:petrillo-bandshell:1345:classixx",
    "movement-2015:d3:movement-stage:1800:classixx",
-   "outside-lands-2015:d2:panhandle:1955:classixx"
+   "outside-lands-2015:d2:panhandle:1955:classixx",
+   "ultra-miami-2013:d3:main-stage:1200:classixx"
   ],
-  "firstSeen": "2014-04-13",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2016-07-31",
   "photo": null,
   "links": []
@@ -82712,6 +82920,7 @@
    "tomorrowland-2017:d3:claptone:2230:claude-vonstroke",
    "tomorrowland-2018:d3:core:1900:claude-vonstroke",
    "tomorrowland-2019:d2:core:2130:claude-vonstroke",
+   "ultra-miami-2013:d3:bayfront-stage:2200:claude-vonstroke",
    "ultra-miami-2014:d2:bayfront-stage:1800:claude-vonstroke",
    "ultra-miami-2023:d3:the-cove:1900:claude-vonstroke"
   ],
@@ -83453,6 +83662,7 @@
    "hard-summer-2013:d2:harder-stage:1635:clockwork",
    "hard-summer-2014:d2:harder-stage:1725:clockwork",
    "tomorrowland-2012:d1:dim-mak-fight-club:1500:clockwork",
+   "ultra-miami-2013:d6:ultra-worldwide:1400:clockwork",
    "ultra-miami-2014:d3:worldwide-stage:1700:clockwork"
   ],
   "firstSeen": "2012-07-27",
@@ -84300,17 +84510,20 @@
  },
  {
   "key": "co-op",
-  "name": "CO/OP",
-  "aliases": [],
+  "name": "Co-Op",
+  "aliases": [
+   "CO/OP"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "edc-orlando-2012:d2:circuitgrounds:1300:co-op",
-   "ultra-miami-2012:d2:eco-village:1300:co-op"
+   "ultra-miami-2012:d2:eco-village:1300:co-op",
+   "ultra-miami-2013:d2:eco-village:1300:co-op"
   ],
   "firstSeen": "2012-03-24",
-  "lastSeen": "2012-11-10",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -86728,6 +86941,21 @@
   "links": []
  },
  {
+  "key": "concord-dawn",
+  "name": "Concord Dawn",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:umf-radio:1700:concord-dawn"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-15",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "concrete-waves",
   "name": "'Concrète Waves'",
   "aliases": [],
@@ -88754,6 +88982,7 @@
    "tomorrowland-2024:d1:rise-by-coke-studio:2100:cosmic-gate",
    "tomorrowland-brasil-2015:d1:ferry-corsten-pr-full-on:2230:cosmic-gate",
    "ultra-miami-2012:d3:midpark-arena:1600:cosmic-gate",
+   "ultra-miami-2013:d6:megastructure:1400:cosmic-gate",
    "ultra-miami-2014:d3:a-state-of-trance:1630:cosmic-gate",
    "ultra-miami-2019:d3:live-arena:1630:cosmic-gate",
    "untold-2019:d1:fortune:0030:cosmic-gate"
@@ -91087,7 +91316,8 @@
    "edc-las-vegas-2013:d1:cosmicmeadow:2245:crookers",
    "tomorrowland-2013:d1:forma-t:2100:crookers",
    "tomorrowland-2015:d1:dim-mak:1615:crookers",
-   "ultra-miami-2010:d2:live-stage:1900:crookers"
+   "ultra-miami-2010:d2:live-stage:1900:crookers",
+   "ultra-miami-2013:d3:ultra-worldwide:1800:crookers"
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2015-07-24",
@@ -91620,6 +91850,8 @@
    "lollapalooza-brasil-2013:d1:alternative:1715:crystal-castles",
    "lollapalooza-chile-2013:d1:lg-optimus:1645:crystal-castles",
    "sziget-2011:d4:a38-wan2-stage:2010:crystal-castles-can",
+   "ultra-miami-2013:d1:live-stage:2200:crystal-castles",
+   "ultra-miami-2013:d6:live-stage:2200:crystal-castles",
    "ultra-miami-2016:d2:live-stage:2000:crystal-castles"
   ],
   "firstSeen": "2011-04-15",
@@ -95326,6 +95558,7 @@
    "arc-2026:arc-dabura-b2b-anna-maria-midway-d1",
    "arc-2022:d3:expansions:1400:dabura-b2b-rostek",
    "ultra-miami-2012:d3:eco-village:2030:dabura",
+   "ultra-miami-2013:d6:eco-village:1500:dabura",
    "ultra-miami-2015:d2:the-oasis:1620:dabura",
    "ultra-miami-2016:d3:oasis:1600:dabura",
    "ultra-miami-2017:d2:oasis:1900:dabura",
@@ -96526,6 +96759,7 @@
    "tomorrowland-2019:d1:core:2300:damian-lazarus",
    "tomorrowland-2025:d1:core:2300:damian-lazarus",
    "ultra-miami-2012:d3:worldwide-stage:2000:damian-lazarus",
+   "ultra-miami-2013:d6:bayfront-stage:2200:damian-lazarus",
    "ultra-miami-2014:d1:bayfront-stage:2000:damian-lazarus",
    "untold-2019:d2:daydreaming:0200:damian-lazarus"
   ],
@@ -98684,6 +98918,7 @@
    "tomorrowland-2018:d2:youphoria:1900:danny-avila",
    "tomorrowland-2019:d3:youphoria:1700:danny-avila",
    "tomorrowland-2022:d4:the-library:1900:danny-avila",
+   "ultra-miami-2013:d3:megastructure:1300:danny-avila",
    "ultra-miami-2014:d3:worldwide-stage:1800:danny-avila",
    "world-club-dome-2014:d1:main-stage:1700:danny-avila"
   ],
@@ -98840,9 +99075,10 @@
    "iii-points-2023:d2:s3quenc3:0100:daniel-avery-b2b-danny-daze",
    "iii-points-2025:d1:s3quenc3:2330:danny-daze",
    "movement-2019:d3:stargate:1700:danny-daze",
-   "primavera-sound-2018:d2:the-warehouse:0100:danny-daze"
+   "primavera-sound-2018:d2:the-warehouse:0100:danny-daze",
+   "ultra-miami-2013:d6:bayfront-stage:1500:danny-daze"
   ],
-  "firstSeen": "2014-08-03",
+  "firstSeen": "2013-03-24",
   "lastSeen": "2026-10-16",
   "photo": null,
   "links": []
@@ -100603,6 +100839,8 @@
    "ultra-europe-2015:d3:megastructure:0330:dash-berlin",
    "ultra-europe-2026:d2:ultra-mainstage:2050:dash-berlin",
    "ultra-miami-2012:d3:midpark-arena:1800:dash-berlin",
+   "ultra-miami-2013:d1:ultra-worldwide:2100:dash-berlin",
+   "ultra-miami-2013:d6:megastructure:1600:dash-berlin",
    "ultra-miami-2015:d1:main-stage:1840:dash-berlin",
    "ultra-miami-2016:d1:ultra-main-stage:1735:dash-berlin",
    "ultra-miami-2017:d2:ultra-main-stage:1705:dash-berlin",
@@ -100813,6 +101051,8 @@
    "shambhala-2015:d2:village:2300:datsik",
    "tomorrowland-2013:d1:dim-mak-fight-club:2250:datsik",
    "ultra-miami-2012:d2:midpark-arena:2200:datsik",
+   "ultra-miami-2013:d2:main-stage:1350:datsik",
+   "ultra-miami-2013:d5:ultra-worldwide:1400:datsik",
    "ultra-miami-2014:d1:worldwide-stage:1900:datsik",
    "ultra-miami-2017:d1:worldwide-stage:2300:datsik"
   ],
@@ -101786,6 +102026,8 @@
    "ultra-europe-2019:d1:ultra-main-stage:2105:david-guetta",
    "ultra-miami-2010:d1:main-stage:2100:david-guetta",
    "ultra-miami-2012:d3:main-stage:2050:david-guetta",
+   "ultra-miami-2013:d3:megastructure:2130:david-guetta",
+   "ultra-miami-2013:d5:main-stage:2120:david-guetta",
    "ultra-miami-2014:d3:main-stage:2050:david-guetta",
    "ultra-miami-2015:d3:main-stage:2055:david-guetta",
    "ultra-miami-2016:d3:ultra-main-stage:1925:david-guetta",
@@ -102235,6 +102477,21 @@
   ],
   "firstSeen": "2022-07-29",
   "lastSeen": "2022-07-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "david-squillace",
+  "name": "David Squillace",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:bayfront-stage:1635:david-squillace"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -104516,6 +104773,8 @@
    "tomorrowland-2025:d6:freedom-by-bud:2030:deadmau5",
    "tomorrowland-brasil-2025:d1:mainstage:2140:deadmau5",
    "ultra-miami-2010:d2:main-stage:2300:deadmau5",
+   "ultra-miami-2013:d2:main-stage:2245:deadmau5",
+   "ultra-miami-2013:d5:main-stage:2245:deadmau5",
    "ultra-miami-2014:d2:no-set-time-found:billed:deadmau5",
    "ultra-miami-2016:d3:i-m-in-a-state-of-trance:1810:deadmau5",
    "ultra-miami-2019:d2:live-arena:0030:deadmau5-cube-3-0-worldwide-debut",
@@ -107461,7 +107720,8 @@
    "shambhala-2022:d2:village:0000:delta-heavy",
    "shambhala-2025:d3:the-village:2330:delta-heavy",
    "tomorrowland-2013:d2:star-warz:0000:delta-heavy",
-   "tomorrowland-2024:d4:the-rose-garden:2100:delta-heavy"
+   "tomorrowland-2024:d4:the-rose-garden:2100:delta-heavy",
+   "ultra-miami-2013:d5:ultra-worldwide:1200:delta-heavy"
   ],
   "firstSeen": "2012-06-10",
   "lastSeen": "2026-09-19",
@@ -108124,7 +108384,9 @@
    "tomorrowland-2013:d3:mainstage:1300:deniz-koyu",
    "tomorrowland-2022:d9:rose-garden:1600:deniz-koyu",
    "tomorrowland-brasil-2016:d2:protocol-records-hosted-by-green-valley:2030:deniz-koyu",
-   "ultra-miami-2012:d2:bao-dome:1800:deniz-koyu"
+   "ultra-miami-2012:d2:bao-dome:1800:deniz-koyu",
+   "ultra-miami-2013:d3:main-stage:1245:deniz-koyu",
+   "ultra-miami-2013:d4:ultra-worldwide:1800:deniz-koyu"
   ],
   "firstSeen": "2012-03-24",
   "lastSeen": "2022-07-31",
@@ -111822,7 +112084,8 @@
    "lost-lands-2024:d2:forest-stage:0300:dieselboy",
    "lost-lands-2025:d1:raptor-alley:0100:dieselboy",
    "nocturnal-wonderland-2025:d2:rave-cave:2230:dieselboy",
-   "shambhala-2012:d3:village:0230:dieselboy"
+   "shambhala-2012:d3:village:0230:dieselboy",
+   "ultra-miami-2013:d1:umf-radio:2000:dieselboy"
   ],
   "firstSeen": "2011-05-28",
   "lastSeen": "2026-09-19",
@@ -112584,6 +112847,8 @@
    "tomorrowland-2015:d2:mainstage:1830:dillon-francis",
    "tomorrowland-2015:d3:barong-family:1800:dillon-francis",
    "ultra-miami-2012:d2:worldwide-stage:2200:dillon-francis",
+   "ultra-miami-2013:d3:ultra-worldwide:1900:dillon-francis",
+   "ultra-miami-2013:d5:umf-radio:2300:dillon-francis",
    "ultra-miami-2014:d2:worldwide-stage:2300:dillon-francis"
   ],
   "firstSeen": "2011-08-06",
@@ -114132,6 +114397,7 @@
    "tomorrowland-2016:d2:axtone:2130:dirty-south",
    "ultra-miami-2010:d1:umf-ibiza-arena:2200:dirty-south",
    "ultra-miami-2012:d1:midpark-arena:2020:dirty-south",
+   "ultra-miami-2013:d2:ultra-worldwide:2000:dirty-south",
    "ultra-miami-2015:d2:ultra-worldwide:2200:dirty-south"
   ],
   "firstSeen": "2010-03-26",
@@ -114508,9 +114774,11 @@
    "portola-2024:d2:pier-stage:1905:disclosure",
    "primavera-sound-2022:d3:cupra-fka-ray-ban:0245:disclosure",
    "primavera-sound-2024:d2:estrella-damm:0145:disclosure",
-   "shambhala-2024:d3:the-pagoda:2330:disclosure"
+   "shambhala-2024:d3:the-pagoda:2330:disclosure",
+   "ultra-miami-2013:d2:live-stage:1500:disclosure",
+   "ultra-miami-2013:d5:live-stage:1600:disclosure"
   ],
-  "firstSeen": "2013-08-02",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2026-12-31",
   "photo": null,
   "links": []
@@ -117406,9 +117674,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2013:d3:cosmicmeadow:1930:dj-craze"
+   "edc-las-vegas-2013:d3:cosmicmeadow:1930:dj-craze",
+   "ultra-miami-2013:d5:umf-radio:1600:dj-craze"
   ],
-  "firstSeen": "2013-06-23",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2013-06-23",
   "photo": null,
   "links": []
@@ -118745,6 +119014,21 @@
   "links": []
  },
  {
+  "key": "dj-fresh-live",
+  "name": "DJ Fresh LIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:live-stage:1420:dj-fresh-live"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dj-fresh-sa-vs-euphonik",
   "name": "DJ Fresh (SA) vs Euphonik",
   "aliases": [],
@@ -119758,6 +120042,8 @@
    "outside-lands-2014:d1:the-house-by-heineken:1800:dj-icey",
    "ultra-miami-2010:d2:umf-radio-stage:1830:dj-icey",
    "ultra-miami-2012:d1:umf-radio-stage:1900:dj-icey",
+   "ultra-miami-2013:d1:eco-village:2000:dj-icey",
+   "ultra-miami-2013:d4:eco-village:2000:dj-icey",
    "ultra-miami-2014:d1:stage-7:1900:dj-icey",
    "ultra-miami-2015:d1:stage-7:1900:dj-icey",
    "ultra-miami-2016:d1:stage-7:2000:dj-icey",
@@ -120632,13 +120918,16 @@
  },
  {
   "key": "dj-koo",
-  "name": "DJ KOO",
-  "aliases": [],
+  "name": "DJ Koo",
+  "aliases": [
+   "DJ KOO"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "ultra-miami-2012:d2:main-stage:1200:dj-koo",
+   "ultra-miami-2013:d6:ultra-worldwide:1300:dj-koo",
    "ultra-miami-2014:d3:worldwide-stage:1300:dj-koo"
   ],
   "firstSeen": "2012-03-24",
@@ -120674,6 +120963,21 @@
   ],
   "firstSeen": "2026-06-05",
   "lastSeen": "2026-06-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-koss",
+  "name": "DJ Koss",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:1330:dj-koss"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -121526,7 +121830,8 @@
    "tomorrowland-brasil-2015:d1:dj-marky-and-friends:2230:dj-marky",
    "tomorrowland-brasil-2016:d3:dj-marky-and-friends:2100:dj-marky",
    "tomorrowland-brasil-2023:d1:tulip:1900:dj-marky",
-   "tomorrowland-brasil-2024:d2:tulip:1830:dj-marky"
+   "tomorrowland-brasil-2024:d2:tulip:1830:dj-marky",
+   "ultra-miami-2013:d1:umf-radio:2300:dj-marky"
   ],
   "firstSeen": "2011-04-16",
   "lastSeen": "2024-10-12",
@@ -123281,6 +123586,21 @@
   ],
   "firstSeen": "2011-04-02",
   "lastSeen": "2027-03-14",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-raidy",
+  "name": "DJ Raidy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:megastructure:2200:dj-raidy"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -127732,9 +128052,10 @@
    "hard-summer-2017:d2:hard-stage:2015:dog-blood",
    "lollapalooza-2013:d3:perry-s:1745:dog-blood",
    "movement-2015:d2:movement-stage:2230:dog-blood",
+   "ultra-miami-2013:d3:ultra-worldwide:1700:dog-blood",
    "ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize"
   ],
-  "firstSeen": "2013-06-22",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2026-09-26",
   "photo": null,
   "links": []
@@ -131266,6 +131587,21 @@
   "links": []
  },
  {
+  "key": "dragon-and-jontron",
+  "name": "Dragon & Jontron",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:1415:dragon-and-jontron"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dragondeer",
   "name": "Dragondeer",
   "aliases": [],
@@ -132521,7 +132857,8 @@
    "beyond-wonderland-socal-2011:d1:chess-village:1715:droog",
    "coachella-2015:d2:do-lab:1645:droog",
    "nocturnal-wonderland-2011:d2:upside-down-room:1500:droog",
-   "nocturnal-wonderland-2012:d2:upside-down-room:1500:droog"
+   "nocturnal-wonderland-2012:d2:upside-down-room:1500:droog",
+   "ultra-miami-2013:d6:bayfront-stage:1330:droog"
   ],
   "firstSeen": "2011-03-19",
   "lastSeen": "2015-04-11",
@@ -132978,9 +133315,10 @@
   "billings": [
    "beyond-wonderland-socal-2017:d2:outer-realm:1900:drumsound-and-bassline-smith-b2b-tantrum-desire",
    "edc-las-vegas-2018:d3:basspod:2030:drumsound-and-bassline-smith-b2b-tantrum-desire",
-   "shambhala-2015:d2:village:0300:drumsound-and-bassline-smith"
+   "shambhala-2015:d2:village:0300:drumsound-and-bassline-smith",
+   "ultra-miami-2013:d1:umf-radio:2100:drumsound-and-bassline-smith"
   ],
-  "firstSeen": "2015-08-07",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2018-05-20",
   "photo": null,
   "links": []
@@ -133687,6 +134025,7 @@
    "tomorrowland-2018:d4:atmosphere:1700:dubfire",
    "ultra-europe-2019:d3:resistance:2230:dubfire",
    "ultra-miami-2012:d1:carl-cox-and-friends:1700:dubfire",
+   "ultra-miami-2013:d1:bayfront-stage:2300:dubfire",
    "ultra-miami-2014:d2:carl-cox-and-friends:1900:dubfire",
    "ultra-miami-2016:d2:resistance:2155:dubfire",
    "ultra-miami-2017:d2:arcadia-the-spider:2155:dubfire",
@@ -134773,9 +135112,10 @@
    "outside-lands-2024:d2:soma:1555:dusky",
    "shambhala-2015:d2:pagoda:0320:dusky",
    "tomorrowland-2017:d6:pryda:1600:dusky",
+   "ultra-miami-2013:d3:bayfront-stage:1200:dusky",
    "ultra-miami-2014:d3:bayfront-stage:1700:dusky"
   ],
-  "firstSeen": "2014-03-30",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2027-02-21",
   "photo": null,
   "links": []
@@ -135884,9 +136224,10 @@
    "countdown-nye-2016:d2:resolution:1900:dzeko-and-torres",
    "edc-las-vegas-2015:d2:circuitgrounds:1930:dzeko-and-torres",
    "tomorrowland-2013:d1:dim-mak-fight-club:1420:dzeko-and-torres",
-   "tomorrowland-2015:d1:v-sessions:1530:dzeko-and-torres"
+   "tomorrowland-2015:d1:v-sessions:1530:dzeko-and-torres",
+   "ultra-miami-2013:d1:eco-village:1900:dzeko-and-torres"
   ],
-  "firstSeen": "2013-07-26",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2016-12-31",
   "photo": null,
   "links": []
@@ -138016,9 +138357,10 @@
    "tomorrowland-2017:d1:elrow:1830:edu-imbernon",
    "tomorrowland-2017:d4:elrow:1530:edu-imbernon",
    "tomorrowland-2018:d1:tulip:2100:edu-imbernon",
-   "tomorrowland-2019:d4:core:2330:edu-imbernon-b2b-nico-morano"
+   "tomorrowland-2019:d4:core:2330:edu-imbernon-b2b-nico-morano",
+   "ultra-miami-2013:d2:bayfront-stage:1300:edu-imbernon"
   ],
-  "firstSeen": "2015-04-12",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2019-07-26",
   "photo": null,
   "links": []
@@ -141267,6 +141609,7 @@
    "ultra-europe-2019:d2:resistance:2000:elio-riso",
    "ultra-miami-2010:d1:umf-ibiza-arena:1600:elio-riso",
    "ultra-miami-2012:d2:bao-dome:1600:elio-riso",
+   "ultra-miami-2013:d1:bayfront-stage:1700:elio-riso",
    "ultra-miami-2014:d3:stage-7:1700:elio-riso",
    "ultra-miami-2015:d3:stage-7:1700:elio-riso",
    "ultra-miami-2016:d3:resistance:1200:elio-riso",
@@ -145577,6 +145920,8 @@
    "tomorrowland-2025:d4:freedom-by-bud:2300:eric-prydz",
    "ultra-europe-2024:d3:resistance:0300:eric-prydz",
    "ultra-miami-2010:d1:umf-ibiza-arena:2000:eric-prydz",
+   "ultra-miami-2013:d3:megastructure:1600:eric-prydz",
+   "ultra-miami-2013:d4:main-stage:1950:eric-prydz",
    "ultra-miami-2014:d1:main-stage:2030:eric-prydz",
    "ultra-miami-2015:d3:a-state-of-trance:1900:eric-prydz",
    "ultra-miami-2016:d3:i-m-in-a-state-of-trance:1930:eric-prydz",
@@ -150458,6 +150803,22 @@
   "links": []
  },
  {
+  "key": "faithless-dj-live-pa-set",
+  "name": "Faithless DJ/LIVE PA SET",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:live-stage:2140:faithless-dj-live-pa-set",
+   "ultra-miami-2013:d5:live-stage:2130:faithless-dj-live-pa-set"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "faithless-soundsystem",
   "name": "Faithless Soundsystem",
   "aliases": [],
@@ -151807,7 +152168,9 @@
    "tomorrowland-2017:d5:lost-frequencies-and-friends:2330:fatboy-slim",
    "tomorrowland-2018:d2:freedom-stage-by-budweiser:2230:fatboy-slim",
    "tomorrowland-2018:d5:freedom-stage-by-budweiser:2330:fatboy-slim",
-   "ultra-miami-2012:d2:main-stage:2010:fatboy-slim"
+   "ultra-miami-2012:d2:main-stage:2010:fatboy-slim",
+   "ultra-miami-2013:d1:megastructure:2230:fatboy-slim",
+   "ultra-miami-2013:d5:main-stage:1855:fatboy-slim"
   ],
   "firstSeen": "2011-04-02",
   "lastSeen": "2027-02-21",
@@ -152635,6 +152998,8 @@
    "ultra-europe-2023:d3:ultra-mainstage:2000:fedde-le-grand",
    "ultra-miami-2010:d2:carl-cox-and-friends:1500:fedde-le-grand",
    "ultra-miami-2012:d3:main-stage:1830:fedde-le-grand",
+   "ultra-miami-2013:d1:main-stage:1955:fedde-le-grand",
+   "ultra-miami-2013:d4:ultra-worldwide:2100:fedde-le-grand",
    "ultra-miami-2014:d3:worldwide-stage:2200:fedde-le-grand",
    "ultra-miami-2015:d2:main-stage:1735:fedde-le-grand",
    "ultra-miami-2016:d3:ultra-main-stage:1610:fedde-le-grand",
@@ -152727,6 +153092,21 @@
   ],
   "firstSeen": "2018-07-28",
   "lastSeen": "2018-07-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "federico-scavo",
+  "name": "Federico Scavo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:umf-radio:1630:federico-scavo"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -154090,6 +154470,8 @@
    "tomorrowland-brasil-2015:d1:ferry-corsten-pr-full-on:0000:ferry-corsten",
    "tomorrowland-brasil-2016:d1:ferry-corsten-pr-full-on:2200:ferry-corsten",
    "ultra-miami-2012:d3:midpark-arena:1900:ferry-corsten",
+   "ultra-miami-2013:d1:ultra-worldwide:2000:ferry-corsten",
+   "ultra-miami-2013:d6:megastructure:2100:ferry-corsten",
    "ultra-miami-2023:d1:worldwide-stage:2000:armin-van-buuren-b2b-ferry-corsten",
    "ultra-miami-2023:d1:worldwide-stage:1900:ferry-corsten"
   ],
@@ -157564,10 +157946,12 @@
    "tomorrowland-2014:d1:mad-decent:2130:flosstradamus",
    "tomorrowland-2014:d4:mad-decent:2030:flosstradamus",
    "ultra-europe-2015:d3:main-stage:2015:flosstradamus",
+   "ultra-miami-2013:d3:ultra-worldwide:1600:flosstradamus",
+   "ultra-miami-2013:d5:umf-radio:2200:flosstradamus",
    "ultra-miami-2014:d2:worldwide-stage:2200:flosstradamus",
    "ultra-miami-2018:d1:ultra-worldwide:2300:flosstradamus"
   ],
-  "firstSeen": "2013-06-21",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2027-01-01",
   "photo": null,
   "links": []
@@ -158022,6 +158406,22 @@
   ],
   "firstSeen": "2012-04-15",
   "lastSeen": "2012-04-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "flux-pavilion-vs-doctor-p",
+  "name": "Flux Pavilion vs. Doctor P",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:main-stage:1550:flux-pavilion-vs-doctor-p",
+   "ultra-miami-2013:d5:ultra-worldwide:2100:flux-pavilion-vs-doctor-p"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -159287,6 +159687,21 @@
   "links": []
  },
  {
+  "key": "forza",
+  "name": "Forza",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:umf-radio:1530:forza"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "foster-the-people",
   "name": "Foster the People",
   "aliases": [
@@ -160079,7 +160494,8 @@
    "nocturnal-wonderland-2013:d1:alice-s-house:1500:francesca-lombardo",
    "tomorrowland-2017:d3:feestgedruis:1630:francesca-lombardo",
    "tomorrowland-2022:d9:crystal-garden:1530:francesca-lombardo",
-   "tomorrowland-2023:d2:terra-solis:1630:francesca-lombardo"
+   "tomorrowland-2023:d2:terra-solis:1630:francesca-lombardo",
+   "ultra-miami-2013:d6:bayfront-stage:1200:francesca-lombardo"
   ],
   "firstSeen": "2013-03-16",
   "lastSeen": "2023-07-22",
@@ -161932,9 +162348,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "hard-summer-2013:d2:underground-stage:1430:french-fries"
+   "hard-summer-2013:d2:underground-stage:1430:french-fries",
+   "ultra-miami-2013:d3:ultra-worldwide:1300:french-fries"
   ],
-  "firstSeen": "2013-08-04",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2013-08-04",
   "photo": null,
   "links": []
@@ -162459,6 +162876,21 @@
   ],
   "firstSeen": "2011-08-06",
   "lastSeen": "2019-09-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "friendly-fires-dj-set",
+  "name": "Friendly Fires DJ SET",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:umf-radio:1730:friendly-fires-dj-set"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-17",
   "photo": null,
   "links": []
  },
@@ -163764,10 +164196,11 @@
    "edc-las-vegas-2012:d3:kineticfield:0500:funkagenda",
    "edc-orlando-2011:d1:kineticfield:1700:funkagenda",
    "nocturnal-wonderland-2012:d2:labyrinth:1630:funkagenda",
-   "ultra-miami-2010:d2:day-glow-arena:1745:funkagenda"
+   "ultra-miami-2010:d2:day-glow-arena:1745:funkagenda",
+   "ultra-miami-2013:d6:umf-radio:2200:funkagenda"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2012-09-22",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -168658,9 +169091,10 @@
    "movement-2013:d3:beatport:1600:george-fitzgerald",
    "portola-2022:d1:crane-tent:1450:george-fitzgerald",
    "tomorrowland-2014:d1:we-play-house-recordings:1630:george-fitzgerald",
-   "tomorrowland-2014:d4:we-play-house-recordings:2300:george-fitzgerald"
+   "tomorrowland-2014:d4:we-play-house-recordings:2300:george-fitzgerald",
+   "ultra-miami-2013:d5:bayfront-stage:2200:george-fitzgerald"
   ],
-  "firstSeen": "2013-05-27",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2022-09-24",
   "photo": null,
   "links": []
@@ -171747,6 +172181,7 @@
    "edc-las-vegas-2015:d3:cosmicmeadow:2025:gladiator",
    "edc-las-vegas-2016:d1:upsidedownhouse:0000:gladiator",
    "hard-summer-2013:d2:harder-stage:1315:gladiator",
+   "ultra-miami-2013:d5:umf-radio:1300:gladiator",
    "ultra-miami-2016:d3:umf-radio:1700:gladiator"
   ],
   "firstSeen": "2012-06-10",
@@ -173323,15 +173758,18 @@
  },
  {
   "key": "goldfish-live",
-  "name": "GoldFish Live",
-  "aliases": [],
+  "name": "Goldfish LIVE",
+  "aliases": [
+   "GoldFish Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "outside-lands-2019:d2:the-house-by-heineken:1830:goldfish-live"
+   "outside-lands-2019:d2:the-house-by-heineken:1830:goldfish-live",
+   "ultra-miami-2013:d1:live-stage:1700:goldfish-live"
   ],
-  "firstSeen": "2019-08-10",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2019-08-10",
   "photo": null,
   "links": []
@@ -176094,15 +176532,18 @@
  },
  {
   "key": "green-lantern",
-  "name": "GREEN LANTERN",
-  "aliases": [],
+  "name": "Green Lantern",
+  "aliases": [
+   "GREEN LANTERN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2013:d5:umf-radio:1500:green-lantern",
    "ultra-miami-2017:d3:worldwide-stage:1300:green-lantern"
   ],
-  "firstSeen": "2017-03-26",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2017-03-26",
   "photo": null,
   "links": []
@@ -176252,7 +176693,8 @@
    "tomorrowland-2015:d3:dave-clarke-presents:1730:green-velvet",
    "tomorrowland-2016:d3:dave-clarke-presents:1900:green-velvet",
    "tomorrowland-brasil-2025:d1:crystal-garden:2230:green-velvet",
-   "ultra-miami-2010:d1:carl-cox-and-friends:2100:green-velvet-b2b-carl-cox"
+   "ultra-miami-2010:d1:carl-cox-and-friends:2100:green-velvet-b2b-carl-cox",
+   "ultra-miami-2013:d1:bayfront-stage:2000:green-velvet"
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2026-12-30",
@@ -176614,7 +177056,8 @@
    "tomorrowland-2013:d3:cafeina:2300:gregor-salto",
    "tomorrowland-2017:d4:spinnin-sessions:1700:gregor-salto",
    "tomorrowland-2022:d6:rose-garden:1700:gregor-salto",
-   "tomorrowland-2026:d5:celestia-by-kucoin:2000:gregor-salto"
+   "tomorrowland-2026:d5:celestia-by-kucoin:2000:gregor-salto",
+   "ultra-miami-2013:d4:umf-radio:1700:gregor-salto"
   ],
   "firstSeen": "2011-07-23",
   "lastSeen": "2027-03-22",
@@ -179354,9 +179797,10 @@
    "movement-2016:d1:beatport:1600:guti-live",
    "tomorrowland-2013:d2:ketaloco:1330:guti-live",
    "tomorrowland-brasil-2016:d1:warung:1800:guti-live",
+   "ultra-miami-2013:d5:bayfront-stage:1350:guti",
    "ultra-miami-2015:d2:resistance:2000:guti"
   ],
-  "firstSeen": "2013-07-27",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2019-10-26",
   "photo": null,
   "links": []
@@ -179416,6 +179860,7 @@
    "tomorrowland-2019:d1:core:1930:guy-gerber",
    "tomorrowland-brasil-2015:d1:paradise:2200:guy-gerber",
    "ultra-europe-2015:d2:resistance:0300:guy-gerber",
+   "ultra-miami-2013:d3:bayfront-stage:1700:guy-gerber",
    "ultra-miami-2015:d3:resistance:1700:guy-gerber",
    "ultra-miami-2016:d3:resistance:1930:guy-gerber",
    "untold-2019:d3:daydreaming:0230:guy-gerber"
@@ -182242,6 +182687,8 @@
    "ultra-europe-2026:d2:ultra-mainstage:0330:hardwell",
    "ultra-miami-2010:d2:heineken-dome:1545:hardwell",
    "ultra-miami-2012:d2:main-stage:1520:hardwell",
+   "ultra-miami-2013:d2:main-stage:1900:hardwell",
+   "ultra-miami-2013:d6:ultra-worldwide:1900:hardwell",
    "ultra-miami-2014:d3:main-stage:2200:hardwell",
    "ultra-miami-2015:d2:main-stage:2155:hardwell",
    "ultra-miami-2016:d2:ultra-main-stage:2300:hardwell",
@@ -184553,7 +185000,8 @@
   "projects": [],
   "billings": [
    "lollapalooza-2012:d1:bmi:1630:helena",
-   "tomorrowland-2014:d4:lotto:1700:helena"
+   "tomorrowland-2014:d4:lotto:1700:helena",
+   "ultra-miami-2013:d1:no-set-time-found:billed:helena"
   ],
   "firstSeen": "2012-08-03",
   "lastSeen": "2014-07-25",
@@ -185243,6 +185691,21 @@
   ],
   "firstSeen": "2018-06-15",
   "lastSeen": "2018-06-15",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "henry-saiz-live",
+  "name": "Henry Saiz LIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:bayfront-stage:1915:henry-saiz-live"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -186636,10 +187099,11 @@
   "projects": [],
   "billings": [
    "ultra-miami-2010:d2:umf-collective:2200:hil-huerta",
-   "ultra-miami-2012:d3:umf-radio-stage:1400:hil-huerta"
+   "ultra-miami-2012:d3:umf-radio-stage:1400:hil-huerta",
+   "ultra-miami-2013:d2:eco-village:1700:hil-huerta"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2012-03-25",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -189109,7 +189573,8 @@
    "lollapalooza-chile-2013:d1:claro:1400:hot-chip",
    "outside-lands-2015:d3:lands-end:1620:hot-chip",
    "portola-2023:d1:pier-stage:1600:hot-chip",
-   "sonar-2012:d3:sonarpub:0130:hot-chip"
+   "sonar-2012:d3:sonarpub:0130:hot-chip",
+   "ultra-miami-2013:d5:live-stage:2300:hot-chip"
   ],
   "firstSeen": "2010-04-17",
   "lastSeen": "2023-09-30",
@@ -192823,9 +193288,11 @@
    "acl-2014:d5:miller-lite:1730:icona-pop",
    "governors-ball-2013:d2:skyy-vodka-tent:1415:icona-pop",
    "lollapalooza-2013:d1:lake-shore:1345:icona-pop",
+   "ultra-miami-2013:d2:live-stage:1240:icona-pop",
+   "ultra-miami-2013:d5:live-stage:1230:icona-pop",
    "ultra-miami-2016:d2:live-stage:1530:icona-pop"
   ],
-  "firstSeen": "2013-06-08",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2016-03-19",
   "photo": null,
   "links": []
@@ -192876,6 +193343,7 @@
    "tomorrowland-2025:d4:freedom-by-bud:1700:ida-engberg",
    "tomorrowland-brasil-2023:d1:essence-by-beck-s:0000:anna-b2b-ida-engberg",
    "tomorrowland-brasil-2025:d2:freedom:1730:ida-engberg",
+   "ultra-miami-2013:d1:bayfront-stage:2100:ida-engberg",
    "ultra-miami-2023:d1:the-cove:2030:ida-engberg-b2b-maya-jane-coles",
    "world-club-dome-2022:d3:forrest-stage:1900:ida-engberg"
   ],
@@ -192924,10 +193392,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d2:umf-radio-stage:1500:ideal-and-j-break"
+   "ultra-miami-2012:d2:umf-radio-stage:1500:ideal-and-j-break",
+   "ultra-miami-2013:d6:eco-village:1700:ideal-and-j-break"
   ],
   "firstSeen": "2012-03-24",
-  "lastSeen": "2012-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -195378,6 +195847,7 @@
    "tomorrowland-brasil-2016:d2:psytrance:2330:infected-mushroom",
    "tomorrowland-brasil-2025:d1:morpho:2300:infected-mushroom",
    "ultra-miami-2010:d1:live-stage:2020:infected-mushroom",
+   "ultra-miami-2013:d2:live-stage:2300:infected-mushroom",
    "ultra-miami-2014:d2:live-stage:1600:infected-mushroom",
    "ultra-miami-2018:d3:live-stage:2030:infected-mushroom",
    "ultra-miami-2019:d1:live-arena:0100:infected-mushroom",
@@ -199748,6 +200218,7 @@
    "shambhala-2015:d4:fractal-forest:2330:jack-beats",
    "sonar-2012:d2:sonarlab:0030:jack-beats",
    "ultra-miami-2012:d1:live-stage:1600:jack-beats",
+   "ultra-miami-2013:d2:umf-radio:2100:jack-beats",
    "ultra-miami-2015:d3:umf-radio:1730:jack-beats"
   ],
   "firstSeen": "2011-04-17",
@@ -202184,6 +202655,21 @@
   "links": []
  },
  {
+  "key": "james-chapman",
+  "name": "James Chapman",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:main-stage:1700:james-chapman"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-15",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "james-clav",
   "name": "James Clav",
   "aliases": [],
@@ -202195,6 +202681,21 @@
   ],
   "firstSeen": "2023-03-19",
   "lastSeen": "2023-03-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "james-cox",
+  "name": "James Cox",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:megastructure:2030:james-cox"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-15",
   "photo": null,
   "links": []
  },
@@ -202911,6 +203412,7 @@
    "ultra-europe-2019:d2:resistance:2300:jamie-jones",
    "ultra-europe-2026:d2:resistance:0300:jamie-jones",
    "ultra-miami-2012:d3:worldwide-stage:2100:jamie-jones",
+   "ultra-miami-2013:d1:no-set-time-found:billed:jamie-jones",
    "ultra-miami-2014:d1:bayfront-stage:2230:jamie-jones",
    "ultra-miami-2015:d3:resistance:2200:jamie-jones",
    "ultra-miami-2016:d1:resistance:2255:jamie-jones",
@@ -204449,6 +204951,7 @@
   "billings": [
    "ultra-miami-2010:d2:eco-village:1530:jason-daniel",
    "ultra-miami-2012:d3:eco-village:1945:jason-daniel",
+   "ultra-miami-2013:d2:eco-village:2100:jason-daniel",
    "ultra-miami-2015:d3:the-oasis:1300:jason-daniel",
    "ultra-miami-2016:d3:oasis:1500:jason-daniel",
    "ultra-miami-2017:d3:oasis:2000:jason-daniel",
@@ -210294,6 +210797,7 @@
   "billings": [
    "ultra-miami-2010:d2:day-glow-arena:1430:jimmie-page",
    "ultra-miami-2012:d2:eco-village:1815:jimmie-page",
+   "ultra-miami-2013:d2:eco-village:2200:jimmie-page",
    "ultra-miami-2016:d1:oasis:2100:jimmie-page",
    "ultra-miami-2017:d2:oasis:2100:jimmie-page",
    "ultra-miami-2018:d1:oasis:2000:jimmie-page",
@@ -213324,6 +213828,8 @@
    "tomorrowland-2014:d1:carl-cox-and-friends:1700:john-digweed",
    "tomorrowland-2015:d1:carl-cox-and-friends:1530:john-digweed",
    "ultra-miami-2012:d3:carl-cox-and-friends:2100:john-digweed",
+   "ultra-miami-2013:d1:megastructure:1915:john-digweed",
+   "ultra-miami-2013:d2:bayfront-stage:1500:john-digweed",
    "ultra-miami-2014:d3:bayfront-stage:1900:john-digweed",
    "ultra-miami-2015:d2:carl-cox:1900:john-digweed",
    "ultra-miami-2016:d1:resistance:2155:john-digweed"
@@ -215949,6 +216455,7 @@
    "tomorrowland-winter-2025:d6:cage:0000:joris-voorn",
    "ultra-europe-2024:d1:resistance:2300:joris-voorn",
    "ultra-miami-2012:d3:carl-cox-and-friends:1800:joris-voorn",
+   "ultra-miami-2013:d5:bayfront-stage:1730:joris-voorn",
    "ultra-miami-2015:d2:resistance:1500:joris-voorn",
    "ultra-miami-2016:d1:resistance:1930:joris-voorn",
    "ultra-miami-2019:d3:reflector:2000:joris-voorn",
@@ -217089,6 +217596,7 @@
    "tomorrowland-2014:d6:cafe-d-anvers-25-years:1930:josh-wink",
    "tomorrowland-2015:d2:cocoon-vinyl-only:1830:josh-wink",
    "ultra-miami-2010:d1:umf-ibiza-arena:1700:josh-wink",
+   "ultra-miami-2013:d1:bayfront-stage:1900:josh-wink",
    "ultra-miami-2018:d1:carl-cox-megastructure:1600:josh-wink",
    "ultra-miami-2019:d3:reflector:1800:josh-wink",
    "ultra-miami-2025:d1:the-cove:1730:josh-wink"
@@ -217811,6 +218319,21 @@
   ],
   "firstSeen": "2026-06-07",
   "lastSeen": "2026-06-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "jozif",
+  "name": "Jozif",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:bayfront-stage:1615:jozif"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -220900,9 +221423,10 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2014:d1:neongarden:1930:just-be",
-   "tomorrowland-brasil-2015:d3:awakenings:1700:just-be"
+   "tomorrowland-brasil-2015:d3:awakenings:1700:just-be",
+   "ultra-miami-2013:d5:no-set-time-found:billed:just-be"
   ],
-  "firstSeen": "2014-06-20",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2015-05-03",
   "photo": null,
   "links": []
@@ -221519,6 +222043,7 @@
    "shambhala-2024:d2:the-pagoda:2300:justin-martin",
    "shambhala-2025:d2:the-pagoda:0230:justin-martin",
    "shambhala-2026:d1:pagoda:2130:justin-martin",
+   "ultra-miami-2013:d6:bayfront-stage:1600:justin-martin",
    "ultra-miami-2014:d2:bayfront-stage:1700:justin-martin"
   ],
   "firstSeen": "2011-08-05",
@@ -225658,6 +226183,8 @@
    "tomorrowland-2026:d4:the-great-library:2200:kaskade",
    "ultra-miami-2010:d1:umf-ibiza-arena:2100:kaskade",
    "ultra-miami-2012:d3:main-stage:1940:kaskade",
+   "ultra-miami-2013:d2:main-stage:2120:kaskade",
+   "ultra-miami-2013:d4:ultra-worldwide:2200:kaskade",
    "ultra-miami-2014:d1:main-stage:2150:kaskade",
    "ultra-miami-2016:d1:ultra-main-stage:1945:kaskade",
    "ultra-miami-2018:d3:main-stage:1925:kaskade"
@@ -227159,10 +227686,11 @@
   "projects": [],
   "billings": [
    "ultra-miami-2010:d1:umf-collective:1800:kcis",
-   "ultra-miami-2012:d3:eco-village:1730:kcis"
+   "ultra-miami-2012:d3:eco-village:1730:kcis",
+   "ultra-miami-2013:d5:umf-radio:1200:kcis"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2012-03-25",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -228788,10 +229316,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lollapalooza-2011:d1:bmi:1500:kerli"
+   "lollapalooza-2011:d1:bmi:1500:kerli",
+   "ultra-miami-2013:d4:live-stage:1810:kerli"
   ],
   "firstSeen": "2011-08-05",
-  "lastSeen": "2011-08-05",
+  "lastSeen": "2013-03-22",
   "photo": null,
   "links": []
  },
@@ -229579,9 +230108,10 @@
    "movement-2024:d2:pyramid:2200:kevin-saunderson-b2b-idris-elba",
    "movement-2025:d2:pyramid:2200:kevin-saunderson-b2b-the-saunderson-brothers",
    "movement-2026:d2:pyramid-stage:1830:kevin-saunderson",
-   "tomorrowland-2022:d1:core:2100:kevin-saunderson"
+   "tomorrowland-2022:d1:core:2100:kevin-saunderson",
+   "ultra-miami-2013:d4:bayfront-stage:2000:kevin-saunderson"
   ],
-  "firstSeen": "2014-05-26",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2026-05-24",
   "photo": null,
   "links": []
@@ -231350,9 +231880,10 @@
   "billings": [
    "shambhala-2013:d2:pagoda:2330:kill-paris",
    "shambhala-2014:d3:fractal-forest:0100:kill-paris",
-   "sunset-on-the-river-2014:d2:sunrise-stage:1930:kill-paris"
+   "sunset-on-the-river-2014:d2:sunrise-stage:1930:kill-paris",
+   "ultra-miami-2013:d2:umf-radio:1300:kill-paris"
   ],
-  "firstSeen": "2013-08-09",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2014-08-09",
   "photo": null,
   "links": []
@@ -231491,6 +232022,7 @@
    "nocturnal-wonderland-2018:d2:labyrinth:2210:kill-the-noise",
    "nocturnal-wonderland-2021:d2:sunken-garden:2200:kill-the-noise",
    "tomorrowland-2019:d1:rose-garden:2000:seven-lions-b2b-kill-the-noise",
+   "ultra-miami-2013:d5:ultra-worldwide:1600:kill-the-noise",
    "ultra-miami-2014:d1:umf-radio-stage:2300:kill-the-noise",
    "ultra-miami-2022:d3:worldwide-stage:1730:kill-the-noise",
    "ultra-miami-2023:d2:worldwide-stage:1800:kill-the-noise"
@@ -232239,10 +232771,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2010:d1:eco-village:2200:kinesis"
+   "ultra-miami-2010:d1:eco-village:2200:kinesis",
+   "ultra-miami-2013:d2:eco-village:1800:kinesis"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2010-03-26",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -234482,6 +235015,8 @@
    "tomorrowland-2014:d4:mainstage:2330:knife-party",
    "ultra-europe-2015:d1:main-stage:0335:knife-party",
    "ultra-miami-2012:d3:main-stage:1725:knife-party",
+   "ultra-miami-2013:d2:main-stage:2005:knife-party",
+   "ultra-miami-2013:d6:ultra-worldwide:2000:knife-party",
    "ultra-miami-2015:d3:main-stage:1845:knife-party",
    "ultra-miami-2022:d2:worldwide-stage:2300:knife-party",
    "ultra-miami-2025:d2:worldwide-stage:1830:knife-party"
@@ -234939,7 +235474,8 @@
    "shambhala-2015:d3:village:2300:koan-sound",
    "shambhala-2024:d4:the-pagoda:0330:koan-sound",
    "sunset-on-the-river-2014:d2:sunrise-stage:1830:koan-sound",
-   "tomorrowland-2013:d1:tape:2345:koan-sound"
+   "tomorrowland-2013:d1:tape:2345:koan-sound",
+   "ultra-miami-2013:d2:umf-radio:1715:koan-sound"
   ],
   "firstSeen": "2012-06-09",
   "lastSeen": "2025-09-20",
@@ -236949,6 +237485,8 @@
    "shambhala-2022:d2:fractal-forest:0200:krafty-kuts",
    "shambhala-2025:d3:fractal-forest:0100:krafty-kuts",
    "ultra-miami-2012:d1:umf-radio-stage:2300:krafty-kuts",
+   "ultra-miami-2013:d1:eco-village:2300:krafty-kuts",
+   "ultra-miami-2013:d4:eco-village:2300:krafty-kuts",
    "untold-2019:d4:alchemy:2300:a-skillz-b2b-krafty-kuts"
   ],
   "firstSeen": "2011-08-07",
@@ -237210,6 +237748,8 @@
    "tomorrowland-2022:d6:youphoria:2030:krewella",
    "tomorrowland-brasil-2024:d2:tulip:2300:krewella",
    "ultra-europe-2022:d2:main-stage:2005:krewella",
+   "ultra-miami-2013:d3:live-stage:1530:krewella",
+   "ultra-miami-2013:d5:ultra-worldwide:1800:krewella",
    "ultra-miami-2014:d2:main-stage:1715:krewella",
    "ultra-miami-2015:d3:live-stage:1800:krewella",
    "ultra-miami-2022:d3:worldwide-stage:1630:krewella",
@@ -238134,6 +238674,21 @@
   ],
   "firstSeen": "2016-03-20",
   "lastSeen": "2016-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kryoman-the-robot",
+  "name": "Kryoman the Robot",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:eco-village:2100:kryoman-the-robot"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -240071,6 +240626,21 @@
   ],
   "firstSeen": "2017-08-06",
   "lastSeen": "2017-08-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "l-dour-and-david-hopperman",
+  "name": "L'Dour & David Hopperman",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:1200:l-dour-and-david-hopperman"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -242130,6 +242700,8 @@
    "tomorrowland-winter-2026:d1:reflection-of-love:1530:laidback-luke-b2b-yves-v",
    "ultra-miami-2010:d1:umf-ibiza-arena:1800:laidback-luke",
    "ultra-miami-2012:d2:main-stage:1730:laidback-luke",
+   "ultra-miami-2013:d2:ultra-worldwide:2100:laidback-luke",
+   "ultra-miami-2013:d5:main-stage:1645:laidback-luke",
    "ultra-miami-2014:d1:main-stage:1700:laidback-luke",
    "ultra-miami-2015:d2:ultra-worldwide:1900:laidback-luke",
    "ultra-miami-2016:d2:worldwide-stage:2000:laidback-luke",
@@ -242523,10 +243095,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d2:umf-radio-stage:2100:lance-blaise-and-gabriel-ben"
+   "ultra-miami-2012:d2:umf-radio-stage:2100:lance-blaise-and-gabriel-ben",
+   "ultra-miami-2013:d5:eco-village:1800:lance-blaise-and-gabriel-ben"
   ],
   "firstSeen": "2012-03-24",
-  "lastSeen": "2012-03-24",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -242894,6 +243467,21 @@
   ],
   "firstSeen": "2024-06-01",
   "lastSeen": "2024-06-01",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lanny-go",
+  "name": "Lanny Go!",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:main-stage:1200:lanny-go"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -246463,6 +247051,7 @@
    "nocturnal-wonderland-2018:d2:sunken-garden:0000:lee-foss",
    "nocturnal-wonderland-2022:d1:sunken-garden:2230:lee-foss",
    "ultra-miami-2012:d3:worldwide-stage:1800:lee-foss",
+   "ultra-miami-2013:d6:bayfront-stage:1900:lee-foss",
    "ultra-miami-2014:d1:bayfront-stage:1800:lee-foss",
    "ultra-miami-2016:d3:resistance:1430:lee-foss",
    "world-club-dome-2022:d3:masquerade:1815:lee-foss"
@@ -248391,7 +248980,8 @@
   "projects": [],
   "billings": [
    "edc-orlando-2012:d2:circuitgrounds:1330:leroy-styles",
-   "tomorrowland-2013:d1:jacked:1600:bobby-burns-b2b-leroy-styles"
+   "tomorrowland-2013:d1:jacked:1600:bobby-burns-b2b-leroy-styles",
+   "ultra-miami-2013:d4:umf-radio:1930:leroy-styles"
   ],
   "firstSeen": "2012-11-10",
   "lastSeen": "2013-07-26",
@@ -249562,15 +250152,18 @@
  },
  {
   "key": "lexz-pryde",
-  "name": "LEXZ PRYDE",
-  "aliases": [],
+  "name": "Lexz Pryde",
+  "aliases": [
+   "LEXZ PRYDE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2013:d3:live-stage:1310:lexz-pryde",
    "ultra-miami-2016:d3:live-stage:1400:lexz-pryde"
   ],
-  "firstSeen": "2016-03-20",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2016-03-20",
   "photo": null,
   "links": []
@@ -256111,6 +256704,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul41",
+   "ultra-miami-2013:d3:eco-village:1430:los-de-la-vega",
    "ultra-miami-2014:d2:stage-7:2300:los-de-la-vega",
    "ultra-miami-2015:d1:stage-7:1730:los-de-la-vega",
    "ultra-miami-2016:d3:stage-7:1700:los-de-la-vega",
@@ -256122,7 +256716,7 @@
    "ultra-miami-2024:d2:oasis:1900:los-de-la-vega",
    "ultra-miami-2025:d1:oasis:2000:los-de-la-vega"
   ],
-  "firstSeen": "2014-03-29",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2026-03-27",
   "photo": null,
   "links": []
@@ -258633,6 +259227,29 @@
   "links": []
  },
  {
+  "key": "lpbn-the-dj",
+  "name": "LPBN The DJ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:main-stage:1755:lpbn-the-dj",
+   "ultra-miami-2013:d1:megastructure:1800:lpbn-the-dj",
+   "ultra-miami-2013:d2:megastructure:1200:lpbn-the-dj",
+   "ultra-miami-2013:d3:megastructure:1200:lpbn-the-dj",
+   "ultra-miami-2013:d4:main-stage:2100:lpbn-the-dj",
+   "ultra-miami-2013:d4:megastructure:1700:lpbn-the-dj",
+   "ultra-miami-2013:d4:megastructure:2030:lpbn-the-dj",
+   "ultra-miami-2013:d5:megastructure:1200:lpbn-the-dj",
+   "ultra-miami-2013:d6:megastructure:1200:lpbn-the-dj"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "lsd-clownsystem",
   "name": "LSD CLOWNSYSTEM",
   "aliases": [],
@@ -259122,6 +259739,21 @@
   ],
   "firstSeen": "2026-07-18",
   "lastSeen": "2026-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "luca-formusa",
+  "name": "Luca Formusa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:1245:luca-formusa"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -259755,6 +260387,7 @@
    "tomorrowland-2017:d4:mainstage:1200:luciano",
    "tomorrowland-2018:d2:amicorum-spectaculum-presents-theatre-formidable:2100:luciano",
    "ultra-miami-2010:d1:carl-cox-and-friends:1800:luciano",
+   "ultra-miami-2013:d4:megastructure:2230:luciano",
    "ultra-miami-2014:d1:carl-cox-and-friends:2100:luciano"
   ],
   "firstSeen": "2010-03-26",
@@ -265066,6 +265699,7 @@
    "lost-lands-2022:d2:wompy-woods:2250:madeon-dj-set",
    "sonar-2012:d3:sonarclub:0200:madeon",
    "ultra-miami-2012:d1:midpark-arena:1840:madeon",
+   "ultra-miami-2013:d2:main-stage:1655:madeon",
    "ultra-miami-2022:d2:live-stage:2130:madeon",
    "ultra-miami-2024:d2:live-stage:2345:madeon-b2b-san-holo"
   ],
@@ -265697,7 +266331,9 @@
    "time-warp-2018:d1:stage-5:0200:magda",
    "tomorrowland-2010:d1:m-nus:1800:magda",
    "tomorrowland-2011:d3:m-nus:1700:magda",
-   "ultra-miami-2012:d2:carl-cox-and-friends:1800:magda"
+   "ultra-miami-2012:d2:carl-cox-and-friends:1800:magda",
+   "ultra-miami-2013:d3:bayfront-stage:1900:magda",
+   "ultra-miami-2013:d5:megastructure:1400:magda"
   ],
   "firstSeen": "2010-07-24",
   "lastSeen": "2023-05-27",
@@ -267016,6 +267652,8 @@
    "primavera-sound-2010:d2:pitchfork:0130:major-lazer",
    "sziget-2010:d7:a38-wan2-stage:2330:major-lazer-jam",
    "ultra-miami-2010:d2:biscayne:2130:major-lazer",
+   "ultra-miami-2013:d3:live-stage:1800:major-lazer",
+   "ultra-miami-2013:d6:live-stage:1750:major-lazer",
    "ultra-miami-2017:d1:ultra-main-stage:2300:major-lazer"
   ],
   "firstSeen": "2010-03-27",
@@ -267275,11 +267913,12 @@
    "edc-las-vegas-2016:d2:circuitgrounds:2015:makj",
    "outside-lands-2018:d2:the-house-by-heineken:1700:makj",
    "tomorrowland-2014:d5:v-sessions-vs-doorn:0000:makj",
+   "ultra-miami-2013:d5:eco-village:2300:makj",
    "ultra-miami-2014:d3:worldwide-stage:1600:makj",
    "ultra-miami-2015:d2:ultra-worldwide:1400:makj",
    "ultra-miami-2016:d2:ultra-main-stage:1500:makj"
   ],
-  "firstSeen": "2014-03-30",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2018-08-11",
   "photo": null,
   "links": []
@@ -270215,6 +270854,21 @@
   "links": []
  },
  {
+  "key": "marc-marzenit",
+  "name": "Marc Marzenit",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:bayfront-stage:1815:marc-marzenit"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "marc-maya",
   "name": "Marc Maya",
   "aliases": [],
@@ -270709,6 +271363,7 @@
    "tomorrowland-2014:d1:carl-cox-and-friends:1830:marco-bailey",
    "tomorrowland-2014:d4:carl-cox-and-friends:1530:marco-bailey",
    "tomorrowland-2019:d2:l-orangerie:1230:marco-bailey",
+   "ultra-miami-2013:d2:bayfront-stage:2245:marco-bailey",
    "ultra-miami-2015:d2:resistance:1700:marco-bailey",
    "ultra-miami-2016:d1:resistance:1830:marco-bailey",
    "ultra-miami-2018:d2:resistance:1625:carlo-lio-b2b-marco-bailey",
@@ -272854,7 +273509,9 @@
    "nocturnal-wonderland-2012:d2:upside-down-room:2030:mark-knight",
    "parookaville-2025:d2:power-plant:2000:mark-knight",
    "tomorrowland-2017:d1:toolroom-live:2300:mark-knight",
-   "tomorrowland-2026:d4:celestia-by-kucoin:1630:mark-knight"
+   "tomorrowland-2026:d4:celestia-by-kucoin:1630:mark-knight",
+   "ultra-miami-2013:d3:umf-radio:2130:mark-knight",
+   "ultra-miami-2013:d6:umf-radio:1930:mark-knight"
   ],
   "firstSeen": "2011-09-24",
   "lastSeen": "2026-07-24",
@@ -273160,6 +273817,21 @@
   ],
   "firstSeen": "2018-03-16",
   "lastSeen": "2018-03-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mark-storie",
+  "name": "Mark Storie",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:umf-radio:1200:mark-storie"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-17",
   "photo": null,
   "links": []
  },
@@ -273629,6 +274301,8 @@
    "tomorrowland-brasil-2016:d1:ferry-corsten-pr-full-on:2030:markus-schulz",
    "ultra-europe-2015:d3:megastructure:2300:markus-schulz",
    "ultra-miami-2010:d2:umf-brazil-arena:1900:markus-schulz",
+   "ultra-miami-2013:d1:ultra-worldwide:1900:markus-schulz",
+   "ultra-miami-2013:d6:megastructure:1700:markus-schulz",
    "ultra-miami-2015:d3:a-state-of-trance:1630:markus-schulz",
    "ultra-miami-2016:d3:i-m-in-a-state-of-trance:1700:markus-schulz",
    "ultra-miami-2019:d3:live-arena:1800:markus-schulz",
@@ -274488,6 +275162,7 @@
    "escape-halloween-2011:d1:cannibals-tea-party:2000:martin-buttrich-live",
    "hard-summer-2016:d2:pink-stage:1600:martin-buttrich",
    "movement-2014:d2:beatport:1630:martin-buttrich-live",
+   "ultra-miami-2013:d5:bayfront-stage:1540:martin-buttrich",
    "ultra-miami-2015:d3:resistance:1500:martin-buttrich"
   ],
   "firstSeen": "2011-10-29",
@@ -274711,6 +275386,8 @@
    "tomorrowland-winter-2022:d6:crystal-garden:1700:martin-solveig",
    "tomorrowland-winter-2022:d7:main-stage:2200:martin-solveig",
    "ultra-miami-2012:d1:main-stage:1740:martin-solveig",
+   "ultra-miami-2013:d2:ultra-worldwide:2200:martin-solveig",
+   "ultra-miami-2013:d4:main-stage:1845:martin-solveig",
    "ultra-miami-2017:d2:ultra-main-stage:1600:martin-solveig"
   ],
   "firstSeen": "2010-07-24",
@@ -275120,11 +275797,12 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul165",
+   "ultra-miami-2013:d2:eco-village:2000:marvin-delgado",
    "ultra-miami-2023:d2:oasis:1200:marvin-delgado",
    "ultra-miami-2024:d3:oasis:1245:marvin-delgado",
    "ultra-miami-2025:d2:oasis:1200:juno-b3b-cj-b3b-marvin-delgado"
   ],
-  "firstSeen": "2023-03-25",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2026-03-29",
   "photo": null,
   "links": []
@@ -277026,7 +277704,9 @@
  {
   "key": "matrix-and-futurebound",
   "name": "Matrix & Futurebound",
-  "aliases": [],
+  "aliases": [
+   "Matrix and Futurebound"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -277037,9 +277717,10 @@
    "edc-las-vegas-2019:d2:basspod:2200:matrix-and-futurebound-b2b-cyantific-b2b-murdock",
    "edc-mexico-2020:d2:wasteland:2000:matrix-and-futurebound",
    "electric-forest-2018:d2:tripolee:2045:matrix-and-futurebound",
-   "tomorrowland-2015:d2:star-warz:0000:matrix-and-futurebound-ft-mc-rhymestar"
+   "tomorrowland-2015:d2:star-warz:0000:matrix-and-futurebound-ft-mc-rhymestar",
+   "ultra-miami-2013:d1:umf-radio:1800:matrix-and-futurebound"
   ],
-  "firstSeen": "2013-03-16",
+  "firstSeen": "2013-03-15",
   "lastSeen": "2022-08-12",
   "photo": null,
   "links": []
@@ -277193,7 +277874,9 @@
    "electric-forest-2014:d4:ranch-arena:1845:matt-and-kim",
    "lollapalooza-2013:d2:petrillo:untimed:matt-and-kim",
    "outside-lands-2013:d3:twin-peaks:1845:matt-and-kim",
-   "primavera-sound-2010:d3:vice:2300:matt-and-kim"
+   "primavera-sound-2010:d3:vice:2300:matt-and-kim",
+   "ultra-miami-2013:d2:live-stage:1710:matt-and-kim",
+   "ultra-miami-2013:d4:live-stage:1830:matt-and-kim"
   ],
   "firstSeen": "2010-04-18",
   "lastSeen": "2023-09-02",
@@ -279342,6 +280025,7 @@
    "tomorrowland-2018:d4:core:1830:maya-jane-coles",
    "tomorrowland-2019:d4:freedom-stage-by-budweiser:1800:maya-jane-coles",
    "ultra-miami-2012:d3:worldwide-stage:1700:maya-jane-coles",
+   "ultra-miami-2013:d3:bayfront-stage:2000:maya-jane-coles",
    "ultra-miami-2017:d1:arcadia-the-spider:1930:maya-jane-coles",
    "ultra-miami-2023:d1:the-cove:2030:ida-engberg-b2b-maya-jane-coles"
   ],
@@ -283942,6 +284626,7 @@
    "ultra-miami-2026:ul166",
    "ultra-miami-2010:d1:eco-village:2300:metaphysical",
    "ultra-miami-2012:d3:umf-radio-stage:1600:metaphysical",
+   "ultra-miami-2013:d6:eco-village:2200:metaphysical",
    "ultra-miami-2014:d1:stage-7:1600:metaphysical",
    "ultra-miami-2015:d3:the-oasis:1600:metaphysical",
    "ultra-miami-2016:d2:oasis:1500:metaphysical-b2b-niko-charidis",
@@ -286539,9 +287224,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "movement-2013:d1:beatport:1700:miguel-campbell"
+   "movement-2013:d1:beatport:1700:miguel-campbell",
+   "ultra-miami-2013:d6:bayfront-stage:1700:miguel-campbell"
   ],
-  "firstSeen": "2013-05-25",
+  "firstSeen": "2013-03-24",
   "lastSeen": "2013-05-25",
   "photo": null,
   "links": []
@@ -286793,9 +287479,11 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2019:d1:neongarden:2100:mihalis-safras",
-   "edc-orlando-2019:d3:neongarden:1400:mihalis-safras"
+   "edc-orlando-2019:d3:neongarden:1400:mihalis-safras",
+   "ultra-miami-2013:d3:umf-radio:1630:mihalis-safras",
+   "ultra-miami-2013:d6:umf-radio:1430:mihalis-safras"
   ],
-  "firstSeen": "2019-05-17",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2019-11-10",
   "photo": null,
   "links": []
@@ -289357,7 +290045,8 @@
    "outside-lands-2012:d2:twin-peaks-hellman-hollow:1540:mimosa",
    "primavera-sound-2025:d1:pulse-by-cupra:2345:mimosa",
    "shambhala-2011:d1:living-room:0000:mimosa",
-   "shambhala-2011:d2:village:0030:mimosa"
+   "shambhala-2011:d2:village:0030:mimosa",
+   "ultra-miami-2013:d5:umf-radio:2000:mimosa"
   ],
   "firstSeen": "2011-08-04",
   "lastSeen": "2025-06-05",
@@ -290902,9 +291591,10 @@
   "projects": [],
   "billings": [
    "tomorrowland-2018:d2:house-of-mask-by-cubanisto:1630:miss-melera",
+   "ultra-miami-2013:d3:eco-village:1700:miss-melera",
    "ultra-miami-2014:d2:stage-7:1400:miss-melera"
   ],
-  "firstSeen": "2014-03-29",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2018-07-21",
   "photo": null,
   "links": []
@@ -290980,10 +291670,12 @@
   "billings": [
    "ultra-miami-2010:d1:heineken-dome:2200:miss-nine",
    "ultra-miami-2010:d1:main-stage:1700:miss-nine",
-   "ultra-miami-2012:d2:live-stage:1255:miss-nine"
+   "ultra-miami-2012:d2:live-stage:1255:miss-nine",
+   "ultra-miami-2013:d2:main-stage:1200:miss-nine",
+   "ultra-miami-2013:d6:live-stage:1200:miss-nine"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2012-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -292855,6 +293547,8 @@
    "parookaville-2026:d1:power-plant:0100:modestep",
    "tomorrowland-2019:d1:rose-garden:1900:modestep",
    "tomorrowland-2022:d9:youphoria:2030:modestep",
+   "ultra-miami-2013:d1:live-stage:1910:modestep",
+   "ultra-miami-2013:d6:live-stage:1530:modestep",
    "ultra-miami-2018:d3:live-stage:1900:modestep",
    "world-club-dome-2014:d2:dubstep-floor-music-tent:1630:modestep"
   ],
@@ -301466,6 +302160,8 @@
    "ultra-europe-2025:d1:main-stage:2000:mykris",
    "ultra-europe-2026:d1:ultra-mainstage:2000:mykris",
    "ultra-miami-2012:d3:umf-radio-stage:2145:mykris",
+   "ultra-miami-2013:d2:eco-village:2300:mykris",
+   "ultra-miami-2013:d5:main-stage:1200:mykris",
    "ultra-miami-2014:d2:main-stage:1200:mykris",
    "ultra-miami-2014:d3:stage-7:2100:mykris",
    "ultra-miami-2015:d3:main-stage:1245:mykris",
@@ -302721,7 +303417,8 @@
    "edc-las-vegas-2013:d2:basspod:0440:nadastrom",
    "hard-summer-2011:d1:harder-stage:1920:nadastrom",
    "lollapalooza-2012:d3:perry-s:1400:nadastrom",
-   "ultra-miami-2012:d2:worldwide-stage:1600:nadastrom"
+   "ultra-miami-2012:d2:worldwide-stage:1600:nadastrom",
+   "ultra-miami-2013:d5:umf-radio:1900:nadastrom"
   ],
   "firstSeen": "2011-08-06",
   "lastSeen": "2013-06-22",
@@ -303973,9 +304670,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "tomorrowland-2013:d3:smash-the-house-vs-dirty-dutch:1515:nari-and-milani"
+   "tomorrowland-2013:d3:smash-the-house-vs-dirty-dutch:1515:nari-and-milani",
+   "ultra-miami-2013:d5:eco-village:2200:nari-and-milani"
   ],
-  "firstSeen": "2013-07-28",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2013-07-28",
   "photo": null,
   "links": []
@@ -304654,6 +305352,8 @@
   "billings": [
    "ultra-miami-2010:d2:main-stage:1230:nate-campbell",
    "ultra-miami-2012:d2:umf-radio-stage:1800:nate-campbell",
+   "ultra-miami-2013:d3:eco-village:2000:nate-campbell",
+   "ultra-miami-2013:d6:eco-village:1900:nate-campbell",
    "ultra-miami-2014:d1:stage-7:2200:nate-campbell",
    "ultra-miami-2017:d2:biscayne:1800:nate-campbell",
    "ultra-miami-2018:d1:arrival:2000:nate-campbell"
@@ -307236,6 +307936,8 @@
    "tomorrowland-winter-2026:d7:mainstage:2110:nervo",
    "ultra-miami-2010:d2:main-stage:1300:nervo",
    "ultra-miami-2012:d2:bao-dome:1700:nervo",
+   "ultra-miami-2013:d2:ultra-worldwide:1600:nervo",
+   "ultra-miami-2013:d6:main-stage:1400:nervo",
    "ultra-miami-2014:d3:main-stage:1505:nervo",
    "world-club-dome-2022:d2:main-stage:1925:nervo"
   ],
@@ -308666,6 +309368,7 @@
    "ultra-europe-2015:d3:resistance:2230:nic-fanciulli",
    "ultra-europe-2019:d1:resistance:2300:sasha-b2b-nic-fanciulli",
    "ultra-miami-2012:d3:carl-cox-and-friends:1700:nic-fanciulli",
+   "ultra-miami-2013:d5:bayfront-stage:1825:nic-fanciulli",
    "ultra-miami-2014:d2:carl-cox-and-friends:1700:nic-fanciulli-b2b-carl-cox",
    "ultra-miami-2015:d2:resistance:1600:nic-fanciulli",
    "ultra-miami-2016:d2:resistance:2055:nic-fanciulli",
@@ -309286,7 +309989,8 @@
    "hard-summer-2012:d2:owsla-tent:1730:nick-thayer",
    "hard-summer-2013:d1:summer-stage:1745:nick-thayer",
    "shambhala-2011:d2:fractal-forest:2330:nick-thayer",
-   "shambhala-2013:d2:fractal-forest:2330:nick-thayer"
+   "shambhala-2013:d2:fractal-forest:2330:nick-thayer",
+   "ultra-miami-2013:d2:umf-radio:1400:nick-thayer"
   ],
   "firstSeen": "2011-08-05",
   "lastSeen": "2013-08-09",
@@ -309297,6 +310001,7 @@
   "key": "nick-van-de-wall",
   "name": "Nick van de Wall",
   "aliases": [
+   "Nick Van De Wall",
    "NICK VAN DE WALL"
   ],
   "kind": "performer",
@@ -309304,9 +310009,10 @@
   "projects": [],
   "billings": [
    "tomorrowland-2015:d1:mainstage:1200:nick-van-de-wall",
+   "ultra-miami-2013:d4:umf-radio:1830:nick-van-de-wall",
    "ultra-miami-2023:d2:umf-radio:1800:nick-van-de-wall-throwback-set"
   ],
-  "firstSeen": "2015-07-24",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2023-03-25",
   "photo": null,
   "links": []
@@ -309509,6 +310215,8 @@
    "ultra-europe-2019:d1:ultra-main-stage:2240:nicky-romero",
    "ultra-europe-2022:d2:main-stage:2125:nicky-romero",
    "ultra-miami-2012:d1:midpark-arena:1600:nicky-romero",
+   "ultra-miami-2013:d1:main-stage:1855:nicky-romero",
+   "ultra-miami-2013:d4:ultra-worldwide:2000:nicky-romero",
    "ultra-miami-2014:d2:main-stage:1825:nicky-romero",
    "ultra-miami-2015:d3:main-stage:1740:nicky-romero",
    "ultra-miami-2017:d2:worldwide-stage:2300:nicky-romero",
@@ -310043,6 +310751,21 @@
   "links": []
  },
  {
+  "key": "nicolas-jaar-live",
+  "name": "Nicolas Jaar LIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:live-stage:2310:nicolas-jaar-live"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-15",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nicolas-julian",
   "name": "Nicolas Julian",
   "aliases": [],
@@ -310308,6 +311031,7 @@
    "tomorrowland-brasil-2023:d1:essence-by-beck-s:2200:nicole-moudaber-b2b-layton-giordani",
    "ultra-europe-2015:d2:megastructure:0000:nicole-moudaber",
    "ultra-europe-2023:d3:resistance:0000:nicole-moudaber",
+   "ultra-miami-2013:d2:megastructure:1700:nicole-moudaber",
    "ultra-miami-2016:d2:carl-cox-and-friends:1600:nicole-moudaber",
    "ultra-miami-2018:d2:carl-cox-megastructure:1630:dubfire-b2b-nicole-moudaber-b2b-paco-osuna",
    "ultra-miami-2019:d2:reflector:0000:dubfire-b3b-nicole-moudaber-b3b-paco-osuna",
@@ -312200,6 +312924,7 @@
    "tomorrowland-winter-2026:d4:core:2300:nina-kraviz",
    "tomorrowland-winter-2026:d6:reflection-of-love:1530:nina-kraviz",
    "ultra-europe-2022:d2:resistance:0100:nina-kraviz",
+   "ultra-miami-2013:d4:bayfront-stage:2200:nina-kraviz",
    "ultra-miami-2022:d1:megastructure:2030:nina-kraviz",
    "ultra-miami-2024:d1:megastructure:1900:nina-kraviz"
   ],
@@ -314707,6 +315432,21 @@
   "links": []
  },
  {
+  "key": "noomi-ra",
+  "name": "Noomi Ra",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:eco-village:1245:noomi-ra"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "noon",
   "name": "NOON",
   "aliases": [],
@@ -314998,10 +315738,11 @@
   "billings": [
    "edc-las-vegas-2012:d1:circuitgrounds:2130:norin-and-rad",
    "nocturnal-wonderland-2012:d1:alice-s-house:1900:norin-and-rad",
-   "tomorrowland-2012:d1:above-and-beyond-group-therapy-stage:1730:norin-and-rad"
+   "tomorrowland-2012:d1:above-and-beyond-group-therapy-stage:1730:norin-and-rad",
+   "ultra-miami-2013:d1:ultra-worldwide:1700:norin-and-rad"
   ],
   "firstSeen": "2012-06-08",
-  "lastSeen": "2012-09-21",
+  "lastSeen": "2013-03-15",
   "photo": null,
   "links": []
  },
@@ -324468,9 +325209,10 @@
    "tomorrowland-2023:d6:mainstage:1840:otto-knows",
    "tomorrowland-2024:d4:the-library:1700:otto-knows",
    "tomorrowland-winter-2024:d4:cage:2300:otto-knows",
-   "tomorrowland-winter-2024:d2:crystal-garden:1430:otto-knows"
+   "tomorrowland-winter-2024:d2:crystal-garden:1430:otto-knows",
+   "ultra-miami-2013:d3:main-stage:1345:otto-knows"
   ],
-  "firstSeen": "2013-07-26",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2024-07-26",
   "photo": null,
   "links": []
@@ -331012,6 +331754,7 @@
    "tomorrowland-2018:d3:amicorum-spectaculum-presents-theatre-formidable:2230:paul-van-dyk",
    "tomorrowland-2019:d2:freedom-stage-by-budweiser:1930:paul-van-dyk",
    "ultra-europe-2015:d3:megastructure:0030:paul-van-dyk",
+   "ultra-miami-2013:d1:ultra-worldwide:2300:paul-van-dyk",
    "ultra-miami-2014:d3:a-state-of-trance:2200:paul-van-dyk",
    "ultra-miami-2015:d3:a-state-of-trance:2200:paul-van-dyk"
   ],
@@ -331095,9 +331838,10 @@
    "edc-mexico-2020:d2:neon-garden:1845:paul-woolford",
    "movement-2015:d1:stargate-stage:1900:paul-woolford",
    "movement-2016:d1:thump:1600:paul-woolford",
-   "tomorrowland-2022:d9:crystal-garden:2100:paul-woolford"
+   "tomorrowland-2022:d9:crystal-garden:2100:paul-woolford",
+   "ultra-miami-2013:d4:bayfront-stage:1700:paul-woolford"
   ],
-  "firstSeen": "2015-05-23",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2026-07-12",
   "photo": null,
   "links": []
@@ -332222,6 +332966,7 @@
   "billings": [
    "ultra-miami-2010:d1:day-glow-arena:1630:pedro-m",
    "ultra-miami-2012:d2:umf-radio-stage:1400:pedro-m",
+   "ultra-miami-2013:d5:eco-village:1600:pedro-m",
    "ultra-miami-2014:d3:stage-7:1345:pedro-m",
    "ultra-miami-2015:d1:the-oasis:1955:pedro-m"
   ],
@@ -333766,6 +334511,21 @@
   ],
   "firstSeen": "2015-06-21",
   "lastSeen": "2015-06-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "pete-griffiths",
+  "name": "Pete Griffiths",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:umf-radio:1200:pete-griffiths"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -335627,6 +336387,21 @@
   "links": []
  },
  {
+  "key": "phntm",
+  "name": "PHNTM",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:1900:phntm"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "pho",
   "name": "Pho",
   "aliases": [],
@@ -336050,6 +336825,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2012:d2:umf-radio-stage:2300:phunk-investigation",
+   "ultra-miami-2013:d3:umf-radio:1330:phunk-investigation",
    "ultra-miami-2014:d2:stage-7:1600:phunk-investigation"
   ],
   "firstSeen": "2012-03-24",
@@ -336727,6 +337503,7 @@
   "key": "pig-and-dan",
   "name": "Pig & Dan",
   "aliases": [
+   "Pig and Dan",
    "Pig&Dan"
   ],
   "kind": "performer",
@@ -336735,9 +337512,10 @@
   "billings": [
    "crssd-fall-2018:d2:city-steps:1400:pig-and-dan",
    "edc-mexico-2014:d2:neongarden:1700:pig-and-dan",
-   "tomorrowland-2016:d1:mau5trap:1700:pig-and-dan"
+   "tomorrowland-2016:d1:mau5trap:1700:pig-and-dan",
+   "ultra-miami-2013:d2:bayfront-stage:2015:pig-and-dan"
   ],
-  "firstSeen": "2014-03-16",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2018-09-30",
   "photo": null,
   "links": []
@@ -337588,6 +338366,21 @@
   ],
   "firstSeen": "2019-07-20",
   "lastSeen": "2019-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "pirupa",
+  "name": "Pirupa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:umf-radio:1430:pirupa"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-17",
   "photo": null,
   "links": []
  },
@@ -338765,7 +339558,9 @@
    "nocturnal-wonderland-2010:d1:queen-s-grounds:2225:plump-djs",
    "shambhala-2013:d4:fractal-forest:0230:plump-djs",
    "ultra-miami-2010:d1:biscayne:2300:plump-djs",
-   "ultra-miami-2012:d1:umf-radio-stage:2100:plump-djs"
+   "ultra-miami-2012:d1:umf-radio-stage:2100:plump-djs",
+   "ultra-miami-2013:d1:eco-village:2200:plump-djs",
+   "ultra-miami-2013:d4:eco-village:2200:plump-djs"
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2013-08-11",
@@ -340280,6 +341075,8 @@
    "tomorrowland-2012:d2:paul-van-dyk-presents-evolution:1800:porter-robinson",
    "tomorrowland-2013:d3:mainstage:1500:porter-robinson",
    "ultra-miami-2012:d1:midpark-arena:1930:porter-robinson",
+   "ultra-miami-2013:d2:main-stage:1800:porter-robinson",
+   "ultra-miami-2013:d6:ultra-worldwide:1700:porter-robinson",
    "ultra-miami-2015:d3:live-stage:2030:porter-robinson"
   ],
   "firstSeen": "2011-03-19",
@@ -341235,7 +342032,9 @@
    "sonar-2012:d3:sonarclub:0000:pretty-lights",
    "tomorrowland-2014:d2:super-you-and-me:2330:pretty-lights",
    "ultra-miami-2010:d1:live-stage:1720:pretty-lights",
-   "ultra-miami-2012:d1:live-stage:2300:pretty-lights"
+   "ultra-miami-2012:d1:live-stage:2300:pretty-lights",
+   "ultra-miami-2013:d2:live-stage:2020:pretty-lights",
+   "ultra-miami-2013:d6:live-stage:2030:pretty-lights"
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2024-10-12",
@@ -342122,10 +342921,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d2:eco-village:1200:professor-genius-brains"
+   "ultra-miami-2012:d2:eco-village:1200:professor-genius-brains",
+   "ultra-miami-2013:d2:eco-village:1230:professor-genius-brains"
   ],
   "firstSeen": "2012-03-24",
-  "lastSeen": "2012-03-24",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -342212,6 +343012,21 @@
   "links": []
  },
  {
+  "key": "project-46",
+  "name": "Project 46",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:ultra-worldwide:1200:project-46"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "project-attack",
   "name": "Project Attack",
   "aliases": [],
@@ -342282,9 +343097,10 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2015:d1:stage-7:0230:prok-and-fitch",
-   "tomorrowland-2017:d1:toolroom-live:1830:prok-and-fitch"
+   "tomorrowland-2017:d1:toolroom-live:1830:prok-and-fitch",
+   "ultra-miami-2013:d3:umf-radio:1530:prok-and-fitch"
   ],
-  "firstSeen": "2015-06-19",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2017-07-21",
   "photo": null,
   "links": []
@@ -342625,6 +343441,21 @@
   "links": []
  },
  {
+  "key": "proto-and-scien",
+  "name": "Proto & Scien",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:eco-village:1400:proto-and-scien"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "proto-bytez",
   "name": "Proto Bytez",
   "aliases": [],
@@ -342759,6 +343590,7 @@
   "billings": [
    "ultra-miami-2010:d2:umf-radio-stage:1400:proxxy-and-lantern",
    "ultra-miami-2012:d3:umf-radio-stage:1500:proxxy-and-lantern",
+   "ultra-miami-2013:d4:eco-village:1900:proxxy-and-lantern",
    "ultra-miami-2014:d1:stage-7:1700:proxxy-and-lantern"
   ],
   "firstSeen": "2010-03-27",
@@ -345139,9 +345971,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "tomorrowland-2015:d1:mazda-journey-island:1800:quentin-mosimann"
+   "tomorrowland-2015:d1:mazda-journey-island:1800:quentin-mosimann",
+   "ultra-miami-2013:d3:eco-village:1300:quentin-mosimann"
   ],
-  "firstSeen": "2015-07-24",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2015-07-24",
   "photo": null,
   "links": []
@@ -345563,6 +346396,7 @@
    "tomorrowland-2026:d6:planaxis:2200:quintino",
    "tomorrowland-winter-2022:d7:main-stage:2100:quintino",
    "tomorrowland-winter-2024:d1:crystal-garden:1530:quintino",
+   "ultra-miami-2013:d4:umf-radio:2300:quintino",
    "ultra-miami-2017:d3:umf-radio:1700:quintino",
    "ultra-miami-2018:d1:umf-radio-revealed:2000:quintino",
    "world-club-dome-2022:d2:main-stage:1700:quintino"
@@ -345616,6 +346450,21 @@
   ],
   "firstSeen": "2017-04-15",
   "lastSeen": "2017-04-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "quivver",
+  "name": "Quivver",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:bayfront-stage:1715:quivver"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -345997,6 +346846,7 @@
    "tomorrowland-winter-2026:d4:orbyz:1530:r3hab",
    "tomorrowland-winter-2026:d6:mainstage:2320:afrojack-b2b-r3hab",
    "ultra-miami-2010:d2:heineken-dome:1500:r3hab",
+   "ultra-miami-2013:d4:main-stage:1750:r3hab",
    "ultra-south-africa-2026:d1:ultra-mainstage:2000:afrojack-b2b-r3hab",
    "untold-2026:d4:main:0040:afrojack-b2b-r3hab"
   ],
@@ -346779,9 +347629,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "sonar-2025:d2:sonarpark-by-nissan:2040:radio-slave"
+   "sonar-2025:d2:sonarpark-by-nissan:2040:radio-slave",
+   "ultra-miami-2013:d4:bayfront-stage:1800:radio-slave"
   ],
-  "firstSeen": "2025-06-13",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2025-06-13",
   "photo": null,
   "links": []
@@ -348691,6 +349542,21 @@
   ],
   "firstSeen": "2012-03-25",
   "lastSeen": "2016-03-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "raniou",
+  "name": "Raniou",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:eco-village:1800:raniou"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -353291,10 +354157,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d3:carl-cox-and-friends:1400:remo"
+   "ultra-miami-2012:d3:carl-cox-and-friends:1400:remo",
+   "ultra-miami-2013:d5:bayfront-stage:1200:remo"
   ],
   "firstSeen": "2012-03-25",
-  "lastSeen": "2012-03-25",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -355856,6 +356723,7 @@
    "ultra-miami-2026:ul40",
    "ultra-miami-2010:d2:eco-village:1430:richard-fraioli",
    "ultra-miami-2012:d2:eco-village:1515:richard-fraioli",
+   "ultra-miami-2013:d6:eco-village:1200:richard-fraioli",
    "ultra-miami-2015:d2:the-oasis:1335:richard-fraioli",
    "ultra-miami-2016:d2:oasis:1400:richard-fraioli",
    "ultra-miami-2017:d1:oasis:2000:richard-fraioli",
@@ -356064,6 +356932,8 @@
    "ultra-europe-2019:d2:resistance:0100:richie-hawtin",
    "ultra-europe-2022:d1:resistance:0100:richie-hawtin",
    "ultra-miami-2012:d1:carl-cox-and-friends:2000:richie-hawtin",
+   "ultra-miami-2013:d2:megastructure:2200:richie-hawtin",
+   "ultra-miami-2013:d5:megastructure:1800:richie-hawtin",
    "ultra-miami-2016:d2:carl-cox-and-friends:1800:richie-hawtin",
    "ultra-miami-2019:d2:reflector:2200:richie-hawtin",
    "ultra-miami-2025:d2:megastructure:1855:richie-hawtin-dex-efx-x0x"
@@ -357346,7 +358216,8 @@
   "name": "RioTgeaR",
   "aliases": [
    "RioTGeaR",
-   "RIOTGEAR"
+   "RIOTGEAR",
+   "Riotgear"
   ],
   "kind": "performer",
   "parents": [],
@@ -357355,6 +358226,7 @@
    "ultra-europe-2015:d1:resistance:1800:riotgear",
    "ultra-miami-2012:d2:umf-radio-stage:2000:riotgear",
    "ultra-miami-2012:d3:carl-cox-and-friends:1300:riotgear",
+   "ultra-miami-2013:d3:eco-village:1900:riotgear",
    "ultra-miami-2014:d2:stage-7:1700:riotgear",
    "ultra-miami-2014:d3:bayfront-stage:1500:riotgear",
    "ultra-miami-2015:d3:stage-7:1800:riotgear",
@@ -357668,7 +358540,8 @@
    "tomorrowland-2013:d2:derrick-carter-presents-family-and-friends:1600:riva-starr",
    "tomorrowland-2015:d1:derrick-carter-presents-family-and-friends:1500:riva-starr",
    "tomorrowland-2015:d1:derrick-carter-presents-family-and-friends:1700:riva-starr-b2b-dj-pierre",
-   "tomorrowland-2019:d3:rose-garden:1630:riva-starr"
+   "tomorrowland-2019:d3:rose-garden:1630:riva-starr",
+   "ultra-miami-2013:d6:umf-radio:1730:riva-starr"
   ],
   "firstSeen": "2011-04-17",
   "lastSeen": "2025-05-25",
@@ -358823,9 +359696,10 @@
    "electric-forest-2013:d4:tripolee:1545:robert-delong",
    "governors-ball-2013:d2:skyy-vodka-tent:1245:robert-delong",
    "lollapalooza-2013:d1:lake-shore:1215:robert-delong",
-   "outside-lands-2015:d1:twin-peaks:1410:robert-delong"
+   "outside-lands-2015:d1:twin-peaks:1410:robert-delong",
+   "ultra-miami-2013:d5:live-stage:1340:robert-delong"
   ],
-  "firstSeen": "2013-06-08",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2016-04-22",
   "photo": null,
   "links": []
@@ -358838,9 +359712,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "movement-2015:d2:pyramid-stage:1600:robert-dietz"
+   "movement-2015:d2:pyramid-stage:1600:robert-dietz",
+   "ultra-miami-2013:d5:bayfront-stage:2300:robert-dietz"
   ],
-  "firstSeen": "2015-05-24",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2015-05-24",
   "photo": null,
   "links": []
@@ -359865,12 +360740,15 @@
  {
   "key": "rod-b-and-re-dupre",
   "name": "Rod B. & Re Dupre",
-  "aliases": [],
+  "aliases": [
+   "Rod B & Re Dupre"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "ultra-miami-2012:d2:umf-radio-stage:1600:rod-b-and-re-dupre",
+   "ultra-miami-2013:d5:eco-village:1700:rod-b-and-re-dupre",
    "ultra-miami-2014:d2:stage-7:1500:rod-b-and-re-dupre"
   ],
   "firstSeen": "2012-03-24",
@@ -360090,6 +360968,7 @@
    "ultra-miami-2026:ul44",
    "ultra-europe-2015:d2:umf-radio-stage:2100:rodrigo-vieira",
    "ultra-miami-2010:d2:umf-brazil-arena:1500:rodrigo-vieira",
+   "ultra-miami-2013:d2:eco-village:1600:rodrigo-vieira",
    "ultra-miami-2014:d3:stage-7:2000:rodrigo-vieira",
    "ultra-miami-2016:d2:stage-7:1800:rodrigo-vieira",
    "ultra-miami-2017:d3:biscayne:2000:rodrigo-vieira",
@@ -360830,10 +361709,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d1:eco-village:1600:roman-nicolai"
+   "ultra-miami-2012:d1:eco-village:1600:roman-nicolai",
+   "ultra-miami-2013:d2:eco-village:1900:roman-nicolai"
   ],
   "firstSeen": "2012-03-23",
-  "lastSeen": "2012-03-23",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -363782,9 +364662,10 @@
    "hard-summer-2014:d2:hard-stage:1510:rudimental",
    "lollapalooza-2014:d1:the-grove:1800:rudimental",
    "outside-lands-2013:d3:twin-peaks:1405:rudimental",
-   "shambhala-2022:d1:village:2300:rudimental-dj-set"
+   "shambhala-2022:d1:village:2300:rudimental-dj-set",
+   "ultra-miami-2013:d3:live-stage:1410:rudimental"
   ],
-  "firstSeen": "2013-08-04",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2022-07-22",
   "photo": null,
   "links": []
@@ -364646,6 +365527,8 @@
    "tomorrowland-2014:d3:daily-dubstep:2300:rusko",
    "tomorrowland-2014:d6:daily-dubstep:2300:rusko",
    "ultra-miami-2010:d2:biscayne:2005:rusko",
+   "ultra-miami-2013:d3:ultra-worldwide:2000:rusko",
+   "ultra-miami-2013:d5:main-stage:1445:rusko",
    "untold-2019:d3:alchemy:0030:rusko"
   ],
   "firstSeen": "2010-03-27",
@@ -369420,10 +370303,26 @@
   "billings": [
    "electric-forest-2013:d3:forest-stage:2300:samo-sound-boy",
    "hard-summer-2013:d1:underground-stage:1300:samo-sound-boy",
-   "movement-2013:d2:electric-forest:2000:samo-sound-boy"
+   "movement-2013:d2:electric-forest:2000:samo-sound-boy",
+   "ultra-miami-2013:d3:ultra-worldwide:1200:samo-sound-boy"
   ],
-  "firstSeen": "2013-05-26",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2013-08-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "samo-sound-boymaceo-plex",
+  "name": "Samo Sound BoyMaceo Plex",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:bayfront-stage:2100:samo-sound-boymaceo-plex"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-17",
   "photo": null,
   "links": []
  },
@@ -370061,6 +370960,7 @@
    "lollapalooza-2014:d1:palladia:1945:sander-kleinenberg",
    "tomorrowland-2010:d2:la-rocca:1600:sander-kleinenberg",
    "ultra-miami-2010:d2:umf-brazil-arena:2000:sander-kleinenberg",
+   "ultra-miami-2013:d3:umf-radio:2030:sander-kleinenberg",
    "ultra-miami-2017:d2:worldwide-stage:1600:sander-kleinenberg"
   ],
   "firstSeen": "2010-03-20",
@@ -370111,6 +371011,8 @@
    "tomorrowland-2026:d5:celestia-by-kucoin:2100:sander-van-doorn",
    "ultra-miami-2010:d2:umf-brazil-arena:1700:sander-van-doorn",
    "ultra-miami-2012:d3:midpark-arena:1700:sander-van-doorn",
+   "ultra-miami-2013:d2:ultra-worldwide:1900:sander-van-doorn",
+   "ultra-miami-2013:d6:main-stage:1800:sander-van-doorn",
    "ultra-miami-2014:d3:main-stage:1610:sander-van-doorn",
    "ultra-miami-2022:d1:worldwide-stage:1650:sander-van-doorn"
   ],
@@ -374507,7 +375409,8 @@
    "crssd-fall-2022:d1:city-steps:1515:scuba",
    "movement-2016:d1:underground:2030:scuba",
    "primavera-sound-2012:d3:escenario-ray-ban:0415:scuba",
-   "tomorrowland-2016:d3:dave-clarke-presents:1700:scuba"
+   "tomorrowland-2016:d3:dave-clarke-presents:1700:scuba",
+   "ultra-miami-2013:d5:bayfront-stage:2015:scuba"
   ],
   "firstSeen": "2012-06-02",
   "lastSeen": "2022-09-24",
@@ -377494,6 +378397,7 @@
    "tomorrowland-2024:d4:planaxis:2200:dennis-cruz-b2b-seth-troxler",
    "ultra-miami-2012:d2:carl-cox-and-friends:1630:seth-troxler",
    "ultra-miami-2012:d3:worldwide-stage:2200:seth-troxler",
+   "ultra-miami-2013:d6:bayfront-stage:2000:seth-troxler",
    "ultra-miami-2015:d2:carl-cox:1730:seth-troxler",
    "ultra-miami-2016:d3:resistance:2155:seth-troxler",
    "ultra-miami-2017:d3:arcadia-the-spider:2055:seth-troxler",
@@ -377762,10 +378666,11 @@
    "tomorrowland-2019:d1:youphoria:0000:seven-lions",
    "tomorrowland-2026:d3:planaxis:2200:seven-lions",
    "ubbi-dubbi-2025:d1:ubbi-s-stage:2125:seven-lions",
+   "ultra-miami-2013:d2:umf-radio:1600:seven-lions",
    "ultra-miami-2022:d3:worldwide-stage:2000:seven-lions",
    "ultra-miami-2024:d2:worldwide-stage:2230:seven-lions"
   ],
-  "firstSeen": "2014-06-21",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2027-01-01",
   "photo": null,
   "links": []
@@ -380452,7 +381357,8 @@
    "edc-orlando-2022:d2:neon-garden:1400:shermanology",
    "lightning-in-a-bottle-2024:d5:woogie:1615:shermanology",
    "tomorrowland-2013:d1:jacked:2200:shermanology",
-   "tomorrowland-2014:d6:smash-the-house:1700:bassjackers-b2b-shermanology"
+   "tomorrowland-2014:d6:smash-the-house:1700:bassjackers-b2b-shermanology",
+   "ultra-miami-2013:d4:umf-radio:2015:shermanology"
   ],
   "firstSeen": "2012-06-09",
   "lastSeen": "2025-08-29",
@@ -382148,10 +383054,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "ultra-miami-2012:d3:eco-village:1515:shwann"
+   "ultra-miami-2012:d3:eco-village:1515:shwann",
+   "ultra-miami-2013:d6:eco-village:1330:shwann"
   ],
   "firstSeen": "2012-03-25",
-  "lastSeen": "2012-03-25",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -382999,7 +383906,8 @@
    "tomorrowland-2022:d3:rose-garden:2200:sidney-samson",
    "tomorrowland-2023:d6:the-rose-garden:2200:sidney-samson",
    "ultra-miami-2010:d2:heineken-dome:1730:sidney-samson",
-   "ultra-miami-2012:d2:bao-dome:2100:sidney-samson"
+   "ultra-miami-2012:d2:bao-dome:2100:sidney-samson",
+   "ultra-miami-2013:d4:umf-radio:2200:sidney-samson"
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2023-07-30",
@@ -388068,7 +388976,8 @@
    "governors-ball-2014:d2:gotham-tent:2015:sleigh-bells",
    "outside-lands-2017:d1:twin-peaks:1715:sleigh-bells",
    "primavera-sound-2010:d1:pitchfork:0130:sleigh-bells",
-   "primavera-sound-2012:d2:escenario-pitchfork:2300:sleigh-bells"
+   "primavera-sound-2012:d2:escenario-pitchfork:2300:sleigh-bells",
+   "ultra-miami-2013:d4:live-stage:2000:sleigh-bells"
   ],
   "firstSeen": "2010-04-16",
   "lastSeen": "2017-08-11",
@@ -390023,6 +390932,22 @@
   ],
   "firstSeen": "2022-04-15",
   "lastSeen": "2022-04-22",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "snoop-dogg",
+  "name": "Snoop Dogg",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:live-stage:1920:snoop-dogg",
+   "ultra-miami-2013:d6:live-stage:1910:snoop-dogg"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -393755,9 +394680,10 @@
    "outside-lands-2015:d1:the-house-by-heineken:1630:wolf-lamb-vs-soul-clap",
    "shambhala-2026:d1:living-room:2200:soul-clap",
    "tomorrowland-2013:d1:we-play-house-recordings:2130:soul-clap",
+   "ultra-miami-2013:d3:bayfront-stage:1330:wolf-lamb-vs-soul-clap",
    "ultra-miami-2014:d1:bayfront-stage:1700:soul-clap"
   ],
-  "firstSeen": "2013-05-26",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2026-07-24",
   "photo": null,
   "links": []
@@ -394695,9 +395621,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lightning-in-a-bottle-2023:d4:the-junkyard:2200:soundsex"
+   "lightning-in-a-bottle-2023:d4:the-junkyard:2200:soundsex",
+   "ultra-miami-2013:d3:eco-village:1515:soundsex"
   ],
-  "firstSeen": "2023-05-27",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2023-05-27",
   "photo": null,
   "links": []
@@ -395225,6 +396152,21 @@
   "links": []
  },
  {
+  "key": "spaceghostpurrp",
+  "name": "Spaceghostpurrp",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:live-stage:1200:spaceghostpurrp"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-17",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "spacehall-sound-machine",
   "name": "Spacehall Sound Machine",
   "aliases": [],
@@ -395236,6 +396178,21 @@
   ],
   "firstSeen": "2023-05-28",
   "lastSeen": "2023-05-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "spaceman-live",
+  "name": "Spaceman Live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d1:eco-village:1700:spaceman-live"
+  ],
+  "firstSeen": "2013-03-15",
+  "lastSeen": "2013-03-15",
   "photo": null,
   "links": []
  },
@@ -396533,6 +397490,21 @@
   "links": []
  },
  {
+  "key": "spinn-zinn-and-sanedrac-hunter",
+  "name": "Spinn Zinn & Sanedrac Hunter",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:1500:spinn-zinn-and-sanedrac-hunter"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "spinnzinn",
   "name": "SpinnZinn",
   "aliases": [
@@ -397810,9 +398782,10 @@
    "movement-2023:d1:movement:1930:stacey-pullen",
    "movement-2024:d1:movement:1900:stacey-pullen",
    "movement-2025:d1:stargate:2030:stacey-pullen",
-   "movement-2026:d1:stargate-stage:2000:stacey-pullen"
+   "movement-2026:d1:stargate-stage:2000:stacey-pullen",
+   "ultra-miami-2013:d4:bayfront-stage:2100:stacey-pullen"
   ],
-  "firstSeen": "2013-05-26",
+  "firstSeen": "2013-03-22",
   "lastSeen": "2026-05-23",
   "photo": null,
   "links": []
@@ -399119,6 +400092,7 @@
   "billings": [
    "edc-mexico-2014:d1:neongarden:1830:stefano-noferini",
    "ultra-miami-2012:d3:bao-dome:1700:stefano-noferini",
+   "ultra-miami-2013:d6:umf-radio:2100:stefano-noferini",
    "ultra-miami-2014:d2:stage-7:1800:stefano-noferini",
    "ultra-miami-2015:d3:stage-7:2000:stefano-noferini",
    "ultra-miami-2018:d2:resistance:1325:stefano-noferini",
@@ -400053,6 +401027,7 @@
    "tomorrowland-winter-2026:d5:mainstage:0025:steve-angello",
    "ultra-europe-2015:d3:main-stage:0205:steve-angello",
    "ultra-europe-2025:d2:main-stage:0020:steve-angello",
+   "ultra-miami-2013:d6:main-stage:1900:steve-angello",
    "ultra-miami-2014:d3:main-stage:1940:steve-angello",
    "ultra-miami-2015:d3:main-stage:1950:steve-angello",
    "ultra-miami-2016:d2:ultra-main-stage:1810:steve-angello",
@@ -400188,6 +401163,8 @@
    "ultra-europe-2023:d2:ultra-mainstage:0345:steve-aoki",
    "ultra-miami-2010:d2:live-stage:1535:steve-aoki",
    "ultra-miami-2012:d3:main-stage:1620:steve-aoki",
+   "ultra-miami-2013:d3:main-stage:1745:steve-aoki",
+   "ultra-miami-2013:d6:ultra-worldwide:1800:steve-aoki",
    "ultra-miami-2015:d2:main-stage:1840:steve-aoki",
    "ultra-miami-2017:d2:ultra-main-stage:1810:steve-aoki",
    "ultra-miami-2018:d1:main-stage:1840:steve-aoki",
@@ -400247,7 +401224,8 @@
    "edc-las-vegas-2011:d1:cosmicmeadow:0415:steve-bug",
    "lightning-in-a-bottle-2016:d2:the-woogie:2200:steve-bug",
    "tomorrowland-2010:d2:cafe-d-anvers-celebrates-15-years-of-ovum-recordings:1600:steve-bug",
-   "tomorrowland-2012:d3:ovum-recordings:2000:steve-bug"
+   "tomorrowland-2012:d3:ovum-recordings:2000:steve-bug",
+   "ultra-miami-2013:d1:bayfront-stage:1800:steve-bug"
   ],
   "firstSeen": "2010-07-25",
   "lastSeen": "2016-05-27",
@@ -400466,10 +401444,11 @@
   "projects": [],
   "billings": [
    "tomorrowland-2011:d1:cafe-d-anvers:2300:steve-lawler",
-   "ultra-miami-2012:d3:carl-cox-and-friends:1900:steve-lawler"
+   "ultra-miami-2012:d3:carl-cox-and-friends:1900:steve-lawler",
+   "ultra-miami-2013:d5:bayfront-stage:1920:steve-lawler"
   ],
   "firstSeen": "2011-07-22",
-  "lastSeen": "2012-03-25",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },
@@ -402641,15 +403620,18 @@
  {
   "key": "style-of-eye",
   "name": "Style of eye",
-  "aliases": [],
+  "aliases": [
+   "Style of Eye"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "tomorrowland-2011:d2:format:1800:style-of-eye"
+   "tomorrowland-2011:d2:format:1800:style-of-eye",
+   "ultra-miami-2013:d6:ultra-worldwide:1500:style-of-eye"
   ],
   "firstSeen": "2011-07-23",
-  "lastSeen": "2011-07-23",
+  "lastSeen": "2013-03-24",
   "photo": null,
   "links": []
  },
@@ -402901,6 +403883,8 @@
    "sziget-2026:d5:bolt-night-stage:0030:sub-focus",
    "tomorrowland-2025:d3:mainstage:1733:sub-focus",
    "ultra-miami-2010:d2:biscayne:1410:sub-focus",
+   "ultra-miami-2013:d3:ultra-worldwide:2100:sub-focus",
+   "ultra-miami-2013:d5:ultra-worldwide:2000:sub-focus",
    "ultra-miami-2014:d3:live-stage:2200:sub-focus-live",
    "ultra-miami-2018:d3:ultra-worldwide:1900:sub-focus-dj-set"
   ],
@@ -403203,7 +404187,8 @@
   "billings": [
    "beyond-wonderland-socal-2013:d1:cheshire-woods:1700:subb-an",
    "edc-las-vegas-2013:d3:neongarden:1930:subb-an",
-   "nocturnal-wonderland-2013:d1:alice-s-house:1700:subb-an"
+   "nocturnal-wonderland-2013:d1:alice-s-house:1700:subb-an",
+   "ultra-miami-2013:d6:bayfront-stage:1800:subb-an"
   ],
   "firstSeen": "2013-03-16",
   "lastSeen": "2013-09-21",
@@ -404510,6 +405495,21 @@
   "links": []
  },
  {
+  "key": "sultan-ned-shepard",
+  "name": "Sultan + Ned Shepard",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:main-stage:1300:sultan-ned-shepard"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sultan-shepard",
   "name": "Sultan + Shepard",
   "aliases": [
@@ -405044,6 +406044,8 @@
    "ultra-europe-2019:d2:ultra-main-stage:2330:sunnery-james-and-ryan-marciano",
    "ultra-miami-2010:d2:heineken-dome:1630:sunnery-james-and-ryan-marciano",
    "ultra-miami-2012:d2:bao-dome:1900:sunnery-james-and-ryan-marciano",
+   "ultra-miami-2013:d2:ultra-worldwide:1500:sunnery-james-and-ryan-marciano",
+   "ultra-miami-2013:d6:main-stage:1500:sunnery-james-and-ryan-marciano",
    "ultra-miami-2014:d3:main-stage:1400:sunnery-james-and-ryan-marciano",
    "ultra-miami-2015:d2:ultra-worldwide:1500:sunnery-james-and-ryan-marciano",
    "ultra-miami-2018:d3:main-stage:1505:sunnery-james-and-ryan-marciano",
@@ -407346,6 +408348,7 @@
    "tomorrowland-2018:d6:atmosphere:1900:sven-vath",
    "tomorrowland-2019:d3:core:2100:sven-vath",
    "ultra-miami-2012:d2:carl-cox-and-friends:2130:sven-vath",
+   "ultra-miami-2013:d5:megastructure:2200:sven-vath",
    "ultra-miami-2019:d1:reflector:2200:sven-vath",
    "world-club-dome-2022:d3:pool-stage:1730:sven-vath"
   ],
@@ -407557,6 +408560,21 @@
   "links": []
  },
  {
+  "key": "swanky-tunes-vs-hard-rock-sofa",
+  "name": "Swanky Tunes vs. Hard Rock Sofa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d4:main-stage:1700:swanky-tunes-vs-hard-rock-sofa"
+  ],
+  "firstSeen": "2013-03-22",
+  "lastSeen": "2013-03-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "swans",
   "name": "Swans",
   "aliases": [
@@ -407742,6 +408760,8 @@
    "tomorrowland-2025:d4:mainstage:2150:swedish-house-mafia",
    "ultra-europe-2019:d3:ultra-main-stage:0130:swedish-house-mafia",
    "ultra-miami-2010:d2:main-stage:2110:swedish-house-mafia",
+   "ultra-miami-2013:d1:no-set-time-found:billed:swedish-house-mafia",
+   "ultra-miami-2013:d6:no-set-time-found:billed:swedish-house-mafia",
    "ultra-miami-2023:d3:ultra-main-stage:2045:swedish-house-mafia"
   ],
   "firstSeen": "2010-03-27",
@@ -410361,6 +411381,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2013:d3:eco-village:1345:takshak",
    "ultra-miami-2015:d1:the-oasis:2235:takshak",
    "ultra-miami-2016:d2:oasis:2300:takshak",
    "ultra-miami-2017:d3:oasis:2200:takshak",
@@ -410368,7 +411389,7 @@
    "ultra-miami-2019:d2:oasis:0100:takshak",
    "ultra-miami-2025:d2:oasis:2200:takshak"
   ],
-  "firstSeen": "2015-03-27",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2025-03-29",
   "photo": null,
   "links": []
@@ -411235,7 +412256,8 @@
   "projects": [],
   "billings": [
    "medusa-2024:d1:vertigo:0100:tania-vulcano",
-   "ultra-miami-2010:d1:carl-cox-and-friends:1700:tania-vulcano"
+   "ultra-miami-2010:d1:carl-cox-and-friends:1700:tania-vulcano",
+   "ultra-miami-2013:d2:megastructure:1500:tania-vulcano"
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2024-08-09",
@@ -411439,7 +412461,8 @@
    "beyond-wonderland-socal-2017:d2:outer-realm:1900:drumsound-and-bassline-smith-b2b-tantrum-desire",
    "edc-las-vegas-2018:d3:basspod:2030:drumsound-and-bassline-smith-b2b-tantrum-desire",
    "shambhala-2012:d2:rock-pit:0030:tantrum-desire",
-   "shambhala-2015:d3:village:0300:tantrum-desire"
+   "shambhala-2015:d3:village:0300:tantrum-desire",
+   "ultra-miami-2013:d1:umf-radio:2200:tantrum-desire"
   ],
   "firstSeen": "2012-08-10",
   "lastSeen": "2018-05-20",
@@ -413875,6 +414898,21 @@
   ],
   "firstSeen": "2024-06-08",
   "lastSeen": "2024-10-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "telios-vassiloudis",
+  "name": "telios Vassiloudis",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:bayfront-stage:1400:telios-vassiloudis"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -423091,7 +424129,8 @@
    "outside-lands-2012:d3:twin-peaks-hellman-hollow:1240:the-m-machine",
    "shambhala-2014:d3:pagoda:0330:the-m-machine",
    "shambhala-2016:d4:pagoda:2030:the-m-machine",
-   "tomorrowland-2012:d1:untitled-invites-dub-police:1630:the-m-machine"
+   "tomorrowland-2012:d1:untitled-invites-dub-police:1630:the-m-machine",
+   "ultra-miami-2013:d2:umf-radio:1930:the-m-machine"
   ],
   "firstSeen": "2012-06-10",
   "lastSeen": "2016-08-07",
@@ -429424,7 +430463,8 @@
    "lollapalooza-2018:d3:grant-park:untimed:the-weeknd",
    "lollapalooza-argentina-2017:d2:main-stage-2:2030:the-weeknd",
    "outside-lands-2018:d1:lands-end:2025:the-weeknd",
-   "primavera-sound-2012:d3:escenario-pitchfork:0030:the-weeknd"
+   "primavera-sound-2012:d3:escenario-pitchfork:0030:the-weeknd",
+   "ultra-miami-2013:d3:live-stage:2040:the-weeknd"
   ],
   "firstSeen": "2012-04-15",
   "lastSeen": "2018-08-10",
@@ -430599,6 +431639,8 @@
    "lollapalooza-2013:d1:petrillo:1715:thievery-corporation",
    "lollapalooza-brasil-2012:d2:cidade-jardim:1500:thievery-corporation",
    "lollapalooza-chile-2012:d1:claro:1615:thievery-corporation",
+   "ultra-miami-2013:d2:live-stage:1730:thievery-corporation",
+   "ultra-miami-2013:d5:live-stage:1720:thievery-corporation",
    "untold-2023:d3:mainstage:2040:thievery-corporation"
   ],
   "firstSeen": "2012-03-31",
@@ -431087,6 +432129,8 @@
    "tomorrowland-2012:d1:mainstage:1745:thomas-gold",
    "tomorrowland-2013:d2:mainstage:1430:thomas-gold",
    "tomorrowland-2022:d3:rose-garden:2100:thomas-gold",
+   "ultra-miami-2013:d3:megastructure:1400:thomas-gold",
+   "ultra-miami-2013:d6:main-stage:1600:thomas-gold",
    "world-club-dome-2022:d2:cmc-panama-stage:2030:thomas-gold"
   ],
   "firstSeen": "2011-06-26",
@@ -431222,6 +432266,21 @@
   "links": []
  },
  {
+  "key": "thomas-penton",
+  "name": "Thomas Penton",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:eco-village:2100:thomas-penton"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "thomas-schumacher",
   "name": "Thomas Schumacher",
   "aliases": [
@@ -431236,6 +432295,21 @@
   ],
   "firstSeen": "2025-11-22",
   "lastSeen": "2026-05-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "thomas-turner",
+  "name": "Thomas Turner",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:eco-village:1500:thomas-turner"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -432274,8 +433348,8 @@
   "key": "tiesto",
   "name": "Tiësto",
   "aliases": [
-   "TIËSTO",
-   "Tiesto"
+   "Tiesto",
+   "TIËSTO"
   ],
   "kind": "performer",
   "parents": [],
@@ -432364,6 +433438,8 @@
    "ultra-europe-2025:d2:main-stage:0155:tiesto",
    "ultra-miami-2010:d1:main-stage:2215:tiesto",
    "ultra-miami-2012:d1:main-stage:2230:tiesto",
+   "ultra-miami-2013:d3:megastructure:2000:tiesto",
+   "ultra-miami-2013:d4:main-stage:2230:tiesto",
    "ultra-miami-2014:d1:main-stage:2300:tiesto",
    "ultra-miami-2015:d1:main-stage:2300:tiesto",
    "ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot",
@@ -432544,9 +433620,10 @@
    "sonar-2023:d3:sonarclub:0240:tiga-b2b-cora-novoa",
    "sziget-2026:d2:yettel-colosseum:0000:tiga",
    "tomorrowland-2018:d4:core:1945:tiga",
-   "tomorrowland-2019:d1:freedom-stage-by-budweiser:2100:tiga"
+   "tomorrowland-2019:d1:freedom-stage-by-budweiser:2100:tiga",
+   "ultra-miami-2013:d5:bayfront-stage:2110:tiga"
   ],
-  "firstSeen": "2013-06-22",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
@@ -433628,7 +434705,9 @@
  {
   "key": "tini",
   "name": "tINI",
-  "aliases": [],
+  "aliases": [
+   "Tini"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -433641,6 +434720,7 @@
    "tomorrowland-2012:d3:richie-hawtin-presents-enter:1400:tini",
    "tomorrowland-2013:d2:ketaloco:1730:tini",
    "tomorrowland-2014:d6:cafe-d-anvers-25-years:1600:tini",
+   "ultra-miami-2013:d5:bayfront-stage:1445:tini",
    "ultra-miami-2015:d2:resistance:2100:tini"
   ],
   "firstSeen": "2012-07-29",
@@ -436704,6 +437784,7 @@
    "edc-las-vegas-2016:d2:kalliopeartcar:0330:tommie-sunshine",
    "edc-orlando-2011:d1:circuitgrounds:1630:tommie-sunshine",
    "edc-orlando-2012:d2:circuitgrounds:1415:tommie-sunshine",
+   "ultra-miami-2013:d2:main-stage:1250:tommie-sunshine",
    "ultra-miami-2014:d3:main-stage:1300:tommie-sunshine",
    "ultra-miami-2015:d3:main-stage:1200:tommie-sunshine",
    "ultra-miami-2016:d3:ultra-main-stage:1200:tommie-sunshine",
@@ -437023,6 +438104,8 @@
    "tomorrowland-2014:d5:v-sessions-vs-doorn:1900:tommy-trash",
    "tomorrowland-2017:d2:refune:2230:tommy-trash",
    "ultra-miami-2012:d1:main-stage:1640:tommy-trash",
+   "ultra-miami-2013:d3:main-stage:1545:tommy-trash",
+   "ultra-miami-2013:d6:ultra-worldwide:2100:tommy-trash",
    "ultra-miami-2015:d2:ultra-worldwide:1600:tommy-trash"
   ],
   "firstSeen": "2012-03-23",
@@ -438690,6 +439773,7 @@
    "outside-lands-2017:d3:the-house-by-heineken:1830:totally-enormous-extinct-dinosaurs-dj-set",
    "shambhala-2024:d3:the-pagoda:2215:totally-enormous-extinct-dinosaurs",
    "sonar-2012:d1:sonarvillage:2000:totally-enormous-extinct-dinosaurs",
+   "ultra-miami-2013:d3:bayfront-stage:1600:totally-enormous-extinct-dinosaurs",
    "ultra-miami-2015:d1:resistance:1600:totally-enormous-extinct-dinosaurs"
   ],
   "firstSeen": "2012-06-14",
@@ -440972,6 +442056,21 @@
   "links": []
  },
  {
+  "key": "trip-theory",
+  "name": "Trip Theory",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d4:eco-village:1700:trip-theory"
+  ],
+  "firstSeen": "2013-03-22",
+  "lastSeen": "2013-03-22",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "tripical-note",
   "name": "Tripical Note",
   "aliases": [],
@@ -441467,7 +442566,8 @@
    "nocturnal-wonderland-2010:d1:labyrinth:1500:tritonal",
    "tomorrowland-2012:d3:tranceaddict:1730:tritonal",
    "ultra-miami-2010:d2:umf-radio-stage:1530:tritonal",
-   "ultra-miami-2012:d3:midpark-arena:1500:tritonal"
+   "ultra-miami-2012:d3:midpark-arena:1500:tritonal",
+   "ultra-miami-2013:d1:ultra-worldwide:1800:tritonal"
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2022-05-22",
@@ -444054,6 +445154,21 @@
   "links": []
  },
  {
+  "key": "two-bears",
+  "name": "Two Bears",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d6:live-stage:1300:two-bears"
+  ],
+  "firstSeen": "2013-03-24",
+  "lastSeen": "2013-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "two-commas",
   "name": "Two Commas",
   "aliases": [],
@@ -446162,6 +447277,7 @@
    "tomorrowland-2017:d1:toolroom-live:2130:umek",
    "ultra-europe-2015:d1:resistance:2200:umek",
    "ultra-miami-2010:d1:carl-cox-and-friends:1600:umek",
+   "ultra-miami-2013:d4:megastructure:1800:umek",
    "ultra-miami-2014:d2:carl-cox-and-friends:1530:umek",
    "ultra-miami-2015:d2:resistance:1800:umek"
   ],
@@ -448222,9 +449338,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "tomorrowland-2013:d1:carl-cox-and-friends:1400:uto-karem"
+   "tomorrowland-2013:d1:carl-cox-and-friends:1400:uto-karem",
+   "ultra-miami-2013:d2:megastructure:1300:uto-karem"
   ],
-  "firstSeen": "2013-07-26",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2013-07-26",
   "photo": null,
   "links": []
@@ -448273,9 +449390,10 @@
    "coachella-2014:d5:sahara:1230:uz",
    "lost-lands-2024:d2:subsidia-stage:0200:uz",
    "nocturnal-wonderland-2019:d2:parliament-art-car:2050:uz",
-   "shambhala-2013:d3:pagoda:0130:uz"
+   "shambhala-2013:d3:pagoda:0130:uz",
+   "ultra-miami-2013:d5:umf-radio:1800:uz"
   ],
-  "firstSeen": "2013-08-10",
+  "firstSeen": "2013-03-23",
   "lastSeen": "2024-09-21",
   "photo": null,
   "links": []
@@ -448601,6 +449719,21 @@
   ],
   "firstSeen": "2023-06-10",
   "lastSeen": "2023-06-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "valarezo",
+  "name": "Valarezo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:eco-village:1200:valarezo"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
   "photo": null,
   "links": []
  },
@@ -455797,6 +456930,7 @@
    "ultra-europe-2015:d3:main-stage:2120:w-and-w",
    "ultra-europe-2023:d3:ultra-mainstage:2240:w-and-w",
    "ultra-europe-2024:d2:main-stage:0345:w-and-w",
+   "ultra-miami-2013:d6:megastructure:1300:w-and-w",
    "ultra-miami-2014:d2:main-stage:1515:w-and-w",
    "ultra-miami-2015:d2:main-stage:1630:w-and-w",
    "ultra-miami-2016:d2:ultra-main-stage:1705:w-and-w",
@@ -456345,6 +457479,21 @@
   "links": []
  },
  {
+  "key": "walden",
+  "name": "Walden",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d2:ultra-worldwide:1400:walden"
+  ],
+  "firstSeen": "2013-03-16",
+  "lastSeen": "2013-03-16",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "waldhaus",
   "name": "Waldhaus",
   "aliases": [],
@@ -456618,7 +457767,8 @@
   "billings": [
    "ultra-miami-2026:ul113",
    "escape-halloween-2011:d1:mad-hatter-s-hospital:1845:wally-lopez",
-   "tomorrowland-2010:d1:versuz-invites-martin-solveig-and-friends:1900:wally-lopez"
+   "tomorrowland-2010:d1:versuz-invites-martin-solveig-and-friends:1900:wally-lopez",
+   "ultra-miami-2013:d6:umf-radio:1830:wally-lopez"
   ],
   "firstSeen": "2010-07-24",
   "lastSeen": "2026-03-28",
@@ -458823,9 +459973,10 @@
   "projects": [],
   "billings": [
    "lollapalooza-brasil-2013:d3:perry-s:1245:wehbba",
-   "tomorrowland-brasil-2015:d3:awakenings:1330:wehbba"
+   "tomorrowland-brasil-2015:d3:awakenings:1330:wehbba",
+   "ultra-miami-2013:d6:umf-radio:1330:wehbba"
   ],
-  "firstSeen": "2013-03-31",
+  "firstSeen": "2013-03-24",
   "lastSeen": "2015-05-03",
   "photo": null,
   "links": []
@@ -460401,15 +461552,18 @@
  {
   "key": "whitenoize",
   "name": "WhiteNoize",
-  "aliases": [],
+  "aliases": [
+   "Whitenoize"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "outside-lands-2013:d3:the-dome-by-heineken:1500:whitenoize",
+   "ultra-miami-2013:d2:live-stage:1200:whitenoize",
    "ultra-miami-2014:d2:stage-7:2000:whitenoize"
   ],
-  "firstSeen": "2013-08-11",
+  "firstSeen": "2013-03-16",
   "lastSeen": "2014-03-29",
   "photo": null,
   "links": []
@@ -463078,9 +464232,10 @@
    "electric-forest-2017:d7:forest-stage:0030:wolf-lamb",
    "iii-points-2015:d3:sector-3:2200:wolf-lamb",
    "lightning-in-a-bottle-2015:d4:the-woogie:1600:wolf-lamb",
-   "outside-lands-2015:d1:the-house-by-heineken:1630:wolf-lamb-vs-soul-clap"
+   "outside-lands-2015:d1:the-house-by-heineken:1630:wolf-lamb-vs-soul-clap",
+   "ultra-miami-2013:d3:bayfront-stage:1330:wolf-lamb-vs-soul-clap"
   ],
-  "firstSeen": "2015-05-24",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2017-07-01",
   "photo": null,
   "links": []
@@ -463155,7 +464310,9 @@
    "tomorrowland-2010:d2:forma-t:2100:wolfgang-gartner",
    "tomorrowland-2011:d3:mainstage:1600:wolfgang-gartner",
    "ultra-miami-2010:d1:main-stage:2200:wolfgang-gartner",
-   "ultra-miami-2012:d1:midpark-arena:2310:wolfgang-gartner"
+   "ultra-miami-2012:d1:midpark-arena:2310:wolfgang-gartner",
+   "ultra-miami-2013:d3:main-stage:1645:wolfgang-gartner",
+   "ultra-miami-2013:d6:ultra-worldwide:2200:wolfgang-gartner"
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2019-04-20",
@@ -464787,6 +465944,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul103",
+   "ultra-miami-2013:d3:eco-village:2200:wyzzard",
    "ultra-miami-2015:d3:the-oasis:1400:wyzzard",
    "ultra-miami-2016:d3:oasis:1400:wyzzard",
    "ultra-miami-2017:d3:oasis:2100:wyzzard",
@@ -464797,7 +465955,7 @@
    "ultra-miami-2024:d1:oasis:1900:wyzzard",
    "ultra-miami-2025:d3:oasis:1615:x-con-b2b-wyzzard"
   ],
-  "firstSeen": "2015-03-29",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2026-03-28",
   "photo": null,
   "links": []
@@ -466056,6 +467214,21 @@
   "links": []
  },
  {
+  "key": "y100",
+  "name": "Y100",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d3:no-set-time-found:billed:y100"
+  ],
+  "firstSeen": "2013-03-17",
+  "lastSeen": "2013-03-17",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ya-boy-tev",
   "name": "YA BOY TEV",
   "aliases": [],
@@ -467162,7 +468335,9 @@
    "lollapalooza-2016:d1:lakeshore:1530:yeasayer",
    "outside-lands-2013:d1:twin-peaks:1900:yeasayer",
    "primavera-sound-2010:d2:vice:0230:yeasayer",
-   "sziget-2010:d7:a38-wan2-stage:2150:yeasayer-usa"
+   "sziget-2010:d7:a38-wan2-stage:2150:yeasayer-usa",
+   "ultra-miami-2013:d2:live-stage:1900:yeasayer",
+   "ultra-miami-2013:d5:live-stage:1850:yeasayer"
   ],
   "firstSeen": "2010-04-16",
   "lastSeen": "2016-07-28",
@@ -468342,9 +469517,10 @@
   "billings": [
    "edc-las-vegas-2019:d2:stereobloom:0030:yolanda-be-cool",
    "edc-las-vegas-2022:d3:cosmic-meadow:1900:yolanda-be-cool",
-   "edc-las-vegas-2022:d3:allegiant-rave-hangar:0000:yolanda-be-cool"
+   "edc-las-vegas-2022:d3:allegiant-rave-hangar:0000:yolanda-be-cool",
+   "ultra-miami-2013:d3:eco-village:1800:yolanda-be-cool"
   ],
-  "firstSeen": "2019-05-18",
+  "firstSeen": "2013-03-17",
   "lastSeen": "2022-05-22",
   "photo": null,
   "links": []
@@ -469254,6 +470430,7 @@
    "ultra-europe-2015:d2:megastructure:2200:yousef",
    "ultra-miami-2010:d2:carl-cox-and-friends:1300:yousef",
    "ultra-miami-2012:d2:carl-cox-and-friends:1400:yousef",
+   "ultra-miami-2013:d4:no-set-time-found:billed:yousef",
    "ultra-miami-2015:d2:carl-cox:1300:yousef",
    "ultra-miami-2019:d1:reflector:1400:yousef"
   ],
@@ -471503,6 +472680,8 @@
    "ultra-europe-2015:d2:main-stage:2340:zedd",
    "ultra-europe-2023:d1:ultra-mainstage:0210:zedd",
    "ultra-miami-2012:d2:main-stage:1325:zedd",
+   "ultra-miami-2013:d3:main-stage:1845:zedd",
+   "ultra-miami-2013:d6:ultra-worldwide:1600:zedd",
    "ultra-miami-2014:d1:main-stage:1910:zedd",
    "ultra-miami-2016:d3:ultra-main-stage:2030:zedd",
    "ultra-miami-2017:d3:ultra-main-stage:1950:zedd",
@@ -471595,6 +472774,7 @@
    "tomorrowland-2014:d4:mad-decent:1930:zeds-dead",
    "tomorrowland-2019:d1:rose-garden:2330:zeds-dead",
    "ultra-miami-2012:d2:midpark-arena:1600:zeds-dead",
+   "ultra-miami-2013:d3:ultra-worldwide:2200:zeds-dead",
    "ultra-miami-2015:d1:ultra-worldwide:2300:zeds-dead",
    "ultra-miami-2019:d3:worldwide-stage:0030:zeds-dead",
    "ultra-miami-2022:d3:worldwide-stage:2100:zeds-dead",
@@ -471617,6 +472797,21 @@
   ],
   "firstSeen": "2023-05-27",
   "lastSeen": "2023-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "zedz-dead",
+  "name": "Zedz Dead",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2013:d5:ultra-worldwide:1900:zedz-dead"
+  ],
+  "firstSeen": "2013-03-23",
+  "lastSeen": "2013-03-23",
   "photo": null,
   "links": []
  },

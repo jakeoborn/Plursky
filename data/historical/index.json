@@ -5244,7 +5244,7 @@
    "top": [
     "Zedd",
     "Marco Carola",
-    "Maceo Plex"
+    "Nina Kraviz"
    ]
   },
   {
@@ -15131,8 +15131,8 @@
    },
    "top": [
     "Vintage Culture",
-    "Maceo Plex",
-    "Charlotte de Witte"
+    "Charlotte de Witte",
+    "Maceo Plex"
    ]
   },
   {
@@ -25428,8 +25428,8 @@
    },
    "top": [
     "Charlotte de Witte",
-    "Boys Noize",
-    "Dom Dolla"
+    "Dom Dolla",
+    "Boys Noize"
    ]
   },
   {
@@ -31585,10 +31585,10 @@
    "name": "Ultra Miami 2013",
    "year": 2013,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "miaminewtimes.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -31624,14 +31624,15 @@
     }
    ],
    "counts": {
-    "stages": 9,
-    "artists": 300,
-    "sets": 0
+    "stages": 7,
+    "artists": 310,
+    "sets": 383,
+    "billedOnly": 13
    },
    "top": [
-    "Deadmau5",
-    "Zedd",
-    "Pretty Lights"
+    "Armin Van Buuren",
+    "Steve Aoki",
+    "Tiesto"
    ]
   },
   {

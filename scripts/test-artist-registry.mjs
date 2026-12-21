@@ -321,6 +321,8 @@ const out = build();
     'edc-las-vegas-2019:d1:quantumvalley:0300:gentech-mark-sherry-and-scot-project',
     'edc-las-vegas-2019:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption',
     'edc-las-vegas-2021:d3:basspod:1900:fury-mc-dino',
+    // Fan timetable row (Clashfinder ultra13, Ultra Miami 2013): the same printing as the ruled "Wolf + Lamb vs. Soul Clap".
+    'ultra-miami-2013:d3:bayfront-stage:1330:wolf-lamb-vs-soul-clap',
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));
