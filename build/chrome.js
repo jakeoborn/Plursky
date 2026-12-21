@@ -515,7 +515,7 @@ function _artistImageShowable(rec, now = Date.now()) {
 }
 function getPermanentArtistImage(name) {
   var rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
-  if (!rec || !["commons", "press-kit"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
   return rec;
 }
 function getArtistImage(name, now = Date.now()) {
@@ -3207,6 +3207,7 @@ function FestivalThumb({
   }, year)));
 }
 function photoLicenseLabel(id) {
+  if (id === "Official-Publication") return "Official photo";
   return String(id || "").replace(/^CC-/, "CC ").replace(/-(\d)/, " $1").replace(/-DE$/, " DE").replace(/^(Public|Press)-/, "$1 ");
 }
 var _photoCreditLink = {

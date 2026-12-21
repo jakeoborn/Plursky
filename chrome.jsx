@@ -407,7 +407,7 @@ function _artistImageShowable(rec, now = Date.now()) {
 // promote an arbitrary URL to permanent artwork.
 function getPermanentArtistImage(name) {
   const rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
-  if (!rec || !["commons", "press-kit"].includes(rec.source) ||
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
   return rec;
@@ -2479,12 +2479,14 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   );
 }
 // ── Photo credits (one path for every licensed photo) ──
-// A Commons or press-kit photo is shown with its credit: the author linked to
-// the source page, the licence linked to its deed, and what was changed.
+// A Commons, press-kit or official photo is shown with its credit: the author
+// linked to the source page, the licence linked to its deed (for an official
+// publication, the publishing page itself), and what was changed.
 // Artist heroes, onboarding portraits and festival art all call this, so the
 // credit reads the same everywhere. Share cards export plain (no credit line).
 // "CC-BY-SA-3.0" → "CC BY-SA 3.0": the ledger's SPDX-style id, as printed.
 function photoLicenseLabel(id) {
+  if (id === "Official-Publication") return "Official photo";
   return String(id || "").replace(/^CC-/, "CC ").replace(/-(\d)/, " $1").replace(/-DE$/, " DE").replace(/^(Public|Press)-/, "$1 ");
 }
 const _photoCreditLink = { color: "inherit", textDecoration: "underline", textUnderlineOffset: 2 };

@@ -8,7 +8,7 @@ import '../../data/artist-key.js';
 const { artistKey } = globalThis.PlurskyArtistKey;
 // CC-BY-SA-3.0-DE (the German port of 3.0) admitted 2026-10-12 by Jake's delegated f13 ruling
 // (Chuckie, Electric Love 2013 portraits); the credit names the port.
-const licenses = new Set(['CC0-1.0', 'Public-Domain', 'CC-BY-4.0', 'CC-BY-3.0', 'CC-BY-2.0', 'CC-BY-SA-4.0', 'CC-BY-SA-3.0', 'CC-BY-SA-3.0-DE', 'CC-BY-SA-2.0', 'Press-Grant']);
+const licenses = new Set(['CC0-1.0', 'Public-Domain', 'CC-BY-4.0', 'CC-BY-3.0', 'CC-BY-2.0', 'CC-BY-SA-4.0', 'CC-BY-SA-3.0', 'CC-BY-SA-3.0-DE', 'CC-BY-SA-2.0', 'Press-Grant', 'Official-Publication']);
 const cleanText = v => typeof v === 'string' && !!v.trim() && !/[<>\u0000-\u001f]/.test(v);
 const https = v => { try { return new URL(v).protocol === 'https:'; } catch { return false; } };
 // A press grant is either published on the granting party's press page (preferred: the page is
@@ -30,17 +30,44 @@ function validateGrant(rec, fail) {
   if (!Number.isFinite(day) || day > Date.parse(rec.reviewedAt)) fail('email grant date required, on or before review');
   if (!/^[a-f0-9]{64}$/.test(rec.grantEvidenceSha256 || '')) fail('email grant needs the archived message hash');
 }
+// An official publication (Dec 20 2026 kickoff, item 2): a photo the artist,
+// their label or their management published on their own page, recorded per
+// photo: who published it and in what role, the page, the exact original
+// asset, when it was read, and what it is shown as. NOT a promoter, a booking
+// agency, a general publisher, a platform avatar, a repost or a bare image
+// URL: the role is a closed list, platforms are refused by host, and the
+// page must be a page, not the image itself. Display only: allowExport stays
+// false (checked for every source below).
+const OFFICIAL_ROLES = new Set(['artist', 'label', 'management']);
+const PLATFORM_HOST = /(^|\.)(instagram\.com|cdninstagram\.com|facebook\.com|fbcdn\.net|threads\.net|tiktok\.com|twitter\.com|x\.com|twimg\.com|soundcloud\.com|sndcdn\.com|spotify\.com|scdn\.co|link\.me|linktr\.ee|youtube\.com|youtu\.be|ytimg\.com|bandcamp\.com|bcbits\.com|mixcloud\.com|beatport\.com|music\.apple\.com|mzstatic\.com|reddit\.com|redd\.it|pinterest\.com|dropbox\.com|drive\.google\.com|googleusercontent\.com)$/i;
+const GRANT_FIELDS = ['grantType', 'grantUrl', 'grantText', 'grantFrom', 'grantDate', 'grantEvidenceSha256'];
+function validateOfficial(rec, fail) {
+  if (rec.license !== 'Official-Publication') fail('official source needs the Official-Publication license id');
+  if (!OFFICIAL_ROLES.has(rec.publisherRole)) fail('official publisher must be the artist, their label or their management');
+  if (!noAddress(rec.publisher) || rec.publisher.length > 80) fail('official publisher name required');
+  if (!https(rec.assetUrl)) fail('official source needs the exact original asset URL');
+  const page = new URL(rec.sourceUrl), img = new URL(rec.assetUrl);
+  if (img.href === page.href) fail('a bare image URL is not a publishing page');
+  if (PLATFORM_HOST.test(page.hostname) || PLATFORM_HOST.test(img.hostname)) fail('platform content is not an official publication');
+  if (rec.licenseUrl !== rec.sourceUrl) fail('the publishing page is the receipt: licenseUrl must equal sourceUrl');
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(rec.retrievedAt || '') && Date.parse(rec.retrievedAt + 'T00:00:00Z');
+  if (!Number.isFinite(day) || day > Date.parse(rec.reviewedAt)) fail('retrieval date required, on or before review');
+  if (rec.displayUse !== 'artist-portrait') fail('display use must be artist-portrait');
+  if (GRANT_FIELDS.some(k => rec[k] !== undefined)) fail('an official publication is not a press grant');
+}
 export function validatePhoto(rec, root) {
   const fail = reason => { throw new Error(`Artist photo: ${reason}`); };
   if (!rec || !cleanText(rec.artist) || !cleanText(rec.author)) fail('artist/author required');
   // The credit prints on one line under the hero; 32 characters fits 320px with margin.
   if (rec.author.length > 32) fail('author credit longer than 32 characters');
-  if (!['commons', 'press-kit'].includes(rec.source)) fail('source not permitted');
+  if (!['commons', 'press-kit', 'official'].includes(rec.source)) fail('source not permitted');
   if (!licenses.has(rec.license) || !https(rec.licenseUrl) || !https(rec.sourceUrl)) fail('license/source evidence required');
   if (!cleanText(rec.reviewedBy) || !/^\d{4}-\d{2}-\d{2}T/.test(rec.reviewedAt || '') || !Number.isFinite(Date.parse(rec.reviewedAt))) fail('review receipt required');
   if (rec.source === 'commons' && new URL(rec.sourceUrl).hostname !== 'commons.wikimedia.org') fail('Commons source mismatch');
   if (rec.source === 'commons' && rec.license === 'Press-Grant') fail('Commons license mismatch');
   if (rec.source === 'press-kit') validateGrant(rec, fail);
+  if (rec.source === 'official') validateOfficial(rec, fail);
+  else if (rec.license === 'Official-Publication' || rec.publisherRole !== undefined) fail('only an official source carries an official publication');
   if (rec.source === 'press-kit' && /instagram\.com|spotify\.com/.test(new URL(rec.sourceUrl).hostname)) fail('platform content is not a press grant');
   if (rec.allowExport !== false) fail('exports remain separately gated');
   if (!/^artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.asset || '')) fail('local asset required');

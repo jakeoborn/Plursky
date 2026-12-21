@@ -1783,7 +1783,7 @@ function ArtistScreen({
       right: 18,
       zIndex: 3
     }
-  }, heroNameInner(true))), heroCacheRec && ["commons", "press-kit"].includes(heroCacheRec.source) && React.createElement(PhotoCredit, {
+  }, heroNameInner(true))), heroCacheRec && ["commons", "press-kit", "official"].includes(heroCacheRec.source) && React.createElement(PhotoCredit, {
     "data-artist-photo-credit": "1",
     style: {
       padding: "8px 18px 0",
