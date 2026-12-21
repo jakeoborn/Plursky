@@ -317,6 +317,8 @@ const out = build();
     'ultra-miami-2022:d2:live-stage:2300:kshmr-the-live-experience',
     // A fan timetable's row (Clashfinder, coachella-2019): it has no first-party page of its own.
     'coachella-2019:d5:do-lab:1830:escapade-walker-and-royce-ardalan',
+    // An unofficial set-times page's row (festivaldust.com, Lights All Night 2023): no first-party page of its own.
+    'lights-all-night-2023:d1:the-lonestar:2330:sultan-shepard',
     // Fan timetable rows (Clashfinder, EDC Las Vegas 2019 and 2021).
     'edc-las-vegas-2019:d1:quantumvalley:0300:gentech-mark-sherry-and-scot-project',
     'edc-las-vegas-2019:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption',
