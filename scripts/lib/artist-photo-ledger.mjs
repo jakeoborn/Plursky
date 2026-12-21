@@ -40,18 +40,38 @@ function validateGrant(rec, fail) {
 // false (checked for every source below).
 // Instinct's rulings, Dec 20: the publishing page is NOT a license grant, so an
 // official row carries no license or licenseUrl at all; a label or management
-// role needs the page's own words showing that relationship (roleEvidence:
+// role needs the page's own words showing that relationship (roleEvidence,
+// below:
 // "a company that also books qualifies only where the source shows it manages
 // that artist"); the credit names the photographer when the source does, and
 // otherwise names the publisher as the SOURCE, never as the photographer.
 const OFFICIAL_ROLES = new Set(['artist', 'label', 'management']);
 const PLATFORM_HOST = /(^|\.)(instagram\.com|cdninstagram\.com|facebook\.com|fbcdn\.net|threads\.net|tiktok\.com|twitter\.com|x\.com|twimg\.com|soundcloud\.com|sndcdn\.com|spotify\.com|scdn\.co|link\.me|linktr\.ee|youtube\.com|youtu\.be|ytimg\.com|bandcamp\.com|bcbits\.com|mixcloud\.com|beatport\.com|music\.apple\.com|mzstatic\.com|reddit\.com|redd\.it|pinterest\.com|dropbox\.com|drive\.google\.com|googleusercontent\.com)$/i;
 const GRANT_FIELDS = ['grantType', 'grantUrl', 'grantText', 'grantFrom', 'grantDate', 'grantEvidenceSha256'];
+// Instinct, Dec 20 (2nd ruling): a FIRST-PARTY page proves a label or management
+// role when it labels a roster as the company's managed artists / the label's
+// own artists and places this artist in it, or (label) a release page names
+// the artist and identifies the label on that release. Review records the
+// three together: { url, label, entry }. A generic roster, an isolated
+// heading ("Management"), the company's own name, or a booking listing is not
+// enough. None of this proves reuse rights; it only proves who published.
+const ROLE_WORD = { management: /\bmanag(e|ed|es|ement|er|ers|ing)\b/i, label: /\b(label|records|recordings|released?|releases|imprint)\b/i };
+const squash = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9$]/g, '');
+const host = u => new URL(u).hostname.replace(/^www\./, '');
+function validateRoleEvidence(rec, fail) {
+  const ev = rec.roleEvidence, bad = why => fail('role evidence: ' + why);
+  if (!ev || typeof ev !== 'object') bad("a label or management role needs the page's own words showing it ({ url, label, entry })");
+  if (!https(ev.url) || host(ev.url) !== host(rec.sourceUrl)) bad('the url must be a first-party page, on the publishing site');
+  if (!noAddress(ev.label) || !noAddress(ev.entry)) bad('label and entry are quoted text');
+  const own = ev.label.replace(new RegExp(rec.publisher.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), ' ');
+  if (!ROLE_WORD[rec.publisherRole].test(own)) bad('the label must say the role in its own words, not only in the company name');
+  if (own.trim().split(/\s+/).length < 2) bad('an isolated heading is not a roster label');
+  if (!squash(ev.entry).includes(squash(rec.artist))) bad('the entry must name the artist');
+}
 function validateOfficial(rec, fail) {
   if (rec.license !== undefined || rec.licenseUrl !== undefined) fail('an official publication carries no license: the page is not a grant');
   if (!OFFICIAL_ROLES.has(rec.publisherRole)) fail('official publisher must be the artist, their label or their management');
   if (!noAddress(rec.publisher) || rec.publisher.length > 32) fail('official publisher name required (32 characters, the credit line)');
-  if (rec.publisherRole !== 'artist' && !noAddress(rec.roleEvidence)) fail("a label or management role needs the page's own words showing it");
   if (rec.photographer !== undefined && !noAddress(rec.photographer)) fail('photographer, when named, is a name');
   if (rec.author !== (rec.photographer ?? rec.publisher)) fail('credit: the named photographer, else the publisher (shown as the source)');
   if (!https(rec.assetUrl)) fail('official source needs the exact original asset URL');
@@ -62,6 +82,9 @@ function validateOfficial(rec, fail) {
   if (!Number.isFinite(day) || day > Date.parse(rec.reviewedAt)) fail('retrieval date required, on or before review');
   if (rec.displayUse !== 'artist-portrait') fail('display use must be artist-portrait');
   if (GRANT_FIELDS.some(k => rec[k] !== undefined)) fail('an official publication is not a press grant');
+  // Last, so a platform page or a bare URL is refused for that reason first.
+  if (rec.publisherRole !== 'artist') validateRoleEvidence(rec, fail);
+  else if (rec.roleEvidence !== undefined) fail("role evidence: the artist's own site needs none");
 }
 export function validatePhoto(rec, root) {
   const fail = reason => { throw new Error(`Artist photo: ${reason}`); };

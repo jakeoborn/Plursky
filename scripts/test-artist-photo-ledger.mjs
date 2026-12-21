@@ -43,19 +43,34 @@ try {
   // names its reason, so a row cannot pass or fail for the wrong one.
   const {license:_l, licenseUrl:_lu, ...unlicensed} = row;
   const official = {...unlicensed, source:'official', author:'Red Light Management',
-    publisher:'Red Light Management', publisherRole:'management', roleEvidence:'Artists we manage: Test Artist',
+    publisher:'Red Light Management', publisherRole:'management', roleEvidence:{url:'https://management.example/artists/', label:'Artists we manage', entry:'Test Artist'},
     sourceUrl:'https://management.example/artists/test-artist/',
     assetUrl:'https://cdn.management.example/test-artist-press-2026.jpg', retrievedAt:'2026-12-19', displayUse:'artist-portrait', reviewedAt:'2026-12-20T12:00:00-06:00'};
   ok(!!validateLedger([official],root), 'official publication by management passes, publisher credited as the source');
-  ok(!!validateLedger([{...official,publisherRole:'label',roleEvidence:'Test Artist — signed to Fixture Records'}],root), 'by the label passes');
+  ok(!!validateLedger([{...official,publisherRole:'label',roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Test Artist'}}],root), 'by the label, from a first-party release page, passes');
+  ok(!!validateLedger([{...official,roleEvidence:{...official.roleEvidence, url:'https://www.management.example/roster'}}],root), 'www. is the same first-party site');
   { const {roleEvidence, ...own} = official; ok(!!validateLedger([{...own,publisherRole:'artist',publisher:'Test Artist',author:'Test Artist'}],root), "on the artist's own site passes, no role evidence needed"); }
   ok(!!validateLedger([{...official,photographer:'Jane Doe',author:'Jane Doe'}],root), 'a named photographer is the credit');
   const refuse = (patch, why, base = official) => { assert.throws(() => validateLedger([{...base,...patch}], root), why, JSON.stringify(patch)); checks++; };
   // unacceptable source categories, and a booking page relabelled as management
   for (const role of ['agency','booking-agency','promoter','publisher','platform','repost','fan', undefined, '']) refuse({publisherRole:role}, /artist, their label or their management/);
   refuse({roleEvidence:undefined}, /page's own words/);
-  refuse({roleEvidence:''}, /page's own words/);
+  refuse({roleEvidence:'Artists we manage: Test Artist'}, /page's own words/);   // free text is not the three fields
   refuse({roleEvidence:undefined, publisherRole:'label'}, /page's own words/);
+  const ev = patch => ({roleEvidence:{...official.roleEvidence, ...patch}});
+  refuse(ev({url:'https://other.example/artists/'}), /first-party page/);
+  refuse(ev({url:'http://management.example/artists/'}), /first-party page/);
+  refuse(ev({url:undefined}), /first-party page/);
+  refuse(ev({label:'Management'}), /isolated heading/);                     // a bare heading
+  refuse(ev({label:'Red Light Management', }), /own words, not only in the company name/, {...official, publisher:'Red Light Management'});
+  refuse(ev({label:'Our roster'}), /own words/);                             // a generic roster
+  refuse(ev({label:'Booking enquiries'}), /own words/);                      // a booking listing
+  refuse(ev({label:''}), /quoted text/);
+  refuse(ev({entry:'Another Artist'}), /name the artist/);
+  refuse(ev({entry:''}), /quoted text/);
+  refuse(ev({label:'Artists we manage — contact press@management.example'}), /quoted text/);
+  refuse({publisherRole:'label'}, /own words/);                              // a management label does not prove a label role
+  { const {roleEvidence, ...own} = official; refuse({publisherRole:'artist', publisher:'Test Artist', author:'Test Artist', roleEvidence}, /needs none/, own); }
   // the page is not a licence grant
   refuse({license:'Press-Grant'}, /carries no license/);
   refuse({license:'CC-BY-4.0', licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}, /carries no license/);
@@ -86,7 +101,7 @@ try {
   // the other sources keep their behaviour and cannot borrow this one's fields
   for (const k of ['publisher','publisherRole','roleEvidence','photographer','assetUrl','displayUse']) refuse({[k]:official[k] ?? 'x'}, /only an official source/, row);
   refuse({publisherRole:'management'}, /only an official source/, press);
-  ok(!!validateLedger([row, {...press, artist:'Press Artist'}, {...official, artist:'Official Artist'}], root), 'Commons, press-kit and official rows coexist');
+  ok(!!validateLedger([row, {...press, artist:'Press Artist'}, {...official, artist:'Official Artist', roleEvidence:{...official.roleEvidence, entry:'Official Artist'}}], root), 'Commons, press-kit and official rows coexist');
   console.log(`Artist photo ledger: ${checks} checks passed`);
 } finally { rmSync(root,{recursive:true,force:true}); }
 // Test the actual runtime resolver, not a duplicated implementation.
