@@ -128,6 +128,14 @@ for (const page of [
   // a band or venue called Icon, and a file name that mentions a logo mid-way
   pg('Icon Club stage 2019.jpg', [], ['Icon (band)', 'Iconic venues']),
   pg('Skrillex in front of the logo at EDC 2019.jpg', [], ['Skrillex']),
+  // Instinct's second #784 review: a short sentence ENDING in "logo" is still a sentence (exact text)
+  pg('Act one.jpg', [], [], { description: 'DJ behind the festival logo' }),
+  pg('Act two.jpg', [], [], { description: 'Artist beside the venue logo.' }),
+  pg('DJ behind the festival logo.jpg', [], [], { description: 'Live at the main stage' }),
+  pg('Skrillex under the festival logo 2019.jpg', [], [], { description: 'Live at the main stage' }),
+  // the same class through the LEADING form
+  pg('Act three.jpg', [], [], { description: 'The logo above the stage as Skrillex plays' }),
+  pg('Logo projected behind the DJ during the set.jpg', [], [], { description: 'Live at the main stage' }),
 ]) eq(commonsFlag(page), null, `clean (mentions, not is): ${page.title}`);
 
 // Credits: text only, never cut mid-name, never longer than 32.

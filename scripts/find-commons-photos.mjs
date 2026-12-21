@@ -141,22 +141,49 @@ const FLAG_CATEGORIES = [
 const LABEL = '(logo|logotype|wordmark|app icon|favicon)';
 // A file name that IS a label: starts "Logo …" or ends "… Logo" (a trailing
 // date or number allowed: "Binary Finary Logo 2013-11-13 09-10").
-const NOT_PORTRAIT_TITLE = new RegExp(`^\\s*(the\\s+)?(official\\s+)?${LABEL}\\b|\\b${LABEL}([\\s_-]*[\\d.:-]+)*\\s*$`, 'i');
+const LEADING_LABEL = new RegExp(`^\\s*(the\\s+)?(official\\s+)?${LABEL}\\b`, 'i');
+const TERMINAL_LABEL = new RegExp(`^(.*?)\\b${LABEL}([\\s_-]*[\\d.:-]+)*\\s*\\.?\\s*$`, 'i');
+// A terminal "… logo" is a label only when what precedes it is a NAME, not a
+// sentence: "Binary Finary Logo 2013-11-13" yes; "DJ behind the festival logo",
+// "Skrillex under the festival logo 2019", "Artist beside the venue logo." no
+// (Instinct's second #784 review). Any article, preposition or performance
+// verb before the label makes it a sentence about a photo.
+const SENTENCE_WORD = /\b(the|a|an|this|their|his|her|its|behind|under|beneath|below|above|beside|besides|next|near|in|into|inside|front|on|onto|at|over|with|by|before|after|during|from|of|for|to|around|against|across|performing|performs|posing|poses|playing|plays|live|onstage|stage|crowd|dj'?ing|spinning)\b/i;
+function terminalLabel(s, maxWords) {
+  const m = TERMINAL_LABEL.exec(s);
+  if (!m) return false;
+  const prefix = m[1].trim();
+  if (SENTENCE_WORD.test(prefix)) return false;
+  return !maxWords || s.trim().split(/\s+/).length <= maxWords;
+}
+// A leading "Logo …" is a label only when the rest names whose logo it is:
+// "Logo For Montreal Dubstep Duo Adventure Club", "App icon from TopRadio",
+// "Official logo of Some Act". "The logo above the stage as Skrillex plays"
+// is a sentence about a photo.
+const LEADING_OWNER = /^\s*(?:for|of|from)\b/i;
+function leadingLabel(s) {
+  const m = LEADING_LABEL.exec(s);
+  if (!m) return false;
+  let rest = s.slice(m[0].length).trim();
+  if (!rest) return true;
+  if (LEADING_OWNER.test(rest)) rest = rest.replace(LEADING_OWNER, '').trim();
+  return !SENTENCE_WORD.test(rest);
+}
+const NOT_PORTRAIT_TITLE = { test: s => leadingLabel(s) || terminalLabel(s) };
 // A category that is ABOUT logos: "Logos of Montreal", "Logos of musical groups
 // from Canada", "App icons", "Icons of …"; not "Icon (band)", not "Iconic venues".
 const NOT_PORTRAIT_CATEGORY = /^Category:(SVG |PNG )?(Logos|Logotypes|Wordmarks|App icons)\b|^Category:Icons of\b/i;
 // A description that IS a label: leading ("Logo For Montreal Dubstep Duo
 // Adventure Club", "App icon from TopRadio"), or a short label ending in one
 // ("Binary Finary Logo"). "Icon" alone is a compliment, so only "app icon".
-const NOT_PORTRAIT_DESC = new RegExp(`^\\s*(the\\s+)?(official\\s+)?${LABEL}\\b`, 'i');
-const LABEL_ENDING = new RegExp(`\\b${LABEL}\\s*\\.?\\s*$`, 'i');
+const NOT_PORTRAIT_DESC = { test: leadingLabel };
 export function notPortrait(page) {
   if (!page) return null;
   const file = (page.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' ');
   if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title };
   for (const c of page.categories || []) if (NOT_PORTRAIT_CATEGORY.test(c.title)) return { reason: 'commons-not-a-portrait', detail: c.title };
   const d = page.description || '';
-  if (d && (NOT_PORTRAIT_DESC.test(d) || (LABEL_ENDING.test(d) && d.split(/\s+/).length <= 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80) };
+  if (d && (NOT_PORTRAIT_DESC.test(d) || terminalLabel(d, 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80) };
   return null;
 }
 export function commonsFlag(page) {
