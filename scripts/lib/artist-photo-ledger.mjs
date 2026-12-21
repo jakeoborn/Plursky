@@ -70,6 +70,11 @@ const ROLE_PHRASE = {
   management: /\b(managed by|we manage|under (our )?management)\b/i,
   label: /\b(signed (to|with)|released (on|by|via|through|under)|out (now )?(on|via))\b/i,
 };
+// Words a role heading or relationship phrase is made of; anything else in the label
+// names a subject (an act or a company) the claim is about.
+const NEUTRAL_WORD = new Set(('a an the and of our we us is are all current official now out new on by via to with through under from ' +
+  'signed release released releases manage managed manages management manager managers label labels imprint ' +
+  'artist artists roster family client clients catalog catalogue discography').split(' '));
 const ROSTER_NOUN = /\b(artists?|roster|family|clients?|releases?|catalog(ue)?|discography)\b/i;
 // The page itself, never the image: a source page whose path is an image file, or the
 // asset's own address with another query, is the asset (Instinct, #785 review).
@@ -90,8 +95,22 @@ function validateRoleEvidence(rec, fail) {
   // The entry names THIS artist: one of its parts ("Night Drive — Test Artist") is the
   // artist under the app's own key (case, accents and set tags folded), never a longer
   // name that merely contains it ("Contest Artist Collective" is not "Test Artist").
+  // The whole entry first, so a name with its own comma, slash or colon ("AC/DC",
+  // "Tyler, The Creator") matches exactly; then its structured parts (Codex, #785).
+  const key = artistKey(rec.artist);
   const parts = String(ev.entry).split(/\s+[—–-]\s+|\s*[|·•:\/,]\s*/).filter(p => p.trim());
-  if (!parts.some(p => artistKey(p) === artistKey(rec.artist))) bad('the entry must name the artist: the full roster name or its key, not a longer name containing it');
+  if (artistKey(ev.entry) !== key && !parts.some(p => artistKey(p) === key)) bad('the entry must name the artist: the full roster name or its key, not a longer name containing it');
+  // The label's subject (Instinct, #785, Dec 21): a neutral heading ("Artists we manage")
+  // speaks only through its exact roster entry, but a label that names an act binds the
+  // claim to that act. Take out this artist's name, the publisher's own name and the
+  // role and roster words: anything left names somebody else ("We manage Other Artist"
+  // over a "Test Artist" entry), so it is not this artist's evidence and goes to review.
+  const words = x => ` ${String(x).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9$]+/g, ' ').trim()} `;
+  let rest = words(ev.label).replace(words(rec.artist), ' ');
+  const pub = words(rec.publisher).trim().split(' ');
+  for (let k = pub.length; k >= 1; k--) rest = rest.split(` ${pub.slice(0, k).join(' ')} `).join(' ');
+  const other = rest.trim().split(/\s+/).filter(w => w && !NEUTRAL_WORD.has(w));
+  if (other.length) bad(`the label names another subject ("${other.join(' ')}"): a claim about an act must be about this artist`);
 }
 function validateOfficial(rec, fail) {
   if (rec.license !== undefined || rec.licenseUrl !== undefined) fail('an official publication carries no license: the page is not a grant');

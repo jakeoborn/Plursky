@@ -47,7 +47,8 @@ try {
     sourceUrl:'https://management.example/artists/test-artist/',
     assetUrl:'https://cdn.management.example/test-artist-press-2026.jpg', retrievedAt:'2026-12-19', displayUse:'artist-portrait', reviewedAt:'2026-12-20T12:00:00-06:00'};
   ok(!!validateLedger([official],root), 'official publication by management passes, publisher credited as the source');
-  ok(!!validateLedger([{...official,publisherRole:'label',roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Test Artist'}}],root), 'by the label, from a first-party release page, passes');
+  const labelPub = {publisher:'Fixture Records', author:'Fixture Records'};
+  ok(!!validateLedger([{...official,...labelPub,publisherRole:'label',roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Test Artist'}}],root), 'by the label, from a first-party release page, passes');
   ok(!!validateLedger([{...official,roleEvidence:{...official.roleEvidence, url:'https://www.management.example/roster'}}],root), 'www. is the same first-party site');
   { const {roleEvidence, ...own} = official; ok(!!validateLedger([{...own,publisherRole:'artist',publisher:'Test Artist',author:'Test Artist'}],root), "on the artist's own site passes, no role evidence needed"); }
   ok(!!validateLedger([{...official,photographer:'Jane Doe',author:'Jane Doe'}],root), 'a named photographer is the credit');
@@ -71,7 +72,7 @@ try {
   refuse(ev({label:'Records live sets every weekend'}), /own words/, {...official, publisherRole:'label'});
   for (const [role, label] of [['management','Management roster'], ['management','Managed by Red Light'], ['management','Under our management'],
     ['label','Signed to Fixture Records'], ['label','Out now on Fixture'], ['label','Our label family'], ['label','Released via Fixture Records']])
-    ok(!!validateLedger([{...official, publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `role label accepted: ${label}`);
+    ok(!!validateLedger([{...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `role label accepted: ${label}`);
   refuse(ev({label:''}), /quoted text/);
   refuse(ev({entry:'Another Artist'}), /name the artist/);
   refuse(ev({entry:''}), /quoted text/);
@@ -91,6 +92,19 @@ try {
   refuse({publisherRole:'label', roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Contest Artist'}}, /full roster name/);
   for (const entry of ['TEST ARTIST', 'Tëst Artist', 'Test Artist (DJ Set)', 'Night Drive – Test Artist', 'Test Artist · Night Drive'])
     ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, entry}}], root), `the entry names the artist under its key: ${entry}`);
+  // Instinct's #785 recut (Dec 21): the label's subject is bound to this artist.
+  refuse(ev({label:'We manage Other Artist'}), /names another subject/);
+  refuse(ev({label:'Managed by Red Light: Other Artist'}), /names another subject/);
+  refuse(ev({label:'Signed to Other Records'}), /names another subject/, {...official, ...labelPub, publisherRole:'label'});
+  ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Test Artist'}}], root), 'a label naming this artist binds the claim to it');
+  ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'Artists managed by Red Light Management'}}], root), "the publisher's own name is not another subject");
+  // Through the ledger BUILD, not only the validator: the wrong-subject row never reaches the display ledger.
+  assert.throws(() => validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Other Artist', entry:'Test Artist'}}], root), /names another subject/); checks++;
+  // Codex's #785 finding: an exact roster name with its own comma, slash or colon.
+  for (const artist of ['AC/DC', 'Tyler, The Creator', 'Artist: Name'])
+    ok(!!validateLedger([{...official, artist, roleEvidence:{...official.roleEvidence, entry:artist}}], root), `the whole entry matches first: ${artist}`);
+  ok(!!validateLedger([{...official, artist:'Tyler, The Creator', roleEvidence:{...official.roleEvidence, label:'We manage Tyler, The Creator', entry:'Tyler, The Creator'}}], root), 'a named artist with its own comma binds as one name');
+  refuse({artist:'AC/DC', roleEvidence:{...official.roleEvidence, entry:'AC/DC Tribute Band'}}, /full roster name/);
   // 3. Image instead of a source page: the asset, a query variant of it, or any image file.
   refuse({sourceUrl:official.assetUrl + '?w=1200'}, /bare image URL/);
   refuse({sourceUrl:'https://management.example/artists/test-artist.jpg'}, /bare image URL/);
