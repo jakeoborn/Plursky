@@ -18992,5 +18992,35 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15285290",
     "url": "./artist-photos/thundercat.webp"
+  },
+  "conrad-taylor": {
+    "artist": "Conrad Taylor",
+    "author": "Idontgettired",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conrad_Taylor_at_DJ_Job.jpg",
+    "reviewedBy": "Plursky artwork research",
+    "reviewedAt": "2026-12-18T23:29:26+00:00",
+    "allowExport": false,
+    "asset": "artist-photos/conrad-taylor.webp",
+    "sha256": "9a4de1cdaccb2e3b4f2844efc25d647a1712389e95bdc124e07d9fceee3ed114",
+    "changes": "Cropped to bring the face closer, resized and converted to WebP. Display may crop and overlay.",
+    "url": "./artist-photos/conrad-taylor.webp"
+  },
+  "you-uke-yuk1mat-u": {
+    "artist": "YØU$UKE YUK1MAT$U",
+    "author": "Kalai Ramu",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yousuke_Yukimatsu,_2026_(cropped).jpg",
+    "reviewedBy": "Plursky artwork research",
+    "reviewedAt": "2026-12-18T23:29:26+00:00",
+    "allowExport": false,
+    "asset": "artist-photos/you-uke-yuk1mat-u.webp",
+    "sha256": "f727c6dc2ffef7984d0c5e43b719bba10dbbcddf2243ed2a7349729c0533da93",
+    "changes": "Source portrait cropped from the Montreux #04 original on Commons; resized and converted to WebP. Display may crop and overlay.",
+    "url": "./artist-photos/you-uke-yuk1mat-u.webp"
   }
 };
