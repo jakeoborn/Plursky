@@ -3,7 +3,7 @@
 // (scripts/find-commons-photos.mjs), offline. A wrong face is worse than
 // initials, so each rule has a case that must be refused.
 import assert from 'node:assert/strict';
-import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag } from './find-commons-photos.mjs';
+import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, parseArgs } from './find-commons-photos.mjs';
 
 let checks = 0;
 const ok = (v, m) => { checks++; assert.ok(v, m); };
@@ -99,6 +99,90 @@ for (const page of [
   pg('Evan GIIA performing in Montreal (cropped).jpg', ['Information', 'Extracted from', 'Self'], ['CC-BY-SA-4.0', 'Extracted images', 'Files with broken file links', 'Self-published work']),
 ]) eq(commonsFlag(page), null, `clean: ${page.title}`);
 eq(commonsFlag(undefined), null, 'no page read: no claim (the caller skips it as unread)');
+// A mistyped flag must stop the run: "--dry" once fell through to a WRITING recheck.
+checks++; assert.throws(() => parseArgs(['--recheck', '--dry']), /unknown option --dry/, '--dry (for --dry-run) is refused');
+eq(parseArgs(['--recheck', '--dry-run']).dry, true, '--dry-run still parses');
+// Rule 6: a logo or an app icon is not a portrait. The three pages the Nov 11
+// run imported as portraits (live Commons metadata, read Dec 20 2026); each
+// must be refused, and each by a different door.
+for (const [page, why] of [
+  [pg('Adventure Club.jpg', [], ['Logos of Montreal', 'Logos of musical groups from Canada'], { description: 'Logo For Montreal Dubstep Duo Adventure Club' }), 'category + description'],
+  [pg('Binary Finary Logo 2013-11-13 09-10.png', [], ['Logos of musical groups from the United Kingdom'], { description: 'Binary Finary Logo' }), 'file name'],
+  [pg('TopRadio.png', [], ['Disc jockeys from Belgium'], { description: 'App icon from TopRadio' }), 'description only'],
+  [pg('Plain name.jpg', [], ['Logos of musical groups']), 'category only'],
+  [pg('Some Act Logo 2014.png'), 'file name only'],
+  [pg('Logo of Some Act.png'), 'file name starting with the label'],
+  [pg('Some Act app icon.png'), 'file name ending in app icon'],
+  [pg('Plain name.jpg', [], [], { description: 'Official logo of Some Act' }), 'leading label in the description'],
+  [pg('Plain name.jpg', [], ['App icons']), 'App icons category'],
+  [pg('Plain name.jpg', [], [], { description: 'Binary Finary Logo' }), 'description ending in Logo'],
+]) eq(commonsFlag(page)?.reason, 'commons-not-a-portrait', `refused (not a portrait, ${why}): ${page.title}`);
+// …and a photo of the act that merely MENTIONS a logo or icon stays.
+for (const page of [
+  pg('Skrillex at Mothership.jpg', [], ['Skrillex', 'Iconic venues'], { description: 'Skrillex performing in front of the festival logo' }),
+  pg('Act live.jpg', [], ['Musicians from Canada'], { description: 'An icon of Canadian dance music on stage at Osheaga' }),
+  // Instinct's #784 review: a logo mentioned MID-sentence is a photo, not a logo (exact text).
+  pg('DJ at festival.jpg', [], ['Disc jockeys'], { description: 'A photo of the DJ performing below the logo of the festival' }),
+  pg('Artist portrait.jpg', [], ['Musicians'], { description: 'A real artist photo beside a logo for the venue' }),
+  pg('Act wordmark wall.jpg', [], [], { description: 'The duo posing in front of the wordmark from their tour' }),
+  // a band or venue called Icon, and a file name that mentions a logo mid-way
+  pg('Icon Club stage 2019.jpg', [], ['Icon (band)', 'Iconic venues']),
+  pg('Skrillex in front of the logo at EDC 2019.jpg', [], ['Skrillex']),
+  // Instinct's second #784 review: a short sentence ENDING in "logo" is still a sentence (exact text)
+  pg('Act one.jpg', [], [], { description: 'DJ behind the festival logo' }),
+  pg('Act two.jpg', [], [], { description: 'Artist beside the venue logo.' }),
+  pg('DJ behind the festival logo.jpg', [], [], { description: 'Live at the main stage' }),
+  pg('Skrillex under the festival logo 2019.jpg', [], [], { description: 'Live at the main stage' }),
+  // the same class through the LEADING form
+  pg('Act three.jpg', [], [], { description: 'The logo above the stage as Skrillex plays' }),
+  pg('Logo projected behind the DJ during the set.jpg', [], [], { description: 'Live at the main stage' }),
+]) eq(commonsFlag(page), null, `clean (mentions, not is): ${page.title}`);
+
+// --recheck on rows ALREADY in the ledger (Instinct's third #784 review: a word
+// list will not converge). Commons' own status drops a row; a file-name or
+// caption match is review-only and never removes a row or unlinks a file.
+for (const [page] of flagged) eq(recheckAction(commonsFlag(page)), 'drop', `recheck drops on Commons status: ${page.title}`);
+eq(recheckAction(commonsFlag(pg('Plain name.jpg', [], ['Logos of musical groups']))), 'drop', 'recheck drops on Commons\' own Logos category');
+eq(recheckAction(commonsFlag(pg('Binary Finary Logo 2013-11-13 09-10.png'))), 'review', 'recheck only reviews a file-name match');
+eq(recheckAction(commonsFlag(pg('TopRadio.png', [], [], { description: 'App icon from TopRadio' }))), 'review', 'recheck only reviews a caption match');
+eq(recheckAction(null), 'keep', 'recheck keeps a clean row');
+// Mixed signals: Commons' own Logos category wins over either heuristic, so the
+// row drops (the exact case Instinct ran live, and the live Binary Finary page).
+for (const page of [
+  pg('Some Act Logo 2014.png', [], ['Logos of musical groups']),
+  pg('Binary Finary Logo 2013-11-13 09-10.png', [], ['Logos of musical groups from the United Kingdom'], { description: 'Binary Finary Logo' }),
+  pg('Plain name.jpg', [], ['Logos of Montreal'], { description: 'Logo For Montreal Dubstep Duo Adventure Club' }),
+]) {
+  eq(recheckAction(commonsFlag(page)), 'drop', `mixed signal drops on the category: ${page.title}`);
+  const row = { artist: 'Mixed', asset: 'artist-photos/mixed.webp', reviewedBy: 'Commons pipeline: Wikidata match', page };
+  const { dropped } = partitionCommonsRows([row], r => r.page);
+  eq(recheckRemovals([row], dropped).unlink, ['artist-photos/mixed.webp'], `mixed signal is removed end to end: ${page.title}`);
+}
+// The rule's known limits, pinned: these captions and file name (Instinct's,
+// exact) are photos the import heuristic still refuses. That costs a missed
+// photo at import; on an existing row it is review-only, so nothing is removed.
+for (const page of [
+  pg('Act four.jpg', [], ['Disc jockeys'], { description: 'DJ framed through venue logo' }),
+  pg('Act five.jpg', [], ['Disc jockeys'], { description: 'Logo projected while Skrillex mixes' }),
+  pg('DJ framed through venue logo.jpg', [], ['Disc jockeys']),
+]) eq(recheckAction(commonsFlag(page)), 'review', `known limit, review-only on recheck: ${page.title}`);
+// End to end through the recheck's own pass and write-filter: a ledger of a
+// hand-reviewed caption match, a pipeline file-name match, a Commons deletion
+// and a clean row. Only the deletion is removed; both heuristic rows stay.
+{
+  const rows = [
+    { artist: 'Hand', asset: 'artist-photos/hand.webp', reviewedBy: 'Jake', page: pg('Act four.jpg', [], [], { description: 'DJ framed through venue logo' }) },
+    { artist: 'Pipe', asset: 'artist-photos/pipe.webp', reviewedBy: 'Commons pipeline: Wikidata match', page: pg('Pipe Logo 2014.png') },
+    { artist: 'Gone', asset: 'artist-photos/gone.webp', reviewedBy: 'Commons pipeline: Wikidata match', page: pg('R3hab (Cropped).jpg', [], ['Deletion requests October 2026']) },
+    { artist: 'Fine', asset: 'artist-photos/fine.webp', reviewedBy: 'Commons pipeline: Wikidata match', page: pg('Fine live.jpg', [], ['Disc jockeys']) },
+  ];
+  const { dropped, review } = partitionCommonsRows(rows, r => r.page);
+  eq(dropped.map(d => d.artist), ['Gone'], 'recheck drops only the Commons deletion');
+  eq(review.map(d => d.artist), ['Hand', 'Pipe'], 'both heuristic matches are review-only');
+  const out = recheckRemovals(rows, dropped);
+  eq(out.ledger.map(r => r.artist), ['Hand', 'Pipe', 'Fine'], 'the written ledger keeps both heuristic rows');
+  eq(out.unlink, ['artist-photos/gone.webp'], 'only the deleted file is unlinked');
+}
 
 // Credits: text only, never cut mid-name, never longer than 32.
 eq(cleanAuthor('<a href="//commons.wikimedia.org/wiki/User:Jane">Jane Doe</a>'), 'Jane Doe', 'link text');
