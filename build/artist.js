@@ -1783,19 +1783,13 @@ function ArtistScreen({
       right: 18,
       zIndex: 3
     }
-  }, heroNameInner(true))), heroCacheRec && ["commons", "press-kit", "official"].includes(heroCacheRec.source) && React.createElement(PhotoCredit, {
+  }, heroNameInner(true))), heroCacheRec && artistPhotoCredit(heroCacheRec) && React.createElement(PhotoCredit, {
     "data-artist-photo-credit": "1",
     style: {
       padding: "8px 18px 0",
       whiteSpace: "nowrap"
     },
-    credit: {
-      author: heroCacheRec.author,
-      sourceUrl: heroCacheRec.sourceUrl,
-      license: heroCacheRec.license,
-      licenseUrl: heroCacheRec.licenseUrl,
-      changes: "Cropped"
-    }
+    credit: artistPhotoCredit(heroCacheRec)
   }), isB2B && React.createElement("div", {
     style: {
       display: "flex",

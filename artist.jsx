@@ -1485,9 +1485,9 @@ function ArtistScreen({ state, setState }) {
           the same colour. The author links to the source page, the license
           name to its deed; "Cropped" is the change notice. One line at 320:
           the ledger caps author length (scripts/lib/artist-photo-ledger.mjs). */}
-      {heroCacheRec && ["commons", "press-kit", "official"].includes(heroCacheRec.source) && (
+      {heroCacheRec && artistPhotoCredit(heroCacheRec) && (
         <PhotoCredit data-artist-photo-credit="1" style={{ padding: "8px 18px 0", whiteSpace: "nowrap" }}
-          credit={{ author: heroCacheRec.author, sourceUrl: heroCacheRec.sourceUrl, license: heroCacheRec.license, licenseUrl: heroCacheRec.licenseUrl, changes: "Cropped" }} />
+          credit={artistPhotoCredit(heroCacheRec)} />
       )}
 
       {/* B2B artist tabs — one per individual artist */}

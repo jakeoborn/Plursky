@@ -39,42 +39,53 @@ try {
   ]) { assert.throws(() => validateLedger([{...email,...patch}], root)); checks++; }
   { const {grantType, ...asPressPage} = email; assert.throws(() => validateLedger([asPressPage], root)); checks++; }
   // Official publication: the artist, label or management's own page, with
-  // per-photo provenance. Each refusal names its reason, so a row cannot pass
-  // or fail for the wrong one.
-  const official = {...row, source:'official', license:'Official-Publication', author:'Red Light Management',
-    publisher:'Red Light Management', publisherRole:'management',
-    sourceUrl:'https://management.example/artists/test-artist/', licenseUrl:'https://management.example/artists/test-artist/',
+  // per-photo provenance and NO licence (the page is not a grant). Each refusal
+  // names its reason, so a row cannot pass or fail for the wrong one.
+  const {license:_l, licenseUrl:_lu, ...unlicensed} = row;
+  const official = {...unlicensed, source:'official', author:'Red Light Management',
+    publisher:'Red Light Management', publisherRole:'management', roleEvidence:'Artists we manage: Test Artist',
+    sourceUrl:'https://management.example/artists/test-artist/',
     assetUrl:'https://cdn.management.example/test-artist-press-2026.jpg', retrievedAt:'2026-12-19', displayUse:'artist-portrait', reviewedAt:'2026-12-20T12:00:00-06:00'};
-  ok(!!validateLedger([official],root), 'official publication by management passes');
-  ok(!!validateLedger([{...official,publisherRole:'label'}],root), 'by the label passes');
-  ok(!!validateLedger([{...official,publisherRole:'artist'}],root), "on the artist's own site passes");
+  ok(!!validateLedger([official],root), 'official publication by management passes, publisher credited as the source');
+  ok(!!validateLedger([{...official,publisherRole:'label',roleEvidence:'Test Artist — signed to Fixture Records'}],root), 'by the label passes');
+  { const {roleEvidence, ...own} = official; ok(!!validateLedger([{...own,publisherRole:'artist',publisher:'Test Artist',author:'Test Artist'}],root), "on the artist's own site passes, no role evidence needed"); }
+  ok(!!validateLedger([{...official,photographer:'Jane Doe',author:'Jane Doe'}],root), 'a named photographer is the credit');
   const refuse = (patch, why, base = official) => { assert.throws(() => validateLedger([{...base,...patch}], root), why, JSON.stringify(patch)); checks++; };
-  // unacceptable source categories
+  // unacceptable source categories, and a booking page relabelled as management
   for (const role of ['agency','booking-agency','promoter','publisher','platform','repost','fan', undefined, '']) refuse({publisherRole:role}, /artist, their label or their management/);
+  refuse({roleEvidence:undefined}, /page's own words/);
+  refuse({roleEvidence:''}, /page's own words/);
+  refuse({roleEvidence:undefined, publisherRole:'label'}, /page's own words/);
+  // the page is not a licence grant
+  refuse({license:'Press-Grant'}, /carries no license/);
+  refuse({license:'CC-BY-4.0', licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}, /carries no license/);
+  refuse({licenseUrl:official.sourceUrl}, /carries no license/);
+  // credit: photographer when named, else the publisher as the source
+  refuse({author:'Some Photographer'}, /named photographer, else the publisher/);
+  refuse({photographer:'Jane Doe'}, /named photographer, else the publisher/);
+  refuse({photographer:'jane@photo.example', author:'jane@photo.example'}, /photographer, when named/);
+  refuse({publisher:'x'.repeat(33), photographer:'Jane Doe', author:'Jane Doe'}, /32 characters, the credit line/);   // "via <publisher>" prints too
   // bad or missing provenance
   for (const k of ['publisher','assetUrl','retrievedAt','displayUse']) { const {[k]:_, ...gone} = official; assert.throws(() => validateLedger([gone], root), undefined, 'missing '+k); checks++; }
-  refuse({publisher:'press@management.example'}, /publisher name required/);
+  refuse({publisher:'press@management.example', author:'press@management.example'}, /publisher name required/);
   refuse({assetUrl:'http://cdn.management.example/a.jpg'}, /exact original asset URL/);
   refuse({assetUrl:official.sourceUrl}, /bare image URL/);
-  refuse({sourceUrl:'https://www.instagram.com/p/abc/', licenseUrl:'https://www.instagram.com/p/abc/'}, /platform content/);
-  refuse({sourceUrl:'https://soundcloud.com/test-artist', licenseUrl:'https://soundcloud.com/test-artist'}, /platform content/);
-  refuse({sourceUrl:'https://link.me/testartist', licenseUrl:'https://link.me/testartist'}, /platform content/);
+  refuse({sourceUrl:'https://www.instagram.com/p/abc/'}, /platform content/);
+  refuse({sourceUrl:'https://soundcloud.com/test-artist'}, /platform content/);
+  refuse({sourceUrl:'https://link.me/testartist'}, /platform content/);
   refuse({assetUrl:'https://i1.sndcdn.com/avatars-000-t500x500.jpg'}, /platform content/);
   refuse({assetUrl:'https://scontent.cdninstagram.com/v/t51/abc.jpg'}, /platform content/);
-  refuse({licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}, /licenseUrl must equal sourceUrl/);
-  refuse({retrievedAt:'2026-12-21'}, /on or before review/, {...official, reviewedAt:'2026-12-20T12:00:00-06:00'});
+  refuse({sourceUrl:'http://management.example/artists/test-artist/'}, /license\/source evidence/);
+  refuse({retrievedAt:'2026-12-21'}, /on or before review/);
   refuse({retrievedAt:'19/12/2026'}, /retrieval date/);
   refuse({displayUse:'share-card'}, /artist-portrait/);
   refuse({grantText:'Fixture grant'}, /not a press grant/);
-  refuse({license:'Press-Grant'}, /Official-Publication license id/);
-  refuse({license:'CC-BY-4.0'}, /Official-Publication license id/);
   // denied export: display only, whatever the source
   refuse({allowExport:true}, /exports remain separately gated/);
   refuse({allowExport:undefined}, /exports remain separately gated/);
-  // the other sources keep their behaviour and cannot borrow this one's
-  refuse({license:'Official-Publication'}, /only an official source/, row);
-  refuse({publisherRole:'management'}, /only an official source/, row);
-  refuse({license:'Official-Publication'}, /explicit press grant required/, press);
+  // the other sources keep their behaviour and cannot borrow this one's fields
+  for (const k of ['publisher','publisherRole','roleEvidence','photographer','assetUrl','displayUse']) refuse({[k]:official[k] ?? 'x'}, /only an official source/, row);
+  refuse({publisherRole:'management'}, /only an official source/, press);
   ok(!!validateLedger([row, {...press, artist:'Press Artist'}, {...official, artist:'Official Artist'}], root), 'Commons, press-kit and official rows coexist');
   console.log(`Artist photo ledger: ${checks} checks passed`);
 } finally { rmSync(root,{recursive:true,force:true}); }
@@ -97,10 +108,16 @@ assert.equal(sandbox.get('temporary',1000+24*60*60*1000),null);
 assert.equal(sandbox.share('temporary'),null);
 assert.equal(sandbox.get('Unknown Artist'),null);
 // An official row displays (the app's source list matches the ledger's) and is never shareable.
-sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...permanent,source:'official',license:'Official-Publication',licenseUrl:permanent.sourceUrl}};
-assert.equal(sandbox.get('Test Artist').source,'official');
+{ const {license, licenseUrl, ...noLic} = permanent;
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...noLic,source:'official',publisher:'Fixture Records'}};
+assert.equal(sandbox.get('Test Artist').source,'official', 'an official row needs no licence to display');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...noLic,source:'official'}};
+assert.equal(sandbox.get('Test Artist'),null, 'an official row with no publisher does not display');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...permanent,source:'commons',license:undefined}};
+assert.equal(sandbox.get('Test Artist'),null, 'a Commons row still needs its licence');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...noLic,source:'official',publisher:'Fixture Records'}}; }
 assert.equal(sandbox.share('Test Artist'),null);
-sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...permanent,source:'official',allowExport:true}};
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...permanent,source:'official',publisher:'Fixture Records',allowExport:true}};
 assert.equal(sandbox.share('Test Artist').source,'official', 'export stays a ledger decision (the ledger refuses true), not an app one');
 sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':permanent};
 // M3: the photo follows the artist key, not the exact billing string; a
@@ -141,4 +158,33 @@ console.log('Artist photo runtime: 15 checks passed');
   assert.deepEqual(orphans, [], `sw.js precaches portraits with no ledger row: ${orphans.join(', ')}`);
   const pc = ledger.filter(r => !pipeline(r)).length;
   console.log(`Artist photo precache: ${ledger.length} ledger portraits on disk, ${pc} hand-reviewed precached, ${ledger.length - pc} runtime-cached, no orphans`);
+}
+// The credit every artist-photo door shows (artist hero, onboarding/recap card),
+// rendered from the COMPILED app code with a stub createElement: an official
+// row credits its photographer "via" the publisher, or the publisher as the
+// source; it never shows a licence, and Commons rows keep theirs.
+{
+  const built = readFileSync(new URL('../build/chrome.js', import.meta.url), 'utf8');
+  const from = built.indexOf('function photoLicenseLabel('), to = built.indexOf('function festivalPhotoCredits(');
+  assert.ok(from > 0 && to > from, 'credit functions found in build/chrome.js');
+  const h = (type, props, ...kids) => ({ type, props: props || {}, kids: kids.flat() });
+  const text = n => n == null || n === false ? '' : typeof n === 'string' || typeof n === 'number' ? String(n) : typeof n.type === 'function' ? text(n.type({ ...n.props, children: n.kids })) : n.kids.map(text).join('');
+  const links = n => !n || typeof n !== 'object' ? [] : [...(n.type === 'a' ? [n.props.href] : []), ...n.kids.flatMap(links)];
+  const ctx = { React: { createElement: h, Fragment: 'frag' } };
+  runInNewContext(built.slice(from, to) + ';this.credit = artistPhotoCredit; this.PC = PhotoCredit;', ctx);
+  const { license, licenseUrl, ...noLic } = row;
+  const src = { ...noLic, source: 'official', publisher: 'Fixture Records', author: 'Fixture Records', sourceUrl: 'https://label.example/artists/test/' };
+  const asSource = ctx.PC({ credit: ctx.credit(src) });
+  assert.equal(text(asSource), 'Source: Fixture Records · Cropped', 'no photographer: the publisher is the source');
+  assert.deepEqual(links(asSource), [src.sourceUrl], 'one link, to the publishing page, no licence deed');
+  assert.match(asSource.props['aria-label'], /^Photo source: Fixture Records/);
+  const byPhotographer = ctx.PC({ credit: ctx.credit({ ...src, photographer: 'Jane Doe', author: 'Jane Doe' }) });
+  assert.equal(text(byPhotographer), 'Jane Doe · via Fixture Records · Cropped', 'a named photographer is credited via the publisher');
+  assert.equal(ctx.credit({ ...src, publisher: undefined }), null, 'official with no publisher: no credit');
+  const commons = ctx.PC({ credit: ctx.credit(row) });
+  assert.equal(text(commons), 'Fixture Photographer · CC BY 4.0 · Cropped', 'Commons keeps author and licence');
+  assert.deepEqual(links(commons), [row.sourceUrl, row.licenseUrl]);
+  assert.equal(ctx.credit({ ...row, license: undefined }), null, 'Commons without a licence: no credit');
+  assert.equal(ctx.credit({ ...row, source: 'spotify' }), null, 'unreviewed source: no credit');
+  console.log('Artist photo credit: 10 checks passed');
 }

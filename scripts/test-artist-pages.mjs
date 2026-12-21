@@ -63,8 +63,10 @@ function checkPage(k, html) {
   const imgs = html.match(/<img [^>]*>/g) || [];
   const p = PHOTOS[k];
   if (imgs.length) {
-    if (!(p && p.license && p.licenseUrl && p.author)) out.push(`${k}: an image with no licensed ledger row`);
-    else if (!html.includes(`/${p.asset}`) || !text.includes(`Photo: ${p.author}`) || !html.includes(p.licenseUrl)) out.push(`${k}: image without its credit line`);
+    if (!(p && p.author && (p.source === 'official' ? p.publisher : p.license && p.licenseUrl))) out.push(`${k}: an image with no reviewed ledger row`);
+    else if (p.source === 'official'
+      ? !html.includes(`/${p.asset}`) || !html.includes(p.sourceUrl) || !text.includes(p.photographer ? `Photo: ${p.author}, via ${p.publisher}` : `Source: ${p.publisher}`)
+      : !html.includes(`/${p.asset}`) || !text.includes(`Photo: ${p.author}`) || !html.includes(p.licenseUrl)) out.push(`${k}: image without its credit line`);
   } else if (!/class="tile"/.test(html)) out.push(`${k}: neither a photo nor the letter tile`);
   for (const m of html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)) {
     let d; try { d = JSON.parse(m[1]); } catch { out.push(`${k}: JSON-LD does not parse`); continue; }
