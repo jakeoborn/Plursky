@@ -102,13 +102,14 @@ function validateRoleEvidence(rec, fail) {
   if (artistKey(ev.entry) !== key && !parts.some(p => artistKey(p) === key)) bad('the entry must name the artist: the full roster name or its key, not a longer name containing it');
   // The label's subject (Instinct, #785, Dec 21): a neutral heading ("Artists we manage")
   // speaks only through its exact roster entry, but a label that names an act binds the
-  // claim to that act. Take out this artist's name, the publisher's own name and the
+  // claim to that act. Take out this artist's name, the publisher's full name and the
   // role and roster words: anything left names somebody else ("We manage Other Artist"
   // over a "Test Artist" entry), so it is not this artist's evidence and goes to review.
   const words = x => ` ${String(x).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9$]+/g, ' ').trim()} `;
   let rest = words(ev.label).replace(words(rec.artist), ' ');
-  const pub = words(rec.publisher).trim().split(' ');
-  for (let k = pub.length; k >= 1; k--) rest = rest.split(` ${pub.slice(0, k).join(' ')} `).join(' ');
+  // Only the publisher's FULL name stands for the publisher (Instinct, #785): a leading
+  // word ("Red" of "Red Light Management") is not enough to identify it.
+  rest = rest.split(words(rec.publisher)).join(' ');
   const other = rest.trim().split(/\s+/).filter(w => w && !NEUTRAL_WORD.has(w));
   if (other.length) bad(`the label names another subject ("${other.join(' ')}"): a claim about an act must be about this artist`);
 }

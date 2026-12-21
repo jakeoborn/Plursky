@@ -70,8 +70,8 @@ try {
   refuse(ev({label:'Achieved 4 Dance Radio #1s with their original releases.'}), /own words/, {...official, publisherRole:'label'});
   refuse(ev({label:'He managed to sell out every show on the tour'}), /own words/);
   refuse(ev({label:'Records live sets every weekend'}), /own words/, {...official, publisherRole:'label'});
-  for (const [role, label] of [['management','Management roster'], ['management','Managed by Red Light'], ['management','Under our management'],
-    ['label','Signed to Fixture Records'], ['label','Out now on Fixture'], ['label','Our label family'], ['label','Released via Fixture Records']])
+  for (const [role, label] of [['management','Management roster'], ['management','Managed by Red Light Management'], ['management','Under our management'],
+    ['label','Signed to Fixture Records'], ['label','Out now on Fixture Records'], ['label','Our label family'], ['label','Released via Fixture Records']])
     ok(!!validateLedger([{...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `role label accepted: ${label}`);
   refuse(ev({label:''}), /quoted text/);
   refuse(ev({entry:'Another Artist'}), /name the artist/);
@@ -98,6 +98,10 @@ try {
   refuse(ev({label:'Signed to Other Records'}), /names another subject/, {...official, ...labelPub, publisherRole:'label'});
   ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Test Artist'}}], root), 'a label naming this artist binds the claim to it');
   ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'Artists managed by Red Light Management'}}], root), "the publisher's own name is not another subject");
+  // Instinct (#785): only the publisher's full name stands for the publisher.
+  assert.throws(() => validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Red Artist'}}], root), /names another subject/); checks++;
+  refuse(ev({label:'Managed by Red Light'}), /names another subject/);
+  ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'Managed by Red Light Management'}}], root), 'the full publisher name stands for the publisher, through the ledger build');
   // Through the ledger BUILD, not only the validator: the wrong-subject row never reaches the display ledger.
   assert.throws(() => validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Other Artist', entry:'Test Artist'}}], root), /names another subject/); checks++;
   // Codex's #785 finding: an exact roster name with its own comma, slash or colon.
