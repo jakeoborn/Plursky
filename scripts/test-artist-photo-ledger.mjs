@@ -64,7 +64,7 @@ try {
   refuse(ev({label:'Management'}), /isolated heading/);                     // a bare heading
   refuse(ev({label:'Red Light Management', }), /own words, not only in the company name/, {...official, publisher:'Red Light Management'});
   refuse(ev({label:'Our roster'}), /own words/);                             // a generic roster
-  refuse(ev({label:'Booking enquiries'}), /own words/);                      // a booking listing
+  refuse(ev({label:'Booking enquiries'}), /affirmatively/);                      // a booking listing
   // bio lines that merely contain a role-ish word (the first live run, Dec 20)
   refuse(ev({label:'Achieved 4 Dance Radio #1s with their original releases.'}), /own words/, {...official, publisherRole:'label'});
   refuse(ev({label:'He managed to sell out every show on the tour'}), /own words/);
@@ -76,6 +76,26 @@ try {
   refuse(ev({entry:'Another Artist'}), /name the artist/);
   refuse(ev({entry:''}), /quoted text/);
   refuse(ev({label:'Artists we manage — contact press@management.example'}), /quoted text/);
+  // Instinct's #785 review (Dec 21): three things the validator still accepted.
+  // 1. Wrong relationship: a negation or an offer of services is not a relationship.
+  refuse(ev({label:'Booking inquiries only; we do not provide management'}), /affirmatively/);
+  refuse(ev({label:"We don't manage this artist"}), /affirmatively/);
+  refuse(ev({label:'Not under our management'}), /affirmatively/);
+  refuse(ev({label:'We offer label services to independent artists'}), /affirmatively/, {...official, publisherRole:'label'});
+  refuse(ev({label:'Label services'}), /affirmatively/, {...official, publisherRole:'label'});
+  refuse(ev({label:'Management services available'}), /affirmatively/);
+  refuse(ev({label:'Our label team'}), /relationship phrase or a role-specific roster heading/, {...official, publisherRole:'label'});
+  // 2. Wrong artist: a longer roster name that contains the artist's is another act.
+  refuse(ev({entry:'Contest Artist Collective'}), /full roster name/);
+  refuse(ev({entry:'Test Artist Collective'}), /full roster name/);
+  refuse({publisherRole:'label', roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Contest Artist'}}, /full roster name/);
+  for (const entry of ['TEST ARTIST', 'Tëst Artist', 'Test Artist (DJ Set)', 'Night Drive – Test Artist', 'Test Artist · Night Drive'])
+    ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, entry}}], root), `the entry names the artist under its key: ${entry}`);
+  // 3. Image instead of a source page: the asset, a query variant of it, or any image file.
+  refuse({sourceUrl:official.assetUrl + '?w=1200'}, /bare image URL/);
+  refuse({sourceUrl:'https://management.example/artists/test-artist.jpg'}, /bare image URL/);
+  refuse({sourceUrl:'https://management.example/press/Test-Artist-2026.WEBP'}, /bare image URL/);
+  refuse(ev({url:'https://management.example/artists/roster.png'}), /a page, not an image file/);
   refuse({publisherRole:'label'}, /own words/);                              // a management label does not prove a label role
   { const {roleEvidence, ...own} = official; refuse({publisherRole:'artist', publisher:'Test Artist', author:'Test Artist', roleEvidence}, /needs none/, own); }
   // the page is not a licence grant

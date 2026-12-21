@@ -61,17 +61,37 @@ const ROLE_WORD = {
   management: /\b(management|managers?|managed by|manages|we manage|under (our )?management)\b/i,
   label: /\b(labels?|imprint|signed (to|with)|released (on|by|via|through|under)|out (now )?(on|via))\b/i,
 };
-const squash = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9$]/g, '');
+// Instinct, #785 review (Dec 21): the label must state the relationship AFFIRMATIVELY,
+// as a relationship phrase or a role-specific roster heading. A negation ("we do not
+// provide management"), an offer of services ("label services"), a booking or contact
+// line is not a relationship: it is refused here and left for a person to review.
+const NOT_AFFIRMATIVE = /n['’]t\b|\b(not|no|never|none|without|only|services?|offer(s|ed|ing)?|provid(e|es|ed|ing)|inquir(y|ies)|enquir(y|ies)|contact|submit|submissions?|demos?|book|booking|bookings|hire|available)\b/i;
+const ROLE_PHRASE = {
+  management: /\b(managed by|we manage|under (our )?management)\b/i,
+  label: /\b(signed (to|with)|released (on|by|via|through|under)|out (now )?(on|via))\b/i,
+};
+const ROSTER_NOUN = /\b(artists?|roster|family|clients?|releases?|catalog(ue)?|discography)\b/i;
+// The page itself, never the image: a source page whose path is an image file, or the
+// asset's own address with another query, is the asset (Instinct, #785 review).
+const IMAGE_PATH = /\.(jpe?g|png|gif|webp|avif|heic|heif|svg|bmp|tiff?)$/i;
+const sameResource = (a, b) => a.origin === b.origin && a.pathname.replace(/\/+$/, '') === b.pathname.replace(/\/+$/, '');
 const host = u => new URL(u).hostname.replace(/^www\./, '');
 function validateRoleEvidence(rec, fail) {
   const ev = rec.roleEvidence, bad = why => fail('role evidence: ' + why);
   if (!ev || typeof ev !== 'object') bad("a label or management role needs the page's own words showing it ({ url, label, entry })");
   if (!https(ev.url) || host(ev.url) !== host(rec.sourceUrl)) bad('the url must be a first-party page, on the publishing site');
+  if (IMAGE_PATH.test(new URL(ev.url).pathname)) bad('the url must be a page, not an image file');
   if (!noAddress(ev.label) || !noAddress(ev.entry)) bad('label and entry are quoted text');
   const own = ev.label.replace(new RegExp(rec.publisher.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), ' ');
+  if (NOT_AFFIRMATIVE.test(own)) bad('the label must state the relationship affirmatively: a negation, an offer of services or a booking or contact line is left for review');
   if (!ROLE_WORD[rec.publisherRole].test(own)) bad('the label must say the role in its own words, not only in the company name');
   if (own.trim().split(/\s+/).length < 2) bad('an isolated heading is not a roster label');
-  if (!squash(ev.entry).includes(squash(rec.artist))) bad('the entry must name the artist');
+  if (!ROLE_PHRASE[rec.publisherRole].test(own) && !ROSTER_NOUN.test(own)) bad('the label must be a relationship phrase or a role-specific roster heading');
+  // The entry names THIS artist: one of its parts ("Night Drive — Test Artist") is the
+  // artist under the app's own key (case, accents and set tags folded), never a longer
+  // name that merely contains it ("Contest Artist Collective" is not "Test Artist").
+  const parts = String(ev.entry).split(/\s+[—–-]\s+|\s*[|·•:\/,]\s*/).filter(p => p.trim());
+  if (!parts.some(p => artistKey(p) === artistKey(rec.artist))) bad('the entry must name the artist: the full roster name or its key, not a longer name containing it');
 }
 function validateOfficial(rec, fail) {
   if (rec.license !== undefined || rec.licenseUrl !== undefined) fail('an official publication carries no license: the page is not a grant');
@@ -82,6 +102,7 @@ function validateOfficial(rec, fail) {
   if (!https(rec.assetUrl)) fail('official source needs the exact original asset URL');
   const page = new URL(rec.sourceUrl), img = new URL(rec.assetUrl);
   if (img.href === page.href) fail('a bare image URL is not a publishing page');
+  if (sameResource(page, img) || IMAGE_PATH.test(page.pathname)) fail('a bare image URL is not a publishing page: the source must be the page that publishes it');
   if (PLATFORM_HOST.test(page.hostname) || PLATFORM_HOST.test(img.hostname)) fail('platform content is not an official publication');
   const day = /^\d{4}-\d{2}-\d{2}$/.test(rec.retrievedAt || '') && Date.parse(rec.retrievedAt + 'T00:00:00Z');
   if (!Number.isFinite(day) || day > Date.parse(rec.reviewedAt)) fail('retrieval date required, on or before review');
