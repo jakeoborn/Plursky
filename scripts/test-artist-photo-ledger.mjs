@@ -65,6 +65,13 @@ try {
   refuse(ev({label:'Red Light Management', }), /own words, not only in the company name/, {...official, publisher:'Red Light Management'});
   refuse(ev({label:'Our roster'}), /own words/);                             // a generic roster
   refuse(ev({label:'Booking enquiries'}), /own words/);                      // a booking listing
+  // bio lines that merely contain a role-ish word (the first live run, Dec 20)
+  refuse(ev({label:'Achieved 4 Dance Radio #1s with their original releases.'}), /own words/, {...official, publisherRole:'label'});
+  refuse(ev({label:'He managed to sell out every show on the tour'}), /own words/);
+  refuse(ev({label:'Records live sets every weekend'}), /own words/, {...official, publisherRole:'label'});
+  for (const [role, label] of [['management','Management roster'], ['management','Managed by Red Light'], ['management','Under our management'],
+    ['label','Signed to Fixture Records'], ['label','Out now on Fixture'], ['label','Our label family'], ['label','Released via Fixture Records']])
+    ok(!!validateLedger([{...official, publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `role label accepted: ${label}`);
   refuse(ev({label:''}), /quoted text/);
   refuse(ev({entry:'Another Artist'}), /name the artist/);
   refuse(ev({entry:''}), /quoted text/);

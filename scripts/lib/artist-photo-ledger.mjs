@@ -55,7 +55,12 @@ const GRANT_FIELDS = ['grantType', 'grantUrl', 'grantText', 'grantFrom', 'grantD
 // three together: { url, label, entry }. A generic roster, an isolated
 // heading ("Management"), the company's own name, or a booking listing is not
 // enough. None of this proves reuse rights; it only proves who published.
-const ROLE_WORD = { management: /\bmanag(e|ed|es|ement|er|ers|ing)\b/i, label: /\b(label|records|recordings|released?|releases|imprint)\b/i };
+// Relationship PHRASES, not words a bio also uses: "with their original releases" and "managed
+// to sell out" are not a role (the first live extractor run passed Telykast on the former).
+const ROLE_WORD = {
+  management: /\b(management|managers?|managed by|manages|we manage|under (our )?management)\b/i,
+  label: /\b(labels?|imprint|signed (to|with)|released (on|by|via|through|under)|out (now )?(on|via))\b/i,
+};
 const squash = s => String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9$]/g, '');
 const host = u => new URL(u).hostname.replace(/^www\./, '');
 function validateRoleEvidence(rec, fail) {
