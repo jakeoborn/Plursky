@@ -55,27 +55,16 @@ const GRANT_FIELDS = ['grantType', 'grantUrl', 'grantText', 'grantFrom', 'grantD
 // three together: { url, label, entry }. A generic roster, an isolated
 // heading ("Management"), the company's own name, or a booking listing is not
 // enough. None of this proves reuse rights; it only proves who published.
-// Relationship PHRASES, not words a bio also uses: "with their original releases" and "managed
-// to sell out" are not a role (the first live extractor run passed Telykast on the former).
-const ROLE_WORD = {
-  management: /\b(management|managers?|managed by|manages|we manage|under (our )?management)\b/i,
-  label: /\b(labels?|imprint|signed (to|with)|released (on|by|via|through|under)|out (now )?(on|via))\b/i,
+// Instinct, #785 hold (Dec 21): the parser cannot yet tell who manages whom ("Managed by
+// Test Artist" from Red Light Management reads as a management claim), so for this
+// release a role is shown ONLY by a known neutral roster heading over an exact roster
+// entry. Any other wording (a relationship phrase, a negation, a service offer, a bio
+// line, the company's own name, a bare "Management") is refused and goes to review.
+const ROSTER_HEADING = {
+  management: new Set(['artists we manage', 'management roster', 'our management roster', 'management clients', 'our management clients', 'managed artists']),
+  label: new Set(['label roster', 'our label roster', 'label artists', 'our label artists', 'artists on the label', 'label family', 'our label family']),
 };
-// Instinct, #785 review (Dec 21): the label must state the relationship AFFIRMATIVELY,
-// as a relationship phrase or a role-specific roster heading. A negation ("we do not
-// provide management"), an offer of services ("label services"), a booking or contact
-// line is not a relationship: it is refused here and left for a person to review.
-const NOT_AFFIRMATIVE = /n['’]t\b|\b(not|no|never|none|without|only|services?|offer(s|ed|ing)?|provid(e|es|ed|ing)|inquir(y|ies)|enquir(y|ies)|contact|submit|submissions?|demos?|book|booking|bookings|hire|available)\b/i;
-const ROLE_PHRASE = {
-  management: /\b(managed by|we manage|under (our )?management)\b/i,
-  label: /\b(signed (to|with)|released (on|by|via|through|under)|out (now )?(on|via))\b/i,
-};
-// Words a role heading or relationship phrase is made of; anything else in the label
-// names a subject (an act or a company) the claim is about.
-const NEUTRAL_WORD = new Set(('a an the and of our we us is are all current official now out new on by via to with through under from ' +
-  'signed release released releases manage managed manages management manager managers label labels imprint ' +
-  'artist artists roster family client clients catalog catalogue discography').split(' '));
-const ROSTER_NOUN = /\b(artists?|roster|family|clients?|releases?|catalog(ue)?|discography)\b/i;
+const fold = x => String(x).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 // The page itself, never the image: a source page whose path is an image file, or the
 // asset's own address with another query, is the asset (Instinct, #785 review).
 const IMAGE_PATH = /\.(jpe?g|png|gif|webp|avif|heic|heif|svg|bmp|tiff?)$/i;
@@ -87,11 +76,7 @@ function validateRoleEvidence(rec, fail) {
   if (!https(ev.url) || host(ev.url) !== host(rec.sourceUrl)) bad('the url must be a first-party page, on the publishing site');
   if (IMAGE_PATH.test(new URL(ev.url).pathname)) bad('the url must be a page, not an image file');
   if (!noAddress(ev.label) || !noAddress(ev.entry)) bad('label and entry are quoted text');
-  const own = ev.label.replace(new RegExp(rec.publisher.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), ' ');
-  if (NOT_AFFIRMATIVE.test(own)) bad('the label must state the relationship affirmatively: a negation, an offer of services or a booking or contact line is left for review');
-  if (!ROLE_WORD[rec.publisherRole].test(own)) bad('the label must say the role in its own words, not only in the company name');
-  if (own.trim().split(/\s+/).length < 2) bad('an isolated heading is not a roster label');
-  if (!ROLE_PHRASE[rec.publisherRole].test(own) && !ROSTER_NOUN.test(own)) bad('the label must be a relationship phrase or a role-specific roster heading');
+  if (!ROSTER_HEADING[rec.publisherRole].has(fold(ev.label))) bad('the label must be a known neutral roster heading ("Artists we manage", "Label roster"); any other wording goes to review until the parser can tell who manages whom');
   // The entry names THIS artist: one of its parts ("Night Drive — Test Artist") is the
   // artist under the app's own key (case, accents and set tags folded), never a longer
   // name that merely contains it ("Contest Artist Collective" is not "Test Artist").
@@ -100,18 +85,6 @@ function validateRoleEvidence(rec, fail) {
   const key = artistKey(rec.artist);
   const parts = String(ev.entry).split(/\s+[—–-]\s+|\s*[|·•:\/,]\s*/).filter(p => p.trim());
   if (artistKey(ev.entry) !== key && !parts.some(p => artistKey(p) === key)) bad('the entry must name the artist: the full roster name or its key, not a longer name containing it');
-  // The label's subject (Instinct, #785, Dec 21): a neutral heading ("Artists we manage")
-  // speaks only through its exact roster entry, but a label that names an act binds the
-  // claim to that act. Take out this artist's name, the publisher's full name and the
-  // role and roster words: anything left names somebody else ("We manage Other Artist"
-  // over a "Test Artist" entry), so it is not this artist's evidence and goes to review.
-  const words = x => ` ${String(x).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9$]+/g, ' ').trim()} `;
-  let rest = words(ev.label).replace(words(rec.artist), ' ');
-  // Only the publisher's FULL name stands for the publisher (Instinct, #785): a leading
-  // word ("Red" of "Red Light Management") is not enough to identify it.
-  rest = rest.split(words(rec.publisher)).join(' ');
-  const other = rest.trim().split(/\s+/).filter(w => w && !NEUTRAL_WORD.has(w));
-  if (other.length) bad(`the label names another subject ("${other.join(' ')}"): a claim about an act must be about this artist`);
 }
 function validateOfficial(rec, fail) {
   if (rec.license !== undefined || rec.licenseUrl !== undefined) fail('an official publication carries no license: the page is not a grant');

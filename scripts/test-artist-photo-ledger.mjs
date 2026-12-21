@@ -11,6 +11,8 @@ const bytes = Buffer.from('fixture bytes, not production artwork');
 writeFileSync(join(root, asset), bytes);
 const row = {artist:'Test Artist', author:'Fixture Photographer', source:'commons', license:'CC-BY-4.0', licenseUrl:'https://creativecommons.org/licenses/by/4.0/', sourceUrl:'https://commons.wikimedia.org/wiki/File:Fixture.png', reviewedBy:'Fixture Reviewer', reviewedAt:'2026-09-30T18:00:00-05:00', allowExport:false, asset, sha256:createHash('sha256').update(bytes).digest('hex')};
 let checks = 0;
+// Rows the ledger build returns, fed to the real runtime resolver below (build to runtime).
+const builtForRuntime = [];
 const ok = (v, msg) => { assert.ok(v, msg); checks++; };
 try {
   ok(validateLedger([row], root)['test-artist'].url === './'+asset, 'maps reviewed local asset under its artist key');
@@ -48,7 +50,7 @@ try {
     assetUrl:'https://cdn.management.example/test-artist-press-2026.jpg', retrievedAt:'2026-12-19', displayUse:'artist-portrait', reviewedAt:'2026-12-20T12:00:00-06:00'};
   ok(!!validateLedger([official],root), 'official publication by management passes, publisher credited as the source');
   const labelPub = {publisher:'Fixture Records', author:'Fixture Records'};
-  ok(!!validateLedger([{...official,...labelPub,publisherRole:'label',roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Test Artist'}}],root), 'by the label, from a first-party release page, passes');
+  ok(!!validateLedger([{...official,...labelPub,publisherRole:'label',roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Test Artist · Night Drive'}}],root), 'by the label, under its roster heading, passes');
   ok(!!validateLedger([{...official,roleEvidence:{...official.roleEvidence, url:'https://www.management.example/roster'}}],root), 'www. is the same first-party site');
   { const {roleEvidence, ...own} = official; ok(!!validateLedger([{...own,publisherRole:'artist',publisher:'Test Artist',author:'Test Artist'}],root), "on the artist's own site passes, no role evidence needed"); }
   ok(!!validateLedger([{...official,photographer:'Jane Doe',author:'Jane Doe'}],root), 'a named photographer is the credit');
@@ -62,59 +64,55 @@ try {
   refuse(ev({url:'https://other.example/artists/'}), /first-party page/);
   refuse(ev({url:'http://management.example/artists/'}), /first-party page/);
   refuse(ev({url:undefined}), /first-party page/);
-  refuse(ev({label:'Management'}), /isolated heading/);                     // a bare heading
-  refuse(ev({label:'Red Light Management', }), /own words, not only in the company name/, {...official, publisher:'Red Light Management'});
-  refuse(ev({label:'Our roster'}), /own words/);                             // a generic roster
-  refuse(ev({label:'Booking enquiries'}), /affirmatively/);                      // a booking listing
-  // bio lines that merely contain a role-ish word (the first live run, Dec 20)
-  refuse(ev({label:'Achieved 4 Dance Radio #1s with their original releases.'}), /own words/, {...official, publisherRole:'label'});
-  refuse(ev({label:'He managed to sell out every show on the tour'}), /own words/);
-  refuse(ev({label:'Records live sets every weekend'}), /own words/, {...official, publisherRole:'label'});
-  for (const [role, label] of [['management','Management roster'], ['management','Managed by Red Light Management'], ['management','Under our management'],
-    ['label','Signed to Fixture Records'], ['label','Out now on Fixture Records'], ['label','Our label family'], ['label','Released via Fixture Records']])
-    ok(!!validateLedger([{...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `role label accepted: ${label}`);
   refuse(ev({label:''}), /quoted text/);
   refuse(ev({entry:'Another Artist'}), /name the artist/);
   refuse(ev({entry:''}), /quoted text/);
   refuse(ev({label:'Artists we manage — contact press@management.example'}), /quoted text/);
-  // Instinct's #785 review (Dec 21): three things the validator still accepted.
-  // 1. Wrong relationship: a negation or an offer of services is not a relationship.
-  refuse(ev({label:'Booking inquiries only; we do not provide management'}), /affirmatively/);
-  refuse(ev({label:"We don't manage this artist"}), /affirmatively/);
-  refuse(ev({label:'Not under our management'}), /affirmatively/);
-  refuse(ev({label:'We offer label services to independent artists'}), /affirmatively/, {...official, publisherRole:'label'});
-  refuse(ev({label:'Label services'}), /affirmatively/, {...official, publisherRole:'label'});
-  refuse(ev({label:'Management services available'}), /affirmatively/);
-  refuse(ev({label:'Our label team'}), /relationship phrase or a role-specific roster heading/, {...official, publisherRole:'label'});
+  // Instinct's #785 hold (Dec 21): only a known neutral roster heading over an exact
+  // roster entry shows a role. Every other wording goes to review, whatever it claims.
+  for (const [role, label] of [['management','Artists we manage'], ['management','Management roster'], ['management','OUR MANAGEMENT CLIENTS'],
+    ['label','Label roster'], ['label','Our label family'], ['label','Artists on the label']])
+    ok(!!validateLedger([{...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `roster heading accepted: ${label}`);
+  const toReview = [
+    // reversed roles: the parser cannot tell who manages whom
+    ['management','Managed by Test Artist'], ['management','Test Artist manages Red Light Management'], ['label','Test Artist signed Fixture Records'],
+    ['label','Fixture Records released on Test Artist'],
+    // relationship phrases accepted before this hold, now review-only
+    ['management','We manage Test Artist'], ['management','Managed by Red Light Management'], ['management','Under our management'],
+    ['label','Signed to Fixture Records'], ['label','Out now on Fixture Records'], ['label','Released on Fixture Records'],
+    // wrong subject, prefix and publisher-only cases from the earlier holds
+    ['management','We manage Other Artist'], ['management','We manage Red Artist'], ['management','Managed by Red Light'], ['label','Signed to Other Records'],
+    ['management','Management'], ['management','Red Light Management'], ['management','Our roster'], ['management','Booking enquiries'],
+    // negations, service offers and bio lines
+    ['management','Booking inquiries only; we do not provide management'], ['management',"We don't manage this artist"], ['management','Not under our management'],
+    ['management','Management services available'], ['management','He managed to sell out every show on the tour'],
+    ['label','We offer label services to independent artists'], ['label','Label services'], ['label','Our label team'],
+    ['label','Achieved 4 Dance Radio #1s with their original releases.'], ['label','Records live sets every weekend'],
+    // a heading for the other role
+    ['label','Artists we manage'], ['management','Label roster']];
+  for (const [role, label] of toReview) {
+    const rec = {...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}};
+    assert.throws(() => validateLedger([rec], root), /known neutral roster heading/, label); checks++;
+    builtForRuntime.push([label, (() => { try { return validateLedger([rec], root); } catch { return {}; } })()]);
+  }
   // 2. Wrong artist: a longer roster name that contains the artist's is another act.
   refuse(ev({entry:'Contest Artist Collective'}), /full roster name/);
   refuse(ev({entry:'Test Artist Collective'}), /full roster name/);
-  refuse({publisherRole:'label', roleEvidence:{url:'https://management.example/releases/night-drive', label:'Released on Fixture Records', entry:'Night Drive — Contest Artist'}}, /full roster name/);
+  refuse({publisherRole:'label', ...labelPub, roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Night Drive — Contest Artist'}}, /full roster name/);
   for (const entry of ['TEST ARTIST', 'Tëst Artist', 'Test Artist (DJ Set)', 'Night Drive – Test Artist', 'Test Artist · Night Drive'])
     ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, entry}}], root), `the entry names the artist under its key: ${entry}`);
-  // Instinct's #785 recut (Dec 21): the label's subject is bound to this artist.
-  refuse(ev({label:'We manage Other Artist'}), /names another subject/);
-  refuse(ev({label:'Managed by Red Light: Other Artist'}), /names another subject/);
-  refuse(ev({label:'Signed to Other Records'}), /names another subject/, {...official, ...labelPub, publisherRole:'label'});
-  ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Test Artist'}}], root), 'a label naming this artist binds the claim to it');
-  ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'Artists managed by Red Light Management'}}], root), "the publisher's own name is not another subject");
-  // Instinct (#785): only the publisher's full name stands for the publisher.
-  assert.throws(() => validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Red Artist'}}], root), /names another subject/); checks++;
-  refuse(ev({label:'Managed by Red Light'}), /names another subject/);
-  ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'Managed by Red Light Management'}}], root), 'the full publisher name stands for the publisher, through the ledger build');
-  // Through the ledger BUILD, not only the validator: the wrong-subject row never reaches the display ledger.
-  assert.throws(() => validateLedger([{...official, roleEvidence:{...official.roleEvidence, label:'We manage Other Artist', entry:'Test Artist'}}], root), /names another subject/); checks++;
   // Codex's #785 finding: an exact roster name with its own comma, slash or colon.
   for (const artist of ['AC/DC', 'Tyler, The Creator', 'Artist: Name'])
     ok(!!validateLedger([{...official, artist, roleEvidence:{...official.roleEvidence, entry:artist}}], root), `the whole entry matches first: ${artist}`);
-  ok(!!validateLedger([{...official, artist:'Tyler, The Creator', roleEvidence:{...official.roleEvidence, label:'We manage Tyler, The Creator', entry:'Tyler, The Creator'}}], root), 'a named artist with its own comma binds as one name');
   refuse({artist:'AC/DC', roleEvidence:{...official.roleEvidence, entry:'AC/DC Tribute Band'}}, /full roster name/);
+  // The positive control for the runtime check: the accepted row does display.
+  builtForRuntime.push(['(control) Artists we manage', validateLedger([official], root)]);
   // 3. Image instead of a source page: the asset, a query variant of it, or any image file.
   refuse({sourceUrl:official.assetUrl + '?w=1200'}, /bare image URL/);
   refuse({sourceUrl:'https://management.example/artists/test-artist.jpg'}, /bare image URL/);
   refuse({sourceUrl:'https://management.example/press/Test-Artist-2026.WEBP'}, /bare image URL/);
   refuse(ev({url:'https://management.example/artists/roster.png'}), /a page, not an image file/);
-  refuse({publisherRole:'label'}, /own words/);                              // a management label does not prove a label role
+  refuse({publisherRole:'label'}, /known neutral roster heading/);                              // a management label does not prove a label role
   { const {roleEvidence, ...own} = official; refuse({publisherRole:'artist', publisher:'Test Artist', author:'Test Artist', roleEvidence}, /needs none/, own); }
   // the page is not a licence grant
   refuse({license:'Press-Grant'}, /carries no license/);
@@ -194,7 +192,18 @@ const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 const keyAt = html.search(/<script src="data\/artist-key\.js\?v=/);
 assert.ok(keyAt > 0 && keyAt < html.search(/<script src="build\/chrome\.js\?v=/), 'index.html loads data/artist-key.js before build/chrome.js');
 assert.match(readFileSync(new URL('../sw.js', import.meta.url), 'utf8'), /\.\/data\/artist-key\.js\?v=/, 'sw.js precaches data/artist-key.js');
-console.log('Artist photo runtime: 15 checks passed');
+// Build to runtime (Instinct, #785): each review-only label leaves the build with no
+// row, so the app's own resolver shows no photo; the accepted control does show one.
+let runtimeChecks = 15;
+for (const [label, built] of builtForRuntime) {
+  sandbox.window.PLURSKY_ARTIST_PHOTOS = Object.fromEntries(Object.entries(built).map(([k, r]) => [k, {...r, url:'./' + r.asset}]));
+  const shown = sandbox.get('Test Artist');
+  if (label.startsWith('(control)')) assert.equal(shown?.source, 'official', 'the accepted roster heading displays at runtime');
+  else assert.equal(shown, null, `review-only label shows no photo at runtime: ${label}`);
+  runtimeChecks++;
+}
+sandbox.window.PLURSKY_ARTIST_PHOTOS = {'test-artist':permanent};
+console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
 // The shipped ledger and the SW precache agree: every hand-reviewed portrait
 // is on disk and in the versioned precache (so it is there offline before a
 // first online load), and the precache lists no portrait the ledger does not
