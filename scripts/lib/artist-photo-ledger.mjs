@@ -77,14 +77,11 @@ function validateRoleEvidence(rec, fail) {
   if (IMAGE_PATH.test(new URL(ev.url).pathname)) bad('the url must be a page, not an image file');
   if (!noAddress(ev.label) || !noAddress(ev.entry)) bad('label and entry are quoted text');
   if (!ROSTER_HEADING[rec.publisherRole].has(fold(ev.label))) bad('the label must be a known neutral roster heading ("Artists we manage", "Label roster"); any other wording goes to review until the parser can tell who manages whom');
-  // The entry names THIS artist: one of its parts ("Night Drive — Test Artist") is the
-  // artist under the app's own key (case, accents and set tags folded), never a longer
-  // name that merely contains it ("Contest Artist Collective" is not "Test Artist").
-  // The whole entry first, so a name with its own comma, slash or colon ("AC/DC",
-  // "Tyler, The Creator") matches exactly; then its structured parts (Codex, #785).
-  const key = artistKey(rec.artist);
-  const parts = String(ev.entry).split(/\s+[—–-]\s+|\s*[|·•:\/,]\s*/).filter(p => p.trim());
-  if (artistKey(ev.entry) !== key && !parts.some(p => artistKey(p) === key)) bad('the entry must name the artist: the full roster name or its key, not a longer name containing it');
+  // The WHOLE roster entry is the artist, under the app's own key (case, accents and set
+  // tags folded), never a part of it (Instinct, #785 hold): "AC/DC" is not evidence for
+  // "AC", nor "Tyler, The Creator" for "Tyler", and an entry that combines names or adds a
+  // title ("Night Drive — Test Artist") goes to review for a separately verified entry.
+  if (artistKey(ev.entry) !== artistKey(rec.artist)) bad('the entry must be the whole roster entry for this artist: a combined name, a title or a longer name goes to review');
 }
 function validateOfficial(rec, fail) {
   if (rec.license !== undefined || rec.licenseUrl !== undefined) fail('an official publication carries no license: the page is not a grant');

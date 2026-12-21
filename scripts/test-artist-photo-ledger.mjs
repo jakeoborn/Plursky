@@ -50,7 +50,7 @@ try {
     assetUrl:'https://cdn.management.example/test-artist-press-2026.jpg', retrievedAt:'2026-12-19', displayUse:'artist-portrait', reviewedAt:'2026-12-20T12:00:00-06:00'};
   ok(!!validateLedger([official],root), 'official publication by management passes, publisher credited as the source');
   const labelPub = {publisher:'Fixture Records', author:'Fixture Records'};
-  ok(!!validateLedger([{...official,...labelPub,publisherRole:'label',roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Test Artist · Night Drive'}}],root), 'by the label, under its roster heading, passes');
+  ok(!!validateLedger([{...official,...labelPub,publisherRole:'label',roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Test Artist'}}],root), 'by the label, under its roster heading, passes');
   ok(!!validateLedger([{...official,roleEvidence:{...official.roleEvidence, url:'https://www.management.example/roster'}}],root), 'www. is the same first-party site');
   { const {roleEvidence, ...own} = official; ok(!!validateLedger([{...own,publisherRole:'artist',publisher:'Test Artist',author:'Test Artist'}],root), "on the artist's own site passes, no role evidence needed"); }
   ok(!!validateLedger([{...official,photographer:'Jane Doe',author:'Jane Doe'}],root), 'a named photographer is the credit');
@@ -65,7 +65,7 @@ try {
   refuse(ev({url:'http://management.example/artists/'}), /first-party page/);
   refuse(ev({url:undefined}), /first-party page/);
   refuse(ev({label:''}), /quoted text/);
-  refuse(ev({entry:'Another Artist'}), /name the artist/);
+  refuse(ev({entry:'Another Artist'}), /whole roster entry/);
   refuse(ev({entry:''}), /quoted text/);
   refuse(ev({label:'Artists we manage — contact press@management.example'}), /quoted text/);
   // Instinct's #785 hold (Dec 21): only a known neutral roster heading over an exact
@@ -96,17 +96,27 @@ try {
     builtForRuntime.push([label, (() => { try { return validateLedger([rec], root); } catch { return {}; } })()]);
   }
   // 2. Wrong artist: a longer roster name that contains the artist's is another act.
-  refuse(ev({entry:'Contest Artist Collective'}), /full roster name/);
-  refuse(ev({entry:'Test Artist Collective'}), /full roster name/);
-  refuse({publisherRole:'label', ...labelPub, roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Night Drive — Contest Artist'}}, /full roster name/);
-  for (const entry of ['TEST ARTIST', 'Tëst Artist', 'Test Artist (DJ Set)', 'Night Drive – Test Artist', 'Test Artist · Night Drive'])
+  refuse(ev({entry:'Contest Artist Collective'}), /whole roster entry/);
+  refuse(ev({entry:'Test Artist Collective'}), /whole roster entry/);
+  refuse({publisherRole:'label', ...labelPub, roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Night Drive — Contest Artist'}}, /whole roster entry/);
+  for (const entry of ['Night Drive – Test Artist', 'Test Artist · Night Drive', 'Test Artist / Other Artist', 'Test Artist, Other Artist'])
+    refuse(ev({entry}), /whole roster entry/);
+  for (const entry of ['TEST ARTIST', 'Tëst Artist', 'Test Artist (DJ Set)'])
     ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, entry}}], root), `the entry names the artist under its key: ${entry}`);
   // Codex's #785 finding: an exact roster name with its own comma, slash or colon.
   for (const artist of ['AC/DC', 'Tyler, The Creator', 'Artist: Name'])
     ok(!!validateLedger([{...official, artist, roleEvidence:{...official.roleEvidence, entry:artist}}], root), `the whole entry matches first: ${artist}`);
-  refuse({artist:'AC/DC', roleEvidence:{...official.roleEvidence, entry:'AC/DC Tribute Band'}}, /full roster name/);
+  refuse({artist:'AC/DC', roleEvidence:{...official.roleEvidence, entry:'AC/DC Tribute Band'}}, /whole roster entry/);
   // The positive control for the runtime check: the accepted row does display.
+  // Instinct's #785 hold: a part of a longer name is not this artist's entry, through build and runtime.
+  for (const [artist, entry] of [['AC', 'AC/DC'], ['Tyler', 'Tyler, The Creator']]) {
+    const rec = {...official, artist, roleEvidence:{...official.roleEvidence, entry}};
+    assert.throws(() => validateLedger([rec], root), /whole roster entry/, entry); checks++;
+    builtForRuntime.push([`${entry} for ${artist}`, (() => { try { return validateLedger([rec], root); } catch { return {}; } })(), artist]);
+  }
   builtForRuntime.push(['(control) Artists we manage', validateLedger([official], root)]);
+  for (const artist of ['AC/DC', 'Tyler, The Creator'])
+    builtForRuntime.push([`(control) ${artist}`, validateLedger([{...official, artist, roleEvidence:{...official.roleEvidence, entry:artist}}], root), artist]);
   // 3. Image instead of a source page: the asset, a query variant of it, or any image file.
   refuse({sourceUrl:official.assetUrl + '?w=1200'}, /bare image URL/);
   refuse({sourceUrl:'https://management.example/artists/test-artist.jpg'}, /bare image URL/);
@@ -195,9 +205,9 @@ assert.match(readFileSync(new URL('../sw.js', import.meta.url), 'utf8'), /\.\/da
 // Build to runtime (Instinct, #785): each review-only label leaves the build with no
 // row, so the app's own resolver shows no photo; the accepted control does show one.
 let runtimeChecks = 15;
-for (const [label, built] of builtForRuntime) {
+for (const [label, built, artist = 'Test Artist'] of builtForRuntime) {
   sandbox.window.PLURSKY_ARTIST_PHOTOS = Object.fromEntries(Object.entries(built).map(([k, r]) => [k, {...r, url:'./' + r.asset}]));
-  const shown = sandbox.get('Test Artist');
+  const shown = sandbox.get(artist);
   if (label.startsWith('(control)')) assert.equal(shown?.source, 'official', 'the accepted roster heading displays at runtime');
   else assert.equal(shown, null, `review-only label shows no photo at runtime: ${label}`);
   runtimeChecks++;
