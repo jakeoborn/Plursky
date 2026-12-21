@@ -3,7 +3,7 @@
 // (scripts/find-commons-photos.mjs), offline. A wrong face is worse than
 // initials, so each rule has a case that must be refused.
 import assert from 'node:assert/strict';
-import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, parseArgs } from './find-commons-photos.mjs';
+import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, parseArgs } from './find-commons-photos.mjs';
 
 let checks = 0;
 const ok = (v, m) => { checks++; assert.ok(v, m); };
@@ -137,6 +137,40 @@ for (const page of [
   pg('Act three.jpg', [], [], { description: 'The logo above the stage as Skrillex plays' }),
   pg('Logo projected behind the DJ during the set.jpg', [], [], { description: 'Live at the main stage' }),
 ]) eq(commonsFlag(page), null, `clean (mentions, not is): ${page.title}`);
+
+// --recheck on rows ALREADY in the ledger (Instinct's third #784 review: a word
+// list will not converge). Commons' own status drops a row; a file-name or
+// caption match is review-only and never removes a row or unlinks a file.
+for (const [page] of flagged) eq(recheckAction(commonsFlag(page)), 'drop', `recheck drops on Commons status: ${page.title}`);
+eq(recheckAction(commonsFlag(pg('Plain name.jpg', [], ['Logos of musical groups']))), 'drop', 'recheck drops on Commons\' own Logos category');
+eq(recheckAction(commonsFlag(pg('Binary Finary Logo 2013-11-13 09-10.png'))), 'review', 'recheck only reviews a file-name match');
+eq(recheckAction(commonsFlag(pg('TopRadio.png', [], [], { description: 'App icon from TopRadio' }))), 'review', 'recheck only reviews a caption match');
+eq(recheckAction(null), 'keep', 'recheck keeps a clean row');
+// The rule's known limits, pinned: these captions and file name (Instinct's,
+// exact) are photos the import heuristic still refuses. That costs a missed
+// photo at import; on an existing row it is review-only, so nothing is removed.
+for (const page of [
+  pg('Act four.jpg', [], ['Disc jockeys'], { description: 'DJ framed through venue logo' }),
+  pg('Act five.jpg', [], ['Disc jockeys'], { description: 'Logo projected while Skrillex mixes' }),
+  pg('DJ framed through venue logo.jpg', [], ['Disc jockeys']),
+]) eq(recheckAction(commonsFlag(page)), 'review', `known limit, review-only on recheck: ${page.title}`);
+// End to end through the recheck's own pass and write-filter: a ledger of a
+// hand-reviewed caption match, a pipeline file-name match, a Commons deletion
+// and a clean row. Only the deletion is removed; both heuristic rows stay.
+{
+  const rows = [
+    { artist: 'Hand', asset: 'artist-photos/hand.webp', reviewedBy: 'Jake', page: pg('Act four.jpg', [], [], { description: 'DJ framed through venue logo' }) },
+    { artist: 'Pipe', asset: 'artist-photos/pipe.webp', reviewedBy: 'Commons pipeline: Wikidata match', page: pg('Pipe Logo 2014.png') },
+    { artist: 'Gone', asset: 'artist-photos/gone.webp', reviewedBy: 'Commons pipeline: Wikidata match', page: pg('R3hab (Cropped).jpg', [], ['Deletion requests October 2026']) },
+    { artist: 'Fine', asset: 'artist-photos/fine.webp', reviewedBy: 'Commons pipeline: Wikidata match', page: pg('Fine live.jpg', [], ['Disc jockeys']) },
+  ];
+  const { dropped, review } = partitionCommonsRows(rows, r => r.page);
+  eq(dropped.map(d => d.artist), ['Gone'], 'recheck drops only the Commons deletion');
+  eq(review.map(d => d.artist), ['Hand', 'Pipe'], 'both heuristic matches are review-only');
+  const out = recheckRemovals(rows, dropped);
+  eq(out.ledger.map(r => r.artist), ['Hand', 'Pipe', 'Fine'], 'the written ledger keeps both heuristic rows');
+  eq(out.unlink, ['artist-photos/gone.webp'], 'only the deleted file is unlinked');
+}
 
 // Credits: text only, never cut mid-name, never longer than 32.
 eq(cleanAuthor('<a href="//commons.wikimedia.org/wiki/User:Jane">Jane Doe</a>'), 'Jane Doe', 'link text');

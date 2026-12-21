@@ -136,8 +136,12 @@ const FLAG_CATEGORIES = [
 // is ANCHORED to a label, never a word anywhere in a sentence: "performing
 // below the logo of the festival", "beside a logo for the venue" (Instinct's
 // #784 review), a venue or band called Icon, and a file named "… in front of
-// the logo at EDC 2019" are photos and stay. --recheck deletes rows and files,
-// so a false flag here is a wrongful removal.
+// the logo at EDC 2019" are photos and stay.
+// A word heuristic never converges (Instinct, third #784 review: "there is
+// always another way to write a caption"), so its matches are HEURISTIC: they
+// refuse a NEW import (a missed photo is cheap) but --recheck only REPORTS them
+// for review and never removes an existing row or file on one. Commons' own
+// Logos category is Commons' classification, not a heuristic. See recheckAction.
 const LABEL = '(logo|logotype|wordmark|app icon|favicon)';
 // A file name that IS a label: starts "Logo …" or ends "… Logo" (a trailing
 // date or number allowed: "Binary Finary Logo 2013-11-13 09-10").
@@ -180,10 +184,10 @@ const NOT_PORTRAIT_DESC = { test: leadingLabel };
 export function notPortrait(page) {
   if (!page) return null;
   const file = (page.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' ');
-  if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title };
+  if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title, heuristic: true };
   for (const c of page.categories || []) if (NOT_PORTRAIT_CATEGORY.test(c.title)) return { reason: 'commons-not-a-portrait', detail: c.title };
   const d = page.description || '';
-  if (d && (NOT_PORTRAIT_DESC.test(d) || terminalLabel(d, 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80) };
+  if (d && (NOT_PORTRAIT_DESC.test(d) || terminalLabel(d, 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80), heuristic: true };
   return null;
 }
 export function commonsFlag(page) {
@@ -192,6 +196,36 @@ export function commonsFlag(page) {
   for (const t of page.templates || []) for (const [re, reason] of FLAG_TEMPLATES) if (re.test(t.title)) return { reason, detail: t.title };
   for (const c of page.categories || []) for (const [re, reason] of FLAG_CATEGORIES) if (re.test(c.title)) return { reason, detail: c.title };
   return notPortrait(page);
+}
+// What --recheck may do with an existing row's flag. Commons' own status (a
+// deletion request, a missing file or permission, its own Logos category) is a
+// fact and drops the row; a file-name or caption match is a heuristic, a lead
+// for a person, never a removal (Instinct's ruling on #784).
+export function recheckAction(flag) {
+  if (!flag) return 'keep';
+  return flag.heuristic ? 'review' : 'drop';
+}
+// The recheck's Commons pass, pure so the gate can drive it: every Commons row
+// whose page was fetched lands in dropped (removed) or review (reported only).
+export function partitionCommonsRows(commonsRows, pageFor, dropped = [], review = []) {
+  for (const r of commonsRows) {
+    const page = pageFor(r);
+    if (!page) continue;   // not fetched: leave it, report nothing
+    const flag = commonsFlag(page), action = recheckAction(flag);
+    if (action === 'keep' || dropped.some(d => d.asset === r.asset)) continue;
+    const row = { artist: r.artist, wikidata: r.wikidata || null, reason: flag.reason, flag: flag.detail, asset: r.asset, reviewedBy: r.reviewedBy || null };
+    (action === 'drop' ? dropped : review).push(row);   // review rows are reported, never written or unlinked
+  }
+  return { dropped, review };
+}
+// The ledger a recheck writes, and the files it unlinks: ONLY dropped rows.
+// A pipeline row dropped by rules 1-2 goes; a hand-reviewed row goes only on
+// Commons' own status. Nothing in review is ever removed.
+export function recheckRemovals(ledger, dropped) {
+  const gone = new Set(dropped.map(d => d.asset));
+  const flaggedAssets = new Set(dropped.filter(d => /^commons-/.test(d.reason)).map(d => d.asset));
+  const keep = r => !gone.has(r.asset) || (!/^Commons pipeline/.test(r.reviewedBy || '') && !flaggedAssets.has(r.asset));
+  return { ledger: ledger.filter(keep), unlink: ledger.filter(r => !keep(r)).map(r => r.asset) };
 }
 // Templates and categories for up to 50 file titles per request, following
 // the API's continuation (one busy page can spill the 500-row limit).
@@ -365,7 +399,7 @@ async function recheck(args) {
     const j = await api(WD, { action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|aliases|claims|descriptions', languages: 'en' });
     for (const [id, e] of Object.entries(j.entities || {})) ents.set(id, e);
   }
-  const dropped = [], kept = [], hold = loadHold();
+  const dropped = [], review = [], kept = [], hold = loadHold();
   for (const r of pipeline) {
     const e = ents.get(r.wikidata);
     if (!e || e.missing === '') continue;   // not fetched: leave it, report nothing
@@ -377,24 +411,20 @@ async function recheck(args) {
   // request or a missing permission is the file's status, not a matching call.
   const commonsRows = ledger.filter(r => r.source === 'commons' && fileTitleOf(r.sourceUrl));
   const flags = await flagPages([...new Set(commonsRows.map(r => fileTitleOf(r.sourceUrl)))].map(t => 'File:' + t));
-  for (const r of commonsRows) {
-    const page = flags.get(fileTitleOf(r.sourceUrl));
-    if (!page) continue;   // not fetched: leave it, report nothing
-    const flag = commonsFlag(page);
-    if (flag && !dropped.some(d => d.asset === r.asset)) dropped.push({ artist: r.artist, wikidata: r.wikidata || null, reason: flag.reason, flag: flag.detail, asset: r.asset, reviewedBy: r.reviewedBy || null });
-  }
-  const gone = new Set(dropped.map(d => d.asset));
-  const flaggedAssets = new Set(dropped.filter(d => /^commons-/.test(d.reason)).map(d => d.asset));
+  partitionCommonsRows(commonsRows, r => flags.get(fileTitleOf(r.sourceUrl)), dropped, review);
   if (!args.dry) {
-    writeFileSync(LEDGER, JSON.stringify(ledger.filter(r => !gone.has(r.asset) || (!/^Commons pipeline/.test(r.reviewedBy || '') && !flaggedAssets.has(r.asset))), null, 2) + '\n');
-    for (const a of gone) { try { unlinkSync(join(ROOT, a)); } catch {} }
+    const out = recheckRemovals(ledger, dropped);
+    writeFileSync(LEDGER, JSON.stringify(out.ledger, null, 2) + '\n');
+    for (const a of out.unlink) { try { unlinkSync(join(ROOT, a)); } catch {} }
   }
   const report = { ranAt: new Date().toISOString(), scope: 'recheck', checked: pipeline.length, commonsChecked: commonsRows.length, dropped: dropped.length,
     byReason: dropped.reduce((m, d) => (m[d.reason] = (m[d.reason] || 0) + 1, m), {}), rows: dropped,
+    // Heuristic matches on rows already in the ledger: a person looks, nothing is removed.
+    review,
     // Every row's item description, so a person can look the faces over.
     kept: kept.filter(k => !dropped.some(d => d.wikidata === k.wikidata && d.artist === k.artist)) };
   if (args.report) { mkdirSync(dirname(join(ROOT, args.report)), { recursive: true }); writeFileSync(join(ROOT, args.report), JSON.stringify(report, null, 1) + '\n'); }
-  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages, dropped ${report.dropped} ${JSON.stringify(report.byReason)}`);
+  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages, dropped ${report.dropped} ${JSON.stringify(report.byReason)}, ${review.length} for review (not removed)`);
 }
 
 async function main() {
