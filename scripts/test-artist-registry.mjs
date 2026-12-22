@@ -210,9 +210,9 @@ const out = build();
   // (2023, 2024, 2025) now read as a collab of known acts. The five: "Afrojack
   // x Shimza", "DJ Snake x RL Grime x Flosstradamus", "JOY (Anonymous)" and
   // "Girl Math (VNSSA x NALA)" (two rows, one per weekend's Sunday): 238 rows.
-  // The cap is 1000 (Jake's typed "we can go cap 1000", 2026-11-22), in place
-  // of 236/238. Past 1000, stop and report.
-  check(review.length <= 1000, `review queue is ${review.length} rows (> 1000 means stop and report)`);
+  // No fixed row cap (Jake, 2026-12-21: "doesnt need to be capped at 1000";
+  // it was 1000 from 2026-11-22). Instead every pending row must name why it
+  // waits (checked below), and each data PR lists the review rows it adds.
   check(review.every(r => r.reason) && excluded.every(e => e.reason && e.category), 'a review or excluded row without its reason');
   check(excluded.some(e => e.category === 'unnamed-slot'), 'control: no unnamed slot was excluded');
   // #308: every billing names at least one performer; an all-unnamed b2b is excluded.
