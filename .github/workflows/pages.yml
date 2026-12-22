@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -57,11 +58,32 @@ jobs:
           done
 
       - uses: actions/configure-pages@v5
+      # One artifact name per run attempt, given to both upload and deploy
+      # (issue #740). With the default name, a re-run found attempt 1's
+      # artifact beside its own and refused to deploy; a fresh run's deploy
+      # once found none at all.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      # A just-uploaded artifact is not always listed yet when deploy asks for
+      # it (attempt 1 of run 49489084973). Wait, bounded, until the run's own
+      # artifact is listed, then deploy; give up after 2 minutes.
+      - name: Wait for the artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          for i in $(seq 1 24); do
+            n=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=$NAME" --jq '.total_count')
+            [ "$n" = 1 ] && { echo "artifact $NAME listed"; exit 0; }
+            echo "artifact $NAME listed $n times, waiting ($i/24)"; sleep 5
+          done
+          echo "::error::artifact $NAME never listed exactly once"; exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Cloudflare sits in front of GitHub Pages. GitHub Pages now and then
       # answers a page with a 503 (about one request in 6,000 to 12,000), and

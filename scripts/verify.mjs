@@ -3061,6 +3061,20 @@ for (const [script, label] of [
   }
 }
 
+// Issue #740: the Pages deploy names its artifact per run attempt, waits
+// (bounded) for it to be listed, and deploys that same name.
+{
+  console.log("▸ Pages artifact gate — one name per run attempt on upload, wait and deploy");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-pages-artifact-name.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`pages artifact name failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // gen-festival-pages.mjs reads sitemap-lastmod.json before it clears f/: a
 // ledger a merge left conflicted must stop the build with every page intact
 // (one such merge dropped all 75 pages). Real generator, scratch copy.
