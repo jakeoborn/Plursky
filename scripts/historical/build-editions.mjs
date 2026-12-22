@@ -80,15 +80,20 @@ export function fanFilable(o) {
   return !o.setTag && ruledBilling(o) !== null;
 }
 
-export function houseStyleNames(src, rulings = RULINGS) {
+// The rulings a fan timetable files by house style, by printing: only those
+// citing this edition's own page, in a shape a lineup prints.
+export function houseStyleRulings(src, rulings = RULINGS) {
   const m = new Map();
-  if (src) for (const o of rulings) if ([].concat(o.source).includes(src) && fanFilable(o)) m.set(o.printed, ruledBilling(o));
+  if (src) for (const o of rulings) if ([].concat(o.source).includes(src) && fanFilable(o)) m.set(o.printed, o);
   return m;
+}
+export function houseStyleNames(src, rulings = RULINGS) {
+  return new Map([...houseStyleRulings(src, rulings)].map(([k, o]) => [k, ruledBilling(o)]));
 }
 
 export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   const ed = EDITIONS[id];
-  const ruledName = houseStyleNames(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null, rulings);
+  const ruledBy = houseStyleRulings(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null, rulings);
   const stages = [], artists = [], sets = [];
   const stageId = name => {
     let s = stages.find(x => x.name === name);
@@ -98,9 +103,11 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   // One act, one artist, however a source cased it: Escape 2019's page prints
   // "NuKid" on Friday and its graphic "NUKID" on Saturday. The artist keeps
   // its first printing; a set printed differently keeps its own `billing`.
-  const artistId = name => {
+  // A ruled billing credits the ruling's own performers (host and guest each,
+  // as the registry does); anything else splits on b2b as printed.
+  const artistId = (name, ruled = null) => {
     let a = artists.find(x => x.key === artistKey(name));
-    if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: performerKeys(name) });
+    if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: ruled ? ruled.performers.map(p => artistKey(p.name)) : performerKeys(name) });
     return a;
   };
   assertPublicationExclusions(id, rows);
@@ -119,7 +126,8 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
     if (r.openEnd === "1") base.openEnd = true;
     // A billed-only act came from a separate lineup sheet, not the timetable,
     // so the timetable's rulings do not file it.
-    const a = artistId((!billedOnly && ruledName.get(r.artist)) || r.artist);
+    const ruled = !billedOnly && ruledBy.get(r.artist) || null;
+    const a = ruled ? artistId(ruledBilling(ruled), ruled) : artistId(r.artist);
     sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${billedOnly ? "billed" : untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
   }
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,

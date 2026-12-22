@@ -27,7 +27,11 @@ const { EDITIONS } = await import(pathToFileURL(join(ROOT, "scripts/historical/e
 const FIX = "house-style-fixture-2024";
 EDITIONS[FIX] = { ...EDITIONS["groove-cruise-2025"], id: FIX, billedWithoutTime: true, exclude: {} };
 
-function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, buildEdition }) {
+// The registry's key for a performer name, to check both paths credit the same artists.
+const { keyOf } = await import(pathToFileURL(join(ROOT, "scripts/build-artist-registry.mjs")).href);
+const REAL = JSON.parse(readFileSync(join(ROOT, "data/artists/overrides.json"), "utf8")).billing || [];
+
+function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, buildEdition, artistKey }) {
   const bad = [];
   const want = (cond, msg) => { if (!cond) bad.push(msg); };
   want(ruledBilling(RULINGS[0]) === "Solo", "one performer files under its name");
@@ -54,6 +58,16 @@ function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, build
   const setOf = kind => ed.sets.find(x => x.id === `${FIX}:d1:main:${kind}:solo-house`);
   want(setOf("2000")?.artistId === `${FIX}:solo` && setOf("2000")?.billing === "Solo (House)", "a timed timetable row files under the ruled name and keeps its printing");
   want(setOf("billed")?.artistId === `${FIX}:solo-house`, "a billed-only row (from a lineup sheet) is not filed by the timetable's ruling");
+  // Host w/ guest and b2b: the edition credits each ruled performer, the same
+  // keys the registry credits for that ruling (not one composite key).
+  const shapes = buildEdition(FIX, [{ day: "1", stage: "Main", artist: "Host w/ Guest (Trance)", start: "20:00", end: "21:00" },
+    { day: "1", stage: "Main", artist: "One b2b Two (Techno)", start: "21:00", end: "22:00" }], { source: { kind: "fan_timetable", url: A } }, RULINGS);
+  const perf = name => shapes.artists.find(x => x.name === name)?.performers?.join("+");
+  want(perf("Host w/ Guest") === ["Host", "Guest"].map(keyOf).join("+"), `a host-with-guest ruling credits host and guest as the registry does (got ${perf("Host w/ Guest")})`);
+  want(perf("One b2b Two") === ["One", "Two"].map(keyOf).join("+"), `a b2b ruling credits each artist as the registry does (got ${perf("One b2b Two")})`);
+  // Every real ruling a fan page could back keys its performers the same way on both paths.
+  const off = REAL.filter(fanFilable).flatMap(o => o.performers).filter(p => artistKey(p.name) !== keyOf(p.name)).map(p => p.name);
+  want(off.length === 0, `edition and registry key these ruled performers differently: ${off.slice(0, 5).join(", ")}`);
   return bad;
 }
 
@@ -75,7 +89,8 @@ const MUTANTS = [
   ["b2b files under the first name only", 'return by("b2b").join(" b2b ");', 'return by("b2b")[0];'],
   ["a guest is dropped", 'return [by("performer")[0], ...by("guest")].join(" w/ ");', 'return by("performer")[0];'],
   ["a multipart timetable files from its first page", "source.url && !(source.parts && source.parts.length) ? source.url : null;", "source.url ? source.url : null;"],
-  ["billed-only rows are filed too", "artistId((!billedOnly && ruledName.get(r.artist)) || r.artist)", "artistId(ruledName.get(r.artist) || r.artist)"],
+  ["billed-only rows are filed too", "const ruled = !billedOnly && ruledBy.get(r.artist) || null;", "const ruled = ruledBy.get(r.artist) || null;"],
+  ["a ruled billing is keyed as one composite act", "performers: ruled ? ruled.performers.map(p => artistKey(p.name)) : performerKeys(name)", "performers: performerKeys(name)"],
   ["every shape is filed", "  return null;\n}", '  return o.performers.map(p => p.name).join(" + ");\n}'],
 ];
 let caught = 0;
