@@ -11,6 +11,8 @@ const bytes = Buffer.from('fixture bytes, not production artwork');
 writeFileSync(join(root, asset), bytes);
 const row = {artist:'Test Artist', author:'Fixture Photographer', source:'commons', license:'CC-BY-4.0', licenseUrl:'https://creativecommons.org/licenses/by/4.0/', sourceUrl:'https://commons.wikimedia.org/wiki/File:Fixture.png', reviewedBy:'Fixture Reviewer', reviewedAt:'2026-09-30T18:00:00-05:00', allowExport:false, asset, sha256:createHash('sha256').update(bytes).digest('hex')};
 let checks = 0;
+// Rows the ledger build returns, fed to the real runtime resolver below (build to runtime).
+const builtForRuntime = [];
 const ok = (v, msg) => { assert.ok(v, msg); checks++; };
 try {
   ok(validateLedger([row], root)['test-artist'].url === './'+asset, 'maps reviewed local asset under its artist key');
@@ -38,6 +40,121 @@ try {
     {grantEvidenceSha256:'A'.repeat(64)}, {license:'CC-BY-4.0'},
   ]) { assert.throws(() => validateLedger([{...email,...patch}], root)); checks++; }
   { const {grantType, ...asPressPage} = email; assert.throws(() => validateLedger([asPressPage], root)); checks++; }
+  // Official publication: the artist, label or management's own page, with
+  // per-photo provenance and NO licence (the page is not a grant). Each refusal
+  // names its reason, so a row cannot pass or fail for the wrong one.
+  const {license:_l, licenseUrl:_lu, ...unlicensed} = row;
+  const official = {...unlicensed, source:'official', author:'Red Light Management',
+    publisher:'Red Light Management', publisherRole:'management', roleEvidence:{url:'https://management.example/artists/', label:'Artists we manage', entry:'Test Artist'},
+    sourceUrl:'https://management.example/artists/test-artist/',
+    assetUrl:'https://cdn.management.example/test-artist-press-2026.jpg', retrievedAt:'2026-12-19', displayUse:'artist-portrait', reviewedAt:'2026-12-20T12:00:00-06:00'};
+  ok(!!validateLedger([official],root), 'official publication by management passes, publisher credited as the source');
+  const labelPub = {publisher:'Fixture Records', author:'Fixture Records'};
+  ok(!!validateLedger([{...official,...labelPub,publisherRole:'label',roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Test Artist'}}],root), 'by the label, under its roster heading, passes');
+  ok(!!validateLedger([{...official,roleEvidence:{...official.roleEvidence, url:'https://www.management.example/roster'}}],root), 'www. is the same first-party site');
+  { const {roleEvidence, ...own} = official; ok(!!validateLedger([{...own,publisherRole:'artist',publisher:'Test Artist',author:'Test Artist'}],root), "on the artist's own site passes, no role evidence needed"); }
+  ok(!!validateLedger([{...official,photographer:'Jane Doe',author:'Jane Doe'}],root), 'a named photographer is the credit');
+  const refuse = (patch, why, base = official) => { assert.throws(() => validateLedger([{...base,...patch}], root), why, JSON.stringify(patch)); checks++; };
+  // unacceptable source categories, and a booking page relabelled as management
+  for (const role of ['agency','booking-agency','promoter','publisher','platform','repost','fan', undefined, '']) refuse({publisherRole:role}, /artist, their label or their management/);
+  refuse({roleEvidence:undefined}, /page's own words/);
+  refuse({roleEvidence:'Artists we manage: Test Artist'}, /page's own words/);   // free text is not the three fields
+  refuse({roleEvidence:undefined, publisherRole:'label'}, /page's own words/);
+  const ev = patch => ({roleEvidence:{...official.roleEvidence, ...patch}});
+  refuse(ev({url:'https://other.example/artists/'}), /first-party page/);
+  refuse(ev({url:'http://management.example/artists/'}), /first-party page/);
+  refuse(ev({url:undefined}), /first-party page/);
+  refuse(ev({label:''}), /quoted text/);
+  refuse(ev({entry:'Another Artist'}), /whole roster entry/);
+  refuse(ev({entry:''}), /quoted text/);
+  refuse(ev({label:'Artists we manage — contact press@management.example'}), /quoted text/);
+  // Instinct's #785 hold (Dec 21): only a known neutral roster heading over an exact
+  // roster entry shows a role. Every other wording goes to review, whatever it claims.
+  for (const [role, label] of [['management','Artists we manage'], ['management','Management roster'], ['management','OUR MANAGEMENT CLIENTS'],
+    ['label','Label roster'], ['label','Our label family'], ['label','Artists on the label']])
+    ok(!!validateLedger([{...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}}], root), `roster heading accepted: ${label}`);
+  const toReview = [
+    // reversed roles: the parser cannot tell who manages whom
+    ['management','Managed by Test Artist'], ['management','Test Artist manages Red Light Management'], ['label','Test Artist signed Fixture Records'],
+    ['label','Fixture Records released on Test Artist'],
+    // relationship phrases accepted before this hold, now review-only
+    ['management','We manage Test Artist'], ['management','Managed by Red Light Management'], ['management','Under our management'],
+    ['label','Signed to Fixture Records'], ['label','Out now on Fixture Records'], ['label','Released on Fixture Records'],
+    // wrong subject, prefix and publisher-only cases from the earlier holds
+    ['management','We manage Other Artist'], ['management','We manage Red Artist'], ['management','Managed by Red Light'], ['label','Signed to Other Records'],
+    ['management','Management'], ['management','Red Light Management'], ['management','Our roster'], ['management','Booking enquiries'],
+    // negations, service offers and bio lines
+    ['management','Booking inquiries only; we do not provide management'], ['management',"We don't manage this artist"], ['management','Not under our management'],
+    ['management','Management services available'], ['management','He managed to sell out every show on the tour'],
+    ['label','We offer label services to independent artists'], ['label','Label services'], ['label','Our label team'],
+    ['label','Achieved 4 Dance Radio #1s with their original releases.'], ['label','Records live sets every weekend'],
+    // a heading for the other role
+    ['label','Artists we manage'], ['management','Label roster']];
+  for (const [role, label] of toReview) {
+    const rec = {...official, ...(role === 'label' ? labelPub : {}), publisherRole:role, roleEvidence:{...official.roleEvidence, label}};
+    assert.throws(() => validateLedger([rec], root), /known neutral roster heading/, label); checks++;
+    builtForRuntime.push([label, (() => { try { return validateLedger([rec], root); } catch { return {}; } })()]);
+  }
+  // 2. Wrong artist: a longer roster name that contains the artist's is another act.
+  refuse(ev({entry:'Contest Artist Collective'}), /whole roster entry/);
+  refuse(ev({entry:'Test Artist Collective'}), /whole roster entry/);
+  refuse({publisherRole:'label', ...labelPub, roleEvidence:{url:'https://management.example/label/roster', label:'Label roster', entry:'Night Drive — Contest Artist'}}, /whole roster entry/);
+  for (const entry of ['Night Drive – Test Artist', 'Test Artist · Night Drive', 'Test Artist / Other Artist', 'Test Artist, Other Artist'])
+    refuse(ev({entry}), /whole roster entry/);
+  for (const entry of ['TEST ARTIST', 'Tëst Artist', 'Test Artist (DJ Set)'])
+    ok(!!validateLedger([{...official, roleEvidence:{...official.roleEvidence, entry}}], root), `the entry names the artist under its key: ${entry}`);
+  // Codex's #785 finding: an exact roster name with its own comma, slash or colon.
+  for (const artist of ['AC/DC', 'Tyler, The Creator', 'Artist: Name'])
+    ok(!!validateLedger([{...official, artist, roleEvidence:{...official.roleEvidence, entry:artist}}], root), `the whole entry matches first: ${artist}`);
+  refuse({artist:'AC/DC', roleEvidence:{...official.roleEvidence, entry:'AC/DC Tribute Band'}}, /whole roster entry/);
+  // The positive control for the runtime check: the accepted row does display.
+  // Instinct's #785 hold: a part of a longer name is not this artist's entry, through build and runtime.
+  for (const [artist, entry] of [['AC', 'AC/DC'], ['Tyler', 'Tyler, The Creator']]) {
+    const rec = {...official, artist, roleEvidence:{...official.roleEvidence, entry}};
+    assert.throws(() => validateLedger([rec], root), /whole roster entry/, entry); checks++;
+    builtForRuntime.push([`${entry} for ${artist}`, (() => { try { return validateLedger([rec], root); } catch { return {}; } })(), artist]);
+  }
+  builtForRuntime.push(['(control) Artists we manage', validateLedger([official], root)]);
+  for (const artist of ['AC/DC', 'Tyler, The Creator'])
+    builtForRuntime.push([`(control) ${artist}`, validateLedger([{...official, artist, roleEvidence:{...official.roleEvidence, entry:artist}}], root), artist]);
+  // 3. Image instead of a source page: the asset, a query variant of it, or any image file.
+  refuse({sourceUrl:official.assetUrl + '?w=1200'}, /bare image URL/);
+  refuse({sourceUrl:'https://management.example/artists/test-artist.jpg'}, /bare image URL/);
+  refuse({sourceUrl:'https://management.example/press/Test-Artist-2026.WEBP'}, /bare image URL/);
+  refuse(ev({url:'https://management.example/artists/roster.png'}), /a page, not an image file/);
+  refuse({publisherRole:'label'}, /known neutral roster heading/);                              // a management label does not prove a label role
+  { const {roleEvidence, ...own} = official; refuse({publisherRole:'artist', publisher:'Test Artist', author:'Test Artist', roleEvidence}, /needs none/, own); }
+  // the page is not a licence grant
+  refuse({license:'Press-Grant'}, /carries no license/);
+  refuse({license:'CC-BY-4.0', licenseUrl:'https://creativecommons.org/licenses/by/4.0/'}, /carries no license/);
+  refuse({licenseUrl:official.sourceUrl}, /carries no license/);
+  // credit: photographer when named, else the publisher as the source
+  refuse({author:'Some Photographer'}, /named photographer, else the publisher/);
+  refuse({photographer:'Jane Doe'}, /named photographer, else the publisher/);
+  refuse({photographer:'jane@photo.example', author:'jane@photo.example'}, /photographer, when named/);
+  refuse({publisher:'x'.repeat(33), photographer:'Jane Doe', author:'Jane Doe'}, /32 characters, the credit line/);   // "via <publisher>" prints too
+  // bad or missing provenance
+  for (const k of ['publisher','assetUrl','retrievedAt','displayUse']) { const {[k]:_, ...gone} = official; assert.throws(() => validateLedger([gone], root), undefined, 'missing '+k); checks++; }
+  refuse({publisher:'press@management.example', author:'press@management.example'}, /publisher name required/);
+  refuse({assetUrl:'http://cdn.management.example/a.jpg'}, /exact original asset URL/);
+  refuse({assetUrl:official.sourceUrl}, /bare image URL/);
+  refuse({sourceUrl:'https://www.instagram.com/p/abc/'}, /platform content/);
+  refuse({sourceUrl:'https://soundcloud.com/test-artist'}, /platform content/);
+  refuse({sourceUrl:'https://link.me/testartist'}, /platform content/);
+  refuse({assetUrl:'https://i1.sndcdn.com/avatars-000-t500x500.jpg'}, /platform content/);
+  refuse({assetUrl:'https://scontent.cdninstagram.com/v/t51/abc.jpg'}, /platform content/);
+  refuse({sourceUrl:'http://management.example/artists/test-artist/'}, /license\/source evidence/);
+  refuse({retrievedAt:'2026-12-21'}, /on or before review/);
+  refuse({retrievedAt:'19/12/2026'}, /retrieval date/);
+  refuse({displayUse:'share-card'}, /artist-portrait/);
+  refuse({grantText:'Fixture grant'}, /not a press grant/);
+  // denied export: display only, whatever the source
+  refuse({allowExport:true}, /exports remain separately gated/);
+  refuse({allowExport:undefined}, /exports remain separately gated/);
+  // the other sources keep their behaviour and cannot borrow this one's fields
+  for (const k of ['publisher','publisherRole','roleEvidence','photographer','assetUrl','displayUse']) refuse({[k]:official[k] ?? 'x'}, /only an official source/, row);
+  refuse({publisherRole:'management'}, /only an official source/, press);
+  ok(!!validateLedger([row, {...press, artist:'Press Artist'}, {...official, artist:'Official Artist', roleEvidence:{...official.roleEvidence, entry:'Official Artist'}}], root), 'Commons, press-kit and official rows coexist');
   console.log(`Artist photo ledger: ${checks} checks passed`);
 } finally { rmSync(root,{recursive:true,force:true}); }
 // Test the actual runtime resolver, not a duplicated implementation.
@@ -58,6 +175,19 @@ assert.equal(sandbox.get('temporary',1001).source,'spotify');
 assert.equal(sandbox.get('temporary',1000+24*60*60*1000),null);
 assert.equal(sandbox.share('temporary'),null);
 assert.equal(sandbox.get('Unknown Artist'),null);
+// An official row displays (the app's source list matches the ledger's) and is never shareable.
+{ const {license, licenseUrl, ...noLic} = permanent;
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...noLic,source:'official',publisher:'Fixture Records'}};
+assert.equal(sandbox.get('Test Artist').source,'official', 'an official row needs no licence to display');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...noLic,source:'official'}};
+assert.equal(sandbox.get('Test Artist'),null, 'an official row with no publisher does not display');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...permanent,source:'commons',license:undefined}};
+assert.equal(sandbox.get('Test Artist'),null, 'a Commons row still needs its licence');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...noLic,source:'official',publisher:'Fixture Records'}}; }
+assert.equal(sandbox.share('Test Artist'),null);
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':{...permanent,source:'official',publisher:'Fixture Records',allowExport:true}};
+assert.equal(sandbox.share('Test Artist').source,'official', 'export stays a ledger decision (the ledger refuses true), not an app one');
+sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':permanent};
 // M3: the photo follows the artist key, not the exact billing string; a
 // billing that names several people never borrows one member's photo.
 for (const n of ['TEST ARTIST','Test Artist (Sunrise Set)','Tést Artist (live)']) assert.equal(sandbox.get(n)?.source,'commons',n);
@@ -72,7 +202,18 @@ const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 const keyAt = html.search(/<script src="data\/artist-key\.js\?v=/);
 assert.ok(keyAt > 0 && keyAt < html.search(/<script src="build\/chrome\.js\?v=/), 'index.html loads data/artist-key.js before build/chrome.js');
 assert.match(readFileSync(new URL('../sw.js', import.meta.url), 'utf8'), /\.\/data\/artist-key\.js\?v=/, 'sw.js precaches data/artist-key.js');
-console.log('Artist photo runtime: 15 checks passed');
+// Build to runtime (Instinct, #785): each review-only label leaves the build with no
+// row, so the app's own resolver shows no photo; the accepted control does show one.
+let runtimeChecks = 15;
+for (const [label, built, artist = 'Test Artist'] of builtForRuntime) {
+  sandbox.window.PLURSKY_ARTIST_PHOTOS = Object.fromEntries(Object.entries(built).map(([k, r]) => [k, {...r, url:'./' + r.asset}]));
+  const shown = sandbox.get(artist);
+  if (label.startsWith('(control)')) assert.equal(shown?.source, 'official', 'the accepted roster heading displays at runtime');
+  else assert.equal(shown, null, `review-only label shows no photo at runtime: ${label}`);
+  runtimeChecks++;
+}
+sandbox.window.PLURSKY_ARTIST_PHOTOS = {'test-artist':permanent};
+console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
 // The shipped ledger and the SW precache agree: every hand-reviewed portrait
 // is on disk and in the versioned precache (so it is there offline before a
 // first online load), and the precache lists no portrait the ledger does not
@@ -96,4 +237,33 @@ console.log('Artist photo runtime: 15 checks passed');
   assert.deepEqual(orphans, [], `sw.js precaches portraits with no ledger row: ${orphans.join(', ')}`);
   const pc = ledger.filter(r => !pipeline(r)).length;
   console.log(`Artist photo precache: ${ledger.length} ledger portraits on disk, ${pc} hand-reviewed precached, ${ledger.length - pc} runtime-cached, no orphans`);
+}
+// The credit every artist-photo door shows (artist hero, onboarding/recap card),
+// rendered from the COMPILED app code with a stub createElement: an official
+// row credits its photographer "via" the publisher, or the publisher as the
+// source; it never shows a licence, and Commons rows keep theirs.
+{
+  const built = readFileSync(new URL('../build/chrome.js', import.meta.url), 'utf8');
+  const from = built.indexOf('function photoLicenseLabel('), to = built.indexOf('function festivalPhotoCredits(');
+  assert.ok(from > 0 && to > from, 'credit functions found in build/chrome.js');
+  const h = (type, props, ...kids) => ({ type, props: props || {}, kids: kids.flat() });
+  const text = n => n == null || n === false ? '' : typeof n === 'string' || typeof n === 'number' ? String(n) : typeof n.type === 'function' ? text(n.type({ ...n.props, children: n.kids })) : n.kids.map(text).join('');
+  const links = n => !n || typeof n !== 'object' ? [] : [...(n.type === 'a' ? [n.props.href] : []), ...n.kids.flatMap(links)];
+  const ctx = { React: { createElement: h, Fragment: 'frag' } };
+  runInNewContext(built.slice(from, to) + ';this.credit = artistPhotoCredit; this.PC = PhotoCredit;', ctx);
+  const { license, licenseUrl, ...noLic } = row;
+  const src = { ...noLic, source: 'official', publisher: 'Fixture Records', author: 'Fixture Records', sourceUrl: 'https://label.example/artists/test/' };
+  const asSource = ctx.PC({ credit: ctx.credit(src) });
+  assert.equal(text(asSource), 'Source: Fixture Records · Cropped', 'no photographer: the publisher is the source');
+  assert.deepEqual(links(asSource), [src.sourceUrl], 'one link, to the publishing page, no licence deed');
+  assert.match(asSource.props['aria-label'], /^Photo source: Fixture Records/);
+  const byPhotographer = ctx.PC({ credit: ctx.credit({ ...src, photographer: 'Jane Doe', author: 'Jane Doe' }) });
+  assert.equal(text(byPhotographer), 'Jane Doe · via Fixture Records · Cropped', 'a named photographer is credited via the publisher');
+  assert.equal(ctx.credit({ ...src, publisher: undefined }), null, 'official with no publisher: no credit');
+  const commons = ctx.PC({ credit: ctx.credit(row) });
+  assert.equal(text(commons), 'Fixture Photographer · CC BY 4.0 · Cropped', 'Commons keeps author and licence');
+  assert.deepEqual(links(commons), [row.sourceUrl, row.licenseUrl]);
+  assert.equal(ctx.credit({ ...row, license: undefined }), null, 'Commons without a licence: no credit');
+  assert.equal(ctx.credit({ ...row, source: 'spotify' }), null, 'unreviewed source: no credit');
+  console.log('Artist photo credit: 10 checks passed');
 }

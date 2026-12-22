@@ -25,7 +25,7 @@ const DIR = join(ROOT, 'artists');
 const careers = JSON.parse(readFileSync(join(ROOT, 'data/artists/careers.json'), 'utf8'));
 const ctx = { window: {} };
 vm.runInNewContext(readFileSync(join(ROOT, 'data/artist-photos.js'), 'utf8'), ctx);
-const PHOTOS = ctx.window.PLURSKY_ARTIST_PHOTOS || {};
+const PHOTO_ROWS = ctx.window.PLURSKY_ARTIST_PHOTOS || {};
 
 let checks = 0, failed = 0;
 const fail = m => { checks++; failed++; console.log(`  ✗  ${m}`); };
@@ -45,7 +45,13 @@ const want = k => {
   return timed26 || new Set(a.b.map(r => r[1])).size >= 2;
 };
 
-function checkPage(k, html) {
+// The links in the photo's own caption, as a browser reads them: the generator
+// HTML-escapes each href ("&" becomes "&amp;"), so the check decodes before it
+// compares (Codex, #785: a two-parameter source URL failed against the raw text).
+const unescape = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const captionLinks = html => [...((html.match(/<figcaption>[\s\S]*?<\/figcaption>/) || [''])[0]).matchAll(/<a href="([^"]*)"/g)].map(m => unescape(m[1]));
+
+function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const out = [], a = careers.artists[k];
   if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-artist">')) out.push(`${k}: no Smart App Banner meta`);
   const rows = (html.match(/<ul class="sets">[\s\S]*?<\/ul>/g) || []).join('').match(/<li>/g) || [];
@@ -61,10 +67,12 @@ function checkPage(k, html) {
   if (bad) out.push(`${k}: says "${bad[0]}"`);
   for (const r of a.b) { const f = careers.festivals[r[1]]; if (f && !text.includes(f.name)) { out.push(`${k}: ${f.name} billing not on the page`); break; } }
   const imgs = html.match(/<img [^>]*>/g) || [];
-  const p = PHOTOS[k];
+  const p = PHOTOS[k], links = captionLinks(html);
   if (imgs.length) {
-    if (!(p && p.license && p.licenseUrl && p.author)) out.push(`${k}: an image with no licensed ledger row`);
-    else if (!html.includes(`/${p.asset}`) || !text.includes(`Photo: ${p.author}`) || !html.includes(p.licenseUrl)) out.push(`${k}: image without its credit line`);
+    if (!(p && p.author && (p.source === 'official' ? p.publisher : p.license && p.licenseUrl))) out.push(`${k}: an image with no reviewed ledger row`);
+    else if (p.source === 'official'
+      ? !html.includes(`/${p.asset}`) || !links.includes(p.sourceUrl) || !text.includes(p.photographer ? `Photo: ${p.author}, via ${p.publisher}` : `Source: ${p.publisher}`)
+      : !html.includes(`/${p.asset}`) || !text.includes(`Photo: ${p.author}`) || !links.includes(p.licenseUrl)) out.push(`${k}: image without its credit line`);
   } else if (!/class="tile"/.test(html)) out.push(`${k}: neither a photo nor the letter tile`);
   for (const m of html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)) {
     let d; try { d = JSON.parse(m[1]); } catch { out.push(`${k}: JSON-LD does not parse`); continue; }
@@ -142,6 +150,20 @@ for (const [label, k, mut] of mutants) {
   const base = read(k), m = mut(base);
   if (m === base) { fail(`mutation "${label}" did not land on ${k}`); continue; }
   if (checkPage(k, m).length) { caught++; ok(); } else fail(`mutation "${label}" on ${k}: NOT caught`);
+}
+// An official row whose source URL carries two query parameters (Codex, #785): the
+// caption the generator writes (href escaped) passes; a caption linking another URL
+// fails, even with the right URL elsewhere on the page.
+{
+  const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const base = read(photoK), asset = (base.match(/<img src="\/([^"]+)"/) || [])[1];
+  const row = { artist: careers.artists[photoK].n, author: 'Fixture Records', publisher: 'Fixture Records', source: 'official', asset,
+    sourceUrl: 'https://label.example/press?id=1&artist=2' };
+  const withCaption = href => base.replace(/<figcaption>[\s\S]*?<\/figcaption>/, `<figcaption>Source: <a href="${esc(href)}" rel="noopener">${esc(row.publisher)}</a>. Cropped.</figcaption>`);
+  const rows = { ...PHOTO_ROWS, [photoK]: row };
+  if (checkPage(photoK, withCaption(row.sourceUrl), rows).length) fail(`a two-parameter official source URL in its caption fails: ${checkPage(photoK, withCaption(row.sourceUrl), rows)[0]}`); else ok();
+  if (checkPage(photoK, withCaption('https://label.example/press?id=1&artist=3'), rows).length) ok(); else fail('a caption linking the wrong URL passes');
+  if (checkPage(photoK, withCaption('https://label.example/other').replace('</h1>', `</h1><a href="${esc(row.sourceUrl)}">x</a>`), rows).length) ok(); else fail('the right URL outside the caption passes');
 }
 const pendingK = Object.keys(careers.artists).find(k => careers.artists[k].pending);
 if (pendingK && !want(pendingK)) { caught++; ok(); } else fail('mutation "a page for a key under review": the coverage rule would not catch it');

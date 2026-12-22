@@ -126,7 +126,9 @@ const festList = fs => {
 
 function photoFor(key) {
   const p = PHOTOS[key];
-  return p && p.license && p.licenseUrl && p.author && p.sourceUrl && p.asset ? p : null;
+  if (!p || !p.author || !p.sourceUrl || !p.asset) return null;
+  // An official publication carries no licence (the page is not a grant); every other row does.
+  return (p.source === 'official' ? p.publisher : p.license && p.licenseUrl) ? p : null;
 }
 
 function setLine(b) {
@@ -212,7 +214,9 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const photo = photoFor(key);
   const tile = `<div class="tile" aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
   const pic = photo
-    ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"><figcaption>Photo: ${esc(photo.author)}, <a href="${esc(photo.sourceUrl)}" rel="noopener">source</a>, <a href="${esc(photo.licenseUrl)}" rel="noopener">${esc(photo.license.replace(/-/g, ' '))}</a>. ${esc(photo.changes || '')}</figcaption></figure>`
+    ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"><figcaption>${photo.source === 'official'
+      ? (photo.photographer ? `Photo: ${esc(photo.author)}, via <a href="${esc(photo.sourceUrl)}" rel="noopener">${esc(photo.publisher)}</a>.` : `Source: <a href="${esc(photo.sourceUrl)}" rel="noopener">${esc(photo.publisher)}</a>.`)
+      : `Photo: ${esc(photo.author)}, <a href="${esc(photo.sourceUrl)}" rel="noopener">source</a>, <a href="${esc(photo.licenseUrl)}" rel="noopener">${esc(photo.license.replace(/-/g, ' '))}</a>.`} ${esc(photo.changes || '')}</figcaption></figure>`
     : tile;
   const open = now.find(b => b.liveId && cfgOf.get(b.fest.id)?.available);
   const openHref = open ? `/?f=${esc(open.fest.id)}&amp;artist=${esc(open.liveId)}` : '/';

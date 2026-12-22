@@ -515,7 +515,8 @@ function _artistImageShowable(rec, now = Date.now()) {
 }
 function getPermanentArtistImage(name) {
   var rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
-  if (!rec || !["commons", "press-kit"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
+  if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   return rec;
 }
 function getArtistImage(name, now = Date.now()) {
@@ -3214,11 +3215,48 @@ var _photoCreditLink = {
   textDecoration: "underline",
   textUnderlineOffset: 2
 };
+function artistPhotoCredit(rec, changes = "Cropped") {
+  if (!rec || !rec.author || !rec.sourceUrl) return null;
+  if (rec.source === "official") return rec.publisher ? {
+    official: true,
+    author: rec.author,
+    sourceUrl: rec.sourceUrl,
+    via: rec.photographer ? rec.publisher : null,
+    changes
+  } : null;
+  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
+  return {
+    author: rec.author,
+    sourceUrl: rec.sourceUrl,
+    license: rec.license,
+    licenseUrl: rec.licenseUrl,
+    changes
+  };
+}
 function PhotoCredit({
   credit,
   style,
   ...rest
 }) {
+  if (credit && credit.official && credit.author && credit.sourceUrl) {
+    var _changes = credit.changes || "";
+    var label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
+    return React.createElement("div", {
+      "aria-label": label + (_changes ? ", " + _changes.toLowerCase() : ""),
+      ...rest,
+      style: {
+        fontSize: "var(--fs-label)",
+        lineHeight: "16px",
+        color: "var(--text-3)",
+        ...style
+      }
+    }, credit.via ? null : "Source: ", React.createElement("a", {
+      href: credit.sourceUrl,
+      target: "_blank",
+      rel: "noopener noreferrer",
+      style: _photoCreditLink
+    }, credit.author), credit.via ? " · via " + credit.via : "", _changes ? " · " + _changes : "");
+  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   var lic = photoLicenseLabel(credit.license),
     changes = credit.changes || "";

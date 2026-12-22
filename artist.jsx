@@ -38,6 +38,13 @@ function _b2bParts(name) {
   return String(name || "").split(/\s+b2b\s+(?![^()]*\))/i).map(s => s.trim()).filter(Boolean);
 }
 const _SL_TTL = 24 * 3600000; // cache 24 h
+// setlist.fm's own "no setlists" answer, as the proxy passes it through:
+// {"code":404,"status":"Not Found","message":"not found",…} with a NUMERIC
+// code. A Supabase missing-function 404 is {"code":"NOT_FOUND",…} (a string)
+// and must not match. Read live from both routes 2026-12-18.
+function _slUpstreamNoResult(body) {
+  return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
+}
 // v2 cache key — invalidates the empty `[]` arrays stale clients wrote
 // while the direct fetch was CORS-failing.
 async function fetchSetlists(artistName) {
@@ -49,7 +56,10 @@ async function fetchSetlists(artistName) {
   // keep the most-recent setlists regardless of whether anyone wrote down
   // the tracklist; the card renders venue + date + a SETLIST.FM ↗ link as
   // the minimum useful payload, and shows the song list when present.
-  const cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
+  // v4 (2026-12-18): v3 cached EVERY 404 as a confirmed empty for 24 h,
+  // including a missing or unavailable proxy route. Bumping the key expires
+  // those false empties on deploy; a v3 entry is never read again.
+  const cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v4`;
   try {
     const c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _SL_TTL) return c.data;
@@ -57,14 +67,26 @@ async function fetchSetlists(artistName) {
   try {
     const res = await fetch(
       `${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`,
-      { headers: { "Accept": "application/json" } }
+      // redirect: "error" — the proxy never redirects; a redirected answer
+      // (a moved route, a captive portal, a login page) must not reach the
+      // 404 branch and be cached as a genuine empty. It rejects as a
+      // TypeError, which the catch below rethrows as retryable.
+      { headers: { "Accept": "application/json" }, redirect: "error" }
     );
+    if (res.redirected || res.type === "opaqueredirect") { const e = new Error("redirect"); e._retry = true; throw e; }
     // setlist.fm answers 404 for an artist it has no setlists for, and the
     // proxy passes that through. That is "none documented", not a failure:
     // every newer act on a lineup showed COULDN'T LOAD with a retry button.
+    // But a missing or unavailable proxy route is ALSO a 404 (Supabase sends
+    // {"code":"NOT_FOUND",…}), so only setlist.fm's own no-result body counts
+    // as a confirmed empty; any other 404 stays a retryable error, uncached.
     if (res.status === 404) {
-      try { localStorage.setItem(cacheKey, JSON.stringify({ data: [], fetchedAt: Date.now() })); } catch {}
-      return [];
+      let body = null;
+      try { body = await res.json(); } catch {}
+      if (_slUpstreamNoResult(body)) {
+        try { localStorage.setItem(cacheKey, JSON.stringify({ data: [], fetchedAt: Date.now() })); } catch {}
+        return [];
+      }
     }
     if (!res.ok) { const e = new Error("api"); e._retry = true; throw e; }
     const json = await res.json();
@@ -1485,9 +1507,9 @@ function ArtistScreen({ state, setState }) {
           the same colour. The author links to the source page, the license
           name to its deed; "Cropped" is the change notice. One line at 320:
           the ledger caps author length (scripts/lib/artist-photo-ledger.mjs). */}
-      {heroCacheRec && ["commons", "press-kit"].includes(heroCacheRec.source) && (
+      {heroCacheRec && artistPhotoCredit(heroCacheRec) && (
         <PhotoCredit data-artist-photo-credit="1" style={{ padding: "8px 18px 0", whiteSpace: "nowrap" }}
-          credit={{ author: heroCacheRec.author, sourceUrl: heroCacheRec.sourceUrl, license: heroCacheRec.license, licenseUrl: heroCacheRec.licenseUrl, changes: "Cropped" }} />
+          credit={artistPhotoCredit(heroCacheRec)} />
       )}
 
       {/* B2B artist tabs — one per individual artist */}
