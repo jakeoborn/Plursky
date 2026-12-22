@@ -3188,6 +3188,16 @@ for (const [script, label] of [
     const detail = gateDetail(e);
     fail(`landing finder failed${detail ? ` — ${detail}` : ""}`);
   }
+
+  console.log("▸ Days to go — every \"In N days\" counts calendar days to the first printed day");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-days-to-go.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`days to go failed${detail ? ` — ${detail}` : ""}`);
+  }
 }
 
 // Festival photo galleries: openly licensed Commons photos, credited.
@@ -3666,6 +3676,22 @@ for (const [label, file] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist registry failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── House-style filing (fan timetables) ──
+// A fan timetable's house-style billing ("Diplo (Moombahton/…)") is filed
+// under its ruled name only on the edition whose timetable the ruling cites;
+// b2b and guests are spelled as a lineup prints them.
+{
+  console.log("▸ House-style filing gate — per-edition, mutation-tested");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-house-style-filing.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`house-style filing failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
