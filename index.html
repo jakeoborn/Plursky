@@ -549,7 +549,7 @@
   .np-jt{font-family:var(--np-display);font-weight:800;font-size:clamp(27px,8.5vw,33px);line-height:1.1;letter-spacing:-.02em;margin:0;overflow-wrap:normal}
   /* Each title line fits on its own; the group keeps a step's lines, and the four steps, one size. */
   .np-jt-l{display:block}
-  .np-mono{font:500 10px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+  .np-mono{font:500 11px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-mono-m{font:500 12px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-idx{font:500 14px/1 var(--f-data);letter-spacing:.04em;font-variant-numeric:tabular-nums}
   .np-body{font:400 14px/1.55 var(--f-ui);margin:0}
@@ -573,7 +573,7 @@
   .np-barcode{height:14px;width:70px;margin-top:10px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px,currentColor 4px 5px,transparent 5px 9px);opacity:.5}
   /* The stamp: 105px / 2px / +12°, in the flow (never over text), 83px
      narrow. It carries the real countdown, not a slogan. */
-  .np-stamp{flex:none;width:80px;height:80px;border:1px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:500 10px/1.35 var(--f-data);letter-spacing:.045em;text-transform:uppercase;padding:6px;color:var(--np-ink)}
+  .np-stamp{flex:none;width:80px;height:80px;border:1px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:500 11px/1.3 var(--f-data);letter-spacing:.045em;text-transform:uppercase;padding:6px;color:var(--np-ink)}
   /* The ticket fold: a 3px dashed perforation whose gaps show the accent
      above (background-clip keeps the band's ink out of the border box). */
   .np-cut{margin:0 -18px;padding:16px 18px;background:var(--np-ink);background-clip:padding-box;color:var(--np-paper);border-top:1px dashed var(--np-paper);display:flex;justify-content:space-between;align-items:center;gap:12px;font:500 11px/1.3 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
@@ -729,7 +729,7 @@
   /* The festival photo, full bleed between the poster's foot and the fold. */
   .np-photo{position:relative;margin:0 -18px;aspect-ratio:16/9;overflow:hidden;background:#1C1B19}
   .np-photo>img{display:block;width:100%;height:100%;object-fit:cover;animation:fadeIn .4s}
-  .np-photo-credit{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 6px;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0));color:#fff;font:500 10px/1.3 var(--f-data);letter-spacing:.03em;text-align:right}
+  .np-photo-credit{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 6px;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0));color:#fff;font:500 11px/1.3 var(--f-data);letter-spacing:.03em;text-align:right}
   /* The claim block and the saved list under the fold. */
   .np-block{padding:25px 18px;border-bottom:1px solid var(--np-ink)}
   .np-block .np-body{margin-top:20px;max-width:288px}
@@ -819,7 +819,7 @@
   .cr-bars-k{font:600 11px/1.3 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
   .cr-bars{display:grid;align-items:end;height:46px}
   .cr-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;height:100%}
-  .cr-bar>b{font:600 10px/1 var(--f-ui);color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .cr-bar>b{font:600 11px/1 var(--f-ui);color:var(--ink-2);font-variant-numeric:tabular-nums}
   .cr-bar>i{display:block;width:min(14px,64%);background:var(--ink-2);border-radius:2px 2px 0 0}
   .cr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font:500 12px/1.4 var(--f-ui);color:var(--ink-3)}
   .cr-legend>span{display:inline-flex;align-items:center;gap:5px}
@@ -881,7 +881,7 @@
   .lp .spot-card{border-radius:2px;box-shadow:none}
   .lp .spot-name{font:800 30px/1 var(--np-display);letter-spacing:-.02em;text-shadow:none}
   .lp .spot-name.long{font-size:24px;line-height:1.02}
-  .lp .spot-when{border-radius:2px;font:500 10px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
+  .lp .spot-when{border-radius:2px;font:500 11px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
   .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
   .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
   .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}
@@ -959,7 +959,7 @@
   .duo-gb-head{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:3px;min-width:0}
   /* Under 360pt the face gives its width back to the name: a name is never
      truncated, and with the face a two-word name wrapped at 320. */
-  @media (max-width:360px){.duo-lrow>.duo-av,.duo-lrow>.duo-avp{display:none}.duo-lrow{gap:10px}}
+  @media (max-width:360px){.duo-lrow>.duo-av,.duo-lrow>.duo-avp{display:none}.duo-lrow{gap:10px}.duo-lrow [data-set-meta]{font-size:12px!important}}
   .duo-viewchip .ic{display:none}
   /* Map category chips: four on one line down to 320 (board row). */
   @media (max-width:360px){[data-map-chips]{gap:4px !important}[data-map-chips] [data-map-cat]>span{padding:0 10px}}
@@ -1011,7 +1011,7 @@
   .onb-editorial-hero img,.onb-editorial-art{width:39%;height:100%;object-fit:cover;object-position:center 20%;flex:none}
   .onb-editorial-art{display:grid;place-items:center;background:linear-gradient(140deg,var(--signal),var(--media-ground));font-weight:900;letter-spacing:-.06em;font-size:26px;line-height:.95;text-align:center}
   .onb-editorial-detail{padding:15px 10px 14px 14px;min-width:0;flex:1;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(155deg,rgba(var(--signal-rgb),.34),var(--media-ground))}
-  .onb-editorial-label{font-size:10px;line-height:1.15;letter-spacing:.13em;font-weight:800;color:var(--signal-ink)}
+  .onb-editorial-label{font-size:11px;line-height:1.15;letter-spacing:.13em;font-weight:800;color:var(--signal-ink)}
   .onb-editorial-detail strong{font-size:clamp(18px,5.5vw,23px);line-height:1.07;letter-spacing:-.04em;overflow-wrap:anywhere}
   .onb-editorial-time{font-size:11px;line-height:1.35;color:var(--media-ink-2)}
   .onb-editorial-save{background:var(--signal);color:var(--on-signal);font-weight:800;font-size:11px;align-self:flex-start;border-radius:30px;padding:7px 12px}

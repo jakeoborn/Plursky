@@ -2341,7 +2341,7 @@ function LineupScreen({
         "data-set-time": true,
         className: `duo-data${saved || isLive ? "" : " duo-ink2"}`,
         style: {
-          width: 72,
+          width: 61,
           flexShrink: 0,
           whiteSpace: "nowrap",
           fontSize: 13

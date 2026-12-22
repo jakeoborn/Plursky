@@ -1698,7 +1698,7 @@ function LineupScreen({ state, setState }) {
                 style={{ animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined }}>
                 {timeCol && (
                   <div data-set-time className={`duo-data${saved || isLive ? "" : " duo-ink2"}`}
-                    style={{ width: 72, flexShrink: 0, whiteSpace: "nowrap", fontSize: 13 }}>
+                    style={{ width: 61, flexShrink: 0, whiteSpace: "nowrap", fontSize: 13 }}>
                     {setTimesUnconfirmed(a) ? null : fmt12(a.start)}
                   </div>
                 )}
@@ -1720,7 +1720,7 @@ function LineupScreen({ state, setState }) {
                     {acceptedWith && <span data-overlap-accepted style={{ color: "var(--ink-2)", fontWeight: 600 }}>Overlap accepted · </span>}
                     {_lineupMetaValue(stage.name)}
                   </span>
-                  {/* The time column is 72px and cannot hold the words, so the
+                  {/* The time column is 61px (a full "12:32 AM" is 60) and cannot hold the words, so the
                       status is its own line under the name: text, not a dash. */}
                   {setTimesUnconfirmed(a) && (
                     <span data-set-time-status style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{SET_TIMES_UNCONFIRMED}</span>

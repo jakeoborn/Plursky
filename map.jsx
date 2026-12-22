@@ -2678,7 +2678,7 @@ function MapScreen({ state, setState }) {
               {gpsActive && <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>}
             </svg>
             {gpsLive ? (
-              <span style={{ font: "500 10px/1 var(--f-data)", letterSpacing: "-0.01em" }}>{gpsLabel}</span>
+              <span style={{ font: "500 11px/1 var(--f-data)", letterSpacing: "-0.01em" }}>{gpsLabel}</span>
             ) : (
               <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
                 <span style={{ font: "500 13px/1.2 var(--f-ui)", whiteSpace: "nowrap" }}>Show me on the map</span>
