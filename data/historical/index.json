@@ -14428,10 +14428,10 @@
    "name": "Groove Cruise Miami 2024",
    "year": 2024,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mp3-mag.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -14454,22 +14454,17 @@
      "day": 4,
      "date": "2024-01-27",
      "label": "Saturday"
-    },
-    {
-     "day": 5,
-     "date": "2024-01-28",
-     "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 70,
-    "sets": 0
+    "stages": 11,
+    "artists": 151,
+    "sets": 244
    },
    "top": [
-    "John Summit",
     "Tiesto",
-    "Aly & Fila"
+    "Aly & Fila",
+    "Markus Schulz"
    ]
   },
   {

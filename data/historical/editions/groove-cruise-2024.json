@@ -4,9 +4,8 @@
  "name": "Groove Cruise Miami 2024",
  "year": 2024,
  "timezone": "America/New_York",
- "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "rolloverHour": 10,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -27,518 +26,62 @@
    "day": 4,
    "date": "2024-01-27",
    "label": "Saturday"
-  },
-  {
-   "day": 5,
-   "date": "2024-01-28",
-   "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "groove-cruise-2024:main-pool-deck-16-artists",
+   "name": "Main Pool Deck 16 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:theatre-deck-7-artists",
+   "name": "Theatre Deck 7 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:atrium-deck-6-artists",
+   "name": "Atrium Deck 6 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:the-social-deck-6-artists",
+   "name": "The Social Deck 6 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "name": "The Cavern Deck 8 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "name": "Q Texas Smokehouse Deck 6 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:casino-deck-7-artists",
+   "name": "Casino Deck 7 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:a-list-deck-8-artists",
+   "name": "A-List Deck 8 Artists"
+  },
+  {
+   "id": "groove-cruise-2024:observation-lounge-deck-15-artists-and-activities",
+   "name": "Observation Lounge Deck 15 Artists and Activities"
+  },
+  {
+   "id": "groove-cruise-2024:great-stirrup-cay-stage-1",
+   "name": "Great Stirrup Cay Stage 1"
+  },
+  {
+   "id": "groove-cruise-2024:great-stirrup-cay-stage-2",
+   "name": "Great Stirrup Cay Stage 2"
+  }
+ ],
  "artists": [
-  {
-   "id": "groove-cruise-2024:diplo",
-   "name": "Diplo",
-   "key": "diplo",
-   "performers": [
-    "diplo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:john-summit",
-   "name": "John Summit",
-   "key": "john-summit",
-   "performers": [
-    "john-summit"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:tiesto",
-   "name": "Tiesto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:aly-and-fila",
-   "name": "Aly & Fila",
-   "key": "aly-and-fila",
-   "performers": [
-    "aly-and-fila"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:amidy",
-   "name": "AMIDY",
-   "key": "amidy",
-   "performers": [
-    "amidy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:anthony-attalla",
-   "name": "Anthony Attalla",
-   "key": "anthony-attalla",
-   "performers": [
-    "anthony-attalla"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:biscits",
-   "name": "Biscits",
-   "key": "biscits",
-   "performers": [
-    "biscits"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:blastoyz",
-   "name": "Blastoyz",
-   "key": "blastoyz",
-   "performers": [
-    "blastoyz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:boris",
-   "name": "Boris",
-   "key": "boris",
-   "performers": [
-    "boris"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:brennen-grey",
-   "name": "Brennen Grey",
-   "key": "brennen-grey",
-   "performers": [
-    "brennen-grey"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:craig-connelly",
-   "name": "Craig Connelly",
-   "key": "craig-connelly",
-   "performers": [
-    "craig-connelly"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:deeper-purpose",
-   "name": "Deeper Purpose",
-   "key": "deeper-purpose",
-   "performers": [
-    "deeper-purpose"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:deepfake",
-   "name": "DEEPFAKE",
-   "key": "deepfake",
-   "performers": [
-    "deepfake"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:disco-lines",
-   "name": "Disco Lines",
-   "key": "disco-lines",
-   "performers": [
-    "disco-lines"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:factor-b",
-   "name": "Factor B",
-   "key": "factor-b",
-   "performers": [
-    "factor-b"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:gabriel-and-dresden",
-   "name": "Gabriel & Dresden",
-   "key": "gabriel-and-dresden",
-   "performers": [
-    "gabriel-and-dresden"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:gem-and-tauri",
-   "name": "Gem & Tauri",
-   "key": "gem-and-tauri",
-   "performers": [
-    "gem-and-tauri"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:gene-farris",
-   "name": "Gene Farris",
-   "key": "gene-farris",
-   "performers": [
-    "gene-farris"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:haliene",
-   "name": "HALIENE",
-   "key": "haliene",
-   "performers": [
-    "haliene"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:joel-corry",
-   "name": "Joel Corry",
-   "key": "joel-corry",
-   "performers": [
-    "joel-corry"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:joshwa",
-   "name": "Joshwa",
-   "key": "joshwa",
-   "performers": [
-    "joshwa"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:kyle-walker",
-   "name": "Kyle Walker",
-   "key": "kyle-walker",
-   "performers": [
-    "kyle-walker"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:lp-giobbi",
-   "name": "LP Giobbi",
-   "key": "lp-giobbi",
-   "performers": [
-    "lp-giobbi"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:lilly-palmer",
-   "name": "Lilly Palmer",
-   "key": "lilly-palmer",
-   "performers": [
-    "lilly-palmer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:marie-vaunt",
-   "name": "Marie Vaunt",
-   "key": "marie-vaunt",
-   "performers": [
-    "marie-vaunt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:markus-schulz",
-   "name": "Markus Schulz",
-   "key": "markus-schulz",
-   "performers": [
-    "markus-schulz"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:max-low",
-   "name": "Max Low",
-   "key": "max-low",
-   "performers": [
-    "max-low"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:max-styler",
-   "name": "Max Styler",
-   "key": "max-styler",
-   "performers": [
-    "max-styler"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:mitis",
-   "name": "MitiS",
-   "key": "mitis",
-   "performers": [
-    "mitis"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:nifra",
-   "name": "Nifra",
-   "key": "nifra",
-   "performers": [
-    "nifra"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:pig-and-dan",
-   "name": "Pig&Dan",
-   "key": "pig-and-dan",
-   "performers": [
-    "pig-and-dan"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:ranger-trucco",
-   "name": "Ranger Trucco",
-   "key": "ranger-trucco",
-   "performers": [
-    "ranger-trucco"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:san-pacho",
-   "name": "San Pacho",
-   "key": "san-pacho",
-   "performers": [
-    "san-pacho"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:so-tuff-so-cute",
-   "name": "So Tuff So Cute",
-   "key": "so-tuff-so-cute",
-   "performers": [
-    "so-tuff-so-cute"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:speaker-honey",
-   "name": "Speaker Honey",
-   "key": "speaker-honey",
-   "performers": [
-    "speaker-honey"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:trivecta",
-   "name": "Trivecta",
-   "key": "trivecta",
-   "performers": [
-    "trivecta"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:vnssa",
-   "name": "VNSSA",
-   "key": "vnssa",
-   "performers": [
-    "vnssa"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:adam-scott",
-   "name": "Adam Scott",
-   "key": "adam-scott",
-   "performers": [
-    "adam-scott"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:adina-butar",
-   "name": "Adina Butar",
-   "key": "adina-butar",
-   "performers": [
-    "adina-butar"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:alley-kay",
-   "name": "Alley Kay",
-   "key": "alley-kay",
-   "performers": [
-    "alley-kay"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:brian-g",
-   "name": "Brian G",
-   "key": "brian-g",
-   "performers": [
-    "brian-g"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:bryan-lubliner",
-   "name": "Bryan Lubliner",
-   "key": "bryan-lubliner",
-   "performers": [
-    "bryan-lubliner"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:dancetronauts",
-   "name": "Dancetronauts",
-   "key": "dancetronauts",
-   "performers": [
-    "dancetronauts"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:danny-olson",
-   "name": "Danny Olson",
-   "key": "danny-olson",
-   "performers": [
-    "danny-olson"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:davey-asprey",
-   "name": "Davey Asprey",
-   "key": "davey-asprey",
-   "performers": [
-    "davey-asprey"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:dave-neven",
-   "name": "Dave Neven",
-   "key": "dave-neven",
-   "performers": [
-    "dave-neven"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:denzo",
-   "name": "Denzo",
-   "key": "denzo",
-   "performers": [
-    "denzo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:doc-brown",
-   "name": "Doc Brown",
-   "key": "doc-brown",
-   "performers": [
-    "doc-brown"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:dose",
-   "name": "Dose",
-   "key": "dose",
-   "performers": [
-    "dose"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:drums-of-the-sun",
-   "name": "Drums of the Sun",
-   "key": "drums-of-the-sun",
-   "performers": [
-    "drums-of-the-sun"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:fisherman",
-   "name": "Fisherman",
-   "key": "fisherman",
-   "performers": [
-    "fisherman"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:grube-and-hovsepian",
-   "name": "Grube & Hovsepian",
-   "key": "grube-and-hovsepian",
-   "performers": [
-    "grube-and-hovsepian"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:j-disko",
-   "name": "J Disko",
-   "key": "j-disko",
-   "performers": [
-    "j-disko"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:k3ss",
-   "name": "K3SS",
-   "key": "k3ss",
-   "performers": [
-    "k3ss"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:keith-christopher",
-   "name": "Keith Christopher",
-   "key": "keith-christopher",
-   "performers": [
-    "keith-christopher"
-   ],
-   "appearances": []
-  },
   {
    "id": "groove-cruise-2024:ksofresko",
    "name": "Ksofresko",
    "key": "ksofresko",
    "performers": [
     "ksofresko"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "groove-cruise-2024:lizzie-curious",
@@ -546,80 +89,15 @@
    "key": "lizzie-curious",
    "performers": [
     "lizzie-curious"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2024:luccio",
-   "name": "Luccio",
-   "key": "luccio",
+   "id": "groove-cruise-2024:bryan-lubliner",
+   "name": "Bryan Lubliner",
+   "key": "bryan-lubliner",
    "performers": [
-    "luccio"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:nathan-bliss",
-   "name": "Nathan Bliss",
-   "key": "nathan-bliss",
-   "performers": [
-    "nathan-bliss"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:nikita-page",
-   "name": "Nikita Page",
-   "key": "nikita-page",
-   "performers": [
-    "nikita-page"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:ollie-sanders",
-   "name": "Ollie Sanders",
-   "key": "ollie-sanders",
-   "performers": [
-    "ollie-sanders"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:raquelelvate",
-   "name": "Raquelelvate",
-   "key": "raquelelvate",
-   "performers": [
-    "raquelelvate"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:rico-and-miella",
-   "name": "Rico & Miella",
-   "key": "rico-and-miella",
-   "performers": [
-    "rico-and-miella"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:rizzo-vassalo",
-   "name": "Rizzo Vassalo",
-   "key": "rizzo-vassalo",
-   "performers": [
-    "rizzo-vassalo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "groove-cruise-2024:scooter-and-lavelle",
-   "name": "Scooter & Lavelle",
-   "key": "scooter-and-lavelle",
-   "performers": [
-    "scooter-and-lavelle"
-   ],
-   "appearances": []
+    "bryan-lubliner"
+   ]
   },
   {
    "id": "groove-cruise-2024:scotty-boy",
@@ -627,35 +105,167 @@
    "key": "scotty-boy",
    "performers": [
     "scotty-boy"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "groove-cruise-2024:shannon-williams",
-   "name": "Shannon Williams",
-   "key": "shannon-williams",
+   "id": "groove-cruise-2024:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
    "performers": [
-    "shannon-williams"
-   ],
-   "appearances": []
+    "markus-schulz"
+   ]
   },
   {
-   "id": "groove-cruise-2024:tee-so",
-   "name": "Tee So",
-   "key": "tee-so",
+   "id": "groove-cruise-2024:joel-corry",
+   "name": "Joel Corry",
+   "key": "joel-corry",
    "performers": [
-    "tee-so"
-   ],
-   "appearances": []
+    "joel-corry"
+   ]
   },
   {
-   "id": "groove-cruise-2024:trance-jesus",
-   "name": "Trance Jesus",
-   "key": "trance-jesus",
+   "id": "groove-cruise-2024:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
    "performers": [
-    "trance-jesus"
-   ],
-   "appearances": []
+    "blastoyz"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:adam-scott",
+   "name": "Adam Scott",
+   "key": "adam-scott",
+   "performers": [
+    "adam-scott"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:alley-kay",
+   "name": "Alley Kay",
+   "key": "alley-kay",
+   "performers": [
+    "alley-kay"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:gem-and-tauri",
+   "name": "Gem & Tauri",
+   "key": "gem-and-tauri",
+   "performers": [
+    "gem-and-tauri"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:casmalia",
+   "name": "Casmalia",
+   "key": "casmalia",
+   "performers": [
+    "casmalia"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:gene-farris",
+   "name": "Gene Farris",
+   "key": "gene-farris",
+   "performers": [
+    "gene-farris"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:biscits",
+   "name": "Biscits",
+   "key": "biscits",
+   "performers": [
+    "biscits"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:vnssa",
+   "name": "Vnssa",
+   "key": "vnssa",
+   "performers": [
+    "vnssa"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:raquelevate",
+   "name": "Raquelevate",
+   "key": "raquelevate",
+   "performers": [
+    "raquelevate"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:brian-g",
+   "name": "Brian G",
+   "key": "brian-g",
+   "performers": [
+    "brian-g"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dancetronauts",
+   "name": "Dancetronauts",
+   "key": "dancetronauts",
+   "performers": [
+    "dancetronauts"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:rico-and-miella",
+   "name": "Rico & Miella",
+   "key": "rico-and-miella",
+   "performers": [
+    "rico-and-miella"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:danny-olson",
+   "name": "Danny Olson",
+   "key": "danny-olson",
+   "performers": [
+    "danny-olson"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:amidy",
+   "name": "Amidy",
+   "key": "amidy",
+   "performers": [
+    "amidy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:trivecta",
+   "name": "Trivecta",
+   "key": "trivecta",
+   "performers": [
+    "trivecta"
+   ]
   },
   {
    "id": "groove-cruise-2024:years-of-war",
@@ -663,33 +273,3206 @@
    "key": "years-of-war",
    "performers": [
     "years-of-war"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:luci",
+   "name": "Luci",
+   "key": "luci",
+   "performers": [
+    "luci"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nikademis-b2b-highlnd",
+   "name": "Nikademis b2b Highlnd",
+   "key": "nikademis-b2b-highlnd",
+   "performers": [
+    "nikademis",
+    "highlnd"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:crispy",
+   "name": "Crispy",
+   "key": "crispy",
+   "performers": [
+    "crispy"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:drums-of-the-sun",
+   "name": "Drums of the Sun",
+   "key": "drums-of-the-sun",
+   "performers": [
+    "drums-of-the-sun"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:shannon-williams",
+   "name": "Shannon Williams",
+   "key": "shannon-williams",
+   "performers": [
+    "shannon-williams"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:jet-pack",
+   "name": "Jet Pack",
+   "key": "jet-pack",
+   "performers": [
+    "jet-pack"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dose",
+   "name": "Dose",
+   "key": "dose",
+   "performers": [
+    "dose"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nate-wyatt",
+   "name": "Nate Wyatt",
+   "key": "nate-wyatt",
+   "performers": [
+    "nate-wyatt"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:tee-so",
+   "name": "Tee So",
+   "key": "tee-so",
+   "performers": [
+    "tee-so"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nathan-bliss",
+   "name": "Nathan Bliss",
+   "key": "nathan-bliss",
+   "performers": [
+    "nathan-bliss"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:sw33tk3so",
+   "name": "Sw33tk3so",
+   "key": "sw33tk3so",
+   "performers": [
+    "sw33tk3so"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dj-malone",
+   "name": "DJ Malone",
+   "key": "dj-malone",
+   "performers": [
+    "dj-malone"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:ollie-sanders",
+   "name": "Ollie Sanders",
+   "key": "ollie-sanders",
+   "performers": [
+    "ollie-sanders"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:boris",
+   "name": "Boris",
+   "key": "boris",
+   "performers": [
+    "boris"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:louis-dee",
+   "name": "Louis Dee",
+   "key": "louis-dee",
+   "performers": [
+    "louis-dee"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:lavelle-dupree",
+   "name": "Lavelle Dupree",
+   "key": "lavelle-dupree",
+   "performers": [
+    "lavelle-dupree"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:keith-christopher",
+   "name": "Keith Christopher",
+   "key": "keith-christopher",
+   "performers": [
+    "keith-christopher"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:speed-friending",
+   "name": "Speed Friending",
+   "key": "speed-friending",
+   "performers": [
+    "speed-friending"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:trance-jesus",
+   "name": "Trance Jesus",
+   "key": "trance-jesus",
+   "performers": [
+    "trance-jesus"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:davey-asprey",
+   "name": "Davey Asprey",
+   "key": "davey-asprey",
+   "performers": [
+    "davey-asprey"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:grube-and-hovsepian",
+   "name": "Grube & Hovsepian",
+   "key": "grube-and-hovsepian",
+   "performers": [
+    "grube-and-hovsepian"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nifra",
+   "name": "Nifra",
+   "key": "nifra",
+   "performers": [
+    "nifra"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:factor-b",
+   "name": "Factor B",
+   "key": "factor-b",
+   "performers": [
+    "factor-b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:fisherman",
+   "name": "Fisherman",
+   "key": "fisherman",
+   "performers": [
+    "fisherman"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:daxson",
+   "name": "Daxson",
+   "key": "daxson",
+   "performers": [
+    "daxson"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:djhab",
+   "name": "Djhab",
+   "key": "djhab",
+   "performers": [
+    "djhab"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dave-raven",
+   "name": "Dave Raven",
+   "key": "dave-raven",
+   "performers": [
+    "dave-raven"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:john-beaver",
+   "name": "John Beaver",
+   "key": "john-beaver",
+   "performers": [
+    "john-beaver"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:flametongue",
+   "name": "Flametongue",
+   "key": "flametongue",
+   "performers": [
+    "flametongue"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:red-five",
+   "name": "Red Five",
+   "key": "red-five",
+   "performers": [
+    "red-five"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:essential-freaks",
+   "name": "Essential Freaks",
+   "key": "essential-freaks",
+   "performers": [
+    "essential-freaks"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:jen-blackburn",
+   "name": "Jen Blackburn",
+   "key": "jen-blackburn",
+   "performers": [
+    "jen-blackburn"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:steller",
+   "name": "Steller",
+   "key": "steller",
+   "performers": [
+    "steller"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:romi-lux",
+   "name": "Romi Lux",
+   "key": "romi-lux",
+   "performers": [
+    "romi-lux"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:zoya",
+   "name": "Zoya",
+   "key": "zoya",
+   "performers": [
+    "zoya"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:martian-sound-healing",
+   "name": "Martian Sound Healing",
+   "key": "martian-sound-healing",
+   "performers": [
+    "martian-sound-healing"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:sounds-by-kaheal",
+   "name": "Sounds by Kaheal",
+   "key": "sounds-by-kaheal",
+   "performers": [
+    "sounds-by-kaheal"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:brookie",
+   "name": "Brookie",
+   "key": "brookie",
+   "performers": [
+    "brookie"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:deeper-purpose",
+   "name": "Deeper Purpose",
+   "key": "deeper-purpose",
+   "performers": [
+    "deeper-purpose"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:disco-lines",
+   "name": "Disco Lines",
+   "key": "disco-lines",
+   "performers": [
+    "disco-lines"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:speaker-honey",
+   "name": "Speaker Honey",
+   "key": "speaker-honey",
+   "performers": [
+    "speaker-honey"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:scooter-and-lavelle",
+   "name": "Scooter & Lavelle",
+   "key": "scooter-and-lavelle",
+   "performers": [
+    "scooter-and-lavelle"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:marie-vaunt",
+   "name": "Marie Vaunt",
+   "key": "marie-vaunt",
+   "performers": [
+    "marie-vaunt"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:brennen-grey",
+   "name": "Brennen Grey",
+   "key": "brennen-grey",
+   "performers": [
+    "brennen-grey"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:pig-and-dan",
+   "name": "Pig&Dan",
+   "key": "pig-and-dan",
+   "performers": [
+    "pig-and-dan"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:luccio",
+   "name": "Luccio",
+   "key": "luccio",
+   "performers": [
+    "luccio"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:gabriel-and-dresden",
+   "name": "Gabriel & Dresden",
+   "key": "gabriel-and-dresden",
+   "performers": [
+    "gabriel-and-dresden"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:craig-connelly",
+   "name": "Craig Connelly",
+   "key": "craig-connelly",
+   "performers": [
+    "craig-connelly"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:denzo",
+   "name": "Denzo",
+   "key": "denzo",
+   "performers": [
+    "denzo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dave-neven",
+   "name": "Dave Neven",
+   "key": "dave-neven",
+   "performers": [
+    "dave-neven"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:tim-clark",
+   "name": "Tim Clark",
+   "key": "tim-clark",
+   "performers": [
+    "tim-clark"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:haliene",
+   "name": "Haliene",
+   "key": "haliene",
+   "performers": [
+    "haliene"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:markus-schulz-w-adina-butar",
+   "name": "Markus Schulz w/ Adina Butar",
+   "key": "markus-schulz-w-adina-butar",
+   "performers": [
+    "markus-schulz",
+    "adina-butar"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:max-low",
+   "name": "Max Low",
+   "key": "max-low",
+   "performers": [
+    "max-low"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:anthony-attalla",
+   "name": "Anthony Attalla",
+   "key": "anthony-attalla",
+   "performers": [
+    "anthony-attalla"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:kyle-walker",
+   "name": "Kyle Walker",
+   "key": "kyle-walker",
+   "performers": [
+    "kyle-walker"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nikita-page",
+   "name": "Nikita Page",
+   "key": "nikita-page",
+   "performers": [
+    "nikita-page"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:so-tuff-so-cute",
+   "name": "So Tuff So Cute",
+   "key": "so-tuff-so-cute",
+   "performers": [
+    "so-tuff-so-cute"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:highlnd",
+   "name": "Highlnd",
+   "key": "highlnd",
+   "performers": [
+    "highlnd"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nikademis",
+   "name": "Nikademis",
+   "key": "nikademis",
+   "performers": [
+    "nikademis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:mitis",
+   "name": "Mitis",
+   "key": "mitis",
+   "performers": [
+    "mitis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:trivecta-b2b-blastoyz",
+   "name": "Trivecta b2b Blastoyz",
+   "key": "trivecta-b2b-blastoyz",
+   "performers": [
+    "trivecta",
+    "blastoyz"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:surprise-b2b2b",
+   "name": "Surprise b2b2b",
+   "key": "surprise-b2b2b",
+   "performers": [
+    "surprise-b2b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:cicale",
+   "name": "Cicale",
+   "key": "cicale",
+   "performers": [
+    "cicale"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:deepfake",
+   "name": "Deepfake",
+   "key": "deepfake",
+   "performers": [
+    "deepfake"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:just-kool-featuring-mohamed-moretta",
+   "name": "Just Kool Featuring Mohamed Moretta",
+   "key": "just-kool-featuring-mohamed-moretta",
+   "performers": [
+    "just-kool-featuring-mohamed-moretta"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:buck-rodgers",
+   "name": "Buck Rodgers",
+   "key": "buck-rodgers",
+   "performers": [
+    "buck-rodgers"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:scooter",
+   "name": "Scooter",
+   "key": "scooter",
+   "performers": [
+    "scooter"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:yules",
+   "name": "Yules",
+   "key": "yules",
+   "performers": [
+    "yules"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:tones",
+   "name": "Tones",
+   "key": "tones",
+   "performers": [
+    "tones"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:elwer",
+   "name": "Elwer",
+   "key": "elwer",
+   "performers": [
+    "elwer"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:rizzo-vassalo",
+   "name": "Rizzo Vassalo",
+   "key": "rizzo-vassalo",
+   "performers": [
+    "rizzo-vassalo"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:doc-brown",
+   "name": "Doc Brown",
+   "key": "doc-brown",
+   "performers": [
+    "doc-brown"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:kyliente",
+   "name": "Kyliente",
+   "key": "kyliente",
+   "performers": [
+    "kyliente"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:j-disko",
+   "name": "J Disko",
+   "key": "j-disko",
+   "performers": [
+    "j-disko"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:yoga-dj-kaheal-and-friends",
+   "name": "Yoga DJ Kaheal & Friends",
+   "key": "yoga-dj-kaheal-and-friends",
+   "performers": [
+    "yoga-dj-kaheal-and-friends"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:hai-life",
+   "name": "Hai-Life",
+   "key": "hai-life",
+   "performers": [
+    "hai-life"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:lp-giobbi-b2b-vnssa-b2b-casmalia",
+   "name": "LP Giobbi b2b Vnssa b2b Casmalia",
+   "key": "lp-giobbi-b2b-vnssa-b2b-casmalia",
+   "performers": [
+    "lp-giobbi",
+    "vnssa",
+    "casmalia"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:mija",
+   "name": "Mija",
+   "key": "mija",
+   "performers": [
+    "mija"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dancetronaunts",
+   "name": "Dancetronaunts",
+   "key": "dancetronaunts",
+   "performers": [
+    "dancetronaunts"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:max-styler",
+   "name": "Max Styler",
+   "key": "max-styler",
+   "performers": [
+    "max-styler"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:k3ss",
+   "name": "K3ss",
+   "key": "k3ss",
+   "performers": [
+    "k3ss"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:ben-bennett-b2b-red-five",
+   "name": "Ben Bennett b2b Red Five",
+   "key": "ben-bennett-b2b-red-five",
+   "performers": [
+    "ben-bennett",
+    "red-five"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:scooter-b2b-buck-rodgers",
+   "name": "Scooter b2b Buck Rodgers",
+   "key": "scooter-b2b-buck-rodgers",
+   "performers": [
+    "scooter",
+    "buck-rodgers"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:cazztek-b2b-nicky-genesis",
+   "name": "Cazztek b2b Nicky Genesis",
+   "key": "cazztek-b2b-nicky-genesis",
+   "performers": [
+    "cazztek",
+    "nicky-genesis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:christian-ten-b2b-madison-orange",
+   "name": "Christian Ten b2b Madison Orange",
+   "key": "christian-ten-b2b-madison-orange",
+   "performers": [
+    "christian-ten",
+    "madison-orange"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nifra-b2b-fisherman",
+   "name": "Nifra b2b Fisherman",
+   "key": "nifra-b2b-fisherman",
+   "performers": [
+    "nifra",
+    "fisherman"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:anidra",
+   "name": "Anidra",
+   "key": "anidra",
+   "performers": [
+    "anidra"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:devyn-key",
+   "name": "Devyn Key",
+   "key": "devyn-key",
+   "performers": [
+    "devyn-key"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:sax-sells",
+   "name": "Sax Sells",
+   "key": "sax-sells",
+   "performers": [
+    "sax-sells"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:joshwa",
+   "name": "Joshwa",
+   "key": "joshwa",
+   "performers": [
+    "joshwa"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:ranger-trucco",
+   "name": "Ranger Trucco",
+   "key": "ranger-trucco",
+   "performers": [
+    "ranger-trucco"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dave-gluskin",
+   "name": "Dave Gluskin",
+   "key": "dave-gluskin",
+   "performers": [
+    "dave-gluskin"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:mike-diesel",
+   "name": "Mike Diesel",
+   "key": "mike-diesel",
+   "performers": [
+    "mike-diesel"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:zak-davis",
+   "name": "Zak Davis",
+   "key": "zak-davis",
+   "performers": [
+    "zak-davis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:factore",
+   "name": "Factore",
+   "key": "factore",
+   "performers": [
+    "factore"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:surge",
+   "name": "Surge",
+   "key": "surge",
+   "performers": [
+    "surge"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:greg-elliott",
+   "name": "Greg Elliott",
+   "key": "greg-elliott",
+   "performers": [
+    "greg-elliott"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:cindy-b",
+   "name": "Cindy B",
+   "key": "cindy-b",
+   "performers": [
+    "cindy-b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:collello",
+   "name": "Collello",
+   "key": "collello",
+   "performers": [
+    "collello"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:kazami",
+   "name": "Kazami",
+   "key": "kazami",
+   "performers": [
+    "kazami"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:atenz",
+   "name": "Atenz",
+   "key": "atenz",
+   "performers": [
+    "atenz"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:anthony-attalla-b2b-gene-farris",
+   "name": "Anthony Attalla b2b Gene Farris",
+   "key": "anthony-attalla-b2b-gene-farris",
+   "performers": [
+    "anthony-attalla",
+    "gene-farris"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:vnssa-b2b-max-styler",
+   "name": "Vnssa b2b Max Styler",
+   "key": "vnssa-b2b-max-styler",
+   "performers": [
+    "vnssa",
+    "max-styler"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:biscits-b2b-deeper-purpose",
+   "name": "Biscits b2b Deeper Purpose",
+   "key": "biscits-b2b-deeper-purpose",
+   "performers": [
+    "biscits",
+    "deeper-purpose"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:john-summit",
+   "name": "John Summit",
+   "key": "john-summit",
+   "performers": [
+    "john-summit"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:licious",
+   "name": "Licious",
+   "key": "licious",
+   "performers": [
+    "licious"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:svnf8",
+   "name": "SVNF8",
+   "key": "svnf8",
+   "performers": [
+    "svnf8"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:maria-vaunt",
+   "name": "Maria Vaunt",
+   "key": "maria-vaunt",
+   "performers": [
+    "maria-vaunt"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:cazztek",
+   "name": "Cazztek",
+   "key": "cazztek",
+   "performers": [
+    "cazztek"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:22-weeks",
+   "name": "22 Weeks",
+   "key": "22-weeks",
+   "performers": [
+    "22-weeks"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:lola-k-b2b-e-fli",
+   "name": "Lola K b2b E-Fli",
+   "key": "lola-k-b2b-e-fli",
+   "performers": [
+    "lola-k",
+    "e-fli"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:truekolors",
+   "name": "TrueKolors",
+   "key": "truekolors",
+   "performers": [
+    "truekolors"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:hidden-axis",
+   "name": "Hidden Axis",
+   "key": "hidden-axis",
+   "performers": [
+    "hidden-axis"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:nikita-page-b2b-voyajer",
+   "name": "Nikita Page b2b Voyajer",
+   "key": "nikita-page-b2b-voyajer",
+   "performers": [
+    "nikita-page",
+    "voyajer"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:dan-miles-b2b-k3ss",
+   "name": "Dan Miles b2b K3ss",
+   "key": "dan-miles-b2b-k3ss",
+   "performers": [
+    "dan-miles",
+    "k3ss"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:kelly-verse",
+   "name": "Kelly Verse",
+   "key": "kelly-verse",
+   "performers": [
+    "kelly-verse"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:neon-owl-b2b2b",
+   "name": "Neon Owl b2b2b",
+   "key": "neon-owl-b2b2b",
+   "performers": [
+    "neon-owl-b2b2b"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:chris-blackburn",
+   "name": "Chris Blackburn",
+   "key": "chris-blackburn",
+   "performers": [
+    "chris-blackburn"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:rockee",
+   "name": "Rockee",
+   "key": "rockee",
+   "performers": [
+    "rockee"
+   ]
+  },
+  {
+   "id": "groove-cruise-2024:vintage-72",
+   "name": "Vintage 72",
+   "key": "vintage-72",
+   "performers": [
+    "vintage-72"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1200:ksofresko-house",
+   "artistId": "groove-cruise-2024:ksofresko",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "12:00",
+   "end": "13:00",
+   "billing": "Ksofresko (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1300:lizzie-curious-house",
+   "artistId": "groove-cruise-2024:lizzie-curious",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "13:00",
+   "end": "14:00",
+   "billing": "Lizzie Curious (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1400:bryan-lubliner-house-hip-hop",
+   "artistId": "groove-cruise-2024:bryan-lubliner",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "14:00",
+   "end": "15:00",
+   "billing": "Bryan Lubliner (House/Hip Hop)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1500:scotty-boy-house",
+   "artistId": "groove-cruise-2024:scotty-boy",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "15:00",
+   "end": "16:15",
+   "billing": "Scotty Boy (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1615:markus-schulz-trance-prog-trance",
+   "artistId": "groove-cruise-2024:markus-schulz",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "16:15",
+   "end": "17:30",
+   "billing": "Markus Schulz (Trance/Prog Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1730:joel-corry-house-uk-garage",
+   "artistId": "groove-cruise-2024:joel-corry",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "17:30",
+   "end": "19:00",
+   "billing": "Joel Corry (House/UK Garage)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:1900:blastoyz-psytrance",
+   "artistId": "groove-cruise-2024:blastoyz",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "19:00",
+   "end": "20:30",
+   "billing": "Blastoyz (Psytrance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:2035:adam-scott-trance-eurodance",
+   "artistId": "groove-cruise-2024:adam-scott",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "20:35",
+   "end": "22:00",
+   "billing": "Adam Scott (Trance/EuroDance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:0200:alley-kay-techno",
+   "artistId": "groove-cruise-2024:alley-kay",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Alley Kay (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:main-pool-deck-16-artists:0430:gem-and-tauri-melodic-house-techno",
+   "artistId": "groove-cruise-2024:gem-and-tauri",
+   "day": 1,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "04:30",
+   "end": "06:00",
+   "billing": "Gem & Tauri (Melodic House/Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:theatre-deck-7-artists:2000:casmalia-house",
+   "artistId": "groove-cruise-2024:casmalia",
+   "day": 1,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Casmalia (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:theatre-deck-7-artists:2100:gene-farris-house-tech-house",
+   "artistId": "groove-cruise-2024:gene-farris",
+   "day": 1,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Gene Farris (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:theatre-deck-7-artists:2200:biscits-house-tech-house",
+   "artistId": "groove-cruise-2024:biscits",
+   "day": 1,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Biscits (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:theatre-deck-7-artists:2300:lp-giobbi-house",
+   "artistId": "groove-cruise-2024:lp-giobbi",
+   "day": 1,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "23:00",
+   "end": "00:30",
+   "billing": "LP Giobbi (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:theatre-deck-7-artists:0030:diplo-moombahton-electronic-trap-house",
+   "artistId": "groove-cruise-2024:diplo",
+   "day": 1,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "00:30",
+   "end": "02:30",
+   "billing": "Diplo (Moombahton/Electronic/Trap House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:theatre-deck-7-artists:0230:vnssa-tech-house",
+   "artistId": "groove-cruise-2024:vnssa",
+   "day": 1,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "02:30",
+   "end": "04:00",
+   "billing": "Vnssa (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:1200:raquelevate-melodic-progressive-house",
+   "artistId": "groove-cruise-2024:raquelevate",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "12:00",
+   "end": "13:30",
+   "billing": "Raquelevate (Melodic/Progressive House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:1330:brian-g-house",
+   "artistId": "groove-cruise-2024:brian-g",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "13:30",
+   "end": "15:00",
+   "billing": "Brian G (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:1500:dancetronauts-house",
+   "artistId": "groove-cruise-2024:dancetronauts",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "15:00",
+   "end": "16:30",
+   "billing": "Dancetronauts (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:2000:rico-and-miella-progressive-house-melodic-bass",
+   "artistId": "groove-cruise-2024:rico-and-miella",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Rico & Miella (Progressive House/Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:2100:danny-olson-melodic-bass",
+   "artistId": "groove-cruise-2024:danny-olson",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Danny Olson (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:2200:amidy-melodic-bass",
+   "artistId": "groove-cruise-2024:amidy",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Amidy (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:2300:gg-magree-puck-rock-bass",
+   "artistId": "groove-cruise-2024:gg-magree",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "GG Magree (Puck Rock/Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:0000:trivecta-melodic-bass-psytrance",
+   "artistId": "groove-cruise-2024:trivecta",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Trivecta (Melodic Bass/Psytrance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:0100:years-of-war-melodic-bass",
+   "artistId": "groove-cruise-2024:years-of-war",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Years of War (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:0200:luci-melodic-bass",
+   "artistId": "groove-cruise-2024:luci",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Luci (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:atrium-deck-6-artists:0300:nikademis-b2b-highlnd-melodic-bass",
+   "artistId": "groove-cruise-2024:nikademis-b2b-highlnd",
+   "day": 1,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Nikademis b2b Highlnd (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:1800:crispy-house",
+   "artistId": "groove-cruise-2024:crispy",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "18:00",
+   "end": "19:25",
+   "billing": "Crispy (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:1930:drums-of-the-sun-house-tech-house-latin-house",
+   "artistId": "groove-cruise-2024:drums-of-the-sun",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "19:30",
+   "end": "21:00",
+   "billing": "Drums of the Sun (House/Tech House/Latin House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:2100:shannon-williams-house",
+   "artistId": "groove-cruise-2024:shannon-williams",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Shannon Williams (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:2200:jet-pack-house-progressive-house-disco-house",
+   "artistId": "groove-cruise-2024:jet-pack",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Jet Pack (House/Progressive House/Disco House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:2300:dose-house-tech-house-bass-house",
+   "artistId": "groove-cruise-2024:dose",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Dose (House/Tech House/Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:0000:nate-wyatt-house",
+   "artistId": "groove-cruise-2024:nate-wyatt",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Nate Wyatt (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:0100:tee-so-bass-house",
+   "artistId": "groove-cruise-2024:tee-so",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Tee So (Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:0200:nathan-bliss-deep-house-tech-house",
+   "artistId": "groove-cruise-2024:nathan-bliss",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Nathan Bliss (Deep House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-social-deck-6-artists:0300:sw33tk3so",
+   "artistId": "groove-cruise-2024:sw33tk3so",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:2000:andy-c",
+   "artistId": "groove-cruise-2024:andy-c",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:2100:dj-malone",
+   "artistId": "groove-cruise-2024:dj-malone",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:2200:ollie-sanders-house",
+   "artistId": "groove-cruise-2024:ollie-sanders",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Ollie Sanders (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:2300:boris-techno",
+   "artistId": "groove-cruise-2024:boris",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Boris (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:0100:louis-dee-house",
+   "artistId": "groove-cruise-2024:louis-dee",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Louis Dee (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:0200:lavelle-dupree-house",
+   "artistId": "groove-cruise-2024:lavelle-dupree",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Lavelle Dupree (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:the-cavern-deck-8-artists:0300:keith-christopher-house",
+   "artistId": "groove-cruise-2024:keith-christopher",
+   "day": 1,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Keith Christopher (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:1830:speed-friending",
+   "artistId": "groove-cruise-2024:speed-friending",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:2100:trance-jesus-trance",
+   "artistId": "groove-cruise-2024:trance-jesus",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Trance Jesus (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:2200:davey-asprey-trance",
+   "artistId": "groove-cruise-2024:davey-asprey",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Davey Asprey (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:2300:grube-and-hovsepian-trance",
+   "artistId": "groove-cruise-2024:grube-and-hovsepian",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Grube & Hovsepian (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:0000:nifra-trance-progressive-trance",
+   "artistId": "groove-cruise-2024:nifra",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Nifra (Trance/Progressive Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:0100:factor-b-trance",
+   "artistId": "groove-cruise-2024:factor-b",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Factor B (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:0200:fisherman-trance",
+   "artistId": "groove-cruise-2024:fisherman",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Fisherman (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:q-texas-smokehouse-deck-6-artists:0300:daxson-trance",
+   "artistId": "groove-cruise-2024:daxson",
+   "day": 1,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Daxson (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:1800:djhab",
+   "artistId": "groove-cruise-2024:djhab",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:1900:dave-raven",
+   "artistId": "groove-cruise-2024:dave-raven",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:2000:john-beaver",
+   "artistId": "groove-cruise-2024:john-beaver",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:2100:flametongue-hybrid-house-bass",
+   "artistId": "groove-cruise-2024:flametongue",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Flametongue (Hybrid House/Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:2200:red-five",
+   "artistId": "groove-cruise-2024:red-five",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:2300:essential-freaks-house",
+   "artistId": "groove-cruise-2024:essential-freaks",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Essential Freaks (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:0000:jen-blackburn-tech-house-techno",
+   "artistId": "groove-cruise-2024:jen-blackburn",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Jen Blackburn (Tech House/Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:0100:steller",
+   "artistId": "groove-cruise-2024:steller",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:0200:romi-lux",
+   "artistId": "groove-cruise-2024:romi-lux",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:casino-deck-7-artists:0300:zoya-progressive-trance",
+   "artistId": "groove-cruise-2024:zoya",
+   "day": 1,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Zoya (Progressive Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d1:a-list-deck-8-artists:0400:martian-sound-healing",
+   "artistId": "groove-cruise-2024:martian-sound-healing",
+   "day": 1,
+   "stageId": "groove-cruise-2024:a-list-deck-8-artists",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2024:d1:observation-lounge-deck-15-artists-and-activities:0000:sounds-by-kaheal",
+   "artistId": "groove-cruise-2024:sounds-by-kaheal",
+   "day": 1,
+   "stageId": "groove-cruise-2024:observation-lounge-deck-15-artists-and-activities",
+   "start": "00:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1100:brookie-house",
+   "artistId": "groove-cruise-2024:brookie",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "11:00",
+   "end": "12:00",
+   "billing": "Brookie (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1200:brian-g-house",
+   "artistId": "groove-cruise-2024:brian-g",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "12:00",
+   "end": "13:00",
+   "billing": "Brian G (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1300:nate-wyatt-house",
+   "artistId": "groove-cruise-2024:nate-wyatt",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "13:00",
+   "end": "14:30",
+   "billing": "Nate Wyatt (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1430:san-pacho-house",
+   "artistId": "groove-cruise-2024:san-pacho",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "14:30",
+   "end": "16:00",
+   "billing": "San Pacho (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1600:deeper-purpose-tech-house",
+   "artistId": "groove-cruise-2024:deeper-purpose",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "16:00",
+   "end": "17:30",
+   "billing": "Deeper Purpose (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1730:disco-lines-house",
+   "artistId": "groove-cruise-2024:disco-lines",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "17:30",
+   "end": "19:00",
+   "billing": "Disco Lines (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:1900:speaker-honey-techno",
+   "artistId": "groove-cruise-2024:speaker-honey",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "19:00",
+   "end": "20:30",
+   "billing": "Speaker Honey (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:2030:scooter-and-lavelle-house",
+   "artistId": "groove-cruise-2024:scooter-and-lavelle",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "20:30",
+   "end": "22:00",
+   "billing": "Scooter & Lavelle (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:0200:marie-vaunt-techno",
+   "artistId": "groove-cruise-2024:marie-vaunt",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Marie Vaunt (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:0300:brennen-grey-techno",
+   "artistId": "groove-cruise-2024:brennen-grey",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Brennen Grey (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:0400:pig-and-dan-techno",
+   "artistId": "groove-cruise-2024:pig-and-dan",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "04:00",
+   "end": "05:00",
+   "billing": "Pig&Dan (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:main-pool-deck-16-artists:0500:lilly-palmer-techno",
+   "artistId": "groove-cruise-2024:lilly-palmer",
+   "day": 2,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "05:00",
+   "end": "07:00",
+   "billing": "Lilly Palmer (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:theatre-deck-7-artists:2200:luccio-progressive-house-trance-chillwave",
+   "artistId": "groove-cruise-2024:luccio",
+   "day": 2,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Luccio (Progressive House/Trance/Chillwave)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:theatre-deck-7-artists:2300:gabriel-and-dresden-trance-progressive-house",
+   "artistId": "groove-cruise-2024:gabriel-and-dresden",
+   "day": 2,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "23:00",
+   "end": "00:30",
+   "billing": "Gabriel & Dresden (Trance/Progressive House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:theatre-deck-7-artists:0030:aly-and-fila-trance-uplifting-trance",
+   "artistId": "groove-cruise-2024:aly-and-fila",
+   "day": 2,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "00:30",
+   "end": "02:00",
+   "billing": "Aly & Fila (Trance/Uplifting Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:theatre-deck-7-artists:0200:craig-connelly-trance",
+   "artistId": "groove-cruise-2024:craig-connelly",
+   "day": 2,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Craig Connelly (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:theatre-deck-7-artists:0300:factor-b-trance-uplifting-trance",
+   "artistId": "groove-cruise-2024:factor-b",
+   "day": 2,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Factor B (Trance/Uplifting Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1100:denzo-trance",
+   "artistId": "groove-cruise-2024:denzo",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "11:00",
+   "end": "12:00",
+   "billing": "Denzo (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1200:dave-neven-trance",
+   "artistId": "groove-cruise-2024:dave-neven",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "12:00",
+   "end": "13:00",
+   "billing": "Dave Neven (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1300:davey-asprey-trance",
+   "artistId": "groove-cruise-2024:davey-asprey",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "13:00",
+   "end": "14:00",
+   "billing": "Davey Asprey (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1400:tim-clark-trance",
+   "artistId": "groove-cruise-2024:tim-clark",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "14:00",
+   "end": "15:00",
+   "billing": "Tim Clark (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1500:grube-and-hovsepian-trance",
+   "artistId": "groove-cruise-2024:grube-and-hovsepian",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "15:00",
+   "end": "16:00",
+   "billing": "Grube & Hovsepian (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1600:haliene-trance-vocal-trance",
+   "artistId": "groove-cruise-2024:haliene",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "16:00",
+   "end": "17:00",
+   "billing": "Haliene (Trance/Vocal Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1700:markus-schulz-w-adina-butar-trance-progressive-trance",
+   "artistId": "groove-cruise-2024:markus-schulz-w-adina-butar",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "17:00",
+   "end": "19:00",
+   "billing": "Markus Schulz w/ Adina Butar (Trance/Progressive Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:1900:daxson-trance",
+   "artistId": "groove-cruise-2024:daxson",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "19:00",
+   "end": "20:00",
+   "billing": "Daxson (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:2000:nifra-trance-progressive-trance",
+   "artistId": "groove-cruise-2024:nifra",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Nifra (Trance/Progressive Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:2100:ksofresko-house",
+   "artistId": "groove-cruise-2024:ksofresko",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Ksofresko (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:2200:max-low-house",
+   "artistId": "groove-cruise-2024:max-low",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Max Low (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:2300:anthony-attalla-house",
+   "artistId": "groove-cruise-2024:anthony-attalla",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "23:00",
+   "end": "00:30",
+   "billing": "Anthony Attalla (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:0030:kyle-walker-tech-house",
+   "artistId": "groove-cruise-2024:kyle-walker",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "00:30",
+   "end": "02:00",
+   "billing": "Kyle Walker (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:atrium-deck-6-artists:0200:gene-farris-house-tech-house",
+   "artistId": "groove-cruise-2024:gene-farris",
+   "day": 2,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "02:00",
+   "end": "04:00",
+   "billing": "Gene Farris (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:2000:nikita-page-melodic-bass",
+   "artistId": "groove-cruise-2024:nikita-page",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Nikita Page (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:2100:luci-melodic-bass",
+   "artistId": "groove-cruise-2024:luci",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Luci (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:2200:so-tuff-so-cute-indie-house-alt",
+   "artistId": "groove-cruise-2024:so-tuff-so-cute",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "So Tuff So Cute (Indie House/Alt)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:2300:danny-olson-melodic-bass",
+   "artistId": "groove-cruise-2024:danny-olson",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Danny Olson (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:0000:highlnd-melodic-bass",
+   "artistId": "groove-cruise-2024:highlnd",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Highlnd (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:0100:nikademis-melodic-bass-future-bass",
+   "artistId": "groove-cruise-2024:nikademis",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Nikademis (Melodic Bass/Future Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:0200:mitis-melodic-bass",
+   "artistId": "groove-cruise-2024:mitis",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Mitis (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:0300:trivecta-b2b-blastoyz-melodic-bass-psytrance",
+   "artistId": "groove-cruise-2024:trivecta-b2b-blastoyz",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Trivecta b2b Blastoyz (Melodic Bass/Psytrance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-social-deck-6-artists:0400:surprise-b2b2b",
+   "artistId": "groove-cruise-2024:surprise-b2b2b",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-cavern-deck-8-artists:0000:cicale-tech-house",
+   "artistId": "groove-cruise-2024:cicale",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Cicale (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-cavern-deck-8-artists:0100:dose-house-tech-house-bass-house",
+   "artistId": "groove-cruise-2024:dose",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Dose (House/Tech House/Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-cavern-deck-8-artists:0200:trance-jesus-trance",
+   "artistId": "groove-cruise-2024:trance-jesus",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Trance Jesus (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-cavern-deck-8-artists:0300:keith-christopher-house",
+   "artistId": "groove-cruise-2024:keith-christopher",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Keith Christopher (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:the-cavern-deck-8-artists:0400:deepfake-techno-house",
+   "artistId": "groove-cruise-2024:deepfake",
+   "day": 2,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "04:00",
+   "end": "05:00",
+   "billing": "Deepfake (Techno/House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:q-texas-smokehouse-deck-6-artists:0000:bryan-lubliner-house-hip-hop",
+   "artistId": "groove-cruise-2024:bryan-lubliner",
+   "day": 2,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Bryan Lubliner (House/Hip Hop)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:q-texas-smokehouse-deck-6-artists:0100:just-kool-featuring-mohamed-moretta",
+   "artistId": "groove-cruise-2024:just-kool-featuring-mohamed-moretta",
+   "day": 2,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:q-texas-smokehouse-deck-6-artists:0200:buck-rodgers-house-hip-hop",
+   "artistId": "groove-cruise-2024:buck-rodgers",
+   "day": 2,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Buck Rodgers (House/Hip Hop)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:q-texas-smokehouse-deck-6-artists:0300:scooter-hip-hop",
+   "artistId": "groove-cruise-2024:scooter",
+   "day": 2,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "03:00",
+   "end": "05:00",
+   "billing": "Scooter (Hip Hop)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1200:yules",
+   "artistId": "groove-cruise-2024:yules",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1300:tones",
+   "artistId": "groove-cruise-2024:tones",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1400:elwer",
+   "artistId": "groove-cruise-2024:elwer",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1500:alley-kay-techno",
+   "artistId": "groove-cruise-2024:alley-kay",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "15:00",
+   "end": "16:00",
+   "billing": "Alley Kay (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1600:casmalia-house",
+   "artistId": "groove-cruise-2024:casmalia",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "16:00",
+   "end": "17:00",
+   "billing": "Casmalia (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1700:rizzo-vassalo-house",
+   "artistId": "groove-cruise-2024:rizzo-vassalo",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "17:00",
+   "end": "18:00",
+   "billing": "Rizzo Vassalo (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1800:raquelevate-festival-anthems",
+   "artistId": "groove-cruise-2024:raquelevate",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "18:00",
+   "end": "19:00",
+   "billing": "Raquelevate (Festival Anthems)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:1900:boris-techno",
+   "artistId": "groove-cruise-2024:boris",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "19:00",
+   "end": "20:30",
+   "billing": "Boris (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:2030:adam-scott-trance-eurodance",
+   "artistId": "groove-cruise-2024:adam-scott",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "20:30",
+   "end": "22:00",
+   "billing": "Adam Scott (Trance/EuroDance)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:2200:doc-brown-tech-house",
+   "artistId": "groove-cruise-2024:doc-brown",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Doc Brown (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:2300:lizzie-curious-house",
+   "artistId": "groove-cruise-2024:lizzie-curious",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Lizzie Curious (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:0000:kyliente",
+   "artistId": "groove-cruise-2024:kyliente",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:0100:dancetronauts-house",
+   "artistId": "groove-cruise-2024:dancetronauts",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Dancetronauts (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:0200:jdisko-house",
+   "artistId": "groove-cruise-2024:j-disko",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Jdisko (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:casino-deck-7-artists:0300:crispy-house",
+   "artistId": "groove-cruise-2024:crispy",
+   "day": 2,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "03:00",
+   "end": "04:00",
+   "billing": "Crispy (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d2:a-list-deck-8-artists:0600:martian-sound-healing",
+   "artistId": "groove-cruise-2024:martian-sound-healing",
+   "day": 2,
+   "stageId": "groove-cruise-2024:a-list-deck-8-artists",
+   "start": "06:00",
+   "end": "07:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:observation-lounge-deck-15-artists-and-activities:1500:yoga-dj-kaheal-and-friends",
+   "artistId": "groove-cruise-2024:yoga-dj-kaheal-and-friends",
+   "day": 2,
+   "stageId": "groove-cruise-2024:observation-lounge-deck-15-artists-and-activities",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2024:d2:observation-lounge-deck-15-artists-and-activities:0000:sounds-by-kaheal",
+   "artistId": "groove-cruise-2024:sounds-by-kaheal",
+   "day": 2,
+   "stageId": "groove-cruise-2024:observation-lounge-deck-15-artists-and-activities",
+   "start": "00:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1200:hai-life",
+   "artistId": "groove-cruise-2024:hai-life",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1300:max-low-house",
+   "artistId": "groove-cruise-2024:max-low",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "13:00",
+   "end": "14:00",
+   "billing": "Max Low (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1400:casmalia-house",
+   "artistId": "groove-cruise-2024:casmalia",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "14:00",
+   "end": "15:00",
+   "billing": "Casmalia (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1500:vnssa-tech-house",
+   "artistId": "groove-cruise-2024:vnssa",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "15:00",
+   "end": "16:30",
+   "billing": "Vnssa (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1630:lp-giobbi-house",
+   "artistId": "groove-cruise-2024:lp-giobbi",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "16:30",
+   "end": "18:30",
+   "billing": "LP Giobbi (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1830:lp-biobbi-b2b-vnssa-b2b-casmalia-house-tech-house",
+   "artistId": "groove-cruise-2024:lp-giobbi-b2b-vnssa-b2b-casmalia",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "18:30",
+   "end": "19:30",
+   "billing": "LP Biobbi b2b Vnssa b2b Casmalia (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:1930:mija-melodic-bass",
+   "artistId": "groove-cruise-2024:mija",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "19:30",
+   "end": "21:00",
+   "billing": "Mija (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:2300:dancetronaunts-house",
+   "artistId": "groove-cruise-2024:dancetronaunts",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Dancetronaunts (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:0000:max-styler-house-future-house",
+   "artistId": "groove-cruise-2024:max-styler",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "00:00",
+   "end": "02:00",
+   "billing": "Max Styler (House/Future House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:main-pool-deck-16-artists:0200:anthony-attalla-tech-house",
+   "artistId": "groove-cruise-2024:anthony-attalla",
+   "day": 3,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "02:00",
+   "end": "07:00",
+   "billing": "Anthony Attalla (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:1900:k3ss-progressive-house-techno",
+   "artistId": "groove-cruise-2024:k3ss",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "19:00",
+   "end": "20:00",
+   "billing": "K3ss (Progressive House/Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:2000:years-of-war-melodic-bass",
+   "artistId": "groove-cruise-2024:years-of-war",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Years of War (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:2100:amidy-melodic-bass",
+   "artistId": "groove-cruise-2024:amidy",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Amidy (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:2200:gem-and-tauri-melodic-house-techno",
+   "artistId": "groove-cruise-2024:gem-and-tauri",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Gem & Tauri (Melodic House/Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:2300:haliene-trance-vocal-trance",
+   "artistId": "groove-cruise-2024:haliene",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Haliene (Trance/Vocal Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:0000:mitis-melodic-bass",
+   "artistId": "groove-cruise-2024:mitis",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "00:00",
+   "end": "01:30",
+   "billing": "Mitis (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:theatre-deck-7-artists:0130:trivecta-melodic-bass-psytrance",
+   "artistId": "groove-cruise-2024:trivecta",
+   "day": 3,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "01:30",
+   "end": "03:00",
+   "billing": "Trivecta (Melodic Bass/Psytrance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1200:brookie-house",
+   "artistId": "groove-cruise-2024:brookie",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "12:00",
+   "end": "13:00",
+   "billing": "Brookie (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1300:ben-bennett-b2b-red-five",
+   "artistId": "groove-cruise-2024:ben-bennett-b2b-red-five",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1400:lizzie-curious-house",
+   "artistId": "groove-cruise-2024:lizzie-curious",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "14:00",
+   "end": "15:00",
+   "billing": "Lizzie Curious (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1500:scotty-boy-house",
+   "artistId": "groove-cruise-2024:scotty-boy",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "15:00",
+   "end": "16:00",
+   "billing": "Scotty Boy (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1600:scooter-b2b-buck-rodgers-hip-hop-house",
+   "artistId": "groove-cruise-2024:scooter-b2b-buck-rodgers",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "16:00",
+   "end": "17:00",
+   "billing": "Scooter b2b Buck Rodgers (Hip Hop/House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1700:cazztek-b2b-nicky-genesis-bass-house-house",
+   "artistId": "groove-cruise-2024:cazztek-b2b-nicky-genesis",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "17:00",
+   "end": "18:00",
+   "billing": "Cazztek b2b Nicky Genesis (Bass House/House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1800:christian-ten-b2b-madison-orange",
+   "artistId": "groove-cruise-2024:christian-ten-b2b-madison-orange",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:1900:luccio-progressive-house-trance-chillwave",
+   "artistId": "groove-cruise-2024:luccio",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "19:00",
+   "end": "20:00",
+   "billing": "Luccio (Progressive House/Trance/Chillwave)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:2000:daxson-trance",
+   "artistId": "groove-cruise-2024:daxson",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "20:00",
+   "end": "21:15",
+   "billing": "Daxson (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:2115:nifra-b2b-fisherman-trance",
+   "artistId": "groove-cruise-2024:nifra-b2b-fisherman",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "21:15",
+   "end": "22:30",
+   "billing": "Nifra b2b Fisherman (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:2230:adam-scott-trance-eurodance",
+   "artistId": "groove-cruise-2024:adam-scott",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "22:30",
+   "end": "23:45",
+   "billing": "Adam Scott (Trance/EuroDance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:2345:aly-and-fila-trance-uplifting-trance",
+   "artistId": "groove-cruise-2024:aly-and-fila",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "23:45",
+   "end": "01:00",
+   "billing": "Aly & Fila (Trance/Uplifting Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:0100:blastoyz-psytrance",
+   "artistId": "groove-cruise-2024:blastoyz",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Blastoyz (Psytrance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:atrium-deck-6-artists:0200:craig-connelly-trance",
+   "artistId": "groove-cruise-2024:craig-connelly",
+   "day": 3,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "02:00",
+   "end": "03:00",
+   "billing": "Craig Connelly (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-social-deck-6-artists:1800:alley-kay-techno",
+   "artistId": "groove-cruise-2024:alley-kay",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "18:00",
+   "end": "19:30",
+   "billing": "Alley Kay (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-social-deck-6-artists:1930:boris-techno",
+   "artistId": "groove-cruise-2024:boris",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "19:30",
+   "end": "21:00",
+   "billing": "Boris (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-social-deck-6-artists:2100:pig-and-dan-techno",
+   "artistId": "groove-cruise-2024:pig-and-dan",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "21:00",
+   "end": "22:30",
+   "billing": "Pig&Dan (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-social-deck-6-artists:2230:speaker-honey-techno",
+   "artistId": "groove-cruise-2024:speaker-honey",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "22:30",
+   "end": "00:00",
+   "billing": "Speaker Honey (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-social-deck-6-artists:0000:gabriel-and-dresden-trance-progressive-house",
+   "artistId": "groove-cruise-2024:gabriel-and-dresden",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "00:00",
+   "end": "01:30",
+   "billing": "Gabriel & Dresden (Trance/Progressive House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-social-deck-6-artists:0130:joel-corry-house-uk-garage",
+   "artistId": "groove-cruise-2024:joel-corry",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "01:30",
+   "end": "03:00",
+   "billing": "Joel Corry (House/UK Garage)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:1700:anidra",
+   "artistId": "groove-cruise-2024:anidra",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:1800:devyn-key-house",
+   "artistId": "groove-cruise-2024:devyn-key",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "18:00",
+   "end": "19:00",
+   "billing": "Devyn Key (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:1900:romi-lux-tech-house-melodic-techno",
+   "artistId": "groove-cruise-2024:romi-lux",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "19:00",
+   "end": "20:00",
+   "billing": "Romi Lux (Tech House/Melodic Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:2000:tee-so-bass-house",
+   "artistId": "groove-cruise-2024:tee-so",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Tee So (Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:2100:sax-sells-house",
+   "artistId": "groove-cruise-2024:sax-sells",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Sax Sells (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:2200:ollie-sanders-house",
+   "artistId": "groove-cruise-2024:ollie-sanders",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Ollie Sanders (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:2300:lavelle-dupree-house",
+   "artistId": "groove-cruise-2024:lavelle-dupree",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Lavelle Dupree (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:the-cavern-deck-8-artists:0000:drums-of-the-sun-house-tech-house-latin-house",
+   "artistId": "groove-cruise-2024:drums-of-the-sun",
+   "day": 3,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "00:00",
+   "end": "02:00",
+   "billing": "Drums of the Sun (House/Tech House/Latin House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:q-texas-smokehouse-deck-6-artists:2200:deepfake-techno-house",
+   "artistId": "groove-cruise-2024:deepfake",
+   "day": 3,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Deepfake (Techno/House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:q-texas-smokehouse-deck-6-artists:2300:nate-wyatt-house",
+   "artistId": "groove-cruise-2024:nate-wyatt",
+   "day": 3,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Nate Wyatt (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:q-texas-smokehouse-deck-6-artists:0000:joshwa-tech-house",
+   "artistId": "groove-cruise-2024:joshwa",
+   "day": 3,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "00:00",
+   "end": "02:00",
+   "billing": "Joshwa (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:q-texas-smokehouse-deck-6-artists:0200:ranger-trucco-tech-house",
+   "artistId": "groove-cruise-2024:ranger-trucco",
+   "day": 3,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "02:00",
+   "end": "04:00",
+   "billing": "Ranger Trucco (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1200:dave-gluskin",
+   "artistId": "groove-cruise-2024:dave-gluskin",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1300:mike-diesel",
+   "artistId": "groove-cruise-2024:mike-diesel",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1400:dose-house-tech-house-bass-house",
+   "artistId": "groove-cruise-2024:dose",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "14:00",
+   "end": "15:00",
+   "billing": "Dose (House/Tech House/Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1500:zak-davis",
+   "artistId": "groove-cruise-2024:zak-davis",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1600:factore",
+   "artistId": "groove-cruise-2024:factore",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1700:surge-progressive-melodic-cosmic-techno",
+   "artistId": "groove-cruise-2024:surge",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "17:00",
+   "end": "18:00",
+   "billing": "Surge (Progressive/Melodic/Cosmic Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1800:greg-elliott-progressive-house",
+   "artistId": "groove-cruise-2024:greg-elliott",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "18:00",
+   "end": "19:00",
+   "billing": "Greg Elliott (Progressive House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:1900:cindy-b",
+   "artistId": "groove-cruise-2024:cindy-b",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:2000:jet-pack-house-progressive-house-disco-house",
+   "artistId": "groove-cruise-2024:jet-pack",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Jet Pack (House/Progressive House/Disco House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:2100:collello",
+   "artistId": "groove-cruise-2024:collello",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:2200:kazami",
+   "artistId": "groove-cruise-2024:kazami",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:2300:dave-neven-trance",
+   "artistId": "groove-cruise-2024:dave-neven",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Dave Neven (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:0000:grube-and-hovsepian-trance",
+   "artistId": "groove-cruise-2024:grube-and-hovsepian",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Grube & Hovsepian (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:0100:shannon-williams-house",
+   "artistId": "groove-cruise-2024:shannon-williams",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Shannon Williams (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d3:casino-deck-7-artists:0200:atenz",
+   "artistId": "groove-cruise-2024:atenz",
+   "day": 3,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "groove-cruise-2024:d3:a-list-deck-8-artists:0400:martian-sound-healing",
+   "artistId": "groove-cruise-2024:martian-sound-healing",
+   "day": 3,
+   "stageId": "groove-cruise-2024:a-list-deck-8-artists",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:1500:tee-so-bass-house",
+   "artistId": "groove-cruise-2024:tee-so",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "15:00",
+   "end": "16:00",
+   "billing": "Tee So (Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:1600:scooter-and-lavelle-house",
+   "artistId": "groove-cruise-2024:scooter-and-lavelle",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "16:00",
+   "end": "17:00",
+   "billing": "Scooter & Lavelle (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:1700:anthony-attalla-b2b-gene-farris-house-tech-house",
+   "artistId": "groove-cruise-2024:anthony-attalla-b2b-gene-farris",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "17:00",
+   "end": "18:30",
+   "billing": "Anthony Attalla b2b Gene Farris (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:1830:san-pacho-house",
+   "artistId": "groove-cruise-2024:san-pacho",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "18:30",
+   "end": "20:00",
+   "billing": "San Pacho (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:2000:vnssa-b2b-max-styler-house-tech-house",
+   "artistId": "groove-cruise-2024:vnssa-b2b-max-styler",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "20:00",
+   "end": "21:30",
+   "billing": "Vnssa b2b Max Styler (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:2130:joshwa-tech-house",
+   "artistId": "groove-cruise-2024:joshwa",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "21:30",
+   "end": "23:00",
+   "billing": "Joshwa (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:2300:biscits-b2b-deeper-purpose-house-tech-house",
+   "artistId": "groove-cruise-2024:biscits-b2b-deeper-purpose",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "23:00",
+   "end": "00:30",
+   "billing": "Biscits b2b Deeper Purpose (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:0030:lp-giobbi-house",
+   "artistId": "groove-cruise-2024:lp-giobbi",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "00:30",
+   "end": "02:00",
+   "billing": "LP Giobbi (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:main-pool-deck-16-artists:0200:john-summit-house-tech-house",
+   "artistId": "groove-cruise-2024:john-summit",
+   "day": 4,
+   "stageId": "groove-cruise-2024:main-pool-deck-16-artists",
+   "start": "02:00",
+   "end": "08:00",
+   "billing": "John Summit (House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:theatre-deck-7-artists:2200:markus-schulz-trance-progressive-trance",
+   "artistId": "groove-cruise-2024:markus-schulz",
+   "day": 4,
+   "stageId": "groove-cruise-2024:theatre-deck-7-artists",
+   "start": "22:00",
+   "end": "03:00",
+   "billing": "Markus Schulz (Trance/Progressive Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:atrium-deck-6-artists:1900:jdisko-house",
+   "artistId": "groove-cruise-2024:j-disko",
+   "day": 4,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "19:00",
+   "end": "20:00",
+   "billing": "Jdisko (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:atrium-deck-6-artists:2000:ksofresko-house",
+   "artistId": "groove-cruise-2024:ksofresko",
+   "day": 4,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Ksofresko (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:atrium-deck-6-artists:2100:adam-scott-trance-eurodance",
+   "artistId": "groove-cruise-2024:adam-scott",
+   "day": 4,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Adam Scott (Trance/EuroDance)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:atrium-deck-6-artists:2200:licious",
+   "artistId": "groove-cruise-2024:licious",
+   "day": 4,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:atrium-deck-6-artists:2300:scotty-boy-house",
+   "artistId": "groove-cruise-2024:scotty-boy",
+   "day": 4,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Scotty Boy (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:atrium-deck-6-artists:0000:bryan-lubliner-house-hip-hop",
+   "artistId": "groove-cruise-2024:bryan-lubliner",
+   "day": 4,
+   "stageId": "groove-cruise-2024:atrium-deck-6-artists",
+   "start": "00:00",
+   "end": "02:00",
+   "billing": "Bryan Lubliner (House/Hip Hop)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-social-deck-6-artists:1800:deepfake-techno-house",
+   "artistId": "groove-cruise-2024:deepfake",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "18:00",
+   "end": "19:00",
+   "billing": "Deepfake (Techno/House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-social-deck-6-artists:1900:svnf8",
+   "artistId": "groove-cruise-2024:svnf8",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-social-deck-6-artists:2000:zoya-progressive-trance",
+   "artistId": "groove-cruise-2024:zoya",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "Zoya (Progressive Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-social-deck-6-artists:2100:maria-vaunt-techno",
+   "artistId": "groove-cruise-2024:maria-vaunt",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "21:00",
+   "end": "23:00",
+   "billing": "Maria Vaunt (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-social-deck-6-artists:2300:speaker-honey-techno",
+   "artistId": "groove-cruise-2024:speaker-honey",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "23:00",
+   "end": "01:00",
+   "billing": "Speaker Honey (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-social-deck-6-artists:0100:brennen-grey-techno",
+   "artistId": "groove-cruise-2024:brennen-grey",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-social-deck-6-artists",
+   "start": "01:00",
+   "end": "03:00",
+   "billing": "Brennen Grey (Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-cavern-deck-8-artists:2000:hai-life",
+   "artistId": "groove-cruise-2024:hai-life",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-cavern-deck-8-artists:2100:tim-clark-trance",
+   "artistId": "groove-cruise-2024:tim-clark",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "21:00",
+   "end": "22:30",
+   "billing": "Tim Clark (Trance)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-cavern-deck-8-artists:2230:cazztek-bass-house",
+   "artistId": "groove-cruise-2024:cazztek",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "22:30",
+   "end": "00:30",
+   "billing": "Cazztek (Bass House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:the-cavern-deck-8-artists:0030:drums-of-the-sun-house-tech-house-latin-house",
+   "artistId": "groove-cruise-2024:drums-of-the-sun",
+   "day": 4,
+   "stageId": "groove-cruise-2024:the-cavern-deck-8-artists",
+   "start": "00:30",
+   "end": "02:00",
+   "billing": "Drums of the Sun (House/Tech House/Latin House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:q-texas-smokehouse-deck-6-artists:2000:22-weeks-house",
+   "artistId": "groove-cruise-2024:22-weeks",
+   "day": 4,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "20:00",
+   "end": "21:00",
+   "billing": "22 Weeks (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:q-texas-smokehouse-deck-6-artists:2100:lavelle-dupree-house",
+   "artistId": "groove-cruise-2024:lavelle-dupree",
+   "day": 4,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "21:00",
+   "end": "22:00",
+   "billing": "Lavelle Dupree (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:q-texas-smokehouse-deck-6-artists:2200:casmalia-house",
+   "artistId": "groove-cruise-2024:casmalia",
+   "day": 4,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Casmalia (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:q-texas-smokehouse-deck-6-artists:2300:doc-brown-tech-house",
+   "artistId": "groove-cruise-2024:doc-brown",
+   "day": 4,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "23:00",
+   "end": "00:00",
+   "billing": "Doc Brown (Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:q-texas-smokehouse-deck-6-artists:0000:lizzie-curious-house",
+   "artistId": "groove-cruise-2024:lizzie-curious",
+   "day": 4,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "00:00",
+   "end": "01:00",
+   "billing": "Lizzie Curious (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:q-texas-smokehouse-deck-6-artists:0100:ollie-sanders-house",
+   "artistId": "groove-cruise-2024:ollie-sanders",
+   "day": 4,
+   "stageId": "groove-cruise-2024:q-texas-smokehouse-deck-6-artists",
+   "start": "01:00",
+   "end": "02:00",
+   "billing": "Ollie Sanders (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:1900:lola-k-b2b-e-fli",
+   "artistId": "groove-cruise-2024:lola-k-b2b-e-fli",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:2000:truekolors",
+   "artistId": "groove-cruise-2024:truekolors",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:2100:hidden-axis",
+   "artistId": "groove-cruise-2024:hidden-axis",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:2200:nikita-page-b2b-voyajer-melodic-bass",
+   "artistId": "groove-cruise-2024:nikita-page-b2b-voyajer",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "22:00",
+   "end": "23:00",
+   "billing": "Nikita Page b2b Voyajer (Melodic Bass)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:2300:dan-miles-b2b-k3ss",
+   "artistId": "groove-cruise-2024:dan-miles-b2b-k3ss",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:0000:kelly-verse",
+   "artistId": "groove-cruise-2024:kelly-verse",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:casino-deck-7-artists:0100:neon-owl-b2b2b",
+   "artistId": "groove-cruise-2024:neon-owl-b2b2b",
+   "day": 4,
+   "stageId": "groove-cruise-2024:casino-deck-7-artists",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:observation-lounge-deck-15-artists-and-activities:0000:sounds-by-kaheal",
+   "artistId": "groove-cruise-2024:sounds-by-kaheal",
+   "day": 4,
+   "stageId": "groove-cruise-2024:observation-lounge-deck-15-artists-and-activities",
+   "start": "00:00",
+   "end": "05:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-1:1000:chris-blackburn-melodic-house-techno",
+   "artistId": "groove-cruise-2024:chris-blackburn",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-1",
+   "start": "10:00",
+   "end": "11:00",
+   "billing": "Chris Blackburn (Melodic House/Techno)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-1:1100:max-low-house",
+   "artistId": "groove-cruise-2024:max-low",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-1",
+   "start": "11:00",
+   "end": "12:00",
+   "billing": "Max Low (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-1:1200:disco-lines-house",
+   "artistId": "groove-cruise-2024:disco-lines",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-1",
+   "start": "12:00",
+   "end": "13:30",
+   "billing": "Disco Lines (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-1:1330:tiesto-trance-big-room-progressive-house",
+   "artistId": "groove-cruise-2024:tiesto",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-1",
+   "start": "13:30",
+   "end": "15:30",
+   "billing": "Tiesto (Trance/Big Room/Progressive House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-1:1530:rockee",
+   "artistId": "groove-cruise-2024:rockee",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-1",
+   "start": "15:30",
+   "end": "16:00"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-2:1000:nathan-bliss-deep-house-tech-house",
+   "artistId": "groove-cruise-2024:nathan-bliss",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-2",
+   "start": "10:00",
+   "end": "11:30",
+   "billing": "Nathan Bliss (Deep House/Tech House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-2:1130:vintage-72",
+   "artistId": "groove-cruise-2024:vintage-72",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-2",
+   "start": "11:30",
+   "end": "12:30"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-2:1230:keith-christopher-house",
+   "artistId": "groove-cruise-2024:keith-christopher",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-2",
+   "start": "12:30",
+   "end": "13:30",
+   "billing": "Keith Christopher (House)"
+  },
+  {
+   "id": "groove-cruise-2024:d4:great-stirrup-cay-stage-2:1330:fisherman-trance",
+   "artistId": "groove-cruise-2024:fisherman",
+   "day": 4,
+   "stageId": "groove-cruise-2024:great-stirrup-cay-stage-2",
+   "start": "13:30",
+   "end": "15:00",
+   "billing": "Fisherman (Trance)"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "mp3-mag.com",
-   "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
-   "title": "Groove Cruise Celebrates 20 Years with Star-Studded Lineup Including John Summit, Diplo & More",
-   "publisher": "MP3 MAG",
-   "published": "2023-04-14",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/groovecruise2024/",
+   "title": "Groove Cruise 2024",
+   "edited": "2024-01-19",
+   "fetchedAt": "2026-12-21",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e",
-   "bytes": 2306
+   "sha256": "c980377af1199de47cf2ac08ef72fa12e0f06cdfdf28c6586f6ebbe1bb2c6f9a",
+   "bytes": 17238
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/groovecruise2024/",
+    "fetchedAt": "2026-12-21",
+    "sha256": "c980377af1199de47cf2ac08ef72fa12e0f06cdfdf28c6586f6ebbe1bb2c6f9a"
    }
   ]
  }
