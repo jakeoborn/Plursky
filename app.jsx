@@ -262,7 +262,7 @@ function OnbScanStep({ native, onFound, onNext }) {
       <div style={{ padding: "24px 20px 16px" }}>
         {found ? (
           <>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-ui)", letterSpacing: "-0.03em" }}>
+            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>
               {found.sum.years.length > 1 ? `You were there ${found.sum.years.length} times.` : "You were there."}
             </h1>
             <p className="duo-body duo-ink2" style={{ margin: "10px 0 24px" }}>
@@ -275,7 +275,7 @@ function OnbScanStep({ native, onFound, onNext }) {
           </>
         ) : (
           <>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-ui)", letterSpacing: "-0.03em" }}>Find your festival memories.</h1>
+            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>Find your festival memories.</h1>
             <p className="duo-body duo-ink2" style={{ margin: "10px 0 12px" }}>
               {native
                 ? "Plursky looks through your photos and videos for every festival you’ve been to since 2010, and sorts them by set."
@@ -399,7 +399,7 @@ function OnboardingModal({ onDone, setState, state }) {
             {cur.preview}
           </div>
           <div style={{ padding: "24px 20px 16px" }}>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-ui)", letterSpacing: "-0.03em" }}>{cur.title}</h1>
+            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>{cur.title}</h1>
             <p className="duo-body duo-ink2" style={{ margin: cur.plus ? "10px 0 12px" : "10px 0 24px" }}>{cur.body}</p>
             {/* One line, no price and no button: the free app is complete, this
                 only says what Plursky+ adds. */}
