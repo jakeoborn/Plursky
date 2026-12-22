@@ -65,6 +65,13 @@ export function ruledBilling(o) {
   if ([...roles].every(r => r === "performer" || r === "guest") && by("performer").length === 1) return [by("performer")[0], ...by("guest")].join(" w/ ");
   return null;
 }
+// The page a fan timetable's rows were recorded from, or null. Only a one-page
+// timetable: a multipart one (Tomorrowland 2025's two weekends) does not say
+// which page each row came from, so it files nothing by house style.
+export function filingSource(source) {
+  return source?.url && !(source.parts && source.parts.length) ? source.url : null;
+}
+
 export function houseStyleNames(src, rulings = RULINGS) {
   const m = new Map();
   if (src) for (const o of rulings) if ([].concat(o.source).includes(src)) { const b = ruledBilling(o); if (b) m.set(o.printed, b); }
@@ -73,7 +80,7 @@ export function houseStyleNames(src, rulings = RULINGS) {
 
 export function buildEdition(id, rows, ledger) {
   const ed = EDITIONS[id];
-  const ruledName = houseStyleNames(ed.method === SCHEDULE_METHOD ? ledger?.source?.url : null);
+  const ruledName = houseStyleNames(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null);
   const stages = [], artists = [], sets = [];
   const stageId = name => {
     let s = stages.find(x => x.name === name);

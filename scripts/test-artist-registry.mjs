@@ -6,7 +6,7 @@
 import { mkdtempSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { build, checkHolds, parseBilling, keyOf, indexStages } from './build-artist-registry.mjs';
+import { build, checkHolds, parseBilling, keyOf, indexStages, rulingApplies } from './build-artist-registry.mjs';
 import { undatedOwnPost } from './historical/lib.mjs';
 
 const problems = []; let checks = 0;
@@ -324,8 +324,13 @@ const out = build();
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));
+    const ovOf = new Map((ov.billing || []).map(o => [o.printed, o]));
+    const organizerPages = new Set(out.rows.map(r => r.src).filter(Boolean));
     const dropped = new Set(out.excluded.map(e => e.id));
-    const uncited = out.rows.filter(r => rulingOf.has(r.printed) && !dropped.has(r.id) && !rulingOf.get(r.printed).includes(r.src));
+    // A row the ruling covers (a fan-only ruling covers only its own timetable's
+    // rows) whose own page, organizer or fan, the ruling does not cite.
+    const uncited = out.rows.filter(r => rulingOf.has(r.printed) && !dropped.has(r.id) && rulingApplies(ovOf.get(r.printed), r, organizerPages)
+      && !rulingOf.get(r.printed).includes(r.src) && !(r.fanSrc && rulingOf.get(r.printed).includes(r.fanSrc)));
     const unlisted = uncited.filter(r => !RULING_SRC_UNVERIFIED.has(r.id));
     check(unlisted.length === 0, `a ruling applied where its source never printed the row: ${unlisted.slice(0, 5).map(r => `${r.id} (${r.src})`).join(', ')}`);
     const live = new Set(uncited.map(r => r.id));
@@ -490,6 +495,52 @@ const out = build();
     check(!review(before) && review(build(root, {})), 'stage-label control: counting the third label must create a genre review');
     const after = build(root, { hold: [{ id: `${fid}:${held.id}`, printed: held.name, source, why: 'fixture' }] });
     check(!review(after) && after.excluded.some(r => r.id === `${fid}:${held.id}` && r.category === 'identity-hold'), 'a held third label changed the stage-label classification or was not excluded');
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+}
+
+// #789: a fan-timetable ruling covers only its own timetable's rows, a fan
+// page never backs an organizer-only hold, and a multipart fan timetable
+// claims no page for its rows.
+{
+  const throws = fn => { try { fn(); return false; } catch { return true; } };
+  const root = mkdtempSync(join(tmpdir(), 'plursky-fan-ruling-'));
+  try {
+    mkdirSync(join(root, 'data/festivals'), { recursive: true });
+    mkdirSync(join(root, 'data/historical/editions'), { recursive: true });
+    writeFileSync(join(root, 'data.jsx'), `
+      const FESTIVALS_REGISTRY = [];
+      const _DATA_SETS = {};
+      const _scheduleActs = null, _festivalEventDates = null, festivalWeekendShifts = null, actPlaysWeekend = null;
+    `);
+    const printed = 'Fixture Fan DJ (Deep/Tech House)';
+    const SA = 'https://fan.invalid/a/', SB = 'https://fan.invalid/b/', SM1 = 'https://fan.invalid/m1/', SM2 = 'https://fan.invalid/m2/';
+    const edition = (id, source) => ({ id, festivalId: id.replace(/-\d+$/, ''), name: id, year: 2024, timezone: 'UTC', completeness: 'full',
+      days: [{ day: 1, date: '2024-06-01', label: 'Saturday' }], stages: [{ id: `${id}:main`, name: 'Main' }],
+      artists: [{ id: `${id}:dj`, name: printed, key: 'fixture-fan-dj-deep-tech-house', performers: ['fixture-fan-dj-deep-tech-house'] }],
+      sets: [{ id: `${id}:d1:main:2000:dj`, artistId: `${id}:dj`, day: 1, stageId: `${id}:main`, start: '20:00', end: '21:00', billing: printed }],
+      provenance: { extractionMethod: 'fan_timetable', unofficial: true, source } });
+    const write = ed => writeFileSync(join(root, 'data/historical/editions', `${ed.id}.json`), JSON.stringify(ed));
+    write(edition('fanfix-a-2024', { kind: 'fan_timetable', url: SA }));
+    write(edition('fanfix-b-2024', { kind: 'fan_timetable', url: SB }));
+    write(edition('fanfix-m-2024', { kind: 'fan_timetable', url: SM1, parts: [{ url: SM1 }, { url: SM2 }] }));
+    const ruling = src => ({ billing: [{ printed, performers: [{ name: 'Fixture Fan DJ', role: 'performer' }], source: src, why: 'fixture' }] });
+    // The ruled performer, not the act (an act key keeps the printing).
+    const actOf = (out, ed) => out.billings.find(b => b.id === `${ed}:d1:main:2000:dj`)?.performers?.map(x => x.key).join('+');
+    const out = build(root, ruling(SA));
+    const rowOf = ed => out.rows.find(r => r.festivalId === ed);
+    check(rowOf('fanfix-a-2024')?.fanSrc === SA && rowOf('fanfix-a-2024')?.src === null, 'a one-page fan timetable row must carry its page as fanSrc, never as the organizer src');
+    check(rowOf('fanfix-m-2024')?.fanSrc === null, 'a multipart fan timetable row claimed a page (it cannot say which part it came from)');
+    check(actOf(out, 'fanfix-a-2024') === 'fixture-fan-dj', 'a fan ruling did not apply to its own timetable row');
+    check(actOf(out, 'fanfix-b-2024') !== 'fixture-fan-dj', 'a fan ruling citing timetable A was applied to the same printing on timetable B');
+    check(actOf(out, 'fanfix-m-2024') !== 'fixture-fan-dj', 'a fan ruling citing timetable A was applied to a multipart edition');
+    // Second-part witness: a ruling citing the multipart edition's second page covers nothing.
+    const m2 = build(root, ruling(SM2));
+    check(['fanfix-a-2024', 'fanfix-b-2024', 'fanfix-m-2024'].every(ed => actOf(m2, ed) !== 'fixture-fan-dj'), 'a ruling citing a multipart second page was applied to a row');
+    // A fan page never backs an organizer-only hold.
+    const id = rowOf('fanfix-a-2024').id;
+    check(throws(() => build(root, { hold: [{ id, printed, source: SA, why: 'fixture' }] })), 'a hold citing a fan timetable was accepted as the organizer page');
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

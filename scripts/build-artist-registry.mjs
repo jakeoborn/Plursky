@@ -206,6 +206,24 @@ export function buildCareers(registry, billings, rowById, festOf, festIx, pendin
   return { version: 1, festivals: festIx, artists, names };
 }
 
+// The fan timetable a row was recorded from, or null. Only a one-page
+// timetable: a multipart one (Tomorrowland 2025's two weekends) does not say
+// which page each row came from, so none of its rows claims a page.
+export function fanSourceOf(ed) {
+  const p = ed.provenance;
+  return p?.unofficial && p.source?.url && !(p.source.parts && p.source.parts.length) ? p.source.url : null;
+}
+
+// A ruling backed by an organizer page applies wherever its printing appears,
+// as before. A ruling that cites only fan timetables applies only to rows
+// recorded from one of those timetables: the same printing on another
+// edition's page is not covered by it.
+export function rulingApplies(o, r, organizerPages) {
+  const cites = [].concat(o.source || []);
+  if (cites.some(u => organizerPages.has(u))) return true;
+  return !!r.fanSrc && cites.includes(r.fanSrc);
+}
+
 // A hold names exactly one printed row: the id matches one row, the printed
 // name is that row's, and the source is the organizer page that row was
 // recorded from (a prefix check alone would accept any URL).
@@ -295,7 +313,7 @@ export function build(root = ROOT, overrides = null) {
       const a = art.get(s.artistId);
       rows.push({ id: s.id, source: 'edition', festivalId: ed.id, festivalBrand: brandOf(ed.festivalId || ed.id), year: ed.year,
         date: days.get(s.day) || null, day: s.day ?? null, stage: st.get(s.stageId) || null,
-        start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || (ed.provenance?.unofficial && ed.provenance.source?.url) || null, festivalName: ed.name || ed.id,
+        start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || null, fanSrc: fanSourceOf(ed), festivalName: ed.name || ed.id,
         published: published.get(s.day) || null, ...(s.openEnd ? { openEnd: true } : {}) });
     }
   }
@@ -313,9 +331,11 @@ export function build(root = ROOT, overrides = null) {
   const stageLabelled = r => { const v = stageLabels.get(`${r.festivalId}|${r.stage}`); return !!v && v.n >= 10 && v.labels.size <= 2; };
 
   // Where each printed billing was recorded from (rulings must cite one of these).
-  // A fan timetable counts: its rows were recorded from its own page.
+  // A fan timetable counts: its rows were recorded from its own page. It is
+  // kept apart from the organizer page (`src`), which alone can back a hold.
   const sources = new Map();
-  for (const r of rows) { if (!sources.has(r.printed)) sources.set(r.printed, new Set()); if (r.src) sources.get(r.printed).add(r.src); }
+  for (const r of rows) { if (!sources.has(r.printed)) sources.set(r.printed, new Set()); for (const u of [r.src, r.fanSrc]) if (u) sources.get(r.printed).add(u); }
+  const organizerPages = new Set(rows.map(r => r.src).filter(Boolean));
 
   // A sourced ruling replaces the parser's reading of that printing.
   const ruled = (o, printed) => {
@@ -345,10 +365,11 @@ export function build(root = ROOT, overrides = null) {
     const drop = (held ? { category: 'identity-hold', reason: HOLD_REASON, source: held.source } : null)
       || dropReason(r.printed, r.stage || '') || (notAnAct.has(keyOf(r.printed)) ? { category: 'not-an-act', reason: 'override: not an act' } : null);
     if (drop) { excluded.push({ id: r.id, printed: r.printed, stage: r.stage, ...drop }); continue; }
-    const p = billingOv.has(r.printed) ? ruled(billingOv.get(r.printed), r.printed) : parseBilling(r.printed, standalone);
+    const ruling = billingOv.has(r.printed) && rulingApplies(billingOv.get(r.printed), r, organizerPages) ? billingOv.get(r.printed) : null;
+    const p = ruling ? ruled(ruling, r.printed) : parseBilling(r.printed, standalone);
     // #308: a b2b whose every part is unnamed ("Special Guest b2b Special
     // Guest") names nobody. It is an unnamed slot, not a billing with no one in it.
-    if (!billingOv.has(r.printed) && p.performers.length === 0) { excluded.push({ id: r.id, printed: r.printed, stage: r.stage, category: 'unnamed-slot', reason: 'unnamed slot: no performer was billed' }); continue; }
+    if (!ruling && p.performers.length === 0) { excluded.push({ id: r.id, printed: r.printed, stage: r.stage, category: 'unnamed-slot', reason: 'unnamed slot: no performer was billed' }); continue; }
     if (p.review) review.push({ id: r.id, printed: r.printed, reason: p.review });
     const k = `${r.festivalId}|${r.date || r.day}|${r.stage}`;
     billings.push({ id: r.id, source: r.source, festivalId: r.festivalId, festivalBrand: r.festivalBrand, year: r.year, date: r.date, day: r.day,

@@ -22,7 +22,7 @@ const RULINGS = [
   { printed: "Other (Bass)", performers: [{ name: "Other", role: "performer" }], source: B },
 ];
 
-function checks({ ruledBilling, houseStyleNames }) {
+function checks({ ruledBilling, houseStyleNames, filingSource }) {
   const bad = [];
   const want = (cond, msg) => { if (!cond) bad.push(msg); };
   want(ruledBilling(RULINGS[0]) === "Solo", "one performer files under its name");
@@ -34,6 +34,12 @@ function checks({ ruledBilling, houseStyleNames }) {
   want(!a.has("Other (Bass)"), "a ruling citing edition B never files rows on edition A");
   want(b.size === 1 && b.get("Other (Bass)") === "Other", "edition B files only its own ruling");
   want(none.size === 0, "an edition with no fan timetable (official) files nothing by house style");
+  want(filingSource({ url: A }) === A, "a one-page fan timetable files from its own page");
+  const M2 = "https://clashfinder.com/m/edition-m-w2/";
+  const multi = { url: A, parts: [{ url: A }, { url: M2 }] };
+  want(filingSource(multi) === null, "a multipart timetable files nothing (it cannot say which page a row came from)");
+  want(houseStyleNames(filingSource(multi), [...RULINGS, { printed: "Weekend Two (House)", performers: [{ name: "Weekend Two", role: "performer" }], source: M2 }]).size === 0,
+    "second-part witness: a ruling citing a multipart edition's second page files nothing");
   return bad;
 }
 
@@ -52,6 +58,7 @@ const MUTANTS = [
   ["a ruling with no lineup spelling is filed anyway", "{ const b = ruledBilling(o); if (b) m.set(o.printed, b); }", "{ m.set(o.printed, ruledBilling(o)); }"],
   ["b2b files under the first name only", 'return by("b2b").join(" b2b ");', 'return by("b2b")[0];'],
   ["a guest is dropped", 'return [by("performer")[0], ...by("guest")].join(" w/ ");', 'return by("performer")[0];'],
+  ["a multipart timetable files from its first page", "return source?.url && !(source.parts && source.parts.length) ? source.url : null;", "return source?.url || null;"],
   ["every shape is filed", "  return null;\n}", '  return o.performers.map(p => p.name).join(" + ");\n}'],
 ];
 let caught = 0;
