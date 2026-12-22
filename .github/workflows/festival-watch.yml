@@ -17,9 +17,10 @@
 # summary and on the watch-state branch.
 #
 # A pull request that changes the watch runs it live once (--all, against a
-# freshly discovered sources file) and attaches the report, so a change to the
-# watch is proved against the real sites before it merges. No state is saved
-# and no alert is sent from a pull request.
+# freshly discovered sources file) and attaches the report, also pushed to the
+# watch-preview/pr-N branch, so a change to the watch is proved against the
+# real sites before it merges. No state is saved and no alert is sent from a
+# pull request.
 name: festival watch
 
 on:
@@ -98,6 +99,22 @@ jobs:
           name: festival-watch-report
           path: ${{ runner.temp }}/out
           retention-days: 14
+
+      # Artifacts are awkward to read from a phone or a review session, so a pull
+      # request's live run is also pushed to a preview branch (never main).
+      - name: Publish the pull request's live run to watch-preview/pr-N
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -e
+          dir="$RUNNER_TEMP/preview"
+          git config --global user.name "festival-watch[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add --orphan -b preview-tmp "$dir"
+          cp "$RUNNER_TEMP/out/"* "$dir/"
+          cd "$dir"
+          git add -A
+          git commit -q -m "festival watch preview for PR ${{ github.event.pull_request.number }}"
+          git push -q -f origin HEAD:refs/heads/watch-preview/pr-${{ github.event.pull_request.number }}
 
       - name: Save the reads to watch-state
         if: github.event_name != 'pull_request'

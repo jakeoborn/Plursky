@@ -119,6 +119,10 @@ export function hitsNotInActs(hits, acts) {
   return hits.filter(h => !mine.has(normWords(h)));
 }
 
+// A one-word registry name can also be an ordinary word on a page ("Ghost",
+// "Future"), so a sample shown to a person leads with multi-word names.
+const strongestFirst = names => [...names].sort((a, b) => (normWords(b).includes(" ") - normWords(a).includes(" ")) || a.localeCompare(b));
+
 // ---------- what changed ----------
 // Thresholds, named so the self-test and the docs quote the same numbers.
 export const T = {
@@ -155,7 +159,7 @@ export function compareSignals(ed, url, prev, cur) {
       const lastYears = (!yearHere && otherYears.length > 0) || overlap > (firstSight ? T.prevOverlapMax : 0.8);
       ev.push({ type: lastYears ? "old-lineup-on-page" : "lineup-announced", url, firstSight,
         count: cur.hits.length, newNames: candidates.length, overlapWithLastEdition: +overlap.toFixed(2),
-        yearMentions: cur.years?.[ed.year] || 0, otherYears, sample: candidates.slice(0, 25) });
+        yearMentions: cur.years?.[ed.year] || 0, otherYears, sample: strongestFirst(candidates).slice(0, 25) });
     }
   } else if (prev) {
     // 2. Names added to / dropped from a lineup Plursky already has.
