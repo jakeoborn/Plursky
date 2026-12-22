@@ -1,24 +1,23 @@
 {
   "id": "lollapalooza-chile-2013",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2013",
-    "title": "Lollapalooza Chile 2013",
-    "publisher": "Wikipedia (Spanish)",
-    "published": "2025-05-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2013",
+    "title": "Lollapalooza Chile 2013 Set Times & Lineup — April 6 - 7, 2013 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "34660ce02c64fadede9b773a84518eab4b0dfede3f621e56499a0c2f85ea822e",
-    "bytes": 3756
+    "sha256": "987f1e803bf69da0ae57c0e01d0b22bc732b5192d33d1c504ec66bed5e57cca2",
+    "bytes": 11373
   },
   "printed": {
     "days": {
-      "1": "Sábado 6 de abril",
-      "2": "Domingo 7 de abril"
+      "1": "Saturday, April 6",
+      "2": "Sunday, April 7"
     }
   },
   "datesFrom": {
@@ -30,17 +29,49 @@
     "evidence": "https://www.telemetro.com/cine/2013/04/08/mil-espectadores-festival-lollapalooza-chile/1883908.html",
     "published": "2013-04-08"
   },
-  "note": "The Spanish Wikipedia article's day-by-day lineup by stage (revision of 8 May 2025); one table cell prints Two Door Cinema Club and Foster the People together, listed here as two acts, and the Kidzapalooza children's stage is left out.",
+  "note": "61 sets on 6 stages (Claro, Coca-Cola, Kidzapalooza, LG Optimus, Lotus, PlayStation); per day {1: 31, 2: 30}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Pascuala Y Fauna": "Pascuala Ilabaca y Fauna"
+    },
+    "lineup": {
+      "source": {
+        "kind": "wikipedia",
+        "site": "es.wikipedia.org",
+        "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2013",
+        "title": "Lollapalooza Chile 2013",
+        "publisher": "Wikipedia (Spanish)",
+        "published": "2025-05-08",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "34660ce02c64fadede9b773a84518eab4b0dfede3f621e56499a0c2f85ea822e",
+        "bytes": 3756
+      },
+      "dates": "2013-04-06..2013-04-07",
+      "sheetSha256": "4800056b821b7f679a962a1875f06ab79d8815149db725f969a39d66040e91a3"
+    },
+    "acts": [
+      {
+        "billing": "Foster the People",
+        "day": 1
+      }
+    ]
+  },
   "verified": {
-    "billings": 55,
-    "inSourceText": true
+    "billings": 60,
+    "inSourceText": true,
+    "sets": 61
   },
   "stageOrder": [
-    "Claro Stage",
-    "Coca-Cola Stage",
-    "PlayStation Stage",
-    "LG Optimus Stage",
-    "Lotus Stage"
+    "Claro",
+    "Coca-Cola",
+    "Kidzapalooza",
+    "LG Optimus",
+    "Lotus",
+    "PlayStation",
+    "No set time found"
   ],
   "dropped": []
 }

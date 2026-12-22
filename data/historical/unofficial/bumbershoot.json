@@ -160,7 +160,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-09-01",
@@ -174,7 +174,10 @@
         "2017-09-03",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "bumbershoot-2018": {
     "festivalId": "bumbershoot",
@@ -182,7 +185,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-08-31",
@@ -196,7 +199,13 @@
         "2018-09-02",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "Sasha Sloan": "Sasha Alex Sloan"
+      }
+    }
   },
   "bumbershoot-2019": {
     "festivalId": "bumbershoot",

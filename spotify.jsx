@@ -87,7 +87,9 @@ function SpotifyScreen({ state, setState }) {
 
   return (
     <Screen bg="var(--paper)">
-      <div style={{ padding: "8px 20px" }}>
+      {/* TopBar brings its own 20px side padding: a second 20 here set the
+          title 20px in from everything under it. */}
+      <div style={{ padding: "8px 0" }}>
         <TopBar title="Music" sub="SOUNDTRACK" tight />
       </div>
 
@@ -119,7 +121,7 @@ function SpotifyScreen({ state, setState }) {
               ? <>Your lineup is <span style={{ fontStyle: "italic" }}>personalised</span></>
               : <>Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span></>}
           </div>
-          <div style={{ fontSize: 12, opacity: 0.75, lineHeight: 1.55, marginBottom: 16, maxWidth: "88%" }}>
+          <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 16 }}>
             {connected
               ? matched.length
                 ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.`
@@ -195,7 +197,7 @@ function SpotifyScreen({ state, setState }) {
 
           {!amConnected && (
             <>
-              <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14, maxWidth: "88%" }}>
+              <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14 }}>
                 Scan your Apple Music library to find which artists you already know and love.
               </div>
               {amError && (
@@ -985,12 +987,14 @@ function HistoryRecordsSection({ state, setState }) {
                   </span>
                   {n.isLive && typeof DuoLive === "function" && <DuoLive />}
                 </div>
-                <div className="duo-data-s duo-ink2" style={{ marginTop: 3, display: "flex", gap: 6, flexWrap: "wrap" }}>
+                {n.count === 0 ? (
+                  <div className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>No sets saved yet</div>
+                ) : <div className="duo-data-s duo-ink2" style={{ marginTop: 3, display: "flex", gap: 6, flexWrap: "wrap" }}>
                   <span>{n.count} {n.count === 1 ? "set" : "sets"}</span>
                   {n.totalMin > 0 && (
                     <span>· {Math.floor(n.totalMin / 60) ? `${Math.floor(n.totalMin / 60)}h ` : ""}{n.totalMin % 60}m</span>
                   )}
-                </div>
+                </div>}
                 {n.topStage && <div className="duo-body-s duo-ink2" style={{ marginTop: 1, fontWeight: 400 }}>Mostly {n.topStage.name}</div>}
               </div>
               <span className="duo-label" style={{
@@ -2282,7 +2286,9 @@ function _festWallClockMs(takenAt, cfg) {
 }
 // What a song estimate says about itself. Only an audio match or the user's
 // own pick is EXACT; a tracklist cue against the scheduled start is LIKELY.
-const _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "likely" ? "LIKELY" : "~EST";
+// SYNCED: the set's real clock was measured from crowd clips (setClocks), so the
+// cue is placed against when the set actually played, not when it was scheduled.
+const _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "synced" ? "SYNCED" : c === "likely" ? "LIKELY" : "~EST";
 
 async function _getSupabaseTracklist(artistName, festId) {
   try {
@@ -2376,20 +2382,48 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   const photoMs = _festWallClockMs(photoTakenAt, CFG);
   if (isNaN(photoMs)) return null;
   const elapsedMs = photoMs - setStartMs;
-  if (elapsedMs < 0) return null;
+  // Before the SCHEDULED start there is nothing to estimate, unless a measured
+  // clock says the set had already begun (sets do start early): that case is
+  // decided inside the tracklist branch, so the guard waits for it.
+  const clockApplies = !!(CFG.setClocks?.[artist.id] && CFG.setClocks[artist.id].tracklistUrl === trackData.url);
+  if (elapsedMs < 0 && !clockApplies) return null;
 
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
-    let matched = trackData.tracks[0];
-    for (const t of trackData.tracks) {
-      if (t.timeMs <= elapsedMs) matched = t;
-      else break;
+    const tracks = trackData.tracks;
+    const cueAt = ms => {
+      let i = 0;
+      for (let k = 0; k < tracks.length; k++) { if (tracks[k].timeMs <= ms) i = k; else break; }
+      return i;
+    };
+    const show = t => t.artist ? `${t.artist} — ${t.title}` : t.title;
+    // SET CLOCK: crowd clips aligned to this set's recording measured the wall
+    // time of the recording's 0:00 (offline engine, see the clock's `method`).
+    // Cues are positions in THAT recording, so a clock counts only when it was
+    // measured against the same tracklist page; anything else falls through.
+    const clock = CFG.setClocks?.[artist.id];
+    if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
+      const pos = photoMs - clock.wallZeroMs;
+      const last = tracks[tracks.length - 1].timeMs;
+      // SYNCED needs a DOCUMENTED cue at or before the photo: a tracklist whose
+      // first cue is 0:45 says nothing about 0:20 (an undocumented intro), so
+      // that photo falls through to the schedule estimate, LIKELY.
+      if (pos >= 0 && pos >= tracks[0].timeMs && pos <= last + 8 * 60000) {
+        const i = cueAt(pos);
+        // Cues are hand-placed and a DJ blends for 10-30 s, so within 15 s of a
+        // cue the song is genuinely ambiguous: the clock is right, the label
+        // is not certain. Say LIKELY there, SYNCED everywhere else.
+        const nearCue = [tracks[i], tracks[i + 1]].some(t => t && Math.abs(t.timeMs - pos) < 15000);
+        return { song: show(tracks[i]), source: "1001tracklists", confidence: nearCue ? "likely" : "synced",
+                 url: trackData.url, posMs: pos };
+      }
     }
-    const display = matched.artist ? `${matched.artist} — ${matched.title}` : matched.title;
+    if (elapsedMs < 0) return null;
     // A cue position measured from the SCHEDULED start: sets run late, so this
     // is a good guess, never a confirmed song.
-    return { song: display, source: "1001tracklists", confidence: "likely", url: trackData.url };
+    return { song: show(tracks[cueAt(elapsedMs)]), source: "1001tracklists", confidence: "likely", url: trackData.url };
   }
 
+  if (elapsedMs < 0) return null;
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {
     const setEndMs = _wallMs(dm, artist.end, CFG.tz);
     if (setEndMs == null) return null;
@@ -8200,16 +8234,25 @@ function AttendanceReview({ night, savedNightArtists }) {
 // Collapsible section — used to tuck away during-festival surfaces (badges,
 // safety) once the festival is over, so the post-fest Me tab leads with what
 // still matters. Tap the header to expand.
-function Collapsible({ title, defaultOpen = false, children }) {
+function Collapsible({ title, sub, icon, defaultOpen = false, children }) {
   const [open, setOpen] = React.useState(defaultOpen);
   return (
     <div style={{ marginTop: 20 }}>
       <button onClick={() => setOpen(o => !o)} aria-expanded={open} className="duo-card" style={{
         display: "flex", alignItems: "center", justifyContent: "space-between",
-        width: "100%", border: "none", minHeight: 52,
-        padding: "12px 16px", cursor: "pointer", color: "var(--ink)",
+        width: "100%", border: "none", minHeight: 64,
+        padding: "12px 16px", cursor: "pointer", color: "var(--ink)", fontFamily: "inherit",
       }}>
-        <span className="duo-label">{title}</span>
+        {/* Same icon well and type as every other Me row (MeRow). */}
+        {icon && typeof ME_ROW_ICONS === "object" && (
+          <span aria-hidden="true" style={{ width: 40, height: 40, borderRadius: 40, flexShrink: 0, marginRight: 12, display: "flex", alignItems: "center", justifyContent: "center", background: "var(--s3)", color: "var(--ink)" }}>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{ME_ROW_ICONS[icon] || null}</svg>
+          </span>
+        )}
+        <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", textAlign: "left" }}>
+          <span className="duo-headline">{title}</span>
+          {sub ? <span className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>{sub}</span> : null}
+        </span>
         <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
           style={{ flexShrink: 0, transition: "transform 0.25s var(--ease-spring)", transform: open ? "rotate(90deg)" : "rotate(0deg)" }}>
           <path d="M9 18 L15 12 L9 6"/>
@@ -8339,7 +8382,9 @@ function MeScreen({ state, setState }) {
 
   return (
     <Screen bg="var(--paper)">
-      <div style={{ padding: "8px 20px" }}>
+      {/* TopBar brings its own 20px side padding: a second 20 here set the
+          title 20px in from everything under it. */}
+      <div style={{ padding: "8px 0" }}>
         <TopBar title="Me" tight />
       </div>
       <ScrollBody ref={useStaggerFade("me")} style={{ padding: "10px 20px 94px" }}>
@@ -8533,28 +8578,15 @@ function MeScreen({ state, setState }) {
               )}
               {/* Back to General Home. The scoped plan is untouched — this
                   changes the screen, not active_festival_id or any saved key. */}
-              <button
-                onClick={() => setState(s => ({ ...s, tab: "landing", artist: null }))}
-                className="duo-card"
-                style={{
-                  width: "100%", minHeight: 52, marginBottom: 14, padding: "10px 16px",
-                  display: "flex", alignItems: "center", gap: 12,
-                  border: "none",
-                  color: "var(--ink)", cursor: "pointer", textAlign: "left", fontFamily: "inherit",
-                }}>
-                <span aria-hidden="true" style={{ fontSize: 16, color: "var(--ink-2)" }}>⌂</span>
-                <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
-                  <span style={{ fontSize: 15, lineHeight: 1.33, fontWeight: 600 }}>All festivals</span>
-                  <span style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>Your plan is kept</span>
-                </span>
-              </button>
+              <MeRow onClick={() => setState(s => ({ ...s, tab: "landing", artist: null }))}
+                icon="grid" title="All festivals" sub="Your plan is kept" />
               {typeof ArtistsDirectoryRow === "function" && <ArtistsDirectoryRow />}
               <HistoryRecordsSection state={state} setState={setState} />
               <div style={{ marginTop: 14 }}/>
               <div id="plursky-badges-anchor"/>
               {/* v227: always collapsed by default — 13 rows of badges per
                   festival is a wall; the grid card already shows the count */}
-              <Collapsible title="BADGES"><BadgesSection state={state} /></Collapsible>
+              <Collapsible title="Badges" icon="badge" sub="What you've earned this festival"><BadgesSection state={state} /></Collapsible>
               <div style={{ marginTop: 14 }}/>
               <button
                 onClick={() => setState({ ...state, tab: "spotify" })}
@@ -8668,7 +8700,7 @@ function MeScreen({ state, setState }) {
         {/* Safety & Wellness — harm-reduction one tap away. Collapses
             post-festival (on-site teams aren't relevant once it's over). */}
         {_mePostFest ? (
-          <Collapsible title="SAFETY & CARE"><SafetyCards /></Collapsible>
+          <Collapsible title="Safety & care" icon="shield"><SafetyCards /></Collapsible>
         ) : (<>
           <h2 className="duo-sect" style={{ marginTop: 24 }}>Safety &amp; care</h2>
           <div className="duo-body-s duo-ink2" style={{ marginTop: 4, marginBottom: 12 }}>

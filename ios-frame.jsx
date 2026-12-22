@@ -196,7 +196,7 @@ function IOSDevice({ children, dark = false }) {
     <div className="ps-stage" style={{
       position: 'fixed', inset: 0, overflow: 'hidden',
       background: dark ? 'var(--paper)' : 'var(--paper)',
-      fontFamily: '-apple-system, system-ui, sans-serif',
+      fontFamily: 'var(--font-ui, -apple-system, system-ui, sans-serif)',
       WebkitFontSmoothing: 'antialiased',
     }}>
       <div className="ps-shell" style={{ position: 'absolute', inset: 0, overflow: 'hidden', background: 'var(--paper)' }}>

@@ -3323,7 +3323,7 @@ function MapScreen({
     stroke: "none"
   })), gpsLive ? React.createElement("span", {
     style: {
-      font: "500 10px/1 var(--f-data)",
+      font: "500 11px/1 var(--f-data)",
       letterSpacing: "-0.01em"
     }
   }, gpsLabel) : React.createElement("span", {

@@ -1,4 +1,4 @@
-// Today print pixels under the approved Sora + chalk/charcoal direction: Today
+// Today print pixels under the approved chalk/charcoal direction: Today
 // in each lifecycle state at 390 and 320, Dark and Light, on labelled fixtures,
 // plus every ledger portrait's artist hero (each b2b half too) with every
 // label's measured contrast in evidence.json. Usage:
@@ -165,7 +165,7 @@ try {
   // The summary is built after the hero shots so evidence.json carries their rows.
   const summary = {
     head: HEAD, dirty: DIRTY, root: process.env.NP_ROOT || '.', capturedAt: new Date().toISOString(),
-    fonts: { sora: evidence.every(e => e.fonts.loaded.sora),
+    fonts: { loaded: evidence.every(e => e.fonts.loaded.faces2),
       samples: evidence.reduce((n, e) => n + e.fonts.samples.filter(s => !s.absent).length, 0),
       wrong: evidence.flatMap(e => e.fonts.samples.filter(s => !s.absent && !s.ok).map(s => `${e.shot} ${s.sel.split(',')[0]} → ${s.rendered}`)) },
     portraits: [...new Map(evidence.flatMap(e => e.faces.filter(f => f.loaded).map(f => [f.name, f.ledger])))].map(([name, l]) => ({ name, ...l })),
@@ -178,5 +178,5 @@ try {
     shots: evidence,
   };
   writeFileSync(join(out, 'evidence.json'), JSON.stringify(summary, null, 2) + '\n');
-  console.log(`evidence.json: head ${HEAD.slice(0, 7)}${DIRTY ? ' (dirty tree)' : ''}, root ${summary.root}; Sora ${summary.fonts.sora}, ${summary.fonts.samples} samples, ${summary.fonts.wrong.length} wrong; portraits ${summary.portraits.map(p => p.name).join(', ') || 'none'}; initials ${summary.initials.join(', ') || 'none'}; heroes ${summary.heroes.shots} shots, ${summary.heroes.labels} labels, ${summary.heroes.belowAA.length} below AA, min ${JSON.stringify(summary.heroes.minByLabel)}`);
+  console.log(`evidence.json: head ${HEAD.slice(0, 7)}${DIRTY ? ' (dirty tree)' : ''}, root ${summary.root}; fonts loaded ${summary.fonts.loaded}, ${summary.fonts.samples} samples, ${summary.fonts.wrong.length} wrong; portraits ${summary.portraits.map(p => p.name).join(', ') || 'none'}; initials ${summary.initials.join(', ') || 'none'}; heroes ${summary.heroes.shots} shots, ${summary.heroes.labels} labels, ${summary.heroes.belowAA.length} below AA, min ${JSON.stringify(summary.heroes.minByLabel)}`);
 } finally { await browser?.close(); server.kill(); }

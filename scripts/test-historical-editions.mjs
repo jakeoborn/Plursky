@@ -1965,12 +1965,12 @@ if (base && edc) {
 // An edition that is valid as lineup_only must be accepted without times.
 if (base) {
   // A lineup page with no By Stage tab (Dreamstate, EDC Orlando): days, no stages.
-  const noc = editions["nocturnal-wonderland-2025"];
+  const noc = editions["beyond-wonderland-socal-2024"];
   if (noc) {
     const lo = clone(noc);
     lo.stages = []; lo.artists.forEach(a => a.appearances.forEach(x => delete x.stageId));
     const exp = { ...expected[noc.id], stages: 0 };
-    const p = validateEdition(lo, { expected: exp, dropped: [] });
+    const p = validateEdition(lo, { expected: exp, dropped: droppedFor(noc.id) });
     ok(p.length === 0, `a clean lineup_only edition without stages was rejected: ${p.join("; ")}`);
   }
 }
@@ -2037,6 +2037,22 @@ const MONTH = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST"
     ["SAT 11.17.23", "2023-11-17", 2023, DS23, false], ["FRI 10.17.23", "2023-11-17", 2023, DS23, false], ["FRIDAY NOV 12", "2022-11-11", 2022, ORL22, false]])
     ok(graphicPrints(printed, date, year, dates) === want, `graphic header "${printed}" should ${want ? "" : "not "}print ${date}`);
 }
+// A timetable whose editor entered every date a day or two off (the ledger's
+// printed.dayShift, checked against the dated lineup by the extractor) names
+// the census run moved back by that shift; its headings must name exactly that.
+const shiftDate = (x, n) => new Date(Date.parse(x + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+function printedRunOf(led, full) {
+  const sh = led.printed?.dayShift;
+  if (!sh) return full;
+  const moved = full.map(x => shiftDate(x, -sh.by));
+  return sh.printedDates?.every(x => moved.includes(x)) ? moved : [];
+}
+{
+  const led = { printed: { dayShift: { by: -1, printedDates: ["2017-12-31", "2018-01-01"] } } }, full = ["2017-12-30", "2017-12-31"];
+  ok(clashfinderDay("12/31/17", printedRunOf(led, full)) === 1 && clashfinderDay("1/1/18", printedRunOf(led, full)) === 2
+    && printedRunOf({ printed: { dayShift: { by: 1, printedDates: ["2017-12-31"] } } }, full).length === 0 && clashfinderDay("1/1/18", full) === null,
+    "dayShift: a heading names the census date moved by the recorded shift, and only that");
+}
 for (const [id, e] of Object.entries(editions)) {
   const led = JSON.parse(readFileSync(H(`ledger/${id}.json`), "utf8")), rev = reviewFor(id);
   for (const d of e.days) {
@@ -2055,7 +2071,7 @@ for (const [id, e] of Object.entries(editions)) {
       ok(led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.dates === led.datesFrom.dates
         && ["occurred", "scheduled_unverified", "partly_canceled"].includes(cen?.lifecycle) && run.length === e.days.length && run[d.day - 1] === d.date
         && (cr.weekends > 1 ? d.label === cr.labels[full.indexOf(d.date)] : !/^Weekend /.test(d.label))
-        && (led.format !== "clashfinder" || led.printed.days.some(h => clashfinderDay(h, full) === full.indexOf(d.date) + 1)),
+        && (led.format !== "clashfinder" || led.printed.days.some(h => clashfinderDay(h, printedRunOf(led, full)) === full.indexOf(d.date) + 1)),
         `${id} day ${d.day}: ${d.date} is not the census's ${e.year} run (${cen?.dates}), its label "${d.label}" is not that day's, or no timetable day heading names it`);
     } else if (led.method === "official_lineup_html" && led.format === "ef-lineup") {
       // Electric Forest's lineup page prints no days. The dates are the run
@@ -2393,13 +2409,13 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
 // ── 3b. lineup-only editions (official lineup page, no times) ──
 {
   const lineups = Object.values(editions).filter(e => e.completeness === "lineup_only");
-  // Nocturnal 2025 survives only as a lineup page (Beyond SoCal 2025 has since
-  // gained a fan timetable's set times). Escape, EDC Orlando and Dreamstate
-  // 2025 have complete official schedules (#368/#369/#371); a lineup page must
-  // never replace them.
+  // Beyond SoCal 2024 survives only as a lineup page (Nocturnal and Beyond
+  // SoCal 2025 have since gained a fan timetable's set times). Escape, EDC
+  // Orlando and Dreamstate 2025 have complete official schedules
+  // (#368/#369/#371); a lineup page must never replace them.
   // Every other lineup edition is one registered as official_lineup_html in
   // editions.mjs (the 2010-2025 backfill); nothing else may be lineup_only.
-  const LINEUP_2025 = ["nocturnal-wonderland-2025"];
+  const LINEUP_2025 = ["beyond-wonderland-socal-2024"];
   const LINEUP_ALL = Object.keys(EDITIONS).filter(id => ["official_lineup_html", UNOFFICIAL_METHOD].includes(EDITIONS[id].method) && editions[id]).sort();
   for (const id of LINEUP_2025) ok(LINEUP_ALL.includes(id), `${id}: no longer a lineup edition`);
   ok(JSON.stringify(lineups.map(e => e.id).sort()) === JSON.stringify(LINEUP_ALL), `expected the lineup editions ${LINEUP_ALL.join(", ")}, found ${lineups.map(e => e.id).join(", ") || "none"}`);
@@ -2418,9 +2434,9 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     } else ok(led.chosen === led.considered.filter(c => c.valid && c.billings).at(-1)?.captureTimestamp, `${e.id}: the chosen capture is not the latest one that proves the edition`);
     ok(JSON.stringify(e.stages.map(s => s.name)) === JSON.stringify(led.stageOrder || []), `${e.id}: stages are not in the order the By Stage tab printed (${e.stages.map(s => s.name).join(", ")})`);
   }
-  const noc = editions["nocturnal-wonderland-2025"];
+  const noc = editions["beyond-wonderland-socal-2024"];
   if (noc) {
-    mustFail("a lineup edition gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0].id, start: "20:00", end: "21:00" }); }, noc, undefined, /no sets/);
+    mustFail("a lineup edition gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0]?.id ?? `${m.id}:main`, start: "20:00", end: "21:00" }); }, noc, undefined, /no sets/);
     mustFail("a lineup appearance gains a time", m => { m.artists[0].appearances[0].start = "20:00"; }, noc, undefined, /other than a day and a stage/);
     mustFail("a lineup appearance on a day the edition does not have", m => { m.artists[0].appearances[0].day = 3; }, noc, undefined, /not an edition day/);
     mustFail("a lineup appearance on an unknown stage", m => { m.artists[0].appearances[0].stageId = `${m.id}:nowhere`; }, noc, undefined, /unknown stage/);
@@ -2428,8 +2444,8 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     mustFail("a lineup artist removed", m => { m.artists.pop(); }, noc, undefined, /artists, locked/);
     mustFail("a lineup day's appearance removed", m => { const a = m.artists.find(x => x.appearances.some(y => y.day === 2)); a.appearances = a.appearances.filter(y => y.day !== 2); }, noc, undefined, /appearances per day/);
     mustFail("a lineup page promoted to a complete schedule", m => { m.completeness = "complete_schedule"; }, noc, undefined, /cannot make a complete_schedule/);
-    mustFail("a lineup capture from a non-official host", m => { m.provenance.captures[0].archivedUrl = "https://web.archive.org/web/20250912223717/https://www.clashfinder.com/s/nw2025/"; }, noc, undefined, /not an official/);
-    mustFail("a lineup capture from the wrong year", m => { m.provenance.captures[0].archivedUrl = m.provenance.captures[0].archivedUrl.replace("/web/2025", "/web/2024"); }, noc, undefined, /not from 2025/);
+    mustFail("a lineup capture from a non-official host", m => { m.provenance.captures[0].archivedUrl = "https://web.archive.org/web/20240325035054/https://www.clashfinder.com/s/bw2024/"; }, noc, undefined, /not an official/);
+    mustFail("a lineup capture from the wrong year", m => { m.provenance.captures[0].archivedUrl = m.provenance.captures[0].archivedUrl.replace("/web/2024", "/web/2023"); }, noc, undefined, /not from 2024/);
     mustFail("Special Guest back in a lineup", m => { m.artists.push({ id: `${m.id}:special-guest`, name: "Special Guest", key: "special-guest", performers: ["special-guest"], appearances: [{ day: 1 }] }); }, noc, undefined, /: dropped /);
   }
 
@@ -2998,6 +3014,27 @@ for (const [printed, date, year, dates, want] of [
   const two = dayCandidates([{ captureTimestamp: "1", images: ["https://x.test/SAT.jpg?v=1", "https://x.test/SAT.jpg?v=2", "https://x.test/SAT2.jpg"] }], /SAT/);
   ok(/ambiguous: 2 graphics/.test(two.blocked || ""), "two different files for one day stay ambiguous, two queries of one file do not");
   ok(dayCandidates(seen, /nothing/).blocked === "no capture embeds an official graphic for this day", "a day with no graphic is blocked");
+}
+
+// A billed act the timetable never printed (billedWithoutTime): kept with no
+// time under "No set time found", named by the lineup source, never a set.
+{
+  const bw = editions["bumbershoot-2017"];
+  ok(bw && bw.provenance?.billedWithoutTime?.acts === bw.sets.filter(s => s.billedOnly).length && bw.sets.some(s => s.billedOnly),
+    "Bumbershoot 2017 keeps the lineup's acts its timetable leaves out, counted in its provenance");
+  if (bw) {
+    const st = bw.stages.find(x => x.name === "No set time found");
+    ok(st && bw.sets.filter(s => s.stageId === st.id).every(s => s.billedOnly && s.start === null && s.end === null),
+      "every row under \"No set time found\" is billed-only with no time");
+    const idx = JSON.parse(readFileSync(H("index.json"), "utf8"));
+    const row = (idx.editions || idx).find(x => x.id === bw.id);
+    ok(row && row.counts.sets === bw.sets.filter(s => !s.billedOnly).length && row.counts.billedOnly === bw.provenance.billedWithoutTime.acts
+      && row.counts.stages === bw.stages.length - 1, "a billed-only row is not a set or a stage in the index counts");
+    mustFail("a billed-only row with a time", m => { const s = m.sets.find(x => x.billedOnly); s.start = "20:00"; s.end = "21:00"; }, bw, () => {}, /billed-only row carries a time/);
+    mustFail("billed-only rows with no lineup source", m => { delete m.provenance.billedWithoutTime; }, bw, () => {}, /names no lineup source/);
+    mustFail("the lineup source counts other acts", m => { m.provenance.billedWithoutTime.acts++; }, bw, () => {}, /source note counts/);
+    mustFail("a billed-only act that also has a timed set", m => { const s = m.sets.find(x => x.billedOnly); s.artistId = m.sets.find(x => !x.billedOnly).artistId; }, bw, () => {}, /also has a timed set/);
+  }
 }
 
 // Own process: it isolates the cache dir and stubs fetch.

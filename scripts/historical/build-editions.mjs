@@ -16,12 +16,12 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { EDITIONS, dropReason, lineupDropReason } from "./editions.mjs";
+import { EDITIONS, dropReason, lineupDropReason, setDropReason, assertPublicationExclusions } from "./editions.mjs";
 import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
-import { nightClosers, billOrder } from "./night-closers.mjs";
+import { nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -41,8 +41,8 @@ export const performerKeys = name => name.split(/\s+(?:B2B|B3B)\s+/i).filter(p =
 
 // Printed rows the library does not keep (editions.mjs DROP_RULES/ACTIVITIES),
 // with the reason, in sheet order. build writes them to ledger/<id>.json.
-export const droppedRows = rows => rows.flatMap(r => {
-  const why = dropReason(r.artist, r.stage);
+export const droppedRows = (rows, id) => rows.flatMap(r => {
+  const why = setDropReason(id, r);
   return why ? [{ day: +r.day, stage: r.stage, start: r.start, end: r.end || null, billing: r.artist, ...why }] : [];
 });
 
@@ -62,16 +62,22 @@ export function buildEdition(id, rows, ledger) {
     if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: performerKeys(name) });
     return a;
   };
+  assertPublicationExclusions(id, rows);
   for (const r of rows) {
-    if (dropReason(r.artist, r.stage)) continue;
+    if (setDropReason(id, r)) continue;
     const day = +r.day, stage = stageId(r.stage);
     // An untimed day's sets (ACL 2017 W2) carry no start or end at all.
-    const untimed = (ed.untimedDays || []).includes(day);
+    // A billed act the timetable printed no time for (extract-unofficial-
+    // lineup.mjs, billedWithoutTime) carries no start or end either, and says
+    // it was billed only.
+    const billedOnly = r.untimed === "1";
+    if (billedOnly && (r.start || r.end || ed.method !== SCHEDULE_METHOD || !ed.billedWithoutTime)) throw new Error(`${id}: ${r.artist} is marked billed with no set time, which only an unofficial schedule with billedWithoutTime may carry, without a time`);
+    const untimed = billedOnly || (ed.untimedDays || []).includes(day);
     if (untimed && (r.start || r.end)) throw new Error(`${id}: day ${day} is untimed but ${r.artist} carries ${r.start}-${r.end}`);
-    const base = untimed ? { day, stageId: stage, start: null, end: null } : { day, stageId: stage, start: r.start, end: r.end || null };
+    const base = untimed ? { day, stageId: stage, start: null, end: null, ...(billedOnly && { billedOnly: true }) } : { day, stageId: stage, start: r.start, end: r.end || null };
     if (r.openEnd === "1") base.openEnd = true;
     const a = artistId(r.artist);
-    sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
+    sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${billedOnly ? "billed" : untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
   }
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
     ...((ed.untimedDays || []).includes(i + 1) && { untimed: true }) }));
@@ -127,7 +133,10 @@ function unofficialProvenance(ed, ledger) {
     // One capture per page the timetable was read from (a weekend each).
     captures: [ledger.source, ...(ledger.source.parts || [])].map(s => ({ page: ed.method === SCHEDULE_METHOD ? "schedule" : "lineup", url: s.url, fetchedAt: s.fetchedAt, sha256: s.sha256 })),
     // A day the festival cancelled: left out of `days`, its billings dropped.
-    ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }) };
+    ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }),
+    // Acts the edition's own lineup billed that the timetable printed no time
+    // for: kept with no time, the lineup's source named beside the timetable's.
+    ...(ledger.billedWithoutTime && { billedWithoutTime: { lineupSource: ledger.billedWithoutTime.lineup.source, acts: ledger.billedWithoutTime.acts.length } }) };
 }
 
 // A lineup sheet (extract-insomniac-lineup.mjs: one row per billing and
@@ -210,13 +219,13 @@ export function topActs(editions) {
       here.get(hk).add(e.year);
     }
   }
-  const out = new Map();
+  const out = new Map(), heads = headYears(editions);
   for (const e of editions.filter(listedEdition)) {
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
-    const closers = nightClosers(e);
-    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1).map(a => {
+    const closers = nightClosers(e), lineupOnly = e.completeness === "lineup_only";
+    const ranked = (e.artists || []).filter(a => keysOf(a).length === 1 && !notAct(a.name)).map(a => {
       const k = keysOf(a)[0], c = closers.get(a.id);
-      return { name: a.name, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
+      return { name: a.name, head: c && c.head ? 1 : 0, stage: c ? c.stage : 0, h: lineupOnly ? headsNear(heads.get(k), e.year) : 0, n: total.get(k) || 0, here: (here.get(`${fid}|${k}`) || new Set()).size };
     }).filter(x => x.n > 0).sort(billOrder);
     out.set(e.id, ranked.slice(0, 3).map(x => x.name));
   }
@@ -236,7 +245,10 @@ export function editionIndex(editions) {
       // list, and whether that schedule came from the festival's own pages.
       ...(e.provenance?.extractionMethod === "live_dataset" && { liveSource: liveSourceOf(e.provenance) }),
       days: e.days.map(d => ({ day: d.day, date: d.date, label: d.label })),
-      counts: { stages: e.stages.length, artists: e.artists.length, sets: e.sets.length },
+      // A billed act with no set time (billedOnly) is counted apart: it is
+      // not a set, and its "No set time found" heading is not a stage.
+      counts: { stages: e.stages.filter(st => { const on = e.sets.filter(x => x.stageId === st.id); return !on.length || !on.every(x => x.billedOnly); }).length, artists: e.artists.length, sets: e.sets.filter(x => !x.billedOnly).length,
+        ...(e.sets.some(x => x.billedOnly) && { billedOnly: e.sets.filter(x => x.billedOnly).length }) },
       ...(top.get(e.id)?.length && { top: top.get(e.id) }),
     })).sort((a, b) => a.festivalName.localeCompare(b.festivalName) || b.year - a.year),
   };
@@ -256,7 +268,7 @@ if (isMain) {
     const edition = lineup ? buildLineupEdition(id, rows, ledger) : buildEdition(id, rows, ledger);
     built.push(edition);
     const out = JSON.stringify(edition, null, 1) + "\n";
-    const ledOut = JSON.stringify({ ...ledger, dropped: lineup ? droppedLineupRows(rows) : droppedRows(rows) }, null, 2) + "\n";
+    const ledOut = JSON.stringify({ ...ledger, dropped: lineup ? droppedLineupRows(rows) : droppedRows(rows, id) }, null, 2) + "\n";
     const file = H(`editions/${id}.json`);
     if (check) {
       const same = existsSync(file) && readFileSync(file, "utf8") === out;

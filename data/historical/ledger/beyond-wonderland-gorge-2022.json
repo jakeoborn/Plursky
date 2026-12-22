@@ -1,22 +1,24 @@
 {
   "id": "beyond-wonderland-gorge-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2022/01/24/beyond-wonderland-gorge-2022-initial-lineup/",
-    "title": "Beyond Wonderland At The Gorge Announces Initial 2022 Lineup",
-    "publisher": "EDM Identity",
-    "published": "2022-01-24",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-gorge-2022",
+    "title": "Beyond Wonderland at the Gorge 2022 Set Times & Lineup — June 18 - 19, 2022 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "540b898573775486cfdf3c25e4061757a857cae652ad7b87e8cab04470c13b36",
-    "bytes": 3559
+    "sha256": "8a61819dcd36edb5848b579e6683d6fc217ab90a69615e2f398dc08459b575f0",
+    "bytes": 12065
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, June 18",
+      "2": "Sunday, June 19"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +29,16 @@
     "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
     "published": "2026-11-04T04:47:33Z rev 1383688412"
   },
-  "note": "The initial lineup as announced on 24 January 2022, in alphabetical order with no days; artists added later are not shown. The showcase billings Bassrush Experience and Insomniac Records name no act and are left out.",
+  "note": "56 sets on 3 stages (Caterpillar's Garden, Cheshire Woods, Fractal Valley); per day {1: 28, 2: 28}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 53,
-    "inSourceText": true
+    "billings": 56,
+    "inSourceText": true,
+    "sets": 56
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Caterpillar's Garden",
+    "Cheshire Woods",
+    "Fractal Valley"
+  ],
   "dropped": []
 }

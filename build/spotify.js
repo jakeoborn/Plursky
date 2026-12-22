@@ -93,7 +93,7 @@ function SpotifyScreen({
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
-      padding: "8px 20px"
+      padding: "8px 0"
     }
   }, React.createElement(TopBar, {
     title: "Music",
@@ -171,11 +171,10 @@ function SpotifyScreen({
     }
   }, "playlist"))), React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: 14,
       opacity: 0.75,
-      lineHeight: 1.55,
-      marginBottom: 16,
-      maxWidth: "88%"
+      lineHeight: 1.5,
+      marginBottom: 16
     }
   }, connected ? matched.length ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.` : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below." : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."), React.createElement("div", {
     style: {
@@ -289,11 +288,10 @@ function SpotifyScreen({
     }
   }, "Apple Music"))), !amConnected && React.createElement(React.Fragment, null, React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: 14,
       color: "var(--text-2)",
       lineHeight: 1.5,
-      marginBottom: 14,
-      maxWidth: "88%"
+      marginBottom: 14
     }
   }, "Scan your Apple Music library to find which artists you already know and love."), amError && React.createElement("div", {
     style: {
@@ -1697,7 +1695,12 @@ function HistoryRecordsSection({
     style: {
       color: n.count === 0 && !n.isLive ? "var(--ink-2)" : "var(--ink)"
     }
-  }, n.name || `Night ${n.n}`), n.isLive && typeof DuoLive === "function" && React.createElement(DuoLive, null)), React.createElement("div", {
+  }, n.name || `Night ${n.n}`), n.isLive && typeof DuoLive === "function" && React.createElement(DuoLive, null)), n.count === 0 ? React.createElement("div", {
+    className: "duo-body-s duo-ink2",
+    style: {
+      marginTop: 2
+    }
+  }, "No sets saved yet") : React.createElement("div", {
     className: "duo-data-s duo-ink2",
     style: {
       marginTop: 3,
@@ -3271,7 +3274,7 @@ function _festWallClockMs(takenAt, cfg) {
   if (cfg && typeof cfg.utcOffsetHours === "number") return naive - cfg.utcOffsetHours * 3600000;
   return Date.parse(String(takenAt).replace(" ", "T"));
 }
-var _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "likely" ? "LIKELY" : "~EST";
+var _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "synced" ? "SYNCED" : c === "likely" ? "LIKELY" : "~EST";
 async function _getSupabaseTracklist(artistName, festId) {
   try {
     festId = festId || window.FESTIVAL_CONFIG?.id || "edc-lv-2026";
@@ -3357,20 +3360,43 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   var photoMs = _festWallClockMs(photoTakenAt, CFG);
   if (isNaN(photoMs)) return null;
   var elapsedMs = photoMs - setStartMs;
-  if (elapsedMs < 0) return null;
+  var clockApplies = !!(CFG.setClocks?.[artist.id] && CFG.setClocks[artist.id].tracklistUrl === trackData.url);
+  if (elapsedMs < 0 && !clockApplies) return null;
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
-    var matched = trackData.tracks[0];
-    for (var t of trackData.tracks) {
-      if (t.timeMs <= elapsedMs) matched = t;else break;
+    var tracks = trackData.tracks;
+    var cueAt = ms => {
+      var i = 0;
+      for (var k = 0; k < tracks.length; k++) {
+        if (tracks[k].timeMs <= ms) i = k;else break;
+      }
+      return i;
+    };
+    var show = t => t.artist ? `${t.artist} — ${t.title}` : t.title;
+    var clock = CFG.setClocks?.[artist.id];
+    if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
+      var pos = photoMs - clock.wallZeroMs;
+      var last = tracks[tracks.length - 1].timeMs;
+      if (pos >= 0 && pos >= tracks[0].timeMs && pos <= last + 8 * 60000) {
+        var i = cueAt(pos);
+        var nearCue = [tracks[i], tracks[i + 1]].some(t => t && Math.abs(t.timeMs - pos) < 15000);
+        return {
+          song: show(tracks[i]),
+          source: "1001tracklists",
+          confidence: nearCue ? "likely" : "synced",
+          url: trackData.url,
+          posMs: pos
+        };
+      }
     }
-    var display = matched.artist ? `${matched.artist} — ${matched.title}` : matched.title;
+    if (elapsedMs < 0) return null;
     return {
-      song: display,
+      song: show(tracks[cueAt(elapsedMs)]),
       source: "1001tracklists",
       confidence: "likely",
       url: trackData.url
     };
   }
+  if (elapsedMs < 0) return null;
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {
     var setEndMs = _wallMs(dm, artist.end, CFG.tz);
     if (setEndMs == null) return null;
@@ -12135,6 +12161,8 @@ function AttendanceReview({
 }
 function Collapsible({
   title,
+  sub,
+  icon,
   defaultOpen = false,
   children
 }) {
@@ -12153,14 +12181,51 @@ function Collapsible({
       justifyContent: "space-between",
       width: "100%",
       border: "none",
-      minHeight: 52,
+      minHeight: 64,
       padding: "12px 16px",
       cursor: "pointer",
+      color: "var(--ink)",
+      fontFamily: "inherit"
+    }
+  }, icon && typeof ME_ROW_ICONS === "object" && React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      width: 40,
+      height: 40,
+      borderRadius: 40,
+      flexShrink: 0,
+      marginRight: 12,
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      background: "var(--s3)",
       color: "var(--ink)"
     }
+  }, React.createElement("svg", {
+    width: "20",
+    height: "20",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  }, ME_ROW_ICONS[icon] || null)), React.createElement("span", {
+    style: {
+      flex: 1,
+      minWidth: 0,
+      display: "flex",
+      flexDirection: "column",
+      textAlign: "left"
+    }
   }, React.createElement("span", {
-    className: "duo-label"
-  }, title), React.createElement("svg", {
+    className: "duo-headline"
+  }, title), sub ? React.createElement("span", {
+    className: "duo-body-s duo-ink2",
+    style: {
+      marginTop: 2
+    }
+  }, sub) : null), React.createElement("svg", {
     "aria-hidden": "true",
     width: "13",
     height: "13",
@@ -12268,7 +12333,7 @@ function MeScreen({
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
-      padding: "8px 20px"
+      padding: "8px 0"
     }
   }, React.createElement(TopBar, {
     title: "Me",
@@ -12641,53 +12706,16 @@ function MeScreen({
   }, typeof FestivalSaveRow === "function" && React.createElement(FestivalSaveRow, {
     festivalId: FESTIVAL_CONFIG?.id,
     name: FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name
-  }), React.createElement("button", {
+  }), React.createElement(MeRow, {
     onClick: () => setState(s => ({
       ...s,
       tab: "landing",
       artist: null
     })),
-    className: "duo-card",
-    style: {
-      width: "100%",
-      minHeight: 52,
-      marginBottom: 14,
-      padding: "10px 16px",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      border: "none",
-      color: "var(--ink)",
-      cursor: "pointer",
-      textAlign: "left",
-      fontFamily: "inherit"
-    }
-  }, React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      fontSize: 16,
-      color: "var(--ink-2)"
-    }
-  }, "⌂"), React.createElement("span", {
-    style: {
-      flex: 1,
-      minWidth: 0,
-      display: "flex",
-      flexDirection: "column"
-    }
-  }, React.createElement("span", {
-    style: {
-      fontSize: 15,
-      lineHeight: 1.33,
-      fontWeight: 600
-    }
-  }, "All festivals"), React.createElement("span", {
-    style: {
-      fontSize: 13,
-      lineHeight: 1.38,
-      color: "var(--text-2)"
-    }
-  }, "Your plan is kept"))), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
+    icon: "grid",
+    title: "All festivals",
+    sub: "Your plan is kept"
+  }), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
     state: state,
     setState: setState
   }), React.createElement("div", {
@@ -12697,7 +12725,9 @@ function MeScreen({
   }), React.createElement("div", {
     id: "plursky-badges-anchor"
   }), React.createElement(Collapsible, {
-    title: "BADGES"
+    title: "Badges",
+    icon: "badge",
+    sub: "What you've earned this festival"
   }, React.createElement(BadgesSection, {
     state: state
   })), React.createElement("div", {
@@ -12917,7 +12947,8 @@ function MeScreen({
       minHeight: 44
     }
   }, "Personalize Plursky")))), _mePostFest ? React.createElement(Collapsible, {
-    title: "SAFETY & CARE"
+    title: "Safety & care",
+    icon: "shield"
   }, React.createElement(SafetyCards, null)) : React.createElement(React.Fragment, null, React.createElement("h2", {
     className: "duo-sect",
     style: {

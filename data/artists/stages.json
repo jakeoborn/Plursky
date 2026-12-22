@@ -1399,6 +1399,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-gorge:cheshire-woods",
+     "names": [
+      {
+       "printed": "Cheshire Woods",
+       "editions": [
+        "beyond-wonderland-gorge-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-gorge:fractal-valley",
+     "names": [
+      {
+       "printed": "Fractal Valley",
+       "editions": [
+        "beyond-wonderland-gorge-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-gorge:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "beyond-wonderland-gorge-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1702,6 +1741,88 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-socal:cheshire-cove",
+     "names": [
+      {
+       "printed": "Cheshire Cove",
+       "editions": [
+        "beyond-wonderland-socal-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-socal:the-aquarium",
+     "names": [
+      {
+       "printed": "The Aquarium",
+       "editions": [
+        "beyond-wonderland-socal-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-socal:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "beyond-wonderland-socal-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "boom-festival": {
+   "lineages": [
+    {
+     "id": "boom-festival:dance-temple",
+     "names": [
+      {
+       "printed": "Dance Temple",
+       "editions": [
+        "boom-festival-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "boom-festival:alchemy-circle",
+     "names": [
+      {
+       "printed": "Alchemy Circle",
+       "editions": [
+        "boom-festival-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "boom-festival:the-gardens",
+     "names": [
+      {
+       "printed": "The Gardens",
+       "editions": [
+        "boom-festival-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -1901,6 +2022,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "bottlerock:white-claw-stage",
+     "names": [
+      {
+       "printed": "White Claw Stage",
+       "editions": [
+        "bottlerock-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bottlerock:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "bottlerock-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -2043,6 +2190,72 @@
        "printed": "Broad Street",
        "editions": [
         "bumbershoot-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:main-stage",
+     "names": [
+      {
+       "printed": "Main Stage",
+       "editions": [
+        "bumbershoot-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:key-arena",
+     "names": [
+      {
+       "printed": "Key Arena",
+       "editions": [
+        "bumbershoot-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:fischer-green",
+     "names": [
+      {
+       "printed": "Fischer Green",
+       "editions": [
+        "bumbershoot-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "bumbershoot-2017",
+        "bumbershoot-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:exhibition-hall",
+     "names": [
+      {
+       "printed": "Exhibition Hall",
+       "editions": [
+        "bumbershoot-2018"
        ]
       }
      ],
@@ -3617,6 +3830,19 @@
        "printed": "Jester's Court",
        "editions": [
         "decadence-arizona-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:the-playground",
+     "names": [
+      {
+       "printed": "The Playground",
+       "editions": [
+        "decadence-arizona-2023"
        ]
       }
      ],
@@ -6217,6 +6443,20 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "edc-mexico:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "edc-mexico-2016",
+        "edc-mexico-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6778,6 +7018,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "electric-forest:the-brainery",
+     "names": [
+      {
+       "printed": "The Brainery",
+       "editions": [
+        "electric-forest-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -6868,6 +7121,71 @@
        "printed": "Biergarten",
        "editions": [
         "electric-love-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-love:blueboxx",
+     "names": [
+      {
+       "printed": "BlueBoXX",
+       "editions": [
+        "electric-love-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-love:gasteiner-infinity-stage",
+     "names": [
+      {
+       "printed": "Gasteiner Infinity Stage",
+       "editions": [
+        "electric-love-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-love:hard-dance-valley",
+     "names": [
+      {
+       "printed": "Hard Dance Valley",
+       "editions": [
+        "electric-love-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-love:starclub",
+     "names": [
+      {
+       "printed": "Starclub",
+       "editions": [
+        "electric-love-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "electric-love:the-nordic-spirit-hut",
+     "names": [
+      {
+       "printed": "The Nordic Spirit Hut",
+       "editions": [
+        "electric-love-2026"
        ]
       }
      ],
@@ -7282,6 +7600,32 @@
        "printed": "New Kingdom Stage",
        "editions": [
         "forbidden-kingdom-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:dragon-s-den",
+     "names": [
+      {
+       "printed": "Dragon's Den",
+       "editions": [
+        "forbidden-kingdom-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:hide-and-seek-takeover-stage",
+     "names": [
+      {
+       "printed": "Hide & Seek Takeover Stage",
+       "editions": [
+        "forbidden-kingdom-2023"
        ]
       }
      ],
@@ -8007,6 +8351,708 @@
        "printed": "Pirate's Cove Beach",
        "editions": [
         "groove-cruise-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:cruise-terminal",
+     "names": [
+      {
+       "printed": "CRUISE TERMINAL",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-fortune-s-casino",
+     "names": [
+      {
+       "printed": "DECK 04 - FORTUNE'S CASINO",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-grand-foyer",
+     "names": [
+      {
+       "printed": "DECK 04 - GRAND FOYER",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-martini-bar",
+     "names": [
+      {
+       "printed": "DECK 04 - MARTINI BAR",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-rendezvous",
+     "names": [
+      {
+       "printed": "DECK 04 - RENDEZVOUS",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-05-06-theatre",
+     "names": [
+      {
+       "printed": "DECK 04/05/06 - THEATRE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-05-cellar-masters",
+     "names": [
+      {
+       "printed": "DECK 05 - CELLAR MASTERS",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-05-sushi-on-five",
+     "names": [
+      {
+       "printed": "DECK 05 - SUSHI ON FIVE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-10-main-pool",
+     "names": [
+      {
+       "printed": "DECK 10 - MAIN POOL",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-10-main-pool-activity",
+     "names": [
+      {
+       "printed": "DECK 10 - MAIN POOL ACTIVITY",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-10-solarium",
+     "names": [
+      {
+       "printed": "DECK 10 - SOLARIUM",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-11-sky-lounge",
+     "names": [
+      {
+       "printed": "DECK 11 - SKY LOUNGE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-11-sky-lounge-activity",
+     "names": [
+      {
+       "printed": "DECK 11 - SKY LOUNGE ACTIVITY",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-12-rooftop-terrace",
+     "names": [
+      {
+       "printed": "DECK 12 - ROOFTOP TERRACE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-12-sundeck-at-retreat",
+     "names": [
+      {
+       "printed": "DECK 12 - SUNDECK AT RETREAT",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:daily-themes",
+     "names": [
+      {
+       "printed": "DAILY THEMES",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-03-tuscan-grille",
+     "names": [
+      {
+       "printed": "DECK 03 - TUSCAN GRILLE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-rendezvous-activity",
+     "names": [
+      {
+       "printed": "DECK 04 - RENDEZVOUS ACTIVITY",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-10-sunset-bar",
+     "names": [
+      {
+       "printed": "DECK 10 - SUNSET BAR",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-11-le-petit-chef",
+     "names": [
+      {
+       "printed": "DECK 11 - LE PETIT CHEF",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-12-rooftop-terrace-activity",
+     "names": [
+      {
+       "printed": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-12-sports-court",
+     "names": [
+      {
+       "printed": "DECK 12 - SPORTS COURT",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-12-sundeck-at-retreat-activity",
+     "names": [
+      {
+       "printed": "DECK 12 - SUNDECK AT RETREAT ACTIVITY",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-03-whet-foundation",
+     "names": [
+      {
+       "printed": "DECK 03 - WHET FOUNDATION",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-04-casino",
+     "names": [
+      {
+       "printed": "DECK 04 - CASINO",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:labadee",
+     "names": [
+      {
+       "printed": "LABADEE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:labadee-adrenaline-beach-rising-tides-stage",
+     "names": [
+      {
+       "printed": "LABADEE - ADRENALINE BEACH - RISING TIDES STAGE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:labadee-nellie-s-beach-abyss-main-stage",
+     "names": [
+      {
+       "printed": "LABADEE - NELLIE'S BEACH - ABYSS MAIN STAGE",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:nfl-divisional-round",
+     "names": [
+      {
+       "printed": "NFL Divisional Round",
+       "editions": [
+        "groove-cruise-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:main-pool-deck-16-artists",
+     "names": [
+      {
+       "printed": "Main Pool Deck 16 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:theatre-deck-7-artists",
+     "names": [
+      {
+       "printed": "Theatre Deck 7 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:atrium-deck-6-artists",
+     "names": [
+      {
+       "printed": "Atrium Deck 6 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:the-social-deck-6-artists",
+     "names": [
+      {
+       "printed": "The Social Deck 6 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:the-cavern-deck-8-artists",
+     "names": [
+      {
+       "printed": "The Cavern Deck 8 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:q-texas-smokehouse-deck-6-artists",
+     "names": [
+      {
+       "printed": "Q Texas Smokehouse Deck 6 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:casino-deck-7-artists",
+     "names": [
+      {
+       "printed": "Casino Deck 7 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:a-list-deck-8-artists",
+     "names": [
+      {
+       "printed": "A-List Deck 8 Artists",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:observation-lounge-deck-15-artists-and-activities",
+     "names": [
+      {
+       "printed": "Observation Lounge Deck 15 Artists and Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-6-activities",
+     "names": [
+      {
+       "printed": "Deck 6 Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:casino-deck-7-activities",
+     "names": [
+      {
+       "printed": "Casino Deck 7 Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:main-pool-deck-16-activities",
+     "names": [
+      {
+       "printed": "Main Pool Deck 16 Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:le-bistro-deck-17-activities",
+     "names": [
+      {
+       "printed": "Le Bistro Deck 17 Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-18-activities",
+     "names": [
+      {
+       "printed": "Deck 18 Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:deck-8-activities",
+     "names": [
+      {
+       "printed": "Deck 8 Activities",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:great-stirrup-cay-stage-1",
+     "names": [
+      {
+       "printed": "Great Stirrup Cay Stage 1",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:great-stirrup-cay-stage-2",
+     "names": [
+      {
+       "printed": "Great Stirrup Cay Stage 2",
+       "editions": [
+        "groove-cruise-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:aqua-theatre",
+     "names": [
+      {
+       "printed": "Aqua Theatre",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:casino",
+     "names": [
+      {
+       "printed": "Casino",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:music-hall",
+     "names": [
+      {
+       "printed": "Music Hall",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:royal-theater",
+     "names": [
+      {
+       "printed": "Royal Theater",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:the-attic",
+     "names": [
+      {
+       "printed": "The Attic",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:the-ultimate-abyss",
+     "names": [
+      {
+       "printed": "The Ultimate Abyss",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:pool",
+     "names": [
+      {
+       "printed": "Pool",
+       "editions": [
+        "groove-cruise-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "groove-cruise:terminal-all-aboard",
+     "names": [
+      {
+       "printed": "Terminal All Aboard",
+       "editions": [
+        "groove-cruise-2026"
        ]
       }
      ],
@@ -8834,6 +9880,58 @@
        "printed": "Bridge Portal",
        "editions": [
         "iii-points-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:music-den",
+     "names": [
+      {
+       "printed": "Music Den",
+       "editions": [
+        "iii-points-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:parts-unknown",
+     "names": [
+      {
+       "printed": "Parts Unknown",
+       "editions": [
+        "iii-points-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:vip-east",
+     "names": [
+      {
+       "printed": "VIP East",
+       "editions": [
+        "iii-points-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "iii-points:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "iii-points-2021"
        ]
       }
      ],
@@ -10388,6 +11486,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-argentina:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "lollapalooza-argentina-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -10686,6 +11797,19 @@
        "printed": "Cidade Jardim",
        "editions": [
         "lollapalooza-brasil-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "lollapalooza-brasil-2022"
        ]
       }
      ],
@@ -11067,6 +12191,59 @@
        "printed": "Tech",
        "editions": [
         "lollapalooza-chile-2011"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:cenco-malls",
+     "names": [
+      {
+       "printed": "Cenco Malls",
+       "editions": [
+        "lollapalooza-chile-2024",
+        "lollapalooza-chile-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:smart-fit",
+     "names": [
+      {
+       "printed": "Smart Fit",
+       "editions": [
+        "lollapalooza-chile-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:lg-optimus",
+     "names": [
+      {
+       "printed": "LG Optimus",
+       "editions": [
+        "lollapalooza-chile-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "lollapalooza-chile-2013"
        ]
       }
      ],
@@ -12822,6 +13999,114 @@
        "printed": "Polyglamorous @ Dolores’",
        "editions": [
         "outside-lands-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
+  "ozora": {
+   "lineages": [
+    {
+     "id": "ozora:pumpui",
+     "names": [
+      {
+       "printed": "Pumpui",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:dome-zero",
+     "names": [
+      {
+       "printed": "Dome Zero",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:melting-pot",
+     "names": [
+      {
+       "printed": "Melting Pot",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:ozora-stage",
+     "names": [
+      {
+       "printed": "Ozora Stage",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:the-dome",
+     "names": [
+      {
+       "printed": "The Dome",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:dragon-nest",
+     "names": [
+      {
+       "printed": "Dragon Nest",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:cooking-groove",
+     "names": [
+      {
+       "printed": "Cooking Groove",
+       "editions": [
+        "ozora-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ozora:ambyss",
+     "names": [
+      {
+       "printed": "Ambyss",
+       "editions": [
+        "ozora-2026"
        ]
       }
      ],
@@ -15631,6 +16916,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "summerfest:bmo-harris-pavilion",
+     "names": [
+      {
+       "printed": "BMO Harris Pavilion",
+       "editions": [
+        "summerfest-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:johnson-controls-world-sound-stage",
+     "names": [
+      {
+       "printed": "Johnson Controls World Sound Stage",
+       "editions": [
+        "summerfest-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -16030,6 +17341,433 @@
        "printed": "KultúraPONT",
        "editions": [
         "sziget-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:dan-panaitescu-main-stage",
+     "names": [
+      {
+       "printed": "Dan Panaitescu Main Stage",
+       "editions": [
+        "sziget-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:europe-stage",
+     "names": [
+      {
+       "printed": "Europe Stage",
+       "editions": [
+        "sziget-2017",
+        "sziget-2019",
+        "sziget-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:petofi-radio",
+     "names": [
+      {
+       "printed": "Petőfi Rádió",
+       "editions": [
+        "sziget-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:budapest-park-tribute-stage",
+     "names": [
+      {
+       "printed": "Budapest Park Tribute Stage",
+       "editions": [
+        "sziget-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:colosseum",
+     "names": [
+      {
+       "printed": "Colosseum",
+       "editions": [
+        "sziget-2017",
+        "sziget-2019",
+        "sziget-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:a38",
+     "names": [
+      {
+       "printed": "A38",
+       "editions": [
+        "sziget-2017",
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:telekom-arena",
+     "names": [
+      {
+       "printed": "Telekom Arena",
+       "editions": [
+        "sziget-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "sziget-2017",
+        "sziget-2019",
+        "sziget-2022",
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:tekelom-volt-stage",
+     "names": [
+      {
+       "printed": "Tekelom Volt Stage",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:tribute-stage",
+     "names": [
+      {
+       "printed": "Tribute Stage",
+       "editions": [
+        "sziget-2019",
+        "sziget-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:global-village",
+     "names": [
+      {
+       "printed": "Global Village",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:music-box",
+     "names": [
+      {
+       "printed": "Music Box",
+       "editions": [
+        "sziget-2019",
+        "sziget-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:slager-fm-greatest-hits-stage",
+     "names": [
+      {
+       "printed": "Slager FM Greatest Hits Stage",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:fulldome-presented-by-marie-claire",
+     "names": [
+      {
+       "printed": "FullDome presented by Marie Claire",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:giant-street-theatre",
+     "names": [
+      {
+       "printed": "Giant Street Theatre",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:luminarium-daedalum",
+     "names": [
+      {
+       "printed": "Luminarium - Daedalum",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:shared-studios-the-sziget-portal",
+     "names": [
+      {
+       "printed": "Shared Studios: The Sziget Portal",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:theatre-and-dance-tent-grass",
+     "names": [
+      {
+       "printed": "Theatre and Dance Tent (Grass)",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:theatre-and-dance-tent-outdoor",
+     "names": [
+      {
+       "printed": "Theatre and Dance Tent (Outdoor)",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:bacardi-arena",
+     "names": [
+      {
+       "printed": "Bacardi Arena",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:cirque-du-sziget-big-top-tent",
+     "names": [
+      {
+       "printed": "Cirque du Sziget (Big Top Tent)",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:cirque-du-sziget-outdoor-stage",
+     "names": [
+      {
+       "printed": "Cirque du Sziget (Outdoor Stage)",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:theatre-and-dance-tent-tent",
+     "names": [
+      {
+       "printed": "Theatre and Dance Tent (Tent)",
+       "editions": [
+        "sziget-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:freedome",
+     "names": [
+      {
+       "printed": "FreeDome",
+       "editions": [
+        "sziget-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:dropyard",
+     "names": [
+      {
+       "printed": "dropYard",
+       "editions": [
+        "sziget-2022",
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:petofi-stage",
+     "names": [
+      {
+       "printed": "Petöfi Stage",
+       "editions": [
+        "sziget-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:bolt-party-arena",
+     "names": [
+      {
+       "printed": "Bolt Party Arena",
+       "editions": [
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:the-club-by-don-julio",
+     "names": [
+      {
+       "printed": "The Club by Don Julio",
+       "editions": [
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:sziget-beach",
+     "names": [
+      {
+       "printed": "Sziget Beach",
+       "editions": [
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:the-buzz",
+     "names": [
+      {
+       "printed": "The Buzz",
+       "editions": [
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:jukebox",
+     "names": [
+      {
+       "printed": "Jukebox",
+       "editions": [
+        "sziget-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:lightstage",
+     "names": [
+      {
+       "printed": "Lightstage",
+       "editions": [
+        "sziget-2025"
        ]
       }
      ],
@@ -18812,6 +20550,353 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:crystal-garden",
+     "names": [
+      {
+       "printed": "Crystal Garden",
+       "editions": [
+        "tomorrowland-brasil-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:morpho",
+     "names": [
+      {
+       "printed": "Morpho",
+       "editions": [
+        "tomorrowland-brasil-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:dj-marky-and-friends",
+     "names": [
+      {
+       "printed": "DJ Marky and Friends",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:ferry-corsten-pr-full-on",
+     "names": [
+      {
+       "printed": "Ferry Corsten pr. Full On",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:paradise",
+     "names": [
+      {
+       "printed": "Paradise",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:q-dance",
+     "names": [
+      {
+       "printed": "Q-Dance",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:super-you-and-me",
+     "names": [
+      {
+       "printed": "Super You & Me",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:up-club",
+     "names": [
+      {
+       "printed": "Up Club",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:colab011",
+     "names": [
+      {
+       "printed": "Colab011",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:dim-mak-fight-club",
+     "names": [
+      {
+       "printed": "Dim Mak Fight Club",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:diynamic",
+     "names": [
+      {
+       "printed": "Diynamic",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:psytrance",
+     "names": [
+      {
+       "printed": "Psytrance",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:revealed",
+     "names": [
+      {
+       "printed": "Revealed",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:warung-savage",
+     "names": [
+      {
+       "printed": "Warung Savage",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:anzu-presents",
+     "names": [
+      {
+       "printed": "Anzu presents",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:awakenings",
+     "names": [
+      {
+       "printed": "Awakenings",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:belgian-stage",
+     "names": [
+      {
+       "printed": "Belgian Stage",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:buum-vs-ganza",
+     "names": [
+      {
+       "printed": "Buum vs Ganza",
+       "editions": [
+        "tomorrowland-brasil-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:luv-n-beats",
+     "names": [
+      {
+       "printed": "Luv n' Beats",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:smash-the-house",
+     "names": [
+      {
+       "printed": "Smash The House",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "tomorrowland-brasil-2015",
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:fusion-pool-stage",
+     "names": [
+      {
+       "printed": "Fusion Pool Stage",
+       "editions": [
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:warung",
+     "names": [
+      {
+       "printed": "Warung",
+       "editions": [
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:alok-presents-brazilian-bass",
+     "names": [
+      {
+       "printed": "ALOK presents Brazilian Bass",
+       "editions": [
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:protocol-records-hosted-by-green-valley",
+     "names": [
+      {
+       "printed": "Protocol Records hosted by Green Valley",
+       "editions": [
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "tomorrowland-brasil:v-sessions-hosted-by-anzu",
+     "names": [
+      {
+       "printed": "V Sessions hosted by Anzu",
+       "editions": [
+        "tomorrowland-brasil-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -20162,6 +22247,32 @@
        "printed": "UMF Brazil Arena",
        "editions": [
         "ultra-miami-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:bayfront-stage",
+     "names": [
+      {
+       "printed": "Bayfront Stage",
+       "editions": [
+        "ultra-miami-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "ultra-miami:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "ultra-miami-2014"
        ]
       }
      ],

@@ -41,7 +41,7 @@
     "year": 2013,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-04-06",
@@ -51,7 +51,13 @@
         "2013-04-07",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "Pascuala Y Fauna": "Pascuala Ilabaca y Fauna"
+      }
+    }
   },
   "lollapalooza-chile-2017": {
     "festivalId": "lollapalooza-chile",
@@ -181,7 +187,7 @@
     "year": 2024,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-03-15",
@@ -203,7 +209,7 @@
     "year": 2025,
     "timezone": "America/Santiago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-03-21",

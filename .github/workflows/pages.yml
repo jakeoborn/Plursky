@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -57,11 +58,43 @@ jobs:
           done
 
       - uses: actions/configure-pages@v5
+      # One artifact name per run attempt, given to both upload and deploy
+      # (issue #740). With the default name, a re-run found attempt 1's
+      # artifact beside its own and refused to deploy; a fresh run's deploy
+      # once found none at all.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      # A just-uploaded artifact is not always listed yet when deploy asks for
+      # it (attempt 1 of run 49489084973). Wait, bounded, until the run's own
+      # artifact is listed, then deploy; give up after 2 minutes.
+      - name: Wait for the artifact to be listed
+        # Bounded in wall-clock time three ways: the step is killed at 3
+        # minutes whatever happens inside, the loop gives up at 120 s, and
+        # each list call at 15 s. A failed or unreadable list call (a
+        # transient API error) is retried until the deadline, never fatal on
+        # its own; only a count of exactly one passes.
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          deadline=$((SECONDS + 120))
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            if n=$(timeout 15 gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=$NAME" --jq '.total_count' 2>&1); then
+              [ "$n" = 1 ] && { echo "artifact $NAME listed"; exit 0; }
+              echo "artifact $NAME listed ${n} times, waiting"
+            else
+              echo "::warning::artifact list call failed, retrying: $n"
+            fi
+            sleep 5
+          done
+          echo "::error::artifact $NAME not listed exactly once within 120 s"; exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Cloudflare sits in front of GitHub Pages. GitHub Pages now and then
       # answers a page with a 503 (about one request in 6,000 to 12,000), and

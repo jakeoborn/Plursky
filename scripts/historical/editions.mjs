@@ -947,9 +947,6 @@ export const EDITIONS = {
   // Lineup only: these editions' set-times pages were never archived, so the
   // library carries their official lineup page (billing, and the day and
   // stage it printed) and no times (extract-insomniac-lineup.mjs).
-  "nocturnal-wonderland-2025": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2025", year: 2025,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-09-13", "Saturday"], ["2025-09-14", "Sunday"]] },
   "beyond-wonderland-socal-2024": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2024", year: 2024,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2024-03-22", "Friday"], ["2024-03-23", "Saturday"]] },
@@ -970,9 +967,6 @@ export const EDITIONS = {
   "hard-summer-2019": { festivalId: "hard-summer", name: "HARD Summer 2019", year: 2019,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2019-08-03", "Saturday"], ["2019-08-04", "Sunday"]] },
-  "hard-summer-2023": { festivalId: "hard-summer", name: "HARD Summer 2023", year: 2023,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2023-08-05", "Saturday"], ["2023-08-06", "Sunday"]] },
   "hard-summer-2024": { festivalId: "hard-summer", name: "HARD Summer 2024", year: 2024,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2024-08-03", "Saturday"], ["2024-08-04", "Sunday"]] },
@@ -1234,6 +1228,9 @@ export const PRINTED_NON_LATIN = {
   "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],
+  // The artists' own Hangul and Greek lambda, as III Points 2021's Humble
+  // timetable printed them.
+  "iii-points-2021": ["박혜진 Park Hye Jin", "PARIΛH"],
   // The duo's own Greek lambda, in the page's artist_data list.
   "edc-las-vegas-2016": ["Axwell Λ Ingrosso"],
   "edc-las-vegas-2017": ["Axwell Λ Ingrosso"],
@@ -1343,4 +1340,29 @@ export function dropReason(billing, stage = "") {
   if (k && Object.values(PROGRAMME).flat().some(a => slug(a) === k)) return { category: "activity", reason: PROGRAMME_REASON };
   if (k && Object.values(EVENT_BLOCKS).flat().some(a => slug(a) === k)) return { category: "event-block", reason: EVENT_BLOCK_REASON };
   return null;
+}
+
+// Exact reviewed occurrences, removed at publication rather than extraction so
+// the printed rows remain in the source sheet. Never match a billing globally.
+const matchesPublicationSet = (r, s) => +r.day === s.day && r.stage === s.stage && r.start === s.start && r.artist === s.billing;
+
+export function assertPublicationExclusions(id, rows) {
+  const ex = EDITIONS[id]?.publicationExclusions;
+  if (!ex) return;
+  const keys = new Set();
+  if (!ex.why || !ex.sets?.length) throw new Error(`${id}: missing reviewed publication exclusions or rationale`);
+  for (const s of ex.sets) {
+    const key = JSON.stringify([s.day, s.stage, s.start, s.billing]);
+    if (keys.has(key) || rows.filter(r => matchesPublicationSet(r, s)).length !== 1) {
+      throw new Error(`${id}: publication exclusion does not identify exactly one distinct printed row: ${key}`);
+    }
+    keys.add(key);
+  }
+}
+
+export function setDropReason(id, row) {
+  const ex = EDITIONS[id]?.publicationExclusions;
+  return ex?.sets.some(s => matchesPublicationSet(row, s))
+    ? { category: "activity", reason: ex.why }
+    : dropReason(row.artist, row.stage);
 }
