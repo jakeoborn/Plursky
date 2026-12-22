@@ -1,26 +1,29 @@
 {
   "id": "primavera-sound-2014",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "stereogum.com",
-    "url": "https://stereogum.com/1647762/primavera-sound-2014-lineup/news",
-    "title": "Primavera Sound 2014 Lineup",
-    "publisher": "Stereogum",
-    "published": "2014-01-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/psfestival2014/",
+    "title": " Primavera Sound 2014 Clashfinder Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-06-18",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a6764cf42ac53a5ba1bc3004de2b426e97b740ed8c2bb945261dba875552dde1",
-    "bytes": 3487
+    "sha256": "00e30a80a6c4d0341df9943ce0d0332b09d11a0fe8b698673701064b662f522b",
+    "bytes": 10958
   },
   "printed": {
-    "days": {
-      "1": "THURSDAY 5/29",
-      "2": "FRIDAY 5/30",
-      "3": "SATURDAY 5/31"
-    }
+    "title": "Primavera Sound 2014 Clashfinder",
+    "days": [
+      "Thursday 29th May",
+      "Friday 30th May",
+      "Saturday 31st May",
+      "Sunday 1st June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +34,249 @@
     "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
     "published": "2026-11-04T03:51:18Z rev 1383682106"
   },
-  "note": "The full day-by-day lineup as announced on 28 January 2014; later changes are not shown. The Wednesday 28 May opening is left out, and !!! (Friday) is not listed because its name has no letters the lineup check can match.",
-  "verified": {
-    "billings": 144,
-    "inSourceText": true
+  "note": "261 sets on 18 stages.",
+  "spellings": {
+    "El Último Vecino": "El Ultimo Vecino"
   },
-  "stageOrder": [],
+  "excluded": [
+    {
+      "day": "Sunday 1st June",
+      "stage": "La [2]",
+      "start": "22:50",
+      "end": "23:35",
+      "billing": "Cuello",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "La [2]",
+      "start": "23:55",
+      "end": "00:40",
+      "billing": "Fuckin' Bollocks",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "La [2]",
+      "start": "01:00",
+      "end": "01:45",
+      "billing": "No More Lies",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "BARTS",
+      "start": "19:40",
+      "end": "20:25",
+      "billing": "Joana Serrat",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "BARTS",
+      "start": "20:45",
+      "end": "21:30",
+      "billing": "Grouper",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "BARTS",
+      "start": "21:50",
+      "end": "22:35",
+      "billing": "Juana Molina",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "BARTS",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Angel Olsen",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Sala Apolo",
+      "start": "22:20",
+      "end": "23:05",
+      "billing": "Valius",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Sala Apolo",
+      "start": "23:20",
+      "end": "00:05",
+      "billing": "Cloud Nothings",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Sala Apolo",
+      "start": "00:40",
+      "end": "01:25",
+      "billing": "Chromeo",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Sala Apolo",
+      "start": "02:00",
+      "end": "02:45",
+      "billing": "Ty Segall",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Sala Apolo",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Dave P",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Martini (@parc)",
+      "start": "13:30",
+      "end": "14:15",
+      "billing": "Renaldo & Clara",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Martini (@parc)",
+      "start": "14:30",
+      "end": "15:15",
+      "billing": "Berlinist",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Martini (@parc)",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "The Mark Eitzel Ordeal",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Martini (@parc)",
+      "start": "16:30",
+      "end": "17:15",
+      "billing": "Dum Dum Girls",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Ciutadella (@parc)",
+      "start": "14:00",
+      "end": "14:45",
+      "billing": "Caustic Roll Dave",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Ciutadella (@parc)",
+      "start": "15:00",
+      "end": "15:40",
+      "billing": "Hospitality",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "Ciutadella (@parc)",
+      "start": "16:00",
+      "end": "16:45",
+      "billing": "Boogarins",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Sunday 1st June",
+      "stage": "La Botiga",
+      "start": "12:00",
+      "end": "12:45",
+      "billing": "M a j e s t a d",
+      "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": 2,
+      "stage": "Heineken",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "!!!",
+      "why": "no billing printed"
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "stereogum.com",
+        "url": "https://stereogum.com/1647762/primavera-sound-2014-lineup/news",
+        "title": "Primavera Sound 2014 Lineup",
+        "publisher": "Stereogum",
+        "published": "2014-01-28",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "a6764cf42ac53a5ba1bc3004de2b426e97b740ed8c2bb945261dba875552dde1",
+        "bytes": 3487
+      },
+      "dates": "2014-05-29..2014-05-31",
+      "sheetSha256": "256994e208220383fc53355e11736b602436bc476847406a45a384c88ccf790c"
+    },
+    "acts": [
+      {
+        "billing": "the Julie Ruin",
+        "day": 2
+      },
+      {
+        "billing": "Jenny Lewis",
+        "day": 2
+      },
+      {
+        "billing": "Linda Perhacs",
+        "day": 2
+      },
+      {
+        "billing": "the Last 3 Lines",
+        "day": 2
+      },
+      {
+        "billing": "Black Drawing Checks",
+        "day": 2
+      },
+      {
+        "billing": "Zai",
+        "day": 3
+      }
+    ]
+  },
+  "verified": {
+    "billings": 211,
+    "inSourceText": true,
+    "sets": 240
+  },
+  "stageOrder": [
+    "Sony",
+    "Heineken",
+    "ATP",
+    "Ray-Ban",
+    "Pitchfork",
+    "Vice",
+    "Sala Apolo",
+    "Hidden Stage",
+    "Bowers & Wilkins + Boiler Room",
+    "Adidas",
+    "Ray-Ban Unplugged",
+    "Sony Club",
+    "Auditori",
+    "La Botiga",
+    "Martini (@parc)",
+    "Ciutadella (@parc)",
+    "No set time found"
+  ],
   "dropped": []
 }

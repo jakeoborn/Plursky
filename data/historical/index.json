@@ -24548,10 +24548,10 @@
    "name": "Primavera Sound 2014",
    "year": 2014,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "stereogum.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24572,14 +24572,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 144,
-    "sets": 0
+    "stages": 16,
+    "artists": 217,
+    "sets": 240,
+    "billedOnly": 6
    },
    "top": [
+    "Jamie XX",
     "Disclosure",
-    "Kendrick Lamar",
-    "Nine Inch Nails"
+    "Chromeo"
    ]
   },
   {
@@ -24589,10 +24590,10 @@
    "name": "Primavera Sound 2013",
    "year": 2013,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "dodmagazine.es",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24613,14 +24614,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 127,
-    "sets": 0
+    "stages": 11,
+    "artists": 178,
+    "sets": 182,
+    "billedOnly": 6
    },
    "top": [
-    "Disclosure",
-    "Phoenix",
-    "Neko Case"
+    "Four Tet",
+    "Tame Impala",
+    "Jackmaster"
    ]
   },
   {
