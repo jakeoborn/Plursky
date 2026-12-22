@@ -379,8 +379,8 @@ function OnbScanStep({
   }, found ? React.createElement(React.Fragment, null, React.createElement("h1", {
     style: {
       margin: 0,
-      font: "800 34px/1.15 var(--f-ui)",
-      letterSpacing: "-0.03em"
+      font: "800 34px/1.15 var(--f-display)",
+      letterSpacing: "-0.02em"
     }
   }, found.sum.years.length > 1 ? `You were there ${found.sum.years.length} times.` : "You were there."), React.createElement("p", {
     className: "duo-body duo-ink2",
@@ -403,8 +403,8 @@ function OnbScanStep({
   }, "Not now"))) : React.createElement(React.Fragment, null, React.createElement("h1", {
     style: {
       margin: 0,
-      font: "800 34px/1.15 var(--f-ui)",
-      letterSpacing: "-0.03em"
+      font: "800 34px/1.15 var(--f-display)",
+      letterSpacing: "-0.02em"
     }
   }, "Find your festival memories."), React.createElement("p", {
     className: "duo-body duo-ink2",
@@ -600,8 +600,8 @@ function OnboardingModal({
   }, React.createElement("h1", {
     style: {
       margin: 0,
-      font: "800 34px/1.15 var(--f-ui)",
-      letterSpacing: "-0.03em"
+      font: "800 34px/1.15 var(--f-display)",
+      letterSpacing: "-0.02em"
     }
   }, cur.title), React.createElement("p", {
     className: "duo-body duo-ink2",

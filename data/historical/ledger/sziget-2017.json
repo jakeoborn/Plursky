@@ -1,29 +1,32 @@
 {
   "id": "sziget-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "efestivals.co.uk",
-    "url": "https://www.efestivals.co.uk/festivals/sziget/2017/lineup.shtml",
-    "title": "Sziget Festival 2017 Line-up And Rumours",
-    "publisher": "eFestivals",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/s2017/",
+    "title": "Sziget Festival 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-08-05",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "2a4902265f315b7a17eb114a5e8153bbd082b230ed87adb22361a340b001e08e",
-    "bytes": 3636
+    "sha256": "619b12b39c96226dfd92b7d9bc93d603226ca652b8a0c1bfbc18a8bdfa89ceb7",
+    "bytes": 13029
   },
   "printed": {
-    "days": {
-      "1": "Wed 9th",
-      "2": "Thu 10th",
-      "3": "Fri 11th",
-      "4": "Sat 12th",
-      "5": "Sun 13th",
-      "6": "Mon 14th",
-      "7": "Tue 15th"
-    }
+    "title": "Sziget Festival 2017",
+    "days": [
+      "Wednesday 9th August",
+      "Thursday 10th August",
+      "Friday 11th August",
+      "Saturday 12th August",
+      "Sunday 13th August",
+      "Monday 14th August",
+      "Tuesday 15th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,20 +37,61 @@
     "evidence": "https://dailynewshungary.com/sziget-festival-beginning-new-25-years/",
     "published": "2017-08-21"
   },
-  "note": "eFestivals lineup page by day and stage, with no publication date; its two main-stage TBA slots are not carried, and a closing list the saved text shows with no stage or day heading is carried with no day.",
+  "note": "324 sets on 8 stages.",
   "emptyDays": [
     "2017-08-16"
   ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "efestivals.co.uk",
+        "url": "https://www.efestivals.co.uk/festivals/sziget/2017/lineup.shtml",
+        "title": "Sziget Festival 2017 Line-up And Rumours",
+        "publisher": "eFestivals",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "2a4902265f315b7a17eb114a5e8153bbd082b230ed87adb22361a340b001e08e",
+        "bytes": 3636
+      },
+      "dates": "2017-08-09..2017-08-16",
+      "emptyDays": [
+        "2017-08-16"
+      ],
+      "sheetSha256": "32b34abdcc5e1be776c3cc80fdad026f8b055c07bedd4c159d16477bb6c29bcd"
+    },
+    "acts": [
+      {
+        "billing": "Rita Ora",
+        "day": 4
+      },
+      {
+        "billing": "Clean Bandit",
+        "day": 4
+      },
+      {
+        "billing": "Anne-Marie",
+        "day": 4
+      }
+    ]
+  },
   "verified": {
-    "billings": 142,
-    "inSourceText": true
+    "billings": 314,
+    "inSourceText": true,
+    "sets": 324
   },
   "stageOrder": [
-    "Main Stage",
+    "Dan Panaitescu Main Stage",
     "Europe Stage",
-    "A38 tent",
-    "Arena",
-    "World Music Stage"
+    "Petőfi Rádió",
+    "Budapest Park Tribute Stage",
+    "Colosseum",
+    "A38",
+    "Telekom Arena",
+    "World Music Stage",
+    "No set time found"
   ],
   "dropped": []
 }
