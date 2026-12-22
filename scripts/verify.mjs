@@ -3717,12 +3717,12 @@ for (const [label, file] of [
 }
 
 // ── 1z-tp. Today print: the ticket / journey Today and the artist hero under
-// the approved Sora + chalk/charcoal direction (2026-10-12). Every lifecycle
+// the approved chalk/charcoal direction (2026-10-12). Every lifecycle
 // state at 390 and 320 in both modes: chalk/charcoal sheet, the verified accent
-// a thin rule, Sora rendered at the approved scale, AA on real pixels, the
+// a thin rule, Chivo and Geologica rendered at the approved scale, AA on real pixels, the
 // stamp upright, every control 44px, the four steps routed, every ledger hero.
 {
-  console.log("▸ Today print gate — chalk/charcoal, Sora, every state, both modes, 390 and 320");
+  console.log("▸ Today print gate — chalk/charcoal, Chivo + Geologica, every state, both modes, 390 and 320");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-today-print.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });

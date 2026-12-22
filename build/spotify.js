@@ -171,11 +171,10 @@ function SpotifyScreen({
     }
   }, "playlist"))), React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: 14,
       opacity: 0.75,
-      lineHeight: 1.55,
-      marginBottom: 16,
-      maxWidth: "88%"
+      lineHeight: 1.5,
+      marginBottom: 16
     }
   }, connected ? matched.length ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.` : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below." : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."), React.createElement("div", {
     style: {
@@ -289,11 +288,10 @@ function SpotifyScreen({
     }
   }, "Apple Music"))), !amConnected && React.createElement(React.Fragment, null, React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: 14,
       color: "var(--text-2)",
       lineHeight: 1.5,
-      marginBottom: 14,
-      maxWidth: "88%"
+      marginBottom: 14
     }
   }, "Scan your Apple Music library to find which artists you already know and love."), amError && React.createElement("div", {
     style: {

@@ -121,7 +121,7 @@ function SpotifyScreen({ state, setState }) {
               ? <>Your lineup is <span style={{ fontStyle: "italic" }}>personalised</span></>
               : <>Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span></>}
           </div>
-          <div style={{ fontSize: 12, opacity: 0.75, lineHeight: 1.55, marginBottom: 16, maxWidth: "88%" }}>
+          <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 16 }}>
             {connected
               ? matched.length
                 ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.`
@@ -197,7 +197,7 @@ function SpotifyScreen({ state, setState }) {
 
           {!amConnected && (
             <>
-              <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14, maxWidth: "88%" }}>
+              <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14 }}>
                 Scan your Apple Music library to find which artists you already know and love.
               </div>
               {amError && (

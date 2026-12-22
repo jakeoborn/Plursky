@@ -3550,7 +3550,8 @@ function GridSetBlock({
     "data-grid-name": true,
     style: {
       fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
-      fontWeight: _saved ? 700 : isHeadliner ? 650 : 550,
+      fontWeight: _saved ? 700 : isHeadliner ? 600 : 500,
+      letterSpacing: "-0.02em",
       lineHeight: narrow ? 1.05 : 1.15,
       color: _saved ? "var(--ink)" : "var(--ink-2)",
       hyphens: "auto",

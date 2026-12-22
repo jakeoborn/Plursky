@@ -2427,7 +2427,9 @@ function GridSetBlock({
       )}
       <div data-grid-name style={{
         fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
-        fontWeight: _saved ? 700 : isHeadliner ? 650 : 550,
+        // Geologica runs wider than the old face: 500/600 at -0.02em keeps
+        // "Baugruppe90" whole in a 100px column.
+        fontWeight: _saved ? 700 : isHeadliner ? 600 : 500, letterSpacing: "-0.02em",
         lineHeight: narrow ? 1.05 : 1.15, color: _saved ? "var(--ink)" : "var(--ink-2)",
         // The whole name, always: no clamp, no ellipsis (a name is never
         // truncated). Hyphenation splits a long word at a syllable instead of
