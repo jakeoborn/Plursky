@@ -1,22 +1,24 @@
 {
   "id": "edc-mexico-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "milenio.com",
-    "url": "https://www.milenio.com/espectaculos/tiesto-david-guetta-cabeza-edc-mexico-2015",
-    "title": "Tiësto y David Guetta a la cabeza del EDC México 2015",
-    "publisher": "Milenio",
-    "published": "2014-12-09",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2015",
+    "title": "EDC Mexico 2015 Set Times & Lineup — Feb 28 - Mar 1, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "27765ab32f905763e801380b0cba9a929b2ff1ca8f5c544d44aac7ef85832a3f",
-    "bytes": 1865
+    "sha256": "b482d042a6a4d48451338f43fd27db1ed0c58afeb27bd8742fb6fd139f573a8c",
+    "bytes": 12799
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, February 28",
+      "2": "Sunday, March 1"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +29,17 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The full lineup as announced in December 2014, printed without days; later changes are not shown, spellings are kept as printed, and the stage billing Bassrush Experience is left out.",
+  "note": "73 sets on 4 stages (The Mayan Warrior, circuitGROUNDS, kineticFIELD, neonGARDEN); per day {1: 37, 2: 36}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 68,
-    "inSourceText": true
+    "billings": 73,
+    "inSourceText": true,
+    "sets": 73
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "The Mayan Warrior",
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN"
+  ],
   "dropped": []
 }

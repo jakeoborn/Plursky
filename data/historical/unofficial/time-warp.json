@@ -40,5 +40,19 @@
         "Saturday"
       ]
     ]
+  },
+  "time-warp-2018": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2018",
+    "year": 2018,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2018-04-07",
+        "Saturday"
+      ]
+    ]
   }
 }

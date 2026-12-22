@@ -27,9 +27,10 @@ import { loadRegistry } from './lib/load-registry.mjs';
 import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
 import { loadGallery, galleryFor } from './lib/festival-gallery.mjs';
-import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts } from './lib/festival-page-data.mjs';
+import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts, offerPriceText } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const F_DIR = join(ROOT, 'f');
 const HIST = existsSync(join(ROOT, 'data/historical/index.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/historical/index.json'), 'utf8')).editions : [];
 const CAL = existsSync(join(ROOT, 'data/historical/scan-calendar.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/historical/scan-calendar.json'), 'utf8')).editions : [];
@@ -119,7 +120,7 @@ function checkPage(entry, html, { verified }) {
   // lines may not be printed as "artists", and its number is re-derived here.
   // "full" claims hold only when the data backs them on THIS page.
   if (/\b\d+ artists\b/.test(text)) out.push(`counts billing lines as "${text.match(/\b\d+ artists\b/)[0]}"`);
-  const announced = text.match(/(\d+) acts? announced\./);
+  const announced = text.match(/(\d+) (?:acts?|billed sets?) announced\./);
   if (names.length && (!announced || +announced[1] !== names.length)) out.push(`lineup count says ${announced ? announced[1] : 'nothing'}, the data has ${names.length} acts`);
   if (/full lineup is in/i.test(text)) out.push('says "the full lineup is in", which no data field records');
   const allTimed = names.length > 0 && names.every(n => scheduleActs(DS[id]?.artists).some(a => a.name === n && a.start));
@@ -288,8 +289,10 @@ function checkPage(entry, html, { verified }) {
     if (org && org.url && /(^|\.)plursky\.com/i.test(new URL(org.url).hostname)) out.push(`organizer.url ${org.url} names Plursky as the organizer's site`);
     if (org && site && /^https:/.test(site) && org.url !== site) out.push(`organizer.url ${org.url} is not the official site ${site}`);
     if (org && !site && org.url) out.push(`organizer.url ${org.url} has no official site in the data behind it`);
-    // offers: only the festival's own ticket link, no claimed price or stock,
-    // printed on the page, and only before the edition ends. Days within one
+    // offers: only the festival's own ticket link, printed on the page, and
+    // only before the edition ends. A price, currency or stock only as the
+    // reading in festival-facts.json `offer` says, and only beside the same
+    // words in the Tickets cell; never a sale date, range or other field. Days within one
     // of the end date are not judged here (time zones).
     // The festival's own ticket link, else the one read off its official
     // site into data/festival-facts.json.
@@ -298,7 +301,19 @@ function checkPage(entry, html, { verified }) {
     const daysLeft = (end - Date.now()) / 864e5;
     if (ev.offers) {
       if (!tix || ev.offers.url !== tix) out.push(`offers.url ${ev.offers.url} is not the ticket link in the data (${tix || 'none'})`);
-      for (const k of ['price', 'priceCurrency', 'availability', 'lowPrice', 'highPrice', 'validFrom']) if (k in ev.offers) out.push(`offers claims ${k}, which no data records`);
+      const rec = festivalFacts(cfg.id)?.offer;
+      for (const k of ['lowPrice', 'highPrice', 'validFrom']) if (k in ev.offers) out.push(`offers claims ${k}, which no data records`);
+      const claims = ['price', 'priceCurrency', 'availability'].some(k => k in ev.offers);
+      if (claims && !rec) out.push('offers claims a price or stock, which no data records');
+      if (claims && rec) {
+        // Either the whole reading or none of it (it drops off once stale).
+        const want = rec.availability === 'SoldOut' ? {} : { price: rec.price, priceCurrency: rec.currency };
+        for (const k of ['price', 'priceCurrency']) if (ev.offers[k] !== want[k]) out.push(`offers ${k} ${ev.offers[k]} is not the recorded reading (${want[k] ?? 'none'})`);
+        if (ev.offers.availability !== `https://schema.org/${rec.availability}`) out.push(`offers availability ${ev.offers.availability} is not the recorded ${rec.availability}`);
+        const cell = (/<div><dt>Tickets<\/dt><dd>(.*?)<\/dd><\/div>/.exec(html) || [])[1] || '';
+        const words = rec.availability === 'SoldOut' ? 'Sold out when ' : `${esc(rec.pass)}: ${esc(offerPriceText(rec))}, `;
+        if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener">checked `)) out.push('offers claims a price or stock the Tickets cell does not show');
+      } else if (/<div><dt>Tickets<\/dt><dd>[^\n]*(checked [A-Z][a-z]{2} \d)/.test(html)) out.push('Tickets cell shows a price or stock the offers markup does not carry');
       if (!html.includes(`<a href="${ev.offers.url}"`)) out.push('offers names a ticket link the page does not show');
       if (daysLeft < -1) out.push('offers on an edition that has ended');
     } else if (tix && /^https:/.test(tix) && daysLeft > 1) {
@@ -383,6 +398,36 @@ const editEvent = (html, fn) => html.replace(/(<script type="application\/ld\+js
 });
 const eventOf = (id) => { const m = pageOf(id).match(/<script type="application\/ld\+json">\s*(\{[\s\S]*?"MusicEvent"[\s\S]*?\})\s*<\/script>/); try { return m ? JSON.parse(m[1]) : null; } catch { return null; } };
 const withOffers = REG.find(e => eventOf(e.config.id)?.offers);
+const withOffersNoReading = REG.find(e => eventOf(e.config.id)?.offers && !festivalFacts(e.config.id)?.offer);
+// The offer mutations need a page that shows a reading. Published readings
+// expire after OFFER_DAYS, so when none is current the fixture is a page with
+// a recorded reading put back in, in the generator's own wording.
+const fixturePages = new Map();
+const fixtureDay = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
+function showReading(html, rec) {
+  const fields = rec.availability === 'SoldOut' ? '' : `,\n$2"price": ${JSON.stringify(rec.price)},\n$2"priceCurrency": ${JSON.stringify(rec.currency)}`;
+  const line = rec.availability === 'SoldOut'
+    ? ` <span class="sub">Sold out when <a href="${esc(rec.url)}" rel="noopener">checked ${fixtureDay(rec.checked)}</a></span>`
+    : ` <span class="sub">${esc(rec.pass)}: ${esc(offerPriceText(rec))}, ${OFFER_FEES[rec.fees]}, <a href="${esc(rec.url)}" rel="noopener">checked ${fixtureDay(rec.checked)}</a></span>`;
+  return html
+    .replace(/("@type": "Offer",\n(\s*)"url": "[^"]+")/, `$1${fields},\n$2"availability": "https://schema.org/${rec.availability}"`)
+    .replace(/(<div><dt>Tickets<\/dt><dd><a [^>]*>Official tickets<\/a>)(<\/dd>)/, `$1${line}$2`);
+}
+function offerFixture(availability) {
+  const shown = REG.find(e => { const o = eventOf(e.config.id)?.offers; return availability === 'SoldOut' ? o?.availability === 'https://schema.org/SoldOut' : !!o?.price; });
+  if (shown) return shown;
+  const entry = REG.find(e => { const o = eventOf(e.config.id)?.offers; const rec = festivalFacts(e.config.id)?.offer; return o && !('availability' in o) && rec?.availability === availability; });
+  if (!entry) return null;
+  const html = showReading(pageOf(entry.config.id), festivalFacts(entry.config.id).offer);
+  const problems = checkPage(entry, html, { verified: verifiedIds.has(entry.config.id) });
+  if (problems.length) { fail(`offer fixture ${entry.config.id}: the reading put back in is flagged: ${problems[0]}`); return null; }
+  ok();
+  fixturePages.set(entry.config.id, html);
+  return entry;
+}
+const withReading = offerFixture('InStock');
+const withSoldOut = offerFixture('SoldOut');
 const withOrgUrl = REG.find(e => eventOf(e.config.id)?.organizer?.url);
 const endedWithTickets = REG.find(e => {
   const t = e.config.officialEvent && e.config.officialEvent.tickets, d = eventDates(e.config);
@@ -419,7 +464,15 @@ const mutants = [
   ['MusicEvent image dropped', withLineup, (h) => editEvent(h, e => { delete e.image; }), false],
   ['MusicEvent image swapped to festival card art', byId('acl-2026'), (h) => editEvent(h, e => { e.image = 'https://plursky.com/festival-art/acl-2026.webp'; }), false],
   ['organizer.url set to plursky.com', withOrgUrl, (h) => editEvent(h, e => { e.organizer.url = 'https://plursky.com/'; }), false],
-  ['offers with an invented price', withOffers, (h) => editEvent(h, e => { e.offers.price = '199'; e.offers.priceCurrency = 'USD'; }), false],
+  ['offers with an invented price', withOffersNoReading, (h) => editEvent(h, e => { e.offers.price = '199'; e.offers.priceCurrency = 'USD'; }), false],
+  ['offers price changed from the recorded reading', withReading, (h) => editEvent(h, e => { e.offers.price = '1.00'; }), false],
+  ['offers sold out where the reading says on sale', withReading, (h) => editEvent(h, e => { e.offers.availability = 'https://schema.org/SoldOut'; }), false],
+  ['offers on sale where the reading says sold out', withSoldOut, (h) => editEvent(h, e => { e.offers.availability = 'https://schema.org/InStock'; }), false],
+  ['offers with a sale date no data records', withReading, (h) => editEvent(h, e => { e.offers.validFrom = '2026-01-01'; }), false],
+  ['a price in the markup the Tickets cell does not show', withReading, (h) => h.replace(/ <span class="sub">[^<]*: [^<]*, <a [^>]*>checked [^<]*<\/a><\/span>/, ''), false],
+  ['a price in the Tickets cell the markup does not carry', withReading, (h) => editEvent(h, e => { delete e.offers.price; delete e.offers.priceCurrency; delete e.offers.availability; }), false],
+  // Control: a reading gone stale leaves the bare link in both places.
+  ['a stale reading dropped from markup and cell', withReading, (h) => h.replace(/ <span class="sub">[^<]*: [^<]*, <a [^>]*>checked [^<]*<\/a><\/span>/, '').replace(/("url": "[^"]+"),\n\s*"price": [^\n]*\n\s*"priceCurrency": [^\n]*\n\s*"availability": "[^"]+"/, '$1'), true],
   ['offers dropped on an upcoming edition with a ticket link', withOffers, (h) => editEvent(h, e => { delete e.offers; }), false],
   ['offers on an edition that has ended', endedWithTickets, (h) => editEvent(h, e => { e.offers = { '@type': 'Offer', url: endedWithTickets.config.officialEvent.tickets }; }), false],
   // SPEC-206 C: a stamp newer than the last real check, and a dropped stamp.
@@ -438,7 +491,7 @@ const mutants = [
 for (const [label, entry, mutate, shouldPass] of mutants) {
   if (!entry) { fail(`mutation "${label}": no fixture festival — the mutation cannot run`); continue; }
   const id = entry.config.id;
-  const base = pageOf(id);
+  const base = fixturePages.get(id) ?? pageOf(id);
   const mutated = mutate(base);
   if (mutated === base) { fail(`mutation "${label}" did not land on ${id}`); continue; }
   const problems = checkPage(byId(id), mutated, { verified: verifiedIds.has(id) });

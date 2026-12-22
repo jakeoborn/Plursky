@@ -1,29 +1,32 @@
 {
   "id": "tomorrowland-winter-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/tomorrowland-winter-2019",
-    "title": "Tomorrowland Winter 2019 Lineup - Mar 9 - 15, 2019",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/tmlwinter2019/",
+    "title": "Tomorrowland Winter 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-03-15",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "8b028d9c8e2273db303d7aa14a16f32169ee98aa17d5ef0c6b2b03c86b66f912",
-    "bytes": 3063
+    "sha256": "d1ab0cb8232c26b732b82083456f4d894a0fd4a7c68905ccf2ba0555e9bfeec7",
+    "bytes": 11963
   },
   "printed": {
-    "days": {
-      "1": "Mar 9, 2019",
-      "2": "Mar 10, 2019",
-      "3": "Mar 11, 2019",
-      "4": "Mar 12, 2019",
-      "5": "Mar 13, 2019",
-      "6": "Mar 14, 2019",
-      "7": "Mar 15, 2019"
-    }
+    "title": "Tomorrowland Winter 2019",
+    "days": [
+      "Wednesday 13th March",
+      "Thursday 14th March",
+      "Friday 15th March",
+      "Saturday 9th March",
+      "Sunday 10th March",
+      "Monday 11th March",
+      "Tuesday 12th March"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,14 +37,53 @@
     "evidence": "https://www.ledauphine.com/isere-sud/2019/03/20/premiere-edition-de-tomorrowland-winter-a-l-alpe-d-huez-des-objectifs-largement-atteints",
     "published": "2019-03-20"
   },
-  "note": "JamBase's festival listing page, which prints the lineup date by date for 9 to 15 March; it lists nothing for 16 March, the departure day of the census run. b2b pairings are shown as separate names (Kobe Ilsen beside Viktor Verhulst), and its own spellings (Banzai All-Stars) are kept as printed. The date Exa reports for the page, 28 November 2018, is when the listing was created, before the lineup by day was added, so it is not used as a publication date.",
+  "note": "255 sets on 19 stages.",
   "emptyDays": [
     "2019-03-16"
   ],
+  "excluded": [
+    {
+      "day": 6,
+      "stage": "Love",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Surprise Act",
+      "why": "An unnamed surprise slot, not a billed set by a named act."
+    },
+    {
+      "day": 7,
+      "stage": "Garden of Madness",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Surprise Act",
+      "why": "An unnamed surprise slot, not a billed set by a named act."
+    }
+  ],
   "verified": {
-    "billings": 102,
-    "inSourceText": true
+    "billings": 117,
+    "inSourceText": true,
+    "sets": 253
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Mainstage",
+    "Orangerie",
+    "Eden",
+    "Moose Bar",
+    "Garden of Madness",
+    "Amicorum Spectaculum",
+    "Love",
+    "Top Of The Mountain: by the Northface",
+    "Taburle",
+    "Signal 2108",
+    "La Cabane",
+    "Auris Barbichette (Friends of Tomorrowland Stage by RIFFX)",
+    "Restaurant Alpette (Friends of Tomorrowland Stage by RIFFX)",
+    "Le Vaujaniat (Friends of Tomorrowland Stage by RIFFX)",
+    "Oz Station (Friends of Tomorrowland Stage by RIFFX)",
+    "The Welcome: Garden of Madness",
+    "The Welcome: Auris",
+    "The Welcome: Oz",
+    "The Welcome: Vaujany"
+  ],
   "dropped": []
 }

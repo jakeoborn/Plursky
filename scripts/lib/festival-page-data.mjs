@@ -59,7 +59,7 @@ export function sourceDate(edition) {
   const latest = pv.extractionMethod === 'official_sources';
   // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
-    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'Festival timetable read' : 'Unofficial source read') : latest ? 'Latest official source' : 'Official source archived' };
+    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'Festival timetable read' : 'Source read') : latest ? 'Latest official source' : 'Official source archived' };
 }
 
 function emptyDaysOf(id, root) {
@@ -191,6 +191,14 @@ export const editionHours = cfg => (cfg && hoursMatchEdition(cfg.hours, cfg.date
 // cfg.print, so the stamp cannot claim a check that did not happen. A
 // festival with no recorded read gets no stamp.
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+// Organizer schedule links are separate from ingested scheduleSource data.
+// The edition key prevents a rolling organizer URL from wiring other years.
+export function officialScheduleLink(id) {
+  return id === 'edc-thailand-2026'
+    ? { url: 'https://thailand.edc.com/en/set-times/', observedAt: '2026-12-13' }
+    : null;
+}
+
 export function checkedOn(cfg) {
   if (!cfg) return null;
   // Only a source the page lists (it has a link) counts, so the stamp's date
@@ -329,6 +337,21 @@ export function festivalFacts(id, root = ROOT) {
   const all = _facts.get(root);
   const e = all.festivals?.[id];
   return e ? { checked: all.checked, ...e } : null;
+}
+
+// A ticket price or a sold-out notice read from the festival's own ticket
+// page (festival-facts.json `offer`: pass, price, currency, fees,
+// availability, the page it was read on and the day). Prices move with tiers,
+// so a reading is shown only for OFFER_DAYS after the day it was read; after
+// that the page drops back to the bare ticket link until someone reads the
+// page again. Never a guessed or carried-forward price.
+export const OFFER_DAYS = 14;
+// The price as the page prints it ("$270.99", "€135", "ZAR 1,095").
+export const offerPriceText = o => new Intl.NumberFormat('en-US', { style: 'currency', currency: o.currency, minimumFractionDigits: /\./.test(o.price) ? 2 : 0 }).format(Number(o.price));
+export function offerIsCurrent(offer, today) {
+  if (!offer || !/^\d{4}-\d{2}-\d{2}$/.test(offer.checked || '')) return false;
+  const age = (Date.parse(today) - Date.parse(offer.checked)) / 864e5;
+  return age >= 0 && age <= OFFER_DAYS;
 }
 
 export function festivalStory(id, root = ROOT) {

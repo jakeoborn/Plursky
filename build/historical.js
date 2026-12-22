@@ -217,7 +217,7 @@ function _histMissingList(missing) {
   return parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
 function _histUnofficialTag(u) {
-  return u.kind === "festival_site" ? `from ${u.name}` : `unofficial, from ${u.name}`;
+  return `from ${u.name}`;
 }
 function pastEditionLine(e) {
   var what = e.completeness === "lineup_only" ? `${e.counts.artists} artists · ${e.unofficialSource ? _histUnofficialTag(e.unofficialSource) : "set times not verified"}` : `${e.counts.sets} sets · ${e.counts.stages} stages${e.completeness === "selected_stages" ? " · selected stages" : ""}${e.unofficialSource ? ` · ${_histUnofficialTag(e.unofficialSource)}` : ""}`;
@@ -546,13 +546,20 @@ function _histThisWeek(editions, today = new Date()) {
     var d = Math.abs(n - t);
     return Math.min(d, 365 - d) <= 3;
   };
-  return editions.filter(e => e.year < today.getFullYear() && (e.days || []).some(d => d.date && near(d.date))).sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName)).slice(0, 12);
+  var hits = editions.filter(e => e.year < today.getFullYear() && (e.days || []).some(d => d.date && near(d.date))).sort((a, b) => b.year - a.year || a.festivalName.localeCompare(b.festivalName));
+  var seen = new Set(),
+    first = [],
+    rest = [];
+  for (var e of hits) {
+    var f = e.festivalId || e.festivalName;
+    (seen.has(f) ? rest : (seen.add(f), first)).push(e);
+  }
+  return [...first, ...rest].slice(0, 12);
 }
 function _histShortRange(days) {
   return _histDateRange(days).replace(/,\s*\d{4}$/, "").replace(/,\s*\d{4}\s*–/, " –");
 }
-var _histUnofficial = e => !!(e.unofficialSource || e.liveSource && !e.liveSource.official);
-var _histTileLine = e => (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`) + (_histUnofficial(e) ? " · unofficial" : "");
+var _histTileLine = e => e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`;
 function _histTilt(id) {
   var h = 0;
   for (var ch of String(id)) h = h * 31 + ch.charCodeAt(0) | 0;
@@ -814,7 +821,7 @@ function _HistLibrary({
     className: "hist-fname hist-libname"
   }, "Past festivals"), React.createElement("p", {
     className: "hist-libintro"
-  }, "Every lineup and set time as each festival printed it. Where we have no official lineup, a year may come from a fan-made timetable or an article, and says so. Read-only; nothing here changes your plan.")), res.status === "ready" && React.createElement("dl", {
+  }, "Every lineup and set time we could find, from festival pages, fan-made timetables and articles, with each year's source named inside it. Read-only; nothing here changes your plan.")), res.status === "ready" && React.createElement("dl", {
     className: "hist-stats",
     "data-library-stats": true
   }, React.createElement("div", null, React.createElement("dt", {
@@ -923,7 +930,7 @@ function _HistLibrary({
     className: "hist-browse"
   }, shown.length > 0 && React.createElement("p", {
     className: "np-mono hist-browse-note"
-  }, "Big names: each year's three most-booked acts in Plursky"), !shown.length && React.createElement("p", {
+  }, "Big names: each night's main-stage closers, or for a lineup, acts headlining festivals around then, then the most-booked acts"), !shown.length && React.createElement("p", {
     className: "np-body",
     style: {
       padding: "24px 0",
@@ -951,7 +958,7 @@ function _HistLibrary({
         type: "button",
         className: `hist-tile${mine.has(e.id) ? " is-mine" : ""}`,
         "data-library-edition": e.id,
-        "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${_histUnofficial(e) ? ", unofficial" : ""}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`,
+        "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`,
         onClick: () => open(e.id)
       }, React.createElement("span", {
         className: "hist-tile-top np-mono"
@@ -1037,7 +1044,7 @@ function _HistProvenance({
         margin: 0,
         color: "var(--text-2)"
       }
-    }, "This is the ", edition.year, " schedule Plursky showed while the festival was on, kept here now that it's over. ", s.official ? "It was read from the festival's own schedule." : `It was read from ${site || "another site"}, not the festival's own pages.`, " Artist and stage names appear as that schedule printed them. Non-music activities are left out.", n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""), React.createElement("div", null, React.createElement("div", {
+    }, "This is the ", edition.year, " schedule Plursky showed while the festival was on, kept here now that it's over. ", s.official ? "It was read from the festival's own schedule." : `It was read from ${site || "another site"}.`, " Artist and stage names appear as that schedule printed them. Non-music activities are left out.", n ? ` ${n} ${n === 1 ? "set" : "sets"} with no confirmed time ${n === 1 ? "is" : "are"} left out.` : ""), React.createElement("div", null, React.createElement("div", {
       style: {
         fontSize: 13,
         color: "var(--text-2)",
@@ -1081,13 +1088,24 @@ function _HistProvenance({
         margin: 0,
         color: "var(--text-2)"
       }
-    }, _s.kind === "festival_site" ? `From ${from}, read in ${(_s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.` : `Unofficial: set times from ${from}, not the festival's own pages. Plursky has no official ${edition.year} schedule, so this one is used instead.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
+    }, _s.kind === "festival_site" ? `From ${from}, read in ${(_s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.` : `Set times from ${from}.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
       "data-unofficial-source": true,
       style: {
         margin: 0,
         color: "var(--text-2)"
       }
-    }, "Unofficial: from ", from, ", not the festival's own pages. Plursky has no official ", edition.year, " lineup, so this one is used instead.", _s.scope === "partial" ? " It names only part of the lineup." : "", edition.undated ? " It prints no days, so acts are not split by day." : "", " Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out."), (p.cancelledDays || []).map(c => React.createElement("p", {
+    }, "Lineup from ", from, ".", _s.scope === "partial" ? " It names only part of the lineup." : "", edition.undated ? " It prints no days, so acts are not split by day." : "", " Artist names appear as the source printed them. Set times are not shown, and non-music activities are left out."), timed && p.billedWithoutTime && (() => {
+      var b = p.billedWithoutTime,
+        ls = b.lineupSource || {},
+        lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+      return React.createElement("p", {
+        "data-billed-without-time": true,
+        style: {
+          margin: 0,
+          color: "var(--text-2)"
+        }
+      }, b.acts === 1 ? "One act" : `${b.acts} acts`, " on the lineup from ", lsite || "another source", " ", b.acts === 1 ? "is" : "are", " not on that timetable, so ", b.acts === 1 ? "it is" : "they are", " listed under “No set time found”.");
+    })(), (p.cancelledDays || []).map(c => React.createElement("p", {
       key: c.date,
       "data-cancelled-day": c.date,
       style: {
@@ -1115,7 +1133,29 @@ function _HistProvenance({
         fontSize: 13,
         color: "var(--text-2)"
       }
-    }, [_site, _s.published && `published ${day(_s.published)}`, _s.fetchedAt && `read ${day(_s.fetchedAt)}`].filter(Boolean).join(" · ")))));
+    }, [_site, _s.published && `published ${day(_s.published)}`, _s.fetchedAt && `read ${day(_s.fetchedAt)}`].filter(Boolean).join(" · "))), timed && p.billedWithoutTime?.lineupSource?.url && (() => {
+      var ls = p.billedWithoutTime.lineupSource,
+        lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+      return React.createElement("div", {
+        "data-lineup-source": true
+      }, React.createElement("div", {
+        style: {
+          fontSize: 13,
+          color: "var(--text-2)",
+          marginBottom: 4
+        }
+      }, "Lineup source"), React.createElement("a", {
+        href: ls.url,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        style: link
+      }, ls.title || lsite), React.createElement("div", {
+        style: {
+          fontSize: 13,
+          color: "var(--text-2)"
+        }
+      }, [lsite, ls.published && `published ${day(ls.published)}`, ls.fetchedAt && `read ${day(ls.fetchedAt)}`].filter(Boolean).join(" · ")));
+    })()));
   }
   return React.createElement(FieldSheet, {
     title: "About this schedule",
@@ -1398,9 +1438,11 @@ function _histReach(hist, a) {
   var keys = _histKeys(a);
   var n = Math.max(0, ...keys.map(k => hist.artists[k] && hist.artists[k].n || 0));
   var years = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].y : null;
+  var heads = keys.length === 1 && hist.artists[keys[0]] ? hist.artists[keys[0]].hy || [] : [];
   return {
     n,
-    years
+    years,
+    heads
   };
 }
 function _histAlsoLine(years, year) {
@@ -1409,16 +1451,124 @@ function _histAlsoLine(years, year) {
   if (other.length <= 4) return `Also here ${[...other].sort((a, b) => a - b).join(" · ")}`;
   return `Also here ${other.length} other years · ${Math.min(...other)}–${Math.max(...other)}`;
 }
-function _histBill(edition, hist) {
+function _histClosers(edition) {
+  var out = new Map();
+  if (!edition || !edition.sets) return out;
+  var at = t => /^\d{1,2}:\d{2}/.test(t || "") ? _histMinutes(t, edition.rolloverHour) : null;
+  var rows = [];
+  for (var s of edition.sets) {
+    var st = at(s.start);
+    if (st == null) continue;
+    var en = s.end ? at(s.end) : null;
+    if (en != null && en <= st) en += 1440;
+    rows.push({
+      s,
+      st,
+      en
+    });
+  }
+  var lastOn = new Map(),
+    lastDay = new Map(),
+    lens = new Map();
+  for (var {
+    s: _s2,
+    st: _st,
+    en: _en
+  } of rows) {
+    var k = `${_s2.day}|${_s2.stageId}`;
+    lastOn.set(k, Math.max(lastOn.has(k) ? lastOn.get(k) : -Infinity, _st));
+    lastDay.set(_s2.day, Math.max(lastDay.has(_s2.day) ? lastDay.get(_s2.day) : -Infinity, _st));
+    if (_en != null) {
+      if (!lens.has(_s2.stageId)) lens.set(_s2.stageId, []);
+      lens.get(_s2.stageId).push(_en - _st);
+    }
+  }
+  var median = xs => {
+    var v = [...xs].sort((a, b) => a - b),
+      i = v.length >> 1;
+    return v.length % 2 ? v[i] : (v[i - 1] + v[i]) / 2;
+  };
+  var byStageDay = new Map(),
+    gaps = new Map();
+  for (var r of rows) {
+    var _k = `${r.s.day}|${r.s.stageId}`;
+    if (!byStageDay.has(_k)) byStageDay.set(_k, []);
+    byStageDay.get(_k).push(r);
+  }
+  for (var list of byStageDay.values()) {
+    list.sort((a, b) => a.st - b.st);
+    for (var i = 1; i < list.length; i++) {
+      if (list[i - 1].en == null) continue;
+      var id = list[i].s.stageId;
+      if (!gaps.has(id)) gaps.set(id, []);
+      gaps.get(id).push(list[i].st - list[i - 1].en);
+    }
+  }
+  var slots = [],
+    headLens = new Map();
+  for (var {
+    s: _s3,
+    st: _st2,
+    en: _en2
+  } of rows) {
+    if (_st2 !== lastOn.get(`${_s3.day}|${_s3.stageId}`) || _st2 < lastDay.get(_s3.day) - 120) continue;
+    var usual = lens.has(_s3.stageId) ? median(lens.get(_s3.stageId)) : 0;
+    var changeover = gaps.has(_s3.stageId) ? median(gaps.get(_s3.stageId)) : 0;
+    var len = _en2 != null ? _en2 - _st2 : 90;
+    var head = _st2 < 1440 && usual > 0 && changeover >= 10 && len / usual >= 1.35;
+    if (head) {
+      if (!headLens.has(_s3.stageId)) headLens.set(_s3.stageId, []);
+      headLens.get(_s3.stageId).push(len);
+    }
+    slots.push({
+      s: _s3,
+      head,
+      changeover
+    });
+  }
+  var nights = lastDay.size;
+  var size = (id, changeover) => {
+    var ls = headLens.get(id) || [];
+    if (ls.length * 2 < nights) return 0;
+    return Math.min(9999, Math.round(ls.reduce((x, y) => x + y, 0) / ls.length)) * 100 + Math.min(99, Math.round(changeover));
+  };
+  for (var {
+    s: _s4,
+    head: slot,
+    changeover: _changeover
+  } of slots) {
+    var stage = slot ? size(_s4.stageId, _changeover) : 0,
+      _head = stage > 0;
+    var was = out.get(_s4.artistId) || {
+      head: false,
+      stage: 0
+    };
+    out.set(_s4.artistId, {
+      head: _head || was.head,
+      stage: Math.max(was.stage, stage)
+    });
+  }
+  return out;
+}
+var _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
+var _histNotAct = name => _HIST_NOT_ACTS.test(String(name || "").trim());
+var _HIST_NEAR = 2;
+var _histHeadsNear = (years, year) => (years || []).filter(y => Math.abs(y - year) <= _HIST_NEAR).length;
+function _histBill(edition, hist, lineupOnly, year) {
   if (!edition || !hist) return null;
-  var ranked = edition.artists.filter(a => _histKeys(a).length === 1).map(a => {
-    var r = _histReach(hist, a);
+  var closers = _histClosers(edition);
+  var ranked = edition.artists.filter(a => _histKeys(a).length === 1 && !_histNotAct(a.name)).map(a => {
+    var r = _histReach(hist, a),
+      c = closers.get(a.id);
     return {
       a,
+      head: c && c.head ? 1 : 0,
+      stage: c ? c.stage : 0,
+      h: lineupOnly ? _histHeadsNear(r.heads, year) : 0,
       n: r.n,
       here: (r.years || []).length
     };
-  }).filter(x => x.n > 0).sort((x, y) => y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
+  }).filter(x => x.n > 0).sort((x, y) => y.head - x.head || y.stage - x.stage || y.h - x.h || y.n - x.n || y.here - x.here || x.a.name.localeCompare(y.a.name));
   if (!ranked.length) return null;
   var top = ranked.slice(0, 21);
   var most = ranked.reduce((m, x) => x.here > (m ? m.here : 0) ? x : m, null);
@@ -1427,7 +1577,9 @@ function _histBill(edition, hist) {
     l: top.slice(3, 9),
     m: top.slice(9, 21),
     more: edition.artists.length - top.length,
-    most
+    most,
+    byNight: ranked.some(x => x.head),
+    byHeads: ranked.some(x => x.h > 0)
   };
 }
 function _HistCover({
@@ -1443,7 +1595,7 @@ function _HistCover({
   var no = order.findIndex(e => e.id === meta.id) + 1;
   var range = _histDateRange(meta.days);
   var stats = [meta.days.length > 1 && [meta.days.length, "Days"], meta.counts.stages > 0 && [meta.counts.stages, meta.counts.stages === 1 ? "Stage" : "Stages"], lineupOnly || !meta.counts.sets ? [meta.counts.artists, "Acts"] : [meta.counts.sets, "Sets"]].filter(Boolean);
-  var bill = _histBill(edition, hist);
+  var bill = _histBill(edition, hist, lineupOnly, meta.year);
   var name = a => a.name;
   var barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
   return React.createElement("div", {
@@ -1505,7 +1657,7 @@ function _HistCover({
     className: "np-mono hist-bill-more"
   }, "+ ", bill.more.toLocaleString("en-US"), " more below"), React.createElement("p", {
     className: "hist-bill-note"
-  }, "Sized by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
+  }, bill.byNight ? "The acts that closed each night on the biggest stages lead. The rest are sized" : bill.byHeads ? "Acts that headlined festivals in Plursky within two years of this one lead. The rest are sized" : "Sized", " by how many of the ", archiveSize.toLocaleString("en-US"), " festival years in Plursky list each act."), bill.most && bill.most.here >= 3 && years.length >= 3 && React.createElement("p", {
     className: "hist-bill-most",
     "data-edition-most": true
   }, React.createElement("span", {
@@ -1594,12 +1746,12 @@ function _HistEdition({
     });
     return _histLiveRead(e?.provenance);
   }, [e]);
-  var frozen = meta.unofficialSource ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}, not the festival's own`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
+  var frozen = meta.unofficialSource ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
   var view = React.useMemo(() => {
     if (!e) return null;
     var artist = Object.fromEntries(e.artists.map(a => [a.id, a]));
     var stage = Object.fromEntries(e.stages.map(s => [s.id, s]));
-    var byTime = (a, b) => a.start == null || b.start == null ? 0 : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
+    var byTime = (a, b) => a.start == null || b.start == null ? (a.start == null) - (b.start == null) : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
     return {
       artist,
       stage,
@@ -1732,7 +1884,7 @@ function _HistEdition({
   var byName = (a, b) => a.name.localeCompare(b.name);
   if (e && lineupOnly) {
     var printedDays = e.artists.some(a => (a.appearances || []).some(x => x.day));
-    var note = e.provenance?.unofficial ? `Unofficial lineup, from ${meta.unofficialSource?.name || "a source that is not the festival"}: Plursky has no official ${meta.year} lineup.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.` : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
+    var note = e.provenance?.unofficial ? `Lineup from ${meta.unofficialSource?.name || "a published source"}.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.` : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     var list;
     if (query || day === "all" || !printedDays) {
       var hits = e.artists.filter(a => !query || _histFold(a.name).includes(query)).sort(byName);

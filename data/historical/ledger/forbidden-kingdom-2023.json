@@ -1,23 +1,23 @@
 {
   "id": "forbidden-kingdom-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/forbidden-kingdom-music-festival-2023",
-    "title": "Forbidden Kingdom Music Festival 2023 Lineup - Jun 9 - 10, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/forbidden-kingdom-2023",
+    "title": "Forbidden Kingdom 2023 Set Times & Lineup — June 9 - 10, 2023 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "4d6764baf5e6e7e2b80fa0c8914c464c054b30738d0ac40b07bdeb86c120f004",
-    "bytes": 2056
+    "sha256": "5a16cacd306e30e4599c8985d82c4aeef6d281a77c79f2a057d4c0fd8af51b93",
+    "bytes": 19312
   },
   "printed": {
     "days": {
-      "1": "Jun 9, 2023",
-      "2": "Jun 10, 2023"
+      "1": "Friday, June 9",
+      "2": "Saturday, June 10"
     }
   },
   "datesFrom": {
@@ -29,11 +29,19 @@
     "evidence": "https://www.orlandoentertainmentnews.com/?p=22501",
     "published": "2023-06-11"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "103 sets on 6 stages (Cyberian Stage, Dragon's Den, Forbidden Stage, Hide & Seek Takeover Stage, Mystic Stage, Village Stage); per day {1: 52, 2: 51}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
   "verified": {
-    "billings": 107,
-    "inSourceText": true
+    "billings": 103,
+    "inSourceText": true,
+    "sets": 103
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Cyberian Stage",
+    "Dragon's Den",
+    "Forbidden Stage",
+    "Mystic Stage",
+    "Village Stage",
+    "Hide & Seek Takeover Stage"
+  ],
   "dropped": []
 }

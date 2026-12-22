@@ -30,8 +30,8 @@
     "name": "Shambhala 2022",
     "year": 2022,
     "timezone": "America/Vancouver",
-    "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "rolloverHour": 11,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-07-22",
@@ -49,7 +49,29 @@
         "2022-07-25",
         "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Thursday 21st Jul",
+          "why": "printed before the festival's own dates (early arrivals or a warm-up), so it is not counted as part of this edition"
+        }
+      ],
+      "billings": [
+        "Yoga Flow w/ Momentom Collective",
+        "Acro Yoga w/ Momentom Collective",
+        "Alchemy of Breath w/ Danya Buac",
+        "Arise Soundscape Journey w/ Danya Buac"
+      ],
+      "why": "Yoga, breathwork and a guided sound journey on the wellness programme, not billed music sets."
+    },
+    "billingSpellings": {
+      "Funk Hunters, The": "The Funk Hunters",
+      "Librarian, The": "The Librarian",
+      "Case of the Mondays": "A Case of the Mondays",
+      "Marten Horger": "Marten Hørger"
+    },
+    "billingSpellingsWhy": "the fan timetable prints these acts by name order (\"Funk Hunters, The\") or with a small slip; each is read under the lineup's own billing"
   },
   "shambhala-2019": {
     "festivalId": "shambhala",

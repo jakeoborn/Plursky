@@ -1,19 +1,19 @@
 {
   "id": "summerfest-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "milwaukeerecord.com",
     "url": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
-    "title": "Here’s the full Summerfest 2022 schedule, with dates, times, and stages",
+    "title": "Here’s the full Summerfest 2022 schedule, with dates, times, and stages | Milwaukee Record",
     "publisher": "Milwaukee Record",
     "published": "2022-03-29",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "6bb68c3789e2099a1b0e7be680a93086b338f02b03c009c05f5fe0ac4a978290",
-    "bytes": 13596
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "bd8bfd51176117f5addfc1cd05b7c452cb0ede385b1ca86ae1114d0f59918d23",
+    "bytes": 44840
   },
   "printed": {
     "days": {
@@ -37,10 +37,11 @@
     "evidence": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
     "published": "2022-03-29"
   },
-  "note": "Headliners only, from the full schedule published on 29 March 2022: every act on the American Family Insurance Amphitheater bills, plus the last act listed each day on each grounds stage (on the Johnson Controls World Sound Stage, the act before the closing DJ set). Earlier and smaller acts on the grounds stages and later changes are not listed. The amphitheater had no show on 24 June, and the article lists no World Sound Stage acts on 7 July.",
+  "note": "412 sets on the 8 main stages over all 9 festival dates (52/46/50/49/46/41/38/48/42), start times only (end blank). Published 2022-03-29 but the page's modified time is 2022-07-07, so it was updated into the festival. American Family Insurance Amphitheater bills ('Jason Aldean + Gabby Barrett, John Morgan (7:30 p.m.)') are split into one row per act, all at the bill's 19:30 door time; no amphitheater show is listed for Fri June 24 (Justin Bieber, postponed). Gaps: no Johnson Controls World Sound Stage acts for Thu July 7, and the smaller stages (Klement's Sausage & Beer Garden, JoJo's Martini Lounge, Sportzone, Community Park) are not in this article. Skipped non-music row: Military Appreciation Day Ceremony (Generac Power Stage, July 1). Repeated slots kept as printed (Salsabrositas twice on July 8, School Of Rock WI-IL on five stages July 9). No Summerfest 2022 Clashfinder exists and no Milwaukee Magazine full 2022 schedule was found; State Trunk Tour (2022-06-21, by stage) and OnMilwaukee (final weekend only) are the alternatives.",
   "verified": {
-    "billings": 83,
-    "inSourceText": true
+    "billings": 394,
+    "inSourceText": true,
+    "sets": 412
   },
   "stageOrder": [
     "American Family Insurance Amphitheater",

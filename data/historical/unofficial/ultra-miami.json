@@ -74,7 +74,7 @@
     "year": 2014,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-03-28",
@@ -88,7 +88,24 @@
         "2014-03-30",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "GTA": "Good Times Ahead"
+      }
+    },
+    "exclude": {
+      "sets": [
+        {
+          "day": 2,
+          "stage": "Main Stage",
+          "start": "23:00",
+          "billing": "Avicii",
+          "why": "Avicii cancelled; Deadmau5 played the slot (Miami New Times, March 2014)"
+        }
+      ]
+    }
   },
   "ultra-miami-2013": {
     "festivalId": "ultra-miami",
@@ -138,7 +155,7 @@
     "year": 2012,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-03-23",
@@ -160,7 +177,7 @@
     "year": 2011,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-03-25",
@@ -174,7 +191,10 @@
         "2011-03-27",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "ultra-miami-2010": {
     "festivalId": "ultra-miami",
@@ -182,7 +202,7 @@
     "year": 2010,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-03-26",

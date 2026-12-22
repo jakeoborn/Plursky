@@ -2199,7 +2199,7 @@ function LineupScreen({
       marginTop: 2,
       fontWeight: 400
     }
-  }, "The full lineup is here. Save the acts you want and the schedule fills itself in as soon as ", FESTIVAL_CONFIG.shortName || "the festival", " publishes it.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
+  }, FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here.", " Save the acts you want and the schedule fills itself in as soon as ", FESTIVAL_CONFIG.shortName || "the festival", " publishes it.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
     var {
       acts,
       billed
@@ -2341,7 +2341,7 @@ function LineupScreen({
         "data-set-time": true,
         className: `duo-data${saved || isLive ? "" : " duo-ink2"}`,
         style: {
-          width: 72,
+          width: 61,
           flexShrink: 0,
           whiteSpace: "nowrap",
           fontSize: 13
@@ -2808,7 +2808,7 @@ function ScheduleWatch({
       cursor: "pointer",
       flexShrink: 0
     }
-  }, "×")), document.body);
+  }, "×")), sheetHost());
 }
 function _schedSlotText(slot, cfg) {
   if (!slot) return "";
@@ -3155,7 +3155,7 @@ function ScheduleReviewSheet({
   }, actions)), plusOpen && React.createElement(PlusSheet, {
     feature: "schedule alerts",
     onClose: () => setPlusOpen(false)
-  }))), document.body);
+  }))), sheetHost());
 }
 function toNightMin(hhmm) {
   if (typeof hhmm !== "string") return NaN;
@@ -3550,7 +3550,8 @@ function GridSetBlock({
     "data-grid-name": true,
     style: {
       fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
-      fontWeight: _saved ? 700 : isHeadliner ? 650 : 550,
+      fontWeight: _saved ? 700 : isHeadliner ? 600 : 500,
+      letterSpacing: "-0.02em",
       lineHeight: narrow ? 1.05 : 1.15,
       color: _saved ? "var(--ink)" : "var(--ink-2)",
       hyphens: "auto",
@@ -5483,10 +5484,10 @@ function ShareLineupButton({
       setDone(k);
       setTimeout(() => setDone(null), 1800);
     }
-  }), document.body), PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(React.createElement(PlanShareLinkSheet, {
+  }), sheetHost()), PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(React.createElement(PlanShareLinkSheet, {
     saved: savedInLineup(state.saved),
     onClose: () => setLinkOpen(false)
-  }), document.body));
+  }), sheetHost()));
 }
 function ShareMenuItem({
   icon,

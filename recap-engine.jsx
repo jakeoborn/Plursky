@@ -390,7 +390,7 @@ async function _renderHeroPreview(artist) {
       const c = _drawHeroCard(artist, img);
       c.getContext("2d").getImageData(0, 0, 1, 1);
       // A licensed ledger photo carries its credit to whoever shows the canvas.
-      c._photoCredit = { author: rec.author, sourceUrl: rec.sourceUrl, license: rec.license, licenseUrl: rec.licenseUrl, changes: "Cropped" };
+      c._photoCredit = artistPhotoCredit(rec);
       return c;
     } catch {}
   }
@@ -907,7 +907,7 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
       if (song.confidence !== "exact") {
         ctx.fillStyle = "rgba(255,255,255,0.45)";
         ctx.font = "700 12px 'Geist Mono', monospace";
-        ctx.fillText(song.confidence === "likely" ? "LIKELY · TRACKLIST" : "SETLIST ESTIMATE", 60, H - safe - 88);
+        ctx.fillText(song.confidence === "synced" ? "SYNCED · SET CLOCK" : song.confidence === "likely" ? "LIKELY · TRACKLIST" : "SETLIST ESTIMATE", 60, H - safe - 88);
       }
     }
     if (stage) {

@@ -9,9 +9,12 @@ function _b2bParts(name) {
   return String(name || "").split(/\s+b2b\s+(?![^()]*\))/i).map(s => s.trim()).filter(Boolean);
 }
 var _SL_TTL = 24 * 3600000;
+function _slUpstreamNoResult(body) {
+  return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
+}
 async function fetchSetlists(artistName) {
   artistName = _lookupName(artistName);
-  var cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
+  var cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v4`;
   try {
     var c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _SL_TTL) return c.data;
@@ -20,12 +23,33 @@ async function fetchSetlists(artistName) {
     var res = await fetch(`${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`, {
       headers: {
         "Accept": "application/json"
-      }
+      },
+      redirect: "error"
     });
-    if (!res.ok) {
-      var e = new Error("api");
+    if (res.redirected || res.type === "opaqueredirect") {
+      var e = new Error("redirect");
       e._retry = true;
       throw e;
+    }
+    if (res.status === 404) {
+      var body = null;
+      try {
+        body = await res.json();
+      } catch {}
+      if (_slUpstreamNoResult(body)) {
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify({
+            data: [],
+            fetchedAt: Date.now()
+          }));
+        } catch {}
+        return [];
+      }
+    }
+    if (!res.ok) {
+      var _e = new Error("api");
+      _e._retry = true;
+      throw _e;
     }
     var json = await res.json();
     var all = json.setlist || [];
@@ -1774,19 +1798,13 @@ function ArtistScreen({
       right: 18,
       zIndex: 3
     }
-  }, heroNameInner(true))), heroCacheRec && ["commons", "press-kit"].includes(heroCacheRec.source) && React.createElement(PhotoCredit, {
+  }, heroNameInner(true))), heroCacheRec && artistPhotoCredit(heroCacheRec) && React.createElement(PhotoCredit, {
     "data-artist-photo-credit": "1",
     style: {
       padding: "8px 18px 0",
       whiteSpace: "nowrap"
     },
-    credit: {
-      author: heroCacheRec.author,
-      sourceUrl: heroCacheRec.sourceUrl,
-      license: heroCacheRec.license,
-      licenseUrl: heroCacheRec.licenseUrl,
-      changes: "Cropped"
-    }
+    credit: artistPhotoCredit(heroCacheRec)
   }), isB2B && React.createElement("div", {
     style: {
       display: "flex",
@@ -2623,7 +2641,7 @@ function ArtistScreen({
         alignItems: "center",
         justifyContent: "space-between"
       }
-    }, "LIVE SET", React.createElement("a", {
+    }, "Live set", YOUTUBE_KEY && ytVideo ? React.createElement("a", {
       href: ytSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
@@ -2634,7 +2652,7 @@ function ArtistScreen({
         color: "var(--ink-2)",
         textDecoration: "none"
       }
-    }, "SEARCH YOUTUBE ↗")), YOUTUBE_KEY && ytVideo === undefined && React.createElement("div", {
+    }, "SEARCH YOUTUBE ↗") : null), YOUTUBE_KEY && ytVideo === undefined && React.createElement("div", {
       style: {
         borderRadius: 16,
         overflow: "hidden",
@@ -2764,67 +2782,30 @@ function ArtistScreen({
       },
       allow: "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",
       allowFullScreen: true
-    })), YOUTUBE_KEY && ytVideo === null && React.createElement("div", {
-      style: {
-        padding: "16px 14px",
-        borderRadius: "var(--rad-md)",
-        background: "var(--s2)",
-        boxShadow: "var(--e1)",
-        border: "none",
-        textAlign: "center"
-      }
-    }, React.createElement("div", {
-      "aria-hidden": "true",
-      style: {
-        fontSize: 20,
-        opacity: 0.3,
-        marginBottom: 4
-      }
-    }, "▶"), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        letterSpacing: 1.2,
-        color: "var(--ink-2)"
-      }
-    }, "FIND A LIVE SET ON YOUTUBE"), React.createElement("a", {
+    })), (!YOUTUBE_KEY || ytVideo === null) && React.createElement("a", {
       href: ytSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
-      className: "mono",
-      style: {
-        display: "inline-block",
-        marginTop: 8,
-        padding: "6px 14px",
-        borderRadius: 999,
-        background: "var(--s3)",
-        border: "none",
-        color: "var(--ink-2)",
-        fontSize: 9,
-        letterSpacing: 1.2,
-        fontWeight: 700,
-        textDecoration: "none"
-      }
-    }, "SEARCH YOUTUBE ↗")), !YOUTUBE_KEY && React.createElement("a", {
-      href: ytSearchUrl,
-      target: "_blank",
-      rel: "noopener noreferrer",
+      "data-liveset-search": true,
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 10,
+        gap: 12,
+        minHeight: 52,
         background: "var(--s2)",
         boxShadow: "var(--e1)",
         border: "none",
         borderRadius: "var(--rad-md)",
-        padding: "12px 14px",
-        textDecoration: "none"
+        padding: "10px 14px",
+        textDecoration: "none",
+        color: "var(--ink)"
       }
-    }, React.createElement("div", {
+    }, React.createElement("span", {
+      "aria-hidden": "true",
       style: {
-        width: 36,
-        height: 36,
-        borderRadius: 36,
+        width: 32,
+        height: 32,
+        borderRadius: 32,
         background: "var(--alert)",
         display: "flex",
         alignItems: "center",
@@ -2832,33 +2813,29 @@ function ArtistScreen({
         flexShrink: 0
       }
     }, React.createElement("svg", {
-      width: "14",
-      height: "14",
+      width: "12",
+      height: "12",
       viewBox: "0 0 24 24",
-      fill: "var(--ink)"
+      fill: "#fff"
     }, React.createElement("path", {
       d: "M8 5 L19 12 L8 19 Z"
-    }))), React.createElement("div", null, React.createElement("div", {
+    }))), React.createElement("span", {
       style: {
-        fontSize: 13,
-        color: "var(--ink)",
-        fontWeight: 500
+        flex: 1,
+        minWidth: 0,
+        fontSize: 15,
+        fontWeight: 600,
+        lineHeight: 1.3
       }
-    }, "Watch on YouTube"), React.createElement("div", {
+    }, "Find ", activeName, "'s live sets"), React.createElement("span", {
       className: "mono",
       style: {
+        flexShrink: 0,
         fontSize: 9,
         letterSpacing: 1.1,
-        color: "var(--ink-2)",
-        marginTop: 2
+        color: "var(--ink-2)"
       }
-    }, activeName.toUpperCase(), " LIVE SET · ", (FESTIVAL_CONFIG.brand || "FESTIVAL").toUpperCase())), React.createElement("div", {
-      style: {
-        marginLeft: "auto",
-        color: "var(--ink-2)",
-        fontSize: 14
-      }
-    }, "↗")));
+    }, "YOUTUBE ↗")));
   })(), (() => {
     var mcSearchUrl = `https://www.mixcloud.com/search/?q=${encodeURIComponent(lookupName + " " + (FESTIVAL_CONFIG.brand || "festival"))}`;
     return React.createElement("div", {
@@ -2879,7 +2856,7 @@ function ArtistScreen({
         alignItems: "center",
         gap: 6
       }
-    }, "MIXCLOUD SETS"), React.createElement("a", {
+    }, "Mixcloud sets"), Array.isArray(mcTracks) && mcTracks.length > 0 && React.createElement("a", {
       href: mcSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
@@ -3070,56 +3047,56 @@ function ArtistScreen({
       href: mcSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
+      "data-mixcloud-search": true,
       style: {
         display: "flex",
         alignItems: "center",
-        gap: 10,
+        gap: 12,
+        minHeight: 52,
         background: "var(--s2)",
         boxShadow: "var(--e1)",
         border: "none",
         borderRadius: "var(--rad-md)",
-        padding: "12px 14px",
-        textDecoration: "none"
+        padding: "10px 14px",
+        textDecoration: "none",
+        color: "var(--ink)"
       }
-    }, React.createElement("div", {
+    }, React.createElement("span", {
+      "aria-hidden": "true",
       style: {
-        width: 36,
-        height: 36,
-        borderRadius: 36,
-        background: "var(--signal)",
+        width: 32,
+        height: 32,
+        borderRadius: 32,
+        background: "#5000FF",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
         flexShrink: 0
       }
     }, React.createElement("svg", {
-      width: "14",
-      height: "14",
+      width: "12",
+      height: "12",
       viewBox: "0 0 24 24",
-      fill: "var(--ink)"
+      fill: "#fff"
     }, React.createElement("path", {
       d: "M8 5 L19 12 L8 19 Z"
-    }))), React.createElement("div", null, React.createElement("div", {
+    }))), React.createElement("span", {
       style: {
-        fontSize: 13,
-        color: "var(--ink)",
-        fontWeight: 500
+        flex: 1,
+        minWidth: 0,
+        fontSize: 15,
+        fontWeight: 600,
+        lineHeight: 1.3
       }
-    }, "Search on Mixcloud"), React.createElement("div", {
+    }, "Find ", activeName, "'s mixes"), React.createElement("span", {
       className: "mono",
       style: {
+        flexShrink: 0,
         fontSize: 9,
         letterSpacing: 1.1,
-        color: "var(--ink-2)",
-        marginTop: 2
+        color: "var(--ink-2)"
       }
-    }, activeName.toUpperCase(), " · SETS & MIXES")), React.createElement("div", {
-      style: {
-        marginLeft: "auto",
-        color: "var(--ink-2)",
-        fontSize: 14
-      }
-    }, "↗")));
+    }, "MIXCLOUD ↗")));
   })(), React.createElement("div", {
     id: "artist-section-upcoming"
   }), TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0) && React.createElement("div", {
@@ -3325,7 +3302,7 @@ function ArtistScreen({
       alignItems: "center",
       gap: 8
     }
-  }, "SETLIST HISTORY"), setlists === undefined && React.createElement("div", {
+  }, "Setlist history"), setlists === undefined && React.createElement("div", {
     style: {
       display: "flex",
       flexDirection: "column",
@@ -3381,29 +3358,16 @@ function ArtistScreen({
       height: 13
     }
   }))))))), setlists !== undefined && setlists !== null && setlists.length === 0 && React.createElement("div", {
+    "data-setlists-empty": slError ? "error" : "none",
+    className: "duo-body-s duo-ink2",
     style: {
-      padding: "16px 14px",
-      borderRadius: "var(--rad-md)",
-      background: "var(--s2)",
-      boxShadow: "var(--e1)",
-      border: "none",
-      textAlign: "center"
+      display: "flex",
+      alignItems: "center",
+      flexWrap: "wrap",
+      gap: "6px 12px",
+      lineHeight: 1.45
     }
-  }, React.createElement("div", {
-    "aria-hidden": "true",
-    style: {
-      fontSize: 20,
-      color: "var(--ink-2)",
-      marginBottom: 4
-    }
-  }, "♫"), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.2,
-      color: "var(--ink-2)"
-    }
-  }, slError ? "COULDN'T LOAD SETLISTS" : "NO DOCUMENTED SETLISTS"), slError && React.createElement("button", {
+  }, React.createElement("span", null, slError ? "Setlists didn't load." : "No setlists documented yet."), slError && React.createElement("button", {
     onClick: () => {
       setSlError(false);
       setSetlists(undefined);
@@ -3412,20 +3376,19 @@ function ArtistScreen({
         setSlError(true);
       });
     },
-    className: "mono",
     style: {
-      marginTop: 8,
-      padding: "6px 14px",
+      minHeight: 32,
+      padding: "0 12px",
       borderRadius: 999,
       background: "var(--s3)",
       border: "none",
       color: "var(--ink)",
-      fontSize: 9,
-      letterSpacing: 1.2,
-      fontWeight: 700,
+      fontSize: 13,
+      fontWeight: 600,
+      fontFamily: "inherit",
       cursor: "pointer"
     }
-  }, "↻ RETRY")), Array.isArray(setlists) && _slNewestFirst(setlists).map((sl, idx) => {
+  }, "Try again")), Array.isArray(setlists) && _slNewestFirst(setlists).map((sl, idx) => {
     var songs = (sl.sets?.set || []).flatMap(s => s.song || []);
     var isOpen = !!slExpanded[idx];
     var displaySongs = isOpen ? songs : songs.slice(0, 5);

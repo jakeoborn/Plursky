@@ -407,9 +407,11 @@ function _artistImageShowable(rec, now = Date.now()) {
 // promote an arbitrary URL to permanent artwork.
 function getPermanentArtistImage(name) {
   const rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
-  if (!rec || !["commons", "press-kit"].includes(rec.source) ||
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
-      !rec.author || !rec.license || !rec.sourceUrl || !rec.licenseUrl) return null;
+      !rec.author || !rec.sourceUrl) return null;
+  // An official publication has no licence (the page is not a grant); every other source does.
+  if (rec.source === "official" ? !rec.publisher : (!rec.license || !rec.licenseUrl)) return null;
   return rec;
 }
 
@@ -2387,6 +2389,42 @@ function festivalArtFor(id) {
   const rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
+// One row shape for Me's list (Save, All festivals, Artists, Music): a
+// round icon well, the title over its line, a chevron. The rows had grown
+// three looks, two of them a bare text glyph (☆, ⌂) beside drawn icons.
+const ME_ROW_ICONS = {
+  star: <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>,
+  starFill: <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor"/>,
+  grid: <g><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></g>,
+  people: <g><circle cx="9" cy="8.5" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.8" cy="9.5" r="2.5"/><path d="M15.5 14.3c2.6-.3 4.5 1.3 5 4.2"/></g>,
+  badge: <g><circle cx="12" cy="9.5" r="5.5"/><path d="M8.8 14 L7.5 20.5 L12 18.2 L16.5 20.5 L15.2 14"/></g>,
+  shield: <g><path d="M12 3.5l7 2.6v5.2c0 4.4-2.9 7.9-7 9.2-4.1-1.3-7-4.8-7-9.2V6.1z"/><path d="M9.2 12.2l2 2 3.6-3.8"/></g>,
+};
+function MeRow({ icon, title, sub, onClick, accent = false, chevron = true, ...rest }) {
+  return (
+    <button onClick={onClick} className="duo-card" {...rest} style={{
+      width: "100%", minHeight: 64, marginBottom: 12, padding: "12px 16px",
+      display: "flex", alignItems: "center", gap: 12, border: "none",
+      color: "var(--ink)", cursor: "pointer", textAlign: "left", fontFamily: "inherit",
+    }}>
+      <span aria-hidden="true" style={{
+        width: 40, height: 40, borderRadius: 40, flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center",
+        background: accent ? "var(--acc)" : "var(--s3)", color: accent ? "var(--on-acc)" : "var(--ink)",
+      }}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{ME_ROW_ICONS[icon] || null}</svg>
+      </span>
+      <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
+        <span className="duo-headline">{title}</span>
+        {sub ? <span className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>{sub}</span> : null}
+      </span>
+      {chevron && (
+        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
+          <path d="M9 18 L15 12 L9 6"/>
+        </svg>
+      )}
+    </button>
+  );
+}
 function FestivalThumb({ entry, size = 56, editorial = false }) {
   // editorial: the switcher's grid card, the ledger's full frame when it has
   // one. Compact (list rows): the ledger's 168 px tile, cover-fit on a
@@ -2399,8 +2437,14 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   // The brand when it is already a code (EDC, ACL, CRSSD); else the
   // initials of the name's words, the year left out.
   const brand = String(entry?.config?.brand || "").trim();
-  const mark = (/^[A-Za-z0-9]{2,6}$/.test(brand) ? brand
-    : String(entry?.config?.name || name).split(/\s+/).filter(w => w && !/^\d+$/.test(w)).slice(0, 3).map(x => x[0]).join("")).toUpperCase();
+  // A name that opens with its own code (FVDED in the Park, EDC Orlando)
+  // keeps that word; initials skip the small words, so "FVDED in the Park"
+  // is FVDED, never "FIT".
+  const words = String(entry?.config?.name || name).split(/\s+/).filter(w => w && !/^\d+$/.test(w));
+  const lead = /^[A-Z0-9]{2,6}$/.test(words[0] || "") ? words[0] : "";
+  const mark = (/^[A-Za-z0-9]{2,6}$/.test(brand) ? brand : lead
+    || words.filter(w => !/^(in|the|of|at|and|on|&|de|la|le)$/i.test(w)).slice(0, 3).map(x => x[0]).join("")).toUpperCase();
+  const year = (String(entry?.config?.id || "").match(/-(20\d\d)$/) || [])[1] || "";
   // No art: the festival's initials on a well tinted with its OWN registry
   // accent (never another palette); the letters stay ink so they read in
   // both modes.
@@ -2417,13 +2461,29 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
       // ~1.2 line box grows past the tile at 200% text and is clipped.
       lineHeight: 1,
     }}>
-      {art ? <img src={`./${art}`} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : mark}
+      {art ? <img src={`./${art}`} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : (
+        // No photo cleared for reuse yet: a set wordmark over its edition
+        // year, like a ticket stub, not a bare monogram.
+        // Drawn as SVG in the tile's own units, so the wordmark always fits
+        // its square: larger system text can't push it past the edge.
+        <svg viewBox="0 0 100 100" width="100%" height="100%" style={{ display: "block" }}>
+          <text x="50" y={year && size >= 48 ? 42 : 50} textAnchor="middle" dominantBaseline="central"
+            fontSize={mark.length > 3 ? 30 : 38} fontWeight="600" fill="currentColor"
+            letterSpacing={mark.length > 3 ? 1 : 3} style={{ fontFamily: "var(--f-display)", overflow: "hidden", whiteSpace: "normal" }}
+            {...(mark.length > 3 ? { textLength: 78, lengthAdjust: "spacingAndGlyphs" } : {})}>{mark}</text>
+          {year && size >= 48 && (
+            <text x="50" y="73" textAnchor="middle" dominantBaseline="central" fontSize="19" fill="currentColor"
+              fillOpacity="0.72" letterSpacing="1.5" style={{ fontFamily: "var(--f-data)", overflow: "hidden", whiteSpace: "normal" }}>{year}</text>
+          )}
+        </svg>
+      )}
     </div>
   );
 }
 // ── Photo credits (one path for every licensed photo) ──
-// A Commons or press-kit photo is shown with its credit: the author linked to
-// the source page, the licence linked to its deed, and what was changed.
+// A Commons, press-kit or official photo is shown with its credit: the author
+// linked to the source page, the licence linked to its deed (for an official
+// publication, the publishing page itself), and what was changed.
 // Artist heroes, onboarding portraits and festival art all call this, so the
 // credit reads the same everywhere. Share cards export plain (no credit line).
 // "CC-BY-SA-3.0" → "CC BY-SA 3.0": the ledger's SPDX-style id, as printed.
@@ -2431,8 +2491,34 @@ function photoLicenseLabel(id) {
   return String(id || "").replace(/^CC-/, "CC ").replace(/-(\d)/, " $1").replace(/-DE$/, " DE").replace(/^(Public|Press)-/, "$1 ");
 }
 const _photoCreditLink = { color: "inherit", textDecoration: "underline", textUnderlineOffset: 2 };
-// credit: { author, sourceUrl, license (id), licenseUrl, changes }
+// The credit for one reviewed artist photo, built in ONE place for every door
+// that shows it (artist hero, onboarding/recap card). An official publication
+// carries no licence: it names the photographer when the source does
+// ("Photo: Jane Doe · via Label"), else the publisher as the SOURCE
+// ("Source: Label"), never the publisher as photographer (Instinct, Dec 20).
+function artistPhotoCredit(rec, changes = "Cropped") {
+  if (!rec || !rec.author || !rec.sourceUrl) return null;
+  if (rec.source === "official") return rec.publisher ? { official: true, author: rec.author, sourceUrl: rec.sourceUrl, via: rec.photographer ? rec.publisher : null, changes } : null;
+  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
+  return { author: rec.author, sourceUrl: rec.sourceUrl, license: rec.license, licenseUrl: rec.licenseUrl, changes };
+}
+// credit: { author, sourceUrl, license (id), licenseUrl, changes } or, for an
+// official publication, { official, author, sourceUrl, via, changes }.
 function PhotoCredit({ credit, style, ...rest }) {
+  if (credit && credit.official && credit.author && credit.sourceUrl) {
+    const changes = credit.changes || "";
+    const label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
+    return (
+      <div aria-label={label + (changes ? ", " + changes.toLowerCase() : "")} {...rest} style={{
+        fontSize: "var(--fs-label)", lineHeight: "16px", color: "var(--text-3)", ...style,
+      }}>
+        {credit.via ? null : "Source: "}
+        <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" style={_photoCreditLink}>{credit.author}</a>
+        {credit.via ? " · via " + credit.via : ""}
+        {changes ? " · " + changes : ""}
+      </div>
+    );
+  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   const lic = photoLicenseLabel(credit.license), changes = credit.changes || "";
   return (
@@ -2549,7 +2635,6 @@ function FestivalSwitcher({ onClose }) {
   } catch {}
   const caught = archive.reduce((n, a) => n + (a.totalAttended || 0), 0);
 
-  const eyebrow = { margin: "0 0 4px" };
   const rowStyle = (dim) => ({
     width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 72, padding: "8px 0",
     background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
@@ -2593,14 +2678,18 @@ function FestivalSwitcher({ onClose }) {
     );
   };
   const group = (label, kids) => (
-    <section key={label} style={{ marginTop: 16 }}>
-      <h3 className="duo-sect" style={eyebrow}>{label}</h3>
+    <section key={label} style={{ marginTop: 22 }}>
+      <h3 className="lp-gh">{label}</h3>
       {kids}
     </section>
   );
   return (
-    <FieldSheet title="Choose your sky." onClose={onClose}>
-      <p style={{ margin: "-4px 0 14px", color: "var(--ink-2)", font: "400 15px/1.4 var(--f-ui)" }}>Live, next and remembered.</p>
+    // The picker is printed on the same stock as the landing and every
+    // festival's Today (.np), wherever it opens from, so picking a festival
+    // never looks like a different app.
+    <div className="np" data-switcher-print style={{ display: "contents" }}>
+    <FieldSheet title="Pick a festival." eyebrow="PLURSKY® · EVERY FESTIVAL" onClose={onClose}>
+      <p style={{ margin: "-4px 0 14px", color: "var(--ink-2)", font: "400 15px/1.45 var(--f-ui)" }}>Live now, coming up, and every one you've been to. Each opens with the same four steps: your people, your night, your playlist, your gallery.</p>
       <div role="group" aria-label="Festival view" className="duo-seg" style={{ marginBottom: 12, background: "var(--s2)" }}>
         {["grid", "list"].map(mode => <button key={mode} onClick={() => chooseView(mode)} aria-pressed={viewMode === mode} style={{ textTransform: "capitalize" }}>{mode}</button>)}
       </div>
@@ -2634,7 +2723,7 @@ function FestivalSwitcher({ onClose }) {
         </div>
         <div style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontSize: 17, lineHeight: "22px", fontWeight: 600 }}>Past festivals</div>
-          <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>Official lineups and set times, archived</div>
+          <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>Every lineup and set time we could find</div>
         </div>
         {chevron}
       </button>
@@ -2645,6 +2734,7 @@ function FestivalSwitcher({ onClose }) {
       {creditsOpen && <PhotoCreditsSheet onClose={() => setCreditsOpen(false)} />}
       <FieldButton onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "lineup", artist: null }); }}>Build plan</FieldButton>
     </FieldSheet>
+    </div>
   );
 }
 
@@ -3841,16 +3931,39 @@ function useOnlineStatus() {
 }
 
 const _STATUS_DAYS = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+// Weekday and 12-hour time on the festival's wall clock (tz an IANA zone),
+// and whether that differs from the device's own clock right now. No tz, or
+// an engine without Intl zones: the device clock, as before.
+function _statusClock(ms, tz) {
+  const d = new Date(ms);
+  let wd = d.getDay(), h = d.getHours(), m = d.getMinutes(), away = false;
+  if (tz && typeof Intl !== "undefined") {
+    try {
+      const p = {};
+      for (const x of new Intl.DateTimeFormat("en-US", { timeZone: tz, hourCycle: "h23", weekday: "short", hour: "2-digit", minute: "2-digit" }).formatToParts(d)) p[x.type] = x.value;
+      const fwd = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(p.weekday);
+      if (fwd >= 0 && p.hour != null && p.minute != null) {
+        away = fwd !== wd || +p.hour !== h || +p.minute !== m;
+        wd = fwd; h = +p.hour % 24; m = +p.minute;
+      }
+    } catch { /* unknown zone: keep the device clock */ }
+  }
+  // 24-hour, like a phone's status bar: a 12-hour "9:57 PM" up here would
+  // read as a set time on lineup-only and TBA screens.
+  return { day: _STATUS_DAYS[wd], clock: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`, away };
+}
 
 function StatusStrip() {
   _useTickMs(30000);
   const online = useOnlineStatus();
   const { active: bsActive, lowSignal } = useBatterySaver();
 
-  const now = new Date();
-  const day = _STATUS_DAYS[now.getDay()];
-  const hh = String(now.getHours()).padStart(2, "0");
-  const mm = String(now.getMinutes()).padStart(2, "0");
+  // The festival's own clock, the one every set time is printed in. The
+  // phone's clock put "FRI · 14:57" over a lineup whose NOW rule read
+  // 9:56 PM for anyone not standing in the festival's time zone (planning
+  // from home, or a phone left on home time). When the two clocks differ the
+  // strip says whose it is.
+  const { day, clock, away } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
 
   return (
     // Field Mode: quiet 12pt status in tabular figures, on the shell colour.
@@ -3867,7 +3980,7 @@ function StatusStrip() {
       fontSize: 12, lineHeight: 1.33, fontWeight: 500, fontVariantNumeric: "tabular-nums",
       color: "var(--text-2)",
     }}>
-      <span>{day} · {hh}:{mm}</span>
+      <span data-status-clock="1" style={{ minWidth: 0, flex: "1 1 auto", padding: "3px 0" }}>{day} · {clock}{away ? " · FESTIVAL TIME" : ""}</span>
       <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
         {bsActive && (
           <span style={{ display: "inline-flex", alignItems: "center", gap: 4, color: "var(--flare)" }}>

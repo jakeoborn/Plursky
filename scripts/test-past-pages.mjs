@@ -41,7 +41,8 @@ function problems(row, html) {
   if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
   const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
   if (row.unofficialSource && !intro.includes(esc(row.unofficialSource.name))) out.push(`intro does not name the source ${row.unofficialSource.name}`);
-  if (row.unofficialSource && row.unofficialSource.kind !== 'festival_site' && !intro.includes('unofficial source')) out.push('intro does not say unofficial');
+  // Jake, 2026-12-11: "Don't say unofficial". The source is named, the word never shown.
+  if (/unofficial/i.test(html)) out.push('page says "unofficial"');
   if (!timed && !intro.includes('Set times were not verified')) out.push('lineup-only intro does not say set times were not verified');
   if (!timed && html.includes('id="sched-h"')) out.push('lineup-only page prints a schedule');
   // Schedule: every set, under its day and stage, with its start.
@@ -88,6 +89,22 @@ for (const id of [...want].sort()) {
   if (!sample && byId.get(id).unofficialSource && byId.get(id).completeness !== 'lineup_only') sample = [byId.get(id), html];
 }
 
+// Ambiguous historical billings stay visible as text, even if a same-slug
+// artist page goes live. A verified historical billing can still link normally.
+for (const [edition, key, billedName] of [
+  ['boom-festival-2010', 'noon', 'Noon'],
+  ['beyond-wonderland-socal-2023', 'kaku', 'Kaku'],
+]) {
+  const html = readFileSync(join(ROOT, 'past', edition, 'index.html'), 'utf8');
+  check(html.includes(`<li>${billedName}</li>`) && !html.includes(`href="/artists/${key}/"`),
+    `${edition}: ${billedName} must be visible without an unverified artist link`);
+}
+{
+  const html = readFileSync(join(ROOT, 'past', 'edc-thailand-2025', 'index.html'), 'utf8');
+  const links = [...html.matchAll(/<a href="\/artists\/lisitsyn\/">Lisitsyn<\/a>/g)];
+  check(links.length === 2, 'edc-thailand-2025: verified Lisitsyn links in both schedule and lineup');
+}
+
 // The index links every edition: a page when it has one, the app otherwise.
 const index = readFileSync(join(ROOT, 'past/index.html'), 'utf8');
 for (const e of idx) check(index.includes(`href="/past/${e.id}/"`) || index.includes(`href="/f/${e.id}/"`) || index.includes(`href="/f/${e.festivalId}-${e.year}/"`) || index.includes(`href="/?tab=past&amp;edition=${e.id}"`), `/past/ does not link ${e.id}`);
@@ -113,8 +130,9 @@ if (sample) {
   const [row, html] = sample;
   const MUTANTS = [
     ['a dropped set', h => h.replace(/\n      <li><time [^\n]*/, '')],
-    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)unofficial source, [^,]*,/, '$1a source,')],
+    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)are from [^.]*\./, '$1are from a source.')],
     ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
+    ['the word unofficial', h => h.replace('<p class="intro">', '<p class="intro">Unofficial. ')],
     ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],
     ['no app link', h => h.replaceAll(`href="/?tab=past&amp;edition=${row.id}"`, 'href="/"')],
   ];
@@ -122,4 +140,4 @@ if (sample) {
 } else check(false, 'no unofficial timed edition to mutate');
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 5 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 6 mutations caught)`);

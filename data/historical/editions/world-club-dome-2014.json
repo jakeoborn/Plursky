@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "Europe/Berlin",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,8 +20,16 @@
  ],
  "stages": [
   {
-   "id": "world-club-dome-2014:mainstage",
-   "name": "Mainstage"
+   "id": "world-club-dome-2014:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "world-club-dome-2014:neonsplash-music-tent",
+   "name": "Neonsplash @ Music Tent"
+  },
+  {
+   "id": "world-club-dome-2014:dubstep-floor-music-tent",
+   "name": "Dubstep Floor @ Music Tent"
   }
  ],
  "artists": [
@@ -31,12 +39,6 @@
    "key": "twoloud",
    "performers": [
     "twoloud"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -45,12 +47,6 @@
    "key": "danny-avila",
    "performers": [
     "danny-avila"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -59,12 +55,6 @@
    "key": "alesso",
    "performers": [
     "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -73,12 +63,6 @@
    "key": "steve-aoki",
    "performers": [
     "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -87,12 +71,46 @@
    "key": "pet-shop-boys",
    "performers": [
     "pet-shop-boys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:tommy-belgrano",
+   "name": "Tommy Belgrano",
+   "key": "tommy-belgrano",
+   "performers": [
+    "tommy-belgrano"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:tujamo",
+   "name": "Tujamo",
+   "key": "tujamo",
+   "performers": [
+    "tujamo"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:jewelz-and-scott-sparks",
+   "name": "Jewelz & Scott Sparks",
+   "key": "jewelz-and-scott-sparks",
+   "performers": [
+    "jewelz-and-scott-sparks"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:tocadisco",
+   "name": "Tocadisco",
+   "key": "tocadisco",
+   "performers": [
+    "tocadisco"
    ]
   },
   {
@@ -101,12 +119,6 @@
    "key": "deorro",
    "performers": [
     "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -115,12 +127,6 @@
    "key": "showtek",
    "performers": [
     "showtek"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -129,12 +135,6 @@
    "key": "krewella",
    "performers": [
     "krewella"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -143,26 +143,6 @@
    "key": "dada-life",
    "performers": [
     "dada-life"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
-   ]
-  },
-  {
-   "id": "world-club-dome-2014:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
-   "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -171,12 +151,14 @@
    "key": "martin-garrix",
    "performers": [
     "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
    ]
   },
   {
@@ -185,12 +167,6 @@
    "key": "dimitri-vegas-and-like-mike",
    "performers": [
     "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -199,12 +175,6 @@
    "key": "hardwell",
    "performers": [
     "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -213,12 +183,6 @@
    "key": "tiesto",
    "performers": [
     "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
    ]
   },
   {
@@ -227,38 +191,321 @@
    "key": "david-guetta",
    "performers": [
     "david-guetta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "world-club-dome-2014:mainstage"
-    }
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:grasp",
+   "name": "Grasp",
+   "key": "grasp",
+   "performers": [
+    "grasp"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:mannu",
+   "name": "Mannu",
+   "key": "mannu",
+   "performers": [
+    "mannu"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:gourski",
+   "name": "Gourski",
+   "key": "gourski",
+   "performers": [
+    "gourski"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:virtual-riot",
+   "name": "Virtual Riot",
+   "key": "virtual-riot",
+   "performers": [
+    "virtual-riot"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:modestep",
+   "name": "Modestep",
+   "key": "modestep",
+   "performers": [
+    "modestep"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:flux-pavillion",
+   "name": "Flux Pavillion",
+   "key": "flux-pavillion",
+   "performers": [
+    "flux-pavillion"
+   ]
+  },
+  {
+   "id": "world-club-dome-2014:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "world-club-dome-2014:d1:main-stage:1600:twoloud",
+   "artistId": "world-club-dome-2014:twoloud",
+   "day": 1,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2014:d1:main-stage:1700:danny-avila",
+   "artistId": "world-club-dome-2014:danny-avila",
+   "day": 1,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "world-club-dome-2014:d1:main-stage:1815:alesso",
+   "artistId": "world-club-dome-2014:alesso",
+   "day": 1,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "world-club-dome-2014:d1:main-stage:1945:steve-aoki",
+   "artistId": "world-club-dome-2014:steve-aoki",
+   "day": 1,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "world-club-dome-2014:d1:main-stage:2140:pet-shop-boys",
+   "artistId": "world-club-dome-2014:pet-shop-boys",
+   "day": 1,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "21:40",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2014:d1:neonsplash-music-tent:1600:tommy-belgrano",
+   "artistId": "world-club-dome-2014:tommy-belgrano",
+   "day": 1,
+   "stageId": "world-club-dome-2014:neonsplash-music-tent",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "world-club-dome-2014:d1:neonsplash-music-tent:1700:tujamo",
+   "artistId": "world-club-dome-2014:tujamo",
+   "day": 1,
+   "stageId": "world-club-dome-2014:neonsplash-music-tent",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "world-club-dome-2014:d1:neonsplash-music-tent:1800:jewelz-and-scott-sparks",
+   "artistId": "world-club-dome-2014:jewelz-and-scott-sparks",
+   "day": 1,
+   "stageId": "world-club-dome-2014:neonsplash-music-tent",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2014:d1:neonsplash-music-tent:1900:oliver-heldens",
+   "artistId": "world-club-dome-2014:oliver-heldens",
+   "day": 1,
+   "stageId": "world-club-dome-2014:neonsplash-music-tent",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2014:d1:neonsplash-music-tent:2030:tocadisco",
+   "artistId": "world-club-dome-2014:tocadisco",
+   "day": 1,
+   "stageId": "world-club-dome-2014:neonsplash-music-tent",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1100:deorro",
+   "artistId": "world-club-dome-2014:deorro",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1200:showtek",
+   "artistId": "world-club-dome-2014:showtek",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1315:krewella",
+   "artistId": "world-club-dome-2014:krewella",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1430:dada-life",
+   "artistId": "world-club-dome-2014:dada-life",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1530:martin-garrix",
+   "artistId": "world-club-dome-2014:martin-garrix",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1630:w-and-w",
+   "artistId": "world-club-dome-2014:w-and-w",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1730:dimitri-vegas-and-like-mike",
+   "artistId": "world-club-dome-2014:dimitri-vegas-and-like-mike",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1830:hardwell",
+   "artistId": "world-club-dome-2014:hardwell",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:1945:tiesto",
+   "artistId": "world-club-dome-2014:tiesto",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "world-club-dome-2014:d2:main-stage:2130:david-guetta",
+   "artistId": "world-club-dome-2014:david-guetta",
+   "day": 2,
+   "stageId": "world-club-dome-2014:main-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1100:grasp",
+   "artistId": "world-club-dome-2014:grasp",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "11:00",
+   "end": "12:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1230:mannu",
+   "artistId": "world-club-dome-2014:mannu",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "12:30",
+   "end": "14:00"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1400:gourski",
+   "artistId": "world-club-dome-2014:gourski",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1530:virtual-riot",
+   "artistId": "world-club-dome-2014:virtual-riot",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1630:modestep",
+   "artistId": "world-club-dome-2014:modestep",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1730:excision",
+   "artistId": "world-club-dome-2014:excision",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:1900:flux-pavillion",
+   "artistId": "world-club-dome-2014:flux-pavillion",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "world-club-dome-2014:d2:dubstep-floor-music-tent:2030:netsky",
+   "artistId": "world-club-dome-2014:netsky",
+   "day": 2,
+   "stageId": "world-club-dome-2014:dubstep-floor-music-tent",
+   "start": "20:30",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "stadtleben.de",
-   "url": "https://stadtleben.de/deutschland/news/2014/05/30/bigcitybeats-world-club-dome-timetable/",
-   "title": "BigCityBeats World Club Dome: Timetable",
-   "publisher": "Stadtleben",
-   "published": "2014-05-30",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "b52c9353640dd6d5d5b480810c26708f6294c8ea4758c34d9dd3922bfac12371",
-   "bytes": 1436
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/wcd2014/",
+   "title": "Big City Beats World Club Dome 2014 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2014-05-30",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "fa230de4d9c2d4bc01b297392f4ccef5dc3d36ef3681193a945c68cf29f0089e",
+   "bytes": 3514
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://stadtleben.de/deutschland/news/2014/05/30/bigcitybeats-world-club-dome-timetable/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "b52c9353640dd6d5d5b480810c26708f6294c8ea4758c34d9dd3922bfac12371"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/wcd2014/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "fa230de4d9c2d4bc01b297392f4ccef5dc3d36ef3681193a945c68cf29f0089e"
    }
   ]
  }

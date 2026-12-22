@@ -1,22 +1,25 @@
 {
   "id": "edc-las-vegas-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "music.mxdwn.com",
-    "url": "https://music.mxdwn.com/2011/06/13/news/electric-daisy-carnival-announces-las-vegas-2011-lineup/",
-    "title": "Electric Daisy Carnival Announces Las Vegas 2011 Lineup",
-    "publisher": "mxdwn Music",
-    "published": "2011-06-13",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-las-vegas-2011",
+    "title": "EDC Las Vegas 2011 Set Times & Lineup — June 24 - 26, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "5018707945b85f4fd9b53a31bdbb966cfbf1bcacc9b4cb4c44d0695813546479",
-    "bytes": 3091
+    "sha256": "a5282be1228a61f143b4dfcdd41af40ab00ac3fa8ae115ab4a0c1aae82d81565",
+    "bytes": 18742
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday, June 24",
+      "2": "Saturday, June 25",
+      "3": "Sunday, June 26"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +30,19 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The full lineup as announced two weeks before the first Las Vegas edition, printed without days; later changes are not shown, spellings are kept as printed, and Alesso is listed twice as the article prints it.",
+  "note": "140 sets on 6 stages (bassPOD, circuitGROUNDS, cosmicMEADOW, heinekenDOMES, kineticFIELD, neonGARDEN); per day {1: 43, 2: 48, 3: 49}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 120,
-    "inSourceText": true
+    "billings": 133,
+    "inSourceText": true,
+    "sets": 140
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "bassPOD",
+    "circuitGROUNDS",
+    "cosmicMEADOW",
+    "heinekenDOMES",
+    "kineticFIELD",
+    "neonGARDEN"
+  ],
   "dropped": []
 }

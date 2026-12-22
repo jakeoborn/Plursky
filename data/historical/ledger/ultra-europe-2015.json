@@ -1,25 +1,24 @@
 {
   "id": "ultra-europe-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "europske.noviny.sk",
-    "url": "https://europske.noviny.sk/2015/07/10/ultra-europe-1-den/",
-    "title": "Ultra Europe 2015 – prvý deň program",
-    "publisher": "Európske noviny",
-    "published": "2015-07-10",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-europe-2015",
+    "title": "Ultra Europe 2015 Set Times & Lineup — July 10 - 12, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "745a573b9fe0e887708be1724e8c13a929e89f1e90a9f545887b9c8aba54c46f",
-    "bytes": 4787
+    "sha256": "c21774948461c255b071c25a165b8b6e73c3e66581d4e2b7a7a0b9927902dffc",
+    "bytes": 12388
   },
   "printed": {
     "days": {
-      "1": "Piatok 10.7.2015",
-      "2": "Sobota 11.7.2015",
-      "3": "Nedeľa 12.7.2015"
+      "1": "Friday, July 10",
+      "2": "Saturday, July 11",
+      "3": "Sunday, July 12"
     }
   },
   "datesFrom": {
@@ -31,15 +30,16 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Ultra_Europe&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-04T05:14:42Z rev 1383691201"
   },
-  "note": "A Slovak news site's day-by-day programme by stage, published each festival morning in three articles (this one for Friday; Saturday's and Sunday's, of 11 and 12 July, are saved with it); set times are not used and a contest-winner slot without a name is left out.",
+  "note": "92 sets on 4 stages (Main Stage, Megastructure, Resistance, UMF Radio Stage); per day {1: 30, 2: 28, 3: 34}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
   "verified": {
     "billings": 91,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 92
   },
   "stageOrder": [
     "Main Stage",
-    "Megastructure Stage",
-    "Resistance Stage",
+    "Megastructure",
+    "Resistance",
     "UMF Radio Stage"
   ],
   "dropped": []

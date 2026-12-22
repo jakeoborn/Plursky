@@ -1,23 +1,32 @@
 {
   "id": "sunset-on-the-river-2014",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "thatdrop.com",
-    "url": "https://thatdrop.com/sunset-music-festival-announces-daily-schedules/",
-    "title": "Sunset Music Festival Announces Daily Schedules",
-    "publisher": "ThatDrop",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/smf2014/",
+    "title": "Sunset Music Festival 2014 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2014-05-20",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ebd499c784b367089374967267c5bdafa1c02d367eecc9b502e1bdbc082e74be",
-    "bytes": 1144
+    "sha256": "7388e35d6d8bd0108949ca36cff62135b6d05f1559b55d55ab6e25006b19e559",
+    "bytes": 4209
   },
   "printed": {
-    "days": {
-      "1": "Saturday, May 24",
-      "2": "Sunday, May 25"
+    "title": "Sunset Music Festival 2014",
+    "days": [
+      "Saturday 24th May",
+      "Sunday 25th May"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "3138d3602ddcadecd824f59d4619cdcb70ff2155a0d75381e4367388d3efc4f7",
+      "sets": 59,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -29,11 +38,16 @@
     "evidence": "https://www.edmtunes.com/2014/05/29/sunset-music-festival/",
     "published": "2014-05-29"
   },
-  "note": "A music news site's post of the festival's daily lineup; no publication date. Each day's acts are printed as one run-on line and were split by hand. Names are kept as printed, including Benny Bennassi; Paul van Dyk is billed as the special trance headliner.",
+  "note": "59 sets on 3 stages.",
   "verified": {
-    "billings": 47,
-    "inSourceText": true
+    "billings": 59,
+    "inSourceText": true,
+    "sets": 59
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Sunset Stage",
+    "Sunrise Stage",
+    "Sunshine Stage"
+  ],
   "dropped": []
 }

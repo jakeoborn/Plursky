@@ -1,24 +1,32 @@
 {
   "id": "decadence-arizona-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "melophilemedia.com",
-    "url": "https://www.melophilemedia.com/guides/decadenceaz-guide",
-    "title": "Decadence Arizona 2023: What You Need to Know",
-    "publisher": "Melophile Media",
-    "published": "2023-12-24",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "9e01de2e8d5976d899e3314d2d93f9079d64a14ded00f8d404ae9bc9ccb1dc14",
-    "bytes": 1687
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/deca2023/",
+    "title": "Decadence Arizona 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-12-22",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "0f8c39be974b5147b788faa376e625b17d2e000c9119b6158269d6134f1da82a",
+    "bytes": 3858
   },
   "printed": {
-    "days": {
-      "1": "SATURDAY, DECEMBER 30",
-      "2": "SUNDAY, DECEMBER 31"
+    "title": "Decadence Arizona 2023",
+    "days": [
+      "30/12/23",
+      "31/12/23"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "2024db018935786b6737b7d500d3ba30900589338922c42e304d3757093a2b30",
+      "sets": 54,
+      "pageOffset": -25200
     }
   },
   "datesFrom": {
@@ -30,11 +38,17 @@
     "evidence": "https://www.azcentral.com/story/entertainment/music/2024/12/15/decadence-arizona-2024-decade-of-decadence/76831701007/",
     "published": "2024-12-15"
   },
-  "note": "The announced lineup by day (28 acts) in a festival guide published 24 December 2023; the local-support stages are not listed. Names as the guide prints them, including 'SaidThe Sky' and 'SUbtronics'.",
+  "note": "54 sets on 4 stages.",
   "verified": {
-    "billings": 28,
-    "inSourceText": true
+    "billings": 54,
+    "inSourceText": true,
+    "sets": 54
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Grand Palace",
+    "Royal Ballroom",
+    "The Playground",
+    "The Bazaar"
+  ],
   "dropped": []
 }

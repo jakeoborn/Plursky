@@ -5,7 +5,7 @@
  "year": 2011,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,227 +13,43 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "name": "Caterpillar's Garden"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:cheshire-woods",
+   "name": "Cheshire Woods"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:chess-village",
+   "name": "Chess Village"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "name": "Mad Hatter's Castle"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:queen-s-domain",
+   "name": "Queen's Domain"
+  }
+ ],
  "artists": [
   {
-   "id": "beyond-wonderland-socal-2011:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
+   "id": "beyond-wonderland-socal-2011:scooba",
+   "name": "Scooba",
+   "key": "scooba",
    "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "scooba"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:dirty-south",
-   "name": "Dirty South",
-   "key": "dirty-south",
+   "id": "beyond-wonderland-socal-2011:dj-fury",
+   "name": "DJ Fury",
+   "key": "dj-fury",
    "performers": [
-    "dirty-south"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:calvin-harris",
-   "name": "Calvin Harris",
-   "key": "calvin-harris",
-   "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:funkagenda",
-   "name": "Funkagenda",
-   "key": "funkagenda",
-   "performers": [
-    "funkagenda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:sunnery-james-and-ryan-marciano",
-   "name": "Sunnery James & Ryan Marciano",
-   "key": "sunnery-james-and-ryan-marciano",
-   "performers": [
-    "sunnery-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:infected-mushroom",
-   "name": "Infected Mushroom",
-   "key": "infected-mushroom",
-   "performers": [
-    "infected-mushroom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
-   "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:christopher-lawrence",
-   "name": "Christopher Lawrence",
-   "key": "christopher-lawrence",
-   "performers": [
-    "christopher-lawrence"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:judge-jules",
-   "name": "Judge Jules",
-   "key": "judge-jules",
-   "performers": [
-    "judge-jules"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:simon-patterson",
-   "name": "Simon Patterson",
-   "key": "simon-patterson",
-   "performers": [
-    "simon-patterson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:andy-moor",
-   "name": "Andy Moor",
-   "key": "andy-moor",
-   "performers": [
-    "andy-moor"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:showtek",
-   "name": "Showtek",
-   "key": "showtek",
-   "performers": [
-    "showtek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:noisia",
-   "name": "Noisia",
-   "key": "noisia",
-   "performers": [
-    "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:datsik",
-   "name": "Datsik",
-   "key": "datsik",
-   "performers": [
-    "datsik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:dirtyphonics",
-   "name": "Dirtyphonics",
-   "key": "dirtyphonics",
-   "performers": [
-    "dirtyphonics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:netsky",
-   "name": "Netsky",
-   "key": "netsky",
-   "performers": [
-    "netsky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:jakwob",
-   "name": "Jakwob",
-   "key": "jakwob",
-   "performers": [
-    "jakwob"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dj-fury"
    ]
   },
   {
@@ -242,193 +58,71 @@
    "key": "kastle",
    "performers": [
     "kastle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
+   "id": "beyond-wonderland-socal-2011:jakwob",
+   "name": "Jakwob",
+   "key": "jakwob",
    "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jakwob"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
+   "id": "beyond-wonderland-socal-2011:dj-fresh",
+   "name": "DJ Fresh",
+   "key": "dj-fresh",
    "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dj-fresh"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
+   "id": "beyond-wonderland-socal-2011:netsky",
+   "name": "Netsky",
+   "key": "netsky",
    "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "netsky"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:paco-osuna",
-   "name": "Paco Osuna",
-   "key": "paco-osuna",
+   "id": "beyond-wonderland-socal-2011:dirtyphonics-live",
+   "name": "Dirtyphonics (Live)",
+   "key": "dirtyphonics-live",
    "performers": [
-    "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dirtyphonics-live"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
+   "id": "beyond-wonderland-socal-2011:noisia",
+   "name": "Noisia",
+   "key": "noisia",
    "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "noisia"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:droog",
-   "name": "Droog",
-   "key": "droog",
+   "id": "beyond-wonderland-socal-2011:datsik",
+   "name": "Datsik",
+   "key": "datsik",
    "performers": [
-    "droog"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "datsik"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:raiz",
-   "name": "Raiz",
-   "key": "raiz",
+   "id": "beyond-wonderland-socal-2011:joker-b2b-mc-nomad",
+   "name": "Joker B2B MC Nomad",
+   "key": "joker-b2b-mc-nomad",
    "performers": [
-    "raiz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "joker",
+    "mc-nomad"
    ]
   },
   {
-   "id": "beyond-wonderland-socal-2011:acid-circus",
-   "name": "Acid Circus",
-   "key": "acid-circus",
+   "id": "beyond-wonderland-socal-2011:savoy",
+   "name": "Savoy",
+   "key": "savoy",
    "performers": [
-    "acid-circus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:android-cartel",
-   "name": "Android Cartel",
-   "key": "android-cartel",
-   "performers": [
-    "android-cartel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:bad-boy-bill",
-   "name": "Bad Boy Bill",
-   "key": "bad-boy-bill",
-   "performers": [
-    "bad-boy-bill"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:congorock",
-   "name": "Congorock",
-   "key": "congorock",
-   "performers": [
-    "congorock"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:donald-glaude",
-   "name": "Donald Glaude",
-   "key": "donald-glaude",
-   "performers": [
-    "donald-glaude"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:kill-the-noise",
-   "name": "Kill The Noise",
-   "key": "kill-the-noise",
-   "performers": [
-    "kill-the-noise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "beyond-wonderland-socal-2011:porter-robinson",
-   "name": "Porter Robinson",
-   "key": "porter-robinson",
-   "performers": [
-    "porter-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "savoy"
    ]
   },
   {
@@ -437,37 +131,608 @@
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:kill-the-noise",
+   "name": "KILL THE NOISE",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:donald-glaude",
+   "name": "Donald Glaude",
+   "key": "donald-glaude",
+   "performers": [
+    "donald-glaude"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:congorock",
+   "name": "Congorock",
+   "key": "congorock",
+   "performers": [
+    "congorock"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:bad-boy-bill",
+   "name": "Bad Boy Bill",
+   "key": "bad-boy-bill",
+   "performers": [
+    "bad-boy-bill"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:android-cartel",
+   "name": "Android Cartel",
+   "key": "android-cartel",
+   "performers": [
+    "android-cartel"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:acid-circus",
+   "name": "Acid Circus",
+   "key": "acid-circus",
+   "performers": [
+    "acid-circus"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:droog",
+   "name": "Droog",
+   "key": "droog",
+   "performers": [
+    "droog"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:m-a-n-d-y",
+   "name": "M.A.N.D.Y.",
+   "key": "m-a-n-d-y",
+   "performers": [
+    "m-a-n-d-y"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:space-rockerz",
+   "name": "Space Rockerz",
+   "key": "space-rockerz",
+   "performers": [
+    "space-rockerz"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:andy-moor",
+   "name": "Andy Moor",
+   "key": "andy-moor",
+   "performers": [
+    "andy-moor"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:judge-jules",
+   "name": "Judge Jules",
+   "key": "judge-jules",
+   "performers": [
+    "judge-jules"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:christopher-lawrence",
+   "name": "Christopher Lawrence",
+   "key": "christopher-lawrence",
+   "performers": [
+    "christopher-lawrence"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:showtek",
+   "name": "Showtek",
+   "key": "showtek",
+   "performers": [
+    "showtek"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:peacetreaty",
+   "name": "PeaceTreaty",
+   "key": "peacetreaty",
+   "performers": [
+    "peacetreaty"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:adrian-lux",
+   "name": "Adrian Lux",
+   "key": "adrian-lux",
+   "performers": [
+    "adrian-lux"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
+   "performers": [
+    "sunnery-james-and-ryan-marciano"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:manufactured-superstars",
+   "name": "Manufactured Superstars",
+   "key": "manufactured-superstars",
+   "performers": [
+    "manufactured-superstars"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:funkagenda",
+   "name": "Funkagenda",
+   "key": "funkagenda",
+   "performers": [
+    "funkagenda"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:dirty-south",
+   "name": "Dirty South",
+   "key": "dirty-south",
+   "performers": [
+    "dirty-south"
+   ]
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1500:scooba",
+   "artistId": "beyond-wonderland-socal-2011:scooba",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "15:00",
+   "end": "16:10"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1610:dj-fury",
+   "artistId": "beyond-wonderland-socal-2011:dj-fury",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "16:10",
+   "end": "17:20"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1720:kastle",
+   "artistId": "beyond-wonderland-socal-2011:kastle",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1820:jakwob",
+   "artistId": "beyond-wonderland-socal-2011:jakwob",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:1920:dj-fresh",
+   "artistId": "beyond-wonderland-socal-2011:dj-fresh",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:2020:netsky",
+   "artistId": "beyond-wonderland-socal-2011:netsky",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:2125:dirtyphonics-live",
+   "artistId": "beyond-wonderland-socal-2011:dirtyphonics-live",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "21:25",
+   "end": "22:55"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:2300:noisia",
+   "artistId": "beyond-wonderland-socal-2011:noisia",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:0000:datsik",
+   "artistId": "beyond-wonderland-socal-2011:datsik",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:caterpillar-s-garden:0100:joker-b2b-mc-nomad",
+   "artistId": "beyond-wonderland-socal-2011:joker-b2b-mc-nomad",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:caterpillar-s-garden",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:1515:savoy",
+   "artistId": "beyond-wonderland-socal-2011:savoy",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:1615:zedd",
+   "artistId": "beyond-wonderland-socal-2011:zedd",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:1730:porter-robinson",
+   "artistId": "beyond-wonderland-socal-2011:porter-robinson",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:1845:kill-the-noise",
+   "artistId": "beyond-wonderland-socal-2011:kill-the-noise",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:2000:donald-glaude",
+   "artistId": "beyond-wonderland-socal-2011:donald-glaude",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:2115:congorock",
+   "artistId": "beyond-wonderland-socal-2011:congorock",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:cheshire-woods:2230:bad-boy-bill",
+   "artistId": "beyond-wonderland-socal-2011:bad-boy-bill",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:cheshire-woods",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:1500:android-cartel",
+   "artistId": "beyond-wonderland-socal-2011:android-cartel",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:1615:acid-circus",
+   "artistId": "beyond-wonderland-socal-2011:acid-circus",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:1715:droog",
+   "artistId": "beyond-wonderland-socal-2011:droog",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:1815:jamie-jones",
+   "artistId": "beyond-wonderland-socal-2011:jamie-jones",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:1930:m-a-n-d-y",
+   "artistId": "beyond-wonderland-socal-2011:m-a-n-d-y",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:2045:paco-osuna",
+   "artistId": "beyond-wonderland-socal-2011:paco-osuna",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:2200:marco-carola",
+   "artistId": "beyond-wonderland-socal-2011:marco-carola",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:2315:loco-dice",
+   "artistId": "beyond-wonderland-socal-2011:loco-dice",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:chess-village:0030:richie-hawtin",
+   "artistId": "beyond-wonderland-socal-2011:richie-hawtin",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:chess-village",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:1500:space-rockerz",
+   "artistId": "beyond-wonderland-socal-2011:space-rockerz",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:1700:andy-moor",
+   "artistId": "beyond-wonderland-socal-2011:andy-moor",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:1815:simon-patterson",
+   "artistId": "beyond-wonderland-socal-2011:simon-patterson",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:1930:judge-jules",
+   "artistId": "beyond-wonderland-socal-2011:judge-jules",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:2045:christopher-lawrence",
+   "artistId": "beyond-wonderland-socal-2011:christopher-lawrence",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:2200:cosmic-gate",
+   "artistId": "beyond-wonderland-socal-2011:cosmic-gate",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:2330:infected-mushroom",
+   "artistId": "beyond-wonderland-socal-2011:infected-mushroom",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:0045:showtek",
+   "artistId": "beyond-wonderland-socal-2011:showtek",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:mad-hatter-s-castle",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:1500:peacetreaty",
+   "artistId": "beyond-wonderland-socal-2011:peacetreaty",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "15:00",
+   "end": "16:45"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:1645:adrian-lux",
+   "artistId": "beyond-wonderland-socal-2011:adrian-lux",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:1745:sunnery-james-and-ryan-marciano",
+   "artistId": "beyond-wonderland-socal-2011:sunnery-james-and-ryan-marciano",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:1900:manufactured-superstars",
+   "artistId": "beyond-wonderland-socal-2011:manufactured-superstars",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:2015:calvin-harris",
+   "artistId": "beyond-wonderland-socal-2011:calvin-harris",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:2130:funkagenda",
+   "artistId": "beyond-wonderland-socal-2011:funkagenda",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:2300:dirty-south",
+   "artistId": "beyond-wonderland-socal-2011:dirty-south",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "beyond-wonderland-socal-2011:d1:queen-s-domain:0030:kaskade",
+   "artistId": "beyond-wonderland-socal-2011:kaskade",
+   "day": 1,
+   "stageId": "beyond-wonderland-socal-2011:queen-s-domain",
+   "start": "00:30",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "ra.co",
-   "url": "https://ra.co/news/13678",
-   "title": "Richie Hawtin goes Beyond Wonderland",
-   "publisher": "Resident Advisor",
-   "published": "2011-03-03",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "c74a47e79da7181c726c5cd78dad2b36164e3c38e11acacc1b79e59e5595bc5e",
-   "bytes": 1973
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2011",
+   "title": "Beyond Wonderland SoCal 2011 Set Times & Lineup — March 19, 2011 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "5328a0d6b2a2359682eaa9f5614e637b67cd058319193499a895678d4df48d7b",
+   "bytes": 13192
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://ra.co/news/13678",
-    "fetchedAt": "2026-12-03",
-    "sha256": "c74a47e79da7181c726c5cd78dad2b36164e3c38e11acacc1b79e59e5595bc5e"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2011",
+    "fetchedAt": "2026-12-16",
+    "sha256": "5328a0d6b2a2359682eaa9f5614e637b67cd058319193499a895678d4df48d7b"
    }
   ]
  }

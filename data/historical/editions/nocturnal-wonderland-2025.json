@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,96 +20,41 @@
  ],
  "stages": [
   {
-   "id": "nocturnal-wonderland-2025:mystic-wild",
-   "name": "Mystic Wild"
+   "id": "nocturnal-wonderland-2025:aurora-plains",
+   "name": "Aurora Plains"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:boombox-art-car",
+   "name": "Boombox Art Car"
   },
   {
    "id": "nocturnal-wonderland-2025:dawn-mountain",
    "name": "Dawn Mountain"
   },
   {
-   "id": "nocturnal-wonderland-2025:aurora-plains",
-   "name": "Aurora Plains"
+   "id": "nocturnal-wonderland-2025:mystic-wild",
+   "name": "Mystic Wild"
   },
   {
    "id": "nocturnal-wonderland-2025:rave-cave",
    "name": "Rave Cave"
-  },
-  {
-   "id": "nocturnal-wonderland-2025:beatbox-boombox-art-car",
-   "name": "Beatbox Boombox Art Car"
   }
  ],
  "artists": [
   {
-   "id": "nocturnal-wonderland-2025:33-below",
-   "name": "33 Below",
-   "key": "33-below",
+   "id": "nocturnal-wonderland-2025:leisan",
+   "name": "Leisan",
+   "key": "leisan",
    "performers": [
-    "33-below"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
+    "leisan"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:ivy",
-   "name": "[IVY]",
-   "key": "ivy",
+   "id": "nocturnal-wonderland-2025:shaded",
+   "name": "Shaded",
+   "key": "shaded",
    "performers": [
-    "ivy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:ac-slater-b2b-tchami",
-   "name": "AC Slater B2B Tchami",
-   "key": "ac-slater-b2b-tchami",
-   "performers": [
-    "ac-slater",
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:ahee",
-   "name": "AHEE",
-   "key": "ahee",
-   "performers": [
-    "ahee"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:airglo",
-   "name": "Airglo",
-   "key": "airglo",
-   "performers": [
-    "airglo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
+    "shaded"
    ]
   },
   {
@@ -118,547 +63,6 @@
    "key": "anabel-englund",
    "performers": [
     "anabel-englund"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:andrew-lux",
-   "name": "Andrew Lux",
-   "key": "andrew-lux",
-   "performers": [
-    "andrew-lux"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:apashe",
-   "name": "Apashe",
-   "key": "apashe",
-   "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:archie-hamilton",
-   "name": "Archie Hamilton",
-   "key": "archie-hamilton",
-   "performers": [
-    "archie-hamilton"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:armnhmr",
-   "name": "ARMNHMR",
-   "key": "armnhmr",
-   "performers": [
-    "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:axwell",
-   "name": "Axwell",
-   "key": "axwell",
-   "performers": [
-    "axwell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:benny-benassi-sunset-set",
-   "name": "Benny Benassi (Sunset Set)",
-   "key": "benny-benassi-sunset-set",
-   "performers": [
-    "benny-benassi-sunset-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:biscits",
-   "name": "Biscits",
-   "key": "biscits",
-   "performers": [
-    "biscits"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:blake-webber",
-   "name": "Blake Webber",
-   "key": "blake-webber",
-   "performers": [
-    "blake-webber"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:blanke",
-   "name": "Blanke",
-   "key": "blanke",
-   "performers": [
-    "blanke"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:bolo",
-   "name": "BOLO",
-   "key": "bolo",
-   "performers": [
-    "bolo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:brandon-elliot",
-   "name": "Brandon Elliot",
-   "key": "brandon-elliot",
-   "performers": [
-    "brandon-elliot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:candl",
-   "name": "Candl",
-   "key": "candl",
-   "performers": [
-    "candl"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:codeko",
-   "name": "Codeko",
-   "key": "codeko",
-   "performers": [
-    "codeko"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:coolhandluke",
-   "name": "CoolHandLuke",
-   "key": "coolhandluke",
-   "performers": [
-    "coolhandluke"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:cyclops-b2b-calcium",
-   "name": "Cyclops B2B Calcium",
-   "key": "cyclops-b2b-calcium",
-   "performers": [
-    "cyclops",
-    "calcium"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:danny-avila",
-   "name": "Danny Avila",
-   "key": "danny-avila",
-   "performers": [
-    "danny-avila"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:delta-heavy",
-   "name": "Delta Heavy",
-   "key": "delta-heavy",
-   "performers": [
-    "delta-heavy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:dennis-ferrer",
-   "name": "Dennis Ferrer",
-   "key": "dennis-ferrer",
-   "performers": [
-    "dennis-ferrer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:dieselboy",
-   "name": "Dieselboy",
-   "key": "dieselboy",
-   "performers": [
-    "dieselboy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:dj-mandy",
-   "name": "DJ Mandy",
-   "key": "dj-mandy",
-   "performers": [
-    "dj-mandy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:dj-susan-b2b-kaleena-zanders",
-   "name": "DJ Susan B2B Kaleena Zanders",
-   "key": "dj-susan-b2b-kaleena-zanders",
-   "performers": [
-    "dj-susan",
-    "kaleena-zanders"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:donald-glaude",
-   "name": "Donald Glaude",
-   "key": "donald-glaude",
-   "performers": [
-    "donald-glaude"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:dr-apollo",
-   "name": "Dr. Apollo",
-   "key": "dr-apollo",
-   "performers": [
-    "dr-apollo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:eric-prydz",
-   "name": "Eric Prydz",
-   "key": "eric-prydz",
-   "performers": [
-    "eric-prydz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:falko",
-   "name": "Falko",
-   "key": "falko",
-   "performers": [
-    "falko"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:fester",
-   "name": "Fester",
-   "key": "fester",
-   "performers": [
-    "fester"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:grabbitz",
-   "name": "Grabbitz",
-   "key": "grabbitz",
-   "performers": [
-    "grabbitz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:harvard-bass",
-   "name": "Harvard Bass",
-   "key": "harvard-bass",
-   "performers": [
-    "harvard-bass"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:hol",
-   "name": "HOL!",
-   "key": "hol",
-   "performers": [
-    "hol"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:infected-mushroom",
-   "name": "Infected Mushroom",
-   "key": "infected-mushroom",
-   "performers": [
-    "infected-mushroom"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:ion-us",
-   "name": "ION (US)",
-   "key": "ion-us",
-   "performers": [
-    "ion-us"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:jesse-brooks",
-   "name": "Jesse Brooks",
-   "key": "jesse-brooks",
-   "performers": [
-    "jesse-brooks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:jessica-audiffred-b2b-riot-ten",
-   "name": "Jessica Audiffred B2B Riot Ten",
-   "key": "jessica-audiffred-b2b-riot-ten",
-   "performers": [
-    "jessica-audiffred",
-    "riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:johnjose",
-   "name": "JOHNJOSÉ",
-   "key": "johnjose",
-   "performers": [
-    "johnjose"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:justin-hawkes",
-   "name": "Justin Hawkes",
-   "key": "justin-hawkes",
-   "performers": [
-    "justin-hawkes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:kai-wachi",
-   "name": "Kai Wachi",
-   "key": "kai-wachi",
-   "performers": [
-    "kai-wachi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:kurei",
-   "name": "Kurei",
-   "key": "kurei",
-   "performers": [
-    "kurei"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
    ]
   },
   {
@@ -667,82 +71,14 @@
    "key": "ky-william",
    "performers": [
     "ky-william"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:kyle-watson",
-   "name": "Kyle Watson",
-   "key": "kyle-watson",
+   "id": "nocturnal-wonderland-2025:archie-hamilton",
+   "name": "Archie Hamilton",
+   "key": "archie-hamilton",
    "performers": [
-    "kyle-watson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:lavern",
-   "name": "Lavern",
-   "key": "lavern",
-   "performers": [
-    "lavern"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:leisan",
-   "name": "Leisan",
-   "key": "leisan",
-   "performers": [
-    "leisan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:lenny-v",
-   "name": "Lenny V",
-   "key": "lenny-v",
-   "performers": [
-    "lenny-v"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
+    "archie-hamilton"
    ]
   },
   {
@@ -751,54 +87,70 @@
    "key": "lf-system",
    "performers": [
     "lf-system"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
+   "id": "nocturnal-wonderland-2025:dennis-ferrer",
+   "name": "Dennis Ferrer",
+   "key": "dennis-ferrer",
    "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
+    "dennis-ferrer"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:ludz",
-   "name": "Ludz",
-   "key": "ludz",
+   "id": "nocturnal-wonderland-2025:skream",
+   "name": "Skream",
+   "key": "skream",
    "performers": [
-    "ludz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
+    "skream"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:malixe",
-   "name": "Malixe",
-   "key": "malixe",
+   "id": "nocturnal-wonderland-2025:mk",
+   "name": "MK",
+   "key": "mk",
    "performers": [
-    "malixe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
+    "mk"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:cool-hand-luke",
+   "name": "Cool Hand Luke",
+   "key": "cool-hand-luke",
+   "performers": [
+    "cool-hand-luke"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:jesse-brooks",
+   "name": "Jesse Brooks",
+   "key": "jesse-brooks",
+   "performers": [
+    "jesse-brooks"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:fester",
+   "name": "fester",
+   "key": "fester",
+   "performers": [
+    "fester"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:lenny-v",
+   "name": "Lenny V",
+   "key": "lenny-v",
+   "performers": [
+    "lenny-v"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:donald-glaude",
+   "name": "Donald Glaude",
+   "key": "donald-glaude",
+   "performers": [
+    "donald-glaude"
    ]
   },
   {
@@ -807,12 +159,14 @@
    "key": "mark-lewis",
    "performers": [
     "mark-lewis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:kurei",
+   "name": "Kurei",
+   "key": "kurei",
+   "performers": [
+    "kurei"
    ]
   },
   {
@@ -822,54 +176,72 @@
    "performers": [
     "metrik",
     "grafix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:mk",
-   "name": "MK",
-   "key": "mk",
+   "id": "nocturnal-wonderland-2025:grabbitz",
+   "name": "Grabbitz",
+   "key": "grabbitz",
    "performers": [
-    "mk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
+    "grabbitz"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:nar",
-   "name": "NAR",
-   "key": "nar",
+   "id": "nocturnal-wonderland-2025:cyclops-b2b-calcium",
+   "name": "Cyclops B2B Calcium",
+   "key": "cyclops-b2b-calcium",
    "performers": [
-    "nar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
+    "cyclops",
+    "calcium"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:neon-black",
-   "name": "Neon Black",
-   "key": "neon-black",
+   "id": "nocturnal-wonderland-2025:delta-heavy",
+   "name": "Delta Heavy",
+   "key": "delta-heavy",
    "performers": [
-    "neon-black"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
+    "delta-heavy"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:hol",
+   "name": "HOL!",
+   "key": "hol",
+   "performers": [
+    "hol"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:jessica-audiffred-b2b-riot-ten",
+   "name": "Jessica Audiffred B2B Riot Ten",
+   "key": "jessica-audiffred-b2b-riot-ten",
+   "performers": [
+    "jessica-audiffred",
+    "riot-ten"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
+   "performers": [
+    "liquid-stranger"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:wooli",
+   "name": "Wooli",
+   "key": "wooli",
+   "performers": [
+    "wooli"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:bolo-the-dj",
+   "name": "Bolo the DJ",
+   "key": "bolo-the-dj",
+   "performers": [
+    "bolo-the-dj"
    ]
   },
   {
@@ -878,12 +250,184 @@
    "key": "nostalgix",
    "performers": [
     "nostalgix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
+   "performers": [
+    "danny-avila"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:waxtroda",
+   "name": "Waxtroda",
+   "key": "waxtroda",
+   "performers": [
+    "waxtroda"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:axwell",
+   "name": "Axwell",
+   "key": "axwell",
+   "performers": [
+    "axwell"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:trice-be",
+   "name": "Trice Be",
+   "key": "trice-be",
+   "performers": [
+    "trice-be"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:neon-black",
+   "name": "Neon Black",
+   "key": "neon-black",
+   "performers": [
+    "neon-black"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:johnjose",
+   "name": "Johnjosé",
+   "key": "johnjose",
+   "performers": [
+    "johnjose"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:candl",
+   "name": "Candl",
+   "key": "candl",
+   "performers": [
+    "candl"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:brandon-elliott",
+   "name": "Brandon Elliott",
+   "key": "brandon-elliott",
+   "performers": [
+    "brandon-elliott"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ruff-hauser",
+   "name": "Ruff Hauser",
+   "key": "ruff-hauser",
+   "performers": [
+    "ruff-hauser"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:dr-apollo",
+   "name": "Dr. Apollo",
+   "key": "dr-apollo",
+   "performers": [
+    "dr-apollo"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:justin-hawkes",
+   "name": "Justin Hawkes",
+   "key": "justin-hawkes",
+   "performers": [
+    "justin-hawkes"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:andrew-lux",
+   "name": "Andrew Lux",
+   "key": "andrew-lux",
+   "performers": [
+    "andrew-lux"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:33-below",
+   "name": "33 Below",
+   "key": "33-below",
+   "performers": [
+    "33-below"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:dj-susan-b2b-kaleena-zanders",
+   "name": "DJ Susan B2B Kaleena Zanders",
+   "key": "dj-susan-b2b-kaleena-zanders",
+   "performers": [
+    "dj-susan",
+    "kaleena-zanders"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:tom-and-collins",
+   "name": "Tom & Collins",
+   "key": "tom-and-collins",
+   "performers": [
+    "tom-and-collins"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
+   "performers": [
+    "kyle-watson"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:biscits",
+   "name": "Biscits",
+   "key": "biscits",
+   "performers": [
+    "biscits"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:san-pacho",
+   "name": "San Pacho",
+   "key": "san-pacho",
+   "performers": [
+    "san-pacho"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ac-slater-b2b-tchami",
+   "name": "AC Slater B2B Tchami",
+   "key": "ac-slater-b2b-tchami",
+   "performers": [
+    "ac-slater",
+    "tchami"
    ]
   },
   {
@@ -892,40 +436,14 @@
    "key": "not-not",
    "performers": [
     "not-not"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:oddkidout",
-   "name": "OddKidOut",
-   "key": "oddkidout",
+   "id": "nocturnal-wonderland-2025:malixe",
+   "name": "Malixe",
+   "key": "malixe",
    "performers": [
-    "oddkidout"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
+    "malixe"
    ]
   },
   {
@@ -934,12 +452,199 @@
    "key": "qlank",
    "performers": [
     "qlank"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:beatbox-boombox-art-car"
-    }
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:codeko",
+   "name": "Codeko",
+   "key": "codeko",
+   "performers": [
+    "codeko"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:oddkidout",
+   "name": "OddKidOut",
+   "key": "oddkidout",
+   "performers": [
+    "oddkidout"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:blake-webber",
+   "name": "Blake Webber",
+   "key": "blake-webber",
+   "performers": [
+    "blake-webber"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ion",
+   "name": "ION",
+   "key": "ion",
+   "performers": [
+    "ion"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ivy",
+   "name": "[IVY]",
+   "key": "ivy",
+   "performers": [
+    "ivy"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ahee",
+   "name": "Ahee",
+   "key": "ahee",
+   "performers": [
+    "ahee"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ydg",
+   "name": "YDG",
+   "key": "ydg",
+   "performers": [
+    "ydg"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:wilkinson-sunset-set",
+   "name": "Wilkinson (Sunset Set)",
+   "key": "wilkinson-sunset-set",
+   "performers": [
+    "wilkinson-sunset-set"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:apashe",
+   "name": "Apashe",
+   "key": "apashe",
+   "performers": [
+    "apashe"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:harvard-bass",
+   "name": "Harvard Bass",
+   "key": "harvard-bass",
+   "performers": [
+    "harvard-bass"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:dj-mandy",
+   "name": "DJ Mandy",
+   "key": "dj-mandy",
+   "performers": [
+    "dj-mandy"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:lavern",
+   "name": "Lavern",
+   "key": "lavern",
+   "performers": [
+    "lavern"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:blanke",
+   "name": "Blanke",
+   "key": "blanke",
+   "performers": [
+    "blanke"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:benny-benassi-sunset-set",
+   "name": "Benny Benassi (Sunset Set)",
+   "key": "benny-benassi-sunset-set",
+   "performers": [
+    "benny-benassi-sunset-set"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:nar",
+   "name": "NAR",
+   "key": "nar",
+   "performers": [
+    "nar"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:ludz",
+   "name": "Ludz",
+   "key": "ludz",
+   "performers": [
+    "ludz"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2025:the-connect-b2b-skonka",
+   "name": "The Connect B2B Skonka",
+   "key": "the-connect-b2b-skonka",
+   "performers": [
+    "the-connect",
+    "skonka"
    ]
   },
   {
@@ -949,68 +654,6 @@
    "performers": [
     "roy-wilkins",
     "el-monk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:ruff-hauser",
-   "name": "Ruff Hauser",
-   "key": "ruff-hauser",
-   "performers": [
-    "ruff-hauser"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:san-pacho",
-   "name": "San Pacho",
-   "key": "san-pacho",
-   "performers": [
-    "san-pacho"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
-   "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:shaded",
-   "name": "Shaded",
-   "key": "shaded",
-   "performers": [
-    "shaded"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
    ]
   },
   {
@@ -1019,167 +662,680 @@
    "key": "skanka",
    "performers": [
     "skanka"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:skream",
-   "name": "Skream",
-   "key": "skream",
+   "id": "nocturnal-wonderland-2025:airglo",
+   "name": "Airglo",
+   "key": "airglo",
    "performers": [
-    "skream"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
+    "airglo"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2025:sullivan-king",
-   "name": "Sullivan King",
-   "key": "sullivan-king",
+   "id": "nocturnal-wonderland-2025:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
    "performers": [
-    "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:theconnect-b2b-skonka",
-   "name": "TheConnect B2B Skonka",
-   "key": "theconnect-b2b-skonka",
-   "performers": [
-    "theconnect",
-    "skonka"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:tom-and-collins",
-   "name": "Tom & Collins",
-   "key": "tom-and-collins",
-   "performers": [
-    "tom-and-collins"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:aurora-plains"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:trice",
-   "name": "Trice",
-   "key": "trice",
-   "performers": [
-    "trice"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:rave-cave"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:waxtroda-matroda-b2b-wax-motif",
-   "name": "Waxtroda (Matroda B2B Wax Motif)",
-   "key": "waxtroda-matroda-b2b-wax-motif",
-   "performers": [
-    "waxtroda-matroda",
-    "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:wilkinson-sunset-set",
-   "name": "Wilkinson (Sunset Set)",
-   "key": "wilkinson-sunset-set",
-   "performers": [
-    "wilkinson-sunset-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:wooli",
-   "name": "Wooli",
-   "key": "wooli",
-   "performers": [
-    "wooli"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:ydg",
-   "name": "YDG",
-   "key": "ydg",
-   "performers": [
-    "ydg"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:dawn-mountain"
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2025:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "nocturnal-wonderland-2025:mystic-wild"
-    }
+    "dieselboy"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:1500:leisan",
+   "artistId": "nocturnal-wonderland-2025:leisan",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:1600:shaded",
+   "artistId": "nocturnal-wonderland-2025:shaded",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:1700:anabel-englund",
+   "artistId": "nocturnal-wonderland-2025:anabel-englund",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:1800:ky-william",
+   "artistId": "nocturnal-wonderland-2025:ky-william",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:1900:archie-hamilton",
+   "artistId": "nocturnal-wonderland-2025:archie-hamilton",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:2000:lf-system",
+   "artistId": "nocturnal-wonderland-2025:lf-system",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:2100:dennis-ferrer",
+   "artistId": "nocturnal-wonderland-2025:dennis-ferrer",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:2200:skream",
+   "artistId": "nocturnal-wonderland-2025:skream",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:aurora-plains:2300:mk",
+   "artistId": "nocturnal-wonderland-2025:mk",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:boombox-art-car:1500:cool-hand-luke",
+   "artistId": "nocturnal-wonderland-2025:cool-hand-luke",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:boombox-art-car:1630:jesse-brooks",
+   "artistId": "nocturnal-wonderland-2025:jesse-brooks",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:boombox-art-car:1800:fester",
+   "artistId": "nocturnal-wonderland-2025:fester",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:boombox-art-car:1930:lenny-v",
+   "artistId": "nocturnal-wonderland-2025:lenny-v",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:boombox-art-car:2100:donald-glaude",
+   "artistId": "nocturnal-wonderland-2025:donald-glaude",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:boombox-art-car:2230:mark-lewis",
+   "artistId": "nocturnal-wonderland-2025:mark-lewis",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:1500:kurei",
+   "artistId": "nocturnal-wonderland-2025:kurei",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:1555:metrik-b2b-grafix",
+   "artistId": "nocturnal-wonderland-2025:metrik-b2b-grafix",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:1655:grabbitz",
+   "artistId": "nocturnal-wonderland-2025:grabbitz",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:1755:cyclops-b2b-calcium",
+   "artistId": "nocturnal-wonderland-2025:cyclops-b2b-calcium",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "17:55",
+   "end": "18:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:1855:delta-heavy",
+   "artistId": "nocturnal-wonderland-2025:delta-heavy",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:1955:hol",
+   "artistId": "nocturnal-wonderland-2025:hol",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:2055:jessica-audiffred-b2b-riot-ten",
+   "artistId": "nocturnal-wonderland-2025:jessica-audiffred-b2b-riot-ten",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:2200:liquid-stranger",
+   "artistId": "nocturnal-wonderland-2025:liquid-stranger",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:dawn-mountain:2300:wooli",
+   "artistId": "nocturnal-wonderland-2025:wooli",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:1555:bolo-the-dj",
+   "artistId": "nocturnal-wonderland-2025:bolo-the-dj",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:1655:nostalgix",
+   "artistId": "nocturnal-wonderland-2025:nostalgix",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:1755:danny-avila",
+   "artistId": "nocturnal-wonderland-2025:danny-avila",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "17:55",
+   "end": "18:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:1855:armnhmr",
+   "artistId": "nocturnal-wonderland-2025:armnhmr",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:1955:infected-mushroom",
+   "artistId": "nocturnal-wonderland-2025:infected-mushroom",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:2055:waxtroda",
+   "artistId": "nocturnal-wonderland-2025:waxtroda",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:2155:axwell",
+   "artistId": "nocturnal-wonderland-2025:axwell",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:mystic-wild:2300:eric-prydz",
+   "artistId": "nocturnal-wonderland-2025:eric-prydz",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:1500:trice-be",
+   "artistId": "nocturnal-wonderland-2025:trice-be",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:1600:neon-black",
+   "artistId": "nocturnal-wonderland-2025:neon-black",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:1700:johnjose",
+   "artistId": "nocturnal-wonderland-2025:johnjose",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:1800:candl",
+   "artistId": "nocturnal-wonderland-2025:candl",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:1900:brandon-elliott",
+   "artistId": "nocturnal-wonderland-2025:brandon-elliott",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:2000:ruff-hauser",
+   "artistId": "nocturnal-wonderland-2025:ruff-hauser",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:2100:dr-apollo",
+   "artistId": "nocturnal-wonderland-2025:dr-apollo",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d1:rave-cave:2230:justin-hawkes",
+   "artistId": "nocturnal-wonderland-2025:justin-hawkes",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:1500:andrew-lux",
+   "artistId": "nocturnal-wonderland-2025:andrew-lux",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:1630:33-below",
+   "artistId": "nocturnal-wonderland-2025:33-below",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:1730:dj-susan-b2b-kaleena-zanders",
+   "artistId": "nocturnal-wonderland-2025:dj-susan-b2b-kaleena-zanders",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:1830:tom-and-collins",
+   "artistId": "nocturnal-wonderland-2025:tom-and-collins",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:1930:kyle-watson",
+   "artistId": "nocturnal-wonderland-2025:kyle-watson",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:2030:biscits",
+   "artistId": "nocturnal-wonderland-2025:biscits",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:2130:san-pacho",
+   "artistId": "nocturnal-wonderland-2025:san-pacho",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:aurora-plains:2230:ac-slater-b2b-tchami",
+   "artistId": "nocturnal-wonderland-2025:ac-slater-b2b-tchami",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:aurora-plains",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:boombox-art-car:1500:not-not",
+   "artistId": "nocturnal-wonderland-2025:not-not",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:boombox-art-car:1630:malixe",
+   "artistId": "nocturnal-wonderland-2025:malixe",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:boombox-art-car:1800:qlank",
+   "artistId": "nocturnal-wonderland-2025:qlank",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:boombox-art-car:1930:codeko",
+   "artistId": "nocturnal-wonderland-2025:codeko",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:boombox-art-car:2100:oddkidout",
+   "artistId": "nocturnal-wonderland-2025:oddkidout",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:boombox-art-car:2230:blake-webber",
+   "artistId": "nocturnal-wonderland-2025:blake-webber",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:boombox-art-car",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:1500:ion",
+   "artistId": "nocturnal-wonderland-2025:ion",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:1600:ivy",
+   "artistId": "nocturnal-wonderland-2025:ivy",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:1700:ahee",
+   "artistId": "nocturnal-wonderland-2025:ahee",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:1800:ydg",
+   "artistId": "nocturnal-wonderland-2025:ydg",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:1900:wilkinson-sunset-set",
+   "artistId": "nocturnal-wonderland-2025:wilkinson-sunset-set",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:2000:level-up",
+   "artistId": "nocturnal-wonderland-2025:level-up",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:2100:apashe",
+   "artistId": "nocturnal-wonderland-2025:apashe",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:2200:kai-wachi",
+   "artistId": "nocturnal-wonderland-2025:kai-wachi",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:dawn-mountain:2300:sullivan-king",
+   "artistId": "nocturnal-wonderland-2025:sullivan-king",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:dawn-mountain",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:1500:harvard-bass",
+   "artistId": "nocturnal-wonderland-2025:harvard-bass",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:1545:dj-mandy",
+   "artistId": "nocturnal-wonderland-2025:dj-mandy",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:1645:lavern",
+   "artistId": "nocturnal-wonderland-2025:lavern",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:1745:blanke",
+   "artistId": "nocturnal-wonderland-2025:blanke",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:1845:benny-benassi-sunset-set",
+   "artistId": "nocturnal-wonderland-2025:benny-benassi-sunset-set",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:1945:oliver-heldens",
+   "artistId": "nocturnal-wonderland-2025:oliver-heldens",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:2050:galantis",
+   "artistId": "nocturnal-wonderland-2025:galantis",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:2155:seven-lions",
+   "artistId": "nocturnal-wonderland-2025:seven-lions",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:mystic-wild:2300:zedd",
+   "artistId": "nocturnal-wonderland-2025:zedd",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:mystic-wild",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:1500:nar",
+   "artistId": "nocturnal-wonderland-2025:nar",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:1600:ludz",
+   "artistId": "nocturnal-wonderland-2025:ludz",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:1700:the-connect-b2b-skonka",
+   "artistId": "nocturnal-wonderland-2025:the-connect-b2b-skonka",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:1815:roy-wilkins-b2b-el-monk",
+   "artistId": "nocturnal-wonderland-2025:roy-wilkins-b2b-el-monk",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:1930:skanka",
+   "artistId": "nocturnal-wonderland-2025:skanka",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:2100:airglo",
+   "artistId": "nocturnal-wonderland-2025:airglo",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2025:d2:rave-cave:2230:dieselboy",
+   "artistId": "nocturnal-wonderland-2025:dieselboy",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2025:rave-cave",
+   "start": "22:30",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.nocturnalwonderland.com/lineup/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/nocturnal-wonderland-2025",
+   "title": "Nocturnal Wonderland 2025 Set Times & Lineup — September 13 - 14, 2025 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "3404de69a35e5b0e78cb5e435a63d13df5900dc32711d9436a93771561bd2349",
+   "bytes": 15152
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20250912223717/https://www.nocturnalwonderland.com/lineup/",
-    "captureTimestamp": "20250912223717",
-    "sha256": "765e22c4a8f04e1a0592edfbd9ef8bc6adf720ad5fff5c0346584ad5bea3c4db"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/nocturnal-wonderland-2025",
+    "fetchedAt": "2026-12-16",
+    "sha256": "3404de69a35e5b0e78cb5e435a63d13df5900dc32711d9436a93771561bd2349"
    }
   ]
  }

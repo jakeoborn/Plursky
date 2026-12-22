@@ -1,0 +1,46 @@
+name: design-shots
+
+# Screenshots of the landing, an ended festival, the picker and the artist
+# career card, printed into the job log (scripts/design-shots.mjs). Runs on
+# design branches only, so a look can be reviewed before a PR is opened.
+on:
+  push:
+    branches: ['claude/pro-landing-*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install
+        run: npm ci
+      - name: Build
+        run: node scripts/build.mjs
+      - name: Shots
+        run: node scripts/design-shots.mjs
+        env:
+          DESIGN_SHOTS: ${{ runner.temp }}/design-shots
+      - name: Design gates
+        # The browser gates this branch's screens touch, so a failure shows in
+        # minutes instead of at the end of the full sanity run.
+        if: always()
+        run: |
+          rc=0
+          for t in artist-career landing-routing festival-art today-print appearance wide-layout get-app-banner memories-a11y; do
+            echo "▸ $t"
+            if node scripts/test-$t.mjs > /tmp/gate.log 2>&1; then
+              grep -E "✗" /tmp/gate.log | head -20 || true
+            else
+              rc=1; echo "✗ $t"; grep -E "✗" /tmp/gate.log | head -40 || true
+              echo "--- tail ---"; tail -40 /tmp/gate.log
+            fi
+          done
+          exit $rc

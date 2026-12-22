@@ -5,13 +5,14 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-4398244972619715">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>Plursky · Festival Companion</title>
-<meta name="description" content="Your festival companion — lineup, map, crew, and vibes for EDC, ACL, and more.">
-<meta property="og:title" content="Plursky · Festival Companion">
-<meta property="og:description" content="Lineup builder, live map, crew meetups and artist discovery — built for the festival.">
+<title>Plursky · Festival Set Times &amp; Lineups</title>
+<meta name="description" content="Set times and lineups for 80+ festivals, from EDC and Coachella to Tomorrowland and Ultra. Build your schedule, find your crew and look back on every year.">
+<meta property="og:title" content="Plursky · Festival Set Times &amp; Lineups">
+<meta property="og:description" content="Set times and lineups for 80+ festivals, from EDC and Coachella to Tomorrowland and Ultra. Build your schedule, find your crew and look back on every year.">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta property="og:url" content="https://plursky.com">
 <meta property="og:type" content="website">
@@ -27,7 +28,7 @@
       "@id": "https://plursky.com/#website",
       "url": "https://plursky.com/",
       "name": "Plursky",
-      "description": "Festival companion app — lineup builder, live map, crew meetups and shareable recaps.",
+      "description": "Festival set times and lineups for 80+ festivals, with a schedule builder, crew meetups and every past year.",
       "publisher": { "@id": "https://plursky.com/#org" },
       "inLanguage": "en"
     },
@@ -42,8 +43,8 @@
 }
 </script>
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Plursky · Festival Companion">
-<meta name="twitter:description" content="Lineup, map, crew, vibes. Built for the festival.">
+<meta name="twitter:title" content="Plursky · Festival Set Times &amp; Lineups">
+<meta name="twitter:description" content="Set times and lineups for 80+ festivals, from EDC and Coachella to Tomorrowland and Ultra. Build your schedule, find your crew and look back on every year.">
 <meta name="twitter:image" content="https://plursky.com/og-card.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -87,16 +88,15 @@
   apply();
 })();</script>
 <link rel="manifest" href="./manifest.json">
-<!-- The board faces ship with the app (fonts/, SIL OFL). Anton and Space
-     Grotesk latin are preloaded so the hero paints in its own face on first
-     frame, Martian Mono for the clock. -->
-<link rel="preload" href="./fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="./fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="./fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<!-- The app's two faces ship with it (fonts/, SIL OFL) and are preloaded so
+     the first frame paints in its own type. -->
+<link rel="preload" href="./fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/geologica-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" href="./apple-touch-icon.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-<!-- Reading type is Space Grotesk; display is Anton; Roman numerals in heroes
-     keep Instrument Serif. All self-hosted in fonts/ (SIL OFL). -->
+<!-- Type: Chivo for titles, Geologica for everything else (2026-12-22). Roman
+     numerals in heroes keep Instrument Serif. Anton, Space Grotesk and Martian
+     Mono stay declared for the shared poster canvas (poster.jsx). -->
 <style>
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
   .no-scrollbar::-webkit-scrollbar{display:none}
@@ -176,7 +176,7 @@
      stays white. The legacy tokens are remapped so surfaces not yet restyled
      still sit in the dark shell instead of the old paper/ember palette. */
   :root{
-    --font-ui:"Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+    --font-ui:Geologica,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
     --paper-3:#212126; --text-2:#A1A1AA; --text-3:#6B6B74;
     --signal:#6D28D9; --signal-ink:#B79CFF; --on-signal:#FFFFFF; --on-ember:#FFFFFF;
     --scrim:rgba(0,0,0,0.6); --chrome:rgba(10,10,12,0.72);
@@ -274,9 +274,9 @@
     --ink-2:var(--text-2); --ink-3:var(--text-3);
     --acc:var(--signal); --acc-ink:var(--signal-ink); --on-acc:var(--on-signal);
     --live:var(--success); --clash:var(--alert); --sun:var(--warn);
-    --f-ui:"Space Grotesk",-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
-    --f-display:Anton,"Arial Narrow","Helvetica Neue",sans-serif;
-    --f-data:"Martian Mono",ui-monospace,"SF Mono",Menlo,monospace;
+    --f-ui:Geologica,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+    --f-display:Chivo,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+    --f-data:Geologica,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
     --rad-xs:6px; --rad-sm:12px; --rad-md:20px; --rad-lg:28px; --rad-pill:999px;
     --beat:469ms; --bar:1875ms; --t-tap:140ms; --t-move:280ms; --ease-decay:cubic-bezier(.16,.84,.24,1);
   }
@@ -313,17 +313,20 @@
   @font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(./fonts/instrument-serif-italic-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
   @font-face{font-family:"Martian Mono";font-style:normal;font-weight:300 600;font-display:swap;src:url(./fonts/martian-mono-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
   @font-face{font-family:"Martian Mono";font-style:normal;font-weight:300 600;font-display:swap;src:url(./fonts/martian-mono-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-  /* Sora (OFL, fonts/OFL-Sora.txt): one variable family, 400-600, for the print and the artist screen. */
-  @font-face{font-family:Sora;font-style:normal;font-weight:400 600;font-display:swap;src:url(./fonts/sora-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-  @font-face{font-family:Sora;font-style:normal;font-weight:400 600;font-display:swap;src:url(./fonts/sora-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
-  /* Type roles (board type scale, locked 2026-10-10). Anton is display only
-     (heroes, brand marks), never a label or a sentence; Space Grotesk is the
-     reading and card face, labels included; Martian Mono stays for times and
-     counts so a live clock never jitters; Roman numerals in heroes keep the
-     serif. Line heights are unitless so large text grows its line box. */
-  .duo-hero{font:400 44px/1.02 var(--f-display);letter-spacing:0}
+  /* Chivo and Geologica (OFL, fonts/OFL-*.txt): variable, latin and latin-ext. */
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(./fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(./fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(./fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(./fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  /* Type roles (2026-12-22). Chivo 800 is titles only (screen titles, heroes,
+     festival and artist display names from 17px up), never a label or a
+     sentence. Geologica is everything people read, times and counts included:
+     its tabular figures keep a live clock from jittering. Roman numerals in
+     heroes keep the serif. Line heights are unitless so large text grows its
+     line box. */
+  .duo-hero{font:800 36px/1.05 var(--f-display);letter-spacing:-.02em}
   .roman{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
-  .duo-title{font:700 28px/1.143 var(--f-ui);letter-spacing:-.025em}
+  .duo-title{font:800 28px/1.143 var(--f-display);letter-spacing:-.02em}
   .duo-headline{font:650 17px/1.294 var(--f-ui);letter-spacing:-.012em}
   .duo-body{font:400 16px/1.375 var(--f-ui);letter-spacing:-.005em}
   .duo-body-s{font:500 14px/1.357 var(--f-ui)}
@@ -331,7 +334,7 @@
   .duo-sect{font:400 11px/1.273 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);margin:0}
   .duo-data{font:500 14px/1.286 var(--f-data);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .duo-data-s{font:400 12px/1.25 var(--f-data);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
-  .duo-clock{font:300 32px/1 var(--f-data);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+  .duo-clock{font:400 32px/1 var(--f-data);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
   .duo-name{overflow-wrap:anywhere}
   .duo-ink2{color:var(--ink-2)} .duo-ink3{color:var(--ink-3)} .duo-acc{color:var(--acc-ink)} .duo-clash{color:var(--clash)} .duo-sun{color:var(--sun)}
   /* Primitives */
@@ -384,14 +387,14 @@
   .pw-sun{position:absolute;left:50%;bottom:10%;width:56%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:linear-gradient(#FFD25A,#F0607A);opacity:.95;
     -webkit-mask:linear-gradient(#000 50%,transparent 50% 56%,#000 56% 65%,transparent 65% 71%,#000 71% 80%,transparent 80% 86%,#000 86%);mask:linear-gradient(#000 50%,transparent 50% 56%,#000 56% 65%,transparent 65% 71%,#000 71% 80%,transparent 80% 86%,#000 86%)}
   .pw-card{font-size:16px}
-  .pw-name{position:relative;font:400 22px/1.05 var(--f-display);letter-spacing:.02em;text-transform:uppercase;text-wrap:balance;max-width:100%}
+  .pw-name{position:relative;font:800 18px/1.05 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance;max-width:100%}
   /* The poster title fits its card by design: never larger than its longest word allows, whatever the text size. */
-  .pw-card .pw-name{font-size:min(1.375em,var(--pw-fit,1.375em)) !important}
-  .pw-year{position:relative;font:400 min(22px,16cqi)/1.05 var(--f-display);letter-spacing:.02em}
+  .pw-card .pw-name{font-size:min(1.125em,var(--pw-fit,1.125em)) !important}
+  .pw-year{position:relative;font:800 min(18px,13cqi)/1.05 var(--f-display);letter-spacing:-.01em}
   .pw-meta{position:relative;max-width:100%;font:600 11px/1.3 var(--f-ui);letter-spacing:.04em;text-transform:uppercase}
   .pw-sticker{position:relative;margin-top:auto;align-self:flex-end;display:flex;flex-direction:column;align-items:center;padding:5px 8px 6px;background:#F3EAD6;color:#1A1814;border:2px solid #1A1814;border-radius:6px;transform:rotate(-6deg);
     font:700 9px/1.1 var(--f-ui);letter-spacing:.08em;box-shadow:2px 2px 0 #1A1814}
-  .pw-sticker b{font:400 min(26px,17cqi)/1.05 var(--f-display);letter-spacing:0}
+  .pw-sticker b{font:800 min(21px,14cqi)/1.05 var(--f-display);letter-spacing:-.01em}
   .pw-sticker b.pw-now{font:700 11px/1.25 var(--f-ui);letter-spacing:.04em;text-transform:uppercase}
   @media (prefers-reduced-motion:no-preference){.pw-card{transition:transform .12s ease,box-shadow .12s ease}}
   .spot-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 16px;padding:0 16px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
@@ -416,7 +419,7 @@
   .onb-sun{flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;padding:12px 26px 6px 20px}
   .onb-sun>img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:5px 5px 0 var(--acc)}
   .spot-text{position:relative;align-self:stretch;margin-top:24px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:4px}
-  .spot-name{font:400 34px/1.02 var(--f-display);letter-spacing:.01em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+  .spot-name{font:800 28px/1.05 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.35)}
   .spot-name.long{font-size:28px;line-height:1.04}
   .spot-meta{font:500 13px/1.35 var(--f-ui);color:var(--media-ink-2)}
   /* Each credit link is a full 44px target, at any type size. */
@@ -433,7 +436,7 @@
   .lh-list>li+li{border-top:1px solid rgba(255,255,255,.18)}
   .lh-act{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:44px;padding:8px 0;background:transparent;border:0;color:inherit;text-align:left;font:inherit;cursor:pointer}
   .lh-act:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}
-  .lh-name{font:400 26px/1.05 var(--f-display);letter-spacing:.01em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;color:var(--media-ink);text-shadow:0 2px 12px rgba(0,0,0,.35)}
+  .lh-name{font:800 22px/1.08 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;color:var(--media-ink);text-shadow:0 2px 12px rgba(0,0,0,.35)}
   .lh-name.top{font-size:min(40px,10vw);line-height:1.02}
   .lh-meta{font:500 13px/1.35 var(--f-ui);color:var(--media-ink-2)}
 .me-pass{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:28px;min-height:212px;box-sizing:border-box;padding:12px 16px 16px;border-radius:22px;background:#1C1B19;color:var(--media-ink);box-shadow:0 14px 34px -14px rgba(0,0,0,.5)}
@@ -447,7 +450,7 @@
 .me-pass-avatar{width:62px;height:62px;border-radius:999px;flex-shrink:0;display:flex;align-items:center;justify-content:center;overflow:hidden;background:rgba(10,10,10,.66);box-shadow:0 0 0 2px rgba(255,255,255,.88),0 0 0 5px color-mix(in srgb,var(--acc) 70%,transparent),0 6px 18px rgba(0,0,0,.45)}
 .me-pass-avatar>img{width:100%;height:100%;object-fit:cover}
 .me-pass-avatar>span{font:700 22px/1 var(--f-ui);color:var(--media-ink)}
-.me-pass-name{font:400 32px/1.02 var(--f-display);letter-spacing:.01em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;color:var(--media-ink);text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.me-pass-name{font:800 27px/1.05 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;color:var(--media-ink);text-shadow:0 2px 12px rgba(0,0,0,.35)}
 .me-pass-add{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:rgba(10,10,10,.72);font:600 16px/1.25 var(--f-ui);color:var(--media-ink);cursor:pointer;text-align:left}
 .me-pass-add:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .me-pass-code{display:flex;width:fit-content;max-width:100%;box-sizing:border-box;align-items:center;gap:7px;margin-top:8px;padding:4px 9px;border-radius:8px;background:rgba(10,10,10,.6);font:500 12px/1.3 var(--f-ui);letter-spacing:.1em;text-transform:uppercase;color:var(--media-ink-2)}
@@ -510,13 +513,12 @@
     --acc:var(--np-ink);--acc-ink:var(--np-ink);--on-acc:var(--np-paper);--signal:var(--np-ink);--signal-ink:var(--np-ink);--on-signal:var(--np-paper);
     --acc-08:rgba(32,35,35,.05);--acc-14:rgba(32,35,35,.08);--acc-30:rgba(32,35,35,.2);--acc-55:rgba(32,35,35,.4);--acc-wash:#E5E2DA;--chip-bg:var(--np-paper);
     --rad-xs:2px;--rad-sm:4px;--rad-md:4px;--rad-lg:4px;--signal-rgb:32,35,35;--beam:var(--np-ink);
-    /* The print's type system: one Sora family (OFL, self-hosted, precached):
-       600 display and names, 500 labels and time data, 400 body. */
-    --np-display:Sora,-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
-    /* .theme-field button{font-family:var(--font-ui)} outranks the print classes, so the buttons take Sora through the same variable. */
-    --font-ui:Sora,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
-    --f-ui:Sora,-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,sans-serif;
-    --f-data:Sora,-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;--f-display:var(--f-data);
+    /* The print's type system: Chivo 800 display, Geologica 600 names, 500
+       labels and time data, 400 body. */
+    --np-display:Chivo,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+    /* .theme-field button{font-family:var(--font-ui)} outranks the print classes, so the buttons take the reading face through the same variable. */
+    --font-ui:Geologica,-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
+    --f-ui:var(--font-ui);--f-data:var(--font-ui);--f-display:var(--np-display);
     --e1:0 0 0 1px var(--np-ink);--e2:0 0 0 1px var(--np-ink);--glow:0 0 0 2px var(--np-ink);
     --scrim:rgba(32,35,35,.68);--chrome:var(--np-paper);
     --np-band-acc:var(--np-paper);
@@ -535,17 +537,19 @@
     --np-line:rgba(242,243,235,.15);--np-line-2:rgba(242,243,235,.25);--np-well:rgba(242,243,235,.07);
     --acc-08:rgba(242,243,235,.05);--acc-14:rgba(242,243,235,.09);--acc-30:rgba(242,243,235,.22);--acc-55:rgba(242,243,235,.42);--acc-wash:#273334;--scrim:rgba(0,0,0,.65);--signal-rgb:242,243,235;
     --success:#3DF5A0;--live:#3DF5A0;--alert:#FF7896;--clash:#FF7896;/* 4.79:1 on the darkest well, 6.5:1 on charcoal paper (AA at 11px); #FF4574 read 4.37:1 */--warn:#FFC545;--sun:#FFC545}
-  /* Type, Sora throughout: the festival word 44-56px, the claim 36-44px,
+  /* Type: the festival word 44-56px, the claim 36-44px,
      journey titles 27-33px across 320-390 (the clamps land there), body
      14/1.55. A word that still cannot fit its line steps down through the
      fit observer (data-fit-words) rather than breaking inside itself. */
-  .np-word{font-family:var(--np-display);font-weight:600;font-size:clamp(44px,13.8vw,56px);line-height:1.02;letter-spacing:-.065em;text-transform:uppercase;margin:0;overflow-wrap:normal}
+  .np-word{font-family:var(--np-display);font-weight:800;font-size:clamp(44px,13.8vw,56px);line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;margin:0;overflow-wrap:normal}
   .np-word>span{display:block}
   .np-word .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.72em;line-height:.82;letter-spacing:-.06em;margin-bottom:.06em}
-  .np-strip-word{font-family:var(--np-display);font-weight:600;font-size:clamp(26px,9vw,29px);line-height:1.08;letter-spacing:-.045em;text-transform:uppercase;margin:0;overflow-wrap:normal}
-  .np-claim{font-family:var(--np-display);font-weight:600;font-size:clamp(36px,11.3vw,44px);line-height:1.05;letter-spacing:-.055em;margin:0;overflow-wrap:normal}
-  .np-jt{font-family:var(--np-display);font-weight:600;font-size:clamp(27px,8.5vw,33px);line-height:1.1;letter-spacing:-.045em;margin:0;overflow-wrap:normal}
-  .np-mono{font:500 10px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+  .np-strip-word{font-family:var(--np-display);font-weight:800;font-size:clamp(26px,9vw,29px);line-height:1.08;letter-spacing:-.02em;text-transform:uppercase;margin:0;overflow-wrap:normal}
+  .np-claim{font-family:var(--np-display);font-weight:800;font-size:clamp(36px,11.3vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;overflow-wrap:normal}
+  .np-jt{font-family:var(--np-display);font-weight:800;font-size:clamp(27px,8.5vw,33px);line-height:1.1;letter-spacing:-.02em;margin:0;overflow-wrap:normal}
+  /* Each title line fits on its own; the group keeps a step's lines, and the four steps, one size. */
+  .np-jt-l{display:block}
+  .np-mono{font:500 11px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-mono-m{font:500 12px/1.4 var(--f-data);letter-spacing:.045em;text-transform:uppercase;font-variant-numeric:tabular-nums}
   .np-idx{font:500 14px/1 var(--f-data);letter-spacing:.04em;font-variant-numeric:tabular-nums}
   .np-body{font:400 14px/1.55 var(--f-ui);margin:0}
@@ -569,7 +573,7 @@
   .np-barcode{height:14px;width:70px;margin-top:10px;background:repeating-linear-gradient(90deg,currentColor 0 2px,transparent 2px 4px,currentColor 4px 5px,transparent 5px 9px);opacity:.5}
   /* The stamp: 105px / 2px / +12°, in the flow (never over text), 83px
      narrow. It carries the real countdown, not a slogan. */
-  .np-stamp{flex:none;width:80px;height:80px;border:1px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:500 10px/1.35 var(--f-data);letter-spacing:.045em;text-transform:uppercase;padding:6px;color:var(--np-ink)}
+  .np-stamp{flex:none;width:80px;height:80px;border:1px solid currentColor;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:500 11px/1.3 var(--f-data);letter-spacing:.045em;text-transform:uppercase;padding:6px;color:var(--np-ink)}
   /* The ticket fold: a 3px dashed perforation whose gaps show the accent
      above (background-clip keeps the band's ink out of the border box). */
   .np-cut{margin:0 -18px;padding:16px 18px;background:var(--np-ink);background-clip:padding-box;color:var(--np-paper);border-top:1px dashed var(--np-paper);display:flex;justify-content:space-between;align-items:center;gap:12px;font:500 11px/1.3 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
@@ -583,22 +587,22 @@
   .hist-sheet{max-width:720px;margin:0 auto}
   .hist-cover{border-top:0}
   .hist-titlebox{padding:22px 0 18px}
-  .hist-year{font-family:var(--np-display);font-weight:600;font-size:clamp(104px,33vw,168px);line-height:.8;letter-spacing:-.075em;margin-left:-.04em;font-variant-numeric:tabular-nums}
-  .hist-fname{font-family:var(--np-display);font-weight:600;font-size:clamp(26px,8.4vw,38px);line-height:1.04;letter-spacing:-.045em;text-transform:uppercase;margin:14px 0 0;overflow-wrap:break-word}
+  .hist-year{font-family:var(--np-display);font-weight:800;font-size:clamp(104px,33vw,168px);line-height:.8;letter-spacing:-.02em;margin-left:-.04em;font-variant-numeric:tabular-nums}
+  .hist-fname{font-family:var(--np-display);font-weight:800;font-size:clamp(26px,8.4vw,38px);line-height:1.04;letter-spacing:-.02em;text-transform:uppercase;margin:14px 0 0;overflow-wrap:break-word}
   .hist-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .hist-dates{margin-top:10px;color:var(--np-ink-2)}
   .hist-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 18px;border-top:1px solid var(--np-ink)}
   .hist-stats>div{min-width:0;padding:10px 10px 0 0}
   .hist-stats>div+div{padding-left:10px;border-left:1px solid var(--np-line-2)}
   .hist-stats dt{color:var(--np-ink-2)}
-  .hist-stats dd{margin:4px 0 0;font:600 26px/1 var(--np-display);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+  .hist-stats dd{margin:4px 0 0;font:800 26px/1 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .hist-bill{padding:20px 0 4px}
   .hist-bill p{margin:0}
   .hist-bill span{overflow-wrap:anywhere}
   .hist-bill i{font-style:normal;color:var(--np-ink-3)}
-  .hist-bill-xl{display:grid;gap:2px;font:600 clamp(26px,8vw,34px)/1.05 var(--np-display);letter-spacing:-.045em;text-transform:uppercase}
-  .hist-bill .hist-bill-l{margin-top:12px;font:600 19px/1.3 var(--np-display);letter-spacing:-.025em;text-transform:uppercase}
-  .hist-bill .hist-bill-m{margin-top:10px;font:500 13px/1.5 var(--f-ui);color:var(--np-ink-2)}
+  .hist-bill-xl{display:grid;gap:2px;font:800 clamp(26px,8vw,34px)/1.05 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
+  .hist-bill .hist-bill-l{margin-top:12px;font:800 19px/1.3 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
+  .hist-bill .hist-bill-m{margin-top:10px;font:500 13px/1.5 var(--f-ui);color:var(--np-ink-2);text-transform:uppercase;letter-spacing:.02em}
   .hist-bill .hist-bill-more{margin-top:10px;color:var(--np-ink-2)}
   .hist-bill .hist-bill-note{margin-top:14px;font:400 12px/1.45 var(--f-ui);color:var(--np-ink-2);max-width:42ch}
   .hist-bill .hist-bill-most{margin-top:14px;padding-top:12px;border-top:1px solid var(--np-line-2);font:400 13px/1.45 var(--f-ui)}
@@ -627,27 +631,27 @@
   .hist-career{padding:0 18px 22px;border-bottom:1px solid var(--np-ink)}
   .hist-career>.np-cut{margin:0 -18px}
   .hist-pass-head{display:flex;align-items:flex-end;gap:12px;padding:24px 0 16px}
-  .hist-pass-n{font:600 clamp(84px,26vw,128px)/.8 var(--np-display);letter-spacing:-.075em;font-variant-numeric:tabular-nums;margin-left:-.04em}
-  .hist-pass-claim{margin:0 0 4px;min-width:0;font:600 clamp(17px,5.2vw,24px)/1.15 var(--np-display);letter-spacing:-.03em;text-transform:uppercase}
+  .hist-pass-n{font:800 clamp(84px,26vw,128px)/.8 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin-left:-.04em}
+  .hist-pass-claim{margin:0 0 4px;min-width:0;font:800 clamp(17px,5.2vw,24px)/1.15 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
   .hist-pass-stats{margin-bottom:4px}
   .hist-stamps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:20px 0 10px}
   .hist-stamp-cell{display:flex;justify-content:center;min-width:0}
   .hist-stamp{--tilt:0deg;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:86%;max-width:160px;aspect-ratio:1;padding:12px;box-sizing:border-box;border:2px solid currentColor;border-radius:50%;box-shadow:inset 0 0 0 4px var(--np-paper),inset 0 0 0 5px currentColor;background:none;color:var(--np-ink);text-align:center;font:inherit;transform:rotate(var(--tilt));cursor:pointer}
   .hist-stamp-cell:nth-child(3n+2)>.hist-stamp{border-radius:6px}
   span.hist-stamp{cursor:default}
-  .hist-stamp-f{max-width:100%;font:600 11px/1.15 var(--np-display);letter-spacing:.02em;text-transform:uppercase;overflow-wrap:anywhere}
-  .hist-stamp-y{font:600 clamp(26px,8vw,34px)/1 var(--np-display);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+  .hist-stamp-f{max-width:100%;font:600 11px/1.15 var(--f-ui);letter-spacing:.02em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-stamp-y{font:800 clamp(26px,8vw,34px)/1 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .hist-stamp-c{color:var(--np-ink-2)}
   @media (prefers-reduced-motion:no-preference){.hist-stamp{transition:transform .2s ease}button.hist-stamp:hover{transform:rotate(0deg) scale(1.03)}}
   .hist-pass-facts{display:grid;gap:16px;margin-top:8px;padding-top:16px;border-top:1px solid var(--np-line-2)}
   .hist-pass-acts>.np-mono,.hist-pass-fact .np-mono{color:var(--np-ink-2)}
   .hist-pass-acts ol{list-style:none;margin:6px 0 0;padding:0}
   .hist-pass-acts li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:8px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--np-line)}
-  .hist-pass-acts li>b{font:600 17px/1.2 var(--np-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-pass-acts li>b{font:800 17px/1.2 var(--np-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:anywhere}
   .hist-pass-acts li>.np-mono{grid-column:2;margin-top:3px;color:var(--np-ink-2)}
   .hist-pass-fact{margin:0;font:400 14px/1.45 var(--f-ui)}
   .hist-pass-fact .np-mono{display:block;margin-bottom:3px}
-  .hist-pass-fact b{font:600 17px/1.25 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
+  .hist-pass-fact b{font:800 17px/1.25 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
   .hist-pass-empty{padding:22px 0 4px}
   .hist-pass-sample{position:relative;overflow:hidden;margin:0 0 10px;padding:0 12px 6px;border:1.5px dashed var(--np-line-2);color:var(--np-ink-2)}
   .hist-pass-sample .hist-pass-head{padding:16px 76px 4px 0}
@@ -664,17 +668,17 @@
   .hist-photoonly{padding:18px 18px 8px;border-bottom:1px solid var(--np-ink)}
   .hist-photoonly>h2{margin:0 0 4px;color:var(--np-ink-2)}
   .hist-orow{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;padding:10px 0;border:0;border-bottom:1px solid var(--np-line-2);background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
-  .hist-orow b{display:block;font:600 16px/1.25 var(--np-display);letter-spacing:-.02em}
+  .hist-orow b{display:block;font:600 16px/1.25 var(--f-ui);letter-spacing:-.02em}
   .hist-orow .np-mono{color:var(--np-ink-2)}
   .hist-week{padding:22px 0 18px;border-bottom:1px solid var(--np-ink)}
   .hist-week-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 18px}
-  .hist-week-h h2{margin:0;min-width:0;font:600 20px/1.15 var(--np-display);letter-spacing:-.03em;text-transform:uppercase}
+  .hist-week-h h2{margin:0;min-width:0;font:800 20px/1.15 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
   .hist-week-h .np-mono{flex:none;color:var(--np-ink-2)}
   .hist-week-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 18px;padding:14px 18px 6px;scrollbar-width:none}
   .hist-week-row::-webkit-scrollbar{display:none}
   .hist-ticket{flex:none;scroll-snap-align:start;width:148px;display:grid;gap:8px;align-content:start;padding:12px;border:0;border-radius:2px;background:var(--np-ink);color:var(--np-paper);text-align:left;font:inherit;cursor:pointer}
-  .hist-ticket-y{font:600 42px/.85 var(--np-display);letter-spacing:-.065em;font-variant-numeric:tabular-nums}
-  .hist-ticket-n{font:600 14px/1.2 var(--np-display);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-ticket-y{font:800 42px/.85 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .hist-ticket-n{font:600 14px/1.2 var(--f-ui);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
   .hist-ticket>.np-mono{padding-top:7px;border-top:1px dashed currentColor;color:inherit}
   .hist-libtools{margin-top:0;padding:10px 18px}
   .hist-search{width:100%;box-sizing:border-box;min-height:40px;padding:0 12px;border-radius:4px;border:1px solid var(--np-line-2);background:var(--np-paper);color:var(--np-ink);font:400 16px var(--f-ui)}
@@ -686,7 +690,7 @@
   .hist-browse{padding:0 18px}
   .hist-ysec{padding-top:28px;scroll-margin-top:150px}
   .hist-yh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-bottom:6px;border-bottom:3px solid var(--np-ink)}
-  .hist-yh h2{margin:0;font:600 clamp(58px,17vw,92px)/.8 var(--np-display);letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+  .hist-yh h2{margin:0;font:800 clamp(58px,17vw,92px)/.8 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .hist-yh .np-mono{padding-bottom:3px;color:var(--np-ink-2);text-align:right}
   .hist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .hist-tile{display:flex;flex-direction:column;gap:6px;min-width:0;min-height:150px;padding:12px 12px 14px;border:0;background:none;color:var(--np-ink);text-align:left;font:inherit;cursor:pointer;box-shadow:inset 0 -1px 0 var(--np-line-2)}
@@ -694,11 +698,11 @@
   .hist-tile:hover{background:var(--np-well)}
   .hist-tile-top{display:flex;justify-content:space-between;gap:8px;color:var(--np-ink-2)}
   .hist-tile-top>i{font-style:normal}
-  .hist-tile-name{font:600 13px/1.15 var(--np-display);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-name{font:600 13px/1.15 var(--f-ui);letter-spacing:-.01em;text-transform:uppercase;overflow-wrap:anywhere}
   .hist-tile-name:has(+ .hist-tile-line){flex:1}
   .hist-tile-bill{flex:1;display:flex;flex-direction:column;gap:3px;margin-top:2px;padding-top:7px;border-top:2px solid currentColor}
-  .hist-tile-bill>b{font:700 19px/1.08 var(--np-display);letter-spacing:-.035em;text-transform:uppercase;overflow-wrap:anywhere}
-  .hist-tile-bill>span{font:600 11px/1.25 var(--np-display);letter-spacing:.01em;text-transform:uppercase;color:var(--np-ink-2);overflow-wrap:anywhere}
+  .hist-tile-bill>b{font:800 19px/1.08 var(--np-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-tile-bill>span{font:600 11px/1.25 var(--f-ui);letter-spacing:.01em;text-transform:uppercase;color:var(--np-ink-2);overflow-wrap:anywhere}
   .hist-tile.is-mine .hist-tile-bill>span{color:inherit}
   .hist-tile-line{font:400 11px/1.4 var(--f-ui);color:var(--np-ink-2);overflow-wrap:anywhere}
   .hist-browse-note{margin:0;padding:12px 0 2px;color:var(--np-ink-2)}
@@ -725,7 +729,7 @@
   /* The festival photo, full bleed between the poster's foot and the fold. */
   .np-photo{position:relative;margin:0 -18px;aspect-ratio:16/9;overflow:hidden;background:#1C1B19}
   .np-photo>img{display:block;width:100%;height:100%;object-fit:cover;animation:fadeIn .4s}
-  .np-photo-credit{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 6px;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0));color:#fff;font:500 10px/1.3 var(--f-data);letter-spacing:.03em;text-align:right}
+  .np-photo-credit{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 6px;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0));color:#fff;font:500 11px/1.3 var(--f-data);letter-spacing:.03em;text-align:right}
   /* The claim block and the saved list under the fold. */
   .np-block{padding:25px 18px;border-bottom:1px solid var(--np-ink)}
   .np-block .np-body{margin-top:20px;max-width:288px}
@@ -785,11 +789,135 @@
   /* The stamp and the Step 3 tilt are static print, not motion: they stay under Reduce Motion. */
   @media (max-width:350px){.np-title>.np-word{padding-right:24px}.np-rot{font-size:9px;right:-11px}}
   @media (min-width:600px){.np-word{font-size:64px}.np-claim{font-size:48px}}
-  /* Board components inside the print speak Sora too (schedules keep tabular figures). */
-  .np :is(.serif,.mono,.duo-title,.duo-hero,.duo-name,.duo-data,.duo-data-s,.duo-clock,.duo-stage,.duo-label,.duo-headline){font-family:Sora,sans-serif}
+  /* Board components inside the print speak the same two faces (schedules keep tabular figures). */
+  .np :is(.serif,.mono,.duo-name,.duo-data,.duo-data-s,.duo-clock,.duo-stage,.duo-label,.duo-headline){font-family:var(--font-ui)}
+  .np :is(.duo-title,.duo-hero){font-family:var(--np-display)}
   .np .duo-clock{font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
   .np .duo-stage{font-weight:500;letter-spacing:-.02em}
   .np .duo-plan{border-width:1px}
+  /* Career in our records (artists.jsx _CareerLadder, 2026-12-16): three
+     headline numbers, then one timeline across every year from the first
+     billing to the last (a gap year shows as a gap), each festival on its own
+     line beside its sets, and a sets-a-year bar under it. */
+  .cr-card{padding:16px 16px 10px;margin-bottom:12px}
+  .cr-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+  .cr-stats>div{min-width:0}
+  .cr-stats>div+div{padding-left:10px;border-left:1px solid var(--line)}
+  .cr-stats dt{font:600 11px/1.3 var(--f-ui);letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3)}
+  .cr-stats dd{margin:5px 0 0;font:600 clamp(22px,7vw,28px)/1 var(--f-ui);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .cr-card[data-cr-layout=side] :is(.cr-axis,.cr-row){display:grid;grid-template-columns:minmax(72px,37%) minmax(0,1fr);column-gap:12px;align-items:center}
+  .cr-axis-years{display:grid;padding-bottom:6px}
+  .cr-axis-years>span{font:600 11px/1.2 var(--f-ui);text-align:center;white-space:nowrap;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .cr-axis-years>span.on{color:var(--ink)}
+  .cr-row{padding:9px 0;border-top:1px solid var(--line)}
+  .cr-name{min-width:0;font:600 14px/1.25 var(--f-ui);overflow-wrap:break-word;hyphens:auto;color:var(--ink)}
+  .cr-card[data-cr-layout=stack] .cr-name{margin-bottom:4px}
+  .cr-track{position:relative;display:grid;align-items:center;min-height:26px}
+  .cr-line{position:absolute;top:50%;height:2px;margin-top:-1px;background:var(--line-2);border-radius:1px}
+  .cr-cell{position:relative;display:flex;justify-content:center;gap:2px}
+  .cr-move{grid-column:1/-1;margin-top:4px;font:400 13px/1.4 var(--f-ui);color:var(--ink-2);overflow-wrap:anywhere}
+  .cr-bars-k{font:600 11px/1.3 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+  .cr-bars{display:grid;align-items:end;height:46px}
+  .cr-bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;height:100%}
+  .cr-bar>b{font:600 11px/1 var(--f-ui);color:var(--ink-2);font-variant-numeric:tabular-nums}
+  .cr-bar>i{display:block;width:min(14px,64%);background:var(--ink-2);border-radius:2px 2px 0 0}
+  .cr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font:500 12px/1.4 var(--f-ui);color:var(--ink-3)}
+  .cr-legend>span{display:inline-flex;align-items:center;gap:5px}
+  .cr-toggle{min-height:44px;padding:0;margin-top:2px;background:none;border:0;color:var(--ink);font:600 13px/1.3 var(--f-ui);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .cr-facts{margin:0 0 4px}
+  .cr-fact{position:relative;margin:0;padding:10px 0 10px 16px;border-top:1px solid var(--line);font:400 14px/1.45 var(--f-ui);color:var(--ink)}
+  .cr-fact:first-child{border-top:0}
+  .cr-fact::before{content:"";position:absolute;left:1px;top:17px;width:6px;height:6px;border-radius:50%;background:var(--ink-2)}
+  /* General Home (landing.jsx, 2026-12-16): the front door in the print's
+     own language, so the landing, every festival's Today and the picker read
+     as one app. One sheet, ink rules between sections, Chivo display type;
+     the next festival is a ticket cut from the same stock as its poster. */
+  .lp-sheet{max-width:1120px;margin:0 auto}
+  .lp-head{border-bottom:1px solid var(--np-ink)}
+  .lp-mark{margin:0;font-weight:600;letter-spacing:.08em}
+  .lp-mark::after{content:"®";font-weight:400;margin-left:1px}
+  /* At large text sizes a meta line, the count and the steps' grid wrap instead of panning. */
+  .lp .np-meta{flex-wrap:wrap;gap:2px 12px}
+  .lp .np-meta>*,.lp-count{min-width:auto}
+  .lp-head{flex-wrap:wrap}
+  .lp .np-j{grid-template-columns:auto minmax(0,1fr) auto}
+  /* Step 3's plate bleeds 8px each side as paint, not layout, so a 320px phone cannot pan it. */
+  .lp .np-j3>.np-j3-plate{inset:0;box-shadow:-8px 0 0 var(--np-ink),8px 0 0 var(--np-ink)}
+  .lp-count{min-width:0;padding-right:10px;color:var(--np-ink-2);text-align:right}
+  .lp-hero{padding:16px 18px 28px}
+  .lp-hero>.np-meta>*{color:var(--np-ink-2)}
+  /* One face for the whole landing: the rows and chips inherit, so without this they fell to the system font beside the print's own faces. */
+  .lp{font-family:var(--font-ui)}
+  /* The picker in the same print: square segment and square photos. */
+  [data-switcher-print]{--rad-pill:2px}
+  html [data-switcher-print] .midnight-festival-grid>button>div:first-child{border-radius:2px!important}
+  .lp-word{font-family:var(--np-display);font-weight:800;font-size:clamp(54px,18vw,120px);line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;margin:34px 0 0 -.04em;overflow-wrap:normal}
+  .lp-lede{margin-top:18px;max-width:40ch;color:var(--np-ink-2)}
+  .lp-ticket{margin:0 18px 30px;border:1px solid var(--np-ink);border-top:3px solid var(--np-rule,var(--np-ink))}
+  .lp-tname{font-family:var(--np-display);font-weight:800;font-size:clamp(34px,11vw,54px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;margin:28px 0 12px;overflow-wrap:normal}
+  .lp-tname .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700}
+  .lp-tmeta{color:var(--np-ink-2);margin-bottom:20px}
+  .lp-cells{display:flex!important;flex-wrap:wrap;margin:0 0 18px}.lp-cells>div{flex:1 0 auto}
+  .lp-cells dd{font-size:clamp(26px,8.6vw,40px)}
+  .lp-tphoto{aspect-ratio:2/1}
+  .lp-go{width:calc(100% + 36px);box-sizing:border-box;min-height:56px;border-left:0;border-right:0;border-bottom:0;cursor:pointer;text-align:left;font:600 13px/1.3 var(--f-data);letter-spacing:.05em;text-transform:uppercase}
+  .lp-go>span{flex:none;font-size:22px;line-height:1}
+  .lp-go:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  :root[data-fest-pop] .lp .np-cut{background:var(--np-ink);color:var(--np-paper);border-top-color:var(--np-paper)}
+  :root[data-fest-pop] .lp .np-cut>b{color:var(--np-paper)}
+  .lp-sect{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin:8px 0 0;padding:16px 18px 6px;border-top:1px solid var(--np-ink)}
+  .lp-sect>h2{flex:1 1 auto;margin:0;min-width:0;font:800 21px/1.15 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
+  .lp-sect>.np-mono{flex:0 1 auto;color:var(--np-ink-2);text-align:right}
+  .lp-four{margin-top:0}
+  .lp-four>.lp-sect{margin-top:0}
+  .lp-pad{padding:0 18px}
+  .lp-app{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:14px 18px 0;padding:14px 44px 14px 16px;border:1px solid var(--np-ink);border-radius:2px;background:var(--np-paper);color:var(--np-ink)}
+  .lp-app-t{margin:0;font:800 17px/1.25 var(--np-display);letter-spacing:-.02em}
+  .lp-app-s{margin:4px 0 0;font:400 13px/1.45 var(--f-ui);color:var(--np-ink-2)}
+  .lp-app-go{flex:0 1 auto;max-width:100%;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:2px;background:var(--np-ink);color:var(--np-paper);font:600 12px/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+  .lp-app-x{position:absolute;top:0;right:0;width:44px;height:44px;padding:0;background:none;border:0;color:var(--np-ink-2);font-size:22px;line-height:1;cursor:pointer}
+  .lp-spot{margin-top:22px}
+  .lp-spot .spot-rail{padding:12px 18px 6px;scroll-padding:0 18px}
+  .lp .spot-card{border-radius:2px;box-shadow:none}
+  .lp .spot-name{font:800 30px/1 var(--np-display);letter-spacing:-.02em;text-shadow:none}
+  .lp .spot-name.long{font-size:24px;line-height:1.02}
+  .lp .spot-when{border-radius:2px;font:500 11px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
+  .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
+  .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
+  .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}
+  .lp-world{margin-top:12px;border:1px solid var(--np-line-2);border-radius:2px}
+  .lp-search{display:block;width:100%;box-sizing:border-box;margin:14px 0 2px;min-height:48px;padding:0 14px;border:0;border-bottom:1px solid var(--np-ink);border-radius:0;background:var(--np-well);color:var(--np-ink);font:400 16px/1 var(--f-ui);outline:none}
+  .lp-search:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  .lp-chip{min-height:44px;padding:0 14px;border-radius:2px;border:1px solid var(--np-ink);background:none;color:var(--np-ink);font:600 14px/1 var(--f-ui);cursor:pointer}
+  .lp-group{margin-top:26px}
+  .lp-gh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:0 0 8px;border-bottom:2px solid var(--np-ink);font:600 15px/1.2 var(--f-ui);letter-spacing:-.01em;text-transform:uppercase}
+  .lp-gh>.np-mono{color:var(--np-ink-2)}
+  .lp-month{display:flex;justify-content:space-between;gap:12px;padding:18px 0 6px;color:var(--np-ink-2);border-bottom:1px solid var(--np-line-2)}
+  .lp-row{transition:background-color .15s ease}
+  @media (hover:hover){.lp-row:not(:disabled):hover{background:var(--np-well)!important}}
+  .lp-row:focus-visible{outline:2px solid var(--np-ink);outline-offset:-2px}
+  .lp-foot{padding:40px 18px 18px;align-items:center}
+  .lp-foot .np-barcode{margin-top:0}
+  .lp-foot>.np-mono{color:var(--np-ink-3)}
+  .lp-foot{flex-wrap:wrap;row-gap:10px}
+  .lp-links{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:0 18px;padding-bottom:8px;border-bottom:1px solid var(--np-line-2)}
+  .lp-links>a{display:inline-flex;align-items:center;min-height:44px;color:var(--np-ink);font:500 12px/1.3 var(--f-data);letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+  .lp-links>a:hover{text-decoration:underline;text-underline-offset:3px}
+  .lp-links>a:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
+  /* The list in the same print as the ticket: square photos, square chips. */
+  .lp [data-festival-thumb]{border-radius:2px!important}
+  .lp .landing-chip{border-radius:2px}
+  @media (min-width:900px){
+    .lp-top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0 28px;align-items:start;padding:0 18px}
+    .lp-top>.lp-hero{padding:16px 0 28px}
+    .lp-top>.lp-ticket{margin:22px 0 30px}
+    .lp-word{font-size:clamp(64px,7.6vw,104px)}
+    .lp-tname{font-size:clamp(30px,3.6vw,44px)}
+    .lp-four .np-journey{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-items:stretch}
+    .lp-four .np-j3{margin-top:0}
+    .lp-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+    .lp-rows>.lp-month{grid-column:1/-1}
+  }
   /* Accent pops (Item 3, option B): only under <html data-fest-pop>, which
      festivalPops() in home.jsx sets from the festival's print ledger row
      (print.pops), with --fp-acc / --fp-acc2 (the ledger's hexes) and --fp-on
@@ -806,14 +934,14 @@
   :root[data-fest-pop] :is([data-map-cat][aria-checked=true],[data-mini-stage][aria-pressed=true])>span{background:var(--fp-acc);color:var(--fp-on);border-color:var(--fp-on)}
   /* the open lineup header's stage rows: the picked stage's name prints on the accent (the spread pads it without moving the grid) */
   :root[data-fest-pop] [data-overview-stage][aria-pressed=true]>span:last-child{background:var(--fp-acc);color:var(--fp-on);box-shadow:0 0 0 3px var(--fp-acc);border-radius:1px}
-  /* The artist screen (data-screen="artist"): Sora throughout; the hero sits
+  /* The artist screen (data-screen="artist"): the app's two faces; the hero sits
      on a neutral shade (no violet cast), white type and controls in both modes. */
-  [data-screen="artist"]{--font-ui:Sora,-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;--f-ui:var(--font-ui);--f-data:var(--font-ui);--f-display:var(--font-ui);font-family:var(--font-ui)}
-  [data-screen="artist"] :is(.serif,.mono,.duo-title,.duo-hero,.duo-name,.duo-data,.duo-data-s,.duo-clock,.duo-label,.duo-headline){font-family:Sora,sans-serif}
+  [data-screen="artist"]{font-family:var(--font-ui)}
+  [data-screen="artist"] :is(.serif,.mono,.duo-name,.duo-data,.duo-data-s,.duo-clock,.duo-label,.duo-headline){font-family:var(--font-ui)}
   [data-screen="artist"] .duo-clock{font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
   [data-screen="artist"] .media-scope{--shade-rgb:10,16,17;--signal-ink:#DDEBE4}
-  /* .theme-field .serif forces 700 with !important (the field theme strips serifs); the approved hero name is Sora 600, so this outranks it. */
-  .theme-field [data-screen="artist"] [data-artist-hero-name],[data-screen="artist"] [data-artist-hero-name]{font-weight:600!important;font-size:40px;line-height:1.05;letter-spacing:-.05em;text-shadow:none}
+  /* .theme-field .serif forces 700 with !important (the field theme strips serifs); the hero name is Chivo 800, so this outranks it. */
+  .theme-field [data-screen="artist"] [data-artist-hero-name],[data-screen="artist"] [data-artist-hero-name]{font-family:var(--f-display)!important;font-weight:800!important;font-size:40px;line-height:1.05;letter-spacing:-.02em;text-shadow:none}
   [data-screen="artist"] [data-artist-hero-label="day"]{font-size:11px}
   [data-screen="artist"] [data-artist-hero-label="stage"]{color:#DDEBE4}
   /* Lineup list rows: on your plan = a faint accent wash; playing now = the
@@ -831,7 +959,7 @@
   .duo-gb-head{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-bottom:3px;min-width:0}
   /* Under 360pt the face gives its width back to the name: a name is never
      truncated, and with the face a two-word name wrapped at 320. */
-  @media (max-width:360px){.duo-lrow>.duo-av,.duo-lrow>.duo-avp{display:none}.duo-lrow{gap:10px}}
+  @media (max-width:360px){.duo-lrow>.duo-av,.duo-lrow>.duo-avp{display:none}.duo-lrow{gap:10px}.duo-lrow [data-set-meta]{font-size:12px!important}}
   .duo-viewchip .ic{display:none}
   /* Map category chips: four on one line down to 320 (board row). */
   @media (max-width:360px){[data-map-chips]{gap:4px !important}[data-map-chips] [data-map-cat]>span{padding:0 10px}}
@@ -877,13 +1005,13 @@
   .onb-editorial-page{min-height:0;flex:1;display:flex;flex-direction:column;padding:8px 20px 20px;overflow-y:auto}
   .onb-editorial-content{display:flex;flex-direction:column;gap:0}
   .onb-editorial-kicker{color:var(--signal-ink);font-size:11px;letter-spacing:.2em;font-weight:800;margin:0 0 10px}
-  .onb-editorial-content h1{font-size:clamp(40px,12.2vw,49px);line-height:.94;letter-spacing:-.065em;font-weight:900;margin:0 0 16px;max-width:350px}
+  .onb-editorial-content h1{font-family:var(--f-display);font-size:clamp(38px,11.6vw,46px);line-height:.98;letter-spacing:-.03em;font-weight:800;margin:0 0 16px;max-width:350px}
   .onb-editorial-sub{font-size:15px;line-height:1.38;color:var(--media-ink-2);max-width:340px;margin:0 0 22px}
   .onb-editorial-hero{display:flex;height:185px;margin:0 0 16px;background:var(--media-ground);border:1px solid #ffffff40;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px #0006}
   .onb-editorial-hero img,.onb-editorial-art{width:39%;height:100%;object-fit:cover;object-position:center 20%;flex:none}
   .onb-editorial-art{display:grid;place-items:center;background:linear-gradient(140deg,var(--signal),var(--media-ground));font-weight:900;letter-spacing:-.06em;font-size:26px;line-height:.95;text-align:center}
   .onb-editorial-detail{padding:15px 10px 14px 14px;min-width:0;flex:1;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(155deg,rgba(var(--signal-rgb),.34),var(--media-ground))}
-  .onb-editorial-label{font-size:10px;line-height:1.15;letter-spacing:.13em;font-weight:800;color:var(--signal-ink)}
+  .onb-editorial-label{font-size:11px;line-height:1.15;letter-spacing:.13em;font-weight:800;color:var(--signal-ink)}
   .onb-editorial-detail strong{font-size:clamp(18px,5.5vw,23px);line-height:1.07;letter-spacing:-.04em;overflow-wrap:anywhere}
   .onb-editorial-time{font-size:11px;line-height:1.35;color:var(--media-ink-2)}
   .onb-editorial-save{background:var(--signal);color:var(--on-signal);font-weight:800;font-size:11px;align-self:flex-start;border-radius:30px;padding:7px 12px}
@@ -903,7 +1031,7 @@
   /* System font only. Inline styles name 'Geist' or 'Instrument Serif' ~580
      times and only !important beats an inline style, so the swap lives here
      until each surface is restyled. Display serif becomes bold, upright sans. */
-  /* Reading face is Space Grotesk. Inline styles still name 'Geist' or
+  /* Reading face is Geologica. Inline styles still name 'Geist' or
      'Instrument Serif' ~580 times and only !important beats an inline style,
      so the swap lives here until each surface is restyled. Display serif
      becomes bold upright sans; Roman numerals keep their serif via .roman. */
@@ -1093,7 +1221,7 @@
         <li><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026 lineup</a> — Dec 30–31, 2026 · Phoenix Raceway · Avondale, AZ</li>
         <li><a href="/f/sunset-on-the-river-2027/">Sunset On The River 2027 lineup</a> — Feb 20–21, 2027 · Julian B. Lane Riverfront Park · Tampa, FL</li>
         <li><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026 lineup</a> — Dec 11–13, 2026 · JIExpo Kemayoran · Jakarta, Indonesia</li>
-        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 lineup</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
+        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 set times</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
         <li><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026 set times</a> — Dec 11–13, 2026 · Wisdom Valley · Chon Buri, Thailand</li>
         <li><a href="/f/groove-cruise-2027/">Groove Cruise Miami 2027 lineup</a> — Jan 21–25, 2027 · Allure of the Seas · Miami, FL</li>
         <li><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027 lineup</a> — Jan 9, 2027 · Tulum, Mexico</li>
@@ -1186,7 +1314,7 @@
         <li><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026 lineup</a> — Dec 30–31, 2026 · Phoenix Raceway · Avondale, AZ</li>
         <li><a href="/f/sunset-on-the-river-2027/">Sunset On The River 2027 lineup</a> — Feb 20–21, 2027 · Julian B. Lane Riverfront Park · Tampa, FL</li>
         <li><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026 lineup</a> — Dec 11–13, 2026 · JIExpo Kemayoran · Jakarta, Indonesia</li>
-        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 lineup</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
+        <li><a href="/f/edc-thailand-2026/">EDC Thailand 2026 set times</a> — Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</li>
         <li><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026 set times</a> — Dec 11–13, 2026 · Wisdom Valley · Chon Buri, Thailand</li>
         <li><a href="/f/groove-cruise-2027/">Groove Cruise Miami 2027 lineup</a> — Jan 21–25, 2027 · Allure of the Seas · Miami, FL</li>
         <li><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027 lineup</a> — Jan 9, 2027 · Tulum, Mexico</li>

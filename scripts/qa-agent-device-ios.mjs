@@ -166,9 +166,9 @@ async function waitForSnapshot(matcher, { timeoutMs = 20_000, name = "snapshot-w
 // under it. Seen on about half of the fresh-boot runs on 2026-09-12 (runs 1
 // and 5), with the same runner cache as the runs that worked, and with the
 // keyboard up, so the page itself had rendered. A populated tree carries the
-// page title ("Plursky · Festival Companion") and never shows AXRemoteElement.
+// page title ("Plursky · Festival Set Times & Lineups") and never shows AXRemoteElement.
 function emptyWebTree(snapshot) {
-  return !!snapshot && /\bAXRemoteElement\b/.test(snapshot.body) && !/Festival Companion/i.test(snapshot.body);
+  return !!snapshot && /\bAXRemoteElement\b/.test(snapshot.body) && !/Festival (?:Set Times|Companion)/i.test(snapshot.body);
 }
 async function finishOnboardingIfPresent(relaunch) {
   // apps.open resolves when the native launch succeeds, before the WebView is
@@ -405,7 +405,7 @@ try {
     // WebView, so refs after this press are deliberately discarded.
     // The chip reads the active festival's shortName in capitals. Match that
     // text from the start of the label, case-sensitive: a loose /FESTIVAL/i
-    // matched the page title "Plursky · Festival Companion" first (run 6), and
+    // matched the page title "Plursky · Festival Companion" (now "Plursky · Festival Set Times & Lineups") first (run 6), and
     // the tap landed on nothing. The chip precedes the "LOST LANDS 2026" hero
     // heading in document order, so the first hit is the chip.
     await press(/^(?:LOST LANDS|NOCTURNAL|EDC LV)\b/, "festival-chip", { missing: "festival chip absent on Today" });

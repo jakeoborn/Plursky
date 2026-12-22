@@ -1,25 +1,27 @@
 {
   "id": "lollapalooza-argentina-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mdzol.com",
-    "url": "https://www.mdzol.com/mdz-show/2017/3/17/los-dias-horarios-de-las-bandas-del-lollapalooza-argentina-1082081.html",
-    "title": "Los días y horarios de las bandas del Lollapalooza Argentina",
-    "publisher": "MDZ",
-    "published": "2017-03-17",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollaar/",
+    "title": "Lollapalooza Argentina 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-04-03",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0bcdd47c6b7efedc4822685e250ba0268f72b178ad615dded55e6b0414ed0e1f",
-    "bytes": 2701
+    "sha256": "5b7364787e644472a8db53713e4832cb7387fbebffefcabd9e9ae67bf23e79a6",
+    "bytes": 5136
   },
   "printed": {
-    "days": {
-      "1": "Viernes 31 de marzo",
-      "2": "Sábado 1 de abril"
-    }
+    "title": "Lollapalooza Argentina 2017",
+    "days": [
+      "31/3/17",
+      "1/4/17"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,16 +32,56 @@
     "evidence": "https://www.infobae.com/teleshow/infoshow/2017/04/03/200-mil-personas-disfrutaron-del-lollapalooza-argentina/",
     "published": "2017-04-03"
   },
-  "note": "MDZ's day-by-day schedule by stage as published on 17 March 2017, two weeks before the festival (set times not kept); later changes are not shown. Its Saturday slot printed as TDCC is listed under the full name the article gives, Two Door Cinema Club.",
+  "note": "103 sets on 4 stages.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "mdzol.com",
+        "url": "https://www.mdzol.com/mdz-show/2017/3/17/los-dias-horarios-de-las-bandas-del-lollapalooza-argentina-1082081.html",
+        "title": "Los días y horarios de las bandas del Lollapalooza Argentina",
+        "publisher": "MDZ",
+        "published": "2017-03-17",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "0bcdd47c6b7efedc4822685e250ba0268f72b178ad615dded55e6b0414ed0e1f",
+        "bytes": 2701
+      },
+      "dates": "2017-03-31..2017-04-01",
+      "sheetSha256": "a4ef9ca48a562bcd40b95e0f83fb9e2afc71187af4108af8a15d65c073fe3f83"
+    },
+    "acts": [
+      {
+        "billing": "Louta",
+        "day": 1
+      },
+      {
+        "billing": "DJ Paul",
+        "day": 1
+      },
+      {
+        "billing": "Criolo",
+        "day": 2
+      },
+      {
+        "billing": "Oliver Heldens",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 54,
-    "inSourceText": true
+    "billings": 52,
+    "inSourceText": true,
+    "sets": 52
   },
   "stageOrder": [
     "Main Stage 1",
     "Main Stage 2",
     "Alternative",
-    "Perry's Stage"
+    "Perry's",
+    "No set time found"
   ],
   "dropped": []
 }

@@ -1,24 +1,23 @@
 {
   "id": "edc-mexico-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "mehaceruido.com",
-    "url": "https://www.mehaceruido.com/2018/01/cartel-del-edc-mexico-2018/",
-    "title": "Cartel del EDC Mexico 2018",
-    "publisher": "Me hace ruido",
-    "published": "2018-01-31",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2018",
+    "title": "EDC Mexico 2018 Set Times & Lineup — February 24 - 25, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "e3f1ba8e055b4f31a5816c387fed83af51fe5521d773403f325197af45b4d50b",
-    "bytes": 2344
+    "sha256": "3056e3b5169465815444bf265b39cb9a876281b53674da67b379f501c11f7080",
+    "bytes": 25013
   },
   "printed": {
     "days": {
-      "1": "Sábado 24 de febrero",
-      "2": "Domingo 25 de febrero"
+      "1": "Saturday, February 24",
+      "2": "Sunday, February 25"
     }
   },
   "datesFrom": {
@@ -30,11 +29,31 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The lineup by day as printed four weeks before the festival, each day as one run of names; later changes are not shown, the names are split at their boundaries without changing a letter, spellings are kept as printed, and the stage billing Bassrush Experience is left out.",
+  "note": "158 sets on 8 stages (Boombox Art Car, Dos Equis Stage, Parliament Art Car, Upside-downHOUSE, circuitGROUNDS, kineticFIELD, neonGARDEN, wasteLAND); per day {1: 78, 2: 80}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Parliament Art Car",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "?????",
+      "why": "no billing printed"
+    }
+  ],
   "verified": {
-    "billings": 115,
-    "inSourceText": true
+    "billings": 157,
+    "inSourceText": true,
+    "sets": 157
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Boombox Art Car",
+    "Dos Equis Stage",
+    "Parliament Art Car",
+    "Upside-downHOUSE",
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN",
+    "wasteLAND"
+  ],
   "dropped": []
 }
