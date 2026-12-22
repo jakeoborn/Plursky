@@ -1,5 +1,6 @@
 // Evidence for the Today print and the artist hero under the approved
-// Sora + chalk/charcoal direction (spec claude-plur-sora-palette-20261012),
+// chalk/charcoal direction (palette spec claude-plur-sora-palette-20261012;
+// type is Chivo titles over Geologica since 2026-12-22),
 // read from a mounted page:
 //   - fonts: the platform font Chrome actually rasterised each sampled node
 //     with (CDP CSS.getPlatformFontsForNode) beside the computed family. A
@@ -17,27 +18,27 @@
 
 export const PRINT_FONT_SAMPLES = [
   // selector, the face it must render with
-  ['.np-word > span:not(.np-roman), .np-strip-word', 'Sora'], // the Roman numeral is set in a serif by design
-  ['.np-claim > span, .np-claim', 'Sora'],
-  ['.np-jt > span', 'Sora'],
-  ['.np-mono', 'Sora'],
-  ['.np-j p', 'Sora'],
-  ['[data-duo-stages] .duo-name, [data-duo-plan] .duo-name, [data-np-saved] .duo-name', 'Sora'],
-  ['.np-link > *:first-child', 'Sora'],
-  ['.np-act > span', 'Sora'],
-  ['.np-cut > b, .np-cut', 'Sora'],
+  ['.np-word > span:not(.np-roman), .np-strip-word', 'Chivo'], // the Roman numeral is set in a serif by design
+  ['.np-claim > span, .np-claim', 'Chivo'],
+  ['.np-jt > span', 'Chivo'],
+  ['.np-mono', 'Geologica'],
+  ['.np-j p', 'Geologica'],
+  ['[data-duo-stages] .duo-name, [data-duo-plan] .duo-name, [data-np-saved] .duo-name', 'Geologica'],
+  ['.np-link > *:first-child', 'Geologica'],
+  ['.np-act > span', 'Geologica'],
+  ['.np-cut > b, .np-cut', 'Geologica'],
 ];
 export const HERO_FONT_SAMPLES = [
-  ['[data-artist-hero-name]', 'Sora'],
-  ['[data-screen="artist"] .duo-clock', 'Sora'],
-  ['[data-artist-hero-label="day"]', 'Sora'],
+  ['[data-artist-hero-name]', 'Chivo'],
+  ['[data-screen="artist"] .duo-clock', 'Geologica'],
+  ['[data-artist-hero-label="day"]', 'Geologica'],
 ];
 
 export async function fontEvidence(page, samplesWanted = PRINT_FONT_SAMPLES) {
   await page.evaluate(() => document.fonts.ready);
   const loaded = await page.evaluate(() => ({
-    sora: document.fonts.check('600 20px Sora') && document.fonts.check('500 12px Sora') && document.fonts.check('400 14px Sora'),
-    faces: [...document.fonts].filter(f => /Sora/.test(f.family)).map(f => `${f.family} ${f.weight} ${f.status}`),
+    faces2: ['800 20px Chivo', '600 14px Geologica', '500 12px Geologica', '400 14px Geologica'].every(f => document.fonts.check(f)),
+    faces: [...document.fonts].filter(f => /Chivo|Geologica/.test(f.family)).map(f => `${f.family} ${f.weight} ${f.status}`),
   }));
   const cdp = await page.context().newCDPSession(page);
   await cdp.send('DOM.enable'); await cdp.send('CSS.enable');
@@ -53,7 +54,7 @@ export async function fontEvidence(page, samplesWanted = PRINT_FONT_SAMPLES) {
     const computed = await page.evaluate(([sel, i]) => getComputedStyle(document.querySelectorAll(sel)[i]).fontFamily, [sel, idx]);
     const text = await page.evaluate(([sel, i]) => document.querySelectorAll(sel)[i].textContent.trim().slice(0, 24), [sel, idx]);
     const top = [...fonts].sort((a, b) => b.glyphCount - a.glyphCount)[0] || null;
-    // A variable face reports its nearest named instance ("Sora SemiBold"): the family is the prefix.
+    // A variable face reports its nearest named instance ("Geologica SemiBold"): the family is the prefix.
     samples.push({ sel, want, text, computed, rendered: top ? top.familyName : null, ok: !!top && top.familyName.startsWith(want) && !!top.isCustomFont, custom: top ? !!top.isCustomFont : false,
       fonts: fonts.map(f => `${f.familyName}:${f.glyphCount}${f.isCustomFont ? '' : ' (system)'}`) });
   }
@@ -118,7 +119,7 @@ export const ledgerActs = (page) => page.evaluate(() => {
 // The artist hero under the approved direction. The labels (back, day, genre,
 // stage, name) are measured against what is really behind each one: the text
 // is hidden, the viewport is shot, and the mean colour under the label's box
-// is the ground, backings included. Alongside: the name's type (Sora 600,
+// is the ground, backings included. Alongside: the name's type (Chivo 800,
 // 40px solo / 32px b2b, no text shadow), the backing colour (the neutral
 // shade, never a violet cast), the schedule range on one line at its size,
 // and the visible photo credit. `cmp` is any page that can draw the shot on

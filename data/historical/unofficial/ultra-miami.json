@@ -177,7 +177,7 @@
     "year": 2011,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-03-25",
@@ -191,7 +191,10 @@
         "2011-03-27",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "ultra-miami-2010": {
     "festivalId": "ultra-miami",

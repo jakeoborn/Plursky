@@ -40,15 +40,25 @@ function fmtCountdown(ms) {
 // Two endpoints: forecast (6 daily/12hr periods) for at-a-glance Tonight
 // card; forecastHourly (next 7 days at 1h granularity) for the festival
 // day curve. Both cached for 1h.
+// api.weather.gov covers the US only, so festivals abroad carry
+// weatherEndpoint: null. Without this check fetch(null) asked the site for
+// "/null" and got a 404 on every open (EDC Thailand, Day Zero Tulum, DWP).
+function _nwsEndpoint() {
+  const u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
+
 async function fetchEdcForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points) return null;
@@ -69,13 +79,15 @@ async function fetchEdcForecast() {
 // doesn't get reset by hourly fetches.
 async function fetchHourlyForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points?.properties?.forecastHourly) return null;
@@ -384,6 +396,14 @@ function preEventCountdown(savedIds) {
     mins:  Math.floor((diff / 60000) % 60),
     secs:  Math.floor((diff / 1000) % 60),
     weekend: FESTIVAL_CONFIG.weekendStartMs ? (targetMs === FESTIVAL_CONFIG.weekendStartMs?.W2 ? "W2" : "W1") : null,
+    // Calendar days to the target's date in the festival's own zone, for any
+    // "IN N DAYS" label (board W02); days/hours/mins above stay the clock.
+    calDays: (() => {
+      if (typeof _calendarDaysUntil !== "function") return null;
+      let ymd = null;
+      try { if (FESTIVAL_CONFIG.tz) ymd = new Intl.DateTimeFormat("en-CA", { timeZone: FESTIVAL_CONFIG.tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(targetMs); } catch (e) { ymd = null; }
+      return ymd ? _calendarDaysUntil(ymd, now) : null;
+    })(),
     // Exposed so the Festival Clock's sky can count to the same instant the
     // header strip does — otherwise a W2-weighted user sees a sun racing to
     // Oct 2 above a countdown that reads Oct 9.
@@ -1677,7 +1697,7 @@ function HomeScreen({ state, setState }) {
     .sort((a, b) => ((a.day ?? 99) - (b.day ?? 99)) || ((a.start ? toNightMin(a.start) : 9999) - (b.start ? toNightMin(b.start) : 9999)));
   const liveCount = liveStrip.filter(s => s.artist).length;
   const stampText = countdown
-    ? (countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN`)
+    ? (countdown.days > 0 && countdown.calDays > 0 ? `IN ${countdown.calDays} DAY${countdown.calDays === 1 ? "" : "S"}` : countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN`)
     : "";
   const steps = [
     { id: "people", title: ["Pick your", "people."], aria: "Pick your people: open the lineup",
@@ -1832,8 +1852,10 @@ function HeadlinerHighlights({ state, setState }) {
                 marginRight: -16, paddingRight: 16,
               }}>
                 {dayGroups.map(g => {
-                  const gateMs = g.meta?.midnightUtc ? g.meta.midnightUtc + 18 * 3600000 : 0;
-                  const daysUntil = gateMs > Date.now() ? Math.ceil((gateMs - Date.now()) / 86400000) : 0;
+                  // Calendar days to this festival day (data.jsx _calendarDaysUntil),
+                  // the rule every "in N days" label shares (board W02).
+                  const ymd = g.meta && g.meta.y ? `${g.meta.y}-${String(g.meta.m + 1).padStart(2, "0")}-${String(g.meta.d).padStart(2, "0")}` : null;
+                  const daysUntil = Math.max(0, _calendarDaysUntil(ymd, Date.now()) || 0);
                   return (
                     <div key={g.day} style={{
                       flexShrink: 0, width: 200,

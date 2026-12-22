@@ -5,7 +5,7 @@
  "year": 2013,
  "timezone": "Europe/Madrid",
  "rolloverHour": 10,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,825 +23,63 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "primavera-sound-2013:auditori",
+   "name": "Auditori"
+  },
+  {
+   "id": "primavera-sound-2013:heineken",
+   "name": "Heineken"
+  },
+  {
+   "id": "primavera-sound-2013:atp",
+   "name": "ATP"
+  },
+  {
+   "id": "primavera-sound-2013:ray-ban",
+   "name": "Ray-Ban"
+  },
+  {
+   "id": "primavera-sound-2013:primavera",
+   "name": "Primavera"
+  },
+  {
+   "id": "primavera-sound-2013:pichfork",
+   "name": "Pichfork"
+  },
+  {
+   "id": "primavera-sound-2013:vice",
+   "name": "Vice"
+  },
+  {
+   "id": "primavera-sound-2013:adidas",
+   "name": "Adidas"
+  },
+  {
+   "id": "primavera-sound-2013:myspace",
+   "name": "MySpace"
+  },
+  {
+   "id": "primavera-sound-2013:unplugged",
+   "name": "Unplugged"
+  },
+  {
+   "id": "primavera-sound-2013:red-bull",
+   "name": "Red Bull"
+  },
+  {
+   "id": "primavera-sound-2013:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
-  {
-   "id": "primavera-sound-2013:animal-collective",
-   "name": "Animal Collective",
-   "key": "animal-collective",
-   "performers": [
-    "animal-collective"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:antonia-font",
-   "name": "Antònia Font",
-   "key": "antonia-font",
-   "performers": [
-    "antonia-font"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:bob-mould",
-   "name": "Bob Mould",
-   "key": "bob-mould",
-   "performers": [
-    "bob-mould"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:chris-cohen",
-   "name": "Chris Cohen",
-   "key": "chris-cohen",
-   "performers": [
-    "chris-cohen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dead-skeletons",
-   "name": "Dead Skeletons",
-   "key": "dead-skeletons",
-   "performers": [
-    "dead-skeletons"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:death-grips",
-   "name": "Death Grips",
-   "key": "death-grips",
-   "performers": [
-    "death-grips"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:deerhunter",
-   "name": "Deerhunter",
-   "key": "deerhunter",
-   "performers": [
-    "deerhunter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:degreaser",
-   "name": "Degreaser",
-   "key": "degreaser",
-   "performers": [
-    "degreaser"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dinosaur-jr",
-   "name": "Dinosaur Jr.",
-   "key": "dinosaur-jr",
-   "performers": [
-    "dinosaur-jr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:do-make-say-think",
-   "name": "Do Make Say Think",
-   "key": "do-make-say-think",
-   "performers": [
-    "do-make-say-think"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:el-inquilino-comunista",
-   "name": "El Inquilino Comunista",
-   "key": "el-inquilino-comunista",
-   "performers": [
-    "el-inquilino-comunista"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:four-tet",
-   "name": "Four Tet",
-   "key": "four-tet",
-   "performers": [
-    "four-tet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:fred-i-son",
-   "name": "Fred I Son",
-   "key": "fred-i-son",
-   "performers": [
-    "fred-i-son"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:fuck-buttons",
-   "name": "Fuck Buttons",
-   "key": "fuck-buttons",
-   "performers": [
-    "fuck-buttons"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:fucked-up",
-   "name": "Fucked Up",
-   "key": "fucked-up",
-   "performers": [
-    "fucked-up"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:grizzly-bear",
-   "name": "Grizzly Bear",
-   "key": "grizzly-bear",
-   "performers": [
-    "grizzly-bear"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:hot-snakes",
-   "name": "Hot Snakes",
-   "key": "hot-snakes",
-   "performers": [
-    "hot-snakes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:jackmaster-presents-tweak-a-holic",
-   "name": "Jackmaster presents Tweak-A-Holic",
-   "key": "jackmaster-presents-tweak-a-holic",
-   "performers": [
-    "jackmaster-presents-tweak-a-holic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:john-talabot",
-   "name": "John Talabot",
-   "key": "john-talabot",
-   "performers": [
-    "john-talabot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:killer-mike",
-   "name": "Killer Mike",
-   "key": "killer-mike",
-   "performers": [
-    "killer-mike"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:l-hereu-escampa",
-   "name": "L'Hereu Escampa",
-   "key": "l-hereu-escampa",
-   "performers": [
-    "l-hereu-escampa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:la-brigada",
-   "name": "La Brigada",
-   "key": "la-brigada",
-   "performers": [
-    "la-brigada"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:manel",
-   "name": "Manel",
-   "key": "manel",
-   "performers": [
-    "manel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:menomena",
-   "name": "Menomena",
-   "key": "menomena",
-   "performers": [
-    "menomena"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:metz",
-   "name": "Metz",
-   "key": "metz",
-   "performers": [
-    "metz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:neko-case",
-   "name": "Neko Case",
-   "key": "neko-case",
-   "performers": [
-    "neko-case"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:phoenix",
-   "name": "Phoenix",
-   "key": "phoenix",
-   "performers": [
-    "phoenix"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:poolside",
-   "name": "Poolside",
-   "key": "poolside",
-   "performers": [
-    "poolside"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:savages",
-   "name": "Savages",
-   "key": "savages",
-   "performers": [
-    "savages"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:sean-nicholas-savage",
-   "name": "Sean Nicholas Savage",
-   "key": "sean-nicholas-savage",
-   "performers": [
-    "sean-nicholas-savage"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:simian-mobile-disco",
-   "name": "Simian Mobile Disco",
-   "key": "simian-mobile-disco",
-   "performers": [
-    "simian-mobile-disco"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:tame-impala",
-   "name": "Tame Impala",
-   "key": "tame-impala",
-   "performers": [
-    "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-postal-service",
-   "name": "The Postal Service",
-   "key": "the-postal-service",
-   "performers": [
-    "the-postal-service"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:toundra",
-   "name": "Toundra",
-   "key": "toundra",
-   "performers": [
-    "toundra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:white-fence",
-   "name": "White Fence",
-   "key": "white-fence",
-   "performers": [
-    "white-fence"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:wild-nothing",
-   "name": "Wild Nothing",
-   "key": "wild-nothing",
-   "performers": [
-    "wild-nothing"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:woods",
-   "name": "Woods",
-   "key": "woods",
-   "performers": [
-    "woods"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:barry-hogan-dj",
-   "name": "Barry Hogan Dj",
-   "key": "barry-hogan-dj",
-   "performers": [
-    "barry-hogan-dj"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:blur",
-   "name": "Blur",
-   "key": "blur",
-   "performers": [
-    "blur"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:christopher-owens",
-   "name": "Christopher Owens",
-   "key": "christopher-owens",
-   "performers": [
-    "christopher-owens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:daniel-johnston",
-   "name": "Daniel Johnston",
-   "key": "daniel-johnston",
-   "performers": [
-    "daniel-johnston"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:daphni-dj-set",
-   "name": "Daphni (dj set)",
-   "key": "daphni-dj-set",
-   "performers": [
-    "daphni-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:daughn-gibson",
-   "name": "Daughn Gibson",
-   "key": "daughn-gibson",
-   "performers": [
-    "daughn-gibson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:daughter",
-   "name": "Daughter",
-   "key": "daughter",
-   "performers": [
-    "daughter"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:diiv",
-   "name": "DIIV",
-   "key": "diiv",
-   "performers": [
-    "diiv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:disclosure",
-   "name": "Disclosure",
-   "key": "disclosure",
-   "performers": [
-    "disclosure"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dope-body",
-   "name": "Dope Body",
-   "key": "dope-body",
-   "performers": [
-    "dope-body"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
   {
    "id": "primavera-sound-2013:ethan-johns",
    "name": "Ethan Johns",
    "key": "ethan-johns",
    "performers": [
     "ethan-johns"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:fiona-apple",
-   "name": "Fiona Apple",
-   "key": "fiona-apple",
-   "performers": [
-    "fiona-apple"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:ghostigital",
-   "name": "Ghostigital",
-   "key": "ghostigital",
-   "performers": [
-    "ghostigital"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:glass-candy",
-   "name": "Glass Candy",
-   "key": "glass-candy",
-   "performers": [
-    "glass-candy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:goat",
-   "name": "Goat",
-   "key": "goat",
-   "performers": [
-    "goat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:guardian-alien",
-   "name": "Guardian Alien",
-   "key": "guardian-alien",
-   "performers": [
-    "guardian-alien"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:how-to-dress-well",
-   "name": "How To Dress Well",
-   "key": "how-to-dress-well",
-   "performers": [
-    "how-to-dress-well"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:james-blake",
-   "name": "James Blake",
-   "key": "james-blake",
-   "performers": [
-    "james-blake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:jozef-van-wissem-and-jim-jarmusch",
-   "name": "Jozef Van Wissem & Jim Jarmusch",
-   "key": "jozef-van-wissem-and-jim-jarmusch",
-   "performers": [
-    "jozef-van-wissem-and-jim-jarmusch"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:kiev-cuando-nieva",
-   "name": "Kiev Cuando Nieva",
-   "key": "kiev-cuando-nieva",
-   "performers": [
-    "kiev-cuando-nieva"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:king-tuff",
-   "name": "King Tuff",
-   "key": "king-tuff",
-   "performers": [
-    "king-tuff"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:kurt-vile-and-the-violators",
-   "name": "Kurt Vile & The Violators",
-   "key": "kurt-vile-and-the-violators",
-   "performers": [
-    "kurt-vile-and-the-violators"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:la-bien-querida",
-   "name": "La Bien Querida",
-   "key": "la-bien-querida",
-   "performers": [
-    "la-bien-querida"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:local-natives",
-   "name": "Local Natives",
-   "key": "local-natives",
-   "performers": [
-    "local-natives"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:matthew-e-white",
-   "name": "Matthew E. White",
-   "key": "matthew-e-white",
-   "performers": [
-    "matthew-e-white"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:merchandise",
-   "name": "Merchandise",
-   "key": "merchandise",
-   "performers": [
-    "merchandise"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -850,388 +88,30 @@
    "key": "mulatu-astatke",
    "performers": [
     "mulatu-astatke"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "primavera-sound-2013:neurosis",
-   "name": "Neurosis",
-   "key": "neurosis",
+   "id": "primavera-sound-2013:daniel-johnston",
+   "name": "Daniel Johnston",
+   "key": "daniel-johnston",
    "performers": [
-    "neurosis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "daniel-johnston"
    ]
   },
   {
-   "id": "primavera-sound-2013:nick-waterhouse",
-   "name": "Nick Waterhouse",
-   "key": "nick-waterhouse",
+   "id": "primavera-sound-2013:christopher-owens",
+   "name": "Christopher Owens",
+   "key": "christopher-owens",
    "performers": [
-    "nick-waterhouse"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "christopher-owens"
    ]
   },
   {
-   "id": "primavera-sound-2013:om",
-   "name": "OM",
-   "key": "om",
+   "id": "primavera-sound-2013:kurt-ville-and-the-violators",
+   "name": "Kurt Ville & The Violators",
+   "key": "kurt-ville-and-the-violators",
    "performers": [
-    "om"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:paus",
-   "name": "Paus",
-   "key": "paus",
-   "performers": [
-    "paus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:peace",
-   "name": "Peace",
-   "key": "peace",
-   "performers": [
-    "peace"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:pony-bravo",
-   "name": "Pony Bravo",
-   "key": "pony-bravo",
-   "performers": [
-    "pony-bravo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:shellac",
-   "name": "Shellac",
-   "key": "shellac",
-   "performers": [
-    "shellac"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:solange",
-   "name": "Solange",
-   "key": "solange",
-   "performers": [
-    "solange"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:swans",
-   "name": "Swans",
-   "key": "swans",
-   "performers": [
-    "swans"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-breeders-performing-last-splash",
-   "name": "The Breeders performing Last Splash",
-   "key": "the-breeders-performing-last-splash",
-   "performers": [
-    "the-breeders-performing-last-splash"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-free-fall-band",
-   "name": "The Free Fall Band",
-   "key": "the-free-fall-band",
-   "performers": [
-    "the-free-fall-band"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-jesus-and-mary-chain",
-   "name": "The Jesus And Mary Chain",
-   "key": "the-jesus-and-mary-chain",
-   "performers": [
-    "the-jesus-and-mary-chain"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-knife",
-   "name": "The Knife",
-   "key": "the-knife",
-   "performers": [
-    "the-knife"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:tinariwen",
-   "name": "Tinariwen",
-   "key": "tinariwen",
-   "performers": [
-    "tinariwen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:titus-andronicus",
-   "name": "Titus Andronicus",
-   "key": "titus-andronicus",
-   "performers": [
-    "titus-andronicus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:adam-green-and-binki-shapiro",
-   "name": "Adam Green & Binki Shapiro",
-   "key": "adam-green-and-binki-shapiro",
-   "performers": [
-    "adam-green-and-binki-shapiro"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:apparat-plays-krieg-und-frieden",
-   "name": "Apparat plays Krieg und Frieden",
-   "key": "apparat-plays-krieg-und-frieden",
-   "performers": [
-    "apparat-plays-krieg-und-frieden"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:band-of-horses",
-   "name": "Band Of Horses",
-   "key": "band-of-horses",
-   "performers": [
-    "band-of-horses"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:betunizer",
-   "name": "Betunizer",
-   "key": "betunizer",
-   "performers": [
-    "betunizer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:bored-spies",
-   "name": "Bored Spies",
-   "key": "bored-spies",
-   "performers": [
-    "bored-spies"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:camera-obscura",
-   "name": "Camera Obscura",
-   "key": "camera-obscura",
-   "performers": [
-    "camera-obscura"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:cayucas",
-   "name": "Cayucas",
-   "key": "cayucas",
-   "performers": [
-    "cayucas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:crime-and-the-city-solution",
-   "name": "Crime & The City Solution",
-   "key": "crime-and-the-city-solution",
-   "performers": [
-    "crime-and-the-city-solution"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:crystal-castles",
-   "name": "Crystal Castles",
-   "key": "crystal-castles",
-   "performers": [
-    "crystal-castles"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dan-deacon",
-   "name": "Dan Deacon",
-   "key": "dan-deacon",
-   "performers": [
-    "dan-deacon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dead-can-dance",
-   "name": "Dead Can Dance",
-   "key": "dead-can-dance",
-   "performers": [
-    "dead-can-dance"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dexys",
-   "name": "Dexys",
-   "key": "dexys",
-   "performers": [
-    "dexys"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:dj-coco",
-   "name": "Dj Coco",
-   "key": "dj-coco",
-   "performers": [
-    "dj-coco"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:extraperlo",
-   "name": "Extraperlo",
-   "key": "extraperlo",
-   "performers": [
-    "extraperlo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kurt-ville-and-the-violators"
    ]
   },
   {
@@ -1240,258 +120,430 @@
    "key": "django-django",
    "performers": [
     "django-django"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "primavera-sound-2013:phosphorescent",
-   "name": "Phosphorescent",
-   "key": "phosphorescent",
+   "id": "primavera-sound-2013:the-jesus-ans-mary-chain",
+   "name": "The Jesus Ans Mary Chain",
+   "key": "the-jesus-ans-mary-chain",
    "performers": [
-    "phosphorescent"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-jesus-ans-mary-chain"
    ]
   },
   {
-   "id": "primavera-sound-2013:dj-koze",
-   "name": "Dj Koze",
-   "key": "dj-koze",
+   "id": "primavera-sound-2013:blur",
+   "name": "Blur",
+   "key": "blur",
    "performers": [
-    "dj-koze"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "blur"
    ]
   },
   {
-   "id": "primavera-sound-2013:scuba",
-   "name": "Scuba",
-   "key": "scuba",
+   "id": "primavera-sound-2013:ghostigital",
+   "name": "Ghostigital",
+   "key": "ghostigital",
    "performers": [
-    "scuba"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ghostigital"
    ]
   },
   {
-   "id": "primavera-sound-2013:the-drones",
-   "name": "The Drones",
-   "key": "the-drones",
+   "id": "primavera-sound-2013:merchandise",
+   "name": "Merchandise",
+   "key": "merchandise",
    "performers": [
-    "the-drones"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "merchandise"
    ]
   },
   {
-   "id": "primavera-sound-2013:fidlar",
-   "name": "Fidlar",
-   "key": "fidlar",
+   "id": "primavera-sound-2013:om",
+   "name": "OM",
+   "key": "om",
    "performers": [
-    "fidlar"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "om"
    ]
   },
   {
-   "id": "primavera-sound-2013:foxygen",
-   "name": "Foxygen",
-   "key": "foxygen",
+   "id": "primavera-sound-2013:shellac",
+   "name": "Shellac",
+   "key": "shellac",
    "performers": [
-    "foxygen"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "shellac"
    ]
   },
   {
-   "id": "primavera-sound-2013:guadalupe-plata",
-   "name": "Guadalupe Plata",
-   "key": "guadalupe-plata",
+   "id": "primavera-sound-2013:jozef-van-wissem-and-jim-jarmusch",
+   "name": "Jozef Van Wissem & Jim Jarmusch",
+   "key": "jozef-van-wissem-and-jim-jarmusch",
    "performers": [
-    "guadalupe-plata"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jozef-van-wissem-and-jim-jarmusch"
    ]
   },
   {
-   "id": "primavera-sound-2013:headbirds",
-   "name": "Headbirds",
-   "key": "headbirds",
+   "id": "primavera-sound-2013:neurosis",
+   "name": "Neurosis",
+   "key": "neurosis",
    "performers": [
-    "headbirds"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "neurosis"
    ]
   },
   {
-   "id": "primavera-sound-2013:hidrogenesse",
-   "name": "Hidrogenesse",
-   "key": "hidrogenesse",
+   "id": "primavera-sound-2013:goat",
+   "name": "Goat",
+   "key": "goat",
    "performers": [
-    "hidrogenesse"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "goat"
    ]
   },
   {
-   "id": "primavera-sound-2013:hot-chip",
-   "name": "Hot Chip",
-   "key": "hot-chip",
+   "id": "primavera-sound-2013:dulce-pajaro-de-juventud",
+   "name": "Dulce Pájaro De Juventud",
+   "key": "dulce-pajaro-de-juventud",
    "performers": [
-    "hot-chip"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dulce-pajaro-de-juventud"
    ]
   },
   {
-   "id": "primavera-sound-2013:jessie-ware",
-   "name": "Jessie Ware",
-   "key": "jessie-ware",
+   "id": "primavera-sound-2013:nick-waterhouse",
+   "name": "Nick Waterhouse",
+   "key": "nick-waterhouse",
    "performers": [
-    "jessie-ware"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nick-waterhouse"
    ]
   },
   {
-   "id": "primavera-sound-2013:liars",
-   "name": "Liars",
-   "key": "liars",
+   "id": "primavera-sound-2013:paus",
+   "name": "PAUS",
+   "key": "paus",
    "performers": [
-    "liars"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "paus"
    ]
   },
   {
-   "id": "primavera-sound-2013:los-planetas",
-   "name": "Los Planetas",
-   "key": "los-planetas",
+   "id": "primavera-sound-2013:tinariwen",
+   "name": "Tinariwen",
+   "key": "tinariwen",
    "performers": [
-    "los-planetas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tinariwen"
    ]
   },
   {
-   "id": "primavera-sound-2013:mac-demarco",
-   "name": "Mac DeMarco",
-   "key": "mac-demarco",
+   "id": "primavera-sound-2013:swans",
+   "name": "Swans",
+   "key": "swans",
    "performers": [
-    "mac-demarco"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "swans"
    ]
   },
   {
-   "id": "primavera-sound-2013:meat-puppets",
-   "name": "Meat Puppets",
-   "key": "meat-puppets",
+   "id": "primavera-sound-2013:daphni-dj-set",
+   "name": "Daphni (DJ Set)",
+   "key": "daphni-dj-set",
    "performers": [
-    "meat-puppets"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "daphni-dj-set"
    ]
   },
   {
-   "id": "primavera-sound-2013:melody-s-echo-chamber",
-   "name": "Melody's Echo Chamber",
-   "key": "melody-s-echo-chamber",
+   "id": "primavera-sound-2013:pony-bravo",
+   "name": "Pony Bravo",
+   "key": "pony-bravo",
    "performers": [
-    "melody-s-echo-chamber"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "pony-bravo"
    ]
   },
   {
-   "id": "primavera-sound-2013:mount-eerie",
-   "name": "Mount Eerie",
-   "key": "mount-eerie",
+   "id": "primavera-sound-2013:peace",
+   "name": "Peace",
+   "key": "peace",
    "performers": [
-    "mount-eerie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "peace"
    ]
   },
   {
-   "id": "primavera-sound-2013:my-bloody-valentine",
-   "name": "My Bloody Valentine",
-   "key": "my-bloody-valentine",
+   "id": "primavera-sound-2013:the-breeders",
+   "name": "The Breeders",
+   "key": "the-breeders",
    "performers": [
-    "my-bloody-valentine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-breeders"
    ]
   },
   {
-   "id": "primavera-sound-2013:nick-cave-and-the-bad-seeds",
-   "name": "Nick Cave & The Bad Seeds",
-   "key": "nick-cave-and-the-bad-seeds",
+   "id": "primavera-sound-2013:james-blake",
+   "name": "James Blake",
+   "key": "james-blake",
    "performers": [
-    "nick-cave-and-the-bad-seeds"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "james-blake"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-knife",
+   "name": "The Knife",
+   "key": "the-knife",
+   "performers": [
+    "the-knife"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-free-fall-band",
+   "name": "The free Fall Band",
+   "key": "the-free-fall-band",
+   "performers": [
+    "the-free-fall-band"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:daughn-gibson",
+   "name": "Daughn Gibson",
+   "key": "daughn-gibson",
+   "performers": [
+    "daughn-gibson"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:solange",
+   "name": "Solange",
+   "key": "solange",
+   "performers": [
+    "solange"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:local-natives",
+   "name": "Local Natives",
+   "key": "local-natives",
+   "performers": [
+    "local-natives"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:doldrums",
+   "name": "Doldrums",
+   "key": "doldrums",
+   "performers": [
+    "doldrums"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:glass-candy",
+   "name": "Glass Candy",
+   "key": "glass-candy",
+   "performers": [
+    "glass-candy"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:titus-andronicus",
+   "name": "Titus Andronicus",
+   "key": "titus-andronicus",
+   "performers": [
+    "titus-andronicus"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:disclousure",
+   "name": "Disclousure",
+   "key": "disclousure",
+   "performers": [
+    "disclousure"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:kiev-cuando-nieva",
+   "name": "Kiev Cuando Nieva",
+   "key": "kiev-cuando-nieva",
+   "performers": [
+    "kiev-cuando-nieva"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dope-body",
+   "name": "Dope Body",
+   "key": "dope-body",
+   "performers": [
+    "dope-body"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:matthew-e-white",
+   "name": "Matthew E. White",
+   "key": "matthew-e-white",
+   "performers": [
+    "matthew-e-white"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:la-bien-querida",
+   "name": "La Bien Querida",
+   "key": "la-bien-querida",
+   "performers": [
+    "la-bien-querida"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:daughter",
+   "name": "Daughter",
+   "key": "daughter",
+   "performers": [
+    "daughter"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:how-to-dress-well",
+   "name": "How To Dress Well",
+   "key": "how-to-dress-well",
+   "performers": [
+    "how-to-dress-well"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:guardian-alien",
+   "name": "Guardian Alien",
+   "key": "guardian-alien",
+   "performers": [
+    "guardian-alien"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:king-tuff",
+   "name": "King Tuff",
+   "key": "king-tuff",
+   "performers": [
+    "king-tuff"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:moonflower",
+   "name": "Moonflower",
+   "key": "moonflower",
+   "performers": [
+    "moonflower"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:desayuno",
+   "name": "Desayuno",
+   "key": "desayuno",
+   "performers": [
+    "desayuno"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:honeybird-and-the-birdies",
+   "name": "Honeybird & The Birdies",
+   "key": "honeybird-and-the-birdies",
+   "performers": [
+    "honeybird-and-the-birdies"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:norma",
+   "name": "NormA",
+   "key": "norma",
+   "performers": [
+    "norma"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:go-neko",
+   "name": "Go-Neko!",
+   "key": "go-neko",
+   "performers": [
+    "go-neko"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:107-faunos",
+   "name": "107 Faunos",
+   "key": "107-faunos",
+   "performers": [
+    "107-faunos"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-ringo-jets",
+   "name": "The Ringo jets",
+   "key": "the-ringo-jets",
+   "performers": [
+    "the-ringo-jets"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:sex-jams",
+   "name": "Sex Jams",
+   "key": "sex-jams",
+   "performers": [
+    "sex-jams"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:halcon",
+   "name": "Halcón",
+   "key": "halcon",
+   "performers": [
+    "halcon"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:panty-pantera",
+   "name": "Panty Pantera",
+   "key": "panty-pantera",
+   "performers": [
+    "panty-pantera"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:wilhelm-and-the-dancing-animals",
+   "name": "Wilhelm & The Dancing Animals",
+   "key": "wilhelm-and-the-dancing-animals",
+   "performers": [
+    "wilhelm-and-the-dancing-animals"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:santiago-motorizado",
+   "name": "Santiago Motorizado",
+   "key": "santiago-motorizado",
+   "performers": [
+    "santiago-motorizado"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:wild-balbina",
+   "name": "Wild Balbina",
+   "key": "wild-balbina",
+   "performers": [
+    "wild-balbina"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:tokyo-sex-destruction",
+   "name": "Tokyo Sex Destruction",
+   "key": "tokyo-sex-destruction",
+   "performers": [
+    "tokyo-sex-destruction"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:muy-fellini",
+   "name": "Muy Fellini",
+   "key": "muy-fellini",
+   "performers": [
+    "muy-fellini"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:marina-gallardo",
+   "name": "Marina Gallardo",
+   "key": "marina-gallardo",
+   "performers": [
+    "marina-gallardo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:pantha-du-prince-and-the-bell-laboratory",
+   "name": "Pantha Du Prince & The Bell Laboratory",
+   "key": "pantha-du-prince-and-the-bell-laboratory",
+   "performers": [
+    "pantha-du-prince-and-the-bell-laboratory"
    ]
   },
   {
@@ -1500,154 +552,78 @@
    "key": "nils-frahm",
    "performers": [
     "nils-frahm"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "primavera-sound-2013:nurse-with-wound",
-   "name": "Nurse With Wound",
-   "key": "nurse-with-wound",
+   "id": "primavera-sound-2013:apparat",
+   "name": "Apparat",
+   "key": "apparat",
    "performers": [
-    "nurse-with-wound"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "apparat"
    ]
   },
   {
-   "id": "primavera-sound-2013:omar-souleyman",
-   "name": "Omar Souleyman",
-   "key": "omar-souleyman",
+   "id": "primavera-sound-2013:dexys",
+   "name": "Dexys",
+   "key": "dexys",
    "performers": [
-    "omar-souleyman"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dexys"
    ]
   },
   {
-   "id": "primavera-sound-2013:orchestre-poly-rythmo-de-cotonou",
-   "name": "Orchestre Poly Rythmo de Cotonou",
-   "key": "orchestre-poly-rythmo-de-cotonou",
+   "id": "primavera-sound-2013:adam-green-and-binki-shapiro",
+   "name": "Adam Green & Binki Shapiro",
+   "key": "adam-green-and-binki-shapiro",
    "performers": [
-    "orchestre-poly-rythmo-de-cotonou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "adam-green-and-binki-shapiro"
    ]
   },
   {
-   "id": "primavera-sound-2013:pantha-du-prince-and-the-bell-laboratory",
-   "name": "Pantha du Prince & The Bell Laboratory",
-   "key": "pantha-du-prince-and-the-bell-laboratory",
+   "id": "primavera-sound-2013:band-of-horses",
+   "name": "Band Of Horses",
+   "key": "band-of-horses",
    "performers": [
-    "pantha-du-prince-and-the-bell-laboratory"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "band-of-horses"
    ]
   },
   {
-   "id": "primavera-sound-2013:rodriguez",
-   "name": "Rodriguez",
-   "key": "rodriguez",
+   "id": "primavera-sound-2013:nick-cave-and-the-bad-seeds",
+   "name": "Nick Cave & The Bad Seeds",
+   "key": "nick-cave-and-the-bad-seeds",
    "performers": [
-    "rodriguez"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nick-cave-and-the-bad-seeds"
    ]
   },
   {
-   "id": "primavera-sound-2013:roll-the-dice",
-   "name": "Roll the Dice",
-   "key": "roll-the-dice",
+   "id": "primavera-sound-2013:my-bloody-valentine",
+   "name": "My Bloody Valentine",
+   "key": "my-bloody-valentine",
    "performers": [
-    "roll-the-dice"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "my-bloody-valentine"
    ]
   },
   {
-   "id": "primavera-sound-2013:tarantula",
-   "name": "Tarántula",
-   "key": "tarantula",
+   "id": "primavera-sound-2013:mount-eerie",
+   "name": "Mount Eerie",
+   "key": "mount-eerie",
    "performers": [
-    "tarantula"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-babies",
-   "name": "The Babies",
-   "key": "the-babies",
-   "performers": [
-    "the-babies"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2013:the-magician",
-   "name": "The Magician",
-   "key": "the-magician",
-   "performers": [
-    "the-magician"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mount-eerie"
    ]
   },
   {
    "id": "primavera-sound-2013:the-sea-and-cake",
-   "name": "The Sea and Cake",
+   "name": "The Sea And Cake",
    "key": "the-sea-and-cake",
    "performers": [
     "the-sea-and-cake"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "primavera-sound-2013:the-suicide-of-western-culture",
-   "name": "The Suicide of Western Culture",
-   "key": "the-suicide-of-western-culture",
+   "id": "primavera-sound-2013:roll-the-dice",
+   "name": "Roll The Dice",
+   "key": "roll-the-dice",
    "performers": [
-    "the-suicide-of-western-culture"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "roll-the-dice"
    ]
   },
   {
@@ -1656,11 +632,102 @@
    "key": "thee-oh-sees",
    "performers": [
     "thee-oh-sees"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:meat-puppets",
+   "name": "Meat Puppets",
+   "key": "meat-puppets",
+   "performers": [
+    "meat-puppets"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:phosphorescent",
+   "name": "Phosphorescent",
+   "key": "phosphorescent",
+   "performers": [
+    "phosphorescent"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:nurse-with-wound",
+   "name": "Nurse With Wound",
+   "key": "nurse-with-wound",
+   "performers": [
+    "nurse-with-wound"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:omar-souleyman",
+   "name": "Omar Souleyman",
+   "key": "omar-souleyman",
+   "performers": [
+    "omar-souleyman"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:guadalupe-plata",
+   "name": "Guadalupe Plata",
+   "key": "guadalupe-plata",
+   "performers": [
+    "guadalupe-plata"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:orchestre-poly-rythmo-de-cotonou",
+   "name": "orchestre Poly Rythmo De Cotonou",
+   "key": "orchestre-poly-rythmo-de-cotonou",
+   "performers": [
+    "orchestre-poly-rythmo-de-cotonou"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dead-can-dance",
+   "name": "Dead Can Dance",
+   "key": "dead-can-dance",
+   "performers": [
+    "dead-can-dance"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:camera-obscura",
+   "name": "Camera Obscura",
+   "key": "camera-obscura",
+   "performers": [
+    "camera-obscura"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:crystal-castles",
+   "name": "Crystal Castles",
+   "key": "crystal-castles",
+   "performers": [
+    "crystal-castles"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dj-coco",
+   "name": "DJ Coco",
+   "key": "dj-coco",
+   "performers": [
+    "dj-coco"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:extraperlo",
+   "name": "Extraperlo",
+   "key": "extraperlo",
+   "performers": [
+    "extraperlo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:rodriguez",
+   "name": "Rodriguez",
+   "key": "rodriguez",
+   "performers": [
+    "rodriguez"
    ]
   },
   {
@@ -1669,38 +736,2320 @@
    "key": "wu-tang-clan",
    "performers": [
     "wu-tang-clan"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:los-planetas",
+   "name": "Los Planetas",
+   "key": "los-planetas",
+   "performers": [
+    "los-planetas"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:hot-chip",
+   "name": "Hot Chip",
+   "key": "hot-chip",
+   "performers": [
+    "hot-chip"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:betunizer",
+   "name": "Betunizer",
+   "key": "betunizer",
+   "performers": [
+    "betunizer"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:melody-s-echo-chamber",
+   "name": "Melody's Echo Chamber",
+   "key": "melody-s-echo-chamber",
+   "performers": [
+    "melody-s-echo-chamber"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:mac-demarco",
+   "name": "Mac DeMarco",
+   "key": "mac-demarco",
+   "performers": [
+    "mac-demarco"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:antonia-font",
+   "name": "Antònia Font",
+   "key": "antonia-font",
+   "performers": [
+    "antonia-font"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dan-deacon",
+   "name": "Dan Deacon",
+   "key": "dan-deacon",
+   "performers": [
+    "dan-deacon"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:liars",
+   "name": "Liars",
+   "key": "liars",
+   "performers": [
+    "liars"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:scuba",
+   "name": "Scuba",
+   "key": "scuba",
+   "performers": [
+    "scuba"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-magician",
+   "name": "The Magician",
+   "key": "the-magician",
+   "performers": [
+    "the-magician"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dj-koze",
+   "name": "DJ Koze",
+   "key": "dj-koze",
+   "performers": [
+    "dj-koze"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:cayucas",
+   "name": "Cayucas",
+   "key": "cayucas",
+   "performers": [
+    "cayucas"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:bored-spies",
+   "name": "Bored Spies",
+   "key": "bored-spies",
+   "performers": [
+    "bored-spies"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:hidrogennesse",
+   "name": "Hidrogennesse",
+   "key": "hidrogennesse",
+   "performers": [
+    "hidrogennesse"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:tarantula",
+   "name": "Tarántula",
+   "key": "tarantula",
+   "performers": [
+    "tarantula"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-babies",
+   "name": "The Babies",
+   "key": "the-babies",
+   "performers": [
+    "the-babies"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-drones",
+   "name": "The Drones",
+   "key": "the-drones",
+   "performers": [
+    "the-drones"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:headbirs",
+   "name": "Headbirs",
+   "key": "headbirs",
+   "performers": [
+    "headbirs"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-suicide-of-western-culture",
+   "name": "The Suicide Of Western Culture",
+   "key": "the-suicide-of-western-culture",
+   "performers": [
+    "the-suicide-of-western-culture"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:emmerson",
+   "name": "Emmerson",
+   "key": "emmerson",
+   "performers": [
+    "emmerson"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:hal-flavin",
+   "name": "Hal Flavin",
+   "key": "hal-flavin",
+   "performers": [
+    "hal-flavin"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:foxhound",
+   "name": "Foxhound",
+   "key": "foxhound",
+   "performers": [
+    "foxhound"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:la-big-rabia",
+   "name": "La BIG Rabia",
+   "key": "la-big-rabia",
+   "performers": [
+    "la-big-rabia"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:perrosky",
+   "name": "Perrosky",
+   "key": "perrosky",
+   "performers": [
+    "perrosky"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:limbotheque",
+   "name": "Limbotheque",
+   "key": "limbotheque",
+   "performers": [
+    "limbotheque"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:jim-coleman",
+   "name": "Jim Coleman",
+   "key": "jim-coleman",
+   "performers": [
+    "jim-coleman"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:fuka-lata",
+   "name": "Fuka Lata",
+   "key": "fuka-lata",
+   "performers": [
+    "fuka-lata"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:modelo-de-respuesta-polar",
+   "name": "Modelo de Respuesta Polar",
+   "key": "modelo-de-respuesta-polar",
+   "performers": [
+    "modelo-de-respuesta-polar"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:las-tocayas",
+   "name": "Las Tocayas",
+   "key": "las-tocayas",
+   "performers": [
+    "las-tocayas"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:grushenka",
+   "name": "Grushenka",
+   "key": "grushenka",
+   "performers": [
+    "grushenka"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:syberia",
+   "name": "Syberia",
+   "key": "syberia",
+   "performers": [
+    "syberia"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:bullit",
+   "name": "Bullit",
+   "key": "bullit",
+   "performers": [
+    "bullit"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:jose-santiago",
+   "name": "José Santiago",
+   "key": "jose-santiago",
+   "performers": [
+    "jose-santiago"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:los-tapes",
+   "name": "Los Tapes",
+   "key": "los-tapes",
+   "performers": [
+    "los-tapes"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:sr-chinarro",
+   "name": "Sr. Chinarro",
+   "key": "sr-chinarro",
+   "performers": [
+    "sr-chinarro"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:kokoshca",
+   "name": "Kokoshca",
+   "key": "kokoshca",
+   "performers": [
+    "kokoshca"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:sultan-bathery",
+   "name": "Sultan Bathery",
+   "key": "sultan-bathery",
+   "performers": [
+    "sultan-bathery"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:wild-nothing",
+   "name": "Wild Nothing",
+   "key": "wild-nothing",
+   "performers": [
+    "wild-nothing"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
+   "performers": [
+    "tame-impala"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:postal-service",
+   "name": "Postal Service",
+   "key": "postal-service",
+   "performers": [
+    "postal-service"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
+   "performers": [
+    "phoenix"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:white-fence",
+   "name": "White Fence",
+   "key": "white-fence",
+   "performers": [
+    "white-fence"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:degreaser",
+   "name": "Degreaser",
+   "key": "degreaser",
+   "performers": [
+    "degreaser"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:do-make-say-think",
+   "name": "Do Make Say Think",
+   "key": "do-make-say-think",
+   "performers": [
+    "do-make-say-think"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:bob-mould",
+   "name": "Bob Mould",
+   "key": "bob-mould",
+   "performers": [
+    "bob-mould"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:hot-snakes",
+   "name": "Hot Snakes",
+   "key": "hot-snakes",
+   "performers": [
+    "hot-snakes"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:death-grips",
+   "name": "Death Grips",
+   "key": "death-grips",
+   "performers": [
+    "death-grips"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:fuck-buttons",
+   "name": "Fuck Buttons",
+   "key": "fuck-buttons",
+   "performers": [
+    "fuck-buttons"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:la-brigada",
+   "name": "La Brigada",
+   "key": "la-brigada",
+   "performers": [
+    "la-brigada"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:poolside",
+   "name": "Poolside",
+   "key": "poolside",
+   "performers": [
+    "poolside"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:manel",
+   "name": "Manel",
+   "key": "manel",
+   "performers": [
+    "manel"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:deerhunter",
+   "name": "Deerhunter",
+   "key": "deerhunter",
+   "performers": [
+    "deerhunter"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:simian-mobile-disco",
+   "name": "Simian Mobile Disco",
+   "key": "simian-mobile-disco",
+   "performers": [
+    "simian-mobile-disco"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:john-talabot",
+   "name": "John Talabot",
+   "key": "john-talabot",
+   "performers": [
+    "john-talabot"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:el-inquilino-comunista",
+   "name": "El Inquilino Comunista",
+   "key": "el-inquilino-comunista",
+   "performers": [
+    "el-inquilino-comunista"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:neko-case",
+   "name": "Neko Case",
+   "key": "neko-case",
+   "performers": [
+    "neko-case"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dinosaur-jr",
+   "name": "Dinosaur Jr.",
+   "key": "dinosaur-jr",
+   "performers": [
+    "dinosaur-jr"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:grizzly-bear",
+   "name": "Grizzly Bear",
+   "key": "grizzly-bear",
+   "performers": [
+    "grizzly-bear"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:animal-collective",
+   "name": "Animal Collective",
+   "key": "animal-collective",
+   "performers": [
+    "animal-collective"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:l-hereu-escampa",
+   "name": "L'Hereu Escampa",
+   "key": "l-hereu-escampa",
+   "performers": [
+    "l-hereu-escampa"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:savages",
+   "name": "Savages",
+   "key": "savages",
+   "performers": [
+    "savages"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:metz",
+   "name": "Metz",
+   "key": "metz",
+   "performers": [
+    "metz"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:jessie-ware",
+   "name": "Jessie Ware",
+   "key": "jessie-ware",
+   "performers": [
+    "jessie-ware"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:killer-mike",
+   "name": "Killer Mike",
+   "key": "killer-mike",
+   "performers": [
+    "killer-mike"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:fucked-up",
+   "name": "Fucked Up",
+   "key": "fucked-up",
+   "performers": [
+    "fucked-up"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:four-tet",
+   "name": "Four Tet",
+   "key": "four-tet",
+   "performers": [
+    "four-tet"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:jackmaster",
+   "name": "Jackmaster",
+   "key": "jackmaster",
+   "performers": [
+    "jackmaster"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:woods",
+   "name": "Woods",
+   "key": "woods",
+   "performers": [
+    "woods"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:fred-i-son",
+   "name": "Fred I Son",
+   "key": "fred-i-son",
+   "performers": [
+    "fred-i-son"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:chris-cohen",
+   "name": "Chris Cohen",
+   "key": "chris-cohen",
+   "performers": [
+    "chris-cohen"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:sean-nicholas-savage",
+   "name": "Sean Nicholas Savage",
+   "key": "sean-nicholas-savage",
+   "performers": [
+    "sean-nicholas-savage"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:menomena",
+   "name": "Menomena",
+   "key": "menomena",
+   "performers": [
+    "menomena"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:dead-skeletons",
+   "name": "Dead Skeletons",
+   "key": "dead-skeletons",
+   "performers": [
+    "dead-skeletons"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:toundra",
+   "name": "Toundra",
+   "key": "toundra",
+   "performers": [
+    "toundra"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:arbol-de-ojos",
+   "name": "Árbol De Ojos",
+   "key": "arbol-de-ojos",
+   "performers": [
+    "arbol-de-ojos"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:naive-new-beaters",
+   "name": "Naive New Beaters",
+   "key": "naive-new-beaters",
+   "performers": [
+    "naive-new-beaters"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:blue-willa",
+   "name": "Blue Willa",
+   "key": "blue-willa",
+   "performers": [
+    "blue-willa"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:evans-the-death",
+   "name": "Evans The Death",
+   "key": "evans-the-death",
+   "performers": [
+    "evans-the-death"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:plum",
+   "name": "Plum",
+   "key": "plum",
+   "performers": [
+    "plum"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:twilite",
+   "name": "Twilite",
+   "key": "twilite",
+   "performers": [
+    "twilite"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:telebit",
+   "name": "Telebit",
+   "key": "telebit",
+   "performers": [
+    "telebit"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:computer-magic",
+   "name": "Computer Magic",
+   "key": "computer-magic",
+   "performers": [
+    "computer-magic"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:la-familia-del-arbol",
+   "name": "La Familia del Árbol",
+   "key": "la-familia-del-arbol",
+   "performers": [
+    "la-familia-del-arbol"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:german-carrascosa-y-la-alegria-del-barrio",
+   "name": "German Carrascosa y la Alegría del Barrio",
+   "key": "german-carrascosa-y-la-alegria-del-barrio",
+   "performers": [
+    "german-carrascosa-y-la-alegria-del-barrio"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:bella-darling",
+   "name": "Bella Darling",
+   "key": "bella-darling",
+   "performers": [
+    "bella-darling"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:cut-your-hair",
+   "name": "Cut Your Hair",
+   "key": "cut-your-hair",
+   "performers": [
+    "cut-your-hair"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:the-bots",
+   "name": "The Bots",
+   "key": "the-bots",
+   "performers": [
+    "the-bots"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:ocellot",
+   "name": "Ocellot",
+   "key": "ocellot",
+   "performers": [
+    "ocellot"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:santa-rita",
+   "name": "Santa Rita",
+   "key": "santa-rita",
+   "performers": [
+    "santa-rita"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:barry-hogan-dj",
+   "name": "Barry Hogan Dj",
+   "key": "barry-hogan-dj",
+   "performers": [
+    "barry-hogan-dj"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:diiv",
+   "name": "DIIV",
+   "key": "diiv",
+   "performers": [
+    "diiv"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:fiona-apple",
+   "name": "Fiona Apple",
+   "key": "fiona-apple",
+   "performers": [
+    "fiona-apple"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:crime-and-the-city-solution",
+   "name": "Crime & The City Solution",
+   "key": "crime-and-the-city-solution",
+   "performers": [
+    "crime-and-the-city-solution"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:fidlar",
+   "name": "Fidlar",
+   "key": "fidlar",
+   "performers": [
+    "fidlar"
+   ]
+  },
+  {
+   "id": "primavera-sound-2013:foxygen",
+   "name": "Foxygen",
+   "key": "foxygen",
+   "performers": [
+    "foxygen"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "primavera-sound-2013:d2:auditori:1600:ethan-johns",
+   "artistId": "primavera-sound-2013:ethan-johns",
+   "day": 2,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:auditori:1715:mulatu-astatke",
+   "artistId": "primavera-sound-2013:mulatu-astatke",
+   "day": 2,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:auditori:1930:daniel-johnston",
+   "artistId": "primavera-sound-2013:daniel-johnston",
+   "day": 2,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2013:d2:auditori:2100:christopher-owens",
+   "artistId": "primavera-sound-2013:christopher-owens",
+   "day": 2,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:heineken:1810:kurt-ville-and-the-violators",
+   "artistId": "primavera-sound-2013:kurt-ville-and-the-violators",
+   "day": 2,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "18:10",
+   "end": "19:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:heineken:2025:django-django",
+   "artistId": "primavera-sound-2013:django-django",
+   "day": 2,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "20:25",
+   "end": "21:40"
+  },
+  {
+   "id": "primavera-sound-2013:d2:heineken:2245:the-jesus-ans-mary-chain",
+   "artistId": "primavera-sound-2013:the-jesus-ans-mary-chain",
+   "day": 2,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:heineken:0130:blur",
+   "artistId": "primavera-sound-2013:blur",
+   "day": 2,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "01:30",
+   "end": "03:30"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:1800:ghostigital",
+   "artistId": "primavera-sound-2013:ghostigital",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:1915:merchandise",
+   "artistId": "primavera-sound-2013:merchandise",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:2020:om",
+   "artistId": "primavera-sound-2013:om",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "20:20",
+   "end": "21:05"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:2125:shellac",
+   "artistId": "primavera-sound-2013:shellac",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "21:25",
+   "end": "22:10"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:2240:jozef-van-wissem-and-jim-jarmusch",
+   "artistId": "primavera-sound-2013:jozef-van-wissem-and-jim-jarmusch",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "22:40",
+   "end": "23:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:0005:neurosis",
+   "artistId": "primavera-sound-2013:neurosis",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "00:05",
+   "end": "00:50"
+  },
+  {
+   "id": "primavera-sound-2013:d2:atp:0200:goat",
+   "artistId": "primavera-sound-2013:goat",
+   "day": 2,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "02:00",
+   "end": "02:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:ray-ban:1700:dulce-pajaro-de-juventud",
+   "artistId": "primavera-sound-2013:dulce-pajaro-de-juventud",
+   "day": 2,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:ray-ban:1840:nick-waterhouse",
+   "artistId": "primavera-sound-2013:nick-waterhouse",
+   "day": 2,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "18:40",
+   "end": "19:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:ray-ban:2025:paus",
+   "artistId": "primavera-sound-2013:paus",
+   "day": 2,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "20:25",
+   "end": "21:10"
+  },
+  {
+   "id": "primavera-sound-2013:d2:ray-ban:2245:tinariwen",
+   "artistId": "primavera-sound-2013:tinariwen",
+   "day": 2,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:ray-ban:0120:swans",
+   "artistId": "primavera-sound-2013:swans",
+   "day": 2,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "01:20",
+   "end": "03:20"
+  },
+  {
+   "id": "primavera-sound-2013:d2:ray-ban:0430:daphni-dj-set",
+   "artistId": "primavera-sound-2013:daphni-dj-set",
+   "day": 2,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "04:30",
+   "end": "05:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:primavera:1750:pony-bravo",
+   "artistId": "primavera-sound-2013:pony-bravo",
+   "day": 2,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "17:50",
+   "end": "18:35"
+  },
+  {
+   "id": "primavera-sound-2013:d2:primavera:1930:peace",
+   "artistId": "primavera-sound-2013:peace",
+   "day": 2,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:primavera:2130:the-breeders",
+   "artistId": "primavera-sound-2013:the-breeders",
+   "day": 2,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:primavera:0015:james-blake",
+   "artistId": "primavera-sound-2013:james-blake",
+   "day": 2,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "00:15",
+   "end": "01:30"
+  },
+  {
+   "id": "primavera-sound-2013:d2:primavera:0320:the-knife",
+   "artistId": "primavera-sound-2013:the-knife",
+   "day": 2,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "03:20",
+   "end": "04:35"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:1925:the-free-fall-band",
+   "artistId": "primavera-sound-2013:the-free-fall-band",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "19:25",
+   "end": "20:10"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:2030:daughn-gibson",
+   "artistId": "primavera-sound-2013:daughn-gibson",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:2135:solange",
+   "artistId": "primavera-sound-2013:solange",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "21:35",
+   "end": "22:20"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:2245:local-natives",
+   "artistId": "primavera-sound-2013:local-natives",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "22:45",
+   "end": "23:30"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:0015:doldrums",
+   "artistId": "primavera-sound-2013:doldrums",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "00:15",
+   "end": "01:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:0125:glass-candy",
+   "artistId": "primavera-sound-2013:glass-candy",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "01:25",
+   "end": "02:10"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:0315:titus-andronicus",
+   "artistId": "primavera-sound-2013:titus-andronicus",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "03:15",
+   "end": "04:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:pichfork:0435:disclousure",
+   "artistId": "primavera-sound-2013:disclousure",
+   "day": 2,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "04:35",
+   "end": "05:20"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:1835:kiev-cuando-nieva",
+   "artistId": "primavera-sound-2013:kiev-cuando-nieva",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "18:35",
+   "end": "19:20"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:1940:dope-body",
+   "artistId": "primavera-sound-2013:dope-body",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "19:40",
+   "end": "20:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:2120:matthew-e-white",
+   "artistId": "primavera-sound-2013:matthew-e-white",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "21:20",
+   "end": "22:05"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:2230:la-bien-querida",
+   "artistId": "primavera-sound-2013:la-bien-querida",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "22:30",
+   "end": "23:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:2350:daughter",
+   "artistId": "primavera-sound-2013:daughter",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "23:50",
+   "end": "00:35"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:0105:how-to-dress-well",
+   "artistId": "primavera-sound-2013:how-to-dress-well",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "01:05",
+   "end": "01:50"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:0230:guardian-alien",
+   "artistId": "primavera-sound-2013:guardian-alien",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "02:30",
+   "end": "03:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:vice:0420:king-tuff",
+   "artistId": "primavera-sound-2013:king-tuff",
+   "day": 2,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "04:20",
+   "end": "05:05"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:1700:moonflower",
+   "artistId": "primavera-sound-2013:moonflower",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:1815:desayuno",
+   "artistId": "primavera-sound-2013:desayuno",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:1930:honeybird-and-the-birdies",
+   "artistId": "primavera-sound-2013:honeybird-and-the-birdies",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:2045:norma",
+   "artistId": "primavera-sound-2013:norma",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "20:45",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:2200:go-neko",
+   "artistId": "primavera-sound-2013:go-neko",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:2315:107-faunos",
+   "artistId": "primavera-sound-2013:107-faunos",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:0030:the-ringo-jets",
+   "artistId": "primavera-sound-2013:the-ringo-jets",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "00:30",
+   "end": "01:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:adidas:0145:sex-jams",
+   "artistId": "primavera-sound-2013:sex-jams",
+   "day": 2,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "01:45",
+   "end": "02:30"
+  },
+  {
+   "id": "primavera-sound-2013:d2:myspace:1700:halcon",
+   "artistId": "primavera-sound-2013:halcon",
+   "day": 2,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "17:00",
+   "end": "17:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:myspace:1730:panty-pantera",
+   "artistId": "primavera-sound-2013:panty-pantera",
+   "day": 2,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "17:30",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2013:d2:myspace:1800:wilhelm-and-the-dancing-animals",
+   "artistId": "primavera-sound-2013:wilhelm-and-the-dancing-animals",
+   "day": 2,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "18:00",
+   "end": "18:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:myspace:1830:santiago-motorizado",
+   "artistId": "primavera-sound-2013:santiago-motorizado",
+   "day": 2,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "18:30",
+   "end": "18:55"
+  },
+  {
+   "id": "primavera-sound-2013:d2:myspace:1900:wild-balbina",
+   "artistId": "primavera-sound-2013:wild-balbina",
+   "day": 2,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "19:00",
+   "end": "19:25"
+  },
+  {
+   "id": "primavera-sound-2013:d2:myspace:1930:tokyo-sex-destruction",
+   "artistId": "primavera-sound-2013:tokyo-sex-destruction",
+   "day": 2,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "19:30",
+   "end": "19:55"
+  },
+  {
+   "id": "primavera-sound-2013:d2:unplugged:1930:guardian-alien",
+   "artistId": "primavera-sound-2013:guardian-alien",
+   "day": 2,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "19:30",
+   "end": "20:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:unplugged:2130:the-free-fall-band",
+   "artistId": "primavera-sound-2013:the-free-fall-band",
+   "day": 2,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "21:30",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2013:d2:unplugged:2215:merchandise",
+   "artistId": "primavera-sound-2013:merchandise",
+   "day": 2,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "22:15",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:unplugged:2315:kiev-cuando-nieva",
+   "artistId": "primavera-sound-2013:kiev-cuando-nieva",
+   "day": 2,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "23:15",
+   "end": "23:45"
+  },
+  {
+   "id": "primavera-sound-2013:d2:red-bull:1615:muy-fellini",
+   "artistId": "primavera-sound-2013:muy-fellini",
+   "day": 2,
+   "stageId": "primavera-sound-2013:red-bull",
+   "start": "16:15",
+   "end": "17:05"
+  },
+  {
+   "id": "primavera-sound-2013:d2:red-bull:1715:marina-gallardo",
+   "artistId": "primavera-sound-2013:marina-gallardo",
+   "day": 2,
+   "stageId": "primavera-sound-2013:red-bull",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:auditori:1600:pantha-du-prince-and-the-bell-laboratory",
+   "artistId": "primavera-sound-2013:pantha-du-prince-and-the-bell-laboratory",
+   "day": 3,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:auditori:1800:nils-frahm",
+   "artistId": "primavera-sound-2013:nils-frahm",
+   "day": 3,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:auditori:1930:apparat",
+   "artistId": "primavera-sound-2013:apparat",
+   "day": 3,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:auditori:2100:dexys",
+   "artistId": "primavera-sound-2013:dexys",
+   "day": 3,
+   "stageId": "primavera-sound-2013:auditori",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:heineken:1835:adam-green-and-binki-shapiro",
+   "artistId": "primavera-sound-2013:adam-green-and-binki-shapiro",
+   "day": 3,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "18:35",
+   "end": "19:20"
+  },
+  {
+   "id": "primavera-sound-2013:d3:heineken:2055:band-of-horses",
+   "artistId": "primavera-sound-2013:band-of-horses",
+   "day": 3,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "primavera-sound-2013:d3:heineken:2335:nick-cave-and-the-bad-seeds",
+   "artistId": "primavera-sound-2013:nick-cave-and-the-bad-seeds",
+   "day": 3,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "23:35",
+   "end": "00:50"
+  },
+  {
+   "id": "primavera-sound-2013:d3:heineken:0225:my-bloody-valentine",
+   "artistId": "primavera-sound-2013:my-bloody-valentine",
+   "day": 3,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "02:25",
+   "end": "03:40"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:1820:mount-eerie",
+   "artistId": "primavera-sound-2013:mount-eerie",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "18:20",
+   "end": "19:05"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:1940:the-sea-and-cake",
+   "artistId": "primavera-sound-2013:the-sea-and-cake",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "19:40",
+   "end": "20:25"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:2100:roll-the-dice",
+   "artistId": "primavera-sound-2013:roll-the-dice",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:2215:thee-oh-sees",
+   "artistId": "primavera-sound-2013:thee-oh-sees",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "22:15",
+   "end": "23:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:2335:meat-puppets",
+   "artistId": "primavera-sound-2013:meat-puppets",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "23:35",
+   "end": "00:20"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:0055:phosphorescent",
+   "artistId": "primavera-sound-2013:phosphorescent",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "00:55",
+   "end": "01:40"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:0205:nurse-with-wound",
+   "artistId": "primavera-sound-2013:nurse-with-wound",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "02:05",
+   "end": "02:50"
+  },
+  {
+   "id": "primavera-sound-2013:d3:atp:0305:omar-souleyman",
+   "artistId": "primavera-sound-2013:omar-souleyman",
+   "day": 3,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "03:05",
+   "end": "03:50"
+  },
+  {
+   "id": "primavera-sound-2013:d3:ray-ban:1700:guadalupe-plata",
+   "artistId": "primavera-sound-2013:guadalupe-plata",
+   "day": 3,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "primavera-sound-2013:d3:ray-ban:1840:orchestre-poly-rythmo-de-cotonou",
+   "artistId": "primavera-sound-2013:orchestre-poly-rythmo-de-cotonou",
+   "day": 3,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "18:40",
+   "end": "19:25"
+  },
+  {
+   "id": "primavera-sound-2013:d3:ray-ban:2100:dead-can-dance",
+   "artistId": "primavera-sound-2013:dead-can-dance",
+   "day": 3,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:ray-ban:2330:camera-obscura",
+   "artistId": "primavera-sound-2013:camera-obscura",
+   "day": 3,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "primavera-sound-2013:d3:ray-ban:0215:crystal-castles",
+   "artistId": "primavera-sound-2013:crystal-castles",
+   "day": 3,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "02:15",
+   "end": "03:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:ray-ban:0450:dj-coco",
+   "artistId": "primavera-sound-2013:dj-coco",
+   "day": 3,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "04:50",
+   "end": "06:05"
+  },
+  {
+   "id": "primavera-sound-2013:d3:primavera:1750:extraperlo",
+   "artistId": "primavera-sound-2013:extraperlo",
+   "day": 3,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "17:50",
+   "end": "18:35"
+  },
+  {
+   "id": "primavera-sound-2013:d3:primavera:1945:rodriguez",
+   "artistId": "primavera-sound-2013:rodriguez",
+   "day": 3,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:primavera:2220:wu-tang-clan",
+   "artistId": "primavera-sound-2013:wu-tang-clan",
+   "day": 3,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "22:20",
+   "end": "23:35"
+  },
+  {
+   "id": "primavera-sound-2013:d3:primavera:0105:los-planetas",
+   "artistId": "primavera-sound-2013:los-planetas",
+   "day": 3,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "01:05",
+   "end": "02:20"
+  },
+  {
+   "id": "primavera-sound-2013:d3:primavera:0350:hot-chip",
+   "artistId": "primavera-sound-2013:hot-chip",
+   "day": 3,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "03:50",
+   "end": "05:05"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:1845:betunizer",
+   "artistId": "primavera-sound-2013:betunizer",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:1945:melody-s-echo-chamber",
+   "artistId": "primavera-sound-2013:melody-s-echo-chamber",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:2050:mac-demarco",
+   "artistId": "primavera-sound-2013:mac-demarco",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "20:50",
+   "end": "21:35"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:2210:antonia-font",
+   "artistId": "primavera-sound-2013:antonia-font",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "22:10",
+   "end": "22:55"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:2330:dan-deacon",
+   "artistId": "primavera-sound-2013:dan-deacon",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "23:30",
+   "end": "00:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:0100:liars",
+   "artistId": "primavera-sound-2013:liars",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "01:00",
+   "end": "01:45"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:0220:scuba",
+   "artistId": "primavera-sound-2013:scuba",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "02:20",
+   "end": "03:05"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:0320:the-magician",
+   "artistId": "primavera-sound-2013:the-magician",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "03:20",
+   "end": "04:05"
+  },
+  {
+   "id": "primavera-sound-2013:d3:pichfork:0435:dj-koze",
+   "artistId": "primavera-sound-2013:dj-koze",
+   "day": 3,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "04:35",
+   "end": "05:20"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:1930:cayucas",
+   "artistId": "primavera-sound-2013:cayucas",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:2035:bored-spies",
+   "artistId": "primavera-sound-2013:bored-spies",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "20:35",
+   "end": "21:20"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:2155:hidrogennesse",
+   "artistId": "primavera-sound-2013:hidrogennesse",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "21:55",
+   "end": "22:40"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:2315:tarantula",
+   "artistId": "primavera-sound-2013:tarantula",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:0035:the-babies",
+   "artistId": "primavera-sound-2013:the-babies",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "00:35",
+   "end": "01:20"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:0205:the-drones",
+   "artistId": "primavera-sound-2013:the-drones",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "02:05",
+   "end": "02:50"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:0325:headbirs",
+   "artistId": "primavera-sound-2013:headbirs",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "03:25",
+   "end": "04:10"
+  },
+  {
+   "id": "primavera-sound-2013:d3:vice:0430:the-suicide-of-western-culture",
+   "artistId": "primavera-sound-2013:the-suicide-of-western-culture",
+   "day": 3,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "04:30",
+   "end": "05:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:1700:emmerson",
+   "artistId": "primavera-sound-2013:emmerson",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:1815:hal-flavin",
+   "artistId": "primavera-sound-2013:hal-flavin",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:1930:foxhound",
+   "artistId": "primavera-sound-2013:foxhound",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:2045:la-big-rabia",
+   "artistId": "primavera-sound-2013:la-big-rabia",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "20:45",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:2200:perrosky",
+   "artistId": "primavera-sound-2013:perrosky",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:2315:limbotheque",
+   "artistId": "primavera-sound-2013:limbotheque",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:0030:jim-coleman",
+   "artistId": "primavera-sound-2013:jim-coleman",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "00:30",
+   "end": "01:15"
+  },
+  {
+   "id": "primavera-sound-2013:d3:adidas:0145:fuka-lata",
+   "artistId": "primavera-sound-2013:fuka-lata",
+   "day": 3,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "01:45",
+   "end": "02:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:myspace:1700:modelo-de-respuesta-polar",
+   "artistId": "primavera-sound-2013:modelo-de-respuesta-polar",
+   "day": 3,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "17:00",
+   "end": "17:25"
+  },
+  {
+   "id": "primavera-sound-2013:d3:myspace:1730:las-tocayas",
+   "artistId": "primavera-sound-2013:las-tocayas",
+   "day": 3,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "17:30",
+   "end": "17:55"
+  },
+  {
+   "id": "primavera-sound-2013:d3:myspace:1800:grushenka",
+   "artistId": "primavera-sound-2013:grushenka",
+   "day": 3,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "18:00",
+   "end": "18:25"
+  },
+  {
+   "id": "primavera-sound-2013:d3:myspace:1830:syberia",
+   "artistId": "primavera-sound-2013:syberia",
+   "day": 3,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "18:30",
+   "end": "18:55"
+  },
+  {
+   "id": "primavera-sound-2013:d3:myspace:1900:bullit",
+   "artistId": "primavera-sound-2013:bullit",
+   "day": 3,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "19:00",
+   "end": "19:25"
+  },
+  {
+   "id": "primavera-sound-2013:d3:myspace:1930:jose-santiago",
+   "artistId": "primavera-sound-2013:jose-santiago",
+   "day": 3,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "19:30",
+   "end": "19:55"
+  },
+  {
+   "id": "primavera-sound-2013:d3:unplugged:1830:bored-spies",
+   "artistId": "primavera-sound-2013:bored-spies",
+   "day": 3,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2013:d3:unplugged:2000:los-tapes",
+   "artistId": "primavera-sound-2013:los-tapes",
+   "day": 3,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "20:00",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:unplugged:2100:the-babies",
+   "artistId": "primavera-sound-2013:the-babies",
+   "day": 3,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "21:00",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:unplugged:2200:cayucas",
+   "artistId": "primavera-sound-2013:cayucas",
+   "day": 3,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "22:00",
+   "end": "22:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:unplugged:2300:sr-chinarro",
+   "artistId": "primavera-sound-2013:sr-chinarro",
+   "day": 3,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "23:00",
+   "end": "23:30"
+  },
+  {
+   "id": "primavera-sound-2013:d3:red-bull:1615:kokoshca",
+   "artistId": "primavera-sound-2013:kokoshca",
+   "day": 3,
+   "stageId": "primavera-sound-2013:red-bull",
+   "start": "16:15",
+   "end": "17:05"
+  },
+  {
+   "id": "primavera-sound-2013:d3:red-bull:1715:sultan-bathery",
+   "artistId": "primavera-sound-2013:sultan-bathery",
+   "day": 3,
+   "stageId": "primavera-sound-2013:red-bull",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:heineken:1825:wild-nothing",
+   "artistId": "primavera-sound-2013:wild-nothing",
+   "day": 1,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "18:25",
+   "end": "19:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:heineken:2030:tame-impala",
+   "artistId": "primavera-sound-2013:tame-impala",
+   "day": 1,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:heineken:2255:postal-service",
+   "artistId": "primavera-sound-2013:postal-service",
+   "day": 1,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "22:55",
+   "end": "00:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:heineken:0140:phoenix",
+   "artistId": "primavera-sound-2013:phoenix",
+   "day": 1,
+   "stageId": "primavera-sound-2013:heineken",
+   "start": "01:40",
+   "end": "02:55"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:1915:white-fence",
+   "artistId": "primavera-sound-2013:white-fence",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:2025:degreaser",
+   "artistId": "primavera-sound-2013:degreaser",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "20:25",
+   "end": "21:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:2135:do-make-say-think",
+   "artistId": "primavera-sound-2013:do-make-say-think",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "21:35",
+   "end": "22:20"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:2245:bob-mould",
+   "artistId": "primavera-sound-2013:bob-mould",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "22:45",
+   "end": "23:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:0000:hot-snakes",
+   "artistId": "primavera-sound-2013:hot-snakes",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "00:00",
+   "end": "00:45"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:0110:death-grips",
+   "artistId": "primavera-sound-2013:death-grips",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "01:10",
+   "end": "01:55"
+  },
+  {
+   "id": "primavera-sound-2013:d1:atp:0225:fuck-buttons",
+   "artistId": "primavera-sound-2013:fuck-buttons",
+   "day": 1,
+   "stageId": "primavera-sound-2013:atp",
+   "start": "02:25",
+   "end": "03:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:ray-ban:1700:la-brigada",
+   "artistId": "primavera-sound-2013:la-brigada",
+   "day": 1,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "primavera-sound-2013:d1:ray-ban:1830:poolside",
+   "artistId": "primavera-sound-2013:poolside",
+   "day": 1,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:ray-ban:2030:manel",
+   "artistId": "primavera-sound-2013:manel",
+   "day": 1,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:ray-ban:2255:deerhunter",
+   "artistId": "primavera-sound-2013:deerhunter",
+   "day": 1,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "22:55",
+   "end": "00:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:ray-ban:0140:simian-mobile-disco",
+   "artistId": "primavera-sound-2013:simian-mobile-disco",
+   "day": 1,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "01:40",
+   "end": "02:55"
+  },
+  {
+   "id": "primavera-sound-2013:d1:ray-ban:0415:john-talabot",
+   "artistId": "primavera-sound-2013:john-talabot",
+   "day": 1,
+   "stageId": "primavera-sound-2013:ray-ban",
+   "start": "04:15",
+   "end": "05:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:primavera:1740:el-inquilino-comunista",
+   "artistId": "primavera-sound-2013:el-inquilino-comunista",
+   "day": 1,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "17:40",
+   "end": "18:25"
+  },
+  {
+   "id": "primavera-sound-2013:d1:primavera:1920:neko-case",
+   "artistId": "primavera-sound-2013:neko-case",
+   "day": 1,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "19:20",
+   "end": "20:05"
+  },
+  {
+   "id": "primavera-sound-2013:d1:primavera:2145:dinosaur-jr",
+   "artistId": "primavera-sound-2013:dinosaur-jr",
+   "day": 1,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "primavera-sound-2013:d1:primavera:0015:grizzly-bear",
+   "artistId": "primavera-sound-2013:grizzly-bear",
+   "day": 1,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "00:15",
+   "end": "01:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:primavera:0310:animal-collective",
+   "artistId": "primavera-sound-2013:animal-collective",
+   "day": 1,
+   "stageId": "primavera-sound-2013:primavera",
+   "start": "03:10",
+   "end": "04:25"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:1830:l-hereu-escampa",
+   "artistId": "primavera-sound-2013:l-hereu-escampa",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:1930:savages",
+   "artistId": "primavera-sound-2013:savages",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:2045:metz",
+   "artistId": "primavera-sound-2013:metz",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "20:45",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:2155:jessie-ware",
+   "artistId": "primavera-sound-2013:jessie-ware",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "21:55",
+   "end": "22:40"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:2325:killer-mike",
+   "artistId": "primavera-sound-2013:killer-mike",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "23:25",
+   "end": "00:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:0055:fucked-up",
+   "artistId": "primavera-sound-2013:fucked-up",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "00:55",
+   "end": "01:40"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:0225:four-tet",
+   "artistId": "primavera-sound-2013:four-tet",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "02:25",
+   "end": "03:10"
+  },
+  {
+   "id": "primavera-sound-2013:d1:pichfork:0330:jackmaster",
+   "artistId": "primavera-sound-2013:jackmaster",
+   "day": 1,
+   "stageId": "primavera-sound-2013:pichfork",
+   "start": "03:30",
+   "end": "04:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:1915:woods",
+   "artistId": "primavera-sound-2013:woods",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:2020:fred-i-son",
+   "artistId": "primavera-sound-2013:fred-i-son",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "20:20",
+   "end": "21:05"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:2135:chris-cohen",
+   "artistId": "primavera-sound-2013:chris-cohen",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "21:35",
+   "end": "22:20"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:2300:sean-nicholas-savage",
+   "artistId": "primavera-sound-2013:sean-nicholas-savage",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "23:00",
+   "end": "23:45"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:0030:menomena",
+   "artistId": "primavera-sound-2013:menomena",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "00:30",
+   "end": "01:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:0200:dead-skeletons",
+   "artistId": "primavera-sound-2013:dead-skeletons",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "02:00",
+   "end": "02:45"
+  },
+  {
+   "id": "primavera-sound-2013:d1:vice:0330:toundra",
+   "artistId": "primavera-sound-2013:toundra",
+   "day": 1,
+   "stageId": "primavera-sound-2013:vice",
+   "start": "03:30",
+   "end": "04:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:1700:arbol-de-ojos",
+   "artistId": "primavera-sound-2013:arbol-de-ojos",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:1815:naive-new-beaters",
+   "artistId": "primavera-sound-2013:naive-new-beaters",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:1930:blue-willa",
+   "artistId": "primavera-sound-2013:blue-willa",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:2045:evans-the-death",
+   "artistId": "primavera-sound-2013:evans-the-death",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "20:45",
+   "end": "21:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:2200:plum",
+   "artistId": "primavera-sound-2013:plum",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "22:00",
+   "end": "22:45"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:2315:twilite",
+   "artistId": "primavera-sound-2013:twilite",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:0030:telebit",
+   "artistId": "primavera-sound-2013:telebit",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "00:30",
+   "end": "01:15"
+  },
+  {
+   "id": "primavera-sound-2013:d1:adidas:0145:computer-magic",
+   "artistId": "primavera-sound-2013:computer-magic",
+   "day": 1,
+   "stageId": "primavera-sound-2013:adidas",
+   "start": "01:45",
+   "end": "02:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:myspace:1800:la-familia-del-arbol",
+   "artistId": "primavera-sound-2013:la-familia-del-arbol",
+   "day": 1,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "18:00",
+   "end": "18:25"
+  },
+  {
+   "id": "primavera-sound-2013:d1:myspace:1830:german-carrascosa-y-la-alegria-del-barrio",
+   "artistId": "primavera-sound-2013:german-carrascosa-y-la-alegria-del-barrio",
+   "day": 1,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "18:30",
+   "end": "18:55"
+  },
+  {
+   "id": "primavera-sound-2013:d1:myspace:1900:bella-darling",
+   "artistId": "primavera-sound-2013:bella-darling",
+   "day": 1,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "19:00",
+   "end": "19:25"
+  },
+  {
+   "id": "primavera-sound-2013:d1:myspace:1930:cut-your-hair",
+   "artistId": "primavera-sound-2013:cut-your-hair",
+   "day": 1,
+   "stageId": "primavera-sound-2013:myspace",
+   "start": "19:30",
+   "end": "19:55"
+  },
+  {
+   "id": "primavera-sound-2013:d1:unplugged:1900:sean-nicholas-savage",
+   "artistId": "primavera-sound-2013:sean-nicholas-savage",
+   "day": 1,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "19:00",
+   "end": "19:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:unplugged:2000:la-familia-del-arbol",
+   "artistId": "primavera-sound-2013:la-familia-del-arbol",
+   "day": 1,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "20:00",
+   "end": "20:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:unplugged:2200:degreaser",
+   "artistId": "primavera-sound-2013:degreaser",
+   "day": 1,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "22:00",
+   "end": "22:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:unplugged:2300:the-bots",
+   "artistId": "primavera-sound-2013:the-bots",
+   "day": 1,
+   "stageId": "primavera-sound-2013:unplugged",
+   "start": "23:00",
+   "end": "23:30"
+  },
+  {
+   "id": "primavera-sound-2013:d1:red-bull:1615:ocellot",
+   "artistId": "primavera-sound-2013:ocellot",
+   "day": 1,
+   "stageId": "primavera-sound-2013:red-bull",
+   "start": "16:15",
+   "end": "17:05"
+  },
+  {
+   "id": "primavera-sound-2013:d1:red-bull:1715:santa-rita",
+   "artistId": "primavera-sound-2013:santa-rita",
+   "day": 1,
+   "stageId": "primavera-sound-2013:red-bull",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "primavera-sound-2013:d2:no-set-time-found:billed:barry-hogan-dj",
+   "artistId": "primavera-sound-2013:barry-hogan-dj",
+   "day": 2,
+   "stageId": "primavera-sound-2013:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2013:d2:no-set-time-found:billed:diiv",
+   "artistId": "primavera-sound-2013:diiv",
+   "day": 2,
+   "stageId": "primavera-sound-2013:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2013:d2:no-set-time-found:billed:fiona-apple",
+   "artistId": "primavera-sound-2013:fiona-apple",
+   "day": 2,
+   "stageId": "primavera-sound-2013:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2013:d3:no-set-time-found:billed:crime-and-the-city-solution",
+   "artistId": "primavera-sound-2013:crime-and-the-city-solution",
+   "day": 3,
+   "stageId": "primavera-sound-2013:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2013:d3:no-set-time-found:billed:fidlar",
+   "artistId": "primavera-sound-2013:fidlar",
+   "day": 3,
+   "stageId": "primavera-sound-2013:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2013:d3:no-set-time-found:billed:foxygen",
+   "artistId": "primavera-sound-2013:foxygen",
+   "day": 3,
+   "stageId": "primavera-sound-2013:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "dodmagazine.es",
-   "url": "https://www.dodmagazine.es/primavera-sound-2013-cartel-por-dias/",
-   "title": "Primavera Sound 2013 - Cartel por días",
-   "publisher": "DOD Magazine",
-   "published": "2013-03-21",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/prisound2013/",
+   "title": "Primavera Sound 2013 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2013-05-18",
+   "fetchedAt": "2026-12-17",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ebe3b905123593c99905efb07a5177d66931750d485e17fe6b54cee6fee68c0a",
-   "bytes": 6018
+   "sha256": "b7a3aa007c02f02cd257e7086c6c775bb038abfa7ef15d92fce0b5d6e569f8bd",
+   "bytes": 8584
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.dodmagazine.es/primavera-sound-2013-cartel-por-dias/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "ebe3b905123593c99905efb07a5177d66931750d485e17fe6b54cee6fee68c0a"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/prisound2013/",
+    "fetchedAt": "2026-12-17",
+    "sha256": "b7a3aa007c02f02cd257e7086c6c775bb038abfa7ef15d92fce0b5d6e569f8bd"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/primavera-sound-2013-cartel-por-dias/",
+    "title": "Primavera Sound 2013 - Cartel por días",
+    "publisher": "DOD Magazine",
+    "published": "2013-03-21",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ebe3b905123593c99905efb07a5177d66931750d485e17fe6b54cee6fee68c0a",
+    "bytes": 6018
+   },
+   "acts": 6
+  }
  }
 }

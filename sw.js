@@ -28,9 +28,11 @@ const LOCAL = [
   './fonts/instrument-serif-italic-latin-ext.woff2',
   './fonts/martian-mono-latin.woff2',
   './fonts/martian-mono-latin-ext.woff2',
-  // The print's and the artist screen's face: Sora (OFL), one variable family.
-  './fonts/sora-latin.woff2',
-  './fonts/sora-latin-ext.woff2',
+  // The app's two faces: Chivo (titles) and Geologica (everything else), OFL.
+  './fonts/chivo-latin.woff2',
+  './fonts/chivo-latin-ext.woff2',
+  './fonts/geologica-latin.woff2',
+  './fonts/geologica-latin-ext.woff2',
   // Wave-1 festival data modules. Must be cached alongside data.jsx and must
   // load before it — index.html enforces the order; this list only has to make
   // sure they are all present offline. A missing one drops that festival from
@@ -136,6 +138,7 @@ const LOCAL = [
   './artist-photos/charlotte-de-witte.webp',
   './artist-photos/chuckie.webp',
   './artist-photos/connan-mockasin.webp',
+  './artist-photos/conrad-taylor.webp',
   './artist-photos/da-tweekaz.webp',
   './artist-photos/danny-brown.webp',
   './artist-photos/deorro.webp',
@@ -182,6 +185,7 @@ const LOCAL = [
   './artist-photos/tokischa.webp',
   './artist-photos/tricky.webp',
   './artist-photos/underworld.webp',
+  './artist-photos/you-uke-yuk1mat-u.webp',
   './artist-photos/zedd.webp',
   './festival-art/acl-2026.webp',
   './festival-art/arc-2026.webp',

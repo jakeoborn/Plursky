@@ -1582,8 +1582,8 @@
    },
    "top": [
     "Excision",
-    "Borgore",
-    "NGHTMRE"
+    "NGHTMRE",
+    "Borgore"
    ]
   },
   {
@@ -10046,10 +10046,10 @@
    "name": "Dreamstate SoCal 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -10065,9 +10065,10 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 68,
-    "sets": 0
+    "stages": 3,
+    "artists": 60,
+    "sets": 51,
+    "billedOnly": 9
    },
    "top": [
     "Cosmic Gate",
@@ -11108,10 +11109,10 @@
    "name": "EDC Mexico 2017",
    "year": 2017,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "mehaceruido.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11127,14 +11128,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 97,
-    "sets": 0
+    "stages": 6,
+    "artists": 117,
+    "sets": 114,
+    "billedOnly": 3
    },
    "top": [
-    "Major Lazer",
-    "The Chainsmokers",
-    "Marshmello"
+    "Alesso",
+    "Jamie Jones",
+    "Hardwell"
    ]
   },
   {
@@ -11144,10 +11146,10 @@
    "name": "EDC Mexico 2016",
    "year": 2016,
    "timezone": "America/Mexico_City",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "mehaceruido.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -11164,13 +11166,14 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 85,
-    "sets": 0
+    "artists": 88,
+    "sets": 87,
+    "billedOnly": 1
    },
    "top": [
-    "DJ Snake",
-    "Above & Beyond",
-    "Martin Garrix"
+    "Martin Garrix",
+    "Alesso",
+    "Jamie Jones"
    ]
   },
   {
@@ -11995,8 +11998,8 @@
    ],
    "counts": {
     "stages": 7,
-    "artists": 154,
-    "sets": 180
+    "artists": 151,
+    "sets": 175
    },
    "top": [
     "Zeds Dead",
@@ -14668,7 +14671,7 @@
    "top": [
     "Kaskade",
     "Aly & Fila",
-    "Hot Since 82"
+    "Markus Schulz"
    ]
   },
   {
@@ -19088,10 +19091,10 @@
    "name": "Lollapalooza Brasil 2022",
    "year": 2022,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "g1.globo.com",
+    "name": "tryhumble.com",
     "scope": "full"
    },
    "days": [
@@ -19114,12 +19117,13 @@
    "counts": {
     "stages": 4,
     "artists": 76,
-    "sets": 0
+    "sets": 70,
+    "billedOnly": 6
    },
    "top": [
-    "Kaytranada",
     "The Strokes",
-    "Miley Cyrus"
+    "Miley Cyrus",
+    "Planet Hemp & Emicida"
    ]
   },
   {
@@ -20124,8 +20128,8 @@
     "sets": 206
    },
    "top": [
-    "Borgore",
     "Nghtmre",
+    "Borgore",
     "Slander"
    ]
   },
@@ -20372,7 +20376,7 @@
    "top": [
     "Excision",
     "Zeds Dead",
-    "Borgore"
+    "NGHTMRE"
    ]
   },
   {
@@ -24548,10 +24552,10 @@
    "name": "Primavera Sound 2014",
    "year": 2014,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "stereogum.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24572,14 +24576,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 144,
-    "sets": 0
+    "stages": 16,
+    "artists": 217,
+    "sets": 240,
+    "billedOnly": 6
    },
    "top": [
+    "Jamie XX",
     "Disclosure",
-    "Kendrick Lamar",
-    "Nine Inch Nails"
+    "Chromeo"
    ]
   },
   {
@@ -24589,10 +24594,10 @@
    "name": "Primavera Sound 2013",
    "year": 2013,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "dodmagazine.es",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -24613,14 +24618,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 127,
-    "sets": 0
+    "stages": 11,
+    "artists": 178,
+    "sets": 182,
+    "billedOnly": 6
    },
    "top": [
-    "Disclosure",
-    "Phoenix",
-    "Neko Case"
+    "Four Tet",
+    "Tame Impala",
+    "Jackmaster"
    ]
   },
   {
@@ -26246,8 +26252,8 @@
     "sets": 436
    },
    "top": [
-    "Mr. New York",
     "DJ Gemini Gilly",
+    "Mr. New York",
     "Sad Boy Saturday"
    ]
   },
@@ -26471,11 +26477,11 @@
    "name": "Summerfest 2022",
    "year": 2022,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "milwaukeerecord.com",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
@@ -26526,13 +26532,13 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 83,
-    "sets": 0
+    "artists": 394,
+    "sets": 412
    },
    "top": [
-    "Halsey",
-    "The Revivalists",
-    "Machine Gun Kelly"
+    "Steve Aoki",
+    "Dillon Francis",
+    "Flosstradamus"
    ]
   },
   {
@@ -27905,10 +27911,10 @@
    "name": "Sziget 2025",
    "year": 2025,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "youbeat.it",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -27944,14 +27950,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 137,
-    "sets": 0
+    "stages": 10,
+    "artists": 333,
+    "sets": 338,
+    "billedOnly": 9
    },
    "top": [
-    "Post Malone",
-    "Armin van Buuren",
-    "Subtronics"
+    "Armin Van Buuren",
+    "Vini Vici",
+    "Nicole Moudaber"
    ]
   },
   {
@@ -28129,11 +28136,11 @@
    "name": "Sziget 2019",
    "year": 2019,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -28173,14 +28180,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 132,
-    "sets": 0
+    "stages": 21,
+    "artists": 468,
+    "sets": 606,
+    "billedOnly": 3
    },
    "top": [
-    "James Blake",
-    "Post Malone",
-    "Twenty One Pilots"
+    "Martin Garrix",
+    "Richie Hawtin",
+    "W&W"
    ]
   },
   {
@@ -28256,10 +28264,10 @@
    "name": "Sziget 2017",
    "year": 2017,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "eFestivals",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -28300,14 +28308,15 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 142,
-    "sets": 0
+    "stages": 8,
+    "artists": 317,
+    "sets": 324,
+    "billedOnly": 3
    },
    "top": [
-    "Major Lazer",
-    "The Chainsmokers",
-    "Flume"
+    "Steve Aoki",
+    "W&W",
+    "Oliver Heldens"
    ]
   },
   {
@@ -28721,7 +28730,7 @@
    "top": [
     "Tsubi",
     "The Wailers",
-    "Ladánybene 27"
+    "Sikztah"
    ]
   },
   {
@@ -30553,10 +30562,10 @@
    "name": "Ubbi Dubbi 2023",
    "year": 2023,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -30572,14 +30581,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 47,
-    "sets": 0
+    "stages": 3,
+    "artists": 52,
+    "sets": 52
    },
    "top": [
-    "Kaskade",
-    "Deorro",
-    "SLANDER"
+    "KASKADE",
+    "DEORRO",
+    "REZZ"
    ]
   },
   {
@@ -31682,11 +31691,11 @@
    "name": "Ultra Miami 2011",
    "year": 2011,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "music.mxdwn.com",
-    "scope": "partial"
+    "name": "tryhumble.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -31706,13 +31715,14 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 122,
-    "sets": 0
+    "stages": 10,
+    "artists": 169,
+    "sets": 169,
+    "billedOnly": 9
    },
    "top": [
-    "deadmau5",
-    "Armin Van Buuren",
+    "Armin van Buuren",
+    "Steve Aoki",
     "Tiësto"
    ]
   },
