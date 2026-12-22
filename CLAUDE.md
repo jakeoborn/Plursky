@@ -11,17 +11,17 @@ Prefer decisions that improve UX, DX, and AX together; when they conflict, UX wi
 
 ## 1. iOS version train is `1.x`, NOT `1.0.x`
 Apple compares versions numerically, so `1.0.7 < 1.6` and gets REJECTED
-(err 90062/90478). Last approved & LIVE = **`1.7 (18)`**. The next build
-MUST be a numerically higher marketing string (→ `1.8`) with a unique,
-higher build number. Never write `1.0.x`. (This mistake has bitten twice.)
+(err 90062/90478). App Store Connect says what is live; the version in the
+Xcode project can lag behind it. The next build MUST have a numerically higher
+marketing string and a unique, higher build number. Never write `1.0.x`.
+(This mistake has bitten twice.)
 
-## 2. `scripts/build.mjs` does NOT validate — it only copies
-A green `[build] dist/ ready` means files were copied, nothing more. There
-is no transpile/lint step. **Validate JSX yourself** before claiming done:
-- Babel-transform changed files with the `react` preset (Babel-standalone
-  served + headless Chrome), AND
-- a headless mount probe: load the full `index.html` script chain and assert
-  `#root` has children (`root_children=1`) + key fns are `typeof function`.
+## 2. A green `scripts/build.mjs` does NOT mean the app works
+It compiles the `.jsx` files and copies the result to `dist/`. It never starts the
+app. **Validate** before claiming done:
+- `node scripts/compile.mjs`, then commit the updated `build/` files, AND
+- `node scripts/verify.mjs` (parse gate, mount probe and every other gate; exit 0).
+  For a quick check while working: `node scripts/test-mount-probe.mjs`.
 - For UI changes, render to a screenshot and actually look.
 
 ## 3. Web and iOS are separate trains
@@ -34,12 +34,12 @@ iOS. See RELEASE.md.
 The repo carries the placeholder `v0000000000` in `index.html`, `sw.js`,
 `app.jsx` and `build/app.js`. The Pages deploy and `scripts/build.mjs` replace it
 with a hash of the app shell, so leave it alone: no `vNNN` bumps
-(`node scripts/bump.mjs --check` fails on a hand-written one). A NEW `.jsx` file must be added to
-**both** the `index.html` `<script>` tags **and** the `sw.js` LOCAL precache
-list (each with `?v=`), and must load **before `spotify.jsx`**.
+(`node scripts/bump.mjs --check` fails on a hand-written one). A NEW `.jsx` file needs its
+compiled `build/<name>.js` added to **both** the `index.html` `<script>` tags **and** the
+`sw.js` LOCAL precache list (each with `?v=`), and must load **before `build/spotify.js`**.
 
-## 5. No bundler — everything is global across `<script type=text/babel>`
-Each `.jsx` is loaded as a separate Babel script. Top-level `function`/`const`
+## 5. No bundler — everything is global across classic `<script>` tags
+`scripts/compile.mjs` compiles each `.jsx` to `build/<name>.js`, and `index.html` loads those as classic scripts. Top-level `function`/`const`
 declarations become **global**, so cross-file calls work by bare name
 (e.g. `useMomentPhoto`, `markAttended`, `createAppleMusicPlaylist`). Load order only
 matters for **eval-time** references (e.g. a top-level `Object.assign(window,…)`);
@@ -64,10 +64,10 @@ are client-side-public by design and live in the code. Don't ask the user to
 paste the `.p8` or a Spotify *secret* into chat.
 
 ## 8. Ship discipline
-- Push direct to `main` (it's the deploy) once validated.
+- Ship through a PR into `main`. Merging is the deploy, so merge only once validated.
 - Builder contract (one PR per task, a receipt per PR, a ledger line per merge in
   `ops/build-ledger.jsonl`): AGENTS.md §4 "Builder contract".
-- End commit messages with: `Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>`
+- End commit messages with the attribution lines Claude Code supplies for the session.
 - Verify visually / on intent before claiming a feature works (web vs device).
 
 ## Gotchas
