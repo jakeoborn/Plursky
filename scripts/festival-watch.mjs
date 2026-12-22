@@ -1,0 +1,309 @@
+#!/usr/bin/env node
+// festival-watch.mjs — keeps Plursky current on every upcoming festival's
+// lineup, stages and set times by watching the organizers' own pages.
+// Run hourly by .github/workflows/festival-watch.yml; see docs/festival-watch.md.
+//
+// For every festival edition in the registry that has not ended, it reads the
+// pages listed in data/watch/sources.json (the official lineup, set-times and
+// timetable pages, found by --discover and reviewed by a person), turns each
+// into a signal (scripts/lib/festival-watch.mjs: the known artists the page
+// prints, how many clock times, which years) and compares it with the last
+// read, kept in a state file outside main. It reports:
+//
+//   lineup-announced     a festival Plursky has no lineup for now prints one
+//   lineup-added         new names on a lineup Plursky already has
+//   lineup-dropped       acts Plursky lists that the page stopped printing
+//   set-times-published  a timetable went up for a festival with no set times
+//   set-times-changed    the printed times moved on a timetable already in
+//   insomniac-set-times  the exact Insomniac-platform set-times pages went live
+//   old-lineup-on-page   (info) the page still shows the last edition's lineup
+//
+// It never writes festival data. A person (or a Claude thread) imports with
+// fetch-insomniac-settimes.mjs / import-set-times.mjs, which validate every row,
+// and the change ships through a reviewed PR like any other.
+//
+//   node scripts/festival-watch.mjs --state state.json [--report-dir dir] [--all] [--only id,id] [--now ISO]
+//   node scripts/festival-watch.mjs --discover [--only id,id]   rewrite data/watch/sources.json
+//   --sources FILE  read (or with --discover, write) another sources file
+//   node scripts/festival-watch.mjs --replay before.html after.html --edition <id>   one comparison, offline
+//   node scripts/festival-watch.mjs --self-test
+//
+// Exit 0 always on a completed run (events are in the report and alerts.json);
+// exit 1 only when the watch itself broke (no editions, unreadable state).
+
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { freshFetch } from "./lib/fresh-fetch.mjs";
+import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, T } from "./lib/festival-watch.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const argv = process.argv.slice(2);
+const arg = (k, d) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : d; };
+const has = k => argv.includes(k);
+const UA = "PlurskyFestivalWatch/1.0 (+https://plursky.com; checks official lineup pages a few times a day)";
+const SOURCES = arg("--sources", join(ROOT, "data", "watch", "sources.json"));
+
+// ---------- editions ----------
+export async function loadEditions(nowMs) {
+  const { loadRegistry } = await import("./lib/load-registry.mjs");
+  const { REG, DS } = loadRegistry(ROOT);
+  const ix = JSON.parse(readFileSync(join(ROOT, "data", "historical", "index.json"), "utf8")).editions;
+  const out = [];
+  for (const e of REG) {
+    const c = e.config || {};
+    const dd = Object.values(c.dayDates || {}).map(d => Date.UTC(d.y, d.m, d.d)).sort((a, b) => a - b);
+    const endMs = Number.isFinite(c.endMs) ? c.endMs : dd.length ? dd[dd.length - 1] + 864e5 : null;
+    if (endMs != null && endMs < nowMs) continue;
+    const year = +(String(c.id).match(/(\d{4})$/) || [])[1] || c.year;
+    const series = String(c.id).replace(/-\d{4}$/, "");
+    const artists = (DS[c.id] || {}).artists || [];
+    const prev = ix.filter(x => x.festivalId === series && x.year < year).sort((a, b) => b.year - a.year)[0];
+    let prevLineup = [];
+    if (prev) try { prevLineup = JSON.parse(readFileSync(join(ROOT, "data", "historical", "editions", prev.id + ".json"), "utf8")).artists.map(a => a.name); } catch {}
+    out.push({
+      id: c.id, name: c.name, series, year, live: !!e.available,
+      startMs: Number.isFinite(c.startMs) ? c.startMs : dd[0] ?? Date.UTC(year, 0, 1),
+      dayUtcMs: dd, acts: artists.map(a => a.name), timed: artists.filter(a => a.start).length,
+      website: c.officialEvent?.website || null, lineupSource: c.lineupSource || null,
+      prevEdition: prev?.id || null, prevLineup,
+    });
+  }
+  return out;
+}
+
+// ---------- fetch: 1 request per second per host, 30 s timeout ----------
+const lastHit = new Map();
+async function get(url) {
+  const host = new URL(url).host, wait = (lastHit.get(host) || 0) + 1000 - Date.now();
+  lastHit.set(host, Date.now() + Math.max(wait, 0));
+  if (wait > 0) await new Promise(r => setTimeout(r, wait));
+  try {
+    const r = await freshFetch(url, { headers: { "user-agent": UA, accept: "text/html,*/*" }, redirect: "follow", signal: AbortSignal.timeout(30000) });
+    const html = r.ok ? await r.text() : "";
+    return { status: r.status, url: r.url, html };
+  } catch (e) { return { status: 0, url, html: "", error: String(e.message || e).slice(0, 120) }; }
+}
+// Hosts run in parallel, pages on one host in order.
+async function byHost(jobs, fn) {
+  const groups = new Map();
+  for (const j of jobs) { const h = new URL(j.url).host; groups.set(h, [...(groups.get(h) || []), j]); }
+  const results = [];
+  await Promise.all([...groups.values()].map(async list => { for (const j of list) results.push(await fn(j)); }));
+  return results;
+}
+
+// ---------- discover: where each festival publishes ----------
+const LINEUP_PATHS = ["/lineup", "/lineup/", "/line-up", "/line-up/", "/en/lineup/", "/en/line-up/", "/artists", "/en/artists/"];
+const TIMES_PATHS = ["/lineup/set-times/day-1/", "/en/set-times/day-1/", "/set-times/", "/timetable", "/en/timetable/", "/schedule"];
+
+async function discover(eds, index) {
+  const old = existsSync(SOURCES) ? JSON.parse(readFileSync(SOURCES, "utf8")) : { editions: {} };
+  const jobs = [];
+  for (const ed of eds) {
+    const cands = new Set();
+    const src = ed.lineupSource?.url;
+    if (src && /^https?:/.test(src) && !/\.(jpe?g|png|webp|gif|pdf)(\?|$)/i.test(src)) cands.add(src);
+    if (ed.website) {
+      const u = new URL(ed.website), base = u.pathname.replace(/\/[^/]*\.[a-z]+$/, "").replace(/\/(info|info-faq|festival-info)\/?$/, "").replace(/\/$/, "");
+      cands.add(ed.website);
+      for (const p of [...LINEUP_PATHS, ...TIMES_PATHS]) { cands.add(u.origin + base + p); cands.add(u.origin + p); }
+    }
+    for (const url of cands) jobs.push({ ed, url });
+  }
+  const years = [...new Set(eds.flatMap(e => [e.year - 1, e.year]))];
+  const results = await byHost(jobs, async j => {
+    const r = await get(j.url);
+    const sig = r.status === 200 ? pageSignal(r.html, index, years) : null;
+    return { id: j.ed.id, asked: j.url, status: r.status, url: r.url, error: r.error, sig, insomniacTimes: /data-timestamp-start=/.test(r.html) };
+  });
+  const out = { note: "Written by `node scripts/festival-watch.mjs --discover`, then reviewed. Per edition: the official pages the hourly watch reads. Hand edits stay (pinned: true keeps an entry from being rewritten).", editions: {} };
+  for (const ed of eds) {
+    if (old.editions?.[ed.id]?.pinned) { out.editions[ed.id] = old.editions[ed.id]; continue; }
+    const mine = results.filter(r => r.id === ed.id && r.status === 200);
+    const seen = new Map(); // final URL → best read; and content hash → first URL
+    const byHash = new Set();
+    for (const r of mine.sort((a, b) => a.url.length - b.url.length)) {
+      if (seen.has(r.url) || byHash.has(r.sig.textHash)) continue;
+      seen.set(r.url, r); byHash.add(r.sig.textHash);
+    }
+    const pages = [...seen.values()];
+    const lineup = pages.filter(r => /line-?up|artist/i.test(r.url) || r.url === ed.lineupSource?.url).map(r => r.url);
+    const times = pages.filter(r => /set-?times|timetable|schedule/i.test(r.url)).map(r => r.url);
+    const home = ed.website && pages.find(r => r.url.replace(/\/$/, "") === ed.website.replace(/\/$/, ""));
+    out.editions[ed.id] = {
+      lineup: lineup.length ? lineup : home ? [home.url] : [],
+      setTimes: times,
+      insomniac: mine.some(r => r.insomniacTimes) || undefined,
+      // What each page printed when discovered, for the person reviewing this file.
+      seen: Object.fromEntries(pages.map(r => [r.url, `${r.sig.hits.length} known artists, ${r.sig.times} clock times, years ${Object.entries(r.sig.years).filter(([, n]) => n).map(([y, n]) => `${y}×${n}`).join(" ") || "none"}`])),
+      unread: !pages.length ? (results.filter(r => r.id === ed.id).map(r => `${r.status || r.error}`).filter((v, i, a) => a.indexOf(v) === i).join(", ") || "no website") : undefined,
+    };
+    console.log(`${ed.id}: lineup ${out.editions[ed.id].lineup.length}, set-times ${times.length}${out.editions[ed.id].unread ? ` · UNREAD (${out.editions[ed.id].unread})` : ""}`);
+  }
+  mkdirSync(dirname(SOURCES), { recursive: true });
+  writeFileSync(SOURCES, JSON.stringify(out, null, 1) + "\n");
+  return { out, results };
+}
+
+// ---------- one watch run ----------
+async function run(eds, index, state, nowMs, all) {
+  const sources = JSON.parse(readFileSync(SOURCES, "utf8")).editions || {};
+  const years = [...new Set(eds.flatMap(e => [e.year - 1, e.year]))];
+  const jobs = [];
+  for (const ed of eds) {
+    const s = sources[ed.id];
+    if (!s) continue;
+    const last = state.editions?.[ed.id]?.checkedAt;
+    if (!all && !isDue(ed, last && Date.parse(last), nowMs)) continue;
+    for (const url of new Set([...(s.lineup || []), ...(s.setTimes || [])])) jobs.push({ ed, url });
+  }
+  const reads = await byHost(jobs, async j => ({ ...j, r: await get(j.url) }));
+  const events = [], checked = new Set();
+  state.editions ||= {}; state.pages ||= {};
+  for (const { ed, url, r } of reads) {
+    checked.add(ed.id);
+    const key = `${ed.id} ${url}`;
+    const prev = state.pages[key] || null;
+    if (r.status !== 200) {
+      state.pages[key] = { ...(prev || {}), lastStatus: r.status || r.error, failedAt: new Date(nowMs).toISOString(), fails: (prev?.fails || 0) + 1 };
+      continue;
+    }
+    const cur = pageSignal(r.html, index, years);
+    // A failed read in between does not count as the "before": compare with the last good read.
+    const before = prev?.hits ? prev : null;
+    for (const e of compareSignals(ed, url, before, cur)) events.push({ edition: ed.id, name: ed.name, ...e });
+    if (/data-timestamp-start=/.test(r.html) && !ed.timed) {
+      const { parseDay } = await import("./fetch-insomniac-settimes.mjs");
+      const { setTimesEdition } = await import("./audit-lineup-drift.mjs");
+      const sets = parseDay(r.html);
+      const v = setTimesEdition(r.html, ed.dayUtcMs);
+      if (sets.length && v.verdict === "this-edition" && !prev?.insomniacLive)
+        events.push({ edition: ed.id, name: ed.name, type: "insomniac-set-times", url, sets: sets.length, firstSight: !before });
+      cur.insomniacLive = sets.length > 0 && v.verdict === "this-edition";
+    }
+    state.pages[key] = { ...cur, lastStatus: 200, readAt: new Date(nowMs).toISOString(), fails: 0 };
+  }
+  for (const id of checked) state.editions[id] = { checkedAt: new Date(nowMs).toISOString() };
+  state.lastRun = new Date(nowMs).toISOString();
+  return { events, checked: [...checked], reads: reads.length, failed: reads.filter(x => x.r.status !== 200).map(x => `${x.ed.id} ${x.url} (${x.r.status || x.r.error})`) };
+}
+
+// ---------- report ----------
+const LABEL = {
+  "lineup-announced": "Lineup announced", "lineup-added": "New names on the lineup", "lineup-dropped": "Acts no longer on the lineup",
+  "set-times-published": "Set times published", "set-times-changed": "Set times changed", "insomniac-set-times": "Official set times live (Insomniac pages)",
+  "old-lineup-on-page": "Page still shows last edition's lineup",
+};
+export const ALERT_TYPES = new Set(["lineup-announced", "lineup-added", "lineup-dropped", "set-times-published", "set-times-changed", "insomniac-set-times"]);
+export function renderReport(res, nowIso) {
+  const alerts = res.events.filter(e => ALERT_TYPES.has(e.type) && !e.firstSight);
+  const already = res.events.filter(e => ALERT_TYPES.has(e.type) && e.firstSight);
+  const info = res.events.filter(e => !ALERT_TYPES.has(e.type));
+  const line = e => {
+    const what = e.names ? `${e.names.length}: ${e.names.slice(0, 30).join(" · ")}`
+      : e.sample ? `${e.count} known artists on the page (${e.newNames} new)${e.overlapWithLastEdition ? `, ${Math.round(e.overlapWithLastEdition * 100)}% also on ${"last edition"}` : ""}: ${e.sample.slice(0, 15).join(" · ")}`
+      : e.sets ? `${e.sets} sets on day 1` : e.times ? `${e.times} printed times${e.before ? ` (was ${e.before})` : ""}` : "";
+    return `- **${e.name}** (\`${e.edition}\`) — ${LABEL[e.type] || e.type}: ${what}\n  ${e.url}`;
+  };
+  const md = [`# Festival watch — ${nowIso}`, "",
+    `Checked ${res.checked.length} festival editions (${res.reads} page reads${res.failed.length ? `, ${res.failed.length} failed` : ""}). Read-only: nothing in the app changed.`, ""];
+  md.push(`## New since the last check (${alerts.length})`, "", ...(alerts.length ? alerts.map(line) : ["Nothing new."]), "");
+  if (already.length) md.push(`## Already on the page when the watch first looked (${already.length})`, "", ...already.map(line), "");
+  if (info.length) md.push(`## For information (${info.length})`, "", ...info.map(line), "");
+  if (res.failed.length) md.push(`## Pages that did not load`, "", ...res.failed.map(f => `- ${f}`), "");
+  return { md: md.join("\n"), alerts, already };
+}
+
+// ---------- self-test (no network) ----------
+async function selfTest() {
+  let pass = 0, fail = 0;
+  const ok = (l, c) => { if (c) pass++; else { fail++; console.error(`  ✗ ${l}`); } };
+  const reg = ["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Kaskade", "Subtronics",
+    "Dom Dolla", "Fisher", "Chris Lake", "Mau P", "Odesza", "Zedd", "Tiësto", "Martin Garrix", "Love", "Ocean", "RL Grime", "ISOxo", "Level Up"]
+    .map(name => ({ name, kind: "performer" }));
+  const index = buildNameIndex(reg);
+  const page = names => `<html><body><nav>Tickets Lineup FAQ Love</nav><h1>Festival 2027</h1>${names.map(n => `<div class="tile">${n}</div>`).join("")}<script>{"old":"Kaskade"}</script></body></html>`;
+  const sig = (names, extra = "") => pageSignal(page(names) + extra, index, [2026, 2027]);
+  const s = sig(["TIËSTO", "above &amp; beyond", "Chris-Lake"]);
+  ok("accents, case, entities and dashes all read the registry name", ["Above & Beyond", "Chris Lake", "Tiësto"].every(n => s.hits.includes(n)));
+  ok("a name only inside <script> is not on the page (Kaskade)", !s.hits.includes("Kaskade"));
+  ok("a one-word name that is a page word is ignored (Love)", !s.hits.includes("Love"));
+  ok("a name is matched word for word, never inside another word (Fisher in 'Fishermen')", !sig(["Fishermen"]).hits.includes("Fisher"));
+  ok("a one-word name under 5 letters is not counted (Zedd): too many page words look like one", !sig(["Zedd"]).hits.includes("Zedd"));
+  ok("clock times are counted; years, prices and scores are not", sig([], "<p>9:30 PM 21:30 10h15 2027 $129.99 3-1 24:00</p>").times === 3);
+  const stub = { id: "x-2027", year: 2027, acts: [], timed: 0, prevLineup: ["Kaskade", "Zedd", "RL Grime", "ISOxo", "Level Up", "Ocean", "Odesza", "Fisher", "Mau P", "Subtronics", "Dom Dolla", "Chris Lake", "Charlotte de Witte"] };
+  const teaser = sig(["Fred again..", "Peggy Gou"]);
+  const full = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake", "Mau P", "Odesza", "Tiësto", "Martin Garrix"]);
+  ok("a teaser of two headliners is not an announcement", compareSignals(stub, "u", null, teaser).length === 0);
+  const ann = compareSignals(stub, "u", teaser, full);
+  ok("the lineup drop on a stub is LINEUP-ANNOUNCED, new since the last read", ann.length === 1 && ann[0].type === "lineup-announced" && !ann[0].firstSight && ann[0].newNames === 12);
+  ok("MUTATION: the same page read again is not announced twice", compareSignals(stub, "u", full, full).length === 0);
+  const lastYear = pageSignal(page(stub.prevLineup).replace("2027", "2026"), index, [2026, 2027]);
+  ok("MUTATION: last year's bill with no year printed is still not announced on first sight",
+     compareSignals(stub, "u", null, pageSignal(page(stub.prevLineup).replace("2027", ""), index, [2026, 2027]))[0]?.type === "old-lineup-on-page");
+  const ly = compareSignals(stub, "u", null, lastYear);
+  ok("MUTATION: last year's lineup still on the page is NOT an announcement", ly.length === 1 && ly[0].type === "old-lineup-on-page");
+  const first = compareSignals(stub, "u", null, full);
+  ok("a lineup already up on first sight is reported as already there", first[0].type === "lineup-announced" && first[0].firstSight);
+  const have = { id: "y-2027", year: 2027, acts: ["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics B2B Level Up"], timed: 0 };
+  const p1 = sig(["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics", "Level Up"]);
+  const p2 = sig(["Fred again..", "Peggy Gou", "Subtronics", "Level Up", "Dom Dolla", "Fisher", "Odesza"]);
+  const ch = compareSignals(have, "u", p1, p2);
+  ok("phase two adds names: LINEUP-ADDED lists them", ch.some(e => e.type === "lineup-added" && e.names.join() === "Dom Dolla,Fisher,Odesza"));
+  ok("an act that left the page is LINEUP-DROPPED; a B2B billed as its members stays", ch.some(e => e.type === "lineup-dropped" && e.names.join() === "Sara Landry"));
+  ok("MUTATION: a page that lost most names (broke) drops nothing", !compareSignals(have, "u", p1, sig(["Fred again.."])).some(e => e.type === "lineup-dropped"));
+  const tt = n => Array.from({ length: n }, (_, i) => `<span>${(i % 12) + 1}:${i % 2 ? "30" : "00"} PM</span>`).join("");
+  const withTimes = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(24));
+  const noTimes = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(2));
+  ok("a timetable going up is SET-TIMES-PUBLISHED", compareSignals({ ...have, acts: ["Fisher"] }, "u", noTimes, withTimes).some(e => e.type === "set-times-published"));
+  ok("MUTATION: a festival with times in does not get 'published' again", !compareSignals({ ...have, timed: 40 }, "u", noTimes, withTimes).some(e => e.type === "set-times-published"));
+  const moved = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(23) + "<span>11:45 PM</span>");
+  ok("an imported timetable whose times moved is SET-TIMES-CHANGED", compareSignals({ ...have, timed: 40 }, "u", withTimes, moved).some(e => e.type === "set-times-changed"));
+  const ed = (acts, timed, days) => ({ acts, timed, startMs: Date.UTC(2027, 0, 1) + days * 864e5 });
+  const now = Date.UTC(2027, 0, 1);
+  ok("cadence: a stub inside 240 days every 2 h, beyond every 12 h", cadenceHours(ed([], 0, 100), now) === 2 && cadenceHours(ed([], 0, 300), now) === 12);
+  ok("cadence: untimed within 30 days hourly, 90 days 6 h; timed live hourly", cadenceHours(ed(["a"], 0, 10), now) === 1 && cadenceHours(ed(["a"], 0, 60), now) === 6 && cadenceHours(ed(["a"], 5, 0), now) === 1);
+  ok("isDue: never checked is due; checked 30 min ago at 2 h is not", isDue(ed([], 0, 100), null, now) && !isDue(ed([], 0, 100), now - 18e5, now));
+  const rep = renderReport({ events: [...ann, ...ly].map(e => ({ edition: "x-2027", name: "X", ...e })), checked: ["x-2027"], reads: 2, failed: [] }, "2027-01-01T00:00Z");
+  ok("the report alerts only on news, not on what was already there or info", rep.alerts.length === 1 && rep.already.length === 0 && /Lineup announced/.test(rep.md) && /last edition's lineup/.test(rep.md));
+  console.log(`festival-watch self-test: ${pass}/${pass + fail} (thresholds: announce ${T.announceMin}, added ${T.addedMin}, timetable ${T.timesOn})`);
+  process.exit(fail ? 1 : 0);
+}
+
+// ---------- main ----------
+async function main() {
+  if (has("--self-test")) return selfTest();
+  const nowMs = arg("--now") ? Date.parse(arg("--now")) : Date.now();
+  const only = (arg("--only", "") || "").split(",").filter(Boolean);
+  let eds = await loadEditions(nowMs);
+  if (only.length) eds = eds.filter(e => only.includes(e.id));
+  if (!eds.length) { console.error("✗ no festival editions to watch"); process.exit(1); }
+  const index = buildNameIndex(JSON.parse(readFileSync(join(ROOT, "data", "artists", "registry.json"), "utf8")));
+  if (has("--replay")) {
+    const i = argv.indexOf("--replay"), [a, b] = [argv[i + 1], argv[i + 2]];
+    const ed = eds.find(e => e.id === arg("--edition")) || (() => { console.error("✗ --edition <id> of a current edition"); process.exit(2); })();
+    const years = [ed.year - 1, ed.year];
+    const before = a === "-" ? null : pageSignal(readFileSync(a, "utf8"), index, years), after = pageSignal(readFileSync(b, "utf8"), index, years);
+    console.log(JSON.stringify({ before: before && { hits: before.hits.length, times: before.times, years: before.years }, after: { hits: after.hits.length, times: after.times, years: after.years },
+      events: compareSignals(has("--as-stub") ? { ...ed, acts: [], timed: 0 } : ed, b, before, after) }, null, 1));
+    return;
+  }
+  if (has("--discover")) { await discover(eds, index); return; }
+  const statePath = arg("--state", join(ROOT, "reports", "festival-watch-state.json"));
+  let state = {};
+  if (existsSync(statePath)) try { state = JSON.parse(readFileSync(statePath, "utf8")); } catch (e) { console.error(`✗ state file unreadable: ${e.message}`); process.exit(1); }
+  const res = await run(eds, index, state, nowMs, has("--all"));
+  const nowIso = new Date(nowMs).toISOString().slice(0, 16).replace("T", " ") + " UTC";
+  const rep = renderReport(res, nowIso);
+  mkdirSync(dirname(statePath), { recursive: true });
+  writeFileSync(statePath, JSON.stringify(state, null, 1) + "\n");
+  const dir = arg("--report-dir", join(ROOT, "reports"));
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "festival-watch.md"), rep.md + "\n");
+  writeFileSync(join(dir, "festival-watch-alerts.json"), JSON.stringify({ at: new Date(nowMs).toISOString(), alerts: rep.alerts, already: rep.already }, null, 1) + "\n");
+  console.log(rep.md);
+  console.log(`\n${rep.alerts.length} new · ${rep.already.length} already up · ${res.checked.length} editions checked`);
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) await main();
