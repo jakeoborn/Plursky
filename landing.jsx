@@ -1103,7 +1103,8 @@ function LandingNextUp({ target, onEnter }) {
   const words = typeof npWords === "function" ? npWords(c.name) : [{ w: c.name }];
   const shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
   const nb = typeof npNoBreak === "function" ? npNoBreak : (x) => x;
-  const cells = m.cells || [];
+  // A day or more out the model has no clock, only the calendar count: show that.
+  const cells = m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
   return (
     <section className="np-poster lp-ticket" data-landing-countdown={c.id} data-np-accent={sk ? sk.acc : "none"}
       style={sk ? { "--np-rule": sk.acc } : undefined} aria-label={`${eyebrow}: ${c.name}`}>
