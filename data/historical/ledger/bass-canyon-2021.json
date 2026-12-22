@@ -1,25 +1,28 @@
 {
   "id": "bass-canyon-2021",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/bass-canyon-2021",
-    "title": "Bass Canyon 2021 Lineup - Aug 20 - 22, 2021",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/basscanyon2021/",
+    "title": "Bass Canyon 2021 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2021-08-17",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "0fd6fd5e4bda75b053048f05abe279ab6d02425b1ab1e563b1a91ea108154450",
-    "bytes": 1296
+    "sha256": "bf8eaafa3fe241e4e6b7fe990dbc0c222c3f0fa3c56860f59b16955fae1b07f5",
+    "bytes": 4434
   },
   "printed": {
-    "days": {
-      "1": "Aug 20, 2021",
-      "2": "Aug 21, 2021",
-      "3": "Aug 22, 2021"
-    }
+    "title": "Bass Canyon 2021",
+    "days": [
+      "Friday 20th August",
+      "Saturday 21st August",
+      "Sunday 22nd August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +33,29 @@
     "evidence": "https://edm.com/events/bass-canyon-2021-review/",
     "published": "2021-09-01"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
-  "verified": {
-    "billings": 65,
-    "inSourceText": true
+  "note": "64 sets on 2 stages.",
+  "billingSpellings": {
+    "GANJA WHITE KNIGHT": "Ganja White Night"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The timetable prints \"GANJA WHITE KNIGHT\" for the Saturday main-stage set the lineup bills as Ganja White Night; the page adds a letter.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "MAIN STAGE",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Doors Open",
+      "why": "\"Doors Open\" marks when the gates open, not a billed set."
+    }
+  ],
+  "verified": {
+    "billings": 62,
+    "inSourceText": true,
+    "sets": 63
+  },
+  "stageOrder": [
+    "MAIN STAGE",
+    "HILLTOP STAGE"
+  ],
   "dropped": []
 }

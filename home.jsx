@@ -40,15 +40,25 @@ function fmtCountdown(ms) {
 // Two endpoints: forecast (6 daily/12hr periods) for at-a-glance Tonight
 // card; forecastHourly (next 7 days at 1h granularity) for the festival
 // day curve. Both cached for 1h.
+// api.weather.gov covers the US only, so festivals abroad carry
+// weatherEndpoint: null. Without this check fetch(null) asked the site for
+// "/null" and got a 404 on every open (EDC Thailand, Day Zero Tulum, DWP).
+function _nwsEndpoint() {
+  const u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
+
 async function fetchEdcForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points) return null;
@@ -69,13 +79,15 @@ async function fetchEdcForecast() {
 // doesn't get reset by hourly fetches.
 async function fetchHourlyForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points?.properties?.forecastHourly) return null;
@@ -1725,8 +1737,10 @@ function HomeScreen({ state, setState }) {
       <NpHead online={online} offline={offline} onToggleOffline={() => setOffline(o => !o)}
         unread={unread} onAlerts={() => setAlertsOpen(true)} onSearch={() => window.plurskyOpenSearch?.()} />
 
+      {/* After the festival the full poster stays (photo, stamp, rail), so an
+          ended festival looks like every other festival, not a stub. */}
       {isPostFestival
-        ? <NpStrip status="ENDED" fold="THAT'S A WRAP" foldRight={FESTIVAL_CONFIG.dates} />
+        ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
         : isLive
           ? <NpStrip status={duoNightLabel().toUpperCase()} fold="YOUR NIGHT IS ON" foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
           : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
@@ -1773,6 +1787,8 @@ function HomeScreen({ state, setState }) {
       )}
 
       <NpUtility eyebrow={isPostFestival ? "AFTER THE NIGHT" : isLive ? "TONIGHT" : "BEFORE YOU GO"} links={utilityLinks} />
+
+      <NpGallery />
 
       {/* This festival's past editions (historical.jsx), newest first.
           Read-only look-backs; nothing renders when there are none. */}
@@ -2939,13 +2955,43 @@ function NpTool({ label, pressed, on, onClick, children }) {
       style={on ? { textDecoration: "underline", textUnderlineOffset: 6 } : undefined}>{children}</button>
   );
 }
-// The print head: wordmark left, the page's three tools right (search,
+// Save/Unsave for the festival on screen, in the print head (W07, 12-10):
+// the home screen's empty state says "open a festival and tap Save", and the
+// only Save control lived under Me > Festival. Same store and event as
+// FestivalSaveRow (landing.jsx), so the two always agree. Saving never
+// navigates.
+function NpSaveTool() {
+  const id = FESTIVAL_CONFIG?.id;
+  const can = !!id && typeof isFestivalSaved === "function" && typeof toggleSavedFestival === "function";
+  const [saved, setSaved] = React.useState(() => can && isFestivalSaved(id));
+  React.useEffect(() => {
+    if (!can) return undefined;
+    const refresh = () => setSaved(isFestivalSaved(id));
+    refresh();
+    window.addEventListener("plursky-saved-festivals-change", refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener("plursky-saved-festivals-change", refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, [id, can]);
+  if (!can) return null;
+  const name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
+  return (
+    <NpTool label={saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`}
+      pressed={saved} onClick={() => { toggleSavedFestival(id); setSaved(isFestivalSaved(id)); }}>
+      <svg data-np-save={saved ? "on" : "off"} width="22" height="22" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"/></svg>
+    </NpTool>
+  );
+}
+// The print head: wordmark left, the page's tools right (save, search,
 // offline, alerts), each a 44px target.
 function NpHead({ online, offline, onToggleOffline, unread, onAlerts, onSearch }) {
   return (
     <div className="np-head" data-np-head>
       <span className="np-mono-m" style={{ fontWeight: 600 }}>PLURSKY®{!online ? <b style={{ fontWeight: 400, marginLeft: 8 }}>· NO SIGNAL</b> : null}</span>
       <span className="np-tools">
+        <NpSaveTool />
         {onSearch && (
           <NpTool label="Search artists, stages, genres" onClick={onSearch}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13z M15.3 15.3 20 20"/></svg>
@@ -3023,7 +3069,7 @@ function npBarcode(id) {
   }
   return `linear-gradient(90deg, ${stops.join(", ")})`;
 }
-function NpPoster({ countdown, stampText, fold, foldRight }) {
+function NpPoster({ countdown, stampText, fold, foldRight, status }) {
   const sk = npAccent();
   const words = npWords(FESTIVAL_CONFIG.name);
   const tone = sk ? { "--np-rule": sk.acc } : {};
@@ -3036,7 +3082,7 @@ function NpPoster({ countdown, stampText, fold, foldRight }) {
     <section className="np-poster" data-np-poster data-np-accent={sk ? sk.acc : "none"} style={tone}>
       <div className="np-meta">
         <span {...meta}>EDITION {FESTIVAL_CONFIG.year || ""}</span>
-        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"}</span>
+        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")}</span>
       </div>
       <div className="np-titlebox">
         {(FESTIVAL_CONFIG.locationShort || city) && <div ref={railRef} className="np-rot np-mono" aria-hidden="true" data-np-rail={rail ? (rail.text ? "on" : "off") : "measuring"} style={rail && !rail.text ? { visibility: "hidden" } : undefined} />}
@@ -3170,7 +3216,7 @@ function NpJourney({ steps }) {
     <>
       <span className="np-idx" aria-hidden="true">0{i + 1}</span>
       <span style={{ minWidth: 0 }}>
-        <h3 className="np-jt duo-name">{s.title.map((t, k) => <span key={k} style={{ display: "block" }}>{t}</span>)}</h3>
+        <h3 className="np-jt">{s.title.map((t, k) => <span key={k} className="np-jt-l" data-fit-words data-fit-min="16" data-fit-group="npjt">{t}</span>)}</h3>
         <p>{s.sub}</p>
       </span>
       <span className="np-arrow" aria-hidden="true">↗</span>
@@ -3186,6 +3232,47 @@ function NpJourney({ steps }) {
       ) : (
         <button type="button" key={s.id} className="np-j" data-np-step={s.id} onClick={s.onClick} aria-label={s.aria}>{row(s, i)}</button>
       ))}
+    </section>
+  );
+}
+// Photos from this festival: the series' openly licensed gallery
+// (data/festival-gallery.js, Wikimedia Commons), each frame with the shared
+// PhotoCredit. Galleries are keyed by series, so every edition of a festival
+// shares one. The files are not bundled into the app: on the web they come
+// from this origin, in the native app from plursky.com, and a frame that
+// cannot load (offline) drops out; with none left the section goes too.
+function festivalGalleryFor(id) {
+  const g = window.PLURSKY_FESTIVAL_GALLERY || {};
+  const pics = g[String(id || "").replace(/-\d{4}$/, "")] || [];
+  return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
+}
+function festivalGallerySrc(file) {
+  const own = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
+  return (own ? "./" : "https://plursky.com/") + file;
+}
+function NpGallery() {
+  const pics = festivalGalleryFor(FESTIVAL_CONFIG.id);
+  const [failed, setFailed] = React.useState(() => new Set());
+  const shown = pics.map((p, i) => ({ p, i })).filter(x => !failed.has(x.i));
+  if (!shown.length) return null;
+  const name = String(FESTIVAL_CONFIG.name || "").replace(/\s+\d{4}$/, "");
+  return (
+    <section className="np-gallery" data-np-gallery aria-labelledby="np-gallery-h">
+      <h2 id="np-gallery-h" className="np-mono">PHOTOS FROM {name.toUpperCase()}</h2>
+      <ul className="np-gallery-grid">
+        {shown.map(({ p, i }) => (
+          <li key={p.file} data-np-gallery-photo={i + 1}>
+            <figure>
+              <img src={festivalGallerySrc(p.file)} width={p.width} height={p.height} loading="lazy" decoding="async"
+                alt={p.alt || `${name} photo ${i + 1} of ${pics.length}`}
+                onError={() => setFailed(f => new Set(f).add(i))} />
+              {typeof PhotoCredit === "function" && (
+                <figcaption><PhotoCredit credit={{ author: p.author, sourceUrl: p.sourcePage, license: p.license, licenseUrl: p.licenseUrl, changes: p.changes }} style={{ overflowWrap: "anywhere", color: "inherit" }} /></figcaption>
+              )}
+            </figure>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

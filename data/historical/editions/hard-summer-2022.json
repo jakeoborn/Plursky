@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,253 +23,39 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "hard-summer-2022:hard",
+   "name": "HARD"
+  },
+  {
+   "id": "hard-summer-2022:harder",
+   "name": "HARDER"
+  },
+  {
+   "id": "hard-summer-2022:green",
+   "name": "Green"
+  },
+  {
+   "id": "hard-summer-2022:purple",
+   "name": "Purple"
+  },
+  {
+   "id": "hard-summer-2022:pink",
+   "name": "Pink"
+  },
+  {
+   "id": "hard-summer-2022:corona-electric-beach",
+   "name": "Corona Electric Beach"
+  }
+ ],
  "artists": [
   {
-   "id": "hard-summer-2022:100-gecs",
-   "name": "100 gecs",
-   "key": "100-gecs",
-   "performers": [
-    "100-gecs"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:21-savage",
-   "name": "21 Savage",
-   "key": "21-savage",
-   "performers": [
-    "21-savage"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:a-hundred-drums",
-   "name": "A Hundred Drums",
-   "key": "a-hundred-drums",
-   "performers": [
-    "a-hundred-drums"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:aleko",
-   "name": "ALEKO",
-   "key": "aleko",
-   "performers": [
-    "aleko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:alrt",
-   "name": "ALRT",
-   "key": "alrt",
-   "performers": [
-    "alrt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:amine",
-   "name": "Aminé",
-   "key": "amine",
-   "performers": [
-    "amine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:anabel-englund",
-   "name": "Anabel Englund",
-   "key": "anabel-englund",
-   "performers": [
-    "anabel-englund"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:arnold-and-lane",
-   "name": "Arnold & Lane",
-   "key": "arnold-and-lane",
-   "performers": [
-    "arnold-and-lane"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:baby-weight",
-   "name": "Baby Weight",
-   "key": "baby-weight",
-   "performers": [
-    "baby-weight"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:barilan",
-   "name": "BARILAN",
-   "key": "barilan",
-   "performers": [
-    "barilan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:biicla",
-   "name": "Biicla",
-   "key": "biicla",
-   "performers": [
-    "biicla"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:bktherula",
-   "name": "Bktherula",
-   "key": "bktherula",
-   "performers": [
-    "bktherula"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:bladee",
-   "name": "Bladee",
-   "key": "bladee",
-   "performers": [
-    "bladee"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:blond-ish",
-   "name": "Blond:ish",
-   "key": "blond-ish",
-   "performers": [
-    "blond-ish"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:blunts-and-blondes",
-   "name": "Blunts & Blondes",
-   "key": "blunts-and-blondes",
-   "performers": [
-    "blunts-and-blondes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
    "id": "hard-summer-2022:bombays",
-   "name": "BOMBAYS",
+   "name": "Bombays",
    "key": "bombays",
    "performers": [
     "bombays"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:brklyn",
-   "name": "BRKLYN",
-   "key": "brklyn",
-   "performers": [
-    "brklyn"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:canabliss",
-   "name": "Canabliss",
-   "key": "canabliss",
-   "performers": [
-    "canabliss"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -278,402 +64,14 @@
    "key": "capozzi",
    "performers": [
     "capozzi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "hard-summer-2022:cc-love",
-   "name": "CC Love",
-   "key": "cc-love",
+   "id": "hard-summer-2022:anabel-englund",
+   "name": "Anabel Englund",
+   "key": "anabel-englund",
    "performers": [
-    "cc-love"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:chloe-caillet",
-   "name": "Chloé Caillet",
-   "key": "chloe-caillet",
-   "performers": [
-    "chloe-caillet"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
-   "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:cloonee",
-   "name": "Cloonee",
-   "key": "cloonee",
-   "performers": [
-    "cloonee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:craze-drum-and-bass-set",
-   "name": "Craze (Drum & Bass Set)",
-   "key": "craze-drum-and-bass-set",
-   "performers": [
-    "craze-drum-and-bass-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:deathpact",
-   "name": "Deathpact",
-   "key": "deathpact",
-   "performers": [
-    "deathpact"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:denzel-curry",
-   "name": "Denzel Curry",
-   "key": "denzel-curry",
-   "performers": [
-    "denzel-curry"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:dimension",
-   "name": "Dimension",
-   "key": "dimension",
-   "performers": [
-    "dimension"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:dj-dials",
-   "name": "DJ Dials",
-   "key": "dj-dials",
-   "performers": [
-    "dj-dials"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:dj-minx",
-   "name": "DJ Minx",
-   "key": "dj-minx",
-   "performers": [
-    "dj-minx"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:dj-tennis",
-   "name": "DJ Tennis",
-   "key": "dj-tennis",
-   "performers": [
-    "dj-tennis"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:doechii",
-   "name": "Doechii",
-   "key": "doechii",
-   "performers": [
-    "doechii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:dot",
-   "name": "Dot",
-   "key": "dot",
-   "performers": [
-    "dot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:drama",
-   "name": "DRAMA",
-   "key": "drama",
-   "performers": [
-    "drama"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:duckwrth",
-   "name": "Duckwrth",
-   "key": "duckwrth",
-   "performers": [
-    "duckwrth"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:eli-brown",
-   "name": "Eli Brown",
-   "key": "eli-brown",
-   "performers": [
-    "eli-brown"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:ericdoa",
-   "name": "ericdoa",
-   "key": "ericdoa",
-   "performers": [
-    "ericdoa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:evan-giia",
-   "name": "Evan Giia",
-   "key": "evan-giia",
-   "performers": [
-    "evan-giia"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:frosttop",
-   "name": "FrostTop",
-   "key": "frosttop",
-   "performers": [
-    "frosttop"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:glaive",
-   "name": "glaive",
-   "key": "glaive",
-   "performers": [
-    "glaive"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:goj-ra",
-   "name": "GOJ!RA",
-   "key": "goj-ra",
-   "performers": [
-    "goj-ra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:griz",
-   "name": "GRiZ",
-   "key": "griz",
-   "performers": [
-    "griz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:honeyluv",
-   "name": "HoneyLuv",
-   "key": "honeyluv",
-   "performers": [
-    "honeyluv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:hotfire",
-   "name": "Hotfire",
-   "key": "hotfire",
-   "performers": [
-    "hotfire"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:imanu",
-   "name": "IMANU",
-   "key": "imanu",
-   "performers": [
-    "imanu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:isoknock-iii-isoxo-b2b-knock2",
-   "name": "ISOKNOCK III (ISOxo B2B Knock2)",
-   "key": "isoknock-iii-isoxo-b2b-knock2",
-   "performers": [
-    "isoknock-iii-isoxo",
-    "knock2"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:isoxo",
-   "name": "ISOxo",
-   "key": "isoxo",
-   "performers": [
-    "isoxo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:ivy-lab",
-   "name": "Ivy Lab",
-   "key": "ivy-lab",
-   "performers": [
-    "ivy-lab"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:jai-wolf",
-   "name": "Jai Wolf",
-   "key": "jai-wolf",
-   "performers": [
-    "jai-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anabel-englund"
    ]
   },
   {
@@ -682,885 +80,6 @@
    "key": "james-hype",
    "performers": [
     "james-hype"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:jawns",
-   "name": "Jawns",
-   "key": "jawns",
-   "performers": [
-    "jawns"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:joji",
-   "name": "Joji",
-   "key": "joji",
-   "performers": [
-    "joji"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:josh-butler",
-   "name": "Josh Butler",
-   "key": "josh-butler",
-   "performers": [
-    "josh-butler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:joyryde",
-   "name": "JOYRYDE",
-   "key": "joyryde",
-   "performers": [
-    "joyryde"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:justin-martin",
-   "name": "Justin Martin",
-   "key": "justin-martin",
-   "performers": [
-    "justin-martin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:k-d",
-   "name": "k?d",
-   "key": "k-d",
-   "performers": [
-    "k-d"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:kai-wachi",
-   "name": "Kai Wachi",
-   "key": "kai-wachi",
-   "performers": [
-    "kai-wachi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:koffee",
-   "name": "Koffee",
-   "key": "koffee",
-   "performers": [
-    "koffee"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:krucial",
-   "name": "Krucial",
-   "key": "krucial",
-   "performers": [
-    "krucial"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:level-up",
-   "name": "Level Up",
-   "key": "level-up",
-   "performers": [
-    "level-up"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:lil-uzi-vert",
-   "name": "Lil Uzi Vert",
-   "key": "lil-uzi-vert",
-   "performers": [
-    "lil-uzi-vert"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:longstoryshort",
-   "name": "longstoryshort",
-   "key": "longstoryshort",
-   "performers": [
-    "longstoryshort"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:lp-giobbi",
-   "name": "LP Giobbi",
-   "key": "lp-giobbi",
-   "performers": [
-    "lp-giobbi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:lsdream",
-   "name": "LSDREAM",
-   "key": "lsdream",
-   "performers": [
-    "lsdream"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:lucii",
-   "name": "Lucii",
-   "key": "lucii",
-   "performers": [
-    "lucii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:lucille-croft",
-   "name": "Lucille Croft",
-   "key": "lucille-croft",
-   "performers": [
-    "lucille-croft"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:luke-andy",
-   "name": "Luke Andy",
-   "key": "luke-andy",
-   "performers": [
-    "luke-andy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:lyon-808",
-   "name": "Lyon 808",
-   "key": "lyon-808",
-   "performers": [
-    "lyon-808"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:madeon",
-   "name": "Madeon",
-   "key": "madeon",
-   "performers": [
-    "madeon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:manny-lo",
-   "name": "Manny Lo",
-   "key": "manny-lo",
-   "performers": [
-    "manny-lo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:marc-rebillet",
-   "name": "Marc Rebillet",
-   "key": "marc-rebillet",
-   "performers": [
-    "marc-rebillet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:masego-hybrid-set",
-   "name": "Masego (Hybrid Set)",
-   "key": "masego-hybrid-set",
-   "performers": [
-    "masego-hybrid-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:matroda",
-   "name": "Matroda",
-   "key": "matroda",
-   "performers": [
-    "matroda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:megan-thee-stallion",
-   "name": "Megan Thee Stallion",
-   "key": "megan-thee-stallion",
-   "performers": [
-    "megan-thee-stallion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:mersiv",
-   "name": "Mersiv",
-   "key": "mersiv",
-   "performers": [
-    "mersiv"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:miane",
-   "name": "Miane",
-   "key": "miane",
-   "performers": [
-    "miane"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:miss-dre",
-   "name": "MISS DRE",
-   "key": "miss-dre",
-   "performers": [
-    "miss-dre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:montell2099",
-   "name": "Montell2099",
-   "key": "montell2099",
-   "performers": [
-    "montell2099"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:moore-kismet",
-   "name": "Moore Kismet",
-   "key": "moore-kismet",
-   "performers": [
-    "moore-kismet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:mr-carmack",
-   "name": "Mr. Carmack",
-   "key": "mr-carmack",
-   "performers": [
-    "mr-carmack"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:nghtmre",
-   "name": "NGHTMRE",
-   "key": "nghtmre",
-   "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:nia-archives",
-   "name": "Nia Archives",
-   "key": "nia-archives",
-   "performers": [
-    "nia-archives"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
-   "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:nitepunk",
-   "name": "Nitepunk",
-   "key": "nitepunk",
-   "performers": [
-    "nitepunk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:pam-sessions",
-   "name": "Pam Sessions",
-   "key": "pam-sessions",
-   "performers": [
-    "pam-sessions"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:pangea-sound-falcons-supernova-joaqu-n-sleepy-joe",
-   "name": "Pangea Sound (Falcons, Supernova, Joaqu.n, Sleepy Joe)",
-   "key": "pangea-sound-falcons-supernova-joaqu-n-sleepy-joe",
-   "performers": [
-    "pangea-sound-falcons-supernova-joaqu-n-sleepy-joe"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:porter-robinson",
-   "name": "Porter Robinson",
-   "key": "porter-robinson",
-   "performers": [
-    "porter-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:potions",
-   "name": "Potions",
-   "key": "potions",
-   "performers": [
-    "potions"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:prospa",
-   "name": "Prospa",
-   "key": "prospa",
-   "performers": [
-    "prospa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:qlank",
-   "name": "Qlank",
-   "key": "qlank",
-   "performers": [
-    "qlank"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:qrtr",
-   "name": "QRTR",
-   "key": "qrtr",
-   "performers": [
-    "qrtr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:redrum",
-   "name": "Redrum",
-   "key": "redrum",
-   "performers": [
-    "redrum"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:remk-golden-hour-set",
-   "name": "RemK (Golden Hour Set)",
-   "key": "remk-golden-hour-set",
-   "performers": [
-    "remk-golden-hour-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:revel",
-   "name": "Revel",
-   "key": "revel",
-   "performers": [
-    "revel"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:rohaan",
-   "name": "Rohaan",
-   "key": "rohaan",
-   "performers": [
-    "rohaan"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:rossy",
-   "name": "Rossy",
-   "key": "rossy",
-   "performers": [
-    "rossy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:saucy-santana",
-   "name": "Saucy Santana",
-   "key": "saucy-santana",
-   "performers": [
-    "saucy-santana"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:senza",
-   "name": "SENZA",
-   "key": "senza",
-   "performers": [
-    "senza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:shdws",
-   "name": "Shdws",
-   "key": "shdws",
-   "performers": [
-    "shdws"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:sidepiece",
-   "name": "SIDEPIECE",
-   "key": "sidepiece",
-   "performers": [
-    "sidepiece"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:ski-mask-the-slump-god",
-   "name": "Ski Mask The Slump God",
-   "key": "ski-mask-the-slump-god",
-   "performers": [
-    "ski-mask-the-slump-god"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:softest-hard",
-   "name": "Softest Hard",
-   "key": "softest-hard",
-   "performers": [
-    "softest-hard"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:space-wizard",
-   "name": "Space Wizard",
-   "key": "space-wizard",
-   "performers": [
-    "space-wizard"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:sub-focus-b2b",
-   "name": "Sub Focus B2B ???",
-   "key": "sub-focus-b2b",
-   "performers": [
-    "sub-focus",
-    "x"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:sullivan-king",
-   "name": "Sullivan King",
-   "key": "sullivan-king",
-   "performers": [
-    "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:svdden-death-b2b-marauda",
-   "name": "Svdden Death B2B MARAUDA",
-   "key": "svdden-death-b2b-marauda",
-   "performers": [
-    "svdden-death",
-    "marauda"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:tchami",
-   "name": "Tchami",
-   "key": "tchami",
-   "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:thee-mike-b",
-   "name": "Thee Mike B",
-   "key": "thee-mike-b",
-   "performers": [
-    "thee-mike-b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:three-6-mafia",
-   "name": "Three 6 Mafia",
-   "key": "three-6-mafia",
-   "performers": [
-    "three-6-mafia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:tiga",
-   "name": "Tiga",
-   "key": "tiga",
-   "performers": [
-    "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:tokimonsta",
-   "name": "TOKiMONSTA",
-   "key": "tokimonsta",
-   "performers": [
-    "tokimonsta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:tom-the-mail-man",
-   "name": "Tom The Mail Man",
-   "key": "tom-the-mail-man",
-   "performers": [
-    "tom-the-mail-man"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
-   "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:tsuruda-b2b-chee",
-   "name": "Tsuruda B2B Chee",
-   "key": "tsuruda-b2b-chee",
-   "performers": [
-    "tsuruda",
-    "chee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:uniiqu3",
-   "name": "UNiiQU3",
-   "key": "uniiqu3",
-   "performers": [
-    "uniiqu3"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:valentino-khan",
-   "name": "Valentino Khan",
-   "key": "valentino-khan",
-   "performers": [
-    "valentino-khan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "hard-summer-2022:villa",
-   "name": "VILLA",
-   "key": "villa",
-   "performers": [
-    "villa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -1569,50 +88,239 @@
    "key": "vintage-culture",
    "performers": [
     "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "hard-summer-2022:wax-motif",
-   "name": "Wax Motif",
-   "key": "wax-motif",
+   "id": "hard-summer-2022:griz",
+   "name": "Griz",
+   "key": "griz",
    "performers": [
-    "wax-motif"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "griz"
    ]
   },
   {
-   "id": "hard-summer-2022:wenzday",
-   "name": "Wenzday",
-   "key": "wenzday",
+   "id": "hard-summer-2022:megan-thee-stallion",
+   "name": "Megan Thee Stallion",
+   "key": "megan-thee-stallion",
    "performers": [
-    "wenzday"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "megan-thee-stallion"
    ]
   },
   {
-   "id": "hard-summer-2022:westley",
-   "name": "Westley",
-   "key": "westley",
+   "id": "hard-summer-2022:barilan",
+   "name": "Barilan",
+   "key": "barilan",
    "performers": [
-    "westley"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "barilan"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:lucille-croft",
+   "name": "Lucille Croft",
+   "key": "lucille-croft",
+   "performers": [
+    "lucille-croft"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:moore-kismet",
+   "name": "Moore Kismet",
+   "key": "moore-kismet",
+   "performers": [
+    "moore-kismet"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:joyryde",
+   "name": "Joyryde",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
+   "performers": [
+    "valentino-khan"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:zeds-dead-b2b-subtronics",
+   "name": "Zeds Dead b2b Subtronics",
+   "key": "zeds-dead-b2b-subtronics",
+   "performers": [
+    "zeds-dead",
+    "subtronics"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:canabliss",
+   "name": "Canabliss",
+   "key": "canabliss",
+   "performers": [
+    "canabliss"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:montell2099",
+   "name": "Montell2099",
+   "key": "montell2099",
+   "performers": [
+    "montell2099"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:imanu",
+   "name": "Imanu",
+   "key": "imanu",
+   "performers": [
+    "imanu"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:craze-drum-and-bass-set",
+   "name": "Craze (Drum & Bass Set)",
+   "key": "craze-drum-and-bass-set",
+   "performers": [
+    "craze-drum-and-bass-set"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:softest-hard",
+   "name": "Softest Hard",
+   "key": "softest-hard",
+   "performers": [
+    "softest-hard"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:kai-wachi",
+   "name": "Kai Wachi",
+   "key": "kai-wachi",
+   "performers": [
+    "kai-wachi"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:sullivan-king",
+   "name": "Sullivan King",
+   "key": "sullivan-king",
+   "performers": [
+    "sullivan-king"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:nghtmre",
+   "name": "Nghtmre",
+   "key": "nghtmre",
+   "performers": [
+    "nghtmre"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:dj-dials",
+   "name": "DJ Dials",
+   "key": "dj-dials",
+   "performers": [
+    "dj-dials"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:biicla",
+   "name": "Biicla",
+   "key": "biicla",
+   "performers": [
+    "biicla"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:saucy-santana",
+   "name": "Saucy Santana",
+   "key": "saucy-santana",
+   "performers": [
+    "saucy-santana"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:tom-the-mail-man",
+   "name": "Tom The Mail Man",
+   "key": "tom-the-mail-man",
+   "performers": [
+    "tom-the-mail-man"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:masego",
+   "name": "Masego",
+   "key": "masego",
+   "performers": [
+    "masego"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:koffee",
+   "name": "Koffee",
+   "key": "koffee",
+   "performers": [
+    "koffee"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:denzel-curry",
+   "name": "Denzel Curry",
+   "key": "denzel-curry",
+   "performers": [
+    "denzel-curry"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:joji",
+   "name": "Joji",
+   "key": "joji",
+   "performers": [
+    "joji"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:pam-sessions",
+   "name": "Pam Sessions",
+   "key": "pam-sessions",
+   "performers": [
+    "pam-sessions"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:qrtr",
+   "name": "QRTR",
+   "key": "qrtr",
+   "performers": [
+    "qrtr"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:prospa",
+   "name": "Prospa",
+   "key": "prospa",
+   "performers": [
+    "prospa"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
    ]
   },
   {
@@ -1621,11 +329,545 @@
    "key": "will-clarke",
    "performers": [
     "will-clarke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "hard-summer-2022:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:lyon-808",
+   "name": "Lyon 808",
+   "key": "lyon-808",
+   "performers": [
+    "lyon-808"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:senza",
+   "name": "Senza",
+   "key": "senza",
+   "performers": [
+    "senza"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:remk-golden-hour-set",
+   "name": "Remk (Golden Hour Set)",
+   "key": "remk-golden-hour-set",
+   "performers": [
+    "remk-golden-hour-set"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:nitepunk",
+   "name": "Nitepunk",
+   "key": "nitepunk",
+   "performers": [
+    "nitepunk"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:alrt",
+   "name": "Alrt",
+   "key": "alrt",
+   "performers": [
+    "alrt"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:hotfire",
+   "name": "Hotfire",
+   "key": "hotfire",
+   "performers": [
+    "hotfire"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:dot",
+   "name": "Dot",
+   "key": "dot",
+   "performers": [
+    "dot"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:matroda",
+   "name": "Matroda",
+   "key": "matroda",
+   "performers": [
+    "matroda"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:lil-uzi-vert",
+   "name": "Lil Uzi Vert",
+   "key": "lil-uzi-vert",
+   "performers": [
+    "lil-uzi-vert"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:frostop",
+   "name": "Frostop",
+   "key": "frostop",
+   "performers": [
+    "frostop"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:wenzday",
+   "name": "Wenzday",
+   "key": "wenzday",
+   "performers": [
+    "wenzday"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:lucii",
+   "name": "Lucii",
+   "key": "lucii",
+   "performers": [
+    "lucii"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:lp-giobbi",
+   "name": "LP Giobbi",
+   "key": "lp-giobbi",
+   "performers": [
+    "lp-giobbi"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:three-6-mafia",
+   "name": "Three 6 Mafia",
+   "key": "three-6-mafia",
+   "performers": [
+    "three-6-mafia"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:troyboi",
+   "name": "Troyboi",
+   "key": "troyboi",
+   "performers": [
+    "troyboi"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:potions",
+   "name": "Potions",
+   "key": "potions",
+   "performers": [
+    "potions"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:a-hundred-drums",
+   "name": "A Hundred Drums",
+   "key": "a-hundred-drums",
+   "performers": [
+    "a-hundred-drums"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:nia-archives",
+   "name": "Nia Archives",
+   "key": "nia-archives",
+   "performers": [
+    "nia-archives"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:tsuruda-b2b-chee",
+   "name": "Tsuruda b2b Chee",
+   "key": "tsuruda-b2b-chee",
+   "performers": [
+    "tsuruda",
+    "chee"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:isoxo",
+   "name": "Isoxo",
+   "key": "isoxo",
+   "performers": [
+    "isoxo"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:dimension",
+   "name": "Dimension",
+   "key": "dimension",
+   "performers": [
+    "dimension"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:lsdream",
+   "name": "LSDream",
+   "key": "lsdream",
+   "performers": [
+    "lsdream"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:sub-focus-b2b-zeds-dead",
+   "name": "Sub Focus b2b Zeds Dead",
+   "key": "sub-focus-b2b-zeds-dead",
+   "performers": [
+    "sub-focus",
+    "zeds-dead"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:cc-love",
+   "name": "CC Love",
+   "key": "cc-love",
+   "performers": [
+    "cc-love"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:thee-mike-b",
+   "name": "Thee Mike B",
+   "key": "thee-mike-b",
+   "performers": [
+    "thee-mike-b"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:bktherula",
+   "name": "BkTheRula",
+   "key": "bktherula",
+   "performers": [
+    "bktherula"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:doechii",
+   "name": "Doechii",
+   "key": "doechii",
+   "performers": [
+    "doechii"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:ski-mask-the-slump-god",
+   "name": "Ski Mask The Slump God",
+   "key": "ski-mask-the-slump-god",
+   "performers": [
+    "ski-mask-the-slump-god"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:marc-rebillet",
+   "name": "Marc Rebillet",
+   "key": "marc-rebillet",
+   "performers": [
+    "marc-rebillet"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:miss-dre",
+   "name": "Miss Dre",
+   "key": "miss-dre",
+   "performers": [
+    "miss-dre"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:honeyluv",
+   "name": "Honeyluv",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:josh-butler",
+   "name": "Josh Butler",
+   "key": "josh-butler",
+   "performers": [
+    "josh-butler"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:tiga",
+   "name": "Tiga",
+   "key": "tiga",
+   "performers": [
+    "tiga"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:cloonee",
+   "name": "Cloonee",
+   "key": "cloonee",
+   "performers": [
+    "cloonee"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:blond-ish",
+   "name": "Blond:ish",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:manny-lo",
+   "name": "Manny Lo",
+   "key": "manny-lo",
+   "performers": [
+    "manny-lo"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:goj-ra",
+   "name": "Goj!ra",
+   "key": "goj-ra",
+   "performers": [
+    "goj-ra"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:villa",
+   "name": "Villa",
+   "key": "villa",
+   "performers": [
+    "villa"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:aleko",
+   "name": "Aleko",
+   "key": "aleko",
+   "performers": [
+    "aleko"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:frosttop-dnb",
+   "name": "Frosttop (DnB)",
+   "key": "frosttop-dnb",
+   "performers": [
+    "frosttop-dnb"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:revel",
+   "name": "Revel",
+   "key": "revel",
+   "performers": [
+    "revel"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:jawns",
+   "name": "Jawns",
+   "key": "jawns",
+   "performers": [
+    "jawns"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:mr-carmack",
+   "name": "Mr. Carmack",
+   "key": "mr-carmack",
+   "performers": [
+    "mr-carmack"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:isoknock-isoxo-b2b-knock2",
+   "name": "Isoknock (Isoxo b2b Knock2)",
+   "key": "isoknock-isoxo-b2b-knock2",
+   "performers": [
+    "isoknock-isoxo",
+    "knock2"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:luke-andy",
+   "name": "Luke Andy",
+   "key": "luke-andy",
+   "performers": [
+    "luke-andy"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:arnold-and-lane",
+   "name": "Arnold & Lane",
+   "key": "arnold-and-lane",
+   "performers": [
+    "arnold-and-lane"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:drama",
+   "name": "Drama",
+   "key": "drama",
+   "performers": [
+    "drama"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:wax-motif",
+   "name": "Wax Motif",
+   "key": "wax-motif",
+   "performers": [
+    "wax-motif"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:amine",
+   "name": "Amine",
+   "key": "amine",
+   "performers": [
+    "amine"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
+   "performers": [
+    "chris-lake"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:remk",
+   "name": "Remk",
+   "key": "remk",
+   "performers": [
+    "remk"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:rohaan",
+   "name": "Rohaan",
+   "key": "rohaan",
+   "performers": [
+    "rohaan"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:rossy",
+   "name": "Rossy",
+   "key": "rossy",
+   "performers": [
+    "rossy"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:evan-giia",
+   "name": "Evan Giia",
+   "key": "evan-giia",
+   "performers": [
+    "evan-giia"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:sidepiece",
+   "name": "Sidepiece",
+   "key": "sidepiece",
+   "performers": [
+    "sidepiece"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:21-savage",
+   "name": "21 Savage",
+   "key": "21-savage",
+   "performers": [
+    "21-savage"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:redrum",
+   "name": "Redrum",
+   "key": "redrum",
+   "performers": [
+    "redrum"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:space-wizard",
+   "name": "Space Wizard",
+   "key": "space-wizard",
+   "performers": [
+    "space-wizard"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:level-up",
+   "name": "Level Up",
+   "key": "level-up",
+   "performers": [
+    "level-up"
    ]
   },
   {
@@ -1634,51 +876,1266 @@
    "key": "wreckno",
    "performers": [
     "wreckno"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "hard-summer-2022:zeds-dead-b2b-subtronics",
-   "name": "Zeds Dead B2B Subtronics",
-   "key": "zeds-dead-b2b-subtronics",
+   "id": "hard-summer-2022:mersiv",
+   "name": "Mersiv",
+   "key": "mersiv",
    "performers": [
-    "zeds-dead",
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "mersiv"
    ]
   },
   {
-   "id": "hard-summer-2022:remk",
-   "name": "RemK",
-   "key": "remk",
+   "id": "hard-summer-2022:deathpact",
+   "name": "Deathpact",
+   "key": "deathpact",
    "performers": [
-    "remk"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "deathpact"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:k-d",
+   "name": "K?D",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:svdden-death-b2b-marauda",
+   "name": "Svdden Death b2b Marauda",
+   "key": "svdden-death-b2b-marauda",
+   "performers": [
+    "svdden-death",
+    "marauda"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:pangea-sound",
+   "name": "Pangea Sound",
+   "key": "pangea-sound",
+   "performers": [
+    "pangea-sound"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:uniiqu3",
+   "name": "Uniiqu3",
+   "key": "uniiqu3",
+   "performers": [
+    "uniiqu3"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:ivy-lab",
+   "name": "Ivy Lab",
+   "key": "ivy-lab",
+   "performers": [
+    "ivy-lab"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:ericdoa",
+   "name": "Ericdoa",
+   "key": "ericdoa",
+   "performers": [
+    "ericdoa"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:duckwrth",
+   "name": "Duckwrth",
+   "key": "duckwrth",
+   "performers": [
+    "duckwrth"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:bladee",
+   "name": "Bladee",
+   "key": "bladee",
+   "performers": [
+    "bladee"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:glaive",
+   "name": "Glaive",
+   "key": "glaive",
+   "performers": [
+    "glaive"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:100-gecs",
+   "name": "100 Gecs",
+   "key": "100-gecs",
+   "performers": [
+    "100-gecs"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:baby-weight",
+   "name": "Baby Weight",
+   "key": "baby-weight",
+   "performers": [
+    "baby-weight"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:miane",
+   "name": "Miane",
+   "key": "miane",
+   "performers": [
+    "miane"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:chloe-caillet",
+   "name": "Chloe Caillet",
+   "key": "chloe-caillet",
+   "performers": [
+    "chloe-caillet"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:dj-minx",
+   "name": "DJ Minx",
+   "key": "dj-minx",
+   "performers": [
+    "dj-minx"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:krucial",
+   "name": "Krucial",
+   "key": "krucial",
+   "performers": [
+    "krucial"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:westley",
+   "name": "Westley",
+   "key": "westley",
+   "performers": [
+    "westley"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:brklyn",
+   "name": "Brklyn",
+   "key": "brklyn",
+   "performers": [
+    "brklyn"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:qlank",
+   "name": "Qlank",
+   "key": "qlank",
+   "performers": [
+    "qlank"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:longstoryshort",
+   "name": "Longstoryshort",
+   "key": "longstoryshort",
+   "performers": [
+    "longstoryshort"
+   ]
+  },
+  {
+   "id": "hard-summer-2022:shdws",
+   "name": "Shdws",
+   "key": "shdws",
+   "performers": [
+    "shdws"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "hard-summer-2022:d1:hard:1600:bombays",
+   "artistId": "hard-summer-2022:bombays",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:hard:1700:capozzi",
+   "artistId": "hard-summer-2022:capozzi",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:hard:1800:anabel-englund",
+   "artistId": "hard-summer-2022:anabel-englund",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:hard:1900:james-hype",
+   "artistId": "hard-summer-2022:james-hype",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:hard:2000:vintage-culture",
+   "artistId": "hard-summer-2022:vintage-culture",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:hard:2200:griz",
+   "artistId": "hard-summer-2022:griz",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "hard-summer-2022:d1:hard:0000:megan-thee-stallion",
+   "artistId": "hard-summer-2022:megan-thee-stallion",
+   "day": 1,
+   "stageId": "hard-summer-2022:hard",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:1600:barilan",
+   "artistId": "hard-summer-2022:barilan",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:1730:lucille-croft",
+   "artistId": "hard-summer-2022:lucille-croft",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:1845:moore-kismet",
+   "artistId": "hard-summer-2022:moore-kismet",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:2000:blunts-and-blondes",
+   "artistId": "hard-summer-2022:blunts-and-blondes",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:2115:joyryde",
+   "artistId": "hard-summer-2022:joyryde",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:2230:valentino-khan",
+   "artistId": "hard-summer-2022:valentino-khan",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:harder:0000:zeds-dead-b2b-subtronics",
+   "artistId": "hard-summer-2022:zeds-dead-b2b-subtronics",
+   "day": 1,
+   "stageId": "hard-summer-2022:harder",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:1600:canabliss",
+   "artistId": "hard-summer-2022:canabliss",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:1700:montell2099",
+   "artistId": "hard-summer-2022:montell2099",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:1800:imanu",
+   "artistId": "hard-summer-2022:imanu",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:1900:craze-drum-and-bass-set",
+   "artistId": "hard-summer-2022:craze-drum-and-bass-set",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:2000:softest-hard",
+   "artistId": "hard-summer-2022:softest-hard",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:2100:kai-wachi",
+   "artistId": "hard-summer-2022:kai-wachi",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:2215:sullivan-king",
+   "artistId": "hard-summer-2022:sullivan-king",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:green:2330:nghtmre",
+   "artistId": "hard-summer-2022:nghtmre",
+   "day": 1,
+   "stageId": "hard-summer-2022:green",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:1600:dj-dials",
+   "artistId": "hard-summer-2022:dj-dials",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "16:00",
+   "end": "16:50"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:1650:biicla",
+   "artistId": "hard-summer-2022:biicla",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "16:50",
+   "end": "17:50"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:1800:saucy-santana",
+   "artistId": "hard-summer-2022:saucy-santana",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:1845:tom-the-mail-man",
+   "artistId": "hard-summer-2022:tom-the-mail-man",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:1945:masego",
+   "artistId": "hard-summer-2022:masego",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:2115:koffee",
+   "artistId": "hard-summer-2022:koffee",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:2230:denzel-curry",
+   "artistId": "hard-summer-2022:denzel-curry",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:purple:0000:joji",
+   "artistId": "hard-summer-2022:joji",
+   "day": 1,
+   "stageId": "hard-summer-2022:purple",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:pink:1600:pam-sessions",
+   "artistId": "hard-summer-2022:pam-sessions",
+   "day": 1,
+   "stageId": "hard-summer-2022:pink",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:pink:1700:qrtr",
+   "artistId": "hard-summer-2022:qrtr",
+   "day": 1,
+   "stageId": "hard-summer-2022:pink",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:pink:1800:prospa",
+   "artistId": "hard-summer-2022:prospa",
+   "day": 1,
+   "stageId": "hard-summer-2022:pink",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:pink:1930:eli-brown",
+   "artistId": "hard-summer-2022:eli-brown",
+   "day": 1,
+   "stageId": "hard-summer-2022:pink",
+   "start": "19:30",
+   "end": "21:15"
+  },
+  {
+   "id": "hard-summer-2022:d1:pink:2115:will-clarke",
+   "artistId": "hard-summer-2022:will-clarke",
+   "day": 1,
+   "stageId": "hard-summer-2022:pink",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:pink:2300:nicole-moudaber",
+   "artistId": "hard-summer-2022:nicole-moudaber",
+   "day": 1,
+   "stageId": "hard-summer-2022:pink",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:1600:lyon-808",
+   "artistId": "hard-summer-2022:lyon-808",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:1717:senza",
+   "artistId": "hard-summer-2022:senza",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "17:17",
+   "end": "18:45"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:1845:remk-golden-hour-set",
+   "artistId": "hard-summer-2022:remk-golden-hour-set",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:2000:nitepunk",
+   "artistId": "hard-summer-2022:nitepunk",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:2115:capozzi",
+   "artistId": "hard-summer-2022:capozzi",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:2230:alrt",
+   "artistId": "hard-summer-2022:alrt",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "hard-summer-2022:d1:corona-electric-beach:2330:joyryde",
+   "artistId": "hard-summer-2022:joyryde",
+   "day": 1,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:hard:1600:hotfire",
+   "artistId": "hard-summer-2022:hotfire",
+   "day": 2,
+   "stageId": "hard-summer-2022:hard",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:hard:1730:dot",
+   "artistId": "hard-summer-2022:dot",
+   "day": 2,
+   "stageId": "hard-summer-2022:hard",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:hard:1830:matroda",
+   "artistId": "hard-summer-2022:matroda",
+   "day": 2,
+   "stageId": "hard-summer-2022:hard",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:hard:2030:jai-wolf",
+   "artistId": "hard-summer-2022:jai-wolf",
+   "day": 2,
+   "stageId": "hard-summer-2022:hard",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:hard:2200:alison-wonderland",
+   "artistId": "hard-summer-2022:alison-wonderland",
+   "day": 2,
+   "stageId": "hard-summer-2022:hard",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "hard-summer-2022:d2:hard:0000:lil-uzi-vert",
+   "artistId": "hard-summer-2022:lil-uzi-vert",
+   "day": 2,
+   "stageId": "hard-summer-2022:hard",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:1600:frostop",
+   "artistId": "hard-summer-2022:frostop",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:1700:wenzday",
+   "artistId": "hard-summer-2022:wenzday",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:1800:lucii",
+   "artistId": "hard-summer-2022:lucii",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:1900:lp-giobbi",
+   "artistId": "hard-summer-2022:lp-giobbi",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:2030:three-6-mafia",
+   "artistId": "hard-summer-2022:three-6-mafia",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:2145:troyboi",
+   "artistId": "hard-summer-2022:troyboi",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:harder:2300:madeon",
+   "artistId": "hard-summer-2022:madeon",
+   "day": 2,
+   "stageId": "hard-summer-2022:harder",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:1600:potions",
+   "artistId": "hard-summer-2022:potions",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:1700:a-hundred-drums",
+   "artistId": "hard-summer-2022:a-hundred-drums",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:1800:nia-archives",
+   "artistId": "hard-summer-2022:nia-archives",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:1900:tsuruda-b2b-chee",
+   "artistId": "hard-summer-2022:tsuruda-b2b-chee",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:2000:isoxo",
+   "artistId": "hard-summer-2022:isoxo",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:2100:dimension",
+   "artistId": "hard-summer-2022:dimension",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:2215:lsdream",
+   "artistId": "hard-summer-2022:lsdream",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:green:2330:sub-focus-b2b-zeds-dead",
+   "artistId": "hard-summer-2022:sub-focus-b2b-zeds-dead",
+   "day": 2,
+   "stageId": "hard-summer-2022:green",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:1600:cc-love",
+   "artistId": "hard-summer-2022:cc-love",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:1730:thee-mike-b",
+   "artistId": "hard-summer-2022:thee-mike-b",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:1915:bktherula",
+   "artistId": "hard-summer-2022:bktherula",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:2015:doechii",
+   "artistId": "hard-summer-2022:doechii",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "20:15",
+   "end": "20:45"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:2115:tokimonsta",
+   "artistId": "hard-summer-2022:tokimonsta",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:2245:ski-mask-the-slump-god",
+   "artistId": "hard-summer-2022:ski-mask-the-slump-god",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "22:45",
+   "end": "23:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:purple:0000:marc-rebillet",
+   "artistId": "hard-summer-2022:marc-rebillet",
+   "day": 2,
+   "stageId": "hard-summer-2022:purple",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:pink:1600:miss-dre",
+   "artistId": "hard-summer-2022:miss-dre",
+   "day": 2,
+   "stageId": "hard-summer-2022:pink",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:pink:1700:honeyluv",
+   "artistId": "hard-summer-2022:honeyluv",
+   "day": 2,
+   "stageId": "hard-summer-2022:pink",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:pink:1830:josh-butler",
+   "artistId": "hard-summer-2022:josh-butler",
+   "day": 2,
+   "stageId": "hard-summer-2022:pink",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:pink:2000:tiga",
+   "artistId": "hard-summer-2022:tiga",
+   "day": 2,
+   "stageId": "hard-summer-2022:pink",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:pink:2130:cloonee",
+   "artistId": "hard-summer-2022:cloonee",
+   "day": 2,
+   "stageId": "hard-summer-2022:pink",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:pink:2300:blond-ish",
+   "artistId": "hard-summer-2022:blond-ish",
+   "day": 2,
+   "stageId": "hard-summer-2022:pink",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:1600:manny-lo",
+   "artistId": "hard-summer-2022:manny-lo",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:1700:goj-ra",
+   "artistId": "hard-summer-2022:goj-ra",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:1745:villa",
+   "artistId": "hard-summer-2022:villa",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:1830:aleko",
+   "artistId": "hard-summer-2022:aleko",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:1915:frosttop-dnb",
+   "artistId": "hard-summer-2022:frosttop-dnb",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:2000:revel",
+   "artistId": "hard-summer-2022:revel",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:2100:jawns",
+   "artistId": "hard-summer-2022:jawns",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:2145:mr-carmack",
+   "artistId": "hard-summer-2022:mr-carmack",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:2245:flosstradamus",
+   "artistId": "hard-summer-2022:flosstradamus",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "hard-summer-2022:d2:corona-electric-beach:2345:isoknock-isoxo-b2b-knock2",
+   "artistId": "hard-summer-2022:isoknock-isoxo-b2b-knock2",
+   "day": 2,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:1500:luke-andy",
+   "artistId": "hard-summer-2022:luke-andy",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:1600:arnold-and-lane",
+   "artistId": "hard-summer-2022:arnold-and-lane",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:1720:drama",
+   "artistId": "hard-summer-2022:drama",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "17:20",
+   "end": "18:20"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:1835:wax-motif",
+   "artistId": "hard-summer-2022:wax-motif",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:1950:amine",
+   "artistId": "hard-summer-2022:amine",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "19:50",
+   "end": "20:20"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:2035:chris-lake",
+   "artistId": "hard-summer-2022:chris-lake",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "20:35",
+   "end": "22:05"
+  },
+  {
+   "id": "hard-summer-2022:d3:hard:2235:porter-robinson",
+   "artistId": "hard-summer-2022:porter-robinson",
+   "day": 3,
+   "stageId": "hard-summer-2022:hard",
+   "start": "22:35",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:1500:remk",
+   "artistId": "hard-summer-2022:remk",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:1600:rohaan",
+   "artistId": "hard-summer-2022:rohaan",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:1700:rossy",
+   "artistId": "hard-summer-2022:rossy",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:1815:evan-giia",
+   "artistId": "hard-summer-2022:evan-giia",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:1930:sidepiece",
+   "artistId": "hard-summer-2022:sidepiece",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:2100:tchami",
+   "artistId": "hard-summer-2022:tchami",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "hard-summer-2022:d3:harder:2300:21-savage",
+   "artistId": "hard-summer-2022:21-savage",
+   "day": 3,
+   "stageId": "hard-summer-2022:harder",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:1500:redrum",
+   "artistId": "hard-summer-2022:redrum",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:1600:space-wizard",
+   "artistId": "hard-summer-2022:space-wizard",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:1700:level-up",
+   "artistId": "hard-summer-2022:level-up",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:1800:wreckno",
+   "artistId": "hard-summer-2022:wreckno",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:1915:mersiv",
+   "artistId": "hard-summer-2022:mersiv",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:2015:deathpact",
+   "artistId": "hard-summer-2022:deathpact",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:2115:k-d",
+   "artistId": "hard-summer-2022:k-d",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "hard-summer-2022:d3:green:2230:svdden-death-b2b-marauda",
+   "artistId": "hard-summer-2022:svdden-death-b2b-marauda",
+   "day": 3,
+   "stageId": "hard-summer-2022:green",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:1500:pangea-sound",
+   "artistId": "hard-summer-2022:pangea-sound",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:1700:uniiqu3",
+   "artistId": "hard-summer-2022:uniiqu3",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:1800:ivy-lab",
+   "artistId": "hard-summer-2022:ivy-lab",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:1915:ericdoa",
+   "artistId": "hard-summer-2022:ericdoa",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:2000:duckwrth",
+   "artistId": "hard-summer-2022:duckwrth",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "20:00",
+   "end": "20:50"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:2115:bladee",
+   "artistId": "hard-summer-2022:bladee",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:2215:glaive",
+   "artistId": "hard-summer-2022:glaive",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "22:15",
+   "end": "22:45"
+  },
+  {
+   "id": "hard-summer-2022:d3:purple:2315:100-gecs",
+   "artistId": "hard-summer-2022:100-gecs",
+   "day": 3,
+   "stageId": "hard-summer-2022:purple",
+   "start": "23:15",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:pink:1500:baby-weight",
+   "artistId": "hard-summer-2022:baby-weight",
+   "day": 3,
+   "stageId": "hard-summer-2022:pink",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:pink:1615:miane",
+   "artistId": "hard-summer-2022:miane",
+   "day": 3,
+   "stageId": "hard-summer-2022:pink",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "hard-summer-2022:d3:pink:1730:chloe-caillet",
+   "artistId": "hard-summer-2022:chloe-caillet",
+   "day": 3,
+   "stageId": "hard-summer-2022:pink",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:pink:1900:dj-minx",
+   "artistId": "hard-summer-2022:dj-minx",
+   "day": 3,
+   "stageId": "hard-summer-2022:pink",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "hard-summer-2022:d3:pink:2030:justin-martin",
+   "artistId": "hard-summer-2022:justin-martin",
+   "day": 3,
+   "stageId": "hard-summer-2022:pink",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:pink:2200:dj-tennis",
+   "artistId": "hard-summer-2022:dj-tennis",
+   "day": 3,
+   "stageId": "hard-summer-2022:pink",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:1600:krucial",
+   "artistId": "hard-summer-2022:krucial",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:1700:westley",
+   "artistId": "hard-summer-2022:westley",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:1800:brklyn",
+   "artistId": "hard-summer-2022:brklyn",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:1915:qlank",
+   "artistId": "hard-summer-2022:qlank",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:2015:longstoryshort",
+   "artistId": "hard-summer-2022:longstoryshort",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:2130:shdws",
+   "artistId": "hard-summer-2022:shdws",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "hard-summer-2022:d3:corona-electric-beach:2245:wax-motif",
+   "artistId": "hard-summer-2022:wax-motif",
+   "day": 3,
+   "stageId": "hard-summer-2022:corona-electric-beach",
+   "start": "22:45",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.hardsummer.com/lineup/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/hardsummer2022/",
+   "title": "Hard Summer 2022 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2022-07-26",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "1e95858e57465a4646504c55a84f292731578e9aa17bad0ac5451bbf8e4253fb",
+   "bytes": 6205
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20221206051035/https://www.hardsummer.com/lineup/",
-    "captureTimestamp": "20221206051035",
-    "sha256": "fa610c18f51301a4e808607e534080e632c6df566da0df96729908bb9e769aeb"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/hardsummer2022/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "1e95858e57465a4646504c55a84f292731578e9aa17bad0ac5451bbf8e4253fb"
    }
   ]
  }

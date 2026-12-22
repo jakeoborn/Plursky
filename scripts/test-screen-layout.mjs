@@ -281,7 +281,7 @@ try {
       await page.goto(`http://127.0.0.1:${PORT}/index.html?f=${FID}&tab=home`, { waitUntil: 'domcontentloaded' });
       await page.waitForFunction(() => document.querySelectorAll('#root button').length > 3, null, { timeout: 60000 });
       await page.clock.runFor(2500);
-      await page.locator('button[aria-label*="estival"]').first().click();
+      await page.locator('button[aria-label*="switch festival"]').first().click();
       await page.clock.runFor(800); await page.waitForTimeout(300);
       const gridBtn = page.locator('[role=dialog] button', { hasText: /^grid$/i }).first();
       if (await gridBtn.count()) { await gridBtn.click(); await page.clock.runFor(400); await page.waitForTimeout(200); }

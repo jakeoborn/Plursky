@@ -93,7 +93,7 @@ function SpotifyScreen({
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
-      padding: "8px 20px"
+      padding: "8px 0"
     }
   }, React.createElement(TopBar, {
     title: "Music",
@@ -171,11 +171,10 @@ function SpotifyScreen({
     }
   }, "playlist"))), React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: 14,
       opacity: 0.75,
-      lineHeight: 1.55,
-      marginBottom: 16,
-      maxWidth: "88%"
+      lineHeight: 1.5,
+      marginBottom: 16
     }
   }, connected ? matched.length ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.` : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below." : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."), React.createElement("div", {
     style: {
@@ -289,11 +288,10 @@ function SpotifyScreen({
     }
   }, "Apple Music"))), !amConnected && React.createElement(React.Fragment, null, React.createElement("div", {
     style: {
-      fontSize: 12,
+      fontSize: 14,
       color: "var(--text-2)",
       lineHeight: 1.5,
-      marginBottom: 14,
-      maxWidth: "88%"
+      marginBottom: 14
     }
   }, "Scan your Apple Music library to find which artists you already know and love."), amError && React.createElement("div", {
     style: {
@@ -1697,7 +1695,12 @@ function HistoryRecordsSection({
     style: {
       color: n.count === 0 && !n.isLive ? "var(--ink-2)" : "var(--ink)"
     }
-  }, n.name || `Night ${n.n}`), n.isLive && typeof DuoLive === "function" && React.createElement(DuoLive, null)), React.createElement("div", {
+  }, n.name || `Night ${n.n}`), n.isLive && typeof DuoLive === "function" && React.createElement(DuoLive, null)), n.count === 0 ? React.createElement("div", {
+    className: "duo-body-s duo-ink2",
+    style: {
+      marginTop: 2
+    }
+  }, "No sets saved yet") : React.createElement("div", {
     className: "duo-data-s duo-ink2",
     style: {
       marginTop: 3,
@@ -3271,7 +3274,7 @@ function _festWallClockMs(takenAt, cfg) {
   if (cfg && typeof cfg.utcOffsetHours === "number") return naive - cfg.utcOffsetHours * 3600000;
   return Date.parse(String(takenAt).replace(" ", "T"));
 }
-var _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "likely" ? "LIKELY" : "~EST";
+var _songConfidenceLabel = c => c === "exact" ? "EXACT" : c === "synced" ? "SYNCED" : c === "likely" ? "LIKELY" : "~EST";
 async function _getSupabaseTracklist(artistName, festId) {
   try {
     festId = festId || window.FESTIVAL_CONFIG?.id || "edc-lv-2026";
@@ -3357,20 +3360,43 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
   var photoMs = _festWallClockMs(photoTakenAt, CFG);
   if (isNaN(photoMs)) return null;
   var elapsedMs = photoMs - setStartMs;
-  if (elapsedMs < 0) return null;
+  var clockApplies = !!(CFG.setClocks?.[artist.id] && CFG.setClocks[artist.id].tracklistUrl === trackData.url);
+  if (elapsedMs < 0 && !clockApplies) return null;
   if (trackData.source === "1001tracklists" && trackData.tracks?.length) {
-    var matched = trackData.tracks[0];
-    for (var t of trackData.tracks) {
-      if (t.timeMs <= elapsedMs) matched = t;else break;
+    var tracks = trackData.tracks;
+    var cueAt = ms => {
+      var i = 0;
+      for (var k = 0; k < tracks.length; k++) {
+        if (tracks[k].timeMs <= ms) i = k;else break;
+      }
+      return i;
+    };
+    var show = t => t.artist ? `${t.artist} — ${t.title}` : t.title;
+    var clock = CFG.setClocks?.[artist.id];
+    if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
+      var pos = photoMs - clock.wallZeroMs;
+      var last = tracks[tracks.length - 1].timeMs;
+      if (pos >= 0 && pos >= tracks[0].timeMs && pos <= last + 8 * 60000) {
+        var i = cueAt(pos);
+        var nearCue = [tracks[i], tracks[i + 1]].some(t => t && Math.abs(t.timeMs - pos) < 15000);
+        return {
+          song: show(tracks[i]),
+          source: "1001tracklists",
+          confidence: nearCue ? "likely" : "synced",
+          url: trackData.url,
+          posMs: pos
+        };
+      }
     }
-    var display = matched.artist ? `${matched.artist} — ${matched.title}` : matched.title;
+    if (elapsedMs < 0) return null;
     return {
-      song: display,
+      song: show(tracks[cueAt(elapsedMs)]),
       source: "1001tracklists",
       confidence: "likely",
       url: trackData.url
     };
   }
+  if (elapsedMs < 0) return null;
   if (trackData.source === "setlist.fm" && trackData.songs?.length) {
     var setEndMs = _wallMs(dm, artist.end, CFG.tz);
     if (setEndMs == null) return null;
@@ -6191,6 +6217,9 @@ async function _purgeVisibleMoments(match) {
     var kept = arr.filter(m => !doomed.has(m));
     if (kept.length) all[_night2] = kept;else delete all[_night2];
   }
+  try {
+    window.sbMarkMomentsRemoved?.([...doomed].map(m => m && m.id).filter(Boolean));
+  } catch {}
   _writeMoments(all);
   return doomed.size;
 }
@@ -10021,6 +10050,9 @@ function MemoriesScreen({
         await _deletePhoto(b);
       } catch {}
     }
+    try {
+      window.sbMarkMomentsRemoved?.([...gone]);
+    } catch {}
     _writeMoments(next);
     setAll(next);
     try {
@@ -10041,6 +10073,9 @@ function MemoriesScreen({
     for (var n of Object.keys(next)) {
       next[n] = (next[n] || []).filter(m => m.id !== moment.id);
     }
+    try {
+      window.sbMarkMomentsRemoved?.([moment.id]);
+    } catch {}
     _writeMoments(next);
     setAll(next);
   };
@@ -12126,6 +12161,8 @@ function AttendanceReview({
 }
 function Collapsible({
   title,
+  sub,
+  icon,
   defaultOpen = false,
   children
 }) {
@@ -12144,14 +12181,51 @@ function Collapsible({
       justifyContent: "space-between",
       width: "100%",
       border: "none",
-      minHeight: 52,
+      minHeight: 64,
       padding: "12px 16px",
       cursor: "pointer",
+      color: "var(--ink)",
+      fontFamily: "inherit"
+    }
+  }, icon && typeof ME_ROW_ICONS === "object" && React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      width: 40,
+      height: 40,
+      borderRadius: 40,
+      flexShrink: 0,
+      marginRight: 12,
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      background: "var(--s3)",
       color: "var(--ink)"
     }
+  }, React.createElement("svg", {
+    width: "20",
+    height: "20",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    strokeLinecap: "round",
+    strokeLinejoin: "round"
+  }, ME_ROW_ICONS[icon] || null)), React.createElement("span", {
+    style: {
+      flex: 1,
+      minWidth: 0,
+      display: "flex",
+      flexDirection: "column",
+      textAlign: "left"
+    }
   }, React.createElement("span", {
-    className: "duo-label"
-  }, title), React.createElement("svg", {
+    className: "duo-headline"
+  }, title), sub ? React.createElement("span", {
+    className: "duo-body-s duo-ink2",
+    style: {
+      marginTop: 2
+    }
+  }, sub) : null), React.createElement("svg", {
     "aria-hidden": "true",
     width: "13",
     height: "13",
@@ -12259,7 +12333,7 @@ function MeScreen({
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
-      padding: "8px 20px"
+      padding: "8px 0"
     }
   }, React.createElement(TopBar, {
     title: "Me",
@@ -12632,53 +12706,16 @@ function MeScreen({
   }, typeof FestivalSaveRow === "function" && React.createElement(FestivalSaveRow, {
     festivalId: FESTIVAL_CONFIG?.id,
     name: FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name
-  }), React.createElement("button", {
+  }), React.createElement(MeRow, {
     onClick: () => setState(s => ({
       ...s,
       tab: "landing",
       artist: null
     })),
-    className: "duo-card",
-    style: {
-      width: "100%",
-      minHeight: 52,
-      marginBottom: 14,
-      padding: "10px 16px",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      border: "none",
-      color: "var(--ink)",
-      cursor: "pointer",
-      textAlign: "left",
-      fontFamily: "inherit"
-    }
-  }, React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      fontSize: 16,
-      color: "var(--ink-2)"
-    }
-  }, "⌂"), React.createElement("span", {
-    style: {
-      flex: 1,
-      minWidth: 0,
-      display: "flex",
-      flexDirection: "column"
-    }
-  }, React.createElement("span", {
-    style: {
-      fontSize: 15,
-      lineHeight: 1.33,
-      fontWeight: 600
-    }
-  }, "All festivals"), React.createElement("span", {
-    style: {
-      fontSize: 13,
-      lineHeight: 1.38,
-      color: "var(--text-2)"
-    }
-  }, "Your plan is kept"))), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
+    icon: "grid",
+    title: "All festivals",
+    sub: "Your plan is kept"
+  }), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
     state: state,
     setState: setState
   }), React.createElement("div", {
@@ -12688,7 +12725,9 @@ function MeScreen({
   }), React.createElement("div", {
     id: "plursky-badges-anchor"
   }), React.createElement(Collapsible, {
-    title: "BADGES"
+    title: "Badges",
+    icon: "badge",
+    sub: "What you've earned this festival"
   }, React.createElement(BadgesSection, {
     state: state
   })), React.createElement("div", {
@@ -12908,7 +12947,8 @@ function MeScreen({
       minHeight: 44
     }
   }, "Personalize Plursky")))), _mePostFest ? React.createElement(Collapsible, {
-    title: "SAFETY & CARE"
+    title: "Safety & care",
+    icon: "shield"
   }, React.createElement(SafetyCards, null)) : React.createElement(React.Fragment, null, React.createElement("h2", {
     className: "duo-sect",
     style: {
@@ -14983,6 +15023,9 @@ function PlusSheet({
     style: {
       marginTop: "auto",
       width: "100%",
+      maxWidth: 560,
+      alignSelf: "center",
+      boxSizing: "border-box",
       flexShrink: 0,
       position: "relative",
       background: "var(--paper-3)",
@@ -15056,7 +15099,7 @@ function PlusSheet({
     layout: "sheet",
     step: step,
     onStep: setStep
-  }))), document.body);
+  }))), sheetHost());
 }
 function _payoffMoments() {
   try {
@@ -15746,7 +15789,7 @@ function PlusGate({
       "data-plan-name": true,
       style: {
         flex: "1 1 120px",
-        minWidth: 0
+        overflowWrap: "anywhere"
       }
     }, React.createElement("span", {
       style: {
@@ -15766,11 +15809,13 @@ function PlusGate({
       "data-plan-price": true,
       style: {
         marginLeft: "auto",
+        maxWidth: "100%",
+        textAlign: "right",
+        overflowWrap: "anywhere",
         fontSize: 17,
         lineHeight: "22px",
         fontWeight: 600,
-        fontVariantNumeric: "tabular-nums",
-        whiteSpace: "nowrap"
+        fontVariantNumeric: "tabular-nums"
       }
     }, price ? `${price}${p.unit}` : React.createElement("span", {
       style: {
@@ -16601,6 +16646,8 @@ function RecapScreen({
   var fmt12 = window.fmt12 || (t => t);
   var [wrappedOpen, setWrappedOpen] = React.useState(false);
   var [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
+  var [accentPlusOpen, setAccentPlusOpen] = React.useState(false);
+  var [archivePlusOpen, setArchivePlusOpen] = React.useState(false);
   var back = () => window._popNav ? window._popNav() : setState(s => ({
     ...s,
     tab: "me"
@@ -18108,79 +18155,173 @@ function RecapScreen({
   }, "FREE WITH WATERMARK · REMOVE IT WITH PLURSKY+ ›"), extrasPlusOpen && React.createElement(PlusSheet, {
     feature: "watermark-free exports",
     onClose: () => setExtrasPlusOpen(false)
-  })), _isPlusSub() && React.createElement(RecapCard, {
-    kicker: "YOUR STYLE",
-    paper: "var(--paper)"
-  }, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 22,
-      lineHeight: 1.1,
-      letterSpacing: -0.3
-    }
-  }, "Pick your ", React.createElement("span", {
-    style: {
-      fontStyle: "italic",
-      color: _getCustomAccent() || "var(--ember-ink)"
-    }
-  }, "accent color"), "."), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      color: "var(--muted)",
-      marginTop: 4,
-      letterSpacing: 1
-    }
-  }, "Applies to all collages, GIFs, and video exports."), React.createElement("div", {
-    style: {
-      display: "flex",
-      gap: 8,
-      marginTop: 12,
-      flexWrap: "wrap"
-    }
-  }, ["#e85d2e", "#6D28D9", "#ec4899", "#2563eb", "#22c55e", "#f97316", "#1a120d", "#14b8a6", "#fbbf24"].map(c => React.createElement("button", {
-    key: c,
-    onClick: () => {
-      _setCustomAccent(c);
-      setState(s => ({
-        ...s
-      }));
-    },
-    style: {
-      width: 32,
-      height: 32,
-      borderRadius: 32,
-      background: c,
-      border: _getCustomAccent() === c ? "3px solid var(--ink)" : "2px solid var(--line)",
-      cursor: "pointer",
-      boxShadow: _getCustomAccent() === c ? "0 0 0 2px var(--paper), 0 0 0 4px var(--ink)" : "none"
-    }
-  })), React.createElement("button", {
-    onClick: () => {
-      _setCustomAccent("");
-      setState(s => ({
-        ...s
-      }));
-    },
-    className: "mono",
-    style: {
-      height: 32,
-      padding: "0 10px",
-      borderRadius: 32,
-      background: "var(--paper-2)",
-      border: "1px solid var(--line-2)",
-      cursor: "pointer",
-      fontSize: 8,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      fontWeight: 700
-    }
-  }, "RESET"))), React.createElement(FestivalYearCard, {
+  })), (() => {
+    var SWATCHES = ["#e85d2e", "#6D28D9", "#ec4899", "#2563eb", "#22c55e", "#f97316", "#1a120d", "#14b8a6", "#fbbf24"];
+    var plus = _isPlusSub();
+    var current = _getCustomAccent();
+    return React.createElement(RecapCard, {
+      kicker: "YOUR STYLE",
+      paper: "var(--paper)"
+    }, React.createElement("div", {
+      className: "serif",
+      style: {
+        fontSize: 22,
+        lineHeight: 1.1,
+        letterSpacing: -0.3
+      }
+    }, "Pick your ", React.createElement("span", {
+      style: {
+        fontStyle: "italic",
+        color: current || "var(--ember-ink)"
+      }
+    }, "accent color"), "."), React.createElement("div", {
+      className: "mono",
+      style: {
+        fontSize: 9,
+        color: "var(--muted)",
+        marginTop: 4,
+        letterSpacing: 1
+      }
+    }, "Colors your collage and GIF shares."), plus ? React.createElement("div", {
+      style: {
+        display: "flex",
+        gap: 8,
+        marginTop: 12,
+        flexWrap: "wrap"
+      }
+    }, SWATCHES.map(c => React.createElement("button", {
+      key: c,
+      "aria-label": `Accent ${c}`,
+      onClick: () => {
+        _setCustomAccent(c);
+        setState(s => ({
+          ...s
+        }));
+      },
+      style: {
+        width: 32,
+        height: 32,
+        borderRadius: 32,
+        background: c,
+        border: current === c ? "3px solid var(--ink)" : "2px solid var(--line)",
+        cursor: "pointer",
+        boxShadow: current === c ? "0 0 0 2px var(--paper), 0 0 0 4px var(--ink)" : "none"
+      }
+    })), React.createElement("button", {
+      onClick: () => {
+        _setCustomAccent("");
+        setState(s => ({
+          ...s
+        }));
+      },
+      className: "mono",
+      style: {
+        height: 32,
+        padding: "0 10px",
+        borderRadius: 32,
+        background: "var(--paper-2)",
+        border: "1px solid var(--line-2)",
+        cursor: "pointer",
+        fontSize: 8,
+        letterSpacing: 1,
+        color: "var(--muted)",
+        fontWeight: 700
+      }
+    }, "RESET")) : React.createElement("button", {
+      "data-plus-accent": true,
+      onClick: () => setAccentPlusOpen(true),
+      style: {
+        display: "block",
+        width: "100%",
+        marginTop: 12,
+        padding: 0,
+        background: "none",
+        border: "none",
+        textAlign: "left",
+        cursor: "pointer",
+        fontFamily: "inherit",
+        color: "inherit"
+      }
+    }, React.createElement("span", {
+      "aria-hidden": "true",
+      style: {
+        display: "flex",
+        gap: 8,
+        flexWrap: "wrap",
+        opacity: 0.4
+      }
+    }, SWATCHES.map(c => React.createElement("span", {
+      key: c,
+      style: {
+        width: 32,
+        height: 32,
+        borderRadius: 32,
+        background: c,
+        border: "2px solid var(--line)",
+        boxSizing: "border-box"
+      }
+    }))), React.createElement("span", {
+      className: "mono",
+      style: {
+        display: "flex",
+        alignItems: "center",
+        minHeight: 44,
+        fontSize: 9,
+        letterSpacing: 1.2,
+        color: "var(--text-2)"
+      }
+    }, "PICK YOUR OWN WITH PLURSKY+ ›")), accentPlusOpen && React.createElement(PlusSheet, {
+      feature: "custom accent colors",
+      onClose: () => setAccentPlusOpen(false)
+    }));
+  })(), React.createElement(FestivalYearCard, {
     yearData: yearData
-  }), _isPlusSub() && (() => {
+  }), (() => {
     var archive = _getRecapArchive();
     var archiveEntries = Object.entries(archive).filter(([id]) => id !== FESTIVAL_CONFIG.id);
     if (!archiveEntries.length) return null;
+    if (!_isPlusSub()) {
+      var n = archiveEntries.length;
+      return React.createElement(RecapCard, {
+        kicker: "PAST FESTIVALS",
+        paper: "var(--paper)"
+      }, React.createElement("div", {
+        className: "serif",
+        style: {
+          fontSize: 22,
+          lineHeight: 1.1,
+          letterSpacing: -0.3
+        }
+      }, n, " past festival ", n === 1 ? "recap is" : "recaps are", " ", React.createElement("span", {
+        style: {
+          fontStyle: "italic",
+          color: "var(--horizon)"
+        }
+      }, "saved"), "."), React.createElement("button", {
+        "data-plus-archive": true,
+        onClick: () => setArchivePlusOpen(true),
+        className: "mono",
+        style: {
+          display: "flex",
+          alignItems: "center",
+          width: "100%",
+          minHeight: 44,
+          marginTop: 4,
+          padding: 0,
+          background: "none",
+          border: "none",
+          color: "var(--text-2)",
+          fontSize: 9,
+          letterSpacing: 1.2,
+          textAlign: "left",
+          cursor: "pointer",
+          fontFamily: "inherit"
+        }
+      }, "SEE YOUR ARCHIVE WITH PLURSKY+ ›"), archivePlusOpen && React.createElement(PlusSheet, {
+        feature: "your festival archive",
+        onClose: () => setArchivePlusOpen(false)
+      }));
+    }
     return React.createElement(RecapCard, {
       kicker: "PAST FESTIVALS",
       paper: "var(--paper)"
@@ -18211,7 +18352,13 @@ function RecapScreen({
       style: {
         fontSize: 16
       }
-    }, id.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase())), React.createElement("div", {
+    }, (() => {
+      try {
+        var e = FESTIVALS_REGISTRY.find(f => f.config.id === id);
+        if (e && e.config.name) return e.config.name;
+      } catch {}
+      return id.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    })()), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 9,
@@ -18989,7 +19136,7 @@ function LiveCheckinSheet({
       justifyContent: "flex-end",
       flexWrap: "wrap"
     }
-  }, btn("CANCEL", onCancel), !choosing && btn("CHANGE SET", () => setChoosing(true)), btn("SAVE CHECK-IN", onSave, true, mustChoose || !res.night))))), document.body);
+  }, btn("CANCEL", onCancel), !choosing && btn("CHANGE SET", () => setChoosing(true)), btn("SAVE CHECK-IN", onSave, true, mustChoose || !res.night))))), sheetHost());
 }
 function NowPlayingBar() {
   var [liveState, setLiveState] = React.useState({

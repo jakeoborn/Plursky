@@ -1,24 +1,23 @@
 {
   "id": "edc-mexico-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "mehaceruido.com",
-    "url": "https://www.mehaceruido.com/2016/02/cartel-edc-mexico-2016/",
-    "title": "Horarios del EDC México 2016",
-    "publisher": "Me hace ruido",
-    "published": "2016-02-24",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2016",
+    "title": "EDC Mexico 2016 Set Times & Lineup — February 27 - 28, 2016 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ef8c5f8ad309b3ffc1033d8ea7f84c8ce873e6b5c487cf42051ec372ba5286b6",
-    "bytes": 2515
+    "sha256": "133944f9a1efb6e149709bd2ac3f35d85c669d803ae759cda8e7a15953a0de1d",
+    "bytes": 15252
   },
   "printed": {
     "days": {
-      "1": "Sábado 27 de febrero",
-      "2": "Domingo 28 de febrero"
+      "1": "Saturday, February 27",
+      "2": "Sunday, February 28"
     }
   },
   "datesFrom": {
@@ -30,17 +29,48 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The two-day stage schedule as printed three days before the festival; only acts, days and stages are kept, not the start times, the Basscon and Dreamstate hosting tags and the Saturday spelling \"Arctcar\" are folded into the stage names Circuit Grounds and Boombox Artcar, and \"Axwell Λ Ingrosso\" is left out because it is printed with a non-Latin letter.",
+  "note": "87 sets on 5 stages (Boombox Art Car, Dos Equis Stage, circuitGROUNDS, kineticFIELD, neonGARDEN); per day {1: 42, 2: 45}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Métrika (Live)": "Metrika (MX) (Live)"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "mehaceruido.com",
+        "url": "https://www.mehaceruido.com/2016/02/cartel-edc-mexico-2016/",
+        "title": "Horarios del EDC México 2016",
+        "publisher": "Me hace ruido",
+        "published": "2016-02-24",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "ef8c5f8ad309b3ffc1033d8ea7f84c8ce873e6b5c487cf42051ec372ba5286b6",
+        "bytes": 2515
+      },
+      "dates": "2016-02-27..2016-02-28",
+      "sheetSha256": "289d5e8a21f99ca8dc8bc4c9f5ca76d9923e26abe8979273c0a38c4ff7508eaa"
+    },
+    "acts": [
+      {
+        "billing": "Paul van Dyk",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 85,
-    "inSourceText": true
+    "billings": 87,
+    "inSourceText": true,
+    "sets": 87
   },
   "stageOrder": [
-    "Kinetic Field",
+    "Boombox Art Car",
     "Dos Equis Stage",
-    "Neon Garden",
-    "Circuit Grounds",
-    "Boombox Artcar"
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN",
+    "No set time found"
   ],
   "dropped": []
 }

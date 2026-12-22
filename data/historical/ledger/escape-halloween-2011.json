@@ -1,22 +1,23 @@
 {
   "id": "escape-halloween-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "music.mxdwn.com",
-    "url": "https://music.mxdwn.com/2011/09/05/news/escape-from-wonderland-lineup-announced/",
-    "title": "Escape From Wonderland Lineup Announced",
-    "publisher": "mxdwn Music",
-    "published": "2011-09-05",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/escape-halloween-2011",
+    "title": "Escape Halloween 2011 Set Times & Lineup — October 29, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6eb02a668486052bb4ed277b32b37ed2152df53bd404bb59aac5cb81b426ca3c",
-    "bytes": 1308
+    "sha256": "eaa11c12f5ba13cc602b84e828cb95e3d0f1a10d64c142ed51631149e531efad",
+    "bytes": 12642
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, October 29"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +28,18 @@
     "evidence": "https://dancingastronaut.com/2011/08/insomniac-presents-nocturnal-wonderland-2011-at-nos-events-center-preview/",
     "published": "2011-08-16"
   },
-  "note": "The lineup of Escape From Wonderland as announced on 5 September 2011, with no days or stages; later changes are not shown. Size Matters, a label showcase that names no act, is left out; billings such as \"Pendulum with MC Verse\" are kept as printed.",
+  "note": "41 sets on 5 stages (Cannibals' Tea Party, Chopping Block, Ghouls' Graveyard, Mad Hatter's Hospital, Slaughterhouse); per day {1: 41}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 35,
-    "inSourceText": true
+    "billings": 41,
+    "inSourceText": true,
+    "sets": 41
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Cannibals' Tea Party",
+    "Chopping Block",
+    "Ghouls' Graveyard",
+    "Mad Hatter's Hospital",
+    "Slaughterhouse"
+  ],
   "dropped": []
 }

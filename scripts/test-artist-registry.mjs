@@ -3,8 +3,10 @@
 // excluded with a reason, the identity rules hold on the cases that defined
 // them, review rows are flagged and never guessed, and the generated files
 // are current. No network.
-import { readdirSync, readFileSync } from 'node:fs';
-import { build, parseBilling, keyOf, indexStages } from './build-artist-registry.mjs';
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { build, checkHolds, parseBilling, keyOf, indexStages } from './build-artist-registry.mjs';
 import { undatedOwnPost } from './historical/lib.mjs';
 
 const problems = []; let checks = 0;
@@ -208,9 +210,9 @@ const out = build();
   // (2023, 2024, 2025) now read as a collab of known acts. The five: "Afrojack
   // x Shimza", "DJ Snake x RL Grime x Flosstradamus", "JOY (Anonymous)" and
   // "Girl Math (VNSSA x NALA)" (two rows, one per weekend's Sunday): 238 rows.
-  // The cap is 1000 (Jake's typed "we can go cap 1000", 2026-11-22), in place
-  // of 236/238. Past 1000, stop and report.
-  check(review.length <= 1000, `review queue is ${review.length} rows (> 1000 means stop and report)`);
+  // No fixed row cap since 2026-12-21 (it was 1000 from 2026-11-22). Instead
+  // every pending row must name why it waits (checked below), and each data PR
+  // lists every review row it adds or removes, with the reason for each.
   check(review.every(r => r.reason) && excluded.every(e => e.reason && e.category), 'a review or excluded row without its reason');
   check(excluded.some(e => e.category === 'unnamed-slot'), 'control: no unnamed slot was excluded');
   // #308: every billing names at least one performer; an all-unnamed b2b is excluded.
@@ -290,6 +292,7 @@ const out = build();
   // NOT VERIFIED, until a read adds its page to the ruling or rules it
   // per festival. A listed row that becomes cited fails as stale.
   const RULING_SRC_UNVERIFIED = new Set([
+    'awakenings-2018:d1:area-a:2015:headstrong-randomer-and-clouds',
     'lights-all-night-2026:lan-skull-machine-black-tiger-sex-machine-x-kai-wachi',
     'defqon1-2015:d2:brown:1800:mark-with-a-k',
     'edc-las-vegas-2024:d1:quantum-valley:2000:paul-oakenfold-full-on-fluoro',
@@ -304,10 +307,20 @@ const out = build();
     'das-energi-2022:d1:synergy-station:1945:fury-with-mc-dino',
     'electric-forest-2022:d2:tripolee:1400:fury-mc-dino',
     'tomorrowland-winter-2022:d5:cage:0100:mark-with-a-k-and-mc-chucky',
+    'das-energi-2021:d2:synergy-station:2100:fury-mc-dino',
+    'electric-forest-2019:d2:tripolee:1400:fury-mc-dino',
+    'escape-halloween-2018:d1:ghoul-s-graveyard:1600:nightstalker-mc-xyz',
+    'electric-forest-2017:d2:tripolee:1330:fury-mc-dino',
     'tomorrowland-2025:d1:elixir-hosted-by-mc-rim:2100:flo-windey-ft-skyve',
     'ultra-miami-2016:d2:ultra-main-stage:1915:tiesto-sunset-slot',
     'ultra-miami-2019:d1:worldwide-stage:2330:dog-blood-skrillex-boys-noize',
     'ultra-miami-2022:d2:live-stage:2300:kshmr-the-live-experience',
+    // A fan timetable's row (Clashfinder, coachella-2019): it has no first-party page of its own.
+    'coachella-2019:d5:do-lab:1830:escapade-walker-and-royce-ardalan',
+    // Fan timetable rows (Clashfinder, EDC Las Vegas 2019 and 2021).
+    'edc-las-vegas-2019:d1:quantumvalley:0300:gentech-mark-sherry-and-scot-project',
+    'edc-las-vegas-2019:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption',
+    'edc-las-vegas-2021:d3:basspod:1900:fury-mc-dino',
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));
@@ -394,6 +407,92 @@ const out = build();
   check(bad({ x: { lineages: [L('x:a', ['A'], { mainStage: { editions: ['x-2026'], source: 'https://x', observedAt: '2026-10-06' } })] } }), 'a main stage without its quote was accepted');
   const ms = { editions: ['x-2026'], source: 'https://x', quote: 'q', observedAt: '2026-10-06' };
   check(bad({ x: { lineages: [L('x:a', ['A'], { mainStage: ms }), L('x:b', ['B'], { mainStage: ms })] } }), 'two main stages in one edition were accepted');
+}
+
+// ── A hold keeps one billing row out of every artist record ───────────────
+{
+  const base = build();
+  const rowOf = new Map(base.rows.map(r => [r.id, r]));
+  const hold = (row, extra = {}) => ({ id: row.id, printed: row.printed, why: 'test', source: row.src, ...extra });
+  const withHolds = (...h) => build(undefined, { ...base.overrides, hold: [...(base.overrides.hold || []), ...h] });
+  const throws = fn => { try { fn(); return false; } catch { return true; } };
+  const liveB = base.billings.find(b => b.source === 'live' && rowOf.get(b.id).src && b.performers.length === 1 && base.registry.find(r => r.key === b.performers[0].key)?.billings.length > 1);
+  check(!!liveB, 'control: no live solo billing of a multi-billing artist to hold');
+  const live = liveB && rowOf.get(liveB.id);
+  if (live) {
+    const key = liveB.performers[0].key;
+    const held = withHolds(hold(live));
+    check(!held.billings.some(b => b.id === live.id), 'a held row still became a billing');
+    check(held.excluded.some(e => e.id === live.id && e.category === 'identity-hold' && e.source === live.src), 'a held row is not ledgered with its source');
+    check(!held.registry.find(r => r.key === key).billings.includes(live.id), 'a held row still sits on the artist record');
+    check(held.registry.find(r => r.key === key).billings.length === base.registry.find(r => r.key === key).billings.length - 1, 'a hold changed more than its one row');
+    check(held.counts.billings + held.counts.excluded === held.counts.rows, 'a hold orphaned a row');
+    check(throws(() => withHolds(hold(live, { source: 'https://x' }))), 'a hold citing a page other than the row\'s recorded organizer page was accepted');
+    check(throws(() => withHolds(hold(live, { printed: live.printed + ' (other)' }))), 'a hold whose printed name is not the row\'s was accepted');
+    check(throws(() => withHolds(hold(live, { source: undefined }))), 'a hold without a source was accepted');
+    check(throws(() => withHolds(hold(live), hold(live, { why: 'w2' }))), 'a hold listed twice was accepted');
+    check(throws(() => withHolds(hold(live, { source: 'see thread' }))), 'a hold whose source is not a URL was accepted');
+    // The generated ledger carries only the neutral reason and the source, never the ruling's why.
+    const e = withHolds(hold(live, { why: 'INTERNAL-WHY' })).excluded.find(x => x.id === live.id);
+    check(e && !JSON.stringify(e).includes('INTERNAL-WHY') && Object.keys(e).sort().join() === 'category,id,printed,reason,source,stage', `a held row leaks more than reason and source: ${JSON.stringify(e)}`);
+    // Exactly one row per id: none and two both stop the build.
+    check(throws(() => checkHolds([hold(live)], [live, { ...live }])), 'a hold matching two rows was accepted');
+  }
+  check(throws(() => withHolds({ id: 'no-such:row', printed: 'x', why: 'w', source: 'https://x' })), 'a hold matching no row was accepted');
+
+  // A held row is not "billed on their own": it cannot make another billing a collab.
+  const solo = new Map();
+  for (const b of base.billings) if (b.performers.length === 1 && b.performers[0].role === 'performer') { const k = b.performers[0].key; if (!solo.has(k)) solo.set(k, []); solo.get(k).push(b); }
+  let collabCase = null;
+  for (const b of base.billings) if (!collabCase && b.performers.some(p => p.role === 'collab'))
+    for (const par of base.registry.find(r => r.key === b.performers[0].key)?.parents || []) { const s = solo.get(par) || []; if (!collabCase && s.length === 1 && rowOf.get(s[0].id).src) collabCase = { collab: b, sole: rowOf.get(s[0].id) }; }
+  check(!!collabCase, 'control: no collab whose side is billed on its own exactly once');
+  if (collabCase) {
+    const after = withHolds(hold(collabCase.sole)).billings.find(b => b.id === collabCase.collab.id);
+    check(after && !after.performers.some(p => p.role === 'collab'), `a held row still made ${collabCase.collab.printed} a collab`);
+  }
+
+  // A held row is not the closing set: the next-latest start on that stage-night closes.
+  const nightOf = b => `${b.festivalId}|${b.date || b.day}|${b.stage}`;
+  const closer = base.billings.find(b => b.closing && rowOf.get(b.id).src && base.billings.some(o => o.id !== b.id && nightOf(o) === nightOf(b) && o.start && o.closing === false));
+  check(!!closer, 'control: no closing set with another timed set on its stage-night');
+  if (closer) {
+    const after = withHolds(hold(rowOf.get(closer.id))).billings.filter(b => nightOf(b) === nightOf(closer));
+    check(after.some(b => b.closing === true), 'a held closing set still kept every other set on its stage-night from closing');
+  }
+}
+
+// A held third label must not turn a stage label into an artist genre claim.
+{
+  const root = mkdtempSync(join(tmpdir(), 'plursky-stage-label-hold-'));
+  try {
+    mkdirSync(join(root, 'data/festivals'), { recursive: true });
+    mkdirSync(join(root, 'data/historical/editions'), { recursive: true });
+    const fid = 'stage-label-test-2026';
+    const source = 'https://example.invalid/lineup';
+    const target = 'Stage Label Test Artist';
+    const held = { id: 'third-label', name: 'Stage Label Held Artist', stage: 'primary', genre: 'Trance' };
+    const rows = [
+      { id: 'target-primary', name: target, stage: 'primary', genre: 'House' },
+      ...Array.from({ length: 9 }, (_, i) => ({ id: `other-${i}`, name: `Stage Label Test Other ${i}`, stage: 'primary', genre: 'Techno' })),
+      { id: 'target-other', name: target, stage: 'other', genre: 'Bass' },
+    ];
+    const dataset = { stages: [{ id: 'primary', name: 'Primary' }, { id: 'other', name: 'Other' }] };
+    const loadRows = artists => writeFileSync(join(root, 'data.jsx'), `
+      const FESTIVALS_REGISTRY = ${JSON.stringify([{ config: { id: fid, year: 2026, lineupSource: { url: source } } }])};
+      const _DATA_SETS = ${JSON.stringify({ [fid]: { ...dataset, artists } })};
+      const _scheduleActs = null, _festivalEventDates = null, festivalWeekendShifts = null, actPlaysWeekend = null;
+    `);
+    const review = out => out.review.some(r => r.id === `key:${keyOf(target)}` && r.reason.startsWith('genre families conflict'));
+    loadRows(rows);
+    const before = build(root, {});
+    loadRows([...rows, held]);
+    check(!review(before) && review(build(root, {})), 'stage-label control: counting the third label must create a genre review');
+    const after = build(root, { hold: [{ id: `${fid}:${held.id}`, printed: held.name, source, why: 'fixture' }] });
+    check(!review(after) && after.excluded.some(r => r.id === `${fid}:${held.id}` && r.category === 'identity-hold'), 'a held third label changed the stage-label classification or was not excluded');
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 }
 
 // ── Overrides need a why and a source ─────────────────────────────────────

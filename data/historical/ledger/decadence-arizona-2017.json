@@ -1,23 +1,44 @@
 {
   "id": "decadence-arizona-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/decadence-arizona-2017",
-    "title": "Decadence Arizona 2017 Lineup - Dec 30 - 31, 2017",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/daz17/",
+    "title": "Decadence AZ 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-12-27",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "a9fd89d09a9791bf4cc00874012d9a0d5890b7f77179c005e70b5cc51c1bbeed",
-    "bytes": 734
+    "sha256": "6f5f855b1370d43cc6b62b1fe4300034bbb22b3bd763ff27818f21551864ab57",
+    "bytes": 3601
   },
   "printed": {
-    "days": {
-      "1": "Dec 30, 2017",
-      "2": "Dec 31, 2017"
+    "title": "Decadence AZ 2017",
+    "days": [
+      "12/31/17",
+      "1/1/18"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "1aaaa34aeca3b9cda15926b2b86385dfef656dc383eb5f8be19be85a21b34213",
+      "sets": 49,
+      "pageOffset": -25200
+    },
+    "dayShift": {
+      "by": -1,
+      "why": "The timetable's editor entered every date one day late; each act sits a day later than the festival's own dated lineup bills it.",
+      "printedDates": [
+        "2017-12-31",
+        "2018-01-01"
+      ],
+      "checkedAgainstLineup": 30,
+      "movedSinceLineup": [
+        "Bijou (timetable day 1, lineup 2)"
+      ]
     }
   },
   "datesFrom": {
@@ -29,11 +50,16 @@
     "evidence": "https://www.electricfeels.com/2018/01/12/2018-1-9-decadence-arizona-festival-review/",
     "published": "2018-01-12"
   },
-  "note": "JamBase festival listing page (no publication date) with the final announced lineup by day; it lists the Zeds Dead b2b Jauz set as Jauz and Zeds Dead separately.",
+  "note": "49 sets on 3 stages.",
   "verified": {
-    "billings": 34,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Diamond Atrium",
+    "Sapphire Ballroom",
+    "Ruby Courtyard"
+  ],
   "dropped": []
 }

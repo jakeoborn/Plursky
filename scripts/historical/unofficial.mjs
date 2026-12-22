@@ -154,15 +154,23 @@ const decode = s => s.replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => e[0] === "#" ?
 export function clashfinderTimes(html) {
   const out = [], re = /<div class="act[^"]*"[^>]*?data-start-time="(\d+)" data-end-time="(\d+)"[^>]*><span class="actTime">([^<]*)<\/span><span class="actNm">([\s\S]*?)<\/span>/g;
   let m;
+  // A slot the editor left without a name ("noname" ids, a blank actNm) is
+  // not a set: the page's text prints nothing for it.
   while ((m = re.exec(html))) out.push({ start: +m[1], end: +m[2], printed: m[3].trim(), act: decode(m[4].replace(/<[^>]+>/g, "")).replace(ZW, "").trim() });
-  return out;
+  return out.filter(x => x.act);
 }
 // "HH:MM" of a timestamp in a time zone.
 export const localHHMM = (ms, tz) => new Intl.DateTimeFormat("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(ms));
 const unescape = s => s.replace(/\\([\\`*_{}\[\]()#+\-.!|])/g, "$1");
-export function parseClashfinder(md) {
+// The line-up view's own heading (<h1 id="festName">) in the HTML saved from
+// the same fetch: newer reads of the page leave it out of the text.
+export function clashfinderHeading(html) {
+  const m = /<h1 id="festName">([^<]*)</.exec(html || "");
+  return m ? decode(m[1]).replace(ZW, "").trim() : "";
+}
+export function parseClashfinder(md, html) {
   const lines = md.replace(/\r/g, "").split("\n").map(l => l.replace(ZW, "").trim()).filter(Boolean);
-  const title = unescape((lines.find(l => /^# /.test(l)) || "").slice(2).trim());
+  const title = unescape((lines.find(l => /^# /.test(l)) || "").slice(2).trim()) || clashfinderHeading(html);
   // Stage-major when more "###" headings than "##" headings read as days (a
   // day-first page may open on a warm-up night whose heading is not a date).
   const daysAt = re => lines.filter(l => re.test(l) && isDayHeading(l.replace(/^#+ /, ""))).length;
@@ -196,7 +204,9 @@ export function parseClashfinder(md) {
     if ((m = /^(\d{1,2}:\d{2}) - (\d{1,2}:\d{2})\s*(.+)$/.exec(l))) {
       if (!/^\d{2}:/.test(m[1]) || !/^\d{2}:/.test(m[2])) twelveHour = true;
       if (!stage) throw new Error(`set "${l}" outside a stage`);
-      stage.acts.push({ start: m[1], end: m[2], act: unescape(m[3].trim()) });
+      // A stray comma after a name ("LAURENT GARNIER,") is the page's
+      // punctuation, not part of the billing.
+      stage.acts.push({ start: m[1], end: m[2], act: unescape(m[3].trim()).replace(/\s*,$/, "") });
     }
   }
   if (!title) throw new Error("no title");

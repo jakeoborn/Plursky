@@ -4,8 +4,8 @@
     "name": "EDC Las Vegas 2011",
     "year": 2011,
     "timezone": "America/Los_Angeles",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-06-24",
@@ -19,8 +19,7 @@
         "2011-06-26",
         "Sunday"
       ]
-    ],
-    "undated": true
+    ]
   },
   "edc-las-vegas-2014": {
     "festivalId": "edc-lv",
@@ -28,7 +27,7 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-06-20",
@@ -50,7 +49,7 @@
     "year": 2015,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-06-19",
@@ -72,7 +71,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-05-18",
@@ -86,6 +85,165 @@
         "2018-05-20",
         "Sunday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Nightstalker B2B Soothslayer": "Nightstalker b2b Soothsayer"
+    },
+    "billingSpellingsWhy": "The timetable misspells Soothsayer in the Nightstalker back-to-back, as the lineup bills it.",
+    "exclude": {
+      "billings": [
+        "Special Guests",
+        "kineticFIELD Opening Ceremony",
+        "kineticFIELD Closing Ceremony",
+        "kineticFIELD Ceremony: Intermezzo Asia",
+        "kineticFIELD Ceremony: Intermezzo Greece",
+        "kineticFIELD Ceremony: Intermezzo Middle East",
+        "kineticFIELD Ceremony: Intermezzo Sci-Fi Egypt"
+      ],
+      "why": "Unnamed guest slots and the main stage's opening, closing and intermezzo ceremonies are not billed sets by named acts."
+    }
+  },
+  "edc-las-vegas-2021": {
+    "festivalId": "edc-lv",
+    "name": "EDC Las Vegas 2021",
+    "year": 2021,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2021-10-22",
+        "Friday"
+      ],
+      [
+        "2021-10-23",
+        "Saturday"
+      ],
+      [
+        "2021-10-24",
+        "Sunday"
+      ]
+    ],
+    "coverage": {
+      "asOf": "2026-12-10",
+      "missing": [
+        {
+          "stage": "Art cars and side stages",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "the official lineup bills about 130 more acts without naming their stage; the fan timetable keeps only the eight main stages"
+        }
+      ]
+    },
+    "billingSpellings": {
+      "12 Planet (Throwback Set)": "12th Planet (Throwback Set)",
+      "Blue Clair": "Bleu Clair",
+      "Nina Kravis": "Nina Kraviz"
+    },
+    "billingSpellingsWhy": "The page drops the \"th\" from 12th Planet, swaps two letters in Bleu Clair and ends Nina Kraviz with an s; the official lineup bills all three as spelled here."
+  },
+  "edc-las-vegas-2019": {
+    "festivalId": "edc-lv",
+    "name": "EDC Las Vegas 2019",
+    "year": 2019,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2019-05-17",
+        "Friday"
+      ],
+      [
+        "2019-05-18",
+        "Saturday"
+      ],
+      [
+        "2019-05-19",
+        "Sunday"
+      ]
+    ],
+    "coverage": {
+      "asOf": "2026-12-10",
+      "missing": [
+        {
+          "stage": "Wide Awake Art Car",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        },
+        {
+          "stage": "Parliament Art Car",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        },
+        {
+          "stage": "Icarus",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        },
+        {
+          "stage": "Forest House",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        },
+        {
+          "stage": "Corona Electric Beach",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        },
+        {
+          "stage": "The Mayan Warrior",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        },
+        {
+          "stage": "Boombox Art Car",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the fan timetable keeps only the eight main stages"
+        }
+      ]
+    },
+    "billingSpellings": {
+      "Enrico Sanguiliano": "Enrico Sangiuliano"
+    },
+    "billingSpellingsWhy": "The page swaps two letters in Enrico Sangiuliano, whom the official lineup bills as spelled here.",
+    "exclude": {
+      "billings": [
+        "New Act",
+        "B2B2B"
+      ],
+      "why": "Not a named performer: \"New Act\" holds the stereoBLOOM opening slot open, and \"B2B2B\" is the mystery back-to-back set the official lineup bills as B2B2B2B2B without naming who played."
+    }
   }
 }

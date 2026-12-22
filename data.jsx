@@ -80,7 +80,7 @@ const FESTIVAL_CONFIG = {
   shortName:    "EDC LV 2026",
   brand:        "EDC",
   tagline:      "Three nights under the electric sky",
-  location:     "Las Vegas Motor Speedway · Nevada",
+  location:     "Las Vegas Motor Speedway · Las Vegas, NV",
   locationShort:"Las Vegas Motor Speedway",
   dates:        "May 15–17, 2026",
   year:         2026,
@@ -327,6 +327,28 @@ const FESTIVAL_CONFIG = {
       source: "jake-edc2026-batch2" },
   ],
 
+  // ── Set clocks ──
+  // When each set's RECORDING actually began, measured, so a tracklist cue
+  // (a position in that recording) lands on the right photo: SYNCED, not
+  // LIKELY (spotify.jsx _matchSongAtTime). Keyed by artist id, and bound to
+  // the tracklist page whose cues were timed against that recording.
+  // Measured offline (~/Plursky-private/set-clock) by aligning crowd clips to
+  // the official upload: a Shazam prior narrows each clip to +/-90 s, then
+  // onset + spectral-shape correlation places it. Shipping rule: >= 3 clips
+  // from different parts of the set agreeing within 1.5 s, AND Shazam's own
+  // song for each clip falls under the matching cue on this clock.
+  setClocks: {
+    // Charlotte de Witte, kineticFIELD night 1. Four clips (04:39 to 05:25)
+    // agree on 04:13:51.3 PDT to 0.76 s; Shazam heard Hi-Gate, Overdrive and
+    // GALLO, each inside its 1001tracklists cue window on this clock (3/3).
+    // Crowd-to-PA sound delay is NOT corrected (no surveyed PA position):
+    // every vote runs late by the same ~0.3-0.5 s, far below a song's length.
+    k9: { wallZeroMs: 1778930031265, spreadMs: 760, n: 4,
+          recording: "https://www.youtube.com/watch?v=is834eCbUD4",
+          tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+          measuredAt: "2026-12-18", source: "jake-edc2026-clips" },
+  },
+
   // ── Weather ──
   // NWS endpoint for US festivals (free, keyless). For non-US
   // festivals, swap to OpenWeatherMap or another provider and the
@@ -530,7 +552,7 @@ const FESTIVALS_REGISTRY = [
       shortName: "Shambhala",
       brand:     "Shambhala",
       tagline:   "Four nights on a family farm in the Kootenays",
-      location:  "Salmo River Ranch · BC, Canada",
+      location:  "Salmo River Ranch · Salmo, BC",
       locationShort: "Salmo River Ranch",
       dates:     "Jul 23–26, 2027",
       year:      2027,
@@ -554,7 +576,7 @@ const FESTIVALS_REGISTRY = [
       shortName: "Defqon.1",
       brand:     "Defqon.1",
       tagline:   "Four days of hardstyle in the Dutch polder",
-      location:  "Biddinghuizen · Netherlands",
+      location:  "Biddinghuizen, Netherlands",
       locationShort: "Biddinghuizen",
       dates:     "Jun 24–27, 2027",
       year:      2027,
@@ -744,7 +766,7 @@ const FESTIVALS_REGISTRY = [
       shortName: "Bass Coast",
       brand:     "Bass Coast",
       tagline:   "Bass music and art in the BC interior",
-      location:  "Merritt · BC, Canada",
+      location:  "Merritt, BC",
       locationShort: "Merritt",
       dates:     "Jul 9–12, 2027",
       year:      2027,
@@ -830,7 +852,7 @@ const FESTIVALS_REGISTRY = [
       shortName: "EDC Orlando",
       brand:     "EDC",
       tagline:   "Three nights under the kinetic Florida sky",
-      location:  "Tinker Field · Orlando",
+      location:  "Tinker Field · Orlando, FL",
       locationShort: "Tinker Field",
       dates:     "Nov 5–7, 2027",
       year:      2027,
@@ -885,7 +907,7 @@ const FESTIVALS_REGISTRY = [
       tagline:   "Three days of Tomorrowland in São Paulo state",
       location:  "Itu, Brazil",
       locationShort: "Itu",
-      dates:     "Apr 30, 2027 – May 2, 2027",
+      dates:     "Apr 30 – May 2, 2027",
       year:      2027,
       // Night Print accent not measured yet (accent null = neutral print).
       print: { accent: null, source: { url: "https://brasil.tomorrowland.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
@@ -1016,7 +1038,7 @@ const FESTIVALS_REGISTRY = [
       tagline:   "A week and more of psytrance in the Hungarian countryside",
       location:  "Hungary",
       locationShort: "Hungary",
-      dates:     "Jul 23, 2027 – Aug 3, 2027",
+      dates:     "Jul 23 – Aug 3, 2027",
       year:      2027,
       // Night Print accent not measured yet (accent null = neutral print).
       print: { accent: null, source: { url: "https://ozorafestival.eu/", observedAt: "2026-11-12" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
@@ -1088,7 +1110,7 @@ const FESTIVALS_REGISTRY = [
       tagline:   "Two days of Ultra in South Africa",
       location:  "South Africa",
       locationShort: "South Africa",
-      dates:     "Apr 30, 2027 – May 1, 2027",
+      dates:     "Apr 30 – May 1, 2027",
       year:      2027,
       // Night Print accent not measured yet (accent null = neutral print).
       print: { accent: null, source: { url: "https://ultrasouthafrica.com/", observedAt: "2026-11-15" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
@@ -1727,7 +1749,7 @@ const FESTIVALS_REGISTRY = [
       shortName: "EDC Orlando",
       brand:     "EDC",
       tagline:   "Three nights under the kinetic Florida sky",
-      location:  "Tinker Field · Orlando",
+      location:  "Tinker Field · Orlando, FL",
       locationShort: "Tinker Field",
       dates:     "Nov 6–8, 2026",
       year:      2026,
@@ -2411,6 +2433,7 @@ function setActiveFestivalAndReload(id, opts) {
       const q = new URLSearchParams();
       q.set("f", id);
       if (opts.tab && opts.tab !== "home") q.set("tab", opts.tab);
+      if (opts.tab === "past" && opts.edition) q.set("edition", opts.edition);
       const url = window.location.pathname + "?" + q.toString();
       if (typeof window.plurskyNavPush === "function") window.plurskyNavPush(url);
       else window.history.pushState(null, "", url);

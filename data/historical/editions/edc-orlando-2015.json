@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,383 +18,27 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "edc-orlando-2015:kineticfield",
+   "name": "kineticFIELD"
+  },
+  {
+   "id": "edc-orlando-2015:circuitgrounds",
+   "name": "circuitGROUNDS"
+  },
+  {
+   "id": "edc-orlando-2015:neongarden",
+   "name": "neonGARDEN"
+  }
+ ],
  "artists": [
-  {
-   "id": "edc-orlando-2015:amine-edge-and-dance",
-   "name": "Amine Edge & DANCE",
-   "key": "amine-edge-and-dance",
-   "performers": [
-    "amine-edge-and-dance"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:andy-c-armanni-reign",
-   "name": "Andy C + Armanni Reign",
-   "key": "andy-c-armanni-reign",
-   "performers": [
-    "andy-c-armanni-reign"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:awt",
-   "name": "AWT",
-   "key": "awt",
-   "performers": [
-    "awt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:bassrush-experience",
-   "name": "Bassrush Experience",
-   "key": "bassrush-experience",
-   "performers": [
-    "bassrush-experience"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:ben-gold",
-   "name": "Ben Gold",
-   "key": "ben-gold",
-   "performers": [
-    "ben-gold"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:bro-safari",
-   "name": "Bro Safari",
-   "key": "bro-safari",
-   "performers": [
-    "bro-safari"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:calvin-harris",
-   "name": "Calvin Harris",
-   "key": "calvin-harris",
-   "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:chuckie",
-   "name": "Chuckie",
-   "key": "chuckie",
-   "performers": [
-    "chuckie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:crizzly",
-   "name": "Crizzly",
-   "key": "crizzly",
-   "performers": [
-    "crizzly"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:dotcom",
-   "name": "Dotcom",
-   "key": "dotcom",
-   "performers": [
-    "dotcom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:ed-rush-and-optical-the-upbeats",
-   "name": "Ed Rush & Optical + The Upbeats",
-   "key": "ed-rush-and-optical-the-upbeats",
-   "performers": [
-    "ed-rush-and-optical-the-upbeats"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:eric-prydz",
-   "name": "Eric Prydz",
-   "key": "eric-prydz",
-   "performers": [
-    "eric-prydz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:excision",
-   "name": "Excision",
-   "key": "excision",
-   "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:ferry-corsten",
-   "name": "Ferry Corsten",
-   "key": "ferry-corsten",
-   "performers": [
-    "ferry-corsten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
-   "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:funtcase",
-   "name": "FuntCase",
-   "key": "funtcase",
-   "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:fury-mc-dino",
-   "name": "Fury + MC Dino",
-   "key": "fury-mc-dino",
-   "performers": [
-    "fury-mc-dino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:ilan-bluestone",
-   "name": "Ilan Bluestone",
-   "key": "ilan-bluestone",
-   "performers": [
-    "ilan-bluestone"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:jason-ross",
-   "name": "Jason Ross",
-   "key": "jason-ross",
-   "performers": [
-    "jason-ross"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:laidback-luke",
-   "name": "Laidback Luke",
-   "key": "laidback-luke",
-   "performers": [
-    "laidback-luke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:mako",
-   "name": "Mako",
-   "key": "mako",
-   "performers": [
-    "mako"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:paul-van-dyk",
-   "name": "Paul Van Dyk",
-   "key": "paul-van-dyk",
-   "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
   {
    "id": "edc-orlando-2015:shmitty",
    "name": "Shmitty",
    "key": "shmitty",
    "performers": [
     "shmitty"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:simon-patterson",
-   "name": "Simon Patterson",
-   "key": "simon-patterson",
-   "performers": [
-    "simon-patterson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:snails",
-   "name": "Snails",
-   "key": "snails",
-   "performers": [
-    "snails"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:trollphace",
-   "name": "TrollPhace",
-   "key": "trollphace",
-   "performers": [
-    "trollphace"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:venice",
-   "name": "Venice",
-   "key": "venice",
-   "performers": [
-    "venice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -403,89 +47,222 @@
    "key": "zav",
    "performers": [
     "zav"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "edc-orlando-2015:4b",
-   "name": "4B",
-   "key": "4b",
+   "id": "edc-orlando-2015:mako",
+   "name": "Mako",
+   "key": "mako",
    "performers": [
-    "4b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mako"
    ]
   },
   {
-   "id": "edc-orlando-2015:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
+   "id": "edc-orlando-2015:amine-edge-and-dance",
+   "name": "Amine Edge & DANCE",
+   "key": "amine-edge-and-dance",
    "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "amine-edge-and-dance"
    ]
   },
   {
-   "id": "edc-orlando-2015:alx",
-   "name": "ALX",
-   "key": "alx",
+   "id": "edc-orlando-2015:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
    "performers": [
-    "alx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chuckie"
    ]
   },
   {
-   "id": "edc-orlando-2015:audien",
-   "name": "Audien",
-   "key": "audien",
+   "id": "edc-orlando-2015:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
    "performers": [
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "laidback-luke"
    ]
   },
   {
-   "id": "edc-orlando-2015:bassnectar",
-   "name": "Bassnectar",
-   "key": "bassnectar",
+   "id": "edc-orlando-2015:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
    "performers": [
-    "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "eric-prydz"
    ]
   },
   {
-   "id": "edc-orlando-2015:blasterjaxx",
-   "name": "Blasterjaxx",
-   "key": "blasterjaxx",
+   "id": "edc-orlando-2015:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
    "performers": [
-    "blasterjaxx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:fury-and-mc-dino",
+   "name": "Fury & MC Dino",
+   "key": "fury-and-mc-dino",
+   "performers": [
+    "fury-and-mc-dino"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:dotcom",
+   "name": "Dotcom",
+   "key": "dotcom",
+   "performers": [
+    "dotcom"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:trollphace",
+   "name": "TrollPhace",
+   "key": "trollphace",
+   "performers": [
+    "trollphace"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:ed-rush-and-optical-the-upbeats",
+   "name": "Ed Rush & Optical + The Upbeats",
+   "key": "ed-rush-and-optical-the-upbeats",
+   "performers": [
+    "ed-rush-and-optical-the-upbeats"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:funtcase",
+   "name": "FuntCase",
+   "key": "funtcase",
+   "performers": [
+    "funtcase"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:crizzly",
+   "name": "Crizzly",
+   "key": "crizzly",
+   "performers": [
+    "crizzly"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:andy-c-and-armanni-reign",
+   "name": "Andy C & Armanni Reign",
+   "key": "andy-c-and-armanni-reign",
+   "performers": [
+    "andy-c-and-armanni-reign"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:bro-safari",
+   "name": "Bro Safari",
+   "key": "bro-safari",
+   "performers": [
+    "bro-safari"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
+   "performers": [
+    "flux-pavilion"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:awt",
+   "name": "AWT",
+   "key": "awt",
+   "performers": [
+    "awt"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:venice",
+   "name": "Venice",
+   "key": "venice",
+   "performers": [
+    "venice"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:jason-ross",
+   "name": "Jason Ross",
+   "key": "jason-ross",
+   "performers": [
+    "jason-ross"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:ben-gold",
+   "name": "Ben Gold",
+   "key": "ben-gold",
+   "performers": [
+    "ben-gold"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
    ]
   },
   {
@@ -494,76 +271,6 @@
    "key": "carlos-mendoza",
    "performers": [
     "carlos-mendoza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:carnage",
-   "name": "Carnage",
-   "key": "carnage",
-   "performers": [
-    "carnage"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:cocodrills",
-   "name": "Cocodrills",
-   "key": "cocodrills",
-   "performers": [
-    "cocodrills"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:dallask",
-   "name": "DallasK",
-   "key": "dallask",
-   "performers": [
-    "dallask"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:damaged-goods",
-   "name": "Damaged Goods",
-   "key": "damaged-goods",
-   "performers": [
-    "damaged-goods"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:dannic",
-   "name": "Dannic",
-   "key": "dannic",
-   "performers": [
-    "dannic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -572,11 +279,6 @@
    "key": "david-steven",
    "performers": [
     "david-steven"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -585,115 +287,6 @@
    "key": "drezo",
    "performers": [
     "drezo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:eats-everything",
-   "name": "Eats Everything",
-   "key": "eats-everything",
-   "performers": [
-    "eats-everything"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:gorgon-city",
-   "name": "Gorgon City",
-   "key": "gorgon-city",
-   "performers": [
-    "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:get-real-green-velvet-and-claude-vonstroke",
-   "name": "Get Real (Green Velvet & Claude VonStroke)",
-   "key": "get-real-green-velvet-and-claude-vonstroke",
-   "performers": [
-    "get-real-green-velvet-and-claude-vonstroke"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:jackal",
-   "name": "Jackal",
-   "key": "jackal",
-   "performers": [
-    "jackal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:jose-estrada",
-   "name": "Jose Estrada",
-   "key": "jose-estrada",
-   "performers": [
-    "jose-estrada"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:justin-martin",
-   "name": "Justin Martin",
-   "key": "justin-martin",
-   "performers": [
-    "justin-martin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:kidnap-kid",
-   "name": "Kidnap Kid",
-   "key": "kidnap-kid",
-   "performers": [
-    "kidnap-kid"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -702,37 +295,14 @@
    "key": "loudpvck",
    "performers": [
     "loudpvck"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-orlando-2015:motez",
-   "name": "Motez",
-   "key": "motez",
+   "id": "edc-orlando-2015:dannic",
+   "name": "Dannic",
+   "key": "dannic",
    "performers": [
-    "motez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "edc-orlando-2015:no-mana",
-   "name": "No Mana",
-   "key": "no-mana",
-   "performers": [
-    "no-mana"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dannic"
    ]
   },
   {
@@ -741,24 +311,86 @@
    "key": "quintino",
    "performers": [
     "quintino"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-orlando-2015:seven-lions",
-   "name": "Seven Lions",
-   "key": "seven-lions",
+   "id": "edc-orlando-2015:audien",
+   "name": "Audien",
+   "key": "audien",
    "performers": [
-    "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "audien"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:jose-estrada",
+   "name": "Jose Estrada",
+   "key": "jose-estrada",
+   "performers": [
+    "jose-estrada"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:damaged-goods",
+   "name": "Damaged Goods",
+   "key": "damaged-goods",
+   "performers": [
+    "damaged-goods"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:dallask",
+   "name": "DallasK",
+   "key": "dallask",
+   "performers": [
+    "dallask"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:no-mana",
+   "name": "No Mana",
+   "key": "no-mana",
+   "performers": [
+    "no-mana"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:4b",
+   "name": "4B",
+   "key": "4b",
+   "performers": [
+    "4b"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:jackal",
+   "name": "Jackal",
+   "key": "jackal",
+   "performers": [
+    "jackal"
    ]
   },
   {
@@ -767,11 +399,78 @@
    "key": "slander",
    "performers": [
     "slander"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:seven-lions",
+   "name": "Seven Lions",
+   "key": "seven-lions",
+   "performers": [
+    "seven-lions"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:alx",
+   "name": "ALX",
+   "key": "alx",
+   "performers": [
+    "alx"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:cocodrills",
+   "name": "Cocodrills",
+   "key": "cocodrills",
+   "performers": [
+    "cocodrills"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:kidnap-kid",
+   "name": "Kidnap Kid",
+   "key": "kidnap-kid",
+   "performers": [
+    "kidnap-kid"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:motez",
+   "name": "Motez",
+   "key": "motez",
+   "performers": [
+    "motez"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
    ]
   },
   {
@@ -780,37 +479,513 @@
    "key": "the-magician",
    "performers": [
     "the-magician"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "edc-orlando-2015:sheen-boogie",
-   "name": "Sheen Boogie",
-   "key": "sheen-boogie",
+   "id": "edc-orlando-2015:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
    "performers": [
-    "sheen-boogie"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "gorgon-city"
+   ]
+  },
+  {
+   "id": "edc-orlando-2015:get-real",
+   "name": "Get Real",
+   "key": "get-real",
+   "performers": [
+    "get-real"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1300:shmitty",
+   "artistId": "edc-orlando-2015:shmitty",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "13:00",
+   "end": "13:15"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1315:zav",
+   "artistId": "edc-orlando-2015:zav",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1415:mako",
+   "artistId": "edc-orlando-2015:mako",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1515:amine-edge-and-dance",
+   "artistId": "edc-orlando-2015:amine-edge-and-dance",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "15:15",
+   "end": "16:10"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1610:chuckie",
+   "artistId": "edc-orlando-2015:chuckie",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "16:10",
+   "end": "17:30"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1730:laidback-luke",
+   "artistId": "edc-orlando-2015:laidback-luke",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "17:30",
+   "end": "18:40"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:1840:eric-prydz",
+   "artistId": "edc-orlando-2015:eric-prydz",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "18:40",
+   "end": "20:05"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:2005:dj-snake",
+   "artistId": "edc-orlando-2015:dj-snake",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "20:05",
+   "end": "21:15"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:2115:calvin-harris",
+   "artistId": "edc-orlando-2015:calvin-harris",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2015:d1:kineticfield:2230:tiesto",
+   "artistId": "edc-orlando-2015:tiesto",
+   "day": 1,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1300:fury-and-mc-dino",
+   "artistId": "edc-orlando-2015:fury-and-mc-dino",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1400:dotcom",
+   "artistId": "edc-orlando-2015:dotcom",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1500:trollphace",
+   "artistId": "edc-orlando-2015:trollphace",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1600:ed-rush-and-optical-the-upbeats",
+   "artistId": "edc-orlando-2015:ed-rush-and-optical-the-upbeats",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1700:funtcase",
+   "artistId": "edc-orlando-2015:funtcase",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1800:crizzly",
+   "artistId": "edc-orlando-2015:crizzly",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:1900:snails",
+   "artistId": "edc-orlando-2015:snails",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:2000:andy-c-and-armanni-reign",
+   "artistId": "edc-orlando-2015:andy-c-and-armanni-reign",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:2100:bro-safari",
+   "artistId": "edc-orlando-2015:bro-safari",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:2200:excision",
+   "artistId": "edc-orlando-2015:excision",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:circuitgrounds:2300:flux-pavilion",
+   "artistId": "edc-orlando-2015:flux-pavilion",
+   "day": 1,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:1300:awt",
+   "artistId": "edc-orlando-2015:awt",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:1400:venice",
+   "artistId": "edc-orlando-2015:venice",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:1500:jason-ross",
+   "artistId": "edc-orlando-2015:jason-ross",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:1600:ben-gold",
+   "artistId": "edc-orlando-2015:ben-gold",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:1715:ilan-bluestone",
+   "artistId": "edc-orlando-2015:ilan-bluestone",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:1830:ferry-corsten",
+   "artistId": "edc-orlando-2015:ferry-corsten",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:2000:paul-van-dyk",
+   "artistId": "edc-orlando-2015:paul-van-dyk",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-orlando-2015:d1:neongarden:2200:simon-patterson",
+   "artistId": "edc-orlando-2015:simon-patterson",
+   "day": 1,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1300:carlos-mendoza",
+   "artistId": "edc-orlando-2015:carlos-mendoza",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1400:david-steven",
+   "artistId": "edc-orlando-2015:david-steven",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1500:drezo",
+   "artistId": "edc-orlando-2015:drezo",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1600:loudpvck",
+   "artistId": "edc-orlando-2015:loudpvck",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1700:dannic",
+   "artistId": "edc-orlando-2015:dannic",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1800:quintino",
+   "artistId": "edc-orlando-2015:quintino",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:1900:audien",
+   "artistId": "edc-orlando-2015:audien",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:2000:blasterjaxx",
+   "artistId": "edc-orlando-2015:blasterjaxx",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:2100:carnage",
+   "artistId": "edc-orlando-2015:carnage",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-orlando-2015:d2:kineticfield:2230:kaskade",
+   "artistId": "edc-orlando-2015:kaskade",
+   "day": 2,
+   "stageId": "edc-orlando-2015:kineticfield",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1300:jose-estrada",
+   "artistId": "edc-orlando-2015:jose-estrada",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1330:damaged-goods",
+   "artistId": "edc-orlando-2015:damaged-goods",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "13:30",
+   "end": "14:45"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1445:dallask",
+   "artistId": "edc-orlando-2015:dallask",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "14:45",
+   "end": "15:50"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1550:no-mana",
+   "artistId": "edc-orlando-2015:no-mana",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "15:50",
+   "end": "16:50"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1650:4b",
+   "artistId": "edc-orlando-2015:4b",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "16:50",
+   "end": "18:05"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1805:jackal",
+   "artistId": "edc-orlando-2015:jackal",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "18:05",
+   "end": "19:20"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:1920:slander",
+   "artistId": "edc-orlando-2015:slander",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "19:20",
+   "end": "20:35"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:2035:alison-wonderland",
+   "artistId": "edc-orlando-2015:alison-wonderland",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "20:35",
+   "end": "21:40"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:2140:bassnectar",
+   "artistId": "edc-orlando-2015:bassnectar",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "21:40",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:circuitgrounds:2300:seven-lions",
+   "artistId": "edc-orlando-2015:seven-lions",
+   "day": 2,
+   "stageId": "edc-orlando-2015:circuitgrounds",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1300:alx",
+   "artistId": "edc-orlando-2015:alx",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "13:00",
+   "end": "13:35"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1335:cocodrills",
+   "artistId": "edc-orlando-2015:cocodrills",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "13:35",
+   "end": "15:05"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1505:kidnap-kid",
+   "artistId": "edc-orlando-2015:kidnap-kid",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1605:motez",
+   "artistId": "edc-orlando-2015:motez",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "16:05",
+   "end": "17:05"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1705:eats-everything",
+   "artistId": "edc-orlando-2015:eats-everything",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "17:05",
+   "end": "18:20"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1820:justin-martin",
+   "artistId": "edc-orlando-2015:justin-martin",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "18:20",
+   "end": "19:35"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:1935:the-magician",
+   "artistId": "edc-orlando-2015:the-magician",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "19:35",
+   "end": "21:05"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:2105:gorgon-city",
+   "artistId": "edc-orlando-2015:gorgon-city",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "21:05",
+   "end": "22:10"
+  },
+  {
+   "id": "edc-orlando-2015:d2:neongarden:2210:get-real",
+   "artistId": "edc-orlando-2015:get-real",
+   "day": 2,
+   "stageId": "edc-orlando-2015:neongarden",
+   "start": "22:10",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://orlando.electricdaisycarnival.com/experience/lineup/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/edco15/",
+   "title": "Electric Daisy Carnival Orlando 2015 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2015-11-03",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "1d38845b70db03f39def9d2631fa6b03e68f9f9fface432814ab9e14079005af",
+   "bytes": 4317
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20151219232734/https://orlando.electricdaisycarnival.com/experience/lineup/",
-    "captureTimestamp": "20151219232734",
-    "sha256": "b3c60b5225b30010e224771232e775989d7f5303531349fce6e62c1b2b1c80f6"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/edco15/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "1d38845b70db03f39def9d2631fa6b03e68f9f9fface432814ab9e14079005af"
    }
   ]
  }

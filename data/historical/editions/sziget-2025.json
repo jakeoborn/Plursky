@@ -5,7 +5,7 @@
  "year": 2025,
  "timezone": "Europe/Budapest",
  "rolloverHour": 8,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -38,45 +38,67 @@
    "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "sziget-2025:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "sziget-2025:revolut-stage",
+   "name": "Revolut Stage"
+  },
+  {
+   "id": "sziget-2025:bolt-party-arena",
+   "name": "Bolt Party Arena"
+  },
+  {
+   "id": "sziget-2025:yettel-colosseum",
+   "name": "Yettel Colosseum"
+  },
+  {
+   "id": "sziget-2025:the-club-by-don-julio",
+   "name": "The Club by Don Julio"
+  },
+  {
+   "id": "sziget-2025:sziget-beach",
+   "name": "Sziget Beach"
+  },
+  {
+   "id": "sziget-2025:the-buzz",
+   "name": "The Buzz"
+  },
+  {
+   "id": "sziget-2025:dropyard",
+   "name": "dropYard"
+  },
+  {
+   "id": "sziget-2025:jukebox",
+   "name": "Jukebox"
+  },
+  {
+   "id": "sziget-2025:lightstage",
+   "name": "Lightstage"
+  },
+  {
+   "id": "sziget-2025:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "sziget-2025:charli-xcx",
-   "name": "Charli XCX",
-   "key": "charli-xcx",
+   "id": "sziget-2025:alessi-rose",
+   "name": "Alessi Rose",
+   "key": "alessi-rose",
    "performers": [
-    "charli-xcx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "alessi-rose"
    ]
   },
   {
-   "id": "sziget-2025:don-diablo",
-   "name": "Don Diablo",
-   "key": "don-diablo",
+   "id": "sziget-2025:kiss-of-life",
+   "name": "Kiss of Life",
+   "key": "kiss-of-life",
    "performers": [
-    "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:empire-of-the-sun",
-   "name": "Empire of the Sun",
-   "key": "empire-of-the-sun",
-   "performers": [
-    "empire-of-the-sun"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kiss-of-life"
    ]
   },
   {
@@ -85,193 +107,22 @@
    "key": "little-simz",
    "performers": [
     "little-simz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sziget-2025:papa-roach",
-   "name": "Papa Roach",
-   "key": "papa-roach",
+   "id": "sziget-2025:sziget-special",
+   "name": "Sziget Special",
+   "key": "sziget-special",
    "performers": [
-    "papa-roach"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sziget-special"
    ]
   },
   {
-   "id": "sziget-2025:steve-angello",
-   "name": "Steve Angello",
-   "key": "steve-angello",
+   "id": "sziget-2025:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
    "performers": [
-    "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:999999999",
-   "name": "999999999",
-   "key": "999999999",
-   "performers": [
-    "999999999"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:alessi-rose",
-   "name": "Alessi Rose",
-   "key": "alessi-rose",
-   "performers": [
-    "alessi-rose"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:alok",
-   "name": "Alok",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:the-dare",
-   "name": "The Dare",
-   "key": "the-dare",
-   "performers": [
-    "the-dare"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:fatima-hajji",
-   "name": "Fatima Hajji",
-   "key": "fatima-hajji",
-   "performers": [
-    "fatima-hajji"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:i-hate-models",
-   "name": "I Hate Models",
-   "key": "i-hate-models",
-   "performers": [
-    "i-hate-models"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:julien-granel",
-   "name": "Julien Granel",
-   "key": "julien-granel",
-   "performers": [
-    "julien-granel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:kenya-grace",
-   "name": "Kenya Grace",
-   "key": "kenya-grace",
-   "performers": [
-    "kenya-grace"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:kiss-of-life",
-   "name": "Kiss Of Life",
-   "key": "kiss-of-life",
-   "performers": [
-    "kiss-of-life"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:lavern",
-   "name": "Lavern",
-   "key": "lavern",
-   "performers": [
-    "lavern"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:oguz",
-   "name": "Oguz",
-   "key": "oguz",
-   "performers": [
-    "oguz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:palaye-royale",
-   "name": "Palaye Royale",
-   "key": "palaye-royale",
-   "performers": [
-    "palaye-royale"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "charli-xcx"
    ]
   },
   {
@@ -280,11 +131,110 @@
    "key": "r-ry",
    "performers": [
     "r-ry"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:palaye-royale",
+   "name": "Palaye Royale",
+   "key": "palaye-royale",
+   "performers": [
+    "palaye-royale"
+   ]
+  },
+  {
+   "id": "sziget-2025:papa-roach",
+   "name": "Papa Roach",
+   "key": "papa-roach",
+   "performers": [
+    "papa-roach"
+   ]
+  },
+  {
+   "id": "sziget-2025:kenya-grace",
+   "name": "Kenya Grace",
+   "key": "kenya-grace",
+   "performers": [
+    "kenya-grace"
+   ]
+  },
+  {
+   "id": "sziget-2025:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
+   "performers": [
+    "empire-of-the-sun"
+   ]
+  },
+  {
+   "id": "sziget-2025:the-dare",
+   "name": "The Dare",
+   "key": "the-dare",
+   "performers": [
+    "the-dare"
+   ]
+  },
+  {
+   "id": "sziget-2025:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ]
+  },
+  {
+   "id": "sziget-2025:alok",
+   "name": "ALOK",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "sziget-2025:steve-angello",
+   "name": "Steve Angello",
+   "key": "steve-angello",
+   "performers": [
+    "steve-angello"
+   ]
+  },
+  {
+   "id": "sziget-2025:lavern",
+   "name": "Lavern",
+   "key": "lavern",
+   "performers": [
+    "lavern"
+   ]
+  },
+  {
+   "id": "sziget-2025:stadiumx",
+   "name": "StadiumX",
+   "key": "stadiumx",
+   "performers": [
+    "stadiumx"
+   ]
+  },
+  {
+   "id": "sziget-2025:sonic-rain",
+   "name": "Sonic Rain",
+   "key": "sonic-rain",
+   "performers": [
+    "sonic-rain"
+   ]
+  },
+  {
+   "id": "sziget-2025:dntb",
+   "name": "dntb.",
+   "key": "dntb",
+   "performers": [
+    "dntb"
+   ]
+  },
+  {
+   "id": "sziget-2025:upper90",
+   "name": "Upper90",
+   "key": "upper90",
+   "performers": [
+    "upper90"
    ]
   },
   {
@@ -293,245 +243,278 @@
    "key": "winson",
    "performers": [
     "winson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "sziget-2025:shawn-mendes",
-   "name": "Shawn Mendes",
-   "key": "shawn-mendes",
+   "id": "sziget-2025:franck",
+   "name": "Franck",
+   "key": "franck",
    "performers": [
-    "shawn-mendes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "franck"
    ]
   },
   {
-   "id": "sziget-2025:boris-brejcha",
-   "name": "Boris Brejcha",
-   "key": "boris-brejcha",
+   "id": "sziget-2025:i-hate-models",
+   "name": "I Hate Models",
+   "key": "i-hate-models",
    "performers": [
-    "boris-brejcha"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "i-hate-models"
    ]
   },
   {
-   "id": "sziget-2025:justice",
-   "name": "Justice",
-   "key": "justice",
+   "id": "sziget-2025:999999999",
+   "name": "999999999",
+   "key": "999999999",
    "performers": [
-    "justice"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "999999999"
    ]
   },
   {
-   "id": "sziget-2025:nelly-furtado",
-   "name": "Nelly Furtado",
-   "key": "nelly-furtado",
+   "id": "sziget-2025:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
    "performers": [
-    "nelly-furtado"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "fatima-hajji"
    ]
   },
   {
-   "id": "sziget-2025:alex-wann",
-   "name": "Alex Wann",
-   "key": "alex-wann",
+   "id": "sziget-2025:oguz",
+   "name": "Oguz",
+   "key": "oguz",
    "performers": [
-    "alex-wann"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oguz"
    ]
   },
   {
-   "id": "sziget-2025:balu-brigada",
-   "name": "Balu Brigada",
-   "key": "balu-brigada",
+   "id": "sziget-2025:budai-house-clique-colbora-hoffmann",
+   "name": "Budai House Clique (Colbora, Hoffmann)",
+   "key": "budai-house-clique-colbora-hoffmann",
    "performers": [
-    "balu-brigada"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "budai-house-clique-colbora-hoffmann"
    ]
   },
   {
-   "id": "sziget-2025:the-beaches",
-   "name": "The Beaches",
-   "key": "the-beaches",
+   "id": "sziget-2025:franc-fala",
+   "name": "Franc Fala",
+   "key": "franc-fala",
    "performers": [
-    "the-beaches"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "franc-fala"
    ]
   },
   {
-   "id": "sziget-2025:benwal",
-   "name": "Benwal",
-   "key": "benwal",
+   "id": "sziget-2025:stryv",
+   "name": "STRYV",
+   "key": "stryv",
    "performers": [
-    "benwal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "stryv"
    ]
   },
   {
-   "id": "sziget-2025:cera-khin",
-   "name": "Cera Khin",
-   "key": "cera-khin",
+   "id": "sziget-2025:dublon",
+   "name": "dublon",
+   "key": "dublon",
    "performers": [
-    "cera-khin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dublon"
    ]
   },
   {
-   "id": "sziget-2025:co-lee",
-   "name": "Co Lee",
-   "key": "co-lee",
+   "id": "sziget-2025:sandbox-ferdinand-kornel-nora-matisse",
+   "name": "Sandbox : Ferdinand Kornel, Nora Matisse",
+   "key": "sandbox-ferdinand-kornel-nora-matisse",
    "performers": [
-    "co-lee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sandbox-ferdinand-kornel-nora-matisse"
    ]
   },
   {
-   "id": "sziget-2025:dj-gigola",
-   "name": "DJ Gigola",
-   "key": "dj-gigola",
+   "id": "sziget-2025:consule",
+   "name": "Consule",
+   "key": "consule",
    "performers": [
-    "dj-gigola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "consule"
    ]
   },
   {
-   "id": "sziget-2025:horsegiirl",
-   "name": "Horsegiirl",
-   "key": "horsegiirl",
+   "id": "sziget-2025:jean-tonique",
+   "name": "Jean Tonique",
+   "key": "jean-tonique",
    "performers": [
-    "horsegiirl"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "jean-tonique"
    ]
   },
   {
-   "id": "sziget-2025:in-parallel",
-   "name": "In Parallel",
-   "key": "in-parallel",
+   "id": "sziget-2025:selecta-gemcamp-baeker-quera",
+   "name": "Selecta : Gemcamp, baeker, quera",
+   "key": "selecta-gemcamp-baeker-quera",
    "performers": [
-    "in-parallel"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "selecta-gemcamp-baeker-quera"
    ]
   },
   {
-   "id": "sziget-2025:killowen",
-   "name": "Killowen",
-   "key": "killowen",
+   "id": "sziget-2025:sahra-halgan",
+   "name": "Sahra Halgan",
+   "key": "sahra-halgan",
    "performers": [
-    "killowen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sahra-halgan"
    ]
   },
   {
-   "id": "sziget-2025:layla-benitez",
-   "name": "Layla Benitez",
-   "key": "layla-benitez",
+   "id": "sziget-2025:thumpasaurus",
+   "name": "Thumpasaurus",
+   "key": "thumpasaurus",
    "performers": [
-    "layla-benitez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "thumpasaurus"
    ]
   },
   {
-   "id": "sziget-2025:malugi",
-   "name": "Malugi",
-   "key": "malugi",
+   "id": "sziget-2025:fast-animals-and-slow-kids",
+   "name": "Fast Animals & Slow Kids",
+   "key": "fast-animals-and-slow-kids",
    "performers": [
-    "malugi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "fast-animals-and-slow-kids"
    ]
   },
   {
-   "id": "sziget-2025:massano",
-   "name": "Massano",
-   "key": "massano",
+   "id": "sziget-2025:personal-trainer",
+   "name": "Personal Trainer",
+   "key": "personal-trainer",
    "performers": [
-    "massano"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "personal-trainer"
    ]
   },
   {
-   "id": "sziget-2025:noga-erez",
-   "name": "Noga Erez",
-   "key": "noga-erez",
+   "id": "sziget-2025:julien-granel",
+   "name": "Julien Granel",
+   "key": "julien-granel",
    "performers": [
-    "noga-erez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "julien-granel"
+   ]
+  },
+  {
+   "id": "sziget-2025:wxlfless",
+   "name": "Wxlfless",
+   "key": "wxlfless",
+   "performers": [
+    "wxlfless"
+   ]
+  },
+  {
+   "id": "sziget-2025:davodka",
+   "name": "Davodka",
+   "key": "davodka",
+   "performers": [
+    "davodka"
+   ]
+  },
+  {
+   "id": "sziget-2025:nura",
+   "name": "Nura",
+   "key": "nura",
+   "performers": [
+    "nura"
+   ]
+  },
+  {
+   "id": "sziget-2025:peet",
+   "name": "Peet",
+   "key": "peet",
+   "performers": [
+    "peet"
+   ]
+  },
+  {
+   "id": "sziget-2025:backspin-dj-night-figub-brazlevic-dj-cutrock-marc-hype-dj-lala",
+   "name": "Backspin DJ Night: Figub Brazlevic, DJ Cutrock, Marc Hype, DJ Lala",
+   "key": "backspin-dj-night-figub-brazlevic-dj-cutrock-marc-hype-dj-lala",
+   "performers": [
+    "backspin-dj-night-figub-brazlevic-dj-cutrock-marc-hype-dj-lala"
+   ]
+  },
+  {
+   "id": "sziget-2025:stone-sober",
+   "name": "Stone Sober",
+   "key": "stone-sober",
+   "performers": [
+    "stone-sober"
+   ]
+  },
+  {
+   "id": "sziget-2025:dimitri-s-bats",
+   "name": "Dimitri's Bats",
+   "key": "dimitri-s-bats",
+   "performers": [
+    "dimitri-s-bats"
+   ]
+  },
+  {
+   "id": "sziget-2025:abba-tribute-show",
+   "name": "ABBA Tribute Show",
+   "key": "abba-tribute-show",
+   "performers": [
+    "abba-tribute-show"
+   ]
+  },
+  {
+   "id": "sziget-2025:don4t-stop-the-queen",
+   "name": "Don4t Stop the Queen",
+   "key": "don4t-stop-the-queen",
+   "performers": [
+    "don4t-stop-the-queen"
+   ]
+  },
+  {
+   "id": "sziget-2025:80-s-party-by-djl",
+   "name": "80's Party by DJL",
+   "key": "80-s-party-by-djl",
+   "performers": [
+    "80-s-party-by-djl"
+   ]
+  },
+  {
+   "id": "sziget-2025:the-generation",
+   "name": "The Generation",
+   "key": "the-generation",
+   "performers": [
+    "the-generation"
+   ]
+  },
+  {
+   "id": "sziget-2025:palffi",
+   "name": "PALFFI",
+   "key": "palffi",
+   "performers": [
+    "palffi"
+   ]
+  },
+  {
+   "id": "sziget-2025:materazi-future-club",
+   "name": "Materazi Future Club",
+   "key": "materazi-future-club",
+   "performers": [
+    "materazi-future-club"
+   ]
+  },
+  {
+   "id": "sziget-2025:carlo-chicco",
+   "name": "Carlo Chicco",
+   "key": "carlo-chicco",
+   "performers": [
+    "carlo-chicco"
+   ]
+  },
+  {
+   "id": "sziget-2025:eva-bloo",
+   "name": "Eva Bloo",
+   "key": "eva-bloo",
+   "performers": [
+    "eva-bloo"
+   ]
+  },
+  {
+   "id": "sziget-2025:kiras",
+   "name": "Kiras",
+   "key": "kiras",
+   "performers": [
+    "kiras"
    ]
   },
   {
@@ -540,11 +523,142 @@
    "key": "ocean-alley",
    "performers": [
     "ocean-alley"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:the-beaches",
+   "name": "The Beaches",
+   "key": "the-beaches",
+   "performers": [
+    "the-beaches"
+   ]
+  },
+  {
+   "id": "sziget-2025:nelly-furtado",
+   "name": "Nelly Furtado",
+   "key": "nelly-furtado",
+   "performers": [
+    "nelly-furtado"
+   ]
+  },
+  {
+   "id": "sziget-2025:shawn-mendes",
+   "name": "Shawn Mendes",
+   "key": "shawn-mendes",
+   "performers": [
+    "shawn-mendes"
+   ]
+  },
+  {
+   "id": "sziget-2025:caity-baser",
+   "name": "Caity Baser",
+   "key": "caity-baser",
+   "performers": [
+    "caity-baser"
+   ]
+  },
+  {
+   "id": "sziget-2025:balu-brigada",
+   "name": "Balu Brigada",
+   "key": "balu-brigada",
+   "performers": [
+    "balu-brigada"
+   ]
+  },
+  {
+   "id": "sziget-2025:co-lee",
+   "name": "Co Lee",
+   "key": "co-lee",
+   "performers": [
+    "co-lee"
+   ]
+  },
+  {
+   "id": "sziget-2025:noga-erez",
+   "name": "Noga Erez",
+   "key": "noga-erez",
+   "performers": [
+    "noga-erez"
+   ]
+  },
+  {
+   "id": "sziget-2025:justice",
+   "name": "Justice",
+   "key": "justice",
+   "performers": [
+    "justice"
+   ]
+  },
+  {
+   "id": "sziget-2025:mateo-and-spirit",
+   "name": "Mateo & Spirit",
+   "key": "mateo-and-spirit",
+   "performers": [
+    "mateo-and-spirit"
+   ]
+  },
+  {
+   "id": "sziget-2025:layla-benitez",
+   "name": "Layla Benitez",
+   "key": "layla-benitez",
+   "performers": [
+    "layla-benitez"
+   ]
+  },
+  {
+   "id": "sziget-2025:alex-wann",
+   "name": "Alex Wann",
+   "key": "alex-wann",
+   "performers": [
+    "alex-wann"
+   ]
+  },
+  {
+   "id": "sziget-2025:massano",
+   "name": "Massano",
+   "key": "massano",
+   "performers": [
+    "massano"
+   ]
+  },
+  {
+   "id": "sziget-2025:boris-brejcha",
+   "name": "Boris Brejcha",
+   "key": "boris-brejcha",
+   "performers": [
+    "boris-brejcha"
+   ]
+  },
+  {
+   "id": "sziget-2025:adis-is-ok",
+   "name": "Adis Is OK",
+   "key": "adis-is-ok",
+   "performers": [
+    "adis-is-ok"
+   ]
+  },
+  {
+   "id": "sziget-2025:in-parallel",
+   "name": "IN PARALLEL",
+   "key": "in-parallel",
+   "performers": [
+    "in-parallel"
+   ]
+  },
+  {
+   "id": "sziget-2025:benwal",
+   "name": "Benwal",
+   "key": "benwal",
+   "performers": [
+    "benwal"
+   ]
+  },
+  {
+   "id": "sziget-2025:salute",
+   "name": "salute",
+   "key": "salute",
+   "performers": [
+    "salute"
    ]
   },
   {
@@ -553,11 +667,22 @@
    "key": "partiboi69",
    "performers": [
     "partiboi69"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:malugi",
+   "name": "Malugi",
+   "key": "malugi",
+   "performers": [
+    "malugi"
+   ]
+  },
+  {
+   "id": "sziget-2025:dj-gigola",
+   "name": "DJ Gigola",
+   "key": "dj-gigola",
+   "performers": [
+    "dj-gigola"
    ]
   },
   {
@@ -566,37 +691,46 @@
    "key": "pegassi",
    "performers": [
     "pegassi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sziget-2025:sio",
-   "name": "Sio",
-   "key": "sio",
+   "id": "sziget-2025:horsegiirl",
+   "name": "horsegiirL",
+   "key": "horsegiirl",
    "performers": [
-    "sio"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "horsegiirl"
    ]
   },
   {
-   "id": "sziget-2025:salute",
-   "name": "Salute",
-   "key": "salute",
+   "id": "sziget-2025:cera-khin",
+   "name": "Cera Khin",
+   "key": "cera-khin",
    "performers": [
-    "salute"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cera-khin"
+   ]
+  },
+  {
+   "id": "sziget-2025:galactixx",
+   "name": "Galactixx",
+   "key": "galactixx",
+   "performers": [
+    "galactixx"
+   ]
+  },
+  {
+   "id": "sziget-2025:bass-chaserz",
+   "name": "Bass Chaserz",
+   "key": "bass-chaserz",
+   "performers": [
+    "bass-chaserz"
+   ]
+  },
+  {
+   "id": "sziget-2025:villain",
+   "name": "Villain",
+   "key": "villain",
+   "performers": [
+    "villain"
    ]
   },
   {
@@ -605,11 +739,6 @@
    "key": "sound-rush",
    "performers": [
     "sound-rush"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -618,219 +747,214 @@
    "key": "zatox",
    "performers": [
     "zatox"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "sziget-2025:a-ap-rocky",
-   "name": "A$AP Rocky",
-   "key": "a-ap-rocky",
+   "id": "sziget-2025:endymion",
+   "name": "Endymion",
+   "key": "endymion",
    "performers": [
-    "a-ap-rocky"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "endymion"
    ]
   },
   {
-   "id": "sziget-2025:amelie-lens",
-   "name": "Amelie Lens",
-   "key": "amelie-lens",
+   "id": "sziget-2025:the-tribe-sanban-botsie-oliv-r-zentie",
+   "name": "The Tribe : SanBan, Botsie, Oliv:R, Zentie",
+   "key": "the-tribe-sanban-botsie-oliv-r-zentie",
    "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-tribe-sanban-botsie-oliv-r-zentie"
    ]
   },
   {
-   "id": "sziget-2025:caribou",
-   "name": "Caribou",
-   "key": "caribou",
+   "id": "sziget-2025:nomads",
+   "name": "Nomads",
+   "key": "nomads",
    "performers": [
-    "caribou"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nomads"
    ]
   },
   {
-   "id": "sziget-2025:michael-kiwanuka",
-   "name": "Michael Kiwanuka",
-   "key": "michael-kiwanuka",
+   "id": "sziget-2025:palo-canto",
+   "name": "Palo Canto",
+   "key": "palo-canto",
    "performers": [
-    "michael-kiwanuka"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "palo-canto"
    ]
   },
   {
-   "id": "sziget-2025:ahadadream",
-   "name": "Ahadadream",
-   "key": "ahadadream",
+   "id": "sziget-2025:sandbox-benene-ferdinand-kornel-nora-matisse",
+   "name": "Sandbox : Benene, Ferdinand Kornel, Nora Matisse",
+   "key": "sandbox-benene-ferdinand-kornel-nora-matisse",
    "performers": [
-    "ahadadream"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sandbox-benene-ferdinand-kornel-nora-matisse"
    ]
   },
   {
-   "id": "sziget-2025:ash-olsen",
-   "name": "Ash Olsen",
-   "key": "ash-olsen",
+   "id": "sziget-2025:kin-gongolo-kiniata",
+   "name": "Kin'gongolo Kiniata",
+   "key": "kin-gongolo-kiniata",
    "performers": [
-    "ash-olsen"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kin-gongolo-kiniata"
    ]
   },
   {
-   "id": "sziget-2025:beton-hofi",
-   "name": "Beton Hofi",
-   "key": "beton-hofi",
+   "id": "sziget-2025:woomb",
+   "name": "Woomb",
+   "key": "woomb",
    "performers": [
-    "beton-hofi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "woomb"
    ]
   },
   {
-   "id": "sziget-2025:blawan",
-   "name": "Blawan",
-   "key": "blawan",
+   "id": "sziget-2025:ivan-and-the-parazol",
+   "name": "Ivan & the Parazol",
+   "key": "ivan-and-the-parazol",
    "performers": [
-    "blawan"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ivan-and-the-parazol"
    ]
   },
   {
-   "id": "sziget-2025:blossoms",
-   "name": "Blossoms",
-   "key": "blossoms",
+   "id": "sziget-2025:last-train",
+   "name": "Last Train",
+   "key": "last-train",
    "performers": [
-    "blossoms"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "last-train"
    ]
   },
   {
-   "id": "sziget-2025:carlita",
-   "name": "Carlita",
-   "key": "carlita",
+   "id": "sziget-2025:kamrad",
+   "name": "Kamrad",
+   "key": "kamrad",
    "performers": [
-    "carlita"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kamrad"
    ]
   },
   {
-   "id": "sziget-2025:ekkstacy",
-   "name": "Ekkstacy",
-   "key": "ekkstacy",
+   "id": "sziget-2025:cancel",
+   "name": "Cancel.",
+   "key": "cancel",
    "performers": [
-    "ekkstacy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cancel"
    ]
   },
   {
-   "id": "sziget-2025:francis-mercier",
-   "name": "Francis Mercier",
-   "key": "francis-mercier",
+   "id": "sziget-2025:bawo",
+   "name": "Bawo",
+   "key": "bawo",
    "performers": [
-    "francis-mercier"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bawo"
    ]
   },
   {
-   "id": "sziget-2025:honeyluv",
-   "name": "Honeyluv",
-   "key": "honeyluv",
+   "id": "sziget-2025:killowen",
+   "name": "KiLLOWEN",
+   "key": "killowen",
    "performers": [
-    "honeyluv"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "killowen"
    ]
   },
   {
-   "id": "sziget-2025:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
+   "id": "sziget-2025:cristale",
+   "name": "Cristale",
+   "key": "cristale",
    "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cristale"
    ]
   },
   {
-   "id": "sziget-2025:josh-baker",
-   "name": "Josh Baker",
-   "key": "josh-baker",
+   "id": "sziget-2025:vd-presents-vunzige-deuntjes-sound-system-mc-claudio-rockefellababe-wef",
+   "name": "VD presents: Vunzige Deuntjes Sound System + MC Claudio, Rockefellababe, WEF",
+   "key": "vd-presents-vunzige-deuntjes-sound-system-mc-claudio-rockefellababe-wef",
    "performers": [
-    "josh-baker"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "vd-presents-vunzige-deuntjes-sound-system-mc-claudio-rockefellababe-wef"
    ]
   },
   {
-   "id": "sziget-2025:juicy-romance",
-   "name": "Juicy Romance",
-   "key": "juicy-romance",
+   "id": "sziget-2025:berlin-manson",
+   "name": "Berlin Manson",
+   "key": "berlin-manson",
    "performers": [
-    "juicy-romance"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "berlin-manson"
+   ]
+  },
+  {
+   "id": "sziget-2025:wires",
+   "name": "Wires",
+   "key": "wires",
+   "performers": [
+    "wires"
+   ]
+  },
+  {
+   "id": "sziget-2025:flaire",
+   "name": "Flaire",
+   "key": "flaire",
+   "performers": [
+    "flaire"
+   ]
+  },
+  {
+   "id": "sziget-2025:revenge-of-synth",
+   "name": "Revenge of Synth",
+   "key": "revenge-of-synth",
+   "performers": [
+    "revenge-of-synth"
+   ]
+  },
+  {
+   "id": "sziget-2025:the-rays-david-bowie-tribute",
+   "name": "The Rays - David Bowie Tribute",
+   "key": "the-rays-david-bowie-tribute",
+   "performers": [
+    "the-rays-david-bowie-tribute"
+   ]
+  },
+  {
+   "id": "sziget-2025:bailando-latin-night",
+   "name": "Bailando Latin Night",
+   "key": "bailando-latin-night",
+   "performers": [
+    "bailando-latin-night"
+   ]
+  },
+  {
+   "id": "sziget-2025:bufo-alvarius",
+   "name": "Bufo Alvarius",
+   "key": "bufo-alvarius",
+   "performers": [
+    "bufo-alvarius"
+   ]
+  },
+  {
+   "id": "sziget-2025:jackie-mere",
+   "name": "Jackie Mere",
+   "key": "jackie-mere",
+   "performers": [
+    "jackie-mere"
+   ]
+  },
+  {
+   "id": "sziget-2025:anna-castiglia",
+   "name": "Anna Castiglia",
+   "key": "anna-castiglia",
+   "performers": [
+    "anna-castiglia"
+   ]
+  },
+  {
+   "id": "sziget-2025:kyoto",
+   "name": "Kyoto",
+   "key": "kyoto",
+   "performers": [
+    "kyoto"
+   ]
+  },
+  {
+   "id": "sziget-2025:fab-mayday",
+   "name": "Fab Mayday",
+   "key": "fab-mayday",
+   "performers": [
+    "fab-mayday"
    ]
   },
   {
@@ -839,63 +963,6 @@
    "key": "the-joy",
    "performers": [
     "the-joy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:krubi",
-   "name": "Krúbi",
-   "key": "krubi",
-   "performers": [
-    "krubi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:len-faki",
-   "name": "Len Faki",
-   "key": "len-faki",
-   "performers": [
-    "len-faki"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:mele-brown",
-   "name": "Mele Brown",
-   "key": "mele-brown",
-   "performers": [
-    "mele-brown"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:mita-gami",
-   "name": "Mita Gami",
-   "key": "mita-gami",
-   "performers": [
-    "mita-gami"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -904,24 +971,30 @@
    "key": "pogany-indulo",
    "performers": [
     "pogany-indulo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sziget-2025:rene-wise",
-   "name": "Rene Wise",
-   "key": "rene-wise",
+   "id": "sziget-2025:the-kooks",
+   "name": "The Kooks",
+   "key": "the-kooks",
    "performers": [
-    "rene-wise"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-kooks"
+   ]
+  },
+  {
+   "id": "sziget-2025:kid-cudi",
+   "name": "Kid Cudi",
+   "key": "kid-cudi",
+   "performers": [
+    "kid-cudi"
+   ]
+  },
+  {
+   "id": "sziget-2025:ash-olsen",
+   "name": "Ash Olsen",
+   "key": "ash-olsen",
+   "performers": [
+    "ash-olsen"
    ]
   },
   {
@@ -930,11 +1003,167 @@
    "key": "scarlet-pleasure",
    "performers": [
     "scarlet-pleasure"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:blossoms",
+   "name": "Blossoms",
+   "key": "blossoms",
+   "performers": [
+    "blossoms"
+   ]
+  },
+  {
+   "id": "sziget-2025:krubi",
+   "name": "Krúbi",
+   "key": "krubi",
+   "performers": [
+    "krubi"
+   ]
+  },
+  {
+   "id": "sziget-2025:caribou",
+   "name": "Caribou",
+   "key": "caribou",
+   "performers": [
+    "caribou"
+   ]
+  },
+  {
+   "id": "sziget-2025:ahadadream",
+   "name": "Ahadadream",
+   "key": "ahadadream",
+   "performers": [
+    "ahadadream"
+   ]
+  },
+  {
+   "id": "sziget-2025:abstract-division",
+   "name": "Abstract Division",
+   "key": "abstract-division",
+   "performers": [
+    "abstract-division"
+   ]
+  },
+  {
+   "id": "sziget-2025:rene-wise",
+   "name": "Rene Wise",
+   "key": "rene-wise",
+   "performers": [
+    "rene-wise"
+   ]
+  },
+  {
+   "id": "sziget-2025:len-faki",
+   "name": "Len Faki",
+   "key": "len-faki",
+   "performers": [
+    "len-faki"
+   ]
+  },
+  {
+   "id": "sziget-2025:blawan",
+   "name": "Blawan",
+   "key": "blawan",
+   "performers": [
+    "blawan"
+   ]
+  },
+  {
+   "id": "sziget-2025:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ]
+  },
+  {
+   "id": "sziget-2025:collective-machine",
+   "name": "Collective Machine",
+   "key": "collective-machine",
+   "performers": [
+    "collective-machine"
+   ]
+  },
+  {
+   "id": "sziget-2025:james-cole",
+   "name": "James Cole",
+   "key": "james-cole",
+   "performers": [
+    "james-cole"
+   ]
+  },
+  {
+   "id": "sziget-2025:andrea-lane",
+   "name": "Andrea Lane",
+   "key": "andrea-lane",
+   "performers": [
+    "andrea-lane"
+   ]
+  },
+  {
+   "id": "sziget-2025:melle-brown",
+   "name": "Melle Brown",
+   "key": "melle-brown",
+   "performers": [
+    "melle-brown"
+   ]
+  },
+  {
+   "id": "sziget-2025:mita-gami",
+   "name": "Mita Gami",
+   "key": "mita-gami",
+   "performers": [
+    "mita-gami"
+   ]
+  },
+  {
+   "id": "sziget-2025:honeyluv",
+   "name": "HoneyLuv",
+   "key": "honeyluv",
+   "performers": [
+    "honeyluv"
+   ]
+  },
+  {
+   "id": "sziget-2025:carlita",
+   "name": "Carlita",
+   "key": "carlita",
+   "performers": [
+    "carlita"
+   ]
+  },
+  {
+   "id": "sziget-2025:josh-baker",
+   "name": "Josh Baker",
+   "key": "josh-baker",
+   "performers": [
+    "josh-baker"
+   ]
+  },
+  {
+   "id": "sziget-2025:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "sziget-2025:francis-mercier",
+   "name": "Francis Mercier",
+   "key": "francis-mercier",
+   "performers": [
+    "francis-mercier"
+   ]
+  },
+  {
+   "id": "sziget-2025:syndanz-jaky-chan-b2b-mkls",
+   "name": "Syndanz (Jáky Chan b2b mkls)",
+   "key": "syndanz-jaky-chan-b2b-mkls",
+   "performers": [
+    "syndanz-jaky-chan",
+    "mkls"
    ]
   },
   {
@@ -943,50 +1172,230 @@
    "key": "dj-seinfeld",
    "performers": [
     "dj-seinfeld"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "sziget-2025:anyma",
-   "name": "Anyma",
-   "key": "anyma",
+   "id": "sziget-2025:juicy-romance",
+   "name": "Juicy Romance",
+   "key": "juicy-romance",
    "performers": [
-    "anyma"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "juicy-romance"
    ]
   },
   {
-   "id": "sziget-2025:adriatique",
-   "name": "Adriatique",
-   "key": "adriatique",
+   "id": "sziget-2025:superstrings",
+   "name": "Superstrings",
+   "key": "superstrings",
    "performers": [
-    "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "superstrings"
    ]
   },
   {
-   "id": "sziget-2025:fka-twigs",
-   "name": "FKA Twigs",
-   "key": "fka-twigs",
+   "id": "sziget-2025:hulable-paller2000-schatzi-filinus-spiritos-mexalen-richard-godollei",
+   "name": "Hulable : paller2000, Schatzi, Filinus, Spiritos, Mexalen, Richard Godollei",
+   "key": "hulable-paller2000-schatzi-filinus-spiritos-mexalen-richard-godollei",
    "performers": [
-    "fka-twigs"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "hulable-paller2000-schatzi-filinus-spiritos-mexalen-richard-godollei"
+   ]
+  },
+  {
+   "id": "sziget-2025:budapest-calling-nortio-fury-george-jr",
+   "name": "Budapest Calling : Nortio, Fury, George Jr.",
+   "key": "budapest-calling-nortio-fury-george-jr",
+   "performers": [
+    "budapest-calling-nortio-fury-george-jr"
+   ]
+  },
+  {
+   "id": "sziget-2025:kbt-live",
+   "name": "KBT Live",
+   "key": "kbt-live",
+   "performers": [
+    "kbt-live"
+   ]
+  },
+  {
+   "id": "sziget-2025:radix",
+   "name": "Radix",
+   "key": "radix",
+   "performers": [
+    "radix"
+   ]
+  },
+  {
+   "id": "sziget-2025:ekkstacy",
+   "name": "EKKSTACY",
+   "key": "ekkstacy",
+   "performers": [
+    "ekkstacy"
+   ]
+  },
+  {
+   "id": "sziget-2025:parno-graszt",
+   "name": "Parno Graszt",
+   "key": "parno-graszt",
+   "performers": [
+    "parno-graszt"
+   ]
+  },
+  {
+   "id": "sziget-2025:beton-hofi",
+   "name": "Beton.Hofi",
+   "key": "beton-hofi",
+   "performers": [
+    "beton-hofi"
+   ]
+  },
+  {
+   "id": "sziget-2025:malalata",
+   "name": "Malalata",
+   "key": "malalata",
+   "performers": [
+    "malalata"
+   ]
+  },
+  {
+   "id": "sziget-2025:sisi",
+   "name": "Sisi",
+   "key": "sisi",
+   "performers": [
+    "sisi"
+   ]
+  },
+  {
+   "id": "sziget-2025:beba",
+   "name": "Beba",
+   "key": "beba",
+   "performers": [
+    "beba"
+   ]
+  },
+  {
+   "id": "sziget-2025:theodora",
+   "name": "Theodora",
+   "key": "theodora",
+   "performers": [
+    "theodora"
+   ]
+  },
+  {
+   "id": "sziget-2025:mula-b",
+   "name": "Mula B",
+   "key": "mula-b",
+   "performers": [
+    "mula-b"
+   ]
+  },
+  {
+   "id": "sziget-2025:nct-and-friends-yue-nct-t-and-sugah-ekko-and-sidetrack-gladde-paling",
+   "name": "NCT & Friends: Yue, NCT, T & Sugah, Ekko & Sidetrack, Gladde Paling",
+   "key": "nct-and-friends-yue-nct-t-and-sugah-ekko-and-sidetrack-gladde-paling",
+   "performers": [
+    "nct-and-friends-yue-nct-t-and-sugah-ekko-and-sidetrack-gladde-paling"
+   ]
+  },
+  {
+   "id": "sziget-2025:huvos",
+   "name": "Huvos",
+   "key": "huvos",
+   "performers": [
+    "huvos"
+   ]
+  },
+  {
+   "id": "sziget-2025:lazarvs",
+   "name": "LAZARVS",
+   "key": "lazarvs",
+   "performers": [
+    "lazarvs"
+   ]
+  },
+  {
+   "id": "sziget-2025:mihail",
+   "name": "Mihail",
+   "key": "mihail",
+   "performers": [
+    "mihail"
+   ]
+  },
+  {
+   "id": "sziget-2025:tribute-live-aids",
+   "name": "Tribute Live Aids",
+   "key": "tribute-live-aids",
+   "performers": [
+    "tribute-live-aids"
+   ]
+  },
+  {
+   "id": "sziget-2025:the-blackbirds",
+   "name": "The Blackbirds",
+   "key": "the-blackbirds",
+   "performers": [
+    "the-blackbirds"
+   ]
+  },
+  {
+   "id": "sziget-2025:los-santos-party",
+   "name": "Los Santos Party",
+   "key": "los-santos-party",
+   "performers": [
+    "los-santos-party"
+   ]
+  },
+  {
+   "id": "sziget-2025:gobbi",
+   "name": "Gobbi",
+   "key": "gobbi",
+   "performers": [
+    "gobbi"
+   ]
+  },
+  {
+   "id": "sziget-2025:siska",
+   "name": "Siska",
+   "key": "siska",
+   "performers": [
+    "siska"
+   ]
+  },
+  {
+   "id": "sziget-2025:savana-funk",
+   "name": "Savana Funk",
+   "key": "savana-funk",
+   "performers": [
+    "savana-funk"
+   ]
+  },
+  {
+   "id": "sziget-2025:ama",
+   "name": "AMA",
+   "key": "ama",
+   "performers": [
+    "ama"
+   ]
+  },
+  {
+   "id": "sziget-2025:stefano-di-matteo",
+   "name": "Stefano di Matteo",
+   "key": "stefano-di-matteo",
+   "performers": [
+    "stefano-di-matteo"
+   ]
+  },
+  {
+   "id": "sziget-2025:lurayana",
+   "name": "Lurayana",
+   "key": "lurayana",
+   "performers": [
+    "lurayana"
+   ]
+  },
+  {
+   "id": "sziget-2025:eva-feat-napfonat",
+   "name": "Дeva feat. Napfonat",
+   "key": "eva-feat-napfonat",
+   "performers": [
+    "eva-feat-napfonat"
    ]
   },
   {
@@ -995,102 +1404,22 @@
    "key": "sevdaliza",
    "performers": [
     "sevdaliza"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "sziget-2025:ame-live",
-   "name": "Âme live",
-   "key": "ame-live",
+   "id": "sziget-2025:fka-twigs",
+   "name": "FKA Twigs",
+   "key": "fka-twigs",
    "performers": [
-    "ame-live"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "fka-twigs"
    ]
   },
   {
-   "id": "sziget-2025:agents-of-time",
-   "name": "Agents of Time",
-   "key": "agents-of-time",
+   "id": "sziget-2025:anyma",
+   "name": "Anyma",
+   "key": "anyma",
    "performers": [
-    "agents-of-time"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:analog-balaton",
-   "name": "Analog Balaton",
-   "key": "analog-balaton",
-   "performers": [
-    "analog-balaton"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:bedouin",
-   "name": "Bedouin",
-   "key": "bedouin",
-   "performers": [
-    "bedouin"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:dixon",
-   "name": "Dixon",
-   "key": "dixon",
-   "performers": [
-    "dixon"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:elderbrook",
-   "name": "Elderbrook",
-   "key": "elderbrook",
-   "performers": [
-    "elderbrook"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:elefant",
-   "name": "Elefánt",
-   "key": "elefant",
-   "performers": [
-    "elefant"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "anyma"
    ]
   },
   {
@@ -1099,37 +1428,62 @@
    "key": "helado-negro",
    "performers": [
     "helado-negro"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "sziget-2025:hermanos-gutierrez",
-   "name": "Hermanos Gutiérrez",
-   "key": "hermanos-gutierrez",
+   "id": "sziget-2025:chartreuse",
+   "name": "Chartreuse",
+   "key": "chartreuse",
    "performers": [
-    "hermanos-gutierrez"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "chartreuse"
    ]
   },
   {
-   "id": "sziget-2025:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
+   "id": "sziget-2025:hermano-gutierrez",
+   "name": "Hermano Gutierrez",
+   "key": "hermano-gutierrez",
    "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "hermano-gutierrez"
+   ]
+  },
+  {
+   "id": "sziget-2025:ry-x",
+   "name": "RY X",
+   "key": "ry-x",
+   "performers": [
+    "ry-x"
+   ]
+  },
+  {
+   "id": "sziget-2025:elderbrook",
+   "name": "Elderbrook",
+   "key": "elderbrook",
+   "performers": [
+    "elderbrook"
+   ]
+  },
+  {
+   "id": "sziget-2025:mindchatter",
+   "name": "Mindchatter",
+   "key": "mindchatter",
+   "performers": [
+    "mindchatter"
+   ]
+  },
+  {
+   "id": "sziget-2025:lanna",
+   "name": "Lanna",
+   "key": "lanna",
+   "performers": [
+    "lanna"
+   ]
+  },
+  {
+   "id": "sziget-2025:metha",
+   "name": "Metha",
+   "key": "metha",
+   "performers": [
+    "metha"
    ]
   },
   {
@@ -1138,24 +1492,14 @@
    "key": "korolova",
    "performers": [
     "korolova"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "sziget-2025:mathame",
-   "name": "Mathame",
-   "key": "mathame",
+   "id": "sziget-2025:agents-of-time",
+   "name": "Agents Of Time",
+   "key": "agents-of-time",
    "performers": [
-    "mathame"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "agents-of-time"
    ]
   },
   {
@@ -1164,37 +1508,62 @@
    "key": "miss-monique",
    "performers": [
     "miss-monique"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "sziget-2025:raven",
-   "name": "RAVEN",
-   "key": "raven",
+   "id": "sziget-2025:mathame",
+   "name": "Mathame",
+   "key": "mathame",
    "performers": [
-    "raven"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "mathame"
    ]
   },
   {
-   "id": "sziget-2025:ry-x",
-   "name": "Ry X",
-   "key": "ry-x",
+   "id": "sziget-2025:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
    "performers": [
-    "ry-x"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "adriatique"
+   ]
+  },
+  {
+   "id": "sziget-2025:souveq-and-lerm",
+   "name": "SouveQ & LERM",
+   "key": "souveq-and-lerm",
+   "performers": [
+    "souveq-and-lerm"
+   ]
+  },
+  {
+   "id": "sziget-2025:raasa",
+   "name": "Raasa",
+   "key": "raasa",
+   "performers": [
+    "raasa"
+   ]
+  },
+  {
+   "id": "sziget-2025:sobek",
+   "name": "Sobek",
+   "key": "sobek",
+   "performers": [
+    "sobek"
+   ]
+  },
+  {
+   "id": "sziget-2025:secret-factory",
+   "name": "Secret Factory",
+   "key": "secret-factory",
+   "performers": [
+    "secret-factory"
+   ]
+  },
+  {
+   "id": "sziget-2025:vomee",
+   "name": "Vomee",
+   "key": "vomee",
+   "performers": [
+    "vomee"
    ]
   },
   {
@@ -1203,11 +1572,79 @@
    "key": "shimza",
    "performers": [
     "shimza"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:bedouin",
+   "name": "Bedouin",
+   "key": "bedouin",
+   "performers": [
+    "bedouin"
+   ]
+  },
+  {
+   "id": "sziget-2025:ame-dj-set-b2b-trikk",
+   "name": "Âme DJ Set b2b Trikk",
+   "key": "ame-dj-set-b2b-trikk",
+   "performers": [
+    "ame-dj-set",
+    "trikk"
+   ]
+  },
+  {
+   "id": "sziget-2025:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ]
+  },
+  {
+   "id": "sziget-2025:ame-live",
+   "name": "Âme Live",
+   "key": "ame-live",
+   "performers": [
+    "ame-live"
+   ]
+  },
+  {
+   "id": "sziget-2025:nofear-axydent-and-akac-and-technokool",
+   "name": "NoFear (Axydent & Akác & Technokool)",
+   "key": "nofear-axydent-and-akac-and-technokool",
+   "performers": [
+    "nofear-axydent-and-akac-and-technokool"
+   ]
+  },
+  {
+   "id": "sziget-2025:raven",
+   "name": "Raven",
+   "key": "raven",
+   "performers": [
+    "raven"
+   ]
+  },
+  {
+   "id": "sziget-2025:kitti-kay",
+   "name": "Kitti Kay",
+   "key": "kitti-kay",
+   "performers": [
+    "kitti-kay"
+   ]
+  },
+  {
+   "id": "sziget-2025:jauri",
+   "name": "Jauri",
+   "key": "jauri",
+   "performers": [
+    "jauri"
+   ]
+  },
+  {
+   "id": "sziget-2025:rumbaristas",
+   "name": "Rumbaristas",
+   "key": "rumbaristas",
+   "performers": [
+    "rumbaristas"
    ]
   },
   {
@@ -1216,141 +1653,158 @@
    "key": "the-wellermen",
    "performers": [
     "the-wellermen"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "sziget-2025:post-malone",
-   "name": "Post Malone",
-   "key": "post-malone",
+   "id": "sziget-2025:bohemian-betyars",
+   "name": "Bohemian Betyars",
+   "key": "bohemian-betyars",
    "performers": [
-    "post-malone"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "bohemian-betyars"
    ]
   },
   {
-   "id": "sziget-2025:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
+   "id": "sziget-2025:kazi-lambyst",
+   "name": "Kazi Lambyst",
+   "key": "kazi-lambyst",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "kazi-lambyst"
    ]
   },
   {
-   "id": "sziget-2025:riles",
-   "name": "Riles",
-   "key": "riles",
+   "id": "sziget-2025:analog-balaton",
+   "name": "Analog Balaton",
+   "key": "analog-balaton",
    "performers": [
-    "riles"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "analog-balaton"
    ]
   },
   {
-   "id": "sziget-2025:chris-liebing",
-   "name": "Chris Liebing",
-   "key": "chris-liebing",
+   "id": "sziget-2025:bearcubs",
+   "name": "Bearcubs",
+   "key": "bearcubs",
    "performers": [
-    "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "bearcubs"
    ]
   },
   {
-   "id": "sziget-2025:ecca-vandal",
-   "name": "Ecca Vandal",
-   "key": "ecca-vandal",
+   "id": "sziget-2025:sorvina",
+   "name": "Sorvina",
+   "key": "sorvina",
    "performers": [
-    "ecca-vandal"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "sorvina"
    ]
   },
   {
-   "id": "sziget-2025:ela-minus",
-   "name": "Ela Minus",
-   "key": "ela-minus",
+   "id": "sziget-2025:djam-and-timo",
+   "name": "Djam & Timo",
+   "key": "djam-and-timo",
    "performers": [
-    "ela-minus"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "djam-and-timo"
    ]
   },
   {
-   "id": "sziget-2025:elli-acula",
-   "name": "Elli Acula",
-   "key": "elli-acula",
+   "id": "sziget-2025:feux",
+   "name": "Feux",
+   "key": "feux",
    "performers": [
-    "elli-acula"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "feux"
    ]
   },
   {
-   "id": "sziget-2025:estella-boersma",
-   "name": "Estella Boersma",
-   "key": "estella-boersma",
+   "id": "sziget-2025:dr-meaker-live",
+   "name": "Dr. Meaker (live)",
+   "key": "dr-meaker-live",
    "performers": [
-    "estella-boersma"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "dr-meaker-live"
    ]
   },
   {
-   "id": "sziget-2025:fat-dog",
-   "name": "Fat Dog",
-   "key": "fat-dog",
+   "id": "sziget-2025:bladerunnaz-night-unglued-mc-pvc-chris-su-incident-markov-ninive",
+   "name": "Bladerunnaz Night: Unglued + MC PVC + Chris.SU + Incident + Markov + Ninive",
+   "key": "bladerunnaz-night-unglued-mc-pvc-chris-su-incident-markov-ninive",
    "performers": [
-    "fat-dog"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "bladerunnaz-night-unglued-mc-pvc-chris-su-incident-markov-ninive"
    ]
   },
   {
-   "id": "sziget-2025:fjaak",
-   "name": "FJAAK",
-   "key": "fjaak",
+   "id": "sziget-2025:kisbetus-unnepnapok",
+   "name": "Kisbetus Unnepnapok",
+   "key": "kisbetus-unnepnapok",
    "performers": [
-    "fjaak"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "kisbetus-unnepnapok"
+   ]
+  },
+  {
+   "id": "sziget-2025:saya-noe",
+   "name": "Saya Noé",
+   "key": "saya-noe",
+   "performers": [
+    "saya-noe"
+   ]
+  },
+  {
+   "id": "sziget-2025:aiko",
+   "name": "Aiko",
+   "key": "aiko",
+   "performers": [
+    "aiko"
+   ]
+  },
+  {
+   "id": "sziget-2025:ll-junior",
+   "name": "LL Junior",
+   "key": "ll-junior",
+   "performers": [
+    "ll-junior"
+   ]
+  },
+  {
+   "id": "sziget-2025:necc-party",
+   "name": "NECC PARTY",
+   "key": "necc-party",
+   "performers": [
+    "necc-party"
+   ]
+  },
+  {
+   "id": "sziget-2025:jules-war",
+   "name": "Jules War",
+   "key": "jules-war",
+   "performers": [
+    "jules-war"
+   ]
+  },
+  {
+   "id": "sziget-2025:mazulco-and-iipink",
+   "name": "Mazulco & IIPink",
+   "key": "mazulco-and-iipink",
+   "performers": [
+    "mazulco-and-iipink"
+   ]
+  },
+  {
+   "id": "sziget-2025:crae-wolf",
+   "name": "Crae Wolf",
+   "key": "crae-wolf",
+   "performers": [
+    "crae-wolf"
+   ]
+  },
+  {
+   "id": "sziget-2025:whitemary",
+   "name": "Whitemary",
+   "key": "whitemary",
+   "performers": [
+    "whitemary"
+   ]
+  },
+  {
+   "id": "sziget-2025:chroma-sound-system",
+   "name": "Chroma Sound System",
+   "key": "chroma-sound-system",
+   "performers": [
+    "chroma-sound-system"
    ]
   },
   {
@@ -1359,24 +1813,6 @@
    "key": "frenna-and-the-gang",
    "performers": [
     "frenna-and-the-gang"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:hanabie",
-   "name": "Hanabie",
-   "key": "hanabie",
-   "performers": [
-    "hanabie"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
@@ -1385,11 +1821,46 @@
    "key": "isabel-larosa",
    "performers": [
     "isabel-larosa"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:riles",
+   "name": "Rilès",
+   "key": "riles",
+   "performers": [
+    "riles"
+   ]
+  },
+  {
+   "id": "sziget-2025:post-malone",
+   "name": "Post Malone",
+   "key": "post-malone",
+   "performers": [
+    "post-malone"
+   ]
+  },
+  {
+   "id": "sziget-2025:ecca-vandal",
+   "name": "Ecca Vandal",
+   "key": "ecca-vandal",
+   "performers": [
+    "ecca-vandal"
+   ]
+  },
+  {
+   "id": "sziget-2025:zaho-de-sagazan",
+   "name": "Zaho De Sagazan",
+   "key": "zaho-de-sagazan",
+   "performers": [
+    "zaho-de-sagazan"
+   ]
+  },
+  {
+   "id": "sziget-2025:fat-dog",
+   "name": "Fat Dog",
+   "key": "fat-dog",
+   "performers": [
+    "fat-dog"
    ]
   },
   {
@@ -1398,11 +1869,22 @@
    "key": "krept-and-konan",
    "performers": [
     "krept-and-konan"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:rival-consoles",
+   "name": "Rival Consoles",
+   "key": "rival-consoles",
+   "performers": [
+    "rival-consoles"
+   ]
+  },
+  {
+   "id": "sziget-2025:ela-minus",
+   "name": "Ela Minus",
+   "key": "ela-minus",
+   "performers": [
+    "ela-minus"
    ]
   },
   {
@@ -1411,24 +1893,6 @@
    "key": "laura-van-dam",
    "performers": [
     "laura-van-dam"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:maddix",
-   "name": "Maddix",
-   "key": "maddix",
-   "performers": [
-    "maddix"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
@@ -1437,50 +1901,14 @@
    "key": "nicole-moudaber",
    "performers": [
     "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
-   "id": "sziget-2025:sama-abdulhadi",
-   "name": "SAMA’ Abdulhadi",
-   "key": "sama-abdulhadi",
+   "id": "sziget-2025:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
    "performers": [
-    "sama-abdulhadi"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:sofia-isella",
-   "name": "Sofia Isella",
-   "key": "sofia-isella",
-   "performers": [
-    "sofia-isella"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:strandz",
-   "name": "STRANDZ",
-   "key": "strandz",
-   "performers": [
-    "strandz"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "armin-van-buuren"
    ]
   },
   {
@@ -1489,50 +1917,350 @@
    "key": "vini-vici",
    "performers": [
     "vini-vici"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
    ]
   },
   {
-   "id": "sziget-2025:zaho-de-sagazan",
-   "name": "Zaho de Sagazan",
-   "key": "zaho-de-sagazan",
+   "id": "sziget-2025:maddix",
+   "name": "Maddix",
+   "key": "maddix",
    "performers": [
-    "zaho-de-sagazan"
-   ],
-   "appearances": [
-    {
-     "day": 5
-    }
+    "maddix"
    ]
   },
   {
-   "id": "sziget-2025:chappell-roan",
-   "name": "Chappell Roan",
-   "key": "chappell-roan",
+   "id": "sziget-2025:shabaam",
+   "name": "Shabaam",
+   "key": "shabaam",
    "performers": [
-    "chappell-roan"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "shabaam"
    ]
   },
   {
-   "id": "sziget-2025:the-last-dinner-party",
-   "name": "The Last Dinner Party",
-   "key": "the-last-dinner-party",
+   "id": "sziget-2025:dave-wincent",
+   "name": "Dave Wincent",
+   "key": "dave-wincent",
    "performers": [
-    "the-last-dinner-party"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "dave-wincent"
+   ]
+  },
+  {
+   "id": "sziget-2025:sanfranciscobeat",
+   "name": "SanFranciscoBeat",
+   "key": "sanfranciscobeat",
+   "performers": [
+    "sanfranciscobeat"
+   ]
+  },
+  {
+   "id": "sziget-2025:hot-x",
+   "name": "HOT X",
+   "key": "hot-x",
+   "performers": [
+    "hot-x"
+   ]
+  },
+  {
+   "id": "sziget-2025:elli-acula",
+   "name": "Elli Acula",
+   "key": "elli-acula",
+   "performers": [
+    "elli-acula"
+   ]
+  },
+  {
+   "id": "sziget-2025:estella-boersma",
+   "name": "Estella Boersma",
+   "key": "estella-boersma",
+   "performers": [
+    "estella-boersma"
+   ]
+  },
+  {
+   "id": "sziget-2025:fjaak",
+   "name": "FJAAK",
+   "key": "fjaak",
+   "performers": [
+    "fjaak"
+   ]
+  },
+  {
+   "id": "sziget-2025:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
+   "performers": [
+    "chris-liebing"
+   ]
+  },
+  {
+   "id": "sziget-2025:galactic-jackson",
+   "name": "Galactic Jackson",
+   "key": "galactic-jackson",
+   "performers": [
+    "galactic-jackson"
+   ]
+  },
+  {
+   "id": "sziget-2025:bernathy",
+   "name": "Bernathy",
+   "key": "bernathy",
+   "performers": [
+    "bernathy"
+   ]
+  },
+  {
+   "id": "sziget-2025:dj-boring",
+   "name": "DJ BORING",
+   "key": "dj-boring",
+   "performers": [
+    "dj-boring"
+   ]
+  },
+  {
+   "id": "sziget-2025:1-800-girls",
+   "name": "1-800 GIRLS",
+   "key": "1-800-girls",
+   "performers": [
+    "1-800-girls"
+   ]
+  },
+  {
+   "id": "sziget-2025:hundred-sins-dj-set",
+   "name": "Hundred Sins (DJ set)",
+   "key": "hundred-sins-dj-set",
+   "performers": [
+    "hundred-sins-dj-set"
+   ]
+  },
+  {
+   "id": "sziget-2025:azami",
+   "name": "Azami",
+   "key": "azami",
+   "performers": [
+    "azami"
+   ]
+  },
+  {
+   "id": "sziget-2025:zituli-space-project",
+   "name": "Zituli Space Project",
+   "key": "zituli-space-project",
+   "performers": [
+    "zituli-space-project"
+   ]
+  },
+  {
+   "id": "sziget-2025:dj-karol-diac",
+   "name": "Dj Karol Diac",
+   "key": "dj-karol-diac",
+   "performers": [
+    "dj-karol-diac"
+   ]
+  },
+  {
+   "id": "sziget-2025:be-massive-abertura-dubecticut-robert-makai-somazed-lenny-lenoks",
+   "name": "Be Massive : Abertura, Dubecticut, Robert Makai, Somazed, Lenny Lenoks",
+   "key": "be-massive-abertura-dubecticut-robert-makai-somazed-lenny-lenoks",
+   "performers": [
+    "be-massive-abertura-dubecticut-robert-makai-somazed-lenny-lenoks"
+   ]
+  },
+  {
+   "id": "sziget-2025:eclipse-bali-panther-doma-zlatnik",
+   "name": "Eclipse Bali : Panther, Doma, Zlatnik",
+   "key": "eclipse-bali-panther-doma-zlatnik",
+   "performers": [
+    "eclipse-bali-panther-doma-zlatnik"
+   ]
+  },
+  {
+   "id": "sziget-2025:populous",
+   "name": "Populous",
+   "key": "populous",
+   "performers": [
+    "populous"
+   ]
+  },
+  {
+   "id": "sziget-2025:maz-universe",
+   "name": "MAZ Universe",
+   "key": "maz-universe",
+   "performers": [
+    "maz-universe"
+   ]
+  },
+  {
+   "id": "sziget-2025:call-me-karizma",
+   "name": "Call Me Karizma",
+   "key": "call-me-karizma",
+   "performers": [
+    "call-me-karizma"
+   ]
+  },
+  {
+   "id": "sziget-2025:hanabie",
+   "name": "Hanabie.",
+   "key": "hanabie",
+   "performers": [
+    "hanabie"
+   ]
+  },
+  {
+   "id": "sziget-2025:sofia-isella",
+   "name": "Sofia Isella",
+   "key": "sofia-isella",
+   "performers": [
+    "sofia-isella"
+   ]
+  },
+  {
+   "id": "sziget-2025:hundreds-sin-live",
+   "name": "Hundreds Sin Live",
+   "key": "hundreds-sin-live",
+   "performers": [
+    "hundreds-sin-live"
+   ]
+  },
+  {
+   "id": "sziget-2025:joube",
+   "name": "JOUBe",
+   "key": "joube",
+   "performers": [
+    "joube"
+   ]
+  },
+  {
+   "id": "sziget-2025:lil-frakk",
+   "name": "Lil Frakk",
+   "key": "lil-frakk",
+   "performers": [
+    "lil-frakk"
+   ]
+  },
+  {
+   "id": "sziget-2025:ev",
+   "name": "EV",
+   "key": "ev",
+   "performers": [
+    "ev"
+   ]
+  },
+  {
+   "id": "sziget-2025:18k",
+   "name": "18K",
+   "key": "18k",
+   "performers": [
+    "18k"
+   ]
+  },
+  {
+   "id": "sziget-2025:strandz",
+   "name": "Strandz",
+   "key": "strandz",
+   "performers": [
+    "strandz"
+   ]
+  },
+  {
+   "id": "sziget-2025:halfpipe-records-night-albre-emionskis-lespol",
+   "name": "Halfpipe Records Night: Albre + Emionskis + Lespol",
+   "key": "halfpipe-records-night-albre-emionskis-lespol",
+   "performers": [
+    "halfpipe-records-night-albre-emionskis-lespol"
+   ]
+  },
+  {
+   "id": "sziget-2025:kolibri",
+   "name": "Kolibri",
+   "key": "kolibri",
+   "performers": [
+    "kolibri"
+   ]
+  },
+  {
+   "id": "sziget-2025:sonya",
+   "name": "SONYA",
+   "key": "sonya",
+   "performers": [
+    "sonya"
+   ]
+  },
+  {
+   "id": "sziget-2025:moriones",
+   "name": "Moriones",
+   "key": "moriones",
+   "performers": [
+    "moriones"
+   ]
+  },
+  {
+   "id": "sziget-2025:vini",
+   "name": "VINI",
+   "key": "vini",
+   "performers": [
+    "vini"
+   ]
+  },
+  {
+   "id": "sziget-2025:bruno-x-spacc",
+   "name": "Bruno x Spacc",
+   "key": "bruno-x-spacc",
+   "performers": [
+    "bruno-x-spacc"
+   ]
+  },
+  {
+   "id": "sziget-2025:eberkoma",
+   "name": "Eberkoma",
+   "key": "eberkoma",
+   "performers": [
+    "eberkoma"
+   ]
+  },
+  {
+   "id": "sziget-2025:made-in-b",
+   "name": "Made in B",
+   "key": "made-in-b",
+   "performers": [
+    "made-in-b"
+   ]
+  },
+  {
+   "id": "sziget-2025:aurevoir-sofia",
+   "name": "Aurevoir Sofia",
+   "key": "aurevoir-sofia",
+   "performers": [
+    "aurevoir-sofia"
+   ]
+  },
+  {
+   "id": "sziget-2025:comrad",
+   "name": "Comrad",
+   "key": "comrad",
+   "performers": [
+    "comrad"
+   ]
+  },
+  {
+   "id": "sziget-2025:maklikor",
+   "name": "Maklikor",
+   "key": "maklikor",
+   "performers": [
+    "maklikor"
+   ]
+  },
+  {
+   "id": "sziget-2025:chroma-soundsystem",
+   "name": "Chroma Soundsystem",
+   "key": "chroma-soundsystem",
+   "performers": [
+    "chroma-soundsystem"
+   ]
+  },
+  {
+   "id": "sziget-2025:luvcat",
+   "name": "Luvcat",
+   "key": "luvcat",
+   "performers": [
+    "luvcat"
    ]
   },
   {
@@ -1541,24 +2269,30 @@
    "key": "portugal-the-man",
    "performers": [
     "portugal-the-man"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "sziget-2025:1991",
-   "name": "1991",
-   "key": "1991",
+   "id": "sziget-2025:the-last-dinner-party",
+   "name": "The Last Dinner Party",
+   "key": "the-last-dinner-party",
    "performers": [
-    "1991"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "the-last-dinner-party"
+   ]
+  },
+  {
+   "id": "sziget-2025:chappell-roan",
+   "name": "Chappell Roan",
+   "key": "chappell-roan",
+   "performers": [
+    "chappell-roan"
+   ]
+  },
+  {
+   "id": "sziget-2025:jude-york",
+   "name": "Jude York",
+   "key": "jude-york",
+   "performers": [
+    "jude-york"
    ]
   },
   {
@@ -1567,24 +2301,22 @@
    "key": "bartees-strange",
    "performers": [
     "bartees-strange"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "sziget-2025:the-blessed-madonna",
-   "name": "The Blessed Madonna",
-   "key": "the-blessed-madonna",
+   "id": "sziget-2025:refused",
+   "name": "Refused",
+   "key": "refused",
    "performers": [
-    "the-blessed-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "refused"
+   ]
+  },
+  {
+   "id": "sziget-2025:joey-valence-and-brae",
+   "name": "Joey Valence and Brae",
+   "key": "joey-valence-and-brae",
+   "performers": [
+    "joey-valence-and-brae"
    ]
   },
   {
@@ -1593,37 +2325,47 @@
    "key": "brutalismus-3000",
    "performers": [
     "brutalismus-3000"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "sziget-2025:casey-lowery",
-   "name": "Casey Lowery",
-   "key": "casey-lowery",
+   "id": "sziget-2025:lsdxoxo",
+   "name": "LSDXOXO",
+   "key": "lsdxoxo",
    "performers": [
-    "casey-lowery"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "lsdxoxo"
    ]
   },
   {
-   "id": "sziget-2025:desire",
-   "name": "DESIRE",
-   "key": "desire",
+   "id": "sziget-2025:dublic-and-b-andre-and-skrude",
+   "name": "Dublic & B'Andre & Skrude",
+   "key": "dublic-and-b-andre-and-skrude",
    "performers": [
-    "desire"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "dublic-and-b-andre-and-skrude"
+   ]
+  },
+  {
+   "id": "sziget-2025:1991",
+   "name": "1991",
+   "key": "1991",
+   "performers": [
+    "1991"
+   ]
+  },
+  {
+   "id": "sziget-2025:hedex-b2b-bou-eksman-and-b-live-247",
+   "name": "Hedex B2B Bou + Eksman & B Live 247",
+   "key": "hedex-b2b-bou-eksman-and-b-live-247",
+   "performers": [
+    "hedex",
+    "bou-eksman-and-b-live-247"
+   ]
+  },
+  {
+   "id": "sziget-2025:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
+   "performers": [
+    "subtronics"
    ]
   },
   {
@@ -1633,155 +2375,30 @@
    "performers": [
     "eptic",
     "space-laces"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "sziget-2025:eliza-rose",
-   "name": "Eliza Rose",
-   "key": "eliza-rose",
+   "id": "sziget-2025:hol",
+   "name": "HOL!",
+   "key": "hol",
    "performers": [
-    "eliza-rose"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "hol"
    ]
   },
   {
-   "id": "sziget-2025:fatima-yamaha",
-   "name": "Fatima Yamaha",
-   "key": "fatima-yamaha",
+   "id": "sziget-2025:daniel-moritz",
+   "name": "Daniel Moritz",
+   "key": "daniel-moritz",
    "performers": [
-    "fatima-yamaha"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "daniel-moritz"
    ]
   },
   {
-   "id": "sziget-2025:hedex-b2b-bou",
-   "name": "Hedex b2b Bou",
-   "key": "hedex-b2b-bou",
+   "id": "sziget-2025:tolo-and-falcao-lavalava",
+   "name": "Tolo & Falcao (LavaLava)",
+   "key": "tolo-and-falcao-lavalava",
    "performers": [
-    "hedex",
-    "bou"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:holi",
-   "name": "Holi",
-   "key": "holi",
-   "performers": [
-    "holi"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:hollow-coves",
-   "name": "Hollow Coves",
-   "key": "hollow-coves",
-   "performers": [
-    "hollow-coves"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:hunee",
-   "name": "Hunee",
-   "key": "hunee",
-   "performers": [
-    "hunee"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:joey-valence-and-brae",
-   "name": "Joey Valence & Brae",
-   "key": "joey-valence-and-brae",
-   "performers": [
-    "joey-valence-and-brae"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:kneecap",
-   "name": "Kneecap",
-   "key": "kneecap",
-   "performers": [
-    "kneecap"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:lsdxoxo",
-   "name": "LSDXOXO",
-   "key": "lsdxoxo",
-   "performers": [
-    "lsdxoxo"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:luvca",
-   "name": "LUVCA†",
-   "key": "luvca",
-   "performers": [
-    "luvca"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
-   ]
-  },
-  {
-   "id": "sziget-2025:refused",
-   "name": "Refused",
-   "key": "refused",
-   "performers": [
-    "refused"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "tolo-and-falcao-lavalava"
    ]
   },
   {
@@ -1790,24 +2407,46 @@
    "key": "sally-c",
    "performers": [
     "sally-c"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
    ]
   },
   {
-   "id": "sziget-2025:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
+   "id": "sziget-2025:desiree",
+   "name": "Desiree",
+   "key": "desiree",
    "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+    "desiree"
+   ]
+  },
+  {
+   "id": "sziget-2025:jimi-jules",
+   "name": "Jimi Jules",
+   "key": "jimi-jules",
+   "performers": [
+    "jimi-jules"
+   ]
+  },
+  {
+   "id": "sziget-2025:eliza-rose",
+   "name": "Eliza Rose",
+   "key": "eliza-rose",
+   "performers": [
+    "eliza-rose"
+   ]
+  },
+  {
+   "id": "sziget-2025:fatima-yamaha",
+   "name": "Fatima Yamaha",
+   "key": "fatima-yamaha",
+   "performers": [
+    "fatima-yamaha"
+   ]
+  },
+  {
+   "id": "sziget-2025:the-blessed-madonna",
+   "name": "The Blessed Madonna",
+   "key": "the-blessed-madonna",
+   "performers": [
+    "the-blessed-madonna"
    ]
   },
   {
@@ -1816,38 +2455,3131 @@
    "key": "young-marco",
    "performers": [
     "young-marco"
-   ],
-   "appearances": [
-    {
-     "day": 6
-    }
+   ]
+  },
+  {
+   "id": "sziget-2025:dj-412-and-dj-aristopunk",
+   "name": "Dj 412 & Dj Aristopunk",
+   "key": "dj-412-and-dj-aristopunk",
+   "performers": [
+    "dj-412-and-dj-aristopunk"
+   ]
+  },
+  {
+   "id": "sziget-2025:big-wett",
+   "name": "Big Wett",
+   "key": "big-wett",
+   "performers": [
+    "big-wett"
+   ]
+  },
+  {
+   "id": "sziget-2025:garcons",
+   "name": "Garçons",
+   "key": "garcons",
+   "performers": [
+    "garcons"
+   ]
+  },
+  {
+   "id": "sziget-2025:manimo",
+   "name": "MANIMO",
+   "key": "manimo",
+   "performers": [
+    "manimo"
+   ]
+  },
+  {
+   "id": "sziget-2025:syncope-live",
+   "name": "Syncope (live)",
+   "key": "syncope-live",
+   "performers": [
+    "syncope-live"
+   ]
+  },
+  {
+   "id": "sziget-2025:oiee",
+   "name": "OIEE",
+   "key": "oiee",
+   "performers": [
+    "oiee"
+   ]
+  },
+  {
+   "id": "sziget-2025:walter-astral",
+   "name": "Walter Astral",
+   "key": "walter-astral",
+   "performers": [
+    "walter-astral"
+   ]
+  },
+  {
+   "id": "sziget-2025:syndanz-jaky-chan-mkls-eliezer-am-i-me",
+   "name": "Syndanz : Jaky Chan, mkls, Eliezer, AM I ME",
+   "key": "syndanz-jaky-chan-mkls-eliezer-am-i-me",
+   "performers": [
+    "syndanz-jaky-chan-mkls-eliezer-am-i-me"
+   ]
+  },
+  {
+   "id": "sziget-2025:lavina",
+   "name": "Lavina",
+   "key": "lavina",
+   "performers": [
+    "lavina"
+   ]
+  },
+  {
+   "id": "sziget-2025:kingfishr",
+   "name": "Kingfishr",
+   "key": "kingfishr",
+   "performers": [
+    "kingfishr"
+   ]
+  },
+  {
+   "id": "sziget-2025:hollow-coves",
+   "name": "Hollow Coves",
+   "key": "hollow-coves",
+   "performers": [
+    "hollow-coves"
+   ]
+  },
+  {
+   "id": "sziget-2025:casey-lowery",
+   "name": "Casey Lowery",
+   "key": "casey-lowery",
+   "performers": [
+    "casey-lowery"
+   ]
+  },
+  {
+   "id": "sziget-2025:platon-karataev",
+   "name": "Platon Karataev",
+   "key": "platon-karataev",
+   "performers": [
+    "platon-karataev"
+   ]
+  },
+  {
+   "id": "sziget-2025:rusiiick",
+   "name": "RUSIIICK",
+   "key": "rusiiick",
+   "performers": [
+    "rusiiick"
+   ]
+  },
+  {
+   "id": "sziget-2025:beatboxeurope-com-presents-robin-kowler-rangers-meone-kristof7s-rythmind",
+   "name": "beatboxeurope.com presents: Robin, Kowler Rangers, Meone, Kristof7s, Rythmind",
+   "key": "beatboxeurope-com-presents-robin-kowler-rangers-meone-kristof7s-rythmind",
+   "performers": [
+    "beatboxeurope-com-presents-robin-kowler-rangers-meone-kristof7s-rythmind"
+   ]
+  },
+  {
+   "id": "sziget-2025:mirror-glimpse",
+   "name": "Mirror Glimpse",
+   "key": "mirror-glimpse",
+   "performers": [
+    "mirror-glimpse"
+   ]
+  },
+  {
+   "id": "sziget-2025:anda-electronix-live-w-ceciel-moyano-ferre-and-samwho",
+   "name": "ANDA Electronix (LIVE) w/ Ceciel Moyano, Ferré & Samwho",
+   "key": "anda-electronix-live-w-ceciel-moyano-ferre-and-samwho",
+   "performers": [
+    "anda-electronix-live-w-ceciel-moyano-ferre-and-samwho"
+   ]
+  },
+  {
+   "id": "sziget-2025:filo-live",
+   "name": "FILO Live",
+   "key": "filo-live",
+   "performers": [
+    "filo-live"
+   ]
+  },
+  {
+   "id": "sziget-2025:szabikeys-x-juhasz-zoli",
+   "name": "Szabikeys x Juhasz Zoli",
+   "key": "szabikeys-x-juhasz-zoli",
+   "performers": [
+    "szabikeys-x-juhasz-zoli"
+   ]
+  },
+  {
+   "id": "sziget-2025:i-love-you-honey-bunny",
+   "name": "I Love You Honey Bunny",
+   "key": "i-love-you-honey-bunny",
+   "performers": [
+    "i-love-you-honey-bunny"
+   ]
+  },
+  {
+   "id": "sziget-2025:rage-against-the-machine-tribute",
+   "name": "Rage Against the Machine Tribute",
+   "key": "rage-against-the-machine-tribute",
+   "performers": [
+    "rage-against-the-machine-tribute"
+   ]
+  },
+  {
+   "id": "sziget-2025:sziami-and-friends",
+   "name": "Sziami and Friends",
+   "key": "sziami-and-friends",
+   "performers": [
+    "sziami-and-friends"
+   ]
+  },
+  {
+   "id": "sziget-2025:taylor-swift-night",
+   "name": "Taylor Swift Night",
+   "key": "taylor-swift-night",
+   "performers": [
+    "taylor-swift-night"
+   ]
+  },
+  {
+   "id": "sziget-2025:rose-may",
+   "name": "ROSE MAY",
+   "key": "rose-may",
+   "performers": [
+    "rose-may"
+   ]
+  },
+  {
+   "id": "sziget-2025:carsick",
+   "name": "Carsick",
+   "key": "carsick",
+   "performers": [
+    "carsick"
+   ]
+  },
+  {
+   "id": "sziget-2025:spyres",
+   "name": "Spyres",
+   "key": "spyres",
+   "performers": [
+    "spyres"
+   ]
+  },
+  {
+   "id": "sziget-2025:split-dogs",
+   "name": "Split Dogs",
+   "key": "split-dogs",
+   "performers": [
+    "split-dogs"
+   ]
+  },
+  {
+   "id": "sziget-2025:chrome-soundsystem",
+   "name": "Chrome Soundsystem",
+   "key": "chrome-soundsystem",
+   "performers": [
+    "chrome-soundsystem"
+   ]
+  },
+  {
+   "id": "sziget-2025:sio",
+   "name": "Sio",
+   "key": "sio",
+   "performers": [
+    "sio"
+   ]
+  },
+  {
+   "id": "sziget-2025:a-ap-rocky",
+   "name": "A$AP Rocky",
+   "key": "a-ap-rocky",
+   "performers": [
+    "a-ap-rocky"
+   ]
+  },
+  {
+   "id": "sziget-2025:michael-kiwanuka",
+   "name": "Michael Kiwanuka",
+   "key": "michael-kiwanuka",
+   "performers": [
+    "michael-kiwanuka"
+   ]
+  },
+  {
+   "id": "sziget-2025:dixon",
+   "name": "Dixon",
+   "key": "dixon",
+   "performers": [
+    "dixon"
+   ]
+  },
+  {
+   "id": "sziget-2025:elefant",
+   "name": "Elefánt",
+   "key": "elefant",
+   "performers": [
+    "elefant"
+   ]
+  },
+  {
+   "id": "sziget-2025:sama-abdulhadi",
+   "name": "SAMA’ Abdulhadi",
+   "key": "sama-abdulhadi",
+   "performers": [
+    "sama-abdulhadi"
+   ]
+  },
+  {
+   "id": "sziget-2025:holi",
+   "name": "Holi",
+   "key": "holi",
+   "performers": [
+    "holi"
+   ]
+  },
+  {
+   "id": "sziget-2025:hunee",
+   "name": "Hunee",
+   "key": "hunee",
+   "performers": [
+    "hunee"
+   ]
+  },
+  {
+   "id": "sziget-2025:kneecap",
+   "name": "Kneecap",
+   "key": "kneecap",
+   "performers": [
+    "kneecap"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sziget-2025:d1:main-stage:1600:alessi-rose",
+   "artistId": "sziget-2025:alessi-rose",
+   "day": 1,
+   "stageId": "sziget-2025:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d1:main-stage:1730:kiss-of-life",
+   "artistId": "sziget-2025:kiss-of-life",
+   "day": 1,
+   "stageId": "sziget-2025:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d1:main-stage:1900:little-simz",
+   "artistId": "sziget-2025:little-simz",
+   "day": 1,
+   "stageId": "sziget-2025:main-stage",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "sziget-2025:d1:main-stage:2015:sziget-special",
+   "artistId": "sziget-2025:sziget-special",
+   "day": 1,
+   "stageId": "sziget-2025:main-stage",
+   "start": "20:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d1:main-stage:2115:charli-xcx",
+   "artistId": "sziget-2025:charli-xcx",
+   "day": 1,
+   "stageId": "sziget-2025:main-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "sziget-2025:d1:revolut-stage:1700:r-ry",
+   "artistId": "sziget-2025:r-ry",
+   "day": 1,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d1:revolut-stage:1845:palaye-royale",
+   "artistId": "sziget-2025:palaye-royale",
+   "day": 1,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d1:revolut-stage:2045:papa-roach",
+   "artistId": "sziget-2025:papa-roach",
+   "day": 1,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "sziget-2025:d1:revolut-stage:2300:kenya-grace",
+   "artistId": "sziget-2025:kenya-grace",
+   "day": 1,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "23:00",
+   "end": "23:45"
+  },
+  {
+   "id": "sziget-2025:d1:revolut-stage:0030:empire-of-the-sun",
+   "artistId": "sziget-2025:empire-of-the-sun",
+   "day": 1,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d1:revolut-stage:0210:the-dare",
+   "artistId": "sziget-2025:the-dare",
+   "day": 1,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "02:10",
+   "end": "03:10"
+  },
+  {
+   "id": "sziget-2025:d1:bolt-party-arena:2200:don-diablo",
+   "artistId": "sziget-2025:don-diablo",
+   "day": 1,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "22:00",
+   "end": "23:45"
+  },
+  {
+   "id": "sziget-2025:d1:bolt-party-arena:2345:alok",
+   "artistId": "sziget-2025:alok",
+   "day": 1,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "23:45",
+   "end": "01:15"
+  },
+  {
+   "id": "sziget-2025:d1:bolt-party-arena:0115:steve-angello",
+   "artistId": "sziget-2025:steve-angello",
+   "day": 1,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "01:15",
+   "end": "02:45"
+  },
+  {
+   "id": "sziget-2025:d1:bolt-party-arena:0245:lavern",
+   "artistId": "sziget-2025:lavern",
+   "day": 1,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "02:45",
+   "end": "03:45"
+  },
+  {
+   "id": "sziget-2025:d1:bolt-party-arena:0345:stadiumx",
+   "artistId": "sziget-2025:stadiumx",
+   "day": 1,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "03:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:1600:sonic-rain",
+   "artistId": "sziget-2025:sonic-rain",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:1700:dntb",
+   "artistId": "sziget-2025:dntb",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:1830:upper90",
+   "artistId": "sziget-2025:upper90",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:2000:winson",
+   "artistId": "sziget-2025:winson",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:2130:franck",
+   "artistId": "sziget-2025:franck",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:2300:i-hate-models",
+   "artistId": "sziget-2025:i-hate-models",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:0030:999999999",
+   "artistId": "sziget-2025:999999999",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:0200:fatima-hajji",
+   "artistId": "sziget-2025:fatima-hajji",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "sziget-2025:d1:yettel-colosseum:0330:oguz",
+   "artistId": "sziget-2025:oguz",
+   "day": 1,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d1:the-club-by-don-julio:2200:budai-house-clique-colbora-hoffmann",
+   "artistId": "sziget-2025:budai-house-clique-colbora-hoffmann",
+   "day": 1,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "22:00",
+   "end": "00:30"
+  },
+  {
+   "id": "sziget-2025:d1:the-club-by-don-julio:0030:franc-fala",
+   "artistId": "sziget-2025:franc-fala",
+   "day": 1,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "sziget-2025:d1:the-club-by-don-julio:0200:stryv",
+   "artistId": "sziget-2025:stryv",
+   "day": 1,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "sziget-2025:d1:the-club-by-don-julio:0330:dublon",
+   "artistId": "sziget-2025:dublon",
+   "day": 1,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d1:sziget-beach:1700:sandbox-ferdinand-kornel-nora-matisse",
+   "artistId": "sziget-2025:sandbox-ferdinand-kornel-nora-matisse",
+   "day": 1,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "17:00",
+   "end": "19:30"
+  },
+  {
+   "id": "sziget-2025:d1:sziget-beach:2000:consule",
+   "artistId": "sziget-2025:consule",
+   "day": 1,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sziget-2025:d1:sziget-beach:2100:jean-tonique",
+   "artistId": "sziget-2025:jean-tonique",
+   "day": 1,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sziget-2025:d1:sziget-beach:2200:selecta-gemcamp-baeker-quera",
+   "artistId": "sziget-2025:selecta-gemcamp-baeker-quera",
+   "day": 1,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "22:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d1:the-buzz:1710:sahra-halgan",
+   "artistId": "sziget-2025:sahra-halgan",
+   "day": 1,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d1:the-buzz:1840:thumpasaurus",
+   "artistId": "sziget-2025:thumpasaurus",
+   "day": 1,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d1:the-buzz:2010:fast-animals-and-slow-kids",
+   "artistId": "sziget-2025:fast-animals-and-slow-kids",
+   "day": 1,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d1:the-buzz:2310:personal-trainer",
+   "artistId": "sziget-2025:personal-trainer",
+   "day": 1,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d1:the-buzz:0040:julien-granel",
+   "artistId": "sziget-2025:julien-granel",
+   "day": 1,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d1:dropyard:1800:wxlfless",
+   "artistId": "sziget-2025:wxlfless",
+   "day": 1,
+   "stageId": "sziget-2025:dropyard",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d1:dropyard:1900:davodka",
+   "artistId": "sziget-2025:davodka",
+   "day": 1,
+   "stageId": "sziget-2025:dropyard",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "sziget-2025:d1:dropyard:2015:nura",
+   "artistId": "sziget-2025:nura",
+   "day": 1,
+   "stageId": "sziget-2025:dropyard",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d1:dropyard:2310:peet",
+   "artistId": "sziget-2025:peet",
+   "day": 1,
+   "stageId": "sziget-2025:dropyard",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d1:dropyard:0015:backspin-dj-night-figub-brazlevic-dj-cutrock-marc-hype-dj-lala",
+   "artistId": "sziget-2025:backspin-dj-night-figub-brazlevic-dj-cutrock-marc-hype-dj-lala",
+   "day": 1,
+   "stageId": "sziget-2025:dropyard",
+   "start": "00:15",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d1:jukebox:1840:stone-sober",
+   "artistId": "sziget-2025:stone-sober",
+   "day": 1,
+   "stageId": "sziget-2025:jukebox",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d1:jukebox:2010:dimitri-s-bats",
+   "artistId": "sziget-2025:dimitri-s-bats",
+   "day": 1,
+   "stageId": "sziget-2025:jukebox",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d1:jukebox:2310:abba-tribute-show",
+   "artistId": "sziget-2025:abba-tribute-show",
+   "day": 1,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d1:jukebox:0040:don4t-stop-the-queen",
+   "artistId": "sziget-2025:don4t-stop-the-queen",
+   "day": 1,
+   "stageId": "sziget-2025:jukebox",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d1:jukebox:0145:80-s-party-by-djl",
+   "artistId": "sziget-2025:80-s-party-by-djl",
+   "day": 1,
+   "stageId": "sziget-2025:jukebox",
+   "start": "01:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d1:lightstage:1300:the-generation",
+   "artistId": "sziget-2025:the-generation",
+   "day": 1,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "sziget-2025:d1:lightstage:1355:palffi",
+   "artistId": "sziget-2025:palffi",
+   "day": 1,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:55",
+   "end": "15:15"
+  },
+  {
+   "id": "sziget-2025:d1:lightstage:1530:materazi-future-club",
+   "artistId": "sziget-2025:materazi-future-club",
+   "day": 1,
+   "stageId": "sziget-2025:lightstage",
+   "start": "15:30",
+   "end": "16:45"
+  },
+  {
+   "id": "sziget-2025:d1:lightstage:2300:carlo-chicco",
+   "artistId": "sziget-2025:carlo-chicco",
+   "day": 1,
+   "stageId": "sziget-2025:lightstage",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d1:lightstage:0100:eva-bloo",
+   "artistId": "sziget-2025:eva-bloo",
+   "day": 1,
+   "stageId": "sziget-2025:lightstage",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "sziget-2025:d1:lightstage:0230:kiras",
+   "artistId": "sziget-2025:kiras",
+   "day": 1,
+   "stageId": "sziget-2025:lightstage",
+   "start": "02:30",
+   "end": "04:05"
+  },
+  {
+   "id": "sziget-2025:d2:main-stage:1600:ocean-alley",
+   "artistId": "sziget-2025:ocean-alley",
+   "day": 2,
+   "stageId": "sziget-2025:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d2:main-stage:1730:the-beaches",
+   "artistId": "sziget-2025:the-beaches",
+   "day": 2,
+   "stageId": "sziget-2025:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d2:main-stage:1830:sziget-special",
+   "artistId": "sziget-2025:sziget-special",
+   "day": 2,
+   "stageId": "sziget-2025:main-stage",
+   "start": "18:30",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d2:main-stage:1915:nelly-furtado",
+   "artistId": "sziget-2025:nelly-furtado",
+   "day": 2,
+   "stageId": "sziget-2025:main-stage",
+   "start": "19:15",
+   "end": "20:20"
+  },
+  {
+   "id": "sziget-2025:d2:main-stage:2115:shawn-mendes",
+   "artistId": "sziget-2025:shawn-mendes",
+   "day": 2,
+   "stageId": "sziget-2025:main-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "sziget-2025:d2:revolut-stage:1700:caity-baser",
+   "artistId": "sziget-2025:caity-baser",
+   "day": 2,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d2:revolut-stage:1845:balu-brigada",
+   "artistId": "sziget-2025:balu-brigada",
+   "day": 2,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d2:revolut-stage:2045:co-lee",
+   "artistId": "sziget-2025:co-lee",
+   "day": 2,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "sziget-2025:d2:revolut-stage:2245:noga-erez",
+   "artistId": "sziget-2025:noga-erez",
+   "day": 2,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d2:revolut-stage:0100:justice",
+   "artistId": "sziget-2025:justice",
+   "day": 2,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "sziget-2025:d2:bolt-party-arena:2200:mateo-and-spirit",
+   "artistId": "sziget-2025:mateo-and-spirit",
+   "day": 2,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "sziget-2025:d2:bolt-party-arena:2315:layla-benitez",
+   "artistId": "sziget-2025:layla-benitez",
+   "day": 2,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "sziget-2025:d2:bolt-party-arena:0030:alex-wann",
+   "artistId": "sziget-2025:alex-wann",
+   "day": 2,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d2:bolt-party-arena:0145:massano",
+   "artistId": "sziget-2025:massano",
+   "day": 2,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d2:bolt-party-arena:0300:boris-brejcha",
+   "artistId": "sziget-2025:boris-brejcha",
+   "day": 2,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:1600:adis-is-ok",
+   "artistId": "sziget-2025:adis-is-ok",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:1700:in-parallel",
+   "artistId": "sziget-2025:in-parallel",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:1800:benwal",
+   "artistId": "sziget-2025:benwal",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:1915:salute",
+   "artistId": "sziget-2025:salute",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:2030:partiboi69",
+   "artistId": "sziget-2025:partiboi69",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:2145:malugi",
+   "artistId": "sziget-2025:malugi",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:2315:dj-gigola",
+   "artistId": "sziget-2025:dj-gigola",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "23:15",
+   "end": "00:45"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:0045:pegassi",
+   "artistId": "sziget-2025:pegassi",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "00:45",
+   "end": "02:15"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:0215:horsegiirl",
+   "artistId": "sziget-2025:horsegiirl",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "02:15",
+   "end": "03:30"
+  },
+  {
+   "id": "sziget-2025:d2:yettel-colosseum:0330:cera-khin",
+   "artistId": "sziget-2025:cera-khin",
+   "day": 2,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d2:the-club-by-don-julio:2200:galactixx",
+   "artistId": "sziget-2025:galactixx",
+   "day": 2,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "sziget-2025:d2:the-club-by-don-julio:2315:bass-chaserz",
+   "artistId": "sziget-2025:bass-chaserz",
+   "day": 2,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "sziget-2025:d2:the-club-by-don-julio:0030:villain",
+   "artistId": "sziget-2025:villain",
+   "day": 2,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "sziget-2025:d2:the-club-by-don-julio:0130:sound-rush",
+   "artistId": "sziget-2025:sound-rush",
+   "day": 2,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "01:30",
+   "end": "02:45"
+  },
+  {
+   "id": "sziget-2025:d2:the-club-by-don-julio:0245:zatox",
+   "artistId": "sziget-2025:zatox",
+   "day": 2,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "02:45",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d2:the-club-by-don-julio:0400:endymion",
+   "artistId": "sziget-2025:endymion",
+   "day": 2,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d2:sziget-beach:1130:the-tribe-sanban-botsie-oliv-r-zentie",
+   "artistId": "sziget-2025:the-tribe-sanban-botsie-oliv-r-zentie",
+   "day": 2,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "11:30",
+   "end": "15:00"
+  },
+  {
+   "id": "sziget-2025:d2:sziget-beach:1700:nomads",
+   "artistId": "sziget-2025:nomads",
+   "day": 2,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "17:00",
+   "end": "19:30"
+  },
+  {
+   "id": "sziget-2025:d2:sziget-beach:1930:palo-canto",
+   "artistId": "sziget-2025:palo-canto",
+   "day": 2,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "sziget-2025:d2:sziget-beach:2100:sandbox-benene-ferdinand-kornel-nora-matisse",
+   "artistId": "sziget-2025:sandbox-benene-ferdinand-kornel-nora-matisse",
+   "day": 2,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "21:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d2:the-buzz:1710:kin-gongolo-kiniata",
+   "artistId": "sziget-2025:kin-gongolo-kiniata",
+   "day": 2,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d2:the-buzz:1840:woomb",
+   "artistId": "sziget-2025:woomb",
+   "day": 2,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d2:the-buzz:2010:ivan-and-the-parazol",
+   "artistId": "sziget-2025:ivan-and-the-parazol",
+   "day": 2,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d2:the-buzz:2310:last-train",
+   "artistId": "sziget-2025:last-train",
+   "day": 2,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d2:the-buzz:0040:kamrad",
+   "artistId": "sziget-2025:kamrad",
+   "day": 2,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d2:dropyard:1800:cancel",
+   "artistId": "sziget-2025:cancel",
+   "day": 2,
+   "stageId": "sziget-2025:dropyard",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d2:dropyard:1900:bawo",
+   "artistId": "sziget-2025:bawo",
+   "day": 2,
+   "stageId": "sziget-2025:dropyard",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "sziget-2025:d2:dropyard:2015:killowen",
+   "artistId": "sziget-2025:killowen",
+   "day": 2,
+   "stageId": "sziget-2025:dropyard",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d2:dropyard:2310:cristale",
+   "artistId": "sziget-2025:cristale",
+   "day": 2,
+   "stageId": "sziget-2025:dropyard",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d2:dropyard:0015:vd-presents-vunzige-deuntjes-sound-system-mc-claudio-rockefellababe-wef",
+   "artistId": "sziget-2025:vd-presents-vunzige-deuntjes-sound-system-mc-claudio-rockefellababe-wef",
+   "day": 2,
+   "stageId": "sziget-2025:dropyard",
+   "start": "00:15",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d2:jukebox:1710:berlin-manson",
+   "artistId": "sziget-2025:berlin-manson",
+   "day": 2,
+   "stageId": "sziget-2025:jukebox",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d2:jukebox:1840:wires",
+   "artistId": "sziget-2025:wires",
+   "day": 2,
+   "stageId": "sziget-2025:jukebox",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d2:jukebox:2010:flaire",
+   "artistId": "sziget-2025:flaire",
+   "day": 2,
+   "stageId": "sziget-2025:jukebox",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d2:jukebox:2310:revenge-of-synth",
+   "artistId": "sziget-2025:revenge-of-synth",
+   "day": 2,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d2:jukebox:0040:the-rays-david-bowie-tribute",
+   "artistId": "sziget-2025:the-rays-david-bowie-tribute",
+   "day": 2,
+   "stageId": "sziget-2025:jukebox",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d2:jukebox:0145:bailando-latin-night",
+   "artistId": "sziget-2025:bailando-latin-night",
+   "day": 2,
+   "stageId": "sziget-2025:jukebox",
+   "start": "01:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:1300:bufo-alvarius",
+   "artistId": "sziget-2025:bufo-alvarius",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:1355:jackie-mere",
+   "artistId": "sziget-2025:jackie-mere",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:1450:anna-castiglia",
+   "artistId": "sziget-2025:anna-castiglia",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:1545:kyoto",
+   "artistId": "sziget-2025:kyoto",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:1650:carlo-chicco",
+   "artistId": "sziget-2025:carlo-chicco",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "16:50",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:2300:fab-mayday",
+   "artistId": "sziget-2025:fab-mayday",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d2:lightstage:0100:carlo-chicco",
+   "artistId": "sziget-2025:carlo-chicco",
+   "day": 2,
+   "stageId": "sziget-2025:lightstage",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d3:main-stage:1600:the-joy",
+   "artistId": "sziget-2025:the-joy",
+   "day": 3,
+   "stageId": "sziget-2025:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d3:main-stage:1730:pogany-indulo",
+   "artistId": "sziget-2025:pogany-indulo",
+   "day": 3,
+   "stageId": "sziget-2025:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d3:main-stage:1900:the-kooks",
+   "artistId": "sziget-2025:the-kooks",
+   "day": 3,
+   "stageId": "sziget-2025:main-stage",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "sziget-2025:d3:main-stage:2015:sziget-special",
+   "artistId": "sziget-2025:sziget-special",
+   "day": 3,
+   "stageId": "sziget-2025:main-stage",
+   "start": "20:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d3:main-stage:2115:kid-cudi",
+   "artistId": "sziget-2025:kid-cudi",
+   "day": 3,
+   "stageId": "sziget-2025:main-stage",
+   "start": "21:15",
+   "end": "22:25"
+  },
+  {
+   "id": "sziget-2025:d3:revolut-stage:1700:ash-olsen",
+   "artistId": "sziget-2025:ash-olsen",
+   "day": 3,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d3:revolut-stage:1845:scarlet-pleasure",
+   "artistId": "sziget-2025:scarlet-pleasure",
+   "day": 3,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d3:revolut-stage:2045:blossoms",
+   "artistId": "sziget-2025:blossoms",
+   "day": 3,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "sziget-2025:d3:revolut-stage:2245:krubi",
+   "artistId": "sziget-2025:krubi",
+   "day": 3,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d3:revolut-stage:0030:caribou",
+   "artistId": "sziget-2025:caribou",
+   "day": 3,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d3:revolut-stage:0200:ahadadream",
+   "artistId": "sziget-2025:ahadadream",
+   "day": 3,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "sziget-2025:d3:bolt-party-arena:2200:abstract-division",
+   "artistId": "sziget-2025:abstract-division",
+   "day": 3,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "sziget-2025:d3:bolt-party-arena:2330:rene-wise",
+   "artistId": "sziget-2025:rene-wise",
+   "day": 3,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d3:bolt-party-arena:0100:len-faki",
+   "artistId": "sziget-2025:len-faki",
+   "day": 3,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "sziget-2025:d3:bolt-party-arena:0230:blawan",
+   "artistId": "sziget-2025:blawan",
+   "day": 3,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "02:30",
+   "end": "04:15"
+  },
+  {
+   "id": "sziget-2025:d3:bolt-party-arena:0415:amelie-lens",
+   "artistId": "sziget-2025:amelie-lens",
+   "day": 3,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "04:15",
+   "end": "06:00"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:1600:collective-machine",
+   "artistId": "sziget-2025:collective-machine",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:1700:james-cole",
+   "artistId": "sziget-2025:james-cole",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:1800:andrea-lane",
+   "artistId": "sziget-2025:andrea-lane",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:1930:melle-brown",
+   "artistId": "sziget-2025:melle-brown",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:2100:mita-gami",
+   "artistId": "sziget-2025:mita-gami",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:2230:honeyluv",
+   "artistId": "sziget-2025:honeyluv",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:0000:carlita",
+   "artistId": "sziget-2025:carlita",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:0130:josh-baker",
+   "artistId": "sziget-2025:josh-baker",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:0300:hot-since-82",
+   "artistId": "sziget-2025:hot-since-82",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "sziget-2025:d3:yettel-colosseum:0430:francis-mercier",
+   "artistId": "sziget-2025:francis-mercier",
+   "day": 3,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "sziget-2025:d3:the-club-by-don-julio:2200:syndanz-jaky-chan-b2b-mkls",
+   "artistId": "sziget-2025:syndanz-jaky-chan-b2b-mkls",
+   "day": 3,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d3:the-club-by-don-julio:0000:dj-seinfeld",
+   "artistId": "sziget-2025:dj-seinfeld",
+   "day": 3,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "sziget-2025:d3:the-club-by-don-julio:0130:juicy-romance",
+   "artistId": "sziget-2025:juicy-romance",
+   "day": 3,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d3:the-club-by-don-julio:0300:superstrings",
+   "artistId": "sziget-2025:superstrings",
+   "day": 3,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "03:00",
+   "end": "06:00"
+  },
+  {
+   "id": "sziget-2025:d3:sziget-beach:1130:hulable-paller2000-schatzi-filinus-spiritos-mexalen-richard-godollei",
+   "artistId": "sziget-2025:hulable-paller2000-schatzi-filinus-spiritos-mexalen-richard-godollei",
+   "day": 3,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "11:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sziget-2025:d3:sziget-beach:1930:budapest-calling-nortio-fury-george-jr",
+   "artistId": "sziget-2025:budapest-calling-nortio-fury-george-jr",
+   "day": 3,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "19:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d3:sziget-beach:0000:kbt-live",
+   "artistId": "sziget-2025:kbt-live",
+   "day": 3,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d3:sziget-beach:0100:budapest-calling-nortio-fury-george-jr",
+   "artistId": "sziget-2025:budapest-calling-nortio-fury-george-jr",
+   "day": 3,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "01:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d3:the-buzz:1840:radix",
+   "artistId": "sziget-2025:radix",
+   "day": 3,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d3:the-buzz:2010:ekkstacy",
+   "artistId": "sziget-2025:ekkstacy",
+   "day": 3,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d3:the-buzz:2250:parno-graszt",
+   "artistId": "sziget-2025:parno-graszt",
+   "day": 3,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "sziget-2025:d3:the-buzz:0020:beton-hofi",
+   "artistId": "sziget-2025:beton-hofi",
+   "day": 3,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "00:20",
+   "end": "01:30"
+  },
+  {
+   "id": "sziget-2025:d3:the-buzz:0210:malalata",
+   "artistId": "sziget-2025:malalata",
+   "day": 3,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "02:10",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d3:dropyard:1800:sisi",
+   "artistId": "sziget-2025:sisi",
+   "day": 3,
+   "stageId": "sziget-2025:dropyard",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d3:dropyard:1900:beba",
+   "artistId": "sziget-2025:beba",
+   "day": 3,
+   "stageId": "sziget-2025:dropyard",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "sziget-2025:d3:dropyard:2015:theodora",
+   "artistId": "sziget-2025:theodora",
+   "day": 3,
+   "stageId": "sziget-2025:dropyard",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d3:dropyard:2310:mula-b",
+   "artistId": "sziget-2025:mula-b",
+   "day": 3,
+   "stageId": "sziget-2025:dropyard",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d3:dropyard:0015:nct-and-friends-yue-nct-t-and-sugah-ekko-and-sidetrack-gladde-paling",
+   "artistId": "sziget-2025:nct-and-friends-yue-nct-t-and-sugah-ekko-and-sidetrack-gladde-paling",
+   "day": 3,
+   "stageId": "sziget-2025:dropyard",
+   "start": "00:15",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d3:jukebox:1710:huvos",
+   "artistId": "sziget-2025:huvos",
+   "day": 3,
+   "stageId": "sziget-2025:jukebox",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d3:jukebox:1840:lazarvs",
+   "artistId": "sziget-2025:lazarvs",
+   "day": 3,
+   "stageId": "sziget-2025:jukebox",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d3:jukebox:2010:mihail",
+   "artistId": "sziget-2025:mihail",
+   "day": 3,
+   "stageId": "sziget-2025:jukebox",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d3:jukebox:2310:tribute-live-aids",
+   "artistId": "sziget-2025:tribute-live-aids",
+   "day": 3,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d3:jukebox:0040:the-blackbirds",
+   "artistId": "sziget-2025:the-blackbirds",
+   "day": 3,
+   "stageId": "sziget-2025:jukebox",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d3:jukebox:0145:los-santos-party",
+   "artistId": "sziget-2025:los-santos-party",
+   "day": 3,
+   "stageId": "sziget-2025:jukebox",
+   "start": "01:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:1300:gobbi",
+   "artistId": "sziget-2025:gobbi",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:1355:siska",
+   "artistId": "sziget-2025:siska",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:1450:savana-funk",
+   "artistId": "sziget-2025:savana-funk",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "14:50",
+   "end": "16:15"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:1650:fab-mayday",
+   "artistId": "sziget-2025:fab-mayday",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "16:50",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:2300:ama",
+   "artistId": "sziget-2025:ama",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:0030:stefano-di-matteo",
+   "artistId": "sziget-2025:stefano-di-matteo",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "sziget-2025:d3:lightstage:0200:lurayana",
+   "artistId": "sziget-2025:lurayana",
+   "day": 3,
+   "stageId": "sziget-2025:lightstage",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d4:main-stage:1600:eva-feat-napfonat",
+   "artistId": "sziget-2025:eva-feat-napfonat",
+   "day": 4,
+   "stageId": "sziget-2025:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d4:main-stage:1730:sevdaliza",
+   "artistId": "sziget-2025:sevdaliza",
+   "day": 4,
+   "stageId": "sziget-2025:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d4:main-stage:1830:sziget-special",
+   "artistId": "sziget-2025:sziget-special",
+   "day": 4,
+   "stageId": "sziget-2025:main-stage",
+   "start": "18:30",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d4:main-stage:1915:fka-twigs",
+   "artistId": "sziget-2025:fka-twigs",
+   "day": 4,
+   "stageId": "sziget-2025:main-stage",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d4:main-stage:2115:anyma",
+   "artistId": "sziget-2025:anyma",
+   "day": 4,
+   "stageId": "sziget-2025:main-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "sziget-2025:d4:revolut-stage:1700:helado-negro",
+   "artistId": "sziget-2025:helado-negro",
+   "day": 4,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d4:revolut-stage:1845:chartreuse",
+   "artistId": "sziget-2025:chartreuse",
+   "day": 4,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d4:revolut-stage:2045:hermano-gutierrez",
+   "artistId": "sziget-2025:hermano-gutierrez",
+   "day": 4,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "sziget-2025:d4:revolut-stage:2245:ry-x",
+   "artistId": "sziget-2025:ry-x",
+   "day": 4,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d4:revolut-stage:0030:elderbrook",
+   "artistId": "sziget-2025:elderbrook",
+   "day": 4,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d4:revolut-stage:0200:mindchatter",
+   "artistId": "sziget-2025:mindchatter",
+   "day": 4,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:2200:lanna",
+   "artistId": "sziget-2025:lanna",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:2300:metha",
+   "artistId": "sziget-2025:metha",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:0000:korolova",
+   "artistId": "sziget-2025:korolova",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:0100:agents-of-time",
+   "artistId": "sziget-2025:agents-of-time",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:0200:miss-monique",
+   "artistId": "sziget-2025:miss-monique",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "02:00",
+   "end": "03:15"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:0315:mathame",
+   "artistId": "sziget-2025:mathame",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "03:15",
+   "end": "04:30"
+  },
+  {
+   "id": "sziget-2025:d4:bolt-party-arena:0430:adriatique",
+   "artistId": "sziget-2025:adriatique",
+   "day": 4,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:1600:souveq-and-lerm",
+   "artistId": "sziget-2025:souveq-and-lerm",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:1700:raasa",
+   "artistId": "sziget-2025:raasa",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:1800:sobek",
+   "artistId": "sziget-2025:sobek",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:1930:secret-factory",
+   "artistId": "sziget-2025:secret-factory",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:2100:vomee",
+   "artistId": "sziget-2025:vomee",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:2230:shimza",
+   "artistId": "sziget-2025:shimza",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:0000:bedouin",
+   "artistId": "sziget-2025:bedouin",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:0130:ame-dj-set-b2b-trikk",
+   "artistId": "sziget-2025:ame-dj-set-b2b-trikk",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:0300:kolsch",
+   "artistId": "sziget-2025:kolsch",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "sziget-2025:d4:yettel-colosseum:0430:ame-live",
+   "artistId": "sziget-2025:ame-live",
+   "day": 4,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "sziget-2025:d4:the-club-by-don-julio:2200:nofear-axydent-and-akac-and-technokool",
+   "artistId": "sziget-2025:nofear-axydent-and-akac-and-technokool",
+   "day": 4,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "22:00",
+   "end": "02:30"
+  },
+  {
+   "id": "sziget-2025:d4:the-club-by-don-julio:0230:raven",
+   "artistId": "sziget-2025:raven",
+   "day": 4,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d4:the-club-by-don-julio:0400:kitti-kay",
+   "artistId": "sziget-2025:kitti-kay",
+   "day": 4,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d4:the-club-by-don-julio:0500:jauri",
+   "artistId": "sziget-2025:jauri",
+   "day": 4,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "05:00",
+   "end": "06:00"
+  },
+  {
+   "id": "sziget-2025:d4:the-buzz:1710:rumbaristas",
+   "artistId": "sziget-2025:rumbaristas",
+   "day": 4,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d4:the-buzz:1840:the-wellermen",
+   "artistId": "sziget-2025:the-wellermen",
+   "day": 4,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d4:the-buzz:2010:bohemian-betyars",
+   "artistId": "sziget-2025:bohemian-betyars",
+   "day": 4,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d4:the-buzz:2310:kazi-lambyst",
+   "artistId": "sziget-2025:kazi-lambyst",
+   "day": 4,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d4:the-buzz:0040:analog-balaton",
+   "artistId": "sziget-2025:analog-balaton",
+   "day": 4,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d4:the-buzz:0210:bearcubs",
+   "artistId": "sziget-2025:bearcubs",
+   "day": 4,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "02:10",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d4:dropyard:1800:sorvina",
+   "artistId": "sziget-2025:sorvina",
+   "day": 4,
+   "stageId": "sziget-2025:dropyard",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d4:dropyard:1900:djam-and-timo",
+   "artistId": "sziget-2025:djam-and-timo",
+   "day": 4,
+   "stageId": "sziget-2025:dropyard",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "sziget-2025:d4:dropyard:2015:feux",
+   "artistId": "sziget-2025:feux",
+   "day": 4,
+   "stageId": "sziget-2025:dropyard",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d4:dropyard:2310:dr-meaker-live",
+   "artistId": "sziget-2025:dr-meaker-live",
+   "day": 4,
+   "stageId": "sziget-2025:dropyard",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d4:dropyard:0015:bladerunnaz-night-unglued-mc-pvc-chris-su-incident-markov-ninive",
+   "artistId": "sziget-2025:bladerunnaz-night-unglued-mc-pvc-chris-su-incident-markov-ninive",
+   "day": 4,
+   "stageId": "sziget-2025:dropyard",
+   "start": "00:15",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d4:jukebox:1710:kisbetus-unnepnapok",
+   "artistId": "sziget-2025:kisbetus-unnepnapok",
+   "day": 4,
+   "stageId": "sziget-2025:jukebox",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d4:jukebox:1840:saya-noe",
+   "artistId": "sziget-2025:saya-noe",
+   "day": 4,
+   "stageId": "sziget-2025:jukebox",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d4:jukebox:2010:aiko",
+   "artistId": "sziget-2025:aiko",
+   "day": 4,
+   "stageId": "sziget-2025:jukebox",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d4:jukebox:2310:ll-junior",
+   "artistId": "sziget-2025:ll-junior",
+   "day": 4,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d4:jukebox:0040:necc-party",
+   "artistId": "sziget-2025:necc-party",
+   "day": 4,
+   "stageId": "sziget-2025:jukebox",
+   "start": "00:40",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:1300:jules-war",
+   "artistId": "sziget-2025:jules-war",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:1355:mazulco-and-iipink",
+   "artistId": "sziget-2025:mazulco-and-iipink",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:1450:crae-wolf",
+   "artistId": "sziget-2025:crae-wolf",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:1545:whitemary",
+   "artistId": "sziget-2025:whitemary",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:1650:stefano-di-matteo",
+   "artistId": "sziget-2025:stefano-di-matteo",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "16:50",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:2300:chroma-sound-system",
+   "artistId": "sziget-2025:chroma-sound-system",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d4:lightstage:0100:fab-mayday",
+   "artistId": "sziget-2025:fab-mayday",
+   "day": 4,
+   "stageId": "sziget-2025:lightstage",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d5:main-stage:1600:frenna-and-the-gang",
+   "artistId": "sziget-2025:frenna-and-the-gang",
+   "day": 5,
+   "stageId": "sziget-2025:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d5:main-stage:1730:isabel-larosa",
+   "artistId": "sziget-2025:isabel-larosa",
+   "day": 5,
+   "stageId": "sziget-2025:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d5:main-stage:1830:sziget-special",
+   "artistId": "sziget-2025:sziget-special",
+   "day": 5,
+   "stageId": "sziget-2025:main-stage",
+   "start": "18:30",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d5:main-stage:1915:riles",
+   "artistId": "sziget-2025:riles",
+   "day": 5,
+   "stageId": "sziget-2025:main-stage",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d5:main-stage:2115:post-malone",
+   "artistId": "sziget-2025:post-malone",
+   "day": 5,
+   "stageId": "sziget-2025:main-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "sziget-2025:d5:revolut-stage:1700:ecca-vandal",
+   "artistId": "sziget-2025:ecca-vandal",
+   "day": 5,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d5:revolut-stage:1845:zaho-de-sagazan",
+   "artistId": "sziget-2025:zaho-de-sagazan",
+   "day": 5,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d5:revolut-stage:2045:fat-dog",
+   "artistId": "sziget-2025:fat-dog",
+   "day": 5,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "sziget-2025:d5:revolut-stage:2245:krept-and-konan",
+   "artistId": "sziget-2025:krept-and-konan",
+   "day": 5,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "sziget-2025:d5:revolut-stage:0030:rival-consoles",
+   "artistId": "sziget-2025:rival-consoles",
+   "day": 5,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d5:revolut-stage:0200:ela-minus",
+   "artistId": "sziget-2025:ela-minus",
+   "day": 5,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d5:bolt-party-arena:2200:laura-van-dam",
+   "artistId": "sziget-2025:laura-van-dam",
+   "day": 5,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "sziget-2025:d5:bolt-party-arena:2330:nicole-moudaber",
+   "artistId": "sziget-2025:nicole-moudaber",
+   "day": 5,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d5:bolt-party-arena:0100:armin-van-buuren",
+   "artistId": "sziget-2025:armin-van-buuren",
+   "day": 5,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d5:bolt-party-arena:0300:vini-vici",
+   "artistId": "sziget-2025:vini-vici",
+   "day": 5,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d5:bolt-party-arena:0400:maddix",
+   "artistId": "sziget-2025:maddix",
+   "day": 5,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:1600:shabaam",
+   "artistId": "sziget-2025:shabaam",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:1730:dave-wincent",
+   "artistId": "sziget-2025:dave-wincent",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:1900:sanfranciscobeat",
+   "artistId": "sziget-2025:sanfranciscobeat",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:2030:hot-x",
+   "artistId": "sziget-2025:hot-x",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:2200:elli-acula",
+   "artistId": "sziget-2025:elli-acula",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:2330:estella-boersma",
+   "artistId": "sziget-2025:estella-boersma",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:0100:fjaak",
+   "artistId": "sziget-2025:fjaak",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d5:yettel-colosseum:0300:chris-liebing",
+   "artistId": "sziget-2025:chris-liebing",
+   "day": 5,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d5:the-club-by-don-julio:2200:galactic-jackson",
+   "artistId": "sziget-2025:galactic-jackson",
+   "day": 5,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "sziget-2025:d5:the-club-by-don-julio:2330:bernathy",
+   "artistId": "sziget-2025:bernathy",
+   "day": 5,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d5:the-club-by-don-julio:0100:dj-boring",
+   "artistId": "sziget-2025:dj-boring",
+   "day": 5,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "sziget-2025:d5:the-club-by-don-julio:0230:1-800-girls",
+   "artistId": "sziget-2025:1-800-girls",
+   "day": 5,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d5:the-club-by-don-julio:0400:hundred-sins-dj-set",
+   "artistId": "sziget-2025:hundred-sins-dj-set",
+   "day": 5,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d5:sziget-beach:1130:azami",
+   "artistId": "sziget-2025:azami",
+   "day": 5,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "11:30",
+   "end": "14:30"
+  },
+  {
+   "id": "sziget-2025:d5:sziget-beach:1430:zituli-space-project",
+   "artistId": "sziget-2025:zituli-space-project",
+   "day": 5,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "sziget-2025:d5:sziget-beach:1530:dj-karol-diac",
+   "artistId": "sziget-2025:dj-karol-diac",
+   "day": 5,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d5:sziget-beach:1700:be-massive-abertura-dubecticut-robert-makai-somazed-lenny-lenoks",
+   "artistId": "sziget-2025:be-massive-abertura-dubecticut-robert-makai-somazed-lenny-lenoks",
+   "day": 5,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "17:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sziget-2025:d5:sziget-beach:2100:eclipse-bali-panther-doma-zlatnik",
+   "artistId": "sziget-2025:eclipse-bali-panther-doma-zlatnik",
+   "day": 5,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "21:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d5:sziget-beach:0000:populous",
+   "artistId": "sziget-2025:populous",
+   "day": 5,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d5:the-buzz:1710:maz-universe",
+   "artistId": "sziget-2025:maz-universe",
+   "day": 5,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d5:the-buzz:1840:call-me-karizma",
+   "artistId": "sziget-2025:call-me-karizma",
+   "day": 5,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d5:the-buzz:2010:hanabie",
+   "artistId": "sziget-2025:hanabie",
+   "day": 5,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d5:the-buzz:2310:sofia-isella",
+   "artistId": "sziget-2025:sofia-isella",
+   "day": 5,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d5:the-buzz:0040:hundreds-sin-live",
+   "artistId": "sziget-2025:hundreds-sin-live",
+   "day": 5,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d5:the-buzz:0210:joube",
+   "artistId": "sziget-2025:joube",
+   "day": 5,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "02:10",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d5:dropyard:1800:lil-frakk",
+   "artistId": "sziget-2025:lil-frakk",
+   "day": 5,
+   "stageId": "sziget-2025:dropyard",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d5:dropyard:1900:ev",
+   "artistId": "sziget-2025:ev",
+   "day": 5,
+   "stageId": "sziget-2025:dropyard",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "sziget-2025:d5:dropyard:2015:18k",
+   "artistId": "sziget-2025:18k",
+   "day": 5,
+   "stageId": "sziget-2025:dropyard",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d5:dropyard:2310:strandz",
+   "artistId": "sziget-2025:strandz",
+   "day": 5,
+   "stageId": "sziget-2025:dropyard",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d5:dropyard:0015:halfpipe-records-night-albre-emionskis-lespol",
+   "artistId": "sziget-2025:halfpipe-records-night-albre-emionskis-lespol",
+   "day": 5,
+   "stageId": "sziget-2025:dropyard",
+   "start": "00:15",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:1710:kolibri",
+   "artistId": "sziget-2025:kolibri",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:1840:sonya",
+   "artistId": "sziget-2025:sonya",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:2010:moriones",
+   "artistId": "sziget-2025:moriones",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:2310:vini",
+   "artistId": "sziget-2025:vini",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:10",
+   "end": "23:40"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:2345:bruno-x-spacc",
+   "artistId": "sziget-2025:bruno-x-spacc",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:0050:eberkoma",
+   "artistId": "sziget-2025:eberkoma",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "00:50",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d5:jukebox:0145:bailando-latin-night",
+   "artistId": "sziget-2025:bailando-latin-night",
+   "day": 5,
+   "stageId": "sziget-2025:jukebox",
+   "start": "01:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:1300:made-in-b",
+   "artistId": "sziget-2025:made-in-b",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:1355:aurevoir-sofia",
+   "artistId": "sziget-2025:aurevoir-sofia",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:1450:comrad",
+   "artistId": "sziget-2025:comrad",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:1545:maklikor",
+   "artistId": "sziget-2025:maklikor",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:1650:kiras",
+   "artistId": "sziget-2025:kiras",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "16:50",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:2300:ama",
+   "artistId": "sziget-2025:ama",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d5:lightstage:0100:chroma-soundsystem",
+   "artistId": "sziget-2025:chroma-soundsystem",
+   "day": 5,
+   "stageId": "sziget-2025:lightstage",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d6:main-stage:1600:luvcat",
+   "artistId": "sziget-2025:luvcat",
+   "day": 6,
+   "stageId": "sziget-2025:main-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d6:main-stage:1730:portugal-the-man",
+   "artistId": "sziget-2025:portugal-the-man",
+   "day": 6,
+   "stageId": "sziget-2025:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d6:main-stage:1915:the-last-dinner-party",
+   "artistId": "sziget-2025:the-last-dinner-party",
+   "day": 6,
+   "stageId": "sziget-2025:main-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "sziget-2025:d6:main-stage:2015:sziget-special",
+   "artistId": "sziget-2025:sziget-special",
+   "day": 6,
+   "stageId": "sziget-2025:main-stage",
+   "start": "20:15",
+   "end": "20:30"
+  },
+  {
+   "id": "sziget-2025:d6:main-stage:2115:chappell-roan",
+   "artistId": "sziget-2025:chappell-roan",
+   "day": 6,
+   "stageId": "sziget-2025:main-stage",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "sziget-2025:d6:revolut-stage:1700:jude-york",
+   "artistId": "sziget-2025:jude-york",
+   "day": 6,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "sziget-2025:d6:revolut-stage:1815:bartees-strange",
+   "artistId": "sziget-2025:bartees-strange",
+   "day": 6,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "sziget-2025:d6:revolut-stage:2000:refused",
+   "artistId": "sziget-2025:refused",
+   "day": 6,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "20:00",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d6:revolut-stage:2245:joey-valence-and-brae",
+   "artistId": "sziget-2025:joey-valence-and-brae",
+   "day": 6,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "sziget-2025:d6:revolut-stage:0030:brutalismus-3000",
+   "artistId": "sziget-2025:brutalismus-3000",
+   "day": 6,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d6:revolut-stage:0200:lsdxoxo",
+   "artistId": "sziget-2025:lsdxoxo",
+   "day": 6,
+   "stageId": "sziget-2025:revolut-stage",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "sziget-2025:d6:bolt-party-arena:2200:dublic-and-b-andre-and-skrude",
+   "artistId": "sziget-2025:dublic-and-b-andre-and-skrude",
+   "day": 6,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "sziget-2025:d6:bolt-party-arena:2300:1991",
+   "artistId": "sziget-2025:1991",
+   "day": 6,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sziget-2025:d6:bolt-party-arena:0000:hedex-b2b-bou-eksman-and-b-live-247",
+   "artistId": "sziget-2025:hedex-b2b-bou-eksman-and-b-live-247",
+   "day": 6,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "sziget-2025:d6:bolt-party-arena:0130:subtronics",
+   "artistId": "sziget-2025:subtronics",
+   "day": 6,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "sziget-2025:d6:bolt-party-arena:0300:eptic-b2b-space-laces",
+   "artistId": "sziget-2025:eptic-b2b-space-laces",
+   "day": 6,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d6:bolt-party-arena:0400:hol",
+   "artistId": "sziget-2025:hol",
+   "day": 6,
+   "stageId": "sziget-2025:bolt-party-arena",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:1600:daniel-moritz",
+   "artistId": "sziget-2025:daniel-moritz",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:1700:tolo-and-falcao-lavalava",
+   "artistId": "sziget-2025:tolo-and-falcao-lavalava",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:1830:sally-c",
+   "artistId": "sziget-2025:sally-c",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:2000:desiree",
+   "artistId": "sziget-2025:desiree",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:2130:jimi-jules",
+   "artistId": "sziget-2025:jimi-jules",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:2300:eliza-rose",
+   "artistId": "sziget-2025:eliza-rose",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "23:00",
+   "end": "00:45"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:0045:fatima-yamaha",
+   "artistId": "sziget-2025:fatima-yamaha",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:0200:the-blessed-madonna",
+   "artistId": "sziget-2025:the-blessed-madonna",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "sziget-2025:d6:yettel-colosseum:0330:young-marco",
+   "artistId": "sziget-2025:young-marco",
+   "day": 6,
+   "stageId": "sziget-2025:yettel-colosseum",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d6:the-club-by-don-julio:2200:dj-412-and-dj-aristopunk",
+   "artistId": "sziget-2025:dj-412-and-dj-aristopunk",
+   "day": 6,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "22:00",
+   "end": "01:00"
+  },
+  {
+   "id": "sziget-2025:d6:the-club-by-don-julio:0100:big-wett",
+   "artistId": "sziget-2025:big-wett",
+   "day": 6,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "01:00",
+   "end": "01:45"
+  },
+  {
+   "id": "sziget-2025:d6:the-club-by-don-julio:0145:garcons",
+   "artistId": "sziget-2025:garcons",
+   "day": 6,
+   "stageId": "sziget-2025:the-club-by-don-julio",
+   "start": "01:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d6:sziget-beach:1130:manimo",
+   "artistId": "sziget-2025:manimo",
+   "day": 6,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "11:30",
+   "end": "16:00"
+  },
+  {
+   "id": "sziget-2025:d6:sziget-beach:1600:syncope-live",
+   "artistId": "sziget-2025:syncope-live",
+   "day": 6,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sziget-2025:d6:sziget-beach:1700:oiee",
+   "artistId": "sziget-2025:oiee",
+   "day": 6,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sziget-2025:d6:sziget-beach:1800:walter-astral",
+   "artistId": "sziget-2025:walter-astral",
+   "day": 6,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sziget-2025:d6:sziget-beach:1900:syndanz-jaky-chan-mkls-eliezer-am-i-me",
+   "artistId": "sziget-2025:syndanz-jaky-chan-mkls-eliezer-am-i-me",
+   "day": 6,
+   "stageId": "sziget-2025:sziget-beach",
+   "start": "19:00",
+   "end": "02:00"
+  },
+  {
+   "id": "sziget-2025:d6:the-buzz:1710:lavina",
+   "artistId": "sziget-2025:lavina",
+   "day": 6,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d6:the-buzz:1840:kingfishr",
+   "artistId": "sziget-2025:kingfishr",
+   "day": 6,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d6:the-buzz:2010:hollow-coves",
+   "artistId": "sziget-2025:hollow-coves",
+   "day": 6,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d6:the-buzz:2310:casey-lowery",
+   "artistId": "sziget-2025:casey-lowery",
+   "day": 6,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d6:the-buzz:0040:platon-karataev",
+   "artistId": "sziget-2025:platon-karataev",
+   "day": 6,
+   "stageId": "sziget-2025:the-buzz",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d6:dropyard:1800:rusiiick",
+   "artistId": "sziget-2025:rusiiick",
+   "day": 6,
+   "stageId": "sziget-2025:dropyard",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "sziget-2025:d6:dropyard:1900:beatboxeurope-com-presents-robin-kowler-rangers-meone-kristof7s-rythmind",
+   "artistId": "sziget-2025:beatboxeurope-com-presents-robin-kowler-rangers-meone-kristof7s-rythmind",
+   "day": 6,
+   "stageId": "sziget-2025:dropyard",
+   "start": "19:00",
+   "end": "21:15"
+  },
+  {
+   "id": "sziget-2025:d6:dropyard:2310:mirror-glimpse",
+   "artistId": "sziget-2025:mirror-glimpse",
+   "day": 6,
+   "stageId": "sziget-2025:dropyard",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d6:dropyard:0015:anda-electronix-live-w-ceciel-moyano-ferre-and-samwho",
+   "artistId": "sziget-2025:anda-electronix-live-w-ceciel-moyano-ferre-and-samwho",
+   "day": 6,
+   "stageId": "sziget-2025:dropyard",
+   "start": "00:15",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d6:jukebox:1710:filo-live",
+   "artistId": "sziget-2025:filo-live",
+   "day": 6,
+   "stageId": "sziget-2025:jukebox",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "sziget-2025:d6:jukebox:1840:szabikeys-x-juhasz-zoli",
+   "artistId": "sziget-2025:szabikeys-x-juhasz-zoli",
+   "day": 6,
+   "stageId": "sziget-2025:jukebox",
+   "start": "18:40",
+   "end": "19:40"
+  },
+  {
+   "id": "sziget-2025:d6:jukebox:2010:i-love-you-honey-bunny",
+   "artistId": "sziget-2025:i-love-you-honey-bunny",
+   "day": 6,
+   "stageId": "sziget-2025:jukebox",
+   "start": "20:10",
+   "end": "21:10"
+  },
+  {
+   "id": "sziget-2025:d6:jukebox:2310:rage-against-the-machine-tribute",
+   "artistId": "sziget-2025:rage-against-the-machine-tribute",
+   "day": 6,
+   "stageId": "sziget-2025:jukebox",
+   "start": "23:10",
+   "end": "00:10"
+  },
+  {
+   "id": "sziget-2025:d6:jukebox:0040:sziami-and-friends",
+   "artistId": "sziget-2025:sziami-and-friends",
+   "day": 6,
+   "stageId": "sziget-2025:jukebox",
+   "start": "00:40",
+   "end": "01:40"
+  },
+  {
+   "id": "sziget-2025:d6:jukebox:0145:taylor-swift-night",
+   "artistId": "sziget-2025:taylor-swift-night",
+   "day": 6,
+   "stageId": "sziget-2025:jukebox",
+   "start": "01:45",
+   "end": "05:00"
+  },
+  {
+   "id": "sziget-2025:d6:lightstage:1300:rose-may",
+   "artistId": "sziget-2025:rose-may",
+   "day": 6,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "sziget-2025:d6:lightstage:1355:carsick",
+   "artistId": "sziget-2025:carsick",
+   "day": 6,
+   "stageId": "sziget-2025:lightstage",
+   "start": "13:55",
+   "end": "14:35"
+  },
+  {
+   "id": "sziget-2025:d6:lightstage:1450:spyres",
+   "artistId": "sziget-2025:spyres",
+   "day": 6,
+   "stageId": "sziget-2025:lightstage",
+   "start": "14:50",
+   "end": "15:30"
+  },
+  {
+   "id": "sziget-2025:d6:lightstage:1545:split-dogs",
+   "artistId": "sziget-2025:split-dogs",
+   "day": 6,
+   "stageId": "sziget-2025:lightstage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sziget-2025:d6:lightstage:2300:chrome-soundsystem",
+   "artistId": "sziget-2025:chrome-soundsystem",
+   "day": 6,
+   "stageId": "sziget-2025:lightstage",
+   "start": "23:00",
+   "end": "04:00"
+  },
+  {
+   "id": "sziget-2025:d2:no-set-time-found:billed:sio",
+   "artistId": "sziget-2025:sio",
+   "day": 2,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d3:no-set-time-found:billed:a-ap-rocky",
+   "artistId": "sziget-2025:a-ap-rocky",
+   "day": 3,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d3:no-set-time-found:billed:michael-kiwanuka",
+   "artistId": "sziget-2025:michael-kiwanuka",
+   "day": 3,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d4:no-set-time-found:billed:dixon",
+   "artistId": "sziget-2025:dixon",
+   "day": 4,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d4:no-set-time-found:billed:elefant",
+   "artistId": "sziget-2025:elefant",
+   "day": 4,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d5:no-set-time-found:billed:sama-abdulhadi",
+   "artistId": "sziget-2025:sama-abdulhadi",
+   "day": 5,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d6:no-set-time-found:billed:holi",
+   "artistId": "sziget-2025:holi",
+   "day": 6,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d6:no-set-time-found:billed:hunee",
+   "artistId": "sziget-2025:hunee",
+   "day": 6,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "sziget-2025:d6:no-set-time-found:billed:kneecap",
+   "artistId": "sziget-2025:kneecap",
+   "day": 6,
+   "stageId": "sziget-2025:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "youbeat.it",
-   "url": "https://www.youbeat.it/en/sziget-festival-2025/",
-   "title": "Sziget Festival: Big News and Lineup for the 2025 Edition",
-   "publisher": "youBEAT",
-   "published": "2025-06-09",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/sziget2025/",
+   "title": "Sziget 2025 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2025-08-05",
+   "fetchedAt": "2026-12-17",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "0251872171beedf2d057cd4d11398500acb2941ec143dd4701b710f25513ebcc",
-   "bytes": 1985
+   "sha256": "3e7daf494fe40a73b2718219c2a5da5e1a927092bd17f4be259180ff4e9a782e",
+   "bytes": 13846
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.youbeat.it/en/sziget-festival-2025/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "0251872171beedf2d057cd4d11398500acb2941ec143dd4701b710f25513ebcc"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/sziget2025/",
+    "fetchedAt": "2026-12-17",
+    "sha256": "3e7daf494fe40a73b2718219c2a5da5e1a927092bd17f4be259180ff4e9a782e"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "youbeat.it",
+    "url": "https://www.youbeat.it/en/sziget-festival-2025/",
+    "title": "Sziget Festival: Big News and Lineup for the 2025 Edition",
+    "publisher": "youBEAT",
+    "published": "2025-06-09",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0251872171beedf2d057cd4d11398500acb2941ec143dd4701b710f25513ebcc",
+    "bytes": 1985
+   },
+   "acts": 9
+  }
  }
 }

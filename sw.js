@@ -28,9 +28,11 @@ const LOCAL = [
   './fonts/instrument-serif-italic-latin-ext.woff2',
   './fonts/martian-mono-latin.woff2',
   './fonts/martian-mono-latin-ext.woff2',
-  // The print's and the artist screen's face: Sora (OFL), one variable family.
-  './fonts/sora-latin.woff2',
-  './fonts/sora-latin-ext.woff2',
+  // The app's two faces: Chivo (titles) and Geologica (everything else), OFL.
+  './fonts/chivo-latin.woff2',
+  './fonts/chivo-latin-ext.woff2',
+  './fonts/geologica-latin.woff2',
+  './fonts/geologica-latin-ext.woff2',
   // Wave-1 festival data modules. Must be cached alongside data.jsx and must
   // load before it — index.html enforces the order; this list only has to make
   // sure they are all present offline. A missing one drops that festival from
@@ -73,6 +75,8 @@ const LOCAL = [
   `./data/artist-key.js?v=${APP_VER}`,
   // Festival-art ledger (Item 6): official tile art, data/festival-art.js.
   `./data/festival-art.js?v=${APP_VER}`,
+  // Festival photo galleries: Commons credits ledger (the photos load on demand).
+  `./data/festival-gallery.js?v=${APP_VER}`,
   // General Home's dotted world (scripts/gen-world-dots.mjs).
   `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
@@ -134,6 +138,7 @@ const LOCAL = [
   './artist-photos/charlotte-de-witte.webp',
   './artist-photos/chuckie.webp',
   './artist-photos/connan-mockasin.webp',
+  './artist-photos/conrad-taylor.webp',
   './artist-photos/da-tweekaz.webp',
   './artist-photos/danny-brown.webp',
   './artist-photos/deorro.webp',
@@ -180,6 +185,7 @@ const LOCAL = [
   './artist-photos/tokischa.webp',
   './artist-photos/tricky.webp',
   './artist-photos/underworld.webp',
+  './artist-photos/you-uke-yuk1mat-u.webp',
   './artist-photos/zedd.webp',
   './festival-art/acl-2026.webp',
   './festival-art/arc-2026.webp',
@@ -205,6 +211,7 @@ const LOCAL = [
   './festival-art/electric-love-2027.webp',
   './festival-art/escape-halloween-2026.webp',
   './festival-art/forbidden-kingdom-2027.webp',
+  './festival-art/fvded-2027.webp',
   './festival-art/governors-ball-2026.webp',
   './festival-art/hard-summer-2026.webp',
   './festival-art/iii-points-2026.webp',
@@ -228,6 +235,10 @@ const LOCAL = [
   './festival-art/ubbi-dubbi-2027.webp',
   './festival-art/ultra-europe-2027.webp',
   './festival-art/ultra-miami-2026.webp',
+  './festival-art/ultra-miami-2027.webp',
+  './festival-art/outside-lands-2027.webp',
+  './festival-art/feq-2027.webp',
+  './festival-art/mysteryland-2027.webp',
   './festival-art/untold-2027.webp',
   './festival-art/groove-cruise-2027.webp',
   './festival-art/ozora-2027.webp',
@@ -275,11 +286,13 @@ const LOCAL = [
   './festival-art/tiles/edc-lv-2026.webp',
   './festival-art/tiles/edc-mexico-2027.webp',
   './festival-art/tiles/edc-orlando-2026.webp',
+  './festival-art/tiles/edc-orlando-2027.webp',
   './festival-art/tiles/edc-thailand-2026.webp',
   './festival-art/tiles/electric-forest-2027.webp',
   './festival-art/tiles/electric-love-2027.webp',
   './festival-art/tiles/escape-halloween-2026.webp',
   './festival-art/tiles/forbidden-kingdom-2027.webp',
+  './festival-art/tiles/fvded-2027.webp',
   './festival-art/tiles/governors-ball-2026.webp',
   './festival-art/tiles/hard-summer-2026.webp',
   './festival-art/tiles/iii-points-2026.webp',
@@ -303,6 +316,10 @@ const LOCAL = [
   './festival-art/tiles/ubbi-dubbi-2027.webp',
   './festival-art/tiles/ultra-europe-2027.webp',
   './festival-art/tiles/ultra-miami-2026.webp',
+  './festival-art/tiles/ultra-miami-2027.webp',
+  './festival-art/tiles/outside-lands-2027.webp',
+  './festival-art/tiles/feq-2027.webp',
+  './festival-art/tiles/mysteryland-2027.webp',
   './festival-art/tiles/untold-2027.webp',
   './festival-art/tiles/groove-cruise-2027.webp',
   './festival-art/tiles/ozora-2027.webp',

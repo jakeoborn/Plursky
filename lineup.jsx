@@ -1582,7 +1582,7 @@ function LineupScreen({ state, setState }) {
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
             <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              The full lineup is here. Save the acts you want and the schedule fills itself in as soon as {FESTIVAL_CONFIG.shortName || "the festival"} publishes it.
+              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want and the schedule fills itself in as soon as {FESTIVAL_CONFIG.shortName || "the festival"} publishes it.
             </div>
           </div>
         )}
@@ -1698,7 +1698,7 @@ function LineupScreen({ state, setState }) {
                 style={{ animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined }}>
                 {timeCol && (
                   <div data-set-time className={`duo-data${saved || isLive ? "" : " duo-ink2"}`}
-                    style={{ width: 72, flexShrink: 0, whiteSpace: "nowrap", fontSize: 13 }}>
+                    style={{ width: 61, flexShrink: 0, whiteSpace: "nowrap", fontSize: 13 }}>
                     {setTimesUnconfirmed(a) ? null : fmt12(a.start)}
                   </div>
                 )}
@@ -1720,7 +1720,7 @@ function LineupScreen({ state, setState }) {
                     {acceptedWith && <span data-overlap-accepted style={{ color: "var(--ink-2)", fontWeight: 600 }}>Overlap accepted · </span>}
                     {_lineupMetaValue(stage.name)}
                   </span>
-                  {/* The time column is 72px and cannot hold the words, so the
+                  {/* The time column is 61px (a full "12:32 AM" is 60) and cannot hold the words, so the
                       status is its own line under the name: text, not a dash. */}
                   {setTimesUnconfirmed(a) && (
                     <span data-set-time-status style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{SET_TIMES_UNCONFIRMED}</span>
@@ -1954,7 +1954,7 @@ function ScheduleWatch({ saved }) {
         width: 40, height: 40, borderRadius: 20, border: "none", background: "transparent", color: "var(--ink)", fontSize: 18, cursor: "pointer", flexShrink: 0,
       }}>×</button>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
@@ -2124,7 +2124,7 @@ function ScheduleReviewSheet({ saved, onClose }) {
         {plusOpen && <PlusSheet feature="schedule alerts" onClose={() => setPlusOpen(false)} />}
       </div>
     </div>,
-    document.body
+    sheetHost()
   );
 }
 
@@ -2427,7 +2427,9 @@ function GridSetBlock({
       )}
       <div data-grid-name style={{
         fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
-        fontWeight: _saved ? 700 : isHeadliner ? 650 : 550,
+        // Geologica runs wider than the old face: 500/600 at -0.02em keeps
+        // "Baugruppe90" whole in a 100px column.
+        fontWeight: _saved ? 700 : isHeadliner ? 600 : 500, letterSpacing: "-0.02em",
         lineHeight: narrow ? 1.05 : 1.15, color: _saved ? "var(--ink)" : "var(--ink-2)",
         // The whole name, always: no clamp, no ellipsis (a name is never
         // truncated). Hyphenation splits a long word at a syllable instead of
@@ -3639,17 +3641,17 @@ function ShareLineupButton({ state, weekend }) {
             </div>
           </>
         );
-        return untimed ? ReactDOM.createPortal(menu, document.body) : menu;
+        return untimed ? ReactDOM.createPortal(menu, document.body /* portal: viewport-anchored */) : menu;
       })()}
       {/* Portaled like the menu above: inside this screen the sheet's footer
           (CREATE LINK) sat under the tab bar. */}
       {cardOpen && typeof SetTimesCardSheet === "function" && ReactDOM.createPortal(
         <SetTimesCardSheet saved={state.saved} onClose={() => setCardOpen(false)}
           onDone={(k) => { setCardOpen(false); setDone(k); setTimeout(() => setDone(null), 1800); }} />,
-        document.body)}
+        sheetHost())}
       {PLAN_SHARE_LINK_ON && linkOpen && ReactDOM.createPortal(
         <PlanShareLinkSheet saved={savedInLineup(state.saved)} onClose={() => setLinkOpen(false)} />,
-        document.body)}
+        sheetHost())}
     </div>
   );
 }

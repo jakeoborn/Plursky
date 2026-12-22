@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ultra South Africa 2027 — Dates &amp; Venue · Plursky</title>
-<meta name="description" content="Ultra South Africa 2027 dates: Apr 30, 2027 – May 1, 2027 at South Africa, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
+<meta name="description" content="Ultra South Africa 2027 dates: Apr 30 – May 1, 2027 at South Africa, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/ultra-south-africa-2027/">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-ultra-south-africa-2027">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Ultra South Africa 2027 — Dates &amp; Venue">
-<meta property="og:description" content="Ultra South Africa 2027 dates: Apr 30, 2027 – May 1, 2027 at South Africa, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
+<meta property="og:description" content="Ultra South Africa 2027 dates: Apr 30 – May 1, 2027 at South Africa, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <meta property="og:url" content="https://plursky.com/f/ultra-south-africa-2027/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ultra South Africa 2027 — Dates &amp; Venue">
-<meta name="twitter:description" content="Ultra South Africa 2027 dates: Apr 30, 2027 – May 1, 2027 at South Africa, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
+<meta name="twitter:description" content="Ultra South Africa 2027 dates: Apr 30 – May 1, 2027 at South Africa, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <meta name="twitter:image" content="https://plursky.com/og-card.png">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -310,10 +325,14 @@
   "endDate": "2027-05-01",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "description": "Ultra South Africa 2027 dates: Apr 30, 2027 – May 1, 2027 at South Africa, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.",
+  "description": "Ultra South Africa 2027 dates: Apr 30 – May 1, 2027 at South Africa, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.",
   "location": {
     "@type": "Place",
-    "name": "South Africa"
+    "name": "South Africa",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "South Africa"
+    }
   },
   "image": "https://plursky.com/og-card.png",
   "organizer": {
@@ -323,7 +342,10 @@
   },
   "offers": {
     "@type": "Offer",
-    "url": "https://ultrasouthafrica.com/tickets/"
+    "url": "https://ultrasouthafrica.com/tickets/",
+    "price": "1095",
+    "priceCurrency": "ZAR",
+    "availability": "https://schema.org/InStock"
   }
 }
 </script>
@@ -337,7 +359,7 @@
       "name": "When and where is Ultra South Africa 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ultra South Africa 2027 takes place Apr 30, 2027 – May 1, 2027 at South Africa."
+        "text": "Ultra South Africa 2027 takes place Apr 30 – May 1, 2027 at South Africa."
       }
     }
   ]
@@ -394,10 +416,10 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Ultra South Africa 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Ultra South Africa<span class="loc"> · South Africa</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/ultra-south-africa/1.webp" width="960" height="720" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Ultra South Africa<span class="loc"> · South Africa</span></span></div>
    <div class="poster-copy">
   <h1>Ultra South Africa 2027</h1>
-  <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Apr 30, 2027 – May 1, 2027 · South Africa</p>
+  <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Apr 30 – May 1, 2027 · South Africa</p>
   <p class="tag">Two days of Ultra in South Africa</p>
   <p class="countdown" data-start="2027-04-30" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-11-15">2026-11-15</time>.</p>
@@ -408,26 +430,33 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played Ultra South Africa 2026</h2>
     <p class="note">Ultra South Africa 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
     <p class="bill-row bill-xl"><a href="/artists/dj-snake/">DJ Snake</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-summit/">John Summit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/axwell/">Axwell</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/apashe/">Apashe</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/shimza/">Shimza</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/major-league-djz/">Major League DJz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kyle-watson/">Kyle Watson</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dennis-ferrer/">Dennis Ferrer</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kitty-amor/">Kitty Amor</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/apashe/">Apashe</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/shimza/">Shimza</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kyle-watson/">Kyle Watson</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/major-league-djz/">Major League DJz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dennis-ferrer/">Dennis Ferrer</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kitty-amor/">Kitty Amor</a></p>
     <p class="bill-row bill-md"><a href="/artists/cinimin/">Cinimin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dbn-gogo/">DBN Gogo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jevan-binder/">Jevan Binder</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lelowhatsgood/">Lelowhatsgood</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/oscar-mbo/">Oscar MBO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vimo/">Vimo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/aidin-caye/">Aidin Caye</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dean-fuel/">Dean Fuel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dlala-thukzin/">Dlala Thukzin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/indigo/">Indigo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/scorpion-kings/">Scorpion Kings</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sun-el-musician/">Sun-El Musician</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=ultra-south-africa-2026">Open Ultra South Africa 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Ultra South Africa</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/ultra-south-africa/1.webp" width="960" height="720" loading="lazy" decoding="async" alt="Ultra South Africa"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Ultra_South_Africa.JPG" rel="noopener">Emad2710</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
-      <div><dt>When</dt><dd>Apr 30, 2027 – May 1, 2027</dd></div>
+      <div><dt>When</dt><dd>Apr 30 – May 1, 2027</dd></div>
       <div><dt>Where</dt><dd>South Africa</dd></div>
       <div><dt>Lineup</dt><dd>Not on Plursky yet</dd></div>
       <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
-      <div><dt>Tickets</dt><dd><a href="https://ultrasouthafrica.com/tickets/" rel="noopener">Official tickets</a></dd></div>
+      <div><dt>Tickets</dt><dd><a href="https://ultrasouthafrica.com/tickets/" rel="noopener">Official tickets</a> <span class="sub">GA Cape Town, Tier 3: ZAR 1,095, fees not stated, <a href="https://ultrasouthafrica.com/tickets/cpt/" rel="noopener">checked Dec 16, 2026</a></span></dd></div>
       <div><dt>Ages</dt><dd><a href="https://help.ultrasouthafrica.com/portal/en/kb/articles/is-there-a-minimum-age-for-ultra-south-africa" rel="noopener">18+</a><span class="sub">Page has no year</span></dd></div>
       <div><dt>Camping</dt><dd><a href="https://help.ultrasouthafrica.com/portal/en/kb/articles/what-items-are-prohibited-and-acceptable-16-3-2020-1" rel="noopener">No camping on site</a><span class="sub">Page has no year</span></dd></div>
       <div><dt>Past years</dt><dd><a href="#past-h">11 years on Plursky</a></dd></div>
@@ -439,7 +468,7 @@ two.parentNode.insertBefore(twenty, two);
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: 2026</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>Ultra South Africa 2026 · Apr 25, 2026</p>
-    <p>39 sets on 4 stages, with the day, stage and time from an unofficial source, Clashfinder (fan-made), because Plursky has no official schedule for that year. <span class="note">Unofficial source read Dec 4, 2026.</span></p>
+    <p>39 sets on 4 stages, with the day, stage and time from Clashfinder (fan-made). <span class="note">Source read Dec 4, 2026.</span></p>
     <p><a href="/?tab=past&amp;edition=ultra-south-africa-2026">Open Ultra South Africa 2026 in Plursky</a></p>
     <p class="note">This is the 2026 edition. Nothing here is Ultra South Africa 2027's lineup or schedule.</p>
   </section>
@@ -448,7 +477,7 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="answers-h">Ultra South Africa 2027 — quick answers</h2>
     <dl class="answers">
       <dt>When and where is Ultra South Africa 2027?</dt>
-      <dd>Ultra South Africa 2027 takes place Apr 30, 2027 – May 1, 2027 at South Africa.</dd>
+      <dd>Ultra South Africa 2027 takes place Apr 30 – May 1, 2027 at South Africa.</dd>
     </dl>
   </section>
 
@@ -480,20 +509,20 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="past-h">Ultra South Africa through the years</h2>
     <p class="note">11 years on Plursky, back to 2014. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
-      <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Ultra South Africa 2027</strong> <span class="chip">This page</span> Apr 30, 2027 – May 1, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/ultra-south-africa-2026/">Ultra South Africa 2026</a><span class="sep"> — </span>Apr 25, 2026, 39 acts, 39 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/ultra-south-africa-2025/">Ultra South Africa 2025</a><span class="sep"> — </span>May 10, 2025, 41 acts, 41 sets, unofficial set times from festtimetable.com</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/ultra-south-africa-2024/">Ultra South Africa 2024</a><span class="sep"> — </span>Mar 2, 2024, 40 acts, 40 sets, unofficial set times from festtimetable.com</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/ultra-south-africa-2023/">Ultra South Africa 2023</a><span class="sep"> — </span>Mar 11, 2023, 43 acts, 43 sets, unofficial set times from festtimetable.com</li>
+      <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Ultra South Africa 2027</strong> <span class="chip">This page</span> Apr 30 – May 1, 2027</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/ultra-south-africa-2026/">Ultra South Africa 2026</a><span class="sep"> — </span>Apr 25, 2026, 39 acts, 39 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/ultra-south-africa-2025/">Ultra South Africa 2025</a><span class="sep"> — </span>May 10, 2025, 41 acts, 41 sets, set times from festtimetable.com</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/ultra-south-africa-2024/">Ultra South Africa 2024</a><span class="sep"> — </span>Mar 2, 2024, 40 acts, 40 sets, set times from festtimetable.com</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/ultra-south-africa-2023/">Ultra South Africa 2023</a><span class="sep"> — </span>Mar 11, 2023, 43 acts, 43 sets, set times from festtimetable.com</li>
       <li class="gap"><span class="yr" aria-hidden="true">2022</span><span class="stamp">No edition that year</span> <span class="what">Ultra South Africa 2022</span> <a class="src" href="https://en.wikipedia.org/w/api.php?action=query&amp;prop=revisions&amp;titles=Ultra_South_Africa&amp;rvprop=ids|timestamp|content&amp;rvslots=main&amp;format=json" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Ultra South Africa 2021</span> <a class="src" href="https://samusicmag.co.za/2021/01/ultra-south-africa-2021-gets-cancelled/" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2020</span><a href="/past/ultra-south-africa-2020/">Ultra South Africa 2020</a><span class="sep"> — </span>Feb 29, 2020, 23 acts, unofficial lineup from thesouthafrican.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/ultra-south-africa-2019/">Ultra South Africa 2019</a><span class="sep"> — </span>Mar 2, 2019, 23 acts, unofficial lineup from bizcommunity.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/ultra-south-africa-2018/">Ultra South Africa 2018</a><span class="sep"> — </span>Feb 10, 2018, 62 acts, unofficial lineup from samusicmag.co.za, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/ultra-south-africa-2017/">Ultra South Africa 2017</a><span class="sep"> — </span>Feb 25, 2017, 31 acts, unofficial lineup from bizcommunity.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/ultra-south-africa-2016/">Ultra South Africa 2016</a><span class="sep"> — </span>Feb 26–27, 2016, 32 acts, unofficial lineup from iol.co.za, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/ultra-south-africa-2015/">Ultra South Africa 2015</a><span class="sep"> — </span>Feb 14, 2015, 52 acts, unofficial lineup from Billboard, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/ultra-south-africa-2014/">Ultra South Africa 2014</a><span class="sep"> — </span>Feb 15, 2014, 39 acts, unofficial lineup from EDMTunes, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2020</span><a href="/past/ultra-south-africa-2020/">Ultra South Africa 2020</a><span class="sep"> — </span>Feb 29, 2020, 23 acts, lineup from thesouthafrican.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/ultra-south-africa-2019/">Ultra South Africa 2019</a><span class="sep"> — </span>Mar 2, 2019, 23 acts, lineup from bizcommunity.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/ultra-south-africa-2018/">Ultra South Africa 2018</a><span class="sep"> — </span>Feb 10, 2018, 62 acts, lineup from samusicmag.co.za, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/ultra-south-africa-2017/">Ultra South Africa 2017</a><span class="sep"> — </span>Feb 25, 2017, 31 acts, lineup from bizcommunity.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/ultra-south-africa-2016/">Ultra South Africa 2016</a><span class="sep"> — </span>Feb 26–27, 2016, 32 acts, lineup from iol.co.za, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/ultra-south-africa-2015/">Ultra South Africa 2015</a><span class="sep"> — </span>Feb 14, 2015, 52 acts, lineup from Billboard, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/ultra-south-africa-2014/">Ultra South Africa 2014</a><span class="sep"> — </span>Feb 15, 2014, 39 acts, lineup from EDMTunes, set times not verified</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
@@ -543,7 +572,7 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="other-h">Explore more festivals</h2>
     <h3>Around the same time</h3>
     <ul class="cards">
-      <li style="--c:#22c55e"><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a><span>Apr 30, 2027 – May 2, 2027</span><span>Itu</span></li>
+      <li style="--c:#22c55e"><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a><span>Apr 30 – May 2, 2027</span><span>Itu</span></li>
       <li style="--c:#a3e635"><a href="/f/forbidden-kingdom-2027/">Forbidden Kingdom 2027</a><span>Apr 23–25, 2027</span><span>Central Florida Fairgrounds</span></li>
       <li style="--c:#f472b6"><a href="/f/ubbi-dubbi-2027/">Ubbi Dubbi 2027</a><span>Apr 23–24, 2027</span><span>Panther Island Pavilion</span></li>
       <li style="--c:#ec4899"><a href="/f/edc-lv-2027/">EDC Las Vegas 2027</a><span>May 14–16 &amp; 21–23, 2027</span><span>Las Vegas Motor Speedway</span></li>
@@ -561,7 +590,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://ultrasouthafrica.com/" rel="noopener">https://ultrasouthafrica.com/</a> (read 2026-11-15)</li>
       <li>Tickets: <a href="https://ultrasouthafrica.com/tickets/" rel="noopener">https://ultrasouthafrica.com/tickets/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

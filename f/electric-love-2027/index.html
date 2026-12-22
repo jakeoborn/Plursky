@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Electric Love 2027 — Dates &amp; Venue · Plursky</title>
-<meta name="description" content="Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, Austria, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
+<meta name="description" content="Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/electric-love-2027/">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-electric-love-2027">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Electric Love 2027 — Dates &amp; Venue">
-<meta property="og:description" content="Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, Austria, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
+<meta property="og:description" content="Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <meta property="og:url" content="https://plursky.com/f/electric-love-2027/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Electric Love 2027 — Dates &amp; Venue">
-<meta name="twitter:description" content="Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, Austria, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
+<meta name="twitter:description" content="Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, from the festival&#39;s own site. Plus past lineups and where to stay. Plan your weekend with Plursky.">
 <meta name="twitter:image" content="https://plursky.com/og-card.png">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -310,10 +325,15 @@
   "endDate": "2027-07-10",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "description": "Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, Austria, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.",
+  "description": "Electric Love 2027 dates: Jul 8–10, 2027 at Salzburg, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.",
   "location": {
     "@type": "Place",
-    "name": "Salzburg, Austria"
+    "name": "Salzburg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Salzburg",
+      "addressCountry": "Austria"
+    }
   },
   "image": "https://plursky.com/og-card.png",
   "organizer": {
@@ -323,7 +343,10 @@
   },
   "offers": {
     "@type": "Offer",
-    "url": "https://www.electriclove.at/en/ticket/"
+    "url": "https://www.electriclove.at/en/ticket/",
+    "price": "134",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock"
   }
 }
 </script>
@@ -394,7 +417,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Electric Love 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Electric Love<span class="loc"> · Salzburg</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/electric-love/1.webp" width="960" height="720" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Electric Love<span class="loc"> · Salzburg</span></span></div>
    <div class="poster-copy">
   <h1>Electric Love 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jul 8–10, 2027 · Salzburg, Austria</p>
@@ -408,16 +431,29 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played Electric Love 2026</h2>
     <p class="note">Electric Love 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
-    <p class="bill-row bill-xl"><a href="/artists/armin-van-buuren/">Armin van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hugel/">HUGEL</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kshmr/">KSHMR</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/bunt/">BUNT.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimitri-vegas/">Dimitri Vegas</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/paul-kalkbrenner/">Paul Kalkbrenner</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/swedish-house-mafia/">Swedish House Mafia</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-newman/">John Newman</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/toby-romeo/">Toby Romeo</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/armin-van-buuren/">Armin van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sub-zero-project/">Sub Zero Project</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimension/">DIMENSION</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/sofi-tukker/">Sofi Tukker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kshmr/">KSHMR</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/angerfist/">Angerfist</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ran-d/">Ran-D</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hugel/">Hugel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/d-block-and-s-te-fan/">D-Block &amp; S-te-Fan</a></p>
+    <p class="bill-row bill-md"><a href="/artists/westend/">Westend</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/rooler/">Rooler</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">BUNT.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/novah/">NOVAH</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/klangkuenstler/">Klangkuenstler</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/neelix/">Neelix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-diesel/">DJ DIESEL</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mish/">Mish</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gravedgr/">GRAVEDGR</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/horsegiirl/">horsegiirL</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/paul-kalkbrenner/">Paul Kalkbrenner</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lost-identity/">Lost Identity</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=electric-love-2026">Open Electric Love 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Electric Love</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/electric-love/1.webp" width="960" height="720" loading="lazy" decoding="async" alt="Electric Love photo 1 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:ELF_Mainstage_2023.jpg" rel="noopener">Ss279</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-love/2.webp" width="960" height="640" loading="lazy" decoding="async" alt="Electric Love photo 2 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:ELF24_Mainstage.jpg" rel="noopener">NebulaScribe</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-love/3.webp" width="960" height="545" loading="lazy" decoding="async" alt="Electric Love Festival 2018 Mainstage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Electric_Love_Festival_2018_Mainstage_5.jpg" rel="noopener">Ss279</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-love/4.webp" width="960" height="640" loading="lazy" decoding="async" alt="Electric Love photo 4 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Electric-love-festival-2014-matic-fireworks.jpg" rel="noopener">matic</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-love/5.webp" width="960" height="604" loading="lazy" decoding="async" alt="Electric Love photo 5 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Electric-love-festival-2014-matic-crowd.jpg" rel="noopener">matic</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-love/6.webp" width="960" height="720" loading="lazy" decoding="async" alt="Electric Love photo 6 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Main_19.jpg" rel="noopener">Ss279</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -426,7 +462,7 @@ two.parentNode.insertBefore(twenty, two);
       <div><dt>Where</dt><dd>Salzburg, Austria</dd></div>
       <div><dt>Lineup</dt><dd>Not on Plursky yet</dd></div>
       <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
-      <div><dt>Tickets</dt><dd><a href="https://www.electriclove.at/en/ticket/" rel="noopener">Official tickets</a></dd></div>
+      <div><dt>Tickets</dt><dd><a href="https://www.electriclove.at/en/ticket/" rel="noopener">Official tickets</a> <span class="sub">Single Day Thursday, Phase 1: €134, plus fees, <a href="https://www.electriclove.at/en/ticket/" rel="noopener">checked Dec 16, 2026</a></span></dd></div>
       <div><dt>Ages</dt><dd><a href="https://www.electriclove.at/en/faq/" rel="noopener">16+</a><span class="sub">Page has no year</span></dd></div>
       <div><dt>Camping</dt><dd><a href="https://www.electriclove.at/de/ticket/" rel="noopener">On site</a></dd></div>
       <div><dt>Past years</dt><dd><a href="#past-h">13 years on Plursky</a></dd></div>
@@ -438,7 +474,7 @@ two.parentNode.insertBefore(twenty, two);
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: 2026</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>Electric Love 2026 · Jul 9–11, 2026</p>
-    <p>10 acts from an unofficial source, dance-charts.de, because Plursky has no official lineup for that year. Set times not verified for this edition. <span class="note">Unofficial source read Dec 3, 2026.</span></p>
+    <p>176 sets on 8 stages, with the day, stage and time from tryhumble.com. <span class="note">Source read Dec 16, 2026.</span></p>
     <p><a href="/?tab=past&amp;edition=electric-love-2026">Open Electric Love 2026 in Plursky</a></p>
     <p class="note">This is the 2026 edition. Nothing here is Electric Love 2027's lineup or schedule.</p>
   </section>
@@ -462,15 +498,15 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">The acts billed at Electric Love in the most years Plursky has, 2013 to 2026. These are past performers, not Electric Love 2027's lineup.</p>
     <ol class="regulars">
       <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2015, 2016, 2017, 2018, 2021, 2022, 2024, 2026"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/subsurface/">Subsurface</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/subsurface/">Subsurface</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/kshmr/">Kshmr</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2019, 2022, 2023, 2025, 2026"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/brennan-heart/">Brennan Heart</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2015, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/steve-aoki/">Steve Aoki</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2018, 2021, 2022, 2023, 2025"><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/timmy-trumpet/">Timmy Trumpet</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2019, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/hardwell/">Hardwell</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2016, 2017, 2023, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/paul-elstak/">Paul Elstak</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2024"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/w-and-w/">W&amp;W</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2018, 2021, 2022, 2023"><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/da-tweekaz/">Da Tweekaz</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/paul-elstak/">Paul Elstak</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2024, 2026"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/brennan-heart/">Brennan Heart</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2015, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/steve-aoki/">Steve Aoki</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2018, 2021, 2022, 2023, 2025"><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/timmy-trumpet/">Timmy Trumpet</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2019, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/dan-lee/">Dan Lee</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/eternate/">Eternate</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/lost-identity/">Lost Identity</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
     </ol>
   </section>
 
@@ -480,20 +516,20 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">13 years on Plursky, back to 2013. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Electric Love 2027</strong> <span class="chip">This page</span> Jul 8–10, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/electric-love-2026/">Electric Love 2026</a><span class="sep"> — </span>Jul 9–11, 2026, 10 acts, unofficial lineup from dance-charts.de, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/electric-love-2025/">Electric Love 2025</a><span class="sep"> — </span>Jul 3–5, 2025, 180 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/electric-love-2024/">Electric Love 2024</a><span class="sep"> — </span>Jul 4–6, 2024, 181 acts, unofficial lineup from jambase.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/electric-love-2023/">Electric Love 2023</a><span class="sep"> — </span>Jul 6–8, 2023, 153 acts, 172 sets, unofficial set times from heldenderfreizeit.com</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/electric-love-2022/">Electric Love 2022</a><span class="sep"> — </span>Jul 7–9, 2022, 114 acts, 117 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2021</span><a href="/past/electric-love-2021/">Electric Love 2021</a><span class="sep"> — </span>Aug 26–28, 2021, 78 acts, unofficial lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/electric-love-2026/">Electric Love 2026</a><span class="sep"> — </span>Jul 9–11, 2026, 175 acts, 176 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/electric-love-2025/">Electric Love 2025</a><span class="sep"> — </span>Jul 3–5, 2025, 180 acts, lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/electric-love-2024/">Electric Love 2024</a><span class="sep"> — </span>Jul 4–6, 2024, 181 acts, lineup from jambase.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/electric-love-2023/">Electric Love 2023</a><span class="sep"> — </span>Jul 6–8, 2023, 153 acts, 172 sets, set times from heldenderfreizeit.com</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/electric-love-2022/">Electric Love 2022</a><span class="sep"> — </span>Jul 7–9, 2022, 114 acts, 117 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2021</span><a href="/past/electric-love-2021/">Electric Love 2021</a><span class="sep"> — </span>Aug 26–28, 2021, 78 acts, lineup from jambase.com, set times not verified</li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Electric Love 2020</span> <a class="src" href="https://www.krone.at/2132905" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/electric-love-2019/">Electric Love 2019</a><span class="sep"> — </span>Jul 4–6, 2019, 31 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/electric-love-2018/">Electric Love 2018</a><span class="sep"> — </span>Jul 5–7, 2018, 13 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/electric-love-2017/">Electric Love 2017</a><span class="sep"> — </span>Jul 6–8, 2017, 31 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/electric-love-2016/">Electric Love 2016</a><span class="sep"> — </span>Jul 7–9, 2016, 23 acts, unofficial lineup from festivalticker.de, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/electric-love-2015/">Electric Love 2015</a><span class="sep"> — </span>Jul 9–11, 2015, 25 acts, unofficial lineup from festivalticker.de, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/electric-love-2014/">Electric Love 2014</a><span class="sep"> — </span>Jul 10–12, 2014, 22 acts, unofficial lineup from festivalticker.de, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/electric-love-2013/">Electric Love 2013</a><span class="sep"> — </span>Jul 12–14, 2013, 14 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/electric-love-2019/">Electric Love 2019</a><span class="sep"> — </span>Jul 4–6, 2019, 31 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/electric-love-2018/">Electric Love 2018</a><span class="sep"> — </span>Jul 5–7, 2018, 13 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/electric-love-2017/">Electric Love 2017</a><span class="sep"> — </span>Jul 6–8, 2017, 31 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/electric-love-2016/">Electric Love 2016</a><span class="sep"> — </span>Jul 7–9, 2016, 23 acts, lineup from festivalticker.de, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/electric-love-2015/">Electric Love 2015</a><span class="sep"> — </span>Jul 9–11, 2015, 25 acts, lineup from festivalticker.de, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/electric-love-2014/">Electric Love 2014</a><span class="sep"> — </span>Jul 10–12, 2014, 22 acts, lineup from festivalticker.de, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/electric-love-2013/">Electric Love 2013</a><span class="sep"> — </span>Jul 12–14, 2013, 14 acts, lineup from Wikipedia, set times not verified</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
@@ -501,7 +537,7 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="numbers-h">Electric Love in numbers</h2>
     <div class="stats">
       <p><b>13</b><span>years on Plursky, 2013 to 2026</span></p>
-      <p><b>543</b><span>different artists billed</span></p>
+      <p><b>640</b><span>different artists billed</span></p>
       <p><b>181</b><span>acts in 2024, the biggest lineup</span></p>
       <p><b>9</b><span>years for Armin van Buuren, the most of any act</span></p>
     </div>
@@ -520,13 +556,13 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--p:0.845"><a href="/past/electric-love-2023/" aria-label="Electric Love 2023: 153 acts"><span class="v">153</span><span class="b"></span><span class="y">’23</span></a></li>
       <li style="--p:1.000"><a href="/past/electric-love-2024/" aria-label="Electric Love 2024: 181 acts"><span class="v">181</span><span class="b"></span><span class="y">’24</span></a></li>
       <li style="--p:0.994"><a href="/past/electric-love-2025/" aria-label="Electric Love 2025: 180 acts"><span class="v">180</span><span class="b"></span><span class="y">’25</span></a></li>
-      <li style="--p:0.055"><a href="/past/electric-love-2026/" aria-label="Electric Love 2026: 10 acts"><span class="v">10</span><span class="b"></span><span class="y">’26</span></a></li>
+      <li style="--p:0.967"><a href="/past/electric-love-2026/" aria-label="Electric Love 2026: 175 acts"><span class="v">175</span><span class="b"></span><span class="y">’26</span></a></li>
     </ol>
   </section>
 
   <section aria-labelledby="stay-h">
     <h2 id="stay-h">Where to stay</h2>
-    <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Salzburg%2C+Austria&amp;checkin=2027-07-08&amp;checkout=2027-07-11&amp;campaign=plursky_electric_love_2027" rel="sponsored noopener">See hotels and rentals near Salzburg, Austria</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
+    <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Salzburg%2C+Austria&amp;checkin=2027-07-08&amp;checkout=2027-07-11&amp;campaign=plursky_electric_love_2027" rel="sponsored noopener">See hotels and rentals near Salzburg</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
   </section>
 
   <section aria-labelledby="app-h">
@@ -558,7 +594,7 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#fbbf24"><a href="/f/tomorrowland-2027/">Tomorrowland 2027</a><span>Jul 16–18 &amp; 23–25, 2027</span></li>
       <li style="--c:#f59e0b"><a href="/f/boom-festival-2027/">Boom Festival 2027</a><span>Jul 18–25, 2027</span><span>Idanha-a-Nova</span></li>
       <li style="--c:#ef4444"><a href="/f/defqon1-2027/">Defqon.1 2027</a><span>Jun 24–27, 2027</span><span>Biddinghuizen</span></li>
-      <li style="--c:#a3e635"><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027</a><span>Jul 23, 2027 – Aug 3, 2027</span><span>Hungary</span></li>
+      <li style="--c:#a3e635"><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027</a><span>Jul 23 – Aug 3, 2027</span><span>Hungary</span></li>
       <li style="--c:#facc15"><a href="/f/sonar-2027/">Sónar Barcelona 2027</a><span>Jun 17–19, 2027</span><span>Barcelona</span></li>
       <li style="--c:#c084fc"><a href="/f/untold-2027/">Untold 2027</a><span>Aug 5–8, 2027</span><span>Cluj-Napoca</span></li>
     </ul>
@@ -571,7 +607,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.electriclove.at/en/electriclove2027/" rel="noopener">https://www.electriclove.at/en/electriclove2027/</a> (read 2026-11-11)</li>
       <li>Tickets: <a href="https://www.electriclove.at/en/ticket/" rel="noopener">https://www.electriclove.at/en/ticket/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

@@ -2644,7 +2644,9 @@ function MapScreen({ state, setState }) {
       {/* MAP + PEEK WINDOW — full bleed; chrome floats over the map
           (Apple Maps / Snap Map pattern). */}
       <div style={{ flex: 1, position: "relative", overflow: "hidden", background: "var(--paper-2)" }}>
-        <WellnessPill />
+        {/* Water + feet timers only on a real festival night (W15): before
+            the gates they counted down on a desk with no explanation. */}
+        {NOW.night != null && <WellnessPill />}
 
         {/* ── Top-right icon column — GPS toggle + Layers menu. Glass
             background so it reads over any map style. */}
@@ -2676,7 +2678,7 @@ function MapScreen({ state, setState }) {
               {gpsActive && <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>}
             </svg>
             {gpsLive ? (
-              <span style={{ font: "500 10px/1 var(--f-data)", letterSpacing: "-0.01em" }}>{gpsLabel}</span>
+              <span style={{ font: "500 11px/1 var(--f-data)", letterSpacing: "-0.01em" }}>{gpsLabel}</span>
             ) : (
               <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
                 <span style={{ font: "500 13px/1.2 var(--f-ui)", whiteSpace: "nowrap" }}>Show me on the map</span>
@@ -4397,7 +4399,7 @@ function OfflinePacksSheet({ onClose }) {
       </div>
       {plusOpen && <PlusSheet feature="offline festival maps" onClose={() => setPlusOpen(false)} />}
     </div>,
-    document.body
+    sheetHost()
   );
 }
 

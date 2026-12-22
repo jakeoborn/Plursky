@@ -1,23 +1,35 @@
 {
   "id": "ubbi-dubbi-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/ubbi-dubbi-festival-2023",
-    "title": "Ubbi Dubbi Festival 2023 Lineup - Apr 22 - 23, 2023",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/ubbi2023/",
+    "title": "Ubbi Dubbi Fest 2023 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-04-22",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ad14a74fc11a1392da7f5a7d7cc5fb373de81294262b2f74a6d32e13a0c25c80",
-    "bytes": 1032
+    "sha256": "d69879d22452a3609307dd48c5d96bdaa88093b15efde565715d7ce1c4b5bd8a",
+    "bytes": 3774
   },
   "printed": {
-    "days": {
-      "1": "Apr 22, 2023",
-      "2": "Apr 23, 2023"
+    "title": "Ubbi Dubbi Fest 2023",
+    "days": [
+      "Friday 21st April",
+      "Saturday 22nd April"
+    ],
+    "clock": "24-hour",
+    "dayShift": {
+      "by": 1,
+      "why": "The timetable's editor entered every date one day early; each act sits a day earlier than the festival's own dated lineup bills it.",
+      "printedDates": [
+        "2023-04-21",
+        "2023-04-22"
+      ],
+      "checkedAgainstLineup": 44
     }
   },
   "datesFrom": {
@@ -29,11 +41,16 @@
     "evidence": "https://www.star-telegram.com/news/local/fort-worth/article274647426.html",
     "published": "2023-04-24"
   },
-  "note": "JamBase's festival listing page, which prints the daily lineup; no publication date. HEYZ and Tape B, billed together, are listed singly, as printed.",
+  "note": "52 sets on 3 stages.",
   "verified": {
-    "billings": 47,
-    "inSourceText": true
+    "billings": 52,
+    "inSourceText": true,
+    "sets": 52
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Ubbi's Stage",
+    "Dubbi's Stage",
+    "Zoom Room"
+  ],
   "dropped": []
 }

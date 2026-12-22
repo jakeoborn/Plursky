@@ -42,3 +42,5 @@ artifacts/agent-device/
 # Python bytecode (build-geo-plate.py); #425 committed one by accident.
 __pycache__/
 *.pyc
+data/festival-gallery/candidates.json
+.scratch/

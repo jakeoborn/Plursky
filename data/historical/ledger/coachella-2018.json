@@ -1,29 +1,48 @@
 {
   "id": "coachella-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "pitchfork.com",
-    "url": "https://pitchfork.com/news/coachella-2018-lineup-and-schedule-all-the-set-times-you-need-to-know/",
-    "title": "Coachella 2018 Lineup and Schedule: All the Set Times You Need to Know",
-    "publisher": "Pitchfork",
-    "published": "2018-04-11",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/coachella2018w1/",
+    "title": "Coachella Valley Music and Arts Festival Weekend 1 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-04-07",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "tinyfish",
     "scope": "full",
-    "sha256": "cdd792863f42e403009f040b15f0e51a9f7a72e89732d9493a287db8cd4f45eb",
-    "bytes": 10361
+    "sha256": "8e9ca2f5c769a5af489e24f0aaf5c8618a2a26c372792a7d283d00f0f2e47d34",
+    "bytes": 8161,
+    "parts": [
+      {
+        "url": "https://clashfinder.com/m/coachella2018w2/",
+        "title": "Coachella Valley Music and Arts Festival Weekend 2 2018 Line-Up",
+        "edited": "2019-04-06",
+        "fetchedAt": "2026-12-09",
+        "fetchedVia": "tinyfish",
+        "sha256": "870c81e3766c84f80d11dca1909b1ddb310d4b5432d9071fa29c70007e6f744d",
+        "bytes": 7922
+      }
+    ]
   },
   "printed": {
-    "days": {
-      "1": "Friday, April 13",
-      "2": "Saturday, April 14",
-      "3": "Sunday, April 15",
-      "4": "Friday",
-      "5": "Saturday",
-      "6": "Sunday"
-    }
+    "title": "Coachella Valley Music and Arts Festival Weekend 1 2018",
+    "days": [
+      "Friday 13th April",
+      "Saturday 14th April",
+      "Sunday 15th April",
+      "Thursday 12th April",
+      "Friday 20th April",
+      "Saturday 21st April",
+      "Sunday 22nd April",
+      "Thursday 19th April"
+    ],
+    "titles": [
+      "Coachella Valley Music and Arts Festival Weekend 1 2018",
+      "Coachella Valley Music and Arts Festival Weekend 2 2018"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -34,19 +53,558 @@
     "evidence": "https://en.wikipedia.org/wiki/Coachella",
     "published": "2026-11-04T02:48:15Z rev 1383675426"
   },
-  "note": "Pitchfork's weekend-one schedule by day and stage, as announced on 10-11 April 2018; the article says weekend two (April 20 to 22) repeats with the same lineup, so the same acts are listed on both weekends, and later changes (such as Wizkid's cancellation) are not shown.",
+  "spellings": {
+    "Fisher": "FISHER"
+  },
+  "billingSpellings": {
+    "French Monatana": "French Montana"
+  },
+  "billingSpellingsWhy": "Both weekend pages print \"French Monatana\" for the Sahara set the lineup bills as French Montana; the page adds a letter.",
+  "excluded": [
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Dome",
+      "start": "20:00",
+      "end": "21:15",
+      "billing": "Just Pudge",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Dome",
+      "start": "21:15",
+      "end": "22:30",
+      "billing": "Gingee",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Dome",
+      "start": "22:30",
+      "end": "23:45",
+      "billing": "Alf Alpha",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Dome",
+      "start": "23:45",
+      "end": "01:00",
+      "billing": "Jimbo Jenkins",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:30",
+      "billing": "Late Night Laggers",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Dome",
+      "start": "02:30",
+      "end": "04:00",
+      "billing": "John Beaver b2b DJ Durty",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Turn Down",
+      "start": "21:00",
+      "end": "22:15",
+      "billing": "Phantom Thrett",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Turn Down",
+      "start": "22:15",
+      "end": "23:30",
+      "billing": "Mermaid Vision",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Turn Down",
+      "start": "23:30",
+      "end": "00:45",
+      "billing": "Pax",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Turn Down",
+      "start": "00:45",
+      "end": "02:00",
+      "billing": "Emmitt James & The Feel Goods",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 12th April",
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Black Diamond",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Dome",
+      "start": "20:00",
+      "end": "21:15",
+      "billing": "Just Pudge",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Dome",
+      "start": "21:15",
+      "end": "22:30",
+      "billing": "EMME",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Dome",
+      "start": "22:30",
+      "end": "23:45",
+      "billing": "Alf Alpha",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Dome",
+      "start": "23:45",
+      "end": "01:00",
+      "billing": "Jimbo Jenkins",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Dome",
+      "start": "01:00",
+      "end": "02:30",
+      "billing": "N.A.A.F.I.",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Dome",
+      "start": "02:30",
+      "end": "04:00",
+      "billing": "Rich Green",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Turn Down",
+      "start": "21:00",
+      "end": "22:15",
+      "billing": "DEEVO",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Turn Down",
+      "start": "22:15",
+      "end": "23:30",
+      "billing": "Dirty Merlin",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Turn Down",
+      "start": "23:30",
+      "end": "00:45",
+      "billing": "Coby",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Turn Down",
+      "start": "00:45",
+      "end": "02:00",
+      "billing": "Ahwlee",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": "Thursday 19th April",
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Evan Geesman",
+      "why": "The campground's opening night, the Thursday before each weekend, is outside the edition's dates."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Francesca Harding",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "Smiles Davis",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "CVSS",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 1,
+      "stage": "The Dome",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "Lee Wells",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 1,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "DMM",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 1,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Salami Rose Joe Louis",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 1,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Phantom Thrett",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Equip",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "John Beaver b2b DJ Durty",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "Lee Wells",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Dome",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "Late Night Laggers",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Salami Rose Joe Louis",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Jimbo Jenkins",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 2,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Emmitt James & The Feel Goods",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Just Pudge",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "CVSS",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "Smiles Davis",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Dome",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "Francesca Harding",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "DMM",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "00:15",
+      "end": "01:15",
+      "billing": "Black Diamond",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "01:15",
+      "end": "02:15",
+      "billing": "Mermaid Vision",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 3,
+      "stage": "The Turn Down",
+      "start": "02:15",
+      "end": "03:15",
+      "billing": "Pax",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Gingee",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "EMME",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "VNSSA",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Dome",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "Bianca Oblivion",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Rick G",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Mr Rotu",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 4,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "DEEVO",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Sundown",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "Nostradahm",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "Rich Green",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Dome",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "N.A.A.F.I.",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Coby",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Turn Down",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Jimbo Jenkins",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 5,
+      "stage": "The Turn Down",
+      "start": "02:00",
+      "end": "03:15",
+      "billing": "Mr Rotu",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Sundown",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "00:15",
+      "end": "01:30",
+      "billing": "VNSSA",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "01:30",
+      "end": "02:45",
+      "billing": "Bianca Oblivion",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Dome",
+      "start": "02:45",
+      "end": "04:00",
+      "billing": "Francesca Harding",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "23:00",
+      "end": "00:15",
+      "billing": "Rick G",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "00:15",
+      "end": "01:15",
+      "billing": "Dirty Merlin",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "01:15",
+      "end": "02:15",
+      "billing": "Evan Geesman",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    },
+    {
+      "day": 6,
+      "stage": "The Turn Down",
+      "start": "02:15",
+      "end": "03:15",
+      "billing": "Ahwlee",
+      "why": "Not the festival's stages: The Dome and The Turn Down are the campground's late-night DJ spots after the grounds close."
+    }
+  ],
   "verified": {
-    "billings": 188,
-    "inSourceText": true
+    "billings": 273,
+    "inSourceText": true,
+    "sets": 473
   },
   "stageOrder": [
     "Coachella Stage",
     "Outdoor Theatre",
-    "Sahara",
-    "Mojave",
     "Gobi",
+    "Sonora",
+    "Mojave",
+    "Sahara",
     "Yuma",
-    "Sonora"
+    "Do LaB",
+    "Heineken House"
   ],
   "dropped": []
 }

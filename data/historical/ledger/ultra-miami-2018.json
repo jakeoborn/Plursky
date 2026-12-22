@@ -1,26 +1,28 @@
 {
   "id": "ultra-miami-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/ultra-music-festival-2018-full-lineup-and-set-times-10192826/",
-    "title": "Here Are the Ultra Music Festival 2018 Set Times",
-    "publisher": "Miami New Times",
-    "published": "2018-03-22",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/umf2018/",
+    "title": "Ultra Music Festival 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-03-18",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "tinyfish",
     "scope": "full",
-    "sha256": "43607d3c6aa3f7f3b74cb91e9f9ac9c4fcabb90e890067bed02fa32a9d576541",
-    "bytes": 6677
+    "sha256": "76d523ad58d9f6897c82e967e3b754a4346193101f283790137ac4c93e99ea62",
+    "bytes": 6291
   },
   "printed": {
-    "days": {
-      "1": "Friday, March 23",
-      "2": "Saturday, March 24",
-      "3": "Sunday, March 25"
-    }
+    "title": "Ultra Music Festival 2018",
+    "days": [
+      "Friday 23rd Mar",
+      "Saturday 24th Mar",
+      "Sunday 25th Mar"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,21 +33,54 @@
     "evidence": "https://legacy.ultramusicfestival.com/wp-content/uploads/2015/07/miami-lineup-times-2018-7.jpg",
     "published": ""
   },
-  "note": "The full schedule by day and stage as printed on 22 March 2018 (times not kept); later changes are not shown. The unannounced Sunday Main Stage closer (\"???\") and a Saturday Oasis \"Special guest\" slot are left out, and the page prints Tiësto garbled (\"TiÁ«sto\"), kept as printed.",
+  "billingSpellings": {
+    "Maruice West": "Maurice West",
+    "Carlo Lio B2B Marco Mailey": "Carlo Lio B2B Marco Bailey"
+  },
+  "billingSpellingsWhy": "The page swaps two letters in Maurice West and prints Marco Bailey as \"Marco Mailey\"; the lineup bills both as spelled here.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Oasis",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Special Guest",
+      "why": "Not a performer: the timetable holds the two unannounced closing slots and an unnamed guest slot open with placeholder text."
+    },
+    {
+      "day": 3,
+      "stage": "Main Stage",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Main Stage Closing Slot",
+      "why": "Not a performer: the timetable holds the two unannounced closing slots and an unnamed guest slot open with placeholder text."
+    },
+    {
+      "day": 3,
+      "stage": "A State Of Trance 850 Megastructure",
+      "start": "21:30",
+      "end": "23:00",
+      "billing": "ASOT Closing Slot",
+      "why": "Not a performer: the timetable holds the two unannounced closing slots and an unnamed guest slot open with placeholder text."
+    }
+  ],
   "verified": {
-    "billings": 198,
-    "inSourceText": true
+    "billings": 197,
+    "inSourceText": true,
+    "sets": 199
   },
   "stageOrder": [
     "Main Stage",
-    "Live Stage",
     "Carl Cox Megastructure",
-    "Arcadia Spider",
+    "Resistance",
+    "LIVE Stage",
     "Ultra Worldwide",
-    "UMF Radio",
-    "The Arrival",
+    "UMF Radio Revealed",
     "Oasis",
-    "A State of Trance"
+    "Arrival",
+    "UMF Radio Brownies & Lemonade",
+    "A State Of Trance 850 Megastructure",
+    "UMF Radio JACKED"
   ],
   "dropped": []
 }

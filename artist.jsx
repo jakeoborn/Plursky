@@ -38,6 +38,13 @@ function _b2bParts(name) {
   return String(name || "").split(/\s+b2b\s+(?![^()]*\))/i).map(s => s.trim()).filter(Boolean);
 }
 const _SL_TTL = 24 * 3600000; // cache 24 h
+// setlist.fm's own "no setlists" answer, as the proxy passes it through:
+// {"code":404,"status":"Not Found","message":"not found",…} with a NUMERIC
+// code. A Supabase missing-function 404 is {"code":"NOT_FOUND",…} (a string)
+// and must not match. Read live from both routes 2026-12-18.
+function _slUpstreamNoResult(body) {
+  return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
+}
 // v2 cache key — invalidates the empty `[]` arrays stale clients wrote
 // while the direct fetch was CORS-failing.
 async function fetchSetlists(artistName) {
@@ -49,7 +56,10 @@ async function fetchSetlists(artistName) {
   // keep the most-recent setlists regardless of whether anyone wrote down
   // the tracklist; the card renders venue + date + a SETLIST.FM ↗ link as
   // the minimum useful payload, and shows the song list when present.
-  const cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
+  // v4 (2026-12-18): v3 cached EVERY 404 as a confirmed empty for 24 h,
+  // including a missing or unavailable proxy route. Bumping the key expires
+  // those false empties on deploy; a v3 entry is never read again.
+  const cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v4`;
   try {
     const c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _SL_TTL) return c.data;
@@ -57,8 +67,27 @@ async function fetchSetlists(artistName) {
   try {
     const res = await fetch(
       `${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`,
-      { headers: { "Accept": "application/json" } }
+      // redirect: "error" — the proxy never redirects; a redirected answer
+      // (a moved route, a captive portal, a login page) must not reach the
+      // 404 branch and be cached as a genuine empty. It rejects as a
+      // TypeError, which the catch below rethrows as retryable.
+      { headers: { "Accept": "application/json" }, redirect: "error" }
     );
+    if (res.redirected || res.type === "opaqueredirect") { const e = new Error("redirect"); e._retry = true; throw e; }
+    // setlist.fm answers 404 for an artist it has no setlists for, and the
+    // proxy passes that through. That is "none documented", not a failure:
+    // every newer act on a lineup showed COULDN'T LOAD with a retry button.
+    // But a missing or unavailable proxy route is ALSO a 404 (Supabase sends
+    // {"code":"NOT_FOUND",…}), so only setlist.fm's own no-result body counts
+    // as a confirmed empty; any other 404 stays a retryable error, uncached.
+    if (res.status === 404) {
+      let body = null;
+      try { body = await res.json(); } catch {}
+      if (_slUpstreamNoResult(body)) {
+        try { localStorage.setItem(cacheKey, JSON.stringify({ data: [], fetchedAt: Date.now() })); } catch {}
+        return [];
+      }
+    }
     if (!res.ok) { const e = new Error("api"); e._retry = true; throw e; }
     const json = await res.json();
     // Prefer setlists with songs (they're more useful), but accept gig-only
@@ -1337,6 +1366,7 @@ function ArtistScreen({ state, setState }) {
   // Spotify hero the eyebrow is on paper and needs none.
   const heroNameInner = (backed) => (
     <>
+      {(heroGenre || (stage && stage.id)) && <>
       {/* 12px clears the name's cap height: at lineHeight 0.88 a two-line
           name (Amyl And The Sniffers at 320) put its first line into the
           eyebrow at 8px. A placeholder genre ("—") prints nothing. */}
@@ -1350,18 +1380,20 @@ function ArtistScreen({ state, setState }) {
         {heroGenre && <div className="mono" data-artist-hero-label="genre" style={{ fontSize: 10, letterSpacing: 1.6, opacity: 0.85, fontWeight: 600 }}>
           {heroGenre.toUpperCase()}
         </div>}
-        {heroGenre && stage && (
+        {heroGenre && stage && stage.id && (
           <div style={{
             width: 4, height: 4, borderRadius: 4, background: "var(--signal)",
             boxShadow: `0 0 6px var(--signal)`,
           }}/>
         )}
-        {stage && (
+        {/* No "STAGE TBA" badge: the set card below says once what is not published (W11). */}
+        {stage && stage.id && (
           <div className="mono" data-artist-hero-label="stage" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--signal-ink)", fontWeight: 700 }}>
             {stage.name.toUpperCase()}
           </div>
         )}
       </div>
+      </>}
       {/* data-fit-words: a single word too wide for the box steps the size
           down (fitWords, chrome.jsx) instead of clipping; "UNDERWORLD" at 40px
           ran past the 320 hero. */}
@@ -1475,9 +1507,9 @@ function ArtistScreen({ state, setState }) {
           the same colour. The author links to the source page, the license
           name to its deed; "Cropped" is the change notice. One line at 320:
           the ledger caps author length (scripts/lib/artist-photo-ledger.mjs). */}
-      {heroCacheRec && ["commons", "press-kit"].includes(heroCacheRec.source) && (
+      {heroCacheRec && artistPhotoCredit(heroCacheRec) && (
         <PhotoCredit data-artist-photo-credit="1" style={{ padding: "8px 18px 0", whiteSpace: "nowrap" }}
-          credit={{ author: heroCacheRec.author, sourceUrl: heroCacheRec.sourceUrl, license: heroCacheRec.license, licenseUrl: heroCacheRec.licenseUrl, changes: "Cropped" }} />
+          credit={artistPhotoCredit(heroCacheRec)} />
       )}
 
       {/* B2B artist tabs — one per individual artist */}
@@ -1521,23 +1553,33 @@ function ArtistScreen({ state, setState }) {
             } catch {}
           }
           const go = (n) => (window._pushNav || ((x) => setState({ ...state, ...x })))(n);
+          // Say what is missing once (W11, 12-10): an act with no stage, day or
+          // time read "Day TBA", "Stage TBA" and "DAY + SET TIME NOT PUBLISHED"
+          // on one card, and offered "On map" with no stage to show.
+          const placed = !!stage.id;
+          const noDay = a.day == null || !!a.provisional;   // a provisional day is a lineup bucket, not a published day
+          const missing = noDay || !a.start
+            ? (noDay ? (placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED")
+              : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : (placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED"))
+            : (placed ? null : "STAGE NOT PUBLISHED");
           return (
             <div data-artist-set-card className={`duo-card${live ? " duo-lift" : ""}`} style={{ padding: "14px 16px", marginBottom: 16 }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", columnGap: 12, rowGap: 4, flexWrap: "wrap" }}>
                 {live ? <span style={{ whiteSpace: "nowrap" }}><DuoLive>{`Live now${dayLabel ? ` · ${dayLabel}` : ""}`}</DuoLive></span>
-                  : <span className="duo-label duo-ink3">{dayLabel || "Day TBA"}</span>}
+                  : dayLabel ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
                 {minsLeft != null && <span className="duo-data-s duo-ink3" style={{ whiteSpace: "nowrap" }}>{minsLeft} MIN LEFT</span>}
               </div>
-              <div className="duo-headline" style={{ marginTop: 8 }}>{stage.name}</div>
-              {a.day == null || !a.start
-                ? <div className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{a.day == null ? "DAY + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : "SET TIME NOT PUBLISHED"}</div>
-                : <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
+              {placed
+                ? <div className="duo-headline" style={{ marginTop: live || dayLabel ? 8 : 0 }}>{stage.name}</div>
+                : !dayLabel && !live && <div className="duo-headline">Not on the schedule yet</div>}
+              {a.day != null && a.start && <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
+              {missing && <div data-artist-set-missing className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{missing}</div>}
               {live && <div className="duo-track" style={{ marginTop: 12 }}><b style={{ width: `${pct}%` }} /></div>}
               {saveCount != null && saveCount >= 2 && (
                 <div className="duo-data-s duo-acc" style={{ marginTop: 10 }}>{saveCount} FANS GOING</div>
               )}
               <div style={{ display: "flex", columnGap: 8, flexWrap: "wrap", marginTop: 6 }}>
-                <button className="duo-chip" onClick={() => go({ tab: "map", focusStage: a.stage, artist: null })}><span>On map</span></button>
+                {placed && <button className="duo-chip" onClick={() => go({ tab: "map", focusStage: a.stage, artist: null })}><span>On map</span></button>}
                 {a.day != null && <button className="duo-chip" onClick={() => go({ tab: "lineup", lineupDay: a.day, lineupHighlight: a.id, artist: null })}><span>Schedule</span></button>}
               </div>
               {typeof SetAttendanceRow === "function" && <SetAttendanceRow a={a} />}
@@ -1931,11 +1973,13 @@ function ArtistScreen({ state, setState }) {
               <div className="duo-sect" style={{ marginBottom: 10,
                 display: "flex", alignItems: "center", justifyContent: "space-between",
               }}>
-                LIVE SET
-                <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" style={{
-                  fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
-                  color: "var(--ink-2)", textDecoration: "none",
-                }}>SEARCH YOUTUBE ↗</a>
+                Live set
+                {YOUTUBE_KEY && ytVideo ? (
+                  <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" style={{
+                    fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
+                    color: "var(--ink-2)", textDecoration: "none",
+                  }}>SEARCH YOUTUBE ↗</a>
+                ) : null}
               </div>
 
               {/* Loading */}
@@ -2025,50 +2069,23 @@ function ArtistScreen({ state, setState }) {
                 </div>
               )}
 
-              {/* No result — show error retry or fallback search link */}
-              {YOUTUBE_KEY && ytVideo === null && (
-                <div style={{
-                  padding: "16px 14px", borderRadius: "var(--rad-md)",
+              {/* No video found, or no key: one link row in the same shape as
+                  Listen's play row. It was a boxed "▶ FIND A LIVE SET" card
+                  holding the same search link the header already had. */}
+              {(!YOUTUBE_KEY || ytVideo === null) && (
+                <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" data-liveset-search style={{
+                  display: "flex", alignItems: "center", gap: 12, minHeight: 52,
                   background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                  textAlign: "center",
+                  borderRadius: "var(--rad-md)", padding: "10px 14px", textDecoration: "none", color: "var(--ink)",
                 }}>
-                  <div aria-hidden="true" style={{ fontSize: 20, opacity: 0.3, marginBottom: 4 }}>▶</div>
-                  {/* A failed or empty lookup offers the YouTube search
-                      either way, never an error code. */}
-                  <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--ink-2)" }}>
-                    FIND A LIVE SET ON YOUTUBE
-                  </div>
-                  {(
-                    <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" className="mono" style={{
-                      display: "inline-block", marginTop: 8, padding: "6px 14px", borderRadius: 999,
-                      background: "var(--s3)", border: "none",
-                      color: "var(--ink-2)", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-                      textDecoration: "none",
-                    }}>SEARCH YOUTUBE ↗</a>
-                  )}
-                </div>
-              )}
-
-              {/* No API key — just show the search link as a button */}
-              {!YOUTUBE_KEY && (
-                <a href={ytSearchUrl} target="_blank" rel="noopener noreferrer" style={{
-                  display: "flex", alignItems: "center", gap: 10,
-                  background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                  borderRadius: "var(--rad-md)", padding: "12px 14px", textDecoration: "none",
-                }}>
-                  <div style={{
-                    width: 36, height: 36, borderRadius: 36, background: "var(--alert)",
+                  <span aria-hidden="true" style={{
+                    width: 32, height: 32, borderRadius: 32, background: "var(--alert)",
                     display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
                   }}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--ink)"><path d="M8 5 L19 12 L8 19 Z"/></svg>
-                  </div>
-                  <div>
-                    <div style={{ fontSize: 13, color: "var(--ink)", fontWeight: 500 }}>Watch on YouTube</div>
-                    <div className="mono" style={{ fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)", marginTop: 2 }}>
-                      {activeName.toUpperCase()} LIVE SET · {(FESTIVAL_CONFIG.brand || "FESTIVAL").toUpperCase()}
-                    </div>
-                  </div>
-                  <div style={{ marginLeft: "auto", color: "var(--ink-2)", fontSize: 14 }}>↗</div>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5 L19 12 L8 19 Z"/></svg>
+                  </span>
+                  <span style={{ flex: 1, minWidth: 0, fontSize: 15, fontWeight: 600, lineHeight: 1.3 }}>Find {activeName}'s live sets</span>
+                  <span className="mono" style={{ flexShrink: 0, fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)" }}>YOUTUBE ↗</span>
                 </a>
               )}
             </div>
@@ -2084,12 +2101,14 @@ function ArtistScreen({ state, setState }) {
                 display: "flex", alignItems: "center", justifyContent: "space-between",
               }}>
                 <span style={{ display: "flex", alignItems: "center", gap: 6 }}>
-                  MIXCLOUD SETS
+                  Mixcloud sets
                 </span>
-                <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
+                {/* The header link only when there are sets above it; an empty
+                    section's one row is already the search. */}
+                {Array.isArray(mcTracks) && mcTracks.length > 0 && <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
                   fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
                   color: "var(--ink-2)", textDecoration: "none",
-                }}>SEARCH ↗</a>
+                }}>SEARCH ↗</a>}
               </div>
 
               {/* Skeleton */}
@@ -2190,26 +2209,21 @@ function ArtistScreen({ state, setState }) {
                 </div>
               ))}
 
-              {/* No results */}
+              {/* No results: the same one-line row as Live set's search. */}
               {Array.isArray(mcTracks) && mcTracks.length === 0 && (
-                <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
-                  display: "flex", alignItems: "center", gap: 10,
+                <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" data-mixcloud-search style={{
+                  display: "flex", alignItems: "center", gap: 12, minHeight: 52,
                   background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                  borderRadius: "var(--rad-md)", padding: "12px 14px", textDecoration: "none",
+                  borderRadius: "var(--rad-md)", padding: "10px 14px", textDecoration: "none", color: "var(--ink)",
                 }}>
-                  <div style={{
-                    width: 36, height: 36, borderRadius: 36, background: "var(--signal)",
+                  <span aria-hidden="true" style={{
+                    width: 32, height: 32, borderRadius: 32, background: "#5000FF",
                     display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
                   }}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--ink)"><path d="M8 5 L19 12 L8 19 Z"/></svg>
-                  </div>
-                  <div>
-                    <div style={{ fontSize: 13, color: "var(--ink)", fontWeight: 500 }}>Search on Mixcloud</div>
-                    <div className="mono" style={{ fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)", marginTop: 2 }}>
-                      {activeName.toUpperCase()} · SETS & MIXES
-                    </div>
-                  </div>
-                  <div style={{ marginLeft: "auto", color: "var(--ink-2)", fontSize: 14 }}>↗</div>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5 L19 12 L8 19 Z"/></svg>
+                  </span>
+                  <span style={{ flex: 1, minWidth: 0, fontSize: 15, fontWeight: 600, lineHeight: 1.3 }}>Find {activeName}'s mixes</span>
+                  <span className="mono" style={{ flexShrink: 0, fontSize: 9, letterSpacing: 1.1, color: "var(--ink-2)" }}>MIXCLOUD ↗</span>
                 </a>
               )}
             </div>
@@ -2324,7 +2338,7 @@ function ArtistScreen({ state, setState }) {
         {SETLISTS_PROXY_URL && (
           <div style={{ marginBottom: 18 }}>
             <div className="duo-sect" style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
-              SETLIST HISTORY
+              Setlist history
             </div>
 
             {setlists === undefined && (
@@ -2346,23 +2360,19 @@ function ArtistScreen({ state, setState }) {
               </div>
             )}
 
+            {/* Empty is a line, not a card: most dance acts have no
+                fan-transcribed setlists, and a boxed "♫ NO DOCUMENTED
+                SETLISTS" read as a broken widget on nearly every artist. */}
             {setlists !== undefined && setlists !== null && setlists.length === 0 && (
-              <div style={{
-                padding: "16px 14px", borderRadius: "var(--rad-md)",
-                background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
-                textAlign: "center",
-              }}>
-                <div aria-hidden="true" style={{ fontSize: 20, color: "var(--ink-2)", marginBottom: 4 }}>♫</div>
-                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--ink-2)" }}>
-                  {slError ? "COULDN'T LOAD SETLISTS" : "NO DOCUMENTED SETLISTS"}
-                </div>
+              <div data-setlists-empty={slError ? "error" : "none"} className="duo-body-s duo-ink2" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "6px 12px", lineHeight: 1.45 }}>
+                <span>{slError ? "Setlists didn't load." : "No setlists documented yet."}</span>
                 {slError && (
-                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} className="mono" style={{
-                    marginTop: 8, padding: "6px 14px", borderRadius: 999,
+                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} style={{
+                    minHeight: 32, padding: "0 12px", borderRadius: 999,
                     background: "var(--s3)", border: "none",
-                    color: "var(--ink)", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
+                    color: "var(--ink)", fontSize: 13, fontWeight: 600, fontFamily: "inherit",
                     cursor: "pointer",
-                  }}>↻ RETRY</button>
+                  }}>Try again</button>
                 )}
               </div>
             )}

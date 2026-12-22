@@ -1,22 +1,24 @@
 {
   "id": "forbidden-kingdom-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2021/05/20/forbidden-kingdom-2021-phase-2-lineup/",
-    "title": "Forbidden Kingdom 2021 Unleashes More Heat on Phase 2 Lineup",
-    "publisher": "EDM Identity",
-    "published": "2021-05-20",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/forbidden-kingdom-2021",
+    "title": "Forbidden Kingdom 2021 Set Times & Lineup — June 11 - 12, 2021 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7f6e5305c92e1d2f4afec2500d1fec562fd58a7a3f81ffbec7e4330359555763",
-    "bytes": 3096
+    "sha256": "8416ea6e05644fd1f15321c4f9dcc618c21d5b808398e2aa48e4c842a348f504",
+    "bytes": 14665
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday, June 11",
+      "2": "Saturday, June 12"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +29,16 @@
     "evidence": "https://www.edmtunes.com/2021/06/21/forbidden-kingdom-review/",
     "published": "2021-06-21"
   },
-  "note": "EDM Identity's cumulative lineup by artist as of the phase two announcement on 20 May 2021; it prints no days, and later changes are not shown.",
+  "note": "68 sets on 3 stages (Forbidden Stage, New Kingdom Stage, Village Stage); per day {1: 33, 2: 35}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 67,
-    "inSourceText": true
+    "billings": 68,
+    "inSourceText": true,
+    "sets": 68
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Forbidden Stage",
+    "New Kingdom Stage",
+    "Village Stage"
+  ],
   "dropped": []
 }

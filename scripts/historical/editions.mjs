@@ -534,6 +534,13 @@ export const EDITIONS = {
     dates: [["2011-06-30", "Thursday"], ["2011-07-01", "Friday"], ["2011-07-02", "Saturday"], ["2011-07-03", "Sunday"]],
     notes: [{ asOf: "2026-11-27", text: "The festival's own lineup page printed no days and no stages, so this is who was billed, as that page listed them the day after the festival, not when or where each act played.",
       source: "https://web.archive.org/web/20110704150422/http://electricforestfestival.com/lineup/artists" }] },
+  // Coachella's own lineup page (coachella.com/lineup/): one card per act
+  // with each set's date, start and stage, and no end time, so every set is
+  // open-ended. 2016's page prints both weekends; 2014's and 2015's print
+  // one weekend per view (?weekend=1, ?weekend=2; the default view is the
+  // weekend the site last showed).
+  // 2012's page prints each act's sets in a hidden overlay (format
+  // "coachella-overlays"), start times only.
   "electric-forest-2016": { festivalId: "electric-forest", name: "Electric Forest 2016", year: 2016,
     timezone: "America/Detroit", rolloverHour: 6, method: "official_lineup_html", undated: true,
     dates: [["2016-06-23", "Thursday"], ["2016-06-24", "Friday"], ["2016-06-25", "Saturday"], ["2016-06-26", "Sunday"]],
@@ -697,11 +704,6 @@ export const EDITIONS = {
     dates: [["2017-04-01", "Saturday"]],
     notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 3 March 2017, four weeks before the festival. Late changes after that day are not shown.",
       source: "https://web.archive.org/web/20170303114714/http://www.time-warp.de/germany/line-up?utm_source=e_mail&utm_medium=newsletter&utm_campaign=lineup1" }] },
-  "time-warp-2018": { festivalId: "time-warp", name: "Time Warp Germany 2018", year: 2018,
-    timezone: "Europe/Berlin", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2018-04-07", "Saturday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 4 April 2018, three days before the festival. Late changes after that day are not shown.",
-      source: "https://web.archive.org/web/20180404200905/http://www.time-warp.de/germany/line-up/index_eng.html" }] },
   "time-warp-2019": { festivalId: "time-warp", name: "Time Warp Germany 2019", year: 2019,
     timezone: "Europe/Berlin", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2019-04-06", "Saturday"]],
@@ -769,14 +771,6 @@ export const EDITIONS = {
   "creamfields-2022": { festivalId: "creamfields", name: "Creamfields 2022", year: 2022,
     timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2022-08-25", "Thursday"], ["2022-08-26", "Friday"], ["2022-08-27", "Saturday"], ["2022-08-28", "Sunday"]] },
-  "creamfields-2024": { festivalId: "creamfields", name: "Creamfields 2024", year: 2024,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-08-22", "Thursday"], ["2024-08-23", "Friday"], ["2024-08-24", "Saturday"], ["2024-08-25", "Sunday"]] },
-  "creamfields-2025": { festivalId: "creamfields", name: "Creamfields 2025", year: 2025,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-08-21", "Thursday"], ["2025-08-22", "Friday"], ["2025-08-23", "Saturday"], ["2025-08-24", "Sunday"]],
-    notes: [{ asOf: "2026-11-25", text: "The lineup as the festival's own page printed it the day after the festival. Five stage lists (Arc and APEX on Friday, APEX on Sunday, drip Hospitality on Friday and Saturday) ended \"+ more\" and were never completed, so some acts on those stages are not shown.",
-      source: "https://web.archive.org/web/20250825010416/https://creamfields.com/lineup/" }] },
   // Lollapalooza Brasil 2014-2019 (São Paulo): the festival's own lineup
   // pages on lollapaloozabr.com (lollabr-lineup.mjs,
   // extract-lollabr-lineup.mjs), each read from the last capture taken before
@@ -785,17 +779,9 @@ export const EDITIONS = {
   // each act's stage (its printed times are not kept); 2018 is the
   // interactive lineup's cards, one day title per act. Nothing names a stage
   // in 2014-2016 or 2018.
-  "lollapalooza-brasil-2014": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2014", year: 2014,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2014-04-05", "Saturday"], ["2014-04-06", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 27 February 2014, five weeks before the festival. Changes after that day are not shown.",
-      source: "https://web.archive.org/web/20140227001309/http://www.lollapaloozabr.com/2014-line-up-por-dia" }] },
   "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
-  "lollapalooza-brasil-2016": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2016", year: 2016,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-03-12", "Saturday"], ["2016-03-13", "Sunday"]] },
   "lollapalooza-brasil-2017": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2017", year: 2017,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2017-03-25", "Saturday"], ["2017-03-26", "Sunday"]] },
@@ -815,9 +801,6 @@ export const EDITIONS = {
   // or during the festival. The site header (or the title) prints the run with
   // its year; each list is headed by its day. Only Chile 2016 names a stage:
   // a Kidzapalooza list under each day.
-  "lollapalooza-chile-2014": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2014", year: 2014,
-    timezone: "America/Santiago", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2014-03-29", "Saturday"], ["2014-03-30", "Sunday"]] },
   "lollapalooza-chile-2015": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2015", year: 2015,
     timezone: "America/Santiago", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-14", "Saturday"], ["2015-03-15", "Sunday"]],
@@ -964,15 +947,6 @@ export const EDITIONS = {
   // Lineup only: these editions' set-times pages were never archived, so the
   // library carries their official lineup page (billing, and the day and
   // stage it printed) and no times (extract-insomniac-lineup.mjs).
-  "nocturnal-wonderland-2025": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2025", year: 2025,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-09-13", "Saturday"], ["2025-09-14", "Sunday"]] },
-  "beyond-wonderland-socal-2025": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2025", year: 2025,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-03-28", "Friday"], ["2025-03-29", "Saturday"]] },
-  "beyond-wonderland-socal-2022": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2022", year: 2022,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2022-03-25", "Friday"], ["2022-03-26", "Saturday"]] },
   "beyond-wonderland-socal-2024": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2024", year: 2024,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2024-03-22", "Friday"], ["2024-03-23", "Saturday"]] },
@@ -993,30 +967,15 @@ export const EDITIONS = {
   "hard-summer-2019": { festivalId: "hard-summer", name: "HARD Summer 2019", year: 2019,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2019-08-03", "Saturday"], ["2019-08-04", "Sunday"]] },
-  "hard-summer-2022": { festivalId: "hard-summer", name: "HARD Summer 2022", year: 2022,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2022-07-29", "Friday"], ["2022-07-30", "Saturday"], ["2022-07-31", "Sunday"]] },
-  "hard-summer-2023": { festivalId: "hard-summer", name: "HARD Summer 2023", year: 2023,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2023-08-05", "Saturday"], ["2023-08-06", "Sunday"]] },
   "hard-summer-2024": { festivalId: "hard-summer", name: "HARD Summer 2024", year: 2024,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2024-08-03", "Saturday"], ["2024-08-04", "Sunday"]] },
   "escape-halloween-2023": { festivalId: "escape-halloween", name: "Escape Halloween 2023", year: 2023,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2023-10-27", "Friday"], ["2023-10-28", "Saturday"]] },
-  "edc-las-vegas-2019": { festivalId: "edc-lv", name: "EDC Las Vegas 2019", year: 2019,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2019-05-17", "Friday"], ["2019-05-18", "Saturday"], ["2019-05-19", "Sunday"]] },
-  "edc-las-vegas-2021": { festivalId: "edc-lv", name: "EDC Las Vegas 2021", year: 2021,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2021-10-22", "Friday"], ["2021-10-23", "Saturday"], ["2021-10-24", "Sunday"]] },
   "edc-las-vegas-2023": { festivalId: "edc-lv", name: "EDC Las Vegas 2023", year: 2023,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2023-05-19", "Friday"], ["2023-05-20", "Saturday"], ["2023-05-21", "Sunday"]] },
-  "edc-orlando-2015": { festivalId: "edc-orlando", name: "EDC Orlando 2015", year: 2015,
-    timezone: "America/New_York", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2015-11-06", "Friday"], ["2015-11-07", "Saturday"]] },
   "edc-orlando-2016": { festivalId: "edc-orlando", name: "EDC Orlando 2016", year: 2016,
     timezone: "America/New_York", rolloverHour: 6, method: "official_sources",
     dates: [["2016-11-04", "Friday"], ["2016-11-05", "Saturday"]] },
@@ -1038,9 +997,6 @@ export const EDITIONS = {
   "edc-las-vegas-2017": { festivalId: "edc-lv", name: "EDC Las Vegas 2017", year: 2017,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2017-06-16", "Friday"], ["2017-06-17", "Saturday"], ["2017-06-18", "Sunday"]] },
-  "edc-orlando-2018": { festivalId: "edc-orlando", name: "EDC Orlando 2018", year: 2018,
-    timezone: "America/New_York", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2018-11-09", "Friday"], ["2018-11-10", "Saturday"]] },
   "edc-mexico-2020": { festivalId: "edc-mexico", name: "EDC Mexico 2020", year: 2020,
     timezone: "America/Mexico_City", rolloverHour: 6, method: "official_sources",
     dates: [["2020-02-28", "Friday"], ["2020-02-29", "Saturday"], ["2020-03-01", "Sunday"]] },
@@ -1062,9 +1018,6 @@ export const EDITIONS = {
   "countdown-nye-2022": { festivalId: "countdown-nye", name: "Countdown NYE 2022", year: 2022,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2022-12-30", "Friday"], ["2022-12-31", "Saturday"]] },
-  "countdown-nye-2023": { festivalId: "countdown-nye", name: "Countdown NYE 2023", year: 2023,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2023-12-30", "Saturday"], ["2023-12-31", "Sunday"]] },
   "escape-halloween-2015": { festivalId: "escape-halloween", name: "Escape Halloween 2015", year: 2015,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-10-30", "Friday"], ["2015-10-31", "Saturday"]] },
@@ -1275,6 +1228,12 @@ export const PRINTED_NON_LATIN = {
   "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],
+  // The acts' own Cyrillic letters, as Sziget's fan timetables printed them.
+  "sziget-2019": ["NAЁ"],
+  "sziget-2025": ["Дeva feat. Napfonat"],
+  // The artists' own Hangul and Greek lambda, as III Points 2021's Humble
+  // timetable printed them.
+  "iii-points-2021": ["박혜진 Park Hye Jin", "PARIΛH"],
   // The duo's own Greek lambda, in the page's artist_data list.
   "edc-las-vegas-2016": ["Axwell Λ Ingrosso"],
   "edc-las-vegas-2017": ["Axwell Λ Ingrosso"],
@@ -1384,4 +1343,29 @@ export function dropReason(billing, stage = "") {
   if (k && Object.values(PROGRAMME).flat().some(a => slug(a) === k)) return { category: "activity", reason: PROGRAMME_REASON };
   if (k && Object.values(EVENT_BLOCKS).flat().some(a => slug(a) === k)) return { category: "event-block", reason: EVENT_BLOCK_REASON };
   return null;
+}
+
+// Exact reviewed occurrences, removed at publication rather than extraction so
+// the printed rows remain in the source sheet. Never match a billing globally.
+const matchesPublicationSet = (r, s) => +r.day === s.day && r.stage === s.stage && r.start === s.start && r.artist === s.billing;
+
+export function assertPublicationExclusions(id, rows) {
+  const ex = EDITIONS[id]?.publicationExclusions;
+  if (!ex) return;
+  const keys = new Set();
+  if (!ex.why || !ex.sets?.length) throw new Error(`${id}: missing reviewed publication exclusions or rationale`);
+  for (const s of ex.sets) {
+    const key = JSON.stringify([s.day, s.stage, s.start, s.billing]);
+    if (keys.has(key) || rows.filter(r => matchesPublicationSet(r, s)).length !== 1) {
+      throw new Error(`${id}: publication exclusion does not identify exactly one distinct printed row: ${key}`);
+    }
+    keys.add(key);
+  }
+}
+
+export function setDropReason(id, row) {
+  const ex = EDITIONS[id]?.publicationExclusions;
+  return ex?.sets.some(s => matchesPublicationSet(row, s))
+    ? { category: "activity", reason: ex.why }
+    : dropReason(row.artist, row.stage);
 }

@@ -42,16 +42,27 @@
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { EDITIONS, dropReason } from "./editions.mjs";
+import { EDITIONS, setDropReason, assertPublicationExclusions } from "./editions.mjs";
 import { sha256 } from "./wayback.mjs";
 import { censusRow, CENSUS } from "./extract-creamfields.mjs";
 import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
 import { slug } from "./lib.mjs";
+import { parseDates, expandDays } from "./build-scan-calendar.mjs";
 
 const readSheet = file => {
   const [head, ...lines] = readFileSync(file, "utf8").split("\n").filter(Boolean);
   const cols = head.split("\t");
   return lines.map(l => Object.fromEntries(l.split("\t").map((v, i) => [cols[i], v])));
+};
+
+const editDistance = (a, b) => {
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    prev = cur;
+  }
+  return prev[b.length];
 };
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -155,8 +166,11 @@ export function extract(id) {
   if (meta.format === "clashfinder") {
     const pages = [{ name: null, dir, text, url: source.url }, ...parts.map(pt => ({ name: pt.name, dir: pt.dir, text: pt.text, url: pt.source.url }))];
     for (const pg of pages) if (!/^https:\/\/clashfinder\.com\/m\/[\w-]+\/$/.test(pg.url) || hostOf(pg.url) !== "clashfinder.com") throw new Error(`${id}: a Clashfinder source must be a line-up view (clashfinder.com/m/<event>/)`);
-    const read = pages.map(pg => ({ ...pg, page: parseClashfinder(pg.text) }));
-    for (const { page: pp } of read) if (!pp.title.includes(String(ed.year)) && !pp.title.includes(`'${String(ed.year).slice(2)}`)) throw new Error(`${id}: the timetable's title "${pp.title}" does not name ${ed.year}`);
+    const read = pages.map(pg => { const hf = join(pg.dir, "source.html"); return { ...pg, page: parseClashfinder(pg.text, existsSync(hf) ? readFileSync(hf, "utf8") : "") }; });
+    // A title may give the year as two digits ("Lollapalooza Chile 25") when
+    // the page's own address names it in full (/m/lollapaloozachile2025/).
+    const namesYear = (t, url) => t.includes(String(ed.year)) || t.includes(`'${String(ed.year).slice(2)}`) || (new RegExp(`(^|\\s)${String(ed.year).slice(2)}$`).test(t.replace(/ Line-Up$/, "")) && url.includes(`${ed.year}/`));
+    for (const { page: pp, url } of read) if (!namesYear(pp.title, url)) throw new Error(`${id}: the timetable's title "${pp.title}" does not name ${ed.year}`);
     const page = { title: read[0].page.title, days: read.flatMap(r => r.page.days), twelveHour: read.some(r => r.page.twelveHour) };
     const headings = page.days.map(d => d.heading);
     if (new Set(headings).size !== headings.length) throw new Error(`${id}: two pages print the same day heading`);
@@ -182,42 +196,47 @@ export function extract(id) {
         const offs = [...new Set([...html.matchAll(/["']?\btzOffset["']?\s*:\s*(-?\d+)/g)].map(m => +m[1]))];
         if (offs.length > 1) throw new Error(`${id}: ${hf} declares several tzOffset values (${offs.join(", ")})`);
         if (offs.length && (Math.abs(offs[0]) > 14 * 3600 || offs[0] % 60)) throw new Error(`${id}: ${hf} declares tzOffset ${offs[0]}, not an offset in seconds`);
-        offsets.add(offs.length ? offs[0] : null);
+        const off = offs.length ? offs[0] : null;
+        offsets.add(off);
         const n = r.page.days.reduce((x, d) => x + d.stages.reduce((y, st) => y + st.acts.length, 0), 0);
         if (own.length !== n) throw new Error(`${id}: ${hf} has ${own.length} timed sets, the text ${n}`);
-        times.push(...own);
-        files.push({ file: r.name ? `${r.name}/source.html` : "source.html", sha256: sha256(readFileSync(hf)), sets: n });
+        times.push(...own.map(t => ({ ...t, off })));
+        files.push({ file: r.name ? `${r.name}/source.html` : "source.html", sha256: sha256(readFileSync(hf)), sets: n, off });
       }
-      if (offsets.size > 1) throw new Error(`${id}: the pages declare different tzOffset values`);
+      // Two weekends' pages may each declare their own offset (an editor set
+      // Central time for Electric Forest 2017's second weekend): each set is
+      // then read at its own page's offset, and the ledger names each page's.
+      if (offsets.size > 1 && offsets.has(null)) throw new Error(`${id}: some pages declare a tzOffset and some do not`);
       pageOffset = [...offsets][0];
-      clock = { ...files[0], ...(pageOffset !== null ? { pageOffset } : { timezone: ed.timezone }), ...(files.length > 1 && { parts: files.slice(1) }) };
+      const perPage = ({ off, ...f }) => offsets.size > 1 ? { ...f, pageOffset: off } : f;
+      clock = { ...perPage(files[0]), ...(offsets.size === 1 && (pageOffset !== null ? { pageOffset } : { timezone: ed.timezone })), ...(files.length > 1 && { parts: files.slice(1).map(perPage) }) };
     }
     const hm = t => { const [h, m] = t.split(":").map(Number); return `${h % 12}:${m}`; };
     // A set belongs to a day's night when it starts that day, or the next
     // morning before the edition's rollover hour (the hour the build and the
     // validator use to place a set after midnight on the night before).
-    const wall = ms => new Date(ms + pageOffset * 1000).toISOString();
-    const dateIn = ms => pageOffset !== null ? wall(ms).slice(0, 10) : new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
-    const clockAt = ms => pageOffset !== null ? wall(ms).slice(11, 16) : localHHMM(ms, ed.timezone);
+    const wall = (ms, off) => new Date(ms + off * 1000).toISOString();
+    const dateIn = (ms, off) => off !== null ? wall(ms, off).slice(0, 10) : new Intl.DateTimeFormat("en-CA", { timeZone: ed.timezone }).format(new Date(ms));
+    const clockAt = (ms, off) => off !== null ? wall(ms, off).slice(11, 16) : localHHMM(ms, ed.timezone);
     const nextDay = d => new Date(Date.parse(d + "T12:00:00Z") + 864e5).toISOString().slice(0, 10);
-    const early = ms => +clockAt(ms).slice(0, 2) < (ed.rolloverHour ?? 6);
-    const onNight = (ms, d) => dateIn(ms) === d || (dateIn(ms) === nextDay(d) && early(ms));
+    const early = (ms, off) => +clockAt(ms, off).slice(0, 2) < (ed.rolloverHour ?? 6);
+    const onNight = (ms, d, off) => dateIn(ms, off) === d || (dateIn(ms, off) === nextDay(d) && early(ms, off));
     // When that reads two sets onto one night (the same billing at the same
     // printed time on consecutive nights), a set before the rollover hour on
     // its own date is the night before's.
-    const strictly = (ms, d) => (dateIn(ms) === d && !early(ms)) || (dateIn(ms) === nextDay(d) && early(ms));
+    const strictly = (ms, d, off) => (dateIn(ms, off) === d && !early(ms, off)) || (dateIn(ms, off) === nextDay(d) && early(ms, off));
     const printedAs = new Map();
     for (const d of page.days) for (const st of d.stages) for (const a of st.acts) { const k = `${a.start} - ${a.end}|${slug(a.act)}`; printedAs.set(k, (printedAs.get(k) || 0) + 1); }
     const toClock = (a, day) => {
-      let hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, dates[day - 1]));
+      let hits = times.filter(t => !t.used && t.printed === `${a.start} - ${a.end}` && slug(t.act) === slug(a.act) && onNight(t.start, printedDates[day - 1], t.off));
       const agree = h => h.length && h.every(t => t.start === h[0].start && t.end === h[0].end);
-      if (!agree(hits)) hits = hits.filter(t => strictly(t.start, dates[day - 1]));
+      if (!agree(hits)) hits = hits.filter(t => strictly(t.start, printedDates[day - 1], t.off));
       // The same billing at the same printed time twice on a night (two
       // stages' "Surprise" sets) is one reading: any of its timestamps will do
       // when they all agree and the page prints no more such sets than that.
-      if (!agree(hits) || hits.length > printedAs.get(`${a.start} - ${a.end}|${slug(a.act)}`)) throw new Error(`${id}: "${a.start} - ${a.end} ${a.act}" on ${dates[day - 1]} matches ${hits.length} timestamps in source.html`);
+      if (!agree(hits) || hits.length > printedAs.get(`${a.start} - ${a.end}|${slug(a.act)}`)) throw new Error(`${id}: "${a.start} - ${a.end} ${a.act}" on ${printedDates[day - 1]} matches ${hits.length} timestamps in source.html`);
       const t = hits[0]; t.used = true;
-      const start = clockAt(t.start), end = clockAt(t.end);
+      const start = clockAt(t.start, t.off), end = clockAt(t.end, t.off);
       if (hm(start) !== hm(a.start) || hm(end) !== hm(a.end)) throw new Error(`${id}: ${a.act}: the page's timestamp reads ${start}-${end}, not ${a.start}-${a.end} on a 12-hour clock`);
       return { start, end };
     };
@@ -233,20 +252,44 @@ export function extract(id) {
       if (!page.days.some(d => d.heading === o.heading)) throw new Error(`${id}: excluded day "${o.heading}" is not printed in the timetable`);
       if (clashfinderDay(o.heading, dates)) throw new Error(`${id}: excluded day "${o.heading}" is one of the edition's dates`);
     }
+    // A timetable whose editor entered every date the same number of days
+    // off (BottleRock 2023 printed Saturday to Monday for a Friday-to-Sunday
+    // run) is read with its headings moved by the registry's dayShift
+    // ({ by, why }: by is added to each printed date to give the real one).
+    // The shift is checked against the edition's own dated lineup
+    // (sheets/<id>.lineup.tsv): every act both print must fall on the
+    // lineup's day once shifted (an act moved after the lineup was printed may
+    // differ, at most one in twenty), and at least five must agree. The ledger
+    // keeps how many agreed and names each act that moved.
+    const shift = timed ? ed.dayShift : null;
+    if (shift && (!Number.isInteger(shift.by) || !shift.by || Math.abs(shift.by) > 2 || !shift.why)) throw new Error(`${id}: dayShift needs a whole number of days (by, at most 2 either way) and a why`);
+    const addDays = (d, n) => new Date(Date.parse(d + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
+    const printedDates = shift ? dates.map(d => addDays(d, -shift.by)) : dates;
     const dayHeading = new Map();
     for (const d of page.days) {
-      const day = clashfinderDay(d.heading, dates);
+      const day = clashfinderDay(d.heading, printedDates);
       // Two headings for one date ("Friday 18th July" on one page, "18/7/2025"
       // on another) would read one day twice.
       if (day && dayHeading.has(day)) throw new Error(`${id}: "${dayHeading.get(day)}" and "${d.heading}" are both ${dates[day - 1]}`);
       if (day) dayHeading.set(day, d.heading);
       const off = offDays.find(o => o.heading === d.heading);
       if (off) { for (const s of d.stages) for (const a of s.acts) outside.push({ day: d.heading, stage: s.name, start: a.start, end: a.end, billing: a.act, why: off.why }); continue; }
-      if (!day) { if (d.stages.some(s => s.acts.length)) throw new Error(`${id}: day "${d.heading}" is not one of the edition's dates (${dates.join(", ")})`); continue; }
+      if (!day) { if (d.stages.some(s => s.acts.length)) throw new Error(`${id}: day "${d.heading}" is not one of the edition's dates (${printedDates.join(", ")}${shift ? `, the real dates moved by ${-shift.by}` : ""})`); continue; }
       for (const s of d.stages) {
         if (s.acts.length && !stageOrder.includes(s.name)) stageOrder.push(s.name);
         for (const a of s.acts) rows.push({ artist: a.act, day, stage: s.name, ...(timed && (times ? toClock(a, day) : { start: a.start, end: a.end })) });
       }
+    }
+    if (shift) {
+      const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
+      if (!existsSync(lf)) throw new Error(`${id}: dayShift needs the edition's dated lineup sheet ${lf}`);
+      const billed = new Map();
+      for (const r of readSheet(lf)) if (r.day) (billed.get(slug(r.artist)) || billed.set(slug(r.artist), new Set()).get(slug(r.artist))).add(+r.day);
+      let agree = 0; const conflicts = [];
+      for (const r of rows) { const b = billed.get(slug(r.artist)); if (!b) continue; if (b.has(r.day)) agree++; else conflicts.push(`${r.artist} (timetable day ${r.day}, lineup ${[...b].join("/")})`); }
+      if (conflicts.length > Math.floor(0.05 * (agree + conflicts.length))) throw new Error(`${id}: shifted by ${shift.by}, the timetable puts ${conflicts.length} of ${agree + conflicts.length} acts on other days than the lineup: ${conflicts.slice(0, 8).join("; ")}`);
+      if (agree < 5) throw new Error(`${id}: only ${agree} acts check the dayShift against the lineup (5 needed)`);
+      printed.dayShift = { by: shift.by, why: shift.why, printedDates: printedDates.filter((_, i) => rows.some(r => r.day === i + 1)), checkedAgainstLineup: agree, ...(conflicts.length && { movedSinceLineup: conflicts }) };
     }
     everyDay(id, rows, dates, cancelled, kept);
   } else if (meta.format === "rows") {
@@ -327,6 +370,34 @@ export function extract(id) {
   const missing = rows.filter(r => !inText(r.artist));
   if (missing.length) throw new Error(`${id}: not in the source text: ${[...new Set(missing.map(r => r.artist))].join("; ")}`);
   if (!rows.length) throw new Error(`${id}: no rows`);
+  // A fan timetable that misspells an act the edition's own lineup prints
+  // ("Nicole Moubader" for Nicole Moudaber) is read under the lineup's
+  // spelling: the registry's billingSpellings names each, with why. The
+  // misspelling must be printed in the timetable, the spelling must be a
+  // billing in the edition's lineup sheet (sheets/<id>.lineup.tsv), and the
+  // two must differ by at most two letters, so it corrects a typo and never
+  // swaps one act for another. A timetable that prints an act by its
+  // initials ("SCI" for String Cheese Incident) may also be read under the
+  // lineup's name, when the printing is exactly the first letter of each of
+  // that name's words. A timetable sorted by name may print a "The" band
+  // library-style ("Funk Hunters, The"); that printing is read under the
+  // lineup's "The Funk Hunters" too. The ledger lists them.
+  const billingSpellings = ed.billingSpellings || {};
+  if (Object.keys(billingSpellings).length) {
+    const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
+    if (!existsSync(lf)) throw new Error(`${id}: billingSpellings need the edition's lineup sheet ${lf}`);
+    const lineup = new Set(readSheet(lf).map(r => r.artist));
+    if (!ed.billingSpellingsWhy) throw new Error(`${id}: billingSpellings need a billingSpellingsWhy`);
+    for (const [from, to] of Object.entries(billingSpellings)) {
+      if (!rows.some(r => r.artist === from)) throw new Error(`${id}: billing spelling "${from}" is not in the source rows`);
+      if (!lineup.has(to)) throw new Error(`${id}: billing spelling "${from}" maps to "${to}", which the lineup sheet does not bill`);
+      if (lineup.has(from) || slug(from) === slug(to)) throw new Error(`${id}: billing spelling "${from}" is not a misspelling of "${to}"`);
+      const initials = to.split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(w => w[0]).join("").toLowerCase();
+      const inverted = /^The \S/.test(to) && from === `${to.slice(4)}, The`;
+      if (editDistance(slug(from), slug(to)) > 2 && !inverted && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
+    }
+    for (const r of rows) if (billingSpellings[r.artist]) r.artist = billingSpellings[r.artist];
+  }
   // One spelling per name: the first the source prints.
   const first = new Map(), spellings = {};
   for (const r of rows) {
@@ -349,27 +420,116 @@ export function extract(id) {
   // A stage that played only on a cancelled day is not part of the edition.
   stageOrder = stageOrder.filter(s => rows.some(r => r.stage === s));
 
+  // An act the edition's own dated lineup bills that the timetable does not
+  // print (a late timetable that leaves out a few names, or an act that
+  // withdrew after the lineup was printed) is kept, not dropped, when the
+  // registry sets billedWithoutTime ({ why }): it is listed on its lineup day
+  // under the stage "No set time found", with no time, so the schedule never
+  // takes an act off the record that the lineup put on it. The lineup is the
+  // sheet the edition had before it became a schedule (sheets/<id>.lineup.tsv)
+  // and its ledger, kept beside the timetable as lineup-ledger.json (or, once
+  // read, in this ledger). An act the registry excludes, or billed for a day
+  // the schedule does not keep, is not added; the ledger names each.
+  let billed = null;
+  if (timed && ed.billedWithoutTime) {
+    if (!ed.billedWithoutTime.why) throw new Error(`${id}: billedWithoutTime needs a why`);
+    const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
+    if (!existsSync(lf)) throw new Error(`${id}: billedWithoutTime needs the edition's lineup sheet ${lf}`);
+    const snap = join(dir, "lineup-ledger.json"), prior = join(ROOT, "data", "historical", "ledger", `${id}.json`);
+    let lineup = null;
+    if (existsSync(snap)) { const l = JSON.parse(readFileSync(snap, "utf8")); if (l.method !== METHOD) throw new Error(`${id}: ${snap} is not a lineup ledger`); lineup = { source: l.source, dates: l.datesFrom?.dates, emptyDays: l.emptyDays || [], cancelled: (l.cancelledDays || []).map(c => c.date) }; }
+    else if (existsSync(prior)) lineup = JSON.parse(readFileSync(prior, "utf8")).billedWithoutTime?.lineup || null;
+    if (!lineup?.source?.url || !lineup.dates) throw new Error(`${id}: billedWithoutTime needs the lineup's ledger saved as ${snap}`);
+    const lineRows = readSheet(lf), sheetSha = sha256(readFileSync(lf));
+    const blocks = parseDates(lineup.dates); if (!blocks) throw new Error(`${id}: the lineup's dates ${lineup.dates} do not read`);
+    const lineupDays = expandDays(blocks).map(d => d.date).filter(d => !lineup.emptyDays.includes(d) && !lineup.cancelled.includes(d));
+    // Stylised letters read as the letters they stand for ("LEViT∆TE", "A$AP", "P!NK").
+    const plain = x => x.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[∆Δ]/g, "a").replace(/\$/g, "s").replace(/€/g, "e").replace(/(?<=\p{L})!(?=\p{L})/gu, "i");
+    const fold = x => plain(x).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+    // Printed in the timetable under its own spelling: the names match once
+    // spacing, case and punctuation are ignored, one holds the other
+    // ("Bonobo (DJ Set)"), the same b2b partners stand in another order, the
+    // lineup's act is one of a timetable b2b's partners ("Cid" in "Cid b2b
+    // Xie"), or one letter is swapped or wrong in a long name ("Artcic Monkeys").
+    const split = x => x.toLowerCase().split(/\s+(?:b2b|b3b|vs\.?|x|&|and|with|feat\.?|ft\.?)\s+|\s*[,+/|]\s*/).map(fold).filter(Boolean);
+    const parts = x => split(x).sort().join("|");
+    const words = x => plain(x).toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).join(" ");
+    // Each timetable billing, and each partner of a b2b or a shared slot.
+    const index = list => ({ parts: new Set(list.map(r => parts(r.artist)).filter(p => p.includes("|"))),
+      cands: [...new Set(list.flatMap(r => { const ps = split(r.artist); return [r.artist, ...(ps.length > 1 ? r.artist.split(/\s+(?:b2b|b3b|vs\.?|x|&|and|with|feat\.?|ft\.?)\s+|\s*[,+/|]\s*/i) : [])]; }))]
+        .map(n => ({ f: fold(n), w: ` ${words(n)} ` })).filter(c => c.f) });
+    // A lineup act the timetable prints under another name altogether (GTA as
+    // "Good Times Ahead"): the registry's sameAs, each name checked.
+    const sameAs = ed.billedWithoutTime.sameAs || {};
+    for (const [l, t] of Object.entries(sameAs)) {
+      if (!lineRows.some(r => r.artist === l)) throw new Error(`${id}: sameAs "${l}" is not on the lineup sheet`);
+      if (!rows.some(r => r.artist === t)) throw new Error(`${id}: sameAs "${l}" names "${t}", which the timetable does not keep`);
+    }
+    const kept_ = index(rows), gone_ = index(excluded.map(x => ({ artist: x.billing })));
+    const near = (a, b) => {
+      if (Math.abs(a.length - b.length) > 1 || Math.min(a.length, b.length) < 8) return false;
+      let i = 0; while (i < a.length && a[i] === b[i]) i++;
+      if (i === a.length && i === b.length) return true;
+      const ra = a.slice(i), rb = b.slice(i);
+      return ra.slice(1) === rb.slice(1) || ra.slice(1) === rb || ra === rb.slice(1) || (ra[0] === rb[1] && ra[1] === rb[0] && ra.slice(2) === rb.slice(2));
+    };
+    // A short name counts only as whole words ("Mada" in "MADA (Buddha Bar)").
+    const isIn = (n, ix) => {
+      const f = fold(n), w = ` ${words(n)} `;
+      return !f || ix.parts.has(parts(n)) || ix.cands.some(c => c.f === f || near(c.f, f)
+        || (Math.min(c.f.length, f.length) >= 5 ? c.f.includes(f) || f.includes(c.f) : f.length >= 3 && c.f.length >= 3 && (c.w.includes(w) || w.includes(c.w))));
+    };
+    const isTimed = n => n in sameAs || isIn(n, kept_);
+    const exBillings = new Set(ed.exclude?.billings || []);
+    const acts = [], notPlaced = [], seenAct = new Set();
+    for (const r of lineRows) {
+      if (isTimed(r.artist) || seenAct.has(`${fold(r.artist)}|${r.day}`)) continue;
+      if (exBillings.has(r.artist)) { notPlaced.push({ billing: r.artist, why: "the registry excludes it" }); continue; }
+      // Its only timetable set was left out (a stage or set the registry
+      // excludes): listing it as "no set time found" would be untrue.
+      if (isIn(r.artist, gone_)) { notPlaced.push({ billing: r.artist, why: "its timetable set is left out" }); continue; }
+      const date = r.day ? lineupDays[+r.day - 1] : null;
+      const day = date ? kept.indexOf(date) + 1 : 0;
+      if (!day) { notPlaced.push({ billing: r.artist, why: r.day ? `billed for ${date || `lineup day ${r.day}`}, which the schedule does not keep` : "the lineup prints no day for it" }); continue; }
+      seenAct.add(`${fold(r.artist)}|${r.day}`);
+      acts.push({ artist: r.artist, day, stage: "No set time found", start: "", end: "", untimed: true });
+    }
+    // Every act the lineup billed stays on the record: one this cannot place
+    // on a kept day (no lineup day, or a day the timetable does not keep)
+    // stops the run, never silently drops out.
+    const lost = notPlaced.filter(x => x.why !== "the registry excludes it");
+    if (lost.length) throw new Error(`${id}: billedWithoutTime cannot place ${lost.length} billed act(s): ${lost.map(x => `${x.billing} (${x.why})`).join("; ")}`);
+    if (!acts.length) throw new Error(`${id}: billedWithoutTime is set but the timetable already holds every billed act; remove it`);
+    rows.push(...acts);
+    if (acts.length && !stageOrder.includes("No set time found")) stageOrder.push("No set time found");
+    billed = { why: ed.billedWithoutTime.why, ...(Object.keys(sameAs).length && { sameAs }), lineup: { source: lineup.source, dates: lineup.dates, ...(lineup.emptyDays.length && { emptyDays: lineup.emptyDays }), ...(lineup.cancelled.length && { cancelled: lineup.cancelled }), sheetSha256: sheetSha },
+      acts: acts.map(a => ({ billing: a.artist, day: a.day })), ...(notPlaced.length && { notPlaced }) };
+  }
+
   const ledger = { id, method: ed.method, format: meta.format, source, printed,
     datesFrom: { census: CENSUS, family: cen.family, year: ed.year, lifecycle: cen.lifecycle, dates: cen.dates, evidence: cen.evidence_url, published: cen.published },
     ...(meta.note && { note: meta.note }),
     ...(cancelled.length && { cancelledDays: cancelled }),
     ...(emptyDays.length && { emptyDays }),
     ...(Object.keys(spellings).length && { spellings }),
+    ...(Object.keys(billingSpellings).length && { billingSpellings, billingSpellingsWhy: ed.billingSpellingsWhy }),
     ...(Object.keys(stageHosts).length && { stageHosts }),
     ...(Object.keys(stageSpellings).length && { stageSpellings }),
     ...(excluded.length && { excluded }),
-    verified: { billings: new Set(rows.map(r => r.artist)).size, inSourceText: true, ...(timed && { sets: rows.length }) },
+    ...(billed && { billedWithoutTime: billed }),
+    verified: { billings: new Set(rows.filter(r => !r.untimed).map(r => r.artist)).size, inSourceText: true, ...(timed && { sets: rows.filter(r => !r.untimed).length }) },
     stageOrder };
   return { ledger, rows };
 }
 
 // The expected-counts line of a schedule: stages kept, sets kept and printed
 // rows dropped per day (editions.mjs drop rules), as build-editions keeps them.
-export function scheduleCounts(rows, days) {
-  const kept = rows.filter(r => !dropReason(r.artist, r.stage));
+export function scheduleCounts(rows, days, id) {
+  assertPublicationExclusions(id, rows);
+  const kept = rows.filter(r => !setDropReason(id, r));
   return { stages: new Set(kept.map(r => r.stage)).size,
     setsPerDay: Array.from({ length: days }, (_, i) => kept.filter(r => r.day === i + 1).length),
-    droppedPerDay: Array.from({ length: days }, (_, i) => rows.filter(r => r.day === i + 1 && dropReason(r.artist, r.stage)).length) };
+    droppedPerDay: Array.from({ length: days }, (_, i) => rows.filter(r => r.day === i + 1 && setDropReason(id, r)).length) };
 }
 
 function lockCounts(file, id, c, relock) {
@@ -404,11 +564,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const H = p => join(ROOT, "data/historical", p);
   mkdirSync(H("sheets"), { recursive: true }); mkdirSync(H("ledger"), { recursive: true });
   if (EDITIONS[id].method === SCHEDULE_METHOD) {
-    writeFileSync(H(`sheets/${id}.tsv`), ["day\tstage\tstart\tend\tartist\topenEnd", ...rows.map(r => `${r.day}\t${r.stage}\t${r.start}\t${r.end}\t${r.artist}\t${r.end ? "" : "1"}`)].join("\n") + "\n");
-    const c = scheduleCounts(rows, EDITIONS[id].dates.length);
+    // A billed act with no set time (billedWithoutTime) is a row with no start
+    // or end, marked untimed.
+    const untimedCol = rows.some(r => r.untimed);
+    writeFileSync(H(`sheets/${id}.tsv`), [`day\tstage\tstart\tend\tartist\topenEnd${untimedCol ? "\tuntimed" : ""}`, ...rows.map(r => `${r.day}\t${r.stage}\t${r.start}\t${r.end}\t${r.artist}\t${r.end || r.untimed ? "" : "1"}${untimedCol ? `\t${r.untimed ? "1" : ""}` : ""}`)].join("\n") + "\n");
+    const c = scheduleCounts(rows, EDITIONS[id].dates.length, id);
     lockCounts(H("expected-counts.json"), id, c, process.argv.includes("--relock"));
     writeFileSync(H(`ledger/${id}.json`), JSON.stringify(ledger, null, 2) + "\n");
-    console.log(`${id}: ${ledger.verified.billings} acts, ${rows.length} sets, ${ledger.stageOrder.length} stages, from ${ledger.source.site} · sets/day ${c.setsPerDay.join(",")} · dropped/day ${c.droppedPerDay.join(",")}`);
+    console.log(`${id}: ${ledger.verified.billings} acts, ${ledger.verified.sets} sets, ${ledger.stageOrder.length} stages, from ${ledger.source.site} · sets/day ${c.setsPerDay.join(",")} · dropped/day ${c.droppedPerDay.join(",")}${ledger.billedWithoutTime ? ` · ${ledger.billedWithoutTime.acts.length} billed with no set time` : ""}`);
   } else {
     writeFileSync(H(`sheets/${id}.lineup.tsv`), ["artist\tday\tstage", ...rows.map(r => `${r.artist}\t${r.day}\t${r.stage}`)].join("\n") + "\n");
     writeFileSync(H(`ledger/${id}.json`), JSON.stringify(ledger, null, 2) + "\n");

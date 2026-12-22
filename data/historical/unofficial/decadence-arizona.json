@@ -56,7 +56,7 @@
     "year": 2017,
     "timezone": "America/Phoenix",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-12-30",
@@ -66,7 +66,11 @@
         "2017-12-31",
         "Sunday"
       ]
-    ]
+    ],
+    "dayShift": {
+      "by": -1,
+      "why": "The timetable's editor entered every date one day late; each act sits a day later than the festival's own dated lineup bills it."
+    }
   },
   "decadence-arizona-2018": {
     "festivalId": "decadence-arizona",
@@ -74,8 +78,7 @@
     "year": 2018,
     "timezone": "America/Phoenix",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-12-30",
@@ -85,7 +88,12 @@
         "2018-12-31",
         "Monday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Christoph": "Cristoph",
+      "Valentino Kahn": "Valentino Khan"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Cristoph and Valentino Khan."
   },
   "decadence-arizona-2019": {
     "festivalId": "decadence-arizona",
@@ -93,7 +101,7 @@
     "year": 2019,
     "timezone": "America/Phoenix",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-12-30",
@@ -111,7 +119,7 @@
     "year": 2021,
     "timezone": "America/Phoenix",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-12-30",
@@ -147,7 +155,7 @@
     "year": 2023,
     "timezone": "America/Phoenix",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-12-30",

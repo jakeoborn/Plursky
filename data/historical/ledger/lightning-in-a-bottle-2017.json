@@ -1,22 +1,27 @@
 {
   "id": "lightning-in-a-bottle-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2017/01/23/lightning-in-a-bottle-2017-lineup/",
-    "title": "Lightning in a Bottle 2017 || Lineup Announced!",
-    "publisher": "EDM Identity",
-    "published": "2017-01-23",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lightning-in-a-bottle-2017",
+    "title": "Lightning in a Bottle 2017 Set Times & Lineup — May 24 - 29, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "264f98cb1a2c2ce660d94ee1f0fbbb808d4dae527a13bd34e9d490c051bc07ea",
-    "bytes": 3370
+    "sha256": "fff8dd74c5355283068bc8a8e69aa82989883ecc319ac34e3148c577b6b8d1a6",
+    "bytes": 16063
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Wednesday, May 24",
+      "2": "Thursday, May 25",
+      "3": "Friday, May 26",
+      "4": "Saturday, May 27",
+      "5": "Sunday, May 28"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,16 +32,23 @@
     "evidence": "https://edmidentity.com/2017/06/06/lightning-in-a-bottle-2017-event-review/",
     "published": "2017-06-06"
   },
-  "note": "The lineup by stage as announced on 23 January 2017 for the four music stages, with no days; later changes are not shown. The Great American Talent Show, a contest rather than an act, is left out, and the last Grand Artique entry is kept as printed.",
+  "note": "224 sets on 7 stages (Beacon, Favela, Grand Artique, Lightning, Pagoda, Thunder, Woogie); per day {1: 7, 2: 33, 3: 63, 4: 61, 5: 60}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (13).",
+  "emptyDays": [
+    "2017-05-29"
+  ],
   "verified": {
-    "billings": 104,
-    "inSourceText": true
+    "billings": 214,
+    "inSourceText": true,
+    "sets": 224
   },
   "stageOrder": [
+    "Beacon",
+    "Grand Artique",
+    "Favela",
+    "Pagoda",
     "Lightning",
     "Thunder",
-    "Woogie",
-    "Grand Artique"
+    "Woogie"
   ],
   "dropped": []
 }

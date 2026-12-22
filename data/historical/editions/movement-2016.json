@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "America/Detroit",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -29,24 +29,24 @@
    "name": "Movement Main Stage"
   },
   {
-   "id": "movement-2016:red-bull-music-academy-stage",
-   "name": "Red Bull Music Academy Stage"
+   "id": "movement-2016:red-bull-music-academy",
+   "name": "Red Bull Music Academy"
   },
   {
-   "id": "movement-2016:beatport-stage",
-   "name": "Beatport Stage"
+   "id": "movement-2016:beatport",
+   "name": "Beatport"
   },
   {
-   "id": "movement-2016:made-in-detroit-stage-presented-by-thump",
-   "name": "Made In Detroit Stage presented by THUMP"
+   "id": "movement-2016:thump",
+   "name": "Thump"
   },
   {
-   "id": "movement-2016:underground-stage",
-   "name": "Underground Stage"
+   "id": "movement-2016:underground",
+   "name": "Underground"
   },
   {
-   "id": "movement-2016:opportunity-detroit-stage",
-   "name": "Opportunity Detroit Stage"
+   "id": "movement-2016:opportunity-detroit",
+   "name": "Opportunity Detroit"
   }
  ],
  "artists": [
@@ -56,12 +56,6 @@
    "key": "rickers",
    "performers": [
     "rickers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -70,26 +64,14 @@
    "key": "sonja-moonear",
    "performers": [
     "sonja-moonear"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:dewalta-and-mike-shannon-live",
-   "name": "DeWalta & Mike Shannon (live)",
-   "key": "dewalta-and-mike-shannon-live",
+   "id": "movement-2016:dewalta-and-shannon-live",
+   "name": "Dewalta & Shannon - Live",
+   "key": "dewalta-and-shannon-live",
    "performers": [
-    "dewalta-and-mike-shannon-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
+    "dewalta-and-shannon-live"
    ]
   },
   {
@@ -98,26 +80,14 @@
    "key": "seth-troxler",
    "performers": [
     "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:juan-atkins-and-moritz-von-oswald-present-borderland",
-   "name": "Juan Atkins and Moritz von Oswald Present: Borderland",
+   "name": "Juan Atkins and Moritz Von Oswald Present: Borderland",
    "key": "juan-atkins-and-moritz-von-oswald-present-borderland",
    "performers": [
     "juan-atkins-and-moritz-von-oswald-present-borderland"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -126,26 +96,14 @@
    "key": "maceo-plex",
    "performers": [
     "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:kraftwerk-3d",
-   "name": "Kraftwerk: 3D",
-   "key": "kraftwerk-3d",
+   "id": "movement-2016:kraftwerk-3-d",
+   "name": "Kraftwerk 3-D",
+   "key": "kraftwerk-3-d",
    "performers": [
-    "kraftwerk-3d"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:movement-main-stage"
-    }
+    "kraftwerk-3-d"
    ]
   },
   {
@@ -154,12 +112,6 @@
    "key": "jeff-risk",
    "performers": [
     "jeff-risk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -168,12 +120,6 @@
    "key": "shady-p",
    "performers": [
     "shady-p"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -182,26 +128,14 @@
    "key": "kyle-hall",
    "performers": [
     "kyle-hall"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:dam-funk-dj-set",
-   "name": "DāM-FunK (DJ set)",
+   "name": "Dam-Funk - Dj Set",
    "key": "dam-funk-dj-set",
    "performers": [
     "dam-funk-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -210,12 +144,6 @@
    "key": "kenny-dope",
    "performers": [
     "kenny-dope"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -224,12 +152,6 @@
    "key": "four-tet",
    "performers": [
     "four-tet"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -238,12 +160,6 @@
    "key": "caribou",
    "performers": [
     "caribou"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -252,40 +168,22 @@
    "key": "mister-joshooa",
    "performers": [
     "mister-joshooa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:guti-live",
-   "name": "Guti (live)",
+   "name": "GUTI - Live",
    "key": "guti-live",
    "performers": [
     "guti-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:zip",
-   "name": "Zip",
+   "name": "ZIP",
    "key": "zip",
    "performers": [
     "zip"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -294,26 +192,14 @@
    "key": "davide-squillace",
    "performers": [
     "davide-squillace"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:marc-houle",
-   "name": "Marc Houle",
-   "key": "marc-houle",
+   "id": "movement-2016:marc-houle-live",
+   "name": "Marc Houle - Live",
+   "key": "marc-houle-live",
    "performers": [
-    "marc-houle"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:beatport-stage"
-    }
+    "marc-houle-live"
    ]
   },
   {
@@ -322,26 +208,14 @@
    "key": "nic-fanciulli",
    "performers": [
     "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:al-ester",
-   "name": "AL Ester",
+   "name": "Al Ester",
    "key": "al-ester",
    "performers": [
     "al-ester"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -350,12 +224,6 @@
    "key": "niko-marks",
    "performers": [
     "niko-marks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -364,12 +232,6 @@
    "key": "la-fleur",
    "performers": [
     "la-fleur"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -378,12 +240,6 @@
    "key": "paul-woolford",
    "performers": [
     "paul-woolford"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -392,12 +248,6 @@
    "key": "matthew-dear",
    "performers": [
     "matthew-dear"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -406,12 +256,6 @@
    "key": "stacey-pullen",
    "performers": [
     "stacey-pullen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -420,26 +264,14 @@
    "key": "carl-craig",
    "performers": [
     "carl-craig"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
-   "id": "movement-2016:project-313",
-   "name": "Project 313",
-   "key": "project-313",
+   "id": "movement-2016:project-313-live",
+   "name": "Project 313 - Live",
+   "key": "project-313-live",
    "performers": [
-    "project-313"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:underground-stage"
-    }
+    "project-313-live"
    ]
   },
   {
@@ -448,12 +280,6 @@
    "key": "andrei-morant",
    "performers": [
     "andrei-morant"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -462,12 +288,6 @@
    "key": "kyle-geiger",
    "performers": [
     "kyle-geiger"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -476,12 +296,6 @@
    "key": "jay-denham",
    "performers": [
     "jay-denham"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -490,12 +304,6 @@
    "key": "scuba",
    "performers": [
     "scuba"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -504,12 +312,6 @@
    "key": "len-faki",
    "performers": [
     "len-faki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -518,26 +320,14 @@
    "key": "scott-zacharias",
    "performers": [
     "scott-zacharias"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:israel-vines-live",
-   "name": "Israel Vines LIVE",
+   "name": "Israel Vines - Live",
    "key": "israel-vines-live",
    "performers": [
     "israel-vines-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -546,27 +336,15 @@
    "key": "patrick-russell",
    "performers": [
     "patrick-russell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:mike-servito-b2b-derek-plaslaiko",
-   "name": "Mike Servito b2b Derek Plaslaiko",
+   "name": "Mike Servito B2B Derek Plaslaiko",
    "key": "mike-servito-b2b-derek-plaslaiko",
    "performers": [
     "mike-servito",
     "derek-plaslaiko"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -575,12 +353,6 @@
    "key": "gay-marvine",
    "performers": [
     "gay-marvine"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -589,26 +361,14 @@
    "key": "carlos-souffront",
    "performers": [
     "carlos-souffront"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:ectomorph-live",
-   "name": "Ectomorph LIVE",
+   "name": "Ectomorph - Live",
    "key": "ectomorph-live",
    "performers": [
     "ectomorph-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -617,12 +377,6 @@
    "key": "claude-young",
    "performers": [
     "claude-young"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -631,40 +385,22 @@
    "key": "barem",
    "performers": [
     "barem"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:bjarki-live",
-   "name": "Bjarki (live)",
+   "name": "Bjarki - Live",
    "key": "bjarki-live",
    "performers": [
     "bjarki-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:matador-live",
-   "name": "Matador (live)",
+   "name": "Matador - Live",
    "key": "matador-live",
    "performers": [
     "matador-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -673,12 +409,6 @@
    "key": "loco-dice",
    "performers": [
     "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -687,26 +417,14 @@
    "key": "adam-beyer",
    "performers": [
     "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:dubfire-live-hybrid",
-   "name": "dubfire:live HYBRID",
+   "name": "Dubfire: Live Hybrid",
    "key": "dubfire-live-hybrid",
    "performers": [
     "dubfire-live-hybrid"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -715,12 +433,6 @@
    "key": "pontchartrain",
    "performers": [
     "pontchartrain"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -729,12 +441,6 @@
    "key": "honey-soundsystem",
    "performers": [
     "honey-soundsystem"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -743,12 +449,6 @@
    "key": "the-black-madonna",
    "performers": [
     "the-black-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -757,26 +457,14 @@
    "key": "tiga",
    "performers": [
     "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:will-sessions-feat-amp-fiddler-live",
-   "name": "Will Sessions feat. Amp Fiddler (live)",
+   "name": "Will Sessions feat Amp Fiddler - Live",
    "key": "will-sessions-feat-amp-fiddler-live",
    "performers": [
     "will-sessions-feat-amp-fiddler-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -785,12 +473,6 @@
    "key": "rza-feat-stone-mecca",
    "performers": [
     "rza-feat-stone-mecca"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -799,26 +481,14 @@
    "key": "job-jobse",
    "performers": [
     "job-jobse"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:dj-tennis",
-   "name": "DJ Tennis",
+   "name": "Dj Tennis",
    "key": "dj-tennis",
    "performers": [
     "dj-tennis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -827,12 +497,6 @@
    "key": "heidi",
    "performers": [
     "heidi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -841,26 +505,14 @@
    "key": "magda",
    "performers": [
     "magda"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:ame-dj-set",
-   "name": "Âme - DJ Set",
+   "name": "Ame - Dj Set",
    "key": "ame-dj-set",
    "performers": [
     "ame-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -869,12 +521,6 @@
    "key": "tale-of-us",
    "performers": [
     "tale-of-us"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -883,26 +529,14 @@
    "key": "eddie-c",
    "performers": [
     "eddie-c"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
    "id": "movement-2016:no-regular-play-live",
-   "name": "No Regular Play (live)",
+   "name": "No Regular Play - Live",
    "key": "no-regular-play-live",
    "performers": [
     "no-regular-play-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -911,12 +545,6 @@
    "key": "ryan-crosson",
    "performers": [
     "ryan-crosson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -925,12 +553,6 @@
    "key": "lee-curtiss",
    "performers": [
     "lee-curtiss"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -939,12 +561,6 @@
    "key": "shaun-reeves",
    "performers": [
     "shaun-reeves"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -953,12 +569,6 @@
    "key": "art-department",
    "performers": [
     "art-department"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -967,12 +577,6 @@
    "key": "ellen-allien",
    "performers": [
     "ellen-allien"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -981,12 +585,6 @@
    "key": "eddie-fowlkes",
    "performers": [
     "eddie-fowlkes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -995,12 +593,6 @@
    "key": "rezz",
    "performers": [
     "rezz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1009,12 +601,6 @@
    "key": "josh-pan",
    "performers": [
     "josh-pan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1023,12 +609,6 @@
    "key": "mija",
    "performers": [
     "mija"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1037,12 +617,6 @@
    "key": "vindata",
    "performers": [
     "vindata"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1051,12 +625,6 @@
    "key": "bixel-boys",
    "performers": [
     "bixel-boys"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1065,12 +633,6 @@
    "key": "alex-metric",
    "performers": [
     "alex-metric"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1079,12 +641,6 @@
    "key": "sliink",
    "performers": [
     "sliink"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1093,12 +649,6 @@
    "key": "what-so-not",
    "performers": [
     "what-so-not"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1107,12 +657,6 @@
    "key": "kill-the-noise",
    "performers": [
     "kill-the-noise"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1121,12 +665,6 @@
    "key": "rebecca-goldberg",
    "performers": [
     "rebecca-goldberg"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1135,12 +673,6 @@
    "key": "loren",
    "performers": [
     "loren"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1149,12 +681,6 @@
    "key": "ryan-mccray",
    "performers": [
     "ryan-mccray"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1163,26 +689,14 @@
    "key": "chuck-daniels",
    "performers": [
     "chuck-daniels"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:dj-seoul",
-   "name": "DJ Seoul",
+   "name": "Dj Seoul",
    "key": "dj-seoul",
    "performers": [
     "dj-seoul"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1191,40 +705,22 @@
    "key": "mike-huckaby",
    "performers": [
     "mike-huckaby"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:fit-siegel",
-   "name": "FIT Siegel",
+   "name": "Fit Siegel",
    "key": "fit-siegel",
    "performers": [
     "fit-siegel"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:stone-owl-live",
-   "name": "Stone Owl (live)",
+   "name": "Stone Owl - Live",
    "key": "stone-owl-live",
    "performers": [
     "stone-owl-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -1233,12 +729,6 @@
    "key": "anja-schneider",
    "performers": [
     "anja-schneider"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -1247,12 +737,6 @@
    "key": "john-digweed",
    "performers": [
     "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -1261,26 +745,14 @@
    "key": "chris-liebing",
    "performers": [
     "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:modeselektor-live",
-   "name": "Modeselektor – live",
+   "name": "Modeselektor - Live",
    "key": "modeselektor-live",
    "performers": [
     "modeselektor-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:movement-main-stage"
-    }
    ]
   },
   {
@@ -1289,40 +761,22 @@
    "key": "wheez-ie",
    "performers": [
     "wheez-ie"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:dj-funk",
-   "name": "DJ FUNK",
+   "name": "Dj Funk",
    "key": "dj-funk",
    "performers": [
     "dj-funk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:dj-godfather",
-   "name": "DJ Godfather",
+   "name": "Dj Godfather",
    "key": "dj-godfather",
    "performers": [
     "dj-godfather"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -1331,40 +785,22 @@
    "key": "big-freedia",
    "performers": [
     "big-freedia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:zelooperz",
-   "name": "ZelooperZ",
+   "name": "Zelooperz",
    "key": "zelooperz",
    "performers": [
     "zelooperz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
    "id": "movement-2016:j-phlip",
-   "name": "J.Phlip",
+   "name": "J. Phlip",
    "key": "j-phlip",
    "performers": [
     "j-phlip"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -1373,26 +809,15 @@
    "key": "justin-martin",
    "performers": [
     "justin-martin"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:get-real-green-velvet-and-claude-vonstroke",
-   "name": "GET REAL: Green Velvet & Claude VonStroke",
-   "key": "get-real-green-velvet-and-claude-vonstroke",
+   "id": "movement-2016:get-real-green-velvet-b2b-claude-vonstroke",
+   "name": "Get Real: Green Velvet B2B Claude Vonstroke",
+   "key": "get-real-green-velvet-b2b-claude-vonstroke",
    "performers": [
-    "get-real-green-velvet-and-claude-vonstroke"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:red-bull-music-academy-stage"
-    }
+    "get-real-green-velvet",
+    "claude-vonstroke"
    ]
   },
   {
@@ -1401,12 +826,6 @@
    "key": "hito",
    "performers": [
     "hito"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -1415,26 +834,14 @@
    "key": "tini",
    "performers": [
     "tini"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:josepeh-capriati",
-   "name": "Josepeh Capriati",
-   "key": "josepeh-capriati",
+   "id": "movement-2016:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
    "performers": [
-    "josepeh-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:beatport-stage"
-    }
+    "joseph-capriati"
    ]
   },
   {
@@ -1443,12 +850,6 @@
    "key": "richie-hawtin",
    "performers": [
     "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:beatport-stage"
-    }
    ]
   },
   {
@@ -1457,26 +858,14 @@
    "key": "art-payne-and-keith-martin",
    "performers": [
     "art-payne-and-keith-martin"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
    "id": "movement-2016:stacey-hotwaxx-hale",
-   "name": "Stacey Hotwaxx Hale",
+   "name": "Stacey \"Hotwaxx\" Hale",
    "key": "stacey-hotwaxx-hale",
    "performers": [
     "stacey-hotwaxx-hale"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -1485,12 +874,6 @@
    "key": "bruce-bailey",
    "performers": [
     "bruce-bailey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -1499,12 +882,6 @@
    "key": "the-saunderson-brothers",
    "performers": [
     "the-saunderson-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -1513,12 +890,6 @@
    "key": "delano-smith",
    "performers": [
     "delano-smith"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -1527,12 +898,6 @@
    "key": "mk-marc-kinchen",
    "performers": [
     "mk-marc-kinchen"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -1541,12 +906,6 @@
    "key": "guy-gerber",
    "performers": [
     "guy-gerber"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
@@ -1555,26 +914,14 @@
    "key": "kevin-saunderson",
    "performers": [
     "kevin-saunderson"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:made-in-detroit-stage-presented-by-thump"
-    }
    ]
   },
   {
    "id": "movement-2016:abbe-and-toth-live",
-   "name": "Abbe & Toth (live)",
+   "name": "Abbe & Toth - Live",
    "key": "abbe-and-toth-live",
    "performers": [
     "abbe-and-toth-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1583,26 +930,14 @@
    "key": "jared-wilson",
    "performers": [
     "jared-wilson"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:2amfm",
-   "name": "2AMFM",
-   "key": "2amfm",
+   "id": "movement-2016:2amfm-live",
+   "name": "2AMFM-Live",
+   "key": "2amfm-live",
    "performers": [
-    "2amfm"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
+    "2amfm-live"
    ]
   },
   {
@@ -1611,12 +946,6 @@
    "key": "tin-man",
    "performers": [
     "tin-man"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1625,26 +954,6 @@
    "key": "dj-pierre",
    "performers": [
     "dj-pierre"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2016:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
-   "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
    ]
   },
   {
@@ -1653,12 +962,30 @@
    "key": "boys-noize",
    "performers": [
     "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:underground-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2016:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ]
+  },
+  {
+   "id": "movement-2016:murder-house-party",
+   "name": "Murder House Party",
+   "key": "murder-house-party",
+   "performers": [
+    "murder-house-party"
+   ]
+  },
+  {
+   "id": "movement-2016:dj-holographic",
+   "name": "DJ Holographic",
+   "key": "dj-holographic",
+   "performers": [
+    "dj-holographic"
    ]
   },
   {
@@ -1667,12 +994,6 @@
    "key": "the-friend",
    "performers": [
     "the-friend"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1681,26 +1002,14 @@
    "key": "brian-gillespie",
    "performers": [
     "brian-gillespie"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
-   "id": "movement-2016:marashall-applewhite",
-   "name": "Marashall Applewhite",
-   "key": "marashall-applewhite",
+   "id": "movement-2016:marshall-applewhite",
+   "name": "Marshall Applewhite",
+   "key": "marshall-applewhite",
    "performers": [
-    "marashall-applewhite"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
+    "marshall-applewhite"
    ]
   },
   {
@@ -1709,12 +1018,6 @@
    "key": "calico",
    "performers": [
     "calico"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1723,12 +1026,6 @@
    "key": "laceration-selekta",
    "performers": [
     "laceration-selekta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1737,12 +1034,6 @@
    "key": "mark-8en-moss",
    "performers": [
     "mark-8en-moss"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1751,12 +1042,6 @@
    "key": "dilemma",
    "performers": [
     "dilemma"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   },
   {
@@ -1765,38 +1050,1033 @@
    "key": "dub-phizix-and-mc-strategy",
    "performers": [
     "dub-phizix-and-mc-strategy"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2016:opportunity-detroit-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "movement-2016:d1:movement-main-stage:1400:rickers",
+   "artistId": "movement-2016:rickers",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2016:d1:movement-main-stage:1530:sonja-moonear",
+   "artistId": "movement-2016:sonja-moonear",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2016:d1:movement-main-stage:1700:dewalta-and-shannon-live",
+   "artistId": "movement-2016:dewalta-and-shannon-live",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d1:movement-main-stage:1800:seth-troxler",
+   "artistId": "movement-2016:seth-troxler",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2016:d1:movement-main-stage:1940:juan-atkins-and-moritz-von-oswald-present-borderland",
+   "artistId": "movement-2016:juan-atkins-and-moritz-von-oswald-present-borderland",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "movement-2016:d1:movement-main-stage:2040:maceo-plex",
+   "artistId": "movement-2016:maceo-plex",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "20:40",
+   "end": "22:10"
+  },
+  {
+   "id": "movement-2016:d1:movement-main-stage:2230:kraftwerk-3-d",
+   "artistId": "movement-2016:kraftwerk-3-d",
+   "day": 1,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:1400:jeff-risk",
+   "artistId": "movement-2016:jeff-risk",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:1530:shady-p",
+   "artistId": "movement-2016:shady-p",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:1700:kyle-hall",
+   "artistId": "movement-2016:kyle-hall",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:1830:dam-funk-dj-set",
+   "artistId": "movement-2016:dam-funk-dj-set",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:1930:kenny-dope",
+   "artistId": "movement-2016:kenny-dope",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:2100:four-tet",
+   "artistId": "movement-2016:four-tet",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "21:00",
+   "end": "22:45"
+  },
+  {
+   "id": "movement-2016:d1:red-bull-music-academy:2300:caribou",
+   "artistId": "movement-2016:caribou",
+   "day": 1,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d1:beatport:1400:mister-joshooa",
+   "artistId": "movement-2016:mister-joshooa",
+   "day": 1,
+   "stageId": "movement-2016:beatport",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d1:beatport:1600:guti-live",
+   "artistId": "movement-2016:guti-live",
+   "day": 1,
+   "stageId": "movement-2016:beatport",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2016:d1:beatport:1730:zip",
+   "artistId": "movement-2016:zip",
+   "day": 1,
+   "stageId": "movement-2016:beatport",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d1:beatport:1900:davide-squillace",
+   "artistId": "movement-2016:davide-squillace",
+   "day": 1,
+   "stageId": "movement-2016:beatport",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d1:beatport:2030:marc-houle-live",
+   "artistId": "movement-2016:marc-houle-live",
+   "day": 1,
+   "stageId": "movement-2016:beatport",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d1:beatport:2200:nic-fanciulli",
+   "artistId": "movement-2016:nic-fanciulli",
+   "day": 1,
+   "stageId": "movement-2016:beatport",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d1:thump:1200:al-ester",
+   "artistId": "movement-2016:al-ester",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "movement-2016:d1:thump:1400:niko-marks",
+   "artistId": "movement-2016:niko-marks",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2016:d1:thump:1500:la-fleur",
+   "artistId": "movement-2016:la-fleur",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d1:thump:1600:paul-woolford",
+   "artistId": "movement-2016:paul-woolford",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2016:d1:thump:1730:matthew-dear",
+   "artistId": "movement-2016:matthew-dear",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d1:thump:1900:stacey-pullen",
+   "artistId": "movement-2016:stacey-pullen",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d1:thump:2100:carl-craig",
+   "artistId": "movement-2016:carl-craig",
+   "day": 1,
+   "stageId": "movement-2016:thump",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "movement-2016:d1:underground:1400:project-313-live",
+   "artistId": "movement-2016:project-313-live",
+   "day": 1,
+   "stageId": "movement-2016:underground",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d1:underground:1600:andrei-morant",
+   "artistId": "movement-2016:andrei-morant",
+   "day": 1,
+   "stageId": "movement-2016:underground",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2016:d1:underground:1730:kyle-geiger",
+   "artistId": "movement-2016:kyle-geiger",
+   "day": 1,
+   "stageId": "movement-2016:underground",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d1:underground:1900:jay-denham",
+   "artistId": "movement-2016:jay-denham",
+   "day": 1,
+   "stageId": "movement-2016:underground",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d1:underground:2030:scuba",
+   "artistId": "movement-2016:scuba",
+   "day": 1,
+   "stageId": "movement-2016:underground",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d1:underground:2200:len-faki",
+   "artistId": "movement-2016:len-faki",
+   "day": 1,
+   "stageId": "movement-2016:underground",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:1400:scott-zacharias",
+   "artistId": "movement-2016:scott-zacharias",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:1500:israel-vines-live",
+   "artistId": "movement-2016:israel-vines-live",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:1600:patrick-russell",
+   "artistId": "movement-2016:patrick-russell",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:1700:mike-servito-b2b-derek-plaslaiko",
+   "artistId": "movement-2016:mike-servito-b2b-derek-plaslaiko",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:1800:gay-marvine",
+   "artistId": "movement-2016:gay-marvine",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:1900:carlos-souffront",
+   "artistId": "movement-2016:carlos-souffront",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:2000:ectomorph-live",
+   "artistId": "movement-2016:ectomorph-live",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d1:opportunity-detroit:2100:claude-young",
+   "artistId": "movement-2016:claude-young",
+   "day": 1,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d2:movement-main-stage:1400:barem",
+   "artistId": "movement-2016:barem",
+   "day": 2,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d2:movement-main-stage:1600:bjarki-live",
+   "artistId": "movement-2016:bjarki-live",
+   "day": 2,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2016:d2:movement-main-stage:1730:matador-live",
+   "artistId": "movement-2016:matador-live",
+   "day": 2,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d2:movement-main-stage:1900:loco-dice",
+   "artistId": "movement-2016:loco-dice",
+   "day": 2,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d2:movement-main-stage:2100:adam-beyer",
+   "artistId": "movement-2016:adam-beyer",
+   "day": 2,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2016:d2:movement-main-stage:2245:dubfire-live-hybrid",
+   "artistId": "movement-2016:dubfire-live-hybrid",
+   "day": 2,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d2:red-bull-music-academy:1400:pontchartrain",
+   "artistId": "movement-2016:pontchartrain",
+   "day": 2,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d2:red-bull-music-academy:1600:honey-soundsystem",
+   "artistId": "movement-2016:honey-soundsystem",
+   "day": 2,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d2:red-bull-music-academy:1800:the-black-madonna",
+   "artistId": "movement-2016:the-black-madonna",
+   "day": 2,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2016:d2:red-bull-music-academy:2000:tiga",
+   "artistId": "movement-2016:tiga",
+   "day": 2,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "movement-2016:d2:red-bull-music-academy:2130:will-sessions-feat-amp-fiddler-live",
+   "artistId": "movement-2016:will-sessions-feat-amp-fiddler-live",
+   "day": 2,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "21:30",
+   "end": "22:40"
+  },
+  {
+   "id": "movement-2016:d2:red-bull-music-academy:2300:rza-feat-stone-mecca",
+   "artistId": "movement-2016:rza-feat-stone-mecca",
+   "day": 2,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d2:beatport:1400:job-jobse",
+   "artistId": "movement-2016:job-jobse",
+   "day": 2,
+   "stageId": "movement-2016:beatport",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d2:beatport:1600:dj-tennis",
+   "artistId": "movement-2016:dj-tennis",
+   "day": 2,
+   "stageId": "movement-2016:beatport",
+   "start": "16:00",
+   "end": "17:45"
+  },
+  {
+   "id": "movement-2016:d2:beatport:1745:heidi",
+   "artistId": "movement-2016:heidi",
+   "day": 2,
+   "stageId": "movement-2016:beatport",
+   "start": "17:45",
+   "end": "19:15"
+  },
+  {
+   "id": "movement-2016:d2:beatport:1915:magda",
+   "artistId": "movement-2016:magda",
+   "day": 2,
+   "stageId": "movement-2016:beatport",
+   "start": "19:15",
+   "end": "20:45"
+  },
+  {
+   "id": "movement-2016:d2:beatport:2045:ame-dj-set",
+   "artistId": "movement-2016:ame-dj-set",
+   "day": 2,
+   "stageId": "movement-2016:beatport",
+   "start": "20:45",
+   "end": "22:15"
+  },
+  {
+   "id": "movement-2016:d2:beatport:2215:tale-of-us",
+   "artistId": "movement-2016:tale-of-us",
+   "day": 2,
+   "stageId": "movement-2016:beatport",
+   "start": "22:15",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d2:thump:1200:eddie-c",
+   "artistId": "movement-2016:eddie-c",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "movement-2016:d2:thump:1330:no-regular-play-live",
+   "artistId": "movement-2016:no-regular-play-live",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2016:d2:thump:1500:ryan-crosson",
+   "artistId": "movement-2016:ryan-crosson",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2016:d2:thump:1630:lee-curtiss",
+   "artistId": "movement-2016:lee-curtiss",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d2:thump:1800:shaun-reeves",
+   "artistId": "movement-2016:shaun-reeves",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2016:d2:thump:1930:art-department",
+   "artistId": "movement-2016:art-department",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d2:thump:2100:ellen-allien",
+   "artistId": "movement-2016:ellen-allien",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2016:d2:thump:2230:eddie-fowlkes",
+   "artistId": "movement-2016:eddie-fowlkes",
+   "day": 2,
+   "stageId": "movement-2016:thump",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:1400:rezz",
+   "artistId": "movement-2016:rezz",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:1500:josh-pan",
+   "artistId": "movement-2016:josh-pan",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:1600:mija",
+   "artistId": "movement-2016:mija",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:1700:vindata",
+   "artistId": "movement-2016:vindata",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:1800:bixel-boys",
+   "artistId": "movement-2016:bixel-boys",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:1900:alex-metric",
+   "artistId": "movement-2016:alex-metric",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:2000:sliink",
+   "artistId": "movement-2016:sliink",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d2:underground:2100:what-so-not",
+   "artistId": "movement-2016:what-so-not",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2016:d2:underground:2230:kill-the-noise",
+   "artistId": "movement-2016:kill-the-noise",
+   "day": 2,
+   "stageId": "movement-2016:underground",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d2:opportunity-detroit:1400:rebecca-goldberg",
+   "artistId": "movement-2016:rebecca-goldberg",
+   "day": 2,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "14:00",
+   "end": "15:15"
+  },
+  {
+   "id": "movement-2016:d2:opportunity-detroit:1515:loren",
+   "artistId": "movement-2016:loren",
+   "day": 2,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "15:15",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2016:d2:opportunity-detroit:1630:ryan-mccray",
+   "artistId": "movement-2016:ryan-mccray",
+   "day": 2,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "movement-2016:d2:opportunity-detroit:1745:chuck-daniels",
+   "artistId": "movement-2016:chuck-daniels",
+   "day": 2,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d2:opportunity-detroit:1900:dj-seoul",
+   "artistId": "movement-2016:dj-seoul",
+   "day": 2,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d2:opportunity-detroit:2030:mike-huckaby",
+   "artistId": "movement-2016:mike-huckaby",
+   "day": 2,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d3:movement-main-stage:1400:fit-siegel",
+   "artistId": "movement-2016:fit-siegel",
+   "day": 3,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2016:d3:movement-main-stage:1530:stone-owl-live",
+   "artistId": "movement-2016:stone-owl-live",
+   "day": 3,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2016:d3:movement-main-stage:1700:anja-schneider",
+   "artistId": "movement-2016:anja-schneider",
+   "day": 3,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2016:d3:movement-main-stage:1830:john-digweed",
+   "artistId": "movement-2016:john-digweed",
+   "day": 3,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "18:30",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d3:movement-main-stage:2030:chris-liebing",
+   "artistId": "movement-2016:chris-liebing",
+   "day": 3,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "20:30",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2016:d3:movement-main-stage:2245:modeselektor-live",
+   "artistId": "movement-2016:modeselektor-live",
+   "day": 3,
+   "stageId": "movement-2016:movement-main-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:1400:wheez-ie",
+   "artistId": "movement-2016:wheez-ie",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:1530:dj-funk",
+   "artistId": "movement-2016:dj-funk",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:1630:dj-godfather",
+   "artistId": "movement-2016:dj-godfather",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:1730:big-freedia",
+   "artistId": "movement-2016:big-freedia",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:1830:zelooperz",
+   "artistId": "movement-2016:zelooperz",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:1900:j-phlip",
+   "artistId": "movement-2016:j-phlip",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:2030:justin-martin",
+   "artistId": "movement-2016:justin-martin",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d3:red-bull-music-academy:2200:get-real-green-velvet-b2b-claude-vonstroke",
+   "artistId": "movement-2016:get-real-green-velvet-b2b-claude-vonstroke",
+   "day": 3,
+   "stageId": "movement-2016:red-bull-music-academy",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d3:beatport:1400:hito",
+   "artistId": "movement-2016:hito",
+   "day": 3,
+   "stageId": "movement-2016:beatport",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d3:beatport:1600:tini",
+   "artistId": "movement-2016:tini",
+   "day": 3,
+   "stageId": "movement-2016:beatport",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d3:beatport:1800:joseph-capriati",
+   "artistId": "movement-2016:joseph-capriati",
+   "day": 3,
+   "stageId": "movement-2016:beatport",
+   "start": "18:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d3:beatport:2030:richie-hawtin",
+   "artistId": "movement-2016:richie-hawtin",
+   "day": 3,
+   "stageId": "movement-2016:beatport",
+   "start": "20:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d3:thump:1200:art-payne-and-keith-martin",
+   "artistId": "movement-2016:art-payne-and-keith-martin",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "movement-2016:d3:thump:1330:stacey-hotwaxx-hale",
+   "artistId": "movement-2016:stacey-hotwaxx-hale",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "13:30",
+   "end": "14:45"
+  },
+  {
+   "id": "movement-2016:d3:thump:1445:bruce-bailey",
+   "artistId": "movement-2016:bruce-bailey",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "14:45",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d3:thump:1600:the-saunderson-brothers",
+   "artistId": "movement-2016:the-saunderson-brothers",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d3:thump:1800:delano-smith",
+   "artistId": "movement-2016:delano-smith",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "movement-2016:d3:thump:1930:mk-marc-kinchen",
+   "artistId": "movement-2016:mk-marc-kinchen",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "movement-2016:d3:thump:2100:guy-gerber",
+   "artistId": "movement-2016:guy-gerber",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "movement-2016:d3:thump:2230:kevin-saunderson",
+   "artistId": "movement-2016:kevin-saunderson",
+   "day": 3,
+   "stageId": "movement-2016:thump",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d3:underground:1400:abbe-and-toth-live",
+   "artistId": "movement-2016:abbe-and-toth-live",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2016:d3:underground:1500:jared-wilson",
+   "artistId": "movement-2016:jared-wilson",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "movement-2016:d3:underground:1630:2amfm-live",
+   "artistId": "movement-2016:2amfm-live",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d3:underground:1800:tin-man",
+   "artistId": "movement-2016:tin-man",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d3:underground:1900:dj-pierre",
+   "artistId": "movement-2016:dj-pierre",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d3:underground:2030:boys-noize",
+   "artistId": "movement-2016:boys-noize",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d3:underground:2200:nina-kraviz",
+   "artistId": "movement-2016:nina-kraviz",
+   "day": 3,
+   "stageId": "movement-2016:underground",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1400:murder-house-party",
+   "artistId": "movement-2016:murder-house-party",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1500:dj-holographic",
+   "artistId": "movement-2016:dj-holographic",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1600:the-friend",
+   "artistId": "movement-2016:the-friend",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1700:brian-gillespie",
+   "artistId": "movement-2016:brian-gillespie",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1800:marshall-applewhite",
+   "artistId": "movement-2016:marshall-applewhite",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1900:calico",
+   "artistId": "movement-2016:calico",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:1945:laceration-selekta",
+   "artistId": "movement-2016:laceration-selekta",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:2030:mark-8en-moss",
+   "artistId": "movement-2016:mark-8en-moss",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:2115:dilemma",
+   "artistId": "movement-2016:dilemma",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "movement-2016:d3:opportunity-detroit:2200:dub-phizix-and-mc-strategy",
+   "artistId": "movement-2016:dub-phizix-and-mc-strategy",
+   "day": 3,
+   "stageId": "movement-2016:opportunity-detroit",
+   "start": "22:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "freep.com",
-   "url": "https://www.freep.com/story/entertainment/music/2016/04/07/movement-2016-full-daily-stage-schedule/82735142/",
-   "title": "Movement schedule set; Kraftwerk tops opening night",
-   "publisher": "Detroit Free Press",
-   "published": "2016-04-07",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/movement2016/",
+   "title": "Movement 2016 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2016-05-25",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "be50a82a11f6e79d49a50588ae85649d9e66234de65ca91ca27df9b65dfc1ffc",
-   "bytes": 5760
+   "sha256": "1b7f4d008b6ac240cc74a75ce57defd7dd69520b09b30ee6e71ed39aa8dcd5f7",
+   "bytes": 6812
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.freep.com/story/entertainment/music/2016/04/07/movement-2016-full-daily-stage-schedule/82735142/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "be50a82a11f6e79d49a50588ae85649d9e66234de65ca91ca27df9b65dfc1ffc"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/movement2016/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "1b7f4d008b6ac240cc74a75ce57defd7dd69520b09b30ee6e71ed39aa8dcd5f7"
    }
   ]
  }
