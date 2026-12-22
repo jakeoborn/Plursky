@@ -9,9 +9,12 @@ function _b2bParts(name) {
   return String(name || "").split(/\s+b2b\s+(?![^()]*\))/i).map(s => s.trim()).filter(Boolean);
 }
 var _SL_TTL = 24 * 3600000;
+function _slUpstreamNoResult(body) {
+  return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
+}
 async function fetchSetlists(artistName) {
   artistName = _lookupName(artistName);
-  var cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
+  var cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v4`;
   try {
     var c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _SL_TTL) return c.data;
@@ -20,21 +23,33 @@ async function fetchSetlists(artistName) {
     var res = await fetch(`${SETLISTS_PROXY_URL}?artistName=${encodeURIComponent(artistName)}&p=1`, {
       headers: {
         "Accept": "application/json"
-      }
+      },
+      redirect: "error"
     });
-    if (res.status === 404) {
-      try {
-        localStorage.setItem(cacheKey, JSON.stringify({
-          data: [],
-          fetchedAt: Date.now()
-        }));
-      } catch {}
-      return [];
-    }
-    if (!res.ok) {
-      var e = new Error("api");
+    if (res.redirected || res.type === "opaqueredirect") {
+      var e = new Error("redirect");
       e._retry = true;
       throw e;
+    }
+    if (res.status === 404) {
+      var body = null;
+      try {
+        body = await res.json();
+      } catch {}
+      if (_slUpstreamNoResult(body)) {
+        try {
+          localStorage.setItem(cacheKey, JSON.stringify({
+            data: [],
+            fetchedAt: Date.now()
+          }));
+        } catch {}
+        return [];
+      }
+    }
+    if (!res.ok) {
+      var _e = new Error("api");
+      _e._retry = true;
+      throw _e;
     }
     var json = await res.json();
     var all = json.setlist || [];
