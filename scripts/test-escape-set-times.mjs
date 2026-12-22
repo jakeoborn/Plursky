@@ -11,7 +11,7 @@
 //   5. absolute instants: every set resolves through _wallMs to its PDT
 //      reading (lane ruling: venue-local Pacific, UTC-7 both nights), with
 //      literal instants from an independent browser read pinned;
-//   6. acts also billed at an EDC edition are the same printed name there.
+//   6. EDC cross-billings agree, including the pinned organizer-specific Showtek printings.
 import vm from "node:vm";
 import { readFileSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -28,6 +28,8 @@ const mods = readdirSync(join(ROOT, "data", "festivals")).filter(f => f.endsWith
 vm.runInContext(mods + "\n" + readFileSync(join(ROOT, "data.jsx"), "utf8") +
   "\n;__out = { REG: FESTIVALS_REGISTRY, DS: _DATA_SETS, _wallMs };", ctx);
 const { REG, DS, _wallMs } = ctx.__out;
+vm.runInContext(readFileSync(join(ROOT, "data", "artist-key.js"), "utf8"), ctx);
+const { artistKey } = ctx.window.PlurskyArtistKey;
 
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
@@ -120,13 +122,38 @@ check(Math.max(...acts.map(a => _wallMs(cfg.dayDates[a.day], a.end, cfg.tz))) ==
 check(Math.min(...acts.map(a => _wallMs(cfg.dayDates[a.day], a.start, cfg.tz))) === cfg.startMs, `the first set starts at startMs (Oct 30 23:00Z)`);
 
 // ── 6. Cross-check against EDC editions ──────────────────────────────────
-// An act billed at both must carry one printed name, or the artist registry
-// splits it. Matched case- and accent-insensitively on letters and digits.
+// Match candidates on letters and digits; retain the strict spelling check
+// except for this exact, independently sourced pair of billing IDs.
 const norm = s => String(s).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
+const escapeShowtekId = "esc-showtek-hardstyle-set-d1";
+const thaiShowtekId = "edcth-showtek-hardstyle-set";
+const thailandId = "edc-thailand-2026";
+const thaiShowtek = DS[thailandId]?.artists.find(a => a.id === thaiShowtekId);
+if (thaiShowtek) {
+  // escapehalloween.com/lineup/set-times/day-1/ and
+  // thailand.edc.com/en/set-times/day-3/ print the same tag differently.
+  const escapeShowtek = acts.find(a => a.id === escapeShowtekId);
+  const billings = JSON.parse(readFileSync(join(ROOT, "data", "artists", "billings.json"), "utf8"));
+  for (const [edition, row, printed] of [
+    [ID, escapeShowtek, "Showtek (Hardstyle Set)"],
+    [thailandId, thaiShowtek, "Showtek Hardstyle Set"],
+  ]) {
+    const billing = row && billings.find(b => b.id === `${edition}:${row.id}`);
+    check(row?.name === printed && billing?.printed === printed
+      && billing.act === "showtek" && artistKey(printed) === "showtek"
+      && billing.setTag === "Hardstyle Set" && billing.performers.length === 1
+      && billing.performers[0].key === "showtek" && billing.performers[0].role === "performer",
+    `${edition}: expected the organizer's "${printed}" billing with canonical act/performer showtek and tag Hardstyle Set`);
+  }
+}
 const edc = Object.keys(DS).filter(id => /^edc-/.test(id));
 let shared = 0;
 for (const a of acts) for (const id of edc) for (const b of DS[id].artists)
-  if (norm(b.name) === norm(a.name)) { shared++; check(b.name.toLowerCase() === a.name.toLowerCase(), `${a.name} is "${b.name}" on ${id}`); }
+  if (norm(b.name) === norm(a.name)) {
+    shared++;
+    if (id === thailandId && a.id === escapeShowtekId && b.id === thaiShowtekId) continue;
+    check(b.name.toLowerCase() === a.name.toLowerCase(), `${a.name} is "${b.name}" on ${id}`);
+  }
 check(edc.length >= 2, `control: EDC editions loaded (${edc.length})`);
 check(shared > 0, `control: some Escape acts are also billed at EDC (${shared})`);
 

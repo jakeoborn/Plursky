@@ -24,11 +24,29 @@
     "year": 2010,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-09-25",
         "Saturday"
+      ]
+    ]
+  },
+  "nocturnal-wonderland-2025": {
+    "festivalId": "nocturnal-wonderland",
+    "name": "Nocturnal Wonderland 2025",
+    "year": 2025,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2025-09-13",
+        "Saturday"
+      ],
+      [
+        "2025-09-14",
+        "Sunday"
       ]
     ]
   }

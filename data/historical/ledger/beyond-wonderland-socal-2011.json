@@ -1,23 +1,22 @@
 {
   "id": "beyond-wonderland-socal-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "ra.co",
-    "url": "https://ra.co/news/13678",
-    "title": "Richie Hawtin goes Beyond Wonderland",
-    "publisher": "Resident Advisor",
-    "published": "2011-03-03",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "c74a47e79da7181c726c5cd78dad2b36164e3c38e11acacc1b79e59e5595bc5e",
-    "bytes": 1973
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/beyond-wonderland-socal-2011",
+    "title": "Beyond Wonderland SoCal 2011 Set Times & Lineup — March 19, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "5328a0d6b2a2359682eaa9f5614e637b67cd058319193499a895678d4df48d7b",
+    "bytes": 13192
   },
   "printed": {
     "days": {
-      "1": "Sat, Mar 19, 2011"
+      "1": "Saturday, March 19"
     }
   },
   "datesFrom": {
@@ -29,11 +28,18 @@
     "evidence": "https://en.wikipedia.org/wiki/Beyond_Wonderland",
     "published": "2026-11-04T04:47:33Z rev 1383688412"
   },
-  "note": "The event listing attached to Resident Advisor's news story of 3 March 2011; it names only the artists tagged in the listing, so this is not the complete lineup.",
+  "note": "42 sets on 5 stages (Caterpillar's Garden, Cheshire Woods, Chess Village, Mad Hatter's Castle, Queen's Domain); per day {1: 42}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 33,
-    "inSourceText": true
+    "billings": 42,
+    "inSourceText": true,
+    "sets": 42
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Caterpillar's Garden",
+    "Cheshire Woods",
+    "Chess Village",
+    "Mad Hatter's Castle",
+    "Queen's Domain"
+  ],
   "dropped": []
 }

@@ -5,7 +5,7 @@
  "year": 2024,
  "timezone": "America/Santiago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,235 +25,37 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-chile-2024:cenco-malls-stage",
-   "name": "Cenco Malls Stage"
+   "id": "lollapalooza-chile-2024:alternative",
+   "name": "Alternative"
   },
   {
-   "id": "lollapalooza-chile-2024:banco-de-chile-stage",
-   "name": "Banco de Chile Stage"
+   "id": "lollapalooza-chile-2024:banco-de-chile",
+   "name": "Banco de Chile"
   },
   {
-   "id": "lollapalooza-chile-2024:alternative-stage",
-   "name": "Alternative Stage"
+   "id": "lollapalooza-chile-2024:cenco-malls",
+   "name": "Cenco Malls"
   },
   {
-   "id": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls",
-   "name": "Perry's Stage by Cenco Malls"
+   "id": "lollapalooza-chile-2024:kidzapalooza",
+   "name": "Kidzapalooza"
   },
   {
-   "id": "lollapalooza-chile-2024:lotus-stage",
-   "name": "Lotus Stage"
+   "id": "lollapalooza-chile-2024:lotus",
+   "name": "Lotus"
+  },
+  {
+   "id": "lollapalooza-chile-2024:perry-s",
+   "name": "Perry's"
   }
  ],
  "artists": [
   {
-   "id": "lollapalooza-chile-2024:feid",
-   "name": "Feid",
-   "key": "feid",
+   "id": "lollapalooza-chile-2024:florian",
+   "name": "Florian",
+   "key": "florian",
    "performers": [
-    "feid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:thirty-seconds-to-mars",
-   "name": "Thirty Seconds to Mars",
-   "key": "thirty-seconds-to-mars",
-   "performers": [
-    "thirty-seconds-to-mars"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:jessie-reyez",
-   "name": "Jessie Reyez",
-   "key": "jessie-reyez",
-   "performers": [
-    "jessie-reyez"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:kenia-os",
-   "name": "Kenia Os",
-   "key": "kenia-os",
-   "performers": [
-    "kenia-os"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:bratty",
-   "name": "Bratty",
-   "key": "bratty",
-   "performers": [
-    "bratty"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:meduza",
-   "name": "Meduza",
-   "key": "meduza",
-   "performers": [
-    "meduza"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:limp-bizkit",
-   "name": "Limp Bizkit",
-   "key": "limp-bizkit",
-   "performers": [
-    "limp-bizkit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:hozier",
-   "name": "Hozier",
-   "key": "hozier",
-   "performers": [
-    "hozier"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:dayglow",
-   "name": "Dayglow",
-   "key": "dayglow",
-   "performers": [
-    "dayglow"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:gale",
-   "name": "GALE",
-   "key": "gale",
-   "performers": [
-    "gale"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:machuca",
-   "name": "Machuca",
-   "key": "machuca",
-   "performers": [
-    "machuca"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:king-gizzard-and-the-lizard-wizard",
-   "name": "King Gizzard & the Lizard Wizard",
-   "key": "king-gizzard-and-the-lizard-wizard",
-   "performers": [
-    "king-gizzard-and-the-lizard-wizard"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:el-mato-a-un-policia-motorizado",
-   "name": "Él Mató a un Policía Motorizado",
-   "key": "el-mato-a-un-policia-motorizado",
-   "performers": [
-    "el-mato-a-un-policia-motorizado"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:pierce-the-veil",
-   "name": "Pierce the Veil",
-   "key": "pierce-the-veil",
-   "performers": [
-    "pierce-the-veil"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:leon-larregui",
-   "name": "León Larregui",
-   "key": "leon-larregui",
-   "performers": [
-    "leon-larregui"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "florian"
    ]
   },
   {
@@ -262,208 +64,150 @@
    "key": "muerdo",
    "performers": [
     "muerdo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:florian",
-   "name": "Florian",
-   "key": "florian",
+   "id": "lollapalooza-chile-2024:leon-larregui",
+   "name": "León Larregui",
+   "key": "leon-larregui",
    "performers": [
-    "florian"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "leon-larregui"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:bresh",
-   "name": "BRESH",
-   "key": "bresh",
+   "id": "lollapalooza-chile-2024:pierce-the-veil",
+   "name": "Pierce The Veil",
+   "key": "pierce-the-veil",
    "performers": [
-    "bresh"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "pierce-the-veil"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:zhu",
-   "name": "Zhu",
-   "key": "zhu",
+   "id": "lollapalooza-chile-2024:el-mato-a-un-policia-motorizado",
+   "name": "El Mató a un Policía Motorizado",
+   "key": "el-mato-a-un-policia-motorizado",
    "performers": [
-    "zhu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "el-mato-a-un-policia-motorizado"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:dombresky",
-   "name": "Dombresky",
-   "key": "dombresky",
+   "id": "lollapalooza-chile-2024:king-gizzard-and-the-lizard-wizard",
+   "name": "King Gizzard & The Lizard Wizard",
+   "key": "king-gizzard-and-the-lizard-wizard",
    "performers": [
-    "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "king-gizzard-and-the-lizard-wizard"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:overmono",
-   "name": "Overmono",
-   "key": "overmono",
+   "id": "lollapalooza-chile-2024:machuca",
+   "name": "Machuca",
+   "key": "machuca",
    "performers": [
-    "overmono"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "machuca"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:akriila",
-   "name": "Akriila",
-   "key": "akriila",
+   "id": "lollapalooza-chile-2024:gale",
+   "name": "GALE",
+   "key": "gale",
    "performers": [
-    "akriila"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "gale"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:latin-mafia",
-   "name": "Latin Mafia",
-   "key": "latin-mafia",
+   "id": "lollapalooza-chile-2024:dayglow",
+   "name": "Dayglow",
+   "key": "dayglow",
    "performers": [
-    "latin-mafia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "dayglow"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:bad-milk",
-   "name": "Bad Milk",
-   "key": "bad-milk",
+   "id": "lollapalooza-chile-2024:hozier",
+   "name": "Hozier",
+   "key": "hozier",
    "performers": [
-    "bad-milk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "hozier"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:bhavi",
-   "name": "Bhavi",
-   "key": "bhavi",
+   "id": "lollapalooza-chile-2024:limp-bizkit",
+   "name": "Limp Bizkit",
+   "key": "limp-bizkit",
    "performers": [
-    "bhavi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "limp-bizkit"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:ceaese",
-   "name": "Ceaese",
-   "key": "ceaese",
+   "id": "lollapalooza-chile-2024:meduza",
+   "name": "MEDUZA",
+   "key": "meduza",
    "performers": [
-    "ceaese"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "meduza"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:los-pericos",
-   "name": "Los Pericos",
-   "key": "los-pericos",
+   "id": "lollapalooza-chile-2024:bratty",
+   "name": "Bratty",
+   "key": "bratty",
    "performers": [
-    "los-pericos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "bratty"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:diamante-electrico",
-   "name": "Diamante Eléctrico",
-   "key": "diamante-electrico",
+   "id": "lollapalooza-chile-2024:kenia-os",
+   "name": "Kenia OS",
+   "key": "kenia-os",
    "performers": [
-    "diamante-electrico"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "kenia-os"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:ximena-sarinana",
-   "name": "Ximena Sariñana",
-   "key": "ximena-sarinana",
+   "id": "lollapalooza-chile-2024:jessie-reyez",
+   "name": "Jessie Reyez",
+   "key": "jessie-reyez",
    "performers": [
-    "ximena-sarinana"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "jessie-reyez"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:tiano-bless",
-   "name": "Tiano Bless",
-   "key": "tiano-bless",
+   "id": "lollapalooza-chile-2024:thirty-seconds-to-mars",
+   "name": "Thirty Seconds to Mars",
+   "key": "thirty-seconds-to-mars",
    "performers": [
-    "tiano-bless"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "thirty-seconds-to-mars"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:feid",
+   "name": "Feid",
+   "key": "feid",
+   "performers": [
+    "feid"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:guaypes-club",
+   "name": "Guaypes Club",
+   "key": "guaypes-club",
+   "performers": [
+    "guaypes-club"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:pulentos",
+   "name": "Pulentos",
+   "key": "pulentos",
+   "performers": [
+    "pulentos"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:tikitiklip",
+   "name": "Tikitiklip",
+   "key": "tikitiklip",
+   "performers": [
+    "tikitiklip"
    ]
   },
   {
@@ -472,208 +216,126 @@
    "key": "el-significado-de-las-flores",
    "performers": [
     "el-significado-de-las-flores"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:blink-182",
-   "name": "Blink-182",
-   "key": "blink-182",
+   "id": "lollapalooza-chile-2024:cigarbox-man",
+   "name": "Cigarbox Man",
+   "key": "cigarbox-man",
    "performers": [
-    "blink-182"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "cigarbox-man"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:the-offspring",
-   "name": "The Offspring",
-   "key": "the-offspring",
+   "id": "lollapalooza-chile-2024:tiano-bless",
+   "name": "Tiano Bless",
+   "key": "tiano-bless",
    "performers": [
-    "the-offspring"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "tiano-bless"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:fletcher",
-   "name": "Fletcher",
-   "key": "fletcher",
+   "id": "lollapalooza-chile-2024:ximena-sarinana",
+   "name": "Ximena Sariñana",
+   "key": "ximena-sarinana",
    "performers": [
-    "fletcher"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "ximena-sarinana"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:glup",
-   "name": "Glup!",
-   "key": "glup",
+   "id": "lollapalooza-chile-2024:diamante-electrico",
+   "name": "Diamante Eléctrico",
+   "key": "diamante-electrico",
    "performers": [
-    "glup"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "diamante-electrico"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:tronic",
-   "name": "Tronic",
-   "key": "tronic",
+   "id": "lollapalooza-chile-2024:los-pericos",
+   "name": "Los Pericos",
+   "key": "los-pericos",
    "performers": [
-    "tronic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "los-pericos"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:diplo",
-   "name": "Diplo",
-   "key": "diplo",
+   "id": "lollapalooza-chile-2024:ceaese",
+   "name": "Ceaese",
+   "key": "ceaese",
    "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "ceaese"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:arcade-fire",
-   "name": "Arcade Fire",
-   "key": "arcade-fire",
+   "id": "lollapalooza-chile-2024:bhavi",
+   "name": "Bhavi",
+   "key": "bhavi",
    "performers": [
-    "arcade-fire"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "bhavi"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:francisca-valenzuela",
-   "name": "Francisca Valenzuela",
-   "key": "francisca-valenzuela",
+   "id": "lollapalooza-chile-2024:bad-milk",
+   "name": "Bad Milk",
+   "key": "bad-milk",
    "performers": [
-    "francisca-valenzuela"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "bad-milk"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:monsieur-perine",
-   "name": "Monsieur Periné",
-   "key": "monsieur-perine",
+   "id": "lollapalooza-chile-2024:latin-mafia",
+   "name": "LATIN MAFIA",
+   "key": "latin-mafia",
    "performers": [
-    "monsieur-perine"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "latin-mafia"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:verito-asprilla",
-   "name": "Verito Asprilla",
-   "key": "verito-asprilla",
+   "id": "lollapalooza-chile-2024:akriila",
+   "name": "AKRIILA",
+   "key": "akriila",
    "performers": [
-    "verito-asprilla"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "akriila"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:the-blaze",
-   "name": "The Blaze",
-   "key": "the-blaze",
+   "id": "lollapalooza-chile-2024:overmono",
+   "name": "Overmono",
+   "key": "overmono",
    "performers": [
-    "the-blaze"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "overmono"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:movimiento-original",
-   "name": "Movimiento Original",
-   "key": "movimiento-original",
+   "id": "lollapalooza-chile-2024:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
    "performers": [
-    "movimiento-original"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "dombresky"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:cami",
-   "name": "Cami",
-   "key": "cami",
+   "id": "lollapalooza-chile-2024:zhu",
+   "name": "ZHU",
+   "key": "zhu",
    "performers": [
-    "cami"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "zhu"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:jose-madero",
-   "name": "José Madero",
-   "key": "jose-madero",
+   "id": "lollapalooza-chile-2024:bresh",
+   "name": "Bresh",
+   "key": "bresh",
    "performers": [
-    "jose-madero"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "bresh"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:bb-trickz",
+   "name": "Bb trickz",
+   "key": "bb-trickz",
+   "performers": [
+    "bb-trickz"
    ]
   },
   {
@@ -682,222 +344,150 @@
    "key": "farmacos",
    "performers": [
     "farmacos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:bb-trickz",
-   "name": "Bb Trickz",
-   "key": "bb-trickz",
+   "id": "lollapalooza-chile-2024:jose-madero",
+   "name": "José Madero",
+   "key": "jose-madero",
    "performers": [
-    "bb-trickz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "jose-madero"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:kidd-voodoo",
-   "name": "Kidd Voodoo",
-   "key": "kidd-voodoo",
+   "id": "lollapalooza-chile-2024:cami-cl",
+   "name": "Cami (CL)",
+   "key": "cami-cl",
    "performers": [
-    "kidd-voodoo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "cami-cl"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:dom-dolla",
-   "name": "Dom Dolla",
-   "key": "dom-dolla",
+   "id": "lollapalooza-chile-2024:movimiento-original",
+   "name": "Movimiento Original",
+   "key": "movimiento-original",
    "performers": [
-    "dom-dolla"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "movimiento-original"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:mk",
-   "name": "MK",
-   "key": "mk",
+   "id": "lollapalooza-chile-2024:the-blaze",
+   "name": "The Blaze",
+   "key": "the-blaze",
    "performers": [
-    "mk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "the-blaze"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:dalex",
-   "name": "Dalex",
-   "key": "dalex",
+   "id": "lollapalooza-chile-2024:verito-asprilla",
+   "name": "Verito Asprilla",
+   "key": "verito-asprilla",
    "performers": [
-    "dalex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "verito-asprilla"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:pablito-pesadilla",
-   "name": "Pablito Pesadilla",
-   "key": "pablito-pesadilla",
+   "id": "lollapalooza-chile-2024:monsieur-perine",
+   "name": "Monsieur Periné",
+   "key": "monsieur-perine",
    "performers": [
-    "pablito-pesadilla"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "monsieur-perine"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:rainao",
-   "name": "RaiNao",
-   "key": "rainao",
+   "id": "lollapalooza-chile-2024:francisca-valenzuela",
+   "name": "Francisca Valenzuela",
+   "key": "francisca-valenzuela",
    "performers": [
-    "rainao"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "francisca-valenzuela"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:dj-tee",
-   "name": "DJ Tee",
-   "key": "dj-tee",
+   "id": "lollapalooza-chile-2024:arcade-fire",
+   "name": "Arcade Fire",
+   "key": "arcade-fire",
    "performers": [
-    "dj-tee"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "arcade-fire"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:aura-bae",
-   "name": "Aura BAE",
-   "key": "aura-bae",
+   "id": "lollapalooza-chile-2024:diplo",
+   "name": "Diplo",
+   "key": "diplo",
    "performers": [
-    "aura-bae"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "diplo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:lua-lacruz",
-   "name": "Lua Lacruz",
-   "key": "lua-lacruz",
+   "id": "lollapalooza-chile-2024:tronic",
+   "name": "Tronic",
+   "key": "tronic",
    "performers": [
-    "lua-lacruz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "tronic"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:red-bull-batalla",
-   "name": "Red Bull Batalla",
-   "key": "red-bull-batalla",
+   "id": "lollapalooza-chile-2024:glup",
+   "name": "Glup!",
+   "key": "glup",
    "performers": [
-    "red-bull-batalla"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "glup"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:francisco-victoria",
-   "name": "Francisco Victoria",
-   "key": "francisco-victoria",
+   "id": "lollapalooza-chile-2024:fletcher",
+   "name": "FLETCHER",
+   "key": "fletcher",
    "performers": [
-    "francisco-victoria"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "fletcher"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:andres-nusser",
-   "name": "Andrés Nusser",
-   "key": "andres-nusser",
+   "id": "lollapalooza-chile-2024:the-offspring",
+   "name": "The Offspring",
+   "key": "the-offspring",
    "performers": [
-    "andres-nusser"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "the-offspring"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:los-miserables",
-   "name": "Los Miserables",
-   "key": "los-miserables",
+   "id": "lollapalooza-chile-2024:blink-182",
+   "name": "blink-182",
+   "key": "blink-182",
    "performers": [
-    "los-miserables"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "blink-182"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:the-alive",
-   "name": "The Alive!",
-   "key": "the-alive",
+   "id": "lollapalooza-chile-2024:ratoncitos-dulces-suenos",
+   "name": "Ratoncitos Dulces Sueños",
+   "key": "ratoncitos-dulces-suenos",
    "performers": [
-    "the-alive"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "ratoncitos-dulces-suenos"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:de-tu-cuna-a-tu-tumba",
+   "name": "De Tu Cuna a Tu Tumba",
+   "key": "de-tu-cuna-a-tu-tumba",
+   "performers": [
+    "de-tu-cuna-a-tu-tumba"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:orquesta-fach",
+   "name": "Orquesta FACH",
+   "key": "orquesta-fach",
+   "performers": [
+    "orquesta-fach"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:mombasa",
+   "name": "Mombasa",
+   "key": "mombasa",
+   "performers": [
+    "mombasa"
    ]
   },
   {
@@ -906,264 +496,110 @@
    "key": "tenemos-explosivos",
    "performers": [
     "tenemos-explosivos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:sza",
-   "name": "SZA",
-   "key": "sza",
+   "id": "lollapalooza-chile-2024:the-alive",
+   "name": "The Alive!",
+   "key": "the-alive",
    "performers": [
-    "sza"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "the-alive"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:phoenix",
-   "name": "Phoenix",
-   "key": "phoenix",
+   "id": "lollapalooza-chile-2024:los-miserables",
+   "name": "Los Miserables",
+   "key": "los-miserables",
    "performers": [
-    "phoenix"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "los-miserables"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:jere-klein",
-   "name": "Jere Klein",
-   "key": "jere-klein",
+   "id": "lollapalooza-chile-2024:andres-nusser",
+   "name": "Andres Nusser",
+   "key": "andres-nusser",
    "performers": [
-    "jere-klein"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "andres-nusser"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:denise-rosenthal",
-   "name": "Denise Rosenthal",
-   "key": "denise-rosenthal",
+   "id": "lollapalooza-chile-2024:francisco-victoria",
+   "name": "Francisco Victoria",
+   "key": "francisco-victoria",
    "performers": [
-    "denise-rosenthal"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "francisco-victoria"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:los-mesoneros",
-   "name": "Los Mesoneros",
-   "key": "los-mesoneros",
+   "id": "lollapalooza-chile-2024:lua-lacruz",
+   "name": "Lua Lacruz",
+   "key": "lua-lacruz",
    "performers": [
-    "los-mesoneros"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "lua-lacruz"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:orquesta-de-la-fuerza-aerea-de-chile",
-   "name": "Orquesta de la Fuerza Aérea de Chile",
-   "key": "orquesta-de-la-fuerza-aerea-de-chile",
+   "id": "lollapalooza-chile-2024:aura-bae",
+   "name": "Aura Bae",
+   "key": "aura-bae",
    "performers": [
-    "orquesta-de-la-fuerza-aerea-de-chile"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:cenco-malls-stage"
-    }
+    "aura-bae"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:chencho-corleone",
-   "name": "Chencho Corleone",
-   "key": "chencho-corleone",
+   "id": "lollapalooza-chile-2024:dj-tee",
+   "name": "DJ Tee",
+   "key": "dj-tee",
    "performers": [
-    "chencho-corleone"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "dj-tee"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:sam-smith",
-   "name": "Sam Smith",
-   "key": "sam-smith",
+   "id": "lollapalooza-chile-2024:rainao",
+   "name": "RaiNao",
+   "key": "rainao",
    "performers": [
-    "sam-smith"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "rainao"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:jungle",
-   "name": "Jungle",
-   "key": "jungle",
+   "id": "lollapalooza-chile-2024:pablito-pesadilla",
+   "name": "Pablito Pesadilla",
+   "key": "pablito-pesadilla",
    "performers": [
-    "jungle"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "pablito-pesadilla"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:grupo-frontera",
-   "name": "Grupo Frontera",
-   "key": "grupo-frontera",
+   "id": "lollapalooza-chile-2024:dalex",
+   "name": "Dalex",
+   "key": "dalex",
    "performers": [
-    "grupo-frontera"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "dalex"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:nicole",
-   "name": "Nicole",
-   "key": "nicole",
+   "id": "lollapalooza-chile-2024:mk",
+   "name": "MK",
+   "key": "mk",
    "performers": [
-    "nicole"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "mk"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:chystemc",
-   "name": "Chystemc",
-   "key": "chystemc",
+   "id": "lollapalooza-chile-2024:dom-dolla",
+   "name": "Dom Dolla",
+   "key": "dom-dolla",
    "performers": [
-    "chystemc"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:banco-de-chile-stage"
-    }
+    "dom-dolla"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:the-driver-era",
-   "name": "The Driver Era",
-   "key": "the-driver-era",
+   "id": "lollapalooza-chile-2024:kidd-voodoo",
+   "name": "Kidd Voodoo",
+   "key": "kidd-voodoo",
    "performers": [
-    "the-driver-era"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:omar-apollo",
-   "name": "Omar Apollo",
-   "key": "omar-apollo",
-   "performers": [
-    "omar-apollo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:nothing-but-thieves",
-   "name": "Nothing But Thieves",
-   "key": "nothing-but-thieves",
-   "performers": [
-    "nothing-but-thieves"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:ana-tijoux",
-   "name": "Ana Tijoux",
-   "key": "ana-tijoux",
-   "performers": [
-    "ana-tijoux"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:gonzalo-yanez",
-   "name": "Gonzalo Yañez",
-   "key": "gonzalo-yanez",
-   "performers": [
-    "gonzalo-yanez"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2024:facebrooklyn",
-   "name": "FaceBrooklyn",
-   "key": "facebrooklyn",
-   "performers": [
-    "facebrooklyn"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
+    "kidd-voodoo"
    ]
   },
   {
@@ -1172,212 +608,174 @@
    "key": "estoy-bien",
    "performers": [
     "estoy-bien"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:alternative-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
+   "id": "lollapalooza-chile-2024:facebrooklyn",
+   "name": "Facebrooklyn",
+   "key": "facebrooklyn",
    "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "facebrooklyn"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:timmy-trumpet",
-   "name": "Timmy Trumpet",
-   "key": "timmy-trumpet",
+   "id": "lollapalooza-chile-2024:gonzalo-yanez",
+   "name": "Gonzalo Yañez",
+   "key": "gonzalo-yanez",
    "performers": [
-    "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "gonzalo-yanez"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
+   "id": "lollapalooza-chile-2024:ana-tijoux",
+   "name": "Ana Tijoux",
+   "key": "ana-tijoux",
    "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "ana-tijoux"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:easykid",
-   "name": "EasyKid",
-   "key": "easykid",
+   "id": "lollapalooza-chile-2024:nothing-but-thieves",
+   "name": "Nothing But Thieves",
+   "key": "nothing-but-thieves",
    "performers": [
-    "easykid"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "nothing-but-thieves"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:dj-who",
-   "name": "DJ Who",
-   "key": "dj-who",
+   "id": "lollapalooza-chile-2024:omar-apollo",
+   "name": "Omar Apollo",
+   "key": "omar-apollo",
    "performers": [
-    "dj-who"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "omar-apollo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:saiko",
-   "name": "Saiko",
-   "key": "saiko",
+   "id": "lollapalooza-chile-2024:the-driver-era",
+   "name": "THE DRIVER ERA",
+   "key": "the-driver-era",
    "performers": [
-    "saiko"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    },
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "the-driver-era"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:alejo",
-   "name": "Alejo",
-   "key": "alejo",
+   "id": "lollapalooza-chile-2024:chystemc",
+   "name": "Chystemc",
+   "key": "chystemc",
    "performers": [
-    "alejo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "chystemc"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:nsqk",
-   "name": "Nsqk",
-   "key": "nsqk",
+   "id": "lollapalooza-chile-2024:nicole",
+   "name": "Nicole",
+   "key": "nicole",
    "performers": [
-    "nsqk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "nicole"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:taiu",
-   "name": "Taiú",
-   "key": "taiu",
+   "id": "lollapalooza-chile-2024:grupo-frontera",
+   "name": "Grupo Frontera",
+   "key": "grupo-frontera",
    "performers": [
-    "taiu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "grupo-frontera"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:lsv",
-   "name": "LSV",
-   "key": "lsv",
+   "id": "lollapalooza-chile-2024:jungle",
+   "name": "Jungle",
+   "key": "jungle",
    "performers": [
-    "lsv"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:perry-s-stage-by-cenco-malls"
-    }
+    "jungle"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:congreso",
-   "name": "Congreso",
-   "key": "congreso",
+   "id": "lollapalooza-chile-2024:sam-smith",
+   "name": "Sam Smith",
+   "key": "sam-smith",
    "performers": [
-    "congreso"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "sam-smith"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:yami-safdie",
-   "name": "Yami Safdie",
-   "key": "yami-safdie",
+   "id": "lollapalooza-chile-2024:chencho-corleone",
+   "name": "Chencho Corleone",
+   "key": "chencho-corleone",
    "performers": [
-    "yami-safdie"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "chencho-corleone"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:ambar-luna",
-   "name": "Ámbar Luna",
-   "key": "ambar-luna",
+   "id": "lollapalooza-chile-2024:los-mesoneros",
+   "name": "Los Mesoneros",
+   "key": "los-mesoneros",
    "performers": [
-    "ambar-luna"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "los-mesoneros"
    ]
   },
   {
-   "id": "lollapalooza-chile-2024:laia",
-   "name": "LAIA",
-   "key": "laia",
+   "id": "lollapalooza-chile-2024:denise-rosenthal",
+   "name": "Denise Rosenthal",
+   "key": "denise-rosenthal",
    "performers": [
-    "laia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+    "denise-rosenthal"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:jere-klein",
+   "name": "Jere Klein",
+   "key": "jere-klein",
+   "performers": [
+    "jere-klein"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
+   "performers": [
+    "phoenix"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:sza",
+   "name": "SZA",
+   "key": "sza",
+   "performers": [
+    "sza"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:hola-flinko",
+   "name": "Hola Flinko",
+   "key": "hola-flinko",
+   "performers": [
+    "hola-flinko"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:organik-cl",
+   "name": "Organik (CL)",
+   "key": "organik-cl",
+   "performers": [
+    "organik-cl"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:el-payaso-plim-plim",
+   "name": "El Payaso Plim Plim",
+   "key": "el-payaso-plim-plim",
+   "performers": [
+    "el-payaso-plim-plim"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:el-barco-volador",
+   "name": "El Barco Volador",
+   "key": "el-barco-volador",
+   "performers": [
+    "el-barco-volador"
    ]
   },
   {
@@ -1386,38 +784,1016 @@
    "key": "kinmakiru",
    "performers": [
     "kinmakiru"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-chile-2024:lotus-stage"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:laia-cl",
+   "name": "Laia (CL)",
+   "key": "laia-cl",
+   "performers": [
+    "laia-cl"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:ambar-luna",
+   "name": "Ambar Luna",
+   "key": "ambar-luna",
+   "performers": [
+    "ambar-luna"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:yami-safdie",
+   "name": "Yami Safdie",
+   "key": "yami-safdie",
+   "performers": [
+    "yami-safdie"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:saiko",
+   "name": "Saiko",
+   "key": "saiko",
+   "performers": [
+    "saiko"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:congreso",
+   "name": "Congreso",
+   "key": "congreso",
+   "performers": [
+    "congreso"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:lsv-cl",
+   "name": "LSV (CL)",
+   "key": "lsv-cl",
+   "performers": [
+    "lsv-cl"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:taiu",
+   "name": "Taiu",
+   "key": "taiu",
+   "performers": [
+    "taiu"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:nsqk",
+   "name": "NSQK",
+   "key": "nsqk",
+   "performers": [
+    "nsqk"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:alejo-pr",
+   "name": "Alejo (PR)",
+   "key": "alejo-pr",
+   "performers": [
+    "alejo-pr"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:saiko-es",
+   "name": "Saiko (ES)",
+   "key": "saiko-es",
+   "performers": [
+    "saiko-es"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:dj-who",
+   "name": "DJ Who?",
+   "key": "dj-who",
+   "performers": [
+    "dj-who"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:easykid",
+   "name": "Easykid",
+   "key": "easykid",
+   "performers": [
+    "easykid"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2024:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-chile-2024:d1:alternative:1300:florian",
+   "artistId": "lollapalooza-chile-2024:florian",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:alternative:1415:muerdo",
+   "artistId": "lollapalooza-chile-2024:muerdo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:alternative:1545:leon-larregui",
+   "artistId": "lollapalooza-chile-2024:leon-larregui",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:alternative:1715:pierce-the-veil",
+   "artistId": "lollapalooza-chile-2024:pierce-the-veil",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:alternative:1900:el-mato-a-un-policia-motorizado",
+   "artistId": "lollapalooza-chile-2024:el-mato-a-un-policia-motorizado",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:alternative:2100:king-gizzard-and-the-lizard-wizard",
+   "artistId": "lollapalooza-chile-2024:king-gizzard-and-the-lizard-wizard",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:banco-de-chile:1230:machuca",
+   "artistId": "lollapalooza-chile-2024:machuca",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:banco-de-chile:1400:gale",
+   "artistId": "lollapalooza-chile-2024:gale",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:banco-de-chile:1545:dayglow",
+   "artistId": "lollapalooza-chile-2024:dayglow",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:banco-de-chile:1745:hozier",
+   "artistId": "lollapalooza-chile-2024:hozier",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:banco-de-chile:1945:limp-bizkit",
+   "artistId": "lollapalooza-chile-2024:limp-bizkit",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:banco-de-chile:2215:meduza",
+   "artistId": "lollapalooza-chile-2024:meduza",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:cenco-malls:1315:bratty",
+   "artistId": "lollapalooza-chile-2024:bratty",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:cenco-malls:1445:kenia-os",
+   "artistId": "lollapalooza-chile-2024:kenia-os",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:cenco-malls:1645:jessie-reyez",
+   "artistId": "lollapalooza-chile-2024:jessie-reyez",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:cenco-malls:1845:thirty-seconds-to-mars",
+   "artistId": "lollapalooza-chile-2024:thirty-seconds-to-mars",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:cenco-malls:2045:feid",
+   "artistId": "lollapalooza-chile-2024:feid",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "20:45",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:kidzapalooza:1530:guaypes-club",
+   "artistId": "lollapalooza-chile-2024:guaypes-club",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:kidzapalooza:1700:pulentos",
+   "artistId": "lollapalooza-chile-2024:pulentos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:kidzapalooza:1830:tikitiklip",
+   "artistId": "lollapalooza-chile-2024:tikitiklip",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:lotus:1330:el-significado-de-las-flores",
+   "artistId": "lollapalooza-chile-2024:el-significado-de-las-flores",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:lotus:1430:cigarbox-man",
+   "artistId": "lollapalooza-chile-2024:cigarbox-man",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:lotus:1600:tiano-bless",
+   "artistId": "lollapalooza-chile-2024:tiano-bless",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:lotus:1730:ximena-sarinana",
+   "artistId": "lollapalooza-chile-2024:ximena-sarinana",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:lotus:1915:diamante-electrico",
+   "artistId": "lollapalooza-chile-2024:diamante-electrico",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:lotus:2100:los-pericos",
+   "artistId": "lollapalooza-chile-2024:los-pericos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1315:ceaese",
+   "artistId": "lollapalooza-chile-2024:ceaese",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1415:bhavi",
+   "artistId": "lollapalooza-chile-2024:bhavi",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1515:bad-milk",
+   "artistId": "lollapalooza-chile-2024:bad-milk",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1615:latin-mafia",
+   "artistId": "lollapalooza-chile-2024:latin-mafia",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1715:akriila",
+   "artistId": "lollapalooza-chile-2024:akriila",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1815:overmono",
+   "artistId": "lollapalooza-chile-2024:overmono",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:1930:dombresky",
+   "artistId": "lollapalooza-chile-2024:dombresky",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:2045:zhu",
+   "artistId": "lollapalooza-chile-2024:zhu",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d1:perry-s:2215:bresh",
+   "artistId": "lollapalooza-chile-2024:bresh",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:alternative:1330:bb-trickz",
+   "artistId": "lollapalooza-chile-2024:bb-trickz",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:alternative:1445:farmacos",
+   "artistId": "lollapalooza-chile-2024:farmacos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:alternative:1615:jose-madero",
+   "artistId": "lollapalooza-chile-2024:jose-madero",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:alternative:1800:cami-cl",
+   "artistId": "lollapalooza-chile-2024:cami-cl",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:alternative:1945:movimiento-original",
+   "artistId": "lollapalooza-chile-2024:movimiento-original",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:alternative:2130:the-blaze",
+   "artistId": "lollapalooza-chile-2024:the-blaze",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:banco-de-chile:1400:verito-asprilla",
+   "artistId": "lollapalooza-chile-2024:verito-asprilla",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:banco-de-chile:1530:monsieur-perine",
+   "artistId": "lollapalooza-chile-2024:monsieur-perine",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:banco-de-chile:1730:francisca-valenzuela",
+   "artistId": "lollapalooza-chile-2024:francisca-valenzuela",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:banco-de-chile:1930:arcade-fire",
+   "artistId": "lollapalooza-chile-2024:arcade-fire",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:banco-de-chile:2230:diplo",
+   "artistId": "lollapalooza-chile-2024:diplo",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:cenco-malls:1315:tronic",
+   "artistId": "lollapalooza-chile-2024:tronic",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:cenco-malls:1445:glup",
+   "artistId": "lollapalooza-chile-2024:glup",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:cenco-malls:1630:fletcher",
+   "artistId": "lollapalooza-chile-2024:fletcher",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:cenco-malls:1830:the-offspring",
+   "artistId": "lollapalooza-chile-2024:the-offspring",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:cenco-malls:2100:blink-182",
+   "artistId": "lollapalooza-chile-2024:blink-182",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:kidzapalooza:1400:ratoncitos-dulces-suenos",
+   "artistId": "lollapalooza-chile-2024:ratoncitos-dulces-suenos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:kidzapalooza:1530:de-tu-cuna-a-tu-tumba",
+   "artistId": "lollapalooza-chile-2024:de-tu-cuna-a-tu-tumba",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:kidzapalooza:1700:orquesta-fach",
+   "artistId": "lollapalooza-chile-2024:orquesta-fach",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:kidzapalooza:1830:mombasa",
+   "artistId": "lollapalooza-chile-2024:mombasa",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:lotus:1345:tenemos-explosivos",
+   "artistId": "lollapalooza-chile-2024:tenemos-explosivos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "13:45",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:lotus:1445:the-alive",
+   "artistId": "lollapalooza-chile-2024:the-alive",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:lotus:1600:los-miserables",
+   "artistId": "lollapalooza-chile-2024:los-miserables",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:lotus:1715:andres-nusser",
+   "artistId": "lollapalooza-chile-2024:andres-nusser",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:lotus:1845:francisco-victoria",
+   "artistId": "lollapalooza-chile-2024:francisco-victoria",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1330:lua-lacruz",
+   "artistId": "lollapalooza-chile-2024:lua-lacruz",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1415:aura-bae",
+   "artistId": "lollapalooza-chile-2024:aura-bae",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "14:15",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1500:dj-tee",
+   "artistId": "lollapalooza-chile-2024:dj-tee",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1600:rainao",
+   "artistId": "lollapalooza-chile-2024:rainao",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1700:pablito-pesadilla",
+   "artistId": "lollapalooza-chile-2024:pablito-pesadilla",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1800:dalex",
+   "artistId": "lollapalooza-chile-2024:dalex",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:1915:mk",
+   "artistId": "lollapalooza-chile-2024:mk",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:2020:dom-dolla",
+   "artistId": "lollapalooza-chile-2024:dom-dolla",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "20:20",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d2:perry-s:2145:kidd-voodoo",
+   "artistId": "lollapalooza-chile-2024:kidd-voodoo",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:1300:estoy-bien",
+   "artistId": "lollapalooza-chile-2024:estoy-bien",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:1400:facebrooklyn",
+   "artistId": "lollapalooza-chile-2024:facebrooklyn",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:1515:gonzalo-yanez",
+   "artistId": "lollapalooza-chile-2024:gonzalo-yanez",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:1630:ana-tijoux",
+   "artistId": "lollapalooza-chile-2024:ana-tijoux",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:1815:nothing-but-thieves",
+   "artistId": "lollapalooza-chile-2024:nothing-but-thieves",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:2000:omar-apollo",
+   "artistId": "lollapalooza-chile-2024:omar-apollo",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:alternative:2200:the-driver-era",
+   "artistId": "lollapalooza-chile-2024:the-driver-era",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:alternative",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:banco-de-chile:1310:chystemc",
+   "artistId": "lollapalooza-chile-2024:chystemc",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "13:10",
+   "end": "13:55"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:banco-de-chile:1440:nicole",
+   "artistId": "lollapalooza-chile-2024:nicole",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "14:40",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:banco-de-chile:1615:grupo-frontera",
+   "artistId": "lollapalooza-chile-2024:grupo-frontera",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:banco-de-chile:1815:jungle",
+   "artistId": "lollapalooza-chile-2024:jungle",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:banco-de-chile:2015:sam-smith",
+   "artistId": "lollapalooza-chile-2024:sam-smith",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:banco-de-chile:2300:chencho-corleone",
+   "artistId": "lollapalooza-chile-2024:chencho-corleone",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:banco-de-chile",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:cenco-malls:1240:orquesta-fach",
+   "artistId": "lollapalooza-chile-2024:orquesta-fach",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "12:40",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:cenco-malls:1355:los-mesoneros",
+   "artistId": "lollapalooza-chile-2024:los-mesoneros",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "13:55",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:cenco-malls:1530:denise-rosenthal",
+   "artistId": "lollapalooza-chile-2024:denise-rosenthal",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:cenco-malls:1715:jere-klein",
+   "artistId": "lollapalooza-chile-2024:jere-klein",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:cenco-malls:1915:phoenix",
+   "artistId": "lollapalooza-chile-2024:phoenix",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:cenco-malls:2145:sza",
+   "artistId": "lollapalooza-chile-2024:sza",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:cenco-malls",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:kidzapalooza:1400:hola-flinko",
+   "artistId": "lollapalooza-chile-2024:hola-flinko",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "14:00",
+   "end": "14:40"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:kidzapalooza:1530:organik-cl",
+   "artistId": "lollapalooza-chile-2024:organik-cl",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:kidzapalooza:1700:el-payaso-plim-plim",
+   "artistId": "lollapalooza-chile-2024:el-payaso-plim-plim",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:kidzapalooza:1830:el-barco-volador",
+   "artistId": "lollapalooza-chile-2024:el-barco-volador",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:kidzapalooza",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:lotus:1245:kinmakiru",
+   "artistId": "lollapalooza-chile-2024:kinmakiru",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:lotus:1345:laia-cl",
+   "artistId": "lollapalooza-chile-2024:laia-cl",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:lotus:1500:ambar-luna",
+   "artistId": "lollapalooza-chile-2024:ambar-luna",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:lotus:1630:yami-safdie",
+   "artistId": "lollapalooza-chile-2024:yami-safdie",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:lotus:1800:saiko",
+   "artistId": "lollapalooza-chile-2024:saiko",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:lotus:1945:congreso",
+   "artistId": "lollapalooza-chile-2024:congreso",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:lotus",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1230:lsv-cl",
+   "artistId": "lollapalooza-chile-2024:lsv-cl",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1315:taiu",
+   "artistId": "lollapalooza-chile-2024:taiu",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1415:nsqk",
+   "artistId": "lollapalooza-chile-2024:nsqk",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1515:alejo-pr",
+   "artistId": "lollapalooza-chile-2024:alejo-pr",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1615:saiko-es",
+   "artistId": "lollapalooza-chile-2024:saiko-es",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1715:dj-who",
+   "artistId": "lollapalooza-chile-2024:dj-who",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1830:easykid",
+   "artistId": "lollapalooza-chile-2024:easykid",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:1930:loud-luxury",
+   "artistId": "lollapalooza-chile-2024:loud-luxury",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:2045:timmy-trumpet",
+   "artistId": "lollapalooza-chile-2024:timmy-trumpet",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-chile-2024:d3:perry-s:2200:above-and-beyond",
+   "artistId": "lollapalooza-chile-2024:above-and-beyond",
+   "day": 3,
+   "stageId": "lollapalooza-chile-2024:perry-s",
+   "start": "22:00",
+   "end": "23:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "es.wikipedia.org",
-   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2024",
-   "title": "Lollapalooza Chile 2024",
-   "publisher": "Wikipedia (Spanish)",
-   "published": "2025-04-25",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "press",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lollapalooza-chile-2024",
+   "title": "Lollapalooza Chile 2024 Set Times & Lineup — March 15 - 17, 2024 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "8caaef22bc8ce4c8f9568e45bcd2c9076ad71c2e40662a4122e3436b36a02ee9",
-   "bytes": 4128
+   "sha256": "ae02d5790aedc4b8e0c80de4bfe3ee241413ca9ed523e403b6489b9ab36304b1",
+   "bytes": 15168
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2024",
-    "fetchedAt": "2026-12-02",
-    "sha256": "8caaef22bc8ce4c8f9568e45bcd2c9076ad71c2e40662a4122e3436b36a02ee9"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2024",
+    "fetchedAt": "2026-12-16",
+    "sha256": "ae02d5790aedc4b8e0c80de4bfe3ee241413ca9ed523e403b6489b9ab36304b1"
    }
   ]
  }

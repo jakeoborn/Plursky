@@ -1,19 +1,18 @@
 {
   "id": "ultra-miami-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "prnewswire.com",
-    "url": "https://www.prnewswire.com/news-releases/ultra-music-festival-the-worlds-premier-electronic-music-festival-announces-the-second-phase-of-2010-line-up-84032357.html",
-    "title": "ULTRA MUSIC FESTIVAL: The World's Premier Electronic Music Festival Announces the Second Phase of 2010 Line-up",
-    "publisher": "PR Newswire",
-    "published": "2010-02-10",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "d042d54703f72965bc9a3d6fbe6ac64de8168ae073274dea7c47691267a534a4",
-    "bytes": 3651
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-miami-2010",
+    "title": "Ultra Miami 2010 Set Times & Lineup — March 26 - 27, 2010 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "a538c1719e98b1bd81c82a9a561855612933fead9a1807949365c53bb548d257",
+    "bytes": 28782
   },
   "printed": {
     "days": {
@@ -30,18 +29,24 @@
     "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
     "published": "2026-11-04T03:10:48Z rev 1383677840"
   },
-  "note": "The festival's phase-two press release as carried by PR Newswire on 10 February 2010, listing the lineup by day and stage in capitals; acts added later and smaller stages are not shown.",
+  "note": "251 sets on 11 stages (Biscayne, Carl Cox & Friends, Day Glow Arena, Eco Village, Heineken Dome, Live Stage, Main Stage, UMF Brazil Arena, UMF Collective, UMF Ibiza Arena, UMF Radio Stage); per day {1: 110, 2: 141}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 80,
-    "inSourceText": true
+    "billings": 246,
+    "inSourceText": true,
+    "sets": 251
   },
   "stageOrder": [
-    "ULTRA MAIN STAGE",
-    "BAYFRONT LIVE STAGE",
-    "CARL COX & FRIENDS ARENA",
-    "UMF IBIZA ARENA",
-    "BISCAYNE STAGE",
-    "UMF BRAZIL ARENA"
+    "Biscayne",
+    "Carl Cox & Friends",
+    "Day Glow Arena",
+    "Eco Village",
+    "Heineken Dome",
+    "Live Stage",
+    "Main Stage",
+    "UMF Collective",
+    "UMF Ibiza Arena",
+    "UMF Radio Stage",
+    "UMF Brazil Arena"
   ],
   "dropped": []
 }

@@ -74,9 +74,9 @@ try {
   // Main's data replaced the lineup-only Dreamstate and Escape 2025 editions
   // with complete schedules, so no real edition still prints days without
   // stages, or a billing without a day. Those two shapes are served as
-  // variants of the real Nocturnal 2025 file.
+  // variants of the real Untold 2025 file (Nocturnal 2025 now has set times).
   let nocVariant = null;
-  await ctx.route("**/data/historical/editions/nocturnal-wonderland-2025.json", async r => {
+  await ctx.route("**/data/historical/editions/untold-2025.json", async r => {
     if (!nocVariant) return r.fallback();
     const resp = await r.fetch(); await r.fulfill({ response: resp, json: nocVariant(await resp.json()) });
   });
@@ -102,11 +102,13 @@ try {
   await page.getByRole("heading", { name: "Past festivals", level: 1 }).waitFor({ timeout: 10000 });
   await page.getByText(INDEX.editions[0].festivalName, { exact: true }).first().waitFor({ timeout: 10000 });
   for (const e of INDEX.editions) {
-    // An unofficial edition must SAY so on its row (Jake 2026-11-27: labelled unofficial ok).
-    const want = (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`) + (e.unofficialSource || (e.liveSource && !e.liveSource.official) ? " · unofficial" : "");
+    // No row says "unofficial" (Jake 2026-12-11: "Don't say unofficial").
+    const want = (e.completeness === "lineup_only" ? `${e.counts.artists} acts · lineup only` : `${e.days.length} ${e.days.length === 1 ? "day" : "days"} · ${e.counts.sets} sets${e.completeness === "selected_stages" ? " · some stages" : ""}`);
     ok(await page.getByText(want, { exact: true }).count() >= 1, `library row for ${e.id} does not read "${want}"`);
   }
-  ok(await page.getByText("3 acts · lineup only", { exact: true }).count() === 1, "the lineup_only row does not say it is lineup only");
+  // Scoped to the fixture's own tile: real editions can also read
+  // "3 acts · lineup only" now that no row carries an "unofficial" suffix.
+  ok(await (await page.locator('[data-library-edition="fixture-fest-2024"] .hist-tile-line').allInnerTexts()).join("|") === "3 acts · lineup only", "the lineup_only row does not say it is lineup only");
   // Each tile leads with its year's biggest names, in the order its poster does.
   {
     const e = INDEX.editions.find(x => x.top && x.top.length >= 2);
@@ -202,17 +204,18 @@ try {
 
   // ── the year cover: a poster per year, the bill, the years ribbon, Also here ──
   {
-    const HIST = H("history/edc-lv.json");
-    const reach = a => Math.max(0, ...(a.performers?.length ? a.performers : [a.key]).map(k => HIST.artists[k]?.n || 0));
-    const keys = a => a.performers?.length ? a.performers : a.key ? [a.key] : [];
-    const here = a => keys(a).length === 1 ? (HIST.artists[keys(a)[0]]?.y || []).length : 0;
-    const want = edc.artists.filter(a => keys(a).length === 1).map(a => ({ a, n: reach(a), h: here(a) })).filter(x => x.n > 0)
-      .sort((x, y) => y.n - x.n || y.h - x.h || x.a.name.localeCompare(y.a.name)).slice(0, 3).map(x => x.a.name);
+    // The bill leads with headline slots, main stage first, then archive
+    // bookings (night-closers.mjs); the index's top acts are that order, and
+    // test-fan-career checks the rule itself on every year.
+    const want = INDEX.editions.find(e => e.id === "edc-las-vegas-2025").top || [];
     ok(await page.locator('[data-edition-cover="edc-las-vegas-2025"]').count() === 1, "EDC 2025 opens with no year cover");
     ok(await page.getByRole("heading", { level: 1, name: "EDC Las Vegas 2025" }).count() === 1, "the cover's heading does not name the festival and the year");
     await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
     const xl = await page.locator(".hist-bill-xl > span").allTextContents();
-    ok(JSON.stringify(xl) === JSON.stringify(want), `the bill's top line is ${xl.join(", ")}, the archive's most-booked acts are ${want.join(", ")}`);
+    ok(want.length === 3 && JSON.stringify(xl) === JSON.stringify(want), `the bill's top line is ${xl.join(", ")}, its tile names ${want.join(", ")}`);
+    // EDC's stages all close at sunrise with no changeovers, so no headline
+    // slot leads and the note says the bill is sized by the archive alone.
+    ok(/^Sized by how many of the [\d,]+ festival years in Plursky list each act\.$/.test(await page.locator(".hist-bill-note").textContent()), "EDC 2025's bill claims headline slots lead it");
     const yrs = INDEX.editions.filter(e => e.festivalId === "edc-lv");
     ok(await page.locator("[data-edition-years] .hist-y").count() === yrs.length, `the years ribbon shows ${await page.locator("[data-edition-years] .hist-y").count()} years, the library has ${yrs.length}`);
     ok((await page.locator('[data-edition-years] [aria-current="page"]').textContent()).includes("2025"), "the years ribbon does not mark 2025 as this page");
@@ -239,6 +242,8 @@ try {
       await page.locator(`[data-edition-cover="${lineup.id}"]`).waitFor({ timeout: 10000 });
       await page.locator("[data-edition-bill]").waitFor({ timeout: 10000 });
       ok(await page.locator('[data-edition-stamp]').getAttribute("aria-label") === "Lineup", `${lineup.id}'s stamp does not say Lineup`);
+      // No set times, so no night's closer: past headliners may lead, said so.
+      ok(/^(?:Sized|Acts that headlined festivals in Plursky within two years of this one lead\. The rest are sized) by how many of the [\d,]+ festival years in Plursky list each act\.$/.test(await page.locator(".hist-bill-note").textContent()), `${lineup.id}, a lineup-only year, claims headline slots lead its bill`);
       ok(await page.getByText(/\d:\d\d [AP]M/).count() === 0, `${lineup.id}, a lineup-only year, shows a time`);
       await noSideScroll(`${lineup.id} cover`);
       await shot(`3c-${lineup.id}-lineup-cover`);
@@ -320,14 +325,14 @@ try {
     await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    const head = s.official ? `${ed.year} schedule · from the festival's own schedule` : `${ed.year} schedule · from ${site}, not the festival's own`;
+    const head = s.official ? `${ed.year} schedule · from the festival's own schedule` : `${ed.year} schedule · from ${site}`;
     ok(await page.getByText(head, { exact: true }).count() === 1, `${id}: the header does not read "${head}"`);
     ok(await page.getByText(/· archived$/).count() === 0, `${id}: a live-schedule edition is called archived`);
     await page.getByRole("button", { name: "About this schedule" }).click();
     const about = page.getByRole("dialog", { name: "About this schedule" });
     await about.waitFor({ timeout: 5000 });
     const text = (await about.locator("[data-live-dataset-source]").textContent()) || "";
-    ok(/Plursky showed while the festival was on/.test(text) && (s.official ? /the festival's own schedule\./.test(text) : text.includes(`read from ${site}, not the festival's own pages`)),
+    ok(/Plursky showed while the festival was on/.test(text) && (s.official ? /the festival's own schedule\./.test(text) : text.includes(`read from ${site}.`)),
       `${id}: the About sheet says "${text.slice(0, 200)}"`);
     ok(!/Wayback/.test((await about.textContent()) || ""), `${id}: the About sheet claims a Wayback archive`);
     ok(await about.getByRole("link").count() === (s.official ? 1 : 0), `${id}: the About sheet links ${await about.getByRole("link").count()} sources (want ${s.official ? 1 : 0}: only the festival's own page is linked)`);
@@ -351,7 +356,7 @@ try {
   // ── real lineup_only editions: the day and stage the official lineup printed, no times ──
   const openEdition = async (name, id) => {
     await page.getByRole("button", { name: "Back", exact: true }).click();
-    await page.evaluate(() => { for (const k of Object.keys(_histCache)) if (k.includes("nocturnal-wonderland-2025")) delete _histCache[k]; });
+    await page.evaluate(() => { for (const k of Object.keys(_histCache)) if (k.includes("untold-2025")) delete _histCache[k]; });
     await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
       .getByRole("button", { name: new RegExp(`^${name}`) }).click();
     await page.getByText(`Official ${ED[id].year} lineup · archived`, { exact: true }).waitFor({ timeout: 10000 });
@@ -359,18 +364,18 @@ try {
   };
   const onDay = (e, d) => e.artists.filter(a => a.appearances.some(x => x.day === d));
   {
-    const noc = ED["nocturnal-wonderland-2025"];
-    await openEdition("Nocturnal Wonderland", noc.id);
+    const noc = ED["untold-2025"];
+    await openEdition("Untold", noc.id);
     ok(await page.getByRole("button", { pressed: true }).count() === 1 && await page.locator("[aria-pressed]").count() === noc.days.length + 1,
-      `Nocturnal shows ${await page.locator("[aria-pressed]").count()} tabs, want ${noc.days.length} days + All`);
+      `Untold shows ${await page.locator("[aria-pressed]").count()} tabs, want ${noc.days.length} days + All`);
     const d1Stages = noc.stages.filter(st => noc.artists.some(a => a.appearances.some(x => x.day === 1 && x.stageId === st.id)));
-    ok(JSON.stringify(await page.locator("[data-stage] h2").allTextContents()) === JSON.stringify(d1Stages.map(s => s.name)), "Nocturnal day 1 stage sections are not the printed stages in printed order");
+    ok(JSON.stringify(await page.locator("[data-stage] h2").allTextContents()) === JSON.stringify(d1Stages.map(s => s.name)), "Untold day 1 stage sections are not the printed stages in printed order");
     const d1Rows = noc.artists.reduce((n, a) => n + a.appearances.filter(x => x.day === 1).length, 0);
-    ok(await page.locator("[data-stage] li").count() === d1Rows, `Nocturnal day 1 renders ${await page.locator("[data-stage] li").count()} rows, data has ${d1Rows}`);
+    ok(await page.locator("[data-stage] li").count() === d1Rows, `Untold day 1 renders ${await page.locator("[data-stage] li").count()} rows, data has ${d1Rows}`);
     ok(await page.getByText(/\d:\d\d ?[AP]M/).count() === 0, "a lineup-only edition shows a time");
     ok(await page.getByText("Days and stages are as the official lineup printed them.", { exact: false }).count() === 1, "the lineup note does not say where days and stages come from");
-    await noSideScroll("Nocturnal day 1");
-    await shot("7-lineup-nocturnal-day1");
+    await noSideScroll("Untold day 1");
+    await shot("7-lineup-untold-day1");
     await page.getByRole("button", { name: "The whole lineup" }).click();
     ok(await page.getByRole("list", { name: "Lineup" }).getByRole("listitem").count() === noc.artists.length, "the All tab does not list every artist");
     const sample = noc.artists.find(a => a.appearances.length === 1 && a.appearances[0].stageId);
@@ -384,8 +389,8 @@ try {
   {
     // Days but no stages printed (was Dreamstate 2025's lineup page).
     nocVariant = e => ({ ...e, stages: [], artists: e.artists.map(a => ({ ...a, appearances: a.appearances.filter(x => x.day).map(({ day }) => ({ day })) })) });
-    const ds = nocVariant(ED["nocturnal-wonderland-2025"]);
-    await openEdition("Nocturnal Wonderland", ds.id);
+    const ds = nocVariant(ED["untold-2025"]);
+    await openEdition("Untold", ds.id);
     ok(await page.locator("[data-stage] h2").count() === 0, "a lineup with no printed stages shows stage headers");
     ok(await page.locator("[data-stage] li").count() === onDay(ds, 1).length, `no-stage day 1 renders ${await page.locator("[data-stage] li").count()} artists, data has ${onDay(ds, 1).length}`);
     ok(await page.getByText("Days are as the official lineup printed them.", { exact: false }).count() === 1, "the no-stage note claims stages");
@@ -400,8 +405,8 @@ try {
       if (!x) return a;
       moved = a.name; return { ...a, appearances: [{ stageId: x.stageId }] };
     }) });
-    const esc = nocVariant(ED["nocturnal-wonderland-2025"]);
-    await openEdition("Nocturnal Wonderland", esc.id);
+    const esc = nocVariant(ED["untold-2025"]);
+    await openEdition("Untold", esc.id);
     const dayless = esc.artists.filter(a => !a.appearances.some(x => x.day));
     ok(dayless.length > 0, "control: the variant has no billing printed without a day");
     await page.getByRole("button", { name: "The whole lineup" }).click();

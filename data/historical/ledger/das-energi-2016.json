@@ -1,22 +1,33 @@
 {
   "id": "das-energi-2016",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "bythewavs.com",
-    "url": "https://bythewavs.com/das-energi-festival-releases-2016-lineup/",
-    "title": "Das Energi Festival Releases the 2016 Lineup",
-    "publisher": "By The Wavs",
-    "published": "2016-04-15",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/dasenergi2016/",
+    "title": "Das Energi 2016 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2016-08-10",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b9775b8c874178804e2f0ca513de7c7511c84eb0250b06b3f18ce0b8ff7e7113",
-    "bytes": 1387
+    "sha256": "6580326d2440cf0cf3d3cabad21ed5650e7162037532960a7da98d1c3a721aa1",
+    "bytes": 4082
   },
   "printed": {
-    "days": null
+    "title": "Das Energi 2016",
+    "days": [
+      "Friday 12th August",
+      "Saturday 13th August"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "f72e8098e265f99f405995812d988778867631c821caddfe702a310a52f84506",
+      "sets": 51,
+      "pageOffset": -21600
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +38,21 @@
     "evidence": "https://edmidentity.com/2016/08/18/das-energi-2016-event-review/",
     "published": "2016-08-18"
   },
-  "note": "By The Wavs' report of the full lineup as announced on 14 April 2016, listed by announcement phase with no days; later changes are not shown, and names are kept as the article spells them (Gareth Emory, Illevium, Francis Derelle).",
+  "note": "51 sets on 3 stages.",
+  "billingSpellings": {
+    "Jaceeoh": "Jayceeoh",
+    "The Cvpvin": "The Cvptvin"
+  },
+  "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Jayceeoh and The Cvptvin.",
   "verified": {
     "billings": 51,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 51
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Galactic Flats",
+    "Synergy Station",
+    "Energi Field: Temple of Boom"
+  ],
   "dropped": []
 }

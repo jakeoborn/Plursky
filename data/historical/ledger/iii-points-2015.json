@@ -1,19 +1,18 @@
 {
   "id": "iii-points-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/here-are-this-years-iii-points-set-times-7956888/",
-    "title": "Here are Your 2015 III Points Set Times",
-    "publisher": "Miami New Times",
-    "published": "2015-10-06",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/iii-points-2015",
+    "title": "III Points 2015 Set Times & Lineup — October 9 - 11, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "80b0b774063d78507cf5024bde46f93c8efee985edc958dcd2074c9560dc8b5f",
-    "bytes": 4420
+    "sha256": "613d5b4cf6f501fad85762eac5d9aee4a78ef0874b008ec6ee4a3ce73ad49ada",
+    "bytes": 14976
   },
   "printed": {
     "days": {
@@ -31,17 +30,18 @@
     "evidence": "https://www.miaminewtimes.com/music/here-are-this-years-iii-points-set-times-7956888/",
     "published": "2015-10-06"
   },
-  "note": "Set times by day and stage for all five stages, released on 6 October 2015; later changes are not shown. Left out: names the saved text breaks across lines so they cannot be read whole (Twelve'len, Krisp), the misspelled \"Will Renaurt\", and a garbled 7:10 p.m. Sector 3 slot (\"VIIGO\"); Illa is listed once. Set types such as \"(DJ set)\" and \"(live)\" are dropped, and the paired bills Ghostface Killah + Doom and Corbin (Spooky Black) & Bobby Raps are listed as separate acts. Text saved from Exa's search extract of the article.",
+  "note": "135 sets on 5 stages (Black Hole, Bridge Portal, Main Frame, Mind Melt, Sector 3); per day {1: 45, 2: 45, 3: 45}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 132,
-    "inSourceText": true
+    "billings": 134,
+    "inSourceText": true,
+    "sets": 135
   },
   "stageOrder": [
-    "Main Frame Stage",
-    "Mind Melt Stage",
-    "Black Hole Stage",
-    "Sector 3 Stage",
-    "Bridge Portal Stage"
+    "Black Hole",
+    "Bridge Portal",
+    "Main Frame",
+    "Mind Melt",
+    "Sector 3"
   ],
   "dropped": []
 }

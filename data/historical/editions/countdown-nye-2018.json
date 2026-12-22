@@ -5,7 +5,7 @@
  "year": 2018,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,331 +13,40 @@
    "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "countdown-nye-2018:area-51",
+   "name": "Area 51"
+  },
+  {
+   "id": "countdown-nye-2018:mothership-stage",
+   "name": "Mothership Stage"
+  },
+  {
+   "id": "countdown-nye-2018:nebula-stage",
+   "name": "Nebula Stage"
+  },
+  {
+   "id": "countdown-nye-2018:twilight-zone-stage",
+   "name": "Twilight Zone Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "countdown-nye-2018:adam-auburn",
-   "name": "Adam Auburn",
-   "key": "adam-auburn",
+   "id": "countdown-nye-2018:dj-nightstalker-b2b-soothslayer",
+   "name": "DJ Nightstalker B2B Soothslayer",
+   "key": "dj-nightstalker-b2b-soothslayer",
    "performers": [
-    "adam-auburn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dj-nightstalker",
+    "soothslayer"
    ]
   },
   {
-   "id": "countdown-nye-2018:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "countdown-nye-2018:consouls",
+   "name": "Consouls",
+   "key": "consouls",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:andrew-rayel",
-   "name": "Andrew Rayel",
-   "key": "andrew-rayel",
-   "performers": [
-    "andrew-rayel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:camelphat",
-   "name": "CamelPhat",
-   "key": "camelphat",
-   "performers": [
-    "camelphat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:cid",
-   "name": "Cid",
-   "key": "cid",
-   "performers": [
-    "cid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:dion-timmer",
-   "name": "Dion Timmer",
-   "key": "dion-timmer",
-   "performers": [
-    "dion-timmer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:friction",
-   "name": "Friction",
-   "key": "friction",
-   "performers": [
-    "friction"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:gg-magree",
-   "name": "GG Magree",
-   "key": "gg-magree",
-   "performers": [
-    "gg-magree"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:graves",
-   "name": "Graves",
-   "key": "graves",
-   "performers": [
-    "graves"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:hekler",
-   "name": "Hekler",
-   "key": "hekler",
-   "performers": [
-    "hekler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:herobust",
-   "name": "HeRobust",
-   "key": "herobust",
-   "performers": [
-    "herobust"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:j-phlip",
-   "name": "J.Phlip",
-   "key": "j-phlip",
-   "performers": [
-    "j-phlip"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:justin-martin",
-   "name": "Justin Martin",
-   "key": "justin-martin",
-   "performers": [
-    "justin-martin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:k-d",
-   "name": "K?D",
-   "key": "k-d",
-   "performers": [
-    "k-d"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:lisbona-sisters",
-   "name": "Lisbona Sisters",
-   "key": "lisbona-sisters",
-   "performers": [
-    "lisbona-sisters"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
-   "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:loudpvck",
-   "name": "Loudpvck",
-   "key": "loudpvck",
-   "performers": [
-    "loudpvck"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:omnom",
-   "name": "OMNOM",
-   "key": "omnom",
-   "performers": [
-    "omnom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:party-favor",
-   "name": "Party Favor",
-   "key": "party-favor",
-   "performers": [
-    "party-favor"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:rl-grime",
-   "name": "RL Grime",
-   "key": "rl-grime",
-   "performers": [
-    "rl-grime"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:sage-armstrong",
-   "name": "Sage Armstrong",
-   "key": "sage-armstrong",
-   "performers": [
-    "sage-armstrong"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:bruno-furlan",
-   "name": "Bruno Furlan",
-   "key": "bruno-furlan",
-   "performers": [
-    "bruno-furlan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "consouls"
    ]
   },
   {
@@ -346,11 +55,47 @@
    "key": "shlump",
    "performers": [
     "shlump"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:the-prototypes",
+   "name": "The Prototypes",
+   "key": "the-prototypes",
+   "performers": [
+    "the-prototypes"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:zeke-beats-b2b-champagne-drip",
+   "name": "ZEKE BEATS B2B Champagne Drip",
+   "key": "zeke-beats-b2b-champagne-drip",
+   "performers": [
+    "zeke-beats",
+    "champagne-drip"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:friction",
+   "name": "Friction",
+   "key": "friction",
+   "performers": [
+    "friction"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:dion-timmer",
+   "name": "DION TIMMER",
+   "key": "dion-timmer",
+   "performers": [
+    "dion-timmer"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:herobust",
+   "name": "HEROBUST",
+   "key": "herobust",
+   "performers": [
+    "herobust"
    ]
   },
   {
@@ -359,115 +104,6 @@
    "key": "snails",
    "performers": [
     "snails"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:solardo",
-   "name": "Solardo",
-   "key": "solardo",
-   "performers": [
-    "solardo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:prototypes",
-   "name": "Prototypes",
-   "key": "prototypes",
-   "performers": [
-    "prototypes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:xie",
-   "name": "Xie",
-   "key": "xie",
-   "performers": [
-    "xie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:yultron",
-   "name": "YULTRON",
-   "key": "yultron",
-   "performers": [
-    "yultron"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:zeke-beats",
-   "name": "Zeke Beats",
-   "key": "zeke-beats",
-   "performers": [
-    "zeke-beats"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2018:champagne-drip",
-   "name": "Champagne Drip",
-   "key": "champagne-drip",
-   "performers": [
-    "champagne-drip"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -476,36 +112,545 @@
    "key": "zomboy",
    "performers": [
     "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:adam-auburn",
+   "name": "Adam Auburn",
+   "key": "adam-auburn",
+   "performers": [
+    "adam-auburn"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:cid",
+   "name": "CID",
+   "key": "cid",
+   "performers": [
+    "cid"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:yultron",
+   "name": "Yultron",
+   "key": "yultron",
+   "performers": [
+    "yultron"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:afrojack",
+   "name": "AFROJACK",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:xie",
+   "name": "Xie",
+   "key": "xie",
+   "performers": [
+    "xie"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:hekler",
+   "name": "Hekler",
+   "key": "hekler",
+   "performers": [
+    "hekler"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:graves",
+   "name": "Graves",
+   "key": "graves",
+   "performers": [
+    "graves"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:party-favor",
+   "name": "Party Favor",
+   "key": "party-favor",
+   "performers": [
+    "party-favor"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:loudpvck",
+   "name": "LOUDPVCK",
+   "key": "loudpvck",
+   "performers": [
+    "loudpvck"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:k-d",
+   "name": "k?d",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:hint-of-lavender",
+   "name": "Hint of Lavender",
+   "key": "hint-of-lavender",
+   "performers": [
+    "hint-of-lavender"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:lisbona-sisters",
+   "name": "Lisbona Sisters",
+   "key": "lisbona-sisters",
+   "performers": [
+    "lisbona-sisters"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:omnom",
+   "name": "OMNOM",
+   "key": "omnom",
+   "performers": [
+    "omnom"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:sage-armstrong-b2b-bruno-furlan",
+   "name": "Sage Armstrong B2B Bruno Furlan",
+   "key": "sage-armstrong-b2b-bruno-furlan",
+   "performers": [
+    "sage-armstrong",
+    "bruno-furlan"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:j-phlip",
+   "name": "J. Phlip",
+   "key": "j-phlip",
+   "performers": [
+    "j-phlip"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:solardo",
+   "name": "Solardo",
+   "key": "solardo",
+   "performers": [
+    "solardo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:camelphat",
+   "name": "CamelPhat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:justin-martin",
+   "name": "Justin Martin",
+   "key": "justin-martin",
+   "performers": [
+    "justin-martin"
+   ]
+  },
+  {
+   "id": "countdown-nye-2018:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "countdown-nye-2018:d1:area-51:1600:dj-nightstalker-b2b-soothslayer",
+   "artistId": "countdown-nye-2018:dj-nightstalker-b2b-soothslayer",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:1700:consouls",
+   "artistId": "countdown-nye-2018:consouls",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "17:00",
+   "end": "17:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:1755:shlump",
+   "artistId": "countdown-nye-2018:shlump",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "17:55",
+   "end": "18:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:1855:the-prototypes",
+   "artistId": "countdown-nye-2018:the-prototypes",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:1955:zeke-beats-b2b-champagne-drip",
+   "artistId": "countdown-nye-2018:zeke-beats-b2b-champagne-drip",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:2055:friction",
+   "artistId": "countdown-nye-2018:friction",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "20:55",
+   "end": "21:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:2155:dion-timmer",
+   "artistId": "countdown-nye-2018:dion-timmer",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "21:55",
+   "end": "22:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:2255:herobust",
+   "artistId": "countdown-nye-2018:herobust",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "22:55",
+   "end": "23:55"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:2355:snails",
+   "artistId": "countdown-nye-2018:snails",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "23:55",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:area-51:0100:zomboy",
+   "artistId": "countdown-nye-2018:zomboy",
+   "day": 1,
+   "stageId": "countdown-nye-2018:area-51",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:1600:adam-auburn",
+   "artistId": "countdown-nye-2018:adam-auburn",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:1630:cid",
+   "artistId": "countdown-nye-2018:cid",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:1730:yultron",
+   "artistId": "countdown-nye-2018:yultron",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:1830:loud-luxury",
+   "artistId": "countdown-nye-2018:loud-luxury",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:1930:afrojack",
+   "artistId": "countdown-nye-2018:afrojack",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:2045:dillon-francis",
+   "artistId": "countdown-nye-2018:dillon-francis",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:2200:andrew-rayel",
+   "artistId": "countdown-nye-2018:andrew-rayel",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:2320:tiesto",
+   "artistId": "countdown-nye-2018:tiesto",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "23:20",
+   "end": "00:40"
+  },
+  {
+   "id": "countdown-nye-2018:d1:mothership-stage:0045:zedd",
+   "artistId": "countdown-nye-2018:zedd",
+   "day": 1,
+   "stageId": "countdown-nye-2018:mothership-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:1600:xie",
+   "artistId": "countdown-nye-2018:xie",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:1700:hekler",
+   "artistId": "countdown-nye-2018:hekler",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:1800:gg-magree",
+   "artistId": "countdown-nye-2018:gg-magree",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:1900:graves",
+   "artistId": "countdown-nye-2018:graves",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:2000:party-favor",
+   "artistId": "countdown-nye-2018:party-favor",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:2100:loudpvck",
+   "artistId": "countdown-nye-2018:loudpvck",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:2200:k-d",
+   "artistId": "countdown-nye-2018:k-d",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:2315:alison-wonderland",
+   "artistId": "countdown-nye-2018:alison-wonderland",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "23:15",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2018:d1:nebula-stage:0045:rl-grime",
+   "artistId": "countdown-nye-2018:rl-grime",
+   "day": 1,
+   "stageId": "countdown-nye-2018:nebula-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:1600:hint-of-lavender",
+   "artistId": "countdown-nye-2018:hint-of-lavender",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:1700:lisbona-sisters",
+   "artistId": "countdown-nye-2018:lisbona-sisters",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:1800:omnom",
+   "artistId": "countdown-nye-2018:omnom",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:1900:sage-armstrong-b2b-bruno-furlan",
+   "artistId": "countdown-nye-2018:sage-armstrong-b2b-bruno-furlan",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:2000:j-phlip",
+   "artistId": "countdown-nye-2018:j-phlip",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:2100:solardo",
+   "artistId": "countdown-nye-2018:solardo",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:2215:camelphat",
+   "artistId": "countdown-nye-2018:camelphat",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:2330:justin-martin",
+   "artistId": "countdown-nye-2018:justin-martin",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2018:d1:twilight-zone-stage:0100:shiba-san",
+   "artistId": "countdown-nye-2018:shiba-san",
+   "day": 1,
+   "stageId": "countdown-nye-2018:twilight-zone-stage",
+   "start": "01:00",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/countdown-nye-2018",
-   "title": "Countdown NYE 2018 Lineup - Dec 31, 2018",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/countdown-nye-2018",
+   "title": "Countdown NYE 2018 Set Times & Lineup — December 31, 2018 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "b784097abe3db1c6a3f6a304efa9c969f0e96568a76b8864604c0f2503f0bde4",
-   "bytes": 1024
+   "sha256": "1fd1c29b1f537ead1dc26a9fb7f433bfb9c9f0813ba919ebc62d5478628f21c8",
+   "bytes": 12147
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/countdown-nye-2018",
-    "fetchedAt": "2026-12-03",
-    "sha256": "b784097abe3db1c6a3f6a304efa9c969f0e96568a76b8864604c0f2503f0bde4"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/countdown-nye-2018",
+    "fetchedAt": "2026-12-16",
+    "sha256": "1fd1c29b1f537ead1dc26a9fb7f433bfb9c9f0813ba919ebc62d5478628f21c8"
    }
   ]
  }

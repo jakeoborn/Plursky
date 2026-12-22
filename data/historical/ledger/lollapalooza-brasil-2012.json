@@ -1,24 +1,23 @@
 {
   "id": "lollapalooza-brasil-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "rollingstone.com.br",
-    "url": "https://rollingstone.com.br/noticia/lollapalooza-divulga-horarios-e-palcos-dos-shows/",
-    "title": "Lollapalooza divulga horários e palcos dos shows",
-    "publisher": "Rolling Stone Brasil",
-    "published": "2012-02-06",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-brasil-2012",
+    "title": "Lollapalooza Brasil 2012 Set Times & Lineup — April 7 - 8, 2012 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b67b41a2b71fd375b1fa2ca5c8a9fe472d3663bbbf577c6f262b9c05fac1d20e",
-    "bytes": 2719
+    "sha256": "61e546a29bd9f5a7042fca104b521b922b551afed5c9aaf7ef8205deb5c5d990",
+    "bytes": 12219
   },
   "printed": {
     "days": {
-      "1": "Primeiro dia – 7 de abril",
-      "2": "Segundo dia – 8 de abril"
+      "1": "Saturday, April 7",
+      "2": "Sunday, April 8"
     }
   },
   "datesFrom": {
@@ -30,16 +29,18 @@
     "evidence": "https://vejasp.abril.com.br/cidades/lollapalooza-balanco/",
     "published": "2012-04-09"
   },
-  "note": "Rolling Stone Brasil's day-by-day schedule by stage as announced on 6 February 2012, two months before the festival (set times not kept); later changes are not shown. Kidzapalooza acts had not been announced.",
+  "note": "49 sets on 5 stages (Alternative, Butantã, Cidade Jardim, Kidzapalooza, Perry's); per day {1: 23, 2: 26}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
   "verified": {
-    "billings": 43,
-    "inSourceText": true
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
   },
   "stageOrder": [
-    "Palco Cidade Jardim",
-    "Palco Butantã",
-    "Palco Alternativo",
-    "Palco Perry"
+    "Alternative",
+    "Butantã",
+    "Cidade Jardim",
+    "Kidzapalooza",
+    "Perry's"
   ],
   "dropped": []
 }

@@ -1,24 +1,33 @@
 {
   "id": "lost-lands-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
     "kind": "fan_timetable",
-    "site": "edm.fandom.com",
-    "url": "https://edm.fandom.com/wiki/Lost_Lands_2018",
-    "title": "Lost Lands 2018 - EDM Wiki - Fandom",
-    "publisher": "EDM Wiki (Fandom)",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lostlands2018/",
+    "title": "Lost Lands 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-09-10",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "2cac0fb01f8c5021e932edb87b811729ad493abbb8fbe45594f8b96075bdf517",
-    "bytes": 4141
+    "sha256": "b8578402ead67f964b479fc6fa840a3a46bf9ffeb312c830dbda894e300c8f5b",
+    "bytes": 5445
   },
   "printed": {
-    "days": {
-      "1": "Friday, September 14",
-      "2": "Saturday, September 15",
-      "3": "Sunday, September 16"
+    "title": "Lost Lands 2018",
+    "days": [
+      "9/14/18",
+      "9/15/18",
+      "9/16/18"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "ad900c18d3885c4e8c5701ee68656d921d34d1d0998b7875a88c930c9024d88d",
+      "sets": 101,
+      "pageOffset": -14400
     }
   },
   "datesFrom": {
@@ -30,17 +39,52 @@
     "evidence": "https://www.musicfestivalwizard.com/festivals/lost-lands-2018/",
     "published": ""
   },
-  "note": "Fan-edited EDM Wiki page (no publication date) with the set-time grid by day and stage, including the late-night sound camps; rows follow that grid. Sunday is the weather-revised schedule the page prints, with the sound camps canceled. Left out: the Jurassic Park screenings, unnamed special-guest slots, and lineup-list names the grid does not place (such as Riot Ten, MONXX, SayMyName and several sound-camp DJs). Text saved from Exa's search extract of the page.",
+  "note": "101 sets on 7 stages.",
+  "billingSpellings": {
+    "BTSM": "Black Tiger Sex Machine"
+  },
+  "billingSpellingsWhy": "The page prints the initials of Black Tiger Sex Machine, whom the lineup bills in full.",
   "verified": {
-    "billings": 79,
-    "inSourceText": true
+    "billings": 95,
+    "inSourceText": true,
+    "sets": 101
   },
   "stageOrder": [
     "Prehistoric Paradox",
     "Wompy Woods",
     "Neon Sound Camp",
+    "Executioner Sound Camp",
     "Rockstar Sound Camp",
-    "Pixel Sound Camp"
+    "Pixel Land Sound Camp",
+    "Tar Pit Sound Camp"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Rockstar Sound Camp",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 2,
+      "stage": "Rockstar Sound Camp",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 2,
+      "stage": "Rockstar Sound Camp",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

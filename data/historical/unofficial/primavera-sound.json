@@ -209,7 +209,7 @@
     "year": 2014,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-05-29",
@@ -223,7 +223,18 @@
         "2014-05-31",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Sunday 1st June",
+          "why": "Sunday's shows at city venues (Sala Apolo, BARTS, Parc de la Ciutadella) are outside the edition's dates (Thursday to Saturday)."
+        }
+      ]
+    },
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "primavera-sound-2013": {
     "festivalId": "primavera-sound",
@@ -231,7 +242,7 @@
     "year": 2013,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-05-23",
@@ -245,7 +256,18 @@
         "2013-05-25",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "days": [
+        {
+          "heading": "Wednesday 22nd May",
+          "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+        }
+      ]
+    },
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "primavera-sound-2011": {
     "festivalId": "primavera-sound",
@@ -275,7 +297,7 @@
     "year": 2010,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-05-27",
@@ -289,7 +311,11 @@
         "2010-05-29",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "The Almighty Defender": "The Almighty Defenders"
+    },
+    "billingSpellingsWhy": "the timetable drops the final s of The Almighty Defenders"
   },
   "primavera-sound-2026": {
     "festivalId": "primavera-sound",

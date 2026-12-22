@@ -1,25 +1,24 @@
 {
   "id": "tomorrowland-brasil-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "guiadasemana.com.br",
-    "url": "https://www.guiadasemana.com.br/shows/noticia/confira-as-atracoes-confirmadas-do-tomorrowland-brasil-2015",
-    "title": "Confira as atrações confirmadas do Tomorrowland Brasil 2015",
-    "publisher": "Guia da Semana",
-    "published": "2015-02-03",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/tomorrowland-brasil-2015",
+    "title": "Tomorrowland Brasil 2015 Set Times & Lineup — May 1 - 3, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "28d399d3b9ff79e47fc1098f66262e53f82293621cfd219e99c5f87b1396323d",
-    "bytes": 4207
+    "sha256": "f33d70ab04be76b2db9fd640b06aa5f62dee0ef10e91e2a38d9021b06f3ba230",
+    "bytes": 22193
   },
   "printed": {
     "days": {
-      "1": "1 de maio de 2015",
-      "2": "2 de maio de 2015",
-      "3": "3 de maio de 2015"
+      "1": "Friday, May 1",
+      "2": "Saturday, May 2",
+      "3": "Sunday, May 3"
     }
   },
   "datesFrom": {
@@ -31,30 +30,95 @@
     "evidence": "https://pt.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Tomorrowland_Brasil&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-10-25T22:56:10Z rev 73292673"
   },
-  "note": "Guia da Semana's lineup by day and stage as announced in February 2015 (the page was last updated 30 March 2015), before set times were out, so later changes are not shown. On 1 May the page prints the same seven names under both Full On and UP Club; this is read as a repeated block and only the Full On copy, Ferry Corsten's stage brand, is kept. The billing note on Just Be (Bushwacka!) is dropped. MCs listed with DJ Marky & Friends and on the Main Stage are kept as listed.",
+  "note": "177 sets on 19 stages (Anzu presents, Awakenings, Belgian Stage, Buum vs Ganza, Colab011, DJ Marky and Friends, Dim Mak Fight Club, Diynamic, Ferry Corsten pr. Full On, Luv n' Beats, Mainstage, Paradise, Psytrance, Q-Dance, Revealed, Smash The House, Super You & Me, Up Club, Warung Savage); per day {1: 53, 2: 60, 3: 64}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "guiadasemana.com.br",
+        "url": "https://www.guiadasemana.com.br/shows/noticia/confira-as-atracoes-confirmadas-do-tomorrowland-brasil-2015",
+        "title": "Confira as atrações confirmadas do Tomorrowland Brasil 2015",
+        "publisher": "Guia da Semana",
+        "published": "2015-02-03",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "28d399d3b9ff79e47fc1098f66262e53f82293621cfd219e99c5f87b1396323d",
+        "bytes": 4207
+      },
+      "dates": "2015-05-01..2015-05-03",
+      "sheetSha256": "549e01313679c6e348fc79932027194cca0ac3a5ecdd3b3a364de388853336b7"
+    },
+    "acts": [
+      {
+        "billing": "MC Stretch",
+        "day": 1
+      },
+      {
+        "billing": "MC GQ",
+        "day": 1
+      },
+      {
+        "billing": "MC Lowqui",
+        "day": 1
+      },
+      {
+        "billing": "Villain",
+        "day": 1
+      },
+      {
+        "billing": "MC Stretch",
+        "day": 2
+      },
+      {
+        "billing": "Aninha",
+        "day": 2
+      },
+      {
+        "billing": "MC Stretch",
+        "day": 3
+      },
+      {
+        "billing": "Cachorro Magro",
+        "day": 3
+      },
+      {
+        "billing": "DonCesão",
+        "day": 3
+      },
+      {
+        "billing": "Karol Conka",
+        "day": 3
+      }
+    ]
+  },
   "verified": {
-    "billings": 157,
-    "inSourceText": true
+    "billings": 162,
+    "inSourceText": true,
+    "sets": 177
   },
   "stageOrder": [
-    "Main Stage",
-    "Full On",
-    "Super You&Me",
+    "DJ Marky and Friends",
+    "Ferry Corsten pr. Full On",
+    "Mainstage",
     "Paradise",
-    "DJ Marky & Friends",
-    "Q-dance",
+    "Q-Dance",
+    "Super You & Me",
+    "Up Club",
+    "Colab011",
+    "Dim Mak Fight Club",
     "Diynamic",
     "Psytrance",
     "Revealed",
-    "Dim Mak",
     "Warung Savage",
-    "Colab 011",
+    "Anzu presents",
     "Awakenings",
-    "Buum vs Ganza",
-    "Smash The House",
-    "Anzu CLub",
     "Belgian Stage",
-    "Luv N Beats"
+    "Buum vs Ganza",
+    "Luv n' Beats",
+    "Smash The House",
+    "No set time found"
   ],
   "dropped": []
 }

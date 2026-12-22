@@ -1,23 +1,23 @@
 {
   "id": "lights-all-night-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lights-all-night-2017",
-    "title": "Lights All Night 2017 Lineup - Dec 29 - 30, 2017",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2017",
+    "title": "Lights All Night 2017 Set Times & Lineup — December 29 - 30, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "7d480b098441b4bb22bb91d355071e0a896ccd7f0dce8e81cda48bfbd901f02b",
-    "bytes": 853
+    "sha256": "08ef87a6556e69db9186e7975f3debf91f53baa8bb17c6506e6dc7cd9b99949e",
+    "bytes": 7391
   },
   "printed": {
     "days": {
-      "1": "Dec 29, 2017",
-      "2": "Dec 30, 2017"
+      "1": "Friday, December 29",
+      "2": "Saturday, December 30"
     }
   },
   "datesFrom": {
@@ -29,11 +29,15 @@
     "evidence": "https://www.sacurrent.com/music/edm-forever-dallas-lights-all-night-went-hard-af-8362360/",
     "published": "2018-01-01"
   },
-  "note": "Festival listing page with the lineup by day; no publication date. The Friday entries 'Armstrong' and 'Bot' are left out: they read as fragments of a split billing (other listings bill 'Sage Armstrong') and cannot be tied to one act.",
+  "note": "26 sets on 2 stages (Satellite, Supernova); per day {1: 13, 2: 13}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 27,
-    "inSourceText": true
+    "billings": 26,
+    "inSourceText": true,
+    "sets": 26
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Satellite",
+    "Supernova"
+  ],
   "dropped": []
 }

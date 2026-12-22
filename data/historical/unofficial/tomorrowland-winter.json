@@ -5,7 +5,7 @@
     "year": 2019,
     "timezone": "Europe/Paris",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-03-09",
@@ -35,7 +35,13 @@
         "2019-03-15",
         "Friday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Surprise Act"
+      ],
+      "why": "An unnamed surprise slot, not a billed set by a named act."
+    }
   },
   "tomorrowland-winter-2022": {
     "festivalId": "tomorrowland-winter",

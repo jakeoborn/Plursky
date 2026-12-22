@@ -40,7 +40,16 @@
     "url": "https://basscoast.ca/pages/first-timers-guide",
     "edition": "undated"
    },
-   "tickets": "https://basscoast.ca/pages/buy-tickets-2027"
+   "tickets": "https://basscoast.ca/pages/buy-tickets-2027",
+   "offer": {
+    "pass": "General Admission, full price",
+    "price": "479",
+    "currency": "CAD",
+    "fees": "unstated",
+    "availability": "InStock",
+    "url": "https://basscoast.ca/pages/buy-tickets-2027",
+    "checked": "2026-12-16"
+   }
   },
   "beyond-wonderland-gorge-2027": {
    "age": {
@@ -94,7 +103,12 @@
     "url": "https://www.boomfestival.org/boom-guide/accommodation",
     "edition": "2027"
    },
-   "tickets": "https://www.boomfestival.org/tickets/tickets-info"
+   "tickets": "https://www.boomfestival.org/tickets/tickets-info",
+   "offer": {
+    "availability": "SoldOut",
+    "url": "https://www.boomfestival.org/tickets/tickets-info",
+    "checked": "2026-12-16"
+   }
   },
   "bottlerock-2027": {
    "age": {
@@ -200,7 +214,16 @@
     "url": "https://orlando.edc.com/guide/hours-and-info/",
     "edition": "2027"
    },
-   "tickets": "https://orlando.edc.com/tickets/"
+   "tickets": "https://orlando.edc.com/tickets/",
+   "offer": {
+    "pass": "3-Day GA Experience Pass",
+    "price": "270.99",
+    "currency": "USD",
+    "fees": "included",
+    "availability": "InStock",
+    "url": "https://orlando.edc.com/tickets/",
+    "checked": "2026-12-16"
+   }
   },
   "electric-forest-2027": {
    "age": {
@@ -214,7 +237,16 @@
     "url": "https://www.electricforest.com/accessibility/",
     "edition": "undated"
    },
-   "tickets": "https://www.electricforest.com/know-before-you-buy/"
+   "tickets": "https://www.electricforest.com/know-before-you-buy/",
+   "offer": {
+    "pass": "General Admission Pass",
+    "price": "600",
+    "currency": "USD",
+    "fees": "included",
+    "availability": "InStock",
+    "url": "https://www.electricforest.com/pass-types/",
+    "checked": "2026-12-16"
+   }
   },
   "electric-love-2027": {
    "age": {
@@ -227,7 +259,16 @@
     "url": "https://www.electriclove.at/de/ticket/",
     "edition": "2027"
    },
-   "tickets": "https://www.electriclove.at/en/ticket/"
+   "tickets": "https://www.electriclove.at/en/ticket/",
+   "offer": {
+    "pass": "Single Day Thursday, Phase 1",
+    "price": "134",
+    "currency": "EUR",
+    "fees": "extra",
+    "availability": "InStock",
+    "url": "https://www.electriclove.at/en/ticket/",
+    "checked": "2026-12-16"
+   }
   },
   "feq-2027": {
    "age": {
@@ -260,7 +301,12 @@
     "url": "https://www.groovecruise.com/faqs-2027",
     "edition": "2027"
    },
-   "tickets": "https://www.groovecruise.com/pricing-2027"
+   "tickets": "https://www.groovecruise.com/pricing-2027",
+   "offer": {
+    "availability": "SoldOut",
+    "url": "https://www.groovecruise.com/pricing-2027",
+    "checked": "2026-12-16"
+   }
   },
   "ilesoniq-2027": {
    "age": {
@@ -338,7 +384,16 @@
     "url": "https://www.lostindreamsfestival.com/guide/hours-and-info/",
     "edition": "2027"
    },
-   "tickets": "https://www.lostindreamsfestival.com/tickets/"
+   "tickets": "https://www.lostindreamsfestival.com/tickets/",
+   "offer": {
+    "pass": "2-Day GA",
+    "price": "119.99",
+    "currency": "USD",
+    "fees": "included",
+    "availability": "InStock",
+    "url": "https://www.lostindreamsfestival.com/tickets/",
+    "checked": "2026-12-16"
+   }
   },
   "medusa-2027": {
    "age": {
@@ -386,7 +441,12 @@
     "url": "https://sfoutsidelands.com/faq-app",
     "edition": "undated"
    },
-   "tickets": "https://sfoutsidelands.com/tickets"
+   "tickets": "https://sfoutsidelands.com/tickets",
+   "offer": {
+    "availability": "SoldOut",
+    "url": "https://sfoutsidelands.com/tickets/",
+    "checked": "2026-12-16"
+   }
   },
   "ozora-2027": {
    "age": {
@@ -413,7 +473,16 @@
     "url": "https://www.parookaville.com/en/experience/campsite/camping-district",
     "edition": "undated"
    },
-   "tickets": "https://www.parookaville.com/en/tickets"
+   "tickets": "https://www.parookaville.com/en/tickets",
+   "offer": {
+    "pass": "Regular Sunday Visa",
+    "price": "109",
+    "currency": "EUR",
+    "fees": "extra",
+    "availability": "InStock",
+    "url": "https://shop.ticketpay.de/ZZ9YI6OY",
+    "checked": "2026-12-16"
+   }
   },
   "primavera-sound-2027": {
    "age": {
@@ -452,7 +521,16 @@
     "url": "https://sonar.es/en/terms-and-conditons",
     "edition": "undated"
    },
-   "tickets": "https://sonar.es/en/tickets"
+   "tickets": "https://sonar.es/en/tickets",
+   "offer": {
+    "pass": "Sónar by Night Pass",
+    "price": "135",
+    "currency": "EUR",
+    "fees": "included",
+    "availability": "InStock",
+    "url": "https://sonar.es/en/tickets",
+    "checked": "2026-12-16"
+   }
   },
   "suenos-2027": {
    "age": {
@@ -543,7 +621,16 @@
     "url": "https://ultraeurope.com/tickets/camping-combo/",
     "edition": "2027"
    },
-   "tickets": "https://ultraeurope.com/tickets/festival/"
+   "tickets": "https://ultraeurope.com/tickets/festival/",
+   "offer": {
+    "pass": "GA 3-Day Combo, Tier 2",
+    "price": "259",
+    "currency": "EUR",
+    "fees": "extra",
+    "availability": "InStock",
+    "url": "https://ultraeurope.com/tickets/festival/",
+    "checked": "2026-12-16"
+   }
   },
   "ultra-miami-2027": {
    "age": {
@@ -557,7 +644,16 @@
     "url": "https://ultramusicfestival.com/festival-info",
     "edition": "2027"
    },
-   "tickets": "https://ultramusicfestival.com/tickets"
+   "tickets": "https://ultramusicfestival.com/tickets",
+   "offer": {
+    "pass": "GA 3-Day, Tier 3",
+    "price": "479.16",
+    "currency": "USD",
+    "fees": "included",
+    "availability": "InStock",
+    "url": "https://ultramusicfestival.com/tickets",
+    "checked": "2026-12-16"
+   }
   },
   "ultra-south-africa-2027": {
    "age": {
@@ -570,7 +666,16 @@
     "url": "https://help.ultrasouthafrica.com/portal/en/kb/articles/what-items-are-prohibited-and-acceptable-16-3-2020-1",
     "edition": "undated"
    },
-   "tickets": "https://ultrasouthafrica.com/tickets/"
+   "tickets": "https://ultrasouthafrica.com/tickets/",
+   "offer": {
+    "pass": "GA Cape Town, Tier 3",
+    "price": "1095",
+    "currency": "ZAR",
+    "fees": "unstated",
+    "availability": "InStock",
+    "url": "https://ultrasouthafrica.com/tickets/cpt/",
+    "checked": "2026-12-16"
+   }
   },
   "untold-2027": {
    "age": {
@@ -596,7 +701,16 @@
     "url": "https://www.wastelandfest.com/guide/hours-and-info/",
     "edition": "2027"
    },
-   "tickets": "https://www.wastelandfest.com/tickets/"
+   "tickets": "https://www.wastelandfest.com/tickets/",
+   "offer": {
+    "pass": "2-Day GA Experience Pass",
+    "price": "129.99",
+    "currency": "USD",
+    "fees": "included",
+    "availability": "InStock",
+    "url": "https://www.wastelandfest.com/tickets/",
+    "checked": "2026-12-16"
+   }
   },
   "wobbleland-2027": {
    "age": {
@@ -617,7 +731,16 @@
     "url": "https://worldclubdome.com/ticket-info",
     "edition": "undated"
    },
-   "tickets": "https://www.worldclubdome.com/en/tickets"
+   "tickets": "https://www.worldclubdome.com/en/tickets",
+   "offer": {
+    "pass": "Regular Friday",
+    "price": "69",
+    "currency": "EUR",
+    "fees": "unstated",
+    "availability": "InStock",
+    "url": "https://worldclubdome.com/en/tickets",
+    "checked": "2026-12-16"
+   }
   }
  }
 }

@@ -72,7 +72,7 @@
     "year": 2013,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-05-25",
@@ -86,7 +86,12 @@
         "2013-05-27",
         "Monday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Brendon Moeller aka Ecologist": "Brendon Moeller aka Echologist",
+      "Daestro - live": "Deastro – live"
+    },
+    "billingSpellingsWhy": "The page misspells two acts by a letter or two (Echologist, Deastro); the lineup bills them as spelled here."
   },
   "movement-2014": {
     "festivalId": "movement",
@@ -94,8 +99,7 @@
     "year": 2014,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-05-24",
@@ -117,7 +121,7 @@
     "year": 2015,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-05-23",
@@ -139,7 +143,7 @@
     "year": 2016,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-05-28",
@@ -153,7 +157,18 @@
         "2016-05-30",
         "Monday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Eddie Fowleks": "Eddie Fowlkes",
+      "Slink": "Sliink"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Eddie Fowlkes and Sliink.",
+    "exclude": {
+      "billings": [
+        "Movement Yoga (Presented by Detroit Yoga Lab)"
+      ],
+      "why": "A morning yoga class, not a billed set."
+    }
   },
   "movement-2017": {
     "festivalId": "movement",
@@ -161,7 +176,7 @@
     "year": 2017,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-05-27",
@@ -205,7 +220,7 @@
     "year": 2019,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-05-25",
@@ -219,7 +234,12 @@
         "2019-05-27",
         "Monday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Ryan Elliot": "Ryan Elliott",
+      "Al Ester b2b Earl \"Mixxin\" McKinny": "Al Ester b2b Earl Mixxin Mckinney"
+    },
+    "billingSpellingsWhy": "The timetable drops a letter from two acts the lineup bills: \"Ryan Elliot\" for Ryan Elliott and \"McKinny\" for McKinney in Al Ester b2b Earl Mixxin McKinney."
   },
   "movement-2022": {
     "festivalId": "movement",

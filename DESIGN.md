@@ -31,23 +31,29 @@ implemented values in [`index.html`](index.html). The May desert-dawn palette
 
 ## Typography
 
-Three families, loaded from Google Fonts in `index.html`:
+Two families, self-hosted in `fonts/` (SIL OFL), preloaded in `index.html` and
+precached in `sw.js`. In force since 2026-12-22:
 
-| Family | Use | Apply via |
+| Family | Role | How |
 |---|---|---|
-| **Instrument Serif** (400, italic 400) | Display, card titles, "voice" — italic for emphasis | `className="serif"` |
-| **Geist** (300–700) | Body, paragraphs, inputs | Default (`body { font-family: 'Geist' … }`) |
-| **Geist Mono** (400, 500) | Labels, badges, all-caps metadata | `className="mono"` |
+| **Chivo** 800 | Titles only: screen titles, heroes, festival and artist display names, 17px and up. Never a label or a sentence. Tracking -0.02em | `var(--f-display)`, `var(--np-display)`, `.duo-hero`, `.duo-title` |
+| **Geologica** 400-700 | Everything people read: rows, buttons, labels, body, times and counts (tabular figures) | `var(--font-ui)`, `var(--f-ui)`, `var(--f-data)`; the default on `.ps-stage` |
+
+Older inline styles still name Geist, Geist Mono or Instrument Serif. The app
+ships neither Geist face: `.theme-field` rules in `index.html` remap them to
+Geologica. Do not add new ones. Exceptions, on purpose: Roman numerals in heroes
+keep Instrument Serif (`.roman`), and the shared poster canvas (`poster.jsx`)
+keeps Anton, Space Grotesk and Martian Mono.
 
 ### Type scale (observed frequencies)
 
 | Size | Font | Use |
 |---|---|---|
-| 36–42 | Serif | Page hero (`privacy.html`, error boundary) |
-| 22    | Serif | Section heading ("Friends at EDC", "Crew Mode") |
-| 17–18 | Serif | Card title |
-| 13–15 | Geist | Body copy, inputs |
-| 11–12 | Geist | Secondary body, button labels |
+| 36–42 | Chivo | Page hero, error boundary |
+| 22    | Geologica 700 | Section heading ("Friends at EDC", "Crew Mode") |
+| 17–18 | Geologica 700 | Card title |
+| 13–15 | Geologica | Body copy, inputs |
+| 11–12 | Geologica | Secondary body, button labels |
 | 9–10  | **Mono caps** | Labels, "TAP TO CONNECT", "● 4 LIVE" — the dominant atom |
 | 7.5–8.5 | Mono caps | Tiny metadata under avatars |
 

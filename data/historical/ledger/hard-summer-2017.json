@@ -1,25 +1,27 @@
 {
   "id": "hard-summer-2017",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2017/04/25/hard-summer-2017-lineup/",
-    "title": "HARD Summer 2017 || Lineup Announcement!",
-    "publisher": "EDM Identity",
-    "published": "2017-04-25",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/hard17/",
+    "title": "Hard Summer Music Festival 2017 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2017-08-04",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d8bf40f20e752e90c66d95a466870e7710ac3dd345300f60418bd328a6c96241",
-    "bytes": 3396
+    "sha256": "93a112b8bed99a44e05f3cd8c25189b1c804cd406f8dde27989c6fa0d817c3a6",
+    "bytes": 5752
   },
   "printed": {
-    "days": {
-      "1": "Saturday, August 5",
-      "2": "Sunday, August 6th"
-    }
+    "title": "Hard Summer Music Festival 2017",
+    "days": [
+      "Saturday 5th August",
+      "Sunday 6th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,25 @@
     "evidence": "https://www.billboard.com/music/music-news/hard-summer-2017-new-venue-7858152/",
     "published": "2017-07-10"
   },
-  "note": "EDM Identity's daily lineup as announced on 25 April 2017 (the page was later updated to name the Glen Helen venue); later changes are not shown.",
+  "note": "109 sets on 6 stages.",
+  "billingSpellings": {
+    "Qiron": "Qrion",
+    "Sita Abbelan": "Sita Abellan",
+    "LA Lakers": "LA Leakers"
+  },
+  "billingSpellingsWhy": "The timetable misspells three acts that the lineup bills as Qrion, Sita Abellan and LA Leakers.",
   "verified": {
     "billings": 109,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 109
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "HARD Stage",
+    "HARDER Stage",
+    "Purple Stage",
+    "Pink Stage",
+    "Green Stage",
+    "Corona Electric Beach Stage"
+  ],
   "dropped": []
 }

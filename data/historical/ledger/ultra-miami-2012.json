@@ -1,19 +1,18 @@
 {
   "id": "ultra-miami-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/set-times-for-ultra-music-festival-2012-6470340/",
-    "title": "Set Times For Ultra Music Festival 2012",
-    "publisher": "Miami New Times",
-    "published": "2012-03-23",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-miami-2012",
+    "title": "Ultra Miami 2012 Set Times & Lineup — March 23 - 25, 2012 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "d88871a3433723ae5e3b97557a2db29bec2aac1c6d5e40761a34c31e5ed3ba1f",
-    "bytes": 9223
+    "sha256": "0270c6bd8cb31f2a3a29e2f63456e4db04fd49d92d09b31829b47015c6c32e66",
+    "bytes": 27445
   },
   "printed": {
     "days": {
@@ -31,24 +30,21 @@
     "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
     "published": "2026-11-04T03:10:48Z rev 1383677840"
   },
-  "note": "The full three-day schedule by stage as published on the opening day, 23 March 2012 (times not kept); later changes are not shown. Names are kept as printed, including the article's spellings Tiėsto and Boregore.",
+  "note": "244 sets on 8 stages (Bao Dome, Carl Cox & Friends, Eco Village, Live Stage, Main Stage, Midpark Arena, UMF Radio Stage, Worldwide Stage); per day {1: 64, 2: 89, 3: 91}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
     "billings": 235,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 244
   },
   "stageOrder": [
-    "Main Stage",
-    "Live Stage",
+    "Bao Dome",
     "Carl Cox & Friends",
-    "UMF Korea",
-    "UMF Worldwide",
-    "UMF Radio",
-    "BAO Dome",
     "Eco Village",
-    "UMF Brazil",
-    "Annie Mac Presents",
-    "A State of Trance 550",
-    "UMF Ibiza"
+    "Live Stage",
+    "Main Stage",
+    "Midpark Arena",
+    "UMF Radio Stage",
+    "Worldwide Stage"
   ],
   "dropped": []
 }

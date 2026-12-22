@@ -18,15 +18,21 @@ function fmtCountdown(ms) {
   if (h >= 1) return `${h}H ${m.toString().padStart(2, "0")}M`;
   return `${m} MIN`;
 }
+function _nwsEndpoint() {
+  var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
 async function fetchEdcForecast() {
   try {
+    var endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     var cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     var cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       var c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    var points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    var points = await fetch(endpoint, {
       headers: {
         Accept: "application/geo+json"
       }
@@ -50,13 +56,15 @@ async function fetchEdcForecast() {
 }
 async function fetchHourlyForecast() {
   try {
+    var endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     var cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     var cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       var c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    var points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    var points = await fetch(endpoint, {
       headers: {
         Accept: "application/geo+json"
       }
@@ -2265,10 +2273,12 @@ function HomeScreen({
     unread: unread,
     onAlerts: () => setAlertsOpen(true),
     onSearch: () => window.plurskyOpenSearch?.()
-  }), isPostFestival ? React.createElement(NpStrip, {
+  }), isPostFestival ? React.createElement(NpPoster, {
+    countdown: null,
     status: "ENDED",
+    stampText: `ENDED ${FESTIVAL_CONFIG.year || ""}`.trim(),
     fold: "THAT'S A WRAP",
-    foldRight: FESTIVAL_CONFIG.dates
+    foldRight: npNoBreak(FESTIVAL_CONFIG.dates)
   }) : isLive ? React.createElement(NpStrip, {
     status: duoNightLabel().toUpperCase(),
     fold: "YOUR NIGHT IS ON",
@@ -2342,7 +2352,7 @@ function HomeScreen({
   })), React.createElement(NpUtility, {
     eyebrow: isPostFestival ? "AFTER THE NIGHT" : isLive ? "TONIGHT" : "BEFORE YOU GO",
     links: utilityLinks
-  }), typeof PastEditionsSection === "function" && React.createElement("div", {
+  }), React.createElement(NpGallery, null), typeof PastEditionsSection === "function" && React.createElement("div", {
     style: {
       padding: "8px 0 32px"
     },
@@ -4506,6 +4516,43 @@ function NpTool({
     } : undefined
   }, children);
 }
+function NpSaveTool() {
+  var id = FESTIVAL_CONFIG?.id;
+  var can = !!id && typeof isFestivalSaved === "function" && typeof toggleSavedFestival === "function";
+  var [saved, setSaved] = React.useState(() => can && isFestivalSaved(id));
+  React.useEffect(() => {
+    if (!can) return undefined;
+    var refresh = () => setSaved(isFestivalSaved(id));
+    refresh();
+    window.addEventListener("plursky-saved-festivals-change", refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener("plursky-saved-festivals-change", refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, [id, can]);
+  if (!can) return null;
+  var name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
+  return React.createElement(NpTool, {
+    label: saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`,
+    pressed: saved,
+    onClick: () => {
+      toggleSavedFestival(id);
+      setSaved(isFestivalSaved(id));
+    }
+  }, React.createElement("svg", {
+    "data-np-save": saved ? "on" : "off",
+    width: "22",
+    height: "22",
+    viewBox: "0 0 24 24",
+    fill: saved ? "currentColor" : "none",
+    stroke: "currentColor",
+    strokeWidth: "1.8",
+    strokeLinejoin: "round"
+  }, React.createElement("path", {
+    d: "M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"
+  })));
+}
 function NpHead({
   online,
   offline,
@@ -4529,7 +4576,7 @@ function NpHead({
     }
   }, "· NO SIGNAL") : null), React.createElement("span", {
     className: "np-tools"
-  }, onSearch && React.createElement(NpTool, {
+  }, React.createElement(NpSaveTool, null), onSearch && React.createElement(NpTool, {
     label: "Search artists, stages, genres",
     onClick: onSearch
   }, React.createElement("svg", {
@@ -4685,7 +4732,8 @@ function NpPoster({
   countdown,
   stampText,
   fold,
-  foldRight
+  foldRight,
+  status
 }) {
   var sk = npAccent();
   var words = npWords(FESTIVAL_CONFIG.name);
@@ -4706,7 +4754,7 @@ function NpPoster({
     className: "np-meta"
   }, React.createElement("span", meta, "EDITION ", FESTIVAL_CONFIG.year || ""), React.createElement("span", npMeta(sk, {
     whiteSpace: "nowrap"
-  }), countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")), React.createElement("div", {
+  }), status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"))), React.createElement("div", {
     className: "np-titlebox"
   }, (FESTIVAL_CONFIG.locationShort || city) && React.createElement("div", {
     ref: railRef,
@@ -4958,12 +5006,13 @@ function NpJourney({
       minWidth: 0
     }
   }, React.createElement("h3", {
-    className: "np-jt duo-name"
+    className: "np-jt"
   }, s.title.map((t, k) => React.createElement("span", {
     key: k,
-    style: {
-      display: "block"
-    }
+    className: "np-jt-l",
+    "data-fit-words": true,
+    "data-fit-min": "16",
+    "data-fit-group": "npjt"
   }, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
     className: "np-arrow",
     "aria-hidden": "true"
@@ -4995,6 +5044,61 @@ function NpJourney({
     onClick: s.onClick,
     "aria-label": s.aria
   }, row(s, i))));
+}
+function festivalGalleryFor(id) {
+  var g = window.PLURSKY_FESTIVAL_GALLERY || {};
+  var pics = g[String(id || "").replace(/-\d{4}$/, "")] || [];
+  return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
+}
+function festivalGallerySrc(file) {
+  var own = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
+  return (own ? "./" : "https://plursky.com/") + file;
+}
+function NpGallery() {
+  var pics = festivalGalleryFor(FESTIVAL_CONFIG.id);
+  var [failed, setFailed] = React.useState(() => new Set());
+  var shown = pics.map((p, i) => ({
+    p,
+    i
+  })).filter(x => !failed.has(x.i));
+  if (!shown.length) return null;
+  var name = String(FESTIVAL_CONFIG.name || "").replace(/\s+\d{4}$/, "");
+  return React.createElement("section", {
+    className: "np-gallery",
+    "data-np-gallery": true,
+    "aria-labelledby": "np-gallery-h"
+  }, React.createElement("h2", {
+    id: "np-gallery-h",
+    className: "np-mono"
+  }, "PHOTOS FROM ", name.toUpperCase()), React.createElement("ul", {
+    className: "np-gallery-grid"
+  }, shown.map(({
+    p,
+    i
+  }) => React.createElement("li", {
+    key: p.file,
+    "data-np-gallery-photo": i + 1
+  }, React.createElement("figure", null, React.createElement("img", {
+    src: festivalGallerySrc(p.file),
+    width: p.width,
+    height: p.height,
+    loading: "lazy",
+    decoding: "async",
+    alt: p.alt || `${name} photo ${i + 1} of ${pics.length}`,
+    onError: () => setFailed(f => new Set(f).add(i))
+  }), typeof PhotoCredit === "function" && React.createElement("figcaption", null, React.createElement(PhotoCredit, {
+    credit: {
+      author: p.author,
+      sourceUrl: p.sourcePage,
+      license: p.license,
+      licenseUrl: p.licenseUrl,
+      changes: p.changes
+    },
+    style: {
+      overflowWrap: "anywhere",
+      color: "inherit"
+    }
+  })))))));
 }
 function NpUtility({
   eyebrow,

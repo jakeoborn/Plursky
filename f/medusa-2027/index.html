@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -399,7 +414,7 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/welcome/#festivals">Festivals</a> › <span aria-current="page">Medusa Festival 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Medusa Festival<span class="loc"> · Playa de Cullera</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/medusa/1.webp" width="960" height="640" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Medusa Festival<span class="loc"> · Playa de Cullera</span></span></div>
    <div class="poster-copy">
   <h1>Medusa Festival 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Aug 13–16, 2027 · Playa de Cullera · Cullera, Spain</p>
@@ -413,17 +428,28 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played Medusa Festival 2026</h2>
     <p class="note">Medusa Festival 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
-    <p class="bill-row bill-xl"><a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiesto/">Tiësto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/adam-beyer/">Adam Beyer</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/alok/">Alok</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/oliver-heldens/">Oliver Heldens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/timmy-trumpet/">Timmy Trumpet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/carl-cox/">Carl Cox</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a></p>
-    <p class="bill-row bill-md"><a href="/artists/sara-landry/">Sara Landry</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/james-hype/">James Hype</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nicky-romero/">Nicky Romero</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nervo/">Nervo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hugel/">Hugel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nico-moreno/">Nico Moreno</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/marco-carola/">Marco Carola</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/franky-rizardo/">Franky Rizardo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/wade/">Wade</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimitri-vegas/">Dimitri Vegas</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/holy-priest/">Holy Priest</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nic-fanciulli/">Nic Fanciulli</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/carl-cox/">Carl Cox</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiesto/">Tiësto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-aoki/">Steve Aoki</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/adam-beyer/">Adam Beyer</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/oliver-heldens/">Oliver Heldens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alok/">Alok</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/timmy-trumpet/">Timmy Trumpet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nicky-romero/">Nicky Romero</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a></p>
+    <p class="bill-row bill-md"><a href="/artists/james-hype/">James Hype</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/miss-monique/">Miss Monique</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nervo/">Nervo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sara-landry/">Sara Landry</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/marco-carola/">Marco Carola</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hugel/">Hugel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nico-moreno/">Nico Moreno</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nic-fanciulli/">Nic Fanciulli</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/franky-rizardo/">Franky Rizardo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/wade/">Wade</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dimitri-vegas/">Dimitri Vegas</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/holy-priest/">Holy Priest</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=medusa-2026">Open Medusa Festival 2026 in Plursky</a></p>
-    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+    <p class="note">Acts that headlined festivals on Plursky within two years of 2026 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Medusa Festival</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/medusa/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="Medusa Festival 2017 Mainstage pyro"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Medusa_Festival_2017_Mainstage_pyro.jpg" rel="noopener">Medusafestival</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/medusa/2.webp" width="960" height="540" loading="lazy" decoding="async" alt="Escenario principal Medusa Sunbeach Festival"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Escenario_principal_Medusa_Sunbeach_Festival_2016.jpg" rel="noopener">Multiwiki uv</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/medusa/3.webp" width="960" height="540" loading="lazy" decoding="async" alt="Medusa Festival photo 3 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:2016-10-10-PHOTO-00007345.jpg" rel="noopener">Multiwiki uv</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/medusa/4.webp" width="960" height="540" loading="lazy" decoding="async" alt="Escenario principal Medusa Sunbeach Festival"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Escenario_principal_Medusa_Sunbeach_Festival_2015.jpg" rel="noopener">Multiwiki uv</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/medusa/5.webp" width="960" height="640" loading="lazy" decoding="async" alt="Medusa Festival Camp"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Medusa_Festival_Camp.jpg" rel="noopener">Medusafestival</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -444,7 +470,7 @@ two.parentNode.insertBefore(twenty, two);
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: 2026</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>Medusa Festival 2026 · Aug 13–16, 2026</p>
-    <p>43 acts from an unofficial source, abc.es, because Plursky has no official lineup for that year. Set times not verified for this edition. <span class="note">Unofficial source read Dec 3, 2026.</span></p>
+    <p>43 acts from abc.es. Set times not verified for this edition. <span class="note">Source read Dec 3, 2026.</span></p>
     <p><a href="/?tab=past&amp;edition=medusa-2026">Open Medusa Festival 2026 in Plursky</a></p>
     <p class="note">This is the 2026 edition. Nothing here is Medusa Festival 2027's lineup or schedule.</p>
   </section>
@@ -486,19 +512,19 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">11 years on Plursky, back to 2014. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Medusa Festival 2027</strong> <span class="chip">This page</span> Aug 13–16, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/medusa-2026/">Medusa Festival 2026</a><span class="sep"> — </span>Aug 13–16, 2026, 43 acts, unofficial lineup from abc.es, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/medusa-2025/">Medusa Festival 2025</a><span class="sep"> — </span>Aug 7–10, 2025, 152 acts, unofficial lineup from houseandujar.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/medusa-2024/">Medusa Festival 2024</a><span class="sep"> — </span>Aug 9–11, 2024, 144 acts, 154 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/medusa-2023/">Medusa Festival 2023</a><span class="sep"> — </span>Aug 11–13, 2023, 129 acts, 147 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/medusa-2022/">Medusa Festival 2022</a><span class="sep"> — </span>Aug 12, 2022, 44 acts, 45 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/medusa-2026/">Medusa Festival 2026</a><span class="sep"> — </span>Aug 13–16, 2026, 43 acts, lineup from abc.es, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/medusa-2025/">Medusa Festival 2025</a><span class="sep"> — </span>Aug 7–10, 2025, 152 acts, lineup from houseandujar.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/medusa-2024/">Medusa Festival 2024</a><span class="sep"> — </span>Aug 9–11, 2024, 144 acts, 154 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/medusa-2023/">Medusa Festival 2023</a><span class="sep"> — </span>Aug 11–13, 2023, 129 acts, 147 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/medusa-2022/">Medusa Festival 2022</a><span class="sep"> — </span>Aug 12, 2022, 44 acts, 45 sets, set times from Clashfinder (fan-made)</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Medusa Festival 2021</span> <a class="src" href="https://www.levante-emv.com/cultura/2021/06/29/medusa-aplaza-ano-2022-54452886.html" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Medusa Festival 2020</span> <a class="src" href="https://www.levante-emv.com/ribera/2020/06/17/festival-medusa-aplaza-2021-11404760.html" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/medusa-2019/">Medusa Festival 2019</a><span class="sep"> — </span>Aug 9–11, 2019, 119 acts, unofficial lineup from lasprovincias.es, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/medusa-2018/">Medusa Festival 2018</a><span class="sep"> — </span>Aug 10–12, 2018, 54 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/medusa-2017/">Medusa Festival 2017</a><span class="sep"> — </span>Aug 10–12, 2017, 73 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/medusa-2016/">Medusa Festival 2016</a><span class="sep"> — </span>Aug 12–14, 2016, 139 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/medusa-2015/">Medusa Festival 2015</a><span class="sep"> — </span>Aug 14–15, 2015 (the source listed 2 of the 3 days), 60 acts, unofficial lineup from dodmagazine.es, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/medusa-2014/">Medusa Festival 2014</a><span class="sep"> — </span>Aug 16, 2014, 41 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/medusa-2019/">Medusa Festival 2019</a><span class="sep"> — </span>Aug 9–11, 2019, 119 acts, lineup from lasprovincias.es, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/medusa-2018/">Medusa Festival 2018</a><span class="sep"> — </span>Aug 10–12, 2018, 54 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/medusa-2017/">Medusa Festival 2017</a><span class="sep"> — </span>Aug 10–12, 2017, 73 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/medusa-2016/">Medusa Festival 2016</a><span class="sep"> — </span>Aug 12–14, 2016, 139 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/medusa-2015/">Medusa Festival 2015</a><span class="sep"> — </span>Aug 14–15, 2015 (the source listed 2 of the 3 days), 60 acts, lineup from dodmagazine.es, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/medusa-2014/">Medusa Festival 2014</a><span class="sep"> — </span>Aug 16, 2014, 41 acts, lineup from Wikipedia, set times not verified</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
@@ -560,7 +586,7 @@ two.parentNode.insertBefore(twenty, two);
     <h3>Also in Europe</h3>
     <ul class="cards">
       <li style="--c:#c084fc"><a href="/f/mysteryland-2027/">Mysteryland 2027</a><span>Aug 27–29, 2027</span><span>Haarlemmermeer</span></li>
-      <li style="--c:#a3e635"><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027</a><span>Jul 23, 2027 – Aug 3, 2027</span><span>Hungary</span></li>
+      <li style="--c:#a3e635"><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027</a><span>Jul 23 – Aug 3, 2027</span><span>Hungary</span></li>
       <li style="--c:#f59e0b"><a href="/f/boom-festival-2027/">Boom Festival 2027</a><span>Jul 18–25, 2027</span><span>Idanha-a-Nova</span></li>
       <li style="--c:#facc15"><a href="/f/parookaville-2027/">Parookaville 2027</a><span>Jul 16–18, 2027</span><span>Airport Weeze</span></li>
       <li style="--c:#fbbf24"><a href="/f/tomorrowland-2027/">Tomorrowland 2027</a><span>Jul 16–18 &amp; 23–25, 2027</span></li>
@@ -575,7 +601,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.medusasunbeach.com/" rel="noopener">https://www.medusasunbeach.com/</a> (read 2026-11-17)</li>
       <li>Tickets: <a href="https://www.medusasunbeach.com/entradas" rel="noopener">https://www.medusasunbeach.com/entradas</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-09">2026-12-09</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

@@ -379,8 +379,8 @@ function OnbScanStep({
   }, found ? React.createElement(React.Fragment, null, React.createElement("h1", {
     style: {
       margin: 0,
-      font: "800 34px/1.15 var(--f-ui)",
-      letterSpacing: "-0.03em"
+      font: "800 34px/1.15 var(--f-display)",
+      letterSpacing: "-0.02em"
     }
   }, found.sum.years.length > 1 ? `You were there ${found.sum.years.length} times.` : "You were there."), React.createElement("p", {
     className: "duo-body duo-ink2",
@@ -403,8 +403,8 @@ function OnbScanStep({
   }, "Not now"))) : React.createElement(React.Fragment, null, React.createElement("h1", {
     style: {
       margin: 0,
-      font: "800 34px/1.15 var(--f-ui)",
-      letterSpacing: "-0.03em"
+      font: "800 34px/1.15 var(--f-display)",
+      letterSpacing: "-0.02em"
     }
   }, "Find your festival memories."), React.createElement("p", {
     className: "duo-body duo-ink2",
@@ -465,23 +465,28 @@ function OnboardingModal({
   var [page, setPage] = React.useState("scan");
   var [q, setQ] = React.useState("");
   var heads = React.useMemo(() => _onbHeadliners(3), []);
-  var finish = (festId, tab = "home") => {
+  var arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
+  var arrivedEdition = React.useRef(state && state.tab === "past" ? state.pastEdition || null : null);
+  var arrivedArtist = React.useRef(state ? state.artist || null : null);
+  var finish = (festId, tab = arrivedAt.current || "home") => {
     try {
       localStorage.setItem("onboarded", ONBOARD_VERSION);
     } catch {}
+    var asArrived = tab === (arrivedAt.current || "home");
     if (festId && festId !== FESTIVAL_CONFIG.id) {
       try {
         sessionStorage.setItem("plursky_landing_entered", festId);
       } catch {}
       setActiveFestivalAndReload(festId, {
-        tab
+        tab,
+        edition: asArrived ? arrivedEdition.current : null
       });
       return;
     }
     setState(s => ({
       ...s,
       tab,
-      artist: null
+      artist: asArrived ? arrivedArtist.current : null
     }));
     onDone();
   };
@@ -595,8 +600,8 @@ function OnboardingModal({
   }, React.createElement("h1", {
     style: {
       margin: 0,
-      font: "800 34px/1.15 var(--f-ui)",
-      letterSpacing: "-0.03em"
+      font: "800 34px/1.15 var(--f-display)",
+      letterSpacing: "-0.02em"
     }
   }, cur.title), React.createElement("p", {
     className: "duo-body duo-ink2",
@@ -1932,13 +1937,13 @@ function App() {
   return React.createElement(IOSDevice, {
     dark: statusBarStyle === "light"
   }, React.createElement("div", {
-    className: [state.tab === "home" && !state.artist ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
+    className: [state.tab === "home" && !state.artist || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
     style: {
       position: "absolute",
       inset: 0,
       display: "flex",
       flexDirection: "column",
-      paddingTop: state.tab === "home" && !state.artist ? 0 : "var(--top-pad, 54px)"
+      paddingTop: state.tab === "home" && !state.artist || state.tab === "landing" ? 0 : "var(--top-pad, 54px)"
     }
   }, !(state.tab === "home" && !state.artist) && state.tab !== "landing" && React.createElement(StatusStrip, null), React.createElement("div", {
     style: {
