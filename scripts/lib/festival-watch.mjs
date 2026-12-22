@@ -90,17 +90,49 @@ export const clockTimes = text => (String(text).match(CLOCK) || []).map(t => t.t
 export const yearCounts = (text, years) =>
   Object.fromEntries(years.map(y => [y, (String(text).match(new RegExp(`(?<!\\d)${y}(?!\\d)`, "g")) || []).length]));
 
-// What one read of one page says. `unread` when the page printed nothing we can
-// use: an error, or HTML whose lineup is drawn by JavaScript.
+// Which edition a page is about, from its own words. Found on the real sites
+// (2026-12-22): lasvegas.edc.com/lineup/ is titled "2026 Lineup – EDC Las
+// Vegas 2027" over "2027 LINEUP COMING SOON!" and last year's bill; Sueños says
+// "Stay tuned for the Year 6 lineup" over past lineups; Ultra's says "Ultra
+// Miami 2027 Lineup". Footers ("© 2026") and ticket blurbs make a bare year
+// count useless, so only the title, headings and set-time epochs are read.
+const HEADS = /<(title|h1|h2|h3)\b[^>]*>([\s\S]*?)<\/\1>/gi;
+const SOON = /(lineup|line up|artists|set times|timetable)\W{0,3}(coming soon|to be announced|announced soon|tba)|(coming soon|stay tuned)\W(for\W)?(the\W)?(\w+\W){0,3}(lineup|line up|artists|set times|timetable)/i;
+export function pageHeads(html) {
+  return [...String(html).matchAll(HEADS)].map(m => normWords(visibleText(m[2]))).filter(Boolean).slice(0, 40);
+}
+export function editionVerdict(ed, sig) {
+  if (sig.soon) return "other";
+  if (sig.epochDays?.length && ed.dayUtcMs?.length) {
+    const lo = Math.min(...ed.dayUtcMs) - 864e5, hi = Math.max(...ed.dayUtcMs) + 2 * 864e5;
+    const inside = sig.epochDays.filter(d => { const t = Date.parse(d + "T12:00:00Z"); return t >= lo && t < hi; }).length;
+    if (inside === sig.epochDays.length) return "this";
+    if (!inside) return "other";
+  }
+  const PAIR = /(?:(\d{4}) (?:lineup|line up|set times|timetable|artists))|(?:(?:lineup|line up|set times|timetable) (\d{4}))/g;
+  const paired = (sig.heads || []).flatMap(h => [...h.matchAll(PAIR)].map(m => +(m[1] || m[2])));
+  if (paired.some(y => y !== ed.year)) return "other";
+  if (paired.includes(ed.year)) return "this";
+  const headYears = (sig.heads || []).flatMap(h => (h.match(/\b(19|20)\d{2}\b/g) || []).map(Number));
+  if (headYears.includes(ed.year) && !headYears.some(y => y !== ed.year && y > ed.year - 3)) return "this";
+  if (headYears.length && !headYears.includes(ed.year)) return "other";
+  return "unknown";
+}
+
+// What one read of one page says.
 export function pageSignal(html, index, years) {
   const text = visibleText(html);
   const hits = knownHits(text, index);
   const times = clockTimes(text);
   const words = normWords(text).split(" ").filter(Boolean).length;
+  // Insomniac pages print the wall clock as a UTC epoch: its UTC date is the show date.
+  const epochDays = [...new Set([...String(html).matchAll(/data-timestamp-start="(\d+)"/g)]
+    .map(m => new Date(+m[1] * 1000).toISOString().slice(0, 10)))].sort().slice(0, 12);
   return {
     hits, times: times.length,
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
+    heads: pageHeads(html), soon: SOON.test(normWords(text)), epochDays,
     words,
     textHash: createHash("sha1").update(normWords(text)).digest("hex").slice(0, 12),
   };
@@ -144,22 +176,25 @@ export function compareSignals(ed, url, prev, cur) {
   const firstSight = !prev;
   const prevHits = new Set(prev?.hits || []);
   const fresh = cur.hits.filter(h => !prevHits.has(h));
-  const yearHere = (cur.years?.[ed.year] || 0) > 0;
-  const otherYears = Object.entries(cur.years || {}).filter(([y, n]) => +y !== ed.year && n > (cur.years[ed.year] || 0)).map(([y]) => +y);
 
   // 1. A lineup for an edition Plursky has none for.
+  const verdict = editionVerdict(ed, cur);
   if (!ed.acts.length) {
-    const candidates = firstSight ? cur.hits : fresh;
+    // A page that turned from last year's to this year's counts in full, even
+    // where the two bills share names.
+    const turned = prev && verdict === "this" && editionVerdict(ed, prev) === "other";
+    const candidates = firstSight || turned ? cur.hits : fresh;
     if (candidates.length >= T.announceMin) {
       const prevSet = new Set((ed.prevLineup || []).map(normWords));
       const overlap = prevSet.size ? cur.hits.filter(h => prevSet.has(normWords(h))).length / cur.hits.length : 0;
-      // A page that changed since the last read is news unless it plainly
-      // names another year or is nearly last edition's bill again; on first
-      // sight there is no "before", so it must also not mostly be last year's.
-      const lastYears = (!yearHere && otherYears.length > 0) || overlap > (firstSight ? T.prevOverlapMax : 0.8);
-      ev.push({ type: lastYears ? "old-lineup-on-page" : "lineup-announced", url, firstSight,
+      // The page's own title and headings decide when they name an edition.
+      // Otherwise a page that changed since the last read is news, unless it
+      // is nearly last edition's bill again; on first sight there is no
+      // "before", so it must also not mostly be last year's.
+      const lastYears = verdict === "other" || (verdict === "unknown" && overlap > (firstSight ? T.prevOverlapMax : 0.8));
+      ev.push({ type: lastYears ? "old-lineup-on-page" : "lineup-announced", url, firstSight, edition: verdict,
         count: cur.hits.length, newNames: candidates.length, overlapWithLastEdition: +overlap.toFixed(2),
-        yearMentions: cur.years?.[ed.year] || 0, otherYears, sample: strongestFirst(candidates).slice(0, 25) });
+        heading: (cur.heads || [])[0] || null, sample: strongestFirst(candidates).slice(0, 25) });
     }
   } else if (prev) {
     // 2. Names added to / dropped from a lineup Plursky already has.
@@ -173,8 +208,8 @@ export function compareSignals(ed, url, prev, cur) {
 
   // 3. Set times: a timetable appearing, or one already imported changing.
   const timetable = cur.times >= T.timesOn && cur.hits.length >= 10;
-  if (!ed.timed && timetable && (firstSight || (prev.times || 0) < T.timesOff) && (yearHere || !otherYears.length))
-    ev.push({ type: "set-times-published", url, firstSight, times: cur.times, hits: cur.hits.length });
+  if (!ed.timed && timetable && (firstSight || (prev.times || 0) < T.timesOff) && verdict !== "other")
+    ev.push({ type: "set-times-published", url, firstSight, edition: verdict, times: cur.times, hits: cur.hits.length });
   if (ed.timed && prev && timetable && prev.times >= T.timesOn && prev.timesHash !== cur.timesHash)
     ev.push({ type: "set-times-changed", url, times: cur.times, before: prev.times });
   return ev;

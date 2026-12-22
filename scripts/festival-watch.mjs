@@ -127,7 +127,7 @@ async function discover(eds, index) {
       if (seen.has(r.url) || byHash.has(r.sig.textHash)) continue;
       seen.set(r.url, r); byHash.add(r.sig.textHash);
     }
-    const pages = [...seen.values()];
+    const pages = [...seen.values()].filter(r => !/\.(jpe?g|png|webp|gif|pdf)(\?|$)/i.test(r.url));
     const lineup = pages.filter(r => /line-?up|artist/i.test(r.url) || r.url === ed.lineupSource?.url).map(r => r.url);
     const times = pages.filter(r => /set-?times|timetable|schedule/i.test(r.url)).map(r => r.url);
     const home = ed.website && pages.find(r => r.url.replace(/\/$/, "") === ed.website.replace(/\/$/, ""));
@@ -195,6 +195,7 @@ const LABEL = {
   "set-times-published": "Set times published", "set-times-changed": "Set times changed", "insomniac-set-times": "Official set times live (Insomniac pages)",
   "old-lineup-on-page": "Page still shows last edition's lineup",
 };
+const EDITION = { this: "the page names this edition", other: "the page names another edition or says coming soon", unknown: "the page does not name the edition" };
 export const ALERT_TYPES = new Set(["lineup-announced", "lineup-added", "lineup-dropped", "set-times-published", "set-times-changed", "insomniac-set-times"]);
 export function renderReport(res, nowIso) {
   const alerts = res.events.filter(e => ALERT_TYPES.has(e.type) && !e.firstSight);
@@ -202,14 +203,15 @@ export function renderReport(res, nowIso) {
   const info = res.events.filter(e => !ALERT_TYPES.has(e.type));
   const line = e => {
     const what = e.names ? `${e.names.length}: ${e.names.slice(0, 30).join(" · ")}`
-      : e.sample ? `${e.count} known artists on the page (${e.newNames} new)${e.overlapWithLastEdition ? `, ${Math.round(e.overlapWithLastEdition * 100)}% also on ${"last edition"}` : ""}: ${e.sample.slice(0, 15).join(" · ")}`
+      : e.sample ? `${e.count} known artists on the page (${e.newNames} new)${e.overlapWithLastEdition ? `, ${Math.round(e.overlapWithLastEdition * 100)}% also on the last edition` : ""}; ${EDITION[e.edition] || ""}${e.heading ? ` ("${e.heading.slice(0, 60)}")` : ""}: ${e.sample.slice(0, 15).join(" · ")}`
       : e.sets ? `${e.sets} sets on day 1` : e.times ? `${e.times} printed times${e.before ? ` (was ${e.before})` : ""}` : "";
     return `- **${e.name}** (\`${e.edition}\`) — ${LABEL[e.type] || e.type}: ${what}\n  ${e.url}`;
   };
   const md = [`# Festival watch — ${nowIso}`, "",
     `Checked ${res.checked.length} festival editions (${res.reads} page reads${res.failed.length ? `, ${res.failed.length} failed` : ""}). Read-only: nothing in the app changed.`, ""];
   md.push(`## New since the last check (${alerts.length})`, "", ...(alerts.length ? alerts.map(line) : ["Nothing new."]), "");
-  if (already.length) md.push(`## Already on the page when the watch first looked (${already.length})`, "", ...already.map(line), "");
+  if (already.length) md.push(`## Already on the page when the watch first looked (${already.length})`, "",
+    "Not alerts: these were there before the watch's first read. Check each against Plursky once.", "", ...already.map(line), "");
   if (info.length) md.push(`## For information (${info.length})`, "", ...info.map(line), "");
   if (res.failed.length) md.push(`## Pages that did not load`, "", ...res.failed.map(f => `- ${f}`), "");
   return { md: md.join("\n"), alerts, already };
@@ -246,6 +248,22 @@ async function selfTest() {
   ok("MUTATION: last year's lineup still on the page is NOT an announcement", ly.length === 1 && ly[0].type === "old-lineup-on-page");
   const first = compareSignals(stub, "u", null, full);
   ok("a lineup already up on first sight is reported as already there", first[0].type === "lineup-announced" && first[0].firstSight);
+  // Shapes of the real pages read on 2026-12-22 (docs/festival-watch.md).
+  const shaped = (title, h2, body = "") => pageSignal(`<title>${title}</title><h2>${h2}</h2>${body}${full.hits.map(n => `<li>${n}</li>`).join("")}`, index, [2026, 2027]);
+  const edcLike = compareSignals(stub, "u", null, shaped("2026 Lineup – EDC Las Vegas 2027", "2027 LINEUP COMING SOON!"));
+  ok("REAL: 'title 2026 Lineup – EDC Las Vegas 2027' over 'COMING SOON' is last year's page", edcLike[0]?.type === "old-lineup-on-page" && edcLike[0].edition === "other");
+  ok("REAL: 'Stay tuned for the Year 6 lineup' (Sueños) is not an announcement",
+     compareSignals(stub, "u", null, shaped("2027 Lineup | Sueños Chicago", "Year 5", "<p>Stay tuned for the Year 6 lineup.</p>"))[0]?.type === "old-lineup-on-page");
+  const ultraLike = compareSignals(stub, "u", null, shaped("Ultra Miami 2027 Lineup - Ultra Music Festival", "Ultra Miami 2027"));
+  ok("REAL: 'Ultra Miami 2027 Lineup' is this edition's lineup", ultraLike[0]?.type === "lineup-announced" && ultraLike[0].edition === "this");
+  ok("MUTATION: the same EDC page, once its title says 2027 Lineup, is announced",
+     compareSignals(stub, "u", shaped("2026 Lineup – EDC Las Vegas 2027", "2027 LINEUP COMING SOON!"), shaped("2027 Lineup – EDC Las Vegas 2027", "Friday"))[0]?.type === "lineup-announced");
+  const epochs = (y) => Array.from({ length: 24 }, (_, i) => `<a data-timestamp-start="${Date.UTC(y, 4, 15, 18 + (i % 6)) / 1000}">${(i % 12) + 1}:00 PM</a>`).join("");
+  const edDays = { ...stub, acts: ["Fisher"], dayUtcMs: [Date.UTC(2027, 4, 14), Date.UTC(2027, 4, 15), Date.UTC(2027, 4, 16)] };
+  ok("REAL: an Insomniac set-times page whose epochs are last May's is not 'published'",
+     !compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", epochs(2026))).some(e => e.type === "set-times-published"));
+  ok("an Insomniac set-times page dated inside the edition is 'published'",
+     compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", epochs(2027))).some(e => e.type === "set-times-published" && e.edition === "this"));
   const have = { id: "y-2027", year: 2027, acts: ["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics B2B Level Up"], timed: 0 };
   const p1 = sig(["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics", "Level Up"]);
   const p2 = sig(["Fred again..", "Peggy Gou", "Subtronics", "Level Up", "Dom Dolla", "Fisher", "Odesza"]);
