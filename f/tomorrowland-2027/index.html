@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -399,31 +414,43 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">Tomorrowland 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Tomorrowland</span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/tomorrowland/1.webp" width="960" height="540" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Tomorrowland</span></div>
    <div class="poster-copy">
   <h1>Tomorrowland 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jul 16–18 &amp; 23–25, 2027 · De Schorre · Boom, Belgium</p>
   <p class="tag">We are one</p>
   <p class="countdown" data-start="2027-07-16" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-12-04">2026-12-04</time>.</p>
-  <p class="go"><a class="btn primary" href="/?f=tomorrowland-2027">Open Plursky</a><a class="btn" href="#past-h">Explore every year</a></p>
+  <p class="go"><a class="btn primary" href="/?f=tomorrowland-2027">Open Plursky</a><a class="btn" href="#past-h">Explore every year</a><a class="btn" href="https://belgium.tomorrowland.com/en/tickets/" rel="noopener" data-hero-tickets>Official tickets</a></p>
    </div>
   </div>
  </div>
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played Tomorrowland 2026</h2>
     <p class="note">Tomorrowland 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
-    <p class="bill-row bill-xl"><a href="/artists/afrojack/">Afrojack</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/armin-van-buuren/">Armin van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alesso/">Alesso</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vintage-culture/">Vintage Culture</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/martin-garrix/">Martin Garrix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte De Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a></p>
-    <p class="bill-row bill-md"><a href="/artists/fisher/">Fisher</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/subtronics/">Subtronics</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vini-vici/">Vini Vici</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-summit/">John Summit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/oliver-heldens/">Oliver Heldens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alison-wonderland/">Alison Wonderland</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaskade/">Kaskade</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alok/">Alok</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sub-zero-project/">Sub Zero Project</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">Illenium</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/amelie-lens/">Amelie Lens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hardwell/">Hardwell</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/armin-van-buuren/">Armin van Buuren</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/afrojack/">Afrojack</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alesso/">Alesso</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/martin-garrix/">Martin Garrix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaskade/">Kaskade</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vintage-culture/">Vintage Culture</a></p>
+    <p class="bill-row bill-md"><a href="/artists/fisher/">Fisher</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/oliver-heldens/">Oliver Heldens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alison-wonderland/">Alison Wonderland</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte De Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/hardwell/">Hardwell</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/vini-vici/">Vini Vici</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/subtronics/">Subtronics</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">Illenium</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/david-guetta/">David Guetta</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/john-summit/">John Summit</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/seven-lions/">Seven Lions</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alok/">Alok</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=tomorrowland-2026">Open Tomorrowland 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Tomorrowland</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/tomorrowland/1.webp" width="960" height="540" loading="lazy" decoding="async" alt="Tomorrowland photo 1 of 6"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Tomorrowland2015mainstage.jpg" rel="noopener">Me109zito</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/tomorrowland/2.webp" width="960" height="540" loading="lazy" decoding="async" alt="Tomorrowland 2018 mainstage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Tomorrowland_2018_mainstage.jpg" rel="noopener">Drunkgummyboy</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/tomorrowland/3.webp" width="960" height="720" loading="lazy" decoding="async" alt="Tomorrowland 2016 stage"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Tomorrowland_2016_stage.jpg" rel="noopener">Arroser</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/tomorrowland/4.webp" width="960" height="720" loading="lazy" decoding="async" alt="Tomorrowland mainstage 21juillet2018 with flags"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Tomorrowland_mainstage_21juillet2018_with_flags.jpg" rel="noopener">Arroser</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/tomorrowland/5.webp" width="960" height="720" loading="lazy" decoding="async" alt="Tomorrowland main stage 30juillet"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Tomorrowland_main_stage_30juillet_2017.jpg" rel="noopener">Arroser</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/tomorrowland/6.webp" width="960" height="640" loading="lazy" decoding="async" alt="Tomorrowland 2026 Mainstage Night Show Boom Belgium"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Tomorrowland_2026_Mainstage_Night_Show_Boom_Belgium.jpg" rel="noopener">Ludovic Delot</a> · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -444,7 +471,7 @@ two.parentNode.insertBefore(twenty, two);
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: 2026</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>Tomorrowland 2026 · Jul 17–26, 2026</p>
-    <p>812 sets on 15 stages, with the day, stage and time from an unofficial source, Clashfinder (fan-made), because Plursky has no official schedule for that year. <span class="note">Unofficial source read Dec 5, 2026.</span></p>
+    <p>812 sets on 15 stages, with the day, stage and time from Clashfinder (fan-made). <span class="note">Source read Dec 5, 2026.</span></p>
     <p><a href="/?tab=past&amp;edition=tomorrowland-2026">Open Tomorrowland 2026 in Plursky</a></p>
     <p class="note">This is the 2026 edition. Nothing here is Tomorrowland 2027's lineup or schedule.</p>
   </section>
@@ -524,9 +551,9 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">15 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Tomorrowland 2027</strong> <span class="chip">This page</span> Jul 16–18 &amp; 23–25, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/tomorrowland-2026/">Tomorrowland 2026</a><span class="sep"> — </span>Jul 17–26, 2026, 732 acts, 812 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/tomorrowland-2025/">Tomorrowland 2025</a><span class="sep"> — </span>Jul 18–27, 2025, 711 acts, 775 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/tomorrowland-2024/">Tomorrowland 2024</a><span class="sep"> — </span>Jul 19–28, 2024, 683 acts, 782 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/tomorrowland-2026/">Tomorrowland 2026</a><span class="sep"> — </span>Jul 17–26, 2026, 732 acts, 812 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/tomorrowland-2025/">Tomorrowland 2025</a><span class="sep"> — </span>Jul 18–27, 2025, 711 acts, 775 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/tomorrowland-2024/">Tomorrowland 2024</a><span class="sep"> — </span>Jul 19–28, 2024, 683 acts, 782 sets, set times from Clashfinder (fan-made)</li>
       <li><span class="yr" aria-hidden="true">2023</span><a href="/past/tomorrowland-2023/">Tomorrowland 2023</a><span class="sep"> — </span>Jul 21–30, 2023, 651 acts, 736 sets</li>
       <li><span class="yr" aria-hidden="true">2022</span><a href="/past/tomorrowland-2022/">Tomorrowland 2022</a><span class="sep"> — </span>Jul 15–31, 2022, 814 acts, 1057 sets</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Tomorrowland 2021</span> <a class="src" href="https://djmag.com/news/tomorrowland-2021-cancelled-belgian-officials" rel="noopener">Source</a></li>
@@ -600,7 +627,7 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#e5e7eb"><a href="/f/awakenings-2027/">Awakenings Festival 2027</a><span>Jul 9–11, 2027</span><span>Hilvarenbeek</span></li>
       <li style="--c:#14b8a6"><a href="/f/bass-coast-2027/">Bass Coast 2027</a><span>Jul 9–12, 2027</span><span>Merritt</span></li>
       <li style="--c:#f472b6"><a href="/f/fvded-2027/">FVDED in the Park 2027</a><span>Jul 9–11, 2027</span><span>Holland Park</span></li>
-      <li style="--c:#a3e635"><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027</a><span>Jul 23, 2027 – Aug 3, 2027</span><span>Hungary</span></li>
+      <li style="--c:#a3e635"><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027</a><span>Jul 23 – Aug 3, 2027</span><span>Hungary</span></li>
       <li style="--c:#4ade80"><a href="/f/shambhala-2027/">Shambhala 2027</a><span>Jul 23–26, 2027</span><span>Salmo River Ranch</span></li>
     </ul>
     <h3>Also in Europe</h3>
@@ -621,7 +648,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://www.tomorrowland.com/" rel="noopener">https://www.tomorrowland.com/</a> (read 2026-12-04)</li>
       <li>Tickets: <a href="https://belgium.tomorrowland.com/en/tickets/" rel="noopener">https://belgium.tomorrowland.com/en/tickets/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,240 +18,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lollapalooza-brasil-2016:axe",
+   "name": "AXE"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:chevrolet",
+   "name": "Chevrolet"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:kidzapalooza",
+   "name": "Kidzapalooza"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:perry-s",
+   "name": "Perry's"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:skol",
+   "name": "Skol"
+  }
+ ],
  "artists": [
   {
-   "id": "lollapalooza-brasil-2016:eminem",
-   "name": "Eminem",
-   "key": "eminem",
+   "id": "lollapalooza-brasil-2016:ego-kill-talent",
+   "name": "Ego Kill Talent",
+   "key": "ego-kill-talent",
    "performers": [
-    "eminem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:mumford-and-sons",
-   "name": "Mumford & Sons",
-   "key": "mumford-and-sons",
-   "performers": [
-    "mumford-and-sons"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:tame-impala",
-   "name": "Tame Impala",
-   "key": "tame-impala",
-   "performers": [
-    "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:die-antwoord",
-   "name": "Die Antwoord",
-   "key": "die-antwoord",
-   "performers": [
-    "die-antwoord"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:of-monsters-and-men",
-   "name": "Of Monsters and Men",
-   "key": "of-monsters-and-men",
-   "performers": [
-    "of-monsters-and-men"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:marina-and-the-diamonds",
-   "name": "Marina And The Diamonds",
-   "key": "marina-and-the-diamonds",
-   "performers": [
-    "marina-and-the-diamonds"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:cold-war-kids",
-   "name": "Cold War Kids",
-   "key": "cold-war-kids",
-   "performers": [
-    "cold-war-kids"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:rl-grime",
-   "name": "RL Grime",
-   "key": "rl-grime",
-   "performers": [
-    "rl-grime"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:bad-religion",
-   "name": "Bad Religion",
-   "key": "bad-religion",
-   "performers": [
-    "bad-religion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:halsey",
-   "name": "Halsey",
-   "key": "halsey",
-   "performers": [
-    "halsey"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:alok",
-   "name": "Alok",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:matanza",
-   "name": "Matanza",
-   "key": "matanza",
-   "performers": [
-    "matanza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:eagles-of-death-metal",
-   "name": "Eagles Of Death Metal",
-   "key": "eagles-of-death-metal",
-   "performers": [
-    "eagles-of-death-metal"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
-   "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:the-joy-formidable",
-   "name": "The Joy Formidable",
-   "key": "the-joy-formidable",
-   "performers": [
-    "the-joy-formidable"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:vintage-trouble",
-   "name": "Vintage Trouble",
-   "key": "vintage-trouble",
-   "performers": [
-    "vintage-trouble"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ego-kill-talent"
    ]
   },
   {
@@ -260,24 +55,54 @@
    "key": "supercombo",
    "performers": [
     "supercombo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:matthew-koma",
-   "name": "Matthew Koma",
-   "key": "matthew-koma",
+   "id": "lollapalooza-brasil-2016:vintage-trouble",
+   "name": "Vintage Trouble",
+   "key": "vintage-trouble",
    "performers": [
-    "matthew-koma"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "vintage-trouble"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:the-joy-formidable",
+   "name": "The Joy Formidable",
+   "key": "the-joy-formidable",
+   "performers": [
+    "the-joy-formidable"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:cold-war-kids",
+   "name": "Cold War Kids",
+   "key": "cold-war-kids",
+   "performers": [
+    "cold-war-kids"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:die-antwoord",
+   "name": "Die Antwoord",
+   "key": "die-antwoord",
+   "performers": [
+    "die-antwoord"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:marina-and-the-diamonds",
+   "name": "Marina and the Diamonds",
+   "key": "marina-and-the-diamonds",
+   "performers": [
+    "marina-and-the-diamonds"
    ]
   },
   {
@@ -286,24 +111,30 @@
    "key": "donica",
    "performers": [
     "donica"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:groove-delight",
-   "name": "Groove Delight",
-   "key": "groove-delight",
+   "id": "lollapalooza-brasil-2016:eagles-of-death-metal",
+   "name": "Eagles of Death Metal",
+   "key": "eagles-of-death-metal",
    "performers": [
-    "groove-delight"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "eagles-of-death-metal"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:of-monsters-and-men",
+   "name": "Of Monsters and Men",
+   "key": "of-monsters-and-men",
+   "performers": [
+    "of-monsters-and-men"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:mumford-and-sons",
+   "name": "Mumford & Sons",
+   "key": "mumford-and-sons",
+   "performers": [
+    "mumford-and-sons"
    ]
   },
   {
@@ -312,37 +143,6 @@
    "key": "zerb",
    "performers": [
     "zerb"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:the-baggios",
-   "name": "The Baggios",
-   "key": "the-baggios",
-   "performers": [
-    "the-baggios"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:ego-kill-talent",
-   "name": "Ego Kill Talent",
-   "key": "ego-kill-talent",
-   "performers": [
-    "ego-kill-talent"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -351,274 +151,102 @@
    "key": "future-class",
    "performers": [
     "future-class"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:school-of-rock",
-   "name": "School Of Rock",
-   "key": "school-of-rock",
+   "id": "lollapalooza-brasil-2016:groove-delight",
+   "name": "Groove Delight",
+   "key": "groove-delight",
    "performers": [
-    "school-of-rock"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
+    "groove-delight"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:florence-the-machine",
-   "name": "Florence + the Machine",
-   "key": "florence-the-machine",
+   "id": "lollapalooza-brasil-2016:matthew-koma",
+   "name": "Matthew Koma",
+   "key": "matthew-koma",
    "performers": [
-    "florence-the-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "matthew-koma"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:jack-u",
-   "name": "Jack Ü",
-   "key": "jack-u",
+   "id": "lollapalooza-brasil-2016:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
    "performers": [
-    "jack-u"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "a-trak"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:noel-gallagher-s-high-flying-birds",
-   "name": "Noel Gallagher's High Flying Birds",
-   "key": "noel-gallagher-s-high-flying-birds",
+   "id": "lollapalooza-brasil-2016:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
    "performers": [
-    "noel-gallagher-s-high-flying-birds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "rl-grime"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:alabama-shakes",
-   "name": "Alabama Shakes",
-   "key": "alabama-shakes",
+   "id": "lollapalooza-brasil-2016:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
    "performers": [
-    "alabama-shakes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "flosstradamus"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:zedd",
-   "name": "Zedd",
-   "key": "zedd",
+   "id": "lollapalooza-brasil-2016:alok",
+   "name": "Alok",
+   "key": "alok",
    "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "alok"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:planet-hemp",
-   "name": "Planet Hemp",
-   "key": "planet-hemp",
+   "id": "lollapalooza-brasil-2016:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
    "performers": [
-    "planet-hemp"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kaskade"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:odesza",
-   "name": "ODESZA",
-   "key": "odesza",
+   "id": "lollapalooza-brasil-2016:the-baggios",
+   "name": "The Baggios",
+   "key": "the-baggios",
    "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-baggios"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:zeds-dead",
-   "name": "Zeds Dead",
-   "key": "zeds-dead",
+   "id": "lollapalooza-brasil-2016:matanza-br",
+   "name": "Matanza (BR)",
+   "key": "matanza-br",
    "performers": [
-    "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "matanza-br"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:emicida",
-   "name": "Emicida",
-   "key": "emicida",
+   "id": "lollapalooza-brasil-2016:bad-religion",
+   "name": "Bad Religion",
+   "key": "bad-religion",
    "performers": [
-    "emicida"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bad-religion"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
+   "id": "lollapalooza-brasil-2016:tame-impala",
+   "name": "Tame Impala",
+   "key": "tame-impala",
    "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tame-impala"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:walk-the-moon",
-   "name": "WALK THE MOON",
-   "key": "walk-the-moon",
+   "id": "lollapalooza-brasil-2016:eminem",
+   "name": "Eminem",
+   "key": "eminem",
    "performers": [
-    "walk-the-moon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:twenty-one-pilots",
-   "name": "Twenty One Pilots",
-   "key": "twenty-one-pilots",
-   "performers": [
-    "twenty-one-pilots"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:jungle",
-   "name": "Jungle",
-   "key": "jungle",
-   "performers": [
-    "jungle"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:marrero",
-   "name": "Marrero",
-   "key": "marrero",
-   "performers": [
-    "marrero"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:seeed",
-   "name": "SEEED",
-   "key": "seeed",
-   "performers": [
-    "seeed"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:albert-hammond-jr",
-   "name": "Albert Hammond Jr.",
-   "key": "albert-hammond-jr",
-   "performers": [
-    "albert-hammond-jr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:gramatik",
-   "name": "Gramatik",
-   "key": "gramatik",
-   "performers": [
-    "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:maglore",
-   "name": "Maglore",
-   "key": "maglore",
-   "performers": [
-    "maglore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2016:jack-novak",
-   "name": "Jack Novak",
-   "key": "jack-novak",
-   "performers": [
-    "jack-novak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "eminem"
    ]
   },
   {
@@ -627,50 +255,78 @@
    "key": "versalle",
    "performers": [
     "versalle"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:karol-conka",
-   "name": "Karol Conka",
-   "key": "karol-conka",
+   "id": "lollapalooza-brasil-2016:seeed",
+   "name": "Seeed",
+   "key": "seeed",
    "performers": [
-    "karol-conka"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "seeed"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:funky-fat",
-   "name": "Funky Fat",
-   "key": "funky-fat",
+   "id": "lollapalooza-brasil-2016:albert-hammond-jr",
+   "name": "Albert Hammond Jr",
+   "key": "albert-hammond-jr",
    "performers": [
-    "funky-fat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "albert-hammond-jr"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2016:dingo-bells",
-   "name": "Dingo Bells",
-   "key": "dingo-bells",
+   "id": "lollapalooza-brasil-2016:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
    "performers": [
-    "dingo-bells"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "odesza"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:jungle",
+   "name": "Jungle",
+   "key": "jungle",
+   "performers": [
+    "jungle"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:planet-hemp",
+   "name": "Planet Hemp",
+   "key": "planet-hemp",
+   "performers": [
+    "planet-hemp"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:maglore",
+   "name": "Maglore",
+   "key": "maglore",
+   "performers": [
+    "maglore"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:walk-the-moon",
+   "name": "Walk The Moon",
+   "key": "walk-the-moon",
+   "performers": [
+    "walk-the-moon"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:alabama-shakes",
+   "name": "Alabama Shakes",
+   "key": "alabama-shakes",
+   "performers": [
+    "alabama-shakes"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:jack-u",
+   "name": "Jack Ü",
+   "key": "jack-u",
+   "performers": [
+    "jack-u"
    ]
   },
   {
@@ -679,11 +335,6 @@
    "key": "mike-tompkins",
    "performers": [
     "mike-tompkins"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -692,24 +343,552 @@
    "key": "lazy-bear",
    "performers": [
     "lazy-bear"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:funky-fat",
+   "name": "Funky Fat",
+   "key": "funky-fat",
+   "performers": [
+    "funky-fat"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:karol-conka",
+   "name": "Karol Conká",
+   "key": "karol-conka",
+   "performers": [
+    "karol-conka"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:jack-novak",
+   "name": "Jack Novak",
+   "key": "jack-novak",
+   "performers": [
+    "jack-novak"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
+   "performers": [
+    "zeds-dead"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:emicida",
+   "name": "Emicida",
+   "key": "emicida",
+   "performers": [
+    "emicida"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:dingo-bells",
+   "name": "Dingo Bells",
+   "key": "dingo-bells",
+   "performers": [
+    "dingo-bells"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:marrero",
+   "name": "Marrero",
+   "key": "marrero",
+   "performers": [
+    "marrero"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:twenty-one-pilots",
+   "name": "Twenty One Pilots",
+   "key": "twenty-one-pilots",
+   "performers": [
+    "twenty-one-pilots"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:noel-gallagher-s-high-flying-birds",
+   "name": "Noel Gallagher's High Flying Birds",
+   "key": "noel-gallagher-s-high-flying-birds",
+   "performers": [
+    "noel-gallagher-s-high-flying-birds"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2016:florence-the-machine",
+   "name": "Florence + The Machine",
+   "key": "florence-the-machine",
+   "performers": [
+    "florence-the-machine"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:1200:ego-kill-talent",
+   "artistId": "lollapalooza-brasil-2016:ego-kill-talent",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:1245:supercombo",
+   "artistId": "lollapalooza-brasil-2016:supercombo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:1400:vintage-trouble",
+   "artistId": "lollapalooza-brasil-2016:vintage-trouble",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:1530:the-joy-formidable",
+   "artistId": "lollapalooza-brasil-2016:the-joy-formidable",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:1715:cold-war-kids",
+   "artistId": "lollapalooza-brasil-2016:cold-war-kids",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:1845:halsey",
+   "artistId": "lollapalooza-brasil-2016:halsey",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:2015:die-antwoord",
+   "artistId": "lollapalooza-brasil-2016:die-antwoord",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:axe:2145:marina-and-the-diamonds",
+   "artistId": "lollapalooza-brasil-2016:marina-and-the-diamonds",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:chevrolet:1255:donica",
+   "artistId": "lollapalooza-brasil-2016:donica",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "12:55",
+   "end": "13:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:chevrolet:1505:eagles-of-death-metal",
+   "artistId": "lollapalooza-brasil-2016:eagles-of-death-metal",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:chevrolet:1715:of-monsters-and-men",
+   "artistId": "lollapalooza-brasil-2016:of-monsters-and-men",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:chevrolet:1955:mumford-and-sons",
+   "artistId": "lollapalooza-brasil-2016:mumford-and-sons",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "19:55",
+   "end": "21:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:kidzapalooza:1505:zerb",
+   "artistId": "lollapalooza-brasil-2016:zerb",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:kidzapalooza",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:kidzapalooza:1715:future-class",
+   "artistId": "lollapalooza-brasil-2016:future-class",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:kidzapalooza",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:1300:zerb",
+   "artistId": "lollapalooza-brasil-2016:zerb",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:1400:groove-delight",
+   "artistId": "lollapalooza-brasil-2016:groove-delight",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:1500:matthew-koma",
+   "artistId": "lollapalooza-brasil-2016:matthew-koma",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:1615:a-trak",
+   "artistId": "lollapalooza-brasil-2016:a-trak",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:1730:rl-grime",
+   "artistId": "lollapalooza-brasil-2016:rl-grime",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:1845:flosstradamus",
+   "artistId": "lollapalooza-brasil-2016:flosstradamus",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:2015:alok",
+   "artistId": "lollapalooza-brasil-2016:alok",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:perry-s:2130:kaskade",
+   "artistId": "lollapalooza-brasil-2016:kaskade",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:skol:1205:the-baggios",
+   "artistId": "lollapalooza-brasil-2016:the-baggios",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "12:05",
+   "end": "12:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:skol:1400:matanza-br",
+   "artistId": "lollapalooza-brasil-2016:matanza-br",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:skol:1610:bad-religion",
+   "artistId": "lollapalooza-brasil-2016:bad-religion",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:skol:1835:tame-impala",
+   "artistId": "lollapalooza-brasil-2016:tame-impala",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "18:35",
+   "end": "19:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d1:skol:2130:eminem",
+   "artistId": "lollapalooza-brasil-2016:eminem",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:axe:1300:versalle",
+   "artistId": "lollapalooza-brasil-2016:versalle",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:axe:1430:seeed",
+   "artistId": "lollapalooza-brasil-2016:seeed",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:axe:1600:albert-hammond-jr",
+   "artistId": "lollapalooza-brasil-2016:albert-hammond-jr",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:axe:1730:odesza",
+   "artistId": "lollapalooza-brasil-2016:odesza",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:axe:1900:jungle",
+   "artistId": "lollapalooza-brasil-2016:jungle",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:axe:2045:planet-hemp",
+   "artistId": "lollapalooza-brasil-2016:planet-hemp",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:axe",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:chevrolet:1255:maglore",
+   "artistId": "lollapalooza-brasil-2016:maglore",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "12:55",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:chevrolet:1435:walk-the-moon",
+   "artistId": "lollapalooza-brasil-2016:walk-the-moon",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "14:35",
+   "end": "15:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:chevrolet:1645:alabama-shakes",
+   "artistId": "lollapalooza-brasil-2016:alabama-shakes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:chevrolet:1910:jack-u",
+   "artistId": "lollapalooza-brasil-2016:jack-u",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:chevrolet",
+   "start": "19:10",
+   "end": "20:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:kidzapalooza:1435:mike-tompkins",
+   "artistId": "lollapalooza-brasil-2016:mike-tompkins",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:kidzapalooza",
+   "start": "14:35",
+   "end": "15:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:kidzapalooza:1645:lazy-bear",
+   "artistId": "lollapalooza-brasil-2016:lazy-bear",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:kidzapalooza",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1230:funky-fat",
+   "artistId": "lollapalooza-brasil-2016:funky-fat",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1330:karol-conka",
+   "artistId": "lollapalooza-brasil-2016:karol-conka",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1430:jack-novak",
+   "artistId": "lollapalooza-brasil-2016:jack-novak",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1530:gramatik",
+   "artistId": "lollapalooza-brasil-2016:gramatik",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1645:duke-dumont",
+   "artistId": "lollapalooza-brasil-2016:duke-dumont",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1800:zeds-dead",
+   "artistId": "lollapalooza-brasil-2016:zeds-dead",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:1935:emicida",
+   "artistId": "lollapalooza-brasil-2016:emicida",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "19:35",
+   "end": "20:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:perry-s:2045:zedd",
+   "artistId": "lollapalooza-brasil-2016:zedd",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:perry-s",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:skol:1200:dingo-bells",
+   "artistId": "lollapalooza-brasil-2016:dingo-bells",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "12:00",
+   "end": "12:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:skol:1345:marrero",
+   "artistId": "lollapalooza-brasil-2016:marrero",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:skol:1540:twenty-one-pilots",
+   "artistId": "lollapalooza-brasil-2016:twenty-one-pilots",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "15:40",
+   "end": "16:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:skol:1750:noel-gallagher-s-high-flying-birds",
+   "artistId": "lollapalooza-brasil-2016:noel-gallagher-s-high-flying-birds",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "17:50",
+   "end": "19:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2016:d2:skol:2030:florence-the-machine",
+   "artistId": "lollapalooza-brasil-2016:florence-the-machine",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2016:skol",
+   "start": "20:30",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.lollapaloozabr.com/lineup-por-dia/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lollapalooza-brasil-2016",
+   "title": "Lollapalooza Brasil 2016 Set Times & Lineup — March 12 - 13, 2016 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "c833ce32ee922703eca87929d619e9cab0fba6719d62d48361e904aea587c996",
+   "bytes": 10569
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20160309185854/http://www.lollapaloozabr.com/lineup-por-dia/",
-    "captureTimestamp": "20160309185854",
-    "sha256": "bf4904990c4ea22c757b8e53aba37f38d42488e7eac92dd2314b7008305df90b"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lollapalooza-brasil-2016",
+    "fetchedAt": "2026-12-16",
+    "sha256": "c833ce32ee922703eca87929d619e9cab0fba6719d62d48361e904aea587c996"
    }
   ]
  }

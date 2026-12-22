@@ -28,7 +28,13 @@
 //      from a file Commons has deleted. The license field can read clean while
 //      the page says the file is going away (#419, Nov 2026: Gallant, R3hab,
 //      Fujii Kaze, KATSEYE; Evan Giia was dropped by ruling, not by a flag). --recheck drops any ledger row whose
-//      file has picked up a flag since, hand-reviewed rows included.
+//      file has picked up a flag since, hand-reviewed rows included;
+//   6. the file is a picture of the act, not a logo or an icon, by Commons' own
+//      record of it (notPortrait below): a Logos/Icons/Wordmarks category, a
+//      file name that says logo/icon, or a description that IS one ("Logo for
+//      …", "… Logo", "App icon from …"). Dec 2026: the Nov 11 run had imported
+//      logos as the portraits of Adventure Club, Binary Finary and DJ Mandy
+//      (a TopRadio app icon); a Vision face scan of all 1,196 rows found them.
 // Each row records the Wikidata item it came from, so any match can be
 // re-checked by hand, and the run report lists every skip and its reason.
 //
@@ -126,12 +132,103 @@ const FLAG_CATEGORIES = [
   // crop) or a stray link (Evan Giia's "TestPhoto2.jpg"). A deleted SOURCE is
   // the "Extracted from deleted" template above.
 ];
+// Rule 6, from the three live pages above (Dec 2026), not guessed. Every test
+// is ANCHORED to a label, never a word anywhere in a sentence: "performing
+// below the logo of the festival", "beside a logo for the venue" (Instinct's
+// #784 review), a venue or band called Icon, and a file named "… in front of
+// the logo at EDC 2019" are photos and stay.
+// A word heuristic never converges (Instinct, third #784 review: "there is
+// always another way to write a caption"), so its matches are HEURISTIC: they
+// refuse a NEW import (a missed photo is cheap) but --recheck only REPORTS them
+// for review and never removes an existing row or file on one. Commons' own
+// Logos category is Commons' classification, not a heuristic. See recheckAction.
+const LABEL = '(logo|logotype|wordmark|app icon|favicon)';
+// A file name that IS a label: starts "Logo …" or ends "… Logo" (a trailing
+// date or number allowed: "Binary Finary Logo 2013-11-13 09-10").
+const LEADING_LABEL = new RegExp(`^\\s*(the\\s+)?(official\\s+)?${LABEL}\\b`, 'i');
+const TERMINAL_LABEL = new RegExp(`^(.*?)\\b${LABEL}([\\s_-]*[\\d.:-]+)*\\s*\\.?\\s*$`, 'i');
+// A terminal "… logo" is a label only when what precedes it is a NAME, not a
+// sentence: "Binary Finary Logo 2013-11-13" yes; "DJ behind the festival logo",
+// "Skrillex under the festival logo 2019", "Artist beside the venue logo." no
+// (Instinct's second #784 review). Any article, preposition or performance
+// verb before the label makes it a sentence about a photo.
+const SENTENCE_WORD = /\b(the|a|an|this|their|his|her|its|behind|under|beneath|below|above|beside|besides|next|near|in|into|inside|front|on|onto|at|over|with|by|before|after|during|from|of|for|to|around|against|across|performing|performs|posing|poses|playing|plays|live|onstage|stage|crowd|dj'?ing|spinning)\b/i;
+function terminalLabel(s, maxWords) {
+  const m = TERMINAL_LABEL.exec(s);
+  if (!m) return false;
+  const prefix = m[1].trim();
+  if (SENTENCE_WORD.test(prefix)) return false;
+  return !maxWords || s.trim().split(/\s+/).length <= maxWords;
+}
+// A leading "Logo …" is a label only when the rest names whose logo it is:
+// "Logo For Montreal Dubstep Duo Adventure Club", "App icon from TopRadio",
+// "Official logo of Some Act". "The logo above the stage as Skrillex plays"
+// is a sentence about a photo.
+const LEADING_OWNER = /^\s*(?:for|of|from)\b/i;
+function leadingLabel(s) {
+  const m = LEADING_LABEL.exec(s);
+  if (!m) return false;
+  let rest = s.slice(m[0].length).trim();
+  if (!rest) return true;
+  if (LEADING_OWNER.test(rest)) rest = rest.replace(LEADING_OWNER, '').trim();
+  return !SENTENCE_WORD.test(rest);
+}
+const NOT_PORTRAIT_TITLE = { test: s => leadingLabel(s) || terminalLabel(s) };
+// A category that is ABOUT logos: "Logos of Montreal", "Logos of musical groups
+// from Canada", "App icons", "Icons of …"; not "Icon (band)", not "Iconic venues".
+const NOT_PORTRAIT_CATEGORY = /^Category:(SVG |PNG )?(Logos|Logotypes|Wordmarks|App icons)\b|^Category:Icons of\b/i;
+// A description that IS a label: leading ("Logo For Montreal Dubstep Duo
+// Adventure Club", "App icon from TopRadio"), or a short label ending in one
+// ("Binary Finary Logo"). "Icon" alone is a compliment, so only "app icon".
+const NOT_PORTRAIT_DESC = { test: leadingLabel };
+export function notPortrait(page) {
+  if (!page) return null;
+  const file = (page.title || '').replace(/^File:/, '').replace(/\.[a-z0-9]+$/i, '').replace(/_/g, ' ');
+  // Commons' own Logos category FIRST: it is a fact, and a mixed signal (a
+  // logo-like file name too) must drop, not hide behind the heuristic
+  // (Instinct's fourth #784 review and Codex P2 on 9f98f106f).
+  for (const c of page.categories || []) if (NOT_PORTRAIT_CATEGORY.test(c.title)) return { reason: 'commons-not-a-portrait', detail: c.title };
+  if (NOT_PORTRAIT_TITLE.test(file)) return { reason: 'commons-not-a-portrait', detail: page.title, heuristic: true };
+  const d = page.description || '';
+  if (d && (NOT_PORTRAIT_DESC.test(d) || terminalLabel(d, 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80), heuristic: true };
+  return null;
+}
 export function commonsFlag(page) {
   if (!page) return null;
   if (page.missing !== undefined) return { reason: 'commons-file-missing', detail: page.title || '' };
   for (const t of page.templates || []) for (const [re, reason] of FLAG_TEMPLATES) if (re.test(t.title)) return { reason, detail: t.title };
   for (const c of page.categories || []) for (const [re, reason] of FLAG_CATEGORIES) if (re.test(c.title)) return { reason, detail: c.title };
-  return null;
+  return notPortrait(page);
+}
+// What --recheck may do with an existing row's flag. Commons' own status (a
+// deletion request, a missing file or permission, its own Logos category) is a
+// fact and drops the row; a file-name or caption match is a heuristic, a lead
+// for a person, never a removal (Instinct's ruling on #784).
+export function recheckAction(flag) {
+  if (!flag) return 'keep';
+  return flag.heuristic ? 'review' : 'drop';
+}
+// The recheck's Commons pass, pure so the gate can drive it: every Commons row
+// whose page was fetched lands in dropped (removed) or review (reported only).
+export function partitionCommonsRows(commonsRows, pageFor, dropped = [], review = []) {
+  for (const r of commonsRows) {
+    const page = pageFor(r);
+    if (!page) continue;   // not fetched: leave it, report nothing
+    const flag = commonsFlag(page), action = recheckAction(flag);
+    if (action === 'keep' || dropped.some(d => d.asset === r.asset)) continue;
+    const row = { artist: r.artist, wikidata: r.wikidata || null, reason: flag.reason, flag: flag.detail, asset: r.asset, reviewedBy: r.reviewedBy || null };
+    (action === 'drop' ? dropped : review).push(row);   // review rows are reported, never written or unlinked
+  }
+  return { dropped, review };
+}
+// The ledger a recheck writes, and the files it unlinks: ONLY dropped rows.
+// A pipeline row dropped by rules 1-2 goes; a hand-reviewed row goes only on
+// Commons' own status. Nothing in review is ever removed.
+export function recheckRemovals(ledger, dropped) {
+  const gone = new Set(dropped.map(d => d.asset));
+  const flaggedAssets = new Set(dropped.filter(d => /^commons-/.test(d.reason)).map(d => d.asset));
+  const keep = r => !gone.has(r.asset) || (!/^Commons pipeline/.test(r.reviewedBy || '') && !flaggedAssets.has(r.asset));
+  return { ledger: ledger.filter(keep), unlink: ledger.filter(r => !keep(r)).map(r => r.asset) };
 }
 // Templates and categories for up to 50 file titles per request, following
 // the API's continuation (one busy page can spill the 500-row limit).
@@ -140,13 +237,15 @@ async function flagPages(titles) {
   for (let i = 0; i < titles.length; i += 50) {
     let cont = {};
     for (let n = 0; n < 20; n++) {
-      const j = await api(COMMONS, { action: 'query', titles: titles.slice(i, i + 50).join('|'), prop: 'templates|categories', tllimit: 'max', cllimit: 'max', ...cont });
+      const j = await api(COMMONS, { action: 'query', titles: titles.slice(i, i + 50).join('|'), prop: 'templates|categories|imageinfo', iiprop: 'extmetadata', iiextmetadatafilter: 'ImageDescription', iiextmetadatalanguage: 'en', tllimit: 'max', cllimit: 'max', ...cont });
       const norm = new Map((j.query?.normalized || []).map(x => [x.to, x.from]));
       for (const p of Object.values(j.query?.pages || {})) {
         const key = (norm.get(p.title) || p.title).replace(/^File:/, '').replace(/_/g, ' ');
         const have = out.get(key) || { title: p.title, templates: [], categories: [] };
         if (p.missing !== undefined) have.missing = '';
         have.templates.push(...(p.templates || [])); have.categories.push(...(p.categories || []));
+        const d = p.imageinfo?.[0]?.extmetadata?.ImageDescription?.value;
+        if (typeof d === 'string' && !have.description) have.description = d.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
         out.set(key, have);
       }
       if (!j.continue) break;
@@ -269,7 +368,7 @@ function loadArtists(args) {
   return reg.filter(r => r.kind === 'performer').map(r => ({ key: r.key, name: r.name, aliases: r.aliases || [] }));
 }
 
-function parseArgs(argv) {
+export function parseArgs(argv) {
   const a = { width: 480 };
   for (let i = 0; i < argv.length; i++) {
     const v = argv[i];
@@ -283,6 +382,9 @@ function parseArgs(argv) {
     else if (v === '--report') a.report = argv[++i];
     else if (v === '--recheck') a.recheck = true;
     else if (v === '--names') a.names = argv[++i];
+    // An unknown flag is an error, never ignored: "--dry" for "--dry-run" once
+    // started a recheck that would have WRITTEN the ledger (Dec 2026).
+    else throw new Error('unknown option ' + v + ' (see the usage at the top of this file)');
   }
   if (!a.all && !a.festival && !a.recheck && !a.names) throw new Error('pass --all, --festival <id>, --names <report.json> or --recheck');
   return a;
@@ -300,7 +402,7 @@ async function recheck(args) {
     const j = await api(WD, { action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|aliases|claims|descriptions', languages: 'en' });
     for (const [id, e] of Object.entries(j.entities || {})) ents.set(id, e);
   }
-  const dropped = [], kept = [], hold = loadHold();
+  const dropped = [], review = [], kept = [], hold = loadHold();
   for (const r of pipeline) {
     const e = ents.get(r.wikidata);
     if (!e || e.missing === '') continue;   // not fetched: leave it, report nothing
@@ -312,24 +414,20 @@ async function recheck(args) {
   // request or a missing permission is the file's status, not a matching call.
   const commonsRows = ledger.filter(r => r.source === 'commons' && fileTitleOf(r.sourceUrl));
   const flags = await flagPages([...new Set(commonsRows.map(r => fileTitleOf(r.sourceUrl)))].map(t => 'File:' + t));
-  for (const r of commonsRows) {
-    const page = flags.get(fileTitleOf(r.sourceUrl));
-    if (!page) continue;   // not fetched: leave it, report nothing
-    const flag = commonsFlag(page);
-    if (flag && !dropped.some(d => d.asset === r.asset)) dropped.push({ artist: r.artist, wikidata: r.wikidata || null, reason: flag.reason, flag: flag.detail, asset: r.asset, reviewedBy: r.reviewedBy || null });
-  }
-  const gone = new Set(dropped.map(d => d.asset));
-  const flaggedAssets = new Set(dropped.filter(d => /^commons-/.test(d.reason)).map(d => d.asset));
+  partitionCommonsRows(commonsRows, r => flags.get(fileTitleOf(r.sourceUrl)), dropped, review);
   if (!args.dry) {
-    writeFileSync(LEDGER, JSON.stringify(ledger.filter(r => !gone.has(r.asset) || (!/^Commons pipeline/.test(r.reviewedBy || '') && !flaggedAssets.has(r.asset))), null, 2) + '\n');
-    for (const a of gone) { try { unlinkSync(join(ROOT, a)); } catch {} }
+    const out = recheckRemovals(ledger, dropped);
+    writeFileSync(LEDGER, JSON.stringify(out.ledger, null, 2) + '\n');
+    for (const a of out.unlink) { try { unlinkSync(join(ROOT, a)); } catch {} }
   }
   const report = { ranAt: new Date().toISOString(), scope: 'recheck', checked: pipeline.length, commonsChecked: commonsRows.length, dropped: dropped.length,
     byReason: dropped.reduce((m, d) => (m[d.reason] = (m[d.reason] || 0) + 1, m), {}), rows: dropped,
+    // Heuristic matches on rows already in the ledger: a person looks, nothing is removed.
+    review,
     // Every row's item description, so a person can look the faces over.
     kept: kept.filter(k => !dropped.some(d => d.wikidata === k.wikidata && d.artist === k.artist)) };
   if (args.report) { mkdirSync(dirname(join(ROOT, args.report)), { recursive: true }); writeFileSync(join(ROOT, args.report), JSON.stringify(report, null, 1) + '\n'); }
-  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages, dropped ${report.dropped} ${JSON.stringify(report.byReason)}`);
+  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages, dropped ${report.dropped} ${JSON.stringify(report.byReason)}, ${review.length} for review (not removed)`);
 }
 
 async function main() {

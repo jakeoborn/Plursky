@@ -1,25 +1,24 @@
 {
   "id": "edc-las-vegas-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "neon.reviewjournal.com",
-    "url": "https://neon.reviewjournal.com/music/heres-the-full-edc-2015-schedule/",
-    "title": "Here’s the full EDC 2015 Schedule",
-    "publisher": "Las Vegas Review-Journal (Neon)",
-    "published": "2015-06-18",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-las-vegas-2015",
+    "title": "EDC Las Vegas 2015 Set Times & Lineup — June 19 - 21, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "494ecefa73f94cdd2ac89edc5668a942ad410733cfd98f21da5ffe039631bf6c",
-    "bytes": 7996
+    "sha256": "142814f2fd117a111db183c4dadf4b9584adc264d3592955e40689b726fca5ca",
+    "bytes": 32147
   },
   "printed": {
     "days": {
-      "1": "FRIDAY, JUNE 19",
-      "2": "SATURDAY, JUNE 20",
-      "3": "SUNDAY, JUNE 21"
+      "1": "Friday, June 19",
+      "2": "Saturday, June 20",
+      "3": "Sunday, June 21"
     }
   },
   "datesFrom": {
@@ -31,20 +30,47 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The paper's transcription of the printed schedule, published the day before the festival; only acts, days and stages are kept, not times. Where the transcription drops a stage heading (one Saturday block after cosmicMEADOW and one after wasteLAND, Sunday's first block and one after cosmicMEADOW) those acts carry no stage, and the three \"Surprise Guest\" slots are left out.",
+  "note": "224 sets on 8 stages (Stage 7, bassPOD, circuitGROUNDS, cosmicMEADOW, funkHOUSE, kineticFIELD, neonGARDEN, wasteLAND); per day {1: 69, 2: 74, 3: 81}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "bassPOD",
+      "start": "03:30",
+      "end": "04:30",
+      "billing": "?????",
+      "why": "no billing printed"
+    },
+    {
+      "day": 3,
+      "stage": "cosmicMEADOW",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "?????",
+      "why": "no billing printed"
+    },
+    {
+      "day": 3,
+      "stage": "neonGARDEN",
+      "start": "04:30",
+      "end": "05:30",
+      "billing": "?????",
+      "why": "no billing printed"
+    }
+  ],
   "verified": {
-    "billings": 202,
-    "inSourceText": true
+    "billings": 212,
+    "inSourceText": true,
+    "sets": 221
   },
   "stageOrder": [
-    "kineticFIELD",
-    "cosmicMEADOW",
-    "circuitGROUNDS",
-    "neonGARDEN",
+    "Stage 7",
     "bassPOD",
-    "wasteLAND",
-    "STAGE 7",
-    "funkHOUSE"
+    "circuitGROUNDS",
+    "cosmicMEADOW",
+    "funkHOUSE",
+    "kineticFIELD",
+    "neonGARDEN",
+    "wasteLAND"
   ],
   "dropped": []
 }

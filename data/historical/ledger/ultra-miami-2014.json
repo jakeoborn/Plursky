@@ -1,19 +1,18 @@
 {
   "id": "ultra-miami-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "miaminewtimes.com",
-    "url": "https://www.miaminewtimes.com/music/ultra-2014s-full-lineup-and-set-times-6469189/",
-    "title": "Ultra 2014’s Full Lineup and Set Times",
-    "publisher": "Miami New Times",
-    "published": "2014-03-20",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-miami-2014",
+    "title": "Ultra Miami 2014 Set Times & Lineup — March 28 - 30, 2014 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "6a791350877bcacd728fbe1440f8abae16c67ad7026711d982f5bf49c855ef8c",
-    "bytes": 7672
+    "sha256": "3f0f2b11e3395b4ec0b26ba294c13083507bc8cf53e6a4af8d13c04e3fd49ed1",
+    "bytes": 22706
   },
   "printed": {
     "days": {
@@ -31,22 +30,61 @@
     "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
     "published": "2026-11-04T03:10:48Z rev 1383677840"
   },
-  "note": "The full schedule by day and stage from an article of 20 March 2014, updated before the festival (times not kept). Two slots the article marks cancelled (Laidback Luke on Friday, Avicii on Saturday, replaced by Deadmau5) are left out; stage sponsor wording is shortened to Underground Story and Ultra Ibiza.",
+  "note": "198 sets on 8 stages (A State Of Trance, Bayfront Stage, Carl Cox & Friends, Live Stage, Main Stage, Stage 7, UMF Radio Stage, Worldwide Stage); per day {1: 50, 2: 76, 3: 72}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Main Stage",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Avicii",
+      "why": "Avicii cancelled; Deadmau5 played the slot (Miami New Times, March 2014)"
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "GTA": "Good Times Ahead"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "miaminewtimes.com",
+        "url": "https://www.miaminewtimes.com/music/ultra-2014s-full-lineup-and-set-times-6469189/",
+        "title": "Ultra 2014’s Full Lineup and Set Times",
+        "publisher": "Miami New Times",
+        "published": "2014-03-20",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "6a791350877bcacd728fbe1440f8abae16c67ad7026711d982f5bf49c855ef8c",
+        "bytes": 7672
+      },
+      "dates": "2014-03-28..2014-03-30",
+      "sheetSha256": "b0e9a6cf3ca9c468da5bc2451a17c8ca0417540ff58ab2aeced8e36060bd6243"
+    },
+    "acts": [
+      {
+        "billing": "Deadmau5",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 191,
-    "inSourceText": true
+    "billings": 194,
+    "inSourceText": true,
+    "sets": 197
   },
   "stageOrder": [
-    "Main Stage",
+    "Bayfront Stage",
+    "Carl Cox & Friends",
     "Live Stage",
-    "Carl Cox & Friends Arena",
-    "Underground Story",
-    "Ultra Worldwide",
-    "UMF Radio",
+    "Main Stage",
     "Stage 7",
-    "A State of Trance",
-    "Ultra Ibiza",
-    "Ultra Korea"
+    "UMF Radio Stage",
+    "Worldwide Stage",
+    "A State Of Trance",
+    "No set time found"
   ],
   "dropped": []
 }

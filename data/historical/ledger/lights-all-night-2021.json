@@ -1,23 +1,23 @@
 {
   "id": "lights-all-night-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/lights-all-night-2021",
-    "title": "Lights All Night 2021 Lineup - Dec 30 - 31, 2021",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2021",
+    "title": "Lights All Night 2021 Set Times & Lineup — December 30 - 31, 2021 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ca8006de15d13caff7a7646eeb6af34a6b8597d366af84ba06fd5e3993d601ad",
-    "bytes": 1066
+    "sha256": "c092b58e45624242be385dedefa8b319af480c359d82c29e336566ecd85da116",
+    "bytes": 10189
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2021",
-      "2": "Dec 31, 2021"
+      "1": "Thursday, December 30",
+      "2": "Friday, December 31"
     }
   },
   "datesFrom": {
@@ -29,11 +29,17 @@
     "evidence": "https://www.centraltrack.com/photos-the-return-of-lights-all-night-in-2021/",
     "published": "2022-01-03"
   },
-  "note": "JamBase festival listing page (no publication date) with the lineup by day, headliners and local support; it lists the paired sets (Hi I'm Ghost b2b Rated R, Eazybaked b2b Sumthin Sumthin) as separate names and prints Devault twice.",
+  "note": "52 sets on 4 stages (Intergalactic, Planet Prime, Space Station, Supernova); per day {1: 25, 2: 27}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 54,
-    "inSourceText": true
+    "billings": 52,
+    "inSourceText": true,
+    "sets": 52
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Intergalactic",
+    "Planet Prime",
+    "Space Station",
+    "Supernova"
+  ],
   "dropped": []
 }

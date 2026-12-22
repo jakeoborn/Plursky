@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,188 +18,28 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "countdown-nye-2017:continuum-stage",
+   "name": "Continuum Stage"
+  },
+  {
+   "id": "countdown-nye-2017:infinity-stage",
+   "name": "Infinity Stage"
+  },
+  {
+   "id": "countdown-nye-2017:resolution-stage",
+   "name": "Resolution Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "countdown-nye-2017:porter-robinson",
-   "name": "Porter Robinson",
-   "key": "porter-robinson",
+   "id": "countdown-nye-2017:minesweepa-b2b-half-empty",
+   "name": "MineSweepa B2B Half Empty",
+   "key": "minesweepa-b2b-half-empty",
    "performers": [
-    "porter-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:born-dirty",
-   "name": "Born Dirty",
-   "key": "born-dirty",
-   "performers": [
-    "born-dirty"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:brohug",
-   "name": "BroHug",
-   "key": "brohug",
-   "performers": [
-    "brohug"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:diesel-boy",
-   "name": "Diesel Boy",
-   "key": "diesel-boy",
-   "performers": [
-    "diesel-boy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:dimension",
-   "name": "Dimension",
-   "key": "dimension",
-   "performers": [
-    "dimension"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:dombresky",
-   "name": "Dombresky",
-   "key": "dombresky",
-   "performers": [
-    "dombresky"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:etc-etc",
-   "name": "ETC!ETC!",
-   "key": "etc-etc",
-   "performers": [
-    "etc-etc"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
-   "performers": [
-    "jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
-   "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:funtcase",
-   "name": "FuntCase",
-   "key": "funtcase",
-   "performers": [
-    "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:g-jones",
-   "name": "G Jones",
-   "key": "g-jones",
-   "performers": [
-    "g-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:ganja-white-night",
-   "name": "Ganja White Night",
-   "key": "ganja-white-night",
-   "performers": [
-    "ganja-white-night"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "minesweepa",
+    "half-empty"
    ]
   },
   {
@@ -208,102 +48,64 @@
    "key": "infekt",
    "performers": [
     "infekt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "countdown-nye-2017:jai-wolf",
-   "name": "Jai Wolf",
-   "key": "jai-wolf",
+   "id": "countdown-nye-2017:dieselboy",
+   "name": "Dieselboy",
+   "key": "dieselboy",
    "performers": [
-    "jai-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dieselboy"
    ]
   },
   {
-   "id": "countdown-nye-2017:mc-dino",
-   "name": "MC Dino",
-   "key": "mc-dino",
+   "id": "countdown-nye-2017:dimension",
+   "name": "DIMENSION",
+   "key": "dimension",
    "performers": [
-    "mc-dino"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dimension"
    ]
   },
   {
-   "id": "countdown-nye-2017:mercer",
-   "name": "Mercer",
-   "key": "mercer",
+   "id": "countdown-nye-2017:etc-etc-b2b-jstjr",
+   "name": "ETC!ETC! B2B JSTJR",
+   "key": "etc-etc-b2b-jstjr",
    "performers": [
-    "mercer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "etc-etc",
+    "jstjr"
    ]
   },
   {
-   "id": "countdown-nye-2017:minesweepa",
-   "name": "MineSweepa",
-   "key": "minesweepa",
+   "id": "countdown-nye-2017:funtcase",
+   "name": "FUNTCASE",
+   "key": "funtcase",
    "performers": [
-    "minesweepa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "funtcase"
    ]
   },
   {
-   "id": "countdown-nye-2017:half-empty",
-   "name": "Half Empty",
-   "key": "half-empty",
+   "id": "countdown-nye-2017:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
    "performers": [
-    "half-empty"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ganja-white-night"
    ]
   },
   {
-   "id": "countdown-nye-2017:monxx",
-   "name": "Monxx",
-   "key": "monxx",
+   "id": "countdown-nye-2017:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
    "performers": [
-    "monxx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "flux-pavilion"
    ]
   },
   {
-   "id": "countdown-nye-2017:pogman",
-   "name": "Pogman",
-   "key": "pogman",
+   "id": "countdown-nye-2017:monxx-b2b-p0gman",
+   "name": "Monxx B2B P0gman",
+   "key": "monxx-b2b-p0gman",
    "performers": [
-    "pogman"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "monxx",
+    "p0gman"
    ]
   },
   {
@@ -312,50 +114,6 @@
    "key": "noise-frenzy",
    "performers": [
     "noise-frenzy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:two-owls",
-   "name": "Two Owls",
-   "key": "two-owls",
-   "performers": [
-    "two-owls"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:what-so-not",
-   "name": "What So Not",
-   "key": "what-so-not",
-   "performers": [
-    "what-so-not"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -364,271 +122,157 @@
    "key": "wongo",
    "performers": [
     "wongo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "countdown-nye-2017:zeds-dead",
-   "name": "Zeds Dead",
-   "key": "zeds-dead",
+   "id": "countdown-nye-2017:born-dirty",
+   "name": "Born Dirty",
+   "key": "born-dirty",
    "performers": [
-    "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "born-dirty"
    ]
   },
   {
-   "id": "countdown-nye-2017:jauz",
-   "name": "Jauz",
-   "key": "jauz",
+   "id": "countdown-nye-2017:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
    "performers": [
+    "shiba-san"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
+   "performers": [
+    "what-so-not"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:zeds-dead-b2b-jauz",
+   "name": "Zeds Dead B2B Jauz",
+   "key": "zeds-dead-b2b-jauz",
+   "performers": [
+    "zeds-dead",
     "jauz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "countdown-nye-2017:deadmau5",
-   "name": "deadmau5",
-   "key": "deadmau5",
+   "id": "countdown-nye-2017:two-owls",
+   "name": "Two Owls",
+   "key": "two-owls",
    "performers": [
-    "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "two-owls"
    ]
   },
   {
-   "id": "countdown-nye-2017:4b",
-   "name": "4B",
-   "key": "4b",
+   "id": "countdown-nye-2017:brohug",
+   "name": "BROHUG",
+   "key": "brohug",
    "performers": [
-    "4b"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "brohug"
    ]
   },
   {
-   "id": "countdown-nye-2017:bleep-bloop",
-   "name": "Bleep Bloop",
-   "key": "bleep-bloop",
+   "id": "countdown-nye-2017:dombresky",
+   "name": "Dombresky",
+   "key": "dombresky",
    "performers": [
-    "bleep-bloop"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dombresky"
    ]
   },
   {
-   "id": "countdown-nye-2017:tsuruda",
-   "name": "Tsuruda",
-   "key": "tsuruda",
+   "id": "countdown-nye-2017:mercer",
+   "name": "MERCER",
+   "key": "mercer",
    "performers": [
-    "tsuruda"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mercer"
    ]
   },
   {
-   "id": "countdown-nye-2017:borgore",
-   "name": "Borgore",
-   "key": "borgore",
+   "id": "countdown-nye-2017:mercer-b2b-dombresky",
+   "name": "MERCER B2B Dombresky",
+   "key": "mercer-b2b-dombresky",
    "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mercer",
+    "dombresky"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:porter-robinson-dj-set",
+   "name": "Porter Robinson (DJ Set)",
+   "key": "porter-robinson-dj-set",
+   "performers": [
+    "porter-robinson-dj-set"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:fallen-b3b-dj-nightstalker-b3b-soothslayer",
+   "name": "Fallen B3B DJ Nightstalker B3B Soothslayer",
+   "key": "fallen-b3b-dj-nightstalker-b3b-soothslayer",
+   "performers": [
+    "fallen",
+    "dj-nightstalker",
+    "soothslayer"
    ]
   },
   {
    "id": "countdown-nye-2017:conrank",
-   "name": "ConRank",
+   "name": "Conrank",
    "key": "conrank",
    "performers": [
     "conrank"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "countdown-nye-2017:datsik",
-   "name": "Datsik",
-   "key": "datsik",
+   "id": "countdown-nye-2017:kasra-b3b-ivy-lab-b3b-emperor",
+   "name": "Kasra B3B Ivy Lab B3B Emperor",
+   "key": "kasra-b3b-ivy-lab-b3b-emperor",
    "performers": [
-    "datsik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kasra",
+    "ivy-lab",
+    "emperor"
    ]
   },
   {
-   "id": "countdown-nye-2017:devault",
-   "name": "Devault",
-   "key": "devault",
+   "id": "countdown-nye-2017:bleep-bloop-b2b-tsuruda",
+   "name": "Bleep Bloop B2B Tsuruda",
+   "key": "bleep-bloop-b2b-tsuruda",
    "performers": [
-    "devault"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:diplo",
-   "name": "Diplo",
-   "key": "diplo",
-   "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:mustard",
-   "name": "Mustard",
-   "key": "mustard",
-   "performers": [
-    "mustard"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:fallen",
-   "name": "Fallen",
-   "key": "fallen",
-   "performers": [
-    "fallen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:nightstalker",
-   "name": "Nightstalker",
-   "key": "nightstalker",
-   "performers": [
-    "nightstalker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:soothslayer",
-   "name": "Soothslayer",
-   "key": "soothslayer",
-   "performers": [
-    "soothslayer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:gg-magree",
-   "name": "GG Magree",
-   "key": "gg-magree",
-   "performers": [
-    "gg-magree"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:good-times-ahead",
-   "name": "Good Times Ahead",
-   "key": "good-times-ahead",
-   "performers": [
-    "good-times-ahead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:habstrakt",
-   "name": "Habstrakt",
-   "key": "habstrakt",
-   "performers": [
-    "habstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:joyryde",
-   "name": "Joyryde",
-   "key": "joyryde",
-   "performers": [
-    "joyryde"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bleep-bloop",
+    "tsuruda"
    ]
   },
   {
@@ -637,102 +281,6 @@
    "key": "kai-wachi",
    "performers": [
     "kai-wachi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:kasra",
-   "name": "Kasra",
-   "key": "kasra",
-   "performers": [
-    "kasra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:ivy-lab",
-   "name": "Ivy Lab",
-   "key": "ivy-lab",
-   "performers": [
-    "ivy-lab"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:emperor",
-   "name": "Emperor",
-   "key": "emperor",
-   "performers": [
-    "emperor"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:kayoh",
-   "name": "Kayoh",
-   "key": "kayoh",
-   "performers": [
-    "kayoh"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:melvv",
-   "name": "Melvv",
-   "key": "melvv",
-   "performers": [
-    "melvv"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:noisia",
-   "name": "Noisia",
-   "key": "noisia",
-   "performers": [
-    "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "countdown-nye-2017:parker",
-   "name": "Parker",
-   "key": "parker",
-   "performers": [
-    "parker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -741,24 +289,78 @@
    "key": "spag-heddy",
    "performers": [
     "spag-heddy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "countdown-nye-2017:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
+   "id": "countdown-nye-2017:noisia",
+   "name": "Noisia",
+   "key": "noisia",
    "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "noisia"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:datsik",
+   "name": "Datsik",
+   "key": "datsik",
+   "performers": [
+    "datsik"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:kayoh",
+   "name": "Kayoh",
+   "key": "kayoh",
+   "performers": [
+    "kayoh"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:gg-magree",
+   "name": "GG Magree",
+   "key": "gg-magree",
+   "performers": [
+    "gg-magree"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:parker",
+   "name": "Parker",
+   "key": "parker",
+   "performers": [
+    "parker"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:melvv",
+   "name": "MELVV",
+   "key": "melvv",
+   "performers": [
+    "melvv"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:4b",
+   "name": "4B",
+   "key": "4b",
+   "performers": [
+    "4b"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:dj-mustard",
+   "name": "DJ Mustard",
+   "key": "dj-mustard",
+   "performers": [
+    "dj-mustard"
    ]
   },
   {
@@ -767,36 +369,488 @@
    "key": "yellow-claw",
    "performers": [
     "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:devault",
+   "name": "Devault",
+   "key": "devault",
+   "performers": [
+    "devault"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:habstrakt",
+   "name": "Habstrakt",
+   "key": "habstrakt",
+   "performers": [
+    "habstrakt"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:joyryde",
+   "name": "JOYRYDE",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ]
+  },
+  {
+   "id": "countdown-nye-2017:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:1600:minesweepa-b2b-half-empty",
+   "artistId": "countdown-nye-2017:minesweepa-b2b-half-empty",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:1700:infekt",
+   "artistId": "countdown-nye-2017:infekt",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:1800:dieselboy",
+   "artistId": "countdown-nye-2017:dieselboy",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:1900:dimension",
+   "artistId": "countdown-nye-2017:dimension",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:2000:etc-etc-b2b-jstjr",
+   "artistId": "countdown-nye-2017:etc-etc-b2b-jstjr",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:2100:funtcase",
+   "artistId": "countdown-nye-2017:funtcase",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:2200:ganja-white-night",
+   "artistId": "countdown-nye-2017:ganja-white-night",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:2315:flux-pavilion",
+   "artistId": "countdown-nye-2017:flux-pavilion",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "countdown-nye-2017:d1:continuum-stage:0030:monxx-b2b-p0gman",
+   "artistId": "countdown-nye-2017:monxx-b2b-p0gman",
+   "day": 1,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:1700:noise-frenzy",
+   "artistId": "countdown-nye-2017:noise-frenzy",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:1830:wongo",
+   "artistId": "countdown-nye-2017:wongo",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:1930:born-dirty",
+   "artistId": "countdown-nye-2017:born-dirty",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:2045:shiba-san",
+   "artistId": "countdown-nye-2017:shiba-san",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:2200:what-so-not",
+   "artistId": "countdown-nye-2017:what-so-not",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:2315:jai-wolf",
+   "artistId": "countdown-nye-2017:jai-wolf",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "countdown-nye-2017:d1:infinity-stage:0030:zeds-dead-b2b-jauz",
+   "artistId": "countdown-nye-2017:zeds-dead-b2b-jauz",
+   "day": 1,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:1645:two-owls",
+   "artistId": "countdown-nye-2017:two-owls",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:1745:brohug",
+   "artistId": "countdown-nye-2017:brohug",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:1845:dombresky",
+   "artistId": "countdown-nye-2017:dombresky",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "18:45",
+   "end": "19:40"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:1940:mercer",
+   "artistId": "countdown-nye-2017:mercer",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "19:40",
+   "end": "20:30"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:2030:mercer-b2b-dombresky",
+   "artistId": "countdown-nye-2017:mercer-b2b-dombresky",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:2115:g-jones",
+   "artistId": "countdown-nye-2017:g-jones",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:2215:alison-wonderland",
+   "artistId": "countdown-nye-2017:alison-wonderland",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:2330:galantis",
+   "artistId": "countdown-nye-2017:galantis",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2017:d1:resolution-stage:0045:porter-robinson-dj-set",
+   "artistId": "countdown-nye-2017:porter-robinson-dj-set",
+   "day": 1,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:1600:fallen-b3b-dj-nightstalker-b3b-soothslayer",
+   "artistId": "countdown-nye-2017:fallen-b3b-dj-nightstalker-b3b-soothslayer",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "16:00",
+   "end": "17:45"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:1745:conrank",
+   "artistId": "countdown-nye-2017:conrank",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:1845:kasra-b3b-ivy-lab-b3b-emperor",
+   "artistId": "countdown-nye-2017:kasra-b3b-ivy-lab-b3b-emperor",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:2000:bleep-bloop-b2b-tsuruda",
+   "artistId": "countdown-nye-2017:bleep-bloop-b2b-tsuruda",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:2100:kai-wachi",
+   "artistId": "countdown-nye-2017:kai-wachi",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:2200:spag-heddy",
+   "artistId": "countdown-nye-2017:spag-heddy",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:2300:noisia",
+   "artistId": "countdown-nye-2017:noisia",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:0000:borgore",
+   "artistId": "countdown-nye-2017:borgore",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:continuum-stage:0100:datsik",
+   "artistId": "countdown-nye-2017:datsik",
+   "day": 2,
+   "stageId": "countdown-nye-2017:continuum-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:1700:kayoh",
+   "artistId": "countdown-nye-2017:kayoh",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:1830:gg-magree",
+   "artistId": "countdown-nye-2017:gg-magree",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:1930:parker",
+   "artistId": "countdown-nye-2017:parker",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:2030:melvv",
+   "artistId": "countdown-nye-2017:melvv",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:2130:4b",
+   "artistId": "countdown-nye-2017:4b",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:2245:dj-mustard",
+   "artistId": "countdown-nye-2017:dj-mustard",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:2345:yellow-claw",
+   "artistId": "countdown-nye-2017:yellow-claw",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "countdown-nye-2017:d2:infinity-stage:0045:w-and-w",
+   "artistId": "countdown-nye-2017:w-and-w",
+   "day": 2,
+   "stageId": "countdown-nye-2017:infinity-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:1700:devault",
+   "artistId": "countdown-nye-2017:devault",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:1800:habstrakt",
+   "artistId": "countdown-nye-2017:habstrakt",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:1900:gta",
+   "artistId": "countdown-nye-2017:gta",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:2030:joyryde",
+   "artistId": "countdown-nye-2017:joyryde",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:2130:diplo",
+   "artistId": "countdown-nye-2017:diplo",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "21:30",
+   "end": "22:40"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:2310:deadmau5",
+   "artistId": "countdown-nye-2017:deadmau5",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "23:10",
+   "end": "00:25"
+  },
+  {
+   "id": "countdown-nye-2017:d2:resolution-stage:0055:flosstradamus",
+   "artistId": "countdown-nye-2017:flosstradamus",
+   "day": 2,
+   "stageId": "countdown-nye-2017:resolution-stage",
+   "start": "00:55",
+   "end": "02:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/countdown-nye-2017",
-   "title": "Countdown NYE 2017 Lineup - Dec 30 - 31, 2017",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/countdown-nye-2017",
+   "title": "Countdown NYE 2017 Set Times & Lineup — December 30 - 31, 2017 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "b7e22561628f4d281624d81a3f21f978e2806424245df223f052e59e307963da",
-   "bytes": 1407
+   "sha256": "72cc5501bf828dccf2628155fd440db9cdbf58d54227040401b9dd28933f6c35",
+   "bytes": 11729
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/countdown-nye-2017",
-    "fetchedAt": "2026-12-03",
-    "sha256": "b7e22561628f4d281624d81a3f21f978e2806424245df223f052e59e307963da"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/countdown-nye-2017",
+    "fetchedAt": "2026-12-16",
+    "sha256": "72cc5501bf828dccf2628155fd440db9cdbf58d54227040401b9dd28933f6c35"
    }
   ]
  }

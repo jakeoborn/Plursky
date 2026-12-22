@@ -50,6 +50,10 @@ The last five festivals that still showed initials now have a photo. Cards are 7
 | `lollapalooza-chile-2027.webp` | https://commons.wikimedia.org/wiki/File:Entrada_de_Lollapalooza_Chile_2013.jpg | CC0 1.0 (public domain), Jorge Morales Piderit. Entrance to Lollapalooza Chile 2013. |
 | `ultra-south-africa-2027.webp` | https://commons.wikimedia.org/wiki/File:Ultra_South_Africa.JPG | CC BY-SA 4.0, Emad2710. Crowd and stage at Ultra South Africa. |
 | `lightning-in-a-bottle-2027.webp` | https://commons.wikimedia.org/wiki/File:Lightning_in_a_Bottle_2011.jpg | CC BY 2.0, Adam Wiggins. Woogie stage at Lightning in a Bottle 2011. |
+| `ultra-miami-2027.webp` | https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Bayfront_Park_during_the_2013_Ultra_Music_Festival_in_Miami,_Florida.jpg | CC BY-SA 3.0, Robert Giordano. Bayfront Park during Ultra Music Festival 2013, Miami. Cropped; also the tile. |
+| `outside-lands-2027.webp` | https://commons.wikimedia.org/wiki/File:Outside_Lands_festival_crowd.jpg | CC BY-SA 2.0, Steve. The crowd at Outside Lands 2013, Golden Gate Park. Cropped; also the tile. |
+| `feq-2027.webp` | https://commons.wikimedia.org/wiki/File:FEQ_Global.jpg | CC BY-SA 4.0, FEQ Communication. The main stage on the Plains of Abraham, Festival d'été de Québec 2015. Cropped; also the tile. |
+| `mysteryland-2027.webp` | https://commons.wikimedia.org/wiki/File:Mysteryland_2019_-_Qdance_floor_01.jpg | CC BY-SA 4.0, Gerard.koymans. The Q-dance stage at Mysteryland 2019, Haarlemmermeer. Cropped; also the tile. |
 | `world-club-dome-2027.webp` | https://commons.wikimedia.org/wiki/File:World_Club_Dome_2013.jpg | CC BY 2.0, Tobias Franz. Lasers over the crowd at BigCityBeats World Club Dome Frankfurt 2013. |
 | `bumbershoot-2027.webp` | https://commons.wikimedia.org/wiki/File:Cyclecide-carousel-Bumbershoot07.jpg | CC BY 3.0, Dave Cohoe. Cyclecide pedal-powered carousel at Bumbershoot 2007. |
 | `bottlerock-2027.webp` | https://commons.wikimedia.org/wiki/File:Avett_Brothers_Bottlerock_2013.jpg | CC BY-SA 3.0, Trevor Bolliger. The Avett Brothers on stage at BottleRock Napa Valley 2013. |
@@ -102,3 +106,12 @@ Four festivals whose card is key art were searched again for an official festiva
 | Das Energi | No festival photo on the site; the official aftermovie is a 640px letterboxed upload. |
 | iLESONIQ | No festival photo on the site; the aftermovie's cover frame is an artist close-up, not the festival. |
 | Ubbi Dubbi | No festival photo on the site. |
+
+## FVDED and EDC Orlando 2027 (2026-12-18)
+
+Jake chose the festival site art for both on 2026-12-18, after a search found no reuse-licensed photo of either festival.
+
+| File | Official source page | Notes |
+|---|---|---|
+| `tiles/fvded-2027.webp`, `fvded-2027.webp` | https://www.fvdedinthepark.com/ | 2027 key art (`FVDED2027_LabelBG.png`), no text. The site serves no festival photo. |
+| `tiles/edc-orlando-2027.webp` | https://orlando.edc.com/ | Same site photo as the 2026 tile; the card reuses `edc-orlando-2026.webp`. |

@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -1075,7 +1090,7 @@
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">Austin City Limits 2026</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Austin City Limits<span class="loc"> · Zilker Park</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/acl/1.webp" width="960" height="640" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2026</span><span class="vert">Austin City Limits<span class="loc"> · Zilker Park</span></span></div>
    <div class="poster-copy">
   <h1>Austin City Limits 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Oct 2–4 &amp; 9–11, 2026 · Zilker Park · Austin, TX</p>
@@ -1087,16 +1102,28 @@
  </div>
 </div>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#eat-h">Eat</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#schedule-h">Set times</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#stages-h">Stages</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#plan-h">Plan</a><a href="#photos-h">Photos</a><a href="#eat-h">Eat</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Austin City Limits 2026</h2>
-    <p class="bill-row bill-xl"><a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/skrillex/">Skrillex</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sofi-tukker/">Sofi Tukker</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/the-chainsmokers/">The Chainsmokers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/levity/">Levity</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">BUNT.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fcukers/">Fcukers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charli-xcx/">Charli XCX</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lorde/">Lorde</a></p>
-    <p class="bill-row bill-md"><a href="/artists/rufus-du-sol/">Rüfüs Du Sol</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/turnstile/">Turnstile</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/blood-orange/">Blood Orange</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/it-s-murph/">It&#39;s Murph</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bleachers/">Bleachers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-war-on-drugs/">The War On Drugs</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-xx/">The xx</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/geese/">Geese</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/laszewo/">Laszewo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cannons/">Cannons</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/skrillex/">Skrillex</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lorde/">Lorde</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-xx/">The xx</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/kings-of-leon/">Kings of Leon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/rufus-du-sol/">Rüfüs Du Sol</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charli-xcx/">Charli XCX</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/twenty-one-pilots/">Twenty One Pilots</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-aoki/">Steve Aoki</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-chainsmokers/">The Chainsmokers</a></p>
+    <p class="bill-row bill-md"><a href="/artists/sofi-tukker/">Sofi Tukker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/levity/">Levity</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bunt/">BUNT.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/blood-orange/">Blood Orange</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/fcukers/">Fcukers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/it-s-murph/">It&#39;s Murph</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/turnstile/">Turnstile</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bleachers/">Bleachers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-war-on-drugs/">The War On Drugs</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cannons/">Cannons</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 109 acts more in the full lineup</a></p>
-    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+    <p class="note">The acts that closed each night on the biggest stages lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Austin City Limits</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/acl/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="Crowd, Austin City Limits Music Festival 2015"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Crowd,_Austin_City_Limits_Music_Festival_2015-3396_(29723585415).jpg" rel="noopener">Anna Hanks</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/acl/2.webp" width="960" height="640" loading="lazy" decoding="async" alt="Crowd at Austin City Limits Music Festival 2015"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Crowd_at_Austin_City_Limits_Music_Festival_2015-3356_(29642220121).jpg" rel="noopener">Anna Hanks</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/acl/3.webp" width="960" height="640" loading="lazy" decoding="async" alt="Crowd, Austin City Limits Music Festival 2015"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Crowd,_Austin_City_Limits_Music_Festival_2015-3395_(29723567855).jpg" rel="noopener">Anna Hanks</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/acl/4.webp" width="960" height="640" loading="lazy" decoding="async" alt="Crowd, Austin City Limits Music Festival 2015"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Crowd,_Austin_City_Limits_Music_Festival_2015-3127_(29611614572).jpg" rel="noopener">Anna Hanks</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/acl/5.webp" width="960" height="640" loading="lazy" decoding="async" alt="Crowd, Austin City Limits Music Festival 2015"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Crowd,_Austin_City_Limits_Music_Festival_2015-3392_(29723527805).jpg" rel="noopener">Anna Hanks</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/acl/6.webp" width="960" height="640" loading="lazy" decoding="async" alt="Crowd, Austin City Limits Music Festival 2015"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Crowd,_Austin_City_Limits_Music_Festival_2015-3132_(29611637392).jpg" rel="noopener">Anna Hanks</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">At a glance</h2>
@@ -1716,7 +1743,7 @@
       <li><span class="yr" aria-hidden="true">2013</span><a href="/past/acl-2013/">Austin City Limits 2013</a><span class="sep"> — </span>Oct 4–12, 2013, 136 acts, 219 sets</li>
       <li><span class="yr" aria-hidden="true">2012</span><a href="/past/acl-2012/">Austin City Limits 2012</a><span class="sep"> — </span>Oct 12–14, 2012, 127 acts, 134 sets</li>
       <li><span class="yr" aria-hidden="true">2011</span><a href="/past/acl-2011/">Austin City Limits 2011</a><span class="sep"> — </span>Sep 16–18, 2011, 125 acts, 132 sets</li>
-      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/acl-2010/">Austin City Limits 2010</a><span class="sep"> — </span>Oct 8–10, 2010, 128 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/acl-2010/">Austin City Limits 2010</a><span class="sep"> — </span>Oct 8–10, 2010, 128 acts, lineup from Wikipedia, set times not verified</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
@@ -1801,7 +1828,7 @@
       <li>Set times: <a href="https://www.aclfestival.com/schedule" rel="noopener">https://www.aclfestival.com/schedule</a> (official, checked 2026-09-30)</li>
       <li>Map: <a href="https://support.aclfestival.com/hc/en-us/articles/4405399774484-Festival-Map" rel="noopener">https://support.aclfestival.com/hc/en-us/articles/4405399774484-Festival-Map</a> (official, checked 2026-09-25)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

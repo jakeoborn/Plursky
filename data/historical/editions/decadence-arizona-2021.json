@@ -5,7 +5,7 @@
  "year": 2021,
  "timezone": "America/Phoenix",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,32 +18,27 @@
    "label": "Friday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "decadence-arizona-2021:alesso",
-   "name": "Alesso",
-   "key": "alesso",
-   "performers": [
-    "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "decadence-arizona-2021:grand-palace",
+   "name": "Grand Palace"
   },
   {
-   "id": "decadence-arizona-2021:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
+   "id": "decadence-arizona-2021:jester-s-court",
+   "name": "Jester's Court"
+  },
+  {
+   "id": "decadence-arizona-2021:royal-ballroom",
+   "name": "Royal Ballroom"
+  }
+ ],
+ "artists": [
+  {
+   "id": "decadence-arizona-2021:dark-mark",
+   "name": "Dark Mark",
+   "key": "dark-mark",
    "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dark-mark"
    ]
   },
   {
@@ -52,115 +47,14 @@
    "key": "bijou",
    "performers": [
     "bijou"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2021:chris-lake",
-   "name": "Chris Lake",
-   "key": "chris-lake",
+   "id": "decadence-arizona-2021:alesso",
+   "name": "Alesso",
+   "key": "alesso",
    "performers": [
-    "chris-lake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:gem-and-tauri",
-   "name": "Gem & Tauri",
-   "key": "gem-and-tauri",
-   "performers": [
-    "gem-and-tauri"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:madeon-dj-set",
-   "name": "Madeon (DJ set)",
-   "key": "madeon-dj-set",
-   "performers": [
-    "madeon-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:martin-ikin",
-   "name": "Martin Ikin",
-   "key": "martin-ikin",
-   "performers": [
-    "martin-ikin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:nora-en-pure",
-   "name": "Nora En Pure",
-   "key": "nora-en-pure",
-   "performers": [
-    "nora-en-pure"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:purple-disco-machine",
-   "name": "Purple Disco Machine",
-   "key": "purple-disco-machine",
-   "performers": [
-    "purple-disco-machine"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "alesso"
    ]
   },
   {
@@ -169,11 +63,102 @@
    "key": "seven-lions",
    "performers": [
     "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
+   "performers": [
+    "alison-wonderland"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:dos-lonely-boys",
+   "name": "Dos Lonely Boys",
+   "key": "dos-lonely-boys",
+   "performers": [
+    "dos-lonely-boys"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:housekneckt",
+   "name": "Housekneckt",
+   "key": "housekneckt",
+   "performers": [
+    "housekneckt"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:sharps",
+   "name": "Sharps",
+   "key": "sharps",
+   "performers": [
+    "sharps"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:fransis-derelle",
+   "name": "Fransis Derelle",
+   "key": "fransis-derelle",
+   "performers": [
+    "fransis-derelle"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:m-stic",
+   "name": "M?STIC",
+   "key": "m-stic",
+   "performers": [
+    "m-stic"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:avitas",
+   "name": "Avitas",
+   "key": "avitas",
+   "performers": [
+    "avitas"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:trst",
+   "name": "Trst.",
+   "key": "trst",
+   "performers": [
+    "trst"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:javin",
+   "name": "Javin",
+   "key": "javin",
+   "performers": [
+    "javin"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:the-hotel-lobby",
+   "name": "The Hotel Lobby",
+   "key": "the-hotel-lobby",
+   "performers": [
+    "the-hotel-lobby"
    ]
   },
   {
@@ -182,193 +167,54 @@
    "key": "austin-feldman",
    "performers": [
     "austin-feldman"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-arizona-2021:dark-mark",
-   "name": "Dark Mark",
-   "key": "dark-mark",
+   "id": "decadence-arizona-2021:gem-and-tauri",
+   "name": "Gem & Tauri",
+   "key": "gem-and-tauri",
    "performers": [
-    "dark-mark"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gem-and-tauri"
    ]
   },
   {
-   "id": "decadence-arizona-2021:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
+   "id": "decadence-arizona-2021:martin-ikin",
+   "name": "Martin Ikin",
+   "key": "martin-ikin",
    "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "martin-ikin"
    ]
   },
   {
-   "id": "decadence-arizona-2021:destructo",
-   "name": "Destructo",
-   "key": "destructo",
+   "id": "decadence-arizona-2021:purple-disco-machine",
+   "name": "Purple Disco Machine",
+   "key": "purple-disco-machine",
    "performers": [
-    "destructo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "purple-disco-machine"
    ]
   },
   {
-   "id": "decadence-arizona-2021:diesel-aka-shaquille-o-neal",
-   "name": "Diesel, aka Shaquille O’Neal",
-   "key": "diesel-aka-shaquille-o-neal",
+   "id": "decadence-arizona-2021:madeon-dj-set",
+   "name": "Madeon (DJ Set)",
+   "key": "madeon-dj-set",
    "performers": [
-    "diesel-aka-shaquille-o-neal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "madeon-dj-set"
    ]
   },
   {
-   "id": "decadence-arizona-2021:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
+   "id": "decadence-arizona-2021:nora-en-pure",
+   "name": "Nora En Pure",
+   "key": "nora-en-pure",
    "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "nora-en-pure"
    ]
   },
   {
-   "id": "decadence-arizona-2021:excision",
-   "name": "Excision",
-   "key": "excision",
+   "id": "decadence-arizona-2021:chris-lake",
+   "name": "Chris Lake",
+   "key": "chris-lake",
    "performers": [
-    "excision"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:fisher",
-   "name": "Fisher",
-   "key": "fisher",
-   "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:gordo",
-   "name": "Gordo",
-   "key": "gordo",
-   "performers": [
-    "gordo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:lost-kings",
-   "name": "Lost Kings",
-   "key": "lost-kings",
-   "performers": [
-    "lost-kings"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
-   "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:marshmello",
-   "name": "Marshmello",
-   "key": "marshmello",
-   "performers": [
-    "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:sonny-fodera",
-   "name": "Sonny Fodera",
-   "key": "sonny-fodera",
-   "performers": [
-    "sonny-fodera"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:tvboo",
-   "name": "TVBOO",
-   "key": "tvboo",
-   "performers": [
-    "tvboo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-arizona-2021:2soon",
-   "name": "2SOON",
-   "key": "2soon",
-   "performers": [
-    "2soon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chris-lake"
    ]
   },
   {
@@ -377,37 +223,576 @@
    "key": "animate",
    "performers": [
     "animate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:lost-kings",
+   "name": "Lost Kings",
+   "key": "lost-kings",
+   "performers": [
+    "lost-kings"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:dj-diesel",
+   "name": "DJ DIESEL",
+   "key": "dj-diesel",
+   "performers": [
+    "dj-diesel"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:excision",
+   "name": "Excision",
+   "key": "excision",
+   "performers": [
+    "excision"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:lujan",
+   "name": "Lujan",
+   "key": "lujan",
+   "performers": [
+    "lujan"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:odd-language",
+   "name": "Odd Language",
+   "key": "odd-language",
+   "performers": [
+    "odd-language"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:brett-ortiz",
+   "name": "Brett Ortiz",
+   "key": "brett-ortiz",
+   "performers": [
+    "brett-ortiz"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:pr-ce",
+   "name": "PR!CE",
+   "key": "pr-ce",
+   "performers": [
+    "pr-ce"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:bella-renee",
+   "name": "BELLA RENEE",
+   "key": "bella-renee",
+   "performers": [
+    "bella-renee"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:chassi",
+   "name": "Chassi",
+   "key": "chassi",
+   "performers": [
+    "chassi"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:sleeper-cell",
+   "name": "Sleeper Cell",
+   "key": "sleeper-cell",
+   "performers": [
+    "sleeper-cell"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:tokyonotjapan",
+   "name": "TokyoNotJapan",
+   "key": "tokyonotjapan",
+   "performers": [
+    "tokyonotjapan"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:shstr",
+   "name": "SHSTR",
+   "key": "shstr",
+   "performers": [
+    "shstr"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:2soon",
+   "name": "2Soon",
+   "key": "2soon",
+   "performers": [
+    "2soon"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:tvboo",
+   "name": "TVBOO",
+   "key": "tvboo",
+   "performers": [
+    "tvboo"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:fisher",
+   "name": "FISHER",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:sonny-fodera",
+   "name": "Sonny Fodera",
+   "key": "sonny-fodera",
+   "performers": [
+    "sonny-fodera"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:gordo",
+   "name": "Gordo",
+   "key": "gordo",
+   "performers": [
+    "gordo"
+   ]
+  },
+  {
+   "id": "decadence-arizona-2021:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:1800:dark-mark",
+   "artistId": "decadence-arizona-2021:dark-mark",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:1850:bijou",
+   "artistId": "decadence-arizona-2021:bijou",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "18:50",
+   "end": "20:05"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:2010:alesso",
+   "artistId": "decadence-arizona-2021:alesso",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "20:10",
+   "end": "21:25"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:2130:seven-lions",
+   "artistId": "decadence-arizona-2021:seven-lions",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:2250:alison-wonderland",
+   "artistId": "decadence-arizona-2021:alison-wonderland",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "22:50",
+   "end": "00:05"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:0010:kaskade",
+   "artistId": "decadence-arizona-2021:kaskade",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "00:10",
+   "end": "01:40"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:grand-palace:0145:dj-snake",
+   "artistId": "decadence-arizona-2021:dj-snake",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:1800:dos-lonely-boys",
+   "artistId": "decadence-arizona-2021:dos-lonely-boys",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:1900:housekneckt",
+   "artistId": "decadence-arizona-2021:housekneckt",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:2000:sharps",
+   "artistId": "decadence-arizona-2021:sharps",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:2100:fransis-derelle",
+   "artistId": "decadence-arizona-2021:fransis-derelle",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:2200:m-stic",
+   "artistId": "decadence-arizona-2021:m-stic",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:2300:avitas",
+   "artistId": "decadence-arizona-2021:avitas",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:0000:trst",
+   "artistId": "decadence-arizona-2021:trst",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:0100:javin",
+   "artistId": "decadence-arizona-2021:javin",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:jester-s-court:0200:the-hotel-lobby",
+   "artistId": "decadence-arizona-2021:the-hotel-lobby",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:1800:austin-feldman",
+   "artistId": "decadence-arizona-2021:austin-feldman",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:1850:gem-and-tauri",
+   "artistId": "decadence-arizona-2021:gem-and-tauri",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "18:50",
+   "end": "20:05"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:2010:martin-ikin",
+   "artistId": "decadence-arizona-2021:martin-ikin",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "20:10",
+   "end": "21:25"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:2130:purple-disco-machine",
+   "artistId": "decadence-arizona-2021:purple-disco-machine",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:2250:madeon-dj-set",
+   "artistId": "decadence-arizona-2021:madeon-dj-set",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "22:50",
+   "end": "00:05"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:0010:nora-en-pure",
+   "artistId": "decadence-arizona-2021:nora-en-pure",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "00:10",
+   "end": "01:25"
+  },
+  {
+   "id": "decadence-arizona-2021:d1:royal-ballroom:0130:chris-lake",
+   "artistId": "decadence-arizona-2021:chris-lake",
+   "day": 1,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:1800:animate",
+   "artistId": "decadence-arizona-2021:animate",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:1905:lost-kings",
+   "artistId": "decadence-arizona-2021:lost-kings",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "19:05",
+   "end": "20:05"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:2010:alan-walker",
+   "artistId": "decadence-arizona-2021:alan-walker",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "20:10",
+   "end": "21:25"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:2130:dj-diesel",
+   "artistId": "decadence-arizona-2021:dj-diesel",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:2250:dillon-francis",
+   "artistId": "decadence-arizona-2021:dillon-francis",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "22:50",
+   "end": "00:10"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:0020:marshmello",
+   "artistId": "decadence-arizona-2021:marshmello",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "00:20",
+   "end": "01:35"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:grand-palace:0145:excision",
+   "artistId": "decadence-arizona-2021:excision",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:grand-palace",
+   "start": "01:45",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:1800:lujan",
+   "artistId": "decadence-arizona-2021:lujan",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:1900:odd-language",
+   "artistId": "decadence-arizona-2021:odd-language",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:2000:brett-ortiz",
+   "artistId": "decadence-arizona-2021:brett-ortiz",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:2100:pr-ce",
+   "artistId": "decadence-arizona-2021:pr-ce",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:2200:bella-renee",
+   "artistId": "decadence-arizona-2021:bella-renee",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:2300:chassi",
+   "artistId": "decadence-arizona-2021:chassi",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "23:00",
+   "end": "23:50"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:0015:sleeper-cell",
+   "artistId": "decadence-arizona-2021:sleeper-cell",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "00:15",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:0100:tokyonotjapan",
+   "artistId": "decadence-arizona-2021:tokyonotjapan",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:jester-s-court:0200:shstr",
+   "artistId": "decadence-arizona-2021:shstr",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:jester-s-court",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:1800:2soon",
+   "artistId": "decadence-arizona-2021:2soon",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:1900:tvboo",
+   "artistId": "decadence-arizona-2021:tvboo",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:2000:destructo",
+   "artistId": "decadence-arizona-2021:destructo",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:2100:fisher",
+   "artistId": "decadence-arizona-2021:fisher",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:2230:sonny-fodera",
+   "artistId": "decadence-arizona-2021:sonny-fodera",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "22:30",
+   "end": "00:15"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:0015:gordo",
+   "artistId": "decadence-arizona-2021:gordo",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "00:15",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-arizona-2021:d2:royal-ballroom:0150:loud-luxury",
+   "artistId": "decadence-arizona-2021:loud-luxury",
+   "day": 2,
+   "stageId": "decadence-arizona-2021:royal-ballroom",
+   "start": "01:50",
+   "end": "03:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "edmidentity.com",
-   "url": "https://edmidentity.com/2021/11/19/decadence-arizona-2021-daily-lineups/",
-   "title": "Decadence Arizona Drops Daily Lineups For 2021 Edition",
-   "publisher": "EDM Identity",
-   "published": "2021-11-19",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/decadence-az-2021",
+   "title": "Decadence Arizona 2021 Set Times & Lineup — December 30 - 31, 2021 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "3ff1af3b97457f2066e84da7b171d00d849414fcd434f0177f217cf2129dfb70",
-   "bytes": 1019
+   "sha256": "a0e045496c874ad4120ef9396b6270f89af0ea0854af34e2c2fda079c44a3dfd",
+   "bytes": 9658
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://edmidentity.com/2021/11/19/decadence-arizona-2021-daily-lineups/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "3ff1af3b97457f2066e84da7b171d00d849414fcd434f0177f217cf2129dfb70"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/decadence-az-2021",
+    "fetchedAt": "2026-12-16",
+    "sha256": "a0e045496c874ad4120ef9396b6270f89af0ea0854af34e2c2fda079c44a3dfd"
    }
   ]
  }

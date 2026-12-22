@@ -1,25 +1,27 @@
 {
   "id": "awakenings-2019",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2019/01/17/awakenings-festival-2019-lineup/",
-    "title": "Awakenings Festival Releases Stacked Lineup for 2019 Edition",
-    "publisher": "EDM Identity",
-    "published": "2019-01-17",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/awakenings2019/",
+    "title": "Awakenings Festival 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-06-19",
+    "fetchedAt": "2026-12-10",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "15463692f8a5591ea087540e05a8ba2c2c4ac7388fd0b4a65ac680b082863c25",
-    "bytes": 3149
+    "sha256": "22570b589980b9cbac280e1708c01879685ae9122352aae6cb83190dd18eb7f9",
+    "bytes": 3438
   },
   "printed": {
-    "days": {
-      "1": "Saturday",
-      "2": "Sunday"
-    }
+    "title": "Awakenings Festival 2019",
+    "days": [
+      "Saturday 29th June",
+      "Sunday 30th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,11 +32,20 @@
     "evidence": "https://partyflock.nl/report/13220:Geniaal-Awakenings-doorstaat-heetste-dag-van-het-jaar",
     "published": "2019-07-05"
   },
-  "note": "A US dance-music site's lineup-by-day list as announced on 17 January 2019, taken from the text Exa returned for the article; one act is printed as Fernandes alone, and later changes are not shown.",
   "verified": {
-    "billings": 95,
-    "inSourceText": true
+    "billings": 92,
+    "inSourceText": true,
+    "sets": 105
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "V Area (Open Air)",
+    "W Area (Open Air)",
+    "X Area",
+    "Y Area",
+    "Z Area",
+    "A Area",
+    "B Area (Open Air)",
+    "C Area (Open Air)"
+  ],
   "dropped": []
 }

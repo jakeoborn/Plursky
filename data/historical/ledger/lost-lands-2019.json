@@ -1,18 +1,18 @@
 {
   "id": "lost-lands-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "fan_timetable",
-    "site": "edm.fandom.com",
-    "url": "https://edm.fandom.com/wiki/Lost_Lands_2019",
-    "title": "Lost Lands 2019",
-    "publisher": "EDM Wiki (Fandom)",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lost-lands-2019",
+    "title": "Lost Lands 2019 Set Times & Lineup — September 27 - 29, 2019 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "99ec58614bf69ea48c538475f89f3fd0525838a6ce788261a7837d5782faee7d",
-    "bytes": 7623
+    "sha256": "e529d99ee40a75af5e724c6e487e86917a04dcbfd373d7418ddf8b60a4dd1cee",
+    "bytes": 48416
   },
   "printed": {
     "days": {
@@ -30,19 +30,20 @@
     "evidence": "https://dancingastronaut.com/2019/04/lost-lands-unveils-2019-lineup-btsm-zeds-dead-ngtmre-3-excision-sets/",
     "published": "2019-04-24"
   },
-  "note": "Fan-edited EDM Wiki page (no publication date) with the set-time grid by day and stage; rows follow the grid, and the page's per-day set list settles each stage where the grid's columns run ragged. Where the grid and the announced lineup differ (Dion Timmer played alone after Dubloadz's travel issues; Trampa was billed as a special guest), rows follow the grid. Left out: the label takeover and #IAM WAKAAN family sets, the Main Stage Artist Free For All, the Producer's Den, and names the grid does not place. Text saved from Exa's search extract of the page.",
+  "note": "103 sets on 7 stages (Prehistoric Stage, Raptor Alley, Takeover Stage, The Asteroid, The Pit, Wompy Woods, Wooky Woods); per day {1: 35, 2: 35, 3: 33}. Day, stage, start and end read from the page's embedded schedule data; every billing is printed in source.txt. Left out: no artist (5).",
   "verified": {
-    "billings": 104,
-    "inSourceText": true
+    "billings": 103,
+    "inSourceText": true,
+    "sets": 103
   },
   "stageOrder": [
-    "Prehistoric Paradox",
-    "Wompy Woods",
-    "Takeover Stage",
-    "Wooky Woods",
+    "Prehistoric Stage",
     "Raptor Alley",
+    "Takeover Stage",
     "The Asteroid",
-    "The Pit"
+    "The Pit",
+    "Wompy Woods",
+    "Wooky Woods"
   ],
   "dropped": []
 }

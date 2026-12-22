@@ -1,24 +1,23 @@
 {
   "id": "decadence-arizona-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "dancebreak.net",
-    "url": "https://dancebreak.net/2019/countdown-to-decadence-az-2019/",
-    "title": "Countdown to Decadence AZ 2019",
-    "publisher": "Dancebreak",
-    "published": "2019-11-19",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/decadence-az-2019",
+    "title": "Decadence Arizona 2019 Set Times & Lineup — December 30 - 31, 2019 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "9bb82d6baff91fc85d98bc346f46ff7c48d58c88d052f1e2ebc25ac854bd591c",
-    "bytes": 1235
+    "sha256": "38600bd77770d77869dc616dfa50c18d2106f79b5c3e4897e7a01b4ed075c315",
+    "bytes": 30385
   },
   "printed": {
     "days": {
-      "1": "MONDAY, DECEMBER 30",
-      "2": "TUESDAY, DECEMBER 31"
+      "1": "Monday, December 30",
+      "2": "Tuesday, December 31"
     }
   },
   "datesFrom": {
@@ -30,11 +29,28 @@
     "evidence": "https://shralpin.com/ringing-in-new-years-with-decadance-2019/",
     "published": "2020-01-05"
   },
-  "note": "The completed daily lineup as announced on 19 November 2019; later additions (local openers) are not shown. JOYRYDE is printed 'Joyride' on the day list. Text saved from the search result's extract of the article.",
+  "note": "59 sets on 5 stages (Bass Face, Grand Pavilion, RBDeep, Royal Circus, Weird & Wonderful); per day {1: 30, 2: 29}. Day, stage, start and end read from the page's embedded schedule data; every billing is printed in source.txt.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "RBDeep",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "?????",
+      "why": "no billing printed"
+    }
+  ],
   "verified": {
-    "billings": 22,
-    "inSourceText": true
+    "billings": 57,
+    "inSourceText": true,
+    "sets": 58
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Bass Face",
+    "Grand Pavilion",
+    "RBDeep",
+    "Royal Circus",
+    "Weird & Wonderful"
+  ],
   "dropped": []
 }

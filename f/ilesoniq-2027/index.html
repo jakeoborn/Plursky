@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -317,7 +332,8 @@
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Montreal",
-      "addressCountry": "QC"
+      "addressRegion": "QC",
+      "addressCountry": "CA"
     }
   },
   "image": "https://plursky.com/og-card.png",
@@ -399,23 +415,32 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">îLESONIQ 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">îLESONIQ<span class="loc"> · Parc Jean-Drapeau</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/ilesoniq/1.webp" width="960" height="641" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">îLESONIQ<span class="loc"> · Parc Jean-Drapeau</span></span></div>
    <div class="poster-copy">
   <h1>îLESONIQ 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Aug 7–8, 2027 · Parc Jean-Drapeau · Montreal, QC</p>
   <p class="tag">Montreal&#39;s electronic music festival on Île Sainte-Hélène</p>
   <p class="countdown" data-start="2027-08-07" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-11-27">2026-11-27</time>.</p>
-  <p class="go"><a class="btn primary" href="/?f=ilesoniq-2027">Open Plursky</a><a class="btn" href="#stay-h">Where to stay</a></p>
+  <p class="go"><a class="btn primary" href="/?f=ilesoniq-2027">Open Plursky</a><a class="btn" href="#photos-h">Photos</a><a class="btn" href="https://ilesoniq.com/en/tickets" rel="noopener" data-hero-tickets>Official tickets</a></p>
    </div>
   </div>
  </div>
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from îLESONIQ</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/ilesoniq/1.webp" width="960" height="641" loading="lazy" decoding="async" alt="îLESONIQ photo 1 of 3"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Bynon_IleSoniq.jpg" rel="noopener">Kylefowlermtl</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/ilesoniq/2.webp" width="960" height="1280" loading="lazy" decoding="async" alt="Festival ÎLESONIQ édition"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Festival_%C3%8ELESONIQ_%C3%A9dition_2024.jpg" rel="noopener">Raj212003</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/ilesoniq/3.webp" width="960" height="1265" loading="lazy" decoding="async" alt="îLESONIQ photo 3 of 3"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Ilesoniq_samedi_2024.jpg" rel="noopener">Raj212003</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
+  </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
     <dl class="facts">
@@ -495,7 +520,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Official site: <a href="https://ilesoniq.com/en" rel="noopener">https://ilesoniq.com/en</a> (read 2026-11-27)</li>
       <li>Tickets: <a href="https://ilesoniq.com/en/tickets" rel="noopener">https://ilesoniq.com/en/tickets</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

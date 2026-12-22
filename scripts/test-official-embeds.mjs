@@ -377,6 +377,7 @@ check(without >= 1, 'every page has embeds; the section-absent case is untested'
 }
 
 // ── 5. For humans: long lists fold ──────────────────────────────────────────
+const lineupEditionById = new Map(loadRegistry(root).REG.map(({ config }) => [config.id, config]));
 for (const id of pages) {
   const html = readFileSync(path.join(root, 'f', id, 'index.html'), 'utf8');
   const sec = (html.match(/<section aria-labelledby="lineup-h">[\s\S]*?<\/section>/) || [''])[0];
@@ -384,7 +385,13 @@ for (const id of pages) {
   const visible = (lists[0].match(/<li>/g) || []).length;
   const total = (sec.match(/<li>/g) || []).length;
   check(visible <= 20, `[${id}] ${visible} lineup rows shown before "Show all" (max 20)`);
-  if (total > 20) check(/<summary>Show all \d+ acts?<\/summary>/.test(sec) && new RegExp(`Show all ${total} acts`).test(sec), `[${id}] lineup of ${total} has no "Show all ${total} acts"`);
+  if (total > 20) {
+    // Stage-scoped editions count billed sets, not unique acts. Read the scope
+    // from the edition config, independently of the rendered disclosure label.
+    const edition = lineupEditionById.get(id);
+    const label = `Show all ${total} ${edition?.stageScope ? 'billed sets' : 'acts'}`;
+    check(edition && lists[1]?.includes(`<summary>${label}</summary>`), `[${id}] lineup of ${total} has no "${label}"`);
+  }
   const ld = (html.match(/"performer": \[[\s\S]*?\n  \]/) || [''])[0];
   const ldCount = (ld.match(/"MusicGroup"/g) || []).length;
   if (ldCount) check(ldCount === total, `[${id}] JSON-LD lists ${ldCount} performers, the page ${total}: folding hid names from the HTML`);

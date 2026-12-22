@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -392,7 +407,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "CONGRESO"
+      "name": "CONGRESO",
+      "url": "https://plursky.com/artists/congreso/"
     },
     {
       "@type": "MusicGroup",
@@ -415,7 +431,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "DJ RAFF"
+      "name": "DJ RAFF",
+      "url": "https://plursky.com/artists/dj-raff/"
     },
     {
       "@type": "MusicGroup",
@@ -432,7 +449,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "ESTOY BIEN"
+      "name": "ESTOY BIEN",
+      "url": "https://plursky.com/artists/estoy-bien/"
     },
     {
       "@type": "MusicGroup",
@@ -487,7 +505,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "KUINA"
+      "name": "KUINA",
+      "url": "https://plursky.com/artists/kuina/"
     },
     {
       "@type": "MusicGroup",
@@ -513,7 +532,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "LOS TETAS"
+      "name": "LOS TETAS",
+      "url": "https://plursky.com/artists/los-tetas/"
     },
     {
       "@type": "MusicGroup",
@@ -605,7 +625,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "SANTAFERIA"
+      "name": "SANTAFERIA",
+      "url": "https://plursky.com/artists/santaferia/"
     },
     {
       "@type": "MusicGroup",
@@ -690,7 +711,8 @@
     },
     {
       "@type": "MusicGroup",
-      "name": "WE ARE THE GRAND"
+      "name": "WE ARE THE GRAND",
+      "url": "https://plursky.com/artists/we-are-the-grand/"
     },
     {
       "@type": "MusicGroup",
@@ -799,30 +821,40 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">Lollapalooza Chile 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Lollapalooza Chile<span class="loc"> · Parque O&#39;Higgins</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/lollapalooza-chile/1.webp" width="960" height="520" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Lollapalooza Chile<span class="loc"> · Parque O&#39;Higgins</span></span></div>
    <div class="poster-copy">
   <h1>Lollapalooza Chile 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Mar 12–14, 2027 · Parque O&#39;Higgins · Santiago, Chile</p>
   <p class="tag">Three days of Lollapalooza in Santiago</p>
   <p class="countdown" data-start="2027-03-12" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-11-23">2026-11-23</time>.</p>
-  <p class="go"><a class="btn primary" href="/?f=lollapalooza-chile-2027">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a></p>
+  <p class="go"><a class="btn primary" href="/?f=lollapalooza-chile-2027">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a><a class="btn" href="https://lollapaloozacl.com/precios/" rel="noopener" data-hero-tickets>Official tickets</a></p>
    </div>
   </div>
  </div>
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Lollapalooza Chile 2027</h2>
-    <p class="bill-row bill-xl"><a href="/artists/david-guetta/">David Guetta</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boys-noize/">Boys Noize</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/four-tet/">Four Tet</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/carlita/">Carlita</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiga/">Tiga</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charli-xcx/">Charli XCX</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cage-the-elephant/">Cage The Elephant</a></p>
-    <p class="bill-row bill-md"><a href="/artists/marlon-hoffstadt/">Marlon Hoffstadt</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/geese/">Geese</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-killers/">The Killers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ninajirachi/">Ninajirachi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dominic-fike/">Dominic Fike</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-prodigy/">The Prodigy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/leon-bridges/">Leon Bridges</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/slayyyter/">Slayyyter</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-neighbourhood/">The Neighbourhood</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boy-harsher/">Boy Harsher</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/die-spitz/">Die Spitz</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/cage-the-elephant/">Cage The Elephant</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charli-xcx/">Charli XCX</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/snow-strippers/">Snow Strippers</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/the-killers/">The Killers</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/rawayana/">Rawayana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-prodigy/">The Prodigy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/travis-scott/">Travis Scott</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/david-guetta/">David Guetta</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/boys-noize/">Boys Noize</a></p>
+    <p class="bill-row bill-md"><a href="/artists/four-tet/">Four Tet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tiga/">Tiga</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sammy-virji/">Sammy Virji</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/carlita/">Carlita</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/geese/">Geese</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/marlon-hoffstadt/">Marlon Hoffstadt</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ninajirachi/">Ninajirachi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dominic-fike/">Dominic Fike</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/leon-bridges/">Leon Bridges</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/slayyyter/">Slayyyter</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-neighbourhood/">The Neighbourhood</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 62 acts more in the full lineup</a></p>
-    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+    <p class="note">Acts that headlined festivals on Plursky within two years of 2027 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Lollapalooza Chile</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/lollapalooza-chile/1.webp" width="960" height="520" loading="lazy" decoding="async" alt="Miley Cyrus - Party in the U.S.A. (Lollapalooza, Chile 2022)"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Miley_Cyrus_-_Party_in_the_U.S.A._(Lollapalooza,_Chile_2022).jpg" rel="noopener">Cortando El Aire</a> · <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/lollapalooza-chile/2.webp" width="960" height="550" loading="lazy" decoding="async" alt="Miley Cyrus - Wrecking Ball (Lollapalooza, Chile 2022)"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Miley_Cyrus_-_Wrecking_Ball_(Lollapalooza,_Chile_2022).jpg" rel="noopener">Cortando El Aire</a> · <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/lollapalooza-chile/3.webp" width="960" height="564" loading="lazy" decoding="async" alt="Miley Cyrus - Party in the U.S.A. (Lollapalooza, Chile 2022)"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Miley_Cyrus_-_Party_in_the_U.S.A._(Lollapalooza,_Chile_2022)_2.jpg" rel="noopener">Cortando El Aire</a> · <a href="https://creativecommons.org/licenses/by/3.0/" rel="license noopener">CC BY 3.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/lollapalooza-chile/4.webp" width="960" height="539" loading="lazy" decoding="async" alt="Lollapalooza Chile 2012 - Tuliopalooza"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Lollapalooza_Chile_2012_-_Tuliopalooza_(7184524260).jpg" rel="noopener">warkoholic</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener">CC BY-SA 2.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -873,12 +905,12 @@ two.parentNode.insertBefore(twenty, two);
       <li><a class="act" href="/artists/carlita/">Carlita</a> <span class="slots">Sun, Mar 14</span></li>
       <li><span class="act">CATALINA Y LAS BORDONAS DE ORO</span> <span class="slots">Sat, Mar 13</span></li>
       <li><a class="act" href="/artists/charli-xcx/">Charli XCX</a> <span class="slots">Fri, Mar 12</span></li>
-      <li><span class="act">CONGRESO</span> <span class="slots">Fri, Mar 12</span></li>
+      <li><a class="act" href="/artists/congreso/">CONGRESO</a> <span class="slots">Fri, Mar 12</span></li>
       <li><span class="act">CUARTETO DE NOS</span> <span class="slots">Sun, Mar 14</span></li>
       <li><a class="act" href="/artists/david-guetta/">David Guetta</a> <span class="slots">Fri, Mar 12</span></li>
       <li><a class="act" href="/artists/die-spitz/">Die Spitz</a> <span class="slots">Sun, Mar 14</span></li>
       <li><a class="act" href="/artists/dinamarca/">Dinamarca</a> <span class="slots">Fri, Mar 12</span></li>
-      <li><span class="act">DJ RAFF</span> <span class="slots">Sun, Mar 14</span></li>
+      <li><a class="act" href="/artists/dj-raff/">DJ RAFF</a> <span class="slots">Sun, Mar 14</span></li>
     </ul>
     <details class="more">
       <summary>Show all 83 acts</summary>
@@ -886,7 +918,7 @@ two.parentNode.insertBefore(twenty, two);
         <li><a class="act" href="/artists/dominic-fike/">Dominic Fike</a> <span class="slots">Fri, Mar 12</span></li>
         <li><span class="act">ELA TAUBERT</span> <span class="slots">Sat, Mar 13</span></li>
         <li><span class="act">ESTÉREO FAM</span> <span class="slots">Sun, Mar 14</span></li>
-        <li><span class="act">ESTOY BIEN</span> <span class="slots">Sun, Mar 14</span></li>
+        <li><a class="act" href="/artists/estoy-bien/">ESTOY BIEN</a> <span class="slots">Sun, Mar 14</span></li>
         <li><a class="act" href="/artists/fontaines-d-c/">FONTAINES D.C.</a> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/four-tet/">Four Tet</a> <span class="slots">Sun, Mar 14</span></li>
         <li><a class="act" href="/artists/francisca-valenzuela/">Francisca Valenzuela</a> <span class="slots">Sun, Mar 14</span></li>
@@ -898,13 +930,13 @@ two.parentNode.insertBefore(twenty, two);
         <li><span class="act">JAVIERA ELECTRA</span> <span class="slots">Fri, Mar 12</span></li>
         <li><a class="act" href="/artists/javiera-mena/">JAVIERA MENA</a> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/julia-wolf/">Julia Wolf</a> <span class="slots">Sun, Mar 14</span></li>
-        <li><span class="act">KUINA</span> <span class="slots">Sat, Mar 13</span></li>
+        <li><a class="act" href="/artists/kuina/">KUINA</a> <span class="slots">Sat, Mar 13</span></li>
         <li><span class="act">LA RAMONA</span> <span class="slots">Fri, Mar 12</span></li>
         <li><span class="act">LEO REY</span> <span class="slots">Fri, Mar 12</span></li>
         <li><a class="act" href="/artists/leon-bridges/">Leon Bridges</a> <span class="slots">Fri, Mar 12</span></li>
         <li><a class="act" href="/artists/lola-young/">Lola Young</a> <span class="slots">Fri, Mar 12</span></li>
         <li><span class="act">LORNA</span> <span class="slots">Fri, Mar 12</span></li>
-        <li><span class="act">LOS TETAS</span> <span class="slots">Sat, Mar 13</span></li>
+        <li><a class="act" href="/artists/los-tetas/">LOS TETAS</a> <span class="slots">Sat, Mar 13</span></li>
         <li><span class="act">LUCKY BROWN</span> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/malcolm-todd/">MALCOLM TODD</a> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/marlon-hoffstadt/">Marlon Hoffstadt</a> <span class="slots">Sat, Mar 13</span></li>
@@ -924,7 +956,7 @@ two.parentNode.insertBefore(twenty, two);
         <li><span class="act">ROOTZ HIFI</span> <span class="slots">Fri, Mar 12; Sat, Mar 13; Sun, Mar 14</span></li>
         <li><a class="act" href="/artists/ryan/">RYAN</a> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/sammy-virji/">Sammy Virji</a> <span class="slots">Sun, Mar 14</span></li>
-        <li><span class="act">SANTAFERIA</span> <span class="slots">Sat, Mar 13</span></li>
+        <li><a class="act" href="/artists/santaferia/">SANTAFERIA</a> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/santos-bravos/">SANTOS BRAVOS</a> <span class="slots">Sat, Mar 13</span></li>
         <li><a class="act" href="/artists/saramalacara/">SARAMALACARA</a> <span class="slots">Sat, Mar 13</span></li>
         <li><span class="act">SFDK</span> <span class="slots">Fri, Mar 12</span></li>
@@ -942,7 +974,7 @@ two.parentNode.insertBefore(twenty, two);
         <li><span class="act">VALENTINO MERLO</span> <span class="slots">Sun, Mar 14</span></li>
         <li><span class="act">VIBRATIONAL ECHOES</span> <span class="slots">Fri, Mar 12</span></li>
         <li><a class="act" href="/artists/violet-grohl/">Violet Grohl</a> <span class="slots">Fri, Mar 12</span></li>
-        <li><span class="act">WE ARE THE GRAND</span> <span class="slots">Fri, Mar 12</span></li>
+        <li><a class="act" href="/artists/we-are-the-grand/">WE ARE THE GRAND</a> <span class="slots">Fri, Mar 12</span></li>
         <li><span class="act">WHITE MJ</span> <span class="slots">Fri, Mar 12</span></li>
         <li><span class="act">YELLOW FEVER</span> <span class="slots">Sun, Mar 14</span></li>
         <li><span class="act">YORGHAKI</span> <span class="slots">Fri, Mar 12</span></li>
@@ -953,16 +985,16 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at Lollapalooza Chile in the most years Plursky has, 2011 to 2026. These are past performers. A tag marks the ones on this year's lineup.</p>
     <ol class="regulars">
-      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/gepe/">Gepe</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2016, 2019, 2026"><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/rubio/">Rubio</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2019, 2022, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/foster-the-people/">Foster the People</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2015, 2025"><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">04</span><span class="who">Lucybell<span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2017, 2022, 2025"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/ana-tijoux/">Ana Tijoux</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2019, 2024"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">06</span><span class="who">DJ WHO<span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2019, 2024"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/francisca-valenzuela/">Francisca Valenzuela</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2019, 2024"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">08</span><span class="who">Movimiento Original<span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2016, 2018, 2024"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/fernando-milagros/">Fernando Milagros</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2015, 2018, 2022"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/como-asesinar-a-felipes/">Como Asesinar a Felipes</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2018, 2026"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/31-minutos/">31 Minutos</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2018, 2026"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/gepe/">Gepe</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2016, 2019, 2026"><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/rubio/">Rubio</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2019, 2022, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/foster-the-people/">Foster the People</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2015, 2025"><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/lucybell/">Lucybell</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2017, 2022, 2025"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/ana-tijoux/">Ana Tijoux</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2019, 2024"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/dj-who/">DJ Who?</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2019, 2024"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/francisca-valenzuela/">Francisca Valenzuela</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2019, 2024"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/movimiento-original/">Movimiento Original</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2016, 2018, 2024"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/fernando-milagros/">Fernando Milagros</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2015, 2018, 2022"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
     </ol>
   </section>
 
@@ -972,22 +1004,22 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">14 years on Plursky, back to 2011. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Lollapalooza Chile 2027</strong> <span class="chip">This page</span> Mar 12–14, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/lollapalooza-chile-2026/">Lollapalooza Chile 2026</a><span class="sep"> — </span>Mar 13–15, 2026, 98 acts, 99 sets, unofficial set times from festtimetable.com</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/lollapalooza-chile-2025/">Lollapalooza Chile 2025</a><span class="sep"> — </span>Mar 21–23, 2025, 77 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/lollapalooza-chile-2024/">Lollapalooza Chile 2024</a><span class="sep"> — </span>Mar 15–17, 2024, 96 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/lollapalooza-chile-2023/">Lollapalooza Chile 2023</a><span class="sep"> — </span>Mar 17–19, 2023, 91 acts, 91 sets, unofficial set times from latercera.com</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/lollapalooza-chile-2022/">Lollapalooza Chile 2022</a><span class="sep"> — </span>Mar 18–20, 2022, 103 acts, 105 sets, unofficial set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/lollapalooza-chile-2026/">Lollapalooza Chile 2026</a><span class="sep"> — </span>Mar 13–15, 2026, 98 acts, 99 sets, set times from festtimetable.com</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/lollapalooza-chile-2025/">Lollapalooza Chile 2025</a><span class="sep"> — </span>Mar 21–23, 2025, 77 acts, 77 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/lollapalooza-chile-2024/">Lollapalooza Chile 2024</a><span class="sep"> — </span>Mar 15–17, 2024, 107 acts, 108 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/lollapalooza-chile-2023/">Lollapalooza Chile 2023</a><span class="sep"> — </span>Mar 17–19, 2023, 91 acts, 91 sets, set times from latercera.com</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/lollapalooza-chile-2022/">Lollapalooza Chile 2022</a><span class="sep"> — </span>Mar 18–20, 2022, 103 acts, 105 sets, set times from tryhumble.com</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Lollapalooza Chile 2021</span> <a class="src" href="https://www.adnradio.cl/conciertos/2021/10/28/lollapalooza-chile-ya-tiene-fecha-definitiva-para-celebrar-sus-10-anos-sera-en-marzo-de-2022.html" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Lollapalooza Chile 2020</span> <a class="src" href="https://www.adnradio.cl/conciertos/2020/09/04/definitivo-lollapalooza-chile-se-reprogramo-para-noviembre-de-2021.html" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/lollapalooza-chile-2019/">Lollapalooza Chile 2019</a><span class="sep"> — </span>Mar 29–31, 2019, 121 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/lollapalooza-chile-2018/">Lollapalooza Chile 2018</a><span class="sep"> — </span>Mar 16–18, 2018, 97 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/lollapalooza-chile-2017/">Lollapalooza Chile 2017</a><span class="sep"> — </span>Apr 1–2, 2017, 61 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/lollapalooza-chile-2019/">Lollapalooza Chile 2019</a><span class="sep"> — </span>Mar 29–31, 2019, 121 acts, lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/lollapalooza-chile-2018/">Lollapalooza Chile 2018</a><span class="sep"> — </span>Mar 16–18, 2018, 106 acts, 112 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/lollapalooza-chile-2017/">Lollapalooza Chile 2017</a><span class="sep"> — </span>Apr 1–2, 2017, 61 acts, lineup from Wikipedia, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2016</span><a href="/past/lollapalooza-chile-2016/">Lollapalooza Chile 2016</a><span class="sep"> — </span>Mar 19–20, 2016, 66 acts, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2015</span><a href="/past/lollapalooza-chile-2015/">Lollapalooza Chile 2015</a><span class="sep"> — </span>Mar 14–15, 2015, 75 acts, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/lollapalooza-chile-2014/">Lollapalooza Chile 2014</a><span class="sep"> — </span>Mar 29–30, 2014, 66 acts, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/lollapalooza-chile-2013/">Lollapalooza Chile 2013</a><span class="sep"> — </span>Apr 6–7, 2013, 55 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/lollapalooza-chile-2012/">Lollapalooza Chile 2012</a><span class="sep"> — </span>Mar 31 – Apr 1, 2012, 44 acts, unofficial lineup from Wikipedia, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/lollapalooza-chile-2011/">Lollapalooza Chile 2011</a><span class="sep"> — </span>Apr 2–3, 2011, 51 acts, unofficial lineup from Wikipedia, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/lollapalooza-chile-2014/">Lollapalooza Chile 2014</a><span class="sep"> — </span>Mar 29–30, 2014, 66 acts, 67 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/lollapalooza-chile-2013/">Lollapalooza Chile 2013</a><span class="sep"> — </span>Apr 6–7, 2013, 61 acts, 61 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/lollapalooza-chile-2012/">Lollapalooza Chile 2012</a><span class="sep"> — </span>Mar 31 – Apr 1, 2012, 62 acts, 63 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/lollapalooza-chile-2011/">Lollapalooza Chile 2011</a><span class="sep"> — </span>Apr 2–3, 2011, 58 acts, 60 sets, set times from tryhumble.com</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
@@ -995,26 +1027,26 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="numbers-h">Lollapalooza Chile in numbers</h2>
     <div class="stats">
       <p><b>14</b><span>years on Plursky, 2011 to 2026</span></p>
-      <p><b>913</b><span>different artists billed</span></p>
+      <p><b>948</b><span>different artists billed</span></p>
       <p><b>121</b><span>acts in 2019, the biggest lineup</span></p>
-      <p><b>4</b><span>years for Gepe, the most of any act</span></p>
+      <p><b>4</b><span>years for 31 Minutos, the most of any act</span></p>
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.421"><a href="/past/lollapalooza-chile-2011/" aria-label="Lollapalooza Chile 2011: 51 acts"><span class="v">51</span><span class="b"></span><span class="y">’11</span></a></li>
-      <li style="--p:0.364"><a href="/past/lollapalooza-chile-2012/" aria-label="Lollapalooza Chile 2012: 44 acts"><span class="v">44</span><span class="b"></span><span class="y">’12</span></a></li>
-      <li style="--p:0.455"><a href="/past/lollapalooza-chile-2013/" aria-label="Lollapalooza Chile 2013: 55 acts"><span class="v">55</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.479"><a href="/past/lollapalooza-chile-2011/" aria-label="Lollapalooza Chile 2011: 58 acts"><span class="v">58</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.512"><a href="/past/lollapalooza-chile-2012/" aria-label="Lollapalooza Chile 2012: 62 acts"><span class="v">62</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:0.504"><a href="/past/lollapalooza-chile-2013/" aria-label="Lollapalooza Chile 2013: 61 acts"><span class="v">61</span><span class="b"></span><span class="y">’13</span></a></li>
       <li style="--p:0.545"><a href="/past/lollapalooza-chile-2014/" aria-label="Lollapalooza Chile 2014: 66 acts"><span class="v">66</span><span class="b"></span><span class="y">’14</span></a></li>
       <li style="--p:0.620"><a href="/past/lollapalooza-chile-2015/" aria-label="Lollapalooza Chile 2015: 75 acts"><span class="v">75</span><span class="b"></span><span class="y">’15</span></a></li>
       <li style="--p:0.545"><a href="/past/lollapalooza-chile-2016/" aria-label="Lollapalooza Chile 2016: 66 acts"><span class="v">66</span><span class="b"></span><span class="y">’16</span></a></li>
       <li style="--p:0.504"><a href="/past/lollapalooza-chile-2017/" aria-label="Lollapalooza Chile 2017: 61 acts"><span class="v">61</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:0.802"><a href="/past/lollapalooza-chile-2018/" aria-label="Lollapalooza Chile 2018: 97 acts"><span class="v">97</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.876"><a href="/past/lollapalooza-chile-2018/" aria-label="Lollapalooza Chile 2018: 106 acts"><span class="v">106</span><span class="b"></span><span class="y">’18</span></a></li>
       <li style="--p:1.000"><a href="/past/lollapalooza-chile-2019/" aria-label="Lollapalooza Chile 2019: 121 acts"><span class="v">121</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’21</span><span class="sr"> 2021: Canceled</span></li>
       <li style="--p:0.851"><a href="/past/lollapalooza-chile-2022/" aria-label="Lollapalooza Chile 2022: 103 acts"><span class="v">103</span><span class="b"></span><span class="y">’22</span></a></li>
       <li style="--p:0.752"><a href="/past/lollapalooza-chile-2023/" aria-label="Lollapalooza Chile 2023: 91 acts"><span class="v">91</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.793"><a href="/past/lollapalooza-chile-2024/" aria-label="Lollapalooza Chile 2024: 96 acts"><span class="v">96</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.884"><a href="/past/lollapalooza-chile-2024/" aria-label="Lollapalooza Chile 2024: 107 acts"><span class="v">107</span><span class="b"></span><span class="y">’24</span></a></li>
       <li style="--p:0.636"><a href="/past/lollapalooza-chile-2025/" aria-label="Lollapalooza Chile 2025: 77 acts"><span class="v">77</span><span class="b"></span><span class="y">’25</span></a></li>
       <li style="--p:0.810"><a href="/past/lollapalooza-chile-2026/" aria-label="Lollapalooza Chile 2026: 98 acts"><span class="v">98</span><span class="b"></span><span class="y">’26</span></a></li>
     </ol>
@@ -1051,7 +1083,7 @@ two.parentNode.insertBefore(twenty, two);
     </ul>
     <h3>Also in Latin America</h3>
     <ul class="cards">
-      <li style="--c:#22c55e"><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a><span>Apr 30, 2027 – May 2, 2027</span><span>Itu</span></li>
+      <li style="--c:#22c55e"><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a><span>Apr 30 – May 2, 2027</span><span>Itu</span></li>
       <li style="--c:#d4a373"><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027</a><span>Jan 9, 2027</span><span>Tulum</span></li>
     </ul>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
@@ -1064,7 +1096,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Tickets: <a href="https://lollapaloozacl.com/precios/" rel="noopener">https://lollapaloozacl.com/precios/</a> (official)</li>
       <li>Lineup: <a href="https://lollapaloozacl.com/wp-content/uploads/LOTUS-LollaCL2027_LineUp-Diario_3nov-1080x1440-01.jpg" rel="noopener">https://lollapaloozacl.com/wp-content/uploads/LOTUS-LollaCL2027_LineUp-Diario_3nov-1080x1440-01.jpg</a> (official, read 2026-11-23)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

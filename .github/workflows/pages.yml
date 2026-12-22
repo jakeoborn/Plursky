@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -57,8 +58,91 @@ jobs:
           done
 
       - uses: actions/configure-pages@v5
+      # One artifact name per run attempt, given to both upload and deploy
+      # (issue #740). With the default name, a re-run found attempt 1's
+      # artifact beside its own and refused to deploy; a fresh run's deploy
+      # once found none at all.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      # A just-uploaded artifact is not always listed yet when deploy asks for
+      # it (attempt 1 of run 49489084973). Wait, bounded, until the run's own
+      # artifact is listed, then deploy; give up after 2 minutes.
+      - name: Wait for the artifact to be listed
+        # Bounded in wall-clock time three ways: the step is killed at 3
+        # minutes whatever happens inside, the loop gives up at 120 s, and
+        # each list call at 15 s. A failed or unreadable list call (a
+        # transient API error) is retried until the deadline, never fatal on
+        # its own; only a count of exactly one passes.
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          deadline=$((SECONDS + 120))
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            if n=$(timeout 15 gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=$NAME" --jq '.total_count' 2>&1); then
+              [ "$n" = 1 ] && { echo "artifact $NAME listed"; exit 0; }
+              echo "artifact $NAME listed ${n} times, waiting"
+            else
+              echo "::warning::artifact list call failed, retrying: $n"
+            fi
+            sleep 5
+          done
+          echo "::error::artifact $NAME not listed exactly once within 120 s"; exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+
+      # Cloudflare sits in front of GitHub Pages. GitHub Pages now and then
+      # answers a page with a 503 (about one request in 6,000 to 12,000), and
+      # Googlebot logs each one as "Server error (5xx)" in Search Console.
+      # With a Cloudflare Cache Rule that caches pages, Cloudflare answers from
+      # its copy instead and serves that copy stale when the origin errors.
+      # This step marks the cached copies stale after each deploy, so visitors
+      # get the new pages: Cloudflare re-checks each one with GitHub Pages,
+      # keeps unchanged ones (304), and still falls back to its copy on a 5xx.
+      #
+      # Needs two repo secrets: CLOUDFLARE_API_TOKEN (a token limited to
+      # Zone > Cache Purge on plursky.com) and CLOUDFLARE_ZONE_ID. The repo's
+      # secrets are saved as CLOUDFARE_API_TOKEN and CLOUDFARE_ZONE_ID (no L),
+      # so either spelling is read. Without them
+      # it skips with a notice, which is right while no Cache Rule exists.
+      # See docs/SEO-search-console.md.
+      - name: Refresh Cloudflare's cached copy
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CLOUDFARE_API_TOKEN }}
+          CF_ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID || secrets.CLOUDFARE_ZONE_ID }}
+        run: |
+          if [ -z "$CF_TOKEN" ] || [ -z "$CF_ZONE" ]; then
+            echo "::notice title=cloudflare cache::the Cloudflare token or zone ID secret is not set, skipping the cache refresh"
+            exit 0
+          fi
+          # Give GitHub Pages' own CDN a moment to serve the new files, so
+          # Cloudflare doesn't revalidate against the old ones.
+          sleep 60
+          for endpoint in invalidate_cache purge_cache; do
+            for try in 1 2 3; do
+              code=$(curl -sS -o /tmp/cf.json -w '%{http_code}' -X POST \
+                "https://api.cloudflare.com/client/v4/zones/$CF_ZONE/$endpoint" \
+                -H "Authorization: Bearer $CF_TOKEN" \
+                -H "Content-Type: application/json" \
+                --data '{"purge_everything":true}') || code=000
+              if [ "$code" = 200 ] && grep -q '"success": *true' /tmp/cf.json; then
+                echo "::notice title=cloudflare cache::cloudflare $endpoint: ok"
+                exit 0
+              fi
+              echo "cloudflare $endpoint try $try: HTTP $code"
+              # Not found means this endpoint isn't offered: try the next one.
+              [ "$code" = 404 ] && break
+              # A bad token or zone won't fix itself on a retry.
+              case "$code" in 400|401|403) break 2 ;; esac
+              sleep $((try * 10))
+            done
+          done
+          # Print Cloudflare's error messages only; never the request.
+          node -e 'try{const j=JSON.parse(require("fs").readFileSync("/tmp/cf.json","utf8"));for(const e of j.errors||[])console.log(`  ${e.code}: ${e.message}`)}catch{}'
+          echo "::error title=cloudflare cache::the site deployed, but Cloudflare's cached copy was not refreshed, so visitors may see the previous version until it expires. Check the two Cloudflare secrets."
+          exit 1

@@ -31,8 +31,20 @@ function fixture() {
   }
   return dir;
 }
+const capturedTime = Date.now();
+const runAtCapturedTime = `const ActualDate = Date;
+  globalThis.Date = new Proxy(ActualDate, {
+    construct(target, args, newTarget) {
+      return Reflect.construct(target, args.length ? args : [${capturedTime}], newTarget);
+    },
+    apply() { return new ActualDate(${capturedTime}).toString(); },
+    get(target, key, receiver) {
+      return key === 'now' ? () => ${capturedTime} : Reflect.get(target, key, receiver);
+    },
+  });`;
 const gen = (dir, ...args) => {
-  const r = spawnSync(process.execPath, ['scripts/gen-festival-pages.mjs', ...args], { cwd: dir, encoding: 'utf8' });
+  const preload = `data:text/javascript,${encodeURIComponent(runAtCapturedTime)}`;
+  const r = spawnSync(process.execPath, ['--import', preload, 'scripts/gen-festival-pages.mjs', ...args], { cwd: dir, encoding: 'utf8' });
   return { code: r.status, out: (r.stdout || '') + (r.stderr || '') };
 };
 const edit = (dir, rel, fn) => writeFileSync(path.join(dir, rel), fn(readFileSync(path.join(dir, rel), 'utf8')));
@@ -77,11 +89,14 @@ for (const [label, mutate, want, pattern] of cases) {
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }
 
-// Regenerating a cache-bust fixes it: only the homepage row moves, and every
-// other published date is preserved.
+// Regenerating a cache-bust fixes it: relative to a fresh control, only the
+// homepage row moves. The date is fixed across subprocesses so these checks
+// cannot straddle UTC midnight or an embed expiry.
 {
   const dir = fixture();
   try {
+    const control = gen(dir);
+    ok(control.code === 0, `regenerate control failed:\n${control.out.trim()}`);
     const before = ledger(dir);
     edit(dir, 'index.html', t => t.replace(/\?v=v\d+/g, '?v=v999'));
     const g = gen(dir);

@@ -1,24 +1,23 @@
 {
   "id": "decadence-arizona-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2021/11/19/decadence-arizona-2021-daily-lineups/",
-    "title": "Decadence Arizona Drops Daily Lineups For 2021 Edition",
-    "publisher": "EDM Identity",
-    "published": "2021-11-19",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/decadence-az-2021",
+    "title": "Decadence Arizona 2021 Set Times & Lineup — December 30 - 31, 2021 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "3ff1af3b97457f2066e84da7b171d00d849414fcd434f0177f217cf2129dfb70",
-    "bytes": 1019
+    "sha256": "a0e045496c874ad4120ef9396b6270f89af0ea0854af34e2c2fda079c44a3dfd",
+    "bytes": 9658
   },
   "printed": {
     "days": {
-      "1": "THURSDAY, DECEMBER 30",
-      "2": "FRIDAY, DECEMBER 31"
+      "1": "Thursday, December 30",
+      "2": "Friday, December 31"
     }
   },
   "datesFrom": {
@@ -30,11 +29,16 @@
     "evidence": "https://www.electricfeels.com/2022/01/20/2022-1-14-arizonas-best-new-years-event-decadence-az-review/",
     "published": "2022-01-20"
   },
-  "note": "The daily lineups as announced on 19 November 2021; later changes are not shown. Text saved from the search result's extract of the article.",
+  "note": "46 sets on 3 stages (Grand Palace, Jester's Court, Royal Ballroom); per day {1: 23, 2: 23}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 28,
-    "inSourceText": true
+    "billings": 46,
+    "inSourceText": true,
+    "sets": 46
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Grand Palace",
+    "Jester's Court",
+    "Royal Ballroom"
+  ],
   "dropped": []
 }

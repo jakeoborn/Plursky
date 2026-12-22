@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lightning in a Bottle 2027 — Lineup · Plursky</title>
-<meta name="description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, CA, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
+<meta name="description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
 <link rel="canonical" href="https://plursky.com/f/lightning-in-a-bottle-2027/">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-fest-lightning-in-a-bottle-2027">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Lightning in a Bottle 2027 — Lineup">
-<meta property="og:description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, CA, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
+<meta property="og:description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
 <meta property="og:url" content="https://plursky.com/f/lightning-in-a-bottle-2027/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lightning in a Bottle 2027 — Lineup">
-<meta name="twitter:description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, CA, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
+<meta name="twitter:description" content="Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, May 26–30, 2027. Build your schedule and share your weekend with Plursky.">
 <meta name="twitter:image" content="https://plursky.com/og-card.png">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -310,12 +325,14 @@
   "endDate": "2027-05-30",
   "eventStatus": "https://schema.org/EventScheduled",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "description": "Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, CA, May 26–30, 2027. Build your schedule and share your weekend with Plursky.",
+  "description": "Lightning in a Bottle 2027 lineup — 69 acts at Buena Vista Lake, May 26–30, 2027. Build your schedule and share your weekend with Plursky.",
   "location": {
     "@type": "Place",
-    "name": "Buena Vista Lake, CA",
+    "name": "Buena Vista Lake",
     "address": {
       "@type": "PostalAddress",
+      "addressLocality": "Buena Vista Lake",
+      "addressRegion": "CA",
       "addressCountry": "US"
     }
   },
@@ -749,30 +766,37 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">Lightning in a Bottle 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Lightning in a Bottle<span class="loc"> · Buena Vista Lake</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/lightning-in-a-bottle/1.webp" width="960" height="720" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Lightning in a Bottle<span class="loc"> · Buena Vista Lake</span></span></div>
    <div class="poster-copy">
   <h1>Lightning in a Bottle 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>May 26–30, 2027 · Buena Vista Lake, CA</p>
   <p class="tag">Five days of music, art and camping by Do LaB</p>
   <p class="countdown" data-start="2027-05-26" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-11-23">2026-11-23</time>.</p>
-  <p class="go"><a class="btn primary" href="/?f=lightning-in-a-bottle-2027">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a></p>
+  <p class="go"><a class="btn primary" href="/?f=lightning-in-a-bottle-2027">Plan it in Plursky</a><a class="btn" href="#lineup-h">See the lineup</a><a class="btn" href="https://www.libfestival.org/passes" rel="noopener" data-hero-tickets>Official tickets</a></p>
    </div>
   </div>
  </div>
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Lightning in a Bottle 2027</h2>
-    <p class="bill-row bill-xl"><a href="/artists/amelie-lens/">Amelie Lens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sofi-tukker/">SOFI TUKKER</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/rl-grime/">RL Grime</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chloe-caillet/">Chloé Caillet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/carlita/">Carlita</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/whethan/">Whethan</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/honey-dijon/">Honey Dijon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mary-droppinz/">Mary Droppinz</a></p>
-    <p class="bill-row bill-md"><a href="/artists/haai/">HAAi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jungle/">Jungle</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sippy/">SIPPY</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-minx/">DJ Minx</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jackie-hollander/">Jackie Hollander</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-glitch-mob/">The Glitch Mob</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/pretty-lights/">Pretty Lights</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/justice/">Justice (DJ Set)</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/x-club/">X CLUB.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/effin/">Effin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/nikita-the-wicked/">Nikita, the Wicked</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/notion/">NOTION</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/bad-juuju/">bad juuju</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/amelie-lens/">Amelie Lens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/rl-grime/">RL Grime</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sofi-tukker/">SOFI TUKKER</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/whethan/">Whethan</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chloe-caillet/">Chloé Caillet</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/honey-dijon/">Honey Dijon</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/pretty-lights/">Pretty Lights</a></p>
+    <p class="bill-row bill-md"><a href="/artists/carlita/">Carlita</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-glitch-mob/">The Glitch Mob</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-minx/">DJ Minx</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jungle/">Jungle</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sippy/">SIPPY</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mary-droppinz/">Mary Droppinz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/justice/">Justice (DJ Set)</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/haai/">HAAi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jackie-hollander/">Jackie Hollander</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/x-club/">X CLUB.</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/effin/">Effin</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dirtwire/">Dirtwire</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 48 acts more in the full lineup</a></p>
-    <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+    <p class="note">Acts that headlined festivals on Plursky within two years of 2027 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Lightning in a Bottle</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/lightning-in-a-bottle/1.webp" width="960" height="720" loading="lazy" decoding="async" alt="Lightning in a Bottle"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Lightning_in_a_Bottle_2011.jpg" rel="noopener">Adam Wiggins</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -890,16 +914,16 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at Lightning in a Bottle in the most years Plursky has, 2010 to 2026. These are past performers.</p>
     <ol class="regulars">
-      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/el-papachango/">El Papachango</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2017, 2018, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/lee-burridge/">Lee Burridge</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2016, 2026"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/patricio/">Patricio</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2013, 2018, 2023, 2024, 2025, 2026"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/random-rab/">Random Rab</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2012, 2013, 2014, 2015, 2018, 2023"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/saand/">Saand</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2019, 2022, 2023, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/dimond-saints/">Dimond Saints</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2016, 2017, 2019, 2023, 2025"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/pumpkin/">Pumpkin</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">08</span><span class="who">Sammy Bliss<span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/baseball/">Baseball</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/elephant-heart/">Elephant Heart</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2022, 2023, 2024, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/el-papachango/">El Papachango</a><span class="yrs">11 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/patricio/">Patricio</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2013, 2015, 2016, 2017, 2018, 2023, 2024, 2025, 2026"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/saand/">Saand</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/shawni/">Shawni</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2019, 2022, 2023, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/lee-burridge/">Lee Burridge</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2016, 2026"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/ben-annand/">Ben Annand</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2018, 2019, 2022, 2023, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/henry-pope/">Henry Pope</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/anton-tumas/">Anton Tumas</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2015, 2016, 2017, 2018, 2019, 2024"><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/marcos/">Marcos</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2018, 2019, 2022, 2023, 2024"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/random-rab/">Random Rab</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2012, 2013, 2014, 2015, 2018, 2023"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></li>
     </ol>
   </section>
 
@@ -909,23 +933,23 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">15 years on Plursky, back to 2010. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Lightning in a Bottle 2027</strong> <span class="chip">This page</span> May 26–30, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/lightning-in-a-bottle-2026/">Lightning in a Bottle 2026</a><span class="sep"> — </span>May 20–24, 2026, 255 acts, 295 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/lightning-in-a-bottle-2025/">Lightning in a Bottle 2025</a><span class="sep"> — </span>May 21–25, 2025, 218 acts, 235 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/lightning-in-a-bottle-2024/">Lightning in a Bottle 2024</a><span class="sep"> — </span>May 22–26, 2024 (the source listed 5 of the 6 days), 249 acts, 276 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/lightning-in-a-bottle-2023/">Lightning in a Bottle 2023</a><span class="sep"> — </span>May 24–28, 2023 (the source listed 5 of the 6 days), 223 acts, 232 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/lightning-in-a-bottle-2022/">Lightning in a Bottle 2022</a><span class="sep"> — </span>May 25–29, 2022 (the source listed 5 of the 6 days), 208 acts, 215 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/lightning-in-a-bottle-2026/">Lightning in a Bottle 2026</a><span class="sep"> — </span>May 20–24, 2026, 255 acts, 295 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/lightning-in-a-bottle-2025/">Lightning in a Bottle 2025</a><span class="sep"> — </span>May 21–25, 2025, 218 acts, 235 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/lightning-in-a-bottle-2024/">Lightning in a Bottle 2024</a><span class="sep"> — </span>May 22–26, 2024 (the source listed 5 of the 6 days), 249 acts, 276 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/lightning-in-a-bottle-2023/">Lightning in a Bottle 2023</a><span class="sep"> — </span>May 24–28, 2023 (the source listed 5 of the 6 days), 223 acts, 232 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/lightning-in-a-bottle-2022/">Lightning in a Bottle 2022</a><span class="sep"> — </span>May 25–29, 2022 (the source listed 5 of the 6 days), 208 acts, 215 sets, set times from Clashfinder (fan-made)</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Lightning in a Bottle 2021</span> <a class="src" href="https://www.billboard.com/music/music-news/lightning-in-a-bottle-2021-festival-cancelled-founders-interview-9531380/" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Lightning in a Bottle 2020</span> <a class="src" href="https://www.kget.com/news/local-news/lightning-in-a-bottle-festival-cancelled-due-to-coronavirus/" rel="noopener">Source</a></li>
       <li><span class="yr" aria-hidden="true">2019</span><a href="/past/lightning-in-a-bottle-2019/">Lightning in a Bottle 2019</a><span class="sep"> — </span>May 8–12, 2019, 216 acts, 229 sets</li>
       <li><span class="yr" aria-hidden="true">2018</span><a href="/past/lightning-in-a-bottle-2018/">Lightning in a Bottle 2018</a><span class="sep"> — </span>May 24–27, 2018, 214 acts, 224 sets</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/lightning-in-a-bottle-2017/">Lightning in a Bottle 2017</a><span class="sep"> — </span>May 24–29, 2017, 104 acts, unofficial lineup from EDM Identity, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/lightning-in-a-bottle-2016/">Lightning in a Bottle 2016</a><span class="sep"> — </span>May 25–30, 2016, 70 acts, unofficial lineup from laweekly.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/lightning-in-a-bottle-2015/">Lightning in a Bottle 2015</a><span class="sep"> — </span>May 21–25, 2015, 72 acts, unofficial lineup from ocweekly.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/lightning-in-a-bottle-2014/">Lightning in a Bottle 2014</a><span class="sep"> — </span>May 22–26, 2014, 70 acts, unofficial lineup from music.mxdwn.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/lightning-in-a-bottle-2013/">Lightning in a Bottle 2013</a><span class="sep"> — </span>Jul 11–15, 2013, 64 acts, unofficial lineup from sfstation.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/lightning-in-a-bottle-2012/">Lightning in a Bottle 2012</a><span class="sep"> — </span>May 24–28, 2012, 64 acts, unofficial lineup from Music Festival Wizard, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/lightning-in-a-bottle-2011/">Lightning in a Bottle 2011</a><span class="sep"> — </span>May 27–30, 2011, 67 acts, unofficial lineup from Consequence, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/lightning-in-a-bottle-2010/">Lightning in a Bottle 2010</a><span class="sep"> — </span>May 28–31, 2010, 78 acts, unofficial lineup from theuntz.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/lightning-in-a-bottle-2017/">Lightning in a Bottle 2017</a><span class="sep"> — </span>May 24–28, 2017 (the source listed 5 of the 6 days), 214 acts, 224 sets, set times from tryhumble.com</li>
+      <li><span class="yr" aria-hidden="true">2016</span><a href="/past/lightning-in-a-bottle-2016/">Lightning in a Bottle 2016</a><span class="sep"> — </span>May 26–29, 2016 (the source listed 4 of the 6 days), 160 acts, 162 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2015</span><a href="/past/lightning-in-a-bottle-2015/">Lightning in a Bottle 2015</a><span class="sep"> — </span>May 21–24, 2015 (the source listed 4 of the 5 days), 152 acts, 157 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/lightning-in-a-bottle-2014/">Lightning in a Bottle 2014</a><span class="sep"> — </span>May 22–26, 2014, 70 acts, lineup from music.mxdwn.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2013</span><a href="/past/lightning-in-a-bottle-2013/">Lightning in a Bottle 2013</a><span class="sep"> — </span>Jul 11–15, 2013, 64 acts, lineup from sfstation.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2012</span><a href="/past/lightning-in-a-bottle-2012/">Lightning in a Bottle 2012</a><span class="sep"> — </span>May 24–28, 2012, 64 acts, lineup from Music Festival Wizard, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2011</span><a href="/past/lightning-in-a-bottle-2011/">Lightning in a Bottle 2011</a><span class="sep"> — </span>May 27–30, 2011, 67 acts, lineup from Consequence, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2010</span><a href="/past/lightning-in-a-bottle-2010/">Lightning in a Bottle 2010</a><span class="sep"> — </span>May 28–31, 2010, 78 acts, lineup from theuntz.com, set times not verified</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
   </section>
@@ -933,9 +957,9 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="numbers-h">Lightning in a Bottle in numbers</h2>
     <div class="stats">
       <p><b>15</b><span>years on Plursky, 2010 to 2026</span></p>
-      <p><b>1,594</b><span>different artists billed</span></p>
+      <p><b>1,728</b><span>different artists billed</span></p>
       <p><b>255</b><span>acts in 2026, the biggest lineup</span></p>
-      <p><b>9</b><span>years for El Papachango, the most of any act</span></p>
+      <p><b>11</b><span>years for El Papachango, the most of any act</span></p>
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
@@ -944,9 +968,9 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--p:0.251"><a href="/past/lightning-in-a-bottle-2012/" aria-label="Lightning in a Bottle 2012: 64 acts"><span class="v">64</span><span class="b"></span><span class="y">’12</span></a></li>
       <li style="--p:0.251"><a href="/past/lightning-in-a-bottle-2013/" aria-label="Lightning in a Bottle 2013: 64 acts"><span class="v">64</span><span class="b"></span><span class="y">’13</span></a></li>
       <li style="--p:0.275"><a href="/past/lightning-in-a-bottle-2014/" aria-label="Lightning in a Bottle 2014: 70 acts"><span class="v">70</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.282"><a href="/past/lightning-in-a-bottle-2015/" aria-label="Lightning in a Bottle 2015: 72 acts"><span class="v">72</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.275"><a href="/past/lightning-in-a-bottle-2016/" aria-label="Lightning in a Bottle 2016: 70 acts"><span class="v">70</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.408"><a href="/past/lightning-in-a-bottle-2017/" aria-label="Lightning in a Bottle 2017: 104 acts"><span class="v">104</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.596"><a href="/past/lightning-in-a-bottle-2015/" aria-label="Lightning in a Bottle 2015: 152 acts"><span class="v">152</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.627"><a href="/past/lightning-in-a-bottle-2016/" aria-label="Lightning in a Bottle 2016: 160 acts"><span class="v">160</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.839"><a href="/past/lightning-in-a-bottle-2017/" aria-label="Lightning in a Bottle 2017: 214 acts"><span class="v">214</span><span class="b"></span><span class="y">’17</span></a></li>
       <li style="--p:0.839"><a href="/past/lightning-in-a-bottle-2018/" aria-label="Lightning in a Bottle 2018: 214 acts"><span class="v">214</span><span class="b"></span><span class="y">’18</span></a></li>
       <li style="--p:0.847"><a href="/past/lightning-in-a-bottle-2019/" aria-label="Lightning in a Bottle 2019: 216 acts"><span class="v">216</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
@@ -961,7 +985,7 @@ two.parentNode.insertBefore(twenty, two);
 
   <section aria-labelledby="stay-h">
     <h2 id="stay-h">Where to stay</h2>
-    <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Buena+Vista+Lake%2C+CA&amp;checkin=2027-05-26&amp;checkout=2027-05-31&amp;campaign=plursky_lightning_in_a_bottle_2027" rel="sponsored noopener">See hotels and rentals near Buena Vista Lake, CA</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
+    <p><a href="https://www.stay22.com/allez/roam?aid=dimhour&amp;address=Buena+Vista+Lake%2C+CA&amp;checkin=2027-05-26&amp;checkout=2027-05-31&amp;campaign=plursky_lightning_in_a_bottle_2027" rel="sponsored noopener">See hotels and rentals near Buena Vista Lake</a> for the festival dates. Plursky earns a commission if you book through this link, at no extra cost to you.</p>
   </section>
 
   <section aria-labelledby="app-h">
@@ -1007,7 +1031,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Tickets: <a href="https://www.libfestival.org/passes" rel="noopener">https://www.libfestival.org/passes</a> (official)</li>
       <li>Lineup: <a href="https://www.libfestival.org/lineup" rel="noopener">https://www.libfestival.org/lineup</a> (official, read 2026-11-23)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

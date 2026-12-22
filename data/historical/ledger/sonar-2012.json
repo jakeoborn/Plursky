@@ -1,26 +1,28 @@
 {
   "id": "sonar-2012",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "dodmagazine.es",
-    "url": "https://www.dodmagazine.es/sonar-2012-horarios/",
-    "title": "Sónar 2012 - Horarios",
-    "publisher": "DOD Magazine",
-    "published": "2012-06-04",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/s2012/",
+    "title": "Sonar Festival 2012 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2023-01-11",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ae7e8750e76a525277075527f372df7dd4c769ceae326af67cc2ecfd3549931f",
-    "bytes": 4249
+    "sha256": "e0421c969a517244835233f70a938fd987ea9dc2ae15700f5fd41a328f71e257",
+    "bytes": 6518
   },
   "printed": {
-    "days": {
-      "1": "Sónar De Día 1",
-      "2": "Viernes, 15",
-      "3": "Sónar De Día 3"
-    }
+    "title": "Sonar Festival 2012",
+    "days": [
+      "Thursday 14th June",
+      "Friday 15th June",
+      "Saturday 16th June"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,19 +33,20 @@
     "evidence": "https://www.catalannews.com/culture/item/record-attendance-at-2012-sonar-electronic-music-festival",
     "published": "2012-06-18"
   },
-  "note": "DOD Magazine's copy of the festival's stage-by-stage timetable as released before the 14-16 June 2012 festival, with names in its own title case; later changes are not shown and its slot times and Live/DJ tags are not used. The article numbers its days and nights: Día 1 is Thursday 14 June, Día 2 and Noche 1 are Friday 15 June ('Viernes, 15'), and Día 3 and Noche 2 are Saturday 16 June; label showcases it prints under a stage (Brainfeeder, BBC Radio 1, 100% Silk, Hyperdub) are kept on that stage.",
+  "note": "119 sets on 7 stages.",
   "verified": {
     "billings": 116,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 119
   },
   "stageOrder": [
-    "Sonarhall",
-    "Sonarvillage By Estrella Damm",
-    "Sonardôme",
-    "Sonarcomplex",
-    "Sonarclub",
-    "Sonarpub",
-    "Sonarlab"
+    "SonarHall",
+    "SonarVillage",
+    "SonarDome",
+    "SonarComplex",
+    "SonarClub",
+    "SonarPub",
+    "SonarLab"
   ],
   "dropped": []
 }

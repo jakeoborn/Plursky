@@ -1,30 +1,60 @@
 {
   "id": "electric-forest-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mlive.com",
-    "url": "https://www.mlive.com/news/erry-2018/05/f64b007cd82601/electric_forest_2018_announces.html",
-    "title": "Electric Forest 2018 announces day-by-day artist lineup",
-    "publisher": "MLive",
-    "published": "2018-05-22",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/ef2018we1/",
+    "title": "Electric Forest Weekend 1 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-06-18",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "f3171941bed2ed7cc5d15e3c8dc3e3e1e3bd86e194a1266b675a7a9bcc12b229",
-    "bytes": 9696
+    "sha256": "3738b1be6ab1f8e26be67f8dd0db654311e4495cea09a7b971c4b5c8e5623a76",
+    "bytes": 9347,
+    "parts": [
+      {
+        "url": "https://clashfinder.com/m/ef2018we2/",
+        "title": "Electric Forest Weekend 2 2018 Line-Up",
+        "edited": "2018-06-13",
+        "fetchedAt": "2026-12-11",
+        "fetchedVia": "firecrawl",
+        "sha256": "2ed711e130e283f9ef5005c4cbb3e157a6741a032de130c8905a503a294d264f",
+        "bytes": 9570
+      }
+    ]
   },
   "printed": {
-    "days": {
-      "1": "Thursday, June 21",
-      "2": "Friday, June 22",
-      "3": "Saturday, June 23",
-      "4": "Sunday, June 24",
-      "5": "Thursday, June 28",
-      "6": "Friday, June 29",
-      "7": "Saturday, June 30",
-      "8": "Sunday, July 1"
+    "title": "Electric Forest Weekend 1 2018",
+    "days": [
+      "Thursday 21st June",
+      "Friday 22nd June",
+      "Saturday 23rd June",
+      "Sunday 24th June",
+      "Thursday 28th June",
+      "Friday 29th June",
+      "Saturday 30th June",
+      "Sunday 1st July"
+    ],
+    "titles": [
+      "Electric Forest Weekend 1 2018",
+      "Electric Forest Weekend 2 2018"
+    ],
+    "clock": "12-hour, times read from the page's own timestamps",
+    "timesFrom": {
+      "file": "source.html",
+      "sha256": "29f2e54600d90b570cdeed5d5d2fbd1eacc1b40343bbf1ac06849739ed8b2030",
+      "sets": 209,
+      "pageOffset": -14400,
+      "parts": [
+        {
+          "file": "w2/source.html",
+          "sha256": "1127cdada2bc7c58417dfb905556687401fa43ef98cb0688f958c8fdd31bbf61",
+          "sets": 222
+        }
+      ]
     }
   },
   "datesFrom": {
@@ -36,15 +66,674 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Forest",
     "published": "2026-11-04T04:09:15Z rev 1383684089"
   },
-  "note": "MLive's alphabetical day-by-day lineup for both weekends as the festival released it on 22 May 2018; Silent Disco, Hangar stage and Grand Artique acts were still to be announced and later changes are not shown. Yoga, fitness, cabaret and variety listings (Hannah Muse, Booty Luv Fitness, Rogue! Neo-Vintage Cabaret, The Glitter Sparkle Unicorn Spectacular, Vourteque) are left out, and so is !!! (billed on 21 and 29 June), a name made only of punctuation that the source check cannot match.",
+  "note": "210 sets on 9 stages. Weekend 1; weekend 2 is the part in w2/, read with it as one timetable.",
   "spellings": {
-    "Bonobo (live)": "Bonobo (Live)",
-    "BuKu": "Buku"
+    "Gryffin": "GRYFFIN",
+    "Rufus Du Sol": "RÜFÜS DU SOL",
+    "Great Good Fine ok": "Great Good Fine OK",
+    "Krane": "KRANE",
+    "Clozee": "CloZee",
+    "Max": "MAX",
+    "Droeloe": "DROELOE",
+    "Griz Live Band": "GRiZ Live Band",
+    "Luzcid": "LUZCID",
+    "Sodown": "SoDown",
+    "Probcause": "ProbCause",
+    "Sunsquabi": "SunSquabi",
+    "Malaa": "MALAA",
+    "Locos Por Juana": "Locos por Juana"
   },
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Jubilee",
+      "start": "22:45",
+      "end": "00:00",
+      "billing": "!!!",
+      "why": "no billing printed"
+    },
+    {
+      "day": 6,
+      "stage": "Carousel Club",
+      "start": "20:30",
+      "end": "21:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 6,
+      "stage": "The Observatory",
+      "start": "01:45",
+      "end": "03:00",
+      "billing": "!!!",
+      "why": "no billing printed"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Green)",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Blue)",
+      "start": "01:30",
+      "end": "03:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 8,
+      "stage": "Tripolee",
+      "start": "18:00",
+      "end": "19:15",
+      "billing": "???",
+      "why": "no billing printed"
+    },
+    {
+      "day": 8,
+      "stage": "Forest Stage",
+      "start": "00:25",
+      "end": "01:30",
+      "billing": "B2B2B2B2B",
+      "why": "A back-to-back slot that names none of its acts, not a billed set by a named act."
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Green)",
+      "start": "23:30",
+      "end": "01:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
   "verified": {
-    "billings": 211,
-    "inSourceText": true
+    "billings": 258,
+    "inSourceText": true,
+    "sets": 423
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Ranch Arena",
+    "Silent Disco",
+    "The Observatory",
+    "Tripolee",
+    "Forest Stage",
+    "Jubilee",
+    "Sherwood Court",
+    "Carousel Club",
+    "The Hangar",
+    "Silent Disco (Green)",
+    "Silent Disco (Blue)"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "Discovery Project: HRZSOGOOD",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "20:30",
+      "end": "22:15",
+      "billing": "Day Cart & Wig-Wam",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "21:00",
+      "end": "22:45",
+      "billing": "Masi",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "22:15",
+      "end": "00:15",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "22:45",
+      "end": "23:45",
+      "billing": "XLP",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "00:15",
+      "end": "02:00",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Silent Disco",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Tortuga",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "Discovery Project: Andy P",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Aidan Sokol",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "21:00",
+      "end": "22:30",
+      "billing": "Wylie",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "21:30",
+      "end": "23:30",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "22:30",
+      "end": "00:00",
+      "billing": "Super Future",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "23:30",
+      "end": "01:15",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "Subfer",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "01:15",
+      "end": "03:00",
+      "billing": "Xonic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Silent Disco",
+      "start": "01:30",
+      "end": "03:00",
+      "billing": "Mersiv",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "K+Lab",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "DJ PZB",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Fort Knox Five",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Slynk",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "23:00",
+      "end": "01:00",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "23:00",
+      "end": "01:00",
+      "billing": "Stickybuds",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "01:00",
+      "end": "03:00",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Silent Disco",
+      "start": "01:00",
+      "end": "03:00",
+      "billing": "Jody Litvack",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Masi",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "Day Cart & Wig-Wam",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco",
+      "start": "21:30",
+      "end": "23:00",
+      "billing": "Subfer",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco",
+      "start": "23:00",
+      "end": "01:00",
+      "billing": "Xonic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Silent Disco",
+      "start": "23:00",
+      "end": "02:00",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Green)",
+      "start": "19:45",
+      "end": "21:45",
+      "billing": "Wylie",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Green)",
+      "start": "21:45",
+      "end": "23:15",
+      "billing": "Dr Drej",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Green)",
+      "start": "23:15",
+      "end": "00:30",
+      "billing": "Goodsex",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Green)",
+      "start": "00:30",
+      "end": "02:00",
+      "billing": "Xonic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Blue)",
+      "start": "19:00",
+      "end": "21:30",
+      "billing": "Motion Potion (History of Psych Rock in Remix)",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Blue)",
+      "start": "21:30",
+      "end": "22:45",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Blue)",
+      "start": "22:45",
+      "end": "00:15",
+      "billing": "Jody Litvack",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 5,
+      "stage": "Silent Disco (Blue)",
+      "start": "00:15",
+      "end": "02:00",
+      "billing": "Clap Back",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Hannah Muse Yoga",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Green)",
+      "start": "21:00",
+      "end": "22:30",
+      "billing": "Masi",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Green)",
+      "start": "22:30",
+      "end": "00:00",
+      "billing": "Psyntimental",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Green)",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "Corrupt",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Green)",
+      "start": "01:30",
+      "end": "03:00",
+      "billing": "LYFTD",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Blue)",
+      "start": "20:00",
+      "end": "21:30",
+      "billing": "Clap Back",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Blue)",
+      "start": "21:30",
+      "end": "23:00",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Blue)",
+      "start": "23:00",
+      "end": "01:00",
+      "billing": "Keith Mackenzie",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 6,
+      "stage": "Silent Disco (Blue)",
+      "start": "01:00",
+      "end": "03:00",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Hannah Muse Yoga",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Green)",
+      "start": "19:00",
+      "end": "20:30",
+      "billing": "Clap Back",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Green)",
+      "start": "20:30",
+      "end": "22:00",
+      "billing": "Goodsex",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Green)",
+      "start": "22:00",
+      "end": "23:30",
+      "billing": "Dr Drej",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Green)",
+      "start": "23:30",
+      "end": "01:00",
+      "billing": "Xonic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Green)",
+      "start": "01:00",
+      "end": "03:00",
+      "billing": "Keith Mackenzie",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Blue)",
+      "start": "20:00",
+      "end": "22:15",
+      "billing": "DJ PZB",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Blue)",
+      "start": "22:15",
+      "end": "00:00",
+      "billing": "DJ Mancub",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 7,
+      "stage": "Silent Disco (Blue)",
+      "start": "00:00",
+      "end": "01:30",
+      "billing": "Motion Potion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Hannah Muse Yoga",
+      "category": "activity",
+      "reason": "non-music programming (a class, workshop, talk, showcase or brand experience), not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Green)",
+      "start": "19:00",
+      "end": "20:30",
+      "billing": "Ossian",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Green)",
+      "start": "20:30",
+      "end": "22:00",
+      "billing": "Masi",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Green)",
+      "start": "22:00",
+      "end": "23:30",
+      "billing": "LYFTD",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Blue)",
+      "start": "19:15",
+      "end": "21:00",
+      "billing": "Clap Back",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Blue)",
+      "start": "21:00",
+      "end": "23:00",
+      "billing": "DJ Mancub (90s R&B Set)",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 8,
+      "stage": "Silent Disco (Blue)",
+      "start": "23:00",
+      "end": "02:00",
+      "billing": "Motion Potion (Antidote Set)",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
+  ]
 }

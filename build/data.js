@@ -9,7 +9,7 @@ var FESTIVAL_CONFIG = {
   shortName: "EDC LV 2026",
   brand: "EDC",
   tagline: "Three nights under the electric sky",
-  location: "Las Vegas Motor Speedway · Nevada",
+  location: "Las Vegas Motor Speedway · Las Vegas, NV",
   locationShort: "Las Vegas Motor Speedway",
   dates: "May 15–17, 2026",
   year: 2026,
@@ -203,6 +203,28 @@ var FESTIVAL_CONFIG = {
     measuredAt: "2026-08-29",
     source: "jake-edc2026-batch2"
   }],
+  setClocks: {
+    k9: {
+      wallZeroMs: 1778930031265,
+      spreadMs: 760,
+      n: 4,
+      recordingMs: 4431000,
+      recording: "https://www.youtube.com/watch?v=is834eCbUD4",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    },
+    k6: {
+      wallZeroMs: 1778916719810,
+      spreadMs: 880,
+      n: 4,
+      recordingMs: 4105000,
+      recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    }
+  },
   weatherEndpoint: "https://api.weather.gov/points/36.27,-115.01",
   mainStageId: "kinetic",
   mapImage: "edc-map-2026.jpg",
@@ -459,7 +481,7 @@ var FESTIVALS_REGISTRY = [{
     shortName: "Shambhala",
     brand: "Shambhala",
     tagline: "Four nights on a family farm in the Kootenays",
-    location: "Salmo River Ranch · BC, Canada",
+    location: "Salmo River Ranch · Salmo, BC",
     locationShort: "Salmo River Ranch",
     dates: "Jul 23–26, 2027",
     year: 2027,
@@ -487,7 +509,7 @@ var FESTIVALS_REGISTRY = [{
     shortName: "Defqon.1",
     brand: "Defqon.1",
     tagline: "Four days of hardstyle in the Dutch polder",
-    location: "Biddinghuizen · Netherlands",
+    location: "Biddinghuizen, Netherlands",
     locationShort: "Biddinghuizen",
     dates: "Jun 24–27, 2027",
     year: 2027,
@@ -711,7 +733,7 @@ var FESTIVALS_REGISTRY = [{
     shortName: "Bass Coast",
     brand: "Bass Coast",
     tagline: "Bass music and art in the BC interior",
-    location: "Merritt · BC, Canada",
+    location: "Merritt, BC",
     locationShort: "Merritt",
     dates: "Jul 9–12, 2027",
     year: 2027,
@@ -796,7 +818,7 @@ var FESTIVALS_REGISTRY = [{
     shortName: "EDC Orlando",
     brand: "EDC",
     tagline: "Three nights under the kinetic Florida sky",
-    location: "Tinker Field · Orlando",
+    location: "Tinker Field · Orlando, FL",
     locationShort: "Tinker Field",
     dates: "Nov 5–7, 2027",
     year: 2027,
@@ -855,7 +877,7 @@ var FESTIVALS_REGISTRY = [{
     tagline: "Three days of Tomorrowland in São Paulo state",
     location: "Itu, Brazil",
     locationShort: "Itu",
-    dates: "Apr 30, 2027 – May 2, 2027",
+    dates: "Apr 30 – May 2, 2027",
     year: 2027,
     print: {
       accent: null,
@@ -995,7 +1017,7 @@ var FESTIVALS_REGISTRY = [{
     tagline: "A week and more of psytrance in the Hungarian countryside",
     location: "Hungary",
     locationShort: "Hungary",
-    dates: "Jul 23, 2027 – Aug 3, 2027",
+    dates: "Jul 23 – Aug 3, 2027",
     year: 2027,
     print: {
       accent: null,
@@ -1081,7 +1103,7 @@ var FESTIVALS_REGISTRY = [{
     tagline: "Two days of Ultra in South Africa",
     location: "South Africa",
     locationShort: "South Africa",
-    dates: "Apr 30, 2027 – May 1, 2027",
+    dates: "Apr 30 – May 1, 2027",
     year: 2027,
     print: {
       accent: null,
@@ -1683,7 +1705,7 @@ var FESTIVALS_REGISTRY = [{
     shortName: "EDC Orlando",
     brand: "EDC",
     tagline: "Three nights under the kinetic Florida sky",
-    location: "Tinker Field · Orlando",
+    location: "Tinker Field · Orlando, FL",
     locationShort: "Tinker Field",
     dates: "Nov 6–8, 2026",
     year: 2026,
@@ -2117,6 +2139,16 @@ function _festivalEventDates(cfg) {
   }
   return null;
 }
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  var [y, m, d] = ymd.split("-").map(Number);
+  var t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  var ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
+}
 function _festivalWindow(c) {
   if (!c) return null;
   if (typeof c.startMs === "number" && typeof c.endMs === "number") return {
@@ -2232,6 +2264,7 @@ function setActiveFestivalAndReload(id, opts) {
       var q = new URLSearchParams();
       q.set("f", id);
       if (opts.tab && opts.tab !== "home") q.set("tab", opts.tab);
+      if (opts.tab === "past" && opts.edition) q.set("edition", opts.edition);
       var url = window.location.pathname + "?" + q.toString();
       if (typeof window.plurskyNavPush === "function") window.plurskyNavPush(url);else window.history.pushState(null, "", url);
     } catch {}

@@ -86,6 +86,21 @@
   .poster-art::after { content:""; position:absolute; left:0; top:0; width:55%; height:60%; pointer-events:none;
                        background-image:radial-gradient(rgba(26,24,20,.55) 1.1px, transparent 1.5px); background-size:7px 7px;
                        -webkit-mask:linear-gradient(135deg, #000, transparent 70%); mask:linear-gradient(135deg, #000, transparent 70%); }
+  /* the poster with a real photo: the photo fills the art, the sun and
+     bands step back, the year and name sit on a dark fade */
+  .poster-art .photo { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .poster-art.has-photo { min-height:260px; }
+  .poster-art.has-photo .sun, .poster-art.has-photo .hills, .poster-art.has-photo .floor { display:none; }
+  .poster-art.has-photo .bands { bottom:0; opacity:.9; }
+  .poster-art.has-photo::after { width:100%; height:100%; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55)); -webkit-mask:none; mask:none; }
+  .poster-art.has-photo .bigyear, .poster-art.has-photo .vert { color:#fff; z-index:1; }
+  /* Photos: a swipe strip of figures, each with its credit */
+  section.photos .strip { list-style:none; margin:12px 0 0; padding:0 0 8px; display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; }
+  section.photos .strip li { flex:0 0 min(82%, 420px); scroll-snap-align:start; }
+  section.photos figure { margin:0; }
+  section.photos img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:8px; background:var(--panel); }
+  section.photos figcaption { font-size:13px; color:var(--text-2); margin-top:6px; overflow-wrap:anywhere; }
+  section.photos figcaption a { color:var(--text-2); }
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
@@ -329,7 +344,10 @@
   },
   "offers": {
     "@type": "Offer",
-    "url": "https://www.electricforest.com/know-before-you-buy/"
+    "url": "https://www.electricforest.com/know-before-you-buy/",
+    "price": "600",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
   }
 }
 </script>
@@ -408,31 +426,42 @@ two.parentNode.insertBefore(twenty, two);
  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/f/">Festivals</a> › <span aria-current="page">Electric Forest 2027</span></nav>
   <div class="poster">
-   <div class="poster-art" aria-hidden="true"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Electric Forest<span class="loc"> · Double JJ Ranch</span></span></div>
+   <div class="poster-art has-photo" aria-hidden="true"><img class="photo" src="/festival-gallery/electric-forest/1.webp" width="960" height="640" alt="" fetchpriority="high" decoding="async"><span class="sun"></span><span class="hills"></span><span class="floor"></span><span class="bands"><i></i><i></i><i></i><i></i></span><span class="bigyear">2027</span><span class="vert">Electric Forest<span class="loc"> · Double JJ Ranch</span></span></div>
    <div class="poster-copy">
   <h1>Electric Forest 2027</h1>
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>Jun 24–27, 2027 · Double JJ Ranch · Rothbury, MI</p>
   <p class="tag">Four days under the electric canopy</p>
   <p class="countdown" data-start="2027-06-24" hidden></p>
   <p class="checked">Sources last checked on <time datetime="2026-12-04">2026-12-04</time>.</p>
-  <p class="go"><a class="btn primary" href="/?f=electric-forest-2027">Open Plursky</a><a class="btn" href="#past-h">Explore every year</a></p>
+  <p class="go"><a class="btn primary" href="/?f=electric-forest-2027">Open Plursky</a><a class="btn" href="#past-h">Explore every year</a><a class="btn" href="https://www.electricforest.com/know-before-you-buy/" rel="noopener" data-hero-tickets>Official tickets</a></p>
    </div>
   </div>
  </div>
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#watch-h">Watch</a><a href="#map-h">Map</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#photos-h">Photos</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who played Electric Forest 2026</h2>
     <p class="note">Electric Forest 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
-    <p class="bill-row bill-xl"><a href="/artists/excision/">EXCISION</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-lake/">CHRIS LAKE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaskade/">KASKADE</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/eli-brown/">ELI BROWN</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">ILLENIUM</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/wooli/">WOOLI</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sullivan-king/">SULLIVAN KING</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/disco-lines/">DISCO LINES</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/galantis/">GALANTIS</a></p>
-    <p class="bill-row bill-md"><a href="/artists/griz/">GRIZ</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">ANDY C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sidepiece/">SIDEPIECE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alleycvt/">ALLEYCVT</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/odd-mob/">ODD MOB</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sammy-virji/">SAMMY VIRJI</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/claude-vonstroke/">CLAUDE VONSTROKE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ganja-white-night/">GANJA WHITE NIGHT</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/levity/">LEVITY</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/westend/">WESTEND</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/whethan/">WHETHAN</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/omnom/">OMNOM</a></p>
+    <p class="bill-row bill-xl"><a href="/artists/excision/">EXCISION</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaskade/">KASKADE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/chris-lake/">CHRIS LAKE</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/illenium/">ILLENIUM</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/wooli/">WOOLI</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/eli-brown/">ELI BROWN</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sullivan-king/">SULLIVAN KING</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">ANDY C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/galantis/">GALANTIS</a></p>
+    <p class="bill-row bill-md"><a href="/artists/claude-vonstroke/">CLAUDE VONSTROKE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/griz/">GRIZ</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ganja-white-night/">GANJA WHITE NIGHT</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kai-wachi/">KAI WACHI</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/disco-lines/">DISCO LINES</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sidepiece/">SIDEPIECE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/whethan/">WHETHAN</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/madeon/">MADEON</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/westend/">WESTEND</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/alleycvt/">ALLEYCVT</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/odd-mob/">ODD MOB</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/omnom/">OMNOM</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=electric-forest-2026">Open Electric Forest 2026 in Plursky</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="photos" aria-labelledby="photos-h">
+    <h2 id="photos-h">Photos from Electric Forest</h2>
+    <ul class="strip">
+      <li><figure><img src="/festival-gallery/electric-forest/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="Electric Forest photo 1 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Electric_Forest_(43228932051).jpg" rel="noopener">FifthLegend</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-forest/2.webp" width="960" height="640" loading="lazy" decoding="async" alt="Electric Forest photo 2 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Entrance_(43228898651).jpg" rel="noopener">FifthLegend</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-forest/3.webp" width="960" height="1200" loading="lazy" decoding="async" alt="Electric Forest photo 3 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Forest_(28359179017).jpg" rel="noopener">FifthLegend</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-forest/4.webp" width="960" height="640" loading="lazy" decoding="async" alt="Electric Forest photo 4 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Forest_(42509804074).jpg" rel="noopener">FifthLegend</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/electric-forest/5.webp" width="960" height="480" loading="lazy" decoding="async" alt="Electric Forest photo 5 of 5"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Electric_Forest_(29357092918).jpg" rel="noopener">FifthLegend</a> · <a href="https://creativecommons.org/licenses/by/2.0/" rel="license noopener">CC BY 2.0</a> · Resized</figcaption></figure></li>
+    </ul>
+    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -442,7 +471,7 @@ two.parentNode.insertBefore(twenty, two);
       <div><dt>Lineup</dt><dd>Not on Plursky yet</dd></div>
       <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
       <div><dt>Map</dt><dd><a href="#map-h">The festival's map</a></dd></div>
-      <div><dt>Tickets</dt><dd><a href="https://www.electricforest.com/know-before-you-buy/" rel="noopener">Official tickets</a></dd></div>
+      <div><dt>Tickets</dt><dd><a href="https://www.electricforest.com/know-before-you-buy/" rel="noopener">Official tickets</a> <span class="sub">General Admission Pass: $600, incl. fees, <a href="https://www.electricforest.com/pass-types/" rel="noopener">checked Dec 16, 2026</a></span></dd></div>
       <div><dt>Ages</dt><dd><a href="https://www.electricforest.com/plan/" rel="noopener">All ages</a> <span class="sub">21+ to drink</span><span class="sub">Page has no year</span></dd></div>
       <div><dt>Camping</dt><dd><a href="https://www.electricforest.com/accessibility/" rel="noopener">On site</a><span class="sub">Page has no year</span></dd></div>
       <div><dt>Past years</dt><dd><a href="#past-h">14 years on Plursky</a></dd></div>
@@ -454,7 +483,7 @@ two.parentNode.insertBefore(twenty, two);
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: 2026</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>Electric Forest 2026 · Jun 25–28, 2026</p>
-    <p>192 sets on 7 stages, with the day, stage and time from an unofficial source, Clashfinder (fan-made), because Plursky has no official schedule for that year. <span class="note">Unofficial source read Dec 4, 2026.</span></p>
+    <p>192 sets on 7 stages, with the day, stage and time from Clashfinder (fan-made). <span class="note">Source read Dec 4, 2026.</span></p>
     <p><a href="/?tab=past&amp;edition=electric-forest-2026">Open Electric Forest 2026 in Plursky</a></p>
     <p class="note">This is the 2026 edition. Nothing here is Electric Forest 2027's lineup or schedule.</p>
   </section>
@@ -544,16 +573,16 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at Electric Forest in the most years Plursky has, 2011 to 2026. These are past performers, not Electric Forest 2027's lineup.</p>
     <ol class="regulars">
-      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/dixon-s-violin/">Dixon&#39;s Violin</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2025, 2026"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/eoto/">EOTO</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2026"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/bassnectar/">Bassnectar</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2015, 2016, 2017, 2018, 2019"><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/12th-planet/">12th Planet</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2016, 2017, 2022"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/lettuce/">Lettuce</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2015, 2017, 2019, 2022"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/zeds-dead/">Zeds Dead</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2019, 2023, 2025"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/lotus/">Lotus</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2015, 2017, 2022"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/papadosio/">Papadosio</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2016, 2017"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/excision/">Excision</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2024, 2026"><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/dixon-s-violin/">Dixon&#39;s Violin</a><span class="yrs">13 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="yrs">11 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/eoto/">EOTO</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2026"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/lettuce/">Lettuce</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2015, 2017, 2019, 2022, 2024"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/12th-planet/">12th Planet</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2016, 2017, 2019, 2022"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/bassnectar/">Bassnectar</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2015, 2016, 2017, 2018, 2019"><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/whethan/">Whethan</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2019, 2022, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">08</span><span class="who"><a href="/artists/zeds-dead/">Zeds Dead</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2019, 2023, 2025"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/fury-mc-dino/">Fury + MC Dino</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2016, 2017, 2019, 2022"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/lotus/">Lotus</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2015, 2017, 2022"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
     </ol>
   </section>
 
@@ -563,16 +592,16 @@ two.parentNode.insertBefore(twenty, two);
     <p class="note">14 years on Plursky, back to 2011. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
       <li class="now"><span class="yr" aria-hidden="true">2027</span><strong>Electric Forest 2027</strong> <span class="chip">This page</span> Jun 24–27, 2027</li>
-      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/electric-forest-2026/">Electric Forest 2026</a><span class="sep"> — </span>Jun 25–28, 2026, 172 acts, 192 sets, unofficial set times from Clashfinder (fan-made)</li>
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/electric-forest-2025/">Electric Forest 2025</a><span class="sep"> — </span>Jun 19–22, 2025, 161 acts, 182 sets, unofficial set times from festivaldust.com</li>
-      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/electric-forest-2024/">Electric Forest 2024</a><span class="sep"> — </span>Jun 20–23, 2024, 15 acts, unofficial lineup from upnorthlive.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/electric-forest-2023/">Electric Forest 2023</a><span class="sep"> — </span>Jun 22–25, 2023, 28 acts, unofficial lineup from grooveist.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/electric-forest-2022/">Electric Forest 2022</a><span class="sep"> — </span>Jun 23–26, 2022, 149 acts, 162 sets, unofficial set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2026</span><a href="/past/electric-forest-2026/">Electric Forest 2026</a><span class="sep"> — </span>Jun 25–28, 2026, 172 acts, 192 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/electric-forest-2025/">Electric Forest 2025</a><span class="sep"> — </span>Jun 19–22, 2025, 161 acts, 182 sets, set times from festivaldust.com</li>
+      <li><span class="yr" aria-hidden="true">2024</span><a href="/past/electric-forest-2024/">Electric Forest 2024</a><span class="sep"> — </span>Jun 20–23, 2024, 130 acts, 145 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2023</span><a href="/past/electric-forest-2023/">Electric Forest 2023</a><span class="sep"> — </span>Jun 22–25, 2023, 151 acts, 175 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2022</span><a href="/past/electric-forest-2022/">Electric Forest 2022</a><span class="sep"> — </span>Jun 23–26, 2022, 149 acts, 162 sets, set times from Clashfinder (fan-made)</li>
       <li class="gap"><span class="yr" aria-hidden="true">2021</span><span class="stamp">Canceled</span> <span class="what">Electric Forest 2021</span> <a class="src" href="https://www.mlive.com/news/muskegon/2021/04/electric-forest-cancels-2021-festival-due-to-covid-19-pandemic.html" rel="noopener">Source</a></li>
       <li class="gap"><span class="yr" aria-hidden="true">2020</span><span class="stamp">Canceled</span> <span class="what">Electric Forest 2020</span> <a class="src" href="https://www.mlive.com/news/muskegon/2020/04/electric-forest-2020-canceled-due-to-coronavirus-pandemic.html" rel="noopener">Source</a></li>
-      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/electric-forest-2019/">Electric Forest 2019</a><span class="sep"> — </span>Jun 27–30, 2019, 31 acts, unofficial lineup from liveforlivemusic.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/electric-forest-2018/">Electric Forest 2018</a><span class="sep"> — </span>Jun 21 – Jul 1, 2018, 211 acts, unofficial lineup from mlive.com, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/electric-forest-2017/">Electric Forest 2017</a><span class="sep"> — </span>Jun 22 – Jul 2, 2017, 95 acts, unofficial lineup from mlive.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2019</span><a href="/past/electric-forest-2019/">Electric Forest 2019</a><span class="sep"> — </span>Jun 27–30, 2019, 167 acts, 191 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2018</span><a href="/past/electric-forest-2018/">Electric Forest 2018</a><span class="sep"> — </span>Jun 21 – Jul 1, 2018, 229 acts, 360 sets, set times from Clashfinder (fan-made)</li>
+      <li><span class="yr" aria-hidden="true">2017</span><a href="/past/electric-forest-2017/">Electric Forest 2017</a><span class="sep"> — </span>Jun 22 – Jul 2, 2017, 232 acts, 356 sets, set times from Clashfinder (fan-made)</li>
       <li><span class="yr" aria-hidden="true">2016</span><a href="/past/electric-forest-2016/">Electric Forest 2016</a><span class="sep"> — </span>Jun 23–26, 2016, 171 acts, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2015</span><a href="/past/electric-forest-2015/">Electric Forest 2015</a><span class="sep"> — </span>Jun 25–28, 2015, 153 acts, 203 sets</li>
       <li><span class="yr" aria-hidden="true">2014</span><a href="/past/electric-forest-2014/">Electric Forest 2014</a><span class="sep"> — </span>Jun 26–29, 2014, 118 acts, 138 sets</li>
@@ -586,28 +615,28 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="numbers-h">Electric Forest in numbers</h2>
     <div class="stats">
       <p><b>14</b><span>years on Plursky, 2011 to 2026</span></p>
-      <p><b>1,259</b><span>different artists billed</span></p>
-      <p><b>211</b><span>acts in 2018, the biggest lineup</span></p>
-      <p><b>10</b><span>years for Dixon&#39;s Violin, the most of any act</span></p>
+      <p><b>1,618</b><span>different artists billed</span></p>
+      <p><b>232</b><span>acts in 2017, the biggest lineup</span></p>
+      <p><b>13</b><span>years for Dixon&#39;s Violin, the most of any act</span></p>
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.336"><a href="/past/electric-forest-2011/" aria-label="Electric Forest 2011: 71 acts"><span class="v">71</span><span class="b"></span><span class="y">’11</span></a></li>
-      <li style="--p:0.431"><a href="/past/electric-forest-2012/" aria-label="Electric Forest 2012: 91 acts"><span class="v">91</span><span class="b"></span><span class="y">’12</span></a></li>
-      <li style="--p:0.512"><a href="/past/electric-forest-2013/" aria-label="Electric Forest 2013: 108 acts"><span class="v">108</span><span class="b"></span><span class="y">’13</span></a></li>
-      <li style="--p:0.559"><a href="/past/electric-forest-2014/" aria-label="Electric Forest 2014: 118 acts"><span class="v">118</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.725"><a href="/past/electric-forest-2015/" aria-label="Electric Forest 2015: 153 acts"><span class="v">153</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.810"><a href="/past/electric-forest-2016/" aria-label="Electric Forest 2016: 171 acts"><span class="v">171</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.450"><a href="/past/electric-forest-2017/" aria-label="Electric Forest 2017: 95 acts"><span class="v">95</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:1.000"><a href="/past/electric-forest-2018/" aria-label="Electric Forest 2018: 211 acts"><span class="v">211</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.147"><a href="/past/electric-forest-2019/" aria-label="Electric Forest 2019: 31 acts"><span class="v">31</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.306"><a href="/past/electric-forest-2011/" aria-label="Electric Forest 2011: 71 acts"><span class="v">71</span><span class="b"></span><span class="y">’11</span></a></li>
+      <li style="--p:0.392"><a href="/past/electric-forest-2012/" aria-label="Electric Forest 2012: 91 acts"><span class="v">91</span><span class="b"></span><span class="y">’12</span></a></li>
+      <li style="--p:0.466"><a href="/past/electric-forest-2013/" aria-label="Electric Forest 2013: 108 acts"><span class="v">108</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:0.509"><a href="/past/electric-forest-2014/" aria-label="Electric Forest 2014: 118 acts"><span class="v">118</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.659"><a href="/past/electric-forest-2015/" aria-label="Electric Forest 2015: 153 acts"><span class="v">153</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.737"><a href="/past/electric-forest-2016/" aria-label="Electric Forest 2016: 171 acts"><span class="v">171</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:1.000"><a href="/past/electric-forest-2017/" aria-label="Electric Forest 2017: 232 acts"><span class="v">232</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.987"><a href="/past/electric-forest-2018/" aria-label="Electric Forest 2018: 229 acts"><span class="v">229</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.720"><a href="/past/electric-forest-2019/" aria-label="Electric Forest 2019: 167 acts"><span class="v">167</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’21</span><span class="sr"> 2021: Canceled</span></li>
-      <li style="--p:0.706"><a href="/past/electric-forest-2022/" aria-label="Electric Forest 2022: 149 acts"><span class="v">149</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.133"><a href="/past/electric-forest-2023/" aria-label="Electric Forest 2023: 28 acts"><span class="v">28</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.071"><a href="/past/electric-forest-2024/" aria-label="Electric Forest 2024: 15 acts"><span class="v">15</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.763"><a href="/past/electric-forest-2025/" aria-label="Electric Forest 2025: 161 acts"><span class="v">161</span><span class="b"></span><span class="y">’25</span></a></li>
-      <li style="--p:0.815"><a href="/past/electric-forest-2026/" aria-label="Electric Forest 2026: 172 acts"><span class="v">172</span><span class="b"></span><span class="y">’26</span></a></li>
+      <li style="--p:0.642"><a href="/past/electric-forest-2022/" aria-label="Electric Forest 2022: 149 acts"><span class="v">149</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.651"><a href="/past/electric-forest-2023/" aria-label="Electric Forest 2023: 151 acts"><span class="v">151</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.560"><a href="/past/electric-forest-2024/" aria-label="Electric Forest 2024: 130 acts"><span class="v">130</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.694"><a href="/past/electric-forest-2025/" aria-label="Electric Forest 2025: 161 acts"><span class="v">161</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.741"><a href="/past/electric-forest-2026/" aria-label="Electric Forest 2026: 172 acts"><span class="v">172</span><span class="b"></span><span class="y">’26</span></a></li>
     </ol>
   </section>
 
@@ -659,7 +688,7 @@ two.parentNode.insertBefore(twenty, two);
       <li>Tickets: <a href="https://www.electricforest.com/know-before-you-buy/" rel="noopener">https://www.electricforest.com/know-before-you-buy/</a> (official)</li>
       <li>Map: <a href="https://www.electricforestfestival.com/maps" rel="noopener">https://www.electricforestfestival.com/maps</a> (official, checked 2026-09-24)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-10">2026-12-10</time>.</p>
+    <p class="note">Last updated <time class="updated" datetime="2026-12-22">2026-12-22</time>.</p>
   </section>
 
   <footer>

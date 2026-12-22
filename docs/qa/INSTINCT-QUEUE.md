@@ -98,7 +98,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Medusa Festival 2027 | `medusa-2027` | Aug 13–16, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Movement 2027 | `movement-2027` | May 29–31, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Mysteryland 2027 | `mysteryland-2027` | Aug 27–29, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| O.Z.O.R.A. Festival 2027 | `ozora-2027` | Jul 23, 2027 – Aug 3, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| O.Z.O.R.A. Festival 2027 | `ozora-2027` | Jul 23 – Aug 3, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Outside Lands 2027 | `outside-lands-2027` | Aug 6–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Parookaville 2027 | `parookaville-2027` | Jul 16–18, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -108,10 +108,10 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Sueños Music Festival 2027 | `suenos-2027` | May 29–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sziget 2027 | `sziget-2027` | Aug 10–14, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Tomorrowland 2027 | `tomorrowland-2027` | Jul 16–18 & 23–25, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30, 2027 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Europe 2027 | `ultra-europe-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30, 2027 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | VELD Music Festival 2027 | `veld-2027` | Jul 30 – Aug 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Wasteland Southern California 2027 | `wasteland-2027` | Sep 3–4, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -141,11 +141,11 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Dreamstate SoCal 2026 | `dreamstate-socal-2026` | Nov 20–21, 2026 | 70 | 70 | 0 | 5 | live |
 | Djakarta Warehouse Project 2026 | `dwp-2026` | Dec 11–13, 2026 | 27 | 0 | 27 | 0 | live |
 | Tomorrowland Thailand 2026 | `tomorrowland-thailand-2026` | Dec 11–13, 2026 | 158 | 158 | 0 | 7 | live |
-| EDC Thailand 2026 | `edc-thailand-2026` | Dec 18–20, 2026 | 100 | 0 | 100 | 0 | live |
+| EDC Thailand 2026 | `edc-thailand-2026` | Dec 18–20, 2026 | 126 | 126 | 0 | 6 | live |
 | Decadence Colorado 2026 | `decadence-colorado-2026` | Dec 30–31, 2026 | 23 | 0 | 23 | 0 | live |
-| Lights All Night 2026 | `lights-all-night-2026` | Dec 30–31, 2026 | 39 | 0 | 39 | 0 | live |
-| Decadence Arizona 2026 | `decadence-arizona-2026` | Dec 30–31, 2026 | 39 | 0 | 39 | 0 | live |
-| Countdown NYE 2026 | `countdown-nye-2026` | Dec 31, 2026 – Jan 1, 2027 | 70 | 0 | 70 | 0 | live |
+| Lights All Night 2026 | `lights-all-night-2026` | Dec 30–31, 2026 | 46 | 0 | 46 | 0 | live |
+| Decadence Arizona 2026 | `decadence-arizona-2026` | Dec 30–31, 2026 | 55 | 0 | 55 | 0 | live |
+| Countdown NYE 2026 | `countdown-nye-2026` | Dec 31, 2026 – Jan 1, 2027 | 72 | 0 | 72 | 0 | live |
 | Day Zero Tulum 2027 | `day-zero-tulum-2027` | Jan 9, 2027 | 30 | 0 | 30 | 0 | live |
 | Groove Cruise Miami 2027 | `groove-cruise-2027` | Jan 21–25, 2027 | 106 | 0 | 106 | 0 | live |
 | EDC Mexico 2027 | `edc-mexico-2027` | Feb 19–21, 2027 | 179 | 0 | 179 | 0 | live |

@@ -1,19 +1,18 @@
 {
   "id": "ultra-miami-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "music.mxdwn.com",
-    "url": "https://music.mxdwn.com/2011/02/01/news/ultra-music-festival-announces-second-phase-line-up/",
-    "title": "Ultra Music Festival Announces Full Line-Up",
-    "publisher": "mxdwn Music",
-    "published": "2011-02-01",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "6c463af82702dca5481a443372107d89400baa71a2bc5be1328ba9d9436290e3",
-    "bytes": 3407
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/ultra-miami-2011",
+    "title": "Ultra Miami 2011 Set Times & Lineup — March 25 - 27, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "ec43ba31c85dd2d1202605a9fbf12bc4a3002f5acf5f7ea67ee98d8c239beed8",
+    "bytes": 19049
   },
   "printed": {
     "days": {
@@ -31,21 +30,92 @@
     "evidence": "https://en.wikipedia.org/wiki/Ultra_Music_Festival",
     "published": "2026-11-04T03:10:48Z rev 1383677840"
   },
-  "note": "The lineup by day and stage as announced on 1 February 2011 (\"to date\"); later additions and changes are not shown. The band !!! (Sunday, Live Stage) is left out because a punctuation-only name cannot be checked against the text, and the Saturday \"Roots Society Dome\" is kept as Root Society Dome.",
-  "spellings": {
-    "Armin van Buuren": "Armin Van Buuren"
+  "note": "170 sets on 10 stages (A State Of Trance, Carl Cox & Friends, Heineken Dome, Live Stage, Main Stage, Root Society, Tower of Ultra, UMF Brasil Root Society, UMF Ibiza Root Society, UMF Korea); per day {1: 43, 2: 63, 3: 64}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "Live Stage",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "!!!",
+      "why": "no billing printed"
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "music.mxdwn.com",
+        "url": "https://music.mxdwn.com/2011/02/01/news/ultra-music-festival-announces-second-phase-line-up/",
+        "title": "Ultra Music Festival Announces Full Line-Up",
+        "publisher": "mxdwn Music",
+        "published": "2011-02-01",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "partial",
+        "sha256": "6c463af82702dca5481a443372107d89400baa71a2bc5be1328ba9d9436290e3",
+        "bytes": 3407
+      },
+      "dates": "2011-03-25..2011-03-27",
+      "sheetSha256": "ef98406c44c74614086464cbda6604aac5a130d05176b179f75d774490a858b9"
+    },
+    "acts": [
+      {
+        "billing": "Funkagenda",
+        "day": 1
+      },
+      {
+        "billing": "Rob G",
+        "day": 1
+      },
+      {
+        "billing": "The Klaxons",
+        "day": 2
+      },
+      {
+        "billing": "Mr. Oizo",
+        "day": 2
+      },
+      {
+        "billing": "Fresh",
+        "day": 2
+      },
+      {
+        "billing": "J. Philip",
+        "day": 2
+      },
+      {
+        "billing": "Remo",
+        "day": 2
+      },
+      {
+        "billing": "Gui Boratto",
+        "day": 3
+      },
+      {
+        "billing": "Chromeo",
+        "day": 3
+      }
+    ]
   },
   "verified": {
-    "billings": 122,
-    "inSourceText": true
+    "billings": 160,
+    "inSourceText": true,
+    "sets": 169
   },
   "stageOrder": [
-    "Main Stage",
-    "Live Stage",
     "Carl Cox & Friends",
-    "Mid Park Tower",
-    "Root Society Dome",
-    "A State of Trance 500"
+    "Heineken Dome",
+    "Live Stage",
+    "Main Stage",
+    "Root Society",
+    "UMF Korea",
+    "Tower of Ultra",
+    "UMF Ibiza Root Society",
+    "A State Of Trance",
+    "UMF Brasil Root Society",
+    "No set time found"
   ],
   "dropped": []
 }

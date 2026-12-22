@@ -19,7 +19,7 @@
     "year": 2021,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-12-31",
@@ -37,7 +37,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-12-31",
@@ -51,7 +51,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-12-30",
@@ -75,6 +75,24 @@
       [
         "2014-12-31",
         "Wednesday"
+      ]
+    ]
+  },
+  "countdown-nye-2023": {
+    "festivalId": "countdown-nye",
+    "name": "Countdown NYE 2023",
+    "year": 2023,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2023-12-30",
+        "Saturday"
+      ],
+      [
+        "2023-12-31",
+        "Sunday"
       ]
     ]
   }

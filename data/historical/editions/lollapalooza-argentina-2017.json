@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Argentina/Buenos_Aires",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -32,8 +32,12 @@
    "name": "Alternative"
   },
   {
-   "id": "lollapalooza-argentina-2017:perry-s-stage",
-   "name": "Perry's Stage"
+   "id": "lollapalooza-argentina-2017:perry-s",
+   "name": "Perry's"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
@@ -43,12 +47,6 @@
    "key": "deny",
    "performers": [
     "deny"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -57,12 +55,6 @@
    "key": "leon-gieco",
    "performers": [
     "leon-gieco"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -71,12 +63,6 @@
    "key": "cage-the-elephant",
    "performers": [
     "cage-the-elephant"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -85,12 +71,6 @@
    "key": "rancid",
    "performers": [
     "rancid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -99,40 +79,22 @@
    "key": "metallica",
    "performers": [
     "metallica"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
    "id": "lollapalooza-argentina-2017:la-maquina-camaleon",
-   "name": "La Máquina Camaleón",
+   "name": "La Maquina Camaleon",
    "key": "la-maquina-camaleon",
    "performers": [
     "la-maquina-camaleon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2017:silversun-pickups",
-   "name": "Silversun Pickups",
-   "key": "silversun-pickups",
+   "id": "lollapalooza-argentina-2017:silrversun-pickups",
+   "name": "Silrversun Pickups",
+   "key": "silrversun-pickups",
    "performers": [
-    "silversun-pickups"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
+    "silrversun-pickups"
    ]
   },
   {
@@ -141,12 +103,6 @@
    "key": "glass-animals",
    "performers": [
     "glass-animals"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -155,12 +111,6 @@
    "key": "the-1975",
    "performers": [
     "the-1975"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -169,12 +119,6 @@
    "key": "the-xx",
    "performers": [
     "the-xx"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -183,12 +127,6 @@
    "key": "the-chainsmokers",
    "performers": [
     "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -197,12 +135,6 @@
    "key": "joystick",
    "performers": [
     "joystick"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -211,12 +143,6 @@
    "key": "huevo",
    "performers": [
     "huevo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -225,12 +151,6 @@
    "key": "palo-pandolfo",
    "performers": [
     "palo-pandolfo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -239,12 +159,6 @@
    "key": "campo",
    "performers": [
     "campo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -253,12 +167,6 @@
    "key": "nicola-cruz",
    "performers": [
     "nicola-cruz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -267,12 +175,6 @@
    "key": "vance-joy",
    "performers": [
     "vance-joy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -281,40 +183,14 @@
    "key": "tove-lo",
    "performers": [
     "tove-lo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
    "id": "lollapalooza-argentina-2017:g-eazy",
-   "name": "G-Eazy",
+   "name": "G-EAZY",
    "key": "g-eazy",
    "performers": [
     "g-eazy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2017:louta",
-   "name": "Louta",
-   "key": "louta",
-   "performers": [
-    "louta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -323,26 +199,6 @@
    "key": "fianru",
    "performers": [
     "fianru"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2017:dj-paul",
-   "name": "DJ Paul",
-   "key": "dj-paul",
-   "performers": [
-    "dj-paul"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -351,12 +207,6 @@
    "key": "poncho",
    "performers": [
     "poncho"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -365,12 +215,6 @@
    "key": "alok",
    "performers": [
     "alok"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -379,12 +223,6 @@
    "key": "don-diablo",
    "performers": [
     "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -393,12 +231,6 @@
    "key": "tchami",
    "performers": [
     "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -407,12 +239,6 @@
    "key": "marshmello",
    "performers": [
     "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -421,12 +247,6 @@
    "key": "bandalos-chinos",
    "performers": [
     "bandalos-chinos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -435,12 +255,6 @@
    "key": "tegan-and-sara",
    "performers": [
     "tegan-and-sara"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -449,12 +263,6 @@
    "key": "jimmy-eat-world",
    "performers": [
     "jimmy-eat-world"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -463,12 +271,6 @@
    "key": "two-door-cinema-club",
    "performers": [
     "two-door-cinema-club"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -477,12 +279,6 @@
    "key": "the-strokes",
    "performers": [
     "the-strokes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-1"
-    }
    ]
   },
   {
@@ -491,12 +287,6 @@
    "key": "usted-senalemelo",
    "performers": [
     "usted-senalemelo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -505,12 +295,6 @@
    "key": "turf",
    "performers": [
     "turf"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -519,12 +303,6 @@
    "key": "catfish-and-the-bottlemen",
    "performers": [
     "catfish-and-the-bottlemen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -533,12 +311,6 @@
    "key": "duran-duran",
    "performers": [
     "duran-duran"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -547,12 +319,6 @@
    "key": "the-weeknd",
    "performers": [
     "the-weeknd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -561,12 +327,6 @@
    "key": "flume",
    "performers": [
     "flume"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:main-stage-2"
-    }
    ]
   },
   {
@@ -575,12 +335,6 @@
    "key": "un-planeta",
    "performers": [
     "un-planeta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -589,12 +343,6 @@
    "key": "bestia-bebe",
    "performers": [
     "bestia-bebe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -603,12 +351,6 @@
    "key": "el-plan-de-la-mariposa",
    "performers": [
     "el-plan-de-la-mariposa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -617,26 +359,14 @@
    "key": "la-yegros",
    "performers": [
     "la-yegros"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2017:criolo",
-   "name": "Criolo",
-   "key": "criolo",
+   "id": "lollapalooza-argentina-2017:criollo",
+   "name": "Criollo",
+   "key": "criollo",
    "performers": [
-    "criolo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
+    "criollo"
    ]
   },
   {
@@ -645,12 +375,6 @@
    "key": "malevo",
    "performers": [
     "malevo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -659,12 +383,6 @@
    "key": "lisandro-aristimuno",
    "performers": [
     "lisandro-aristimuno"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -673,12 +391,6 @@
    "key": "m",
    "performers": [
     "m"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -687,12 +399,6 @@
    "key": "melanie-martinez",
    "performers": [
     "melanie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:alternative"
-    }
    ]
   },
   {
@@ -701,12 +407,6 @@
    "key": "sara-hebe",
    "performers": [
     "sara-hebe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -715,12 +415,6 @@
    "key": "mad-professor",
    "performers": [
     "mad-professor"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -729,12 +423,6 @@
    "key": "borgore",
    "performers": [
     "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -743,12 +431,6 @@
    "key": "griz",
    "performers": [
     "griz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
@@ -757,26 +439,14 @@
    "key": "nervo",
    "performers": [
     "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2017:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
+   "id": "lollapalooza-argentina-2017:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
    "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
+    "steve-aoki"
    ]
   },
   {
@@ -785,39 +455,534 @@
    "key": "martin-garrix",
    "performers": [
     "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-argentina-2017:perry-s-stage"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2017:louta",
+   "name": "Louta",
+   "key": "louta",
+   "performers": [
+    "louta"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2017:dj-paul",
+   "name": "DJ Paul",
+   "key": "dj-paul",
+   "performers": [
+    "dj-paul"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2017:criolo",
+   "name": "Criolo",
+   "key": "criolo",
+   "performers": [
+    "criolo"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2017:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-1:1330:deny",
+   "artistId": "lollapalooza-argentina-2017:deny",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-1:1530:leon-gieco",
+   "artistId": "lollapalooza-argentina-2017:leon-gieco",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-1:1730:cage-the-elephant",
+   "artistId": "lollapalooza-argentina-2017:cage-the-elephant",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-1:1930:rancid",
+   "artistId": "lollapalooza-argentina-2017:rancid",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-1:2145:metallica",
+   "artistId": "lollapalooza-argentina-2017:metallica",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "21:45",
+   "end": "23:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-2:1230:la-maquina-camaleon",
+   "artistId": "lollapalooza-argentina-2017:la-maquina-camaleon",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-2:1430:silrversun-pickups",
+   "artistId": "lollapalooza-argentina-2017:silrversun-pickups",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-2:1630:glass-animals",
+   "artistId": "lollapalooza-argentina-2017:glass-animals",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-2:1830:the-1975",
+   "artistId": "lollapalooza-argentina-2017:the-1975",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-2:2030:the-xx",
+   "artistId": "lollapalooza-argentina-2017:the-xx",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:main-stage-2:2345:the-chainsmokers",
+   "artistId": "lollapalooza-argentina-2017:the-chainsmokers",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:1230:joystick",
+   "artistId": "lollapalooza-argentina-2017:joystick",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:1330:huevo",
+   "artistId": "lollapalooza-argentina-2017:huevo",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:1445:palo-pandolfo",
+   "artistId": "lollapalooza-argentina-2017:palo-pandolfo",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:1600:campo",
+   "artistId": "lollapalooza-argentina-2017:campo",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:1715:nicola-cruz",
+   "artistId": "lollapalooza-argentina-2017:nicola-cruz",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:1845:vance-joy",
+   "artistId": "lollapalooza-argentina-2017:vance-joy",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:2015:tove-lo",
+   "artistId": "lollapalooza-argentina-2017:tove-lo",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:alternative:2145:g-eazy",
+   "artistId": "lollapalooza-argentina-2017:g-eazy",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:perry-s:1500:fianru",
+   "artistId": "lollapalooza-argentina-2017:fianru",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:perry-s:1700:poncho",
+   "artistId": "lollapalooza-argentina-2017:poncho",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:perry-s:1815:alok",
+   "artistId": "lollapalooza-argentina-2017:alok",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:perry-s:1930:don-diablo",
+   "artistId": "lollapalooza-argentina-2017:don-diablo",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:perry-s:2100:tchami",
+   "artistId": "lollapalooza-argentina-2017:tchami",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:perry-s:2230:marshmello",
+   "artistId": "lollapalooza-argentina-2017:marshmello",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "22:30",
+   "end": "23:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-1:1315:bandalos-chinos",
+   "artistId": "lollapalooza-argentina-2017:bandalos-chinos",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-1:1500:tegan-and-sara",
+   "artistId": "lollapalooza-argentina-2017:tegan-and-sara",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-1:1700:jimmy-eat-world",
+   "artistId": "lollapalooza-argentina-2017:jimmy-eat-world",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-1:1915:two-door-cinema-club",
+   "artistId": "lollapalooza-argentina-2017:two-door-cinema-club",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "19:15",
+   "end": "20:20"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-1:2200:the-strokes",
+   "artistId": "lollapalooza-argentina-2017:the-strokes",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-1",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-2:1230:usted-senalemelo",
+   "artistId": "lollapalooza-argentina-2017:usted-senalemelo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-2:1400:turf",
+   "artistId": "lollapalooza-argentina-2017:turf",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-2:1600:catfish-and-the-bottlemen",
+   "artistId": "lollapalooza-argentina-2017:catfish-and-the-bottlemen",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-2:1800:duran-duran",
+   "artistId": "lollapalooza-argentina-2017:duran-duran",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-2:2030:the-weeknd",
+   "artistId": "lollapalooza-argentina-2017:the-weeknd",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:main-stage-2:2330:flume",
+   "artistId": "lollapalooza-argentina-2017:flume",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:main-stage-2",
+   "start": "23:30",
+   "end": "00:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1230:un-planeta",
+   "artistId": "lollapalooza-argentina-2017:un-planeta",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1315:bestia-bebe",
+   "artistId": "lollapalooza-argentina-2017:bestia-bebe",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1430:el-plan-de-la-mariposa",
+   "artistId": "lollapalooza-argentina-2017:el-plan-de-la-mariposa",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1545:la-yegros",
+   "artistId": "lollapalooza-argentina-2017:la-yegros",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1700:criollo",
+   "artistId": "lollapalooza-argentina-2017:criollo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1810:malevo",
+   "artistId": "lollapalooza-argentina-2017:malevo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "18:10",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:1900:lisandro-aristimuno",
+   "artistId": "lollapalooza-argentina-2017:lisandro-aristimuno",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:2030:m",
+   "artistId": "lollapalooza-argentina-2017:m",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:alternative:2200:melanie-martinez",
+   "artistId": "lollapalooza-argentina-2017:melanie-martinez",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:alternative",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:1415:sara-hebe",
+   "artistId": "lollapalooza-argentina-2017:sara-hebe",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:1515:mad-professor",
+   "artistId": "lollapalooza-argentina-2017:mad-professor",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:1630:borgore",
+   "artistId": "lollapalooza-argentina-2017:borgore",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:1745:griz",
+   "artistId": "lollapalooza-argentina-2017:griz",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:1915:nervo",
+   "artistId": "lollapalooza-argentina-2017:nervo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:2045:steve-aoki",
+   "artistId": "lollapalooza-argentina-2017:steve-aoki",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:perry-s:2215:martin-garrix",
+   "artistId": "lollapalooza-argentina-2017:martin-garrix",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:perry-s",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:no-set-time-found:billed:louta",
+   "artistId": "lollapalooza-argentina-2017:louta",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d1:no-set-time-found:billed:dj-paul",
+   "artistId": "lollapalooza-argentina-2017:dj-paul",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2017:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:no-set-time-found:billed:criolo",
+   "artistId": "lollapalooza-argentina-2017:criolo",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-argentina-2017:d2:no-set-time-found:billed:oliver-heldens",
+   "artistId": "lollapalooza-argentina-2017:oliver-heldens",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2017:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "mdzol.com",
-   "url": "https://www.mdzol.com/mdz-show/2017/3/17/los-dias-horarios-de-las-bandas-del-lollapalooza-argentina-1082081.html",
-   "title": "Los días y horarios de las bandas del Lollapalooza Argentina",
-   "publisher": "MDZ",
-   "published": "2017-03-17",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/lollaar/",
+   "title": "Lollapalooza Argentina 2017 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2018-04-03",
+   "fetchedAt": "2026-12-17",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "0bcdd47c6b7efedc4822685e250ba0268f72b178ad615dded55e6b0414ed0e1f",
-   "bytes": 2701
+   "sha256": "5b7364787e644472a8db53713e4832cb7387fbebffefcabd9e9ae67bf23e79a6",
+   "bytes": 5136
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.mdzol.com/mdz-show/2017/3/17/los-dias-horarios-de-las-bandas-del-lollapalooza-argentina-1082081.html",
-    "fetchedAt": "2026-12-02",
-    "sha256": "0bcdd47c6b7efedc4822685e250ba0268f72b178ad615dded55e6b0414ed0e1f"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/lollaar/",
+    "fetchedAt": "2026-12-17",
+    "sha256": "5b7364787e644472a8db53713e4832cb7387fbebffefcabd9e9ae67bf23e79a6"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "mdzol.com",
+    "url": "https://www.mdzol.com/mdz-show/2017/3/17/los-dias-horarios-de-las-bandas-del-lollapalooza-argentina-1082081.html",
+    "title": "Los días y horarios de las bandas del Lollapalooza Argentina",
+    "publisher": "MDZ",
+    "published": "2017-03-17",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0bcdd47c6b7efedc4822685e250ba0268f72b178ad615dded55e6b0414ed0e1f",
+    "bytes": 2701
+   },
+   "acts": 4
+  }
  }
 }

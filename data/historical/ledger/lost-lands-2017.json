@@ -1,18 +1,18 @@
 {
   "id": "lost-lands-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "fan_timetable",
-    "site": "edm.fandom.com",
-    "url": "https://edm.fandom.com/wiki/Lost_Lands_2017",
-    "title": "Lost Lands 2017",
-    "publisher": "EDM Wiki (Fandom)",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lost-lands-2017",
+    "title": "Lost Lands 2017 Set Times & Lineup — Sep 29 - Oct 1, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "672d1ba9ba623447495a79dab95acf6c116a4a24aef8ff62511e5c982c5d4e92",
-    "bytes": 3975
+    "sha256": "7ddbb00fa5e2a88992eb9d919d52bccf8404229a99d598802afdc51246efd993",
+    "bytes": 10442
   },
   "printed": {
     "days": {
@@ -30,14 +30,15 @@
     "evidence": "https://www.edmtunes.com/2017/10/11/lost-lands-festival-review/",
     "published": "2017-10-11"
   },
-  "note": "Fan-edited EDM Wiki page (no publication date) with the set-time grid by day and stage; rows follow that grid. Left out: two Ableton workshops and an unnamed secret special guest. Space Jesus and Liquid Stranger are on the page's lineup list but not in its grid, so they are not listed. \"Sean 216\" is printed \"Sean 2:16\" in the grid. Text saved from Exa's search extract of the page.",
+  "note": "59 sets on 2 stages (Cave of Souls, Prehistoric Stage); per day {1: 19, 2: 21, 3: 19}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (2).",
   "verified": {
-    "billings": 57,
-    "inSourceText": true
+    "billings": 59,
+    "inSourceText": true,
+    "sets": 59
   },
   "stageOrder": [
-    "Prehistoric Paradox",
-    "Cave of Souls"
+    "Cave of Souls",
+    "Prehistoric Stage"
   ],
   "dropped": []
 }

@@ -226,5 +226,78 @@
       ],
       "why": "a side attraction the timetable lists beside the music (weddings, arcade, tattoos, gym, fitness classes, sports, quiz, darts, karaoke, bingo), not a billed performance"
     }
+  },
+  "creamfields-2024": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2024",
+    "year": 2024,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2024-08-22",
+        "Thursday"
+      ],
+      [
+        "2024-08-23",
+        "Friday"
+      ],
+      [
+        "2024-08-24",
+        "Saturday"
+      ],
+      [
+        "2024-08-25",
+        "Sunday"
+      ]
+    ],
+    "billingSpellings": {
+      "Christiana Novelli": "Christina Novelli"
+    },
+    "billingSpellingsWhy": "The page adds a letter to Christina Novelli, whom the official lineup bills as spelled here."
+  },
+  "creamfields-2025": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2025",
+    "year": 2025,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2025-08-21",
+        "Thursday"
+      ],
+      [
+        "2025-08-22",
+        "Friday"
+      ],
+      [
+        "2025-08-23",
+        "Saturday"
+      ],
+      [
+        "2025-08-24",
+        "Sunday"
+      ]
+    ],
+    "exclude": {
+      "stages": [
+        "Electric Avenue - The Grid",
+        "Electric Avenue - The Pavillion",
+        "Electric Avenue - DJ Booth",
+        "Sunrise Strip - OM & Bass Wellness Dome",
+        "Sunrise Strip - The Gym",
+        "The Ball Park: Football Arena",
+        "The Ball Park: Mini Golf",
+        "Inflatable Church"
+      ],
+      "why": "Not music stages: the campsite programme of karaoke, bingo, quizzes and a DJ academy (Electric Avenue), yoga and gym classes (Sunrise Strip), football and mini golf (The Ball Park) and weddings (Inflatable Church)."
+    },
+    "billingSpellings": {
+      "Alessandria Roncone": "Alessandra Roncone"
+    },
+    "billingSpellingsWhy": "The page adds a letter to Alessandra Roncone, whom the official lineup bills as spelled here."
   }
 }

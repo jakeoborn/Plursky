@@ -5,7 +5,7 @@
  "year": 2012,
  "timezone": "America/Santiago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,179 +20,53 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-chile-2012:claro-lg-stage",
-   "name": "Claro-LG Stage"
+   "id": "lollapalooza-chile-2012:alternative",
+   "name": "Alternative"
   },
   {
-   "id": "lollapalooza-chile-2012:coca-cola-stage",
-   "name": "Coca Cola Stage"
+   "id": "lollapalooza-chile-2012:claro",
+   "name": "Claro"
   },
   {
-   "id": "lollapalooza-chile-2012:alternative-stage",
-   "name": "Alternative Stage"
+   "id": "lollapalooza-chile-2012:coca-cola",
+   "name": "Coca-Cola"
   },
   {
-   "id": "lollapalooza-chile-2012:perry-s-stage",
-   "name": "Perry's Stage"
+   "id": "lollapalooza-chile-2012:huntcha",
+   "name": "Huntcha"
   },
   {
-   "id": "lollapalooza-chile-2012:huntcha-stage",
-   "name": "Huntcha Stage"
+   "id": "lollapalooza-chile-2012:kidzapalooza",
+   "name": "Kidzapalooza"
+  },
+  {
+   "id": "lollapalooza-chile-2012:perry-s",
+   "name": "Perry's"
   }
  ],
  "artists": [
   {
-   "id": "lollapalooza-chile-2012:bjork",
-   "name": "Björk",
-   "key": "bjork",
+   "id": "lollapalooza-chile-2012:adanowsky",
+   "name": "Adanowsky",
+   "key": "adanowsky",
    "performers": [
-    "bjork"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
+    "adanowsky"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:cage-the-elephant",
-   "name": "Cage the Elephant",
-   "key": "cage-the-elephant",
+   "id": "lollapalooza-chile-2012:plebe-rude",
+   "name": "Plebe Rude",
+   "key": "plebe-rude",
    "performers": [
-    "cage-the-elephant"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
+    "plebe-rude"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:thievery-corporation",
-   "name": "Thievery Corporation",
-   "key": "thievery-corporation",
+   "id": "lollapalooza-chile-2012:hoppo",
+   "name": "Hoppo!",
+   "key": "hoppo",
    "performers": [
-    "thievery-corporation"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:gentleman",
-   "name": "Gentleman",
-   "key": "gentleman",
-   "performers": [
-    "gentleman"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:pedropiedra",
-   "name": "Pedropiedra",
-   "key": "pedropiedra",
-   "performers": [
-    "pedropiedra"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:arctic-monkeys",
-   "name": "Arctic Monkeys",
-   "key": "arctic-monkeys",
-   "performers": [
-    "arctic-monkeys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:los-jaivas",
-   "name": "Los Jaivas",
-   "key": "los-jaivas",
-   "performers": [
-    "los-jaivas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:gogol-bordello",
-   "name": "Gogol Bordello",
-   "key": "gogol-bordello",
-   "performers": [
-    "gogol-bordello"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:gustavo-cordera",
-   "name": "Gustavo Cordera",
-   "key": "gustavo-cordera",
-   "performers": [
-    "gustavo-cordera"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:crosses",
-   "name": "Crosses",
-   "key": "crosses",
-   "performers": [
-    "crosses"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:electrodomesticos",
-   "name": "Electrodomésticos",
-   "key": "electrodomesticos",
-   "performers": [
-    "electrodomesticos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
+    "hoppo"
    ]
   },
   {
@@ -201,124 +75,110 @@
    "key": "los-tetas",
    "performers": [
     "los-tetas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:hoppo",
-   "name": "HopPo!",
-   "key": "hoppo",
+   "id": "lollapalooza-chile-2012:electrodomesticos",
+   "name": "Electrodomésticos",
+   "key": "electrodomesticos",
    "performers": [
-    "hoppo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
+    "electrodomesticos"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:calvin-harris",
-   "name": "Calvin Harris",
-   "key": "calvin-harris",
+   "id": "lollapalooza-chile-2012:crosses",
+   "name": "✝✝✝ (Crosses)",
+   "key": "crosses",
    "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
+    "crosses"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:bassnectar",
-   "name": "Bassnectar",
-   "key": "bassnectar",
+   "id": "lollapalooza-chile-2012:pedro-piedra",
+   "name": "Pedro Piedra",
+   "key": "pedro-piedra",
    "performers": [
-    "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
+    "pedro-piedra"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:pretty-lights",
-   "name": "Pretty Lights",
-   "key": "pretty-lights",
+   "id": "lollapalooza-chile-2012:gentleman",
+   "name": "Gentleman",
+   "key": "gentleman",
    "performers": [
-    "pretty-lights"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
+    "gentleman"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:surtek-collective",
-   "name": "Surtek Collective",
-   "key": "surtek-collective",
+   "id": "lollapalooza-chile-2012:thievery-corporation",
+   "name": "Thievery Corporation",
+   "key": "thievery-corporation",
    "performers": [
-    "surtek-collective"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
+    "thievery-corporation"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:silvestre",
-   "name": "Silvestre",
-   "key": "silvestre",
+   "id": "lollapalooza-chile-2012:cage-the-elephant",
+   "name": "Cage The Elephant",
+   "key": "cage-the-elephant",
    "performers": [
-    "silvestre"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "cage-the-elephant"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:follakzoid",
-   "name": "Föllakzoid",
-   "key": "follakzoid",
+   "id": "lollapalooza-chile-2012:bjork",
+   "name": "Björk",
+   "key": "bjork",
    "performers": [
-    "follakzoid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "bjork"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:la-mala-senda",
-   "name": "La Mala Senda",
-   "key": "la-mala-senda",
+   "id": "lollapalooza-chile-2012:gustavo-cordera",
+   "name": "Gustavo Cordera",
+   "key": "gustavo-cordera",
    "performers": [
-    "la-mala-senda"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "gustavo-cordera"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
+   "performers": [
+    "gogol-bordello"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:los-jaivas",
+   "name": "Los Jaivas",
+   "key": "los-jaivas",
+   "performers": [
+    "los-jaivas"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:arctic-monkeys",
+   "name": "Arctic Monkeys",
+   "key": "arctic-monkeys",
+   "performers": [
+    "arctic-monkeys"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:dion-cl",
+   "name": "Dion (CL)",
+   "key": "dion-cl",
+   "performers": [
+    "dion-cl"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:beat-calavera",
+   "name": "Beat Calavera",
+   "key": "beat-calavera",
+   "performers": [
+    "beat-calavera"
    ]
   },
   {
@@ -327,250 +187,118 @@
    "key": "pulenta",
    "performers": [
     "pulenta"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:foo-fighters",
-   "name": "Foo Fighters",
-   "key": "foo-fighters",
+   "id": "lollapalooza-chile-2012:la-mala-senda",
+   "name": "La Mala Senda",
+   "key": "la-mala-senda",
    "performers": [
-    "foo-fighters"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
+    "la-mala-senda"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:joan-jett-and-the-blackhearts",
-   "name": "Joan Jett & The Blackhearts",
-   "key": "joan-jett-and-the-blackhearts",
+   "id": "lollapalooza-chile-2012:follakzoid",
+   "name": "Föllakzoid",
+   "key": "follakzoid",
    "performers": [
-    "joan-jett-and-the-blackhearts"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
+    "follakzoid"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:band-of-horses",
-   "name": "Band of Horses",
-   "key": "band-of-horses",
+   "id": "lollapalooza-chile-2012:silvestre",
+   "name": "Silvestre",
+   "key": "silvestre",
    "performers": [
-    "band-of-horses"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
+    "silvestre"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:foster-the-people",
-   "name": "Foster the People",
-   "key": "foster-the-people",
+   "id": "lollapalooza-chile-2012:mosquitas-muertas",
+   "name": "Mosquitas Muertas",
+   "key": "mosquitas-muertas",
    "performers": [
-    "foster-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:claro-lg-stage"
-    }
+    "mosquitas-muertas"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:mgmt",
-   "name": "MGMT",
-   "key": "mgmt",
+   "id": "lollapalooza-chile-2012:inti-illimani-historico",
+   "name": "Inti-Illimani Histórico",
+   "key": "inti-illimani-historico",
    "performers": [
-    "mgmt"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
+    "inti-illimani-historico"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:tv-on-the-radio",
-   "name": "TV on the Radio",
-   "key": "tv-on-the-radio",
+   "id": "lollapalooza-chile-2012:mc-billeta",
+   "name": "MC Billeta",
+   "key": "mc-billeta",
    "performers": [
-    "tv-on-the-radio"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
+    "mc-billeta"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:friendly-fires",
-   "name": "Friendly Fires",
-   "key": "friendly-fires",
+   "id": "lollapalooza-chile-2012:31-minutos",
+   "name": "31 Minutos",
+   "key": "31-minutos",
    "performers": [
-    "friendly-fires"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
+    "31-minutos"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:camila-moreno",
-   "name": "Camila Moreno",
-   "key": "camila-moreno",
+   "id": "lollapalooza-chile-2012:el-sueno-de-la-casa-propia",
+   "name": "El Sueño de la Casa Propia",
+   "key": "el-sueno-de-la-casa-propia",
    "performers": [
-    "camila-moreno"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
+    "el-sueno-de-la-casa-propia"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:juana-fe",
-   "name": "Juana Fe",
-   "key": "juana-fe",
+   "id": "lollapalooza-chile-2012:adrianigual",
+   "name": "Adrianigual",
+   "key": "adrianigual",
    "performers": [
-    "juana-fe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:coca-cola-stage"
-    }
+    "adrianigual"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:peaches",
-   "name": "Peaches",
-   "key": "peaches",
+   "id": "lollapalooza-chile-2012:ritmo-machine",
+   "name": "Ritmo Machine",
+   "key": "ritmo-machine",
    "performers": [
-    "peaches"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
+    "ritmo-machine"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:illya-kuryaki-and-the-valderramas",
-   "name": "Illya Kuryaki & The Valderramas",
-   "key": "illya-kuryaki-and-the-valderramas",
+   "id": "lollapalooza-chile-2012:surtek-collective",
+   "name": "Surtek Collective",
+   "key": "surtek-collective",
    "performers": [
-    "illya-kuryaki-and-the-valderramas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
+    "surtek-collective"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:morodo",
-   "name": "Morodo",
-   "key": "morodo",
+   "id": "lollapalooza-chile-2012:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
    "performers": [
-    "morodo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
+    "pretty-lights"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:systema-solar",
-   "name": "Systema Solar",
-   "key": "systema-solar",
+   "id": "lollapalooza-chile-2012:bassnectar",
+   "name": "BASSNECTAR",
+   "key": "bassnectar",
    "performers": [
-    "systema-solar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:alternative-stage"
-    }
+    "bassnectar"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
+   "id": "lollapalooza-chile-2012:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
    "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:skrillex",
-   "name": "Skrillex",
-   "key": "skrillex",
-   "performers": [
-    "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:tinie-tempah",
-   "name": "Tinie Tempah",
-   "key": "tinie-tempah",
-   "performers": [
-    "tinie-tempah"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2012:the-crystal-method",
-   "name": "The Crystal Method",
-   "key": "the-crystal-method",
-   "performers": [
-    "the-crystal-method"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
+    "calvin-harris"
    ]
   },
   {
@@ -579,54 +307,134 @@
    "key": "alex-anwandter",
    "performers": [
     "alex-anwandter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:perry-s-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:jiminelson",
-   "name": "Jiminelson",
-   "key": "jiminelson",
+   "id": "lollapalooza-chile-2012:juana-fe",
+   "name": "Juana Fe",
+   "key": "juana-fe",
    "performers": [
-    "jiminelson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "juana-fe"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:fernando-milagros",
-   "name": "Fernando Milagros",
-   "key": "fernando-milagros",
+   "id": "lollapalooza-chile-2012:systema-solar",
+   "name": "Systema Solar",
+   "key": "systema-solar",
    "performers": [
-    "fernando-milagros"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "systema-solar"
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:we-are-the-grand",
-   "name": "We Are the Grand",
-   "key": "we-are-the-grand",
+   "id": "lollapalooza-chile-2012:morodo",
+   "name": "Morodo",
+   "key": "morodo",
    "performers": [
-    "we-are-the-grand"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "morodo"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:illya-kuryaki-and-the-valderramas",
+   "name": "Illya Kuryaki & The Valderramas",
+   "key": "illya-kuryaki-and-the-valderramas",
+   "performers": [
+    "illya-kuryaki-and-the-valderramas"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:peaches",
+   "name": "Peaches",
+   "key": "peaches",
+   "performers": [
+    "peaches"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:bbs-paranoicos",
+   "name": "BBS Paranoicos",
+   "key": "bbs-paranoicos",
+   "performers": [
+    "bbs-paranoicos"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:foster-the-people",
+   "name": "Foster the People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:band-of-horses",
+   "name": "Band of Horses",
+   "key": "band-of-horses",
+   "performers": [
+    "band-of-horses"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:joan-jett-and-the-blackhearts",
+   "name": "Joan Jett & the Blackhearts",
+   "key": "joan-jett-and-the-blackhearts",
+   "performers": [
+    "joan-jett-and-the-blackhearts"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:foo-fighters",
+   "name": "Foo Fighters",
+   "key": "foo-fighters",
+   "performers": [
+    "foo-fighters"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:camila-moreno",
+   "name": "Camila Moreno",
+   "key": "camila-moreno",
+   "performers": [
+    "camila-moreno"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:friendly-fires",
+   "name": "Friendly Fires",
+   "key": "friendly-fires",
+   "performers": [
+    "friendly-fires"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:tv-on-the-radio",
+   "name": "TV On the Radio",
+   "key": "tv-on-the-radio",
+   "performers": [
+    "tv-on-the-radio"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:mgmt",
+   "name": "MGMT",
+   "key": "mgmt",
+   "performers": [
+    "mgmt"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:newen-afrobeat",
+   "name": "Newen Afrobeat",
+   "key": "newen-afrobeat",
+   "performers": [
+    "newen-afrobeat"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:yael-meyer",
+   "name": "Yael Meyer",
+   "key": "yael-meyer",
+   "performers": [
+    "yael-meyer"
    ]
   },
   {
@@ -635,52 +443,632 @@
    "key": "gush",
    "performers": [
     "gush"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2012:soul-and-sendes",
-   "name": "Soul & Sendes",
-   "key": "soul-and-sendes",
+   "id": "lollapalooza-chile-2012:we-are-the-grand",
+   "name": "We Are The Grand",
+   "key": "we-are-the-grand",
    "performers": [
-    "soul-and-sendes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2012:huntcha-stage"
-    }
+    "we-are-the-grand"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:fernando-milagros",
+   "name": "Fernando Milagros",
+   "key": "fernando-milagros",
+   "performers": [
+    "fernando-milagros"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:jiminelson",
+   "name": "Jiminelson",
+   "key": "jiminelson",
+   "performers": [
+    "jiminelson"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:anitchie",
+   "name": "Anitchie",
+   "key": "anitchie",
+   "performers": [
+    "anitchie"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:mazapan",
+   "name": "Mazapán",
+   "key": "mazapan",
+   "performers": [
+    "mazapan"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:mawashi",
+   "name": "Mawashi",
+   "key": "mawashi",
+   "performers": [
+    "mawashi"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:soul-and-senses",
+   "name": "Soul & Senses",
+   "key": "soul-and-senses",
+   "performers": [
+    "soul-and-senses"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:perryetty",
+   "name": "PerryEtty",
+   "key": "perryetty",
+   "performers": [
+    "perryetty"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:the-crystal-method",
+   "name": "The Crystal Method",
+   "key": "the-crystal-method",
+   "performers": [
+    "the-crystal-method"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:tinie-tempah",
+   "name": "Tinie Tempah",
+   "key": "tinie-tempah",
+   "performers": [
+    "tinie-tempah"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2012:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-chile-2012:d1:alternative:1215:adanowsky",
+   "artistId": "lollapalooza-chile-2012:adanowsky",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:alternative:1330:plebe-rude",
+   "artistId": "lollapalooza-chile-2012:plebe-rude",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:alternative:1445:hoppo",
+   "artistId": "lollapalooza-chile-2012:hoppo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:alternative:1600:los-tetas",
+   "artistId": "lollapalooza-chile-2012:los-tetas",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:alternative:1730:electrodomesticos",
+   "artistId": "lollapalooza-chile-2012:electrodomesticos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:alternative:1900:crosses",
+   "artistId": "lollapalooza-chile-2012:crosses",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:claro:1215:pedro-piedra",
+   "artistId": "lollapalooza-chile-2012:pedro-piedra",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:claro:1400:gentleman",
+   "artistId": "lollapalooza-chile-2012:gentleman",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:claro:1615:thievery-corporation",
+   "artistId": "lollapalooza-chile-2012:thievery-corporation",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:claro:1845:cage-the-elephant",
+   "artistId": "lollapalooza-chile-2012:cage-the-elephant",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:claro:2130:bjork",
+   "artistId": "lollapalooza-chile-2012:bjork",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:coca-cola:1300:gustavo-cordera",
+   "artistId": "lollapalooza-chile-2012:gustavo-cordera",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:coca-cola:1500:gogol-bordello",
+   "artistId": "lollapalooza-chile-2012:gogol-bordello",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:coca-cola:1730:los-jaivas",
+   "artistId": "lollapalooza-chile-2012:los-jaivas",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:coca-cola:2000:arctic-monkeys",
+   "artistId": "lollapalooza-chile-2012:arctic-monkeys",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:huntcha:1200:dion-cl",
+   "artistId": "lollapalooza-chile-2012:dion-cl",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:huntcha:1330:beat-calavera",
+   "artistId": "lollapalooza-chile-2012:beat-calavera",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:huntcha:1500:pulenta",
+   "artistId": "lollapalooza-chile-2012:pulenta",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:huntcha:1630:la-mala-senda",
+   "artistId": "lollapalooza-chile-2012:la-mala-senda",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:huntcha:1800:follakzoid",
+   "artistId": "lollapalooza-chile-2012:follakzoid",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:huntcha:1930:silvestre",
+   "artistId": "lollapalooza-chile-2012:silvestre",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:kidzapalooza:1245:mosquitas-muertas",
+   "artistId": "lollapalooza-chile-2012:mosquitas-muertas",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:kidzapalooza:1415:inti-illimani-historico",
+   "artistId": "lollapalooza-chile-2012:inti-illimani-historico",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:kidzapalooza:1600:mc-billeta",
+   "artistId": "lollapalooza-chile-2012:mc-billeta",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:kidzapalooza:1745:31-minutos",
+   "artistId": "lollapalooza-chile-2012:31-minutos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:1215:el-sueno-de-la-casa-propia",
+   "artistId": "lollapalooza-chile-2012:el-sueno-de-la-casa-propia",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:1315:adrianigual",
+   "artistId": "lollapalooza-chile-2012:adrianigual",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:1415:ritmo-machine",
+   "artistId": "lollapalooza-chile-2012:ritmo-machine",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:1530:surtek-collective",
+   "artistId": "lollapalooza-chile-2012:surtek-collective",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:1730:pretty-lights",
+   "artistId": "lollapalooza-chile-2012:pretty-lights",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:1915:bassnectar",
+   "artistId": "lollapalooza-chile-2012:bassnectar",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d1:perry-s:2100:calvin-harris",
+   "artistId": "lollapalooza-chile-2012:calvin-harris",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:alternative:1215:alex-anwandter",
+   "artistId": "lollapalooza-chile-2012:alex-anwandter",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:alternative:1330:juana-fe",
+   "artistId": "lollapalooza-chile-2012:juana-fe",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:alternative:1445:systema-solar",
+   "artistId": "lollapalooza-chile-2012:systema-solar",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:alternative:1600:morodo",
+   "artistId": "lollapalooza-chile-2012:morodo",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:alternative:1730:illya-kuryaki-and-the-valderramas",
+   "artistId": "lollapalooza-chile-2012:illya-kuryaki-and-the-valderramas",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:alternative:1915:peaches",
+   "artistId": "lollapalooza-chile-2012:peaches",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:alternative",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:claro:1200:bbs-paranoicos",
+   "artistId": "lollapalooza-chile-2012:bbs-paranoicos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:claro:1330:foster-the-people",
+   "artistId": "lollapalooza-chile-2012:foster-the-people",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:claro:1530:band-of-horses",
+   "artistId": "lollapalooza-chile-2012:band-of-horses",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:claro:1745:joan-jett-and-the-blackhearts",
+   "artistId": "lollapalooza-chile-2012:joan-jett-and-the-blackhearts",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:claro:2030:foo-fighters",
+   "artistId": "lollapalooza-chile-2012:foo-fighters",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:claro",
+   "start": "20:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:coca-cola:1245:camila-moreno",
+   "artistId": "lollapalooza-chile-2012:camila-moreno",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:coca-cola:1430:friendly-fires",
+   "artistId": "lollapalooza-chile-2012:friendly-fires",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:coca-cola:1630:tv-on-the-radio",
+   "artistId": "lollapalooza-chile-2012:tv-on-the-radio",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:coca-cola:1900:mgmt",
+   "artistId": "lollapalooza-chile-2012:mgmt",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:coca-cola",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:huntcha:1200:newen-afrobeat",
+   "artistId": "lollapalooza-chile-2012:newen-afrobeat",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:huntcha:1330:yael-meyer",
+   "artistId": "lollapalooza-chile-2012:yael-meyer",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:huntcha:1500:gush",
+   "artistId": "lollapalooza-chile-2012:gush",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:huntcha:1630:we-are-the-grand",
+   "artistId": "lollapalooza-chile-2012:we-are-the-grand",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:huntcha:1800:fernando-milagros",
+   "artistId": "lollapalooza-chile-2012:fernando-milagros",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:huntcha:1930:jiminelson",
+   "artistId": "lollapalooza-chile-2012:jiminelson",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:huntcha",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:kidzapalooza:1245:anitchie",
+   "artistId": "lollapalooza-chile-2012:anitchie",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:kidzapalooza:1415:mazapan",
+   "artistId": "lollapalooza-chile-2012:mazapan",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:kidzapalooza:1745:31-minutos",
+   "artistId": "lollapalooza-chile-2012:31-minutos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:kidzapalooza",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:1215:mawashi",
+   "artistId": "lollapalooza-chile-2012:mawashi",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:1315:soul-and-senses",
+   "artistId": "lollapalooza-chile-2012:soul-and-senses",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:1445:perryetty",
+   "artistId": "lollapalooza-chile-2012:perryetty",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "14:45",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:1630:the-crystal-method",
+   "artistId": "lollapalooza-chile-2012:the-crystal-method",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:1800:tinie-tempah",
+   "artistId": "lollapalooza-chile-2012:tinie-tempah",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:1930:skrillex",
+   "artistId": "lollapalooza-chile-2012:skrillex",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-chile-2012:d2:perry-s:2130:above-and-beyond",
+   "artistId": "lollapalooza-chile-2012:above-and-beyond",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2012:perry-s",
+   "start": "21:30",
+   "end": "23:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "es.wikipedia.org",
-   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2012",
-   "title": "Lollapalooza Chile 2012",
-   "publisher": "Wikipedia (Spanish)",
-   "published": "2026-07-23",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "press",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lollapalooza-chile-2012",
+   "title": "Lollapalooza Chile 2012 Set Times & Lineup — Mar 31 - Apr 1, 2012 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "281d22f38ce94694feef5b1d0c6d20a089be43f159da9cb7e975f3cd3b8dceed",
-   "bytes": 2734
+   "sha256": "569a2987ec1e67c985869853187be21b89e470e92c9ad0c016d4ec63eeadf349",
+   "bytes": 11795
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2012",
-    "fetchedAt": "2026-12-02",
-    "sha256": "281d22f38ce94694feef5b1d0c6d20a089be43f159da9cb7e975f3cd3b8dceed"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2012",
+    "fetchedAt": "2026-12-16",
+    "sha256": "569a2987ec1e67c985869853187be21b89e470e92c9ad0c016d4ec63eeadf349"
    }
   ]
  }

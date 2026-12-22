@@ -11,6 +11,15 @@
 // support acts, Day 2 lists 18 plus 2 support: 39 rows, each kept exactly as
 // printed ("Wankdat (Crankdat + Wooli)", "Disclosure (DJ Set)", "Bunt.").
 // Support acts are on the official lineup, so they are rows here too.
+// RE-READ 2026-12-13: the same 39 with the same days. The page prints
+// "Braydon Terzo"; the row keeps "Brayden Terzo" for now, because the new
+// spelling would join Nocturnal Wonderland 2026's Braydon Terzo by name and
+// no source ties the two.
+// The same read adds the page's "Locals & Special Guests" section: 60 more
+// rows (Day 1 33, Day 2 27), each exactly as printed. 16 are here (Day 1 6,
+// Day 2 10), so 55 in all. The other 44 are held until identity is sourced:
+// MIGZ and 7 more share a name with an existing artist record, and 36 more
+// share an exact name with a Spotify artist the app would show as their face.
 //
 // SOURCE hours, age, re-entry: decadencearizona.com/faq, read 2026-11-11 —
 // "Doors open at 6:00PM each day ... The event ends at 3:00 AM on each
@@ -48,6 +57,10 @@
          ". Stage and set time are released the week of the event.",
     provisional: true,
   });
+  // The page's third section, "Locals & Special Guests" (60, each tile with
+  // its day), read 2026-12-13. Tier 1 (the app's "opener" band): billed
+  // below the 34 headliners and 5 support acts, which stay tier 2.
+  const mkLocal = (id, name, day) => ({ ...mk(id, name, day), tier: 1 });
 
   const ARTISTS = [
     // ── Dec 30 (day 1) ── 16 billed + 3 support
@@ -92,11 +105,32 @@
     mk("daz-zomboy", "Zomboy", 2),
     mk("daz-felix-mun", "Felix Mün", 2),
     mk("daz-randy-perez", "Randy Perez", 2),
+    // Locals & Special Guests, Day 1 (December 30), in page order.
+    mkLocal("daz-point-zero", "POINT.ZERO", 1),
+    mkLocal("daz-sumlite", "SumLite", 1),
+    mkLocal("daz-lodezz", "Lodezz", 1),
+    mkLocal("daz-dj-freaky-friday", "DJ Freaky Friday", 1),
+    mkLocal("daz-chino-sf", "CHINO SF", 1),
+    mkLocal("daz-mcwhite", "McWhite", 1),
+    // MIGZ (Day 1) is held out: the artist registry folds it into Shambhala's
+    // "Migz" (2023, 2026), and no source ties the two; it cannot split a
+    // shared name yet. Add it once identity is sourced.
+    // Locals & Special Guests, Day 2 (December 31), in page order.
+    mkLocal("daz-dono-smith", "Dono Smith", 2),
+    mkLocal("daz-valencias-field-trip", "Valencia’s Field Trip", 2),
+    mkLocal("daz-nurse", "Nurse", 2),
+    mkLocal("daz-vani", "Vâni", 2),
+    mkLocal("daz-dirty-mind-tricks", "Dirty Mind Tricks", 2),
+    mkLocal("daz-symbreon", "Symbreon", 2),
+    mkLocal("daz-slabz", "Slabz", 2),
+    mkLocal("daz-bedroom-archives", "Bedroom Archives", 2),
+    mkLocal("daz-girls-cry", "Girls Cry", 2),
+    mkLocal("daz-secktr", "SECKTR", 2),
   ];
 
   const CONFIG = {
     id: "decadence-arizona-2026",
-    lineupSource: { url: "https://decadencearizona.com/lineup", observedAt: "2026-11-11", official: true },
+    lineupSource: { url: "https://decadencearizona.com/lineup", observedAt: "2026-12-13", official: true },
     name: "Decadence Arizona 2026",
     shortName: "Decadence AZ",
     brand: "Decadence Arizona",

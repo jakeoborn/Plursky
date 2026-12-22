@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "Europe/Zagreb",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -29,12 +29,12 @@
    "name": "Main Stage"
   },
   {
-   "id": "ultra-europe-2015:megastructure-stage",
-   "name": "Megastructure Stage"
+   "id": "ultra-europe-2015:megastructure",
+   "name": "Megastructure"
   },
   {
-   "id": "ultra-europe-2015:resistance-stage",
-   "name": "Resistance Stage"
+   "id": "ultra-europe-2015:resistance",
+   "name": "Resistance"
   },
   {
    "id": "ultra-europe-2015:umf-radio-stage",
@@ -48,12 +48,6 @@
    "key": "rory-lynam",
    "performers": [
     "rory-lynam"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -62,12 +56,6 @@
    "key": "the-chainsmokers",
    "performers": [
     "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -76,12 +64,6 @@
    "key": "galantis",
    "performers": [
     "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -90,12 +72,6 @@
    "key": "dvbbs",
    "performers": [
     "dvbbs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -104,12 +80,6 @@
    "key": "alesso",
    "performers": [
     "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -118,12 +88,6 @@
    "key": "the-chemical-brothers",
    "performers": [
     "the-chemical-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -132,12 +96,6 @@
    "key": "tiesto",
    "performers": [
     "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -146,26 +104,14 @@
    "key": "knife-party",
    "performers": [
     "knife-party"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:yesh",
-   "name": "Yesh",
-   "key": "yesh",
+   "id": "ultra-europe-2015:yesh-ultra-europe",
+   "name": "Yesh (Ultra Europe)",
+   "key": "yesh-ultra-europe",
    "performers": [
-    "yesh"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
+    "yesh-ultra-europe"
    ]
   },
   {
@@ -174,12 +120,6 @@
    "key": "north-base",
    "performers": [
     "north-base"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -188,12 +128,6 @@
    "key": "fred-v-and-grafix",
    "performers": [
     "fred-v-and-grafix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -202,12 +136,6 @@
    "key": "wilkinson",
    "performers": [
     "wilkinson"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -216,12 +144,6 @@
    "key": "andy-c",
    "performers": [
     "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -230,12 +152,6 @@
    "key": "noisia",
    "performers": [
     "noisia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -244,27 +160,14 @@
    "key": "rockwell",
    "performers": [
     "rockwell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:bassett-b2b-riotgear",
-   "name": "Bassett B2B RioTGeaR",
-   "key": "bassett-b2b-riotgear",
+   "id": "ultra-europe-2015:riotgear",
+   "name": "RioTGeaR",
+   "key": "riotgear",
    "performers": [
-    "bassett",
     "riotgear"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -273,26 +176,14 @@
    "key": "sam-paganini",
    "performers": [
     "sam-paganini"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:umek",
-   "name": "Umek",
+   "name": "UMEK",
    "key": "umek",
    "performers": [
     "umek"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -301,12 +192,6 @@
    "key": "matador",
    "performers": [
     "matador"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -315,12 +200,6 @@
    "key": "solomun",
    "performers": [
     "solomun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -329,12 +208,6 @@
    "key": "sunny-fish",
    "performers": [
     "sunny-fish"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -343,12 +216,6 @@
    "key": "vill-and-vash",
    "performers": [
     "vill-and-vash"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -357,12 +224,6 @@
    "key": "alexander-som",
    "performers": [
     "alexander-som"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -371,26 +232,14 @@
    "key": "two-stories",
    "performers": [
     "two-stories"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:joe-2-shine",
-   "name": "Joe 2 Shine",
-   "key": "joe-2-shine",
+   "id": "ultra-europe-2015:joe2shine",
+   "name": "Joe2shine",
+   "key": "joe2shine",
    "performers": [
-    "joe-2-shine"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
+    "joe2shine"
    ]
   },
   {
@@ -399,12 +248,6 @@
    "key": "iris-santo",
    "performers": [
     "iris-santo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -413,12 +256,6 @@
    "key": "silvio-hrabar",
    "performers": [
     "silvio-hrabar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -427,12 +264,6 @@
    "key": "mynoorey",
    "performers": [
     "mynoorey"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -441,12 +272,6 @@
    "key": "tjo",
    "performers": [
     "tjo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -455,12 +280,6 @@
    "key": "steve-mulder",
    "performers": [
     "steve-mulder"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -469,26 +288,14 @@
    "key": "justin-oh",
    "performers": [
     "justin-oh"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:kryoman-dj-set",
-   "name": "Kryoman DJ Set",
+   "name": "Kryoman (DJ Set)",
    "key": "kryoman-dj-set",
    "performers": [
     "kryoman-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -497,12 +304,6 @@
    "key": "blasterjaxx",
    "performers": [
     "blasterjaxx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -511,16 +312,6 @@
    "key": "dash-berlin",
    "performers": [
     "dash-berlin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    },
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -529,12 +320,6 @@
    "key": "martin-garrix",
    "performers": [
     "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -543,40 +328,22 @@
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:axwell-and-ingrosso",
-   "name": "Axwell & Ingrosso",
-   "key": "axwell-and-ingrosso",
+   "id": "ultra-europe-2015:axwell-ingrosso",
+   "name": "Axwell Ʌ Ingrosso",
+   "key": "axwell-ingrosso",
    "performers": [
-    "axwell-and-ingrosso"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
+    "axwell-ingrosso"
    ]
   },
   {
    "id": "ultra-europe-2015:armin-van-buuren",
-   "name": "Armin Van Buuren",
+   "name": "Armin van Buuren",
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -585,12 +352,6 @@
    "key": "pero-fullhouse",
    "performers": [
     "pero-fullhouse"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -599,26 +360,14 @@
    "key": "jon-rundell",
    "performers": [
     "jon-rundell"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:anna",
-   "name": "Anna",
+   "name": "ANNA",
    "key": "anna",
    "performers": [
     "anna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -627,12 +376,6 @@
    "key": "yousef",
    "performers": [
     "yousef"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -641,12 +384,6 @@
    "key": "nicole-moudaber",
    "performers": [
     "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -655,12 +392,6 @@
    "key": "carl-cox",
    "performers": [
     "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -669,12 +400,6 @@
    "key": "elio-riso",
    "performers": [
     "elio-riso"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -683,12 +408,6 @@
    "key": "harvard-bass",
    "performers": [
     "harvard-bass"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -697,12 +416,6 @@
    "key": "chaim",
    "performers": [
     "chaim"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -711,12 +424,6 @@
    "key": "apollonia",
    "performers": [
     "apollonia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -725,26 +432,14 @@
    "key": "guy-gerber",
    "performers": [
     "guy-gerber"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:shinigami",
-   "name": "Shinigami",
-   "key": "shinigami",
+   "id": "ultra-europe-2015:shinigami-ultra-europe",
+   "name": "Shinigami (Ultra Europe)",
+   "key": "shinigami-ultra-europe",
    "performers": [
-    "shinigami"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
+    "shinigami-ultra-europe"
    ]
   },
   {
@@ -753,12 +448,6 @@
    "key": "funk-id",
    "performers": [
     "funk-id"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -767,12 +456,6 @@
    "key": "cedric-la-cruzz",
    "performers": [
     "cedric-la-cruzz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -781,12 +464,6 @@
    "key": "ale-mora",
    "performers": [
     "ale-mora"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -795,12 +472,6 @@
    "key": "rodrigo-vieira",
    "performers": [
     "rodrigo-vieira"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -809,12 +480,6 @@
    "key": "marco-petralia",
    "performers": [
     "marco-petralia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -823,40 +488,22 @@
    "key": "bruno-calderon",
    "performers": [
     "bruno-calderon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:dj-gromo",
-   "name": "DJ Gromo",
-   "key": "dj-gromo",
+   "id": "ultra-europe-2015:gromo",
+   "name": "Gromo",
+   "key": "gromo",
    "performers": [
-    "dj-gromo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
+    "gromo"
    ]
   },
   {
    "id": "ultra-europe-2015:raiden",
-   "name": "Raiden",
+   "name": "RAIDEN",
    "key": "raiden",
    "performers": [
     "raiden"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -865,26 +512,14 @@
    "key": "ksuke",
    "performers": [
     "ksuke"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:mykris",
-   "name": "Mykris",
+   "name": "MYKRIS",
    "key": "mykris",
    "performers": [
     "mykris"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -893,12 +528,6 @@
    "key": "3lau",
    "performers": [
     "3lau"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -907,12 +536,6 @@
    "key": "flosstradamus",
    "performers": [
     "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -921,12 +544,6 @@
    "key": "w-and-w",
    "performers": [
     "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -935,26 +552,14 @@
    "key": "nicky-romero",
    "performers": [
     "nicky-romero"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:afrojack",
-   "name": "Afrojack",
+   "name": "AFROJACK",
    "key": "afrojack",
    "performers": [
     "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -963,12 +568,6 @@
    "key": "david-guetta",
    "performers": [
     "david-guetta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -977,12 +576,6 @@
    "key": "steve-angello",
    "performers": [
     "steve-angello"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -991,12 +584,6 @@
    "key": "hardwell",
    "performers": [
     "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:main-stage"
-    }
    ]
   },
   {
@@ -1005,12 +592,6 @@
    "key": "marlo",
    "performers": [
     "marlo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -1019,12 +600,6 @@
    "key": "orjan-nilsen",
    "performers": [
     "orjan-nilsen"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -1033,12 +608,6 @@
    "key": "andrew-rayel",
    "performers": [
     "andrew-rayel"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -1047,26 +616,14 @@
    "key": "markus-schulz",
    "performers": [
     "markus-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:paul-van-dyk",
-   "name": "Paul Van Dyk",
+   "name": "Paul van Dyk",
    "key": "paul-van-dyk",
    "performers": [
     "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -1075,12 +632,6 @@
    "key": "atb",
    "performers": [
     "atb"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:megastructure-stage"
-    }
    ]
   },
   {
@@ -1089,12 +640,6 @@
    "key": "hot-since-82",
    "performers": [
     "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -1103,12 +648,6 @@
    "key": "sasha",
    "performers": [
     "sasha"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -1117,12 +656,6 @@
    "key": "nic-fanciulli",
    "performers": [
     "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -1131,12 +664,6 @@
    "key": "marco-carola",
    "performers": [
     "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -1145,12 +672,6 @@
    "key": "jamie-jones",
    "performers": [
     "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:resistance-stage"
-    }
    ]
   },
   {
@@ -1159,26 +680,14 @@
    "key": "zelazny-and-luqus",
    "performers": [
     "zelazny-and-luqus"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:angello-davila-x-will-salas",
-   "name": "Angello Davila x Will Salas",
-   "key": "angello-davila-x-will-salas",
+   "id": "ultra-europe-2015:angello-davila-will-salas",
+   "name": "Angello Davila × Will Salas",
+   "key": "angello-davila-will-salas",
    "performers": [
-    "angello-davila-x-will-salas"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
+    "angello-davila-will-salas"
    ]
   },
   {
@@ -1187,26 +696,14 @@
    "key": "florian-hereno",
    "performers": [
     "florian-hereno"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
    "id": "ultra-europe-2015:dantz",
-   "name": "Dantz",
+   "name": "DANTZ",
    "key": "dantz",
    "performers": [
     "dantz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -1215,26 +712,14 @@
    "key": "alesso-bomba",
    "performers": [
     "alesso-bomba"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
-   "id": "ultra-europe-2015:dj-moestwanted",
-   "name": "DJ Moestwanted",
-   "key": "dj-moestwanted",
+   "id": "ultra-europe-2015:moestwanted",
+   "name": "Moestwanted",
+   "key": "moestwanted",
    "performers": [
-    "dj-moestwanted"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
+    "moestwanted"
    ]
   },
   {
@@ -1243,12 +728,6 @@
    "key": "le-shuuk",
    "performers": [
     "le-shuuk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -1257,12 +736,6 @@
    "key": "banvox",
    "performers": [
     "banvox"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -1271,12 +744,6 @@
    "key": "adam-de-great",
    "performers": [
     "adam-de-great"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -1285,12 +752,6 @@
    "key": "dj-max",
    "performers": [
     "dj-max"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -1299,12 +760,6 @@
    "key": "vice-v",
    "performers": [
     "vice-v"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   },
   {
@@ -1313,38 +768,768 @@
    "key": "plastik-funk",
    "performers": [
     "plastik-funk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "ultra-europe-2015:umf-radio-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "ultra-europe-2015:d1:main-stage:1700:rory-lynam",
+   "artistId": "ultra-europe-2015:rory-lynam",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "17:00",
+   "end": "17:40"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:1745:the-chainsmokers",
+   "artistId": "ultra-europe-2015:the-chainsmokers",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:1850:galantis",
+   "artistId": "ultra-europe-2015:galantis",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "18:50",
+   "end": "20:20"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:2025:dvbbs",
+   "artistId": "ultra-europe-2015:dvbbs",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "20:25",
+   "end": "21:55"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:2200:alesso",
+   "artistId": "ultra-europe-2015:alesso",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:0000:the-chemical-brothers",
+   "artistId": "ultra-europe-2015:the-chemical-brothers",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:0200:tiesto",
+   "artistId": "ultra-europe-2015:tiesto",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:main-stage:0335:knife-party",
+   "artistId": "ultra-europe-2015:knife-party",
+   "day": 1,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "03:35",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:1800:yesh-ultra-europe",
+   "artistId": "ultra-europe-2015:yesh-ultra-europe",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:1900:north-base",
+   "artistId": "ultra-europe-2015:north-base",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:2030:fred-v-and-grafix",
+   "artistId": "ultra-europe-2015:fred-v-and-grafix",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:2200:wilkinson",
+   "artistId": "ultra-europe-2015:wilkinson",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:0000:andy-c",
+   "artistId": "ultra-europe-2015:andy-c",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:0200:noisia",
+   "artistId": "ultra-europe-2015:noisia",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:megastructure:0330:rockwell",
+   "artistId": "ultra-europe-2015:rockwell",
+   "day": 1,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:resistance:1800:riotgear",
+   "artistId": "ultra-europe-2015:riotgear",
+   "day": 1,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:resistance:2000:sam-paganini",
+   "artistId": "ultra-europe-2015:sam-paganini",
+   "day": 1,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:resistance:2200:umek",
+   "artistId": "ultra-europe-2015:umek",
+   "day": 1,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:resistance:0000:matador",
+   "artistId": "ultra-europe-2015:matador",
+   "day": 1,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:resistance:0200:solomun",
+   "artistId": "ultra-europe-2015:solomun",
+   "day": 1,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "02:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:1600:sunny-fish",
+   "artistId": "ultra-europe-2015:sunny-fish",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:1700:vill-and-vash",
+   "artistId": "ultra-europe-2015:vill-and-vash",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:1800:alexander-som",
+   "artistId": "ultra-europe-2015:alexander-som",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:1900:two-stories",
+   "artistId": "ultra-europe-2015:two-stories",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:2000:joe2shine",
+   "artistId": "ultra-europe-2015:joe2shine",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:2100:iris-santo",
+   "artistId": "ultra-europe-2015:iris-santo",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:2230:silvio-hrabar",
+   "artistId": "ultra-europe-2015:silvio-hrabar",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:0000:mynoorey",
+   "artistId": "ultra-europe-2015:mynoorey",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:0130:tjo",
+   "artistId": "ultra-europe-2015:tjo",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2015:d1:umf-radio-stage:0300:steve-mulder",
+   "artistId": "ultra-europe-2015:steve-mulder",
+   "day": 1,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:1700:justin-oh",
+   "artistId": "ultra-europe-2015:justin-oh",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:1750:kryoman-dj-set",
+   "artistId": "ultra-europe-2015:kryoman-dj-set",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "17:50",
+   "end": "18:45"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:1850:blasterjaxx",
+   "artistId": "ultra-europe-2015:blasterjaxx",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "18:50",
+   "end": "20:20"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:2025:dash-berlin",
+   "artistId": "ultra-europe-2015:dash-berlin",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "20:25",
+   "end": "21:55"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:2200:martin-garrix",
+   "artistId": "ultra-europe-2015:martin-garrix",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:2340:zedd",
+   "artistId": "ultra-europe-2015:zedd",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "23:40",
+   "end": "01:10"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:0120:axwell-ingrosso",
+   "artistId": "ultra-europe-2015:axwell-ingrosso",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "01:20",
+   "end": "02:50"
+  },
+  {
+   "id": "ultra-europe-2015:d2:main-stage:0300:armin-van-buuren",
+   "artistId": "ultra-europe-2015:armin-van-buuren",
+   "day": 2,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:megastructure:1800:pero-fullhouse",
+   "artistId": "ultra-europe-2015:pero-fullhouse",
+   "day": 2,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:megastructure:1900:jon-rundell",
+   "artistId": "ultra-europe-2015:jon-rundell",
+   "day": 2,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-europe-2015:d2:megastructure:2030:anna",
+   "artistId": "ultra-europe-2015:anna",
+   "day": 2,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:megastructure:2200:yousef",
+   "artistId": "ultra-europe-2015:yousef",
+   "day": 2,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:megastructure:0000:nicole-moudaber",
+   "artistId": "ultra-europe-2015:nicole-moudaber",
+   "day": 2,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:megastructure:0200:carl-cox",
+   "artistId": "ultra-europe-2015:carl-cox",
+   "day": 2,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "02:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:resistance:1800:elio-riso",
+   "artistId": "ultra-europe-2015:elio-riso",
+   "day": 2,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:resistance:2000:harvard-bass",
+   "artistId": "ultra-europe-2015:harvard-bass",
+   "day": 2,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:resistance:2200:chaim",
+   "artistId": "ultra-europe-2015:chaim",
+   "day": 2,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:resistance:0000:apollonia",
+   "artistId": "ultra-europe-2015:apollonia",
+   "day": 2,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "00:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:resistance:0300:guy-gerber",
+   "artistId": "ultra-europe-2015:guy-gerber",
+   "day": 2,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:1600:shinigami-ultra-europe",
+   "artistId": "ultra-europe-2015:shinigami-ultra-europe",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:1700:funk-id",
+   "artistId": "ultra-europe-2015:funk-id",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:1900:cedric-la-cruzz",
+   "artistId": "ultra-europe-2015:cedric-la-cruzz",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:2000:ale-mora",
+   "artistId": "ultra-europe-2015:ale-mora",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:2100:rodrigo-vieira",
+   "artistId": "ultra-europe-2015:rodrigo-vieira",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:2230:marco-petralia",
+   "artistId": "ultra-europe-2015:marco-petralia",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:0000:bruno-calderon",
+   "artistId": "ultra-europe-2015:bruno-calderon",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "00:00",
+   "end": "01:30"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:0130:gromo",
+   "artistId": "ultra-europe-2015:gromo",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2015:d2:umf-radio-stage:0300:raiden",
+   "artistId": "ultra-europe-2015:raiden",
+   "day": 2,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:1700:ksuke",
+   "artistId": "ultra-europe-2015:ksuke",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:1805:mykris",
+   "artistId": "ultra-europe-2015:mykris",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "18:05",
+   "end": "19:05"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:1910:3lau",
+   "artistId": "ultra-europe-2015:3lau",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "19:10",
+   "end": "20:10"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:2015:flosstradamus",
+   "artistId": "ultra-europe-2015:flosstradamus",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:2120:w-and-w",
+   "artistId": "ultra-europe-2015:w-and-w",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:2225:nicky-romero",
+   "artistId": "ultra-europe-2015:nicky-romero",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "22:25",
+   "end": "23:25"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:2330:afrojack",
+   "artistId": "ultra-europe-2015:afrojack",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:0035:david-guetta",
+   "artistId": "ultra-europe-2015:david-guetta",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "00:35",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:0205:steve-angello",
+   "artistId": "ultra-europe-2015:steve-angello",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "02:05",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:main-stage:0335:hardwell",
+   "artistId": "ultra-europe-2015:hardwell",
+   "day": 3,
+   "stageId": "ultra-europe-2015:main-stage",
+   "start": "03:35",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:1800:marlo",
+   "artistId": "ultra-europe-2015:marlo",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:1930:orjan-nilsen",
+   "artistId": "ultra-europe-2015:orjan-nilsen",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:2100:andrew-rayel",
+   "artistId": "ultra-europe-2015:andrew-rayel",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:2300:markus-schulz",
+   "artistId": "ultra-europe-2015:markus-schulz",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:0030:paul-van-dyk",
+   "artistId": "ultra-europe-2015:paul-van-dyk",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:0200:atb",
+   "artistId": "ultra-europe-2015:atb",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:megastructure:0330:dash-berlin",
+   "artistId": "ultra-europe-2015:dash-berlin",
+   "day": 3,
+   "stageId": "ultra-europe-2015:megastructure",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:resistance:1800:hot-since-82",
+   "artistId": "ultra-europe-2015:hot-since-82",
+   "day": 3,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "18:00",
+   "end": "20:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:resistance:2030:sasha",
+   "artistId": "ultra-europe-2015:sasha",
+   "day": 3,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "20:30",
+   "end": "22:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:resistance:2230:nic-fanciulli",
+   "artistId": "ultra-europe-2015:nic-fanciulli",
+   "day": 3,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "22:30",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:resistance:0100:marco-carola",
+   "artistId": "ultra-europe-2015:marco-carola",
+   "day": 3,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:resistance:0300:jamie-jones",
+   "artistId": "ultra-europe-2015:jamie-jones",
+   "day": 3,
+   "stageId": "ultra-europe-2015:resistance",
+   "start": "03:00",
+   "end": "05:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:1600:zelazny-and-luqus",
+   "artistId": "ultra-europe-2015:zelazny-and-luqus",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:1700:angello-davila-will-salas",
+   "artistId": "ultra-europe-2015:angello-davila-will-salas",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:1800:florian-hereno",
+   "artistId": "ultra-europe-2015:florian-hereno",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:1900:dantz",
+   "artistId": "ultra-europe-2015:dantz",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:2000:alesso-bomba",
+   "artistId": "ultra-europe-2015:alesso-bomba",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:2100:moestwanted",
+   "artistId": "ultra-europe-2015:moestwanted",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:2230:le-shuuk",
+   "artistId": "ultra-europe-2015:le-shuuk",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:0000:banvox",
+   "artistId": "ultra-europe-2015:banvox",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:0100:adam-de-great",
+   "artistId": "ultra-europe-2015:adam-de-great",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:0200:dj-max",
+   "artistId": "ultra-europe-2015:dj-max",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:0300:vice-v",
+   "artistId": "ultra-europe-2015:vice-v",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "ultra-europe-2015:d3:umf-radio-stage:0400:plastik-funk",
+   "artistId": "ultra-europe-2015:plastik-funk",
+   "day": 3,
+   "stageId": "ultra-europe-2015:umf-radio-stage",
+   "start": "04:00",
+   "end": "05:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "europske.noviny.sk",
-   "url": "https://europske.noviny.sk/2015/07/10/ultra-europe-1-den/",
-   "title": "Ultra Europe 2015 – prvý deň program",
-   "publisher": "Európske noviny",
-   "published": "2015-07-10",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/ultra-europe-2015",
+   "title": "Ultra Europe 2015 Set Times & Lineup — July 10 - 12, 2015 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "745a573b9fe0e887708be1724e8c13a929e89f1e90a9f545887b9c8aba54c46f",
-   "bytes": 4787
+   "sha256": "c21774948461c255b071c25a165b8b6e73c3e66581d4e2b7a7a0b9927902dffc",
+   "bytes": 12388
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://europske.noviny.sk/2015/07/10/ultra-europe-1-den/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "745a573b9fe0e887708be1724e8c13a929e89f1e90a9f545887b9c8aba54c46f"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/ultra-europe-2015",
+    "fetchedAt": "2026-12-16",
+    "sha256": "c21774948461c255b071c25a165b8b6e73c3e66581d4e2b7a7a0b9927902dffc"
    }
   ]
  }

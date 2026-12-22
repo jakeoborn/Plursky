@@ -262,7 +262,7 @@ function OnbScanStep({ native, onFound, onNext }) {
       <div style={{ padding: "24px 20px 16px" }}>
         {found ? (
           <>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-ui)", letterSpacing: "-0.03em" }}>
+            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>
               {found.sum.years.length > 1 ? `You were there ${found.sum.years.length} times.` : "You were there."}
             </h1>
             <p className="duo-body duo-ink2" style={{ margin: "10px 0 24px" }}>
@@ -275,7 +275,7 @@ function OnbScanStep({ native, onFound, onNext }) {
           </>
         ) : (
           <>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-ui)", letterSpacing: "-0.03em" }}>Find your festival memories.</h1>
+            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>Find your festival memories.</h1>
             <p className="duo-body duo-ink2" style={{ margin: "10px 0 12px" }}>
               {native
                 ? "Plursky looks through your photos and videos for every festival you’ve been to since 2010, and sorts them by set."
@@ -323,14 +323,24 @@ function OnboardingModal({ onDone, setState, state }) {
   // festival called onDone() over a state whose tab was already "landing"
   // (a first launch has no deep link), so dismissing the modal revealed the
   // chooser too. Either way the user picked a festival and got asked again.
-  const finish = (festId, tab = "home") => {
+  // A visitor who arrived on a deep link (a /past/ page's "Open in Plursky",
+  // a lineup or crew link) goes on to the screen the link named once they
+  // finish, not to Today: finishing used to drop ?tab=past on the floor.
+  // The past edition rides along even into another festival, since the Past
+  // library is the same whichever festival is open. A shared artist stays
+  // open only on the festival it was shared from: artist ids are per lineup.
+  const arrivedAt = React.useRef(state && !["home", "landing"].includes(state.tab) ? state.tab : null);
+  const arrivedEdition = React.useRef(state && state.tab === "past" ? state.pastEdition || null : null);
+  const arrivedArtist = React.useRef(state ? state.artist || null : null);
+  const finish = (festId, tab = arrivedAt.current || "home") => {
     try { localStorage.setItem("onboarded", ONBOARD_VERSION); } catch {}
+    const asArrived = tab === (arrivedAt.current || "home");
     if (festId && festId !== FESTIVAL_CONFIG.id) {
       try { sessionStorage.setItem("plursky_landing_entered", festId); } catch {}
-      setActiveFestivalAndReload(festId, { tab });
+      setActiveFestivalAndReload(festId, { tab, edition: asArrived ? arrivedEdition.current : null });
       return;
     }
-    setState(s => ({ ...s, tab, artist: null }));
+    setState(s => ({ ...s, tab, artist: asArrived ? arrivedArtist.current : null }));
     onDone();
   };
   // The scan found past festivals: Memories imports them (it takes the
@@ -389,7 +399,7 @@ function OnboardingModal({ onDone, setState, state }) {
             {cur.preview}
           </div>
           <div style={{ padding: "24px 20px 16px" }}>
-            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-ui)", letterSpacing: "-0.03em" }}>{cur.title}</h1>
+            <h1 style={{ margin: 0, font: "800 34px/1.15 var(--f-display)", letterSpacing: "-0.02em" }}>{cur.title}</h1>
             <p className="duo-body duo-ink2" style={{ margin: cur.plus ? "10px 0 12px" : "10px 0 24px" }}>{cur.body}</p>
             {/* One line, no price and no button: the free app is complete, this
                 only says what Plursky+ adds. */}
@@ -1378,7 +1388,7 @@ function App() {
           own live/offline status, so it skips the top inset and the strip. */}
       {/* On Today the frame carries the print scope, so the tab bar takes the sheet
           (cream / ink, an ink rule and indicator) instead of the board's chrome. */}
-      <div className={[state.tab === "home" && !state.artist ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" ")} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: state.tab === "home" && !state.artist ? 0 : "var(--top-pad, 54px)" }}>
+      <div className={[(state.tab === "home" && !state.artist) || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" ")} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: (state.tab === "home" && !state.artist) || state.tab === "landing" ? 0 : "var(--top-pad, 54px)" }}>
         {/* StatusStrip reads the ACTIVE festival's live/offline state, so it
             is festival-scoped chrome and stays off General Home. */}
         {!(state.tab === "home" && !state.artist) && state.tab !== "landing" && <StatusStrip />}

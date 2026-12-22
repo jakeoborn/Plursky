@@ -233,7 +233,11 @@ function _landingFestivalState(entry, now, plus) {
   // chip: how the row's state chip draws (Item 6). "fill" = open to walk
   // into, "accent" = in, with something still to come, "neutral" = closed
   // or over.
-  if (!entry.available && !entry.previewOnly) return { label: "Not open yet", tone: "muted", locked: true, chip: "neutral" };
+  // Not enterable yet, but never a dead row: every listed festival has its
+  // own page (/f/<id>/: dates, who played last year, photos, every past
+  // year), so the row opens that (preview) instead of greying out. Two in
+  // three upcoming rows were disabled before this.
+  if (!entry.available && !entry.previewOnly) return { label: "Lineup soon", tone: "muted", locked: true, preview: true, chip: "neutral" };
   if (!entry.available && entry.previewOnly) {
     return plus
       ? { label: "Early access", tone: "signal", chip: "fill" }
@@ -287,14 +291,23 @@ function _festivalRegion(entry) {
 }
 // The calendar month a festival starts in, as "2027-01". The start comes from
 // _festivalWindow, the same window the phase rules read, so a dates-only stub
-// ("Aug 10–14, 2027", no startMs) gets its month too. UTC is fine for a month
-// bucket: no festival starts within hours of a month boundary.
+// ("Aug 10–14, 2027", no startMs) gets its month too. The month the festival
+// itself prints wins over UTC: a New Year's show that opens on the evening of
+// Dec 31 in California is already Jan 1 in UTC, and filed under January.
 function _festivalMonthKey(entry) {
   const w = typeof _festivalWindow === "function" ? _festivalWindow(entry?.config) : null;
   const s = (w && w.startMs) || entry?.config?.startMs;
   if (!s) return null;
   const d = new Date(s);
-  return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
+  let y = d.getUTCFullYear(), m = d.getUTCMonth();
+  const printed = _MONTH_SHORT.indexOf((String(entry?.config?.dates || "").match(/^([A-Z][a-z]{2})\b/) || [])[1]);
+  // Only a neighbouring month counts, so a stray word never moves a festival far.
+  if (printed >= 0 && printed !== m) {
+    if (printed === 11 && m === 0) { y -= 1; m = 11; }
+    else if (printed === 0 && m === 11) { y += 1; m = 0; }
+    else if (Math.abs(printed - m) === 1) m = printed;
+  }
+  return `${y}-${String(m + 1).padStart(2, "0")}`;
 }
 const _MONTH_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -316,7 +329,7 @@ function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
   }
   const chip = (on) => ({
     // 44 px: the app-wide touch-target floor (memories a11y gate).
-    flex: "0 0 auto", minHeight: 44, padding: "0 14px", borderRadius: 999, cursor: "pointer",
+    flex: "0 0 auto", minHeight: 44, padding: "0 14px", borderRadius: 2, cursor: "pointer",
     fontFamily: "inherit", fontSize: 14, fontWeight: 600, whiteSpace: "nowrap",
     border: on ? "1px solid var(--signal)" : "1px solid var(--line)",
     background: on ? "var(--signal)" : "transparent", color: on ? "var(--on-signal)" : "var(--ink)",
@@ -325,7 +338,7 @@ function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
   return (
     <section data-landing-finder aria-label="Find a festival by place and month" style={{ marginTop: 10 }}>
       {dots && (
-        <div style={{ position: "relative", borderRadius: 18, overflow: "hidden", background: "var(--paper-2)", padding: "10px 6px 4px" }}>
+        <div className="lp-world" style={{ position: "relative", overflow: "hidden", padding: "10px 6px 4px" }}>
           <svg data-landing-world viewBox={`0 0 ${dots.w} ${dots.h}`} role="img"
             aria-label={`Festivals coming up: ${regions.map(r => `${r.label} ${byRegion[r.id]}`).join(", ")}`}
             style={{ display: "block", width: "100%", height: "auto" }}>
@@ -409,19 +422,47 @@ function _landingCountdownTarget(ordered, savedIds, now, plus) {
   return any ? { entry: any, kind: "next" } : null;
 }
 
+// A festival that is listed but not open in the app yet opens its own page.
+// The pages are not in the iOS bundle, so the app opens the site's copy.
+function landingOpenFestivalPage(id) {
+  if (!/^[a-z0-9-]+$/.test(String(id || ""))) return;
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  if (native) window.open(`https://plursky.com/f/${id}/`, "_blank", "noopener");
+  else window.location.assign(`/f/${id}/`);
+}
+
+// One date range never splits across lines ("Dec 18–" / "20, 2026" read as
+// broken); a row can still break between ranges, at ", " or " & ", so
+// Summerfest's three blocks still fit a 320px phone. The row's name already
+// ends in its year ("BottleRock Napa Valley 2027"), so a date line inside
+// one year drops it: shorter, and no "2027" left alone on a line.
+function landingKeepDates(dates, name) {
+  let s = String(dates);
+  const years = s.match(/\b20\d\d\b/g) || [];
+  const tail = s.match(/,\s*(20\d\d)\s*$/);
+  if (years.length === 1 && tail && new RegExp(`\\b${tail[1]}\\s*$`).test(String(name || ""))) s = s.slice(0, tail.index);
+  // A range across months ("Apr 30 – May 1") may break after its dash,
+  // never before it.
+  return s
+    .replace(/([A-Z][a-z]{2}) (\d)/g, "$1\u00a0$2")
+    .replace(/ – /g, "\u00a0\u2013 ")
+    .replace(/–/g, "\u2060\u2013\u2060");
+}
+
 function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, plus }) {
   const now = Date.now();
   const st = _landingFestivalState(entry, now, plus);
   const c = entry.config;
   // An upsell row is locked as a DESTINATION and live as an OFFER: disabling
   // it is what made the row a dead end with nothing to tap.
-  const dead = st.locked && !st.upsell;
+  const dead = st.locked && !st.upsell && !st.preview;
   return (
     <button
-      onClick={() => { if (st.upsell) onUpsell?.(c.id, entry); else if (!st.locked) onEnter(c.id, entry); }}
+      onClick={() => { if (st.upsell) onUpsell?.(c.id, entry); else if (st.preview) landingOpenFestivalPage(c.id); else if (!st.locked) onEnter(c.id); }}
       disabled={dead}
       data-landing-row={c.id}
-      aria-label={`${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`}
+      className="lp-row"
+      aria-label={`${c.name}. ${st.label}.${st.upsell ? " Opens the Plursky+ offer." : ""}${st.preview ? " Opens its festival page." : ""}${saved ? " Saved." : ""}${memoryCount ? ` ${memoryCount} memories.` : ""}`}
       style={{
         width: "100%", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "8px 12px",
         minHeight: 72, padding: "10px 0",
@@ -445,13 +486,13 @@ function _LandingFestivalCard({ entry, saved, memoryCount, onEnter, onUpsell, pl
             one unbreakable 234px date string in a 192px column was the entire
             42px overflow. A date range that wraps beats a card that pans. */}
         <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexWrap: "wrap", minWidth: 0 }}>
-          <span data-fit-words data-fit-min="13" style={{ fontSize: 17, lineHeight: 1.29, fontWeight: 600, minWidth: 0, color: st.locked ? "var(--ink-2)" : undefined }}>{c.name}</span>
+          <span data-fit-words data-fit-min="13" style={{ fontSize: 17, lineHeight: 1.29, fontWeight: 600, minWidth: 0, color: dead || st.upsell ? "var(--ink-2)" : undefined }}>{c.name}</span>
           {saved && (
             <span aria-hidden="true" title="Saved" style={{ flexShrink: 0, fontSize: 12, color: "var(--signal-ink)" }}>★</span>
           )}
         </div>
         <div data-fit-words data-fit-min="11" style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)", minWidth: 0 }}>
-          {c.location}{c.dates ? " · " : ""}{c.dates || null}
+          {c.location}{c.dates ? " · " : ""}{c.dates ? landingKeepDates(c.dates, c.name) : null}
         </div>
         {/* EXACT-festival count only. Absent means "none for this festival",
             never "none anywhere" and never another festival's total. */}
@@ -565,7 +606,7 @@ function LandingPosterWall({ ordered, now, plus, onEnter }) {
           const title = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
           const year = (/(19|20)\d{2}$/.exec(c.name || "") || [""])[0];
           return (
-            <button key={c.id} data-landing-poster={c.id} className="pw-card" onClick={() => onEnter(c.id, f)}
+            <button key={c.id} data-landing-poster={c.id} className="pw-card" onClick={() => onEnter(c.id)}
               aria-label={`${c.name}. ${when.label}. ${c.location || ""}`}
               style={{ "--pw": accent, "--pw-ink": ink }}>
               <span className="pw-art" aria-hidden="true"><span className="pw-sun" /></span>
@@ -597,15 +638,18 @@ function _spotlightWhen(entry, now) {
   if (phase === "live") return { live: true, label: "Happening now" };
   const start = entry?.config?.startMs;
   if (!start) return { live: false, label: entry?.config?.dates || "Upcoming" };
-  // Counted the way the festival's own Today hero counts (whole days down),
-  // so the card and the screen it opens never disagree by a day.
+  // Calendar days to the first printed day (_festivalDaysToGo, data.jsx), not
+  // whole 24-hour periods to startMs: startMs is gates for some festivals and
+  // local midnight for others, which put DWP and Tomorrowland Thailand (both
+  // Dec 11-13) a day apart side by side (board W02). Hours only on the day.
   const ms = start - now;
-  const days = Math.floor(ms / 86400000);
+  const cal = typeof _festivalDaysToGo === "function" ? _festivalDaysToGo(entry.config, now) : null;
+  const days = cal == null || cal < 0 ? Math.floor(ms / 86400000) : cal;
   if (days <= 0) {
     const hrs = Math.floor(ms / 3600000);
     return { live: false, label: hrs > 0 ? `In ${hrs} hr` : "Starting soon" };
   }
-  if (days === 1) return { live: false, label: "In 1 day" };
+  if (days === 1) return { live: false, label: "Tomorrow" };
   if (days < 14) return { live: false, label: `In ${days} days` };
   if (days < 63) return { live: false, label: `In ${Math.round(days / 7)} weeks` };
   return { live: false, label: `In ${Math.round(days / 30.4)} months` };
@@ -624,10 +668,10 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
   const picks = _spotlightPicks(ordered, now, plus);
   if (picks.length === 0) return null;
   return (
-    <section data-landing-spotlight aria-label="Coming up" style={{ margin: "18px -16px 0" }}>
-      <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", padding: "0 16px" }}>
-        <h2 className="duo-sect" style={{ margin: "0 0 10px" }}>Coming up</h2>
-        {picks.length > 1 && <span aria-hidden="true" className="duo-sect" style={{ margin: "0 0 10px" }}>Swipe →</span>}
+    <section data-landing-spotlight aria-label="Coming up" className="lp-spot">
+      <div className="lp-sect">
+        <h2 data-fit-words data-fit-min="14">Coming up</h2>
+        {picks.length > 1 && <span aria-hidden="true" className="np-mono">Swipe →</span>}
       </div>
       <div className="spot-rail">
         {picks.map((f, i) => {
@@ -645,7 +689,7 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
               <button
                 data-landing-spot={c.id}
                 className="spot-card"
-                onClick={() => onEnter(c.id, f)}
+                onClick={() => onEnter(c.id)}
                 aria-label={`${c.name}. ${when.label}. ${c.location || ""}`}>
                 {/* The photo and its scrim are clipped in their own box, so the card itself never hides text and grows with it at large type. */}
                 <span className="spot-media" aria-hidden="true">
@@ -710,31 +754,17 @@ function GetTheAppCard() {
     setShow(false);
   };
   return (
-    <aside data-get-app="" aria-label="Plursky for iPhone" style={{
-      position: "relative", marginTop: 14, padding: "12px 44px 12px 14px", borderRadius: 14,
-      background: "var(--paper-2)", display: "flex", flexWrap: "wrap", alignItems: "center",
-      gap: "10px 12px",
-    }}>
+    <aside data-get-app="" aria-label="Plursky for iPhone" className="lp-app">
       {/* Text takes the row until it would fall under ~11em, then the button
           wraps below it, so at 200% text on a narrow phone nothing pans. */}
       <div style={{ flex: "1 1 11em", minWidth: 0 }}>
-        <p style={{ margin: 0, fontSize: 15, lineHeight: 1.33, fontWeight: 600, color: "var(--ink)" }}>
-          Plursky is better on iPhone
-        </p>
-        <p style={{ margin: "2px 0 0", fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>
+        <p className="lp-app-t">Plursky is better on iPhone</p>
+        <p className="lp-app-s">
           Find your photos from every festival since 2010, Shazam a set, and get set alerts.
         </p>
       </div>
-      <a href={href} target="_blank" rel="noopener" data-get-app-link="" style={{
-        flex: "0 0 auto", display: "flex", alignItems: "center", minHeight: 44, padding: "0 14px",
-        borderRadius: 12, background: "var(--signal)", color: "var(--on-signal)",
-        fontSize: 15, fontWeight: 600, textDecoration: "none",
-      }}>Get the app</a>
-      <button onClick={close} aria-label="Hide for now" data-get-app-close="" style={{
-        position: "absolute", top: 0, right: 0, width: 44, height: 44, padding: 0,
-        background: "transparent", border: "none", color: "var(--text-2)",
-        fontSize: 22, lineHeight: 1, cursor: "pointer", fontFamily: "inherit",
-      }}>×</button>
+      <a href={href} target="_blank" rel="noopener" data-get-app-link="" className="lp-app-go">Get the app <span aria-hidden="true">↗</span></a>
+      <button onClick={close} aria-label="Hide for now" data-get-app-close="" className="lp-app-x">×</button>
     </aside>
   );
 }
@@ -806,7 +836,7 @@ function GeneralLandingScreen({ state, setState }) {
   // screens show, and lands on that festival's Today screen — and it refuses
   // a festival the screen would not let you into, because a handler that
   // trusts its callers is a lock every future caller can forget to check.
-  const enterFestival = React.useCallback((id) => {
+  const enterFestival = React.useCallback((id, tab) => {
     const entry = (typeof FESTIVALS_REGISTRY !== "undefined" ? FESTIVALS_REGISTRY : [])
       .find(f => f && f.config && f.config.id === id);
     // Entitlement is re-read at ACTION time, not taken from the paint.
@@ -818,10 +848,10 @@ function GeneralLandingScreen({ state, setState }) {
       // The reload re-resolves the active festival; record the destination so
       // the boot after it does not bounce back to General Home.
       try { sessionStorage.setItem("plursky_landing_entered", id); } catch {}
-      setActiveFestivalAndReload(id);
+      setActiveFestivalAndReload(id, tab && tab !== "home" ? { tab } : undefined);
       return;
     }
-    setState(s => ({ ...s, tab: "home", artist: null }));
+    setState(s => ({ ...s, tab: tab || "home", artist: null }));
   }, [activeId, setState]);
 
   // "Review" must open where the counted records ARE. Memories is scoped to
@@ -872,8 +902,6 @@ function GeneralLandingScreen({ state, setState }) {
     { label: "Past",          fests: browse.filter(f => phaseOf(f) === "ended") },
   ].filter(g => g.fests.length > 0);
 
-  // The board's section eyebrow (duo-sect): Space Grotesk caps.
-  const eyebrow = { margin: "20px 0 6px" };
   const card = (f) => (
     <_LandingFestivalCard
       key={f.config.id}
@@ -887,126 +915,218 @@ function GeneralLandingScreen({ state, setState }) {
   );
 
   const primary = _landingPrimary(ordered, savedIds, now, plus);
-  const countdown = typeof PosterCountdown === "function" ? _landingCountdownTarget(ordered, savedIds, now, plus) : null;
-  // The poster carries its own button; the plain one stays only when it goes
+  const countdown = _landingCountdownTarget(ordered, savedIds, now, plus);
+  // The ticket carries its own button; the plain one stays only when it goes
   // somewhere else (a saved festival that has ended, say).
   const showPrimary = primary && !(countdown && countdown.entry === primary);
+  // The four things every festival does, opened in the festival the screen
+  // leads with: the ticket's, else the primary, else the browse list.
+  const lead = (countdown && countdown.entry) || primary || null;
+  const browseRef = React.useRef(null);
+  const toBrowse = () => { try { browseRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch {} };
+  const go = (tab) => () => (lead ? enterFestival(lead.config.id, tab) : toBrowse());
+  const steps = [
+    { id: "people", title: ["Pick your", "people."], aria: "Pick your people: open the lineup", sub: "Find the artists you came for.", onClick: go("lineup") },
+    { id: "night", title: ["Follow", "your night."], aria: "Follow your night: open the festival", sub: "Your saved sets, in order, hour by hour.", onClick: go("home") },
+    { id: "playlist", title: ["Build your", "playlist."], aria: "Build your playlist: open Music", sub: "Take the lineup's music with you.", onClick: go("spotify") },
+    { id: "gallery", title: ["Create your", "gallery."], aria: "Create your gallery: open Memories", sub: "Keep every festival's photos together.", onClick: go("memories") },
+  ];
+  const leadName = lead ? (typeof duoFestivalName === "function" ? duoFestivalName(lead.config.name) : lead.config.name) : null;
+  const upcomingCount = comingUp.length;
 
   if (plusOpen && typeof PlusSheet === "function") {
     return <PlusSheet feature="early festival access" onClose={() => setPlusOpen(false)} />;
   }
 
-  return (
-    <Screen>
-      <ScrollBody style={{ padding: "0 16px calc(96px + env(safe-area-inset-bottom, 0px))" }}>
-        <header style={{ paddingTop: 10 }}>
-          <h1 className="duo-title" style={{ margin: 0 }}>
-            Plursky
-          </h1>
-          <p style={{ margin: "4px 0 0", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
-            Pick a festival to plan it, live it, and keep it.
-          </p>
-        </header>
+  // Upcoming reads as a calendar: a month line over each month's rows, while
+  // no month is picked (a picked month is already one month).
+  const rowsFor = (g) => {
+    if (g.label !== "Upcoming" || month !== "any") return g.fests.map(card);
+    const out = []; let last = null;
+    for (const f of g.fests) {
+      const k = _festivalMonthKey(f);
+      if (k && k !== last) {
+        last = k;
+        const n = g.fests.filter(x => _festivalMonthKey(x) === k).length;
+        out.push(
+          <div key={"m-" + k} className="lp-month np-mono" data-landing-month-line={k}>
+            <span>{_MONTH_SHORT[+k.slice(5) - 1]} {k.slice(0, 4)}</span><span>{n}</span>
+          </div>
+        );
+      }
+      out.push(card(f));
+    }
+    return out;
+  };
 
+  return (
+    <Screen bg="var(--paper)">
+      <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
+        <div className="lp-sheet">
+        <header className="np-head lp-head">
+          <h1 className="np-mono-m lp-mark">Plursky</h1>
+          <span className="np-mono lp-count">{registry.length} festivals{upcomingCount ? ` · ${upcomingCount} coming up` : ""}</span>
+        </header>
         <GetTheAppCard />
 
-        {countdown && <PosterCountdown target={countdown} onEnter={enterFestival} />}
+        <div className="lp-top">
+          <section className="lp-hero" aria-label="Plursky">
+            <div className="np-meta">
+              <span className="np-mono">The festival companion</span>
+              <span className="np-mono">Plan · Live · Keep</span>
+            </div>
+            <h2 className="lp-word" data-fit-words data-fit-min="40">Pick a<br />festival.</h2>
+            <p className="np-body lp-lede">Plan it, live it, and keep it. Every festival gets the same four steps, from the first artist you pick to the last photo you keep.</p>
+            {showPrimary && (
+              <button type="button" className="np-act" onClick={() => enterFestival(primary.config.id)}>
+                <span>{phaseOf(primary) === "live" ? `Open ${primary.config.name}` : `Plan ${primary.config.name}`}</span>
+                <span aria-hidden="true">↗</span>
+              </button>
+            )}
+          </section>
 
-        {/* One clear primary action, answering "what can I do now?". */}
-        {showPrimary && (
-          <button
-            onClick={() => enterFestival(primary.config.id)}
-            style={{
-              width: "100%", marginTop: 14, minHeight: 56, padding: "10px 16px",
-              display: "flex", alignItems: "center", gap: 12,
-              background: "var(--signal)", color: "var(--on-signal)",
-              border: "none", borderRadius: 14, cursor: "pointer",
-              textAlign: "left", fontFamily: "inherit",
-            }}>
-            <span style={{ flex: 1, minWidth: 0 }}>
-              <span style={{ display: "block", fontSize: 17, lineHeight: 1.29, fontWeight: 600 }}>
-                {phaseOf(primary) === "live" ? `Open ${primary.config.name}` : `Plan ${primary.config.name}`}
-              </span>
-              <span style={{ display: "block", fontSize: 13, lineHeight: 1.38, opacity: 0.85 }}>
-                {phaseOf(primary) === "live" ? "Happening now" : primary.config.dates || "Upcoming"}
-              </span>
-            </span>
-          </button>
-        )}
+          {countdown && <LandingNextUp target={countdown} onEnter={enterFestival} />}
+        </div>
+
+        <section className="lp-four" aria-label="Every festival, four steps">
+          <div className="lp-sect">
+            <h2 data-fit-words data-fit-min="14">Every festival, four steps</h2>
+            {leadName && <span className="np-mono">Starts with {leadName}</span>}
+          </div>
+          {typeof NpJourney === "function" && <NpJourney steps={steps} />}
+        </section>
 
         {!term && <LandingSpotlight ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
-        {!term && <LandingPosterWall ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
 
         {/* ── Saved festivals ──────────────────────────────────────────── */}
-        <h2 className="duo-sect" style={eyebrow}>Saved festivals</h2>
-        {saved.length > 0 ? saved.map(card) : (
-          <p style={{ margin: "6px 0 0", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
-            Open a festival and tap Save to keep it here.
-          </p>
-        )}
+        <div className="lp-sect"><h2 data-fit-words data-fit-min="14">Saved festivals</h2>{saved.length > 0 && <span className="np-mono">{saved.length}</span>}</div>
+        <div className="lp-pad">
+          {saved.length > 0 ? <div className="lp-rows">{saved.map(card)}</div> : (
+            <p className="np-body lp-empty">Open a festival and tap the ☆ at the top to keep it here.</p>
+          )}
 
-        {/* Media with no settled festival is surfaced, never silently filed
-            under one. It is the landing's face of Needs Review, and it counts
-            a declared guess as unsettled — an "unresolved" attribution is the
-            app admitting it does not know. */}
-        {orphanCount > 0 && (
-          <button
-            onClick={openUnsettled}
-            style={{
-              width: "100%", marginTop: 12, minHeight: 44, padding: "10px 14px",
-              display: "block", textAlign: "left", borderRadius: 14, cursor: "pointer",
-              background: "var(--paper-2)", border: "none", color: "var(--warn)",
-              fontSize: 15, lineHeight: 1.33, fontWeight: 600, fontFamily: "inherit",
-            }}>
-            ⚑ {orphanCount} {orphanCount === 1 ? "memory is" : "memories are"} not confirmed to a festival · Review
-          </button>
-        )}
+          {/* Media with no settled festival is surfaced, never silently filed
+              under one. It is the landing's face of Needs Review, and it counts
+              a declared guess as unsettled — an "unresolved" attribution is the
+              app admitting it does not know. */}
+          {orphanCount > 0 && (
+            <button onClick={openUnsettled} className="lp-review">
+              ⚑ {orphanCount} {orphanCount === 1 ? "memory is" : "memories are"} not confirmed to a festival · Review
+            </button>
+          )}
+        </div>
 
         {/* ── Browse ───────────────────────────────────────────────────── */}
-        <h2 className="duo-sect" style={eyebrow}>Browse festivals</h2>
-        {!term && (
-          <LandingFinder upcoming={comingUp} region={region} setRegion={setRegion}
-            month={month} setMonth={setMonth} now={now} />
-        )}
-        {filtered && (
-          <div data-landing-filter-summary style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 10 }}>
-            <span style={{ flex: 1, fontSize: 15, lineHeight: 1.33, color: "var(--text-2)" }}>
-              {browse.length} {browse.length === 1 ? "festival" : "festivals"}
-              {region !== "all" ? ` in ${regionLabel}` : ""}{monthLabel ? ` · ${monthLabel}` : ""}
-            </span>
-            <button onClick={() => { setRegion("all"); setMonth("any"); }}
-              style={{ minHeight: 44, padding: "0 14px", borderRadius: 999, border: "1px solid var(--line)", background: "transparent", color: "var(--ink)", fontFamily: "inherit", fontSize: 14, fontWeight: 600, cursor: "pointer" }}>
-              Show all
-            </button>
-          </div>
-        )}
-        <input
-          ref={searchRef}
-          data-landing-search
-          value={q}
-          onChange={e => setQ(e.target.value)}
-          type="search"
-          aria-label="Search festivals"
-          placeholder={searchPlaceholder}
-          style={{
-            width: "100%", boxSizing: "border-box", marginTop: 6, marginBottom: 2,
-            minHeight: 44, padding: "0 14px", borderRadius: 14,
-            background: "var(--paper-2)", border: "none", color: "var(--ink)",
-            fontSize: 16, fontFamily: "inherit", outline: "none",
-          }}
-        />
-        {groups.length === 0 ? (
-          <p style={{ margin: "10px 0 0", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
-            {term ? <>No festival matches “{q.trim()}”.</> : "No festival listed there yet."}
-          </p>
-        ) : groups.map(g => (
-          <section key={g.label}>
-            <h3 className="duo-sect" style={eyebrow}>{g.label}</h3>
-            {g.fests.map(card)}
-          </section>
-        ))}
+        <div className="lp-sect" ref={browseRef}><h2 data-fit-words data-fit-min="14">Browse festivals</h2><span className="np-mono">{registry.length}</span></div>
+        <div className="lp-pad">
+          {!term && (
+            <LandingFinder upcoming={comingUp} region={region} setRegion={setRegion}
+              month={month} setMonth={setMonth} now={now} />
+          )}
+          {filtered && (
+            <div data-landing-filter-summary style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 10 }}>
+              <span style={{ flex: 1, fontSize: 15, lineHeight: 1.33, color: "var(--text-2)" }}>
+                {browse.length} {browse.length === 1 ? "festival" : "festivals"}
+                {region !== "all" ? ` in ${regionLabel}` : ""}{monthLabel ? ` · ${monthLabel}` : ""}
+              </span>
+              <button onClick={() => { setRegion("all"); setMonth("any"); }} className="lp-chip">
+                Show all
+              </button>
+            </div>
+          )}
+          <input
+            ref={searchRef}
+            data-landing-search
+            className="lp-search"
+            value={q}
+            onChange={e => setQ(e.target.value)}
+            type="search"
+            aria-label="Search festivals"
+            placeholder={searchPlaceholder}
+          />
+          {groups.length === 0 ? (
+            <p className="np-body lp-empty">
+              {term ? <>No festival matches “{q.trim()}”.</> : "No festival listed there yet."}
+            </p>
+          ) : groups.map(g => (
+            <section key={g.label} className="lp-group">
+              <h3 className="lp-gh"><span>{g.label}</span><span className="np-mono">{g.fests.length}</span></h3>
+              <div className="lp-rows">{rowsFor(g)}</div>
+            </section>
+          ))}
+        </div>
+        <footer className="np-foot lp-foot">
+          {/* The front door ends like a real product's: where to read the
+              rules, how to reach a person, and the app. */}
+          <nav className="lp-links" aria-label="About Plursky">
+            <a href="https://plursky.com/welcome/" target="_blank" rel="noopener">Festival guides</a>
+            {!window.Capacitor?.isNativePlatform?.() && (
+              <a href={typeof PLURSKY_APP_STORE_URL === "string" ? PLURSKY_APP_STORE_URL : "https://apps.apple.com/us/app/plursky-live/id6768888507"} target="_blank" rel="noopener">iPhone app</a>
+            )}
+            <a href="https://plursky.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
+            <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer">Terms</a>
+            <a href="mailto:hello@plursky.com">Contact</a>
+          </nav>
+          <span className="np-mono">Plursky · every festival, one look</span>
+          <span className="np-barcode" aria-hidden="true" style={typeof npBarcode === "function" ? { background: npBarcode("plursky-landing") } : undefined} />
+        </footer>
+        </div>
       </ScrollBody>
     </Screen>
+  );
+}
+
+// The landing's lead: the next festival as a print ticket, in the same
+// language as every festival's Today poster (the accent is a thin rule, the
+// countdown sits in the archive's stat cells, the fold is the button). It
+// ticks once a minute, on the minute, like the poster it replaces.
+function LandingNextUp({ target, onEnter }) {
+  const entry = target && target.entry;
+  const c = entry && entry.config;
+  const [now, setNow] = React.useState(() => Date.now());
+  React.useEffect(() => {
+    let iv = null;
+    const t = setTimeout(() => { setNow(Date.now()); iv = setInterval(() => setNow(Date.now()), 60000); }, 60000 - (Date.now() % 60000) + 50);
+    const vis = () => { if (!document.hidden) setNow(Date.now()); };
+    document.addEventListener("visibilitychange", vis);
+    return () => { clearTimeout(t); clearInterval(iv); document.removeEventListener("visibilitychange", vis); };
+  }, []);
+  const [photoFailed, setPhotoFailed] = React.useState(false);
+  if (!c || typeof posterCountdownModel !== "function") return null;
+  const m = posterCountdownModel(entry, now);
+  if (!m) return null;
+  const sk = typeof npAccent === "function" ? npAccent(c) : null;
+  const rec = typeof festivalArtFor === "function" ? festivalArtFor(c.id) : null;
+  const photo = !photoFailed && rec && rec.card && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) ? rec.card : null;
+  const live = m.phase === "live";
+  const eyebrow = live ? "On now" : target.kind === "saved" ? "Your next festival" : "Next up";
+  const words = typeof npWords === "function" ? npWords(c.name) : [{ w: c.name }];
+  const shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
+  const nb = typeof npNoBreak === "function" ? npNoBreak : (x) => x;
+  const cells = m.cells || [];
+  return (
+    <section className="np-poster lp-ticket" data-landing-countdown={c.id} data-np-accent={sk ? sk.acc : "none"}
+      style={sk ? { "--np-rule": sk.acc } : undefined} aria-label={`${eyebrow}: ${c.name}`}>
+      <div className="np-meta">
+        <span className="np-mono">{eyebrow}</span>
+        <span className="np-mono">Edition {m.year || ""}</span>
+      </div>
+      <h2 className="lp-tname" data-fit-words data-fit-min="24">
+        {words.map((x, i) => <React.Fragment key={i}>{i ? " " : ""}{x.roman ? <span className="np-roman">{x.w}</span> : x.w}</React.Fragment>)}
+      </h2>
+      <div className="np-mono-m lp-tmeta">{nb(c.dates || "")}{m.place ? <><br />{m.place}</> : null}</div>
+      <dl className="hist-stats lp-cells" aria-label={m.caption} style={{ gridTemplateColumns: `repeat(${Math.max(1, cells.length)},minmax(0,1fr))` }}>
+        {cells.map(([k, v]) => <div key={k}><dt className="np-mono">{k}</dt><dd>{v}</dd></div>)}
+      </dl>
+      {photo && (
+        <figure className="np-photo lp-tphoto">
+          <img src={`./${photo}`} alt="" decoding="async" onError={() => setPhotoFailed(true)} />
+        </figure>
+      )}
+      <button type="button" className="np-cut lp-go" onClick={() => onEnter(c.id)}>
+        <b>{live ? "Open" : "Plan"} {shortName}</b><span aria-hidden="true">↗</span>
+      </button>
+    </section>
   );
 }
 
@@ -1015,27 +1135,14 @@ function GeneralLandingScreen({ state, setState }) {
 function FestivalSaveRow({ festivalId, name }) {
   const [saved, setSaved] = React.useState(() => isFestivalSaved(festivalId));
   React.useEffect(() => { setSaved(isFestivalSaved(festivalId)); }, [festivalId]);
-  const label = saved ? `Saved — ${name || "this festival"} is on your home screen` : `Save ${name || "this festival"} to your home screen`;
+  const label = saved ? `Saved: ${name || "this festival"} is in your saved festivals` : `Save ${name || "this festival"} to your saved festivals`;
   return (
-    <button
+    <MeRow
       onClick={() => { toggleSavedFestival(festivalId); setSaved(isFestivalSaved(festivalId)); }}
       aria-pressed={saved}
       aria-label={label}
-      className="duo-card"
-      style={{
-        width: "100%", minHeight: 52, marginBottom: 14, padding: "10px 16px",
-        display: "flex", alignItems: "center", gap: 12, border: "none",
-        color: "var(--ink)", cursor: "pointer", textAlign: "left", fontFamily: "inherit",
-      }}>
-      <span aria-hidden="true" style={{ fontSize: 16, color: saved ? "var(--signal-ink)" : "var(--text-2)" }}>
-        {saved ? "★" : "☆"}
-      </span>
-      {/* Title over its line: side by side, a narrow phone squeezed the
-          title to one word per line. */}
-      <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column" }}>
-        <span style={{ fontSize: 15, lineHeight: 1.33, fontWeight: 600 }}>{saved ? "Saved" : "Save this festival"}</span>
-        <span style={{ fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>{saved ? "Tap to remove" : "Keep it on your home screen"}</span>
-      </span>
-    </button>
+      icon={saved ? "starFill" : "star"} accent={saved} chevron={false}
+      title={saved ? "Saved" : "Save this festival"}
+      sub={saved ? "Tap to remove" : "Keep it on your home screen"} />
   );
 }
