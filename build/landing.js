@@ -1379,7 +1379,7 @@ function LandingNextUp({
   }];
   var shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
   var nb = typeof npNoBreak === "function" ? npNoBreak : x => x;
-  var cells = m.cells || [];
+  var cells = m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
   return React.createElement("section", {
     className: "np-poster lp-ticket",
     "data-landing-countdown": c.id,
