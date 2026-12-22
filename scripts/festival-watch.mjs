@@ -248,6 +248,7 @@ async function selfTest() {
   ok("MUTATION: last year's lineup still on the page is NOT an announcement", ly.length === 1 && ly[0].type === "old-lineup-on-page");
   const first = compareSignals(stub, "u", null, full);
   ok("a lineup already up on first sight is reported as already there", first[0].type === "lineup-announced" && first[0].firstSight);
+  const tt = n => Array.from({ length: n }, (_, i) => `<span>${(i % 12) + 1}:${i % 2 ? "30" : "00"} PM</span>`).join("");
   // Shapes of the real pages read on 2026-12-22 (docs/festival-watch.md).
   const shaped = (title, h2, body = "") => pageSignal(`<title>${title}</title><h2>${h2}</h2>${body}${full.hits.map(n => `<li>${n}</li>`).join("")}`, index, [2026, 2027]);
   const edcLike = compareSignals(stub, "u", null, shaped("2026 Lineup – EDC Las Vegas 2027", "2027 LINEUP COMING SOON!"));
@@ -264,6 +265,10 @@ async function selfTest() {
      !compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", epochs(2026))).some(e => e.type === "set-times-published"));
   ok("an Insomniac set-times page dated inside the edition is 'published'",
      compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", epochs(2027))).some(e => e.type === "set-times-published" && e.edition === "this"));
+  ok("REAL: an Insomniac set-times page whose active day is last edition's ('Friday, May 15') is not 'published'",
+     !compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", `<a class="button-blocks--active">Friday, May 15</a>` + tt(24))).some(e => e.type === "set-times-published"));
+  ok("...and one whose active day is this edition's first day is",
+     compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", `<a class="button-blocks--active">Friday, May 14</a>` + tt(24))).some(e => e.type === "set-times-published"));
   const have = { id: "y-2027", year: 2027, acts: ["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics B2B Level Up"], timed: 0 };
   const p1 = sig(["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics", "Level Up"]);
   const p2 = sig(["Fred again..", "Peggy Gou", "Subtronics", "Level Up", "Dom Dolla", "Fisher", "Odesza"]);
@@ -271,7 +276,6 @@ async function selfTest() {
   ok("phase two adds names: LINEUP-ADDED lists them", ch.some(e => e.type === "lineup-added" && e.names.join() === "Dom Dolla,Fisher,Odesza"));
   ok("an act that left the page is LINEUP-DROPPED; a B2B billed as its members stays", ch.some(e => e.type === "lineup-dropped" && e.names.join() === "Sara Landry"));
   ok("MUTATION: a page that lost most names (broke) drops nothing", !compareSignals(have, "u", p1, sig(["Fred again.."])).some(e => e.type === "lineup-dropped"));
-  const tt = n => Array.from({ length: n }, (_, i) => `<span>${(i % 12) + 1}:${i % 2 ? "30" : "00"} PM</span>`).join("");
   const withTimes = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(24));
   const noTimes = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(2));
   ok("a timetable going up is SET-TIMES-PUBLISHED", compareSignals({ ...have, acts: ["Fisher"] }, "u", noTimes, withTimes).some(e => e.type === "set-times-published"));

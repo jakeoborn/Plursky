@@ -103,6 +103,16 @@ export function pageHeads(html) {
 }
 export function editionVerdict(ed, sig) {
   if (sig.soon) return "other";
+  // Insomniac set-times pages without epochs print the active day instead
+  // ("Friday, May 15"); a template title still says "Set Times – EDC Las Vegas
+  // 2027" over last May's times (found 2026-12-22, Wasteland and Lost In Dreams too).
+  if (sig.activeDay && ed.dayUtcMs?.length) {
+    const norm = x => normWords(x).replace(/\b0(\d)\b/, "$1");
+    const want = ed.dayUtcMs.map(t => norm(new Date(t).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" })));
+    const got = norm(sig.activeDay);
+    if (want.some(w => got.includes(w))) return "this";
+    if (/(monday|tuesday|wednesday|thursday|friday|saturday|sunday)/.test(got)) return "other";
+  }
   if (sig.epochDays?.length && ed.dayUtcMs?.length) {
     const lo = Math.min(...ed.dayUtcMs) - 864e5, hi = Math.max(...ed.dayUtcMs) + 2 * 864e5;
     const inside = sig.epochDays.filter(d => { const t = Date.parse(d + "T12:00:00Z"); return t >= lo && t < hi; }).length;
@@ -133,6 +143,7 @@ export function pageSignal(html, index, years) {
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
     heads: pageHeads(html), soon: SOON.test(normWords(text)), epochDays,
+    activeDay: (decode((/button-blocks--active"[^>]*>([^<]+)</.exec(html) || /href="[^"]*set-times\/day-1\/?"[^>]*>([^<]+)</.exec(html) || [])[1] || "").trim()) || null,
     words,
     textHash: createHash("sha1").update(normWords(text)).digest("hex").slice(0, 12),
   };
