@@ -208,8 +208,19 @@ var FESTIVAL_CONFIG = {
       wallZeroMs: 1778930031265,
       spreadMs: 760,
       n: 4,
+      recordingMs: 4431000,
       recording: "https://www.youtube.com/watch?v=is834eCbUD4",
       tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    },
+    k6: {
+      wallZeroMs: 1778916719810,
+      spreadMs: 880,
+      n: 4,
+      recordingMs: 4105000,
+      recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
       measuredAt: "2026-12-18",
       source: "jake-edc2026-clips"
     }
@@ -2127,6 +2138,16 @@ function _festivalEventDates(cfg) {
     };
   }
   return null;
+}
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  var [y, m, d] = ymd.split("-").map(Number);
+  var t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  var ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
 }
 function _festivalWindow(c) {
   if (!c) return null;
