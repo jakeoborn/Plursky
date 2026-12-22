@@ -3655,6 +3655,22 @@ for (const [label, file] of [
   }
 }
 
+// ── House-style filing (fan timetables) ──
+// A fan timetable's house-style billing ("Diplo (Moombahton/…)") is filed
+// under its ruled name only on the edition whose timetable the ruling cites;
+// b2b and guests are spelled as a lineup prints them.
+{
+  console.log("▸ House-style filing gate — per-edition, mutation-tested");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-house-style-filing.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`house-style filing failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artists directory (artist repository, M5) ──
 // Opens from Me; windowed (a few dozen rows of ~2,500 in the DOM); every name
 // in full at 393 and 320 in both modes; scrubber, search, the sheet equals the

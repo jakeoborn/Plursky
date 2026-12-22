@@ -295,7 +295,7 @@ export function build(root = ROOT, overrides = null) {
       const a = art.get(s.artistId);
       rows.push({ id: s.id, source: 'edition', festivalId: ed.id, festivalBrand: brandOf(ed.festivalId || ed.id), year: ed.year,
         date: days.get(s.day) || null, day: s.day ?? null, stage: st.get(s.stageId) || null,
-        start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || null, festivalName: ed.name || ed.id,
+        start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || (ed.provenance?.unofficial && ed.provenance.source?.url) || null, festivalName: ed.name || ed.id,
         published: published.get(s.day) || null, ...(s.openEnd ? { openEnd: true } : {}) });
     }
   }
@@ -313,6 +313,7 @@ export function build(root = ROOT, overrides = null) {
   const stageLabelled = r => { const v = stageLabels.get(`${r.festivalId}|${r.stage}`); return !!v && v.n >= 10 && v.labels.size <= 2; };
 
   // Where each printed billing was recorded from (rulings must cite one of these).
+  // A fan timetable counts: its rows were recorded from its own page.
   const sources = new Map();
   for (const r of rows) { if (!sources.has(r.printed)) sources.set(r.printed, new Set()); if (r.src) sources.get(r.printed).add(r.src); }
 
