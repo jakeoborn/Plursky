@@ -19,7 +19,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { plateFor, pastEditionsFor, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink } from './festival-page-data.mjs';
+import { plateFor, pastEditionsFor, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent } from './festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedFingerprintInput, embedWindowStart } from './official-embeds.mjs';
 import { loadDayAfter, selectDayAfter, dayAfterFingerprintInput } from './day-after.mjs';
 
@@ -202,6 +202,9 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     // The year ribbon's stamped years, the regulars and the numbers.
     story: festivalStory(cfg.id),
     facts: festivalFacts(cfg.id),
+    // Whether the ticket reading still shows: it drops off OFFER_DAYS after it
+    // was read, which moves the page. Only a festival with a reading adds the key.
+    ...(festivalFacts(cfg.id)?.offer ? { offerShown: offerIsCurrent(festivalFacts(cfg.id).offer, TODAY) } : {}),
     ...(officialScheduleLink(cfg.id) ? { officialScheduleLink: officialScheduleLink(cfg.id) } : {}),
     // Only festivals with programming add the key, so the rest keep their fp.
     ...(stageProgrammingFor(cfg.id) ? { stageProgramming: stageProgrammingFor(cfg.id) } : {}),
