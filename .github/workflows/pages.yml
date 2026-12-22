@@ -70,16 +70,27 @@ jobs:
       # it (attempt 1 of run 49489084973). Wait, bounded, until the run's own
       # artifact is listed, then deploy; give up after 2 minutes.
       - name: Wait for the artifact to be listed
+        # Bounded in wall-clock time three ways: the step is killed at 3
+        # minutes whatever happens inside, the loop gives up at 120 s, and
+        # each list call at 15 s. A failed or unreadable list call (a
+        # transient API error) is retried until the deadline, never fatal on
+        # its own; only a count of exactly one passes.
+        timeout-minutes: 3
         env:
           GH_TOKEN: ${{ github.token }}
           NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
-          for i in $(seq 1 24); do
-            n=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=$NAME" --jq '.total_count')
-            [ "$n" = 1 ] && { echo "artifact $NAME listed"; exit 0; }
-            echo "artifact $NAME listed $n times, waiting ($i/24)"; sleep 5
+          deadline=$((SECONDS + 120))
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            if n=$(timeout 15 gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?name=$NAME" --jq '.total_count' 2>&1); then
+              [ "$n" = 1 ] && { echo "artifact $NAME listed"; exit 0; }
+              echo "artifact $NAME listed ${n} times, waiting"
+            else
+              echo "::warning::artifact list call failed, retrying: $n"
+            fi
+            sleep 5
           done
-          echo "::error::artifact $NAME never listed exactly once"; exit 1
+          echo "::error::artifact $NAME not listed exactly once within 120 s"; exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
