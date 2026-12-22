@@ -41,7 +41,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-11-23",
@@ -51,7 +51,10 @@
         "2018-11-24",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "dreamstate-socal-2017": {
     "festivalId": "dreamstate-socal",
