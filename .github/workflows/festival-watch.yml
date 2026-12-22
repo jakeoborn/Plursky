@@ -16,8 +16,8 @@
 # an email and a GitHub-app push. Without it, the news is only in the run's
 # summary and on the watch-state branch.
 #
-# A pull request that changes the watch runs it live once (--all, against a
-# freshly discovered sources file) and attaches the report, also pushed to the
+# A pull request that changes the watch runs it live once (--all, with the
+# committed sources, plus a fresh discovery beside them) and attaches the report, also pushed to the
 # watch-preview/pr-N branch, so a change to the watch is proved against the
 # real sites before it merges. No state is saved and no alert is sent from a
 # pull request.
@@ -74,14 +74,16 @@ jobs:
             echo "No watch-state branch yet: first run, everything on the pages is reported as already there."
           fi
 
-      - name: Discover the official pages, then check them all (pull request only)
+      # The committed sources are checked in full; a fresh discovery is written
+      # beside them, so a reviewer can diff what the sites look like today.
+      - name: Check every festival with the committed sources, and rediscover (pull request only)
         if: github.event_name == 'pull_request'
         run: |
           mkdir -p "$RUNNER_TEMP/out"
           echo "{}" > "$RUNNER_TEMP/state.json"
+          node scripts/festival-watch.mjs --state "$RUNNER_TEMP/state.json" --report-dir "$RUNNER_TEMP/out" --all
+          cp data/watch/sources.json "$RUNNER_TEMP/out/sources.discovered.json"
           node scripts/festival-watch.mjs --discover --sources "$RUNNER_TEMP/out/sources.discovered.json"
-          node scripts/festival-watch.mjs --sources "$RUNNER_TEMP/out/sources.discovered.json" \
-            --state "$RUNNER_TEMP/state.json" --report-dir "$RUNNER_TEMP/out" --all
 
       - name: Watch
         if: github.event_name != 'pull_request'
