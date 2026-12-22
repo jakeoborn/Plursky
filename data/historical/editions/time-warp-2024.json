@@ -4,8 +4,8 @@
  "name": "Time Warp Germany 2024",
  "year": 2024,
  "timezone": "Europe/Berlin",
- "rolloverHour": 6,
- "completeness": "lineup_only",
+ "rolloverHour": 16,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,19 +18,135 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "time-warp-2024:floor-1",
+   "name": "Floor 1"
+  },
+  {
+   "id": "time-warp-2024:floor-2",
+   "name": "Floor 2"
+  },
+  {
+   "id": "time-warp-2024:floor-3",
+   "name": "Floor 3"
+  },
+  {
+   "id": "time-warp-2024:floor-4",
+   "name": "Floor 4"
+  },
+  {
+   "id": "time-warp-2024:floor-5",
+   "name": "Floor 5"
+  },
+  {
+   "id": "time-warp-2024:floor-6",
+   "name": "Floor 6"
+  },
+  {
+   "id": "time-warp-2024:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "time-warp-2024:8kays",
-   "name": "8Kays",
-   "key": "8kays",
+   "id": "time-warp-2024:fadi-mohem",
+   "name": "FADI MOHEM",
+   "key": "fadi-mohem",
    "performers": [
-    "8kays"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "fadi-mohem"
+   ]
+  },
+  {
+   "id": "time-warp-2024:ame",
+   "name": "ÂME",
+   "key": "ame",
+   "performers": [
+    "ame"
+   ]
+  },
+  {
+   "id": "time-warp-2024:r-dhad",
+   "name": "RØDHÅD",
+   "key": "r-dhad",
+   "performers": [
+    "r-dhad"
+   ]
+  },
+  {
+   "id": "time-warp-2024:anfisa-letyago",
+   "name": "ANFISA LETYAGO",
+   "key": "anfisa-letyago",
+   "performers": [
+    "anfisa-letyago"
+   ]
+  },
+  {
+   "id": "time-warp-2024:ben-klock-b2b-adiel",
+   "name": "BEN KLOCK B2B ADIEL",
+   "key": "ben-klock-b2b-adiel",
+   "performers": [
+    "ben-klock",
+    "adiel"
+   ]
+  },
+  {
+   "id": "time-warp-2024:vtss-b2b-anetha",
+   "name": "VTSS B2B ANETHA",
+   "key": "vtss-b2b-anetha",
+   "performers": [
+    "vtss",
+    "anetha"
+   ]
+  },
+  {
+   "id": "time-warp-2024:chris-liebing-b2b-speedy-j",
+   "name": "CHRIS LIEBING B2B SPEEDY J",
+   "key": "chris-liebing-b2b-speedy-j",
+   "performers": [
+    "chris-liebing",
+    "speedy-j"
+   ]
+  },
+  {
+   "id": "time-warp-2024:david-lohlein",
+   "name": "DAVID LÖHLEIN",
+   "key": "david-lohlein",
+   "performers": [
+    "david-lohlein"
+   ]
+  },
+  {
+   "id": "time-warp-2024:lee-ann-roberts",
+   "name": "LEE ANN ROBERTS",
+   "key": "lee-ann-roberts",
+   "performers": [
+    "lee-ann-roberts"
+   ]
+  },
+  {
+   "id": "time-warp-2024:paula-temple",
+   "name": "PAULA TEMPLE",
+   "key": "paula-temple",
+   "performers": [
+    "paula-temple"
+   ]
+  },
+  {
+   "id": "time-warp-2024:dax-j-b2b-spfdj",
+   "name": "DAX J B2B SPFDJ",
+   "key": "dax-j-b2b-spfdj",
+   "performers": [
+    "dax-j",
+    "spfdj"
+   ]
+  },
+  {
+   "id": "time-warp-2024:i-hate-models",
+   "name": "I HATE MODELS",
+   "key": "i-hate-models",
+   "performers": [
+    "i-hate-models"
    ]
   },
   {
@@ -39,197 +155,22 @@
    "key": "999999999",
    "performers": [
     "999999999"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:ame",
-   "name": "Âme",
-   "key": "ame",
-   "performers": [
-    "ame"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:anetha",
-   "name": "Anetha",
-   "key": "anetha",
-   "performers": [
-    "anetha"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:anfisa-letyago-b2b-hector-oaks",
-   "name": "Anfisa Letyago b2b Héctor Oaks",
-   "key": "anfisa-letyago-b2b-hector-oaks",
-   "performers": [
-    "anfisa-letyago",
-    "hector-oaks"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:artbat",
-   "name": "ARTBAT",
-   "key": "artbat",
-   "performers": [
-    "artbat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:ben-klock-b2b-adiel",
-   "name": "Ben Klock b2b Adiel",
-   "key": "ben-klock-b2b-adiel",
-   "performers": [
-    "ben-klock",
-    "adiel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:chris-liebing-b2b-speedy-j",
-   "name": "Chris Liebing b2b Speedy J",
-   "key": "chris-liebing-b2b-speedy-j",
-   "performers": [
-    "chris-liebing",
-    "speedy-j"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:david-lohlein",
-   "name": "David Löhlein",
-   "key": "david-lohlein",
-   "performers": [
-    "david-lohlein"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:dax-j-b2b-spfdj",
-   "name": "Dax J b2b SPFDJ",
-   "key": "dax-j-b2b-spfdj",
-   "performers": [
-    "dax-j",
-    "spfdj"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:fadi-mohem",
-   "name": "Fadi Mohem",
-   "key": "fadi-mohem",
-   "performers": [
-    "fadi-mohem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:i-hate-models",
-   "name": "I Hate Models",
-   "key": "i-hate-models",
-   "performers": [
-    "i-hate-models"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:kas-st",
-   "name": "KAS:ST",
-   "key": "kas-st",
-   "performers": [
-    "kas-st"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:kevin-de-vries",
-   "name": "Kevin de Vries",
-   "key": "kevin-de-vries",
-   "performers": [
-    "kevin-de-vries"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "time-warp-2024:kobosil",
-   "name": "Kobosil",
+   "name": "KOBOSIL",
    "key": "kobosil",
    "performers": [
     "kobosil"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2024:lee-ann-roberts",
-   "name": "Lee Ann Roberts",
-   "key": "lee-ann-roberts",
+   "id": "time-warp-2024:8kays",
+   "name": "8KAYS",
+   "key": "8kays",
    "performers": [
-    "lee-ann-roberts"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "8kays"
    ]
   },
   {
@@ -238,420 +179,63 @@
    "key": "nto-live",
    "performers": [
     "nto-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2024:paula-temple",
-   "name": "Paula Temple",
-   "key": "paula-temple",
+   "id": "time-warp-2024:kas-st",
+   "name": "KAS:ST",
+   "key": "kas-st",
    "performers": [
-    "paula-temple"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kas-st"
    ]
   },
   {
-   "id": "time-warp-2024:r-dhad",
-   "name": "Rødhåd",
-   "key": "r-dhad",
+   "id": "time-warp-2024:kevin-de-vries",
+   "name": "KEVIN DE VRIES",
+   "key": "kevin-de-vries",
    "performers": [
-    "r-dhad"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kevin-de-vries"
    ]
   },
   {
-   "id": "time-warp-2024:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
+   "id": "time-warp-2024:artbat",
+   "name": "ARTBAT",
+   "key": "artbat",
    "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:adriatique",
-   "name": "Adriatique",
-   "key": "adriatique",
-   "performers": [
-    "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:anna-b2b-sama-abdulhadi",
-   "name": "ANNA b2b Sama' Abdulhadi",
-   "key": "anna-b2b-sama-abdulhadi",
-   "performers": [
-    "anna",
-    "sama-abdulhadi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:boston-168-live",
-   "name": "Boston 168 (Live)",
-   "key": "boston-168-live",
-   "performers": [
-    "boston-168-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:chloe-caillet",
-   "name": "Chloé Caillet",
-   "key": "chloe-caillet",
-   "performers": [
-    "chloe-caillet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:chloe-caillet-b2b-desiree",
-   "name": "Chloé Caillet b2b Desiree",
-   "key": "chloe-caillet-b2b-desiree",
-   "performers": [
-    "chloe-caillet",
-    "desiree"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:clara-cuve",
-   "name": "Clara Cuvé",
-   "key": "clara-cuve",
-   "performers": [
-    "clara-cuve"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:dj-gigola",
-   "name": "DJ Gigola",
-   "key": "dj-gigola",
-   "performers": [
-    "dj-gigola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:dj-holographic",
-   "name": "DJ Holographic",
-   "key": "dj-holographic",
-   "performers": [
-    "dj-holographic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:enrico-sangiuliano",
-   "name": "Enrico Sangiuliano",
-   "key": "enrico-sangiuliano",
-   "performers": [
-    "enrico-sangiuliano"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:fjaak",
-   "name": "FJAAK",
-   "key": "fjaak",
-   "performers": [
-    "fjaak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:gerd-janson",
-   "name": "Gerd Janson",
-   "key": "gerd-janson",
-   "performers": [
-    "gerd-janson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:honey-dijon",
-   "name": "Honey Dijon",
-   "key": "honey-dijon",
-   "performers": [
-    "honey-dijon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:indira-paganotto",
-   "name": "Indira Paganotto",
-   "key": "indira-paganotto",
-   "performers": [
-    "indira-paganotto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:jamie-jones-b2b-stevie-martinez",
-   "name": "Jamie Jones b2b Stevie Martinez",
-   "key": "jamie-jones-b2b-stevie-martinez",
-   "performers": [
-    "jamie-jones",
-    "stevie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:jayda-g",
-   "name": "Jayda G",
-   "key": "jayda-g",
-   "performers": [
-    "jayda-g"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:jimi-jules",
-   "name": "Jimi Jules",
-   "key": "jimi-jules",
-   "performers": [
-    "jimi-jules"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "artbat"
    ]
   },
   {
    "id": "time-warp-2024:juliet-fox",
-   "name": "Juliet Fox",
+   "name": "JULIET FOX",
    "key": "juliet-fox",
    "performers": [
     "juliet-fox"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "time-warp-2024:karotte",
-   "name": "Karotte",
-   "key": "karotte",
+   "id": "time-warp-2024:boston-168-live",
+   "name": "BOSTON 168 (Live)",
+   "key": "boston-168-live",
    "performers": [
-    "karotte"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "boston-168-live"
    ]
   },
   {
-   "id": "time-warp-2024:kevin-saunderson-presents-e-dancer",
-   "name": "Kevin Saunderson presents E-Dancer",
-   "key": "kevin-saunderson-presents-e-dancer",
+   "id": "time-warp-2024:sam-paganini",
+   "name": "SAM PAGANINI",
+   "key": "sam-paganini",
    "performers": [
-    "kevin-saunderson-presents-e-dancer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sam-paganini"
    ]
   },
   {
-   "id": "time-warp-2024:laurent-garnier",
-   "name": "Laurent Garnier",
-   "key": "laurent-garnier",
+   "id": "time-warp-2024:anna-b2b-sama-abdulhadi",
+   "name": "ANNA B2B SAMA' ABDULHADI",
+   "key": "anna-b2b-sama-abdulhadi",
    "performers": [
-    "laurent-garnier"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
-   "name": "Marco Carola b2b Jamie Jones b2b Seth Troxler b2b Stevie Martinez",
-   "key": "marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
-   "performers": [
-    "marco-carola",
-    "jamie-jones",
-    "seth-troxler",
-    "stevie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:mochakk",
-   "name": "Mochakk",
-   "key": "mochakk",
-   "performers": [
-    "mochakk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
-   "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:octave-one-live",
-   "name": "Octave One (Live)",
-   "key": "octave-one-live",
-   "performers": [
-    "octave-one-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:ogazon",
-   "name": "Ogazón",
-   "key": "ogazon",
-   "performers": [
-    "ogazon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anna",
+    "sama-abdulhadi"
    ]
   },
   {
@@ -660,170 +244,246 @@
    "key": "pan-pot",
    "performers": [
     "pan-pot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "time-warp-2024:patrick-mason",
-   "name": "Patrick Mason",
-   "key": "patrick-mason",
+   "id": "time-warp-2024:adam-beyer",
+   "name": "ADAM BEYER",
+   "key": "adam-beyer",
    "performers": [
-    "patrick-mason"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "adam-beyer"
    ]
   },
   {
    "id": "time-warp-2024:reinier-zonneveld-live",
-   "name": "Reinier Zonneveld (Live)",
+   "name": "REINIER ZONNEVELD (Live)",
    "key": "reinier-zonneveld-live",
    "performers": [
     "reinier-zonneveld-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "time-warp-2024:ricardo-villalobos",
-   "name": "Ricardo Villalobos",
-   "key": "ricardo-villalobos",
+   "id": "time-warp-2024:indira-paganotto",
+   "name": "INDIRA PAGANOTTO",
+   "key": "indira-paganotto",
    "performers": [
-    "ricardo-villalobos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "indira-paganotto"
+   ]
+  },
+  {
+   "id": "time-warp-2024:enrico-sangiuliano",
+   "name": "ENRICO SANGIULIANO",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ]
+  },
+  {
+   "id": "time-warp-2024:joseph-capriati",
+   "name": "JOSEPH CAPRIATI",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "time-warp-2024:jimi-jules",
+   "name": "JIMI JULES",
+   "key": "jimi-jules",
+   "performers": [
+    "jimi-jules"
+   ]
+  },
+  {
+   "id": "time-warp-2024:adriatique",
+   "name": "ADRIATIQUE",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "time-warp-2024:sven-vath",
+   "name": "SVEN VÄTH",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ]
+  },
+  {
+   "id": "time-warp-2024:solomun-b2b-marcel-dettmann",
+   "name": "SOLOMUN B2B MARCEL DETTMANN",
+   "key": "solomun-b2b-marcel-dettmann",
+   "performers": [
+    "solomun",
+    "marcel-dettmann"
+   ]
+  },
+  {
+   "id": "time-warp-2024:nina-kraviz",
+   "name": "NINA KRAVIZ",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
    ]
   },
   {
    "id": "time-warp-2024:richie-hawtin",
-   "name": "Richie Hawtin",
+   "name": "RICHIE HAWTIN",
    "key": "richie-hawtin",
    "performers": [
     "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "time-warp-2024:sam-paganini",
-   "name": "Sam Paganini",
-   "key": "sam-paganini",
+   "id": "time-warp-2024:silvie-loto",
+   "name": "SILVIE LOTO",
+   "key": "silvie-loto",
    "performers": [
-    "sam-paganini"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "silvie-loto"
    ]
   },
   {
-   "id": "time-warp-2024:sara-landry",
-   "name": "Sara Landry",
-   "key": "sara-landry",
+   "id": "time-warp-2024:chloe-caillet-b2b-desiree",
+   "name": "CHLOÉ CAILLET B2B DESIREE",
+   "key": "chloe-caillet-b2b-desiree",
    "performers": [
-    "sara-landry"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chloe-caillet",
+    "desiree"
+   ]
+  },
+  {
+   "id": "time-warp-2024:honey-dijon",
+   "name": "HONEY DIJON",
+   "key": "honey-dijon",
+   "performers": [
+    "honey-dijon"
+   ]
+  },
+  {
+   "id": "time-warp-2024:mochakk",
+   "name": "MOCHAKK",
+   "key": "mochakk",
+   "performers": [
+    "mochakk"
+   ]
+  },
+  {
+   "id": "time-warp-2024:loco-dice",
+   "name": "LOCO DICE",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "time-warp-2024:jamie-jones-b2b-stevie-martinez",
+   "name": "JAMIE JONES B2B STEVIE MARTINEZ",
+   "key": "jamie-jones-b2b-stevie-martinez",
+   "performers": [
+    "jamie-jones",
+    "stevie-martinez"
+   ]
+  },
+  {
+   "id": "time-warp-2024:marco-carola",
+   "name": "MARCO CAROLA",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "time-warp-2024:marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
+   "name": "MARCO CAROLA B2B JAMIE JONES B2B SETH TROXLER B2B STEVIE MARTINEZ",
+   "key": "marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
+   "performers": [
+    "marco-carola",
+    "jamie-jones",
+    "seth-troxler",
+    "stevie-martinez"
    ]
   },
   {
    "id": "time-warp-2024:seebase",
-   "name": "Seebase",
+   "name": "SEEBASE",
    "key": "seebase",
    "performers": [
     "seebase"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "time-warp-2024:seth-troxler",
-   "name": "Seth Troxler",
-   "key": "seth-troxler",
+   "id": "time-warp-2024:dj-holographic",
+   "name": "DJ HOLOGRAPHIC",
+   "key": "dj-holographic",
    "performers": [
-    "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-holographic"
+   ]
+  },
+  {
+   "id": "time-warp-2024:octave-one-live",
+   "name": "OCTAVE ONE (Live)",
+   "key": "octave-one-live",
+   "performers": [
+    "octave-one-live"
+   ]
+  },
+  {
+   "id": "time-warp-2024:karotte",
+   "name": "KAROTTE",
+   "key": "karotte",
+   "performers": [
+    "karotte"
+   ]
+  },
+  {
+   "id": "time-warp-2024:laurent-garnier",
+   "name": "LAURENT GARNIER",
+   "key": "laurent-garnier",
+   "performers": [
+    "laurent-garnier"
+   ]
+  },
+  {
+   "id": "time-warp-2024:ogazon",
+   "name": "OGAZÓN",
+   "key": "ogazon",
+   "performers": [
+    "ogazon"
+   ]
+  },
+  {
+   "id": "time-warp-2024:jayda-g",
+   "name": "JAYDA G",
+   "key": "jayda-g",
+   "performers": [
+    "jayda-g"
+   ]
+  },
+  {
+   "id": "time-warp-2024:ricardo-villalobos",
+   "name": "RICARDO VILLALOBOS",
+   "key": "ricardo-villalobos",
+   "performers": [
+    "ricardo-villalobos"
+   ]
+  },
+  {
+   "id": "time-warp-2024:kevin-saunderson-presents-e-dancer",
+   "name": "KEVIN SAUNDERSON PRESENTS E-DANCER",
+   "key": "kevin-saunderson-presents-e-dancer",
+   "performers": [
+    "kevin-saunderson-presents-e-dancer"
    ]
   },
   {
    "id": "time-warp-2024:seth-troxler-b2b-golfos-dennis-cruz-b2b-pawsa",
-   "name": "Seth Troxler b2b GOLFOS (Dennis Cruz b2b Pawsa)",
+   "name": "SETH TROXLER B2B GOLFOS (DENNIS CRUZ B2B PAWSA)",
    "key": "seth-troxler-b2b-golfos-dennis-cruz-b2b-pawsa",
    "performers": [
     "seth-troxler",
     "golfos-dennis-cruz",
     "pawsa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:silvie-loto",
-   "name": "Silvie Loto",
-   "key": "silvie-loto",
-   "performers": [
-    "silvie-loto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:solomun-b2b-marcel-dettmann",
-   "name": "Solomun b2b Marcel Dettmann",
-   "key": "solomun-b2b-marcel-dettmann",
-   "performers": [
-    "solomun",
-    "marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2024:sven-vath",
-   "name": "Sven Väth",
-   "key": "sven-vath",
-   "performers": [
-    "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -832,25 +492,577 @@
    "key": "uberkikz",
    "performers": [
     "uberkikz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "time-warp-2024:dj-gigola",
+   "name": "DJ GIGOLA",
+   "key": "dj-gigola",
+   "performers": [
+    "dj-gigola"
+   ]
+  },
+  {
+   "id": "time-warp-2024:fjaak",
+   "name": "FJAAK",
+   "key": "fjaak",
+   "performers": [
+    "fjaak"
+   ]
+  },
+  {
+   "id": "time-warp-2024:patrick-mason",
+   "name": "PATRICK MASON",
+   "key": "patrick-mason",
+   "performers": [
+    "patrick-mason"
+   ]
+  },
+  {
+   "id": "time-warp-2024:clara-cuve",
+   "name": "CLARA CUVÉ",
+   "key": "clara-cuve",
+   "performers": [
+    "clara-cuve"
+   ]
+  },
+  {
+   "id": "time-warp-2024:sara-landry",
+   "name": "SARA LANDRY",
+   "key": "sara-landry",
+   "performers": [
+    "sara-landry"
+   ]
+  },
+  {
+   "id": "time-warp-2024:gerd-janson",
+   "name": "Gerd Janson",
+   "key": "gerd-janson",
+   "performers": [
+    "gerd-janson"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "time-warp-2024:d1:floor-1:2100:fadi-mohem",
+   "artistId": "time-warp-2024:fadi-mohem",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-1:2230:ame",
+   "artistId": "time-warp-2024:ame",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "22:30",
+   "end": "00:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-1:0030:r-dhad",
+   "artistId": "time-warp-2024:r-dhad",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "00:30",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-1:0230:anfisa-letyago",
+   "artistId": "time-warp-2024:anfisa-letyago",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-1:0400:ben-klock-b2b-adiel",
+   "artistId": "time-warp-2024:ben-klock-b2b-adiel",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-1:0530:vtss-b2b-anetha",
+   "artistId": "time-warp-2024:vtss-b2b-anetha",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-1:0700:chris-liebing-b2b-speedy-j",
+   "artistId": "time-warp-2024:chris-liebing-b2b-speedy-j",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "07:00",
+   "end": "08:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:2230:david-lohlein",
+   "artistId": "time-warp-2024:david-lohlein",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:2330:lee-ann-roberts",
+   "artistId": "time-warp-2024:lee-ann-roberts",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:0100:paula-temple",
+   "artistId": "time-warp-2024:paula-temple",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:0230:dax-j-b2b-spfdj",
+   "artistId": "time-warp-2024:dax-j-b2b-spfdj",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:0400:i-hate-models",
+   "artistId": "time-warp-2024:i-hate-models",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:0530:999999999",
+   "artistId": "time-warp-2024:999999999",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-2:0700:kobosil",
+   "artistId": "time-warp-2024:kobosil",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "07:00",
+   "end": "08:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-3:2300:8kays",
+   "artistId": "time-warp-2024:8kays",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-3:0100:nto-live",
+   "artistId": "time-warp-2024:nto-live",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-3:0230:kas-st",
+   "artistId": "time-warp-2024:kas-st",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-3:0400:kevin-de-vries",
+   "artistId": "time-warp-2024:kevin-de-vries",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "time-warp-2024:d1:floor-3:0530:artbat",
+   "artistId": "time-warp-2024:artbat",
+   "day": 1,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:1930:juliet-fox",
+   "artistId": "time-warp-2024:juliet-fox",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:2100:boston-168-live",
+   "artistId": "time-warp-2024:boston-168-live",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:2200:sam-paganini",
+   "artistId": "time-warp-2024:sam-paganini",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "22:00",
+   "end": "23:45"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:2345:anna-b2b-sama-abdulhadi",
+   "artistId": "time-warp-2024:anna-b2b-sama-abdulhadi",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "23:45",
+   "end": "01:15"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:0115:pan-pot",
+   "artistId": "time-warp-2024:pan-pot",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "01:15",
+   "end": "03:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:0300:adam-beyer",
+   "artistId": "time-warp-2024:adam-beyer",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "03:00",
+   "end": "04:45"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:0445:reinier-zonneveld-live",
+   "artistId": "time-warp-2024:reinier-zonneveld-live",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "04:45",
+   "end": "06:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:0630:indira-paganotto",
+   "artistId": "time-warp-2024:indira-paganotto",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "06:30",
+   "end": "08:15"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:0815:enrico-sangiuliano",
+   "artistId": "time-warp-2024:enrico-sangiuliano",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "08:15",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-1:1000:joseph-capriati",
+   "artistId": "time-warp-2024:joseph-capriati",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-1",
+   "start": "10:00",
+   "end": "11:45"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-2:2100:jimi-jules",
+   "artistId": "time-warp-2024:jimi-jules",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-2:2300:adriatique",
+   "artistId": "time-warp-2024:adriatique",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-2:0100:sven-vath",
+   "artistId": "time-warp-2024:sven-vath",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-2:0400:solomun-b2b-marcel-dettmann",
+   "artistId": "time-warp-2024:solomun-b2b-marcel-dettmann",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "04:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-2:0800:nina-kraviz",
+   "artistId": "time-warp-2024:nina-kraviz",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-2:1000:richie-hawtin",
+   "artistId": "time-warp-2024:richie-hawtin",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-2",
+   "start": "10:00",
+   "end": "14:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:2200:silvie-loto",
+   "artistId": "time-warp-2024:silvie-loto",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:0000:chloe-caillet-b2b-desiree",
+   "artistId": "time-warp-2024:chloe-caillet-b2b-desiree",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:0200:honey-dijon",
+   "artistId": "time-warp-2024:honey-dijon",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:0400:mochakk",
+   "artistId": "time-warp-2024:mochakk",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:0600:loco-dice",
+   "artistId": "time-warp-2024:loco-dice",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:0800:jamie-jones-b2b-stevie-martinez",
+   "artistId": "time-warp-2024:jamie-jones-b2b-stevie-martinez",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:1000:marco-carola",
+   "artistId": "time-warp-2024:marco-carola",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "10:00",
+   "end": "12:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-3:1200:marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
+   "artistId": "time-warp-2024:marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-3",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-4:2300:seebase",
+   "artistId": "time-warp-2024:seebase",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-4",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-4:0000:dj-holographic",
+   "artistId": "time-warp-2024:dj-holographic",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-4",
+   "start": "00:00",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-4:0230:octave-one-live",
+   "artistId": "time-warp-2024:octave-one-live",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-4",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-4:0400:karotte",
+   "artistId": "time-warp-2024:karotte",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-4",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-4:0600:laurent-garnier",
+   "artistId": "time-warp-2024:laurent-garnier",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-4",
+   "start": "06:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-5:0000:ogazon",
+   "artistId": "time-warp-2024:ogazon",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-5",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-5:0200:jayda-g",
+   "artistId": "time-warp-2024:jayda-g",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-5",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-5:0400:ricardo-villalobos",
+   "artistId": "time-warp-2024:ricardo-villalobos",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-5",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-5:0600:kevin-saunderson-presents-e-dancer",
+   "artistId": "time-warp-2024:kevin-saunderson-presents-e-dancer",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-5",
+   "start": "06:00",
+   "end": "07:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-5:0730:seth-troxler-b2b-golfos-dennis-cruz-b2b-pawsa",
+   "artistId": "time-warp-2024:seth-troxler-b2b-golfos-dennis-cruz-b2b-pawsa",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-5",
+   "start": "07:30",
+   "end": "11:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-6:2330:uberkikz",
+   "artistId": "time-warp-2024:uberkikz",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-6",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-6:0030:dj-gigola",
+   "artistId": "time-warp-2024:dj-gigola",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-6",
+   "start": "00:30",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-6:0230:fjaak",
+   "artistId": "time-warp-2024:fjaak",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-6",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-6:0400:patrick-mason",
+   "artistId": "time-warp-2024:patrick-mason",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-6",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-6:0530:clara-cuve",
+   "artistId": "time-warp-2024:clara-cuve",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-6",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "time-warp-2024:d2:floor-6:0700:sara-landry",
+   "artistId": "time-warp-2024:sara-landry",
+   "day": 2,
+   "stageId": "time-warp-2024:floor-6",
+   "start": "07:00",
+   "end": "08:30"
+  },
+  {
+   "id": "time-warp-2024:d2:no-set-time-found:billed:gerd-janson",
+   "artistId": "time-warp-2024:gerd-janson",
+   "day": 2,
+   "stageId": "time-warp-2024:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.time-warp.de/germany/lineup/index_eng.html",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/timewarpgermany2024/",
+   "title": "Time Warp Germany 2024 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2024-04-03",
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "f8d5345992286390d8345aabc2faeff663727bf17bcb1e00226cb5ed01ffbdce",
+   "bytes": 4721
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20240415131029/https://www.time-warp.de/germany/lineup/index_eng.html",
-    "captureTimestamp": "20240415131029",
-    "sha256": "787fadcbce541e5f49c2728e41a1f057d1123b71cca4cc71539757a5907ced1d"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/timewarpgermany2024/",
+    "fetchedAt": "2026-12-09",
+    "sha256": "f8d5345992286390d8345aabc2faeff663727bf17bcb1e00226cb5ed01ffbdce"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "time-warp.de",
+    "url": "https://web.archive.org/web/20240415131029/https://www.time-warp.de/germany/lineup/index_eng.html",
+    "title": "Lineup",
+    "publisher": "time-warp.de",
+    "archivedAt": "2024-04-15",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "787fadcbce541e5f49c2728e41a1f057d1123b71cca4cc71539757a5907ced1d"
+   },
+   "acts": 1
+  }
  }
 }
