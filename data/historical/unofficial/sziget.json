@@ -5,7 +5,7 @@
     "year": 2025,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2025-08-06",
@@ -31,7 +31,21 @@
         "2025-08-11",
         "Monday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    },
+    "exclude": {
+      "sets": [
+        {
+          "day": 4,
+          "stage": "Sziget Beach",
+          "start": "11:30",
+          "billing": "City Matiné : Captain Knuckles, Dj Syncbutton, Enbébi, Geopard Tourist, Kobanya3000, Sabani Sobek, Tempomat",
+          "why": "An all-day block on the Sziget Beach naming seven DJs with no time for each; it is not one set."
+        }
+      ]
+    }
   },
   "sziget-2024": {
     "festivalId": "sziget",
@@ -141,7 +155,7 @@
     "year": 2019,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-08-07",
@@ -171,7 +185,13 @@
         "2019-08-13",
         "Tuesday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "Kahn of Finland": "Khan of Finland live"
+      }
+    }
   },
   "sziget-2018": {
     "festivalId": "sziget",
@@ -221,7 +241,7 @@
     "year": 2017,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-09",
@@ -251,7 +271,10 @@
         "2017-08-15",
         "Tuesday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "sziget-2016": {
     "festivalId": "sziget",

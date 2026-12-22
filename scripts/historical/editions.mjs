@@ -1228,6 +1228,9 @@ export const PRINTED_NON_LATIN = {
   "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
   "escape-halloween-2024": ["DAKЯΣD"],
+  // The acts' own Cyrillic letters, as Sziget's fan timetables printed them.
+  "sziget-2019": ["NAЁ"],
+  "sziget-2025": ["Дeva feat. Napfonat"],
   // The artists' own Hangul and Greek lambda, as III Points 2021's Humble
   // timetable printed them.
   "iii-points-2021": ["박혜진 Park Hye Jin", "PARIΛH"],

@@ -1,23 +1,23 @@
 {
   "id": "dreamstate-socal-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/dreamstate-socal-2018",
-    "title": "Dreamstate SoCal 2018 Lineup - Nov 23 - 24, 2018",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/dreamstate-socal-2018",
+    "title": "Dreamstate SoCal 2018 Set Times & Lineup — November 23 - 24, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "9d337e24bf693a6d817e3cb0132939140b7fedb2b8b77bc4de854200e05ad1ff",
-    "bytes": 1621
+    "sha256": "9711ad410d304dbd4e75f04d5ba5de728042048d879096f2a5e1e52eb3ee40c0",
+    "bytes": 10974
   },
   "printed": {
     "days": {
-      "1": "Nov 23, 2018",
-      "2": "Nov 24, 2018"
+      "1": "Friday, November 23",
+      "2": "Saturday, November 24"
     }
   },
   "datesFrom": {
@@ -29,11 +29,74 @@
     "evidence": "https://web.archive.org/web/20191117004609/https://socal.dreamstateusa.com/past-highlights/2018-lineup/",
     "published": "2019-11-17"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
-  "verified": {
-    "billings": 68,
-    "inSourceText": true
+  "note": "51 sets on 3 stages (The Dream, The Sequence, The Vision); per day {1: 25, 2: 26}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "jambase.com",
+        "url": "https://www.jambase.com/festival/dreamstate-socal-2018",
+        "title": "Dreamstate SoCal 2018 Lineup - Nov 23 - 24, 2018",
+        "publisher": "JamBase",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "9d337e24bf693a6d817e3cb0132939140b7fedb2b8b77bc4de854200e05ad1ff",
+        "bytes": 1621
+      },
+      "dates": "2018-11-23..2018-11-24",
+      "sheetSha256": "6539547ac52258f5c06d86a63780b9ba5dfcbec8a15bbf39d722393308641b05"
+    },
+    "acts": [
+      {
+        "billing": "First State",
+        "day": 1
+      },
+      {
+        "billing": "Robert Nickson",
+        "day": 2
+      },
+      {
+        "billing": "Driftmoon",
+        "day": 2
+      },
+      {
+        "billing": "Ferry Corsten",
+        "day": 2
+      },
+      {
+        "billing": "Mark Sherry",
+        "day": 2
+      },
+      {
+        "billing": "Scot Project",
+        "day": 2
+      },
+      {
+        "billing": "Indecent Noise",
+        "day": 2
+      },
+      {
+        "billing": "Lostly",
+        "day": 2
+      },
+      {
+        "billing": "Sander van Doorn",
+        "day": 2
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 51,
+    "inSourceText": true,
+    "sets": 51
+  },
+  "stageOrder": [
+    "The Dream",
+    "The Sequence",
+    "The Vision",
+    "No set time found"
+  ],
   "dropped": []
 }

@@ -1,26 +1,29 @@
 {
   "id": "primavera-sound-2013",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "dodmagazine.es",
-    "url": "https://www.dodmagazine.es/primavera-sound-2013-cartel-por-dias/",
-    "title": "Primavera Sound 2013 - Cartel por días",
-    "publisher": "DOD Magazine",
-    "published": "2013-03-21",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/prisound2013/",
+    "title": "Primavera Sound 2013 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2013-05-18",
+    "fetchedAt": "2026-12-17",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "ebe3b905123593c99905efb07a5177d66931750d485e17fe6b54cee6fee68c0a",
-    "bytes": 6018
+    "sha256": "b7a3aa007c02f02cd257e7086c6c775bb038abfa7ef15d92fce0b5d6e569f8bd",
+    "bytes": 8584
   },
   "printed": {
-    "days": {
-      "1": "23 de mayo",
-      "2": "24 de mayo",
-      "3": "25 de mayo"
-    }
+    "title": "Primavera Sound 2013",
+    "days": [
+      "Friday 24th May",
+      "Saturday 25th May",
+      "Thursday 23rd May",
+      "Wednesday 22nd May"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,11 +34,157 @@
     "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
     "published": "2026-11-04T03:51:18Z rev 1383682106"
   },
-  "note": "The Spanish magazine's day-by-day listing of the full lineup as presented on 21 March 2013; later changes are not shown. Only the Thursday to Saturday Parc del Fòrum days are used; the Wednesday opening and the city club shows are left out.",
-  "verified": {
-    "billings": 127,
-    "inSourceText": true
+  "note": "192 sets on 11 stages.",
+  "spellings": {
+    "The Free Fall Band": "The free Fall Band",
+    "La Familia Del Árbol": "La Familia del Árbol"
   },
-  "stageOrder": [],
+  "excluded": [
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "Ray-Ban",
+      "start": "18:00",
+      "end": "18:40",
+      "billing": "Aliment",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "Ray-Ban",
+      "start": "19:00",
+      "end": "19:40",
+      "billing": "The Bots",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "Ray-Ban",
+      "start": "20:00",
+      "end": "20:40",
+      "billing": "Guards",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "Ray-Ban",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "The Vaccines",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "Ray-Ban",
+      "start": "22:20",
+      "end": "23:30",
+      "billing": "Delorean",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "MySpace",
+      "start": "18:20",
+      "end": "18:50",
+      "billing": "La BIG Rabia",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "MySpace",
+      "start": "19:10",
+      "end": "19:50",
+      "billing": "NormA",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "MySpace",
+      "start": "20:10",
+      "end": "20:50",
+      "billing": "Telebit",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "MySpace",
+      "start": "21:10",
+      "end": "21:50",
+      "billing": "Foxhound",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    },
+    {
+      "day": "Wednesday 22nd May",
+      "stage": "MySpace",
+      "start": "22:10",
+      "end": "23:00",
+      "billing": "Evans The Death",
+      "why": "Wednesday's opening sets on the Ray-Ban and MySpace stages are outside the edition's dates (Thursday to Saturday)."
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "dodmagazine.es",
+        "url": "https://www.dodmagazine.es/primavera-sound-2013-cartel-por-dias/",
+        "title": "Primavera Sound 2013 - Cartel por días",
+        "publisher": "DOD Magazine",
+        "published": "2013-03-21",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "ebe3b905123593c99905efb07a5177d66931750d485e17fe6b54cee6fee68c0a",
+        "bytes": 6018
+      },
+      "dates": "2013-05-23..2013-05-25",
+      "sheetSha256": "2ad9406247f60afd5d366fe01befa4e57e2035e012b6690dba9c01e0dd42cd23"
+    },
+    "acts": [
+      {
+        "billing": "Barry Hogan Dj",
+        "day": 2
+      },
+      {
+        "billing": "DIIV",
+        "day": 2
+      },
+      {
+        "billing": "Fiona Apple",
+        "day": 2
+      },
+      {
+        "billing": "Crime & The City Solution",
+        "day": 3
+      },
+      {
+        "billing": "Fidlar",
+        "day": 3
+      },
+      {
+        "billing": "Foxygen",
+        "day": 3
+      }
+    ]
+  },
+  "verified": {
+    "billings": 172,
+    "inSourceText": true,
+    "sets": 182
+  },
+  "stageOrder": [
+    "Auditori",
+    "Heineken",
+    "ATP",
+    "Ray-Ban",
+    "Primavera",
+    "Pichfork",
+    "Vice",
+    "Adidas",
+    "MySpace",
+    "Unplugged",
+    "Red Bull",
+    "No set time found"
+  ],
   "dropped": []
 }
