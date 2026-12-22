@@ -515,19 +515,21 @@ const out = build();
       const _scheduleActs = null, _festivalEventDates = null, festivalWeekendShifts = null, actPlaysWeekend = null;
     `);
     const printed = 'Fixture Fan DJ (Deep/Tech House)';
-    const SA = 'https://fan.invalid/a/', SB = 'https://fan.invalid/b/', SM1 = 'https://fan.invalid/m1/', SM2 = 'https://fan.invalid/m2/';
-    const edition = (id, source) => ({ id, festivalId: id.replace(/-\d+$/, ''), name: id, year: 2024, timezone: 'UTC', completeness: 'full',
+    const SA = 'https://fan.invalid/a/', SB = 'https://fan.invalid/b/', SM1 = 'https://fan.invalid/m1/', SM2 = 'https://fan.invalid/m2/', SP = 'https://press.invalid/p/';
+    const edition = (id, source, extra = []) => ({ id, festivalId: id.replace(/-\d+$/, ''), name: id, year: 2024, timezone: 'UTC', completeness: 'full',
       days: [{ day: 1, date: '2024-06-01', label: 'Saturday' }], stages: [{ id: `${id}:main`, name: 'Main' }],
       artists: [{ id: `${id}:dj`, name: printed, key: 'fixture-fan-dj-deep-tech-house', performers: ['fixture-fan-dj-deep-tech-house'] }],
-      sets: [{ id: `${id}:d1:main:2000:dj`, artistId: `${id}:dj`, day: 1, stageId: `${id}:main`, start: '20:00', end: '21:00', billing: printed }],
+      sets: [{ id: `${id}:d1:main:2000:dj`, artistId: `${id}:dj`, day: 1, stageId: `${id}:main`, start: '20:00', end: '21:00', billing: printed }, ...extra.map(x => ({ ...x, id: `${id}:${x.id}`, artistId: `${id}:dj`, stageId: `${id}:main`, billing: printed }))],
       provenance: { extractionMethod: 'fan_timetable', unofficial: true, source } });
     const write = ed => writeFileSync(join(root, 'data/historical/editions', `${ed.id}.json`), JSON.stringify(ed));
-    write(edition('fanfix-a-2024', { kind: 'fan_timetable', url: SA }));
+    // A also lists the act once more as billed only: that row came from a lineup sheet, not the timetable.
+    write(edition('fanfix-a-2024', { kind: 'fan_timetable', url: SA }, [{ id: 'd1:main:billed:dj', day: 1, start: null, end: null, billedOnly: true }]));
+    write(edition('fanfix-p-2024', { kind: 'press', url: SP }));
     write(edition('fanfix-b-2024', { kind: 'fan_timetable', url: SB }));
-    write(edition('fanfix-m-2024', { kind: 'fan_timetable', url: SM1, parts: [{ url: SM1 }, { url: SM2 }] }));
-    const ruling = src => ({ billing: [{ printed, performers: [{ name: 'Fixture Fan DJ', role: 'performer' }], source: src, why: 'fixture' }] });
+    write(edition('fanfix-m-2024', { kind: 'fan_timetable', url: SM1, parts: [{ kind: 'fan_timetable', url: SM1 }, { kind: 'fan_timetable', url: SM2 }] }));
+    const ruling = (src, more = {}) => ({ billing: [{ printed, performers: [{ name: 'Fixture Fan DJ', role: 'performer' }], source: src, why: 'fixture', ...more }] });
     // The ruled performer, not the act (an act key keeps the printing).
-    const actOf = (out, ed) => out.billings.find(b => b.id === `${ed}:d1:main:2000:dj`)?.performers?.map(x => x.key).join('+');
+    const actOf = (out, ed, set = 'd1:main:2000:dj') => out.billings.find(b => b.id === `${ed}:${set}`)?.performers?.map(x => x.key).join('+');
     const out = build(root, ruling(SA));
     const rowOf = ed => out.rows.find(r => r.festivalId === ed);
     check(rowOf('fanfix-a-2024')?.fanSrc === SA && rowOf('fanfix-a-2024')?.src === null, 'a one-page fan timetable row must carry its page as fanSrc, never as the organizer src');
@@ -535,6 +537,16 @@ const out = build();
     check(actOf(out, 'fanfix-a-2024') === 'fixture-fan-dj', 'a fan ruling did not apply to its own timetable row');
     check(actOf(out, 'fanfix-b-2024') !== 'fixture-fan-dj', 'a fan ruling citing timetable A was applied to the same printing on timetable B');
     check(actOf(out, 'fanfix-m-2024') !== 'fixture-fan-dj', 'a fan ruling citing timetable A was applied to a multipart edition');
+    check(rowOf('fanfix-p-2024')?.fanSrc === null, 'a press schedule row was given a fan page');
+    check(actOf(out, 'fanfix-a-2024', 'd1:main:billed:dj') !== 'fixture-fan-dj' && out.rows.find(r => r.id === 'fanfix-a-2024:d1:main:billed:dj')?.fanSrc === null,
+      'a billed-only row (from a lineup sheet) was attributed to the timetable');
+    // counts.ruled counts rows a ruling covered, not every row sharing its printing (5 rows share it here).
+    check(out.counts.ruled === 1, `counts.ruled must be exactly 1, the one covered row (got ${out.counts.ruled})`);
+    const press = build(root, ruling(SP));
+    check(['fanfix-a-2024', 'fanfix-b-2024', 'fanfix-m-2024', 'fanfix-p-2024'].every(ed => actOf(press, ed) !== 'fixture-fan-dj') && press.counts.ruled === 0,
+      'a ruling citing a press schedule was applied as if it were a fan timetable');
+    const tagged = build(root, ruling(SA, { setTag: 'Sunrise Set' }));
+    check(actOf(tagged, 'fanfix-a-2024') !== 'fixture-fan-dj' && tagged.counts.ruled === 0, 'a set-tag ruling was backed by a fan page (the edition filing does not take one)');
     // Second-part witness: a ruling citing the multipart edition's second page covers nothing.
     const m2 = build(root, ruling(SM2));
     check(['fanfix-a-2024', 'fanfix-b-2024', 'fanfix-m-2024'].every(ed => actOf(m2, ed) !== 'fixture-fan-dj'), 'a ruling citing a multipart second page was applied to a row');

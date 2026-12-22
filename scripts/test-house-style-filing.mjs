@@ -22,7 +22,12 @@ const RULINGS = [
   { printed: "Other (Bass)", performers: [{ name: "Other", role: "performer" }], source: B },
 ];
 
-function checks({ ruledBilling, houseStyleNames, filingSource }) {
+// A fixture edition for the end-to-end check through buildEdition.
+const { EDITIONS } = await import(pathToFileURL(join(ROOT, "scripts/historical/editions.mjs")).href);
+const FIX = "house-style-fixture-2024";
+EDITIONS[FIX] = { ...EDITIONS["groove-cruise-2025"], id: FIX, billedWithoutTime: true, exclude: {} };
+
+function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, buildEdition }) {
   const bad = [];
   const want = (cond, msg) => { if (!cond) bad.push(msg); };
   want(ruledBilling(RULINGS[0]) === "Solo", "one performer files under its name");
@@ -34,12 +39,21 @@ function checks({ ruledBilling, houseStyleNames, filingSource }) {
   want(!a.has("Other (Bass)"), "a ruling citing edition B never files rows on edition A");
   want(b.size === 1 && b.get("Other (Bass)") === "Other", "edition B files only its own ruling");
   want(none.size === 0, "an edition with no fan timetable (official) files nothing by house style");
-  want(filingSource({ url: A }) === A, "a one-page fan timetable files from its own page");
+  want(filingSource({ kind: "fan_timetable", url: A }) === A, "a one-page fan timetable files from its own page");
+  want(filingSource({ kind: "press", url: A }) === null, "a press schedule is not a fan timetable and files nothing");
+  want(!fanFilable({ ...RULINGS[0], setTag: "Sunrise Set" }) && houseStyleNames(A, [{ ...RULINGS[0], setTag: "Sunrise Set" }]).size === 0, "a set-tag ruling is not filed by house style");
   const M2 = "https://clashfinder.com/m/edition-m-w2/";
-  const multi = { url: A, parts: [{ url: A }, { url: M2 }] };
+  const multi = { kind: "fan_timetable", url: A, parts: [{ url: A }, { url: M2 }] };
   want(filingSource(multi) === null, "a multipart timetable files nothing (it cannot say which page a row came from)");
   want(houseStyleNames(filingSource(multi), [...RULINGS, { printed: "Weekend Two (House)", performers: [{ name: "Weekend Two", role: "performer" }], source: M2 }]).size === 0,
     "second-part witness: a ruling citing a multipart edition's second page files nothing");
+  // End to end: the timetable's timed row files under the ruled name; the same
+  // act billed only (from a separate lineup sheet) keeps its printed name.
+  const ed = buildEdition(FIX, [{ day: "1", stage: "Main", artist: "Solo (House)", start: "20:00", end: "21:00" },
+    { day: "1", stage: "Main", artist: "Solo (House)", untimed: "1" }], { source: { kind: "fan_timetable", url: A } }, RULINGS);
+  const setOf = kind => ed.sets.find(x => x.id === `${FIX}:d1:main:${kind}:solo-house`);
+  want(setOf("2000")?.artistId === `${FIX}:solo` && setOf("2000")?.billing === "Solo (House)", "a timed timetable row files under the ruled name and keeps its printing");
+  want(setOf("billed")?.artistId === `${FIX}:solo-house`, "a billed-only row (from a lineup sheet) is not filed by the timetable's ruling");
   return bad;
 }
 
@@ -54,11 +68,14 @@ const real = checks(await import(pathToFileURL(SRC_FILE).href));
 if (real.length) { console.error(`  ✗ house-style filing: ${real.join("; ")}`); process.exit(1); }
 
 const MUTANTS = [
-  ["any ruling applies to any edition", "if ([].concat(o.source).includes(src))", "if (true)"],
-  ["a ruling with no lineup spelling is filed anyway", "{ const b = ruledBilling(o); if (b) m.set(o.printed, b); }", "{ m.set(o.printed, ruledBilling(o)); }"],
+  ["any ruling applies to any edition", "[].concat(o.source).includes(src) && fanFilable(o)", "fanFilable(o)"],
+  ["a ruling with no lineup spelling is filed anyway", "return !o.setTag && ruledBilling(o) !== null;", "return !o.setTag;"],
+  ["a set-tag ruling is filed", "return !o.setTag && ruledBilling(o) !== null;", "return ruledBilling(o) !== null;"],
+  ["a press schedule files like a fan timetable", 'return source?.kind === "fan_timetable" && source.url', "return source?.url"],
   ["b2b files under the first name only", 'return by("b2b").join(" b2b ");', 'return by("b2b")[0];'],
   ["a guest is dropped", 'return [by("performer")[0], ...by("guest")].join(" w/ ");', 'return by("performer")[0];'],
-  ["a multipart timetable files from its first page", "return source?.url && !(source.parts && source.parts.length) ? source.url : null;", "return source?.url || null;"],
+  ["a multipart timetable files from its first page", "source.url && !(source.parts && source.parts.length) ? source.url : null;", "source.url ? source.url : null;"],
+  ["billed-only rows are filed too", "artistId((!billedOnly && ruledName.get(r.artist)) || r.artist)", "artistId(ruledName.get(r.artist) || r.artist)"],
   ["every shape is filed", "  return null;\n}", '  return o.performers.map(p => p.name).join(" + ");\n}'],
 ];
 let caught = 0;

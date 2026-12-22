@@ -54,7 +54,7 @@ export const droppedRows = (rows, id) => rows.flatMap(r => {
 // that cites this edition's own timetable is applied here.
 const RULINGS = (() => {
   const f = join(ROOT, "data/artists/overrides.json");
-  return existsSync(f) ? (JSON.parse(readFileSync(f, "utf8")).billing || []).filter(o => !o.setTag) : [];
+  return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")).billing || [] : [];
 })();
 // The ruled reading, written the way a lineup would print it.
 export function ruledBilling(o) {
@@ -65,22 +65,30 @@ export function ruledBilling(o) {
   if ([...roles].every(r => r === "performer" || r === "guest") && by("performer").length === 1) return [by("performer")[0], ...by("guest")].join(" w/ ");
   return null;
 }
-// The page a fan timetable's rows were recorded from, or null. Only a one-page
-// timetable: a multipart one (Tomorrowland 2025's two weekends) does not say
-// which page each row came from, so it files nothing by house style.
+// The page a fan timetable's rows were recorded from, or null. Only a fan
+// timetable (a press schedule is not one) and only a one-page one: a multipart
+// timetable (Tomorrowland 2025's two weekends) does not say which page each
+// row came from, so it files nothing by house style.
 export function filingSource(source) {
-  return source?.url && !(source.parts && source.parts.length) ? source.url : null;
+  return source?.kind === "fan_timetable" && source.url && !(source.parts && source.parts.length) ? source.url : null;
+}
+
+// A ruling a fan timetable can back: no set tag, and a shape a lineup prints
+// (one act, a b2b, or a performer with guests). The registry applies the same
+// test, so both sides agree on what a fan page can rule.
+export function fanFilable(o) {
+  return !o.setTag && ruledBilling(o) !== null;
 }
 
 export function houseStyleNames(src, rulings = RULINGS) {
   const m = new Map();
-  if (src) for (const o of rulings) if ([].concat(o.source).includes(src)) { const b = ruledBilling(o); if (b) m.set(o.printed, b); }
+  if (src) for (const o of rulings) if ([].concat(o.source).includes(src) && fanFilable(o)) m.set(o.printed, ruledBilling(o));
   return m;
 }
 
-export function buildEdition(id, rows, ledger) {
+export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   const ed = EDITIONS[id];
-  const ruledName = houseStyleNames(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null);
+  const ruledName = houseStyleNames(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null, rulings);
   const stages = [], artists = [], sets = [];
   const stageId = name => {
     let s = stages.find(x => x.name === name);
@@ -109,7 +117,9 @@ export function buildEdition(id, rows, ledger) {
     if (untimed && (r.start || r.end)) throw new Error(`${id}: day ${day} is untimed but ${r.artist} carries ${r.start}-${r.end}`);
     const base = untimed ? { day, stageId: stage, start: null, end: null, ...(billedOnly && { billedOnly: true }) } : { day, stageId: stage, start: r.start, end: r.end || null };
     if (r.openEnd === "1") base.openEnd = true;
-    const a = artistId(ruledName.get(r.artist) || r.artist);
+    // A billed-only act came from a separate lineup sheet, not the timetable,
+    // so the timetable's rulings do not file it.
+    const a = artistId((!billedOnly && ruledName.get(r.artist)) || r.artist);
     sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${billedOnly ? "billed" : untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
   }
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
