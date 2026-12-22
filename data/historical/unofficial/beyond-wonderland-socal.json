@@ -5,7 +5,7 @@
     "year": 2023,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-03-24",
@@ -23,7 +23,7 @@
     "year": 2018,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-03-16",
@@ -33,7 +33,11 @@
         "2018-03-17",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Kurro": "KUURO"
+    },
+    "billingSpellingsWhy": "The timetable misspells KUURO, as the lineup bills the act."
   },
   "beyond-wonderland-socal-2017": {
     "festivalId": "beyond-wonderland-socal",
@@ -41,7 +45,7 @@
     "year": 2017,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-03-24",
@@ -51,7 +55,10 @@
         "2017-03-25",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "beyond-wonderland-socal-2015": {
     "festivalId": "beyond-wonderland-socal",
@@ -59,7 +66,7 @@
     "year": 2015,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-03-20",
@@ -77,7 +84,7 @@
     "year": 2011,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-03-19",
@@ -91,10 +98,46 @@
     "year": 2010,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-03-20",
+        "Saturday"
+      ]
+    ]
+  },
+  "beyond-wonderland-socal-2025": {
+    "festivalId": "beyond-wonderland-socal",
+    "name": "Beyond Wonderland SoCal 2025",
+    "year": 2025,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2025-03-28",
+        "Friday"
+      ],
+      [
+        "2025-03-29",
+        "Saturday"
+      ]
+    ]
+  },
+  "beyond-wonderland-socal-2022": {
+    "festivalId": "beyond-wonderland-socal",
+    "name": "Beyond Wonderland SoCal 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2022-03-25",
+        "Friday"
+      ],
+      [
+        "2022-03-26",
         "Saturday"
       ]
     ]

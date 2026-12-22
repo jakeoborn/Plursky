@@ -5,7 +5,7 @@
  "year": 2019,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,7 +18,12 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "forbidden-kingdom-2019:main-stage",
+   "name": "Main Stage"
+  }
+ ],
  "artists": [
   {
    "id": "forbidden-kingdom-2019:somnium-sound",
@@ -26,11 +31,6 @@
    "key": "somnium-sound",
    "performers": [
     "somnium-sound"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -39,11 +39,6 @@
    "key": "xie",
    "performers": [
     "xie"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -52,11 +47,6 @@
    "key": "hekler",
    "performers": [
     "hekler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -65,11 +55,6 @@
    "key": "afk",
    "performers": [
     "afk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -78,11 +63,6 @@
    "key": "dubloadz",
    "performers": [
     "dubloadz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -91,11 +71,6 @@
    "key": "downlink",
    "performers": [
     "downlink"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -104,11 +79,6 @@
    "key": "midnight-tyrannosaurus",
    "performers": [
     "midnight-tyrannosaurus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -117,11 +87,6 @@
    "key": "doctor-p",
    "performers": [
     "doctor-p"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -130,11 +95,6 @@
    "key": "zomboy",
    "performers": [
     "zomboy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -143,50 +103,47 @@
    "key": "excision",
    "performers": [
     "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2019:goon",
+   "name": "Goon",
+   "key": "goon",
+   "performers": [
+    "goon"
+   ]
+  },
+  {
+   "id": "forbidden-kingdom-2019:foreign-suspects",
+   "name": "Foreign Suspects",
+   "key": "foreign-suspects",
+   "performers": [
+    "foreign-suspects"
    ]
   },
   {
    "id": "forbidden-kingdom-2019:subdocta",
-   "name": "SubDocta",
+   "name": "Subdocta",
    "key": "subdocta",
    "performers": [
     "subdocta"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "forbidden-kingdom-2019:he-h",
-   "name": "He$h",
+   "name": "HE$H",
    "key": "he-h",
    "performers": [
     "he-h"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2019:kompany-and-tynan",
-   "name": "Kompany and Tynan",
-   "key": "kompany-and-tynan",
+   "id": "forbidden-kingdom-2019:kompany-b2b-tynan",
+   "name": "Kompany B2B TYNAN",
+   "key": "kompany-b2b-tynan",
    "performers": [
-    "kompany-and-tynan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kompany",
+    "tynan"
    ]
   },
   {
@@ -195,37 +152,22 @@
    "key": "sullivan-king",
    "performers": [
     "sullivan-king"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "forbidden-kingdom-2019:squnto",
-   "name": "Squnto",
+   "name": "SQUNTO",
    "key": "squnto",
    "performers": [
     "squnto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "forbidden-kingdom-2019:funtcase",
-   "name": "Funtcase",
+   "name": "FUNTCASE",
    "key": "funtcase",
    "performers": [
     "funtcase"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -234,11 +176,6 @@
    "key": "bear-grillz",
    "performers": [
     "bear-grillz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -247,11 +184,6 @@
    "key": "12th-planet",
    "performers": [
     "12th-planet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -260,50 +192,217 @@
    "key": "adventure-club",
    "performers": [
     "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "forbidden-kingdom-2019:dion-timmer-and-excision",
-   "name": "Dion Timmer and Excision",
-   "key": "dion-timmer-and-excision",
+   "id": "forbidden-kingdom-2019:excision-b2b-dion-timmer",
+   "name": "Excision B2B DION TIMMER",
+   "key": "excision-b2b-dion-timmer",
    "performers": [
-    "dion-timmer-and-excision"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "excision",
+    "dion-timmer"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1400:somnium-sound",
+   "artistId": "forbidden-kingdom-2019:somnium-sound",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1445:xie",
+   "artistId": "forbidden-kingdom-2019:xie",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "14:45",
+   "end": "15:15"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1515:hekler",
+   "artistId": "forbidden-kingdom-2019:hekler",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1600:afk",
+   "artistId": "forbidden-kingdom-2019:afk",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1645:dubloadz",
+   "artistId": "forbidden-kingdom-2019:dubloadz",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1730:downlink",
+   "artistId": "forbidden-kingdom-2019:downlink",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1830:midnight-tyrannosaurus",
+   "artistId": "forbidden-kingdom-2019:midnight-tyrannosaurus",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:1930:doctor-p",
+   "artistId": "forbidden-kingdom-2019:doctor-p",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "19:30",
+   "end": "20:25"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:2030:zomboy",
+   "artistId": "forbidden-kingdom-2019:zomboy",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d1:main-stage:2150:excision",
+   "artistId": "forbidden-kingdom-2019:excision",
+   "day": 1,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "21:50",
+   "end": "23:00"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1200:goon",
+   "artistId": "forbidden-kingdom-2019:goon",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1230:foreign-suspects",
+   "artistId": "forbidden-kingdom-2019:foreign-suspects",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1300:subdocta",
+   "artistId": "forbidden-kingdom-2019:subdocta",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1345:he-h",
+   "artistId": "forbidden-kingdom-2019:he-h",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1430:kompany-b2b-tynan",
+   "artistId": "forbidden-kingdom-2019:kompany-b2b-tynan",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1515:sullivan-king",
+   "artistId": "forbidden-kingdom-2019:sullivan-king",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1600:squnto",
+   "artistId": "forbidden-kingdom-2019:squnto",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1645:funtcase",
+   "artistId": "forbidden-kingdom-2019:funtcase",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1730:bear-grillz",
+   "artistId": "forbidden-kingdom-2019:bear-grillz",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1830:12th-planet",
+   "artistId": "forbidden-kingdom-2019:12th-planet",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "18:30",
+   "end": "19:25"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:1930:adventure-club",
+   "artistId": "forbidden-kingdom-2019:adventure-club",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "forbidden-kingdom-2019:d2:main-stage:2035:excision-b2b-dion-timmer",
+   "artistId": "forbidden-kingdom-2019:excision-b2b-dion-timmer",
+   "day": 2,
+   "stageId": "forbidden-kingdom-2019:main-stage",
+   "start": "20:35",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "exronmusic.com",
-   "url": "https://exronmusic.com/2019/02/21/forbidden-kingdom-brought-the-heat-to-south-florida/",
-   "title": "Forbidden Kingdom Brought The Heat To South Florida",
-   "publisher": "Exron",
-   "published": "2019-02-21",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/forbidden-kingdom-2019",
+   "title": "Forbidden Kingdom 2019 Set Times & Lineup — February 16 - 17, 2019 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "a6d5629b64faab6c6b769610e82c1bb51ef93ccfceb4510815819c89d168637c",
-   "bytes": 2667
+   "sha256": "28c88165b46513f489ef6ba5c968059d01dd38b8035ae3f0782c5c0aa1087a6b",
+   "bytes": 21677
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://exronmusic.com/2019/02/21/forbidden-kingdom-brought-the-heat-to-south-florida/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "a6d5629b64faab6c6b769610e82c1bb51ef93ccfceb4510815819c89d168637c"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/forbidden-kingdom-2019",
+    "fetchedAt": "2026-12-16",
+    "sha256": "28c88165b46513f489ef6ba5c968059d01dd38b8035ae3f0782c5c0aa1087a6b"
    }
   ]
  }

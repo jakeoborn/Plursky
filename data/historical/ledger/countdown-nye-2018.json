@@ -1,22 +1,22 @@
 {
   "id": "countdown-nye-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/countdown-nye-2018",
-    "title": "Countdown NYE 2018 Lineup - Dec 31, 2018",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/countdown-nye-2018",
+    "title": "Countdown NYE 2018 Set Times & Lineup — December 31, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "b784097abe3db1c6a3f6a304efa9c969f0e96568a76b8864604c0f2503f0bde4",
-    "bytes": 1024
+    "sha256": "1fd1c29b1f537ead1dc26a9fb7f433bfb9c9f0813ba919ebc62d5478628f21c8",
+    "bytes": 12147
   },
   "printed": {
     "days": {
-      "1": "Dec 31, 2018"
+      "1": "Monday, December 31"
     }
   },
   "datesFrom": {
@@ -28,11 +28,17 @@
     "evidence": "https://web.archive.org/web/20230128232826/https://countdownnye.com/past-highlights/2018-lineup/",
     "published": "2023-01-28"
   },
-  "note": "JamBase's festival listing for the edition, which prints the lineup under each date and names back-to-back sets as their separate artists; the page carries no publication date.",
+  "note": "37 sets on 4 stages (Area 51, Mothership Stage, Nebula Stage, Twilight Zone Stage); per day {1: 37}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 36,
-    "inSourceText": true
+    "billings": 37,
+    "inSourceText": true,
+    "sets": 37
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Area 51",
+    "Mothership Stage",
+    "Nebula Stage",
+    "Twilight Zone Stage"
+  ],
   "dropped": []
 }

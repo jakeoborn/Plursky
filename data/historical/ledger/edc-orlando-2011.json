@@ -1,24 +1,23 @@
 {
   "id": "edc-orlando-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "savepleasureisland.blogspot.com",
-    "url": "https://savepleasureisland.blogspot.com/2011/04/electric-daisy-carnival-takes-first.html",
-    "title": "Electric Daisy Carnival Takes First Price Increase",
-    "publisher": "Save Pleasure Island (Orlando blog)",
-    "published": "2011-04-25",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "9d6a6095fa37609ba794b13ce351e0dee4e73a09b6487843aca48cc7d97281aa",
-    "bytes": 1465
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-orlando-2011",
+    "title": "EDC Orlando 2011 Set Times & Lineup — May 27 - 28, 2011 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "d43f6a1b160c5e1358340b8308da9ec54a8949872067ed4b8b65dafd3d68c8b9",
+    "bytes": 11555
   },
   "printed": {
     "days": {
-      "1": "FRIDAY, MAY 27TH",
-      "2": "SATURDAY, MAY 28TH"
+      "1": "Friday, May 27",
+      "2": "Saturday, May 28"
     }
   },
   "datesFrom": {
@@ -30,11 +29,17 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "An Orlando local blog's day-by-day list of the acts confirmed by 25 April 2011, a month before the first Orlando edition; it is a partial lineup (the full bill and later additions are not shown) and keeps the blog's spellings (e.g. Castle, Markus Schultz, Claude van Stroke).",
+  "note": "71 sets on 4 stages (bassPOD, circuitGROUNDS, kineticFIELD, neonGARDEN); per day {1: 36, 2: 35}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
   "verified": {
-    "billings": 26,
-    "inSourceText": true
+    "billings": 71,
+    "inSourceText": true,
+    "sets": 71
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "bassPOD",
+    "circuitGROUNDS",
+    "kineticFIELD",
+    "neonGARDEN"
+  ],
   "dropped": []
 }

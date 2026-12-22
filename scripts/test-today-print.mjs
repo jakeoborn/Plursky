@@ -1,5 +1,5 @@
 // Today print gate: the ticket / journey Today and the artist hero under the
-// approved Sora + chalk/charcoal direction (claude-plur-sora-palette-20261012,
+// approved chalk/charcoal direction (claude-plur-sora-palette-20261012,
 // Jake's Oct 12 approvals), proved in the running app on labelled fixtures,
 // in both modes, at 390 and 320, under Reduce Motion (the app's default test
 // posture). New to this branch; written to the Oct 12 contract.
@@ -7,7 +7,7 @@
 //   · the sheet is chalk (Light) or charcoal (Dark): the poster's fill IS the
 //     paper; the verified festival accent is a thin edition rule (≤ 4px) on
 //     the poster, never a fill; a festival without a verified accent rules in ink
-//   · one Sora family, rendered (platform fonts via CDP), 400/500/600 loaded;
+//   · Chivo titles and Geologica text, rendered (platform fonts via CDP), weights loaded;
 //     the festival word 44–56px, the claim 36–44px, journey titles 27–33px,
 //     body 14px/1.55; the countdown stamp upright, ~80px, 1px border; the
 //     barcode light; block rules 1px
@@ -24,7 +24,7 @@
 //     invented image; b2b pairs print two whole faces
 //   · every ledger portrait a reachable lineup can show (each b2b half too):
 //     the hero paints that asset; every label on it reads AA against the
-//     pixels behind it; the name is Sora 600 at 40px (32 b2b) with no shadow,
+//     pixels behind it; the name is Chivo 800 at 40px (32 b2b) with no shadow,
 //     white, on a neutral shade (no violet cast); the schedule range is one
 //     line at 28px (390) / 22px (320); the credit is visible with the licence
 //   · the print accent ledger covers the whole roster, each row sourced and dated
@@ -290,12 +290,12 @@ try {
           `${tag}: accessible step names: ${r.steps.map(s => s.aria.slice(0, 30)).join(' | ')}`);
         // The approved sheet: chalk in Light, charcoal in Dark (the spec's ground and ink).
         check(r.paperBg === TOKENS[pick].paper && r.paperInk === TOKENS[pick].ink, `${tag}: the sheet is ${r.paperBg} / ${r.paperInk} (want ${TOKENS[pick].paper} / ${TOKENS[pick].ink})`);
-        // One Sora family, really rendered (platform fonts), 400/500/600 loaded.
+        // Chivo and Geologica, really rendered (platform fonts), weights loaded.
         const fe = await fontEvidence(page);
-        check(fe.loaded.sora, `${tag}: Sora 400/500/600 not loaded: ${JSON.stringify(fe.loaded)}`);
+        check(fe.loaded.faces2, `${tag}: Chivo 800 / Geologica 400-600 not loaded: ${JSON.stringify(fe.loaded)}`);
         const wrongFace = fe.samples.filter(s => !s.absent && !s.ok);
         check(!wrongFace.length, `${tag}: rendered with the wrong face: ${wrongFace.map(s => `${s.sel.split(',')[0]} "${s.text}" → ${s.rendered || 'none'} (want ${s.want})`).join('; ').slice(0, 300)}`);
-        check(fe.samples.filter(s => !s.absent && s.want === 'Sora').length >= 3, `${tag}: font samples absent: ${fe.samples.filter(s => s.absent).map(s => s.sel.split(',')[0]).join(', ')}`);
+        check(fe.samples.filter(s => !s.absent && /^(Chivo|Geologica)$/.test(s.want)).length >= 3, `${tag}: font samples absent: ${fe.samples.filter(s => s.absent).map(s => s.sel.split(',')[0]).join(', ')}`);
         fontSamples += fe.samples.filter(s => !s.absent).length;
         // The type scale (spec): festival word 44–56, claim 36–44, journey titles 27–33, body 14/1.55.
         if (phase === 'pre') check(r.wordFitted ? r.wordSize >= r.wordMin : (r.wordSize >= 44 - 0.6 && r.wordSize <= 56 + 0.6), `${tag}: the festival word is ${r.wordSize}px${r.wordFitted ? ' after the fit step (min ' + r.wordMin + ')' : ' (want 44–56)'}`);
@@ -529,21 +529,21 @@ try {
           const low = ev.labels.filter(l => l.ratio < l.floor);
           check(!low.length, `${tag}: below AA over the photo: ${low.map(l => `${l.label} "${l.text}" ${l.ratio}:1 on rgb(${l.bg.join(',')}) (floor ${l.floor})`).join('; ')}`);
           const t = ev.type;
-          // The name: Sora 600 at 40px (32 on a b2b), no text shadow, white, whole.
+          // The name: Chivo 800 at 40px (32 on a b2b), no text shadow, white, whole.
           // A single word too wide for the box is fitted down (fitWords, to 28px)
           // rather than clipped: "UNDERWORLD" at 320.
           const wantPx = a.parts > 1 ? 32 : 40;
           const sizeOk = n => n.px === wantPx || (n.fitted && n.px >= 28 && n.px < wantPx);
-          check(!!t.name && sizeOk(t.name) && t.name.weight === 600 && /^Sora\b/.test(t.name.family) && t.name.shadow === 'none' && !t.name.clipped,
-            `${tag}: the name is ${t.name ? `${t.name.px}px/${t.name.weight} ${t.name.family.split(',')[0]} shadow ${t.name.shadow}${t.name.clipped ? ' clipped' : ''}` : 'missing'} (want Sora 600 ${wantPx}px, or fitted to no less than 28px, no shadow)`);
+          check(!!t.name && sizeOk(t.name) && t.name.weight === 800 && /^Chivo\b/.test(t.name.family) && t.name.shadow === 'none' && !t.name.clipped,
+            `${tag}: the name is ${t.name ? `${t.name.px}px/${t.name.weight} ${t.name.family.split(',')[0]} shadow ${t.name.shadow}${t.name.clipped ? ' clipped' : ''}` : 'missing'} (want Chivo 800 ${wantPx}px, or fitted to no less than 28px, no shadow)`);
           check(!!t.name && /^rgb\(255, 255, 255\)$/.test(t.name.color), `${tag}: the name's ink is ${t.name?.color} (want white in both modes)`);
           // The backing: the neutral shade (spec: no purple cast), white controls.
           const sh = t.backing?.rgba;
           check(!!sh && Math.abs(sh[0] - 10) <= 3 && Math.abs(sh[1] - 16) <= 3 && Math.abs(sh[2] - 17) <= 3 && sh[3] >= 0.8 && /^rgb\(255, 255, 255\)$/.test(t.backing.ink),
             `${tag}: the controls sit on ${t.backing?.bg} in ${t.backing?.ink} (want the neutral shade rgba(10,16,17,.85) under white)`);
           check(t.shadeVar === '10,16,17', `${tag}: the hero's shade is "${t.shadeVar}" (want the neutral 10,16,17)`);
-          // The schedule range: one line at 28px (390) / 22px (320), Sora, with both times.
-          if (t.clock) check(Math.abs(t.clock.px - (width === 390 ? 28 : 22)) <= 0.6 && t.clock.lines === 1 && !t.clock.clipped && /^Sora\b/.test(t.clock.family) && /\d.*→.*\d/.test(t.clock.text),
+          // The schedule range: one line at 28px (390) / 22px (320), Geologica, with both times.
+          if (t.clock) check(Math.abs(t.clock.px - (width === 390 ? 28 : 22)) <= 0.6 && t.clock.lines === 1 && !t.clock.clipped && /^Geologica\b/.test(t.clock.family) && /\d.*→.*\d/.test(t.clock.text),
             `${tag}: the schedule range is ${t.clock.px}px, ${t.clock.lines} line(s)${t.clock.clipped ? ', clipped' : ''}, ${t.clock.family.split(',')[0]} "${t.clock.text}" (want one line at ${width === 390 ? 28 : 22}px, start → end)`);
           // The credit: author and licence visible under the hero.
           const row = await o.page.evaluate((n) => (window.PLURSKY_ARTIST_PHOTOS || {})[window.PlurskyArtistKey.artistKey(n)] || null, a.name);
@@ -591,7 +591,7 @@ try {
     check(!bad.length, `ledger: ${bad.length} edition(s) without a sourced, dated print row: ${bad.map(b => b.id).join(', ')}`);
     check(!led.missingFromSets.length, `ledger: data sets not in the registry: ${led.missingFromSets.join(', ')}`);
     const gaps = led.rows.filter(r => r.ok && r.hex === null).map(r => r.id);
-    console.log(`  evidence: ${fontSamples} font samples rendered with Sora; ${portraits} portrait prints from the ledger; ${pairsSeen} b2b pairs whole; initials on ${initialsFaces.size} act(s): ${[...initialsFaces].join(', ') || 'none'}`);
+    console.log(`  evidence: ${fontSamples} font samples rendered with Chivo or Geologica; ${portraits} portrait prints from the ledger; ${pairsSeen} b2b pairs whole; initials on ${initialsFaces.size} act(s): ${[...initialsFaces].join(', ') || 'none'}`);
     console.log(`  ledger: ${led.rows.length} editions, ${led.rows.filter(r => r.hex).length} with a first-party accent, ${gaps.length} neutral (${gaps.join(', ') || 'none'})`);
     await ctx.close();
   }
@@ -607,4 +607,4 @@ if (problems.length) {
   for (const p of problems) console.error('  ✗ ' + p);
   process.exit(1);
 }
-console.log(`  ✓ today print: ${checks} checks — ${heroesSeen} artist heroes over ledger portraits, ${heroLabels} labels AA against their pixels; chalk/charcoal sheet, the accent a thin rule, Sora rendered at the approved scale, stamp upright, every state in both modes at 390 and 320: AA for size, no sideways, stamp clear of text, words whole, 44px controls, four steps routed, essentials as links, drawers named / 44px / above the bar / Escape, weather values AA, portraits from the ledger, b2b pairs whole, the fold cycled, ledger covers the roster`);
+console.log(`  ✓ today print: ${checks} checks — ${heroesSeen} artist heroes over ledger portraits, ${heroLabels} labels AA against their pixels; chalk/charcoal sheet, the accent a thin rule, Chivo and Geologica rendered at the approved scale, stamp upright, every state in both modes at 390 and 320: AA for size, no sideways, stamp clear of text, words whole, 44px controls, four steps routed, essentials as links, drawers named / 44px / above the bar / Escape, weather values AA, portraits from the ledger, b2b pairs whole, the fold cycled, ledger covers the roster`);

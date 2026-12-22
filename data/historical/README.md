@@ -1050,6 +1050,27 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
 
 - The source's `scope` must be `full`: a timetable that misses stages or days
   the festival had keeps its lineup instead.
+- A full timetable may still leave out a few acts the lineup billed (a late
+  booking, a name the editor never added). On 2026-12-18 Jake asked for set
+  times and artists for the remaining years from any source, so the registry's
+  `billedWithoutTime` (`{ why }`) keeps them rather than holding the year back:
+  each lineup act the timetable does not print is listed on its lineup day
+  under the stage "No set time found", with no time, and the page names both
+  sources. The lineup is the edition's sheet before it became a schedule
+  (`sheets/<id>.lineup.tsv`) and its ledger, saved beside the timetable as
+  `lineup-ledger.json` (then kept in the ledger). An act counts as printed when
+  the names fold to the same letters, one holds the other ("Bonobo (DJ Set)"),
+  the b2b partners match in any order, it is one partner of a b2b or shared
+  slot, a short name stands as whole words ("Mada" in "MADA (Buddha Bar)"), or
+  one letter differs in a name of eight or more; any other spelling is named
+  in `sameAs` (`{"lineup billing": "timetable billing"}`, both checked). The
+  run stops when an act cannot be placed on a kept day, when its only
+  timetable set is one the registry left out, or when nothing is missing.
+  A billed-only row is not a set in any count.
+- A Clashfinder editor may enter every date the same number of days off.
+  `dayShift` (`{ by, why }`) reads the headings `by` days earlier, and the run
+  checks the shift against the lineup's own days (five acts at least, at most
+  one in twenty moved).
 - `rows.tsv` adds `start` and `end` (24-hour `HH:MM`; `end` may be blank when
   the source prints only start times). A set after midnight keeps the day of
   its night.
@@ -1086,6 +1107,9 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   printed in the rows, a kept spelling is not itself mapped, and the mapping
   runs before the exclusions, which name the kept spelling; the ledger lists
   them.
+- When a reviewed source sheet already includes a printed row, `publicationExclusions`
+  can exclude that exact `day`, `stage`, `start` and `billing` from the published
+  edition while keeping the source sheet and recording the rationale in `dropped`.
 - An edition's line in `expected-counts.json` changes only with `--relock`,
   after the source was re-reviewed; a lineup's line is replaced without it
   when the edition becomes a schedule.

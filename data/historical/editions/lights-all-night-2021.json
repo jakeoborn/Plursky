@@ -5,7 +5,7 @@
  "year": 2021,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,227 +18,39 @@
    "label": "Friday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lights-all-night-2021:intergalactic",
+   "name": "Intergalactic"
+  },
+  {
+   "id": "lights-all-night-2021:planet-prime",
+   "name": "Planet Prime"
+  },
+  {
+   "id": "lights-all-night-2021:space-station",
+   "name": "Space Station"
+  },
+  {
+   "id": "lights-all-night-2021:supernova",
+   "name": "Supernova"
+  }
+ ],
  "artists": [
+  {
+   "id": "lights-all-night-2021:corrupt-uk",
+   "name": "Corrupt (UK)",
+   "key": "corrupt-uk",
+   "performers": [
+    "corrupt-uk"
+   ]
+  },
   {
    "id": "lights-all-night-2021:of-the-trees",
    "name": "Of The Trees",
    "key": "of-the-trees",
    "performers": [
     "of-the-trees"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:my-friend-jose",
-   "name": "My Friend Jose",
-   "key": "my-friend-jose",
-   "performers": [
-    "my-friend-jose"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:scott-slyter",
-   "name": "Scott Slyter",
-   "key": "scott-slyter",
-   "performers": [
-    "scott-slyter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:oats-and-honey",
-   "name": "Oats & Honey",
-   "key": "oats-and-honey",
-   "performers": [
-    "oats-and-honey"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:arctic",
-   "name": "Arctic",
-   "key": "arctic",
-   "performers": [
-    "arctic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:jsph",
-   "name": "JSPH",
-   "key": "jsph",
-   "performers": [
-    "jsph"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:subtronics",
-   "name": "Subtronics",
-   "key": "subtronics",
-   "performers": [
-    "subtronics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:slander",
-   "name": "SLANDER",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:nik-p",
-   "name": "Nik P.",
-   "key": "nik-p",
-   "performers": [
-    "nik-p"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:malaa",
-   "name": "Malaa",
-   "key": "malaa",
-   "performers": [
-    "malaa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:joyryde",
-   "name": "Joyryde",
-   "key": "joyryde",
-   "performers": [
-    "joyryde"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:jantsen",
-   "name": "Jantsen",
-   "key": "jantsen",
-   "performers": [
-    "jantsen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:illenium",
-   "name": "Illenium",
-   "key": "illenium",
-   "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:holly",
-   "name": "Holly",
-   "key": "holly",
-   "performers": [
-    "holly"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:rated-r",
-   "name": "Rated R",
-   "key": "rated-r",
-   "performers": [
-    "rated-r"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:hi-i-m-ghost",
-   "name": "Hi I'm Ghost",
-   "key": "hi-i-m-ghost",
-   "performers": [
-    "hi-i-m-ghost"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:hellbound",
-   "name": "Hellbound!",
-   "key": "hellbound",
-   "performers": [
-    "hellbound"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -247,102 +59,6 @@
    "key": "habstrakt",
    "performers": [
     "habstrakt"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:effin",
-   "name": "Effin",
-   "key": "effin",
-   "performers": [
-    "effin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:sumthin-sumthin",
-   "name": "sumthin sumthin",
-   "key": "sumthin-sumthin",
-   "performers": [
-    "sumthin-sumthin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:eazybaked",
-   "name": "EAZYBAKED",
-   "key": "eazybaked",
-   "performers": [
-    "eazybaked"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:doctor-neiman",
-   "name": "Doctor Neiman",
-   "key": "doctor-neiman",
-   "performers": [
-    "doctor-neiman"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:deadmau5",
-   "name": "deadmau5",
-   "key": "deadmau5",
-   "performers": [
-    "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:corrupt-uk",
-   "name": "Corrupt (UK)",
-   "key": "corrupt-uk",
-   "performers": [
-    "corrupt-uk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:colson-xl",
-   "name": "Colson XL",
-   "key": "colson-xl",
-   "performers": [
-    "colson-xl"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -351,11 +67,136 @@
    "key": "4b",
    "performers": [
     "4b"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:joyryde",
+   "name": "JOYRYDE",
+   "key": "joyryde",
+   "performers": [
+    "joyryde"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:malaa",
+   "name": "Malaa",
+   "key": "malaa",
+   "performers": [
+    "malaa"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:doctor-neiman",
+   "name": "Doctor Neiman",
+   "key": "doctor-neiman",
+   "performers": [
+    "doctor-neiman"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:nik-p",
+   "name": "Nik P",
+   "key": "nik-p",
+   "performers": [
+    "nik-p"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:hi-i-m-ghost-b2b-big-florida",
+   "name": "Hi I'm Ghost B2B Big Florida",
+   "key": "hi-i-m-ghost-b2b-big-florida",
+   "performers": [
+    "hi-i-m-ghost",
+    "big-florida"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:eazybaked-b2b-sumthin-sumthin",
+   "name": "EAZYBAKED B2B sumthin sumthin",
+   "key": "eazybaked-b2b-sumthin-sumthin",
+   "performers": [
+    "eazybaked",
+    "sumthin-sumthin"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:effin",
+   "name": "Effin",
+   "key": "effin",
+   "performers": [
+    "effin"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:jantsen",
+   "name": "Jantsen",
+   "key": "jantsen",
+   "performers": [
+    "jantsen"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:holly",
+   "name": "HOLLY",
+   "key": "holly",
+   "performers": [
+    "holly"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:myfriendjose",
+   "name": "myfriendjose",
+   "key": "myfriendjose",
+   "performers": [
+    "myfriendjose"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:jsph-lpz",
+   "name": "JSPH LPZ",
+   "key": "jsph-lpz",
+   "performers": [
+    "jsph-lpz"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:arctic",
+   "name": "Arctic",
+   "key": "arctic",
+   "performers": [
+    "arctic"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:oats-and-honey",
+   "name": "Oats & Honey",
+   "key": "oats-and-honey",
+   "performers": [
+    "oats-and-honey"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:colson-xl",
+   "name": "Colson XL",
+   "key": "colson-xl",
+   "performers": [
+    "colson-xl"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:scott-slyter",
+   "name": "Scott Slyter",
+   "key": "scott-slyter",
+   "performers": [
+    "scott-slyter"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:hellbound",
+   "name": "Hellbound!",
+   "key": "hellbound",
+   "performers": [
+    "hellbound"
    ]
   },
   {
@@ -364,180 +205,38 @@
    "key": "1788-l",
    "performers": [
     "1788-l"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lights-all-night-2021:thomas-black",
-   "name": "Thomas Black",
-   "key": "thomas-black",
+   "id": "lights-all-night-2021:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
    "performers": [
-    "thomas-black"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "deadmau5"
    ]
   },
   {
-   "id": "lights-all-night-2021:know-good",
-   "name": "Know Good",
-   "key": "know-good",
+   "id": "lights-all-night-2021:subtronics",
+   "name": "Subtronics",
+   "key": "subtronics",
    "performers": [
-    "know-good"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "subtronics"
    ]
   },
   {
-   "id": "lights-all-night-2021:playboy-p",
-   "name": "Playboy P",
-   "key": "playboy-p",
+   "id": "lights-all-night-2021:slander",
+   "name": "Slander",
+   "key": "slander",
    "performers": [
-    "playboy-p"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "slander"
    ]
   },
   {
-   "id": "lights-all-night-2021:sir-alex",
-   "name": "Sir Alex",
-   "key": "sir-alex",
+   "id": "lights-all-night-2021:illenium",
+   "name": "ILLENIUM",
+   "key": "illenium",
    "performers": [
-    "sir-alex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:pink-fuji",
-   "name": "Pink Fuji",
-   "key": "pink-fuji",
-   "performers": [
-    "pink-fuji"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:merry-jane",
-   "name": "Merry Jane",
-   "key": "merry-jane",
-   "performers": [
-    "merry-jane"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:zander",
-   "name": "Zander",
-   "key": "zander",
-   "performers": [
-    "zander"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:svdden-death",
-   "name": "SVDDEN DEATH",
-   "key": "svdden-death",
-   "performers": [
-    "svdden-death"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:omnom",
-   "name": "OMNOM",
-   "key": "omnom",
-   "performers": [
-    "omnom"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:oddprophet",
-   "name": "Oddprophet",
-   "key": "oddprophet",
-   "performers": [
-    "oddprophet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:madeon",
-   "name": "Madeon",
-   "key": "madeon",
-   "performers": [
-    "madeon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
-   "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:left-right",
-   "name": "Left/Right",
-   "key": "left-right",
-   "performers": [
-    "left-right"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "illenium"
    ]
   },
   {
@@ -546,102 +245,14 @@
    "key": "jessica-audiffred",
    "performers": [
     "jessica-audiffred"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lights-all-night-2021:j-worra",
-   "name": "J. Worra",
-   "key": "j-worra",
+   "id": "lights-all-night-2021:oddprophet",
+   "name": "Oddprophet",
+   "key": "oddprophet",
    "performers": [
-    "j-worra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:grum",
-   "name": "Grum",
-   "key": "grum",
-   "performers": [
-    "grum"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:faucon",
-   "name": "Faucon",
-   "key": "faucon",
-   "performers": [
-    "faucon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:devault",
-   "name": "Devault",
-   "key": "devault",
-   "performers": [
-    "devault"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:clarity",
-   "name": "Clarity",
-   "key": "clarity",
-   "performers": [
-    "clarity"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:cheyenne-giles",
-   "name": "Cheyenne Giles",
-   "key": "cheyenne-giles",
-   "performers": [
-    "cheyenne-giles"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oddprophet"
    ]
   },
   {
@@ -650,50 +261,6 @@
    "key": "chee",
    "performers": [
     "chee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:blunts-and-blondes",
-   "name": "Blunts & Blondes",
-   "key": "blunts-and-blondes",
-   "performers": [
-    "blunts-and-blondes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
-   "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2021:armnhmr",
-   "name": "ARMNHMR",
-   "key": "armnhmr",
-   "performers": [
-    "armnhmr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -702,11 +269,174 @@
    "key": "apashe",
    "performers": [
     "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:armnhmr",
+   "name": "ARMNHMR",
+   "key": "armnhmr",
+   "performers": [
+    "armnhmr"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:svdden-death",
+   "name": "SVDDEN DEATH",
+   "key": "svdden-death",
+   "performers": [
+    "svdden-death"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
+   "performers": [
+    "black-tiger-sex-machine"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:clarity",
+   "name": "Clarity",
+   "key": "clarity",
+   "performers": [
+    "clarity"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:faucon",
+   "name": "Faucon",
+   "key": "faucon",
+   "performers": [
+    "faucon"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:left-right",
+   "name": "Left/Right",
+   "key": "left-right",
+   "performers": [
+    "left-right"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:cheyenne-giles",
+   "name": "Cheyenne Giles",
+   "key": "cheyenne-giles",
+   "performers": [
+    "cheyenne-giles"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:devault",
+   "name": "Devault",
+   "key": "devault",
+   "performers": [
+    "devault"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:omnom",
+   "name": "OMNOM",
+   "key": "omnom",
+   "performers": [
+    "omnom"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:j-worra",
+   "name": "J. Worra",
+   "key": "j-worra",
+   "performers": [
+    "j-worra"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:grum",
+   "name": "Grum",
+   "key": "grum",
+   "performers": [
+    "grum"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:merry-jane",
+   "name": "Merry Jane",
+   "key": "merry-jane",
+   "performers": [
+    "merry-jane"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:pink-fuji",
+   "name": "Pink Fuji",
+   "key": "pink-fuji",
+   "performers": [
+    "pink-fuji"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:sir-alex",
+   "name": "Sir Alex",
+   "key": "sir-alex",
+   "performers": [
+    "sir-alex"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:playboy-p",
+   "name": "Playboy P",
+   "key": "playboy-p",
+   "performers": [
+    "playboy-p"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:know-good",
+   "name": "Know Good",
+   "key": "know-good",
+   "performers": [
+    "know-good"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:thomas-black",
+   "name": "Thomas Black",
+   "key": "thomas-black",
+   "performers": [
+    "thomas-black"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:zander",
+   "name": "Zander",
+   "key": "zander",
+   "performers": [
+    "zander"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:madeon-dj-set",
+   "name": "Madeon (DJ Set)",
+   "key": "madeon-dj-set",
+   "performers": [
+    "madeon-dj-set"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:blunts-and-blondes",
+   "name": "Blunts & Blondes",
+   "key": "blunts-and-blondes",
+   "performers": [
+    "blunts-and-blondes"
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
    ]
   },
   {
@@ -715,36 +445,456 @@
    "key": "above-and-beyond",
    "performers": [
     "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2021:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2021:d1:intergalactic:1815:corrupt-uk",
+   "artistId": "lights-all-night-2021:corrupt-uk",
+   "day": 1,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2021:d1:intergalactic:1945:of-the-trees",
+   "artistId": "lights-all-night-2021:of-the-trees",
+   "day": 1,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lights-all-night-2021:d1:intergalactic:2100:habstrakt",
+   "artistId": "lights-all-night-2021:habstrakt",
+   "day": 1,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:intergalactic:2215:4b",
+   "artistId": "lights-all-night-2021:4b",
+   "day": 1,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:intergalactic:2330:joyryde",
+   "artistId": "lights-all-night-2021:joyryde",
+   "day": 1,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2021:d1:intergalactic:0045:malaa",
+   "artistId": "lights-all-night-2021:malaa",
+   "day": 1,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:1815:doctor-neiman",
+   "artistId": "lights-all-night-2021:doctor-neiman",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:1915:nik-p",
+   "artistId": "lights-all-night-2021:nik-p",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:2015:hi-i-m-ghost-b2b-big-florida",
+   "artistId": "lights-all-night-2021:hi-i-m-ghost-b2b-big-florida",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:2115:eazybaked-b2b-sumthin-sumthin",
+   "artistId": "lights-all-night-2021:eazybaked-b2b-sumthin-sumthin",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "21:15",
+   "end": "22:45"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:2245:effin",
+   "artistId": "lights-all-night-2021:effin",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:0000:jantsen",
+   "artistId": "lights-all-night-2021:jantsen",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:planet-prime:0100:holly",
+   "artistId": "lights-all-night-2021:holly",
+   "day": 1,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:space-station:1815:myfriendjose",
+   "artistId": "lights-all-night-2021:myfriendjose",
+   "day": 1,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:space-station:1915:jsph-lpz",
+   "artistId": "lights-all-night-2021:jsph-lpz",
+   "day": 1,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:space-station:2015:arctic",
+   "artistId": "lights-all-night-2021:arctic",
+   "day": 1,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:space-station:2115:oats-and-honey",
+   "artistId": "lights-all-night-2021:oats-and-honey",
+   "day": 1,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "21:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:space-station:2315:colson-xl",
+   "artistId": "lights-all-night-2021:colson-xl",
+   "day": 1,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2021:d1:space-station:0030:scott-slyter",
+   "artistId": "lights-all-night-2021:scott-slyter",
+   "day": 1,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:supernova:1815:hellbound",
+   "artistId": "lights-all-night-2021:hellbound",
+   "day": 1,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:supernova:1915:1788-l",
+   "artistId": "lights-all-night-2021:1788-l",
+   "day": 1,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2021:d1:supernova:2030:deadmau5",
+   "artistId": "lights-all-night-2021:deadmau5",
+   "day": 1,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2021:d1:supernova:2200:subtronics",
+   "artistId": "lights-all-night-2021:subtronics",
+   "day": 1,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2021:d1:supernova:2315:slander",
+   "artistId": "lights-all-night-2021:slander",
+   "day": 1,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2021:d1:supernova:0045:illenium",
+   "artistId": "lights-all-night-2021:illenium",
+   "day": 1,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:1715:jessica-audiffred",
+   "artistId": "lights-all-night-2021:jessica-audiffred",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:1815:oddprophet",
+   "artistId": "lights-all-night-2021:oddprophet",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:1915:chee",
+   "artistId": "lights-all-night-2021:chee",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:2015:apashe",
+   "artistId": "lights-all-night-2021:apashe",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:2115:armnhmr",
+   "artistId": "lights-all-night-2021:armnhmr",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:2215:svdden-death",
+   "artistId": "lights-all-night-2021:svdden-death",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:intergalactic:2315:black-tiger-sex-machine",
+   "artistId": "lights-all-night-2021:black-tiger-sex-machine",
+   "day": 2,
+   "stageId": "lights-all-night-2021:intergalactic",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:1715:clarity",
+   "artistId": "lights-all-night-2021:clarity",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:1800:faucon",
+   "artistId": "lights-all-night-2021:faucon",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:1845:left-right",
+   "artistId": "lights-all-night-2021:left-right",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:1930:cheyenne-giles",
+   "artistId": "lights-all-night-2021:cheyenne-giles",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:2030:devault",
+   "artistId": "lights-all-night-2021:devault",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:2130:omnom",
+   "artistId": "lights-all-night-2021:omnom",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:2230:j-worra",
+   "artistId": "lights-all-night-2021:j-worra",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:planet-prime:2330:grum",
+   "artistId": "lights-all-night-2021:grum",
+   "day": 2,
+   "stageId": "lights-all-night-2021:planet-prime",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:space-station:1715:merry-jane",
+   "artistId": "lights-all-night-2021:merry-jane",
+   "day": 2,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:space-station:1815:pink-fuji",
+   "artistId": "lights-all-night-2021:pink-fuji",
+   "day": 2,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:space-station:1915:sir-alex",
+   "artistId": "lights-all-night-2021:sir-alex",
+   "day": 2,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:space-station:2015:playboy-p",
+   "artistId": "lights-all-night-2021:playboy-p",
+   "day": 2,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "lights-all-night-2021:d2:space-station:2145:know-good",
+   "artistId": "lights-all-night-2021:know-good",
+   "day": 2,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2021:d2:space-station:2300:thomas-black",
+   "artistId": "lights-all-night-2021:thomas-black",
+   "day": 2,
+   "stageId": "lights-all-night-2021:space-station",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:supernova:1715:zander",
+   "artistId": "lights-all-night-2021:zander",
+   "day": 2,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:supernova:1815:madeon-dj-set",
+   "artistId": "lights-all-night-2021:madeon-dj-set",
+   "day": 2,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:supernova:1915:blunts-and-blondes",
+   "artistId": "lights-all-night-2021:blunts-and-blondes",
+   "day": 2,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lights-all-night-2021:d2:supernova:2030:loud-luxury",
+   "artistId": "lights-all-night-2021:loud-luxury",
+   "day": 2,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2021:d2:supernova:2145:above-and-beyond",
+   "artistId": "lights-all-night-2021:above-and-beyond",
+   "day": 2,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2021:d2:supernova:2310:dj-snake",
+   "artistId": "lights-all-night-2021:dj-snake",
+   "day": 2,
+   "stageId": "lights-all-night-2021:supernova",
+   "start": "23:10",
+   "end": "00:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/lights-all-night-2021",
-   "title": "Lights All Night 2021 Lineup - Dec 30 - 31, 2021",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lights-all-night-2021",
+   "title": "Lights All Night 2021 Set Times & Lineup — December 30 - 31, 2021 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ca8006de15d13caff7a7646eeb6af34a6b8597d366af84ba06fd5e3993d601ad",
-   "bytes": 1066
+   "sha256": "c092b58e45624242be385dedefa8b319af480c359d82c29e336566ecd85da116",
+   "bytes": 10189
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/lights-all-night-2021",
-    "fetchedAt": "2026-12-02",
-    "sha256": "ca8006de15d13caff7a7646eeb6af34a6b8597d366af84ba06fd5e3993d601ad"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lights-all-night-2021",
+    "fetchedAt": "2026-12-16",
+    "sha256": "c092b58e45624242be385dedefa8b319af480c359d82c29e336566ecd85da116"
    }
   ]
  }

@@ -1,19 +1,18 @@
 {
   "id": "movement-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "freep.com",
-    "url": "https://www.freep.com/story/entertainment/music/brian-mccollum/2015/05/06/movement-artist-stage-schedule/70899530/",
-    "title": "Start planning your Movement weekend: Find artists, times",
-    "publisher": "Detroit Free Press",
-    "published": "2015-05-06",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/movement-detroit-2015",
+    "title": "Movement Electronic Music Festival 2015 Set Times & Lineup — May 23 - 25, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "2327caad51b2f34eb969018eb2c459fd9f1a274ac6ef9f859e5ffd607b4898da",
-    "bytes": 6635
+    "sha256": "30839da5219292e9fe1643621654d33989c9f5bf331887c6fd7af8cd0b82db5c",
+    "bytes": 19923
   },
   "printed": {
     "days": {
@@ -31,18 +30,29 @@
     "evidence": "https://www.vice.com/en/article/movement-detroit-2015-recap-the-struggles-and-triumphs-of-motor-citys-biggest-year-ever/",
     "published": "2015-05-26"
   },
-  "note": "The lineup by day and stage as published on 6 May 2015 and updated on 22 May 2015; later changes are not shown. The article prints set times, which are not used; showcase titles are left out, and the band printed as \"! ! !\" (Monday, Red Bull Music Academy Stage) is missing because its name has no letters the checks can match.",
+  "note": "139 sets on 6 stages (Made In Detroit Stage, Movement Stage, Pyramid Stage, Red Bull Stage, Stargate Stage, Underground Stage); per day {1: 44, 2: 46, 3: 49}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 3,
+      "stage": "Red Bull Stage",
+      "start": "21:45",
+      "end": "22:40",
+      "billing": "!!!",
+      "why": "no billing printed"
+    }
+  ],
   "verified": {
     "billings": 138,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 138
   },
   "stageOrder": [
-    "Movement Main Stage",
-    "Red Bull Music Academy Stage",
-    "Beatport Stage",
-    "Made In Detroit Stage presented by THUMP",
-    "Underground Stage",
-    "Sixth Stage"
+    "Made In Detroit Stage",
+    "Movement Stage",
+    "Pyramid Stage",
+    "Red Bull Stage",
+    "Stargate Stage",
+    "Underground Stage"
   ],
   "dropped": []
 }

@@ -1,19 +1,18 @@
 {
   "id": "hard-summer-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "music.mxdwn.com",
-    "url": "https://music.mxdwn.com/2015/04/23/news/hard-summer-music-festival-2015-lineup-announced-featuring-the-chemical-brothers-jack-u-and-ratatat/",
-    "title": "Hard Summer Music Festival 2015 Lineup Announced Featuring The Chemical Brothers, Jack U and Ratatat",
-    "publisher": "mxdwn Music",
-    "published": "2015-04-23",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/hard-summer-2015",
+    "title": "Hard Summer 2015 Set Times & Lineup — August 1 - 2, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "bff4b34dd15cb985dad4b8624a254e8d719a4c1bfd661a9631ea698c95c83d00",
-    "bytes": 2995
+    "sha256": "8769a49ea350ae7ad0d3f05f19d7adfff8bd769750031f039ba24408d1f86b74",
+    "bytes": 17036
   },
   "printed": {
     "days": {
@@ -30,11 +29,28 @@
     "evidence": "https://en.wikipedia.org/wiki/Hard_(music_festival)",
     "published": "2026-11-04T04:39:46Z rev 1383687522"
   },
-  "note": "mxdwn's daily lineup as announced on 23 April 2015; it runs the names together without separators, split here where By The Wavs' numbered list of the same lineup (22 April 2015) separates them. It prints Gorgon City as Gordon City. Later changes are not shown.",
+  "note": "98 sets on 5 stages (Green Stage, HARD Stage, HARDER Stage, Pink Stage, Purple Stage); per day {1: 50, 2: 48}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "HARD Stage",
+      "start": "19:35",
+      "end": "20:20",
+      "billing": "?????",
+      "why": "no billing printed"
+    }
+  ],
   "verified": {
-    "billings": 90,
-    "inSourceText": true
+    "billings": 97,
+    "inSourceText": true,
+    "sets": 97
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Green Stage",
+    "HARD Stage",
+    "HARDER Stage",
+    "Pink Stage",
+    "Purple Stage"
+  ],
   "dropped": []
 }

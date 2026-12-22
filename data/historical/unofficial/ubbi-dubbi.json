@@ -23,7 +23,7 @@
     "year": 2023,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-04-22",
@@ -33,7 +33,11 @@
         "2023-04-23",
         "Sunday"
       ]
-    ]
+    ],
+    "dayShift": {
+      "by": 1,
+      "why": "The timetable's editor entered every date one day early; each act sits a day earlier than the festival's own dated lineup bills it."
+    }
   },
   "ubbi-dubbi-2022": {
     "festivalId": "ubbi-dubbi",

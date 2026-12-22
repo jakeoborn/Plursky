@@ -314,6 +314,13 @@ async function runAll(spotifySrc, { shots = false, layout = false } = {}) {
       return a.left < b.right - 0.5 && b.left < a.right - 0.5 && a.top < b.bottom - 0.5 && b.top < a.bottom - 0.5;
     }).length);
     ok(clash === 0, `@${w}${big ? " 200%" : ""}: ${clash} plan price(s) overlap the plan name`);
+    // ...nor run out of its row (a name that may not shrink pushes an unwrapped price past the edge).
+    const out = await page.evaluate(() => [...document.querySelectorAll("[data-plan-price]")].filter(pr => {
+      const row = pr.parentElement; if (!row) return false;
+      const a = pr.getBoundingClientRect(), r = row.getBoundingClientRect();
+      return a.right > r.right + 0.5 || a.left < r.left - 0.5;
+    }).length);
+    ok(out === 0, `@${w}${big ? " 200%" : ""}: ${out} plan price(s) run out of the plan row`);
     if (shots) await page.screenshot({ path: join(SHOTS, `winback-offer-${w}${big ? "-200" : ""}.png`) });
     await ctx.close();
   }
@@ -347,8 +354,13 @@ try {
     const n = SPOTIFY.split(from).length - 1;
     if (n !== 1) { failed++; console.log(`  ✗  layout mutation target not found exactly once (${n})`); }
     else {
-      const r = await runAll(SPOTIFY.replace(from, from.replace('flexWrap: "wrap",', 'flexWrap: "nowrap",')), { layout: true });
-      if (r.fails.some(f => /overlap the plan name/.test(f))) { caught++; console.log("  mutation caught: plan row without wrap"); }
+      // The old fragile row: no wrap, and a price that may not wrap inside itself.
+      const price = '"data-plan-price": true,\n      style: {\n        marginLeft: "auto",\n        maxWidth: "100%",\n        textAlign: "right",\n        overflowWrap: "anywhere",';
+      const mutated = SPOTIFY.replace(from, from.replace('flexWrap: "wrap",', 'flexWrap: "nowrap",'))
+        .replace(price, '"data-plan-price": true,\n      style: {\n        marginLeft: "auto",\n        whiteSpace: "nowrap",');
+      if (mutated.split('whiteSpace: "nowrap"').length === SPOTIFY.split('whiteSpace: "nowrap"').length) { failed++; console.log("  ✗  layout mutation: price style not found"); }
+      const r = await runAll(mutated, { layout: true });
+      if (r.fails.some(f => /overlap the plan name|run out of the plan row/.test(f))) { caught++; console.log("  mutation caught: plan row without wrap"); }
       else { failed++; console.log("  ✗  mutation survived: plan row without wrap"); }
     }
   }

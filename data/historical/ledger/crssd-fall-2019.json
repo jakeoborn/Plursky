@@ -1,21 +1,24 @@
 {
   "id": "crssd-fall-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/CRSSD_Festival",
-    "title": "CRSSD Festival",
-    "publisher": "Wikipedia (en)",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "037af17505085fc83c9beffa825ee5b1390d30dece645ec549782e25a6ec4d4c",
-    "bytes": 9519
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/crssd-fall-2019",
+    "title": "CRSSD Festival Fall 2019 Set Times & Lineup — September 28 - 29, 2019 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "68d40f138543178e3af3bcfc663a13cbde0ce1979cf7e2d9b1d32cbc3ad5f798",
+    "bytes": 30691
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, September 28",
+      "2": "Sunday, September 29"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -26,11 +29,16 @@
     "evidence": "https://web.archive.org/web/20191002012319/https://www.crssdfest.com/set-times/",
     "published": "2019-10-02"
   },
-  "note": "English Wikipedia's 'Information per edition' table, the On stage cell for this edition (one list for both days, so the edition is undated); no revision date read.",
+  "note": "50 sets on 3 stages (City Steps, Ocean View, The Palms); per day {1: 27, 2: 23}. Day, stage, start and end read from the page's embedded schedule data; every billing is printed in source.txt.",
   "verified": {
     "billings": 50,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 50
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "City Steps",
+    "Ocean View",
+    "The Palms"
+  ],
   "dropped": []
 }

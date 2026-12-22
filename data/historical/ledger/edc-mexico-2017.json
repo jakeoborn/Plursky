@@ -1,24 +1,23 @@
 {
   "id": "edc-mexico-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "mehaceruido.com",
-    "url": "https://www.mehaceruido.com/2017/01/edc-mexico-2017/",
-    "title": "Cartel por día del EDC México 2017",
-    "publisher": "Me hace ruido",
-    "published": "2017-01-16",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2017",
+    "title": "EDC Mexico 2017 Set Times & Lineup — February 25 - 26, 2017 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "56ac7a7512d9bd84fefda1e7ab15f509b0057e4a3c3c7715462044fd29b959b0",
-    "bytes": 2307
+    "sha256": "b4a6acc5fb6c7dd47a1c8f0c874b9910ac4af29d213be1f532d642ecb4610e8c",
+    "bytes": 18301
   },
   "printed": {
     "days": {
-      "1": "Sábado 25 de febrero",
-      "2": "Domingo 26 de febrero"
+      "1": "Saturday, February 25",
+      "2": "Sunday, February 26"
     }
   },
   "datesFrom": {
@@ -30,11 +29,67 @@
     "evidence": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
-  "note": "The lineup by day as printed six weeks before the festival, each day as one run of names; later changes are not shown, the names are split at their boundaries without changing a letter, the \"(NUEVO)\" markers and the stage billings Basscon and Bassrush Experience are left out, Cheat Codes is listed on both days as printed, and the Upside Down House list that repeats day-listed names is not counted again.",
-  "verified": {
-    "billings": 97,
-    "inSourceText": true
+  "note": "115 sets on 6 stages (Boombox Art Car, Dos Equis Stage, Upside-downHOUSE, kineticFIELD, neonGARDEN, wasteLAND); per day {1: 58, 2: 57}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Nava & Lemaroy": "Jorge Nava & Lemarroy"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "mehaceruido.com",
+        "url": "https://www.mehaceruido.com/2017/01/edc-mexico-2017/",
+        "title": "Cartel por día del EDC México 2017",
+        "publisher": "Me hace ruido",
+        "published": "2017-01-16",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "56ac7a7512d9bd84fefda1e7ab15f509b0057e4a3c3c7715462044fd29b959b0",
+        "bytes": 2307
+      },
+      "dates": "2017-02-25..2017-02-26",
+      "sheetSha256": "12e7598eb75b69b355788c47c6c59a320d520bdab259884cf3d036855ceb6cc5"
+    },
+    "acts": [
+      {
+        "billing": "Ngtmre",
+        "day": 2
+      },
+      {
+        "billing": "Tayhanna",
+        "day": 2
+      },
+      {
+        "billing": "Uniqu3",
+        "day": 2
+      }
+    ]
   },
-  "stageOrder": [],
-  "dropped": []
+  "verified": {
+    "billings": 115,
+    "inSourceText": true,
+    "sets": 115
+  },
+  "stageOrder": [
+    "Boombox Art Car",
+    "Dos Equis Stage",
+    "Upside-downHOUSE",
+    "kineticFIELD",
+    "neonGARDEN",
+    "wasteLAND",
+    "No set time found"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Boombox Art Car",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Coming Soon!!!",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

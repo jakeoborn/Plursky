@@ -77,7 +77,7 @@
     "year": 2021,
     "timezone": "America/Denver",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-08-13",
@@ -95,8 +95,7 @@
     "year": 2019,
     "timezone": "America/Denver",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-08-16",
@@ -114,7 +113,7 @@
     "year": 2018,
     "timezone": "America/Denver",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-08-17",
@@ -124,7 +123,17 @@
         "2018-08-18",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Shstr": "SNSTR"
+    },
+    "billingSpellingsWhy": "The timetable misspells SNSTR, as the lineup bills the act.",
+    "exclude": {
+      "billings": [
+        "*Special Guest*"
+      ],
+      "why": "An unnamed guest slot, not a billed set by a named act."
+    }
   },
   "das-energi-2017": {
     "festivalId": "das-energi",
@@ -132,7 +141,7 @@
     "year": 2017,
     "timezone": "America/Denver",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-18",
@@ -150,8 +159,7 @@
     "year": 2016,
     "timezone": "America/Denver",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-08-12",
@@ -161,7 +169,12 @@
         "2016-08-13",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Jaceeoh": "Jayceeoh",
+      "The Cvpvin": "The Cvptvin"
+    },
+    "billingSpellingsWhy": "The timetable misspells two acts that the lineup bills as Jayceeoh and The Cvptvin."
   },
   "das-energi-2015": {
     "festivalId": "das-energi",

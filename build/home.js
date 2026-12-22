@@ -18,15 +18,21 @@ function fmtCountdown(ms) {
   if (h >= 1) return `${h}H ${m.toString().padStart(2, "0")}M`;
   return `${m} MIN`;
 }
+function _nwsEndpoint() {
+  var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
 async function fetchEdcForecast() {
   try {
+    var endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     var cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     var cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       var c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    var points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    var points = await fetch(endpoint, {
       headers: {
         Accept: "application/geo+json"
       }
@@ -50,13 +56,15 @@ async function fetchEdcForecast() {
 }
 async function fetchHourlyForecast() {
   try {
+    var endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     var cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     var cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       var c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    var points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    var points = await fetch(endpoint, {
       headers: {
         Accept: "application/geo+json"
       }
@@ -474,6 +482,21 @@ function preEventCountdown(savedIds) {
     mins: Math.floor(diff / 60000 % 60),
     secs: Math.floor(diff / 1000 % 60),
     weekend: FESTIVAL_CONFIG.weekendStartMs ? targetMs === FESTIVAL_CONFIG.weekendStartMs?.W2 ? "W2" : "W1" : null,
+    calDays: (() => {
+      if (typeof _calendarDaysUntil !== "function") return null;
+      var ymd = null;
+      try {
+        if (FESTIVAL_CONFIG.tz) ymd = new Intl.DateTimeFormat("en-CA", {
+          timeZone: FESTIVAL_CONFIG.tz,
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit"
+        }).format(targetMs);
+      } catch (e) {
+        ymd = null;
+      }
+      return ymd ? _calendarDaysUntil(ymd, now) : null;
+    })(),
     targetMs
   };
 }
@@ -2157,7 +2180,7 @@ function HomeScreen({
   var tba = typeof isScheduleTBA === "function" && isScheduleTBA(FESTIVAL_CONFIG.id);
   var savedRows = activeLineup(savedIds).filter(a => savedIds.includes(a.id)).sort((a, b) => (a.day ?? 99) - (b.day ?? 99) || (a.start ? toNightMin(a.start) : 9999) - (b.start ? toNightMin(b.start) : 9999));
   var liveCount = liveStrip.filter(s => s.artist).length;
-  var stampText = countdown ? countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN` : "";
+  var stampText = countdown ? countdown.days > 0 && countdown.calDays > 0 ? `IN ${countdown.calDays} DAY${countdown.calDays === 1 ? "" : "S"}` : countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN` : "";
   var steps = [{
     id: "people",
     title: ["Pick your", "people."],
@@ -2272,10 +2295,12 @@ function HomeScreen({
     unread: unread,
     onAlerts: () => setAlertsOpen(true),
     onSearch: () => window.plurskyOpenSearch?.()
-  }), isPostFestival ? React.createElement(NpStrip, {
+  }), isPostFestival ? React.createElement(NpPoster, {
+    countdown: null,
     status: "ENDED",
+    stampText: `ENDED ${FESTIVAL_CONFIG.year || ""}`.trim(),
     fold: "THAT'S A WRAP",
-    foldRight: FESTIVAL_CONFIG.dates
+    foldRight: npNoBreak(FESTIVAL_CONFIG.dates)
   }) : isLive ? React.createElement(NpStrip, {
     status: duoNightLabel().toUpperCase(),
     fold: "YOUR NIGHT IS ON",
@@ -2450,8 +2475,8 @@ function HeadlinerHighlights({
       paddingRight: 16
     }
   }, dayGroups.map(g => {
-    var gateMs = g.meta?.midnightUtc ? g.meta.midnightUtc + 18 * 3600000 : 0;
-    var daysUntil = gateMs > Date.now() ? Math.ceil((gateMs - Date.now()) / 86400000) : 0;
+    var ymd = g.meta && g.meta.y ? `${g.meta.y}-${String(g.meta.m + 1).padStart(2, "0")}-${String(g.meta.d).padStart(2, "0")}` : null;
+    var daysUntil = Math.max(0, _calendarDaysUntil(ymd, Date.now()) || 0);
     return React.createElement("div", {
       key: g.day,
       style: {
@@ -4531,7 +4556,7 @@ function NpSaveTool() {
   if (!can) return null;
   var name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return React.createElement(NpTool, {
-    label: saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`,
+    label: saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`,
     pressed: saved,
     onClick: () => {
       toggleSavedFestival(id);
@@ -4729,7 +4754,8 @@ function NpPoster({
   countdown,
   stampText,
   fold,
-  foldRight
+  foldRight,
+  status
 }) {
   var sk = npAccent();
   var words = npWords(FESTIVAL_CONFIG.name);
@@ -4750,7 +4776,7 @@ function NpPoster({
     className: "np-meta"
   }, React.createElement("span", meta, "EDITION ", FESTIVAL_CONFIG.year || ""), React.createElement("span", npMeta(sk, {
     whiteSpace: "nowrap"
-  }), countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")), React.createElement("div", {
+  }), status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"))), React.createElement("div", {
     className: "np-titlebox"
   }, (FESTIVAL_CONFIG.locationShort || city) && React.createElement("div", {
     ref: railRef,
@@ -5002,12 +5028,13 @@ function NpJourney({
       minWidth: 0
     }
   }, React.createElement("h3", {
-    className: "np-jt duo-name"
+    className: "np-jt"
   }, s.title.map((t, k) => React.createElement("span", {
     key: k,
-    style: {
-      display: "block"
-    }
+    className: "np-jt-l",
+    "data-fit-words": true,
+    "data-fit-min": "16",
+    "data-fit-group": "npjt"
   }, t))), React.createElement("p", null, s.sub)), React.createElement("span", {
     className: "np-arrow",
     "aria-hidden": "true"

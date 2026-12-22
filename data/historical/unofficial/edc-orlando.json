@@ -5,7 +5,7 @@
     "year": 2011,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-05-27",
@@ -23,7 +23,7 @@
     "year": 2012,
     "timezone": "America/New_York",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-11-09",
@@ -72,5 +72,41 @@
       ]
     ],
     "undated": true
+  },
+  "edc-orlando-2015": {
+    "festivalId": "edc-orlando",
+    "name": "EDC Orlando 2015",
+    "year": 2015,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2015-11-06",
+        "Friday"
+      ],
+      [
+        "2015-11-07",
+        "Saturday"
+      ]
+    ]
+  },
+  "edc-orlando-2018": {
+    "festivalId": "edc-orlando",
+    "name": "EDC Orlando 2018",
+    "year": 2018,
+    "timezone": "America/New_York",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2018-11-09",
+        "Friday"
+      ],
+      [
+        "2018-11-10",
+        "Saturday"
+      ]
+    ]
   }
 }

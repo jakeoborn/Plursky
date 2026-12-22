@@ -40,15 +40,25 @@ function fmtCountdown(ms) {
 // Two endpoints: forecast (6 daily/12hr periods) for at-a-glance Tonight
 // card; forecastHourly (next 7 days at 1h granularity) for the festival
 // day curve. Both cached for 1h.
+// api.weather.gov covers the US only, so festivals abroad carry
+// weatherEndpoint: null. Without this check fetch(null) asked the site for
+// "/null" and got a 404 on every open (EDC Thailand, Day Zero Tulum, DWP).
+function _nwsEndpoint() {
+  const u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
+
 async function fetchEdcForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points) return null;
@@ -69,13 +79,15 @@ async function fetchEdcForecast() {
 // doesn't get reset by hourly fetches.
 async function fetchHourlyForecast() {
   try {
+    const endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     const cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     const cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       const c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    const points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    const points = await fetch(endpoint, {
       headers: { Accept: "application/geo+json" },
     }).then(r => r.ok ? r.json() : null);
     if (!points?.properties?.forecastHourly) return null;
@@ -384,6 +396,14 @@ function preEventCountdown(savedIds) {
     mins:  Math.floor((diff / 60000) % 60),
     secs:  Math.floor((diff / 1000) % 60),
     weekend: FESTIVAL_CONFIG.weekendStartMs ? (targetMs === FESTIVAL_CONFIG.weekendStartMs?.W2 ? "W2" : "W1") : null,
+    // Calendar days to the target's date in the festival's own zone, for any
+    // "IN N DAYS" label (board W02); days/hours/mins above stay the clock.
+    calDays: (() => {
+      if (typeof _calendarDaysUntil !== "function") return null;
+      let ymd = null;
+      try { if (FESTIVAL_CONFIG.tz) ymd = new Intl.DateTimeFormat("en-CA", { timeZone: FESTIVAL_CONFIG.tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(targetMs); } catch (e) { ymd = null; }
+      return ymd ? _calendarDaysUntil(ymd, now) : null;
+    })(),
     // Exposed so the Festival Clock's sky can count to the same instant the
     // header strip does — otherwise a W2-weighted user sees a sun racing to
     // Oct 2 above a countdown that reads Oct 9.
@@ -1681,7 +1701,7 @@ function HomeScreen({ state, setState }) {
     .sort((a, b) => ((a.day ?? 99) - (b.day ?? 99)) || ((a.start ? toNightMin(a.start) : 9999) - (b.start ? toNightMin(b.start) : 9999)));
   const liveCount = liveStrip.filter(s => s.artist).length;
   const stampText = countdown
-    ? (countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN`)
+    ? (countdown.days > 0 && countdown.calDays > 0 ? `IN ${countdown.calDays} DAY${countdown.calDays === 1 ? "" : "S"}` : countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN`)
     : "";
   const steps = [
     { id: "people", title: ["Pick your", "people."], aria: "Pick your people: open the lineup",
@@ -1721,8 +1741,10 @@ function HomeScreen({ state, setState }) {
       <NpHead online={online} offline={offline} onToggleOffline={() => setOffline(o => !o)}
         unread={unread} onAlerts={() => setAlertsOpen(true)} onSearch={() => window.plurskyOpenSearch?.()} />
 
+      {/* After the festival the full poster stays (photo, stamp, rail), so an
+          ended festival looks like every other festival, not a stub. */}
       {isPostFestival
-        ? <NpStrip status="ENDED" fold="THAT'S A WRAP" foldRight={FESTIVAL_CONFIG.dates} />
+        ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
         : isLive
           ? <NpStrip status={duoNightLabel().toUpperCase()} fold="YOUR NIGHT IS ON" foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
           : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
@@ -1834,8 +1856,10 @@ function HeadlinerHighlights({ state, setState }) {
                 marginRight: -16, paddingRight: 16,
               }}>
                 {dayGroups.map(g => {
-                  const gateMs = g.meta?.midnightUtc ? g.meta.midnightUtc + 18 * 3600000 : 0;
-                  const daysUntil = gateMs > Date.now() ? Math.ceil((gateMs - Date.now()) / 86400000) : 0;
+                  // Calendar days to this festival day (data.jsx _calendarDaysUntil),
+                  // the rule every "in N days" label shares (board W02).
+                  const ymd = g.meta && g.meta.y ? `${g.meta.y}-${String(g.meta.m + 1).padStart(2, "0")}-${String(g.meta.d).padStart(2, "0")}` : null;
+                  const daysUntil = Math.max(0, _calendarDaysUntil(ymd, Date.now()) || 0);
                   return (
                     <div key={g.day} style={{
                       flexShrink: 0, width: 200,
@@ -2958,7 +2982,7 @@ function NpSaveTool() {
   if (!can) return null;
   const name = FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name || "this festival";
   return (
-    <NpTool label={saved ? `Saved: ${name} is on your home screen. Tap to remove` : `Save ${name} to your home screen`}
+    <NpTool label={saved ? `Saved: ${name} is in your saved festivals. Tap to remove` : `Save ${name} to your saved festivals`}
       pressed={saved} onClick={() => { toggleSavedFestival(id); setSaved(isFestivalSaved(id)); }}>
       <svg data-np-save={saved ? "on" : "off"} width="22" height="22" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M12 3 L14.6 8.6 L20.5 9.3 L16.1 13.4 L17.3 19.3 L12 16.3 L6.7 19.3 L7.9 13.4 L3.5 9.3 L9.4 8.6 Z"/></svg>
     </NpTool>
@@ -3049,7 +3073,7 @@ function npBarcode(id) {
   }
   return `linear-gradient(90deg, ${stops.join(", ")})`;
 }
-function NpPoster({ countdown, stampText, fold, foldRight }) {
+function NpPoster({ countdown, stampText, fold, foldRight, status }) {
   const sk = npAccent();
   const words = npWords(FESTIVAL_CONFIG.name);
   const tone = sk ? { "--np-rule": sk.acc } : {};
@@ -3062,7 +3086,7 @@ function NpPoster({ countdown, stampText, fold, foldRight }) {
     <section className="np-poster" data-np-poster data-np-accent={sk ? sk.acc : "none"} style={tone}>
       <div className="np-meta">
         <span {...meta}>EDITION {FESTIVAL_CONFIG.year || ""}</span>
-        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL"}</span>
+        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")}</span>
       </div>
       <div className="np-titlebox">
         {(FESTIVAL_CONFIG.locationShort || city) && <div ref={railRef} className="np-rot np-mono" aria-hidden="true" data-np-rail={rail ? (rail.text ? "on" : "off") : "measuring"} style={rail && !rail.text ? { visibility: "hidden" } : undefined} />}
@@ -3196,7 +3220,7 @@ function NpJourney({ steps }) {
     <>
       <span className="np-idx" aria-hidden="true">0{i + 1}</span>
       <span style={{ minWidth: 0 }}>
-        <h3 className="np-jt duo-name">{s.title.map((t, k) => <span key={k} style={{ display: "block" }}>{t}</span>)}</h3>
+        <h3 className="np-jt">{s.title.map((t, k) => <span key={k} className="np-jt-l" data-fit-words data-fit-min="16" data-fit-group="npjt">{t}</span>)}</h3>
         <p>{s.sub}</p>
       </span>
       <span className="np-arrow" aria-hidden="true">↗</span>

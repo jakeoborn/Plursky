@@ -203,6 +203,28 @@ var FESTIVAL_CONFIG = {
     measuredAt: "2026-08-29",
     source: "jake-edc2026-batch2"
   }],
+  setClocks: {
+    k9: {
+      wallZeroMs: 1778930031265,
+      spreadMs: 760,
+      n: 4,
+      recordingMs: 4431000,
+      recording: "https://www.youtube.com/watch?v=is834eCbUD4",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    },
+    k6: {
+      wallZeroMs: 1778916719810,
+      spreadMs: 880,
+      n: 4,
+      recordingMs: 4105000,
+      recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    }
+  },
   weatherEndpoint: "https://api.weather.gov/points/36.27,-115.01",
   mainStageId: "kinetic",
   mapImage: "edc-map-2026.jpg",
@@ -2117,6 +2139,16 @@ function _festivalEventDates(cfg) {
   }
   return null;
 }
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  var [y, m, d] = ymd.split("-").map(Number);
+  var t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  var ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
+}
 function _festivalWindow(c) {
   if (!c) return null;
   if (typeof c.startMs === "number" && typeof c.endMs === "number") return {
@@ -2232,6 +2264,7 @@ function setActiveFestivalAndReload(id, opts) {
       var q = new URLSearchParams();
       q.set("f", id);
       if (opts.tab && opts.tab !== "home") q.set("tab", opts.tab);
+      if (opts.tab === "past" && opts.edition) q.set("edition", opts.edition);
       var url = window.location.pathname + "?" + q.toString();
       if (typeof window.plurskyNavPush === "function") window.plurskyNavPush(url);else window.history.pushState(null, "", url);
     } catch {}
