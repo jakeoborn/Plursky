@@ -168,8 +168,10 @@ export function extract(id) {
     for (const pg of pages) if (!/^https:\/\/clashfinder\.com\/m\/[\w-]+\/$/.test(pg.url) || hostOf(pg.url) !== "clashfinder.com") throw new Error(`${id}: a Clashfinder source must be a line-up view (clashfinder.com/m/<event>/)`);
     const read = pages.map(pg => { const hf = join(pg.dir, "source.html"); return { ...pg, page: parseClashfinder(pg.text, existsSync(hf) ? readFileSync(hf, "utf8") : "") }; });
     // A title may give the year as two digits ("Lollapalooza Chile 25") when
-    // the page's own address names it in full (/m/lollapaloozachile2025/).
-    const namesYear = (t, url) => t.includes(String(ed.year)) || t.includes(`'${String(ed.year).slice(2)}`) || (new RegExp(`(^|\\s)${String(ed.year).slice(2)}$`).test(t.replace(/ Line-Up$/, "")) && url.includes(`${ed.year}/`));
+    // the page's own address names it in full (/m/lollapaloozachile2025/) or
+  // ends in the same two digits (/m/nw15/); its day headings must still match
+  // the census's dated run, so another year's page cannot pass.
+    const namesYear = (t, url) => t.includes(String(ed.year)) || t.includes(`'${String(ed.year).slice(2)}`) || (new RegExp(`(^|\\s)${String(ed.year).slice(2)}$`).test(t.replace(/ Line-Up$/, "")) && (url.includes(`${ed.year}/`) || new RegExp(`[a-z]${String(ed.year).slice(2)}/$`).test(url)));
     for (const { page: pp, url } of read) if (!namesYear(pp.title, url)) throw new Error(`${id}: the timetable's title "${pp.title}" does not name ${ed.year}`);
     const page = { title: read[0].page.title, days: read.flatMap(r => r.page.days), twelveHour: read.some(r => r.page.twelveHour) };
     const headings = page.days.map(d => d.heading);
@@ -291,7 +293,7 @@ export function extract(id) {
       if (agree < 5) throw new Error(`${id}: only ${agree} acts check the dayShift against the lineup (5 needed)`);
       printed.dayShift = { by: shift.by, why: shift.why, printedDates: printedDates.filter((_, i) => rows.some(r => r.day === i + 1)), checkedAgainstLineup: agree, ...(conflicts.length && { movedSinceLineup: conflicts }) };
     }
-    everyDay(id, rows, dates, cancelled, kept);
+    if (!ed.billedWithoutTime) everyDay(id, rows, dates, cancelled, kept);
   } else if (meta.format === "rows") {
     const file = join(dir, "rows.tsv");
     if (!existsSync(file)) throw new Error(`${id}: format rows needs ${file}`);
@@ -366,7 +368,10 @@ export function extract(id) {
     });
   }
 
-  if (timed) everyDay(id, rows, dates, cancelled, kept);
+  // With billedWithoutTime the day check waits for the lineup's untimed acts:
+  // a day the timetable leaves blank but the lineup bills (Creamfields'
+  // Thursday) is a real day, kept with those acts and no times.
+  if (timed && !ed.billedWithoutTime) everyDay(id, rows, dates, cancelled, kept);
   const missing = rows.filter(r => !inText(r.artist));
   if (missing.length) throw new Error(`${id}: not in the source text: ${[...new Set(missing.map(r => r.artist))].join("; ")}`);
   if (!rows.length) throw new Error(`${id}: no rows`);
@@ -430,6 +435,14 @@ export function extract(id) {
   // and its ledger, kept beside the timetable as lineup-ledger.json (or, once
   // read, in this ledger). An act the registry excludes, or billed for a day
   // the schedule does not keep, is not added; the ledger names each.
+  // The lineup can be a fan listing (unofficial_lineup) or the festival's own
+  // page (official_lineup_html, an official image read by hand): an official
+  // ledger keeps its page and archive capture as the lineup's source, so the
+  // acts it billed stay on the record with that page behind them.
+  // An official ledger read by day tab ("By Day") numbers its days over the
+  // edition's own dates; it is used only as one unbroken run.
+  const runOf = ds => ds.every((d, i) => !i || Date.parse(d) - Date.parse(ds[i - 1]) === 864e5) ? `${ds[0]}..${ds[ds.length - 1]}` : null;
+  const LINEUP_METHODS = new Set([METHOD, "official_lineup_html", "official_image_transcription"]);
   let billed = null;
   if (timed && ed.billedWithoutTime) {
     if (!ed.billedWithoutTime.why) throw new Error(`${id}: billedWithoutTime needs a why`);
@@ -437,7 +450,7 @@ export function extract(id) {
     if (!existsSync(lf)) throw new Error(`${id}: billedWithoutTime needs the edition's lineup sheet ${lf}`);
     const snap = join(dir, "lineup-ledger.json"), prior = join(ROOT, "data", "historical", "ledger", `${id}.json`);
     let lineup = null;
-    if (existsSync(snap)) { const l = JSON.parse(readFileSync(snap, "utf8")); if (l.method !== METHOD) throw new Error(`${id}: ${snap} is not a lineup ledger`); lineup = { source: l.source, dates: l.datesFrom?.dates, emptyDays: l.emptyDays || [], cancelled: (l.cancelledDays || []).map(c => c.date) }; }
+    if (existsSync(snap)) { const l = JSON.parse(readFileSync(snap, "utf8")); if (!LINEUP_METHODS.has(l.method)) throw new Error(`${id}: ${snap} is not a lineup ledger`); lineup = { source: l.source || (l.official && { kind: "official_lineup", url: l.official, ...(l.archivedUrl && { archivedUrl: l.archivedUrl }), ...(l.title && { title: l.title }) }), dates: l.datesFrom?.dates || l.census?.dates || runOf(dates), emptyDays: l.emptyDays || [], cancelled: (l.cancelledDays || []).map(c => c.date) }; }
     else if (existsSync(prior)) lineup = JSON.parse(readFileSync(prior, "utf8")).billedWithoutTime?.lineup || null;
     if (!lineup?.source?.url || !lineup.dates) throw new Error(`${id}: billedWithoutTime needs the lineup's ledger saved as ${snap}`);
     const lineRows = readSheet(lf), sheetSha = sha256(readFileSync(lf));
@@ -501,6 +514,7 @@ export function extract(id) {
     if (lost.length) throw new Error(`${id}: billedWithoutTime cannot place ${lost.length} billed act(s): ${lost.map(x => `${x.billing} (${x.why})`).join("; ")}`);
     if (!acts.length) throw new Error(`${id}: billedWithoutTime is set but the timetable already holds every billed act; remove it`);
     rows.push(...acts);
+    everyDay(id, rows, dates, cancelled, kept);
     if (acts.length && !stageOrder.includes("No set time found")) stageOrder.push("No set time found");
     billed = { why: ed.billedWithoutTime.why, ...(Object.keys(sameAs).length && { sameAs }), lineup: { source: lineup.source, dates: lineup.dates, ...(lineup.emptyDays.length && { emptyDays: lineup.emptyDays }), ...(lineup.cancelled.length && { cancelled: lineup.cancelled }), sheetSha256: sheetSha },
       acts: acts.map(a => ({ billing: a.artist, day: a.day })), ...(notPlaced.length && { notPlaced }) };

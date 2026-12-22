@@ -5,7 +5,7 @@
  "year": 2021,
  "timezone": "Europe/London",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -30,579 +30,57 @@
  ],
  "stages": [
   {
-   "id": "creamfields-2021:anjunabeats",
-   "name": "Anjunabeats"
-  },
-  {
-   "id": "creamfields-2021:steel-yard",
-   "name": "Steel Yard"
-  },
-  {
-   "id": "creamfields-2021:pepsi-max",
-   "name": "Pepsi Max"
-  },
-  {
-   "id": "creamfields-2021:musical-freedom",
-   "name": "Musical Freedom"
-  },
-  {
-   "id": "creamfields-2021:warehouse",
-   "name": "Warehouse"
-  },
-  {
-   "id": "creamfields-2021:goodgreef-xtra-hard",
-   "name": "Goodgreef XTRA-HARD"
-  },
-  {
    "id": "creamfields-2021:arc-stage",
    "name": "Arc Stage"
   },
   {
-   "id": "creamfields-2021:andy-c-presents-one-7-four",
-   "name": "Andy C presents ONE 7 FOUR"
+   "id": "creamfields-2021:steelyard",
+   "name": "Steelyard"
   },
   {
-   "id": "creamfields-2021:turn-it-up",
-   "name": "Turn It Up"
+   "id": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "name": "Andy C presents One 7 Four (Fri) / All Gone Pete Tong (Sat) / Warehouse (Sun)"
   },
   {
-   "id": "creamfields-2021:sub-aural",
-   "name": "Sub_Aural"
+   "id": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "name": "Freakshow (Fri) / Anjunabeats (Sat) / Sub_Aural (Sun)"
   },
   {
-   "id": "creamfields-2021:utilita-power-tree",
-   "name": "Utilita Power Tree"
+   "id": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "name": "Nina Kraviz & Friends (Fri) / Sub_Aural (Sat) / Soundscape (Sun)"
+  },
+  {
+   "id": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "name": "Paradise (Fri) / Catch & Relsese (Sat) / MK Area10 (Sun)"
+  },
+  {
+   "id": "creamfields-2021:pepsi-max-arena",
+   "name": "Pepsi Max Arena"
+  },
+  {
+   "id": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "name": "Try This For Example (Fri) / Defected (Sat) / Glitterbox (Sun)"
+  },
+  {
+   "id": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "name": "Turn It Up (Fri) / Rong (Sat) / Goodgreef Xtra Hard (Sun)"
   },
   {
    "id": "creamfields-2021:horizon-stage",
    "name": "Horizon Stage"
   },
   {
-   "id": "creamfields-2021:rong",
-   "name": "Rong"
-  },
-  {
-   "id": "creamfields-2021:stmpd",
-   "name": "STMPD"
-  },
-  {
-   "id": "creamfields-2021:defected",
-   "name": "Defected"
-  },
-  {
-   "id": "creamfields-2021:catch-and-release",
-   "name": "Catch & Release"
-  },
-  {
-   "id": "creamfields-2021:freakshow",
-   "name": "Freakshow"
-  },
-  {
-   "id": "creamfields-2021:mau5trap",
-   "name": "Mau5trap"
-  },
-  {
-   "id": "creamfields-2021:soundscape",
-   "name": "Soundscape"
-  },
-  {
-   "id": "creamfields-2021:cream",
-   "name": "Cream"
-  },
-  {
-   "id": "creamfields-2021:mk-area10",
-   "name": "MK Area10"
-  },
-  {
-   "id": "creamfields-2021:axtone",
-   "name": "Axtone"
-  },
-  {
-   "id": "creamfields-2021:all-about-the-bass",
-   "name": "All About The Bass"
-  },
-  {
-   "id": "creamfields-2021:nina-kraviz-and-friends",
-   "name": "Nina Kraviz & Friends"
-  },
-  {
-   "id": "creamfields-2021:all-gone-pete-tong",
-   "name": "All Gone Pete Tong"
-  },
-  {
-   "id": "creamfields-2021:bbc-radio-1-stage",
-   "name": "BBC RADIO 1 STAGE"
-  },
-  {
-   "id": "creamfields-2021:paradise",
-   "name": "Paradise"
-  },
-  {
-   "id": "creamfields-2021:glitterbox",
-   "name": "Glitterbox"
+   "id": "creamfields-2021:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
   {
-   "id": "creamfields-2021:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
+   "id": "creamfields-2021:jaguar",
+   "name": "Jaguar",
+   "key": "jaguar",
    "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:adaro",
-   "name": "Adaro",
-   "key": "adaro",
-   "performers": [
-    "adaro"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
-   "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:musical-freedom"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:alan-fitzpatrick",
-   "name": "Alan Fitzpatrick",
-   "key": "alan-fitzpatrick",
-   "performers": [
-    "alan-fitzpatrick"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:warehouse"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:alesso",
-   "name": "Alesso",
-   "key": "alesso",
-   "performers": [
-    "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:musical-freedom"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:alex-kidd",
-   "name": "Alex Kidd",
-   "key": "alex-kidd",
-   "performers": [
-    "alex-kidd"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:alok",
-   "name": "ALOK",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:arc-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:alpha-9",
-   "name": "Alpha 9",
-   "key": "alpha-9",
-   "performers": [
-    "alpha-9"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:aly-and-fila",
-   "name": "Aly & Fila",
-   "key": "aly-and-fila",
-   "performers": [
-    "aly-and-fila"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:amber-stomp",
-   "name": "Amber Stomp",
-   "key": "amber-stomp",
-   "performers": [
-    "amber-stomp"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:amelia-preston",
-   "name": "Amelia Preston",
-   "key": "amelia-preston",
-   "performers": [
-    "amelia-preston"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:amy-wiles",
-   "name": "Amy Wiles",
-   "key": "amy-wiles",
-   "performers": [
-    "amy-wiles"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:andrea-oliva",
-   "name": "Andrea Oliva",
-   "key": "andrea-oliva",
-   "performers": [
-    "andrea-oliva"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:andy-c",
-   "name": "Andy C",
-   "key": "andy-c",
-   "performers": [
-    "andy-c"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:andy-whitby",
-   "name": "Andy Whitby",
-   "key": "andy-whitby",
-   "performers": [
-    "andy-whitby"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:anna",
-   "name": "Anna",
-   "key": "anna",
-   "performers": [
-    "anna"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:warehouse"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:anna-tur",
-   "name": "Anna Tur",
-   "key": "anna-tur",
-   "performers": [
-    "anna-tur"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:anton-powers",
-   "name": "Anton Powers",
-   "key": "anton-powers",
-   "performers": [
-    "anton-powers"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:argy",
-   "name": "Argy",
-   "key": "argy",
-   "performers": [
-    "argy"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:arielle-free",
-   "name": "Arielle Free",
-   "key": "arielle-free",
-   "performers": [
-    "arielle-free"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:utilita-power-tree"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:armin-van-buuren",
-   "name": "Armin Van Buuren",
-   "key": "armin-van-buuren",
-   "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:horizon-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:artbat",
-   "name": "Artbat",
-   "key": "artbat",
-   "performers": [
-    "artbat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ashley-smith",
-   "name": "Ashley Smith",
-   "key": "ashley-smith",
-   "performers": [
-    "ashley-smith"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:b-viss",
-   "name": "B.Viss",
-   "key": "b-viss",
-   "performers": [
-    "b-viss"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:bart-b-more",
-   "name": "Bart B More",
-   "key": "bart-b-more",
-   "performers": [
-    "bart-b-more"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:basement-jaxx",
-   "name": "Basement Jaxx",
-   "key": "basement-jaxx",
-   "performers": [
-    "basement-jaxx"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:bassjackers",
-   "name": "Bassjackers",
-   "key": "bassjackers",
-   "performers": [
-    "bassjackers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ben-gold",
-   "name": "Ben Gold",
-   "key": "ben-gold",
-   "performers": [
-    "ben-gold"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ben-hemsley",
-   "name": "Ben Hemsley",
-   "key": "ben-hemsley",
-   "performers": [
-    "ben-hemsley"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ben-nicky",
-   "name": "Ben Nicky",
-   "key": "ben-nicky",
-   "performers": [
-    "ben-nicky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:freakshow"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:benny-benassi",
-   "name": "Benny Benassi",
-   "key": "benny-benassi",
-   "performers": [
-    "benny-benassi"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:beyond-chicago",
-   "name": "Beyond Chicago",
-   "key": "beyond-chicago",
-   "performers": [
-    "beyond-chicago"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
+    "jaguar"
    ]
   },
   {
@@ -611,2500 +89,6 @@
    "key": "bicep",
    "performers": [
     "bicep"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:bklava",
-   "name": "BKLAVA",
-   "key": "bklava",
-   "performers": [
-    "bklava"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:warehouse"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:blueprint",
-   "name": "Blueprint",
-   "key": "blueprint",
-   "performers": [
-    "blueprint"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:bou",
-   "name": "Bou",
-   "key": "bou",
-   "performers": [
-    "bou"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
-   "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:bryan-kearney",
-   "name": "Bryan Kearney",
-   "key": "bryan-kearney",
-   "performers": [
-    "bryan-kearney"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:camelphat",
-   "name": "Camelphat",
-   "key": "camelphat",
-   "performers": [
-    "camelphat"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:carl-cox",
-   "name": "Carl Cox",
-   "key": "carl-cox",
-   "performers": [
-    "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:charlotte-de-witte",
-   "name": "Charlotte De Witte",
-   "key": "charlotte-de-witte",
-   "performers": [
-    "charlotte-de-witte"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:chase-and-status",
-   "name": "Chase & Status",
-   "key": "chase-and-status",
-   "performers": [
-    "chase-and-status"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:chuckie",
-   "name": "Chuckie",
-   "key": "chuckie",
-   "performers": [
-    "chuckie"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:cream"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ciaran-mcauley",
-   "name": "Ciaran Mcauley",
-   "key": "ciaran-mcauley",
-   "performers": [
-    "ciaran-mcauley"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:claptone",
-   "name": "Claptone",
-   "key": "claptone",
-   "performers": [
-    "claptone"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:corey-james",
-   "name": "Corey James",
-   "key": "corey-james",
-   "performers": [
-    "corey-james"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:cream"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:cosmic-gate",
-   "name": "Cosmic Gate",
-   "key": "cosmic-gate",
-   "performers": [
-    "cosmic-gate"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:craig-connelly",
-   "name": "Craig Connelly",
-   "key": "craig-connelly",
-   "performers": [
-    "craig-connelly"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:cristoph",
-   "name": "Cristoph",
-   "key": "cristoph",
-   "performers": [
-    "cristoph"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:d-o-d",
-   "name": "D.O.D",
-   "key": "d-o-d",
-   "performers": [
-    "d-o-d"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:axtone"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:danny-t",
-   "name": "Danny T",
-   "key": "danny-t",
-   "performers": [
-    "danny-t"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:all-about-the-bass"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:darren-styles",
-   "name": "Darren Styles",
-   "key": "darren-styles",
-   "performers": [
-    "darren-styles"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:freakshow"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:david-guetta",
-   "name": "David Guetta",
-   "key": "david-guetta",
-   "performers": [
-    "david-guetta"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:dax-j",
-   "name": "Dax J",
-   "key": "dax-j",
-   "performers": [
-    "dax-j"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:nina-kraviz-and-friends"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:daxson",
-   "name": "Daxson",
-   "key": "daxson",
-   "performers": [
-    "daxson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:deadmau5",
-   "name": "deadmau5",
-   "key": "deadmau5",
-   "performers": [
-    "deadmau5"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:denis-sulta",
-   "name": "Denis Sulta",
-   "key": "denis-sulta",
-   "performers": [
-    "denis-sulta"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:deniz-koyu",
-   "name": "Deniz Koyu",
-   "key": "deniz-koyu",
-   "performers": [
-    "deniz-koyu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:axtone"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:dimension",
-   "name": "Dimension",
-   "key": "dimension",
-   "performers": [
-    "dimension"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
-   "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:horizon-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:disciples",
-   "name": "disciples",
-   "key": "disciples",
-   "performers": [
-    "disciples"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:dj-isaac",
-   "name": "DJ Isaac",
-   "key": "dj-isaac",
-   "performers": [
-    "dj-isaac"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:dj-s-k-t",
-   "name": "DJ S.K.T",
-   "key": "dj-s-k-t",
-   "performers": [
-    "dj-s-k-t"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:all-about-the-bass"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:dom-townsend",
-   "name": "Dom Townsend",
-   "key": "dom-townsend",
-   "performers": [
-    "dom-townsend"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:eden-prince",
-   "name": "Eden Prince",
-   "key": "eden-prince",
-   "performers": [
-    "eden-prince"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:axtone"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:eli-brown",
-   "name": "Eli Brown",
-   "key": "eli-brown",
-   "performers": [
-    "eli-brown"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:emily-nash",
-   "name": "Emily Nash",
-   "key": "emily-nash",
-   "performers": [
-    "emily-nash"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:enrico-sangiuliano",
-   "name": "Enrico sangiuliano",
-   "key": "enrico-sangiuliano",
-   "performers": [
-    "enrico-sangiuliano"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:eric-prydz",
-   "name": "Eric Prydz",
-   "key": "eric-prydz",
-   "performers": [
-    "eric-prydz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:example",
-   "name": "Example",
-   "key": "example",
-   "performers": [
-    "example"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:factor-b",
-   "name": "Factor B",
-   "key": "factor-b",
-   "performers": [
-    "factor-b"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:faithless",
-   "name": "Faithless",
-   "key": "faithless",
-   "performers": [
-    "faithless"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:musical-freedom"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:faze-2",
-   "name": "Faze 2",
-   "key": "faze-2",
-   "performers": [
-    "faze-2"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ferry-corsten",
-   "name": "Ferry Corsten",
-   "key": "ferry-corsten",
-   "performers": [
-    "ferry-corsten"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:fisher",
-   "name": "Fisher",
-   "key": "fisher",
-   "performers": [
-    "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:franky-wah",
-   "name": "Franky Wah",
-   "key": "franky-wah",
-   "performers": [
-    "franky-wah"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:friction",
-   "name": "Friction",
-   "key": "friction",
-   "performers": [
-    "friction"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:gardenstate",
-   "name": "gardenstate",
-   "key": "gardenstate",
-   "performers": [
-    "gardenstate"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:gareth-emery",
-   "name": "Gareth Emery",
-   "key": "gareth-emery",
-   "performers": [
-    "gareth-emery"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:gareth-wyn",
-   "name": "Gareth Wyn",
-   "key": "gareth-wyn",
-   "performers": [
-    "gareth-wyn"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:giuseppe-ottaviani",
-   "name": "Giuseppe Ottaviani",
-   "key": "giuseppe-ottaviani",
-   "performers": [
-    "giuseppe-ottaviani"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:gorgon-city",
-   "name": "Gorgon City",
-   "key": "gorgon-city",
-   "performers": [
-    "gorgon-city"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:greg-downey",
-   "name": "Greg Downey",
-   "key": "greg-downey",
-   "performers": [
-    "greg-downey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:guti",
-   "name": "Guti",
-   "key": "guti",
-   "performers": [
-    "guti"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:gvn",
-   "name": "GVN",
-   "key": "gvn",
-   "performers": [
-    "gvn"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:hannah-wants",
-   "name": "Hannah Wants",
-   "key": "hannah-wants",
-   "performers": [
-    "hannah-wants"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:harriet-jaxxon",
-   "name": "Harriet Jaxxon",
-   "key": "harriet-jaxxon",
-   "performers": [
-    "harriet-jaxxon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:headhunterz",
-   "name": "HeadHunterz",
-   "key": "headhunterz",
-   "performers": [
-    "headhunterz"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:heidi",
-   "name": "Heidi",
-   "key": "heidi",
-   "performers": [
-    "heidi"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:helena-hauff",
-   "name": "Helena Hauff",
-   "key": "helena-hauff",
-   "performers": [
-    "helena-hauff"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:nina-kraviz-and-friends"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:hixxy",
-   "name": "Hixxy",
-   "key": "hixxy",
-   "performers": [
-    "hixxy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:holy-goof",
-   "name": "Holy Goof",
-   "key": "holy-goof",
-   "performers": [
-    "holy-goof"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:hybrid-minds",
-   "name": "Hybrid Minds",
-   "key": "hybrid-minds",
-   "performers": [
-    "hybrid-minds"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ilan-bluestone",
-   "name": "Ilan Bluestone",
-   "key": "ilan-bluestone",
-   "performers": [
-    "ilan-bluestone"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jaguar",
-   "name": "jaguar",
-   "key": "jaguar",
-   "performers": [
-    "jaguar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:arc-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:james-organ",
-   "name": "James Organ",
-   "key": "james-organ",
-   "performers": [
-    "james-organ"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:bbc-radio-1-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jamie-cooper",
-   "name": "Jamie Cooper",
-   "key": "jamie-cooper",
-   "performers": [
-    "jamie-cooper"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jamie-duggan",
-   "name": "Jamie Duggan",
-   "key": "jamie-duggan",
-   "performers": [
-    "jamie-duggan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:all-about-the-bass"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:paradise"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jase-thirlwall",
-   "name": "Jase Thirlwall",
-   "key": "jase-thirlwall",
-   "performers": [
-    "jase-thirlwall"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jauz",
-   "name": "Jauz",
-   "key": "jauz",
-   "performers": [
-    "jauz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jax-jones",
-   "name": "Jax Jones",
-   "key": "jax-jones",
-   "performers": [
-    "jax-jones"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jay-robinson",
-   "name": "Jay Robinson",
-   "key": "jay-robinson",
-   "performers": [
-    "jay-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jodie-harsh",
-   "name": "jodie harsh",
-   "key": "jodie-harsh",
-   "performers": [
-    "jodie-harsh"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:arc-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:joey-daniel",
-   "name": "JOEY DANIEL",
-   "key": "joey-daniel",
-   "performers": [
-    "joey-daniel"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:john-askew",
-   "name": "John Askew",
-   "key": "john-askew",
-   "performers": [
-    "john-askew"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    },
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:john-o-callaghan",
-   "name": "John O’Callaghan",
-   "key": "john-o-callaghan",
-   "performers": [
-    "john-o-callaghan"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jon-coburn",
-   "name": "Jon Coburn",
-   "key": "jon-coburn",
-   "performers": [
-    "jon-coburn"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:horizon-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jonas-blue",
-   "name": "Jonas Blue",
-   "key": "jonas-blue",
-   "performers": [
-    "jonas-blue"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:arc-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:jonasu",
-   "name": "JONASU",
-   "key": "jonasu",
-   "performers": [
-    "jonasu"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:josh-wink",
-   "name": "Josh Wink",
-   "key": "josh-wink",
-   "performers": [
-    "josh-wink"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:juicy-m",
-   "name": "Juicy M",
-   "key": "juicy-m",
-   "performers": [
-    "juicy-m"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:cream"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:kc-lights",
-   "name": "KC Lights",
-   "key": "kc-lights",
-   "performers": [
-    "kc-lights"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
-   "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:kream",
-   "name": "Kream",
-   "key": "kream",
-   "performers": [
-    "kream"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:kryder",
-   "name": "Kryder",
-   "key": "kryder",
-   "performers": [
-    "kryder"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:axtone"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:kutski",
-   "name": "kutski",
-   "key": "kutski",
-   "performers": [
-    "kutski"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:la-fleur",
-   "name": "La Fleur",
-   "key": "la-fleur",
-   "performers": [
-    "la-fleur"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:laasty",
-   "name": "Laasty",
-   "key": "laasty",
-   "performers": [
-    "laasty"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:laidback-luke",
-   "name": "Laidback Luke",
-   "key": "laidback-luke",
-   "performers": [
-    "laidback-luke"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:leftwing-kody",
-   "name": "Leftwing:Kody",
-   "key": "leftwing-kody",
-   "performers": [
-    "leftwing-kody"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:leon-vynehall",
-   "name": "Leon Vynehall",
-   "key": "leon-vynehall",
-   "performers": [
-    "leon-vynehall"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:nina-kraviz-and-friends"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:liam-wilson",
-   "name": "Liam Wilson",
-   "key": "liam-wilson",
-   "performers": [
-    "liam-wilson"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:livsey",
-   "name": "Livsey",
-   "key": "livsey",
-   "performers": [
-    "livsey"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:local",
-   "name": "Local",
-   "key": "local",
-   "performers": [
-    "local"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:loopers",
-   "name": "Loopers",
-   "key": "loopers",
-   "performers": [
-    "loopers"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:low-steppa",
-   "name": "Low Steppa",
-   "key": "low-steppa",
-   "performers": [
-    "low-steppa"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:lucia-cors",
-   "name": "Lucia Cors",
-   "key": "lucia-cors",
-   "performers": [
-    "lucia-cors"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:m-i-k-e-push",
-   "name": "M.I.K.E PUSH",
-   "key": "m-i-k-e-push",
-   "performers": [
-    "m-i-k-e-push"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:magnificence",
-   "name": "Magnificence",
-   "key": "magnificence",
-   "performers": [
-    "magnificence"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:musical-freedom"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:majestic",
-   "name": "Majestic",
-   "key": "majestic",
-   "performers": [
-    "majestic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mason-collective",
-   "name": "MASON Collective",
-   "key": "mason-collective",
-   "performers": [
-    "mason-collective"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mat-zo",
-   "name": "Mat Zo",
-   "key": "mat-zo",
-   "performers": [
-    "mat-zo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:matrix-and-futurebound",
-   "name": "Matrix & Futurebound",
-   "key": "matrix-and-futurebound",
-   "performers": [
-    "matrix-and-futurebound"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:matt-thiss",
-   "name": "Matt Thiss",
-   "key": "matt-thiss",
-   "performers": [
-    "matt-thiss"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:all-about-the-bass"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mattn",
-   "name": "Mattn",
-   "key": "mattn",
-   "performers": [
-    "mattn"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mauro-picotto",
-   "name": "Mauro Picotto",
-   "key": "mauro-picotto",
-   "performers": [
-    "mauro-picotto"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:maya-jane-coles",
-   "name": "Maya Jane Coles",
-   "key": "maya-jane-coles",
-   "performers": [
-    "maya-jane-coles"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:paradise"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mc-tonn",
-   "name": "MC Tonn",
-   "key": "mc-tonn",
-   "performers": [
-    "mc-tonn"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:meg-ward",
-   "name": "Meg Ward",
-   "key": "meg-ward",
-   "performers": [
-    "meg-ward"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:melvo-baptiste",
-   "name": "Melvo Baptiste",
-   "key": "melvo-baptiste",
-   "performers": [
-    "melvo-baptiste"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:glitterbox"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:menno-de-jong",
-   "name": "Menno De Jong",
-   "key": "menno-de-jong",
-   "performers": [
-    "menno-de-jong"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:michael-bibi",
-   "name": "Michael Bibi",
-   "key": "michael-bibi",
-   "performers": [
-    "michael-bibi"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:minus-the-crown",
-   "name": "Minus The Crown",
-   "key": "minus-the-crown",
-   "performers": [
-    "minus-the-crown"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:miss-k8",
-   "name": "Miss K8",
-   "key": "miss-k8",
-   "performers": [
-    "miss-k8"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mk",
-   "name": "MK",
-   "key": "mk",
-   "performers": [
-    "mk"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:mkn",
-   "name": "MKN",
-   "key": "mkn",
-   "performers": [
-    "mkn"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:monki",
-   "name": "Monki",
-   "key": "monki",
-   "performers": [
-    "monki"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:morten",
-   "name": "Morten",
-   "key": "morten",
-   "performers": [
-    "morten"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:my-nu-leng",
-   "name": "My Nu Leng",
-   "key": "my-nu-leng",
-   "performers": [
-    "my-nu-leng"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:netsky",
-   "name": "Netsky",
-   "key": "netsky",
-   "performers": [
-    "netsky"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:next-generation-noise",
-   "name": "Next Generation Noise",
-   "key": "next-generation-noise",
-   "performers": [
-    "next-generation-noise"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:cream"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:nic-fanciulli",
-   "name": "Nic Fanciulli",
-   "key": "nic-fanciulli",
-   "performers": [
-    "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:catch-and-release"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:nightlapse",
-   "name": "nightlapse",
-   "key": "nightlapse",
-   "performers": [
-    "nightlapse"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:nina-kraviz",
-   "name": "Nina Kraviz",
-   "key": "nina-kraviz",
-   "performers": [
-    "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:nina-kraviz-and-friends"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:northbase",
-   "name": "Northbase",
-   "key": "northbase",
-   "performers": [
-    "northbase"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:notion",
-   "name": "Notion",
-   "key": "notion",
-   "performers": [
-    "notion"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:offaiah",
-   "name": "OFFAIAH",
-   "key": "offaiah",
-   "performers": [
-    "offaiah"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:mk-area10"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:arc-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:oliver-smith",
-   "name": "Oliver Smith",
-   "key": "oliver-smith",
-   "performers": [
-    "oliver-smith"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:patrick-topping",
-   "name": "Patrick Topping",
-   "key": "patrick-topping",
-   "performers": [
-    "patrick-topping"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:paradise"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:paul-van-dyk",
-   "name": "Paul Van Dyk",
-   "key": "paul-van-dyk",
-   "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:paul-woolford",
-   "name": "Paul Woolford",
-   "key": "paul-woolford",
-   "performers": [
-    "paul-woolford"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:peggy-gou",
-   "name": "Peggy Gou",
-   "key": "peggy-gou",
-   "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:nina-kraviz-and-friends"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:pendulum-trinity",
-   "name": "Pendulum Trinity",
-   "key": "pendulum-trinity",
-   "performers": [
-    "pendulum-trinity"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:pete-bromage",
-   "name": "Pete Bromage",
-   "key": "pete-bromage",
-   "performers": [
-    "pete-bromage"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:pete-tong",
-   "name": "Pete Tong",
-   "key": "pete-tong",
-   "performers": [
-    "pete-tong"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:phil-mackintosh",
-   "name": "Phil Mackintosh",
-   "key": "phil-mackintosh",
-   "performers": [
-    "phil-mackintosh"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:phonix",
-   "name": "PHONIX",
-   "key": "phonix",
-   "performers": [
-    "phonix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:randall-b2b-s-p-y",
-   "name": "Randall B2B S.P.Y",
-   "key": "randall-b2b-s-p-y",
-   "performers": [
-    "randall",
-    "s-p-y"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:rebuke",
-   "name": "rebuke",
-   "key": "rebuke",
-   "performers": [
-    "rebuke"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:warehouse"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:redfield",
-   "name": "Redfield",
-   "key": "redfield",
-   "performers": [
-    "redfield"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:axtone"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:reklus",
-   "name": "Reklus",
-   "key": "reklus",
-   "performers": [
-    "reklus"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ricco",
-   "name": "Ricco",
-   "key": "ricco",
-   "performers": [
-    "ricco"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:arc-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:richy-ahmed",
-   "name": "Richy Ahmed",
-   "key": "richy-ahmed",
-   "performers": [
-    "richy-ahmed"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:paradise"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:riva-starr",
-   "name": "Riva Starr",
-   "key": "riva-starr",
-   "performers": [
-    "riva-starr"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:rob-harnetty",
-   "name": "Rob Harnetty",
-   "key": "rob-harnetty",
-   "performers": [
-    "rob-harnetty"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:roger-sanchez",
-   "name": "Roger Sanchez",
-   "key": "roger-sanchez",
-   "performers": [
-    "roger-sanchez"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:glitterbox"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:rong-residents",
-   "name": "Rong Residents",
-   "key": "rong-residents",
-   "performers": [
-    "rong-residents"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:ruben-de-ronde",
-   "name": "Ruben De Ronde",
-   "key": "ruben-de-ronde",
-   "performers": [
-    "ruben-de-ronde"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sam-divine",
-   "name": "Sam Divine",
-   "key": "sam-divine",
-   "performers": [
-    "sam-divine"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:defected"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sander-van-doorn",
-   "name": "Sander van Doorn",
-   "key": "sander-van-doorn",
-   "performers": [
-    "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sarah-story",
-   "name": "Sarah Story",
-   "key": "sarah-story",
-   "performers": [
-    "sarah-story"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:soundscape"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sasasas",
-   "name": "SASASAS",
-   "key": "sasasas",
-   "performers": [
-    "sasasas"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:scooter",
-   "name": "Scooter",
-   "key": "scooter",
-   "performers": [
-    "scooter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:freakshow"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:scot-project",
-   "name": "Scot Project",
-   "key": "scot-project",
-   "performers": [
-    "scot-project"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sefa",
-   "name": "Sefa",
-   "key": "sefa",
-   "performers": [
-    "sefa"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:shaun-dean",
-   "name": "Shaun Dean",
-   "key": "shaun-dean",
-   "performers": [
-    "shaun-dean"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:all-about-the-bass"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:shaun-t",
-   "name": "Shaun T",
-   "key": "shaun-t",
-   "performers": [
-    "shaun-t"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:shift-k3y",
-   "name": "SHIFT K3Y",
-   "key": "shift-k3y",
-   "performers": [
-    "shift-k3y"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:all-about-the-bass"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:shosh",
-   "name": "Shosh",
-   "key": "shosh",
-   "performers": [
-    "shosh"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:shugz-vs-david-rust",
-   "name": "Shugz vs David Rust",
-   "key": "shugz-vs-david-rust",
-   "performers": [
-    "shugz-vs-david-rust"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sick-individuals",
-   "name": "Sick Individuals",
-   "key": "sick-individuals",
-   "performers": [
-    "sick-individuals"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:cream"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sigma",
-   "name": "Sigma",
-   "key": "sigma",
-   "performers": [
-    "sigma"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:signum",
-   "name": "Signum",
-   "key": "signum",
-   "performers": [
-    "signum"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:rong"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:silque",
-   "name": "Silque",
-   "key": "silque",
-   "performers": [
-    "silque"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:simon-dunmore",
-   "name": "Simon Dunmore",
-   "key": "simon-dunmore",
-   "performers": [
-    "simon-dunmore"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:glitterbox"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:skantia",
-   "name": "Skantia",
-   "key": "skantia",
-   "performers": [
-    "skantia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:solardo",
-   "name": "Solardo",
-   "key": "solardo",
-   "performers": [
-    "solardo"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sosa",
-   "name": "Sosa",
-   "key": "sosa",
-   "performers": [
-    "sosa"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:steel-yard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sound-rush",
-   "name": "Sound Rush",
-   "key": "sound-rush",
-   "performers": [
-    "sound-rush"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sub-focus",
-   "name": "Sub Focus",
-   "key": "sub-focus",
-   "performers": [
-    "sub-focus"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:sub-aural"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sub-zero-project",
-   "name": "Sub Zero Project",
-   "key": "sub-zero-project",
-   "performers": [
-    "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:freakshow"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:sven-vath",
-   "name": "Sven Väth",
-   "key": "sven-vath",
-   "performers": [
-    "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:warehouse"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:syreeta",
-   "name": "Syreeta",
-   "key": "syreeta",
-   "performers": [
-    "syreeta"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:tchami",
-   "name": "Tchami",
-   "key": "tchami",
-   "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:stmpd"
-    }
    ]
   },
   {
@@ -3113,223 +97,200 @@
    "key": "the-chemical-brothers",
    "performers": [
     "the-chemical-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:bbc-radio-1-stage"
-    }
    ]
   },
   {
-   "id": "creamfields-2021:the-shapeshifters",
-   "name": "The Shapeshifters",
-   "key": "the-shapeshifters",
+   "id": "creamfields-2021:phonix",
+   "name": "Phonix",
+   "key": "phonix",
    "performers": [
-    "the-shapeshifters"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:glitterbox"
-    }
+    "phonix"
    ]
   },
   {
-   "id": "creamfields-2021:third-party",
-   "name": "Third Party",
-   "key": "third-party",
+   "id": "creamfields-2021:cristoph",
+   "name": "Cristoph",
+   "key": "cristoph",
    "performers": [
-    "third-party"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
+    "cristoph"
    ]
   },
   {
-   "id": "creamfields-2021:thomas-gold",
-   "name": "Thomas Gold",
-   "key": "thomas-gold",
+   "id": "creamfields-2021:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
    "performers": [
-    "thomas-gold"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:cream"
-    }
+    "kolsch"
    ]
   },
   {
-   "id": "creamfields-2021:tibasko",
-   "name": "Tibasko",
-   "key": "tibasko",
+   "id": "creamfields-2021:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
    "performers": [
-    "tibasko"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:all-gone-pete-tong"
-    }
+    "adam-beyer"
    ]
   },
   {
-   "id": "creamfields-2021:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
+   "id": "creamfields-2021:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
    "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:musical-freedom"
-    }
+    "eric-prydz"
    ]
   },
   {
-   "id": "creamfields-2021:timmy-trumpet",
-   "name": "Timmy Trumpet",
-   "key": "timmy-trumpet",
+   "id": "creamfields-2021:andy-mac",
+   "name": "Andy Mac",
+   "key": "andy-mac",
    "performers": [
-    "timmy-trumpet"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:freakshow"
-    }
+    "andy-mac"
    ]
   },
   {
-   "id": "creamfields-2021:tnt",
-   "name": "TNT",
-   "key": "tnt",
+   "id": "creamfields-2021:skantia",
+   "name": "Skantia",
+   "key": "skantia",
    "performers": [
-    "tnt"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:pepsi-max"
-    }
+    "skantia"
    ]
   },
   {
-   "id": "creamfields-2021:todd-terry",
-   "name": "Todd Terry",
-   "key": "todd-terry",
+   "id": "creamfields-2021:randall-b2b-s-p-y-w-gq",
+   "name": "Randall B2B S.P.Y w/ GQ",
+   "key": "randall-b2b-s-p-y-w-gq",
    "performers": [
-    "todd-terry"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:glitterbox"
-    }
+    "randall",
+    "s-p-y-w-gq"
    ]
   },
   {
-   "id": "creamfields-2021:tom-staar",
-   "name": "Tom Staar",
-   "key": "tom-staar",
+   "id": "creamfields-2021:bou-with-haribo",
+   "name": "Bou with Haribo",
+   "key": "bou-with-haribo",
    "performers": [
-    "tom-staar"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "creamfields-2021:axtone"
-    }
+    "bou-with-haribo"
    ]
   },
   {
-   "id": "creamfields-2021:topic",
-   "name": "Topic",
-   "key": "topic",
-   "performers": [
-    "topic"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:horizon-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:trance-wax",
-   "name": "Trance Wax",
-   "key": "trance-wax",
-   "performers": [
-    "trance-wax"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:anjunabeats"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:vini-vici",
-   "name": "Vini Vici",
-   "key": "vini-vici",
-   "performers": [
-    "vini-vici"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:horizon-stage"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
-   "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:mau5trap"
-    }
-   ]
-  },
-  {
-   "id": "creamfields-2021:voltage-b2b-bladerunner",
-   "name": "Voltage B2B Bladerunner",
-   "key": "voltage-b2b-bladerunner",
+   "id": "creamfields-2021:voltage-b2b-bladerunner-w-evil-b",
+   "name": "Voltage B2B Bladerunner w/ Evil B",
+   "key": "voltage-b2b-bladerunner-w-evil-b",
    "performers": [
     "voltage",
-    "bladerunner"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:andy-c-presents-one-7-four"
-    }
+    "bladerunner-w-evil-b"
    ]
   },
   {
-   "id": "creamfields-2021:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
+   "id": "creamfields-2021:dimension",
+   "name": "Dimension",
+   "key": "dimension",
    "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:horizon-stage"
-    }
+    "dimension"
+   ]
+  },
+  {
+   "id": "creamfields-2021:andy-c-w-tonn-piper",
+   "name": "Andy C w/ Tonn Piper",
+   "key": "andy-c-w-tonn-piper",
+   "performers": [
+    "andy-c-w-tonn-piper"
+   ]
+  },
+  {
+   "id": "creamfields-2021:harriet-jaxxon-w-ic3",
+   "name": "Harriet Jaxxon w/ IC3",
+   "key": "harriet-jaxxon-w-ic3",
+   "performers": [
+    "harriet-jaxxon-w-ic3"
+   ]
+  },
+  {
+   "id": "creamfields-2021:counterpart",
+   "name": "Counterpart",
+   "key": "counterpart",
+   "performers": [
+    "counterpart"
+   ]
+  },
+  {
+   "id": "creamfields-2021:blastoyz",
+   "name": "Blastoyz",
+   "key": "blastoyz",
+   "performers": [
+    "blastoyz"
+   ]
+  },
+  {
+   "id": "creamfields-2021:scooter",
+   "name": "Scooter",
+   "key": "scooter",
+   "performers": [
+    "scooter"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ben-nicky",
+   "name": "Ben Nicky",
+   "key": "ben-nicky",
+   "performers": [
+    "ben-nicky"
+   ]
+  },
+  {
+   "id": "creamfields-2021:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
+   "performers": [
+    "darren-styles"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "creamfields-2021:loon-vynehall",
+   "name": "Loon Vynehall",
+   "key": "loon-vynehall",
+   "performers": [
+    "loon-vynehall"
+   ]
+  },
+  {
+   "id": "creamfields-2021:helena-hauff",
+   "name": "Helena Hauff",
+   "key": "helena-hauff",
+   "performers": [
+    "helena-hauff"
+   ]
+  },
+  {
+   "id": "creamfields-2021:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ]
+  },
+  {
+   "id": "creamfields-2021:nina-kraviz",
+   "name": "Nina Kraviz",
+   "key": "nina-kraviz",
+   "performers": [
+    "nina-kraviz"
+   ]
+  },
+  {
+   "id": "creamfields-2021:dax-j",
+   "name": "Dax J",
+   "key": "dax-j",
+   "performers": [
+    "dax-j"
    ]
   },
   {
@@ -3338,26 +299,895 @@
    "key": "wheats",
    "performers": [
     "wheats"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:paradise"
-    }
    ]
   },
   {
-   "id": "creamfields-2021:wildstylez",
-   "name": "Wildstylez",
-   "key": "wildstylez",
+   "id": "creamfields-2021:richy-ahmed",
+   "name": "Richy Ahmed",
+   "key": "richy-ahmed",
    "performers": [
-    "wildstylez"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:goodgreef-xtra-hard"
-    }
+    "richy-ahmed"
+   ]
+  },
+  {
+   "id": "creamfields-2021:maya-jane-coles",
+   "name": "Maya Jane Coles",
+   "key": "maya-jane-coles",
+   "performers": [
+    "maya-jane-coles"
+   ]
+  },
+  {
+   "id": "creamfields-2021:patrick-topping",
+   "name": "Patrick Topping",
+   "key": "patrick-topping",
+   "performers": [
+    "patrick-topping"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "creamfields-2021:daxson",
+   "name": "Daxson",
+   "key": "daxson",
+   "performers": [
+    "daxson"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ruben-de-ronde",
+   "name": "Ruben De Ronde",
+   "key": "ruben-de-ronde",
+   "performers": [
+    "ruben-de-ronde"
+   ]
+  },
+  {
+   "id": "creamfields-2021:craig-connelly",
+   "name": "Craig Connelly",
+   "key": "craig-connelly",
+   "performers": [
+    "craig-connelly"
+   ]
+  },
+  {
+   "id": "creamfields-2021:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "creamfields-2021:mauro-picotto",
+   "name": "Mauro Picotto",
+   "key": "mauro-picotto",
+   "performers": [
+    "mauro-picotto"
+   ]
+  },
+  {
+   "id": "creamfields-2021:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sander-van-doorn-pres-purple-haze",
+   "name": "Sander van Doorn Pres Purple Haze",
+   "key": "sander-van-doorn-pres-purple-haze",
+   "performers": [
+    "sander-van-doorn-pres-purple-haze"
+   ]
+  },
+  {
+   "id": "creamfields-2021:beyond-chicago",
+   "name": "Beyond Chicago",
+   "key": "beyond-chicago",
+   "performers": [
+    "beyond-chicago"
+   ]
+  },
+  {
+   "id": "creamfields-2021:livsey",
+   "name": "Livsey",
+   "key": "livsey",
+   "performers": [
+    "livsey"
+   ]
+  },
+  {
+   "id": "creamfields-2021:shosh",
+   "name": "Shosh",
+   "key": "shosh",
+   "performers": [
+    "shosh"
+   ]
+  },
+  {
+   "id": "creamfields-2021:local",
+   "name": "Local",
+   "key": "local",
+   "performers": [
+    "local"
+   ]
+  },
+  {
+   "id": "creamfields-2021:majestic",
+   "name": "Majestic",
+   "key": "majestic",
+   "performers": [
+    "majestic"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jay-robinson",
+   "name": "Jay Robinson",
+   "key": "jay-robinson",
+   "performers": [
+    "jay-robinson"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jonasu",
+   "name": "Jonasu",
+   "key": "jonasu",
+   "performers": [
+    "jonasu"
+   ]
+  },
+  {
+   "id": "creamfields-2021:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
+   ]
+  },
+  {
+   "id": "creamfields-2021:example",
+   "name": "Example",
+   "key": "example",
+   "performers": [
+    "example"
+   ]
+  },
+  {
+   "id": "creamfields-2021:faze-2",
+   "name": "Faze 2",
+   "key": "faze-2",
+   "performers": [
+    "faze-2"
+   ]
+  },
+  {
+   "id": "creamfields-2021:reklus",
+   "name": "Reklus",
+   "key": "reklus",
+   "performers": [
+    "reklus"
+   ]
+  },
+  {
+   "id": "creamfields-2021:mkn",
+   "name": "MKN",
+   "key": "mkn",
+   "performers": [
+    "mkn"
+   ]
+  },
+  {
+   "id": "creamfields-2021:hixxy",
+   "name": "Hixxy",
+   "key": "hixxy",
+   "performers": [
+    "hixxy"
+   ]
+  },
+  {
+   "id": "creamfields-2021:kutsi",
+   "name": "Kutsi",
+   "key": "kutsi",
+   "performers": [
+    "kutsi"
+   ]
+  },
+  {
+   "id": "creamfields-2021:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ]
+  },
+  {
+   "id": "creamfields-2021:noisecontrollers",
+   "name": "Noisecontrollers",
+   "key": "noisecontrollers",
+   "performers": [
+    "noisecontrollers"
+   ]
+  },
+  {
+   "id": "creamfields-2021:d-sturb",
+   "name": "D-Sturb",
+   "key": "d-sturb",
+   "performers": [
+    "d-sturb"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ricco",
+   "name": "Ricco",
+   "key": "ricco",
+   "performers": [
+    "ricco"
+   ]
+  },
+  {
+   "id": "creamfields-2021:arielle-free",
+   "name": "Arielle Free",
+   "key": "arielle-free",
+   "performers": [
+    "arielle-free"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jodie-harsh",
+   "name": "Jodie Harsh",
+   "key": "jodie-harsh",
+   "performers": [
+    "jodie-harsh"
+   ]
+  },
+  {
+   "id": "creamfields-2021:riton",
+   "name": "Riton",
+   "key": "riton",
+   "performers": [
+    "riton"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jonas-blue",
+   "name": "Jonas Blue",
+   "key": "jonas-blue",
+   "performers": [
+    "jonas-blue"
+   ]
+  },
+  {
+   "id": "creamfields-2021:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "creamfields-2021:david-guetta",
+   "name": "David Guetta",
+   "key": "david-guetta",
+   "performers": [
+    "david-guetta"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jon-coburn",
+   "name": "Jon Coburn",
+   "key": "jon-coburn",
+   "performers": [
+    "jon-coburn"
+   ]
+  },
+  {
+   "id": "creamfields-2021:anton-powers",
+   "name": "Anton Powers",
+   "key": "anton-powers",
+   "performers": [
+    "anton-powers"
+   ]
+  },
+  {
+   "id": "creamfields-2021:topic",
+   "name": "Topic",
+   "key": "topic",
+   "performers": [
+    "topic"
+   ]
+  },
+  {
+   "id": "creamfields-2021:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "creamfields-2021:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ]
+  },
+  {
+   "id": "creamfields-2021:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ]
+  },
+  {
+   "id": "creamfields-2021:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ]
+  },
+  {
+   "id": "creamfields-2021:909-djs",
+   "name": "909 DJs",
+   "key": "909-djs",
+   "performers": [
+    "909-djs"
+   ]
+  },
+  {
+   "id": "creamfields-2021:rohar",
+   "name": "Rohar",
+   "key": "rohar",
+   "performers": [
+    "rohar"
+   ]
+  },
+  {
+   "id": "creamfields-2021:annu-tur",
+   "name": "Annu Tur",
+   "key": "annu-tur",
+   "performers": [
+    "annu-tur"
+   ]
+  },
+  {
+   "id": "creamfields-2021:guti",
+   "name": "Guti",
+   "key": "guti",
+   "performers": [
+    "guti"
+   ]
+  },
+  {
+   "id": "creamfields-2021:andrea-oliva",
+   "name": "Andrea Oliva",
+   "key": "andrea-oliva",
+   "performers": [
+    "andrea-oliva"
+   ]
+  },
+  {
+   "id": "creamfields-2021:josh-wink",
+   "name": "Josh Wink",
+   "key": "josh-wink",
+   "performers": [
+    "josh-wink"
+   ]
+  },
+  {
+   "id": "creamfields-2021:enrico-sangiuliano",
+   "name": "Enrico Sangiuliano",
+   "key": "enrico-sangiuliano",
+   "performers": [
+    "enrico-sangiuliano"
+   ]
+  },
+  {
+   "id": "creamfields-2021:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
+   "performers": [
+    "carl-cox"
+   ]
+  },
+  {
+   "id": "creamfields-2021:charlotte-de-witte",
+   "name": "Charlotte de Witte",
+   "key": "charlotte-de-witte",
+   "performers": [
+    "charlotte-de-witte"
+   ]
+  },
+  {
+   "id": "creamfields-2021:scaramouche",
+   "name": "Scaramouche",
+   "key": "scaramouche",
+   "performers": [
+    "scaramouche"
+   ]
+  },
+  {
+   "id": "creamfields-2021:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tibasko",
+   "name": "Tibasko",
+   "key": "tibasko",
+   "performers": [
+    "tibasko"
+   ]
+  },
+  {
+   "id": "creamfields-2021:joey-daniel",
+   "name": "Joey Daniel",
+   "key": "joey-daniel",
+   "performers": [
+    "joey-daniel"
+   ]
+  },
+  {
+   "id": "creamfields-2021:la-fleur",
+   "name": "La Fleur",
+   "key": "la-fleur",
+   "performers": [
+    "la-fleur"
+   ]
+  },
+  {
+   "id": "creamfields-2021:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "creamfields-2021:pete-tong",
+   "name": "Pete Tong",
+   "key": "pete-tong",
+   "performers": [
+    "pete-tong"
+   ]
+  },
+  {
+   "id": "creamfields-2021:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "creamfields-2021:athea",
+   "name": "Athea",
+   "key": "athea",
+   "performers": [
+    "athea"
+   ]
+  },
+  {
+   "id": "creamfields-2021:amy-wiles",
+   "name": "Amy Wiles",
+   "key": "amy-wiles",
+   "performers": [
+    "amy-wiles"
+   ]
+  },
+  {
+   "id": "creamfields-2021:gvn",
+   "name": "GVN",
+   "key": "gvn",
+   "performers": [
+    "gvn"
+   ]
+  },
+  {
+   "id": "creamfields-2021:gardenstate",
+   "name": "Gardenstate",
+   "key": "gardenstate",
+   "performers": [
+    "gardenstate"
+   ]
+  },
+  {
+   "id": "creamfields-2021:trance-wax",
+   "name": "Trance Wax",
+   "key": "trance-wax",
+   "performers": [
+    "trance-wax"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ]
+  },
+  {
+   "id": "creamfields-2021:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ]
+  },
+  {
+   "id": "creamfields-2021:alpha-9",
+   "name": "Alpha 9",
+   "key": "alpha-9",
+   "performers": [
+    "alpha-9"
+   ]
+  },
+  {
+   "id": "creamfields-2021:oliver-smith",
+   "name": "Oliver Smith",
+   "key": "oliver-smith",
+   "performers": [
+    "oliver-smith"
+   ]
+  },
+  {
+   "id": "creamfields-2021:joe-homes-and-darren-donnelly",
+   "name": "Joe Homes & Darren Donnelly",
+   "key": "joe-homes-and-darren-donnelly",
+   "performers": [
+    "joe-homes-and-darren-donnelly"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sean-hughes",
+   "name": "Sean Hughes",
+   "key": "sean-hughes",
+   "performers": [
+    "sean-hughes"
+   ]
+  },
+  {
+   "id": "creamfields-2021:northbase",
+   "name": "Northbase",
+   "key": "northbase",
+   "performers": [
+    "northbase"
+   ]
+  },
+  {
+   "id": "creamfields-2021:notion",
+   "name": "Notion",
+   "key": "notion",
+   "performers": [
+    "notion"
+   ]
+  },
+  {
+   "id": "creamfields-2021:holy-goof",
+   "name": "Holy Goof",
+   "key": "holy-goof",
+   "performers": [
+    "holy-goof"
+   ]
+  },
+  {
+   "id": "creamfields-2021:friction",
+   "name": "Friction",
+   "key": "friction",
+   "performers": [
+    "friction"
+   ]
+  },
+  {
+   "id": "creamfields-2021:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
+   "performers": [
+    "sub-focus"
+   ]
+  },
+  {
+   "id": "creamfields-2021:chase-and-status",
+   "name": "Chase & Status",
+   "key": "chase-and-status",
+   "performers": [
+    "chase-and-status"
+   ]
+  },
+  {
+   "id": "creamfields-2021:hybrid-minds-and-tempza",
+   "name": "Hybrid Minds & Tempza",
+   "key": "hybrid-minds-and-tempza",
+   "performers": [
+    "hybrid-minds-and-tempza"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sasasas",
+   "name": "SASASAS",
+   "key": "sasasas",
+   "performers": [
+    "sasasas"
+   ]
+  },
+  {
+   "id": "creamfields-2021:gareth-wyn",
+   "name": "Gareth Wyn",
+   "key": "gareth-wyn",
+   "performers": [
+    "gareth-wyn"
+   ]
+  },
+  {
+   "id": "creamfields-2021:emily-nash",
+   "name": "Emily Nash",
+   "key": "emily-nash",
+   "performers": [
+    "emily-nash"
+   ]
+  },
+  {
+   "id": "creamfields-2021:meg-ward",
+   "name": "Meg Ward",
+   "key": "meg-ward",
+   "performers": [
+    "meg-ward"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ben-hemsley",
+   "name": "Ben Hemsley",
+   "key": "ben-hemsley",
+   "performers": [
+    "ben-hemsley"
+   ]
+  },
+  {
+   "id": "creamfields-2021:nic-fancuilli",
+   "name": "Nic Fancuilli",
+   "key": "nic-fancuilli",
+   "performers": [
+    "nic-fancuilli"
+   ]
+  },
+  {
+   "id": "creamfields-2021:franky-wah",
+   "name": "Franky Wah",
+   "key": "franky-wah",
+   "performers": [
+    "franky-wah"
+   ]
+  },
+  {
+   "id": "creamfields-2021:fisher",
+   "name": "Fisher",
+   "key": "fisher",
+   "performers": [
+    "fisher"
+   ]
+  },
+  {
+   "id": "creamfields-2021:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "creamfields-2021:lucia-cors",
+   "name": "Lucia Cors",
+   "key": "lucia-cors",
+   "performers": [
+    "lucia-cors"
+   ]
+  },
+  {
+   "id": "creamfields-2021:amelia-preston",
+   "name": "Amelia Preston",
+   "key": "amelia-preston",
+   "performers": [
+    "amelia-preston"
+   ]
+  },
+  {
+   "id": "creamfields-2021:andy-whitby",
+   "name": "Andy Whitby",
+   "key": "andy-whitby",
+   "performers": [
+    "andy-whitby"
+   ]
+  },
+  {
+   "id": "creamfields-2021:lovely-laura-and-ben-santiago",
+   "name": "Lovely Laura & Ben Santiago",
+   "key": "lovely-laura-and-ben-santiago",
+   "performers": [
+    "lovely-laura-and-ben-santiago"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tom-zanetti",
+   "name": "Tom Zanetti",
+   "key": "tom-zanetti",
+   "performers": [
+    "tom-zanetti"
+   ]
+  },
+  {
+   "id": "creamfields-2021:third-party",
+   "name": "Third Party",
+   "key": "third-party",
+   "performers": [
+    "third-party"
+   ]
+  },
+  {
+   "id": "creamfields-2021:chuckie",
+   "name": "Chuckie",
+   "key": "chuckie",
+   "performers": [
+    "chuckie"
+   ]
+  },
+  {
+   "id": "creamfields-2021:blasterjaxx",
+   "name": "Blasterjaxx",
+   "key": "blasterjaxx",
+   "performers": [
+    "blasterjaxx"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tnt-aka-technoboy-n-tuneboy",
+   "name": "TNT aka Technoboy n Tuneboy",
+   "key": "tnt-aka-technoboy-n-tuneboy",
+   "performers": [
+    "tnt-aka-technoboy-n-tuneboy"
+   ]
+  },
+  {
+   "id": "creamfields-2021:dj-isaac",
+   "name": "DJ Isaac",
+   "key": "dj-isaac",
+   "performers": [
+    "dj-isaac"
+   ]
+  },
+  {
+   "id": "creamfields-2021:the-prophet",
+   "name": "The Prophet",
+   "key": "the-prophet",
+   "performers": [
+    "the-prophet"
+   ]
+  },
+  {
+   "id": "creamfields-2021:dom-townsend",
+   "name": "Dom Townsend",
+   "key": "dom-townsend",
+   "performers": [
+    "dom-townsend"
+   ]
+  },
+  {
+   "id": "creamfields-2021:monki",
+   "name": "Monki",
+   "key": "monki",
+   "performers": [
+    "monki"
+   ]
+  },
+  {
+   "id": "creamfields-2021:riva-starr",
+   "name": "Riva Starr",
+   "key": "riva-starr",
+   "performers": [
+    "riva-starr"
+   ]
+  },
+  {
+   "id": "creamfields-2021:low-steppa",
+   "name": "Low Steppa",
+   "key": "low-steppa",
+   "performers": [
+    "low-steppa"
+   ]
+  },
+  {
+   "id": "creamfields-2021:gorgon-city",
+   "name": "Gorgon City",
+   "key": "gorgon-city",
+   "performers": [
+    "gorgon-city"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sam-divine",
+   "name": "Sam Divine",
+   "key": "sam-divine",
+   "performers": [
+    "sam-divine"
+   ]
+  },
+  {
+   "id": "creamfields-2021:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ]
+  },
+  {
+   "id": "creamfields-2021:pete-bromage-b2b-jamie-cooper",
+   "name": "Pete Bromage B2B Jamie Cooper",
+   "key": "pete-bromage-b2b-jamie-cooper",
+   "performers": [
+    "pete-bromage",
+    "jamie-cooper"
+   ]
+  },
+  {
+   "id": "creamfields-2021:liam-wilson",
+   "name": "Liam Wilson",
+   "key": "liam-wilson",
+   "performers": [
+    "liam-wilson"
+   ]
+  },
+  {
+   "id": "creamfields-2021:greg-downey",
+   "name": "Greg Downey",
+   "key": "greg-downey",
+   "performers": [
+    "greg-downey"
+   ]
+  },
+  {
+   "id": "creamfields-2021:john-askew",
+   "name": "John Askew",
+   "key": "john-askew",
+   "performers": [
+    "john-askew"
+   ]
+  },
+  {
+   "id": "creamfields-2021:giuseppe-ottaviani",
+   "name": "Giuseppe Ottaviani",
+   "key": "giuseppe-ottaviani",
+   "performers": [
+    "giuseppe-ottaviani"
+   ]
+  },
+  {
+   "id": "creamfields-2021:bryan-kearney",
+   "name": "Bryan Kearney",
+   "key": "bryan-kearney",
+   "performers": [
+    "bryan-kearney"
    ]
   },
   {
@@ -3366,26 +1196,198 @@
    "key": "will-atkinson",
    "performers": [
     "will-atkinson"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "creamfields-2021:rong"
-    }
    ]
   },
   {
-   "id": "creamfields-2021:will-sparks",
-   "name": "Will Sparks",
-   "key": "will-sparks",
+   "id": "creamfields-2021:ciaran-mcauley",
+   "name": "Ciaran Mcauley",
+   "key": "ciaran-mcauley",
    "performers": [
-    "will-sparks"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:freakshow"
-    }
+    "ciaran-mcauley"
+   ]
+  },
+  {
+   "id": "creamfields-2021:kream",
+   "name": "Kream",
+   "key": "kream",
+   "performers": [
+    "kream"
+   ]
+  },
+  {
+   "id": "creamfields-2021:magnificence",
+   "name": "Magnificence",
+   "key": "magnificence",
+   "performers": [
+    "magnificence"
+   ]
+  },
+  {
+   "id": "creamfields-2021:morten",
+   "name": "Morten",
+   "key": "morten",
+   "performers": [
+    "morten"
+   ]
+  },
+  {
+   "id": "creamfields-2021:faithless-dj-set",
+   "name": "Faithless DJ Set",
+   "key": "faithless-dj-set",
+   "performers": [
+    "faithless-dj-set"
+   ]
+  },
+  {
+   "id": "creamfields-2021:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ]
+  },
+  {
+   "id": "creamfields-2021:alesso",
+   "name": "Alesso",
+   "key": "alesso",
+   "performers": [
+    "alesso"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tiesto",
+   "name": "Tiësto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tom-williams",
+   "name": "Tom Williams",
+   "key": "tom-williams",
+   "performers": [
+    "tom-williams"
+   ]
+  },
+  {
+   "id": "creamfields-2021:silque",
+   "name": "Silque",
+   "key": "silque",
+   "performers": [
+    "silque"
+   ]
+  },
+  {
+   "id": "creamfields-2021:matt-nash",
+   "name": "Matt Nash",
+   "key": "matt-nash",
+   "performers": [
+    "matt-nash"
+   ]
+  },
+  {
+   "id": "creamfields-2021:loopers",
+   "name": "Loopers",
+   "key": "loopers",
+   "performers": [
+    "loopers"
+   ]
+  },
+  {
+   "id": "creamfields-2021:disciples",
+   "name": "Disciples",
+   "key": "disciples",
+   "performers": [
+    "disciples"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jax-jones",
+   "name": "Jax Jones",
+   "key": "jax-jones",
+   "performers": [
+    "jax-jones"
+   ]
+  },
+  {
+   "id": "creamfields-2021:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "creamfields-2021:syreeta",
+   "name": "Syreeta",
+   "key": "syreeta",
+   "performers": [
+    "syreeta"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sosa",
+   "name": "Sosa",
+   "key": "sosa",
+   "performers": [
+    "sosa"
+   ]
+  },
+  {
+   "id": "creamfields-2021:eli-brown",
+   "name": "Eli Brown",
+   "key": "eli-brown",
+   "performers": [
+    "eli-brown"
+   ]
+  },
+  {
+   "id": "creamfields-2021:solardo",
+   "name": "Solardo",
+   "key": "solardo",
+   "performers": [
+    "solardo"
+   ]
+  },
+  {
+   "id": "creamfields-2021:camelphat",
+   "name": "Camelphat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ]
+  },
+  {
+   "id": "creamfields-2021:james-organ",
+   "name": "James Organ",
+   "key": "james-organ",
+   "performers": [
+    "james-organ"
+   ]
+  },
+  {
+   "id": "creamfields-2021:bklava",
+   "name": "BKLAVA",
+   "key": "bklava",
+   "performers": [
+    "bklava"
+   ]
+  },
+  {
+   "id": "creamfields-2021:rebuke",
+   "name": "Rebuke",
+   "key": "rebuke",
+   "performers": [
+    "rebuke"
    ]
   },
   {
@@ -3394,12 +1396,750 @@
    "key": "yousef",
    "performers": [
     "yousef"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "creamfields-2021:warehouse"
-    }
+   ]
+  },
+  {
+   "id": "creamfields-2021:anna",
+   "name": "Anna",
+   "key": "anna",
+   "performers": [
+    "anna"
+   ]
+  },
+  {
+   "id": "creamfields-2021:alan-fitzpatrick",
+   "name": "Alan Fitzpatrick",
+   "key": "alan-fitzpatrick",
+   "performers": [
+    "alan-fitzpatrick"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ]
+  },
+  {
+   "id": "creamfields-2021:stet",
+   "name": "STET",
+   "key": "stet",
+   "performers": [
+    "stet"
+   ]
+  },
+  {
+   "id": "creamfields-2021:matrix-and-futurebound-feat-rhymestar",
+   "name": "Matrix & Futurebound feat Rhymestar",
+   "key": "matrix-and-futurebound-feat-rhymestar",
+   "performers": [
+    "matrix-and-futurebound-feat-rhymestar"
+   ]
+  },
+  {
+   "id": "creamfields-2021:my-nu-leng",
+   "name": "My Nu Leng",
+   "key": "my-nu-leng",
+   "performers": [
+    "my-nu-leng"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sigma",
+   "name": "Sigma",
+   "key": "sigma",
+   "performers": [
+    "sigma"
+   ]
+  },
+  {
+   "id": "creamfields-2021:pendulum-trinity",
+   "name": "Pendulum Trinity",
+   "key": "pendulum-trinity",
+   "performers": [
+    "pendulum-trinity"
+   ]
+  },
+  {
+   "id": "creamfields-2021:laasty",
+   "name": "Laasty",
+   "key": "laasty",
+   "performers": [
+    "laasty"
+   ]
+  },
+  {
+   "id": "creamfields-2021:blue-print",
+   "name": "Blue Print",
+   "key": "blue-print",
+   "performers": [
+    "blue-print"
+   ]
+  },
+  {
+   "id": "creamfields-2021:mason-collective",
+   "name": "Mason Collective",
+   "key": "mason-collective",
+   "performers": [
+    "mason-collective"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sarah-story",
+   "name": "Sarah Story",
+   "key": "sarah-story",
+   "performers": [
+    "sarah-story"
+   ]
+  },
+  {
+   "id": "creamfields-2021:heidi",
+   "name": "Heidi",
+   "key": "heidi",
+   "performers": [
+    "heidi"
+   ]
+  },
+  {
+   "id": "creamfields-2021:michael-bibi",
+   "name": "Michael Bibi",
+   "key": "michael-bibi",
+   "performers": [
+    "michael-bibi"
+   ]
+  },
+  {
+   "id": "creamfields-2021:denis-sulta",
+   "name": "Denis Sulta",
+   "key": "denis-sulta",
+   "performers": [
+    "denis-sulta"
+   ]
+  },
+  {
+   "id": "creamfields-2021:unique-new-york",
+   "name": "Unique New York",
+   "key": "unique-new-york",
+   "performers": [
+    "unique-new-york"
+   ]
+  },
+  {
+   "id": "creamfields-2021:nightlapse",
+   "name": "Nightlapse",
+   "key": "nightlapse",
+   "performers": [
+    "nightlapse"
+   ]
+  },
+  {
+   "id": "creamfields-2021:offaiah",
+   "name": "OFFAIAH",
+   "key": "offaiah",
+   "performers": [
+    "offaiah"
+   ]
+  },
+  {
+   "id": "creamfields-2021:hannah-watts",
+   "name": "Hannah Watts",
+   "key": "hannah-watts",
+   "performers": [
+    "hannah-watts"
+   ]
+  },
+  {
+   "id": "creamfields-2021:kc-lights",
+   "name": "KC Lights",
+   "key": "kc-lights",
+   "performers": [
+    "kc-lights"
+   ]
+  },
+  {
+   "id": "creamfields-2021:leftwing-kody",
+   "name": "Leftwing:Kody",
+   "key": "leftwing-kody",
+   "performers": [
+    "leftwing-kody"
+   ]
+  },
+  {
+   "id": "creamfields-2021:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ]
+  },
+  {
+   "id": "creamfields-2021:claptone",
+   "name": "Claptone",
+   "key": "claptone",
+   "performers": [
+    "claptone"
+   ]
+  },
+  {
+   "id": "creamfields-2021:rob-harnetty",
+   "name": "Rob Harnetty",
+   "key": "rob-harnetty",
+   "performers": [
+    "rob-harnetty"
+   ]
+  },
+  {
+   "id": "creamfields-2021:factor-b",
+   "name": "Factor B",
+   "key": "factor-b",
+   "performers": [
+    "factor-b"
+   ]
+  },
+  {
+   "id": "creamfields-2021:menno-de-jong",
+   "name": "Menno De Jong",
+   "key": "menno-de-jong",
+   "performers": [
+    "menno-de-jong"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "creamfields-2021:eddie-halliwell",
+   "name": "Eddie Halliwell",
+   "key": "eddie-halliwell",
+   "performers": [
+    "eddie-halliwell"
+   ]
+  },
+  {
+   "id": "creamfields-2021:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
+   ]
+  },
+  {
+   "id": "creamfields-2021:john-o-callaghan",
+   "name": "John O'Callaghan",
+   "key": "john-o-callaghan",
+   "performers": [
+    "john-o-callaghan"
+   ]
+  },
+  {
+   "id": "creamfields-2021:shugz-vs-david-rust",
+   "name": "Shugz vs David Rust",
+   "key": "shugz-vs-david-rust",
+   "performers": [
+    "shugz-vs-david-rust"
+   ]
+  },
+  {
+   "id": "creamfields-2021:melvo-baptiste",
+   "name": "Melvo Baptiste",
+   "key": "melvo-baptiste",
+   "performers": [
+    "melvo-baptiste"
+   ]
+  },
+  {
+   "id": "creamfields-2021:simon-dunmore",
+   "name": "Simon Dunmore",
+   "key": "simon-dunmore",
+   "performers": [
+    "simon-dunmore"
+   ]
+  },
+  {
+   "id": "creamfields-2021:basement-jaxx",
+   "name": "Basement Jaxx",
+   "key": "basement-jaxx",
+   "performers": [
+    "basement-jaxx"
+   ]
+  },
+  {
+   "id": "creamfields-2021:the-shapeshifters-live-with-teni-tinks",
+   "name": "The Shapeshifters LIVE with Teni Tinks",
+   "key": "the-shapeshifters-live-with-teni-tinks",
+   "performers": [
+    "the-shapeshifters-live-with-teni-tinks"
+   ]
+  },
+  {
+   "id": "creamfields-2021:todd-terry",
+   "name": "Todd Terry",
+   "key": "todd-terry",
+   "performers": [
+    "todd-terry"
+   ]
+  },
+  {
+   "id": "creamfields-2021:argy",
+   "name": "Argy",
+   "key": "argy",
+   "performers": [
+    "argy"
+   ]
+  },
+  {
+   "id": "creamfields-2021:shaun-t",
+   "name": "Shaun T",
+   "key": "shaun-t",
+   "performers": [
+    "shaun-t"
+   ]
+  },
+  {
+   "id": "creamfields-2021:minus-the-crown",
+   "name": "Minus The Crown",
+   "key": "minus-the-crown",
+   "performers": [
+    "minus-the-crown"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sound-rush",
+   "name": "Sound Rush",
+   "key": "sound-rush",
+   "performers": [
+    "sound-rush"
+   ]
+  },
+  {
+   "id": "creamfields-2021:headhunterz",
+   "name": "HeadHunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "creamfields-2021:alex-kidd",
+   "name": "Alex Kidd",
+   "key": "alex-kidd",
+   "performers": [
+    "alex-kidd"
+   ]
+  },
+  {
+   "id": "creamfields-2021:phil-mackintosh",
+   "name": "Phil Mackintosh",
+   "key": "phil-mackintosh",
+   "performers": [
+    "phil-mackintosh"
+   ]
+  },
+  {
+   "id": "creamfields-2021:wildstyles",
+   "name": "WildStyles",
+   "key": "wildstyles",
+   "performers": [
+    "wildstyles"
+   ]
+  },
+  {
+   "id": "creamfields-2021:warface",
+   "name": "Warface",
+   "key": "warface",
+   "performers": [
+    "warface"
+   ]
+  },
+  {
+   "id": "creamfields-2021:adaro",
+   "name": "Adaro",
+   "key": "adaro",
+   "performers": [
+    "adaro"
+   ]
+  },
+  {
+   "id": "creamfields-2021:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "creamfields-2021:alok",
+   "name": "ALOK",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "creamfields-2021:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ]
+  },
+  {
+   "id": "creamfields-2021:amber-stomp",
+   "name": "Amber Stomp",
+   "key": "amber-stomp",
+   "performers": [
+    "amber-stomp"
+   ]
+  },
+  {
+   "id": "creamfields-2021:artbat",
+   "name": "Artbat",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ashley-smith",
+   "name": "Ashley Smith",
+   "key": "ashley-smith",
+   "performers": [
+    "ashley-smith"
+   ]
+  },
+  {
+   "id": "creamfields-2021:b-viss",
+   "name": "B.Viss",
+   "key": "b-viss",
+   "performers": [
+    "b-viss"
+   ]
+  },
+  {
+   "id": "creamfields-2021:bart-b-more",
+   "name": "Bart B More",
+   "key": "bart-b-more",
+   "performers": [
+    "bart-b-more"
+   ]
+  },
+  {
+   "id": "creamfields-2021:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ]
+  },
+  {
+   "id": "creamfields-2021:ben-gold",
+   "name": "Ben Gold",
+   "key": "ben-gold",
+   "performers": [
+    "ben-gold"
+   ]
+  },
+  {
+   "id": "creamfields-2021:benny-benassi",
+   "name": "Benny Benassi",
+   "key": "benny-benassi",
+   "performers": [
+    "benny-benassi"
+   ]
+  },
+  {
+   "id": "creamfields-2021:corey-james",
+   "name": "Corey James",
+   "key": "corey-james",
+   "performers": [
+    "corey-james"
+   ]
+  },
+  {
+   "id": "creamfields-2021:d-o-d",
+   "name": "D.O.D",
+   "key": "d-o-d",
+   "performers": [
+    "d-o-d"
+   ]
+  },
+  {
+   "id": "creamfields-2021:danny-t",
+   "name": "Danny T",
+   "key": "danny-t",
+   "performers": [
+    "danny-t"
+   ]
+  },
+  {
+   "id": "creamfields-2021:deadmau5",
+   "name": "deadmau5",
+   "key": "deadmau5",
+   "performers": [
+    "deadmau5"
+   ]
+  },
+  {
+   "id": "creamfields-2021:deniz-koyu",
+   "name": "Deniz Koyu",
+   "key": "deniz-koyu",
+   "performers": [
+    "deniz-koyu"
+   ]
+  },
+  {
+   "id": "creamfields-2021:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ]
+  },
+  {
+   "id": "creamfields-2021:dj-s-k-t",
+   "name": "DJ S.K.T",
+   "key": "dj-s-k-t",
+   "performers": [
+    "dj-s-k-t"
+   ]
+  },
+  {
+   "id": "creamfields-2021:eden-prince",
+   "name": "Eden Prince",
+   "key": "eden-prince",
+   "performers": [
+    "eden-prince"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jamie-duggan",
+   "name": "Jamie Duggan",
+   "key": "jamie-duggan",
+   "performers": [
+    "jamie-duggan"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jase-thirlwall",
+   "name": "Jase Thirlwall",
+   "key": "jase-thirlwall",
+   "performers": [
+    "jase-thirlwall"
+   ]
+  },
+  {
+   "id": "creamfields-2021:jauz",
+   "name": "Jauz",
+   "key": "jauz",
+   "performers": [
+    "jauz"
+   ]
+  },
+  {
+   "id": "creamfields-2021:juicy-m",
+   "name": "Juicy M",
+   "key": "juicy-m",
+   "performers": [
+    "juicy-m"
+   ]
+  },
+  {
+   "id": "creamfields-2021:kryder",
+   "name": "Kryder",
+   "key": "kryder",
+   "performers": [
+    "kryder"
+   ]
+  },
+  {
+   "id": "creamfields-2021:kutski",
+   "name": "kutski",
+   "key": "kutski",
+   "performers": [
+    "kutski"
+   ]
+  },
+  {
+   "id": "creamfields-2021:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ]
+  },
+  {
+   "id": "creamfields-2021:m-i-k-e-push",
+   "name": "M.I.K.E PUSH",
+   "key": "m-i-k-e-push",
+   "performers": [
+    "m-i-k-e-push"
+   ]
+  },
+  {
+   "id": "creamfields-2021:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "creamfields-2021:mat-zo",
+   "name": "Mat Zo",
+   "key": "mat-zo",
+   "performers": [
+    "mat-zo"
+   ]
+  },
+  {
+   "id": "creamfields-2021:matt-thiss",
+   "name": "Matt Thiss",
+   "key": "matt-thiss",
+   "performers": [
+    "matt-thiss"
+   ]
+  },
+  {
+   "id": "creamfields-2021:mc-tonn",
+   "name": "MC Tonn",
+   "key": "mc-tonn",
+   "performers": [
+    "mc-tonn"
+   ]
+  },
+  {
+   "id": "creamfields-2021:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ]
+  },
+  {
+   "id": "creamfields-2021:next-generation-noise",
+   "name": "Next Generation Noise",
+   "key": "next-generation-noise",
+   "performers": [
+    "next-generation-noise"
+   ]
+  },
+  {
+   "id": "creamfields-2021:paul-woolford",
+   "name": "Paul Woolford",
+   "key": "paul-woolford",
+   "performers": [
+    "paul-woolford"
+   ]
+  },
+  {
+   "id": "creamfields-2021:redfield",
+   "name": "Redfield",
+   "key": "redfield",
+   "performers": [
+    "redfield"
+   ]
+  },
+  {
+   "id": "creamfields-2021:rong-residents",
+   "name": "Rong Residents",
+   "key": "rong-residents",
+   "performers": [
+    "rong-residents"
+   ]
+  },
+  {
+   "id": "creamfields-2021:scot-project",
+   "name": "Scot Project",
+   "key": "scot-project",
+   "performers": [
+    "scot-project"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sefa",
+   "name": "Sefa",
+   "key": "sefa",
+   "performers": [
+    "sefa"
+   ]
+  },
+  {
+   "id": "creamfields-2021:shaun-dean",
+   "name": "Shaun Dean",
+   "key": "shaun-dean",
+   "performers": [
+    "shaun-dean"
+   ]
+  },
+  {
+   "id": "creamfields-2021:shift-k3y",
+   "name": "SHIFT K3Y",
+   "key": "shift-k3y",
+   "performers": [
+    "shift-k3y"
+   ]
+  },
+  {
+   "id": "creamfields-2021:sick-individuals",
+   "name": "Sick Individuals",
+   "key": "sick-individuals",
+   "performers": [
+    "sick-individuals"
+   ]
+  },
+  {
+   "id": "creamfields-2021:signum",
+   "name": "Signum",
+   "key": "signum",
+   "performers": [
+    "signum"
+   ]
+  },
+  {
+   "id": "creamfields-2021:thomas-gold",
+   "name": "Thomas Gold",
+   "key": "thomas-gold",
+   "performers": [
+    "thomas-gold"
+   ]
+  },
+  {
+   "id": "creamfields-2021:timmy-trumpet",
+   "name": "Timmy Trumpet",
+   "key": "timmy-trumpet",
+   "performers": [
+    "timmy-trumpet"
+   ]
+  },
+  {
+   "id": "creamfields-2021:tom-staar",
+   "name": "Tom Staar",
+   "key": "tom-staar",
+   "performers": [
+    "tom-staar"
+   ]
+  },
+  {
+   "id": "creamfields-2021:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ]
+  },
+  {
+   "id": "creamfields-2021:will-sparks",
+   "name": "Will Sparks",
+   "key": "will-sparks",
+   "performers": [
+    "will-sparks"
    ]
   },
   {
@@ -3408,26 +2148,2203 @@
    "key": "zatox",
    "performers": [
     "zatox"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "creamfields-2021:turn-it-up"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "creamfields-2021:d2:arc-stage:1800:jaguar",
+   "artistId": "creamfields-2021:jaguar",
+   "day": 2,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "creamfields-2021:d2:arc-stage:1945:bicep",
+   "artistId": "creamfields-2021:bicep",
+   "day": 2,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d2:arc-stage:2130:the-chemical-brothers",
+   "artistId": "creamfields-2021:the-chemical-brothers",
+   "day": 2,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:steelyard:1500:phonix",
+   "artistId": "creamfields-2021:phonix",
+   "day": 2,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d2:steelyard:1630:cristoph",
+   "artistId": "creamfields-2021:cristoph",
+   "day": 2,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d2:steelyard:1800:kolsch",
+   "artistId": "creamfields-2021:kolsch",
+   "day": 2,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d2:steelyard:1930:adam-beyer",
+   "artistId": "creamfields-2021:adam-beyer",
+   "day": 2,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d2:steelyard:2100:eric-prydz",
+   "artistId": "creamfields-2021:eric-prydz",
+   "day": 2,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1500:andy-mac",
+   "artistId": "creamfields-2021:andy-mac",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1545:skantia",
+   "artistId": "creamfields-2021:skantia",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1630:randall-b2b-s-p-y-w-gq",
+   "artistId": "creamfields-2021:randall-b2b-s-p-y-w-gq",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1730:bou-with-haribo",
+   "artistId": "creamfields-2021:bou-with-haribo",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1830:voltage-b2b-bladerunner-w-evil-b",
+   "artistId": "creamfields-2021:voltage-b2b-bladerunner-w-evil-b",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1930:dimension",
+   "artistId": "creamfields-2021:dimension",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:2030:andy-c-w-tonn-piper",
+   "artistId": "creamfields-2021:andy-c-w-tonn-piper",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d2:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:2200:harriet-jaxxon-w-ic3",
+   "artistId": "creamfields-2021:harriet-jaxxon-w-ic3",
+   "day": 2,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:freakshow-fri-anjunabeats-sat-sub-aural-sun:1500:counterpart",
+   "artistId": "creamfields-2021:counterpart",
+   "day": 2,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d2:freakshow-fri-anjunabeats-sat-sub-aural-sun:1700:blastoyz",
+   "artistId": "creamfields-2021:blastoyz",
+   "day": 2,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d2:freakshow-fri-anjunabeats-sat-sub-aural-sun:1815:scooter",
+   "artistId": "creamfields-2021:scooter",
+   "day": 2,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "creamfields-2021:d2:freakshow-fri-anjunabeats-sat-sub-aural-sun:1930:ben-nicky",
+   "artistId": "creamfields-2021:ben-nicky",
+   "day": 2,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d2:freakshow-fri-anjunabeats-sat-sub-aural-sun:2100:darren-styles",
+   "artistId": "creamfields-2021:darren-styles",
+   "day": 2,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d2:freakshow-fri-anjunabeats-sat-sub-aural-sun:2200:sub-zero-project",
+   "artistId": "creamfields-2021:sub-zero-project",
+   "day": 2,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1500:loon-vynehall",
+   "artistId": "creamfields-2021:loon-vynehall",
+   "day": 2,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d2:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1700:helena-hauff",
+   "artistId": "creamfields-2021:helena-hauff",
+   "day": 2,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d2:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1830:peggy-gou",
+   "artistId": "creamfields-2021:peggy-gou",
+   "day": 2,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d2:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2000:nina-kraviz",
+   "artistId": "creamfields-2021:nina-kraviz",
+   "day": 2,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d2:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2130:dax-j",
+   "artistId": "creamfields-2021:dax-j",
+   "day": 2,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1500:wheats",
+   "artistId": "creamfields-2021:wheats",
+   "day": 2,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d2:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1630:richy-ahmed",
+   "artistId": "creamfields-2021:richy-ahmed",
+   "day": 2,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d2:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1800:maya-jane-coles",
+   "artistId": "creamfields-2021:maya-jane-coles",
+   "day": 2,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d2:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1930:patrick-topping",
+   "artistId": "creamfields-2021:patrick-topping",
+   "day": 2,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d2:paradise-fri-catch-and-relsese-sat-mk-area10-sun:2100:jamie-jones",
+   "artistId": "creamfields-2021:jamie-jones",
+   "day": 2,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:1500:daxson",
+   "artistId": "creamfields-2021:daxson",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:1600:ruben-de-ronde",
+   "artistId": "creamfields-2021:ruben-de-ronde",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:1700:craig-connelly",
+   "artistId": "creamfields-2021:craig-connelly",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:1800:cosmic-gate",
+   "artistId": "creamfields-2021:cosmic-gate",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:1915:mauro-picotto",
+   "artistId": "creamfields-2021:mauro-picotto",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:2030:gareth-emery",
+   "artistId": "creamfields-2021:gareth-emery",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "creamfields-2021:d2:pepsi-max-arena:2145:sander-van-doorn-pres-purple-haze",
+   "artistId": "creamfields-2021:sander-van-doorn-pres-purple-haze",
+   "day": 2,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1500:beyond-chicago",
+   "artistId": "creamfields-2021:beyond-chicago",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1530:livsey",
+   "artistId": "creamfields-2021:livsey",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "15:30",
+   "end": "16:10"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1610:shosh",
+   "artistId": "creamfields-2021:shosh",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1710:local",
+   "artistId": "creamfields-2021:local",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "17:10",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1730:majestic",
+   "artistId": "creamfields-2021:majestic",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1830:jay-robinson",
+   "artistId": "creamfields-2021:jay-robinson",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:1930:jonasu",
+   "artistId": "creamfields-2021:jonasu",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:2030:vintage-culture",
+   "artistId": "creamfields-2021:vintage-culture",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d2:try-this-for-example-fri-defected-sat-glitterbox-sun:2130:example",
+   "artistId": "creamfields-2021:example",
+   "day": 2,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1500:faze-2",
+   "artistId": "creamfields-2021:faze-2",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1600:reklus",
+   "artistId": "creamfields-2021:reklus",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1700:mkn",
+   "artistId": "creamfields-2021:mkn",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1800:hixxy",
+   "artistId": "creamfields-2021:hixxy",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1900:kutsi",
+   "artistId": "creamfields-2021:kutsi",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2000:brennan-heart",
+   "artistId": "creamfields-2021:brennan-heart",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2100:noisecontrollers",
+   "artistId": "creamfields-2021:noisecontrollers",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d2:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2200:d-sturb",
+   "artistId": "creamfields-2021:d-sturb",
+   "day": 2,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:1400:ricco",
+   "artistId": "creamfields-2021:ricco",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:1530:arielle-free",
+   "artistId": "creamfields-2021:arielle-free",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:1630:jodie-harsh",
+   "artistId": "creamfields-2021:jodie-harsh",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:1730:riton",
+   "artistId": "creamfields-2021:riton",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:1830:jonas-blue",
+   "artistId": "creamfields-2021:jonas-blue",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:1930:oliver-heldens",
+   "artistId": "creamfields-2021:oliver-heldens",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d3:arc-stage:2130:david-guetta",
+   "artistId": "creamfields-2021:david-guetta",
+   "day": 3,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:1400:jon-coburn",
+   "artistId": "creamfields-2021:jon-coburn",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:1500:anton-powers",
+   "artistId": "creamfields-2021:anton-powers",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "15:00",
+   "end": "16:15"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:1615:topic",
+   "artistId": "creamfields-2021:topic",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "16:15",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:1730:nervo",
+   "artistId": "creamfields-2021:nervo",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:1830:vini-vici",
+   "artistId": "creamfields-2021:vini-vici",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:1945:fatboy-slim",
+   "artistId": "creamfields-2021:fatboy-slim",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "creamfields-2021:d3:horizon-stage:2130:armin-van-buuren",
+   "artistId": "creamfields-2021:armin-van-buuren",
+   "day": 3,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:1400:909-djs",
+   "artistId": "creamfields-2021:909-djs",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "14:00",
+   "end": "15:15"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:1515:rohar",
+   "artistId": "creamfields-2021:rohar",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "15:15",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:1630:annu-tur",
+   "artistId": "creamfields-2021:annu-tur",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:1800:guti",
+   "artistId": "creamfields-2021:guti",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:1930:andrea-oliva",
+   "artistId": "creamfields-2021:andrea-oliva",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:2100:josh-wink",
+   "artistId": "creamfields-2021:josh-wink",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:2230:enrico-sangiuliano",
+   "artistId": "creamfields-2021:enrico-sangiuliano",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:0000:carl-cox",
+   "artistId": "creamfields-2021:carl-cox",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "creamfields-2021:d3:steelyard:0200:charlotte-de-witte",
+   "artistId": "creamfields-2021:charlotte-de-witte",
+   "day": 3,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1400:scaramouche",
+   "artistId": "creamfields-2021:scaramouche",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1530:amelie-lens",
+   "artistId": "creamfields-2021:amelie-lens",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1700:tibasko",
+   "artistId": "creamfields-2021:tibasko",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1830:joey-daniel",
+   "artistId": "creamfields-2021:joey-daniel",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:2000:la-fleur",
+   "artistId": "creamfields-2021:la-fleur",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:2130:hot-since-82",
+   "artistId": "creamfields-2021:hot-since-82",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:2300:pete-tong",
+   "artistId": "creamfields-2021:pete-tong",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:0030:joseph-capriati",
+   "artistId": "creamfields-2021:joseph-capriati",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "00:30",
+   "end": "02:30"
+  },
+  {
+   "id": "creamfields-2021:d3:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:0230:athea",
+   "artistId": "creamfields-2021:athea",
+   "day": 3,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:1400:athea",
+   "artistId": "creamfields-2021:athea",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:1530:amy-wiles",
+   "artistId": "creamfields-2021:amy-wiles",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:1700:gvn",
+   "artistId": "creamfields-2021:gvn",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:1830:gardenstate",
+   "artistId": "creamfields-2021:gardenstate",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:2000:trance-wax",
+   "artistId": "creamfields-2021:trance-wax",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:2130:ilan-bluestone",
+   "artistId": "creamfields-2021:ilan-bluestone",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:2300:above-and-beyond",
+   "artistId": "creamfields-2021:above-and-beyond",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:0100:alpha-9",
+   "artistId": "creamfields-2021:alpha-9",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "creamfields-2021:d3:freakshow-fri-anjunabeats-sat-sub-aural-sun:0230:oliver-smith",
+   "artistId": "creamfields-2021:oliver-smith",
+   "day": 3,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1400:joe-homes-and-darren-donnelly",
+   "artistId": "creamfields-2021:joe-homes-and-darren-donnelly",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1530:sean-hughes",
+   "artistId": "creamfields-2021:sean-hughes",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1700:andy-mac",
+   "artistId": "creamfields-2021:andy-mac",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1800:northbase",
+   "artistId": "creamfields-2021:northbase",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1900:notion",
+   "artistId": "creamfields-2021:notion",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2000:holy-goof",
+   "artistId": "creamfields-2021:holy-goof",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2100:friction",
+   "artistId": "creamfields-2021:friction",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2200:netsky",
+   "artistId": "creamfields-2021:netsky",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2300:sub-focus",
+   "artistId": "creamfields-2021:sub-focus",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:0030:chase-and-status",
+   "artistId": "creamfields-2021:chase-and-status",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:0200:hybrid-minds-and-tempza",
+   "artistId": "creamfields-2021:hybrid-minds-and-tempza",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "creamfields-2021:d3:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:0300:sasasas",
+   "artistId": "creamfields-2021:sasasas",
+   "day": 3,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1400:gareth-wyn",
+   "artistId": "creamfields-2021:gareth-wyn",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1500:emily-nash",
+   "artistId": "creamfields-2021:emily-nash",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1600:meg-ward",
+   "artistId": "creamfields-2021:meg-ward",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1700:ben-hemsley",
+   "artistId": "creamfields-2021:ben-hemsley",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1800:nic-fancuilli",
+   "artistId": "creamfields-2021:nic-fancuilli",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1900:franky-wah",
+   "artistId": "creamfields-2021:franky-wah",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:2000:fisher",
+   "artistId": "creamfields-2021:fisher",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d3:paradise-fri-catch-and-relsese-sat-mk-area10-sun:2130:loco-dice",
+   "artistId": "creamfields-2021:loco-dice",
+   "day": 3,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:1400:lucia-cors",
+   "artistId": "creamfields-2021:lucia-cors",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "14:00",
+   "end": "15:15"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:1515:amelia-preston",
+   "artistId": "creamfields-2021:amelia-preston",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "15:15",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:1630:andy-whitby",
+   "artistId": "creamfields-2021:andy-whitby",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:1800:lovely-laura-and-ben-santiago",
+   "artistId": "creamfields-2021:lovely-laura-and-ben-santiago",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:1900:tom-zanetti",
+   "artistId": "creamfields-2021:tom-zanetti",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:2030:third-party",
+   "artistId": "creamfields-2021:third-party",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:2200:chuckie",
+   "artistId": "creamfields-2021:chuckie",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:2330:blasterjaxx",
+   "artistId": "creamfields-2021:blasterjaxx",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:0100:tnt-aka-technoboy-n-tuneboy",
+   "artistId": "creamfields-2021:tnt-aka-technoboy-n-tuneboy",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:0200:dj-isaac",
+   "artistId": "creamfields-2021:dj-isaac",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "creamfields-2021:d3:pepsi-max-arena:0300:the-prophet",
+   "artistId": "creamfields-2021:the-prophet",
+   "day": 3,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:1400:dom-townsend",
+   "artistId": "creamfields-2021:dom-townsend",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:1600:monki",
+   "artistId": "creamfields-2021:monki",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:1800:riva-starr",
+   "artistId": "creamfields-2021:riva-starr",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:2000:low-steppa",
+   "artistId": "creamfields-2021:low-steppa",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:2200:gorgon-city",
+   "artistId": "creamfields-2021:gorgon-city",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:0000:sam-divine",
+   "artistId": "creamfields-2021:sam-divine",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "creamfields-2021:d3:try-this-for-example-fri-defected-sat-glitterbox-sun:0200:roger-sanchez",
+   "artistId": "creamfields-2021:roger-sanchez",
+   "day": 3,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "02:00",
+   "end": "04:00"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1400:pete-bromage-b2b-jamie-cooper",
+   "artistId": "creamfields-2021:pete-bromage-b2b-jamie-cooper",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1500:liam-wilson",
+   "artistId": "creamfields-2021:liam-wilson",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1600:greg-downey",
+   "artistId": "creamfields-2021:greg-downey",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1700:john-askew",
+   "artistId": "creamfields-2021:john-askew",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1815:giuseppe-ottaviani",
+   "artistId": "creamfields-2021:giuseppe-ottaviani",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1945:bryan-kearney",
+   "artistId": "creamfields-2021:bryan-kearney",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2100:will-atkinson",
+   "artistId": "creamfields-2021:will-atkinson",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "creamfields-2021:d3:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2200:ciaran-mcauley",
+   "artistId": "creamfields-2021:ciaran-mcauley",
+   "day": 3,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:1200:kream",
+   "artistId": "creamfields-2021:kream",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:1300:magnificence",
+   "artistId": "creamfields-2021:magnificence",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:1400:morten",
+   "artistId": "creamfields-2021:morten",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:1530:faithless-dj-set",
+   "artistId": "creamfields-2021:faithless-dj-set",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:1700:nicky-romero",
+   "artistId": "creamfields-2021:nicky-romero",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:1930:alesso",
+   "artistId": "creamfields-2021:alesso",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d4:arc-stage:2130:tiesto",
+   "artistId": "creamfields-2021:tiesto",
+   "day": 4,
+   "stageId": "creamfields-2021:arc-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1200:tom-williams",
+   "artistId": "creamfields-2021:tom-williams",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1330:silque",
+   "artistId": "creamfields-2021:silque",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1430:matt-nash",
+   "artistId": "creamfields-2021:matt-nash",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1530:loopers",
+   "artistId": "creamfields-2021:loopers",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1630:disciples",
+   "artistId": "creamfields-2021:disciples",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1730:tchami",
+   "artistId": "creamfields-2021:tchami",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:1930:jax-jones",
+   "artistId": "creamfields-2021:jax-jones",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d4:horizon-stage:2130:martin-garrix",
+   "artistId": "creamfields-2021:martin-garrix",
+   "day": 4,
+   "stageId": "creamfields-2021:horizon-stage",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:steelyard:1200:syreeta",
+   "artistId": "creamfields-2021:syreeta",
+   "day": 4,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "creamfields-2021:d4:steelyard:1400:sosa",
+   "artistId": "creamfields-2021:sosa",
+   "day": 4,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d4:steelyard:1600:eli-brown",
+   "artistId": "creamfields-2021:eli-brown",
+   "day": 4,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d4:steelyard:1730:solardo",
+   "artistId": "creamfields-2021:solardo",
+   "day": 4,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d4:steelyard:1900:patrick-topping",
+   "artistId": "creamfields-2021:patrick-topping",
+   "day": 4,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "19:00",
+   "end": "20:45"
+  },
+  {
+   "id": "creamfields-2021:d4:steelyard:2100:camelphat",
+   "artistId": "creamfields-2021:camelphat",
+   "day": 4,
+   "stageId": "creamfields-2021:steelyard",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1200:james-organ",
+   "artistId": "creamfields-2021:james-organ",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "12:00",
+   "end": "13:15"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1315:bklava",
+   "artistId": "creamfields-2021:bklava",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "13:15",
+   "end": "14:30"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1430:rebuke",
+   "artistId": "creamfields-2021:rebuke",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1600:yousef",
+   "artistId": "creamfields-2021:yousef",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1730:anna",
+   "artistId": "creamfields-2021:anna",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:1900:alan-fitzpatrick",
+   "artistId": "creamfields-2021:alan-fitzpatrick",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d4:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun:2100:sven-vath",
+   "artistId": "creamfields-2021:sven-vath",
+   "day": 4,
+   "stageId": "creamfields-2021:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:1200:stet",
+   "artistId": "creamfields-2021:stet",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "12:00",
+   "end": "13:45"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:1345:andy-mac",
+   "artistId": "creamfields-2021:andy-mac",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "13:45",
+   "end": "15:15"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:1515:sean-hughes",
+   "artistId": "creamfields-2021:sean-hughes",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "15:15",
+   "end": "16:45"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:1645:matrix-and-futurebound-feat-rhymestar",
+   "artistId": "creamfields-2021:matrix-and-futurebound-feat-rhymestar",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "16:45",
+   "end": "18:15"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:1815:my-nu-leng",
+   "artistId": "creamfields-2021:my-nu-leng",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "18:15",
+   "end": "19:45"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:1945:sigma",
+   "artistId": "creamfields-2021:sigma",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "19:45",
+   "end": "21:15"
+  },
+  {
+   "id": "creamfields-2021:d4:freakshow-fri-anjunabeats-sat-sub-aural-sun:2145:pendulum-trinity",
+   "artistId": "creamfields-2021:pendulum-trinity",
+   "day": 4,
+   "stageId": "creamfields-2021:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1200:laasty",
+   "artistId": "creamfields-2021:laasty",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1330:blue-print",
+   "artistId": "creamfields-2021:blue-print",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1500:mason-collective",
+   "artistId": "creamfields-2021:mason-collective",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1700:sarah-story",
+   "artistId": "creamfields-2021:sarah-story",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:1830:heidi",
+   "artistId": "creamfields-2021:heidi",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2000:michael-bibi",
+   "artistId": "creamfields-2021:michael-bibi",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d4:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun:2130:denis-sulta",
+   "artistId": "creamfields-2021:denis-sulta",
+   "day": 4,
+   "stageId": "creamfields-2021:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1200:unique-new-york",
+   "artistId": "creamfields-2021:unique-new-york",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1300:nightlapse",
+   "artistId": "creamfields-2021:nightlapse",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1400:offaiah",
+   "artistId": "creamfields-2021:offaiah",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1500:hannah-watts",
+   "artistId": "creamfields-2021:hannah-watts",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1630:kc-lights",
+   "artistId": "creamfields-2021:kc-lights",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1730:leftwing-kody",
+   "artistId": "creamfields-2021:leftwing-kody",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "17:30",
+   "end": "19:30"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:1930:mk",
+   "artistId": "creamfields-2021:mk",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "creamfields-2021:d4:paradise-fri-catch-and-relsese-sat-mk-area10-sun:2100:claptone",
+   "artistId": "creamfields-2021:claptone",
+   "day": 4,
+   "stageId": "creamfields-2021:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:1200:rob-harnetty",
+   "artistId": "creamfields-2021:rob-harnetty",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:1330:factor-b",
+   "artistId": "creamfields-2021:factor-b",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:1500:menno-de-jong",
+   "artistId": "creamfields-2021:menno-de-jong",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:1600:ferry-corsten",
+   "artistId": "creamfields-2021:ferry-corsten",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:1730:eddie-halliwell",
+   "artistId": "creamfields-2021:eddie-halliwell",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:1900:paul-van-dyk",
+   "artistId": "creamfields-2021:paul-van-dyk",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:2030:john-o-callaghan",
+   "artistId": "creamfields-2021:john-o-callaghan",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "creamfields-2021:d4:pepsi-max-arena:2145:shugz-vs-david-rust",
+   "artistId": "creamfields-2021:shugz-vs-david-rust",
+   "day": 4,
+   "stageId": "creamfields-2021:pepsi-max-arena",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:try-this-for-example-fri-defected-sat-glitterbox-sun:1200:melvo-baptiste",
+   "artistId": "creamfields-2021:melvo-baptiste",
+   "day": 4,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "creamfields-2021:d4:try-this-for-example-fri-defected-sat-glitterbox-sun:1400:simon-dunmore",
+   "artistId": "creamfields-2021:simon-dunmore",
+   "day": 4,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "creamfields-2021:d4:try-this-for-example-fri-defected-sat-glitterbox-sun:1600:basement-jaxx",
+   "artistId": "creamfields-2021:basement-jaxx",
+   "day": 4,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "creamfields-2021:d4:try-this-for-example-fri-defected-sat-glitterbox-sun:1800:the-shapeshifters-live-with-teni-tinks",
+   "artistId": "creamfields-2021:the-shapeshifters-live-with-teni-tinks",
+   "day": 4,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "18:00",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d4:try-this-for-example-fri-defected-sat-glitterbox-sun:2030:todd-terry",
+   "artistId": "creamfields-2021:todd-terry",
+   "day": 4,
+   "stageId": "creamfields-2021:try-this-for-example-fri-defected-sat-glitterbox-sun",
+   "start": "20:30",
+   "end": "23:00"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1200:argy",
+   "artistId": "creamfields-2021:argy",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1330:shaun-t",
+   "artistId": "creamfields-2021:shaun-t",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1430:minus-the-crown",
+   "artistId": "creamfields-2021:minus-the-crown",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1530:sound-rush",
+   "artistId": "creamfields-2021:sound-rush",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1630:headhunterz",
+   "artistId": "creamfields-2021:headhunterz",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1730:alex-kidd",
+   "artistId": "creamfields-2021:alex-kidd",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:1930:phil-mackintosh",
+   "artistId": "creamfields-2021:phil-mackintosh",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2030:wildstyles",
+   "artistId": "creamfields-2021:wildstyles",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "creamfields-2021:d4:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun:2130:warface",
+   "artistId": "creamfields-2021:warface",
+   "day": 4,
+   "stageId": "creamfields-2021:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:adaro",
+   "artistId": "creamfields-2021:adaro",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d4:no-set-time-found:billed:afrojack",
+   "artistId": "creamfields-2021:afrojack",
+   "day": 4,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:alok",
+   "artistId": "creamfields-2021:alok",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d4:no-set-time-found:billed:aly-and-fila",
+   "artistId": "creamfields-2021:aly-and-fila",
+   "day": 4,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:amber-stomp",
+   "artistId": "creamfields-2021:amber-stomp",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:artbat",
+   "artistId": "creamfields-2021:artbat",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:ashley-smith",
+   "artistId": "creamfields-2021:ashley-smith",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:b-viss",
+   "artistId": "creamfields-2021:b-viss",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d4:no-set-time-found:billed:bart-b-more",
+   "artistId": "creamfields-2021:bart-b-more",
+   "day": 4,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:bassjackers",
+   "artistId": "creamfields-2021:bassjackers",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:ben-gold",
+   "artistId": "creamfields-2021:ben-gold",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d4:no-set-time-found:billed:benny-benassi",
+   "artistId": "creamfields-2021:benny-benassi",
+   "day": 4,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:corey-james",
+   "artistId": "creamfields-2021:corey-james",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:d-o-d",
+   "artistId": "creamfields-2021:d-o-d",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:danny-t",
+   "artistId": "creamfields-2021:danny-t",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:deadmau5",
+   "artistId": "creamfields-2021:deadmau5",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:deniz-koyu",
+   "artistId": "creamfields-2021:deniz-koyu",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:dimitri-vegas-and-like-mike",
+   "artistId": "creamfields-2021:dimitri-vegas-and-like-mike",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:dj-s-k-t",
+   "artistId": "creamfields-2021:dj-s-k-t",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:eden-prince",
+   "artistId": "creamfields-2021:eden-prince",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:jamie-duggan",
+   "artistId": "creamfields-2021:jamie-duggan",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:jase-thirlwall",
+   "artistId": "creamfields-2021:jase-thirlwall",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:jauz",
+   "artistId": "creamfields-2021:jauz",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:juicy-m",
+   "artistId": "creamfields-2021:juicy-m",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:kryder",
+   "artistId": "creamfields-2021:kryder",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:kutski",
+   "artistId": "creamfields-2021:kutski",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:laidback-luke",
+   "artistId": "creamfields-2021:laidback-luke",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:m-i-k-e-push",
+   "artistId": "creamfields-2021:m-i-k-e-push",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:marco-carola",
+   "artistId": "creamfields-2021:marco-carola",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:mat-zo",
+   "artistId": "creamfields-2021:mat-zo",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:matt-thiss",
+   "artistId": "creamfields-2021:matt-thiss",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:mc-tonn",
+   "artistId": "creamfields-2021:mc-tonn",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:miss-k8",
+   "artistId": "creamfields-2021:miss-k8",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:next-generation-noise",
+   "artistId": "creamfields-2021:next-generation-noise",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d4:no-set-time-found:billed:paul-woolford",
+   "artistId": "creamfields-2021:paul-woolford",
+   "day": 4,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:redfield",
+   "artistId": "creamfields-2021:redfield",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:rong-residents",
+   "artistId": "creamfields-2021:rong-residents",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:scot-project",
+   "artistId": "creamfields-2021:scot-project",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d4:no-set-time-found:billed:sefa",
+   "artistId": "creamfields-2021:sefa",
+   "day": 4,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:shaun-dean",
+   "artistId": "creamfields-2021:shaun-dean",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:shift-k3y",
+   "artistId": "creamfields-2021:shift-k3y",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:sick-individuals",
+   "artistId": "creamfields-2021:sick-individuals",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:signum",
+   "artistId": "creamfields-2021:signum",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:thomas-gold",
+   "artistId": "creamfields-2021:thomas-gold",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:timmy-trumpet",
+   "artistId": "creamfields-2021:timmy-trumpet",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d1:no-set-time-found:billed:tom-staar",
+   "artistId": "creamfields-2021:tom-staar",
+   "day": 1,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d3:no-set-time-found:billed:w-and-w",
+   "artistId": "creamfields-2021:w-and-w",
+   "day": 3,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:will-sparks",
+   "artistId": "creamfields-2021:will-sparks",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "creamfields-2021:d2:no-set-time-found:billed:zatox",
+   "artistId": "creamfields-2021:zatox",
+   "day": 2,
+   "stageId": "creamfields-2021:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.creamfields.com/artists",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/creams2021/",
+   "title": "Creamfields 2021",
+   "edited": "2021-08-25",
+   "fetchedAt": "2026-12-21",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "56c6daf335d16b9a5e50fbcb079e87ceb8ceda4ff6f251eff55c0fa8dbcf5dcc",
+   "bytes": 9487
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20210815024848/http://www.creamfields.com/artists",
-    "captureTimestamp": "20210815024848",
-    "sha256": "552ecd7235a83338b37f1a86aa0da888bf02625c48910647dbcce456beb36fe7"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/creams2021/",
+    "fetchedAt": "2026-12-21",
+    "sha256": "56c6daf335d16b9a5e50fbcb079e87ceb8ceda4ff6f251eff55c0fa8dbcf5dcc"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "official_lineup",
+    "url": "http://www.creamfields.com/artists",
+    "archivedUrl": "https://web.archive.org/web/20210815024848/http://www.creamfields.com/artists",
+    "title": "cinch presents Creamfields 2021 | Artists"
+   },
+   "acts": 49
+  }
  }
 }

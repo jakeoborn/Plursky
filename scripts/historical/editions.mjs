@@ -751,34 +751,6 @@ export const EDITIONS = {
   // plays and, where it pairs them, its stage. The page prints weekdays
   // only; the dates are the run the census's dated post-event report gives
   // for that year, and the page's four weekdays must be that run's.
-  "creamfields-2017": { festivalId: "creamfields", name: "Creamfields 2017", year: 2017,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2017-08-24", "Thursday"], ["2017-08-25", "Friday"], ["2017-08-26", "Saturday"], ["2017-08-27", "Sunday"]] },
-  "creamfields-2018": { festivalId: "creamfields", name: "Creamfields 2018", year: 2018,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2018-08-23", "Thursday"], ["2018-08-24", "Friday"], ["2018-08-25", "Saturday"], ["2018-08-26", "Sunday"]] },
-  "creamfields-2019": { festivalId: "creamfields", name: "Creamfields 2019", year: 2019,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2019-08-22", "Thursday"], ["2019-08-23", "Friday"], ["2019-08-24", "Saturday"], ["2019-08-25", "Sunday"]] },
-  "creamfields-2021": { festivalId: "creamfields", name: "Creamfields 2021", year: 2021,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2021-08-26", "Thursday"], ["2021-08-27", "Friday"], ["2021-08-28", "Saturday"], ["2021-08-29", "Sunday"]] },
-  // From 2022 the site's own /lineup/ page (creamfields-lineup.mjs,
-  // extract-creamfields-lineup.mjs) lists each day's stages and who plays
-  // them. 2022 prints weekdays only, dated like 2017-2021 by the census; from
-  // 2024 each day also prints its date, which must be the census's too. No
-  // capture of 2023's page was taken near the festival.
-  "creamfields-2022": { festivalId: "creamfields", name: "Creamfields 2022", year: 2022,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2022-08-25", "Thursday"], ["2022-08-26", "Friday"], ["2022-08-27", "Saturday"], ["2022-08-28", "Sunday"]] },
-  // Lollapalooza Brasil 2014-2019 (São Paulo): the festival's own lineup
-  // pages on lollapaloozabr.com (lollabr-lineup.mjs,
-  // extract-lollabr-lineup.mjs), each read from the last capture taken before
-  // or during the festival. 2014-2016 list each day's acts under the site's
-  // dated header; 2017 and 2019 are the C3 schedule grid, which also names
-  // each act's stage (its printed times are not kept); 2018 is the
-  // interactive lineup's cards, one day title per act. Nothing names a stage
-  // in 2014-2016 or 2018.
   "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
@@ -830,11 +802,6 @@ export const EDITIONS = {
   // embedded data lists every performance with its festival day's date, a
   // numbered day label and its stage. The page's dates must be the census's
   // dated run. Earlier years' pages load their lineup by script.
-  "untold-2024": { festivalId: "untold", name: "Untold 2024", year: 2024,
-    timezone: "Europe/Bucharest", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-08-08", "Thursday"], ["2024-08-09", "Friday"], ["2024-08-10", "Saturday"], ["2024-08-11", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own Artists page printed it on 4 August 2024, four days before the festival. Changes after that day are not shown.",
-      source: "https://web.archive.org/web/20240804135444/https://untold.com/artists" }] },
   "untold-2025": { festivalId: "untold", name: "Untold 2025", year: 2025,
     timezone: "Europe/Bucharest", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2025-08-07", "Thursday"], ["2025-08-08", "Friday"], ["2025-08-09", "Saturday"], ["2025-08-10", "Sunday"]],
@@ -947,23 +914,9 @@ export const EDITIONS = {
   // Lineup only: these editions' set-times pages were never archived, so the
   // library carries their official lineup page (billing, and the day and
   // stage it printed) and no times (extract-insomniac-lineup.mjs).
-  "beyond-wonderland-socal-2024": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2024", year: 2024,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-03-22", "Friday"], ["2024-03-23", "Saturday"]] },
-  "nocturnal-wonderland-2023": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2023", year: 2023,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2023-09-16", "Saturday"], ["2023-09-17", "Sunday"]] },
-  // HARD Summer 2012: the festival's own home page (hardfest.com/hardsummer/,
-  // format "hard-wp", hard-wp-schedule.mjs), captured after the festival. It
-  // draws both days as a grid, one column per stage, each set a block with a
-  // range that prints no am or pm; the dates are the run the page's own
-  // essential info prints ("Friday, August 3rd & Saturday, August 4th, 2012").
   "hard-summer-2012": { festivalId: "hard-summer", name: "HARD Summer 2012", year: 2012,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2012-08-03", "Friday"], ["2012-08-04", "Saturday"]] },
-  "hard-summer-2018": { festivalId: "hard-summer", name: "HARD Summer 2018", year: 2018,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2018-08-04", "Saturday"], ["2018-08-05", "Sunday"]] },
   "hard-summer-2019": { festivalId: "hard-summer", name: "HARD Summer 2019", year: 2019,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2019-08-03", "Saturday"], ["2019-08-04", "Sunday"]] },
@@ -1021,12 +974,6 @@ export const EDITIONS = {
   "escape-halloween-2015": { festivalId: "escape-halloween", name: "Escape Halloween 2015", year: 2015,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-10-30", "Friday"], ["2015-10-31", "Saturday"]] },
-  "nocturnal-wonderland-2015": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2015", year: 2015,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2015-09-04", "Friday"], ["2015-09-05", "Saturday"], ["2015-09-06", "Sunday"]] },
-  "nocturnal-wonderland-2016": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2016", year: 2016,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-09-02", "Friday"], ["2016-09-03", "Saturday"], ["2016-09-04", "Sunday"]] },
   "beyond-wonderland-socal-2016": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2016", year: 2016,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },

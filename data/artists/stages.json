@@ -1780,6 +1780,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "beyond-wonderland-socal:stage-1",
+     "names": [
+      {
+       "printed": "Stage 1",
+       "editions": [
+        "beyond-wonderland-socal-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -3436,6 +3449,635 @@
        "printed": "Pepsi presents Full On & Full On Trance",
        "editions": [
         "creamfields-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:sexy-by-nature",
+     "names": [
+      {
+       "printed": "Sexy By Nature",
+       "editions": [
+        "creamfields-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:arc-stage",
+     "names": [
+      {
+       "printed": "Arc Stage",
+       "editions": [
+        "creamfields-2017",
+        "creamfields-2021"
+       ]
+      },
+      {
+       "printed": "ARC STAGE",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:other-red-arena",
+     "names": [
+      {
+       "printed": "Other Red Arena",
+       "editions": [
+        "creamfields-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:curve-arena",
+     "names": [
+      {
+       "printed": "Curve Arena",
+       "editions": [
+        "creamfields-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:towers-arena",
+     "names": [
+      {
+       "printed": "Towers Arena",
+       "editions": [
+        "creamfields-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:the-vault",
+     "names": [
+      {
+       "printed": "The Vault",
+       "editions": [
+        "creamfields-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:horizon-stage",
+     "names": [
+      {
+       "printed": "Horizon Stage",
+       "editions": [
+        "creamfields-2017",
+        "creamfields-2021"
+       ]
+      },
+      {
+       "printed": "HORIZON STAGE",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "creamfields-2017",
+        "creamfields-2018",
+        "creamfields-2019",
+        "creamfields-2021",
+        "creamfields-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:sick-boy-stage",
+     "names": [
+      {
+       "printed": "SICK BOY STAGE",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:armada",
+     "names": [
+      {
+       "printed": "ARMADA",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:paradise",
+     "names": [
+      {
+       "printed": "PARADISE",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:andy-c-presents-ram",
+     "names": [
+      {
+       "printed": "ANDY C PRESENTS RAM",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:blow",
+     "names": [
+      {
+       "printed": "BLOW",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:pepsi-max-arena",
+     "names": [
+      {
+       "printed": "PEPSI MAX ARENA",
+       "editions": [
+        "creamfields-2018"
+       ]
+      },
+      {
+       "printed": "Pepsi Max Arena",
+       "editions": [
+        "creamfields-2019",
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:keeping-the-rave-alive",
+     "names": [
+      {
+       "printed": "KEEPING THE RAVE ALIVE",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:generator",
+     "names": [
+      {
+       "printed": "GENERATOR",
+       "editions": [
+        "creamfields-2018"
+       ]
+      },
+      {
+       "printed": "Generator",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:mad-decent",
+     "names": [
+      {
+       "printed": "MAD DECENT",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:jampacked",
+     "names": [
+      {
+       "printed": "JAMPACKED",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:silo-303",
+     "names": [
+      {
+       "printed": "SILO / 303",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:the-vault-rong",
+     "names": [
+      {
+       "printed": "THE VAULT / RONG",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:area10",
+     "names": [
+      {
+       "printed": "AREA10",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:circus",
+     "names": [
+      {
+       "printed": "CIRCUS",
+       "editions": [
+        "creamfields-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:axtone",
+     "names": [
+      {
+       "printed": "Axtone",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:sexy-at-nature",
+     "names": [
+      {
+       "printed": "Sexy At Nature",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:freakshow",
+     "names": [
+      {
+       "printed": "Freakshow",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:silo",
+     "names": [
+      {
+       "printed": "Silo",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:the-courtyard",
+     "names": [
+      {
+       "printed": "The Courtyard",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:utilita-power-tree",
+     "names": [
+      {
+       "printed": "Utilita Power Tree",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:bbc-radio-1-stage",
+     "names": [
+      {
+       "printed": "BBC Radio 1 Stage",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:anjunabeats",
+     "names": [
+      {
+       "printed": "AnjunaBeats",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:sub-aural-2",
+     "names": [
+      {
+       "printed": "Sub Aural",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:horizion",
+     "names": [
+      {
+       "printed": "Horizion",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:mk-arena-10",
+     "names": [
+      {
+       "printed": "MK Arena 10",
+       "editions": [
+        "creamfields-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:steelyard",
+     "names": [
+      {
+       "printed": "Steelyard",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:andy-c-presents-one-7-four-fri-all-gone-pete-tong-sat-warehouse-sun",
+     "names": [
+      {
+       "printed": "Andy C presents One 7 Four (Fri) / All Gone Pete Tong (Sat) / Warehouse (Sun)",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:freakshow-fri-anjunabeats-sat-sub-aural-sun",
+     "names": [
+      {
+       "printed": "Freakshow (Fri) / Anjunabeats (Sat) / Sub_Aural (Sun)",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:nina-kraviz-and-friends-fri-sub-aural-sat-soundscape-sun",
+     "names": [
+      {
+       "printed": "Nina Kraviz & Friends (Fri) / Sub_Aural (Sat) / Soundscape (Sun)",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:paradise-fri-catch-and-relsese-sat-mk-area10-sun",
+     "names": [
+      {
+       "printed": "Paradise (Fri) / Catch & Relsese (Sat) / MK Area10 (Sun)",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:try-this-for-example-fri-defected-sat-glitterbox-sun",
+     "names": [
+      {
+       "printed": "Try This For Example (Fri) / Defected (Sat) / Glitterbox (Sun)",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:turn-it-up-fri-rong-sat-goodgreef-xtra-hard-sun",
+     "names": [
+      {
+       "printed": "Turn It Up (Fri) / Rong (Sat) / Goodgreef Xtra Hard (Sun)",
+       "editions": [
+        "creamfields-2021"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:nina-kraviz-fri-ajunabeats-sat-aura-sun",
+     "names": [
+      {
+       "printed": "NINA KRAVIZ (FRI) / AJUNABEATS (SAT) / AURA(SUN)",
+       "editions": [
+        "creamfields-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:paradise-fri-trick-sat-solid-grooves-sun",
+     "names": [
+      {
+       "printed": "PARADISE (FRI) / TRICK (SAT) / SOLID GROOVES (SUN)",
+       "editions": [
+        "creamfields-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:catch-release-fri-stmpd-rcdrs-sat-mk-sun",
+     "names": [
+      {
+       "printed": "CATCH RELEASE(FRI) STMPD RCDRS (SAT) MK (SUN)",
+       "editions": [
+        "creamfields-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:freakshow-fri-sub-aural-sat-fatboy-slim-sun",
+     "names": [
+      {
+       "printed": "FREAKSHOW (FRI) / SUB_AURAL (SAT)/ FATBOY SLIM (SUN)",
+       "editions": [
+        "creamfields-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:andy-c-174-fri-all-gone-pete-tong-sat-example-sun",
+     "names": [
+      {
+       "printed": "ANDY C 174 (FRI) / ALL GONE PETE TONG( SAT) / EXAMPLE (SUN)",
+       "editions": [
+        "creamfields-2022"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "creamfields:full-on-fri-rong-sat-goodgreef-sun",
+     "names": [
+      {
+       "printed": "FULL ON (FRI) / RONG (SAT) / GOODGREEF (SUN)",
+       "editions": [
+        "creamfields-2022"
        ]
       }
      ],
@@ -9400,6 +10042,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "hard-summer:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "hard-summer-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -13640,6 +14295,99 @@
        "printed": "Upside-Down Room",
        "editions": [
         "nocturnal-wonderland-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:temple-of-om",
+     "names": [
+      {
+       "printed": "Temple of Om",
+       "editions": [
+        "nocturnal-wonderland-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "nocturnal-wonderland-2015",
+        "nocturnal-wonderland-2016",
+        "nocturnal-wonderland-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:upside-down-house",
+     "names": [
+      {
+       "printed": "Upside-Down House",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:boombox-art-cart",
+     "names": [
+      {
+       "printed": "Boombox Art Cart",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:smirnoff-house",
+     "names": [
+      {
+       "printed": "Smirnoff House",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:temple-of-noctem",
+     "names": [
+      {
+       "printed": "Temple of Noctem",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:wolves-den-2",
+     "names": [
+      {
+       "printed": "Wolves Den",
+       "editions": [
+        "nocturnal-wonderland-2023"
        ]
       }
      ],
@@ -22541,6 +23289,110 @@
        "printed": "Earth Spirits",
        "editions": [
         "untold-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:galaxy-stage",
+     "names": [
+      {
+       "printed": "Galaxy Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:fortune-stage",
+     "names": [
+      {
+       "printed": "Fortune Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:retro-stage",
+     "names": [
+      {
+       "printed": "Retro Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:alchemy-stage",
+     "names": [
+      {
+       "printed": "Alchemy Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:day-dreaming-stage",
+     "names": [
+      {
+       "printed": "Day Dreaming Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:time-stage",
+     "names": [
+      {
+       "printed": "Time Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:tram-stage",
+     "names": [
+      {
+       "printed": "Tram Stage",
+       "editions": [
+        "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "untold-2024"
        ]
       }
      ],

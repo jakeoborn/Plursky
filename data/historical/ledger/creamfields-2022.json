@@ -1,17 +1,28 @@
 {
   "id": "creamfields-2022",
-  "method": "official_lineup_html",
-  "official": "https://creamfields.com/lineup/",
-  "format": "creamfields-lineup",
-  "window": {
-    "until": "2022-09-04",
-    "why": "captures more than 7 days after the last day show the next edition"
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/creamfieldsnorth2022/",
+    "title": "Creamfields North 2022",
+    "edited": "2022-08-25",
+    "fetchedAt": "2026-12-21",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "ffae66b71ddb752a1dce3087ab1bce8d7c929658a022861771d91467612611c2",
+    "bytes": 9188
   },
-  "chosen": "20220826220413",
-  "archivedUrl": "https://web.archive.org/web/20220826220413/https://creamfields.com/lineup/",
-  "sha256": "f6903209d307e8da3c652f0b963f55c5e8a38e8a6ad2f8f01b43d3ce8ed1ab12",
-  "title": "cinch presents Creamfields 2022 | Arenas",
-  "relayedVia": "firecrawl",
+  "printed": {
+    "title": "Creamfields North 2022",
+    "days": [
+      "Friday 26th",
+      "Saturday 27th",
+      "Sunday 28th"
+    ],
+    "clock": "24-hour"
+  },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
     "family": "creamfields",
@@ -21,322 +32,246 @@
     "evidence": "https://www.liverpoolecho.co.uk/news/liverpool-news/39-people-arrested-creamfields-209-24891061",
     "published": "2022-08-30"
   },
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "official_lineup",
+        "url": "https://creamfields.com/lineup/",
+        "archivedUrl": "https://web.archive.org/web/20220826220413/https://creamfields.com/lineup/",
+        "title": "cinch presents Creamfields 2022 | Arenas"
+      },
+      "dates": "2022-08-25..2022-08-28",
+      "sheetSha256": "1654f38169f4b436f305d73167b525d895e6ab07e8f0f6252cd06664a4ab89c0"
+    },
+    "acts": [
+      {
+        "billing": "Arty",
+        "day": 1
+      },
+      {
+        "billing": "Kryder",
+        "day": 1
+      },
+      {
+        "billing": "Deniz Koyu",
+        "day": 1
+      },
+      {
+        "billing": "Tom Staar",
+        "day": 1
+      },
+      {
+        "billing": "Magnificence",
+        "day": 1
+      },
+      {
+        "billing": "Ali Story",
+        "day": 1
+      },
+      {
+        "billing": "Vinai",
+        "day": 1
+      },
+      {
+        "billing": "Sick Individuals",
+        "day": 1
+      },
+      {
+        "billing": "VIZE",
+        "day": 1
+      },
+      {
+        "billing": "Olly James",
+        "day": 1
+      },
+      {
+        "billing": "Next Generation Noise",
+        "day": 1
+      },
+      {
+        "billing": "Sammy Virji",
+        "day": 1
+      },
+      {
+        "billing": "Jamie Duggan",
+        "day": 1
+      },
+      {
+        "billing": "Danny T",
+        "day": 1
+      },
+      {
+        "billing": "Charlotte Devaney",
+        "day": 1
+      },
+      {
+        "billing": "Ryan Spicer",
+        "day": 1
+      },
+      {
+        "billing": "Matt Thiss",
+        "day": 1
+      },
+      {
+        "billing": "Scot Project",
+        "day": 1
+      },
+      {
+        "billing": "M.I.K.E PUSH",
+        "day": 1
+      },
+      {
+        "billing": "Signum",
+        "day": 1
+      },
+      {
+        "billing": "Maria Healy",
+        "day": 1
+      },
+      {
+        "billing": "Ashley Wallbridge",
+        "day": 1
+      },
+      {
+        "billing": "Anselli",
+        "day": 1
+      },
+      {
+        "billing": "MC’s: Tonn Piper, Inja, Haribo, Carasel, Connect MC",
+        "day": 2
+      },
+      {
+        "billing": "Miss K8",
+        "day": 2
+      },
+      {
+        "billing": "No Artificial Colours",
+        "day": 2
+      },
+      {
+        "billing": "Rob Crouch",
+        "day": 2
+      },
+      {
+        "billing": "Nino Violin",
+        "day": 2
+      },
+      {
+        "billing": "Page Twins",
+        "day": 2
+      },
+      {
+        "billing": "CJ Sax Live",
+        "day": 2
+      },
+      {
+        "billing": "Guy D’angelo",
+        "day": 2
+      },
+      {
+        "billing": "Ad Levick",
+        "day": 2
+      },
+      {
+        "billing": "Jack Bullock",
+        "day": 2
+      },
+      {
+        "billing": "Matisse & Sadko",
+        "day": 3
+      },
+      {
+        "billing": "No Artificial Colours",
+        "day": 3
+      },
+      {
+        "billing": "Rob Crouch",
+        "day": 3
+      },
+      {
+        "billing": "Nino Violin",
+        "day": 3
+      },
+      {
+        "billing": "Rusti",
+        "day": 3
+      },
+      {
+        "billing": "Guy D’angelo",
+        "day": 3
+      },
+      {
+        "billing": "Ad Levick",
+        "day": 3
+      },
+      {
+        "billing": "Carlo Pulvi Sax",
+        "day": 3
+      },
+      {
+        "billing": "Jack Bullock",
+        "day": 3
+      },
+      {
+        "billing": "Massano",
+        "day": 4
+      },
+      {
+        "billing": "Simon Patterson",
+        "day": 4
+      },
+      {
+        "billing": "No Artificial Colours",
+        "day": 4
+      },
+      {
+        "billing": "Rob Crouch",
+        "day": 4
+      },
+      {
+        "billing": "Nino Violin",
+        "day": 4
+      },
+      {
+        "billing": "Lewis Wright",
+        "day": 4
+      },
+      {
+        "billing": "Rusti",
+        "day": 4
+      },
+      {
+        "billing": "Ad Levick",
+        "day": 4
+      },
+      {
+        "billing": "Pete James",
+        "day": 4
+      },
+      {
+        "billing": "Kevin Reynolds",
+        "day": 4
+      }
+    ]
+  },
+  "verified": {
+    "billings": 217,
+    "inSourceText": true,
+    "sets": 218
+  },
   "stageOrder": [
-    "Axtone",
-    "Cream",
-    "Cream Terrace",
-    "RONG",
-    "Arc",
-    "Steel Yard",
-    "Paradise",
-    "Nina Kraviz & Friends",
-    "Catch & Release",
-    "Freakshow",
-    "Andy C Presents One 7 Four",
-    "Pepsi Max",
-    "FULL ON",
-    "Hospitality Arena",
-    "Horizon",
-    "STMPD RCRDS",
-    "Trick",
-    "Sub_Aural",
-    "Anjunabeats",
-    "All Gone Pete Tong",
-    "Aura",
-    "Fatboy Slim Loves…",
-    "MK presents",
-    "Solid Grooves",
-    "Try This for Example",
-    "Goodgreef Xtra Hard"
-  ],
-  "folded": [],
-  "sameActs": [],
-  "lowered": [
-    {
-      "printed": "T>l B2B LEVELA",
-      "shownAs": "t>l b2b levela"
-    }
-  ],
-  "joined": [
-    {
-      "weekday": "Friday",
-      "stage": "Paradise",
-      "printed": [
-        "Alan Fitzpatrick",
-        "Richy Ahmed"
-      ],
-      "billedAs": "Alan Fitzpatrick B2B Richy Ahmed"
-    }
-  ],
-  "actLines": [
-    {
-      "artist": "Eric Prydz",
-      "weekday": "Friday",
-      "stage": "Steel Yard",
-      "printed": [
-        {
-          "where": "after",
-          "line": "Presents Holo"
-        }
-      ]
-    },
-    {
-      "artist": "Vini Vici",
-      "weekday": "Friday",
-      "stage": "Freakshow",
-      "printed": [
-        {
-          "where": "above",
-          "line": "SPECIAL GUEST"
-        }
-      ]
-    },
-    {
-      "artist": "Kings of the Rollers",
-      "weekday": "Friday",
-      "stage": "Andy C Presents One 7 Four",
-      "printed": [
-        {
-          "where": "above",
-          "line": "SPECIAL GUEST"
-        }
-      ]
-    },
-    {
-      "artist": "ATB",
-      "weekday": "Friday",
-      "stage": "Pepsi Max",
-      "printed": [
-        {
-          "where": "above",
-          "line": "VERY SPECIAL GUEST"
-        }
-      ]
-    },
-    {
-      "artist": "Chase & Status",
-      "weekday": "Saturday",
-      "stage": "Sub_Aural",
-      "printed": [
-        {
-          "where": "after",
-          "line": "dj set"
-        }
-      ]
-    },
-    {
-      "artist": "Darkzy B2B Skepsis",
-      "weekday": "Saturday",
-      "stage": "Sub_Aural",
-      "printed": [
-        {
-          "where": "below",
-          "line": "FT. WINDOW KID"
-        }
-      ]
-    },
-    {
-      "artist": "Joplyn",
-      "weekday": "Saturday",
-      "stage": "All Gone Pete Tong",
-      "printed": [
-        {
-          "where": "after",
-          "line": "LIVE"
-        }
-      ]
-    },
-    {
-      "artist": "Bicep",
-      "weekday": "Sunday",
-      "stage": "Aura",
-      "printed": [
-        {
-          "where": "after",
-          "line": "LIVE"
-        }
-      ]
-    },
-    {
-      "artist": "Nathan Dawe",
-      "weekday": "Sunday",
-      "stage": "Try This for Example",
-      "printed": [
-        {
-          "where": "above",
-          "line": "SPECIAL GUEST"
-        }
-      ]
-    }
-  ],
-  "stageNotes": [],
-  "unfinished": [],
-  "considered": [
-    {
-      "captureTimestamp": "20220223090252",
-      "notFiled": "relay: capture 20220223090252 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20220223115125",
-      "notFiled": "relay: capture 20220223115125 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20220306012317",
-      "notFiled": "relay: capture 20220306012317 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20220309131733",
-      "notFiled": "relay: capture 20220309131733 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20220606162627",
-      "notFiled": "relay: capture 20220606162627 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20220630001906",
-      "notFiled": "relay: capture 20220630001906 of https://creamfields.com/lineup/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20220812150314",
-      "archivedUrl": "https://web.archive.org/web/20220812150314/https://creamfields.com/lineup/",
-      "sha256": "012940eb6b3c2360a3eeb7817b375444476443d0ec299c0fedbb77824caf7a37",
-      "bytes": 279571,
-      "via": "firecrawl",
-      "title": "cinch presents Creamfields 2022 | Arenas",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": null,
-      "dated": true,
-      "valid": true,
-      "billings": 229,
-      "diffVsChosen": [
-        "added by the final: No Artificial Colours",
-        "added by the final: Rob Crouch",
-        "added by the final: Nino Violin",
-        "added by the final: Page Twins",
-        "added by the final: CJ Sax Live",
-        "added by the final: Guy D’angelo",
-        "added by the final: Ad Levick",
-        "added by the final: Jack Bullock",
-        "added by the final: Ricco",
-        "added by the final: Leon Donnelly",
-        "added by the final: ROHAR",
-        "added by the final: PHONIX",
-        "added by the final: Scaramouche",
-        "added by the final: Rusti",
-        "added by the final: Carlo Pulvi Sax",
-        "added by the final: MATREFAKT",
-        "added by the final: Laasty",
-        "added by the final: Anton Powers",
-        "added by the final: Toriah",
-        "added by the final: Joe Fearon",
-        "added by the final: Paul Nunn & James Glover",
-        "added by the final: Jay Hayton",
-        "added by the final: Lewis Wright",
-        "added by the final: Pete James",
-        "added by the final: Kevin Reynolds",
-        "removed by the final: Rob Harnetty"
-      ]
-    },
-    {
-      "captureTimestamp": "20220812182109",
-      "archivedUrl": "https://web.archive.org/web/20220812182109/https://creamfields.com/lineup/",
-      "sha256": "cdbcf2c48c6b235038b1d1e9259991d197a9be9e3aed5d24529926b160c9d6d6",
-      "bytes": 279367,
-      "via": "firecrawl",
-      "title": "cinch presents Creamfields 2022 | Arenas",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": null,
-      "dated": true,
-      "valid": true,
-      "billings": 229,
-      "diffVsChosen": [
-        "added by the final: No Artificial Colours",
-        "added by the final: Rob Crouch",
-        "added by the final: Nino Violin",
-        "added by the final: Page Twins",
-        "added by the final: CJ Sax Live",
-        "added by the final: Guy D’angelo",
-        "added by the final: Ad Levick",
-        "added by the final: Jack Bullock",
-        "added by the final: Ricco",
-        "added by the final: Leon Donnelly",
-        "added by the final: ROHAR",
-        "added by the final: PHONIX",
-        "added by the final: Scaramouche",
-        "added by the final: Rusti",
-        "added by the final: Carlo Pulvi Sax",
-        "added by the final: MATREFAKT",
-        "added by the final: Laasty",
-        "added by the final: Anton Powers",
-        "added by the final: Toriah",
-        "added by the final: Joe Fearon",
-        "added by the final: Paul Nunn & James Glover",
-        "added by the final: Jay Hayton",
-        "added by the final: Lewis Wright",
-        "added by the final: Pete James",
-        "added by the final: Kevin Reynolds",
-        "removed by the final: Rob Harnetty"
-      ]
-    },
-    {
-      "captureTimestamp": "20220824045655",
-      "archivedUrl": "https://web.archive.org/web/20220824045655/https://creamfields.com/lineup/",
-      "sha256": "026ea11bd1567bcea5ab1fd3f4a2cf5ea5169d78da0ddae8ad34e0e996bbbf6f",
-      "bytes": 301043,
-      "via": "firecrawl",
-      "title": "cinch presents Creamfields 2022 | Arenas",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": null,
-      "dated": true,
-      "valid": true,
-      "billings": 253,
-      "diffVsChosen": []
-    },
-    {
-      "captureTimestamp": "20220826220413",
-      "archivedUrl": "https://web.archive.org/web/20220826220413/https://creamfields.com/lineup/",
-      "sha256": "f6903209d307e8da3c652f0b963f55c5e8a38e8a6ad2f8f01b43d3ce8ed1ab12",
-      "bytes": 301069,
-      "via": "firecrawl",
-      "title": "cinch presents Creamfields 2022 | Arenas",
-      "days": [
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-      ],
-      "printedDates": null,
-      "dated": true,
-      "valid": true,
-      "billings": 253
-    }
+    "ARC",
+    "STEEL YARD",
+    "NINA KRAVIZ (FRI) / AJUNABEATS (SAT) / AURA(SUN)",
+    "PARADISE (FRI) / TRICK (SAT) / SOLID GROOVES (SUN)",
+    "CATCH RELEASE(FRI) STMPD RCDRS (SAT) MK (SUN)",
+    "FREAKSHOW (FRI) / SUB_AURAL (SAT)/ FATBOY SLIM (SUN)",
+    "ANDY C 174 (FRI) / ALL GONE PETE TONG( SAT) / EXAMPLE (SUN)",
+    "FULL ON (FRI) / RONG (SAT) / GOODGREEF (SUN)",
+    "PEPSI MAX",
+    "HORIZON",
+    "No set time found"
   ],
   "dropped": []
 }

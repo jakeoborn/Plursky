@@ -321,6 +321,8 @@ const out = build();
     'edc-las-vegas-2019:d1:quantumvalley:0300:gentech-mark-sherry-and-scot-project',
     'edc-las-vegas-2019:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption',
     'edc-las-vegas-2021:d3:basspod:1900:fury-mc-dino',
+    // Fan timetable row (Clashfinder nw15, Nocturnal Wonderland 2015): the printing the ruled "Fury MC Dino" already covers.
+    'nocturnal-wonderland-2015:d1:queen-s-grounds:1600:fury-mc-dino',
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));
