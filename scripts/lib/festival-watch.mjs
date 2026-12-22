@@ -123,7 +123,9 @@ export function editionVerdict(ed, sig) {
   const paired = (sig.heads || []).flatMap(h => [...h.matchAll(PAIR)].map(m => +(m[1] || m[2])));
   if (paired.some(y => y !== ed.year)) return "other";
   if (paired.includes(ed.year)) return "this";
-  const headYears = (sig.heads || []).flatMap(h => (h.match(/\b(19|20)\d{2}\b/g) || []).map(Number));
+  // A bare year in the <title> is often the site's template ("Set Times – EDC
+  // Las Vegas 2027" over last May's times), so bare years count from h1-h3 only.
+  const headYears = (sig.heads || []).filter(h => h !== sig.title).flatMap(h => (h.match(/\b(19|20)\d{2}\b/g) || []).map(Number));
   if (headYears.includes(ed.year) && !headYears.some(y => y !== ed.year && y > ed.year - 3)) return "this";
   if (headYears.length && !headYears.includes(ed.year)) return "other";
   return "unknown";
@@ -142,6 +144,7 @@ export function pageSignal(html, index, years) {
     hits, times: times.length,
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
+    title: normWords(visibleText((/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html) || [])[1] || "")) || null,
     heads: pageHeads(html), soon: SOON.test(normWords(text)), epochDays,
     activeDay: (decode((/button-blocks--active"[^>]*>([^<]+)</.exec(html) || /href="[^"]*set-times\/day-1\/?"[^>]*>([^<]+)</.exec(html) || [])[1] || "").trim()) || null,
     words,
@@ -219,7 +222,10 @@ export function compareSignals(ed, url, prev, cur) {
 
   // 3. Set times: a timetable appearing, or one already imported changing.
   const timetable = cur.times >= T.timesOn && cur.hits.length >= 10;
-  if (!ed.timed && timetable && (firstSight || (prev.times || 0) < T.timesOff) && verdict !== "other")
+  // Insomniac sites replace last edition's timetable in place, so a changed
+  // timetable that was not already this edition's counts as newly published.
+  const replaced = prev && prev.times >= T.timesOn && prev.timesHash !== cur.timesHash && editionVerdict(ed, prev) !== "this";
+  if (!ed.timed && timetable && (firstSight || (prev.times || 0) < T.timesOff || replaced) && verdict !== "other")
     ev.push({ type: "set-times-published", url, firstSight, edition: verdict, times: cur.times, hits: cur.hits.length });
   if (ed.timed && prev && timetable && prev.times >= T.timesOn && prev.timesHash !== cur.timesHash)
     ev.push({ type: "set-times-changed", url, times: cur.times, before: prev.times });

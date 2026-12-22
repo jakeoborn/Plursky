@@ -36,6 +36,14 @@ the three site-specific parsers in `audit-lineup-drift.mjs` stay for exact diffs
 | insomniac-set-times | An Insomniac-platform set-times page went live with this edition's dates |
 | old-lineup-on-page | Information only: the page still shows last edition's lineup |
 
+Which edition a page is about comes from the page's own words, in this order:
+"coming soon / stay tuned / to be announced" next to lineup or set times
+(another edition); an Insomniac active day button or set-time epochs against
+the edition's dates; a heading or title pairing a year with lineup / set times
+("2026 Lineup"); bare years in h1-h3 (never the `<title>` alone, which is often
+a template: lasvegas.edc.com showed last May's set times under "Set Times – EDC
+Las Vegas 2027" on 2026-12-22). Footer years ("© 2026") are never read.
+
 The first read of a page is "already there", never an alert, so turning the
 watch on does not flood anyone.
 

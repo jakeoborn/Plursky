@@ -269,6 +269,14 @@ async function selfTest() {
      !compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", `<a class="button-blocks--active">Friday, May 15</a>` + tt(24))).some(e => e.type === "set-times-published"));
   ok("...and one whose active day is this edition's first day is",
      compareSignals(edDays, "u", null, shaped("Set Times – EDC Las Vegas 2027", "Friday", `<a class="button-blocks--active">Friday, May 14</a>` + tt(24))).some(e => e.type === "set-times-published"));
+  ok("REAL: a template title ('Set Times – EDC Las Vegas 2027') alone does not make last May's timetable this edition's",
+     compareSignals(edDays, "u", null, pageSignal(`<title>Set Times – EDC Las Vegas 2027</title><h1>Set Times</h1>${tt(24)}${full.hits.map(n => `<li>${n}</li>`).join("")}`, index, [2026, 2027]))
+       .find(e => e.type === "set-times-published")?.edition === "unknown");
+  {
+    const page = extra => pageSignal(`<title>Set Times – EDC Las Vegas 2027</title><h1>Set Times</h1>${extra}${full.hits.map(n => `<li>${n}</li>`).join("")}`, index, [2026, 2027]);
+    ok("an Insomniac timetable replaced in place (last May's → this May's) is SET-TIMES-PUBLISHED",
+       compareSignals(edDays, "u", page(tt(24)), page(tt(23) + "<span>11:45 PM</span>")).some(e => e.type === "set-times-published" && !e.firstSight));
+  }
   const have = { id: "y-2027", year: 2027, acts: ["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics B2B Level Up"], timed: 0 };
   const p1 = sig(["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics", "Level Up"]);
   const p2 = sig(["Fred again..", "Peggy Gou", "Subtronics", "Level Up", "Dom Dolla", "Fisher", "Odesza"]);
