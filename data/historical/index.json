@@ -14479,11 +14479,11 @@
    "name": "Groove Cruise Miami 2023",
    "year": 2023,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "EDM Identity",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -14505,22 +14505,17 @@
      "day": 4,
      "date": "2023-01-22",
      "label": "Sunday"
-    },
-    {
-     "day": 5,
-     "date": "2023-01-23",
-     "label": "Monday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 23,
-    "sets": 0
+    "stages": 13,
+    "artists": 159,
+    "sets": 264
    },
    "top": [
-    "Claptone",
-    "Markus Schulz",
-    "JAUZ"
+    "MARKUS SCHULZ",
+    "CLAPTONE",
+    "NORA EN PURE"
    ]
   },
   {
