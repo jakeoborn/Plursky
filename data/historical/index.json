@@ -16232,10 +16232,10 @@
    "name": "Kappa FuturFestival 2023",
    "year": 2023,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "tgcom24.mediaset.it",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -16256,14 +16256,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 94,
-    "sets": 0
+    "stages": 11,
+    "artists": 107,
+    "sets": 108,
+    "billedOnly": 6
    },
    "top": [
-    "FATBOY SLIM",
-    "JAMIE JONES",
-    "SETH TROXLER"
+    "Jamie Jones",
+    "Seth Troxler",
+    "The Martinez Brothers"
    ]
   },
   {

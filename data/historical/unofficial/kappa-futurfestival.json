@@ -173,7 +173,7 @@
     "year": 2023,
     "timezone": "Europe/Rome",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-06-30",
@@ -187,7 +187,46 @@
         "2023-07-02",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    },
+    "dayShift": {
+      "by": -1,
+      "why": "Clashfinder heads the three days Saturday 1 to Monday 3 July; the festival ran Friday 30 June to Sunday 2 July (census, and Kappa's own timetable post headed 'FRIDAY 30 JUNE'), so each printed date is one day late.",
+      "confirmed": [
+        {
+          "artist": "Riverside",
+          "day": 1,
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June."
+        },
+        {
+          "artist": "Youniverse",
+          "day": 1,
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June."
+        },
+        {
+          "artist": "Tale Of Us",
+          "day": 1,
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June."
+        },
+        {
+          "artist": "Paul Acquaviva",
+          "day": 1,
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June. (Kosmo, 13:30-15:00)"
+        },
+        {
+          "artist": "Paul Acquaviva",
+          "day": 3,
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "The same post's 'TIMETABLE UPDATE' caption: 'Sunday 2nd Nova Stage 12:00 - 14:30 Paul Acquaviva'."
+        }
+      ]
+    }
   },
   "kappa-futurfestival-2024": {
     "festivalId": "kappa-futurfestival",

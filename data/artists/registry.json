@@ -3116,6 +3116,7 @@
    "edc-orlando-2025:d3:neongarden:1800:999999999-acid-set",
    "edc-thailand-2025:d3:stereo-bloom:2245:999999999",
    "hard-summer-2025:d2:green-stage:2000:999999999",
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2000:999999999",
    "movement-2022:d2:underground-stage:1930:999999999-live",
    "movement-2024:d2:underground:2230:999999999",
    "movement-2026:d1:movement-stage:2100:999999999",
@@ -12971,15 +12972,18 @@
  },
  {
   "key": "alessandro-adriani",
-  "name": "ALESSANDRO ADRIANI",
-  "aliases": [],
+  "name": "Alessandro Adriani",
+  "aliases": [
+   "ALESSANDRO ADRIANI"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d2:nova:1830:the-hacker-b2b-alessandro-adriani",
    "kappa-futurfestival-2024:d2:kosmo:2030:the-hacker-b2b-alessandro-adriani"
   ],
-  "firstSeen": "2024-07-06",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2024-07-06",
   "photo": null,
   "links": []
@@ -13374,10 +13378,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "kappa-futurfestival-2022:d2:latz-stage:1200:alex-dima"
+   "kappa-futurfestival-2022:d2:latz-stage:1200:alex-dima",
+   "kappa-futurfestival-2023:d2:voyager:1400:alex-dima"
   ],
   "firstSeen": "2022-07-02",
-  "lastSeen": "2022-07-02",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -24532,6 +24537,7 @@
    "escape-halloween-2019:d2:sewer-district:2130:anna",
    "escape-halloween-2022:d1:sewer-district:2300:anna",
    "iii-points-2022:d2:main-frame:0200:anna",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:2230:anna",
    "kappa-futurfestival-2024:d3:voyager:1600:carl-cox-b2b-anna",
    "lightning-in-a-bottle-2024:d4:woogie:0000:anna",
    "movement-2017:d2:pyramid-stage:1600:anna",
@@ -25187,6 +25193,21 @@
   "links": []
  },
  {
+  "key": "another-taste",
+  "name": "Another Taste",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1700:another-taste-live"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "anotr",
   "name": "Anotr",
   "aliases": [
@@ -25204,6 +25225,7 @@
    "escape-halloween-2019:d1:the-grimm:1730:anotr",
    "iii-points-2025:d1:mind-melt:2330:anotr",
    "kappa-futurfestival-2022:d3:latz-stage:1430:anotr",
+   "kappa-futurfestival-2023:d1:jager:2000:anotr",
    "kappa-futurfestival-2025:d1:futur:1930:anotr",
    "primavera-sound-2025:d2:estrella-damm:0130:anotr",
    "tomorrowland-2016:d2:cubanisto:2000:anotr",
@@ -27620,6 +27642,7 @@
    "awakenings-2022:d2:area-d:1700:archie-hamilton",
    "creamfields-2023:d2:runway-paradise:1700:archie-hamilton",
    "edc-mexico-2026:d2:stereobloom-hosted-by-insomniac-records:1900:archie-hamilton-b2b-riordan",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:2230:archie-hamilton-b2b-richy-ahmed",
    "nocturnal-wonderland-2025:d1:aurora-plains:1900:archie-hamilton",
    "ultra-miami-2019:d3:arrival:1830:archie-hamilton-b2b-enzo-siragusa"
   ],
@@ -30988,9 +31011,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:jager:2200:astra-club-carlita-dj-tennis",
    "portola-2024:d1:warehouse:1850:astra-club-carlita-dj-tennis"
   ],
-  "firstSeen": "2024-09-28",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2024-09-28",
   "photo": null,
   "links": []
@@ -35395,6 +35419,21 @@
   ],
   "firstSeen": "2025-01-17",
   "lastSeen": "2025-01-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ays",
+  "name": "AYS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1500:ays-dj-set"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-06-30",
   "photo": null,
   "links": []
  },
@@ -51125,6 +51164,7 @@
    "iii-points-2022:d2:rc-cola:0200:black-coffee",
    "iii-points-2023:d1:mind-melt:0200:black-coffee",
    "iii-points-2025:d2:mind-melt:0000:black-coffee",
+   "kappa-futurfestival-2023:d1:no-set-time-found:billed:black-coffee",
    "kappa-futurfestival-2024:d1:futur:1800:black-coffee-b2b-mochakk",
    "lightning-in-a-bottle-2022:d5:woogie:0000:black-coffee",
    "lollapalooza-2022:d1:solana-x-perry-s:1900:black-coffee",
@@ -68833,6 +68873,21 @@
   "links": []
  },
  {
+  "key": "car-craig-feat-jon-dixon",
+  "name": "Car Craig Feat. Jon Dixon (Live)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:jager:2115:car-craig-feat-jon-dixon-live"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "car-seat-headrest",
   "name": "Car Seat Headrest",
   "aliases": [
@@ -69415,6 +69470,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:2200:carista",
    "kappa-futurfestival-2024:d2:voyager:1800:carista",
    "primavera-sound-2022:d1:dice-fka-lotus-bits:0030:carista",
    "sonar-2023:d3:sonarpub:0355:carista",
@@ -69462,6 +69518,8 @@
    "edc-orlando-2024:d1:neon-garden:2100:carl-cox-b2b-vintage-culture",
    "kappa-futurfestival-2022:d3:futur-stage:1500:carl-cox",
    "kappa-futurfestival-2022:d3:futur-stage:2200:carl-cox",
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1500:carl-cox-b2b-nicole-moudaber",
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2230:carl-cox-hybrid-set",
    "kappa-futurfestival-2024:d3:voyager:1600:carl-cox-b2b-anna",
    "kappa-futurfestival-2025:d3:voyager:1600:carl-cox-live",
    "medusa-2023:d3:techno:0500:carl-cox",
@@ -69721,6 +69779,21 @@
   "links": []
  },
  {
+  "key": "carl-craig-feat-jon-dixon-ive",
+  "name": "CARL CRAIG FEAT JON DIXON IVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:no-set-time-found:billed:carl-craig-feat-jon-dixon-ive"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "carl-craig-ft-jon-dixon",
   "name": "CARL CRAIG FT. JON DIXON (LIVE)",
   "aliases": [],
@@ -69933,6 +70006,7 @@
    "edc-orlando-2023:d1:neon-garden:1545:carlita",
    "iii-points-2022:d2:isotropic:2030:carlita",
    "iii-points-2024:d2:isotropic:0100:carlita",
+   "kappa-futurfestival-2023:d3:nova:1930:carlita",
    "lightning-in-a-bottle-2022:d5:woogie:1500:carlita",
    "sonar-2026:d3:sonarvillage-by-estrella-damm:2125:carlita",
    "tomorrowland-2022:d7:core:1700:carlita",
@@ -75304,11 +75378,12 @@
    "beyond-wonderland-socal-2025:d2:the-looking-glass:2000:charlie-sparks",
    "creamfields-2024:d4:teletech:2130:charlie-sparks",
    "edc-orlando-2024:d3:neon-garden:1500:charlie-sparks",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:1630:charlie-sparks",
    "sziget-2026:d2:arzenal-x-turbina-der-klub:0130:charlie-sparks",
    "tomorrowland-2026:d2:atmosphere:2000:biia-b2b-charlie-sparks",
    "ultra-miami-2025:d3:the-cove:1430:charlie-sparks"
   ],
-  "firstSeen": "2024-08-25",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2026-08-12",
   "photo": null,
   "links": []
@@ -78059,6 +78134,7 @@
    "iii-points-2022:d2:rc-cola:2100:chloe-caillet",
    "iii-points-2025:d2:isotropic:2030:chloe-caillet-b2b-prospa",
    "kappa-futurfestival-2022:d2:dora-stage:1600:chloe-caillet",
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:2230:chloe-caillet",
    "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:1630:chloe-caillet-b2b-luke-alessi",
    "lightning-in-a-bottle-2025:d3:woogie:2000:chloe-caillet",
    "movement-2025:d2:stargate:1900:dj-tennis-b2b-chloe-caillet",
@@ -78909,6 +78985,21 @@
   "links": []
  },
  {
+  "key": "chris-liebing-tr303-live",
+  "name": "Chris Liebing (TR303 Live)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2115:chris-liebing-tr303-live"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "chris-lorenzo",
   "name": "Chris Lorenzo",
   "aliases": [
@@ -79246,6 +79337,7 @@
    "edc-orlando-2023:d2:neon-garden:1715:chris-stussy",
    "escape-halloween-2022:d1:sewer-district:1800:chris-stussy",
    "hard-summer-2024:d1:pink-stage:1900:chris-stussy",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1730:chris-stussy",
    "portola-2025:d2:warehouse:2000:chris-stussy",
    "sonar-2026:d1:sonarvillage-by-estrella-damm:0105:chris-stussy",
    "time-warp-2026:d1:floor-5:0400:chris-stussy-b2b-chloe-caillet",
@@ -79992,6 +80084,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1330:christopher-coe-live",
    "kappa-futurfestival-2025:d3:voyager:1300:christopher-coe",
    "ultra-miami-2022:d3:megastructure:1330:christopher-coe-live",
    "ultra-miami-2025:d2:megastructure:1200:carl-cox-b2b-christopher-coe-live"
@@ -83537,6 +83630,7 @@
    "hard-summer-2024:d1:hard-stage:1825:cloonee",
    "iii-points-2023:d1:rc-cola:0100:cloonee",
    "iii-points-2024:d1:mind-melt:0230:cloonee",
+   "kappa-futurfestival-2023:d2:jager:1515:cloonee",
    "lollapalooza-2025:d1:dollapalooza:1750:cloonee",
    "outside-lands-2021:d2:soma-tent:1715:cloonee",
    "shambhala-2022:d1:pagoda:2300:cloonee",
@@ -88322,6 +88416,21 @@
   "links": []
  },
  {
+  "key": "cornelius-doctor",
+  "name": "Cornelius Doctor",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:nova:1630:tushen-rai-b2b-cornelius-doctor"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "cornetto",
   "name": "Cornetto",
   "aliases": [],
@@ -92025,10 +92134,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d2:jager:1330:cuartero",
    "kappa-futurfestival-2026:d2:voyager:1500:manda-moor-b2b-cuartero",
    "ultra-miami-2024:d2:the-cove:1600:waff-b2b-cuartero"
   ],
-  "firstSeen": "2024-03-23",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2026-07-04",
   "photo": null,
   "links": []
@@ -98430,10 +98540,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "kappa-futurfestival-2022:d3:dora-stage:2000:danilo-plessow"
+   "kappa-futurfestival-2022:d3:dora-stage:2000:danilo-plessow",
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1800:danilo-plessow"
   ],
   "firstSeen": "2022-07-03",
-  "lastSeen": "2022-07-03",
+  "lastSeen": "2023-06-30",
   "photo": null,
   "links": []
  },
@@ -99119,7 +99230,9 @@
  {
   "key": "danny-tenaglia",
   "name": "Danny Tenaglia",
-  "aliases": [],
+  "aliases": [
+   "DANNY TENAGLIA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
@@ -99128,6 +99241,7 @@
    "coachella-2015:d5:yuma:1850:danny-tenaglia",
    "edc-las-vegas-2012:d3:cosmicmeadow:0400:danny-tenaglia",
    "kappa-futurfestival-2022:d3:jager-stage:2130:danny-tenaglia",
+   "kappa-futurfestival-2023:d3:no-set-time-found:billed:danny-tenaglia",
    "nocturnal-wonderland-2012:d2:upside-down-room:0030:danny-tenaglia",
    "sonar-2024:d2:sonarpub:0530:danny-tenaglia",
    "ultra-miami-2018:d2:resistance:1825:danny-tenaglia"
@@ -99757,16 +99871,19 @@
  },
  {
   "key": "dario-loconte",
-  "name": "DARIO LOCONTE",
-  "aliases": [],
+  "name": "Dario Loconte",
+  "aliases": [
+   "DARIO LOCONTE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1200:dario-loconte",
    "kappa-futurfestival-2024:d1:voyager:1200:dario-loconte",
    "kappa-futurfestival-2024:d2:voyager:1330:dario-loconte"
   ],
-  "firstSeen": "2024-07-05",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2024-07-06",
   "photo": null,
   "links": []
@@ -108240,6 +108357,7 @@
    "escape-halloween-2024:d1:wicked-woods:2130:dennis-cruz",
    "iii-points-2022:d1:isotropic:0030:dennis-cruz",
    "kappa-futurfestival-2022:d3:latz-stage:2100:dennis-cruz",
+   "kappa-futurfestival-2023:d3:jager:1530:dennis-cruz-b2b-pawsa",
    "kappa-futurfestival-2025:d1:voyager:1900:the-martinez-brothers-b2b-dennis-cruz",
    "time-warp-2026:d1:floor-5:0600:dennis-cruz",
    "tomorrowland-2018:d3:core:1600:dennis-cruz",
@@ -108984,6 +109102,7 @@
    "crssd-fall-2019:d1:the-palms:1800:derrick-carter-b2b-mark-farina",
    "edc-las-vegas-2022:d3:bionic-jungle:2330:derrick-carter",
    "kappa-futurfestival-2022:d2:dora-stage:1800:derrick-carter",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1900:derrick-carter",
    "movement-2022:d1:pyramid-stage:2200:derrick-carter",
    "movement-2023:d1:pyramid:1930:derrick-carter-b2b-mark-farina",
    "sonar-2017:d3:sonarpub-by-thunder-bitch:0320:derrick-carter",
@@ -109956,6 +110075,21 @@
   ],
   "firstSeen": "2024-05-26",
   "lastSeen": "2024-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "detroit-in-effect",
+  "name": "Detroit In Effect",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:2000:detroit-in-effect"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-06-30",
   "photo": null,
   "links": []
  },
@@ -113671,6 +113805,7 @@
    "governors-ball-2023:d1:govballnyc-stage:1645:diplo",
    "hard-summer-2023:d1:purple-stage:2040:diplo-b2b-blond-ish",
    "kappa-futurfestival-2022:d2:jager-stage:1800:diplo",
+   "kappa-futurfestival-2023:d2:jager:1815:diplo-b2b-maceo-plex",
    "kappa-futurfestival-2025:d3:futur:1800:diplo",
    "kappa-futurfestival-2026:d1:futur:1730:diplo-b2b-busy-p-b2b-tatyana-jane",
    "lightning-in-a-bottle-2023:d3:woogie:0000:diplo",
@@ -116859,11 +116994,27 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d3:jager:2200:dj-bone",
    "movement-2019:d3:underground:2000:dj-bone",
    "movement-2026:d2:underground-stage:1800:dj-bone"
   ],
   "firstSeen": "2019-05-27",
   "lastSeen": "2026-05-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-bone-as-doc-ciroc",
+  "name": "DJ Bone As Doc Ciroc",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:nova:2030:dj-bone-as-doc-ciroc"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -117746,10 +117897,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1600:joe-claussell-b2b-dj-deep",
    "movement-2017:d1:stargate-stage:1400:dj-deep"
   ],
   "firstSeen": "2017-05-27",
-  "lastSeen": "2017-05-27",
+  "lastSeen": "2023-06-30",
   "photo": null,
   "links": []
  },
@@ -132923,6 +133075,7 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d1:dora-stage:1530:drums-and-chants",
+   "kappa-futurfestival-2023:d2:kosmo:1330:drums-and-chants",
    "kappa-futurfestival-2024:d1:kosmo:1430:drums-and-chants",
    "kappa-futurfestival-2025:d1:kosmo:1400:drums-and-chants",
    "kappa-futurfestival-2025:d2:starship:1300:drums-and-chants"
@@ -134286,6 +134439,21 @@
   ],
   "firstSeen": "2022-03-18",
   "lastSeen": "2022-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dukwa",
+  "name": "Dukwa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:nova:1500:dukwa-live"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -138613,10 +138781,11 @@
   "billings": [
    "edc-orlando-2011:d1:neongarden:2300:egyptian-lover",
    "hard-summer-2017:d1:corona-electric-beach-stage:1920:egyptian-lover",
-   "iii-points-2019:d3:boiler-room:2030:egyptian-lover"
+   "iii-points-2019:d3:boiler-room:2030:egyptian-lover",
+   "kappa-futurfestival-2023:d3:kosmo:2130:egyptian-lover"
   ],
   "firstSeen": "2011-05-27",
-  "lastSeen": "2019-02-17",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -142559,6 +142728,21 @@
   "links": []
  },
  {
+  "key": "emanuele-montalto",
+  "name": "Emanuele Montalto",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:nova:1200:emanuele-montalto"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ember-lafiamma",
   "name": "Ember Lafiamma",
   "aliases": [],
@@ -144573,9 +144757,10 @@
   "billings": [
    "awakenings-2026:d2:area-v:1800:enrico-sanguiliano",
    "edc-mexico-2026:d2:circuitgrounds-hosted-by-dos-equis:2015:enrico-sanguiliano",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:2230:enrico-sanguiliano",
    "kappa-futurfestival-2025:d3:nova:1930:enrico-sanguiliano"
   ],
-  "firstSeen": "2025-07-06",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2026-07-11",
   "photo": null,
   "links": []
@@ -144829,6 +145014,7 @@
    "awakenings-2023:d2:c:1830:enzo-siragusa",
    "awakenings-2026:d2:area-b:1700:enzo-siragusa",
    "crssd-fall-2018:d2:the-palms:2000:enzo-siragusa",
+   "kappa-futurfestival-2023:d2:voyager:2200:enzo-siragusa",
    "ultra-miami-2019:d3:arrival:1830:archie-hamilton-b2b-enzo-siragusa"
   ],
   "firstSeen": "2018-09-30",
@@ -151266,6 +151452,21 @@
   "links": []
  },
  {
+  "key": "fantastic-twins",
+  "name": "Fantastic Twins",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:kosmo:2300:fantastic-twins-live"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "fantom-freq",
   "name": "Fantom Freq",
   "aliases": [],
@@ -151796,6 +151997,7 @@
    "edc-las-vegas-2013:d2:circuitgrounds:0330:fatboy-slim",
    "edc-las-vegas-2015:d1:circuitgrounds:0130:fatboy-slim",
    "escape-halloween-2024:d1:wicked-woods:0030:fatboy-slim",
+   "kappa-futurfestival-2023:d2:jager:1645:fatboy-slim",
    "lightning-in-a-bottle-2024:d3:woogie:2200:fatboy-slim",
    "lollapalooza-chile-2011:d1:lg:2115:fatboy-slim",
    "movement-2024:d3:movement:2130:fatboy-slim",
@@ -157113,6 +157315,7 @@
    "awakenings-2022:d2:area-c:2300:floorplan",
    "coachella-2017:d1:yuma:1700:floorplan",
    "coachella-2017:d4:yuma:1700:floorplan",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:2230:floorplan",
    "movement-2015:d1:stargate-stage:2100:floorplan",
    "movement-2019:d3:red-bull:2115:floorplan-live",
    "movement-2024:d1:pyramid:2100:floorplan",
@@ -158460,15 +158663,18 @@
  },
  {
   "key": "folamour-a-v",
-  "name": "Folamour A/V",
-  "aliases": [],
+  "name": "Folamour (A/V)",
+  "aliases": [
+   "Folamour A/V"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d3:nova:2100:folamour-a-v",
    "sonar-2024:d1:sonarvillage:2200:folamour-a-v"
   ],
-  "firstSeen": "2024-06-13",
+  "firstSeen": "2023-07-02",
   "lastSeen": "2024-06-13",
   "photo": null,
   "links": []
@@ -160677,6 +160883,21 @@
   ],
   "firstSeen": "2017-03-25",
   "lastSeen": "2026-03-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "frank-wiedemann-x-mathew-jonson",
+  "name": "Frank Wiedemann x Mathew Jonson",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1700:frank-wiedemann-x-mathew-jonson"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -166345,6 +166566,7 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d2:futur-stage:1400:gandalf",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:1330:gandalf",
    "kappa-futurfestival-2024:d1:nova:1330:gandalf",
    "kappa-futurfestival-2024:d3:solar:1330:gandalf",
    "kappa-futurfestival-2025:d1:solar:1200:gandalf",
@@ -183555,6 +183777,21 @@
   "links": []
  },
  {
+  "key": "he-she-they",
+  "name": "HE.SHE.THEY.",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:no-set-time-found:billed:he-she-they"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "head-hornys",
   "name": "HEAD HORNYS",
   "aliases": [],
@@ -187931,6 +188168,21 @@
   "links": []
  },
  {
+  "key": "holy-tongue",
+  "name": "Holy Tongue",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:kosmo:1900:holy-tongue-live"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "holychild",
   "name": "HolyChild",
   "aliases": [
@@ -189322,6 +189574,7 @@
    "escape-halloween-2023:d1:sewer-district:2030:hot-since-82",
    "hard-summer-2015:d1:pink-stage:2145:hot-since-82",
    "iii-points-2025:d2:isotropic:0100:hot-since-82",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1900:hot-since-82",
    "lightning-in-a-bottle-2026:d2:woogie:2200:hot-since-82",
    "movement-2015:d2:pyramid-stage:2030:hot-since-82",
    "movement-2019:d3:stargate:2130:hot-since-82",
@@ -192136,6 +192389,7 @@
    "hard-summer-2025:d2:green-stage:1900:i-hate-models",
    "iii-points-2025:d2:r-c-9-5:0015:i-hate-models",
    "kappa-futurfestival-2022:d1:futur-stage:2000:i-hate-models",
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1830:i-hate-models",
    "medusa-2024:d1:resonance:0300:i-hate-models",
    "movement-2024:d2:underground:2100:i-hate-models",
    "parookaville-2022:d3:desert-valley-stage:2130:i-hate-models",
@@ -195138,6 +195392,7 @@
    "edc-mexico-2026:d1:neongarden-hosted-by-time-warp:2130:indira-paganotto",
    "edc-orlando-2025:d3:neongarden:1930:indira-paganotto",
    "iii-points-2025:d2:r-c-9-5:0245:indira-paganotto",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:1800:indira-paganotto",
    "movement-2024:d3:underground:2130:indira-paganotto",
    "parookaville-2025:d3:desert-valley-stage:2200:indira-paganotto",
    "sonar-2025:d3:sonarclub:0340:armin-van-buuren-b2b-indira-paganotto",
@@ -198402,6 +198657,21 @@
   ],
   "firstSeen": "2024-07-04",
   "lastSeen": "2024-07-04",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ivan-smagghe",
+  "name": "Ivan Smagghe",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:kosmo:1900:ivan-smagghe"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -202888,6 +203158,7 @@
    "escape-halloween-2023:d1:sewer-district:0100:jamie-jones-b2b-loco-dice",
    "iii-points-2014:d3:mainframe:0145:jamie-jones",
    "kappa-futurfestival-2022:d2:jager-stage:2100:jamie-jones",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:2030:jamie-jones",
    "kappa-futurfestival-2024:d2:voyager:2100:jamie-jones",
    "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:1630:jamie-jones-b2b-joseph-capriati-b2b-seth-troxler",
    "medusa-2024:d2:resonance:0000:tmb-b2b-jamie-jones",
@@ -208177,10 +208448,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1200:jerimatt",
    "kappa-futurfestival-2024:d3:nova:1200:jerimatt",
    "kappa-futurfestival-2025:d2:voyager:1300:jerimatt"
   ],
-  "firstSeen": "2024-07-07",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2025-07-05",
   "photo": null,
   "links": []
@@ -211603,6 +211875,7 @@
    "edc-mexico-2027:edcmx27-chloe-caillet-b2b-job-jobse",
    "awakenings-2018:d1:area-c:2115:job-jobse",
    "coachella-2016:d3:do-lab:2130:job-jobse",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:2100:job-jobse",
    "movement-2016:d2:beatport:1400:job-jobse",
    "primavera-sound-2019:d2:desperados-cube:0100:job-jobse",
    "tomorrowland-2025:d5:atmosphere:2245:job-jobse",
@@ -211881,10 +212154,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1600:joe-claussell-b2b-dj-deep",
    "kappa-futurfestival-2025:d3:kosmo:1500:joe-claussell-b2b-ron-trent",
    "kappa-futurfestival-2026:d3:kosmo:1830:joe-claussell"
   ],
-  "firstSeen": "2025-07-06",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2026-07-05",
   "photo": null,
   "links": []
@@ -213314,6 +213588,7 @@
    "edc-las-vegas-2015:d3:neongarden:0000:john-digweed",
    "edc-las-vegas-2017:d2:neongarden:2300:john-digweed",
    "edc-mexico-2014:d2:neongarden:0000:john-digweed",
+   "kappa-futurfestival-2023:d2:jager:1945:sasha-b2b-john-digweed",
    "lightning-in-a-bottle-2015:d4:the-woogie:0000:john-digweed",
    "movement-2013:d3:beatport:2200:john-digweed",
    "movement-2014:d2:red-bull:2030:john-digweed",
@@ -213329,7 +213604,7 @@
    "ultra-miami-2016:d1:resistance:2155:john-digweed"
   ],
   "firstSeen": "2012-03-17",
-  "lastSeen": "2018-09-30",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -229256,6 +229531,7 @@
    "edc-las-vegas-2024:d3:quantum-valley:0215:kevin-de-vries",
    "edc-mexico-2026:d3:kineticfield-hosted-by-dos-equis:2026:kevin-de-vries",
    "edc-orlando-2025:d1:neongarden:1930:kevin-de-vries",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1630:kevin-de-vries",
    "kappa-futurfestival-2024:d3:nova:1900:kevin-de-vries",
    "kappa-futurfestival-2025:d3:nova:1800:kevin-de-vries",
    "tomorrowland-2019:d2:atmosphere:1530:kevin-de-vries",
@@ -231308,11 +231584,12 @@
    "creamfields-2025:d2:the-forest:1700:kilimanjaro-b2b-mele",
    "edc-las-vegas-2025:d3:ubuntu:0400:kilimanjaro",
    "hard-summer-2025:d2:pink-stage:1615:kilimanjaro-b2b-mele",
+   "kappa-futurfestival-2023:d1:jager:1530:kilimanjaro",
    "lightning-in-a-bottle-2025:d4:woogie:1600:kilimanjaro",
    "lightning-in-a-bottle-2025:d4:crossroads:0000:kilimanjaro",
    "portola-2025:d1:ship-tent:1440:jazzy-b2b-kilimanjaro"
   ],
-  "firstSeen": "2025-05-18",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2025-09-20",
   "photo": null,
   "links": []
@@ -234093,6 +234370,21 @@
   ],
   "firstSeen": "2022-08-19",
   "lastSeen": "2026-09-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kliz",
+  "name": "Kliz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1200:kliz"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -238262,6 +238554,7 @@
   "billings": [
    "tomorrowland-thailand-2026:tmlth-joris-voorn-b2b-krystal-klear",
    "crssd-fall-2019:d1:the-palms:1500:krystal-klear",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1700:krystal-klear-b2b-matisa",
    "primavera-sound-2019:d2:desperados-cube:2030:krystal-klear",
    "tomorrowland-2023:d1:core:1900:krystal-klear",
    "tomorrowland-2024:d3:core:1930:krystal-klear",
@@ -247843,15 +248136,18 @@
  },
  {
   "key": "leo-mas",
-  "name": "LEO MAS",
-  "aliases": [],
+  "name": "Leo Mas",
+  "aliases": [
+   "LEO MAS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d3:kosmo:1700:leo-mas-experimental-set",
    "kappa-futurfestival-2024:d3:starship:1900:leo-mas"
   ],
-  "firstSeen": "2024-07-07",
+  "firstSeen": "2023-07-02",
   "lastSeen": "2024-07-07",
   "photo": null,
   "links": []
@@ -255667,15 +255963,18 @@
  },
  {
   "key": "lorenzo-aribone",
-  "name": "LORENZO ARIBONE",
-  "aliases": [],
+  "name": "Lorenzo Aribone",
+  "aliases": [
+   "LORENZO ARIBONE"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d2:nova:1330:lorenzo-aribone",
    "kappa-futurfestival-2024:d3:kosmo:1400:lorenzo-aribone"
   ],
-  "firstSeen": "2024-07-07",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2024-07-07",
   "photo": null,
   "links": []
@@ -256986,6 +257285,21 @@
   ],
   "firstSeen": "2025-06-26",
   "lastSeen": "2026-07-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lost-souls-of-saturn",
+  "name": "Lost Souls Of Saturn",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:jager:1900:lost-souls-of-saturn-live"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -258611,6 +258925,7 @@
    "electric-forest-2024:d4:carousel-club:2300:lp-giobbi",
    "hard-summer-2019:d2:hard-stage:1340:lp-giobbi",
    "hard-summer-2022:d2:harder:1900:lp-giobbi",
+   "kappa-futurfestival-2023:d3:nova:1815:lp-giobbi",
    "kappa-futurfestival-2024:d1:futur:1500:lp-giobbi",
    "lightning-in-a-bottle-2023:d2:woogie:1800:lp-giobbi",
    "lollapalooza-2021:d4:solana-x-perry-s:1245:lp-giobbi",
@@ -262371,15 +262686,19 @@
  {
   "key": "lvpica",
   "name": "Lvpica",
-  "aliases": [],
+  "aliases": [
+   "LVPICA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "kappa-futurfestival-2022:d2:dora-stage:1200:lvpica"
+   "kappa-futurfestival-2022:d2:dora-stage:1200:lvpica",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1400:lvpica",
+   "kappa-futurfestival-2023:d2:kosmo:1200:lvpica"
   ],
   "firstSeen": "2022-07-02",
-  "lastSeen": "2022-07-02",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -263793,6 +264112,7 @@
    "edc-mexico-2018:d1:neongarden:0000:maceo-plex",
    "edc-mexico-2024:d1:neongarden:2300:maceo-plex",
    "iii-points-2021:d1:rc-cola:0000:maceo-plex",
+   "kappa-futurfestival-2023:d2:jager:1815:diplo-b2b-maceo-plex",
    "kappa-futurfestival-2024:d2:voyager:2230:maceo-plex",
    "kappa-futurfestival-2025:d3:nova:2100:adam-beyer-b2b-maceo-plex",
    "kappa-futurfestival-2026:d2:voyager:2100:maceo-plex",
@@ -267006,6 +267326,7 @@
    "hard-summer-2016:d2:hard-stage:2145:major-lazer",
    "hard-summer-2019:d2:hard-stage:2145:major-lazer",
    "hard-summer-2024:d2:purple-stage:2100:major-lazer",
+   "kappa-futurfestival-2023:d1:jager:1700:major-lazer-b2b-major-league-djz",
    "lollapalooza-2013:d3:perry-s:1900:major-lazer",
    "lollapalooza-2016:d2:bud-light:2030:major-lazer",
    "lollapalooza-brasil-2013:d3:perry-s:1945:major-lazer",
@@ -267067,6 +267388,7 @@
   "billings": [
    "bumbershoot-2023:d1:fountain:1555:major-league-djz",
    "electric-forest-2024:d3:the-observatory:2245:major-league-djz",
+   "kappa-futurfestival-2023:d1:jager:1700:major-lazer-b2b-major-league-djz",
    "lightning-in-a-bottle-2023:d3:woogie:1800:major-league-djz",
    "movement-2024:d1:waterfront:1715:major-league-djz",
    "outside-lands-2022:d1:soma-tent:1330:major-league-djz",
@@ -269998,6 +270320,21 @@
   "links": []
  },
  {
+  "key": "marabox",
+  "name": "Marabøx",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:1200:marab-x"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "marah",
   "name": "Marah",
   "aliases": [
@@ -270061,6 +270398,7 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d3:futur-stage:1330:marb-x",
+   "kappa-futurfestival-2023:d2:no-set-time-found:billed:marb-x",
    "kappa-futurfestival-2024:d1:solar:1200:marb-x"
   ],
   "firstSeen": "2022-07-03",
@@ -275744,6 +276082,21 @@
   "links": []
  },
  {
+  "key": "mason-b",
+  "name": "Mason B",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1200:mason-b"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-06-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mason-collective",
   "name": "Mason Collective",
   "aliases": [],
@@ -275984,6 +276337,7 @@
    "coachella-2025:d5:yuma:2000:mind-against-b2b-massano",
    "creamfields-2023:d4:steel-yard:1630:massano",
    "edc-mexico-2026:d1:stereobloom-hosted-by-interstellar:2215:massano",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1500:massano",
    "kappa-futurfestival-2025:d2:voyager:1600:massano",
    "kappa-futurfestival-2026:d1:nova:1930:massano",
    "tomorrowland-2023:d6:crystal-garden:1600:massano",
@@ -275996,7 +276350,7 @@
    "ultra-miami-2025:d2:the-cove:2200:massano-b2b-chris-avantgarde",
    "ultra-south-africa-2025:d1:resistance:2200:massano"
   ],
-  "firstSeen": "2023-07-08",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2027-03-23",
   "photo": null,
   "links": []
@@ -276757,6 +277111,22 @@
   "links": []
  },
  {
+  "key": "mathii",
+  "name": "Mathii",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1400:mathii",
+   "kappa-futurfestival-2023:d3:kosmo:1330:mathii"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-07-02",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mathy",
   "name": "Mathy",
   "aliases": [],
@@ -276873,9 +277243,10 @@
   "billings": [
    "lightning-in-a-bottle-2027:lib27-matisa",
    "arc-2025:d2:expansions:1500:luke-alessi-b2b-matisa",
-   "edc-las-vegas-2024:d1:bionic-jungle:2200:sally-c-b2b-matisa"
+   "edc-las-vegas-2024:d1:bionic-jungle:2200:sally-c-b2b-matisa",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1700:krystal-klear-b2b-matisa"
   ],
-  "firstSeen": "2024-05-17",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2025-08-30",
   "photo": null,
   "links": []
@@ -284981,6 +285352,7 @@
    "iii-points-2025:d1:mind-melt:0100:michael-bibi",
    "kappa-futurfestival-2022:d1:jager-stage:1700:michael-bibi",
    "kappa-futurfestival-2022:d3:latz-stage:1900:michael-bibi",
+   "kappa-futurfestival-2023:d1:no-set-time-found:billed:michael-bibi",
    "tomorrowland-2019:d5:leaf-by-jbl:1830:michael-bibi",
    "tomorrowland-2026:d1:crystal-garden:2100:kettama-b2b-michael-bibi",
    "ultra-miami-2022:d1:megastructure:1730:michael-bibi",
@@ -289435,6 +289807,7 @@
    "edc-las-vegas-2024:d3:quantum-valley:0330:mind-against",
    "edc-mexico-2024:d1:circuitgrounds:2000:mind-against",
    "edc-mexico-2026:d1:stereobloom-hosted-by-interstellar:2330:mind-against",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1800:mind-against",
    "movement-2017:d3:pyramid-stage:1800:mind-against",
    "sonar-2016:d2:sonarclub:0215:mind-against",
    "tomorrowland-2018:d3:atmosphere:1630:mind-against",
@@ -292476,6 +292849,7 @@
    "hard-summer-2024:d1:pink-stage:2130:mochakk",
    "iii-points-2022:d2:outer-space:0230:mochakk",
    "iii-points-2024:d2:mind-melt:0245:mochakk",
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1800:mochakk",
    "kappa-futurfestival-2024:d1:futur:1800:black-coffee-b2b-mochakk",
    "kappa-futurfestival-2024:d1:voyager:2300:mochakk",
    "kappa-futurfestival-2026:d1:voyager-takeover-by-shout:2100:mochakk",
@@ -309737,6 +310111,7 @@
    "hard-summer-2025:d2:green-stage:2100:nico-moreno",
    "iii-points-2025:d2:r-c-9-5:0130:nico-moreno",
    "kappa-futurfestival-2022:d1:futur-stage:1700:nico-moreno",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:1930:nico-moreno",
    "kappa-futurfestival-2024:d2:solar:1930:nico-moreno",
    "kappa-futurfestival-2025:d1:solar:2100:nico-moreno",
    "medusa-2024:d1:resonance:0430:nico-moreno",
@@ -309926,6 +310301,8 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d3:jager-stage:1200:nicola-gavino",
+   "kappa-futurfestival-2023:d2:jager:1200:nicola-gavino",
+   "kappa-futurfestival-2023:d3:jager:1200:nicola-gavino",
    "kappa-futurfestival-2024:d1:futur:1200:nicola-gavino",
    "kappa-futurfestival-2024:d1:voyager:1500:nicola-gavino",
    "kappa-futurfestival-2024:d2:futur:1200:nicola-gavino",
@@ -310289,6 +310666,7 @@
    "groove-cruise-2025:d3:studio-b-ice-rink-deck-4:0200:nicole-moudaber",
    "groove-cruise-2025:d4:aquatheater-deck-6:0030:nicole-moudaber-b2b-layton-giordani",
    "hard-summer-2022:d1:pink:2300:nicole-moudaber",
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1500:carl-cox-b2b-nicole-moudaber",
    "kappa-futurfestival-2026:d1:futur:1600:paco-osuna-b2b-nicole-moudaber",
    "lightning-in-a-bottle-2018:d3:woogie:0000:nicole-moudaber",
    "movement-2013:d1:underground:1930:nicole-moudaber",
@@ -317386,10 +317764,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d2:voyager:1600:o-bee-b2b-tomas-station",
    "kappa-futurfestival-2025:d1:nova:1500:o-bee-b2b-tomas-station",
    "kappa-futurfestival-2025:d1:starship:1900:o-bee-b2b-tomas-station"
   ],
-  "firstSeen": "2025-07-04",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2025-07-04",
   "photo": null,
   "links": []
@@ -327490,6 +327869,21 @@
   "links": []
  },
  {
+  "key": "paolo-macri",
+  "name": "Paolo Macrì",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:voyager:1200:paolo-macri"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "paolo-nutini",
   "name": "Paolo Nutini",
   "aliases": [],
@@ -328080,6 +328474,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d3:kosmo:2300:paranoid-london-live",
    "movement-2017:d2:red-bull-stage:2040:paranoid-london-live",
    "movement-2023:d2:waterfront:1900:paranoid-london-live",
    "movement-2024:d1:underground:1830:paranoid-london-live",
@@ -330461,10 +330856,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1330:paul-acquaviva",
+   "kappa-futurfestival-2023:d3:nova:1200:paul-acquaviva",
    "kappa-futurfestival-2025:d1:futur:1200:paul-acquaviva",
    "kappa-futurfestival-2025:d2:voyager:1200:paul-acquaviva"
   ],
-  "firstSeen": "2025-07-04",
+  "firstSeen": "2023-06-30",
   "lastSeen": "2025-07-05",
   "photo": null,
   "links": []
@@ -331713,6 +332110,7 @@
    "iii-points-2022:d1:isotropic:2300:pawsa",
    "iii-points-2024:d2:mind-melt:0130:pawsa",
    "kappa-futurfestival-2022:d3:latz-stage:1730:pawsa",
+   "kappa-futurfestival-2023:d3:jager:1530:dennis-cruz-b2b-pawsa",
    "kappa-futurfestival-2025:d1:futur:2100:pawsa"
   ],
   "firstSeen": "2022-07-03",
@@ -332523,6 +332921,7 @@
    "iii-points-2021:d1:main-frame:0040:peggy-gou",
    "iii-points-2025:d1:mind-melt:0230:peggy-gou",
    "kappa-futurfestival-2022:d1:jager-stage:2230:peggy-gou",
+   "kappa-futurfestival-2023:d2:jager:2230:peggy-gou",
    "kappa-futurfestival-2025:d3:futur:2100:peggy-gou",
    "kappa-futurfestival-2026:d3:nova-hosted-by-gou-talk-by-peggy-gou:2100:peggy-gou",
    "lollapalooza-argentina-2026:d1:escenario-samsung:2330:peggy-gou",
@@ -339146,6 +339545,21 @@
   ],
   "firstSeen": "2017-06-02",
   "lastSeen": "2017-06-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "polaris",
+  "name": "Polaris",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:kosmo:1200:polaris"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -352820,6 +353234,7 @@
    "electric-love-2023:d3:club-circus:2230:reinier-zonneveld",
    "escape-halloween-2023:d2:sewer-district:0030:reinier-zonneveld-live",
    "kappa-futurfestival-2022:d1:futur-stage:2130:reinier-zonneveld",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:2100:reinier-zonneveld-live",
    "kappa-futurfestival-2024:d3:solar:2230:reinier-zonneveld",
    "kappa-futurfestival-2025:d3:solar:2230:reinier-zonneveld-live",
    "time-warp-2026:d1:floor-1:0730:reinier-zonneveld-live",
@@ -355576,6 +355991,7 @@
    "awakenings-2022:d3:area-w:1745:ricardo-villalobos",
    "kappa-futurfestival-2022:d2:latz-stage:2000:ricardo-villalobos",
    "kappa-futurfestival-2022:d2:latz-stage:2200:ricardo-villalobos",
+   "kappa-futurfestival-2023:d2:voyager:2000:ricardo-villalobos",
    "movement-2023:d2:pyramid:2030:ricardo-villalobos",
    "movement-2025:d3:pyramid:2130:ricardo-villalobos",
    "time-warp-2018:d1:stage-3:0000:ricardo-villalobos",
@@ -356264,6 +356680,7 @@
   "billings": [
    "edc-orlando-2018:d2:neongarden:1600:richy-ahmed",
    "escape-halloween-2018:d1:cannibals-tea-party:1730:richy-ahmed",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:2230:archie-hamilton-b2b-richy-ahmed",
    "tomorrowland-2013:d1:jamie-jones-pr-paradise:1700:richy-ahmed",
    "tomorrowland-2014:d1:jamie-jones-pr-paradise:2000:richy-ahmed",
    "tomorrowland-2014:d4:jamie-jones-pr-paradise:1830:richy-ahmed",
@@ -356275,7 +356692,7 @@
    "ultra-miami-2019:d3:arrival:2300:richy-ahmed"
   ],
   "firstSeen": "2013-07-26",
-  "lastSeen": "2019-07-26",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -357828,6 +358245,8 @@
   "billings": [
    "kappa-futurfestival-2022:d1:jager-stage:1530:riverside",
    "kappa-futurfestival-2022:d3:latz-stage:1200:riverside",
+   "kappa-futurfestival-2023:d1:jager:1200:riverside",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1400:riverside",
    "kappa-futurfestival-2024:d2:voyager:1500:riverside",
    "kappa-futurfestival-2024:d3:futur:1200:riverside",
    "kappa-futurfestival-2025:d1:kosmo:1200:riverside",
@@ -363687,6 +364106,7 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d3:futur-stage:1200:rude",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1200:rude",
    "kappa-futurfestival-2024:d3:nova:1430:rude",
    "kappa-futurfestival-2025:d3:nova:1330:rude"
   ],
@@ -369889,6 +370309,7 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d2:futur-stage:1600:san-proper",
+   "kappa-futurfestival-2023:d3:nova:1630:san-proper",
    "kappa-futurfestival-2024:d1:starship:1200:san-proper",
    "kappa-futurfestival-2024:d3:starship:2200:san-proper",
    "kappa-futurfestival-2025:d3:starship:1700:san-proper"
@@ -370610,6 +371031,21 @@
   ],
   "firstSeen": "2022-07-09",
   "lastSeen": "2022-07-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "sansibar",
+  "name": "Sansibar",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:nova:2230:sansibar"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -371827,6 +372263,7 @@
    "edc-las-vegas-2015:d1:neongarden:2230:sasha",
    "edc-mexico-2015:d2:neongarden:2200:sasha",
    "edc-mexico-2020:d2:neon-garden:2145:sasha",
+   "kappa-futurfestival-2023:d2:jager:1945:sasha-b2b-john-digweed",
    "tomorrowland-2010:d2:la-rocca:2200:sasha",
    "tomorrowland-2011:d3:la-rocca-invites-we-love:2200:sasha",
    "tomorrowland-2016:d1:mau5trap:1900:sasha",
@@ -371896,6 +372333,21 @@
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2023-04-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "sasha-carassi",
+  "name": "Sasha Carassi",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1330:sasha-carassi"
+  ],
+  "firstSeen": "2023-06-30",
+  "lastSeen": "2023-06-30",
   "photo": null,
   "links": []
  },
@@ -377462,6 +377914,7 @@
    "iii-points-2024:d2:444:0000:seth-troxler",
    "iii-points-2025:d2:mind-melt:0115:mau-p-b2b-seth-troxler",
    "kappa-futurfestival-2022:d3:latz-stage:1900:seth-troxler",
+   "kappa-futurfestival-2023:d2:voyager:1800:seth-troxler",
    "kappa-futurfestival-2024:d2:futur:1500:seth-troxler",
    "kappa-futurfestival-2024:d2:nova:2200:seth-troxler-b2b-skream",
    "kappa-futurfestival-2025:d1:kosmo:1900:seth-troxler",
@@ -380450,6 +380903,7 @@
    "edc-mexico-2024:d2:circuitgrounds:1600:shermanology",
    "edc-orlando-2012:d2:circuitgrounds:2100:shermanology",
    "edc-orlando-2022:d2:neon-garden:1400:shermanology",
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1930:shermanology",
    "lightning-in-a-bottle-2024:d5:woogie:1615:shermanology",
    "tomorrowland-2013:d1:jacked:2200:shermanology",
    "tomorrowland-2014:d6:smash-the-house:1700:bassjackers-b2b-shermanology"
@@ -381995,7 +382449,8 @@
    "edc-mexico-2023:d1:bionicjungle:0000:shubostar",
    "edc-mexico-2024:d1:bionicjungle:2000:shubostar",
    "edc-mexico-2024:d3:bionicjungle:1830:shubostar",
-   "edc-mexico-2025:d1:bionicjungle:0030:shubostar"
+   "edc-mexico-2025:d1:bionicjungle:0030:shubostar",
+   "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1530:shubostar"
   ],
   "firstSeen": "2020-02-28",
   "lastSeen": "2025-02-21",
@@ -383897,9 +384352,10 @@
    "crssd-fall-2024:d2:the-palms:1330:silvie-loto",
    "day-zero-tulum-2026:d1:main-stage:1930:silvie-loto",
    "edc-mexico-2025:d2:neongarden:1900:silvie-loto",
-   "edc-mexico-2026:d2:neongarden-hosted-by-factory-93:1700:silvie-loto"
+   "edc-mexico-2026:d2:neongarden-hosted-by-factory-93:1700:silvie-loto",
+   "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1600:silvie-loto"
   ],
-  "firstSeen": "2023-07-08",
+  "firstSeen": "2023-07-02",
   "lastSeen": "2026-10-30",
   "photo": null,
   "links": []
@@ -384412,11 +384868,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d3:nova:2230:simone-de-kunovich",
    "kappa-futurfestival-2024:d2:voyager:1630:simone-de-kunovich",
    "kappa-futurfestival-2025:d3:kosmo:2200:marie-montexier-b2b-simone-de-kunovich",
    "kappa-futurfestival-2026:d3:voyager:1500:simone-de-kunovich"
   ],
-  "firstSeen": "2024-07-06",
+  "firstSeen": "2023-07-02",
   "lastSeen": "2026-07-05",
   "photo": null,
   "links": []
@@ -385910,6 +386367,7 @@
   "billings": [
    "kappa-futurfestival-2022:d1:futur-stage:1200:sizing",
    "kappa-futurfestival-2022:d2:futur-stage:1200:sizing",
+   "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1200:sizing",
    "kappa-futurfestival-2024:d2:solar:1200:sizing",
    "kappa-futurfestival-2025:d3:solar:1330:sizing",
    "kappa-futurfestival-2025:d3:solar:1500:sizing-b2b-nicole-lovera",
@@ -399458,6 +399916,7 @@
    "coachella-2019:d2:yuma:2300:stephan-bodzin",
    "coachella-2019:d5:yuma:2300:stephan-bodzin",
    "escape-halloween-2019:d1:sewer-district:2135:stephan-bodzin-live",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1930:stephan-bodzin-live",
    "lightning-in-a-bottle-2017:d5:woogie:2000:stephan-bodzin",
    "lightning-in-a-bottle-2023:d4:woogie:0005:stephan-bodzin-live",
    "movement-2019:d3:pyramid:2230:stephan-bodzin-live",
@@ -407734,6 +408193,7 @@
    "creamfields-2026:d4:apex:1500:swedish-house-mafia",
    "edc-las-vegas-2011:d3:kineticfield:0100:swedish-house-mafia",
    "electric-love-2026:d1:mainstage:2345:swedish-house-mafia",
+   "kappa-futurfestival-2023:d1:jager:1830:swedish-house-mafia-kff-exclusive-set",
    "tomorrowland-2010:d1:mainstage:2000:swedish-house-mafia",
    "tomorrowland-2011:d1:mainstage:2300:swedish-house-mafia",
    "tomorrowland-2012:d2:mainstage:2300:swedish-house-mafia",
@@ -410544,6 +411004,8 @@
    "edc-las-vegas-2022:d1:neon-garden:0230:tale-of-us",
    "edc-mexico-2023:d3:circuitgrounds:2200:tale-of-us",
    "kappa-futurfestival-2022:d2:futur-stage:2000:tale-of-us",
+   "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:2030:tale-of-us",
+   "kappa-futurfestival-2023:d3:jager:2030:tale-of-us",
    "kappa-futurfestival-2024:d2:futur:2130:tale-of-us",
    "lightning-in-a-bottle-2023:d5:woogie:0000:tale-of-us",
    "movement-2014:d1:red-bull:2100:tale-of-us",
@@ -421054,6 +421516,7 @@
   "projects": [],
   "billings": [
    "crssd-fall-2018:d1:city-steps:1645:the-hacker",
+   "kappa-futurfestival-2023:d2:nova:1830:the-hacker-b2b-alessandro-adriani",
    "kappa-futurfestival-2024:d2:kosmo:2030:the-hacker-b2b-alessandro-adriani",
    "sonar-2026:d1:sonarhall:2055:the-hacker"
   ],
@@ -423457,6 +423920,7 @@
    "iii-points-2015:d3:main-frame:0130:the-martinez-brothers",
    "iii-points-2023:d2:isotropic:0200:the-martinez-brothers",
    "kappa-futurfestival-2022:d2:jager-stage:2100:the-martinez-brothers",
+   "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:2100:the-martinez-brothers",
    "kappa-futurfestival-2024:d1:voyager:1830:the-martinez-brothers",
    "kappa-futurfestival-2025:d1:voyager:1900:the-martinez-brothers-b2b-dennis-cruz",
    "movement-2014:d2:beatport:1800:the-martinez-brothers",
@@ -428405,6 +428869,7 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d3:dora-stage:1200:the-taste",
+   "kappa-futurfestival-2023:d3:nova:1400:the-taste",
    "kappa-futurfestival-2024:d2:nova:1400:the-taste",
    "kappa-futurfestival-2024:d3:kosmo:1200:the-taste",
    "kappa-futurfestival-2025:d2:nova:1200:the-taste",
@@ -436538,10 +437003,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "kappa-futurfestival-2023:d2:voyager:1600:o-bee-b2b-tomas-station",
    "kappa-futurfestival-2025:d1:nova:1500:o-bee-b2b-tomas-station",
    "kappa-futurfestival-2025:d1:starship:1900:o-bee-b2b-tomas-station"
   ],
-  "firstSeen": "2025-07-04",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2025-07-04",
   "photo": null,
   "links": []
@@ -438843,6 +439309,21 @@
   "links": []
  },
  {
+  "key": "toulouse-low-trax",
+  "name": "Toulouse Low Trax",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:kosmo:1500:toulouse-low-trax"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "toumba-live",
   "name": "Toumba live",
   "aliases": [],
@@ -440009,6 +440490,21 @@
   ],
   "firstSeen": "2018-06-24",
   "lastSeen": "2018-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "traxx",
+  "name": "Traxx",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:kosmo:2000:traxx"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -442420,6 +442916,7 @@
    "edc-mexico-2025:d3:neongarden:2000:trym",
    "edc-mexico-2026:d3:wasteland-hosted-by-basscon-and-bassrush:2200:trym",
    "electric-love-2023:d3:club-circus:0130:trym",
+   "kappa-futurfestival-2023:d2:futur-hosted-by-over:1500:trym",
    "kappa-futurfestival-2024:d2:solar:2230:trym",
    "medusa-2023:d1:techno:0530:trym-b2b-shlomo",
    "parookaville-2023:d2:cloud-factory:1900:trym",
@@ -442428,7 +442925,7 @@
    "tomorrowland-2024:d4:freedom-by-bud:2200:trym",
    "tomorrowland-2026:d6:atmosphere:2100:trym"
   ],
-  "firstSeen": "2023-07-08",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2026-10-30",
   "photo": null,
   "links": []
@@ -443358,6 +443855,21 @@
   ],
   "firstSeen": "2016-08-13",
   "lastSeen": "2016-08-13",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tushen-rai",
+  "name": "Tushen Raï",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d2:nova:1630:tushen-rai-b2b-cornelius-doctor"
+  ],
+  "firstSeen": "2023-07-01",
+  "lastSeen": "2023-07-01",
   "photo": null,
   "links": []
  },
@@ -445962,6 +446474,21 @@
   ],
   "firstSeen": "2017-05-25",
   "lastSeen": "2019-05-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ultimo-tango",
+  "name": "Ultimo Tango",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "kappa-futurfestival-2023:d3:kosmo:1500:ultimo-tango"
+  ],
+  "firstSeen": "2023-07-02",
+  "lastSeen": "2023-07-02",
   "photo": null,
   "links": []
  },
@@ -453197,6 +453724,7 @@
    "escape-halloween-2025:d1:the-cage:2300:vintage-culture",
    "hard-summer-2022:d1:hard:2000:vintage-culture",
    "iii-points-2024:d2:isotropic:2330:vintage-culture",
+   "kappa-futurfestival-2023:d3:jager:1730:vintage-culture",
    "kappa-futurfestival-2024:d3:voyager:1930:vintage-culture",
    "kappa-futurfestival-2025:d2:futur:2130:vintage-culture-b2b-beltran",
    "lollapalooza-2021:d3:solana-x-perry-s:1630:vintage-culture",
@@ -461961,9 +462489,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "iii-points-2026:iiip-willikens-ivkovic"
+   "iii-points-2026:iiip-willikens-ivkovic",
+   "kappa-futurfestival-2023:d2:kosmo:1630:willikens-and-ivkovic"
   ],
-  "firstSeen": "2026-10-17",
+  "firstSeen": "2023-07-01",
   "lastSeen": "2026-10-17",
   "photo": null,
   "links": []
@@ -469146,6 +469675,8 @@
   "projects": [],
   "billings": [
    "kappa-futurfestival-2022:d2:jager-stage:1200:youniverse",
+   "kappa-futurfestival-2023:d1:jager:1400:youniverse",
+   "kappa-futurfestival-2023:d3:jager:1400:youniverse",
    "kappa-futurfestival-2024:d1:futur:1330:youniverse",
    "kappa-futurfestival-2024:d2:futur:1330:youniverse",
    "kappa-futurfestival-2025:d1:voyager:1400:youniverse",

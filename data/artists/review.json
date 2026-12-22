@@ -2926,6 +2926,48 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "kappa-futurfestival-2023:d1:jager:2200:astra-club-carlita-dj-tennis",
+  "printed": "Astra Club (Carlita + DJ Tennis)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:2115:car-craig-feat-jon-dixon-live",
+  "printed": "Car Craig Feat. Jon Dixon (Live)",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1700:frank-wiedemann-x-mathew-jonson",
+  "printed": "Frank Wiedemann x Mathew Jonson",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2115:chris-liebing-tr303-live",
+  "printed": "Chris Liebing (TR303 Live)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:2100:folamour-a-v",
+  "printed": "Folamour (A/V)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:no-set-time-found:billed:carl-craig-feat-jon-dixon-ive",
+  "printed": "CARL CRAIG FEAT JON DIXON IVE",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "kappa-futurfestival-2025:d1:lab:1800:stoor-live-fjaak-surgeon-the-lady-machine-speedy-j",
   "printed": "STOOR Live (FJAAK, Surgeon, The Lady Machine, Speedy J)",
   "reason": "parenthetical names people",

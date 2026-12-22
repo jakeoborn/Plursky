@@ -285,11 +285,28 @@ export function extract(id) {
       if (!existsSync(lf)) throw new Error(`${id}: dayShift needs the edition's dated lineup sheet ${lf}`);
       const billed = new Map();
       for (const r of readSheet(lf)) if (r.day) (billed.get(slug(r.artist)) || billed.set(slug(r.artist), new Set()).get(slug(r.artist))).add(+r.day);
-      let agree = 0; const conflicts = [];
-      for (const r of rows) { const b = billed.get(slug(r.artist)); if (!b) continue; if (b.has(r.day)) agree++; else conflicts.push(`${r.artist} (timetable day ${r.day}, lineup ${[...b].join("/")})`); }
+      // A pre-event lineup can itself date an act wrongly. shift.confirmed
+      // lists acts the festival's OWN timetable (an official post or page)
+      // puts on the shifted timetable's day: [{ artist, day, source, why }].
+      // Each must name an official source and match a real conflict exactly;
+      // a confirmed act counts as agreeing and is recorded, never silent.
+      const confirmed = new Map();
+      for (const c of shift.confirmed || []) {
+        if (!c.artist || !Number.isInteger(c.day) || !/^https:\/\//.test(c.source || "") || !c.why) throw new Error(`${id}: dayShift.confirmed needs artist, day, an https source and a why (${JSON.stringify(c)})`);
+        confirmed.set(`${slug(c.artist)}|${c.day}`, c);
+      }
+      let agree = 0; const conflicts = []; const used = [];
+      for (const r of rows) {
+        const b = billed.get(slug(r.artist)); if (!b) continue;
+        if (b.has(r.day)) { agree++; continue; }
+        const c = confirmed.get(`${slug(r.artist)}|${r.day}`);
+        if (c) { agree++; used.push({ artist: r.artist, day: r.day, lineupDay: [...b], source: c.source, why: c.why }); confirmed.delete(`${slug(r.artist)}|${r.day}`); }
+        else conflicts.push(`${r.artist} (timetable day ${r.day}, lineup ${[...b].join("/")})`);
+      }
+      if (confirmed.size) throw new Error(`${id}: dayShift.confirmed names acts that are not in conflict: ${[...confirmed.values()].map(c => `${c.artist} day ${c.day}`).join("; ")}`);
       if (conflicts.length > Math.floor(0.05 * (agree + conflicts.length))) throw new Error(`${id}: shifted by ${shift.by}, the timetable puts ${conflicts.length} of ${agree + conflicts.length} acts on other days than the lineup: ${conflicts.slice(0, 8).join("; ")}`);
       if (agree < 5) throw new Error(`${id}: only ${agree} acts check the dayShift against the lineup (5 needed)`);
-      printed.dayShift = { by: shift.by, why: shift.why, printedDates: printedDates.filter((_, i) => rows.some(r => r.day === i + 1)), checkedAgainstLineup: agree, ...(conflicts.length && { movedSinceLineup: conflicts }) };
+      printed.dayShift = { by: shift.by, why: shift.why, printedDates: printedDates.filter((_, i) => rows.some(r => r.day === i + 1)), checkedAgainstLineup: agree, ...(used.length && { confirmedByOfficialTimetable: used }), ...(conflicts.length && { movedSinceLineup: conflicts }) };
     }
     everyDay(id, rows, dates, cancelled, kept);
   } else if (meta.format === "rows") {

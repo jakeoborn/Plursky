@@ -1,25 +1,88 @@
 {
   "id": "kappa-futurfestival-2023",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "tgcom24.mediaset.it",
-    "url": "https://www.tgcom24.mediaset.it/spettacolo/festival-estivi/2023/kappa-futurfestival-decima-edizione-major-lazer-fatboy-slim_65252600-202302k.shtml",
-    "title": "Kappa FuturFestival, line up stellare per la decima edizione: da Major Lazer a Fatboy Slim",
-    "publisher": "TGCOM24 (Mediaset)",
-    "published": "2023-05-25",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/kappafuturfestival2023/",
+    "title": "Kappa Futur Festival 2023",
+    "edited": "2025-08-23",
+    "fetchedAt": "2026-12-21",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "39d30a59bfbbad64796427abee3a47014f76f8a411e5c7f28a35ad6bad37d111",
-    "bytes": 4944
+    "sha256": "52fe920147c69772bcb719ca10ed9df1c0823eb7d52be90bf84ae748382d112e",
+    "bytes": 6535
   },
   "printed": {
-    "days": {
-      "1": "Day 1 - Venerdì 30 giugno",
-      "2": "Day 2 - Sabato 1 luglio",
-      "3": "Day 3 - Domenica 2 luglio"
+    "title": "Kappa Futur Festival 2023",
+    "days": [
+      "Saturday 1st July",
+      "Sunday 2nd July",
+      "Monday 3rd July"
+    ],
+    "clock": "24-hour",
+    "dayShift": {
+      "by": -1,
+      "why": "Clashfinder heads the three days Saturday 1 to Monday 3 July; the festival ran Friday 30 June to Sunday 2 July (census, and Kappa's own timetable post headed 'FRIDAY 30 JUNE'), so each printed date is one day late.",
+      "printedDates": [
+        "2023-07-01",
+        "2023-07-02",
+        "2023-07-03"
+      ],
+      "checkedAgainstLineup": 83,
+      "confirmedByOfficialTimetable": [
+        {
+          "artist": "Riverside",
+          "day": 1,
+          "lineupDay": [
+            3
+          ],
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June."
+        },
+        {
+          "artist": "Youniverse",
+          "day": 1,
+          "lineupDay": [
+            3
+          ],
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June."
+        },
+        {
+          "artist": "Tale Of Us",
+          "day": 1,
+          "lineupDay": [
+            3
+          ],
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June."
+        },
+        {
+          "artist": "Paul Acquaviva",
+          "day": 1,
+          "lineupDay": [
+            2
+          ],
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "Kappa FuturFestival's own #KFF23 Official Set Timetable post (slide 'FRIDAY 30 JUNE') lists this act on Friday 30 June. (Kosmo, 13:30-15:00)"
+        },
+        {
+          "artist": "Paul Acquaviva",
+          "day": 3,
+          "lineupDay": [
+            2
+          ],
+          "source": "https://www.instagram.com/p/CtwiIIaMx0c/",
+          "why": "The same post's 'TIMETABLE UPDATE' caption: 'Sunday 2nd Nova Stage 12:00 - 14:30 Paul Acquaviva'."
+        }
+      ],
+      "movedSinceLineup": [
+        "LVPICA (timetable day 2, lineup 1)",
+        "Nicola Gavino (timetable day 3, lineup 2)",
+        "Mathii (timetable day 3, lineup 1)"
+      ]
     }
   },
   "datesFrom": {
@@ -31,11 +94,69 @@
     "evidence": "https://www.quotidianopiemontese.it/2023/07/03/oltre-90-mila-persone-pe-ril-decennale-del-kappa-futurfestival-di-torino/",
     "published": "2023-07-03"
   },
-  "note": "TGCOM24 article printing the full programme split by day, as announced on 25 May 2023; later changes are not shown. No stages printed; names are kept as printed, including the article's capitals and typos.",
-  "verified": {
-    "billings": 94,
-    "inSourceText": true
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "tgcom24.mediaset.it",
+        "url": "https://www.tgcom24.mediaset.it/spettacolo/festival-estivi/2023/kappa-futurfestival-decima-edizione-major-lazer-fatboy-slim_65252600-202302k.shtml",
+        "title": "Kappa FuturFestival, line up stellare per la decima edizione: da Major Lazer a Fatboy Slim",
+        "publisher": "TGCOM24 (Mediaset)",
+        "published": "2023-05-25",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "39d30a59bfbbad64796427abee3a47014f76f8a411e5c7f28a35ad6bad37d111",
+        "bytes": 4944
+      },
+      "dates": "2023-06-30..2023-07-02",
+      "sheetSha256": "17e5689d9cadef5a52308e292a40ec4c13034afb1e1749cfd173267c27e35b23"
+    },
+    "acts": [
+      {
+        "billing": "BLACK COFFEE",
+        "day": 1
+      },
+      {
+        "billing": "HE.SHE.THEY.",
+        "day": 1
+      },
+      {
+        "billing": "MICHAEL BIBI",
+        "day": 1
+      },
+      {
+        "billing": "CARL CRAIG FEAT JON DIXON IVE",
+        "day": 2
+      },
+      {
+        "billing": "MARBØX",
+        "day": 2
+      },
+      {
+        "billing": "DANNY TENAGLIA",
+        "day": 3
+      }
+    ]
   },
-  "stageOrder": [],
-  "dropped": []
+  "verified": {
+    "billings": 101,
+    "inSourceText": true,
+    "sets": 108
+  },
+  "stageOrder": [
+    "Jäger",
+    "Futur (Hosted by : Afterlife)",
+    "Voyager (Hosted by : Cuttin' Headz )",
+    "Nova (Hosted by : HE.SHE.THEY)",
+    "Kosmo (Danilo Plessow)",
+    "Futur (Hosted by : [OVER])",
+    "Voyager",
+    "Nova",
+    "Kosmo",
+    "Futur (Hosted by : Carl Cox)",
+    "Voyager (Hosted by Paradise)",
+    "No set time found"
+  ]
 }

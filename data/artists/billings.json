@@ -921720,6 +921720,2792 @@
   "mainStage": null
  },
  {
+  "id": "kappa-futurfestival-2023:d1:jager:1200:riverside",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Riverside",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "riverside",
+    "role": "performer"
+   }
+  ],
+  "act": "riverside",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:jager:1400:youniverse",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "14:00",
+  "end": "15:30",
+  "printed": "Youniverse",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "youniverse",
+    "role": "performer"
+   }
+  ],
+  "act": "youniverse",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:jager:1530:kilimanjaro",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "15:30",
+  "end": "17:00",
+  "printed": "Kilimanjaro",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kilimanjaro",
+    "role": "performer"
+   }
+  ],
+  "act": "kilimanjaro",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:jager:1700:major-lazer-b2b-major-league-djz",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "17:00",
+  "end": "18:30",
+  "printed": "Major Lazer B2B Major League DJZ",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "major-lazer",
+    "role": "b2b"
+   },
+   {
+    "key": "major-league-djz",
+    "role": "b2b"
+   }
+  ],
+  "act": "major-lazer-b2b-major-league-djz",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:jager:1830:swedish-house-mafia-kff-exclusive-set",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "18:30",
+  "end": "20:00",
+  "printed": "Swedish House Mafia (KFF Exclusive Set)",
+  "setTag": "KFF Exclusive Set",
+  "performers": [
+   {
+    "key": "swedish-house-mafia",
+    "role": "performer"
+   }
+  ],
+  "act": "swedish-house-mafia",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:jager:2000:anotr",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "20:00",
+  "end": "22:00",
+  "printed": "ANOTR",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "anotr",
+    "role": "performer"
+   }
+  ],
+  "act": "anotr",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:jager:2200:astra-club-carlita-dj-tennis",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Jäger",
+  "start": "22:00",
+  "end": "00:00",
+  "printed": "Astra Club (Carlita + DJ Tennis)",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "astra-club-carlita-dj-tennis",
+    "role": "act"
+   }
+  ],
+  "act": "astra-club-carlita-dj-tennis",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null,
+  "review": "parenthetical names people"
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1200:rude",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Rude",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "rude",
+    "role": "performer"
+   }
+  ],
+  "act": "rude",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1330:sasha-carassi",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Sasha Carassi",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sasha-carassi",
+    "role": "performer"
+   }
+  ],
+  "act": "sasha-carassi",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1500:massano",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "15:00",
+  "end": "16:30",
+  "printed": "Massano",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "massano",
+    "role": "performer"
+   }
+  ],
+  "act": "massano",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1630:kevin-de-vries",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "16:30",
+  "end": "18:00",
+  "printed": "Kevin De Vries",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kevin-de-vries",
+    "role": "performer"
+   }
+  ],
+  "act": "kevin-de-vries",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1800:mind-against",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "18:00",
+  "end": "19:30",
+  "printed": "Mind Against",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mind-against",
+    "role": "performer"
+   }
+  ],
+  "act": "mind-against",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:1930:stephan-bodzin-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "19:30",
+  "end": "20:30",
+  "printed": "Stephan Bodzin (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "stephan-bodzin",
+    "role": "performer"
+   }
+  ],
+  "act": "stephan-bodzin",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:2030:tale-of-us",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "20:30",
+  "end": "22:30",
+  "printed": "Tale Of Us",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tale-of-us",
+    "role": "performer"
+   }
+  ],
+  "act": "tale-of-us",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:futur-hosted-by-afterlife:2230:anna",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Futur (Hosted by : Afterlife)",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "ANNA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "anna",
+    "role": "performer"
+   }
+  ],
+  "act": "anna",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-afterlife",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1200:mason-b",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Mason B",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mason-b",
+    "role": "performer"
+   }
+  ],
+  "act": "mason-b",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1400:mathii",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "14:00",
+  "end": "16:00",
+  "printed": "Mathii",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mathii",
+    "role": "performer"
+   }
+  ],
+  "act": "mathii",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1600:joe-claussell-b2b-dj-deep",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "16:00",
+  "end": "18:00",
+  "printed": "Joe Claussell B2B DJ Deep",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "joe-claussell",
+    "role": "b2b"
+   },
+   {
+    "key": "dj-deep",
+    "role": "b2b"
+   }
+  ],
+  "act": "joe-claussell-b2b-dj-deep",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1800:mochakk",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "18:00",
+  "end": "19:30",
+  "printed": "Mochakk",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mochakk",
+    "role": "performer"
+   }
+  ],
+  "act": "mochakk",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:1930:shermanology",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "19:30",
+  "end": "21:00",
+  "printed": "Shermanology",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "shermanology",
+    "role": "performer"
+   }
+  ],
+  "act": "shermanology",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:2100:the-martinez-brothers",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "21:00",
+  "end": "22:30",
+  "printed": "The Martinez Brothers",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "the-martinez-brothers",
+    "role": "performer"
+   }
+  ],
+  "act": "the-martinez-brothers",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:voyager-hosted-by-cuttin-headz:2230:chloe-caillet",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Voyager (Hosted by : Cuttin' Headz )",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Chloé Caillet",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "chloe-caillet",
+    "role": "performer"
+   }
+  ],
+  "act": "chloe-caillet",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-cuttin-headz",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1200:dario-loconte",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Dario Loconte",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dario-loconte",
+    "role": "performer"
+   }
+  ],
+  "act": "dario-loconte",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1400:lvpica",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "14:00",
+  "end": "15:30",
+  "printed": "LVPICA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lvpica",
+    "role": "performer"
+   }
+  ],
+  "act": "lvpica",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1530:shubostar",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "15:30",
+  "end": "17:00",
+  "printed": "Shubostar",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "shubostar",
+    "role": "performer"
+   }
+  ],
+  "act": "shubostar",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1700:krystal-klear-b2b-matisa",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "17:00",
+  "end": "19:00",
+  "printed": "Krystal Klear B2B Matisa",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "krystal-klear",
+    "role": "b2b"
+   },
+   {
+    "key": "matisa",
+    "role": "b2b"
+   }
+  ],
+  "act": "krystal-klear-b2b-matisa",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:1900:derrick-carter",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "19:00",
+  "end": "21:00",
+  "printed": "Derrick Carter",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "derrick-carter",
+    "role": "performer"
+   }
+  ],
+  "act": "derrick-carter",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:2100:job-jobse",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "21:00",
+  "end": "22:30",
+  "printed": "Job Jobse",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "job-jobse",
+    "role": "performer"
+   }
+  ],
+  "act": "job-jobse",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:nova-hosted-by-he-she-they:2230:floorplan",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Nova (Hosted by : HE.SHE.THEY)",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Floorplan",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "floorplan",
+    "role": "performer"
+   }
+  ],
+  "act": "floorplan",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:nova-hosted-by-he-she-they",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1200:jerimatt",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Jerimatt",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jerimatt",
+    "role": "performer"
+   }
+  ],
+  "act": "jerimatt",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1330:paul-acquaviva",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Paul Acquaviva",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "paul-acquaviva",
+    "role": "performer"
+   }
+  ],
+  "act": "paul-acquaviva",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1500:ays-dj-set",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "15:00",
+  "end": "17:00",
+  "printed": "AYS (DJ Set)",
+  "setTag": "DJ Set",
+  "performers": [
+   {
+    "key": "ays",
+    "role": "performer"
+   }
+  ],
+  "act": "ays",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1700:another-taste-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "17:00",
+  "end": "18:00",
+  "printed": "Another Taste (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "another-taste",
+    "role": "performer"
+   }
+  ],
+  "act": "another-taste",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:1800:danilo-plessow",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "18:00",
+  "end": "20:00",
+  "printed": "Danilo Plessow",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "danilo-plessow",
+    "role": "performer"
+   }
+  ],
+  "act": "danilo-plessow",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:2000:detroit-in-effect",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "20:00",
+  "end": "22:00",
+  "printed": "Detroit In Effect",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "detroit-in-effect",
+    "role": "performer"
+   }
+  ],
+  "act": "detroit-in-effect",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:kosmo-danilo-plessow:2200:carista",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "Kosmo (Danilo Plessow)",
+  "start": "22:00",
+  "end": "00:00",
+  "printed": "Carista",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carista",
+    "role": "performer"
+   }
+  ],
+  "act": "carista",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:kosmo-danilo-plessow",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:1200:nicola-gavino",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Nicola Gavino",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nicola-gavino",
+    "role": "performer"
+   }
+  ],
+  "act": "nicola-gavino",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:1330:cuartero",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "13:30",
+  "end": "15:15",
+  "printed": "Cuartero",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cuartero",
+    "role": "performer"
+   }
+  ],
+  "act": "cuartero",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:1515:cloonee",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "15:15",
+  "end": "16:45",
+  "printed": "Cloonee",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cloonee",
+    "role": "performer"
+   }
+  ],
+  "act": "cloonee",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:1645:fatboy-slim",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "16:45",
+  "end": "18:15",
+  "printed": "Fatboy Slim",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "fatboy-slim",
+    "role": "performer"
+   }
+  ],
+  "act": "fatboy-slim",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:1815:diplo-b2b-maceo-plex",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "18:15",
+  "end": "19:45",
+  "printed": "DIPLO B2B Maceo Plex",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "diplo",
+    "role": "b2b"
+   },
+   {
+    "key": "maceo-plex",
+    "role": "b2b"
+   }
+  ],
+  "act": "diplo-b2b-maceo-plex",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:1945:sasha-b2b-john-digweed",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "19:45",
+  "end": "21:15",
+  "printed": "Sasha B2B John Digweed",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sasha",
+    "role": "b2b"
+   },
+   {
+    "key": "john-digweed",
+    "role": "b2b"
+   }
+  ],
+  "act": "sasha-b2b-john-digweed",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:2115:car-craig-feat-jon-dixon-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "21:15",
+  "end": "22:30",
+  "printed": "Car Craig Feat. Jon Dixon (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "car-craig-feat-jon-dixon",
+    "role": "act"
+   }
+  ],
+  "act": "car-craig-feat-jon-dixon",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null,
+  "review": "feat / with billing"
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:jager:2230:peggy-gou",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Jäger",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Peggy Gou",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "peggy-gou",
+    "role": "performer"
+   }
+  ],
+  "act": "peggy-gou",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:1200:marab-x",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Marabøx",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marabox",
+    "role": "performer"
+   }
+  ],
+  "act": "marabox",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:1330:gandalf",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Gandalf",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "gandalf",
+    "role": "performer"
+   }
+  ],
+  "act": "gandalf",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:1500:trym",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "15:00",
+  "end": "16:30",
+  "printed": "TRYM",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "trym",
+    "role": "performer"
+   }
+  ],
+  "act": "trym",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:1630:charlie-sparks",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "16:30",
+  "end": "18:00",
+  "printed": "Charlie Sparks",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "charlie-sparks",
+    "role": "performer"
+   }
+  ],
+  "act": "charlie-sparks",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:1800:indira-paganotto",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "18:00",
+  "end": "19:30",
+  "printed": "Indira Paganotto",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "indira-paganotto",
+    "role": "performer"
+   }
+  ],
+  "act": "indira-paganotto",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:1930:nico-moreno",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "19:30",
+  "end": "21:00",
+  "printed": "Nico Moreno",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nico-moreno",
+    "role": "performer"
+   }
+  ],
+  "act": "nico-moreno",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:2100:reinier-zonneveld-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "21:00",
+  "end": "22:30",
+  "printed": "Reinier Zonneveld (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "reinier-zonneveld",
+    "role": "performer"
+   }
+  ],
+  "act": "reinier-zonneveld",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:futur-hosted-by-over:2230:enrico-sanguiliano",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Futur (Hosted by : [OVER])",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Enrico Sanguiliano",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "enrico-sanguiliano",
+    "role": "performer"
+   }
+  ],
+  "act": "enrico-sanguiliano",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-over",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:voyager:1200:paolo-macri",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Voyager",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Paolo Macrì",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "paolo-macri",
+    "role": "performer"
+   }
+  ],
+  "act": "paolo-macri",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:voyager:1400:alex-dima",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Voyager",
+  "start": "14:00",
+  "end": "16:00",
+  "printed": "Alex Dima",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "alex-dima",
+    "role": "performer"
+   }
+  ],
+  "act": "alex-dima",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:voyager:1600:o-bee-b2b-tomas-station",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Voyager",
+  "start": "16:00",
+  "end": "18:00",
+  "printed": "O.Bee B2B Tomas Station",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "o-bee",
+    "role": "b2b"
+   },
+   {
+    "key": "tomas-station",
+    "role": "b2b"
+   }
+  ],
+  "act": "o-bee-b2b-tomas-station",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:voyager:1800:seth-troxler",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Voyager",
+  "start": "18:00",
+  "end": "20:00",
+  "printed": "Seth Troxler",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "seth-troxler",
+    "role": "performer"
+   }
+  ],
+  "act": "seth-troxler",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:voyager:2000:ricardo-villalobos",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Voyager",
+  "start": "20:00",
+  "end": "22:00",
+  "printed": "Ricardo Villalobos",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ricardo-villalobos",
+    "role": "performer"
+   }
+  ],
+  "act": "ricardo-villalobos",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:voyager:2200:enzo-siragusa",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Voyager",
+  "start": "22:00",
+  "end": "00:00",
+  "printed": "Enzo Siragusa",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "enzo-siragusa",
+    "role": "performer"
+   }
+  ],
+  "act": "enzo-siragusa",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:voyager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:1200:emanuele-montalto",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Emanuele Montalto",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "emanuele-montalto",
+    "role": "performer"
+   }
+  ],
+  "act": "emanuele-montalto",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:1330:lorenzo-aribone",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Lorenzo Aribone",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lorenzo-aribone",
+    "role": "performer"
+   }
+  ],
+  "act": "lorenzo-aribone",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:1500:dukwa-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "15:00",
+  "end": "16:30",
+  "printed": "Dukwa (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "dukwa",
+    "role": "performer"
+   }
+  ],
+  "act": "dukwa",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:1630:tushen-rai-b2b-cornelius-doctor",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "16:30",
+  "end": "18:30",
+  "printed": "Tushen Raï B2B Cornelius Doctor",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tushen-rai",
+    "role": "b2b"
+   },
+   {
+    "key": "cornelius-doctor",
+    "role": "b2b"
+   }
+  ],
+  "act": "tushen-rai-b2b-cornelius-doctor",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:1830:the-hacker-b2b-alessandro-adriani",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "18:30",
+  "end": "20:30",
+  "printed": "The Hacker B2B Alessandro Adriani",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "the-hacker",
+    "role": "b2b"
+   },
+   {
+    "key": "alessandro-adriani",
+    "role": "b2b"
+   }
+  ],
+  "act": "the-hacker-b2b-alessandro-adriani",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:2030:dj-bone-as-doc-ciroc",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "20:30",
+  "end": "22:30",
+  "printed": "DJ Bone As Doc Ciroc",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dj-bone-as-doc-ciroc",
+    "role": "performer"
+   }
+  ],
+  "act": "dj-bone-as-doc-ciroc",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:nova:2230:sansibar",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Nova",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Sansibar",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sansibar",
+    "role": "performer"
+   }
+  ],
+  "act": "sansibar",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:1200:lvpica",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "LVPICA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lvpica",
+    "role": "performer"
+   }
+  ],
+  "act": "lvpica",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:1330:drums-and-chants",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Drums And Chants",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "drums-and-chants",
+    "role": "performer"
+   }
+  ],
+  "act": "drums-and-chants",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:1500:toulouse-low-trax",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "15:00",
+  "end": "16:30",
+  "printed": "Toulouse Low Trax",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "toulouse-low-trax",
+    "role": "performer"
+   }
+  ],
+  "act": "toulouse-low-trax",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:1630:willikens-and-ivkovic",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "16:30",
+  "end": "19:00",
+  "printed": "Willikens & Ivkovic",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "willikens-and-ivkovic",
+    "role": "performer"
+   }
+  ],
+  "act": "willikens-and-ivkovic",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:1900:holy-tongue-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "19:00",
+  "end": "20:00",
+  "printed": "Holy Tongue (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "holy-tongue",
+    "role": "performer"
+   }
+  ],
+  "act": "holy-tongue",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:2000:traxx",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "20:00",
+  "end": "23:00",
+  "printed": "Traxx",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "traxx",
+    "role": "performer"
+   }
+  ],
+  "act": "traxx",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:kosmo:2300:fantastic-twins-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "Kosmo",
+  "start": "23:00",
+  "end": "00:00",
+  "printed": "Fantastic Twins (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "fantastic-twins",
+    "role": "performer"
+   }
+  ],
+  "act": "fantastic-twins",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:1200:nicola-gavino",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Nicola Gavino",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nicola-gavino",
+    "role": "performer"
+   }
+  ],
+  "act": "nicola-gavino",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:1400:youniverse",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "14:00",
+  "end": "15:30",
+  "printed": "Youniverse",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "youniverse",
+    "role": "performer"
+   }
+  ],
+  "act": "youniverse",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:1530:dennis-cruz-b2b-pawsa",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "15:30",
+  "end": "17:30",
+  "printed": "Dennis Cruz B2B PAWSA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dennis-cruz",
+    "role": "b2b"
+   },
+   {
+    "key": "pawsa",
+    "role": "b2b"
+   }
+  ],
+  "act": "dennis-cruz-b2b-pawsa",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:1730:vintage-culture",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "17:30",
+  "end": "19:00",
+  "printed": "Vintage Culture",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "vintage-culture",
+    "role": "performer"
+   }
+  ],
+  "act": "vintage-culture",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:1900:lost-souls-of-saturn-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "19:00",
+  "end": "20:30",
+  "printed": "Lost Souls Of Saturn (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "lost-souls-of-saturn",
+    "role": "performer"
+   }
+  ],
+  "act": "lost-souls-of-saturn",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:2030:tale-of-us",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "20:30",
+  "end": "22:00",
+  "printed": "Tale Of Us",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tale-of-us",
+    "role": "performer"
+   }
+  ],
+  "act": "tale-of-us",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:jager:2200:dj-bone",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Jäger",
+  "start": "22:00",
+  "end": "00:00",
+  "printed": "DJ Bone",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dj-bone",
+    "role": "performer"
+   }
+  ],
+  "act": "dj-bone",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:jager",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1200:sizing",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Sizing",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sizing",
+    "role": "performer"
+   }
+  ],
+  "act": "sizing",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1330:christopher-coe-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Christopher Coe (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "christopher-coe",
+    "role": "performer"
+   }
+  ],
+  "act": "christopher-coe",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1500:carl-cox-b2b-nicole-moudaber",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "15:00",
+  "end": "17:00",
+  "printed": "Carl Cox B2B Nicole Moudaber",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carl-cox",
+    "role": "b2b"
+   },
+   {
+    "key": "nicole-moudaber",
+    "role": "b2b"
+   }
+  ],
+  "act": "carl-cox-b2b-nicole-moudaber",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1700:frank-wiedemann-x-mathew-jonson",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "17:00",
+  "end": "18:30",
+  "printed": "Frank Wiedemann x Mathew Jonson",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "frank-wiedemann-x-mathew-jonson",
+    "role": "act"
+   }
+  ],
+  "act": "frank-wiedemann-x-mathew-jonson",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null,
+  "review": "\"x\" billing whose sides are not both known acts"
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:1830:i-hate-models",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "18:30",
+  "end": "20:00",
+  "printed": "I Hate Models",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "i-hate-models",
+    "role": "performer"
+   }
+  ],
+  "act": "i-hate-models",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2000:999999999",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "20:00",
+  "end": "21:15",
+  "printed": "999999999",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "999999999",
+    "role": "performer"
+   }
+  ],
+  "act": "999999999",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2115:chris-liebing-tr303-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "21:15",
+  "end": "22:30",
+  "printed": "Chris Liebing (TR303 Live)",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "chris-liebing-tr303-live",
+    "role": "act"
+   }
+  ],
+  "act": "chris-liebing-tr303-live",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null,
+  "review": "parenthetical is not a known set tag"
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:futur-hosted-by-carl-cox:2230:carl-cox-hybrid-set",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Futur (Hosted by : Carl Cox)",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Carl Cox (Hybrid Set)",
+  "setTag": "Hybrid Set",
+  "performers": [
+   {
+    "key": "carl-cox",
+    "role": "performer"
+   }
+  ],
+  "act": "carl-cox",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:futur-hosted-by-carl-cox",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1200:kliz",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Kliz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kliz",
+    "role": "performer"
+   }
+  ],
+  "act": "kliz",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1400:riverside",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "14:00",
+  "end": "16:00",
+  "printed": "Riverside",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "riverside",
+    "role": "performer"
+   }
+  ],
+  "act": "riverside",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1600:silvie-loto",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "16:00",
+  "end": "17:30",
+  "printed": "Silvie Loto",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "silvie-loto",
+    "role": "performer"
+   }
+  ],
+  "act": "silvie-loto",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1730:chris-stussy",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "17:30",
+  "end": "19:00",
+  "printed": "Chris Stussy",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "chris-stussy",
+    "role": "performer"
+   }
+  ],
+  "act": "chris-stussy",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:1900:hot-since-82",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "19:00",
+  "end": "20:30",
+  "printed": "Hot Since 82",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hot-since-82",
+    "role": "performer"
+   }
+  ],
+  "act": "hot-since-82",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:2030:jamie-jones",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "20:30",
+  "end": "22:30",
+  "printed": "Jamie Jones",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jamie-jones",
+    "role": "performer"
+   }
+  ],
+  "act": "jamie-jones",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:voyager-hosted-by-paradise:2230:archie-hamilton-b2b-richy-ahmed",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Voyager (Hosted by Paradise)",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Archie Hamilton B2B Richy Ahmed",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "archie-hamilton",
+    "role": "b2b"
+   },
+   {
+    "key": "richy-ahmed",
+    "role": "b2b"
+   }
+  ],
+  "act": "archie-hamilton-b2b-richy-ahmed",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:voyager-hosted-by-paradise",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:1200:paul-acquaviva",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "12:00",
+  "end": "14:00",
+  "printed": "Paul Acquaviva",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "paul-acquaviva",
+    "role": "performer"
+   }
+  ],
+  "act": "paul-acquaviva",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:1400:the-taste",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "14:00",
+  "end": "16:30",
+  "printed": "The Taste",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "the-taste",
+    "role": "performer"
+   }
+  ],
+  "act": "the-taste",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:1630:san-proper",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "16:30",
+  "end": "18:15",
+  "printed": "San Proper",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "san-proper",
+    "role": "performer"
+   }
+  ],
+  "act": "san-proper",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:1815:lp-giobbi",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "18:15",
+  "end": "19:30",
+  "printed": "LP Giobbi",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lp-giobbi",
+    "role": "performer"
+   }
+  ],
+  "act": "lp-giobbi",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:1930:carlita",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "19:30",
+  "end": "21:00",
+  "printed": "Carlita",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carlita",
+    "role": "performer"
+   }
+  ],
+  "act": "carlita",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:2100:folamour-a-v",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "21:00",
+  "end": "22:30",
+  "printed": "Folamour (A/V)",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "folamour-a-v",
+    "role": "act"
+   }
+  ],
+  "act": "folamour-a-v",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null,
+  "review": "parenthetical is not a known set tag"
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:nova:2230:simone-de-kunovich",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Nova",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Simone De Kunovich",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "simone-de-kunovich",
+    "role": "performer"
+   }
+  ],
+  "act": "simone-de-kunovich",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:nova",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:1200:polaris",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "12:00",
+  "end": "13:30",
+  "printed": "Polaris",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "polaris",
+    "role": "performer"
+   }
+  ],
+  "act": "polaris",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:1330:mathii",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "13:30",
+  "end": "15:00",
+  "printed": "Mathii",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mathii",
+    "role": "performer"
+   }
+  ],
+  "act": "mathii",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:1500:ultimo-tango",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "15:00",
+  "end": "17:00",
+  "printed": "Ultimo Tango",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ultimo-tango",
+    "role": "performer"
+   }
+  ],
+  "act": "ultimo-tango",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:1700:leo-mas-experimental-set",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "17:00",
+  "end": "19:00",
+  "printed": "Leo Mas (Experimental Set)",
+  "setTag": "Experimental Set",
+  "performers": [
+   {
+    "key": "leo-mas",
+    "role": "performer"
+   }
+  ],
+  "act": "leo-mas",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:1900:ivan-smagghe",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "19:00",
+  "end": "21:30",
+  "printed": "Ivan Smagghe",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ivan-smagghe",
+    "role": "performer"
+   }
+  ],
+  "act": "ivan-smagghe",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:2130:egyptian-lover",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "21:30",
+  "end": "23:00",
+  "printed": "Egyptian Lover",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "egyptian-lover",
+    "role": "performer"
+   }
+  ],
+  "act": "egyptian-lover",
+  "closing": false,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:kosmo:2300:paranoid-london-live",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "Kosmo",
+  "start": "23:00",
+  "end": "00:00",
+  "printed": "Paranoid London (Live)",
+  "setTag": "Live",
+  "performers": [
+   {
+    "key": "paranoid-london",
+    "role": "performer"
+   }
+  ],
+  "act": "paranoid-london",
+  "closing": true,
+  "stageLineage": "kappa-futurfestival:kosmo",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:no-set-time-found:billed:black-coffee",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "No set time found",
+  "start": null,
+  "end": null,
+  "printed": "BLACK COFFEE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "black-coffee",
+    "role": "performer"
+   }
+  ],
+  "act": "black-coffee",
+  "closing": null,
+  "stageLineage": "kappa-futurfestival:no-set-time-found",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:no-set-time-found:billed:he-she-they",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "No set time found",
+  "start": null,
+  "end": null,
+  "printed": "HE.SHE.THEY.",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "he-she-they",
+    "role": "performer"
+   }
+  ],
+  "act": "he-she-they",
+  "closing": null,
+  "stageLineage": "kappa-futurfestival:no-set-time-found",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d1:no-set-time-found:billed:michael-bibi",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-06-30",
+  "day": 1,
+  "stage": "No set time found",
+  "start": null,
+  "end": null,
+  "printed": "MICHAEL BIBI",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "michael-bibi",
+    "role": "performer"
+   }
+  ],
+  "act": "michael-bibi",
+  "closing": null,
+  "stageLineage": "kappa-futurfestival:no-set-time-found",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:no-set-time-found:billed:carl-craig-feat-jon-dixon-ive",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "No set time found",
+  "start": null,
+  "end": null,
+  "printed": "CARL CRAIG FEAT JON DIXON IVE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carl-craig-feat-jon-dixon-ive",
+    "role": "act"
+   }
+  ],
+  "act": "carl-craig-feat-jon-dixon-ive",
+  "closing": null,
+  "stageLineage": "kappa-futurfestival:no-set-time-found",
+  "mainStage": null,
+  "review": "feat / with billing"
+ },
+ {
+  "id": "kappa-futurfestival-2023:d2:no-set-time-found:billed:marb-x",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-01",
+  "day": 2,
+  "stage": "No set time found",
+  "start": null,
+  "end": null,
+  "printed": "MARBØX",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marbox",
+    "role": "performer"
+   }
+  ],
+  "act": "marbox",
+  "closing": null,
+  "stageLineage": "kappa-futurfestival:no-set-time-found",
+  "mainStage": null
+ },
+ {
+  "id": "kappa-futurfestival-2023:d3:no-set-time-found:billed:danny-tenaglia",
+  "source": "edition",
+  "festivalId": "kappa-futurfestival-2023",
+  "festivalBrand": "kappa-futurfestival",
+  "year": 2023,
+  "date": "2023-07-02",
+  "day": 3,
+  "stage": "No set time found",
+  "start": null,
+  "end": null,
+  "printed": "DANNY TENAGLIA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "danny-tenaglia",
+    "role": "performer"
+   }
+  ],
+  "act": "danny-tenaglia",
+  "closing": null,
+  "stageLineage": "kappa-futurfestival:no-set-time-found",
+  "mainStage": null
+ },
+ {
   "id": "kappa-futurfestival-2024:d1:futur:1200:nicola-gavino",
   "source": "edition",
   "festivalId": "kappa-futurfestival-2024",
