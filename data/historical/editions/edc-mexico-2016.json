@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "America/Mexico_City",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,518 +20,37 @@
  ],
  "stages": [
   {
-   "id": "edc-mexico-2016:kinetic-field",
-   "name": "Kinetic Field"
+   "id": "edc-mexico-2016:boombox-art-car",
+   "name": "Boombox Art Car"
   },
   {
    "id": "edc-mexico-2016:dos-equis-stage",
    "name": "Dos Equis Stage"
   },
   {
-   "id": "edc-mexico-2016:neon-garden",
-   "name": "Neon Garden"
+   "id": "edc-mexico-2016:circuitgrounds",
+   "name": "circuitGROUNDS"
   },
   {
-   "id": "edc-mexico-2016:circuit-grounds",
-   "name": "Circuit Grounds"
+   "id": "edc-mexico-2016:kineticfield",
+   "name": "kineticFIELD"
   },
   {
-   "id": "edc-mexico-2016:boombox-artcar",
-   "name": "Boombox Artcar"
+   "id": "edc-mexico-2016:neongarden",
+   "name": "neonGARDEN"
+  },
+  {
+   "id": "edc-mexico-2016:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
-  {
-   "id": "edc-mexico-2016:tom-and-collins",
-   "name": "Tom & Collins",
-   "key": "tom-and-collins",
-   "performers": [
-    "tom-and-collins"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
-   "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:lost-frequencies",
-   "name": "Lost Frequencies",
-   "key": "lost-frequencies",
-   "performers": [
-    "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:slander",
-   "name": "Slander",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:the-magician",
-   "name": "The Magician",
-   "key": "the-magician",
-   "performers": [
-    "the-magician"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:adventure-club",
-   "name": "Adventure Club",
-   "key": "adventure-club",
-   "performers": [
-    "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:dada-life",
-   "name": "Dada Life",
-   "key": "dada-life",
-   "performers": [
-    "dada-life"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:alesso",
-   "name": "Alesso",
-   "key": "alesso",
-   "performers": [
-    "alesso"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
-   "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:seconds-live",
-   "name": "Seconds (Live)",
-   "key": "seconds-live",
-   "performers": [
-    "seconds-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:muan-b2b-risky-business",
-   "name": "Muan b2b Risky Business",
-   "key": "muan-b2b-risky-business",
-   "performers": [
-    "muan",
-    "risky-business"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:andre-vii",
-   "name": "Andre VII",
-   "key": "andre-vii",
-   "performers": [
-    "andre-vii"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:vvolves-pinto-b2b-the-midnight-perverts",
-   "name": "VVOLVES: Pinto b2b The Midnight Perverts",
-   "key": "vvolves-pinto-b2b-the-midnight-perverts",
-   "performers": [
-    "vvolves-pinto",
-    "the-midnight-perverts"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:metrika-live",
-   "name": "Métrika (Live)",
-   "key": "metrika-live",
-   "performers": [
-    "metrika-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:zombies-in-miami-live",
-   "name": "Zombies In Miami (Live)",
-   "key": "zombies-in-miami-live",
-   "performers": [
-    "zombies-in-miami-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:blak-naga-miguel-puente-b2b-louie-fresco",
-   "name": "Blak Naga: Miguel Puente b2b Louie Fresco",
-   "key": "blak-naga-miguel-puente-b2b-louie-fresco",
-   "performers": [
-    "blak-naga-miguel-puente",
-    "louie-fresco"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:balcazar-and-sordo",
-   "name": "Balcazar & Sordo",
-   "key": "balcazar-and-sordo",
-   "performers": [
-    "balcazar-and-sordo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:hector",
-   "name": "Hector",
-   "key": "hector",
-   "performers": [
-    "hector"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:nsdo",
-   "name": "NSDO",
-   "key": "nsdo",
-   "performers": [
-    "nsdo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:fono",
-   "name": "Fono",
-   "key": "fono",
-   "performers": [
-    "fono"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:redlight",
-   "name": "Redlight",
-   "key": "redlight",
-   "performers": [
-    "redlight"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:yousef",
-   "name": "Yousef",
-   "key": "yousef",
-   "performers": [
-    "yousef"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:dusky",
-   "name": "Dusky",
-   "key": "dusky",
-   "performers": [
-    "dusky"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:kikeone",
-   "name": "KikeONE",
-   "key": "kikeone",
-   "performers": [
-    "kikeone"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:lady-faith",
-   "name": "Lady Faith",
-   "key": "lady-faith",
-   "performers": [
-    "lady-faith"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:adrenalize",
-   "name": "Adrenalize",
-   "key": "adrenalize",
-   "performers": [
-    "adrenalize"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:lny-tnz",
-   "name": "LNY TNZ",
-   "key": "lny-tnz",
-   "performers": [
-    "lny-tnz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:audiotricz",
-   "name": "Audiotricz",
-   "key": "audiotricz",
-   "performers": [
-    "audiotricz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:da-tweekaz",
-   "name": "Da Tweekaz",
-   "key": "da-tweekaz",
-   "performers": [
-    "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:dj-isaac",
-   "name": "DJ Isaac",
-   "key": "dj-isaac",
-   "performers": [
-    "dj-isaac"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:technoboy",
-   "name": "Technoboy",
-   "key": "technoboy",
-   "performers": [
-    "technoboy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
   {
    "id": "edc-mexico-2016:broo",
    "name": "Broo",
    "key": "broo",
    "performers": [
     "broo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -540,12 +59,6 @@
    "key": "artelax",
    "performers": [
     "artelax"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -554,12 +67,6 @@
    "key": "mastachi",
    "performers": [
     "mastachi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -568,26 +75,14 @@
    "key": "momis-alanis",
    "performers": [
     "momis-alanis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
-   "id": "edc-mexico-2016:maasif-and-zaa",
-   "name": "Maasif & Zaa",
-   "key": "maasif-and-zaa",
+   "id": "edc-mexico-2016:nassif-and-zaa",
+   "name": "Nassif & Zaa",
+   "key": "nassif-and-zaa",
    "performers": [
-    "maasif-and-zaa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
+    "nassif-and-zaa"
    ]
   },
   {
@@ -596,12 +91,6 @@
    "key": "mariana-bo",
    "performers": [
     "mariana-bo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -610,12 +99,6 @@
    "key": "mcd-and-castaneda",
    "performers": [
     "mcd-and-castaneda"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -624,502 +107,278 @@
    "key": "mighty-pimps",
    "performers": [
     "mighty-pimps"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
-   "id": "edc-mexico-2016:the-wookies",
-   "name": "The Wookies",
-   "key": "the-wookies",
+   "id": "edc-mexico-2016:seconds-live",
+   "name": "Seconds (Live)",
+   "key": "seconds-live",
    "performers": [
-    "the-wookies"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "seconds-live"
    ]
   },
   {
-   "id": "edc-mexico-2016:ookay",
-   "name": "Ookay",
-   "key": "ookay",
+   "id": "edc-mexico-2016:risky-business",
+   "name": "Risky Business",
+   "key": "risky-business",
    "performers": [
-    "ookay"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "risky-business"
    ]
   },
   {
-   "id": "edc-mexico-2016:snails",
-   "name": "Snails",
-   "key": "snails",
+   "id": "edc-mexico-2016:andre-vii",
+   "name": "Andre VII",
+   "key": "andre-vii",
    "performers": [
-    "snails"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "andre-vii"
    ]
   },
   {
-   "id": "edc-mexico-2016:firebeatz",
-   "name": "Firebeatz",
-   "key": "firebeatz",
+   "id": "edc-mexico-2016:vvolves",
+   "name": "VVolves",
+   "key": "vvolves",
    "performers": [
-    "firebeatz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "vvolves"
    ]
   },
   {
-   "id": "edc-mexico-2016:yellow-claw",
-   "name": "Yellow Claw",
-   "key": "yellow-claw",
+   "id": "edc-mexico-2016:metrika-mx-live",
+   "name": "Metrika (MX) (Live)",
+   "key": "metrika-mx-live",
    "performers": [
-    "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "metrika-mx-live"
    ]
   },
   {
-   "id": "edc-mexico-2016:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
+   "id": "edc-mexico-2016:zombies-in-miami-live",
+   "name": "Zombies In Miami (Live)",
+   "key": "zombies-in-miami-live",
    "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "zombies-in-miami-live"
    ]
   },
   {
-   "id": "edc-mexico-2016:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
+   "id": "edc-mexico-2016:blak-naga",
+   "name": "Blak Naga",
+   "key": "blak-naga",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "blak-naga"
    ]
   },
   {
-   "id": "edc-mexico-2016:kshmr",
-   "name": "KSHMR",
-   "key": "kshmr",
+   "id": "edc-mexico-2016:balcazar-and-sordo",
+   "name": "Balcazar & Sordo",
+   "key": "balcazar-and-sordo",
    "performers": [
-    "kshmr"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:kinetic-field"
-    }
+    "balcazar-and-sordo"
    ]
   },
   {
-   "id": "edc-mexico-2016:mau-moctezuma",
-   "name": "Mau Moctezuma",
-   "key": "mau-moctezuma",
+   "id": "edc-mexico-2016:hector",
+   "name": "Hector",
+   "key": "hector",
    "performers": [
-    "mau-moctezuma"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "hector"
    ]
   },
   {
-   "id": "edc-mexico-2016:pistlro",
-   "name": "PISTLRO",
-   "key": "pistlro",
+   "id": "edc-mexico-2016:kikeone",
+   "name": "KikeONE",
+   "key": "kikeone",
    "performers": [
-    "pistlro"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "kikeone"
    ]
   },
   {
-   "id": "edc-mexico-2016:noizekid",
-   "name": "Noizekid",
-   "key": "noizekid",
+   "id": "edc-mexico-2016:lady-faith",
+   "name": "Lady Faith",
+   "key": "lady-faith",
    "performers": [
-    "noizekid"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "lady-faith"
    ]
   },
   {
-   "id": "edc-mexico-2016:happy-colors",
-   "name": "Happy Colors",
-   "key": "happy-colors",
+   "id": "edc-mexico-2016:adrenalize",
+   "name": "Adrenalize",
+   "key": "adrenalize",
    "performers": [
-    "happy-colors"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "adrenalize"
    ]
   },
   {
-   "id": "edc-mexico-2016:el-dusty",
-   "name": "El Dusty",
-   "key": "el-dusty",
+   "id": "edc-mexico-2016:lny-tnz",
+   "name": "LNY TNZ",
+   "key": "lny-tnz",
    "performers": [
-    "el-dusty"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "lny-tnz"
    ]
   },
   {
-   "id": "edc-mexico-2016:toy-selectah",
-   "name": "Toy Selectah",
-   "key": "toy-selectah",
+   "id": "edc-mexico-2016:audiotricz",
+   "name": "Audiotricz",
+   "key": "audiotricz",
    "performers": [
-    "toy-selectah"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "audiotricz"
    ]
   },
   {
-   "id": "edc-mexico-2016:broz-rdz",
-   "name": "Broz Rdz",
-   "key": "broz-rdz",
+   "id": "edc-mexico-2016:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
    "performers": [
-    "broz-rdz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "da-tweekaz"
    ]
   },
   {
-   "id": "edc-mexico-2016:yall",
-   "name": "Yall",
-   "key": "yall",
+   "id": "edc-mexico-2016:dj-isaac",
+   "name": "DJ Isaac",
+   "key": "dj-isaac",
    "performers": [
-    "yall"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "dj-isaac"
    ]
   },
   {
-   "id": "edc-mexico-2016:boombox-cartel",
-   "name": "Boombox Cartel",
-   "key": "boombox-cartel",
+   "id": "edc-mexico-2016:technoboy",
+   "name": "Technoboy",
+   "key": "technoboy",
    "performers": [
-    "boombox-cartel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "technoboy"
    ]
   },
   {
-   "id": "edc-mexico-2016:bsno",
-   "name": "BSNO",
-   "key": "bsno",
+   "id": "edc-mexico-2016:tom-and-collins",
+   "name": "Tom & Collins",
+   "key": "tom-and-collins",
    "performers": [
-    "bsno"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "tom-and-collins"
    ]
   },
   {
-   "id": "edc-mexico-2016:atellagali",
-   "name": "Atellagali",
-   "key": "atellagali",
+   "id": "edc-mexico-2016:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
    "performers": [
-    "atellagali"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "vintage-culture"
    ]
   },
   {
-   "id": "edc-mexico-2016:marcelo-cic",
-   "name": "Marcelo CIC",
-   "key": "marcelo-cic",
+   "id": "edc-mexico-2016:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
    "performers": [
-    "marcelo-cic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:dos-equis-stage"
-    }
+    "lost-frequencies"
    ]
   },
   {
-   "id": "edc-mexico-2016:natural-flow",
-   "name": "Natural Flow",
-   "key": "natural-flow",
+   "id": "edc-mexico-2016:slander",
+   "name": "Slander",
+   "key": "slander",
    "performers": [
-    "natural-flow"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "slander"
    ]
   },
   {
-   "id": "edc-mexico-2016:kidnap-kid",
-   "name": "Kidnap Kid",
-   "key": "kidnap-kid",
+   "id": "edc-mexico-2016:the-magician",
+   "name": "The Magician",
+   "key": "the-magician",
    "performers": [
-    "kidnap-kid"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "the-magician"
    ]
   },
   {
-   "id": "edc-mexico-2016:jonas-rathsman",
-   "name": "Jonas Rathsman",
-   "key": "jonas-rathsman",
+   "id": "edc-mexico-2016:adventure-club",
+   "name": "Adventure Club",
+   "key": "adventure-club",
    "performers": [
-    "jonas-rathsman"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "adventure-club"
    ]
   },
   {
-   "id": "edc-mexico-2016:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
+   "id": "edc-mexico-2016:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
    "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "dada-life"
    ]
   },
   {
-   "id": "edc-mexico-2016:damian-lazarus",
-   "name": "Damian Lazarus",
-   "key": "damian-lazarus",
+   "id": "edc-mexico-2016:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
    "performers": [
-    "damian-lazarus"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "martin-garrix"
    ]
   },
   {
-   "id": "edc-mexico-2016:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
+   "id": "edc-mexico-2016:alesso",
+   "name": "Alesso",
+   "key": "alesso",
    "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "alesso"
    ]
   },
   {
-   "id": "edc-mexico-2016:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
+   "id": "edc-mexico-2016:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
    "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:neon-garden"
-    }
+    "above-and-beyond"
    ]
   },
   {
-   "id": "edc-mexico-2016:heyder",
-   "name": "Heyder",
-   "key": "heyder",
+   "id": "edc-mexico-2016:nsdo",
+   "name": "NSDO",
+   "key": "nsdo",
    "performers": [
-    "heyder"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "nsdo"
    ]
   },
   {
-   "id": "edc-mexico-2016:will-atkinson",
-   "name": "Will Atkinson",
-   "key": "will-atkinson",
+   "id": "edc-mexico-2016:fono",
+   "name": "Fono",
+   "key": "fono",
    "performers": [
-    "will-atkinson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "fono"
    ]
   },
   {
-   "id": "edc-mexico-2016:john-askew",
-   "name": "John Askew",
-   "key": "john-askew",
+   "id": "edc-mexico-2016:redlight",
+   "name": "Redlight",
+   "key": "redlight",
    "performers": [
-    "john-askew"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "redlight"
    ]
   },
   {
-   "id": "edc-mexico-2016:solarstone",
-   "name": "Solarstone",
-   "key": "solarstone",
+   "id": "edc-mexico-2016:yousef",
+   "name": "Yousef",
+   "key": "yousef",
    "performers": [
-    "solarstone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "yousef"
    ]
   },
   {
-   "id": "edc-mexico-2016:giuseppe-ottaviani-live",
-   "name": "Giuseppe Ottaviani (Live)",
-   "key": "giuseppe-ottaviani-live",
+   "id": "edc-mexico-2016:dusky",
+   "name": "Dusky",
+   "key": "dusky",
    "performers": [
-    "giuseppe-ottaviani-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "dusky"
    ]
   },
   {
-   "id": "edc-mexico-2016:ilan-bluestone",
-   "name": "Ilan Bluestone",
-   "key": "ilan-bluestone",
+   "id": "edc-mexico-2016:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
    "performers": [
-    "ilan-bluestone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "hot-since-82"
    ]
   },
   {
-   "id": "edc-mexico-2016:simon-patterson",
-   "name": "Simon Patterson",
-   "key": "simon-patterson",
+   "id": "edc-mexico-2016:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
    "performers": [
-    "simon-patterson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
-   ]
-  },
-  {
-   "id": "edc-mexico-2016:paul-van-dyk",
-   "name": "Paul van Dyk",
-   "key": "paul-van-dyk",
-   "performers": [
-    "paul-van-dyk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:circuit-grounds"
-    }
+    "jamie-jones"
    ]
   },
   {
@@ -1128,12 +387,6 @@
    "key": "dinocore",
    "performers": [
     "dinocore"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -1142,12 +395,6 @@
    "key": "bash-and-zander",
    "performers": [
     "bash-and-zander"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -1156,12 +403,6 @@
    "key": "jessica-audiffred",
    "performers": [
     "jessica-audiffred"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -1170,12 +411,6 @@
    "key": "suricata",
    "performers": [
     "suricata"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -1184,12 +419,6 @@
    "key": "juan-soto",
    "performers": [
     "juan-soto"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -1198,27 +427,15 @@
    "key": "future-feelings",
    "performers": [
     "future-feelings"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
    "id": "edc-mexico-2016:pato-watson-b2b-miss-mara",
-   "name": "Pato Watson B2B Miss mara",
+   "name": "Pato Watson B2B Miss Mara",
    "key": "pato-watson-b2b-miss-mara",
    "performers": [
     "pato-watson",
     "miss-mara"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
    ]
   },
   {
@@ -1227,39 +444,1058 @@
    "key": "galatzia-and-geru",
    "performers": [
     "galatzia-and-geru"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "edc-mexico-2016:boombox-artcar"
-    }
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:mau-moctezuma",
+   "name": "Mau Moctezuma",
+   "key": "mau-moctezuma",
+   "performers": [
+    "mau-moctezuma"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:pistlro",
+   "name": "PISTLRO",
+   "key": "pistlro",
+   "performers": [
+    "pistlro"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:noizekid",
+   "name": "Noizekid",
+   "key": "noizekid",
+   "performers": [
+    "noizekid"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:happy-colors",
+   "name": "Happy Colors",
+   "key": "happy-colors",
+   "performers": [
+    "happy-colors"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:el-dusty",
+   "name": "El Dusty",
+   "key": "el-dusty",
+   "performers": [
+    "el-dusty"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:toy-selectah",
+   "name": "Toy Selectah",
+   "key": "toy-selectah",
+   "performers": [
+    "toy-selectah"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:broz-rdz",
+   "name": "Broz Rdz",
+   "key": "broz-rdz",
+   "performers": [
+    "broz-rdz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:yall",
+   "name": "Yall",
+   "key": "yall",
+   "performers": [
+    "yall"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:boombox-cartel",
+   "name": "Boombox Cartel",
+   "key": "boombox-cartel",
+   "performers": [
+    "boombox-cartel"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:bsno",
+   "name": "Bsno",
+   "key": "bsno",
+   "performers": [
+    "bsno"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:atellagali",
+   "name": "AtellaGali",
+   "key": "atellagali",
+   "performers": [
+    "atellagali"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:cic",
+   "name": "CIC",
+   "key": "cic",
+   "performers": [
+    "cic"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:heyder",
+   "name": "Heyder",
+   "key": "heyder",
+   "performers": [
+    "heyder"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:will-atkinson",
+   "name": "Will Atkinson",
+   "key": "will-atkinson",
+   "performers": [
+    "will-atkinson"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:john-askew",
+   "name": "John Askew",
+   "key": "john-askew",
+   "performers": [
+    "john-askew"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:solarstone",
+   "name": "Solarstone",
+   "key": "solarstone",
+   "performers": [
+    "solarstone"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:giuseppe-ottaviani-live",
+   "name": "Giuseppe Ottaviani (Live)",
+   "key": "giuseppe-ottaviani-live",
+   "performers": [
+    "giuseppe-ottaviani-live"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:ilan-bluestone",
+   "name": "Ilan Bluestone",
+   "key": "ilan-bluestone",
+   "performers": [
+    "ilan-bluestone"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:simon-patterson",
+   "name": "Simon Patterson",
+   "key": "simon-patterson",
+   "performers": [
+    "simon-patterson"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:markus-schulz",
+   "name": "Markus Schulz",
+   "key": "markus-schulz",
+   "performers": [
+    "markus-schulz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:the-wookies",
+   "name": "The Wookies",
+   "key": "the-wookies",
+   "performers": [
+    "the-wookies"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:firebeatz",
+   "name": "Firebeatz",
+   "key": "firebeatz",
+   "performers": [
+    "firebeatz"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:axwell-ingrosso",
+   "name": "Axwell Ʌ Ingrosso",
+   "key": "axwell-ingrosso",
+   "performers": [
+    "axwell-ingrosso"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:kshmr",
+   "name": "KSHMR",
+   "key": "kshmr",
+   "performers": [
+    "kshmr"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:natural-flow",
+   "name": "Natural Flow",
+   "key": "natural-flow",
+   "performers": [
+    "natural-flow"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:kidnap-kid",
+   "name": "Kidnap Kid",
+   "key": "kidnap-kid",
+   "performers": [
+    "kidnap-kid"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:jonas-rathsman",
+   "name": "Jonas Rathsman",
+   "key": "jonas-rathsman",
+   "performers": [
+    "jonas-rathsman"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
+   "performers": [
+    "shiba-san"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:damian-lazarus",
+   "name": "Damian Lazarus",
+   "key": "damian-lazarus",
+   "performers": [
+    "damian-lazarus"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
+   "performers": [
+    "nicole-moudaber"
+   ]
+  },
+  {
+   "id": "edc-mexico-2016:paul-van-dyk",
+   "name": "Paul van Dyk",
+   "key": "paul-van-dyk",
+   "performers": [
+    "paul-van-dyk"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:1400:broo",
+   "artistId": "edc-mexico-2016:broo",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:1530:artelax",
+   "artistId": "edc-mexico-2016:artelax",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:1700:mastachi",
+   "artistId": "edc-mexico-2016:mastachi",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:1830:momis-alanis",
+   "artistId": "edc-mexico-2016:momis-alanis",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:2000:nassif-and-zaa",
+   "artistId": "edc-mexico-2016:nassif-and-zaa",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:2130:mariana-bo",
+   "artistId": "edc-mexico-2016:mariana-bo",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:2300:mcd-and-castaneda",
+   "artistId": "edc-mexico-2016:mcd-and-castaneda",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:boombox-art-car:0030:mighty-pimps",
+   "artistId": "edc-mexico-2016:mighty-pimps",
+   "day": 1,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:1400:seconds-live",
+   "artistId": "edc-mexico-2016:seconds-live",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:1530:risky-business",
+   "artistId": "edc-mexico-2016:risky-business",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:1700:andre-vii",
+   "artistId": "edc-mexico-2016:andre-vii",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:1800:vvolves",
+   "artistId": "edc-mexico-2016:vvolves",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:1900:metrika-mx-live",
+   "artistId": "edc-mexico-2016:metrika-mx-live",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:2000:zombies-in-miami-live",
+   "artistId": "edc-mexico-2016:zombies-in-miami-live",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:2100:blak-naga",
+   "artistId": "edc-mexico-2016:blak-naga",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:2230:balcazar-and-sordo",
+   "artistId": "edc-mexico-2016:balcazar-and-sordo",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:dos-equis-stage:0000:hector",
+   "artistId": "edc-mexico-2016:hector",
+   "day": 1,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:1400:kikeone",
+   "artistId": "edc-mexico-2016:kikeone",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:1530:lady-faith",
+   "artistId": "edc-mexico-2016:lady-faith",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:1700:adrenalize",
+   "artistId": "edc-mexico-2016:adrenalize",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:1830:lny-tnz",
+   "artistId": "edc-mexico-2016:lny-tnz",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:2000:audiotricz",
+   "artistId": "edc-mexico-2016:audiotricz",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:2130:da-tweekaz",
+   "artistId": "edc-mexico-2016:da-tweekaz",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:2300:dj-isaac",
+   "artistId": "edc-mexico-2016:dj-isaac",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:circuitgrounds:0030:technoboy",
+   "artistId": "edc-mexico-2016:technoboy",
+   "day": 1,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1400:tom-and-collins",
+   "artistId": "edc-mexico-2016:tom-and-collins",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "14:00",
+   "end": "14:58"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1458:vintage-culture",
+   "artistId": "edc-mexico-2016:vintage-culture",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "14:58",
+   "end": "15:56"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1556:lost-frequencies",
+   "artistId": "edc-mexico-2016:lost-frequencies",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "15:56",
+   "end": "16:54"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1654:slander",
+   "artistId": "edc-mexico-2016:slander",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "16:54",
+   "end": "17:53"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1753:the-magician",
+   "artistId": "edc-mexico-2016:the-magician",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "17:53",
+   "end": "18:52"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1857:adventure-club",
+   "artistId": "edc-mexico-2016:adventure-club",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "18:57",
+   "end": "19:55"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:1958:dada-life",
+   "artistId": "edc-mexico-2016:dada-life",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "19:58",
+   "end": "21:25"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:2129:martin-garrix",
+   "artistId": "edc-mexico-2016:martin-garrix",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "21:29",
+   "end": "22:56"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:2300:alesso",
+   "artistId": "edc-mexico-2016:alesso",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "23:00",
+   "end": "00:27"
+  },
+  {
+   "id": "edc-mexico-2016:d1:kineticfield:0031:above-and-beyond",
+   "artistId": "edc-mexico-2016:above-and-beyond",
+   "day": 1,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "00:31",
+   "end": "01:58"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:1400:nsdo",
+   "artistId": "edc-mexico-2016:nsdo",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:1500:fono",
+   "artistId": "edc-mexico-2016:fono",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:1630:redlight",
+   "artistId": "edc-mexico-2016:redlight",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:1800:yousef",
+   "artistId": "edc-mexico-2016:yousef",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:1930:dusky",
+   "artistId": "edc-mexico-2016:dusky",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:2100:hot-since-82",
+   "artistId": "edc-mexico-2016:hot-since-82",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2016:d1:neongarden:2300:jamie-jones",
+   "artistId": "edc-mexico-2016:jamie-jones",
+   "day": 1,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "23:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:1400:dinocore",
+   "artistId": "edc-mexico-2016:dinocore",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:1530:bash-and-zander",
+   "artistId": "edc-mexico-2016:bash-and-zander",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:1700:jessica-audiffred",
+   "artistId": "edc-mexico-2016:jessica-audiffred",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:1830:suricata",
+   "artistId": "edc-mexico-2016:suricata",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:2000:juan-soto",
+   "artistId": "edc-mexico-2016:juan-soto",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:2130:future-feelings",
+   "artistId": "edc-mexico-2016:future-feelings",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:2300:pato-watson-b2b-miss-mara",
+   "artistId": "edc-mexico-2016:pato-watson-b2b-miss-mara",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:boombox-art-car:0030:galatzia-and-geru",
+   "artistId": "edc-mexico-2016:galatzia-and-geru",
+   "day": 2,
+   "stageId": "edc-mexico-2016:boombox-art-car",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:1400:mau-moctezuma",
+   "artistId": "edc-mexico-2016:mau-moctezuma",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:1500:pistlro",
+   "artistId": "edc-mexico-2016:pistlro",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:1600:noizekid",
+   "artistId": "edc-mexico-2016:noizekid",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:1700:happy-colors",
+   "artistId": "edc-mexico-2016:happy-colors",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:1800:el-dusty",
+   "artistId": "edc-mexico-2016:el-dusty",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:1900:toy-selectah",
+   "artistId": "edc-mexico-2016:toy-selectah",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:2000:broz-rdz",
+   "artistId": "edc-mexico-2016:broz-rdz",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:2100:yall",
+   "artistId": "edc-mexico-2016:yall",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:2200:boombox-cartel",
+   "artistId": "edc-mexico-2016:boombox-cartel",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:2300:bsno",
+   "artistId": "edc-mexico-2016:bsno",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:0000:atellagali",
+   "artistId": "edc-mexico-2016:atellagali",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:dos-equis-stage:0100:cic",
+   "artistId": "edc-mexico-2016:cic",
+   "day": 2,
+   "stageId": "edc-mexico-2016:dos-equis-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:1400:heyder",
+   "artistId": "edc-mexico-2016:heyder",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:1500:will-atkinson",
+   "artistId": "edc-mexico-2016:will-atkinson",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:1700:john-askew",
+   "artistId": "edc-mexico-2016:john-askew",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:1830:solarstone",
+   "artistId": "edc-mexico-2016:solarstone",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:2000:giuseppe-ottaviani-live",
+   "artistId": "edc-mexico-2016:giuseppe-ottaviani-live",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:2130:ilan-bluestone",
+   "artistId": "edc-mexico-2016:ilan-bluestone",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:2300:simon-patterson",
+   "artistId": "edc-mexico-2016:simon-patterson",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:circuitgrounds:0030:markus-schulz",
+   "artistId": "edc-mexico-2016:markus-schulz",
+   "day": 2,
+   "stageId": "edc-mexico-2016:circuitgrounds",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1400:the-wookies",
+   "artistId": "edc-mexico-2016:the-wookies",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "14:00",
+   "end": "14:58"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1458:ookay",
+   "artistId": "edc-mexico-2016:ookay",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "14:58",
+   "end": "15:56"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1556:snails",
+   "artistId": "edc-mexico-2016:snails",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "15:56",
+   "end": "16:54"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1654:firebeatz",
+   "artistId": "edc-mexico-2016:firebeatz",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "16:54",
+   "end": "17:53"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1753:yellow-claw",
+   "artistId": "edc-mexico-2016:yellow-claw",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "17:53",
+   "end": "18:52"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1857:oliver-heldens",
+   "artistId": "edc-mexico-2016:oliver-heldens",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "18:57",
+   "end": "19:55"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:1958:nicky-romero",
+   "artistId": "edc-mexico-2016:nicky-romero",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "19:58",
+   "end": "21:25"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:2129:dj-snake",
+   "artistId": "edc-mexico-2016:dj-snake",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "21:29",
+   "end": "22:56"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:2300:axwell-ingrosso",
+   "artistId": "edc-mexico-2016:axwell-ingrosso",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "23:00",
+   "end": "00:27"
+  },
+  {
+   "id": "edc-mexico-2016:d2:kineticfield:0031:kshmr",
+   "artistId": "edc-mexico-2016:kshmr",
+   "day": 2,
+   "stageId": "edc-mexico-2016:kineticfield",
+   "start": "00:31",
+   "end": "01:58"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:1400:natural-flow",
+   "artistId": "edc-mexico-2016:natural-flow",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:1500:kidnap-kid",
+   "artistId": "edc-mexico-2016:kidnap-kid",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:1630:jonas-rathsman",
+   "artistId": "edc-mexico-2016:jonas-rathsman",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:1800:shiba-san",
+   "artistId": "edc-mexico-2016:shiba-san",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:1930:damian-lazarus",
+   "artistId": "edc-mexico-2016:damian-lazarus",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "19:30",
+   "end": "21:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:2130:loco-dice",
+   "artistId": "edc-mexico-2016:loco-dice",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "21:30",
+   "end": "00:30"
+  },
+  {
+   "id": "edc-mexico-2016:d2:neongarden:0030:nicole-moudaber",
+   "artistId": "edc-mexico-2016:nicole-moudaber",
+   "day": 2,
+   "stageId": "edc-mexico-2016:neongarden",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "edc-mexico-2016:d2:no-set-time-found:billed:paul-van-dyk",
+   "artistId": "edc-mexico-2016:paul-van-dyk",
+   "day": 2,
+   "stageId": "edc-mexico-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "mehaceruido.com",
-   "url": "https://www.mehaceruido.com/2016/02/cartel-edc-mexico-2016/",
-   "title": "Horarios del EDC México 2016",
-   "publisher": "Me hace ruido",
-   "published": "2016-02-24",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/edc-mexico-2016",
+   "title": "EDC Mexico 2016 Set Times & Lineup — February 27 - 28, 2016 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
    "scope": "full",
-   "sha256": "ef8c5f8ad309b3ffc1033d8ea7f84c8ce873e6b5c487cf42051ec372ba5286b6",
-   "bytes": 2515
+   "sha256": "133944f9a1efb6e149709bd2ac3f35d85c669d803ae759cda8e7a15953a0de1d",
+   "bytes": 15252
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.mehaceruido.com/2016/02/cartel-edc-mexico-2016/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "ef8c5f8ad309b3ffc1033d8ea7f84c8ce873e6b5c487cf42051ec372ba5286b6"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/edc-mexico-2016",
+    "fetchedAt": "2026-12-16",
+    "sha256": "133944f9a1efb6e149709bd2ac3f35d85c669d803ae759cda8e7a15953a0de1d"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "mehaceruido.com",
+    "url": "https://www.mehaceruido.com/2016/02/cartel-edc-mexico-2016/",
+    "title": "Horarios del EDC México 2016",
+    "publisher": "Me hace ruido",
+    "published": "2016-02-24",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "ef8c5f8ad309b3ffc1033d8ea7f84c8ce873e6b5c487cf42051ec372ba5286b6",
+    "bytes": 2515
+   },
+   "acts": 1
+  }
  }
 }

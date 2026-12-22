@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -94,12 +94,6 @@
    "key": "jason-aldean",
    "performers": [
     "jason-aldean"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -108,12 +102,6 @@
    "key": "gabby-barrett",
    "performers": [
     "gabby-barrett"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -122,12 +110,38 @@
    "key": "john-morgan",
    "performers": [
     "john-morgan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:velveetatones",
+   "name": "Velveetatones",
+   "key": "velveetatones",
+   "performers": [
+    "velveetatones"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ken-saydak-band",
+   "name": "Ken Saydak Band",
+   "key": "ken-saydak-band",
+   "performers": [
+    "ken-saydak-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:leonid-and-friends",
+   "name": "Leonid And Friends",
+   "key": "leonid-and-friends",
+   "performers": [
+    "leonid-and-friends"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-wild-feathers",
+   "name": "The Wild Feathers",
+   "key": "the-wild-feathers",
+   "performers": [
+    "the-wild-feathers"
    ]
   },
   {
@@ -136,12 +150,87 @@
    "key": "jason-isbell-and-the-400-unit",
    "performers": [
     "jason-isbell-and-the-400-unit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:doozey",
+   "name": "Doozey",
+   "key": "doozey",
+   "performers": [
+    "doozey"
+   ]
+  },
+  {
+   "id": "summerfest-2022:valerie-lighthart",
+   "name": "Valerie Lighthart",
+   "key": "valerie-lighthart",
+   "performers": [
+    "valerie-lighthart"
+   ]
+  },
+  {
+   "id": "summerfest-2022:synymata",
+   "name": "Synymata",
+   "key": "synymata",
+   "performers": [
+    "synymata"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tres-mortimer",
+   "name": "Très Mortimer",
+   "key": "tres-mortimer",
+   "performers": [
+    "tres-mortimer"
+   ]
+  },
+  {
+   "id": "summerfest-2022:callie-reiff",
+   "name": "Callie Reiff",
+   "key": "callie-reiff",
+   "performers": [
+    "callie-reiff"
+   ]
+  },
+  {
+   "id": "summerfest-2022:24hrs",
+   "name": "24HRS",
+   "key": "24hrs",
+   "performers": [
+    "24hrs"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bok-nero",
+   "name": "Bok Nero",
+   "key": "bok-nero",
+   "performers": [
+    "bok-nero"
+   ]
+  },
+  {
+   "id": "summerfest-2022:nostalgix",
+   "name": "Nostalgix",
+   "key": "nostalgix",
+   "performers": [
+    "nostalgix"
+   ]
+  },
+  {
+   "id": "summerfest-2022:riot-ten-b2b-crankdat",
+   "name": "Riot Ten B2B Crankdat",
+   "key": "riot-ten-b2b-crankdat",
+   "performers": [
+    "riot-ten",
+    "crankdat"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-dojo-all-star-b2b2b2b",
+   "name": "THE DOJO (All Star B2B2B2B)",
+   "key": "the-dojo-all-star-b2b2b2b",
+   "performers": [
+    "the-dojo-all-star-b2b2b2b"
    ]
   },
   {
@@ -150,12 +239,46 @@
    "key": "steve-aoki",
    "performers": [
     "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:conniption",
+   "name": "Conniption",
+   "key": "conniption",
+   "performers": [
+    "conniption"
+   ]
+  },
+  {
+   "id": "summerfest-2022:grin-cynic",
+   "name": "Grin Cynic",
+   "key": "grin-cynic",
+   "performers": [
+    "grin-cynic"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-heroes-lie",
+   "name": "The Heroes Lie",
+   "key": "the-heroes-lie",
+   "performers": [
+    "the-heroes-lie"
+   ]
+  },
+  {
+   "id": "summerfest-2022:pop-evil",
+   "name": "Pop Evil",
+   "key": "pop-evil",
+   "performers": [
+    "pop-evil"
+   ]
+  },
+  {
+   "id": "summerfest-2022:municipal-waste",
+   "name": "Municipal Waste",
+   "key": "municipal-waste",
+   "performers": [
+    "municipal-waste"
    ]
   },
   {
@@ -164,12 +287,54 @@
    "key": "anthrax",
    "performers": [
     "anthrax"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:lloyd-stephens-band",
+   "name": "Lloyd Stephens Band",
+   "key": "lloyd-stephens-band",
+   "performers": [
+    "lloyd-stephens-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:oumar-sagna-and-sindoolaa",
+   "name": "Oumar Sagna And Sindoolaa",
+   "key": "oumar-sagna-and-sindoolaa",
+   "performers": [
+    "oumar-sagna-and-sindoolaa"
+   ]
+  },
+  {
+   "id": "summerfest-2022:femi-kuti-and-the-positive-force",
+   "name": "Femi Kuti & The Positive Force",
+   "key": "femi-kuti-and-the-positive-force",
+   "performers": [
+    "femi-kuti-and-the-positive-force"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-whyte-nite",
+   "name": "DJ Whyte Nite",
+   "key": "dj-whyte-nite",
+   "performers": [
+    "dj-whyte-nite"
+   ]
+  },
+  {
+   "id": "summerfest-2022:paul-cebar-tomorrow-sound",
+   "name": "Paul Cebar Tomorrow Sound",
+   "key": "paul-cebar-tomorrow-sound",
+   "performers": [
+    "paul-cebar-tomorrow-sound"
+   ]
+  },
+  {
+   "id": "summerfest-2022:twan-mack",
+   "name": "Twan Mack",
+   "key": "twan-mack",
+   "performers": [
+    "twan-mack"
    ]
   },
   {
@@ -178,12 +343,46 @@
    "key": "big-boi",
    "performers": [
     "big-boi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:audiochonk",
+   "name": "Audiochonk",
+   "key": "audiochonk",
+   "performers": [
+    "audiochonk"
+   ]
+  },
+  {
+   "id": "summerfest-2022:listening-party",
+   "name": "Listening Party",
+   "key": "listening-party",
+   "performers": [
+    "listening-party"
+   ]
+  },
+  {
+   "id": "summerfest-2022:u2-zoo",
+   "name": "U2 Zoo",
+   "key": "u2-zoo",
+   "performers": [
+    "u2-zoo"
+   ]
+  },
+  {
+   "id": "summerfest-2022:toad-the-wet-sprocket",
+   "name": "Toad The Wet Sprocket",
+   "key": "toad-the-wet-sprocket",
+   "performers": [
+    "toad-the-wet-sprocket"
+   ]
+  },
+  {
+   "id": "summerfest-2022:brett-newski-and-the-no-tomorrow",
+   "name": "Brett Newski & The No Tomorrow",
+   "key": "brett-newski-and-the-no-tomorrow",
+   "performers": [
+    "brett-newski-and-the-no-tomorrow"
    ]
   },
   {
@@ -192,12 +391,46 @@
    "key": "barenaked-ladies",
    "performers": [
     "barenaked-ladies"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:driveway-thriftdwellers",
+   "name": "Driveway Thriftdwellers",
+   "key": "driveway-thriftdwellers",
+   "performers": [
+    "driveway-thriftdwellers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tae-and-the-neighborly",
+   "name": "Tae & The Neighborly",
+   "key": "tae-and-the-neighborly",
+   "performers": [
+    "tae-and-the-neighborly"
+   ]
+  },
+  {
+   "id": "summerfest-2022:miles-nielsen-and-the-rusted-hearts",
+   "name": "Miles Nielsen And The Rusted Hearts",
+   "key": "miles-nielsen-and-the-rusted-hearts",
+   "performers": [
+    "miles-nielsen-and-the-rusted-hearts"
+   ]
+  },
+  {
+   "id": "summerfest-2022:freddy-jones-band",
+   "name": "Freddy Jones Band",
+   "key": "freddy-jones-band",
+   "performers": [
+    "freddy-jones-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:material-issue",
+   "name": "Material Issue",
+   "key": "material-issue",
+   "performers": [
+    "material-issue"
    ]
   },
   {
@@ -206,12 +439,54 @@
    "key": "modest-mouse",
    "performers": [
     "modest-mouse"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:pino-farina-band",
+   "name": "Pino Farina Band",
+   "key": "pino-farina-band",
+   "performers": [
+    "pino-farina-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:a-friend-called-dire",
+   "name": "A Friend Called Dire",
+   "key": "a-friend-called-dire",
+   "performers": [
+    "a-friend-called-dire"
+   ]
+  },
+  {
+   "id": "summerfest-2022:funky-chemist",
+   "name": "Funky Chemist",
+   "key": "funky-chemist",
+   "performers": [
+    "funky-chemist"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-hungry-williams",
+   "name": "The Hungry Williams",
+   "key": "the-hungry-williams",
+   "performers": [
+    "the-hungry-williams"
+   ]
+  },
+  {
+   "id": "summerfest-2022:nunnabove",
+   "name": "NUNNABOVE",
+   "key": "nunnabove",
+   "performers": [
+    "nunnabove"
+   ]
+  },
+  {
+   "id": "summerfest-2022:shamarr-allen",
+   "name": "Shamarr Allen",
+   "key": "shamarr-allen",
+   "performers": [
+    "shamarr-allen"
    ]
   },
   {
@@ -220,12 +495,46 @@
    "key": "dirty-dozen-brass-band",
    "performers": [
     "dirty-dozen-brass-band"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-gemini-gilly",
+   "name": "DJ Gemini Gilly",
+   "key": "dj-gemini-gilly",
+   "performers": [
+    "dj-gemini-gilly"
+   ]
+  },
+  {
+   "id": "summerfest-2022:boomer-nation",
+   "name": "Boomer Nation",
+   "key": "boomer-nation",
+   "performers": [
+    "boomer-nation"
+   ]
+  },
+  {
+   "id": "summerfest-2022:crazy-babies-ozzy-rebourne",
+   "name": "Crazy Babies – Ozzy Rebourne",
+   "key": "crazy-babies-ozzy-rebourne",
+   "performers": [
+    "crazy-babies-ozzy-rebourne"
+   ]
+  },
+  {
+   "id": "summerfest-2022:johnny-wad",
+   "name": "Johnny Wad",
+   "key": "johnny-wad",
+   "performers": [
+    "johnny-wad"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jimmie-vaughan",
+   "name": "Jimmie Vaughan",
+   "key": "jimmie-vaughan",
+   "performers": [
+    "jimmie-vaughan"
    ]
   },
   {
@@ -234,16 +543,46 @@
    "key": "steve-miller-band",
    "performers": [
     "steve-miller-band"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    },
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:superfly",
+   "name": "SuperFly",
+   "key": "superfly",
+   "performers": [
+    "superfly"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-now",
+   "name": "The Now",
+   "key": "the-now",
+   "performers": [
+    "the-now"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-kenny-perez",
+   "name": "DJ Kenny Perez",
+   "key": "dj-kenny-perez",
+   "performers": [
+    "dj-kenny-perez"
+   ]
+  },
+  {
+   "id": "summerfest-2022:nitti-gritti",
+   "name": "Nitti Gritti",
+   "key": "nitti-gritti",
+   "performers": [
+    "nitti-gritti"
+   ]
+  },
+  {
+   "id": "summerfest-2022:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
    ]
   },
   {
@@ -252,12 +591,38 @@
    "key": "dillon-francis",
    "performers": [
     "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:black-star-drum-line",
+   "name": "Black Star Drum Line",
+   "key": "black-star-drum-line",
+   "performers": [
+    "black-star-drum-line"
+   ]
+  },
+  {
+   "id": "summerfest-2022:son-little",
+   "name": "Son Little",
+   "key": "son-little",
+   "performers": [
+    "son-little"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ike-reilly-assassination",
+   "name": "Ike Reilly Assassination",
+   "key": "ike-reilly-assassination",
+   "performers": [
+    "ike-reilly-assassination"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-breeders",
+   "name": "The Breeders",
+   "key": "the-breeders",
+   "performers": [
+    "the-breeders"
    ]
   },
   {
@@ -266,12 +631,46 @@
    "key": "violent-femmes",
    "performers": [
     "violent-femmes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:eric-look-band",
+   "name": "Eric Look Band",
+   "key": "eric-look-band",
+   "performers": [
+    "eric-look-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:hell-on-heels",
+   "name": "Hell On Heels",
+   "key": "hell-on-heels",
+   "performers": [
+    "hell-on-heels"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-wrecks",
+   "name": "The Wrecks",
+   "key": "the-wrecks",
+   "performers": [
+    "the-wrecks"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dayglow",
+   "name": "Dayglow",
+   "key": "dayglow",
+   "performers": [
+    "dayglow"
+   ]
+  },
+  {
+   "id": "summerfest-2022:sadie-jean",
+   "name": "Sadie Jean",
+   "key": "sadie-jean",
+   "performers": [
+    "sadie-jean"
    ]
   },
   {
@@ -280,12 +679,46 @@
    "key": "andrew-mcmahon-in-the-wilderness",
    "performers": [
     "andrew-mcmahon-in-the-wilderness"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:wami-youth-showcase",
+   "name": "WAMI Youth Showcase",
+   "key": "wami-youth-showcase",
+   "performers": [
+    "wami-youth-showcase"
+   ]
+  },
+  {
+   "id": "summerfest-2022:fire-on-high",
+   "name": "Fire On High",
+   "key": "fire-on-high",
+   "performers": [
+    "fire-on-high"
+   ]
+  },
+  {
+   "id": "summerfest-2022:southbound",
+   "name": "Southbound",
+   "key": "southbound",
+   "performers": [
+    "southbound"
+   ]
+  },
+  {
+   "id": "summerfest-2022:alexandra-kay",
+   "name": "Alexandra Kay",
+   "key": "alexandra-kay",
+   "performers": [
+    "alexandra-kay"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ben-gallagher",
+   "name": "Ben Gallagher",
+   "key": "ben-gallagher",
+   "performers": [
+    "ben-gallagher"
    ]
   },
   {
@@ -294,12 +727,46 @@
    "key": "dustin-lynch",
    "performers": [
     "dustin-lynch"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:addiction",
+   "name": "Addiction",
+   "key": "addiction",
+   "performers": [
+    "addiction"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-winter",
+   "name": "The Winter",
+   "key": "the-winter",
+   "performers": [
+    "the-winter"
+   ]
+  },
+  {
+   "id": "summerfest-2022:quiet-riot",
+   "name": "Quiet Riot",
+   "key": "quiet-riot",
+   "performers": [
+    "quiet-riot"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lita-ford",
+   "name": "Lita Ford",
+   "key": "lita-ford",
+   "performers": [
+    "lita-ford"
+   ]
+  },
+  {
+   "id": "summerfest-2022:warrant",
+   "name": "Warrant",
+   "key": "warrant",
+   "performers": [
+    "warrant"
    ]
   },
   {
@@ -308,12 +775,86 @@
    "key": "skid-row",
    "performers": [
     "skid-row"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:what-we-once-had",
+   "name": "What We Once Had",
+   "key": "what-we-once-had",
+   "performers": [
+    "what-we-once-had"
+   ]
+  },
+  {
+   "id": "summerfest-2022:rockonsin",
+   "name": "Rockonsin",
+   "key": "rockonsin",
+   "performers": [
+    "rockonsin"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dollar-dog",
+   "name": "Dollar Dog",
+   "key": "dollar-dog",
+   "performers": [
+    "dollar-dog"
+   ]
+  },
+  {
+   "id": "summerfest-2022:just-jonas",
+   "name": "Just Jonas",
+   "key": "just-jonas",
+   "performers": [
+    "just-jonas"
+   ]
+  },
+  {
+   "id": "summerfest-2022:indigo-basement",
+   "name": "Indigo Basement",
+   "key": "indigo-basement",
+   "performers": [
+    "indigo-basement"
+   ]
+  },
+  {
+   "id": "summerfest-2022:geology-club",
+   "name": "Geology Club",
+   "key": "geology-club",
+   "performers": [
+    "geology-club"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lo-st",
+   "name": "LO/ST",
+   "key": "lo-st",
+   "performers": [
+    "lo-st"
+   ]
+  },
+  {
+   "id": "summerfest-2022:wildermiss",
+   "name": "Wildermiss",
+   "key": "wildermiss",
+   "performers": [
+    "wildermiss"
+   ]
+  },
+  {
+   "id": "summerfest-2022:katerine-duska",
+   "name": "Katerine Duska",
+   "key": "katerine-duska",
+   "performers": [
+    "katerine-duska"
+   ]
+  },
+  {
+   "id": "summerfest-2022:leon-of-athens",
+   "name": "Leon Of Athens",
+   "key": "leon-of-athens",
+   "performers": [
+    "leon-of-athens"
    ]
   },
   {
@@ -322,12 +863,6 @@
    "key": "vertical-horizon",
    "performers": [
     "vertical-horizon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
    ]
   },
   {
@@ -336,12 +871,6 @@
    "key": "lil-wayne",
    "performers": [
     "lil-wayne"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -350,12 +879,6 @@
    "key": "wiz-khalifa",
    "performers": [
     "wiz-khalifa"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -364,12 +887,86 @@
    "key": "wu-tang-clan",
    "performers": [
     "wu-tang-clan"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:felix-and-fingers-dueling-pianos",
+   "name": "Felix & Fingers – Dueling Pianos",
+   "key": "felix-and-fingers-dueling-pianos",
+   "performers": [
+    "felix-and-fingers-dueling-pianos"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jb3-s",
+   "name": "JB3’s",
+   "key": "jb3-s",
+   "performers": [
+    "jb3-s"
+   ]
+  },
+  {
+   "id": "summerfest-2022:senri-oe",
+   "name": "Senri Oe",
+   "key": "senri-oe",
+   "performers": [
+    "senri-oe"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cory-henry",
+   "name": "Cory Henry",
+   "key": "cory-henry",
+   "performers": [
+    "cory-henry"
+   ]
+  },
+  {
+   "id": "summerfest-2022:katie-mack-and-the-moan",
+   "name": "Katie Mack And The Moan",
+   "key": "katie-mack-and-the-moan",
+   "performers": [
+    "katie-mack-and-the-moan"
+   ]
+  },
+  {
+   "id": "summerfest-2022:titan-fun-key",
+   "name": "Titan Fun Key",
+   "key": "titan-fun-key",
+   "performers": [
+    "titan-fun-key"
+   ]
+  },
+  {
+   "id": "summerfest-2022:water-street-jacks",
+   "name": "Water Street Jacks",
+   "key": "water-street-jacks",
+   "performers": [
+    "water-street-jacks"
+   ]
+  },
+  {
+   "id": "summerfest-2022:left-on-sunset",
+   "name": "Left On Sunset",
+   "key": "left-on-sunset",
+   "performers": [
+    "left-on-sunset"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bobby-friss",
+   "name": "Bobby Friss",
+   "key": "bobby-friss",
+   "performers": [
+    "bobby-friss"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-trews",
+   "name": "The Trews",
+   "key": "the-trews",
+   "performers": [
+    "the-trews"
    ]
   },
   {
@@ -378,12 +975,54 @@
    "key": "zach-bryan",
    "performers": [
     "zach-bryan"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:in-tune",
+   "name": "In-Tune",
+   "key": "in-tune",
+   "performers": [
+    "in-tune"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ahvantsoul-w-katt-webb-rai-hudson-and-sandra-soul",
+   "name": "AhVantSoul w/ Katt Webb, Rai Hudson, And Sandra Soul",
+   "key": "ahvantsoul-w-katt-webb-rai-hudson-and-sandra-soul",
+   "performers": [
+    "ahvantsoul-w-katt-webb-rai-hudson-and-sandra-soul"
+   ]
+  },
+  {
+   "id": "summerfest-2022:sa-roc",
+   "name": "Sa-Roc",
+   "key": "sa-roc",
+   "performers": [
+    "sa-roc"
+   ]
+  },
+  {
+   "id": "summerfest-2022:getmoses",
+   "name": "GetMoses",
+   "key": "getmoses",
+   "performers": [
+    "getmoses"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-far-side-formerly-of-the-pharcyde",
+   "name": "The Far Side (Formerly of The Pharcyde)",
+   "key": "the-far-side-formerly-of-the-pharcyde",
+   "performers": [
+    "the-far-side-formerly-of-the-pharcyde"
+   ]
+  },
+  {
+   "id": "summerfest-2022:noga-erez",
+   "name": "Noga Erez",
+   "key": "noga-erez",
+   "performers": [
+    "noga-erez"
    ]
   },
   {
@@ -392,12 +1031,46 @@
    "key": "atmosphere",
    "performers": [
     "atmosphere"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:chronic-edge",
+   "name": "Chronic Edge",
+   "key": "chronic-edge",
+   "performers": [
+    "chronic-edge"
+   ]
+  },
+  {
+   "id": "summerfest-2022:joe-d-urso-and-stone-caravan",
+   "name": "Joe D’Urso & Stone Caravan",
+   "key": "joe-d-urso-and-stone-caravan",
+   "performers": [
+    "joe-d-urso-and-stone-caravan"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-smithereens",
+   "name": "The Smithereens",
+   "key": "the-smithereens",
+   "performers": [
+    "the-smithereens"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cerfus-project",
+   "name": "Cerfus Project",
+   "key": "cerfus-project",
+   "performers": [
+    "cerfus-project"
+   ]
+  },
+  {
+   "id": "summerfest-2022:max-weinberg-s-jukebox",
+   "name": "Max Weinberg’s Jukebox",
+   "key": "max-weinberg-s-jukebox",
+   "performers": [
+    "max-weinberg-s-jukebox"
    ]
   },
   {
@@ -406,12 +1079,46 @@
    "key": "southside-johnny-and-the-asbury-jukes",
    "performers": [
     "southside-johnny-and-the-asbury-jukes"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-hellion-a-tribute-to-judas-priest",
+   "name": "The Hellion – A Tribute To Judas Priest",
+   "key": "the-hellion-a-tribute-to-judas-priest",
+   "performers": [
+    "the-hellion-a-tribute-to-judas-priest"
+   ]
+  },
+  {
+   "id": "summerfest-2022:metal-men",
+   "name": "Metal Men",
+   "key": "metal-men",
+   "performers": [
+    "metal-men"
+   ]
+  },
+  {
+   "id": "summerfest-2022:stryper",
+   "name": "Stryper",
+   "key": "stryper",
+   "performers": [
+    "stryper"
+   ]
+  },
+  {
+   "id": "summerfest-2022:stephen-pearcy-the-voice-of-ratt",
+   "name": "Stephen Pearcy The Voice Of Ratt",
+   "key": "stephen-pearcy-the-voice-of-ratt",
+   "performers": [
+    "stephen-pearcy-the-voice-of-ratt"
+   ]
+  },
+  {
+   "id": "summerfest-2022:slaughter",
+   "name": "Slaughter",
+   "key": "slaughter",
+   "performers": [
+    "slaughter"
    ]
   },
   {
@@ -420,12 +1127,30 @@
    "key": "great-white",
    "performers": [
     "great-white"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:kb-and-the-dungarees",
+   "name": "KB & The Dungarees",
+   "key": "kb-and-the-dungarees",
+   "performers": [
+    "kb-and-the-dungarees"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cornerstones-of-rock",
+   "name": "Cornerstones Of Rock",
+   "key": "cornerstones-of-rock",
+   "performers": [
+    "cornerstones-of-rock"
+   ]
+  },
+  {
+   "id": "summerfest-2022:phil-vassar",
+   "name": "Phil Vassar",
+   "key": "phil-vassar",
+   "performers": [
+    "phil-vassar"
    ]
   },
   {
@@ -434,12 +1159,78 @@
    "key": "the-band-camino",
    "performers": [
     "the-band-camino"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:conrad-and-the-comrades",
+   "name": "Conrad & The Comrades",
+   "key": "conrad-and-the-comrades",
+   "performers": [
+    "conrad-and-the-comrades"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-diddymakers",
+   "name": "The Diddymakers",
+   "key": "the-diddymakers",
+   "performers": [
+    "the-diddymakers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ember-sky",
+   "name": "Ember Sky",
+   "key": "ember-sky",
+   "performers": [
+    "ember-sky"
+   ]
+  },
+  {
+   "id": "summerfest-2022:sacrament",
+   "name": "Sacrament",
+   "key": "sacrament",
+   "performers": [
+    "sacrament"
+   ]
+  },
+  {
+   "id": "summerfest-2022:a-little-stitious",
+   "name": "A Little Stitious",
+   "key": "a-little-stitious",
+   "performers": [
+    "a-little-stitious"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-keystones",
+   "name": "The Keystones",
+   "key": "the-keystones",
+   "performers": [
+    "the-keystones"
+   ]
+  },
+  {
+   "id": "summerfest-2022:billy-howerdel-of-a-perfect-circle",
+   "name": "Billy Howerdel of A Perfect Circle",
+   "key": "billy-howerdel-of-a-perfect-circle",
+   "performers": [
+    "billy-howerdel-of-a-perfect-circle"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tommy-odetto",
+   "name": "Tommy Odetto",
+   "key": "tommy-odetto",
+   "performers": [
+    "tommy-odetto"
+   ]
+  },
+  {
+   "id": "summerfest-2022:katy-guillen-and-the-drive",
+   "name": "Katy Guillen And The Drive",
+   "key": "katy-guillen-and-the-drive",
+   "performers": [
+    "katy-guillen-and-the-drive"
    ]
   },
   {
@@ -448,12 +1239,14 @@
    "key": "the-record-company",
    "performers": [
     "the-record-company"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-dripsweat",
+   "name": "DJ DRiPSweat",
+   "key": "dj-dripsweat",
+   "performers": [
+    "dj-dripsweat"
    ]
   },
   {
@@ -462,12 +1255,6 @@
    "key": "disturbed",
    "performers": [
     "disturbed"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -476,12 +1263,6 @@
    "key": "lamb-of-god",
    "performers": [
     "lamb-of-god"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -490,12 +1271,6 @@
    "key": "chevelle",
    "performers": [
     "chevelle"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -504,12 +1279,38 @@
    "key": "new-medicine",
    "performers": [
     "new-medicine"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:kic-band",
+   "name": "KIC Band",
+   "key": "kic-band",
+   "performers": [
+    "kic-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:sir-mix-a-lot",
+   "name": "Sir Mix-A-Lot",
+   "key": "sir-mix-a-lot",
+   "performers": [
+    "sir-mix-a-lot"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-terry-sims-band",
+   "name": "The Terry Sims Band",
+   "key": "the-terry-sims-band",
+   "performers": [
+    "the-terry-sims-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tc-carson",
+   "name": "TC Carson",
+   "key": "tc-carson",
+   "performers": [
+    "tc-carson"
    ]
   },
   {
@@ -518,12 +1319,38 @@
    "key": "anthony-hamilton",
    "performers": [
     "anthony-hamilton"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:bootjack-road",
+   "name": "Bootjack Road",
+   "key": "bootjack-road",
+   "performers": [
+    "bootjack-road"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bandits-on-the-run",
+   "name": "Bandits On The Run",
+   "key": "bandits-on-the-run",
+   "performers": [
+    "bandits-on-the-run"
+   ]
+  },
+  {
+   "id": "summerfest-2022:davina-and-the-vagabonds",
+   "name": "Davina & The Vagabonds",
+   "key": "davina-and-the-vagabonds",
+   "performers": [
+    "davina-and-the-vagabonds"
+   ]
+  },
+  {
+   "id": "summerfest-2022:motherfolk",
+   "name": "Motherfolk",
+   "key": "motherfolk",
+   "performers": [
+    "motherfolk"
    ]
   },
   {
@@ -532,12 +1359,62 @@
    "key": "the-revivalists",
    "performers": [
     "the-revivalists"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:blues-disciples",
+   "name": "Blues Disciples",
+   "key": "blues-disciples",
+   "performers": [
+    "blues-disciples"
+   ]
+  },
+  {
+   "id": "summerfest-2022:leroy-airmaster-with-junior-brantley",
+   "name": "Leroy Airmaster With Junior Brantley",
+   "key": "leroy-airmaster-with-junior-brantley",
+   "performers": [
+    "leroy-airmaster-with-junior-brantley"
+   ]
+  },
+  {
+   "id": "summerfest-2022:juliana-hatfield",
+   "name": "Juliana Hatfield",
+   "key": "juliana-hatfield",
+   "performers": [
+    "juliana-hatfield"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bre-kennedy",
+   "name": "Bre Kennedy",
+   "key": "bre-kennedy",
+   "performers": [
+    "bre-kennedy"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-e-rich",
+   "name": "DJ E.Rich",
+   "key": "dj-e-rich",
+   "performers": [
+    "dj-e-rich"
+   ]
+  },
+  {
+   "id": "summerfest-2022:young-bae",
+   "name": "Young Bae",
+   "key": "young-bae",
+   "performers": [
+    "young-bae"
+   ]
+  },
+  {
+   "id": "summerfest-2022:royal-and-the-serpent",
+   "name": "Royal & The Serpent",
+   "key": "royal-and-the-serpent",
+   "performers": [
+    "royal-and-the-serpent"
    ]
   },
   {
@@ -546,12 +1423,46 @@
    "key": "gayle",
    "performers": [
     "gayle"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:brett-and-the-dandys",
+   "name": "Brett And The Dandys",
+   "key": "brett-and-the-dandys",
+   "performers": [
+    "brett-and-the-dandys"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-incorruptibles",
+   "name": "The Incorruptibles",
+   "key": "the-incorruptibles",
+   "performers": [
+    "the-incorruptibles"
+   ]
+  },
+  {
+   "id": "summerfest-2022:son-volt",
+   "name": "Son Volt",
+   "key": "son-volt",
+   "performers": [
+    "son-volt"
+   ]
+  },
+  {
+   "id": "summerfest-2022:craig-finn-and-the-uptown-controllers",
+   "name": "Craig Finn & The Uptown Controllers",
+   "key": "craig-finn-and-the-uptown-controllers",
+   "performers": [
+    "craig-finn-and-the-uptown-controllers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:mrs-fun",
+   "name": "Mrs. Fun",
+   "key": "mrs-fun",
+   "performers": [
+    "mrs-fun"
    ]
   },
   {
@@ -560,12 +1471,46 @@
    "key": "indigo-girls",
    "performers": [
     "indigo-girls"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:greatest-hits-band",
+   "name": "Greatest Hits Band",
+   "key": "greatest-hits-band",
+   "performers": [
+    "greatest-hits-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:spiders-from-milwaukee-music-of-david-bowie",
+   "name": "Spiders From Milwaukee – Music Of David Bowie",
+   "key": "spiders-from-milwaukee-music-of-david-bowie",
+   "performers": [
+    "spiders-from-milwaukee-music-of-david-bowie"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tommy-decarlo-singer-of-boston",
+   "name": "Tommy DeCarlo Singer Of Boston",
+   "key": "tommy-decarlo-singer-of-boston",
+   "performers": [
+    "tommy-decarlo-singer-of-boston"
+   ]
+  },
+  {
+   "id": "summerfest-2022:george-ducas",
+   "name": "George Ducas",
+   "key": "george-ducas",
+   "performers": [
+    "george-ducas"
+   ]
+  },
+  {
+   "id": "summerfest-2022:landon-parker",
+   "name": "Landon Parker",
+   "key": "landon-parker",
+   "performers": [
+    "landon-parker"
    ]
   },
   {
@@ -574,12 +1519,38 @@
    "key": "michael-ray",
    "performers": [
     "michael-ray"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:look-sharp",
+   "name": "Look Sharp!",
+   "key": "look-sharp",
+   "performers": [
+    "look-sharp"
+   ]
+  },
+  {
+   "id": "summerfest-2022:post-sex-nachos",
+   "name": "Post Sex Nachos",
+   "key": "post-sex-nachos",
+   "performers": [
+    "post-sex-nachos"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-fixx",
+   "name": "The Fixx",
+   "key": "the-fixx",
+   "performers": [
+    "the-fixx"
+   ]
+  },
+  {
+   "id": "summerfest-2022:mindi-abair",
+   "name": "Mindi Abair",
+   "key": "mindi-abair",
+   "performers": [
+    "mindi-abair"
    ]
   },
   {
@@ -588,12 +1559,54 @@
    "key": "todd-rundgren",
    "performers": [
     "todd-rundgren"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:olivia-ports",
+   "name": "Olivia Ports",
+   "key": "olivia-ports",
+   "performers": [
+    "olivia-ports"
+   ]
+  },
+  {
+   "id": "summerfest-2022:brady-lee",
+   "name": "Brady Lee",
+   "key": "brady-lee",
+   "performers": [
+    "brady-lee"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cousin-curtiss",
+   "name": "Cousin Curtiss",
+   "key": "cousin-curtiss",
+   "performers": [
+    "cousin-curtiss"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ben-mulwana-band",
+   "name": "Ben Mulwana Band",
+   "key": "ben-mulwana-band",
+   "performers": [
+    "ben-mulwana-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:nathan-graham",
+   "name": "Nathan Graham",
+   "key": "nathan-graham",
+   "performers": [
+    "nathan-graham"
+   ]
+  },
+  {
+   "id": "summerfest-2022:adi-armour",
+   "name": "Adi Armour",
+   "key": "adi-armour",
+   "performers": [
+    "adi-armour"
    ]
   },
   {
@@ -602,12 +1615,14 @@
    "key": "the-wailers",
    "performers": [
     "the-wailers"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-devast8",
+   "name": "DJ Devast8",
+   "key": "dj-devast8",
+   "performers": [
+    "dj-devast8"
    ]
   },
   {
@@ -616,12 +1631,6 @@
    "key": "machine-gun-kelly",
    "performers": [
     "machine-gun-kelly"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -630,12 +1639,6 @@
    "key": "avril-lavigne",
    "performers": [
     "avril-lavigne"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -644,12 +1647,38 @@
    "key": "iann-dior",
    "performers": [
     "iann-dior"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:boney-fingers",
+   "name": "Boney Fingers",
+   "key": "boney-fingers",
+   "performers": [
+    "boney-fingers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:craig-omick-s-third-coast-grooves",
+   "name": "Craig Omick’s Third Coast Grooves",
+   "key": "craig-omick-s-third-coast-grooves",
+   "performers": [
+    "craig-omick-s-third-coast-grooves"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bascom-hill",
+   "name": "Bascom Hill",
+   "key": "bascom-hill",
+   "performers": [
+    "bascom-hill"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tyler-bryant-and-the-shakedown",
+   "name": "Tyler Bryant & The Shakedown",
+   "key": "tyler-bryant-and-the-shakedown",
+   "performers": [
+    "tyler-bryant-and-the-shakedown"
    ]
   },
   {
@@ -658,12 +1687,46 @@
    "key": "stone-temple-pilots",
    "performers": [
     "stone-temple-pilots"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:platinum",
+   "name": "Platinum",
+   "key": "platinum",
+   "performers": [
+    "platinum"
+   ]
+  },
+  {
+   "id": "summerfest-2022:brewtown-beat",
+   "name": "Brewtown Beat",
+   "key": "brewtown-beat",
+   "performers": [
+    "brewtown-beat"
+   ]
+  },
+  {
+   "id": "summerfest-2022:scarypoolparty",
+   "name": "Scarypoolparty",
+   "key": "scarypoolparty",
+   "performers": [
+    "scarypoolparty"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dean-lewis",
+   "name": "Dean Lewis",
+   "key": "dean-lewis",
+   "performers": [
+    "dean-lewis"
+   ]
+  },
+  {
+   "id": "summerfest-2022:vaultboy",
+   "name": "Vaultboy",
+   "key": "vaultboy",
+   "performers": [
+    "vaultboy"
    ]
   },
   {
@@ -672,12 +1735,38 @@
    "key": "timeflies",
    "performers": [
     "timeflies"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:guitars-for-vets",
+   "name": "Guitars For Vets",
+   "key": "guitars-for-vets",
+   "performers": [
+    "guitars-for-vets"
+   ]
+  },
+  {
+   "id": "summerfest-2022:keni-thomas",
+   "name": "Keni Thomas",
+   "key": "keni-thomas",
+   "performers": [
+    "keni-thomas"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ultravox-s-midge-ure",
+   "name": "Ultravox’s Midge Ure",
+   "key": "ultravox-s-midge-ure",
+   "performers": [
+    "ultravox-s-midge-ure"
+   ]
+  },
+  {
+   "id": "summerfest-2022:modern-english",
+   "name": "Modern English",
+   "key": "modern-english",
+   "performers": [
+    "modern-english"
    ]
   },
   {
@@ -686,12 +1775,46 @@
    "key": "howard-jones",
    "performers": [
     "howard-jones"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:jim-hudson",
+   "name": "Jim Hudson",
+   "key": "jim-hudson",
+   "performers": [
+    "jim-hudson"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lovin-kind",
+   "name": "Lovin’ Kind",
+   "key": "lovin-kind",
+   "performers": [
+    "lovin-kind"
+   ]
+  },
+  {
+   "id": "summerfest-2022:pat-mccurdy",
+   "name": "Pat McCurdy",
+   "key": "pat-mccurdy",
+   "performers": [
+    "pat-mccurdy"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-steepwater-band",
+   "name": "The Steepwater Band",
+   "key": "the-steepwater-band",
+   "performers": [
+    "the-steepwater-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ber",
+   "name": "Ber",
+   "key": "ber",
+   "performers": [
+    "ber"
    ]
   },
   {
@@ -700,12 +1823,54 @@
    "key": "alessia-cara",
    "performers": [
     "alessia-cara"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:v-funk",
+   "name": "V-Funk",
+   "key": "v-funk",
+   "performers": [
+    "v-funk"
+   ]
+  },
+  {
+   "id": "summerfest-2022:joe-jordan-and-the-soul-trio",
+   "name": "Joe Jordan And The Soul Trio",
+   "key": "joe-jordan-and-the-soul-trio",
+   "performers": [
+    "joe-jordan-and-the-soul-trio"
+   ]
+  },
+  {
+   "id": "summerfest-2022:funkee-jbeez",
+   "name": "Funkee JBeez",
+   "key": "funkee-jbeez",
+   "performers": [
+    "funkee-jbeez"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-stretch",
+   "name": "DJ Stretch",
+   "key": "dj-stretch",
+   "performers": [
+    "dj-stretch"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cincere",
+   "name": "Cincere",
+   "key": "cincere",
+   "performers": [
+    "cincere"
+   ]
+  },
+  {
+   "id": "summerfest-2022:nana",
+   "name": "Nana",
+   "key": "nana",
+   "performers": [
+    "nana"
    ]
   },
   {
@@ -714,12 +1879,46 @@
    "key": "2-chainz",
    "performers": [
     "2-chainz"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:heaven-and-hell-chicago",
+   "name": "Heaven & Hell – Chicago",
+   "key": "heaven-and-hell-chicago",
+   "performers": [
+    "heaven-and-hell-chicago"
+   ]
+  },
+  {
+   "id": "summerfest-2022:signalfire",
+   "name": "Signalfire",
+   "key": "signalfire",
+   "performers": [
+    "signalfire"
+   ]
+  },
+  {
+   "id": "summerfest-2022:blue-oyster-cult",
+   "name": "Blue Oyster Cult",
+   "key": "blue-oyster-cult",
+   "performers": [
+    "blue-oyster-cult"
+   ]
+  },
+  {
+   "id": "summerfest-2022:claudia-hoyser",
+   "name": "Claudia Hoyser",
+   "key": "claudia-hoyser",
+   "performers": [
+    "claudia-hoyser"
+   ]
+  },
+  {
+   "id": "summerfest-2022:nora-collins",
+   "name": "Nora Collins",
+   "key": "nora-collins",
+   "performers": [
+    "nora-collins"
    ]
   },
   {
@@ -728,12 +1927,54 @@
    "key": "jessie-james-decker",
    "performers": [
     "jessie-james-decker"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:hotel-fiction",
+   "name": "Hotel Fiction",
+   "key": "hotel-fiction",
+   "performers": [
+    "hotel-fiction"
+   ]
+  },
+  {
+   "id": "summerfest-2022:mac-saturn",
+   "name": "Mac Saturn",
+   "key": "mac-saturn",
+   "performers": [
+    "mac-saturn"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-criticals",
+   "name": "The Criticals",
+   "key": "the-criticals",
+   "performers": [
+    "the-criticals"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jagwar-twin",
+   "name": "Jagwar Twin",
+   "key": "jagwar-twin",
+   "performers": [
+    "jagwar-twin"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-beaches",
+   "name": "The Beaches",
+   "key": "the-beaches",
+   "performers": [
+    "the-beaches"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jocelyn-and-chris",
+   "name": "Jocelyn & Chris",
+   "key": "jocelyn-and-chris",
+   "performers": [
+    "jocelyn-and-chris"
    ]
   },
   {
@@ -742,12 +1983,14 @@
    "key": "the-new-pornographers",
    "performers": [
     "the-new-pornographers"
-   ],
-   "appearances": [
-    {
-     "day": 5,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:treatyoself",
+   "name": "TreatYoSelf",
+   "key": "treatyoself",
+   "performers": [
+    "treatyoself"
    ]
   },
   {
@@ -756,12 +1999,6 @@
    "key": "halsey",
    "performers": [
     "halsey"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -770,12 +2007,6 @@
    "key": "the-marias",
    "performers": [
     "the-marias"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -784,12 +2015,38 @@
    "key": "abby-roberts",
    "performers": [
     "abby-roberts"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:bobby-way-and-the-fabulous-wayouts",
+   "name": "Bobby Way And The Fabulous Wayouts",
+   "key": "bobby-way-and-the-fabulous-wayouts",
+   "performers": [
+    "bobby-way-and-the-fabulous-wayouts"
+   ]
+  },
+  {
+   "id": "summerfest-2022:vo5",
+   "name": "VO5",
+   "key": "vo5",
+   "performers": [
+    "vo5"
+   ]
+  },
+  {
+   "id": "summerfest-2022:5-card-studs",
+   "name": "5 Card Studs",
+   "key": "5-card-studs",
+   "performers": [
+    "5-card-studs"
+   ]
+  },
+  {
+   "id": "summerfest-2022:village-people",
+   "name": "Village People",
+   "key": "village-people",
+   "performers": [
+    "village-people"
    ]
   },
   {
@@ -798,306 +2055,30 @@
    "key": "kc-and-the-sunshine-band",
    "performers": [
     "kc-and-the-sunshine-band"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
    ]
   },
   {
-   "id": "summerfest-2022:lupe-fiasco",
-   "name": "Lupe Fiasco",
-   "key": "lupe-fiasco",
+   "id": "summerfest-2022:the-potentials",
+   "name": "The Potentials",
+   "key": "the-potentials",
    "performers": [
-    "lupe-fiasco"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+    "the-potentials"
    ]
   },
   {
-   "id": "summerfest-2022:taking-back-sunday",
-   "name": "Taking Back Sunday",
-   "key": "taking-back-sunday",
+   "id": "summerfest-2022:failure-to-launch",
+   "name": "Failure To Launch",
+   "key": "failure-to-launch",
    "performers": [
-    "taking-back-sunday"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+    "failure-to-launch"
    ]
   },
   {
-   "id": "summerfest-2022:mt-joy",
-   "name": "Mt. Joy",
-   "key": "mt-joy",
+   "id": "summerfest-2022:brooke-alexx",
+   "name": "Brooke Alexx",
+   "key": "brooke-alexx",
    "performers": [
-    "mt-joy"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:third-eye-blind",
-   "name": "Third Eye Blind",
-   "key": "third-eye-blind",
-   "performers": [
-    "third-eye-blind"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:the-commodores",
-   "name": "The Commodores",
-   "key": "the-commodores",
-   "performers": [
-    "the-commodores"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:bodeans",
-   "name": "BoDeans",
-   "key": "bodeans",
-   "performers": [
-    "bodeans"
-   ],
-   "appearances": [
-    {
-     "day": 6,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:rod-stewart",
-   "name": "Rod Stewart",
-   "key": "rod-stewart",
-   "performers": [
-    "rod-stewart"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:cheap-trick",
-   "name": "Cheap Trick",
-   "key": "cheap-trick",
-   "performers": [
-    "cheap-trick"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:john-fogerty",
-   "name": "John Fogerty",
-   "key": "john-fogerty",
-   "performers": [
-    "john-fogerty"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:portugal-the-man",
-   "name": "Portugal. The Man",
-   "key": "portugal-the-man",
-   "performers": [
-    "portugal-the-man"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:halestorm",
-   "name": "Halestorm",
-   "key": "halestorm",
-   "performers": [
-    "halestorm"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:michael-franti-and-spearhead",
-   "name": "Michael Franti & Spearhead",
-   "key": "michael-franti-and-spearhead",
-   "performers": [
-    "michael-franti-and-spearhead"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:russell-dickerson",
-   "name": "Russell Dickerson",
-   "key": "russell-dickerson",
-   "performers": [
-    "russell-dickerson"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:boyz-ii-men",
-   "name": "Boyz II Men",
-   "key": "boyz-ii-men",
-   "performers": [
-    "boyz-ii-men"
-   ],
-   "appearances": [
-    {
-     "day": 7,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:backstreet-boys",
-   "name": "Backstreet Boys",
-   "key": "backstreet-boys",
-   "performers": [
-    "backstreet-boys"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:charli-xcx",
-   "name": "Charli XCX",
-   "key": "charli-xcx",
-   "performers": [
-    "charli-xcx"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:cordae",
-   "name": "Cordae",
-   "key": "cordae",
-   "performers": [
-    "cordae"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:the-black-crowes",
-   "name": "The Black Crowes",
-   "key": "the-black-crowes",
-   "performers": [
-    "the-black-crowes"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:gilberto-santa-rosa",
-   "name": "Gilberto Santa Rosa",
-   "key": "gilberto-santa-rosa",
-   "performers": [
-    "gilberto-santa-rosa"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:abc",
-   "name": "ABC",
-   "key": "abc",
-   "performers": [
-    "abc"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
-   ]
-  },
-  {
-   "id": "summerfest-2022:skillet",
-   "name": "Skillet",
-   "key": "skillet",
-   "performers": [
-    "skillet"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+    "brooke-alexx"
    ]
   },
   {
@@ -1106,12 +2087,870 @@
    "key": "ambar-lucid",
    "performers": [
     "ambar-lucid"
-   ],
-   "appearances": [
-    {
-     "day": 8,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:vincent-van-great",
+   "name": "Vincent Van Great",
+   "key": "vincent-van-great",
+   "performers": [
+    "vincent-van-great"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lupe-fiasco",
+   "name": "Lupe Fiasco",
+   "key": "lupe-fiasco",
+   "performers": [
+    "lupe-fiasco"
+   ]
+  },
+  {
+   "id": "summerfest-2022:night-spice",
+   "name": "Night Spice",
+   "key": "night-spice",
+   "performers": [
+    "night-spice"
+   ]
+  },
+  {
+   "id": "summerfest-2022:here-come-the-mummies",
+   "name": "Here Come The Mummies",
+   "key": "here-come-the-mummies",
+   "performers": [
+    "here-come-the-mummies"
+   ]
+  },
+  {
+   "id": "summerfest-2022:barns-courtney",
+   "name": "Barns Courtney",
+   "key": "barns-courtney",
+   "performers": [
+    "barns-courtney"
+   ]
+  },
+  {
+   "id": "summerfest-2022:whokilledxix",
+   "name": "WHOKILLEDXIX",
+   "key": "whokilledxix",
+   "performers": [
+    "whokilledxix"
+   ]
+  },
+  {
+   "id": "summerfest-2022:taking-back-sunday",
+   "name": "Taking Back Sunday",
+   "key": "taking-back-sunday",
+   "performers": [
+    "taking-back-sunday"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-milbillies",
+   "name": "The MilBillies",
+   "key": "the-milbillies",
+   "performers": [
+    "the-milbillies"
+   ]
+  },
+  {
+   "id": "summerfest-2022:boy-named-banjo",
+   "name": "Boy Named Banjo",
+   "key": "boy-named-banjo",
+   "performers": [
+    "boy-named-banjo"
+   ]
+  },
+  {
+   "id": "summerfest-2022:buffalo-nichols",
+   "name": "Buffalo Nichols",
+   "key": "buffalo-nichols",
+   "performers": [
+    "buffalo-nichols"
+   ]
+  },
+  {
+   "id": "summerfest-2022:houndmouth",
+   "name": "Houndmouth",
+   "key": "houndmouth",
+   "performers": [
+    "houndmouth"
+   ]
+  },
+  {
+   "id": "summerfest-2022:madison-cunningham",
+   "name": "Madison Cunningham",
+   "key": "madison-cunningham",
+   "performers": [
+    "madison-cunningham"
+   ]
+  },
+  {
+   "id": "summerfest-2022:mt-joy",
+   "name": "Mt. Joy",
+   "key": "mt-joy",
+   "performers": [
+    "mt-joy"
+   ]
+  },
+  {
+   "id": "summerfest-2022:part-time-models",
+   "name": "Part Time Models",
+   "key": "part-time-models",
+   "performers": [
+    "part-time-models"
+   ]
+  },
+  {
+   "id": "summerfest-2022:parader",
+   "name": "Parader",
+   "key": "parader",
+   "performers": [
+    "parader"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lit",
+   "name": "Lit",
+   "key": "lit",
+   "performers": [
+    "lit"
+   ]
+  },
+  {
+   "id": "summerfest-2022:avenues",
+   "name": "Avenues",
+   "key": "avenues",
+   "performers": [
+    "avenues"
+   ]
+  },
+  {
+   "id": "summerfest-2022:hockey-dad",
+   "name": "Hockey Dad",
+   "key": "hockey-dad",
+   "performers": [
+    "hockey-dad"
+   ]
+  },
+  {
+   "id": "summerfest-2022:third-eye-blind",
+   "name": "Third Eye Blind",
+   "key": "third-eye-blind",
+   "performers": [
+    "third-eye-blind"
+   ]
+  },
+  {
+   "id": "summerfest-2022:war",
+   "name": "War",
+   "key": "war",
+   "performers": [
+    "war"
+   ]
+  },
+  {
+   "id": "summerfest-2022:substitute-tales-from-the-who",
+   "name": "Substitute: Tales From The Who",
+   "key": "substitute-tales-from-the-who",
+   "performers": [
+    "substitute-tales-from-the-who"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jackie-venson",
+   "name": "Jackie Venson",
+   "key": "jackie-venson",
+   "performers": [
+    "jackie-venson"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-commodores",
+   "name": "The Commodores",
+   "key": "the-commodores",
+   "performers": [
+    "the-commodores"
+   ]
+  },
+  {
+   "id": "summerfest-2022:carly-jo-jackson",
+   "name": "Carly Jo Jackson",
+   "key": "carly-jo-jackson",
+   "performers": [
+    "carly-jo-jackson"
+   ]
+  },
+  {
+   "id": "summerfest-2022:arlie",
+   "name": "Arlie",
+   "key": "arlie",
+   "performers": [
+    "arlie"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jillian-francis",
+   "name": "Jillian Francis",
+   "key": "jillian-francis",
+   "performers": [
+    "jillian-francis"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jackopierce",
+   "name": "Jackopierce",
+   "key": "jackopierce",
+   "performers": [
+    "jackopierce"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bodeans",
+   "name": "BoDeans",
+   "key": "bodeans",
+   "performers": [
+    "bodeans"
+   ]
+  },
+  {
+   "id": "summerfest-2022:djay-mando",
+   "name": "Djay Mando",
+   "key": "djay-mando",
+   "performers": [
+    "djay-mando"
+   ]
+  },
+  {
+   "id": "summerfest-2022:rod-stewart",
+   "name": "Rod Stewart",
+   "key": "rod-stewart",
+   "performers": [
+    "rod-stewart"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cheap-trick",
+   "name": "Cheap Trick",
+   "key": "cheap-trick",
+   "performers": [
+    "cheap-trick"
+   ]
+  },
+  {
+   "id": "summerfest-2022:doo-wop-daddies",
+   "name": "Doo-Wop Daddies",
+   "key": "doo-wop-daddies",
+   "performers": [
+    "doo-wop-daddies"
+   ]
+  },
+  {
+   "id": "summerfest-2022:golden-idols",
+   "name": "Golden Idols",
+   "key": "golden-idols",
+   "performers": [
+    "golden-idols"
+   ]
+  },
+  {
+   "id": "summerfest-2022:foghat",
+   "name": "Foghat",
+   "key": "foghat",
+   "performers": [
+    "foghat"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-whiskeybelles",
+   "name": "The WhiskeyBelles",
+   "key": "the-whiskeybelles",
+   "performers": [
+    "the-whiskeybelles"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bad-boy",
+   "name": "Bad Boy",
+   "key": "bad-boy",
+   "performers": [
+    "bad-boy"
+   ]
+  },
+  {
+   "id": "summerfest-2022:john-fogerty",
+   "name": "John Fogerty",
+   "key": "john-fogerty",
+   "performers": [
+    "john-fogerty"
+   ]
+  },
+  {
+   "id": "summerfest-2022:random-maxx",
+   "name": "Random Maxx",
+   "key": "random-maxx",
+   "performers": [
+    "random-maxx"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-astronomers",
+   "name": "The Astronomers",
+   "key": "the-astronomers",
+   "performers": [
+    "the-astronomers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:josh-fudge",
+   "name": "Josh Fudge",
+   "key": "josh-fudge",
+   "performers": [
+    "josh-fudge"
+   ]
+  },
+  {
+   "id": "summerfest-2022:milky-chance",
+   "name": "Milky Chance",
+   "key": "milky-chance",
+   "performers": [
+    "milky-chance"
+   ]
+  },
+  {
+   "id": "summerfest-2022:geese",
+   "name": "Geese",
+   "key": "geese",
+   "performers": [
+    "geese"
+   ]
+  },
+  {
+   "id": "summerfest-2022:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jonny-t-bird-and-the-mps",
+   "name": "Jonny T-Bird & The MPs",
+   "key": "jonny-t-bird-and-the-mps",
+   "performers": [
+    "jonny-t-bird-and-the-mps"
+   ]
+  },
+  {
+   "id": "summerfest-2022:los-3-amigos",
+   "name": "Los 3 Amigos",
+   "key": "los-3-amigos",
+   "performers": [
+    "los-3-amigos"
+   ]
+  },
+  {
+   "id": "summerfest-2022:los-straightjackets",
+   "name": "Los Straightjackets",
+   "key": "los-straightjackets",
+   "performers": [
+    "los-straightjackets"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lilith-czar",
+   "name": "Lilith Czar",
+   "key": "lilith-czar",
+   "performers": [
+    "lilith-czar"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ayron-jones",
+   "name": "Ayron Jones",
+   "key": "ayron-jones",
+   "performers": [
+    "ayron-jones"
+   ]
+  },
+  {
+   "id": "summerfest-2022:halestorm",
+   "name": "Halestorm",
+   "key": "halestorm",
+   "performers": [
+    "halestorm"
+   ]
+  },
+  {
+   "id": "summerfest-2022:shaun-johnson-big-band-experience",
+   "name": "Shaun Johnson Big Band Experience",
+   "key": "shaun-johnson-big-band-experience",
+   "performers": [
+    "shaun-johnson-big-band-experience"
+   ]
+  },
+  {
+   "id": "summerfest-2022:buddy-rich-big-band-machine",
+   "name": "Buddy Rich Big Band Machine",
+   "key": "buddy-rich-big-band-machine",
+   "performers": [
+    "buddy-rich-big-band-machine"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-expendables",
+   "name": "The Expendables",
+   "key": "the-expendables",
+   "performers": [
+    "the-expendables"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-altons",
+   "name": "The Altons",
+   "key": "the-altons",
+   "performers": [
+    "the-altons"
+   ]
+  },
+  {
+   "id": "summerfest-2022:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ]
+  },
+  {
+   "id": "summerfest-2022:haley-grace-and-the-rebels",
+   "name": "Haley Grace & The Rebels",
+   "key": "haley-grace-and-the-rebels",
+   "performers": [
+    "haley-grace-and-the-rebels"
+   ]
+  },
+  {
+   "id": "summerfest-2022:rebecca-and-the-grey-notes",
+   "name": "Rebecca And The Grey Notes",
+   "key": "rebecca-and-the-grey-notes",
+   "performers": [
+    "rebecca-and-the-grey-notes"
+   ]
+  },
+  {
+   "id": "summerfest-2022:priscilla-block",
+   "name": "Priscilla Block",
+   "key": "priscilla-block",
+   "performers": [
+    "priscilla-block"
+   ]
+  },
+  {
+   "id": "summerfest-2022:niko-moon",
+   "name": "Niko Moon",
+   "key": "niko-moon",
+   "performers": [
+    "niko-moon"
+   ]
+  },
+  {
+   "id": "summerfest-2022:erin-kinsey",
+   "name": "Erin Kinsey",
+   "key": "erin-kinsey",
+   "performers": [
+    "erin-kinsey"
+   ]
+  },
+  {
+   "id": "summerfest-2022:russell-dickerson",
+   "name": "Russell Dickerson",
+   "key": "russell-dickerson",
+   "performers": [
+    "russell-dickerson"
+   ]
+  },
+  {
+   "id": "summerfest-2022:yum-yum-cult",
+   "name": "Yum Yum Cult",
+   "key": "yum-yum-cult",
+   "performers": [
+    "yum-yum-cult"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tiny-bit-of-giant-s-blood",
+   "name": "Tiny Bit Of Giant’s Blood",
+   "key": "tiny-bit-of-giant-s-blood",
+   "performers": [
+    "tiny-bit-of-giant-s-blood"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-tubes",
+   "name": "The Tubes",
+   "key": "the-tubes",
+   "performers": [
+    "the-tubes"
+   ]
+  },
+  {
+   "id": "summerfest-2022:christopher-s-project",
+   "name": "Christopher’s Project",
+   "key": "christopher-s-project",
+   "performers": [
+    "christopher-s-project"
+   ]
+  },
+  {
+   "id": "summerfest-2022:corrine-bailey-rae",
+   "name": "Corrine Bailey Rae",
+   "key": "corrine-bailey-rae",
+   "performers": [
+    "corrine-bailey-rae"
+   ]
+  },
+  {
+   "id": "summerfest-2022:boyz-ii-men",
+   "name": "Boyz II Men",
+   "key": "boyz-ii-men",
+   "performers": [
+    "boyz-ii-men"
+   ]
+  },
+  {
+   "id": "summerfest-2022:backstreet-boys",
+   "name": "Backstreet Boys",
+   "key": "backstreet-boys",
+   "performers": [
+    "backstreet-boys"
+   ]
+  },
+  {
+   "id": "summerfest-2022:generation-z",
+   "name": "Generation Z",
+   "key": "generation-z",
+   "performers": [
+    "generation-z"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ethan-keller-group",
+   "name": "Ethan Keller Group",
+   "key": "ethan-keller-group",
+   "performers": [
+    "ethan-keller-group"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jojo",
+   "name": "JoJo",
+   "key": "jojo",
+   "performers": [
+    "jojo"
+   ]
+  },
+  {
+   "id": "summerfest-2022:kidcutup",
+   "name": "KidCutUp",
+   "key": "kidcutup",
+   "performers": [
+    "kidcutup"
+   ]
+  },
+  {
+   "id": "summerfest-2022:charli-xcx",
+   "name": "Charli XCX",
+   "key": "charli-xcx",
+   "performers": [
+    "charli-xcx"
+   ]
+  },
+  {
+   "id": "summerfest-2022:barbara-stephan-band",
+   "name": "Barbara Stephan Band",
+   "key": "barbara-stephan-band",
+   "performers": [
+    "barbara-stephan-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:grooveline",
+   "name": "GrooveLine",
+   "key": "grooveline",
+   "performers": [
+    "grooveline"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-shawna",
+   "name": "DJ Shawna",
+   "key": "dj-shawna",
+   "performers": [
+    "dj-shawna"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bonelang",
+   "name": "Bonelang",
+   "key": "bonelang",
+   "performers": [
+    "bonelang"
+   ]
+  },
+  {
+   "id": "summerfest-2022:chiiild",
+   "name": "Chiiild",
+   "key": "chiiild",
+   "performers": [
+    "chiiild"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ric-wilson",
+   "name": "Ric Wilson",
+   "key": "ric-wilson",
+   "performers": [
+    "ric-wilson"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cordae",
+   "name": "Cordae",
+   "key": "cordae",
+   "performers": [
+    "cordae"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dirty-deuce",
+   "name": "Dirty Deuce",
+   "key": "dirty-deuce",
+   "performers": [
+    "dirty-deuce"
+   ]
+  },
+  {
+   "id": "summerfest-2022:cathy-grier-and-the-troublemakers",
+   "name": "Cathy Grier And The Troublemakers",
+   "key": "cathy-grier-and-the-troublemakers",
+   "performers": [
+    "cathy-grier-and-the-troublemakers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:trapper-schoepp",
+   "name": "Trapper Schoepp",
+   "key": "trapper-schoepp",
+   "performers": [
+    "trapper-schoepp"
+   ]
+  },
+  {
+   "id": "summerfest-2022:jameson-rodgers",
+   "name": "Jameson Rodgers",
+   "key": "jameson-rodgers",
+   "performers": [
+    "jameson-rodgers"
+   ]
+  },
+  {
+   "id": "summerfest-2022:greg-koch-marshall-trio",
+   "name": "Greg Koch Marshall Trio",
+   "key": "greg-koch-marshall-trio",
+   "performers": [
+    "greg-koch-marshall-trio"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-black-crowes",
+   "name": "The Black Crowes",
+   "key": "the-black-crowes",
+   "performers": [
+    "the-black-crowes"
+   ]
+  },
+  {
+   "id": "summerfest-2022:kush",
+   "name": "Kush",
+   "key": "kush",
+   "performers": [
+    "kush"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ecuador-manta",
+   "name": "Ecuador Manta",
+   "key": "ecuador-manta",
+   "performers": [
+    "ecuador-manta"
+   ]
+  },
+  {
+   "id": "summerfest-2022:salsabrositas",
+   "name": "Salsabrositas",
+   "key": "salsabrositas",
+   "performers": [
+    "salsabrositas"
+   ]
+  },
+  {
+   "id": "summerfest-2022:clave-y-afinque",
+   "name": "Clave y Afinque",
+   "key": "clave-y-afinque",
+   "performers": [
+    "clave-y-afinque"
+   ]
+  },
+  {
+   "id": "summerfest-2022:making-movies",
+   "name": "Making Movies",
+   "key": "making-movies",
+   "performers": [
+    "making-movies"
+   ]
+  },
+  {
+   "id": "summerfest-2022:gilberto-santa-rosa",
+   "name": "Gilberto Santa Rosa",
+   "key": "gilberto-santa-rosa",
+   "performers": [
+    "gilberto-santa-rosa"
+   ]
+  },
+  {
+   "id": "summerfest-2022:xeno-and-joe",
+   "name": "Xeno And Joe",
+   "key": "xeno-and-joe",
+   "performers": [
+    "xeno-and-joe"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-first-wave",
+   "name": "The First Wave",
+   "key": "the-first-wave",
+   "performers": [
+    "the-first-wave"
+   ]
+  },
+  {
+   "id": "summerfest-2022:sacred",
+   "name": "SACRED",
+   "key": "sacred",
+   "performers": [
+    "sacred"
+   ]
+  },
+  {
+   "id": "summerfest-2022:a-flock-of-seagulls",
+   "name": "A Flock Of Seagulls",
+   "key": "a-flock-of-seagulls",
+   "performers": [
+    "a-flock-of-seagulls"
+   ]
+  },
+  {
+   "id": "summerfest-2022:xposed-4heads",
+   "name": "Xposed 4Heads",
+   "key": "xposed-4heads",
+   "performers": [
+    "xposed-4heads"
+   ]
+  },
+  {
+   "id": "summerfest-2022:abc",
+   "name": "ABC",
+   "key": "abc",
+   "performers": [
+    "abc"
+   ]
+  },
+  {
+   "id": "summerfest-2022:john-kocher",
+   "name": "John Kocher",
+   "key": "john-kocher",
+   "performers": [
+    "john-kocher"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-joyce-boys",
+   "name": "The Joyce Boys",
+   "key": "the-joyce-boys",
+   "performers": [
+    "the-joyce-boys"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-high-kings",
+   "name": "The High Kings",
+   "key": "the-high-kings",
+   "performers": [
+    "the-high-kings"
+   ]
+  },
+  {
+   "id": "summerfest-2022:gaelic-storm",
+   "name": "Gaelic Storm",
+   "key": "gaelic-storm",
+   "performers": [
+    "gaelic-storm"
+   ]
+  },
+  {
+   "id": "summerfest-2022:lines-in-the-sky",
+   "name": "Lines In The Sky",
+   "key": "lines-in-the-sky",
+   "performers": [
+    "lines-in-the-sky"
+   ]
+  },
+  {
+   "id": "summerfest-2022:skillet",
+   "name": "Skillet",
+   "key": "skillet",
+   "performers": [
+    "skillet"
+   ]
+  },
+  {
+   "id": "summerfest-2022:kitty-soft-paw",
+   "name": "Kitty Soft Paw",
+   "key": "kitty-soft-paw",
+   "performers": [
+    "kitty-soft-paw"
+   ]
+  },
+  {
+   "id": "summerfest-2022:mills",
+   "name": "Mills",
+   "key": "mills",
+   "performers": [
+    "mills"
+   ]
+  },
+  {
+   "id": "summerfest-2022:tigera",
+   "name": "Tigera",
+   "key": "tigera",
+   "performers": [
+    "tigera"
+   ]
+  },
+  {
+   "id": "summerfest-2022:you-win",
+   "name": "You Win !!!",
+   "key": "you-win",
+   "performers": [
+    "you-win"
+   ]
+  },
+  {
+   "id": "summerfest-2022:carr",
+   "name": "CARR",
+   "key": "carr",
+   "performers": [
+    "carr"
    ]
   },
   {
@@ -1120,12 +2959,6 @@
    "key": "thomas-rhett",
    "performers": [
     "thomas-rhett"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -1134,12 +2967,6 @@
    "key": "ryan-hurd",
    "performers": [
     "ryan-hurd"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
    ]
   },
   {
@@ -1148,12 +2975,38 @@
    "key": "rhett-akins",
    "performers": [
     "rhett-akins"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:american-family-insurance-amphitheater"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:school-of-rock-wi-il",
+   "name": "School Of Rock WI-IL",
+   "key": "school-of-rock-wi-il",
+   "performers": [
+    "school-of-rock-wi-il"
+   ]
+  },
+  {
+   "id": "summerfest-2022:de-la-buena",
+   "name": "De La Buena",
+   "key": "de-la-buena",
+   "performers": [
+    "de-la-buena"
+   ]
+  },
+  {
+   "id": "summerfest-2022:phun-a-tribute-to-phish",
+   "name": "PHUN – A Tribute to Phish",
+   "key": "phun-a-tribute-to-phish",
+   "performers": [
+    "phun-a-tribute-to-phish"
+   ]
+  },
+  {
+   "id": "summerfest-2022:gego-y-nony",
+   "name": "Gego y Nony",
+   "key": "gego-y-nony",
+   "performers": [
+    "gego-y-nony"
    ]
   },
   {
@@ -1162,12 +3015,38 @@
    "key": "french-montana",
    "performers": [
     "french-montana"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:bmo-harris-pavilion"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:7th-heaven",
+   "name": "7th Heaven",
+   "key": "7th-heaven",
+   "performers": [
+    "7th-heaven"
+   ]
+  },
+  {
+   "id": "summerfest-2022:no-quarter-led-zeppelin-tribute",
+   "name": "No Quarter – Led Zeppelin Tribute",
+   "key": "no-quarter-led-zeppelin-tribute",
+   "performers": [
+    "no-quarter-led-zeppelin-tribute"
+   ]
+  },
+  {
+   "id": "summerfest-2022:scott-e-berendt-and-the-us-project",
+   "name": "Scott E. Berendt & The US Project",
+   "key": "scott-e-berendt-and-the-us-project",
+   "performers": [
+    "scott-e-berendt-and-the-us-project"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-warning",
+   "name": "The Warning",
+   "key": "the-warning",
+   "performers": [
+    "the-warning"
    ]
   },
   {
@@ -1176,12 +3055,46 @@
    "key": "piqued-jacks",
    "performers": [
     "piqued-jacks"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:miller-lite-oasis"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-belle-weather",
+   "name": "The Belle Weather",
+   "key": "the-belle-weather",
+   "performers": [
+    "the-belle-weather"
+   ]
+  },
+  {
+   "id": "summerfest-2022:illuminati-hotties",
+   "name": "Illuminati Hotties",
+   "key": "illuminati-hotties",
+   "performers": [
+    "illuminati-hotties"
+   ]
+  },
+  {
+   "id": "summerfest-2022:bob-mould",
+   "name": "Bob Mould",
+   "key": "bob-mould",
+   "performers": [
+    "bob-mould"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dry-cleaning",
+   "name": "Dry Cleaning",
+   "key": "dry-cleaning",
+   "performers": [
+    "dry-cleaning"
+   ]
+  },
+  {
+   "id": "summerfest-2022:parquet-courts",
+   "name": "Parquet Courts",
+   "key": "parquet-courts",
+   "performers": [
+    "parquet-courts"
    ]
   },
   {
@@ -1190,12 +3103,30 @@
    "key": "death-cab-for-cutie",
    "performers": [
     "death-cab-for-cutie"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:generac-power-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:sister-hazel",
+   "name": "Sister Hazel",
+   "key": "sister-hazel",
+   "performers": [
+    "sister-hazel"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-cuz",
+   "name": "The Cuz",
+   "key": "the-cuz",
+   "performers": [
+    "the-cuz"
+   ]
+  },
+  {
+   "id": "summerfest-2022:dante-bowe",
+   "name": "Dante Bowe",
+   "key": "dante-bowe",
+   "performers": [
+    "dante-bowe"
    ]
   },
   {
@@ -1204,12 +3135,30 @@
    "key": "for-king-and-country",
    "performers": [
     "for-king-and-country"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:briggs-and-stratton-big-backyard"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:louie-and-the-flashbombs",
+   "name": "Louie & The Flashbombs",
+   "key": "louie-and-the-flashbombs",
+   "performers": [
+    "louie-and-the-flashbombs"
+   ]
+  },
+  {
+   "id": "summerfest-2022:zola-jesus",
+   "name": "Zola Jesus",
+   "key": "zola-jesus",
+   "performers": [
+    "zola-jesus"
+   ]
+  },
+  {
+   "id": "summerfest-2022:black-rebel-motorcycle-club",
+   "name": "Black Rebel Motorcycle Club",
+   "key": "black-rebel-motorcycle-club",
+   "performers": [
+    "black-rebel-motorcycle-club"
    ]
   },
   {
@@ -1218,12 +3167,30 @@
    "key": "the-cult",
    "performers": [
     "the-cult"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:uscellular-connection-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-noize",
+   "name": "The Noize",
+   "key": "the-noize",
+   "performers": [
+    "the-noize"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-marshall-tucker-band",
+   "name": "The Marshall Tucker Band",
+   "key": "the-marshall-tucker-band",
+   "performers": [
+    "the-marshall-tucker-band"
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-sedonas",
+   "name": "The Sedonas",
+   "key": "the-sedonas",
+   "performers": [
+    "the-sedonas"
    ]
   },
   {
@@ -1232,12 +3199,30 @@
    "key": "rick-springfield",
    "performers": [
     "rick-springfield"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:uline-warehouse"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:the-appalachians",
+   "name": "The Appalachians",
+   "key": "the-appalachians",
+   "performers": [
+    "the-appalachians"
+   ]
+  },
+  {
+   "id": "summerfest-2022:ben-harold-and-the-rising",
+   "name": "Ben Harold & The Rising",
+   "key": "ben-harold-and-the-rising",
+   "performers": [
+    "ben-harold-and-the-rising"
+   ]
+  },
+  {
+   "id": "summerfest-2022:mike-mains-and-the-branches",
+   "name": "Mike Mains & The Branches",
+   "key": "mike-mains-and-the-branches",
+   "performers": [
+    "mike-mains-and-the-branches"
    ]
   },
   {
@@ -1246,38 +3231,3749 @@
    "key": "guster",
    "performers": [
     "guster"
-   ],
-   "appearances": [
-    {
-     "day": 9,
-     "stageId": "summerfest-2022:johnson-controls-world-sound-stage"
-    }
+   ]
+  },
+  {
+   "id": "summerfest-2022:dj-bizzon",
+   "name": "DJ Bizzon",
+   "key": "dj-bizzon",
+   "performers": [
+    "dj-bizzon"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "summerfest-2022:d1:american-family-insurance-amphitheater:1930:jason-aldean",
+   "artistId": "summerfest-2022:jason-aldean",
+   "day": 1,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:american-family-insurance-amphitheater:1930:gabby-barrett",
+   "artistId": "summerfest-2022:gabby-barrett",
+   "day": 1,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:american-family-insurance-amphitheater:1930:john-morgan",
+   "artistId": "summerfest-2022:john-morgan",
+   "day": 1,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:bmo-harris-pavilion:1330:velveetatones",
+   "artistId": "summerfest-2022:velveetatones",
+   "day": 1,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:bmo-harris-pavilion:1530:ken-saydak-band",
+   "artistId": "summerfest-2022:ken-saydak-band",
+   "day": 1,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:bmo-harris-pavilion:1730:leonid-and-friends",
+   "artistId": "summerfest-2022:leonid-and-friends",
+   "day": 1,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:bmo-harris-pavilion:1930:the-wild-feathers",
+   "artistId": "summerfest-2022:the-wild-feathers",
+   "day": 1,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:bmo-harris-pavilion:2200:jason-isbell-and-the-400-unit",
+   "artistId": "summerfest-2022:jason-isbell-and-the-400-unit",
+   "day": 1,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1245:doozey",
+   "artistId": "summerfest-2022:doozey",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1430:valerie-lighthart",
+   "artistId": "summerfest-2022:valerie-lighthart",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1600:synymata",
+   "artistId": "summerfest-2022:synymata",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1640:tres-mortimer",
+   "artistId": "summerfest-2022:tres-mortimer",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1725:callie-reiff",
+   "artistId": "summerfest-2022:callie-reiff",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "17:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1810:24hrs",
+   "artistId": "summerfest-2022:24hrs",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1840:bok-nero",
+   "artistId": "summerfest-2022:bok-nero",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:1910:nostalgix",
+   "artistId": "summerfest-2022:nostalgix",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "19:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:2010:riot-ten-b2b-crankdat",
+   "artistId": "summerfest-2022:riot-ten-b2b-crankdat",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:2110:the-dojo-all-star-b2b2b2b",
+   "artistId": "summerfest-2022:the-dojo-all-star-b2b2b2b",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "21:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:miller-lite-oasis:2215:steve-aoki",
+   "artistId": "summerfest-2022:steve-aoki",
+   "day": 1,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:generac-power-stage:1200:conniption",
+   "artistId": "summerfest-2022:conniption",
+   "day": 1,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:generac-power-stage:1345:grin-cynic",
+   "artistId": "summerfest-2022:grin-cynic",
+   "day": 1,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:generac-power-stage:1530:the-heroes-lie",
+   "artistId": "summerfest-2022:the-heroes-lie",
+   "day": 1,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:generac-power-stage:1730:pop-evil",
+   "artistId": "summerfest-2022:pop-evil",
+   "day": 1,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:generac-power-stage:1930:municipal-waste",
+   "artistId": "summerfest-2022:municipal-waste",
+   "day": 1,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:generac-power-stage:2130:anthrax",
+   "artistId": "summerfest-2022:anthrax",
+   "day": 1,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:1200:lloyd-stephens-band",
+   "artistId": "summerfest-2022:lloyd-stephens-band",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:1400:oumar-sagna-and-sindoolaa",
+   "artistId": "summerfest-2022:oumar-sagna-and-sindoolaa",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:1600:femi-kuti-and-the-positive-force",
+   "artistId": "summerfest-2022:femi-kuti-and-the-positive-force",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:1700:dj-whyte-nite",
+   "artistId": "summerfest-2022:dj-whyte-nite",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:1800:paul-cebar-tomorrow-sound",
+   "artistId": "summerfest-2022:paul-cebar-tomorrow-sound",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:2000:twan-mack",
+   "artistId": "summerfest-2022:twan-mack",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:briggs-and-stratton-big-backyard:2200:big-boi",
+   "artistId": "summerfest-2022:big-boi",
+   "day": 1,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uscellular-connection-stage:1245:audiochonk",
+   "artistId": "summerfest-2022:audiochonk",
+   "day": 1,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uscellular-connection-stage:1430:listening-party",
+   "artistId": "summerfest-2022:listening-party",
+   "day": 1,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uscellular-connection-stage:1615:u2-zoo",
+   "artistId": "summerfest-2022:u2-zoo",
+   "day": 1,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uscellular-connection-stage:1815:toad-the-wet-sprocket",
+   "artistId": "summerfest-2022:toad-the-wet-sprocket",
+   "day": 1,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uscellular-connection-stage:2015:brett-newski-and-the-no-tomorrow",
+   "artistId": "summerfest-2022:brett-newski-and-the-no-tomorrow",
+   "day": 1,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uscellular-connection-stage:2200:barenaked-ladies",
+   "artistId": "summerfest-2022:barenaked-ladies",
+   "day": 1,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uline-warehouse:1200:driveway-thriftdwellers",
+   "artistId": "summerfest-2022:driveway-thriftdwellers",
+   "day": 1,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uline-warehouse:1345:tae-and-the-neighborly",
+   "artistId": "summerfest-2022:tae-and-the-neighborly",
+   "day": 1,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uline-warehouse:1530:miles-nielsen-and-the-rusted-hearts",
+   "artistId": "summerfest-2022:miles-nielsen-and-the-rusted-hearts",
+   "day": 1,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uline-warehouse:1730:freddy-jones-band",
+   "artistId": "summerfest-2022:freddy-jones-band",
+   "day": 1,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uline-warehouse:1930:material-issue",
+   "artistId": "summerfest-2022:material-issue",
+   "day": 1,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:uline-warehouse:2130:modest-mouse",
+   "artistId": "summerfest-2022:modest-mouse",
+   "day": 1,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:1230:pino-farina-band",
+   "artistId": "summerfest-2022:pino-farina-band",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:1345:a-friend-called-dire",
+   "artistId": "summerfest-2022:a-friend-called-dire",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:1500:funky-chemist",
+   "artistId": "summerfest-2022:funky-chemist",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:1615:the-hungry-williams",
+   "artistId": "summerfest-2022:the-hungry-williams",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:1730:nunnabove",
+   "artistId": "summerfest-2022:nunnabove",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:1845:shamarr-allen",
+   "artistId": "summerfest-2022:shamarr-allen",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:2000:dirty-dozen-brass-band",
+   "artistId": "summerfest-2022:dirty-dozen-brass-band",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d1:johnson-controls-world-sound-stage:2130:dj-gemini-gilly",
+   "artistId": "summerfest-2022:dj-gemini-gilly",
+   "day": 1,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:bmo-harris-pavilion:1330:boomer-nation",
+   "artistId": "summerfest-2022:boomer-nation",
+   "day": 2,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:bmo-harris-pavilion:1530:crazy-babies-ozzy-rebourne",
+   "artistId": "summerfest-2022:crazy-babies-ozzy-rebourne",
+   "day": 2,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:bmo-harris-pavilion:1730:johnny-wad",
+   "artistId": "summerfest-2022:johnny-wad",
+   "day": 2,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:bmo-harris-pavilion:1930:jimmie-vaughan",
+   "artistId": "summerfest-2022:jimmie-vaughan",
+   "day": 2,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:bmo-harris-pavilion:2130:steve-miller-band",
+   "artistId": "summerfest-2022:steve-miller-band",
+   "day": 2,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:miller-lite-oasis:1245:superfly",
+   "artistId": "summerfest-2022:superfly",
+   "day": 2,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:miller-lite-oasis:1430:the-now",
+   "artistId": "summerfest-2022:the-now",
+   "day": 2,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:miller-lite-oasis:1615:dj-kenny-perez",
+   "artistId": "summerfest-2022:dj-kenny-perez",
+   "day": 2,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:miller-lite-oasis:1815:nitti-gritti",
+   "artistId": "summerfest-2022:nitti-gritti",
+   "day": 2,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:miller-lite-oasis:2015:flosstradamus",
+   "artistId": "summerfest-2022:flosstradamus",
+   "day": 2,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:miller-lite-oasis:2215:dillon-francis",
+   "artistId": "summerfest-2022:dillon-francis",
+   "day": 2,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:generac-power-stage:1200:black-star-drum-line",
+   "artistId": "summerfest-2022:black-star-drum-line",
+   "day": 2,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:generac-power-stage:1530:son-little",
+   "artistId": "summerfest-2022:son-little",
+   "day": 2,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:generac-power-stage:1730:ike-reilly-assassination",
+   "artistId": "summerfest-2022:ike-reilly-assassination",
+   "day": 2,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:generac-power-stage:1930:the-breeders",
+   "artistId": "summerfest-2022:the-breeders",
+   "day": 2,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:generac-power-stage:2130:violent-femmes",
+   "artistId": "summerfest-2022:violent-femmes",
+   "day": 2,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:briggs-and-stratton-big-backyard:1200:eric-look-band",
+   "artistId": "summerfest-2022:eric-look-band",
+   "day": 2,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:briggs-and-stratton-big-backyard:1400:hell-on-heels",
+   "artistId": "summerfest-2022:hell-on-heels",
+   "day": 2,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:briggs-and-stratton-big-backyard:1600:the-wrecks",
+   "artistId": "summerfest-2022:the-wrecks",
+   "day": 2,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:briggs-and-stratton-big-backyard:1800:dayglow",
+   "artistId": "summerfest-2022:dayglow",
+   "day": 2,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:briggs-and-stratton-big-backyard:2000:sadie-jean",
+   "artistId": "summerfest-2022:sadie-jean",
+   "day": 2,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:briggs-and-stratton-big-backyard:2200:andrew-mcmahon-in-the-wilderness",
+   "artistId": "summerfest-2022:andrew-mcmahon-in-the-wilderness",
+   "day": 2,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uscellular-connection-stage:1200:wami-youth-showcase",
+   "artistId": "summerfest-2022:wami-youth-showcase",
+   "day": 2,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uscellular-connection-stage:1430:fire-on-high",
+   "artistId": "summerfest-2022:fire-on-high",
+   "day": 2,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uscellular-connection-stage:1615:southbound",
+   "artistId": "summerfest-2022:southbound",
+   "day": 2,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uscellular-connection-stage:1815:alexandra-kay",
+   "artistId": "summerfest-2022:alexandra-kay",
+   "day": 2,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uscellular-connection-stage:2015:ben-gallagher",
+   "artistId": "summerfest-2022:ben-gallagher",
+   "day": 2,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uscellular-connection-stage:2200:dustin-lynch",
+   "artistId": "summerfest-2022:dustin-lynch",
+   "day": 2,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uline-warehouse:1200:addiction",
+   "artistId": "summerfest-2022:addiction",
+   "day": 2,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uline-warehouse:1345:the-winter",
+   "artistId": "summerfest-2022:the-winter",
+   "day": 2,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uline-warehouse:1530:quiet-riot",
+   "artistId": "summerfest-2022:quiet-riot",
+   "day": 2,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uline-warehouse:1730:lita-ford",
+   "artistId": "summerfest-2022:lita-ford",
+   "day": 2,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uline-warehouse:1930:warrant",
+   "artistId": "summerfest-2022:warrant",
+   "day": 2,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:uline-warehouse:2130:skid-row",
+   "artistId": "summerfest-2022:skid-row",
+   "day": 2,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1210:what-we-once-had",
+   "artistId": "summerfest-2022:what-we-once-had",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1230:rockonsin",
+   "artistId": "summerfest-2022:rockonsin",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1240:dollar-dog",
+   "artistId": "summerfest-2022:dollar-dog",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1310:just-jonas",
+   "artistId": "summerfest-2022:just-jonas",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1340:indigo-basement",
+   "artistId": "summerfest-2022:indigo-basement",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1410:geology-club",
+   "artistId": "summerfest-2022:geology-club",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "14:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1500:lo-st",
+   "artistId": "summerfest-2022:lo-st",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1615:wildermiss",
+   "artistId": "summerfest-2022:wildermiss",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1730:katerine-duska",
+   "artistId": "summerfest-2022:katerine-duska",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:1845:leon-of-athens",
+   "artistId": "summerfest-2022:leon-of-athens",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:2000:vertical-horizon",
+   "artistId": "summerfest-2022:vertical-horizon",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d2:johnson-controls-world-sound-stage:2130:dj-kenny-perez",
+   "artistId": "summerfest-2022:dj-kenny-perez",
+   "day": 2,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:american-family-insurance-amphitheater:1930:lil-wayne",
+   "artistId": "summerfest-2022:lil-wayne",
+   "day": 3,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:american-family-insurance-amphitheater:1930:wiz-khalifa",
+   "artistId": "summerfest-2022:wiz-khalifa",
+   "day": 3,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:american-family-insurance-amphitheater:1930:wu-tang-clan",
+   "artistId": "summerfest-2022:wu-tang-clan",
+   "day": 3,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:bmo-harris-pavilion:1145:felix-and-fingers-dueling-pianos",
+   "artistId": "summerfest-2022:felix-and-fingers-dueling-pianos",
+   "day": 3,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:bmo-harris-pavilion:1345:jb3-s",
+   "artistId": "summerfest-2022:jb3-s",
+   "day": 3,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:bmo-harris-pavilion:1530:senri-oe",
+   "artistId": "summerfest-2022:senri-oe",
+   "day": 3,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:bmo-harris-pavilion:1730:cory-henry",
+   "artistId": "summerfest-2022:cory-henry",
+   "day": 3,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:bmo-harris-pavilion:1930:katie-mack-and-the-moan",
+   "artistId": "summerfest-2022:katie-mack-and-the-moan",
+   "day": 3,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:bmo-harris-pavilion:2130:steve-miller-band",
+   "artistId": "summerfest-2022:steve-miller-band",
+   "day": 3,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:miller-lite-oasis:1245:titan-fun-key",
+   "artistId": "summerfest-2022:titan-fun-key",
+   "day": 3,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:miller-lite-oasis:1430:water-street-jacks",
+   "artistId": "summerfest-2022:water-street-jacks",
+   "day": 3,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:miller-lite-oasis:1615:left-on-sunset",
+   "artistId": "summerfest-2022:left-on-sunset",
+   "day": 3,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:miller-lite-oasis:1815:bobby-friss",
+   "artistId": "summerfest-2022:bobby-friss",
+   "day": 3,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:miller-lite-oasis:2015:the-trews",
+   "artistId": "summerfest-2022:the-trews",
+   "day": 3,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:miller-lite-oasis:2215:zach-bryan",
+   "artistId": "summerfest-2022:zach-bryan",
+   "day": 3,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:1200:in-tune",
+   "artistId": "summerfest-2022:in-tune",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:1345:ahvantsoul-w-katt-webb-rai-hudson-and-sandra-soul",
+   "artistId": "summerfest-2022:ahvantsoul-w-katt-webb-rai-hudson-and-sandra-soul",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:1530:sa-roc",
+   "artistId": "summerfest-2022:sa-roc",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:1645:getmoses",
+   "artistId": "summerfest-2022:getmoses",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:1730:the-far-side-formerly-of-the-pharcyde",
+   "artistId": "summerfest-2022:the-far-side-formerly-of-the-pharcyde",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:1930:noga-erez",
+   "artistId": "summerfest-2022:noga-erez",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:generac-power-stage:2130:atmosphere",
+   "artistId": "summerfest-2022:atmosphere",
+   "day": 3,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:briggs-and-stratton-big-backyard:1200:chronic-edge",
+   "artistId": "summerfest-2022:chronic-edge",
+   "day": 3,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:briggs-and-stratton-big-backyard:1400:joe-d-urso-and-stone-caravan",
+   "artistId": "summerfest-2022:joe-d-urso-and-stone-caravan",
+   "day": 3,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:briggs-and-stratton-big-backyard:1600:the-smithereens",
+   "artistId": "summerfest-2022:the-smithereens",
+   "day": 3,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:briggs-and-stratton-big-backyard:1800:cerfus-project",
+   "artistId": "summerfest-2022:cerfus-project",
+   "day": 3,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:briggs-and-stratton-big-backyard:2000:max-weinberg-s-jukebox",
+   "artistId": "summerfest-2022:max-weinberg-s-jukebox",
+   "day": 3,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:briggs-and-stratton-big-backyard:2200:southside-johnny-and-the-asbury-jukes",
+   "artistId": "summerfest-2022:southside-johnny-and-the-asbury-jukes",
+   "day": 3,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uscellular-connection-stage:1245:the-hellion-a-tribute-to-judas-priest",
+   "artistId": "summerfest-2022:the-hellion-a-tribute-to-judas-priest",
+   "day": 3,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uscellular-connection-stage:1430:metal-men",
+   "artistId": "summerfest-2022:metal-men",
+   "day": 3,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uscellular-connection-stage:1615:stryper",
+   "artistId": "summerfest-2022:stryper",
+   "day": 3,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uscellular-connection-stage:1815:stephen-pearcy-the-voice-of-ratt",
+   "artistId": "summerfest-2022:stephen-pearcy-the-voice-of-ratt",
+   "day": 3,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uscellular-connection-stage:2015:slaughter",
+   "artistId": "summerfest-2022:slaughter",
+   "day": 3,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uscellular-connection-stage:2215:great-white",
+   "artistId": "summerfest-2022:great-white",
+   "day": 3,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uline-warehouse:1430:kb-and-the-dungarees",
+   "artistId": "summerfest-2022:kb-and-the-dungarees",
+   "day": 3,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uline-warehouse:1630:cornerstones-of-rock",
+   "artistId": "summerfest-2022:cornerstones-of-rock",
+   "day": 3,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uline-warehouse:1930:phil-vassar",
+   "artistId": "summerfest-2022:phil-vassar",
+   "day": 3,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:uline-warehouse:2130:the-band-camino",
+   "artistId": "summerfest-2022:the-band-camino",
+   "day": 3,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1210:conrad-and-the-comrades",
+   "artistId": "summerfest-2022:conrad-and-the-comrades",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1230:rockonsin",
+   "artistId": "summerfest-2022:rockonsin",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1240:the-diddymakers",
+   "artistId": "summerfest-2022:the-diddymakers",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1310:ember-sky",
+   "artistId": "summerfest-2022:ember-sky",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1340:sacrament",
+   "artistId": "summerfest-2022:sacrament",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1410:a-little-stitious",
+   "artistId": "summerfest-2022:a-little-stitious",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "14:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1500:the-keystones",
+   "artistId": "summerfest-2022:the-keystones",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1615:billy-howerdel-of-a-perfect-circle",
+   "artistId": "summerfest-2022:billy-howerdel-of-a-perfect-circle",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1730:tommy-odetto",
+   "artistId": "summerfest-2022:tommy-odetto",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:1845:katy-guillen-and-the-drive",
+   "artistId": "summerfest-2022:katy-guillen-and-the-drive",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:2000:the-record-company",
+   "artistId": "summerfest-2022:the-record-company",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d3:johnson-controls-world-sound-stage:2130:dj-dripsweat",
+   "artistId": "summerfest-2022:dj-dripsweat",
+   "day": 3,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:disturbed",
+   "artistId": "summerfest-2022:disturbed",
+   "day": 4,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:lamb-of-god",
+   "artistId": "summerfest-2022:lamb-of-god",
+   "day": 4,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:chevelle",
+   "artistId": "summerfest-2022:chevelle",
+   "day": 4,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:new-medicine",
+   "artistId": "summerfest-2022:new-medicine",
+   "day": 4,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:bmo-harris-pavilion:1330:kic-band",
+   "artistId": "summerfest-2022:kic-band",
+   "day": 4,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:bmo-harris-pavilion:1530:sir-mix-a-lot",
+   "artistId": "summerfest-2022:sir-mix-a-lot",
+   "day": 4,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:bmo-harris-pavilion:1730:the-terry-sims-band",
+   "artistId": "summerfest-2022:the-terry-sims-band",
+   "day": 4,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:bmo-harris-pavilion:1930:tc-carson",
+   "artistId": "summerfest-2022:tc-carson",
+   "day": 4,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:bmo-harris-pavilion:2130:anthony-hamilton",
+   "artistId": "summerfest-2022:anthony-hamilton",
+   "day": 4,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:miller-lite-oasis:1245:bootjack-road",
+   "artistId": "summerfest-2022:bootjack-road",
+   "day": 4,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:miller-lite-oasis:1430:bandits-on-the-run",
+   "artistId": "summerfest-2022:bandits-on-the-run",
+   "day": 4,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:miller-lite-oasis:1615:freddy-jones-band",
+   "artistId": "summerfest-2022:freddy-jones-band",
+   "day": 4,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:miller-lite-oasis:1815:davina-and-the-vagabonds",
+   "artistId": "summerfest-2022:davina-and-the-vagabonds",
+   "day": 4,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:miller-lite-oasis:2015:motherfolk",
+   "artistId": "summerfest-2022:motherfolk",
+   "day": 4,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:miller-lite-oasis:2215:the-revivalists",
+   "artistId": "summerfest-2022:the-revivalists",
+   "day": 4,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:1200:blues-disciples",
+   "artistId": "summerfest-2022:blues-disciples",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:1345:leroy-airmaster-with-junior-brantley",
+   "artistId": "summerfest-2022:leroy-airmaster-with-junior-brantley",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:1515:juliana-hatfield",
+   "artistId": "summerfest-2022:juliana-hatfield",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:1645:bre-kennedy",
+   "artistId": "summerfest-2022:bre-kennedy",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:1730:dj-e-rich",
+   "artistId": "summerfest-2022:dj-e-rich",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:1815:young-bae",
+   "artistId": "summerfest-2022:young-bae",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:2000:royal-and-the-serpent",
+   "artistId": "summerfest-2022:royal-and-the-serpent",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:generac-power-stage:2130:gayle",
+   "artistId": "summerfest-2022:gayle",
+   "day": 4,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:briggs-and-stratton-big-backyard:1200:brett-and-the-dandys",
+   "artistId": "summerfest-2022:brett-and-the-dandys",
+   "day": 4,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:briggs-and-stratton-big-backyard:1400:the-incorruptibles",
+   "artistId": "summerfest-2022:the-incorruptibles",
+   "day": 4,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:briggs-and-stratton-big-backyard:1600:son-volt",
+   "artistId": "summerfest-2022:son-volt",
+   "day": 4,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:briggs-and-stratton-big-backyard:1800:craig-finn-and-the-uptown-controllers",
+   "artistId": "summerfest-2022:craig-finn-and-the-uptown-controllers",
+   "day": 4,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:briggs-and-stratton-big-backyard:2000:mrs-fun",
+   "artistId": "summerfest-2022:mrs-fun",
+   "day": 4,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:briggs-and-stratton-big-backyard:2200:indigo-girls",
+   "artistId": "summerfest-2022:indigo-girls",
+   "day": 4,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uscellular-connection-stage:1245:greatest-hits-band",
+   "artistId": "summerfest-2022:greatest-hits-band",
+   "day": 4,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uscellular-connection-stage:1430:spiders-from-milwaukee-music-of-david-bowie",
+   "artistId": "summerfest-2022:spiders-from-milwaukee-music-of-david-bowie",
+   "day": 4,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uscellular-connection-stage:1615:tommy-decarlo-singer-of-boston",
+   "artistId": "summerfest-2022:tommy-decarlo-singer-of-boston",
+   "day": 4,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uscellular-connection-stage:1815:george-ducas",
+   "artistId": "summerfest-2022:george-ducas",
+   "day": 4,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uscellular-connection-stage:2015:landon-parker",
+   "artistId": "summerfest-2022:landon-parker",
+   "day": 4,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uscellular-connection-stage:2200:michael-ray",
+   "artistId": "summerfest-2022:michael-ray",
+   "day": 4,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uline-warehouse:1200:look-sharp",
+   "artistId": "summerfest-2022:look-sharp",
+   "day": 4,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uline-warehouse:1345:post-sex-nachos",
+   "artistId": "summerfest-2022:post-sex-nachos",
+   "day": 4,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uline-warehouse:1530:tommy-odetto",
+   "artistId": "summerfest-2022:tommy-odetto",
+   "day": 4,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uline-warehouse:1730:the-fixx",
+   "artistId": "summerfest-2022:the-fixx",
+   "day": 4,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uline-warehouse:1930:mindi-abair",
+   "artistId": "summerfest-2022:mindi-abair",
+   "day": 4,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:uline-warehouse:2130:todd-rundgren",
+   "artistId": "summerfest-2022:todd-rundgren",
+   "day": 4,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:1230:olivia-ports",
+   "artistId": "summerfest-2022:olivia-ports",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:1345:brady-lee",
+   "artistId": "summerfest-2022:brady-lee",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:1500:cousin-curtiss",
+   "artistId": "summerfest-2022:cousin-curtiss",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:1615:ben-mulwana-band",
+   "artistId": "summerfest-2022:ben-mulwana-band",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:1730:nathan-graham",
+   "artistId": "summerfest-2022:nathan-graham",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:1845:adi-armour",
+   "artistId": "summerfest-2022:adi-armour",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:2000:the-wailers",
+   "artistId": "summerfest-2022:the-wailers",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d4:johnson-controls-world-sound-stage:2130:dj-devast8",
+   "artistId": "summerfest-2022:dj-devast8",
+   "day": 4,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:american-family-insurance-amphitheater:1930:machine-gun-kelly",
+   "artistId": "summerfest-2022:machine-gun-kelly",
+   "day": 5,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:american-family-insurance-amphitheater:1930:avril-lavigne",
+   "artistId": "summerfest-2022:avril-lavigne",
+   "day": 5,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:american-family-insurance-amphitheater:1930:iann-dior",
+   "artistId": "summerfest-2022:iann-dior",
+   "day": 5,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:bmo-harris-pavilion:1330:boney-fingers",
+   "artistId": "summerfest-2022:boney-fingers",
+   "day": 5,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:bmo-harris-pavilion:1530:craig-omick-s-third-coast-grooves",
+   "artistId": "summerfest-2022:craig-omick-s-third-coast-grooves",
+   "day": 5,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:bmo-harris-pavilion:1730:bascom-hill",
+   "artistId": "summerfest-2022:bascom-hill",
+   "day": 5,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:bmo-harris-pavilion:1930:tyler-bryant-and-the-shakedown",
+   "artistId": "summerfest-2022:tyler-bryant-and-the-shakedown",
+   "day": 5,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:bmo-harris-pavilion:2130:stone-temple-pilots",
+   "artistId": "summerfest-2022:stone-temple-pilots",
+   "day": 5,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:miller-lite-oasis:1245:platinum",
+   "artistId": "summerfest-2022:platinum",
+   "day": 5,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:miller-lite-oasis:1430:brewtown-beat",
+   "artistId": "summerfest-2022:brewtown-beat",
+   "day": 5,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:miller-lite-oasis:1615:scarypoolparty",
+   "artistId": "summerfest-2022:scarypoolparty",
+   "day": 5,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:miller-lite-oasis:1815:dean-lewis",
+   "artistId": "summerfest-2022:dean-lewis",
+   "day": 5,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:miller-lite-oasis:2015:vaultboy",
+   "artistId": "summerfest-2022:vaultboy",
+   "day": 5,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:miller-lite-oasis:2215:timeflies",
+   "artistId": "summerfest-2022:timeflies",
+   "day": 5,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:generac-power-stage:1200:guitars-for-vets",
+   "artistId": "summerfest-2022:guitars-for-vets",
+   "day": 5,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:generac-power-stage:1545:keni-thomas",
+   "artistId": "summerfest-2022:keni-thomas",
+   "day": 5,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:generac-power-stage:1730:ultravox-s-midge-ure",
+   "artistId": "summerfest-2022:ultravox-s-midge-ure",
+   "day": 5,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:generac-power-stage:1930:modern-english",
+   "artistId": "summerfest-2022:modern-english",
+   "day": 5,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:generac-power-stage:2130:howard-jones",
+   "artistId": "summerfest-2022:howard-jones",
+   "day": 5,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:briggs-and-stratton-big-backyard:1200:jim-hudson",
+   "artistId": "summerfest-2022:jim-hudson",
+   "day": 5,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:briggs-and-stratton-big-backyard:1400:lovin-kind",
+   "artistId": "summerfest-2022:lovin-kind",
+   "day": 5,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:briggs-and-stratton-big-backyard:1600:pat-mccurdy",
+   "artistId": "summerfest-2022:pat-mccurdy",
+   "day": 5,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:briggs-and-stratton-big-backyard:1800:the-steepwater-band",
+   "artistId": "summerfest-2022:the-steepwater-band",
+   "day": 5,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:briggs-and-stratton-big-backyard:2000:ber",
+   "artistId": "summerfest-2022:ber",
+   "day": 5,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:briggs-and-stratton-big-backyard:2200:alessia-cara",
+   "artistId": "summerfest-2022:alessia-cara",
+   "day": 5,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:1245:v-funk",
+   "artistId": "summerfest-2022:v-funk",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:1430:joe-jordan-and-the-soul-trio",
+   "artistId": "summerfest-2022:joe-jordan-and-the-soul-trio",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:1600:funkee-jbeez",
+   "artistId": "summerfest-2022:funkee-jbeez",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:1730:dj-stretch",
+   "artistId": "summerfest-2022:dj-stretch",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:1800:cincere",
+   "artistId": "summerfest-2022:cincere",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:2015:nana",
+   "artistId": "summerfest-2022:nana",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uscellular-connection-stage:2200:2-chainz",
+   "artistId": "summerfest-2022:2-chainz",
+   "day": 5,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uline-warehouse:1200:heaven-and-hell-chicago",
+   "artistId": "summerfest-2022:heaven-and-hell-chicago",
+   "day": 5,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uline-warehouse:1345:signalfire",
+   "artistId": "summerfest-2022:signalfire",
+   "day": 5,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uline-warehouse:1530:blue-oyster-cult",
+   "artistId": "summerfest-2022:blue-oyster-cult",
+   "day": 5,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uline-warehouse:1730:claudia-hoyser",
+   "artistId": "summerfest-2022:claudia-hoyser",
+   "day": 5,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uline-warehouse:1930:nora-collins",
+   "artistId": "summerfest-2022:nora-collins",
+   "day": 5,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:uline-warehouse:2130:jessie-james-decker",
+   "artistId": "summerfest-2022:jessie-james-decker",
+   "day": 5,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:1230:hotel-fiction",
+   "artistId": "summerfest-2022:hotel-fiction",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:1345:mac-saturn",
+   "artistId": "summerfest-2022:mac-saturn",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:1500:the-criticals",
+   "artistId": "summerfest-2022:the-criticals",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:1615:jagwar-twin",
+   "artistId": "summerfest-2022:jagwar-twin",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:1730:the-beaches",
+   "artistId": "summerfest-2022:the-beaches",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:1845:jocelyn-and-chris",
+   "artistId": "summerfest-2022:jocelyn-and-chris",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:2000:the-new-pornographers",
+   "artistId": "summerfest-2022:the-new-pornographers",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d5:johnson-controls-world-sound-stage:2145:treatyoself",
+   "artistId": "summerfest-2022:treatyoself",
+   "day": 5,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:american-family-insurance-amphitheater:1930:halsey",
+   "artistId": "summerfest-2022:halsey",
+   "day": 6,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:american-family-insurance-amphitheater:1930:the-marias",
+   "artistId": "summerfest-2022:the-marias",
+   "day": 6,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:american-family-insurance-amphitheater:1930:abby-roberts",
+   "artistId": "summerfest-2022:abby-roberts",
+   "day": 6,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:bmo-harris-pavilion:1330:bobby-way-and-the-fabulous-wayouts",
+   "artistId": "summerfest-2022:bobby-way-and-the-fabulous-wayouts",
+   "day": 6,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:bmo-harris-pavilion:1530:vo5",
+   "artistId": "summerfest-2022:vo5",
+   "day": 6,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:bmo-harris-pavilion:1730:5-card-studs",
+   "artistId": "summerfest-2022:5-card-studs",
+   "day": 6,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:bmo-harris-pavilion:1930:village-people",
+   "artistId": "summerfest-2022:village-people",
+   "day": 6,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:bmo-harris-pavilion:2130:kc-and-the-sunshine-band",
+   "artistId": "summerfest-2022:kc-and-the-sunshine-band",
+   "day": 6,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:miller-lite-oasis:1245:the-potentials",
+   "artistId": "summerfest-2022:the-potentials",
+   "day": 6,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:miller-lite-oasis:1430:failure-to-launch",
+   "artistId": "summerfest-2022:failure-to-launch",
+   "day": 6,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:miller-lite-oasis:1615:brooke-alexx",
+   "artistId": "summerfest-2022:brooke-alexx",
+   "day": 6,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:miller-lite-oasis:1815:ambar-lucid",
+   "artistId": "summerfest-2022:ambar-lucid",
+   "day": 6,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:miller-lite-oasis:2015:vincent-van-great",
+   "artistId": "summerfest-2022:vincent-van-great",
+   "day": 6,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:miller-lite-oasis:2215:lupe-fiasco",
+   "artistId": "summerfest-2022:lupe-fiasco",
+   "day": 6,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:generac-power-stage:1345:night-spice",
+   "artistId": "summerfest-2022:night-spice",
+   "day": 6,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:generac-power-stage:1530:here-come-the-mummies",
+   "artistId": "summerfest-2022:here-come-the-mummies",
+   "day": 6,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:generac-power-stage:1730:barns-courtney",
+   "artistId": "summerfest-2022:barns-courtney",
+   "day": 6,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:generac-power-stage:1930:whokilledxix",
+   "artistId": "summerfest-2022:whokilledxix",
+   "day": 6,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:generac-power-stage:2130:taking-back-sunday",
+   "artistId": "summerfest-2022:taking-back-sunday",
+   "day": 6,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:briggs-and-stratton-big-backyard:1200:the-milbillies",
+   "artistId": "summerfest-2022:the-milbillies",
+   "day": 6,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:briggs-and-stratton-big-backyard:1400:boy-named-banjo",
+   "artistId": "summerfest-2022:boy-named-banjo",
+   "day": 6,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:briggs-and-stratton-big-backyard:1600:buffalo-nichols",
+   "artistId": "summerfest-2022:buffalo-nichols",
+   "day": 6,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:briggs-and-stratton-big-backyard:1800:houndmouth",
+   "artistId": "summerfest-2022:houndmouth",
+   "day": 6,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:briggs-and-stratton-big-backyard:2000:madison-cunningham",
+   "artistId": "summerfest-2022:madison-cunningham",
+   "day": 6,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:briggs-and-stratton-big-backyard:2200:mt-joy",
+   "artistId": "summerfest-2022:mt-joy",
+   "day": 6,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uscellular-connection-stage:1245:part-time-models",
+   "artistId": "summerfest-2022:part-time-models",
+   "day": 6,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uscellular-connection-stage:1430:parader",
+   "artistId": "summerfest-2022:parader",
+   "day": 6,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uscellular-connection-stage:1615:lit",
+   "artistId": "summerfest-2022:lit",
+   "day": 6,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uscellular-connection-stage:1815:avenues",
+   "artistId": "summerfest-2022:avenues",
+   "day": 6,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uscellular-connection-stage:2015:hockey-dad",
+   "artistId": "summerfest-2022:hockey-dad",
+   "day": 6,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uscellular-connection-stage:2200:third-eye-blind",
+   "artistId": "summerfest-2022:third-eye-blind",
+   "day": 6,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uline-warehouse:1530:war",
+   "artistId": "summerfest-2022:war",
+   "day": 6,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uline-warehouse:1730:substitute-tales-from-the-who",
+   "artistId": "summerfest-2022:substitute-tales-from-the-who",
+   "day": 6,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uline-warehouse:1930:jackie-venson",
+   "artistId": "summerfest-2022:jackie-venson",
+   "day": 6,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:uline-warehouse:2130:the-commodores",
+   "artistId": "summerfest-2022:the-commodores",
+   "day": 6,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:johnson-controls-world-sound-stage:1500:carly-jo-jackson",
+   "artistId": "summerfest-2022:carly-jo-jackson",
+   "day": 6,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:johnson-controls-world-sound-stage:1615:arlie",
+   "artistId": "summerfest-2022:arlie",
+   "day": 6,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:johnson-controls-world-sound-stage:1730:jillian-francis",
+   "artistId": "summerfest-2022:jillian-francis",
+   "day": 6,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:johnson-controls-world-sound-stage:1845:jackopierce",
+   "artistId": "summerfest-2022:jackopierce",
+   "day": 6,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:johnson-controls-world-sound-stage:2000:bodeans",
+   "artistId": "summerfest-2022:bodeans",
+   "day": 6,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d6:johnson-controls-world-sound-stage:2130:djay-mando",
+   "artistId": "summerfest-2022:djay-mando",
+   "day": 6,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:american-family-insurance-amphitheater:1930:rod-stewart",
+   "artistId": "summerfest-2022:rod-stewart",
+   "day": 7,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:american-family-insurance-amphitheater:1930:cheap-trick",
+   "artistId": "summerfest-2022:cheap-trick",
+   "day": 7,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:bmo-harris-pavilion:1200:doo-wop-daddies",
+   "artistId": "summerfest-2022:doo-wop-daddies",
+   "day": 7,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:bmo-harris-pavilion:1300:golden-idols",
+   "artistId": "summerfest-2022:golden-idols",
+   "day": 7,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:bmo-harris-pavilion:1530:foghat",
+   "artistId": "summerfest-2022:foghat",
+   "day": 7,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:bmo-harris-pavilion:1730:the-whiskeybelles",
+   "artistId": "summerfest-2022:the-whiskeybelles",
+   "day": 7,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:bmo-harris-pavilion:1930:bad-boy",
+   "artistId": "summerfest-2022:bad-boy",
+   "day": 7,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:bmo-harris-pavilion:2130:john-fogerty",
+   "artistId": "summerfest-2022:john-fogerty",
+   "day": 7,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:miller-lite-oasis:1245:random-maxx",
+   "artistId": "summerfest-2022:random-maxx",
+   "day": 7,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:miller-lite-oasis:1430:the-astronomers",
+   "artistId": "summerfest-2022:the-astronomers",
+   "day": 7,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:miller-lite-oasis:1615:josh-fudge",
+   "artistId": "summerfest-2022:josh-fudge",
+   "day": 7,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:miller-lite-oasis:1815:milky-chance",
+   "artistId": "summerfest-2022:milky-chance",
+   "day": 7,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:miller-lite-oasis:2015:geese",
+   "artistId": "summerfest-2022:geese",
+   "day": 7,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:miller-lite-oasis:2215:portugal-the-man",
+   "artistId": "summerfest-2022:portugal-the-man",
+   "day": 7,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:generac-power-stage:1200:jonny-t-bird-and-the-mps",
+   "artistId": "summerfest-2022:jonny-t-bird-and-the-mps",
+   "day": 7,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:generac-power-stage:1345:los-3-amigos",
+   "artistId": "summerfest-2022:los-3-amigos",
+   "day": 7,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:generac-power-stage:1530:los-straightjackets",
+   "artistId": "summerfest-2022:los-straightjackets",
+   "day": 7,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:generac-power-stage:1730:lilith-czar",
+   "artistId": "summerfest-2022:lilith-czar",
+   "day": 7,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:generac-power-stage:1930:ayron-jones",
+   "artistId": "summerfest-2022:ayron-jones",
+   "day": 7,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:generac-power-stage:2130:halestorm",
+   "artistId": "summerfest-2022:halestorm",
+   "day": 7,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:briggs-and-stratton-big-backyard:1200:shaun-johnson-big-band-experience",
+   "artistId": "summerfest-2022:shaun-johnson-big-band-experience",
+   "day": 7,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:briggs-and-stratton-big-backyard:1400:golden-idols",
+   "artistId": "summerfest-2022:golden-idols",
+   "day": 7,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:briggs-and-stratton-big-backyard:1500:buddy-rich-big-band-machine",
+   "artistId": "summerfest-2022:buddy-rich-big-band-machine",
+   "day": 7,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:briggs-and-stratton-big-backyard:1730:the-expendables",
+   "artistId": "summerfest-2022:the-expendables",
+   "day": 7,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:briggs-and-stratton-big-backyard:1930:the-altons",
+   "artistId": "summerfest-2022:the-altons",
+   "day": 7,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:briggs-and-stratton-big-backyard:2200:michael-franti-and-spearhead",
+   "artistId": "summerfest-2022:michael-franti-and-spearhead",
+   "day": 7,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uscellular-connection-stage:1245:haley-grace-and-the-rebels",
+   "artistId": "summerfest-2022:haley-grace-and-the-rebels",
+   "day": 7,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uscellular-connection-stage:1430:rebecca-and-the-grey-notes",
+   "artistId": "summerfest-2022:rebecca-and-the-grey-notes",
+   "day": 7,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uscellular-connection-stage:1615:priscilla-block",
+   "artistId": "summerfest-2022:priscilla-block",
+   "day": 7,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uscellular-connection-stage:1815:niko-moon",
+   "artistId": "summerfest-2022:niko-moon",
+   "day": 7,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uscellular-connection-stage:2015:erin-kinsey",
+   "artistId": "summerfest-2022:erin-kinsey",
+   "day": 7,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uscellular-connection-stage:2200:russell-dickerson",
+   "artistId": "summerfest-2022:russell-dickerson",
+   "day": 7,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uline-warehouse:1200:yum-yum-cult",
+   "artistId": "summerfest-2022:yum-yum-cult",
+   "day": 7,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uline-warehouse:1345:tiny-bit-of-giant-s-blood",
+   "artistId": "summerfest-2022:tiny-bit-of-giant-s-blood",
+   "day": 7,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uline-warehouse:1530:the-tubes",
+   "artistId": "summerfest-2022:the-tubes",
+   "day": 7,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uline-warehouse:1730:christopher-s-project",
+   "artistId": "summerfest-2022:christopher-s-project",
+   "day": 7,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uline-warehouse:1930:corrine-bailey-rae",
+   "artistId": "summerfest-2022:corrine-bailey-rae",
+   "day": 7,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d7:uline-warehouse:2130:boyz-ii-men",
+   "artistId": "summerfest-2022:boyz-ii-men",
+   "day": 7,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:american-family-insurance-amphitheater:1930:backstreet-boys",
+   "artistId": "summerfest-2022:backstreet-boys",
+   "day": 8,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:bmo-harris-pavilion:1330:generation-z",
+   "artistId": "summerfest-2022:generation-z",
+   "day": 8,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:bmo-harris-pavilion:1530:ethan-keller-group",
+   "artistId": "summerfest-2022:ethan-keller-group",
+   "day": 8,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:bmo-harris-pavilion:1730:jojo",
+   "artistId": "summerfest-2022:jojo",
+   "day": 8,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:bmo-harris-pavilion:1930:kidcutup",
+   "artistId": "summerfest-2022:kidcutup",
+   "day": 8,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:bmo-harris-pavilion:2130:charli-xcx",
+   "artistId": "summerfest-2022:charli-xcx",
+   "day": 8,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:1245:barbara-stephan-band",
+   "artistId": "summerfest-2022:barbara-stephan-band",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:1430:grooveline",
+   "artistId": "summerfest-2022:grooveline",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:1600:dj-shawna",
+   "artistId": "summerfest-2022:dj-shawna",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:1615:bonelang",
+   "artistId": "summerfest-2022:bonelang",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:1730:djay-mando",
+   "artistId": "summerfest-2022:djay-mando",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:1815:chiiild",
+   "artistId": "summerfest-2022:chiiild",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:2015:ric-wilson",
+   "artistId": "summerfest-2022:ric-wilson",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:miller-lite-oasis:2215:cordae",
+   "artistId": "summerfest-2022:cordae",
+   "day": 8,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:generac-power-stage:1200:dirty-deuce",
+   "artistId": "summerfest-2022:dirty-deuce",
+   "day": 8,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:generac-power-stage:1345:cathy-grier-and-the-troublemakers",
+   "artistId": "summerfest-2022:cathy-grier-and-the-troublemakers",
+   "day": 8,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:generac-power-stage:1530:trapper-schoepp",
+   "artistId": "summerfest-2022:trapper-schoepp",
+   "day": 8,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:generac-power-stage:1730:jameson-rodgers",
+   "artistId": "summerfest-2022:jameson-rodgers",
+   "day": 8,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:generac-power-stage:1930:greg-koch-marshall-trio",
+   "artistId": "summerfest-2022:greg-koch-marshall-trio",
+   "day": 8,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:generac-power-stage:2130:the-black-crowes",
+   "artistId": "summerfest-2022:the-black-crowes",
+   "day": 8,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1200:kush",
+   "artistId": "summerfest-2022:kush",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1400:the-diddymakers",
+   "artistId": "summerfest-2022:the-diddymakers",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1450:sacrament",
+   "artistId": "summerfest-2022:sacrament",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "14:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1600:ecuador-manta",
+   "artistId": "summerfest-2022:ecuador-manta",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1745:salsabrositas",
+   "artistId": "summerfest-2022:salsabrositas",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1800:clave-y-afinque",
+   "artistId": "summerfest-2022:clave-y-afinque",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:1945:salsabrositas",
+   "artistId": "summerfest-2022:salsabrositas",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:2000:making-movies",
+   "artistId": "summerfest-2022:making-movies",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:briggs-and-stratton-big-backyard:2200:gilberto-santa-rosa",
+   "artistId": "summerfest-2022:gilberto-santa-rosa",
+   "day": 8,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uscellular-connection-stage:1245:xeno-and-joe",
+   "artistId": "summerfest-2022:xeno-and-joe",
+   "day": 8,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uscellular-connection-stage:1430:the-first-wave",
+   "artistId": "summerfest-2022:the-first-wave",
+   "day": 8,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uscellular-connection-stage:1615:sacred",
+   "artistId": "summerfest-2022:sacred",
+   "day": 8,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uscellular-connection-stage:1815:a-flock-of-seagulls",
+   "artistId": "summerfest-2022:a-flock-of-seagulls",
+   "day": 8,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uscellular-connection-stage:2015:xposed-4heads",
+   "artistId": "summerfest-2022:xposed-4heads",
+   "day": 8,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uscellular-connection-stage:2200:abc",
+   "artistId": "summerfest-2022:abc",
+   "day": 8,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uline-warehouse:1200:john-kocher",
+   "artistId": "summerfest-2022:john-kocher",
+   "day": 8,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uline-warehouse:1345:the-joyce-boys",
+   "artistId": "summerfest-2022:the-joyce-boys",
+   "day": 8,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uline-warehouse:1530:the-high-kings",
+   "artistId": "summerfest-2022:the-high-kings",
+   "day": 8,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uline-warehouse:1730:gaelic-storm",
+   "artistId": "summerfest-2022:gaelic-storm",
+   "day": 8,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uline-warehouse:1930:lines-in-the-sky",
+   "artistId": "summerfest-2022:lines-in-the-sky",
+   "day": 8,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:uline-warehouse:2130:skillet",
+   "artistId": "summerfest-2022:skillet",
+   "day": 8,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:1230:kitty-soft-paw",
+   "artistId": "summerfest-2022:kitty-soft-paw",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:1500:mills",
+   "artistId": "summerfest-2022:mills",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:1615:tigera",
+   "artistId": "summerfest-2022:tigera",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:1730:you-win",
+   "artistId": "summerfest-2022:you-win",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:1845:carr",
+   "artistId": "summerfest-2022:carr",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:2000:ambar-lucid",
+   "artistId": "summerfest-2022:ambar-lucid",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d8:johnson-controls-world-sound-stage:2130:dj-shawna",
+   "artistId": "summerfest-2022:dj-shawna",
+   "day": 8,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:american-family-insurance-amphitheater:1930:thomas-rhett",
+   "artistId": "summerfest-2022:thomas-rhett",
+   "day": 9,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:american-family-insurance-amphitheater:1930:ryan-hurd",
+   "artistId": "summerfest-2022:ryan-hurd",
+   "day": 9,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:american-family-insurance-amphitheater:1930:rhett-akins",
+   "artistId": "summerfest-2022:rhett-akins",
+   "day": 9,
+   "stageId": "summerfest-2022:american-family-insurance-amphitheater",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:bmo-harris-pavilion:1200:school-of-rock-wi-il",
+   "artistId": "summerfest-2022:school-of-rock-wi-il",
+   "day": 9,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:bmo-harris-pavilion:1530:de-la-buena",
+   "artistId": "summerfest-2022:de-la-buena",
+   "day": 9,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:bmo-harris-pavilion:1730:phun-a-tribute-to-phish",
+   "artistId": "summerfest-2022:phun-a-tribute-to-phish",
+   "day": 9,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:bmo-harris-pavilion:1900:dj-kenny-perez",
+   "artistId": "summerfest-2022:dj-kenny-perez",
+   "day": 9,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:bmo-harris-pavilion:1930:gego-y-nony",
+   "artistId": "summerfest-2022:gego-y-nony",
+   "day": 9,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:bmo-harris-pavilion:2130:french-montana",
+   "artistId": "summerfest-2022:french-montana",
+   "day": 9,
+   "stageId": "summerfest-2022:bmo-harris-pavilion",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:miller-lite-oasis:1245:7th-heaven",
+   "artistId": "summerfest-2022:7th-heaven",
+   "day": 9,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:miller-lite-oasis:1430:no-quarter-led-zeppelin-tribute",
+   "artistId": "summerfest-2022:no-quarter-led-zeppelin-tribute",
+   "day": 9,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:miller-lite-oasis:1600:dj-shawna",
+   "artistId": "summerfest-2022:dj-shawna",
+   "day": 9,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:miller-lite-oasis:1615:scott-e-berendt-and-the-us-project",
+   "artistId": "summerfest-2022:scott-e-berendt-and-the-us-project",
+   "day": 9,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:miller-lite-oasis:1815:the-warning",
+   "artistId": "summerfest-2022:the-warning",
+   "day": 9,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:miller-lite-oasis:2015:piqued-jacks",
+   "artistId": "summerfest-2022:piqued-jacks",
+   "day": 9,
+   "stageId": "summerfest-2022:miller-lite-oasis",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:generac-power-stage:1200:the-belle-weather",
+   "artistId": "summerfest-2022:the-belle-weather",
+   "day": 9,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:generac-power-stage:1345:illuminati-hotties",
+   "artistId": "summerfest-2022:illuminati-hotties",
+   "day": 9,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:generac-power-stage:1530:bob-mould",
+   "artistId": "summerfest-2022:bob-mould",
+   "day": 9,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:generac-power-stage:1730:dry-cleaning",
+   "artistId": "summerfest-2022:dry-cleaning",
+   "day": 9,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:generac-power-stage:1930:parquet-courts",
+   "artistId": "summerfest-2022:parquet-courts",
+   "day": 9,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:generac-power-stage:2130:death-cab-for-cutie",
+   "artistId": "summerfest-2022:death-cab-for-cutie",
+   "day": 9,
+   "stageId": "summerfest-2022:generac-power-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:briggs-and-stratton-big-backyard:1200:school-of-rock-wi-il",
+   "artistId": "summerfest-2022:school-of-rock-wi-il",
+   "day": 9,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:briggs-and-stratton-big-backyard:1600:sister-hazel",
+   "artistId": "summerfest-2022:sister-hazel",
+   "day": 9,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:briggs-and-stratton-big-backyard:1800:the-cuz",
+   "artistId": "summerfest-2022:the-cuz",
+   "day": 9,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:briggs-and-stratton-big-backyard:2000:dante-bowe",
+   "artistId": "summerfest-2022:dante-bowe",
+   "day": 9,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:briggs-and-stratton-big-backyard:2200:for-king-and-country",
+   "artistId": "summerfest-2022:for-king-and-country",
+   "day": 9,
+   "stageId": "summerfest-2022:briggs-and-stratton-big-backyard",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uscellular-connection-stage:1200:school-of-rock-wi-il",
+   "artistId": "summerfest-2022:school-of-rock-wi-il",
+   "day": 9,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uscellular-connection-stage:1615:louie-and-the-flashbombs",
+   "artistId": "summerfest-2022:louie-and-the-flashbombs",
+   "day": 9,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uscellular-connection-stage:1815:zola-jesus",
+   "artistId": "summerfest-2022:zola-jesus",
+   "day": 9,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uscellular-connection-stage:2015:black-rebel-motorcycle-club",
+   "artistId": "summerfest-2022:black-rebel-motorcycle-club",
+   "day": 9,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uscellular-connection-stage:2200:the-cult",
+   "artistId": "summerfest-2022:the-cult",
+   "day": 9,
+   "stageId": "summerfest-2022:uscellular-connection-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uline-warehouse:1200:school-of-rock-wi-il",
+   "artistId": "summerfest-2022:school-of-rock-wi-il",
+   "day": 9,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uline-warehouse:1530:the-noize",
+   "artistId": "summerfest-2022:the-noize",
+   "day": 9,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uline-warehouse:1730:the-marshall-tucker-band",
+   "artistId": "summerfest-2022:the-marshall-tucker-band",
+   "day": 9,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uline-warehouse:1930:the-sedonas",
+   "artistId": "summerfest-2022:the-sedonas",
+   "day": 9,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:uline-warehouse:2130:rick-springfield",
+   "artistId": "summerfest-2022:rick-springfield",
+   "day": 9,
+   "stageId": "summerfest-2022:uline-warehouse",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:johnson-controls-world-sound-stage:1200:school-of-rock-wi-il",
+   "artistId": "summerfest-2022:school-of-rock-wi-il",
+   "day": 9,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:johnson-controls-world-sound-stage:1615:the-appalachians",
+   "artistId": "summerfest-2022:the-appalachians",
+   "day": 9,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:johnson-controls-world-sound-stage:1730:ben-harold-and-the-rising",
+   "artistId": "summerfest-2022:ben-harold-and-the-rising",
+   "day": 9,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:johnson-controls-world-sound-stage:1845:mike-mains-and-the-branches",
+   "artistId": "summerfest-2022:mike-mains-and-the-branches",
+   "day": 9,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:johnson-controls-world-sound-stage:2000:guster",
+   "artistId": "summerfest-2022:guster",
+   "day": 9,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "summerfest-2022:d9:johnson-controls-world-sound-stage:2130:dj-bizzon",
+   "artistId": "summerfest-2022:dj-bizzon",
+   "day": 9,
+   "stageId": "summerfest-2022:johnson-controls-world-sound-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
    "site": "milwaukeerecord.com",
    "url": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
-   "title": "Here’s the full Summerfest 2022 schedule, with dates, times, and stages",
+   "title": "Here’s the full Summerfest 2022 schedule, with dates, times, and stages | Milwaukee Record",
    "publisher": "Milwaukee Record",
    "published": "2022-03-29",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "6bb68c3789e2099a1b0e7be680a93086b338f02b03c009c05f5fe0ac4a978290",
-   "bytes": 13596
+   "fetchedAt": "2026-12-09",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "bd8bfd51176117f5addfc1cd05b7c452cb0ede385b1ca86ae1114d0f59918d23",
+   "bytes": 44840
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://milwaukeerecord.com/music/hey-here-are-more-than-100-headliners-for-summerfest-2022/",
-    "fetchedAt": "2026-12-03",
-    "sha256": "6bb68c3789e2099a1b0e7be680a93086b338f02b03c009c05f5fe0ac4a978290"
+    "fetchedAt": "2026-12-09",
+    "sha256": "bd8bfd51176117f5addfc1cd05b7c452cb0ede385b1ca86ae1114d0f59918d23"
    }
   ]
  }
