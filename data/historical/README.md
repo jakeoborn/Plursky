@@ -1107,6 +1107,9 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   printed in the rows, a kept spelling is not itself mapped, and the mapping
   runs before the exclusions, which name the kept spelling; the ledger lists
   them.
+- When a reviewed source sheet already includes a printed row, `publicationExclusions`
+  can exclude that exact `day`, `stage`, `start` and `billing` from the published
+  edition while keeping the source sheet and recording the rationale in `dropped`.
 - An edition's line in `expected-counts.json` changes only with `--relock`,
   after the source was re-reviewed; a lineup's line is replaced without it
   when the edition becomes a schedule.

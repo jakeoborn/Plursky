@@ -63040,6 +63040,30 @@
   "mainStage": null
  },
  {
+  "id": "countdown-nye-2026:cdny-baauer",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Baauer",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "baauer",
+    "role": "performer"
+   }
+  ],
+  "act": "baauer",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
   "id": "countdown-nye-2026:cdny-blaise-bracic",
   "source": "live",
   "festivalId": "countdown-nye-2026",
@@ -63907,6 +63931,30 @@
    }
   ],
   "act": "lyny-b2b-peekaboo",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-lyon",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Lyøn",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lyon",
+    "role": "performer"
+   }
+  ],
+  "act": "lyon",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -68125,7 +68173,7 @@
   "day": 1,
   "stage": "Neon Garden",
   "start": "15:30",
-  "end": "17:15",
+  "end": "18:30",
   "printed": "Ana Rova",
   "setTag": null,
   "performers": [
@@ -68213,30 +68261,6 @@
   "act": "b-set-b2b-ex-dee",
   "closing": false,
   "stageLineage": "edc-thailand:boombox-stage",
-  "mainStage": null
- },
- {
-  "id": "edc-thailand-2026:edcth-baggi",
-  "source": "live",
-  "festivalId": "edc-thailand-2026",
-  "festivalBrand": "edc-thailand",
-  "year": 2026,
-  "date": "2026-12-18",
-  "day": 1,
-  "stage": "Neon Garden",
-  "start": "17:15",
-  "end": "18:30",
-  "printed": "Baggi",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "baggi",
-    "role": "performer"
-   }
-  ],
-  "act": "baggi",
-  "closing": false,
-  "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
  {
@@ -68369,7 +68393,7 @@
   "day": 1,
   "stage": "Kinetic Field",
   "start": "23:02",
-  "end": "00:32",
+  "end": "00:30",
   "printed": "Charlotte de Witte",
   "setTag": null,
   "performers": [
@@ -68512,7 +68536,7 @@
   "date": "2026-12-18",
   "day": 1,
   "stage": "Kinetic Field",
-  "start": "16:00",
+  "start": "15:30",
   "end": "17:09",
   "printed": "Hanky",
   "setTag": null,
@@ -68989,30 +69013,6 @@
   "mainStage": null
  },
  {
-  "id": "edc-thailand-2026:edcth-vintage-culture",
-  "source": "live",
-  "festivalId": "edc-thailand-2026",
-  "festivalBrand": "edc-thailand",
-  "year": 2026,
-  "date": "2026-12-18",
-  "day": 1,
-  "stage": "Neon Garden",
-  "start": "23:00",
-  "end": "00:30",
-  "printed": "Vintage Culture",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "vintage-culture",
-    "role": "performer"
-   }
-  ],
-  "act": "vintage-culture",
-  "closing": true,
-  "stageLineage": "edc-thailand:neon-garden",
-  "mainStage": null
- },
- {
   "id": "edc-thailand-2026:edcth-whomadewho-hybrid-dj-set",
   "source": "live",
   "festivalId": "edc-thailand-2026",
@@ -69021,8 +69021,8 @@
   "date": "2026-12-18",
   "day": 1,
   "stage": "Neon Garden",
-  "start": "20:00",
-  "end": "21:30",
+  "start": "20:30",
+  "end": "21:00",
   "printed": "WhoMadeWho (Hybrid DJ Set)",
   "setTag": "Hybrid DJ Set",
   "performers": [
@@ -69033,6 +69033,34 @@
   ],
   "act": "whomadewho",
   "closing": false,
+  "stageLineage": "edc-thailand:neon-garden",
+  "mainStage": null
+ },
+ {
+  "id": "edc-thailand-2026:edcth-whomadewho-b2b-rafael",
+  "source": "live",
+  "festivalId": "edc-thailand-2026",
+  "festivalBrand": "edc-thailand",
+  "year": 2026,
+  "date": "2026-12-18",
+  "day": 1,
+  "stage": "Neon Garden",
+  "start": "23:00",
+  "end": "02:00",
+  "printed": "WhoMadeWho B2B Rafael",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "whomadewho",
+    "role": "b2b"
+   },
+   {
+    "key": "rafael",
+    "role": "b2b"
+   }
+  ],
+  "act": "whomadewho-b2b-rafael",
+  "closing": true,
   "stageLineage": "edc-thailand:neon-garden",
   "mainStage": null
  },
@@ -69678,7 +69706,7 @@
   "day": 2,
   "stage": "Kinetic Field",
   "start": "23:12",
-  "end": "00:32",
+  "end": "00:30",
   "printed": "Martin Garrix",
   "setTag": null,
   "performers": [
@@ -69749,7 +69777,7 @@
   "date": "2026-12-19",
   "day": 2,
   "stage": "Neon Garden",
-  "start": "16:00",
+  "start": "15:30",
   "end": "17:15",
   "printed": "NOON",
   "setTag": null,
@@ -70378,7 +70406,7 @@
   "day": 3,
   "stage": "Kinetic Field",
   "start": "23:17",
-  "end": "00:32",
+  "end": "00:30",
   "printed": "DJ Snake",
   "setTag": null,
   "performers": [
@@ -70451,19 +70479,15 @@
   "stage": "Kinetic Field",
   "start": "21:39",
   "end": "23:09",
-  "printed": "Green Velvet B2B Steve Angello",
+  "printed": "Steve Angello",
   "setTag": null,
   "performers": [
    {
-    "key": "green-velvet",
-    "role": "b2b"
-   },
-   {
     "key": "steve-angello",
-    "role": "b2b"
+    "role": "performer"
    }
   ],
-  "act": "green-velvet-b2b-steve-angello",
+  "act": "steve-angello",
   "closing": false,
   "stageLineage": "edc-thailand:kinetic-field",
   "mainStage": null
@@ -763717,30 +763741,6 @@
   "mainStage": null
  },
  {
-  "id": "electric-forest-2023:d1:the-brainery:1130:wally-talks-the-health-of-the-forest",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-22",
-  "day": 1,
-  "stage": "The Brainery",
-  "start": "11:30",
-  "end": "12:00",
-  "printed": "Wally Talks: The Health of the Forest",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "wally-talks-the-health-of-the-forest",
-    "role": "performer"
-   }
-  ],
-  "act": "wally-talks-the-health-of-the-forest",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
   "id": "electric-forest-2023:d1:the-brainery:1215:polyamory-101",
   "source": "edition",
   "festivalId": "electric-forest-2023",
@@ -765111,30 +765111,6 @@
   "mainStage": null
  },
  {
-  "id": "electric-forest-2023:d2:tripolee:1200:yoga",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-23",
-  "day": 2,
-  "stage": "Tripolee",
-  "start": "12:00",
-  "end": "13:15",
-  "printed": "YOGA",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "yoga",
-    "role": "performer"
-   }
-  ],
-  "act": "yoga",
-  "closing": false,
-  "stageLineage": "electric-forest:tripolee",
-  "mainStage": null
- },
- {
   "id": "electric-forest-2023:d2:tripolee:1400:fury",
   "source": "edition",
   "festivalId": "electric-forest-2023",
@@ -766028,30 +766004,6 @@
   "mainStage": null
  },
  {
-  "id": "electric-forest-2023:d3:the-brainery:1130:guided-meditation-and-breathwork-to-energize-and-connect",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-24",
-  "day": 3,
-  "stage": "The Brainery",
-  "start": "11:30",
-  "end": "12:00",
-  "printed": "Guided Meditation & Breathwork to Energize & Connect",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "guided-meditation-and-breathwork-to-energize-and-connect",
-    "role": "performer"
-   }
-  ],
-  "act": "guided-meditation-and-breathwork-to-energize-and-connect",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
   "id": "electric-forest-2023:d3:the-brainery:1215:accepting-neurodiversity",
   "source": "edition",
   "festivalId": "electric-forest-2023",
@@ -766385,30 +766337,6 @@
   "act": "golden-features",
   "closing": true,
   "stageLineage": "electric-forest:the-observatory",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d3:tripolee:1200:yoga",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-24",
-  "day": 3,
-  "stage": "Tripolee",
-  "start": "12:00",
-  "end": "13:15",
-  "printed": "YOGA",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "yoga",
-    "role": "performer"
-   }
-  ],
-  "act": "yoga",
-  "closing": false,
-  "stageLineage": "electric-forest:tripolee",
   "mainStage": null
  },
  {
@@ -767371,30 +767299,6 @@
   "act": "dixon-s-violin",
   "closing": true,
   "stageLineage": "electric-forest:the-observatory",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d4:tripolee:1200:yoga",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-25",
-  "day": 4,
-  "stage": "Tripolee",
-  "start": "12:00",
-  "end": "13:15",
-  "printed": "YOGA",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "yoga",
-    "role": "performer"
-   }
-  ],
-  "act": "yoga",
-  "closing": false,
-  "stageLineage": "electric-forest:tripolee",
   "mainStage": null
  },
  {

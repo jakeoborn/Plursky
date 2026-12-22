@@ -121,7 +121,7 @@ function SpotifyScreen({ state, setState }) {
               ? <>Your lineup is <span style={{ fontStyle: "italic" }}>personalised</span></>
               : <>Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span></>}
           </div>
-          <div style={{ fontSize: 12, opacity: 0.75, lineHeight: 1.55, marginBottom: 16, maxWidth: "88%" }}>
+          <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 16 }}>
             {connected
               ? matched.length
                 ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.`
@@ -197,7 +197,7 @@ function SpotifyScreen({ state, setState }) {
 
           {!amConnected && (
             <>
-              <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14, maxWidth: "88%" }}>
+              <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14 }}>
                 Scan your Apple Music library to find which artists you already know and love.
               </div>
               {amError && (
@@ -2404,7 +2404,10 @@ function _matchSongAtTime(artist, trackData, photoTakenAt, festId) {
     if (clock && clock.tracklistUrl && clock.tracklistUrl === trackData.url && typeof clock.wallZeroMs === "number") {
       const pos = photoMs - clock.wallZeroMs;
       const last = tracks[tracks.length - 1].timeMs;
-      if (pos >= 0 && pos <= last + 8 * 60000) {
+      // SYNCED needs a DOCUMENTED cue at or before the photo: a tracklist whose
+      // first cue is 0:45 says nothing about 0:20 (an undocumented intro), so
+      // that photo falls through to the schedule estimate, LIKELY.
+      if (pos >= 0 && pos >= tracks[0].timeMs && pos <= last + 8 * 60000) {
         const i = cueAt(pos);
         // Cues are hand-placed and a DJ blends for 10-30 s, so within 15 s of a
         // cue the song is genuinely ambiguous: the clock is right, the label

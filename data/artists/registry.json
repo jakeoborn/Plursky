@@ -36637,6 +36637,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "countdown-nye-2026:cdny-baauer",
    "coachella-2016:d3:sahara:1800:baauer",
    "coachella-2016:d6:sahara:1800:baauer",
    "countdown-nye-2016:d1:infinity:2330:baauer",
@@ -36658,7 +36659,7 @@
    "outside-lands-2013:d2:twin-peaks:1715:baauer"
   ],
   "firstSeen": "2013-06-22",
-  "lastSeen": "2021-10-30",
+  "lastSeen": "2027-01-01",
   "photo": null,
   "links": []
  },
@@ -38128,7 +38129,6 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-thailand-2026:edcth-baggi",
    "awakenings-2026:d3:area-bar-le-duc:2000:baggi",
    "countdown-nye-2015:d1:resolution-stage:1700:baggi",
    "edc-las-vegas-2014:d3:stage-7:2100:baggi",
@@ -38155,7 +38155,7 @@
    "escape-halloween-2017:d2:slaughterhouse:1600:baggi"
   ],
   "firstSeen": "2014-06-22",
-  "lastSeen": "2026-12-18",
+  "lastSeen": "2026-07-12",
   "photo": null,
   "links": []
  },
@@ -176193,7 +176193,6 @@
    "nocturnal-wonderland-2026:nw-green-velvet",
    "arc-2026:arc-green-velvet-b2b-josh-baker-grid-d4",
    "decadence-colorado-2026:dec-green-velvet",
-   "edc-thailand-2026:edcth-green-velvet-b2b-steve-angello",
    "arc-2024:d3:expansions:2030:carl-cox-b2b-green-velvet",
    "arc-2025:d2:expansions:2030:green-velvet-b2b-skepta",
    "beyond-wonderland-gorge-2021:d1:caterpillar-s-garden:1800:green-velvet",
@@ -178736,21 +178735,6 @@
   ],
   "firstSeen": "2017-04-14",
   "lastSeen": "2019-05-30",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "guided-meditation-and-breathwork-to-energize-and-connect",
-  "name": "Guided Meditation & Breathwork to Energize & Connect",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "electric-forest-2023:d3:the-brainery:1130:guided-meditation-and-breathwork-to-energize-and-connect"
-  ],
-  "firstSeen": "2023-06-24",
-  "lastSeen": "2023-06-24",
   "photo": null,
   "links": []
  },
@@ -262717,6 +262701,21 @@
    "shambhala-2026:d3:pagoda:2100:lyny"
   ],
   "firstSeen": "2022-06-26",
+  "lastSeen": "2027-01-01",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lyon",
+  "name": "Lyøn",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "countdown-nye-2026:cdny-lyon"
+  ],
+  "firstSeen": "2027-01-01",
   "lastSeen": "2027-01-01",
   "photo": null,
   "links": []
@@ -347136,6 +347135,7 @@
   "billings": [
    "iii-points-2026:iiip-brunello-b2b-rafael",
    "crssd-fall-2026:crssd-rafael",
+   "edc-thailand-2026:edcth-whomadewho-b2b-rafael",
    "edc-thailand-2026:edcth-rafael",
    "day-zero-tulum-2027:dzt-rafael",
    "coachella-2027:coa27-rafael",
@@ -453160,7 +453160,6 @@
    "iii-points-2026:iiip-max-styler-b2b-vintage-cul",
    "hard-summer-2026:hs2-vintage-culture",
    "arc-2026:arc-vintage-culture-b2b-damian-lazarus-expansions-d4",
-   "edc-thailand-2026:edcth-vintage-culture",
    "day-zero-tulum-2027:dzt-vintage-culture",
    "coachella-2027:coa27-vintage-culture",
    "edc-mexico-2027:edcmx27-vintage-culture",
@@ -456623,21 +456622,6 @@
   ],
   "firstSeen": "2010-07-24",
   "lastSeen": "2026-03-28",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "wally-talks-the-health-of-the-forest",
-  "name": "Wally Talks: The Health of the Forest",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "electric-forest-2023:d1:the-brainery:1130:wally-talks-the-health-of-the-forest"
-  ],
-  "firstSeen": "2023-06-22",
-  "lastSeen": "2023-06-22",
   "photo": null,
   "links": []
  },
@@ -460627,6 +460611,7 @@
   "billings": [
    "arc-2026:arc-carlita-b2b-whomadewho-expansions-d4",
    "edc-thailand-2026:edcth-whomadewho-hybrid-dj-set",
+   "edc-thailand-2026:edcth-whomadewho-b2b-rafael",
    "time-warp-2027:tw27-whomadewho-hybrid-dj-set",
    "edc-mexico-2027:edcmx27-whomadewho",
    "coachella-2023:d2:yuma:2000:whomadewho",
@@ -468114,9 +468099,6 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "electric-forest-2023:d2:tripolee:1200:yoga",
-   "electric-forest-2023:d3:tripolee:1200:yoga",
-   "electric-forest-2023:d4:tripolee:1200:yoga",
    "electric-forest-2024:d2:tripolee:1200:yoga",
    "electric-forest-2024:d3:tripolee:1200:yoga",
    "electric-forest-2024:d4:tripolee:1200:yoga",
@@ -468124,7 +468106,7 @@
    "electric-forest-2025:d3:tripolee:1230:yoga",
    "electric-forest-2025:d4:tripolee:1230:yoga"
   ],
-  "firstSeen": "2023-06-23",
+  "firstSeen": "2024-06-21",
   "lastSeen": "2025-06-22",
   "photo": null,
   "links": []

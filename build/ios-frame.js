@@ -344,7 +344,7 @@ function IOSDevice({
       inset: 0,
       overflow: 'hidden',
       background: dark ? 'var(--paper)' : 'var(--paper)',
-      fontFamily: '-apple-system, system-ui, sans-serif',
+      fontFamily: 'var(--font-ui, -apple-system, system-ui, sans-serif)',
       WebkitFontSmoothing: 'antialiased'
     }
   }, React.createElement("div", {

@@ -16,7 +16,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { EDITIONS, dropReason, lineupDropReason } from "./editions.mjs";
+import { EDITIONS, dropReason, lineupDropReason, setDropReason, assertPublicationExclusions } from "./editions.mjs";
 import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
@@ -41,8 +41,8 @@ export const performerKeys = name => name.split(/\s+(?:B2B|B3B)\s+/i).filter(p =
 
 // Printed rows the library does not keep (editions.mjs DROP_RULES/ACTIVITIES),
 // with the reason, in sheet order. build writes them to ledger/<id>.json.
-export const droppedRows = rows => rows.flatMap(r => {
-  const why = dropReason(r.artist, r.stage);
+export const droppedRows = (rows, id) => rows.flatMap(r => {
+  const why = setDropReason(id, r);
   return why ? [{ day: +r.day, stage: r.stage, start: r.start, end: r.end || null, billing: r.artist, ...why }] : [];
 });
 
@@ -62,8 +62,9 @@ export function buildEdition(id, rows, ledger) {
     if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: performerKeys(name) });
     return a;
   };
+  assertPublicationExclusions(id, rows);
   for (const r of rows) {
-    if (dropReason(r.artist, r.stage)) continue;
+    if (setDropReason(id, r)) continue;
     const day = +r.day, stage = stageId(r.stage);
     // An untimed day's sets (ACL 2017 W2) carry no start or end at all.
     // A billed act the timetable printed no time for (extract-unofficial-
@@ -267,7 +268,7 @@ if (isMain) {
     const edition = lineup ? buildLineupEdition(id, rows, ledger) : buildEdition(id, rows, ledger);
     built.push(edition);
     const out = JSON.stringify(edition, null, 1) + "\n";
-    const ledOut = JSON.stringify({ ...ledger, dropped: lineup ? droppedLineupRows(rows) : droppedRows(rows) }, null, 2) + "\n";
+    const ledOut = JSON.stringify({ ...ledger, dropped: lineup ? droppedLineupRows(rows) : droppedRows(rows, id) }, null, 2) + "\n";
     const file = H(`editions/${id}.json`);
     if (check) {
       const same = existsSync(file) && readFileSync(file, "utf8") === out;

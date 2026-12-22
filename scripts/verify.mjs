@@ -69,6 +69,7 @@ execFileSync(process.execPath, ["scripts/test-analytics.mjs"], { cwd: ROOT, stdi
 execFileSync(process.execPath, ["scripts/test-content-readiness.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-tm-affiliate.mjs"], { cwd: ROOT, stdio: "inherit" });
 execFileSync(process.execPath, ["scripts/test-get-app-banner.mjs"], { cwd: ROOT, stdio: "inherit" });
+execFileSync(process.execPath, ["scripts/test-weather-endpoint.mjs"], { cwd: ROOT, stdio: "inherit" });
 
 // ── 0. Tracked-symlink gate ────────────────────────────────────────────────
 // A symlink committed at the repo root killed the GitHub Pages deploy on
@@ -2493,6 +2494,20 @@ for (const [script, label] of [
   }
 }
 
+// ── 1z-a2a. setlist 404s: only setlist.fm's own empty is cached ─────────────
+// A missing or unavailable proxy route is a 404 too; it stays retryable.
+{
+  console.log("▸ setlist 404 gate — upstream no-result cached, route-missing retryable");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-setlist-404.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`setlist 404 regression failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-a2b. Apple Music playlists use credited songs only ─────────────────
 // The real createAppleMusicPlaylist against a stubbed Apple API: a song is
 // used only when the catalog credits the act (or the moment's artist and
@@ -3057,6 +3072,20 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`sitemap commit rows failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// Issue #740: the Pages deploy names its artifact per run attempt, waits
+// (bounded) for it to be listed, and deploys that same name.
+{
+  console.log("▸ Pages artifact gate — one name per run attempt on upload, wait and deploy");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-pages-artifact-name.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`pages artifact name failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -3688,12 +3717,12 @@ for (const [label, file] of [
 }
 
 // ── 1z-tp. Today print: the ticket / journey Today and the artist hero under
-// the approved Sora + chalk/charcoal direction (2026-10-12). Every lifecycle
+// the approved chalk/charcoal direction (2026-10-12). Every lifecycle
 // state at 390 and 320 in both modes: chalk/charcoal sheet, the verified accent
-// a thin rule, Sora rendered at the approved scale, AA on real pixels, the
+// a thin rule, Chivo and Geologica rendered at the approved scale, AA on real pixels, the
 // stamp upright, every control 44px, the four steps routed, every ledger hero.
 {
-  console.log("▸ Today print gate — chalk/charcoal, Sora, every state, both modes, 390 and 320");
+  console.log("▸ Today print gate — chalk/charcoal, Chivo + Geologica, every state, both modes, 390 and 320");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-today-print.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });

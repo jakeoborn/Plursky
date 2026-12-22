@@ -30,17 +30,91 @@ function validateGrant(rec, fail) {
   if (!Number.isFinite(day) || day > Date.parse(rec.reviewedAt)) fail('email grant date required, on or before review');
   if (!/^[a-f0-9]{64}$/.test(rec.grantEvidenceSha256 || '')) fail('email grant needs the archived message hash');
 }
+// An official publication (Dec 20 2026 kickoff, item 2): a photo the artist,
+// their label or their management published on their own page, recorded per
+// photo: who published it and in what role, the page, the exact original
+// asset, when it was read, and what it is shown as. NOT a promoter, a booking
+// agency, a general publisher, a platform avatar, a repost or a bare image
+// URL: the role is a closed list, platforms are refused by host, and the
+// page must be a page, not the image itself. Display only: allowExport stays
+// false (checked for every source below).
+// Instinct's rulings, Dec 20: the publishing page is NOT a license grant, so an
+// official row carries no license or licenseUrl at all; a label or management
+// role needs the page's own words showing that relationship (roleEvidence,
+// below:
+// "a company that also books qualifies only where the source shows it manages
+// that artist"); the credit names the photographer when the source does, and
+// otherwise names the publisher as the SOURCE, never as the photographer.
+const OFFICIAL_ROLES = new Set(['artist', 'label', 'management']);
+const PLATFORM_HOST = /(^|\.)(instagram\.com|cdninstagram\.com|facebook\.com|fbcdn\.net|threads\.net|tiktok\.com|twitter\.com|x\.com|twimg\.com|soundcloud\.com|sndcdn\.com|spotify\.com|scdn\.co|link\.me|linktr\.ee|youtube\.com|youtu\.be|ytimg\.com|bandcamp\.com|bcbits\.com|mixcloud\.com|beatport\.com|music\.apple\.com|mzstatic\.com|reddit\.com|redd\.it|pinterest\.com|dropbox\.com|drive\.google\.com|googleusercontent\.com)$/i;
+const GRANT_FIELDS = ['grantType', 'grantUrl', 'grantText', 'grantFrom', 'grantDate', 'grantEvidenceSha256'];
+// Instinct, Dec 20 (2nd ruling): a FIRST-PARTY page proves a label or management
+// role when it labels a roster as the company's managed artists / the label's
+// own artists and places this artist in it, or (label) a release page names
+// the artist and identifies the label on that release. Review records the
+// three together: { url, label, entry }. A generic roster, an isolated
+// heading ("Management"), the company's own name, or a booking listing is not
+// enough. None of this proves reuse rights; it only proves who published.
+// Instinct, #785 hold (Dec 21): the parser cannot yet tell who manages whom ("Managed by
+// Test Artist" from Red Light Management reads as a management claim), so for this
+// release a role is shown ONLY by a known neutral roster heading over an exact roster
+// entry. Any other wording (a relationship phrase, a negation, a service offer, a bio
+// line, the company's own name, a bare "Management") is refused and goes to review.
+const ROSTER_HEADING = {
+  management: new Set(['artists we manage', 'management roster', 'our management roster', 'management clients', 'our management clients', 'managed artists']),
+  label: new Set(['label roster', 'our label roster', 'label artists', 'our label artists', 'artists on the label', 'label family', 'our label family']),
+};
+const fold = x => String(x).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+// The page itself, never the image: a source page whose path is an image file, or the
+// asset's own address with another query, is the asset (Instinct, #785 review).
+const IMAGE_PATH = /\.(jpe?g|png|gif|webp|avif|heic|heif|svg|bmp|tiff?)$/i;
+const sameResource = (a, b) => a.origin === b.origin && a.pathname.replace(/\/+$/, '') === b.pathname.replace(/\/+$/, '');
+const host = u => new URL(u).hostname.replace(/^www\./, '');
+function validateRoleEvidence(rec, fail) {
+  const ev = rec.roleEvidence, bad = why => fail('role evidence: ' + why);
+  if (!ev || typeof ev !== 'object') bad("a label or management role needs the page's own words showing it ({ url, label, entry })");
+  if (!https(ev.url) || host(ev.url) !== host(rec.sourceUrl)) bad('the url must be a first-party page, on the publishing site');
+  if (IMAGE_PATH.test(new URL(ev.url).pathname)) bad('the url must be a page, not an image file');
+  if (!noAddress(ev.label) || !noAddress(ev.entry)) bad('label and entry are quoted text');
+  if (!ROSTER_HEADING[rec.publisherRole].has(fold(ev.label))) bad('the label must be a known neutral roster heading ("Artists we manage", "Label roster"); any other wording goes to review until the parser can tell who manages whom');
+  // The WHOLE roster entry is the artist, under the app's own key (case, accents and set
+  // tags folded), never a part of it (Instinct, #785 hold): "AC/DC" is not evidence for
+  // "AC", nor "Tyler, The Creator" for "Tyler", and an entry that combines names or adds a
+  // title ("Night Drive — Test Artist") goes to review for a separately verified entry.
+  if (artistKey(ev.entry) !== artistKey(rec.artist)) bad('the entry must be the whole roster entry for this artist: a combined name, a title or a longer name goes to review');
+}
+function validateOfficial(rec, fail) {
+  if (rec.license !== undefined || rec.licenseUrl !== undefined) fail('an official publication carries no license: the page is not a grant');
+  if (!OFFICIAL_ROLES.has(rec.publisherRole)) fail('official publisher must be the artist, their label or their management');
+  if (!noAddress(rec.publisher) || rec.publisher.length > 32) fail('official publisher name required (32 characters, the credit line)');
+  if (rec.photographer !== undefined && !noAddress(rec.photographer)) fail('photographer, when named, is a name');
+  if (rec.author !== (rec.photographer ?? rec.publisher)) fail('credit: the named photographer, else the publisher (shown as the source)');
+  if (!https(rec.assetUrl)) fail('official source needs the exact original asset URL');
+  const page = new URL(rec.sourceUrl), img = new URL(rec.assetUrl);
+  if (img.href === page.href) fail('a bare image URL is not a publishing page');
+  if (sameResource(page, img) || IMAGE_PATH.test(page.pathname)) fail('a bare image URL is not a publishing page: the source must be the page that publishes it');
+  if (PLATFORM_HOST.test(page.hostname) || PLATFORM_HOST.test(img.hostname)) fail('platform content is not an official publication');
+  const day = /^\d{4}-\d{2}-\d{2}$/.test(rec.retrievedAt || '') && Date.parse(rec.retrievedAt + 'T00:00:00Z');
+  if (!Number.isFinite(day) || day > Date.parse(rec.reviewedAt)) fail('retrieval date required, on or before review');
+  if (rec.displayUse !== 'artist-portrait') fail('display use must be artist-portrait');
+  if (GRANT_FIELDS.some(k => rec[k] !== undefined)) fail('an official publication is not a press grant');
+  // Last, so a platform page or a bare URL is refused for that reason first.
+  if (rec.publisherRole !== 'artist') validateRoleEvidence(rec, fail);
+  else if (rec.roleEvidence !== undefined) fail("role evidence: the artist's own site needs none");
+}
 export function validatePhoto(rec, root) {
   const fail = reason => { throw new Error(`Artist photo: ${reason}`); };
   if (!rec || !cleanText(rec.artist) || !cleanText(rec.author)) fail('artist/author required');
   // The credit prints on one line under the hero; 32 characters fits 320px with margin.
   if (rec.author.length > 32) fail('author credit longer than 32 characters');
-  if (!['commons', 'press-kit'].includes(rec.source)) fail('source not permitted');
-  if (!licenses.has(rec.license) || !https(rec.licenseUrl) || !https(rec.sourceUrl)) fail('license/source evidence required');
+  if (!['commons', 'press-kit', 'official'].includes(rec.source)) fail('source not permitted');
+  if (!https(rec.sourceUrl) || (rec.source !== 'official' && (!licenses.has(rec.license) || !https(rec.licenseUrl)))) fail('license/source evidence required');
   if (!cleanText(rec.reviewedBy) || !/^\d{4}-\d{2}-\d{2}T/.test(rec.reviewedAt || '') || !Number.isFinite(Date.parse(rec.reviewedAt))) fail('review receipt required');
   if (rec.source === 'commons' && new URL(rec.sourceUrl).hostname !== 'commons.wikimedia.org') fail('Commons source mismatch');
   if (rec.source === 'commons' && rec.license === 'Press-Grant') fail('Commons license mismatch');
   if (rec.source === 'press-kit') validateGrant(rec, fail);
+  if (rec.source === 'official') validateOfficial(rec, fail);
+  else if (['publisher', 'publisherRole', 'roleEvidence', 'photographer', 'assetUrl', 'displayUse'].some(k => rec[k] !== undefined)) fail('only an official source carries official-publication fields');
   if (rec.source === 'press-kit' && /instagram\.com|spotify\.com/.test(new URL(rec.sourceUrl).hostname)) fail('platform content is not a press grant');
   if (rec.allowExport !== false) fail('exports remain separately gated');
   if (!/^artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.asset || '')) fail('local asset required');

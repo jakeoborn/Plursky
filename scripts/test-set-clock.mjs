@@ -44,7 +44,9 @@ try {
     const data=await _getTracklistForArtist(a.name,FEST);
     const at=ms=>_checkinTakenAt(cfg,ms);
     const saved=cfg.setClocks;
-    const run=(clock,ms)=>{cfg.setClocks=clock?{[a.id]:clock}:undefined;const m=_matchSongAtTime(a,data,at(ms),FEST);return m&&{song:m.song,confidence:m.confidence};};
+    const run=(clock,ms,td=data)=>{cfg.setClocks=clock?{[a.id]:clock}:undefined;const m=_matchSongAtTime(a,td,at(ms),FEST);return m&&{song:m.song,confidence:m.confidence};};
+    // First documented cue at 0:45 (an undocumented intro before it).
+    const lateFirst={...data,tracks:[{timeMs:45000,title:'FirstCue'},{timeMs:10*MIN,title:'Ten'}]};
     // The set went on 7 minutes late. 15 min after the SCHEDULED start the
     // schedule says "Ten"; the real clock says 8 min in, so "Opener".
     const late={wallZeroMs:startMs+7*MIN,tracklistUrl:TL,spreadMs:400,n:3};
@@ -59,6 +61,9 @@ try {
       // start is 1 minute into the recording. Before the fix this was null.
       early:run({...late,wallZeroMs:startMs-2*MIN},startMs-1*MIN),
       earlyNoClock:run(null,startMs-1*MIN),
+      // 0:20 into the recording, before the first documented cue (0:45): the
+      // clock is right but no cue covers the photo, so never SYNCED.
+      beforeFirstCue:run({...late,wallZeroMs:startMs},startMs+20000,lateFirst),
       label:_songConfidenceLabel('synced'),
       activeHasNoClock:!(window.FESTIVAL_CONFIG.setClocks&&window.FESTIVAL_CONFIG.setClocks[a.id]),
     };
@@ -72,9 +77,10 @@ try {
     const g=r[k];
     if(!g||g.song!==song||g.confidence!==conf)problems.push(`${k}: got ${JSON.stringify(g)}, expected ${song} / ${conf}`);
   }
+  if(r.beforeFirstCue&&r.beforeFirstCue.confidence==='synced')problems.push(`beforeFirstCue: a photo before the first documented cue was labelled SYNCED (${JSON.stringify(r.beforeFirstCue)})`);
   if(r.earlyNoClock!==null)problems.push(`earlyNoClock: got ${JSON.stringify(r.earlyNoClock)}, expected null (no clock, before the scheduled start)`);
   if(r.label!=='SYNCED')problems.push(`label for "synced" reads ${r.label}, must read SYNCED`);
   if(!r.activeHasNoClock)problems.push('the clock leaked into the ACTIVE festival config');
   if(problems.length){console.error(`✗ set clock [${r.artist}]:\n  `+problems.join('\n  '));process.exit(1);}
-  console.log(`✓ set clock: a measured clock re-places cues (SYNCED), and it is ignored for another recording, near a cue, before 0:00 and when absent (7 cases, ${r.artist})`);
+  console.log(`✓ set clock: a measured clock re-places cues (SYNCED), and it is ignored for another recording, near a cue, before 0:00 and when absent (8 cases, ${r.artist})`);
 } finally {server.kill('SIGTERM');}

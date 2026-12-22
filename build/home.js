@@ -18,15 +18,21 @@ function fmtCountdown(ms) {
   if (h >= 1) return `${h}H ${m.toString().padStart(2, "0")}M`;
   return `${m} MIN`;
 }
+function _nwsEndpoint() {
+  var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.weatherEndpoint;
+  return typeof u === "string" && /^https:\/\/api\.weather\.gov\//.test(u) ? u : null;
+}
 async function fetchEdcForecast() {
   try {
+    var endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     var cacheKey = `forecast_${FESTIVAL_CONFIG.id}`;
     var cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       var c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    var points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    var points = await fetch(endpoint, {
       headers: {
         Accept: "application/geo+json"
       }
@@ -50,13 +56,15 @@ async function fetchEdcForecast() {
 }
 async function fetchHourlyForecast() {
   try {
+    var endpoint = _nwsEndpoint();
+    if (!endpoint) return null;
     var cacheKey = `forecast_hourly_${FESTIVAL_CONFIG.id}`;
     var cacheRaw = localStorage.getItem(cacheKey);
     if (cacheRaw) {
       var c = JSON.parse(cacheRaw);
       if (Date.now() - c.fetchedAt < 3600000) return c.data;
     }
-    var points = await fetch(FESTIVAL_CONFIG.weatherEndpoint, {
+    var points = await fetch(endpoint, {
       headers: {
         Accept: "application/geo+json"
       }

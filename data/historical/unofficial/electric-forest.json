@@ -108,6 +108,16 @@
         "Energy Alchemy w/ Ayurveda & Sacred Sound"
       ],
       "why": "A talk and a wellness session, not billed music sets."
+    },
+    "publicationExclusions": {
+      "why": "Talk, guided meditation and yoga sessions, not billed music sets.",
+      "sets": [
+        { "day": 1, "stage": "The Brainery", "start": "11:30", "billing": "Wally Talks: The Health of the Forest" },
+        { "day": 2, "stage": "Tripolee", "start": "12:00", "billing": "YOGA" },
+        { "day": 3, "stage": "The Brainery", "start": "11:30", "billing": "Guided Meditation & Breathwork to Energize & Connect" },
+        { "day": 3, "stage": "Tripolee", "start": "12:00", "billing": "YOGA" },
+        { "day": 4, "stage": "Tripolee", "start": "12:00", "billing": "YOGA" }
+      ]
     }
   },
   "electric-forest-2022": {
