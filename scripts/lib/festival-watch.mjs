@@ -128,6 +128,9 @@ export function editionVerdict(ed, sig) {
   const headYears = (sig.heads || []).filter(h => h !== sig.title).flatMap(h => (h.match(/\b(19|20)\d{2}\b/g) || []).map(Number));
   if (headYears.includes(ed.year) && !headYears.some(y => y !== ed.year && y > ed.year - 3)) return "this";
   if (headYears.length && !headYears.includes(ed.year)) return "other";
+  // ...but a title that names only another year still says which edition it is.
+  const titleYears = (String(sig.title || "").match(/\b(19|20)\d{2}\b/g) || []).map(Number);
+  if (titleYears.length && !titleYears.includes(ed.year)) return "other";
   return "unknown";
 }
 

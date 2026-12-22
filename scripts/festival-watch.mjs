@@ -277,6 +277,8 @@ async function selfTest() {
     ok("an Insomniac timetable replaced in place (last May's → this May's) is SET-TIMES-PUBLISHED",
        compareSignals(edDays, "u", page(tt(24)), page(tt(23) + "<span>11:45 PM</span>")).some(e => e.type === "set-times-published" && !e.firstSight));
   }
+  ok("REAL: a title naming only last year ('Line-Up Artists | Electric Love Festival 2026') is last year's page",
+     compareSignals(stub, "u", null, shaped("Line-Up Artists | Electric Love Festival 2026", "Line-Up"))[0]?.type === "old-lineup-on-page");
   const have = { id: "y-2027", year: 2027, acts: ["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics B2B Level Up"], timed: 0 };
   const p1 = sig(["Fred again..", "Peggy Gou", "Sara Landry", "Subtronics", "Level Up"]);
   const p2 = sig(["Fred again..", "Peggy Gou", "Subtronics", "Level Up", "Dom Dolla", "Fisher", "Odesza"]);
