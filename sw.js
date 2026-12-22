@@ -28,9 +28,11 @@ const LOCAL = [
   './fonts/instrument-serif-italic-latin-ext.woff2',
   './fonts/martian-mono-latin.woff2',
   './fonts/martian-mono-latin-ext.woff2',
-  // The print's and the artist screen's face: Sora (OFL), one variable family.
-  './fonts/sora-latin.woff2',
-  './fonts/sora-latin-ext.woff2',
+  // The app's two faces: Chivo (titles) and Geologica (everything else), OFL.
+  './fonts/chivo-latin.woff2',
+  './fonts/chivo-latin-ext.woff2',
+  './fonts/geologica-latin.woff2',
+  './fonts/geologica-latin-ext.woff2',
   // Wave-1 festival data modules. Must be cached alongside data.jsx and must
   // load before it — index.html enforces the order; this list only has to make
   // sure they are all present offline. A missing one drops that festival from
