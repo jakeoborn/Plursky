@@ -131,6 +131,16 @@ function photoFor(key) {
   return (p.source === 'official' ? p.publisher : p.license && p.licenseUrl) ? p : null;
 }
 
+// A festival that published its lineup without a day split carries one
+// day bucket labelled TBA (dayDates[1].short === "TBA"). Its date is the
+// festival's first day only as a placeholder, so an artist page prints the
+// festival's dates and "day TBA", never an opening-day appearance.
+function tbaDates(festId) {
+  const c = cfgOf.get(festId)?.config, v = Object.values(c?.dayDates || {});
+  return v.length === 1 && v[0].short === 'TBA' && c.dates ? c.dates : null;
+}
+const whenLabel = b => { const t = b.fest && tbaDates(b.fest.id); return t ? `${t} (day TBA)` : dayLabel(b.date); };
+
 function setLine(b) {
   const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : 'billed, time TBA';
   return [b.stage, time].filter(Boolean).join(' · ');
@@ -171,14 +181,14 @@ function artistPage(key) {
     const head = hasFestPage(f.id) ? `<a href="/f/${esc(f.id)}/">${esc(f.name)}</a>` : esc(f.name);
     return `    <h3>${head}</h3>
     <ul class="sets">
-${rows.map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time><span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${rows.map(b => `      <li><time datetime="${esc(b.date)}">${esc(whenLabel(b))}</time><span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 ${srcLine ? `    <p class="note">${srcLine}</p>\n` : ''}`;
   }).join('');
 
   // Editions after 2026: lineups announced, listed as billed.
   const upcoming = later.length ? `    <ul class="sets">
-${later.map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time><span><strong>${hasFestPage(b.fest.id) ? `<a href="/f/${esc(b.fest.id)}/">${esc(b.fest.name)}</a>` : esc(b.fest.name)}</strong> · ${esc(setLine(b))}</span></li>`).join('\n')}
+${later.map(b => `      <li><time datetime="${esc(b.date)}">${esc(whenLabel(b))}</time><span><strong>${hasFestPage(b.fest.id) ? `<a href="/f/${esc(b.fest.id)}/">${esc(b.fest.name)}</a>` : esc(b.fest.name)}</strong> · ${esc(setLine(b))}</span></li>`).join('\n')}
     </ul>
 ` : '';
 
