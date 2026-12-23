@@ -6,7 +6,7 @@ description: >
   mount a component in isolation. Use for: "agent browser test", "tour the
   app", "screenshot Memories/Lineup/Me", "verify the redesign in the real
   app", "navigate to the X tab and check", visual/nav/feel audits. Complements
-  plursky-verify (which does Babel-parse + component mount probe); this one
+  plursky-verify (which runs the parse gate + mount probe); this one
   boots index.html and navigates the real nav.
 ---
 

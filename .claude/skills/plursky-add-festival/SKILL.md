@@ -6,8 +6,8 @@ description: Add a new festival to Plursky end-to-end (data set, registry, badge
 # Add a festival to Plursky
 
 Read `docs/SPEC-add-festivals.md` first (data checklist + verify gate + Radiate
-priority order). This skill is the execution path. ACL (`data.jsx`, search
-`ACL_STAGES`) and Electric Forest (`EF_STAGES`) are the templates.
+priority order). This skill is the execution path. The templates are ACL
+(`data.jsx`, search `ACL_STAGES`) and the modules in `data/festivals/`.
 
 ## 0. GATE: are official set times published?
 
@@ -28,12 +28,16 @@ is always the festival's own site or app.
   replaces times/stages/map and flips `available`. Lineup-by-day is usually
   public months early — use real day assignments.
 
-## 1. Data set (all in data.jsx)
+## 1. Data set (a module in `data/festivals/<id>.js`)
+
+Start from the closest existing module. A new one also needs its `<script>` tag
+in `index.html`, its `sw.js` precache line and its id in the `data.jsx` list
+(grep an existing id, such as `time-warp-2027`, to see all three).
 
 Order matters only for readability; everything is wired by step 3.
 
-1. **Registry config** — full FESTIVAL_CONFIG inline in `FESTIVALS_REGISTRY`
-   (copy the `electric-forest-2026` entry shape): id (= localStorage prefix
+1. **Registry config** — full FESTIVAL_CONFIG for `FESTIVALS_REGISTRY`
+   (copy the config shape in the module you started from): id (= localStorage prefix
    `${id}_saved_v1`), names, dates, startMs/endMs (Date.UTC), tz/tzAbbr/
    `utcOffsetHours`, `dayDates` w/ `midnightUtc` (= local midnight in UTC —
    EDT = +4h, PDT = +7h), sunTimes, gps + onSiteRadiusMi, gpsAnchors,
@@ -43,8 +47,8 @@ Order matters only for readability; everything is wired by step 3.
    re-derived from the active config via `_daysFor` at the window export.
 2. **`<PREFIX>_STAGES`** — id/name/short/color/x/y/size + desc/vibe/vibeNote/
    peak. Colors distinct; x/y = percent on the map image (north-up).
-3. **`_<prefix>Mk` helper + `<PREFIX>_ARTISTS`** — copy `_efMk` (tier from
-   start hour, post-midnight `h<8 → +24`). Day-prefixed ids (`eft1`/`eff1`/…)
+3. **`_<prefix>Mk` helper + `<PREFIX>_ARTISTS`** — copy the helper from the module
+   you started from (post-midnight `h<8 → +24`). Day-prefixed ids (`eft1`/`eff1`/…)
    make day audits greppable. One entry per artist PER DAY for repeat acts.
 4. **`<PREFIX>_AMENITIES`** — 8-ish water/food/med/toilet/info entries.
 5. **`_DATA_SETS`** — add one line:
@@ -77,7 +81,7 @@ Serve the repo (`python3 -m http.server 8765`) and use Playwright
 (`node_modules/playwright`, see plursky-agent-browser skill for seeding:
 `onboarded='v1'`, `active_festival_id`, `${id}_saved_v1`).
 
-1. **plursky-verify**: Babel parse changed files + mount probe.
+1. **plursky-verify**: compile, parse gate and mount probe.
 2. **Switch matrix**: boot with each festival id; assert
    `window.FESTIVAL_CONFIG.id`, `DAYS` (labels AND dates — they were stale
    EDC values until v228), stage/artist counts, no pageerrors.
@@ -107,7 +111,7 @@ Serve the repo (`python3 -m http.server 8765`) and use Playwright
 
 ## 4. Ship (§0 approval gate)
 
-Propose → Jake approves → commit to main (deploy) with the standard
-Co-Authored-By trailer. `cap sync ios` rides the next archive — note it in
+Propose → Jake approves → open a PR, one per festival (merging it to main is the
+deploy). `cap sync ios` rides the next archive — note it in
 the session memory. If shipped `available:false`, record the flip-session
 trigger (set times drop ~9 days before gates; 2025 Forest = Jun 16).

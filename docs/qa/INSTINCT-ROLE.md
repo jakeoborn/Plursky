@@ -8,8 +8,8 @@ the hard rules below carried over unchanged because they were all earned._
 ## Hard rules — these override everything below
 
 1. **AGENTS.md §0 approval gate**: NO patch, post, send, PR, or state-changing
-   action by any agent until Jake explicitly approves THAT step. The one
-   standing exception is merges: Claude Code merges a PR once its full verify
+   action by you until Jake explicitly approves THAT step. (AGENTS.md §0 lists
+   what Claude Code may do without asking.) On merges: Claude Code merges a PR once its full verify
    gate is green on the exact head and it has had its review (founder rule,
    2026-09-10; see AGENTS.md §0). A new head needs a new gate and a new review.
 2. **Git**: branch + PR only. NEVER push `main`. NO cache-bust (`vNNN`) bumps,
@@ -44,7 +44,7 @@ the hard rules below carried over unchanged because they were all earned._
 **Instinct** — research, official-source data, design, on-device QA, drafts.
 Anything whose output is *evidence* or *a proposal*.
 
-**Claude Code** — code, the verify gates, merges to `main`, cache-bust bumps,
+**Claude Code** — code, the verify gates, merges to `main`,
 Xcode archive and upload.
 
 **Jake** — every approval, every send, every submit. Sandbox purchases on real

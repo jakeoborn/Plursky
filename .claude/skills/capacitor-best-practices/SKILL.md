@@ -69,15 +69,10 @@ export default config;
 
 ## Plugin Usage
 
-### CRITICAL: Always Use Latest Capacitor
+### Capacitor version
 
-Keep Capacitor core packages in sync:
-
-```bash
-npm install @capacitor/core@latest @capacitor/cli@latest
-npm install @capacitor/ios@latest @capacitor/android@latest
-npx cap sync
-```
+This app is pinned to Capacitor 6 and ships iOS only. Keep the `@capacitor/*`
+packages on the same major version, and treat a major upgrade as its own task.
 
 ### Plugin Installation Pattern
 
@@ -245,25 +240,6 @@ await Preferences.set({
 });
 ```
 
-### CRITICAL: Certificate Pinning
-
-For production apps handling sensitive data:
-
-```typescript
-// capacitor.config.ts
-const config: CapacitorConfig = {
-  plugins: {
-    CapacitorHttp: {
-      enabled: true,
-    },
-  },
-  server: {
-    // Disable cleartext in production
-    cleartext: false,
-  },
-};
-```
-
 ### HIGH: Root/Jailbreak Detection
 
 ```typescript
@@ -375,18 +351,6 @@ await CapacitorUpdater.reload();  // Disrupts user
 ```
 
 ## Native Project Management
-
-### iOS: Use Swift Package Manager (SPM)
-
-Modern approach - prefer SPM over CocoaPods:
-
-```ruby
-# Podfile - Remove plugin pods, use SPM instead
-target 'App' do
-  capacitor_pods
-  # Plugin dependencies via SPM in Xcode
-end
-```
 
 ### Android: Gradle Configuration
 

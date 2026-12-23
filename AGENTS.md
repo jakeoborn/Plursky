@@ -11,23 +11,33 @@ rules that cause real breakage if ignored.
 > `QA-v208.md` and `CLICKY-BRIEF-*.md` files are historical records of past
 > release QA, not current instructions.
 
-Plursky is a music-festival companion app: a **no-bundler static SPA** (plain
-`.jsx` files loaded as `<script type="text/babel">`) that ships to the web
+Plursky is a music-festival companion app: a **no-bundler static SPA** (`.jsx`
+files compiled to `build/*.js` and loaded as classic scripts) that ships to the web
 (plursky.com via GitHub Pages) **and** to iOS (App Store, via Capacitor).
 
 ---
 
 ## 0. Approval gate (HARD RULE — applies to EVERY agent)
 
-**No patching, version bumping, build sync, committing, pushing, or issue
-filing should happen until the user explicitly approves the next
-implementation step.**
+**Claude Code works without asking for each step.** It may read, diagnose, edit
+on a branch, run the gates, push PR branches after a green full verify, and open
+or update its PRs.
 
-Diagnose, read, propose — freely. But STOP before any action that changes the
-repo, the deploy, the build, or GitHub (edits, `vNNN` bumps, `cap sync`,
-commits, pushes, PRs, issues). Surface the plan and wait for an explicit
-"yes / go / do it" from the user for *that specific step*. One approval covers
-the step it was given for, not the next one. When in doubt, ask.
+**These always need the user's explicit "yes / go / do it" for that specific
+step. One approval covers the step it was given for, not the next one:**
+
+- a festival flip (§4), or anything else audience-facing outside a reviewed PR
+- an iOS version or build bump, archive, upload or App Store submission
+- prices, the paywall, or spending money
+- closing a PR, force-pushing, or deleting branches or data
+- database migrations and changes to production data
+- sending a message or email in the user's name (the agreed status thread is
+  the exception), or filing a GitHub issue
+- changing what a gate checks, a rights or licensing decision, or this section
+
+**Every other agent** still stops before any action that changes the repo, the
+deploy, the build or GitHub, and waits for approval of that specific step. When
+it is unclear whether a step is on the list, ask.
 
 **Standing exception — merges (founder rule, 2026-09-10).** A PR whose full
 verify gate is green on its exact head commit, and which has had its review, is
@@ -78,12 +88,12 @@ gates exist because that padding has been shipped before.
 
 | Agent | May do (after approval) | NEVER |
 |---|---|---|
-| **Claude Code** (terminal) | Repo surgery: multi-file edits, version bumps, the verify gate, **commits/merges to `main`** | Act without the approval gate above |
+| **Claude Code** (terminal) | Repo surgery: multi-file edits, version bumps, the verify gate, **merging PRs to `main`** | Take a step on the §0 list without a yes; push straight to `main` |
 | **Instinct** (on-screen) | Visual QA on the live app, **on-device testing**, official-source data research, design drafts, web-dashboard ops (App Store Connect, RevenueCat), Xcode triage. Code changes only via **branch + PR** | **Commit or push to `main`**; cache-bust or iOS version bumps; archive/upload; act without approval |
 | **Any other agent** | Branches / PRs / issues | Commit or push to `main` |
 
 `main` is the **live deploy** (push to main → plursky.com updates). Only Claude
-Code commits there, and only after both the approval gate (§0, including its
+Code merges there, through a PR, and only after both the approval gate (§0, including its
 standing merge exception) and the verify gate (§2) pass. **Instinct has GitHub
 write access but must NOT push to `main`** — it opens a branch + PR (or files an issue) and lets Claude Code run the gate and
 merge. Direct-to-main bypasses the only validation Plursky has. Note that Instinct
@@ -108,17 +118,17 @@ describe it in full: that is what the "born from" comments are for.
    `1.0.7 < 1.6` and gets REJECTED. The next marketing string must be
    numerically higher (e.g. `1.8 → 1.9`); the build number must be unique/higher.
 
-2. **There is NO build validation.** `scripts/build.mjs` only *copies* files —
-   a green `[build] dist/ ready` means nothing was validated. Changed `.jsx`
-   must pass: Babel transform (react preset) **+** a headless mount probe
-   (`#root` has children, key fns are `typeof function`) **+** a screenshot for
-   UI changes. (Claude Code has a `plursky-verify` skill for exactly this.)
+2. **A green build is not validation.** `scripts/build.mjs` compiles and *copies*
+   files; it never starts the app. Changed `.jsx` must pass
+   `node scripts/compile.mjs` **+** `node scripts/verify.mjs` (parse gate, mount
+   probe and the rest) **+** a screenshot for UI changes. (Claude Code has a
+   `plursky-verify` skill for exactly this.)
 
 3. **The cache-bust version is stamped at deploy.** The repo keeps the
    placeholder `v0000000000`; the Pages deploy and `scripts/build.mjs` replace
    it with a hash of the app shell, so nobody bumps a `vNNN` by hand (RELEASE.md
-   §2). A new `.jsx` file must be added to **both** the `index.html` `<script>`
-   tags **and** the `sw.js` precache list (each with `?v=`).
+   §2). A new `.jsx` file needs its compiled `build/<name>.js` added to **both** the
+   `index.html` `<script>` tags **and** the `sw.js` precache list (each with `?v=`).
 
 4. **No bundler — everything is global across `<script>`s.** Top-level
    `function`/`const` declarations become global; cross-file calls work by bare
@@ -153,7 +163,7 @@ Full ship flow + the pre-submit checklist live in **`RELEASE.md`**.
 ## 4. Definition of done
 
 A change is "done" when: source `.jsx` edited → verify gate passed (Babel +
-mount probe + screenshot) → committed to `main` → (for iOS) `build.mjs` + `cap sync ios` run.
+mount probe + screenshot) → merged to `main` through a PR → (for iOS) `build.mjs` + `cap sync ios` run.
 Reporting status = stating what was *measured on the artifact*, not what was
 intended.
 
