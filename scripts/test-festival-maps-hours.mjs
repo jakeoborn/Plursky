@@ -39,11 +39,14 @@ const MAPS = {
 const HOURS = {
   'nocturnal-wonderland-2026': ['https://www.nocturnalwonderland.com/guide/hours-and-info/', 'Festival hours: 3:00 PM – 12:00 AM each day.'],
   'dreamstate-socal-2026': ['https://socal.dreamstateusa.com/guide/hours-and-info/', 'Event hours: 4:00 PM – 1:00 AM.'],
+  'jackpot-2026': ['https://jackpotfestlv.com/frequently-asked-questions/', 'Festival hours: 5:00 PM – 1:00 AM each day.', '2026-12-23'],
 };
-// The dated block each official hours page prints, verbatim (read 2026-09-24).
+// The dated block each official hours page prints, verbatim (read 2026-09-24,
+// or on the read date HOURS gives as its third value).
 const DATED = {
   'nocturnal-wonderland-2026': 'September 19 + 20, 2026',
   'dreamstate-socal-2026': 'Friday, November 20 + Saturday, November 21, 2026',
+  'jackpot-2026': 'two nights, December 26 + 27, 2026',
 };
 // No map link: Outside Lands' /info returned 404 on 2026-09-24 and no other
 // first-party page carries a map (lane ruling: remove it until one resolves).
@@ -86,7 +89,7 @@ for (const e of REG) {
   const row = html.includes('<li>Hours: <a ');
   if (HOURS[id]) {
     check(!!line && line.startsWith(HOURS[id][1].replace(/&/g, '&amp;')), `${id}: the page does not print its hours line (${line})`);
-    check(!!line && line.includes(`href="${HOURS[id][0]}"`) && line.includes('checked 2026-09-24'), `${id}: the hours line does not cite its source and date`);
+    check(!!line && line.includes(`href="${HOURS[id][0]}"`) && line.includes(`checked ${HOURS[id][2] || '2026-09-24'}`), `${id}: the hours line does not cite its source and date`);
     check(row && html.includes(`<li>Hours: <a href="${HOURS[id][0]}"`), `${id}: Sources has no Hours row`);
   } else {
     check(!line && !row, `${id}: a page with no ruled hours prints an hours line or row`);

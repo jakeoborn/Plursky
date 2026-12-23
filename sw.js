@@ -51,6 +51,7 @@ const LOCAL = [
   `./data/festivals/escape-halloween-2026.js?v=${APP_VER}`,
   `./data/festivals/dreamstate-socal-2026.js?v=${APP_VER}`,
   `./data/festivals/decadence-colorado-2026.js?v=${APP_VER}`,
+  `./data/festivals/jackpot-2026.js?v=${APP_VER}`,
   `./data/festivals/countdown-nye-2026.js?v=${APP_VER}`,
   `./data/festivals/lights-all-night-2026.js?v=${APP_VER}`,
   `./data/festivals/decadence-arizona-2026.js?v=${APP_VER}`,
