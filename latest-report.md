@@ -1,11 +1,15 @@
-# Festival watch — 2026-12-23 12:33 UTC
+# Festival watch — 2026-12-23 13:27 UTC
 
-Checked 16 festival editions (22 page reads). Read-only: nothing in the app changed.
+Checked 38 festival editions (50 page reads, 4 failed). Read-only: nothing in the app changed.
 
-## New since the last check (2)
+## New since the last check (0)
 
-- **Time Warp Germany 2027** (`time-warp-2027`) — New names on the lineup: 6: BOSTON 168 · DAVID LÖHLEIN · FADI MOHEM · Joey Daniel · KYRUH · STEVIE MARTINEZ
-  https://www.time-warp.de/artists
-- **Day Zero Tulum 2027** (`day-zero-tulum-2027`) — New names on the lineup: 15: Carmen · Chlöe · Echoes · JOURNEY · Jungle · Milagres · Movement · Raresh · Rhadoo · SACRED · Share · THE CHANGE · Third Party · Title · Upgrade
-  https://dayzerofestival.com/tulum/
+Nothing new.
+
+## Pages that did not load
+
+- parookaville-2027 https://www.parookaville.com/de/line-up (404)
+- parookaville-2027 https://www.parookaville.com/en/line-up (404)
+- bumbershoot-2027 https://bumbershoot.com/ (The operation was aborted due to timeout)
+- bumbershoot-2027 https://bumbershoot.com/my-schedule (fetch failed)
 
