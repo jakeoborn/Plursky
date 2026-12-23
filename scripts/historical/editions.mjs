@@ -1338,6 +1338,6 @@ export function assertPublicationExclusions(id, rows) {
 export function setDropReason(id, row) {
   const ex = EDITIONS[id]?.publicationExclusions;
   return ex?.sets.some(s => matchesPublicationSet(row, s))
-    ? { category: "activity", reason: ex.why }
+    ? { category: ex.category || "activity", reason: ex.why }
     : dropReason(row.artist, row.stage);
 }

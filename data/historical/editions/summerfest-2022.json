@@ -6,6 +6,10 @@
  "timezone": "America/Chicago",
  "rolloverHour": 6,
  "completeness": "complete_schedule",
+ "partial": {
+  "asOf": "2026-12-09",
+  "text": "Not every stage is here. The source lists the eight main stages and has no Johnson Controls World Sound Stage acts for Thursday, July 7."
+ },
  "days": [
   {
    "day": 1,
@@ -3248,27 +3252,27 @@
    "artistId": "summerfest-2022:jason-aldean",
    "day": 1,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d1:american-family-insurance-amphitheater:1930:gabby-barrett",
    "artistId": "summerfest-2022:gabby-barrett",
    "day": 1,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d1:american-family-insurance-amphitheater:1930:john-morgan",
    "artistId": "summerfest-2022:john-morgan",
    "day": 1,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d1:bmo-harris-pavilion:1330:velveetatones",
@@ -4130,27 +4134,27 @@
    "artistId": "summerfest-2022:lil-wayne",
    "day": 3,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d3:american-family-insurance-amphitheater:1930:wiz-khalifa",
    "artistId": "summerfest-2022:wiz-khalifa",
    "day": 3,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d3:american-family-insurance-amphitheater:1930:wu-tang-clan",
    "artistId": "summerfest-2022:wu-tang-clan",
    "day": 3,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d3:bmo-harris-pavilion:1145:felix-and-fingers-dueling-pianos",
@@ -4580,36 +4584,36 @@
    "artistId": "summerfest-2022:disturbed",
    "day": 4,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:lamb-of-god",
    "artistId": "summerfest-2022:lamb-of-god",
    "day": 4,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:chevelle",
    "artistId": "summerfest-2022:chevelle",
    "day": 4,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d4:american-family-insurance-amphitheater:1930:new-medicine",
    "artistId": "summerfest-2022:new-medicine",
    "day": 4,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d4:bmo-harris-pavilion:1330:kic-band",
@@ -5021,27 +5025,27 @@
    "artistId": "summerfest-2022:machine-gun-kelly",
    "day": 5,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d5:american-family-insurance-amphitheater:1930:avril-lavigne",
    "artistId": "summerfest-2022:avril-lavigne",
    "day": 5,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d5:american-family-insurance-amphitheater:1930:iann-dior",
    "artistId": "summerfest-2022:iann-dior",
    "day": 5,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d5:bmo-harris-pavilion:1330:boney-fingers",
@@ -5435,27 +5439,27 @@
    "artistId": "summerfest-2022:halsey",
    "day": 6,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d6:american-family-insurance-amphitheater:1930:the-marias",
    "artistId": "summerfest-2022:the-marias",
    "day": 6,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d6:american-family-insurance-amphitheater:1930:abby-roberts",
    "artistId": "summerfest-2022:abby-roberts",
    "day": 6,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d6:bmo-harris-pavilion:1330:bobby-way-and-the-fabulous-wayouts",
@@ -5804,18 +5808,18 @@
    "artistId": "summerfest-2022:rod-stewart",
    "day": 7,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d7:american-family-insurance-amphitheater:1930:cheap-trick",
    "artistId": "summerfest-2022:cheap-trick",
    "day": 7,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d7:bmo-harris-pavilion:1200:doo-wop-daddies",
@@ -6578,27 +6582,27 @@
    "artistId": "summerfest-2022:thomas-rhett",
    "day": 9,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d9:american-family-insurance-amphitheater:1930:ryan-hurd",
    "artistId": "summerfest-2022:ryan-hurd",
    "day": 9,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d9:american-family-insurance-amphitheater:1930:rhett-akins",
    "artistId": "summerfest-2022:rhett-akins",
    "day": 9,
    "stageId": "summerfest-2022:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2022:d9:bmo-harris-pavilion:1200:school-of-rock-wi-il",

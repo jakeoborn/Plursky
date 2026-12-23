@@ -108,7 +108,8 @@ function sourceSentence(row, ed) {
   if (un) {
     const b = pv.billedWithoutTime, ls = b?.lineupSource || {};
     const more = b ? ` ${b.acts === 1 ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${b.acts === 1 ? 'is' : 'are'} not on that timetable, so ${b.acts === 1 ? 'it is' : 'they are'} listed under “No set time found”.` : '';
-    return `The day, stage and time of each set are from ${esc(un.name)}.${more}`;
+    const bill = (ed.sets || []).some(s => s.billStart) ? ' “Bill from” is the start of a bill several acts shared; the source gives no time for each act.' : '';
+    return `The day, stage and time of each set are from ${esc(un.name)}.${bill}${ed.partial ? ` ${esc(ed.partial.text)}` : ''}${(ed.notes || []).filter(n => n.report).map(n => ` ${esc(n.text)}`).join('')}${more}`;
   }
   if (row.liveSource) return `This is the schedule Plursky showed during the festival, read from ${row.liveSource.official ? "the festival's own schedule" : esc(row.liveSource.site)}.`;
   if (!(ed.sets || []).some(s => s.start)) return `The day and stage of each set are as the festival's official schedule printed them, without set times.`;
@@ -244,12 +245,12 @@ ${ed.days.map(d => {
       // A set the source printed with no time (a day the edition marks
       // untimed, or one misprinted range) is listed on its stage, untimed,
       // after the timed sets: never dropped and never given a time.
-      const untimedDay = sets.every(s => !s.start);
+      const untimedDay = sets.every(s => !s.start && !s.billStart);
       return `    <h3 id="day-${d.day}">${esc(dayHeading(d))}</h3>\n${untimedDay ? '    <p class="note">The source lists this day by stage, without set times.</p>\n' : ''}` + sts.map(st => `    <h4>${esc(stageName.get(st) || 'Stage')}</h4>
     <ul class="sets">
-${sets.filter(s => s.stageId === st).sort((a, b) => (a.start ? mins(a.start) : 1e9) - (b.start ? mins(b.start) : 1e9) || String(a.id).localeCompare(String(b.id))).map(s => {
+${sets.filter(s => s.stageId === st).sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1e9) - (b.start || b.billStart ? mins(b.start || b.billStart) : 1e9) || (a.billStart && b.billStart ? 0 : String(a.id).localeCompare(String(b.id)))).map(s => {
         const a = actById.get(s.artistId) || { name: s.artistId };
-        const t = s.start ? `<time datetime="${d.date}T${esc(s.start)}">${esc(s.start)}${s.end ? ` – ${esc(s.end)}` : ''}</time>` : '<time class="untimed">No time</time>';
+        const t = s.start ? `<time datetime="${d.date}T${esc(s.start)}">${esc(s.start)}${s.end ? ` – ${esc(s.end)}` : ''}</time>` : s.billStart ? `<time datetime="${d.date}T${esc(s.billStart)}">Bill from ${esc(s.billStart)}</time>` : '<time class="untimed">No time</time>';
         return `      <li>${t}<span>${actLink(a)}${alsoHtml(a)}</span></li>`;
       }).join('\n')}
     </ul>`).join('\n');
@@ -319,7 +320,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
 
   const title = anyTime ? `${fest} ${year} Set Times & Lineup · Plursky` : `${fest} ${year} Lineup · Plursky`;
   const desc = timed
-    ? `${fest} ${year} ${anyTime ? 'set times' : 'lineup by day and stage'}: ${nSets} sets on ${nStages} stages${venue ? ` at ${venue}` : ''}, ${when}. Every day and stage${top.length ? `, with ${listJoin(top)}` : ''}.`
+    ? `${fest} ${year} ${anyTime ? 'set times' : 'lineup by day and stage'}: ${nSets} sets on ${nStages} stages${venue ? ` at ${venue}` : ''}, ${when}. ${ed.partial ? 'The main stages by day' : 'Every day and stage'}${top.length ? `, with ${listJoin(top)}` : ''}.`
     : `${fest} ${year} lineup: ${actsN(ed.artists.length)}${venue ? ` at ${venue}` : ''}, ${when}${top.length ? `, with ${listJoin(top)}` : ''}.`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [

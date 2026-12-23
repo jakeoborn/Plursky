@@ -55,12 +55,13 @@ function problems(row, html) {
     else if ((m = /<h4>(.*)<\/h4>/.exec(line))) stage = unesc(m[1]);
     else if ((m = /<li><time (?:datetime="[^"]+T([0-9:]+)"|class="untimed")>/.exec(line))) {
       const act = unesc((/<span>(?:<a [^>]+>)?([^<]*)/.exec(line) || [])[1] || '');
-      got.push(`${day}|${stage}|${m[1] || ''}|${act}`);
+      // "Bill from" is a shared bill's start, told apart from an act's own.
+      got.push(`${day}|${stage}|${/>Bill from /.test(line) ? 'bill ' : ''}${m[1] || ''}|${act}`);
     }
   }
   if (timed) {
     const stageName = new Map(ed.stages.map(s => [s.id, s.name])), actName = new Map(ed.artists.map(a => [a.id, a.name]));
-    const exp = ed.sets.map(s => `${s.day}|${stageName.get(s.stageId) || 'Stage'}|${s.start || ''}|${actName.get(s.artistId) || s.artistId}`).sort();
+    const exp = ed.sets.map(s => `${s.day}|${stageName.get(s.stageId) || 'Stage'}|${s.billStart ? `bill ${s.billStart}` : s.start || ''}|${actName.get(s.artistId) || s.artistId}`).sort();
     const g = [...got].sort();
     if (g.length !== exp.length || g.some((x, i) => x !== exp[i])) out.push(`schedule has ${g.length} sets, edition has ${exp.length}${g.find((x, i) => x !== exp[i]) ? ` (first diff ${g.find((x, i) => x !== exp[i])})` : ''}`);
   }
@@ -138,6 +139,10 @@ if (sample) {
   ];
   for (const [what, mut] of MUTANTS) check(problems(row, mut(html)).length > 0, `mutation not caught: ${what}`);
 } else check(false, 'no unofficial timed edition to mutate');
+{ // A shared bill's start shown as each act's own time must fail.
+  const row = idx.find(r => r.id === 'summerfest-2022'), html = row && readFileSync(join(ROOT, 'past', row.id, 'index.html'), 'utf8');
+  check(!!html && problems(row, html).length === 0 && problems(row, html.replace('>Bill from 19:30<', '>19:30<')).length > 0, "mutation not caught: a shared bill's start as an act's own");
+}
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 6 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 7 mutations caught)`);
