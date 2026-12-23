@@ -21,7 +21,7 @@ import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
-import { nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
+import { creditKeys, nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -91,10 +91,25 @@ export function houseStyleNames(src, rulings = RULINGS) {
   return new Map([...houseStyleRulings(src, rulings)].map(([k, o]) => [k, ruledBilling(o)]));
 }
 
+// Who each billing credits, whatever order the rows came in. A ruled billing
+// credits the ruling's own performers (host and guest each, as the registry
+// does); any other row reads its name as printed. An act every row of which is
+// ruled carries the ruling's credits. When a plain row prints the same name,
+// the act keeps the plain reading and each ruled set carries its own
+// `performers`: one act on the bill, each set credited as its source says.
+export function settleCredits(artists, sets, ruledKeys) {
+  for (const a of artists) {
+    const mine = sets.filter(s => s.artistId === a.id), ruled = mine.filter(s => ruledKeys.has(s));
+    if (!ruled.length) continue;
+    if (ruled.length === mine.length) a.performers = ruled.map(s => ruledKeys.get(s)).sort((x, y) => x.join("+") < y.join("+") ? -1 : 1)[0];
+    for (const s of ruled) if (ruledKeys.get(s).join("+") !== a.performers.join("+")) s.performers = ruledKeys.get(s);
+  }
+}
+
 export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   const ed = EDITIONS[id];
   const ruledBy = houseStyleRulings(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null, rulings);
-  const stages = [], artists = [], sets = [], apart = new Set();
+  const stages = [], artists = [], sets = [];
   const stageId = name => {
     let s = stages.find(x => x.name === name);
     if (!s) stages.push(s = { id: `${id}:${slug(name)}`, name });
@@ -103,19 +118,14 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   // One act, one artist, however a source cased it: Escape 2019's page prints
   // "NuKid" on Friday and its graphic "NUKID" on Saturday. The artist keeps
   // its first printing; a set printed differently keeps its own `billing`.
-  // A ruled billing credits the ruling's own performers (host and guest each,
-  // as the registry does); anything else splits on b2b as printed. When those
-  // credits differ from how the ruled name itself reads ("Host w/ Guest" is
-  // one act as printed), the ruled act is its own artist, so a plain row of
-  // the same name keeps its own credits whichever row comes first.
-  const artistId = (name, ruled = null) => {
-    const read = performerKeys(name), performers = ruled ? ruled.performers.map(p => artistKey(p.name)) : read;
-    const aid = `${id}:${slug(name)}`, own = performers.join("+") === read.join("+") ? null : `${aid}-as-${performers.map(slug).join("-")}`;
-    let a = artists.find(x => own ? x.id === own : x.key === artistKey(name) && !apart.has(x.id));
-    if (!a) artists.push(a = { id: own || aid, name, key: artistKey(name), performers });
-    if (own) apart.add(own);
+  // Its credits are settled after the last row (settleCredits), so they never
+  // depend on which row came first.
+  const artistId = name => {
+    let a = artists.find(x => x.key === artistKey(name));
+    if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: performerKeys(name) });
     return a;
   };
+  const ruledKeys = new Map();   // set → the performers its ruling credits
   assertPublicationExclusions(id, rows);
   for (const r of rows) {
     if (setDropReason(id, r)) continue;
@@ -133,9 +143,11 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
     // A billed-only act came from a separate lineup sheet, not the timetable,
     // so the timetable's rulings do not file it.
     const ruled = !billedOnly && ruledBy.get(r.artist) || null;
-    const a = ruled ? artistId(ruledBilling(ruled), ruled) : artistId(r.artist);
+    const a = artistId(ruled ? ruledBilling(ruled) : r.artist);
     sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${billedOnly ? "billed" : untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
+    if (ruled) ruledKeys.set(sets[sets.length - 1], ruled.performers.map(p => artistKey(p.name)));
   }
+  settleCredits(artists, sets, ruledKeys);
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
     ...((ed.untimedDays || []).includes(i + 1) && { untimed: true }) }));
   // A live_dataset edition (live-dataset.mjs) names the live dataset it was
@@ -268,7 +280,7 @@ export function topActs(editions) {
   for (const e of editions.filter(listedEdition)) {
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
     const seen = new Set();
-    for (const a of e.artists || []) for (const k of keysOf(a)) if (k) seen.add(k);
+    for (const ks of creditKeys(e).values()) for (const k of ks) seen.add(k);
     for (const k of seen) {
       total.set(k, (total.get(k) || 0) + 1);
       const hk = `${fid}|${k}`;
