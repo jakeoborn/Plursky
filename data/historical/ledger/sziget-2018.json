@@ -1,30 +1,32 @@
 {
   "id": "sziget-2018",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "efestivals.co.uk",
-    "url": "https://www.efestivals.co.uk/festivals/sziget/2018/lineup.shtml",
-    "title": "Sziget Festival 2018 Line-up And Rumours",
-    "publisher": "eFestivals",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/sziget2018/",
+    "title": "Sziget 2018 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2018-08-06",
+    "fetchedAt": "2026-12-15",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "bc65aaf7331436d2070b54548c0132c8390c4167e95b7fdac46981a7a3532037",
-    "bytes": 3903
+    "sha256": "c61e5cb5dd6b3457a69e8453ee0bc9da12765e67cd448c64ded433f647e3ff8a",
+    "bytes": 46083
   },
   "printed": {
-    "days": {
-      "1": "Wed 8th",
-      "2": "Thu 9th",
-      "3": "Fri 10th",
-      "4": "Sat 11th",
-      "5": "Sun 12th",
-      "6": "Mon 13th",
-      "7": "Tue 14th",
-      "8": "Wed 15th"
-    }
+    "title": "Sziget 2018",
+    "days": [
+      "Wednesday 8th August",
+      "Thursday 9th August",
+      "Friday 10th August",
+      "Saturday 11th August",
+      "Sunday 12th August",
+      "Monday 13th August",
+      "Tuesday 14th August"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -35,11 +37,2062 @@
     "evidence": "https://abouthungary.hu/news-in-brief/sziget-festival-pulls-in-record-565000-visitors-in-2018",
     "published": "2018-08-16"
   },
-  "note": "eFestivals lineup page split by day, with no publication date and without stage names; its DAY UNKNOWN list repeats acts already listed by day (and a misprint, 1Motta, of the listed Motta), so it is not carried.",
-  "verified": {
-    "billings": 187,
-    "inSourceText": true
+  "note": "986 sets on 28 stages.",
+  "emptyDays": [
+    "2018-08-15"
+  ],
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Special Party: Ball Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Soul Rebels - Spiritual Revolution",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: Foam Bath",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: That Trip We Took With Dad",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Cinema: 1945",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Cinema: Genesis",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "How is fake news and disinformation affecting us?",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Magic Mirror",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "FAMEfatal - Open Rehearsal",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "NGO Island - Agora",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Students for Sensible Drug Policy (SSDP) The future of drugs",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "NGO Island - Agora",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Stádium Intézet Alapítvány Know Your Rights, Exercise Your Rights",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "NGO Island - Agora",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Greenpeace Magyarország Egyesület Active Environmentalism",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Chily Team",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 1,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 1,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:00",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Special Party: Love Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Go Green - Eco Conscious Living",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Caravan Tent",
+      "start": "19:30",
+      "end": "20:30",
+      "billing": "Tastes of the World: Cooking Dal Masoor & Chapatti",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: Flowers of Reverie",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: The Troupe",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "16:00",
+      "end": "17:30",
+      "billing": "Cinema: Aurora Borealis",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Cinema: The Butcher, The Whore and the One-Eyed Man",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "#GayTravel",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "NGO Island - Agora",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Mozgáskorlátozottak Egyesületeinek Országos Szövetsége Think Together with the Hungarian Stephen Hawking!",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "NGO Island - Agora",
+      "start": "17:00",
+      "end": "20:00",
+      "billing": "Copyfighters Standing On Giants' Shoulders",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Chily Team",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "11:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Pránanadi Tibetian Energetical Treatment",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Modern board games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Csapati Ceramic Studio",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Death Café Budapest: Let's stretch our boundaries of a taboo",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Amira Art Company & DJ Crez - Oriental Dance Theater",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Contact Improvisation Workshop (Dance)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Elmostix Juggler Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Trigatu contemporary indian dance workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Travelling Funfair",
+      "start": "13:00",
+      "end": "19:00",
+      "billing": "Hungarian Juggling Association",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:05",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 2,
+      "stage": "Travelling Funfair",
+      "start": "16:00",
+      "end": "21:00",
+      "billing": "Guest performers at Traveling Fun Fair",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Special Party: Freedom Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "I-Tal Is Vital - Vegan Revolution",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Caravan Tent",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "BCUC Makes Chakalaka",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: Somewhere In Europe",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: On Body And Soul",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "TEDx: Barbara Mate",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:25",
+      "end": "17:45",
+      "billing": "TEDx: Laura Neisz",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:45",
+      "end": "18:05",
+      "billing": "TEDx: Robert Meszaros",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:05",
+      "end": "18:25",
+      "billing": "TEDx: Adam Dallos",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:25",
+      "end": "18:45",
+      "billing": "TEDx: Marti Barbarics",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Cinema: Lajko - Gypsy In Space",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Magic Mirror",
+      "start": "15:00",
+      "end": "17:00",
+      "billing": "The Cakemaker",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Gay Közel-Kelet - Hassan Dibbs (aka Cupcake)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "NGO Island - Agora",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Union of European Federalists, Hungary Democratic consultation and the actual priorities of the EU",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "NGO Island - Agora",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Fesztivál Önkéntes Központ Introducing the HelloMentor Program",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "NGO Island - Agora",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Amnesty International Magyarország Human Rights",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "NGO Island - Agora",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "MusInc Make Music, Make a Change",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "08:00",
+      "billing": "Mantracadabra DJ's - Kimón",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "08:00",
+      "end": "10:00",
+      "billing": "Mantracadabra DJ's - Dorombal",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "23:00",
+      "end": "23:30",
+      "billing": "VJ Anima",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "11:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Pránanadi Tibetian Energetical Treatment",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Modern board games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Csapati Ceramic Studio",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Garden: Self-Awareness Playground by Self Groove",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Death Café Budapest: Let's stretch our boundaries of a taboo",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Amira Art Company & DJ Crez - Oriental Dance Theater",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Contact Improvisation Workshop (Dance)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Henna",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Trigatu contemporary indian dance workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Elmostix Juggler Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Travelling Funfair",
+      "start": "13:00",
+      "end": "19:00",
+      "billing": "Hungarian Juggling Association",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:05",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Travelling Funfair",
+      "start": "16:00",
+      "end": "21:00",
+      "billing": "Guest performers at Traveling Fun Fair",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 3,
+      "stage": "Travelling Funfair",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "The Yelling Kitchen Prince",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Special Party: Flag Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Colosseum sponsored by Telekom",
+      "start": "16:30",
+      "end": "18:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "Colosseum sponsored by Telekom",
+      "start": "21:00",
+      "end": "22:30",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    },
+    {
+      "day": 4,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Equal Rights & Justice - Human and Civil Rights",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Caravan Tent",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "Cooking Uova in Agrodolce",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: Stephen, The King",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: Granny Project",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "TEDx: Bence Paloczi",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:25",
+      "end": "17:45",
+      "billing": "TEDx: Orsolya Cseh",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:45",
+      "end": "18:00",
+      "billing": "TEDx: Salyik Balint",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:05",
+      "end": "18:25",
+      "billing": "TEDx: Eszter Farnady",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:25",
+      "end": "18:45",
+      "billing": "TEDx: Bettina Kallai",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:45",
+      "end": "19:05",
+      "billing": "TEDx: Julianna Paar",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "01:45",
+      "billing": "Cinema: The Whiskey Bandit",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Magic Mirror",
+      "start": "15:00",
+      "end": "17:00",
+      "billing": "Tom of Finland",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "A vágyálmok határain innen és túl",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "NGO Island - Agora",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Fesztivál Önkéntes Központ Volunteer programs of Bigger Events",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "NGO Island - Agora",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Stádium Intézet Alapítvány No Comments?Freedom of Expression and Every Day Censorship on FB",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "NGO Island - Agora",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Students for Sensible Drug Policy (SSDP) Harm Reduction",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "NGO Island - Agora",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Greenpeace Magyarország Egyesület The question of plastics is nowadays",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Moosz",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "23:00",
+      "end": "23:30",
+      "billing": "VJ Anima",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "11:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Pránanadi Tibetian Energetical Treatment",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Modern board games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Garden: Self-Awareness Playground by Self Groove",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Csapati Ceramic Studio",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Death Café Budapest: Let's stretch our boundaries of a taboo",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Contact Improvisation Workshop (Dance)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Amira Art Company & DJ Crez - Oriental Dance Theater",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Elmostix Juggler Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Trigatu contemporary indian dance workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Travelling Funfair",
+      "start": "13:00",
+      "end": "19:00",
+      "billing": "Hungarian Juggling Association",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:05",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Travelling Funfair",
+      "start": "16:00",
+      "end": "21:00",
+      "billing": "Guest performers at Traveling Fun Fair",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 4,
+      "stage": "Travelling Funfair",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "The Yelling Kitchen Prince",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Special Party: Sing-Along Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Africa Unites - The Unifying Message of Mankind's Mothership",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "19:30",
+      "end": "20:00",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Caravan Tent",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "Parno Graszt Cooks Lecso",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: Dollybirds",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: Brazils",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "TEDx: Fernanda Armenta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:25",
+      "end": "17:45",
+      "billing": "TEDx: Natasa Kovalik",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:45",
+      "end": "18:05",
+      "billing": "TEDx: Csongor Fenyes",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:05",
+      "end": "18:25",
+      "billing": "TEDx: Adam Sebesfi",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:25",
+      "end": "18:45",
+      "billing": "TEDx: Judy Zhang",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:45",
+      "end": "19:05",
+      "billing": "TEDx: Andras Galambos",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Cinema: A Kind of America 3",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Falura, Meleg! - Alec Furtek",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "NGO Island - Agora",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Fesztivál Önkéntes Központ Volunteer Programs of Smaller Events",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "NGO Island - Agora",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Jótékony Ser The Basics of Philathropy",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Garpo & Laslo",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "23:00",
+      "end": "23:30",
+      "billing": "Gonzo Visuals",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "11:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Pránanadi Tibetian Energetical Treatment",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Modern board games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Csapati Ceramic Studio",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Garden: Self-Awareness Playground by Self Groove",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Death Café Budapest: Let's stretch our boundaries of a taboo",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Amira Art Company & DJ Crez - Oriental Dance Theater",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Contact Improvisation Workshop (Dance)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Trigatu contemporary indian dance workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Henna",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Elmostix Juggler Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Travelling Funfair",
+      "start": "13:00",
+      "end": "19:00",
+      "billing": "Hungarian Juggling Association",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:05",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Travelling Funfair",
+      "start": "16:00",
+      "end": "21:00",
+      "billing": "Guest performers at Traveling Fun Fair",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 5,
+      "stage": "Travelling Funfair",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "The Yelling Kitchen Prince",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "19:00",
+      "end": "19:15",
+      "billing": "Special Party: Pom-Pom Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Dan Panaitescu Main Stage",
+      "start": "21:20",
+      "end": "21:30",
+      "billing": "Special Party: Glowsticks Party",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Think Global Act Local - Activism & Grassroots Movements",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Caravan Tent",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "The Alaev Family Cooks",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: The Toth Family",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: Short Film Selection of The Friss Hus International Shortfilm Fe",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "TEDx: Andras Kalnay",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:25",
+      "end": "17:45",
+      "billing": "TEDx: Monika Lukacs",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:45",
+      "end": "18:05",
+      "billing": "TEDx: Torda Turcsany",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:05",
+      "end": "18:25",
+      "billing": "TEDx: Nora Kuntz",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:25",
+      "end": "18:45",
+      "billing": "TEDx: Marton Lonai",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:45",
+      "end": "19:05",
+      "billing": "TEDx: Reka Zetelaki",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Cinema: Budapest Noir",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Magic Mirror",
+      "start": "15:00",
+      "end": "17:00",
+      "billing": "A Fantastic Woman",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Vallas Es Homoszexualitas",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "NGO Island - Agora",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Fesztivál Önkéntes Központ Introducing the Results of our Volunteer Research",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "NGO Island - Agora",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Lelki betérő What clanks under the hood?",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "NGO Island - Agora",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Egyesek Ifjúsági Egyesület International Youth Program Opportunities",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Genuma",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "23:00",
+      "end": "23:30",
+      "billing": "Gonzo Visuals",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "11:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Pránanadi Tibetian Energetical Treatment",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "11:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Pránanadi Tibetian Energetical Treatment",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Modern board games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Csapati Ceramic Studio",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Death Café Budapest: Let's stretch our boundaries of a taboo",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Amira Art Company & DJ Crez - Oriental Dance Theater",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Contact Improvisation Workshop (Dance)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Elmostix Juggler Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Trigatu contemporary indian dance workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Travelling Funfair",
+      "start": "13:00",
+      "end": "19:00",
+      "billing": "Hungarian Juggling Association",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:05",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Travelling Funfair",
+      "start": "16:00",
+      "end": "21:00",
+      "billing": "Guest performers at Traveling Fun Fair",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 6,
+      "stage": "Travelling Funfair",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Les Freres Jacquard - La Jacquaravane",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "11:00",
+      "end": "11:45",
+      "billing": "Joga - Cserző Luca",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "12:30",
+      "end": "13:15",
+      "billing": "Ballet Camara Afro Drumb Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "14:45",
+      "end": "15:30",
+      "billing": "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "15:30",
+      "end": "16:15",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Survival - New Social & Economical Models",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Afro-Latin-Reggae Village",
+      "start": "19:30",
+      "end": "20:00",
+      "billing": "Egyptian Belly Dance Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Caravan Tent",
+      "start": "17:15",
+      "end": "18:45",
+      "billing": "Transylvania (Tony Gatlif)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Caravan Tent",
+      "start": "19:00",
+      "end": "20:15",
+      "billing": "Nadara Makes Mush",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "12:00",
+      "end": "13:30",
+      "billing": "Film: The Treasure of Swamp Castle",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "14:00",
+      "end": "15:30",
+      "billing": "Cinema: Pappa Pia",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:05",
+      "end": "17:25",
+      "billing": "TEDx: Marcell Boviz",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:25",
+      "end": "17:45",
+      "billing": "TEDx: Reka Szentesi",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "17:45",
+      "end": "18:05",
+      "billing": "TEDx: Kovacs Jozsef",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:05",
+      "end": "18:25",
+      "billing": "TEDx: Eszter Szabo",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:25",
+      "end": "18:45",
+      "billing": "TEDx: Janka Cserhati-Herold",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "18:45",
+      "end": "19:05",
+      "billing": "TEDx: Gergely Hanko",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Cinema Hungary/TEDxBudapest Salon",
+      "start": "23:00",
+      "end": "00:30",
+      "billing": "Cinema: Jupiter's Moon",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Magic Mirror",
+      "start": "17:00",
+      "end": "18:30",
+      "billing": "Szabadsag Testveriseg, Melegseg",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "NGO Island - Agora",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Amnesty International Magyarország Open mic",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "NGO Island - Agora",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Lelki betérő What Makes Good Sex?",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "NGO Island - Agora",
+      "start": "18:00",
+      "end": "20:00",
+      "billing": "CAMAH A Cameroonian mini-gala",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Krisz Deak (Live) b2b Zol (Live) Technodub Seance",
+      "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden",
+      "start": "23:00",
+      "end": "23:30",
+      "billing": "Gonzo Visuals",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Workshops in the Tent: Urbandance Hiphop Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Workshops in the Tent: Amira Hatha Flow Yoga",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "12:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Modern board games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "13:00",
+      "end": "15:00",
+      "billing": "Workshops in the Garden: Csapati Ceramic Studio",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Workshops in the Garden: Dance Therapy Experiment - Contact, creativity, flow",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Amira Art Company & DJ Crez - Oriental Dance Theater",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Workshops in the Garden: Contact Improvisation Workshop (Dance)",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Elmostix Juggler Workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Workshops in the Garden: Trigatu contemporary indian dance workshop",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Travelling Funfair",
+      "start": "13:00",
+      "end": "19:00",
+      "billing": "Hungarian Juggling Association",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Travelling Funfair",
+      "start": "15:00",
+      "end": "23:05",
+      "billing": "Karzat Szinhaz: Travelling Funfair Games",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Travelling Funfair",
+      "start": "16:00",
+      "end": "21:00",
+      "billing": "Guest performers at Traveling Fun Fair",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    },
+    {
+      "day": 7,
+      "stage": "Travelling Funfair",
+      "start": "18:30",
+      "end": "20:00",
+      "billing": "Les Freres Jacquard - La Jacquaravane",
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts."
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Borns": "Børns"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "efestivals.co.uk",
+        "url": "https://www.efestivals.co.uk/festivals/sziget/2018/lineup.shtml",
+        "title": "Sziget Festival 2018 Line-up And Rumours",
+        "publisher": "eFestivals",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "bc65aaf7331436d2070b54548c0132c8390c4167e95b7fdac46981a7a3532037",
+        "bytes": 3903
+      },
+      "dates": "2018-08-08..2018-08-15",
+      "sheetSha256": "202eb5e88c5fe4174d93addc8db79839a14d37f0f3506c5e255d2c21cd2a162d"
+    },
+    "acts": [
+      {
+        "billing": "Jumodaddy",
+        "day": 2
+      },
+      {
+        "billing": "Roberto Rios",
+        "day": 2
+      },
+      {
+        "billing": "Sam Feldt",
+        "day": 3
+      },
+      {
+        "billing": "Sam Feldt (live)",
+        "day": 3
+      },
+      {
+        "billing": "Yellow Days",
+        "day": 6
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 606,
+    "inSourceText": true,
+    "sets": 739
+  },
+  "stageOrder": [
+    "Dan Panaitescu Main Stage",
+    "Colosseum sponsored by Telekom",
+    "Europe Stage presented by Ibis",
+    "Petőfi Rádió - Telekom Volt Festival Stage",
+    "Afro-Latin-Reggae Village",
+    "Budapest Park Tribute Stage",
+    "Campfire",
+    "Giant Street Theatre",
+    "Magic Mirror",
+    "Music Box",
+    "Slager FM Stage",
+    "Fidelio Theatre and Dance Tent (Grass)",
+    "Fidelio Theatre and Dance Tent (Outdoor)",
+    "Sziget Beach - Cökxpôn Chill Garden",
+    "Mastercard Stage by A38",
+    "World Music Stage",
+    "Bacardi Arena",
+    "Caravan Tent",
+    "Cirque du Sziget (Big Top Tent)",
+    "Cirque du Sziget (Outdoor Stage)",
+    "Lightstage",
+    "Fidelio Theatre and Dance Tent (Tent)",
+    "House of Hungarian Music - Classical, Opera, and Jazz Stage",
+    "No set time found"
+  ],
   "dropped": []
 }
