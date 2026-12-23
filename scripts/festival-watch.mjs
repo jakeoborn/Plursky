@@ -35,7 +35,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { freshFetch } from "./lib/fresh-fetch.mjs";
-import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, T } from "./lib/festival-watch.mjs";
+import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, knownHits, hitsNotInActs, actsOnPage, READER, visibleText, T } from "./lib/festival-watch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
@@ -171,7 +171,8 @@ async function run(eds, index, state, nowMs, all) {
     }
     const cur = pageSignal(r.html, index, years);
     // A failed read in between does not count as the "before": compare with the last good read.
-    const before = prev?.hits ? prev : null;
+    // One made by older reading rules is a new baseline, not a "before".
+    const before = prev?.hits && prev.reader === READER ? prev : null;
     for (const e of compareSignals(ed, url, before, cur)) events.push({ edition: ed.id, name: ed.name, ...e });
     if (/data-timestamp-start=/.test(r.html) && !ed.timed) {
       const { parseDay } = await import("./fetch-insomniac-settimes.mjs");
@@ -233,6 +234,19 @@ async function selfTest() {
   ok("a one-word name that is a page word is ignored (Love)", !s.hits.includes("Love"));
   ok("a name is matched word for word, never inside another word (Fisher in 'Fishermen')", !sig(["Fishermen"]).hits.includes("Fisher"));
   ok("a one-word name under 5 letters is not counted (Zedd): too many page words look like one", !sig(["Zedd"]).hits.includes("Zedd"));
+  // Real lines from dayzerofestival.com/tulum/ and mexico.edc.com (2026-12-23).
+  const lineIndex = buildNameIndex(["Share", "Movement", "SACRED", "THE CHANGE", "Title", "Chlöe", "Chloé Caillet", "Raresh", "Rhadoo", "Satori", "Simon Patterson", "Echoes", "Secret Echoes", "Versa", "FuntCase"].map(name => ({ name, kind: "performer" })));
+  const reads = html => knownHits(visibleText(html), lineIndex).join();
+  ok("REAL: a sentence that contains a word an act is named after names no act",
+     reads("<p>We are thrilled to share with you an exclusive livestream.</p><p>Firelight, first light, music, movement and human connection come together.</p><p>A sacred ritual where sound, nature and humans meet.</p><p>click the “change sector” button</p>") === "");
+  ok("REAL: an unfilled {title} placeholder is not an act", reads("<h3>{title}</h3>") === "");
+  ok("REAL: CHLOÉ CAILLET is not Chlöe, and SECRET ECHOES (LIVE) is not Echoes", reads("<li>CHLOÉ CAILLET</li><li>SECRET ECHOES (LIVE)</li>") === "Chloé Caillet,Secret Echoes");
+  ok("REAL: names set apart on one line all count (parentheses, commas, B2B, a leading +)",
+     reads("<li>RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</li><li>SATORI (LIVE)</li><li>+ Simon Patterson</li><li>DPMO Presents: beastboi. B2B FuntCase B2B Versa</li>") === "FuntCase,Raresh,Rhadoo,Satori,Simon Patterson,Versa");
+  ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
+  ok("REAL: an act billed as A + B is on the page when A and B are listed apart", actsOnPage(["John Askew + Simon Patterson"], ["John Askew", "Simon Patterson"]).length === 1 && !actsOnPage(["John Askew + Simon Patterson"], ["John Askew"]).length);
+  ok("a member of a billed project is not a new name", hitsNotInActs(["Raresh", "Rhadoo", "Satori"], ["RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)"]).join() === "Satori");
+  ok("every read says which rules made it, so a rule change starts a new baseline", sig([]).reader === READER);
   ok("clock times are counted; years, prices and scores are not", sig([], "<p>9:30 PM 21:30 10h15 2027 $129.99 3-1 24:00</p>").times === 3);
   const stub = { id: "x-2027", year: 2027, acts: [], timed: 0, prevLineup: ["Kaskade", "Zedd", "RL Grime", "ISOxo", "Level Up", "Ocean", "Odesza", "Fisher", "Mau P", "Subtronics", "Dom Dolla", "Chris Lake", "Charlotte de Witte"] };
   const teaser = sig(["Fred again..", "Peggy Gou"]);

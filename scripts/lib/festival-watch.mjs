@@ -14,7 +14,7 @@
 // reviewed PR, so a bad read can never overwrite good data.
 
 import { createHash } from "node:crypto";
-import { decode, performers } from "../audit-lineup-drift.mjs";
+import { decode, performers, members } from "../audit-lineup-drift.mjs";
 
 // ---------- text ----------
 // Visible text only: <script> payloads keep stale names, <style> holds noise.
@@ -67,17 +67,32 @@ export function buildNameIndex(registry) {
   return index;
 }
 
-// Every known name the text prints, by registry name, sorted.
+// How a bill separates acts on one line, and what it prints beside a name.
+const BETWEEN = /\s*[,;·•|/()[\]:]\s*|\s+[–—-]\s+|\s+(?:b2b|b3b|b4b|f2f|vs\.?|feat\.?|ft\.?|with|presents?:?|pres\.?|x|\+)\s+|&(?=\S)(?<=\S&)/i;
+const BESIDE = /^(?:live|dj set|live set|dj|hybrid set|sunrise set|sunset set|official|[a-z]{2,3}|\d.*)$/i;
+
+// The entries a line lists: "RPR SOUNDSYSTEM (RARESH, RHADOO)" is three,
+// "SATORI (LIVE)" is one, a sentence is itself.
+export function lineEntries(line) {
+  const parts = String(line).split(BETWEEN).map(p => p.trim())
+    .filter(p => normWords(p) && !BESIDE.test(p));
+  return parts.map(p => normWords(p).replace(/ (?:live|dj set|live set)$/, ""));
+}
+
+// Every known name the text prints as an entry of its own, by registry name,
+// sorted. A bill sets each act apart (its own element, or commas, slashes, B2B);
+// a sentence that happens to contain a word some act is named after ("we are
+// thrilled to share with you", "firelight, music, movement and connection")
+// does not name that act, and "CHLOÉ CAILLET" is not Chlöe.
 export function knownHits(text, index) {
-  const words = normWords(text).split(" ").filter(Boolean);
-  const out = new Set(), max = Math.min(index.longest || 6, 6);
-  for (let i = 0; i < words.length; i++) {
-    let gram = "";
-    for (let k = 0; k < max && i + k < words.length; k++) {
-      gram = k ? gram + " " + words[i + k] : words[i];
-      const hit = index.get(gram);
-      if (hit) out.add(hit);
-    }
+  const out = new Set();
+  // `{title}` is an unfilled template slot, not text.
+  for (const line of String(text).replace(/\{[^{}\n]*\}/g, " ").split(/\n/)) {
+    const whole = index.get(normWords(line).replace(/ (?:live|dj set|live set)$/, "")) || index.get(normWords(line));
+    if (whole) { out.add(whole); continue; }
+    const entries = lineEntries(line), hits = entries.map(e => index.get(e)).filter(Boolean);
+    // In a list most entries are acts; in a sentence with commas one word is.
+    if (hits.length && hits.length * 2 >= entries.length) for (const h of hits) out.add(h);
   }
   return [...out].sort((a, b) => a.localeCompare(b));
 }
@@ -134,6 +149,10 @@ export function editionVerdict(ed, sig) {
   return "unknown";
 }
 
+// Goes up when the reading rules change: a saved read made by other rules is not
+// a "before" to compare with (names would look added or dropped that never moved).
+export const READER = 2;
+
 // What one read of one page says.
 export function pageSignal(html, index, years) {
   const text = visibleText(html);
@@ -144,7 +163,7 @@ export function pageSignal(html, index, years) {
   const epochDays = [...new Set([...String(html).matchAll(/data-timestamp-start="(\d+)"/g)]
     .map(m => new Date(+m[1] * 1000).toISOString().slice(0, 10)))].sort().slice(0, 12);
   return {
-    hits, times: times.length,
+    reader: READER, hits, times: times.length,
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
     title: normWords(visibleText((/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html) || [])[1] || "")) || null,
@@ -157,14 +176,15 @@ export function pageSignal(html, index, years) {
 
 // ---------- matching Plursky's own acts ----------
 // An act counts as "on the page" if its billed name, or every performer in it
-// ("A B2B B"), is among the page's known hits.
+// ("A B2B B", "A + B"), is among the page's known hits.
 export function actsOnPage(acts, hits) {
   const have = new Set(hits.map(normWords));
-  return acts.filter(a => have.has(normWords(a)) || performers(a).every(p => have.has(normWords(p))));
+  const all = names => names.every(p => have.has(normWords(p)));
+  return acts.filter(a => have.has(normWords(a)) || all(performers(a)) || (members(a).length > 1 && all(members(a))));
 }
 export function hitsNotInActs(hits, acts) {
   const mine = new Set();
-  for (const a of acts) { mine.add(normWords(a)); for (const p of performers(a)) mine.add(normWords(p)); }
+  for (const a of acts) for (const p of [a, ...performers(a), ...members(a)]) mine.add(normWords(p));
   return hits.filter(h => !mine.has(normWords(h)));
 }
 

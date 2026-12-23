@@ -26,6 +26,17 @@ word against the ~27,000 names in `data/artists/registry.json`), how many
 registry instead of each site's markup means one reader works on every site;
 the three site-specific parsers in `audit-lineup-drift.mjs` stay for exact diffs.
 
+A name counts only as an **entry of its own**: its own element or line, or one
+item of a list set apart by commas, slashes, parentheses, B2B and the like,
+where at least half the items are known artists. Many artists are named after
+ordinary words, so a sentence that contains one ("thrilled to share with you")
+names nobody. When these reading rules change, raise `READER` in
+`scripts/lib/festival-watch.mjs`: the next read of each page is then a new
+baseline instead of a list of names that seem to have come or gone.
+
+A page that lists everyone who ever played (an artist archive) is not a source
+for one edition's lineup. Leave it out of the sources file and pin the entry.
+
 | Event | Rule |
 | --- | --- |
 | lineup-announced | An edition Plursky has no lineup for newly prints 12+ known artists, and the page is not last edition's bill (mentions the edition's year; on first sight, under half the names match the last edition in `data/historical`) |
