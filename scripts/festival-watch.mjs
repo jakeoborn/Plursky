@@ -351,6 +351,23 @@ async function selfTest() {
       ok("an act with a guest or a format in brackets is still the act", read("<li>Hybrid Minds (w/ Tempza)</li><li>Bonobo (live band)</li><li>Max Cooper (Live/AV)</li>")
         === "Bonobo | Bonobo (live band) | Hybrid Minds | Hybrid Minds (w/ Tempza) | Max Cooper | Max Cooper (Live/AV)", read("<li>Hybrid Minds (w/ Tempza)</li><li>Bonobo (live band)</li><li>Max Cooper (Live/AV)</li>"));
     }
+    {
+      // Introductions and promo lines, each with one-word names, full names and both.
+      const lists = [["Kaskade", "Subtronics", "Cassius"], ["Chris Lake", "Speedy J", "Donato Dozzy"], ["Kaskade", "Chris Lake", "Cassius", "Speedy J"]];
+      const marks = [l => l.join(", "), l => l.slice(0, -1).join(", ") + " and " + l.at(-1), l => l.join(" • "), l => l.join("<br>")];
+      const bills = ["The first DJs to join us are: ", "The first acts for our 2027 edition are: ", "Joining us in 2027: ", "First names for 2027: ", "Phase one of the lineup: ", "We are proud to announce: ", "Say hello to your 2027 headliners: ",
+        "Meet the artists of Saturday: ", "Playing at the main stage: ", "Lineup: ", "Calling all fans of techno: ", "This year we welcome:<br>", "<b>Here is who will be with you in May:</b> "];
+      const promos = ["For fans of: ", "For fans of ", "If you like: ", "If you like ", "Sounds like: ", "Similar to: ", "He has played with: ", "She has shared the stage with ", "Influences: ", "Influenced by ", "They have collaborated with ", "Has remixed: ", "Remixes for "];
+      const wrong = [];
+      for (const list of lists) for (const mark of marks) {
+        const want = [...list].sort((a, b) => a.localeCompare(b)).join(" | ");
+        for (const t of bills) { const got = knownHits(`<p>${t}${mark(list)}</p>`, li).join(" | "); if (got !== want) wrong.push(`${t}${mark(list)} => ${got}`); }
+        for (const t of promos) { const got = knownHits(`<p>${t}${mark(list)}</p>`, li).join(" | "); if (got) wrong.push(`${t}${mark(list)} => ${got}`); }
+      }
+      ok(`${(bills.length + promos.length) * lists.length * marks.length} introductions and promo lines`, !wrong.length, `${wrong.length} wrong:\n      ` + wrong.slice(0, 14).join("\n      "));
+      const both = knownHits("<p>Chris Lake is back. For fans of Kaskade, Cassius and Speedy J.</p><li>Kaskade</li>", li).join(" | ");
+      ok("an act named in a promo line and billed elsewhere counts, as does the act before it", both === "Chris Lake | Kaskade", both);
+    }
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);

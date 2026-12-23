@@ -93,11 +93,18 @@ const SET = /(?:^| )(?:(?:dj|live|hybrid|sunrise|sunset|extended|closing|opening
 const SENTENCE = new Set(("is are was were be been has have had his her their its our your you we they to of by for from that which who this these as at on in into it he she not will can " +
   "para los las que del con por una como und der die das mit pour les des dans avec").split(" "));
 
+// From the phrase to the end of its sentence, or to a colon that comes later.
+const TASTE = new RegExp("(?:\\b(?:he|she|they|who|has|have|had|also|recently|previously)\\s+)*\\b(?:(?:for\\s+)?(?:fans|lovers)\\s+of|if\\s+you\\s+(?:like|love)|sounds\\s+like|similar\\s+to|" +
+  "(?:influenced|inspired)\\s+by|influences(?:\\s+(?:are|include|from))?|(?:played|toured|worked|collaborated|performed)\\s+(?:with|alongside)|collaborat(?:ions?|ing|es)\\s+with|" +
+  "shared\\s+(?:the\\s+)?(?:stages?|decks|bills?)\\s+with|(?:has|have|he|she|they)\\s+remixed|remix(?:es|ed)?\\s+(?:for|of|by))\\b[\\s:]*(?:[^:.!?]|[:.!?](?=\\S))*", "gi");
 function blockHits(block, index) {
-  // "The first acts for our 2027 edition are: Kaskade, Subtronics": the list is judged apart from its introduction.
+  // Acts named for an act's taste or past are not billed: "For fans of: Kaskade", "He has remixed Cassius".
+  block = block.replace(TASTE, " \v ");
+  // "The first DJs to join us are: Kaskade, Subtronics": the list is judged apart from its introduction,
+  // which is one short sentence; a biography with a colon in it is longer.
   const intro = /^([^:•|]+)(?::\s+|[•|]\s*)(?=\S)/.exec(block);
-  // One short sentence about a lineup; "For fans of: Kaskade" is not, and a biography is longer.
-  if (intro && /\b(?:line-?up|acts?|artists?|editions?|headliners?|names|phase|wave)\b/i.test(intro[1]) && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").filter(w => SENTENCE.has(w)).length > 1) return new Set([...blockHits(intro[1], index), ...blockHits(block.slice(intro[0].length), index)]);
+  if (intro && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").some(w => SENTENCE.has(w)))
+    return new Set([...blockHits(intro[1], index), ...blockHits(block.slice(intro[0].length), index)]);
   const words = [];
   // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
   block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, (label, at, text) => {
