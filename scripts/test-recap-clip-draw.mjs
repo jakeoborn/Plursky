@@ -59,17 +59,23 @@ try {
     blobs.bad = new Blob(["not a video"], { type: "video/mp4" });
     const said = []; window.plurskyToast = m => said.push(m);
     const realRender = window._renderRecapVideo;
-    await _shareRecapVideo({ moments: [{ photoId: "bad", kind: "video" }], template: "highlight", title: "", subtitle: "" });
-    window._renderRecapVideo = async o => { o.onUnplayable(); return new Blob(["x"], { type: "video/mp4" }); };
-    HTMLAnchorElement.prototype.click = () => {};
-    await _shareRecapVideo({ moments: [], template: "highlight", title: "", subtitle: "" });
+    const go = moments => _shareRecapVideo({ moments, template: "highlight", title: "", subtitle: "" });
+    const bad = { photoId: "bad", kind: "video" };
+    await go([bad]); await go([]);
+    // Photos loaded, one clip did not, and then the recorder failed.
+    window._renderRecapVideo = async o => { o.onUnplayable(); o.onLoaded(3); return null; };
+    await go([]);
+    window._renderRecapVideo = async o => { o.onUnplayable(); o.onLoaded(3); return new Blob(["x"], { type: "video/mp4" }); };
+    Object.defineProperty(navigator, "canShare", { value: () => true, configurable: true });
+    Object.defineProperty(navigator, "share", { value: async () => { said.push("SHEET"); await new Promise(r => setTimeout(r, 50)); said.push("CLOSED"); }, configurable: true });
+    await go([]);
     window._renderRecapVideo = realRender;
     return { out, said };
   });
   check(Object.keys(got).length === 6, `a photo and two clips load, with and without Plus (got ${Object.keys(got)})`);
   for (const [name, px] of Object.entries(got)) check(px.every(Boolean), `${name}: fills the frame at the left, middle and right (got ${px})`);
-  check(/^Couldn't make the video: 1 clip can't be played here$/.test(said[0]), `an unplayable clip on its own gets a message (got ${JSON.stringify(said)})`);
-  check(/^1 clip can't be played here, so the video leaves it out$/.test(said[1]), `a skipped clip is mentioned when the video is still made (got ${JSON.stringify(said)})`);
+  const want = ["Couldn't make the video: 1 clip can't be played here", "Nothing to make a video from yet", "Couldn't make the video. Try again", "SHEET", "CLOSED", "1 clip can't be played here, so the video leaves it out"];
+  want.forEach((w, i) => check(said[i] === w, `message ${i + 1} is "${w}" (got "${said[i]}")`));
   await browser.close();
 } finally { server.kill(); }
 console.log(`  ${failed ? "✗" : "✓"}  recap clip draw: ${checks - failed}/${checks} checks`);

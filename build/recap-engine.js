@@ -1043,6 +1043,7 @@ async function _renderRecapVideo({
   recap,
   onProgress,
   onUnplayable,
+  onLoaded,
   format
 }) {
   var story = format === "story";
@@ -1060,6 +1061,7 @@ async function _renderRecapVideo({
     beats,
     onUnplayable
   });
+  onLoaded?.(imgs.length);
   if (!imgs.length) return null;
   var DURATION = audioUrl ? 30 : 15;
   var tmpl = _VIDEO_TEMPLATES[template || "highlight"] || _VIDEO_TEMPLATES.highlight;
@@ -1287,7 +1289,8 @@ async function _shareRecapVideo({
   }
   _videoProgress(true, 0);
   var blob,
-    unplayable = 0;
+    unplayable = 0,
+    loaded = 0;
   try {
     blob = await _renderRecapVideo({
       moments,
@@ -1301,6 +1304,9 @@ async function _shareRecapVideo({
       onProgress: p => _videoProgress(true, p),
       onUnplayable: () => {
         unplayable++;
+      },
+      onLoaded: n => {
+        loaded = n;
       }
     });
   } catch (e) {
@@ -1309,13 +1315,15 @@ async function _shareRecapVideo({
   _videoProgress(false);
   var clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
   if (!blob) {
+    var why = loaded ? "Couldn't make the video. Try again" : unplayable ? `Couldn't make the video: ${clips} can't be played here` : "Nothing to make a video from yet";
     try {
-      window.plurskyToast?.(unplayable ? `Couldn't make the video: ${clips} can't be played here` : "Couldn't make the video. Try again", {
+      window.plurskyToast?.(why, {
         error: true
       });
     } catch {}
     return false;
   }
+  var sent = await _deliverRecapVideo(blob, format);
   if (unplayable) {
     try {
       window.plurskyToast?.(`${clips} can't be played here, so the video leaves ${unplayable === 1 ? "it" : "them"} out`, {
@@ -1323,6 +1331,9 @@ async function _shareRecapVideo({
       });
     } catch {}
   }
+  return sent;
+}
+async function _deliverRecapVideo(blob, format) {
   try {
     window.plurskyHaptic?.("MEDIUM");
   } catch {}

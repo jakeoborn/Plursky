@@ -968,7 +968,7 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
   ctx.beginPath(); ctx.arc(W - 50, progressY + progressR, progressR, -Math.PI / 2, -Math.PI / 2 + (t / (timeline[timeline.length - 1]?.end || 15)) * Math.PI * 2); ctx.stroke();
 }
 
-async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle, kicker, accent, avatars, totemUrl, recap, onProgress, onUnplayable, format }) {
+async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle, kicker, accent, avatars, totemUrl, recap, onProgress, onUnplayable, onLoaded, format }) {
   const story = format === "story";
   const W = 1080, H = story ? 1920 : 1350, FPS = 30;
   const CFG = window.FESTIVAL_CONFIG || {};
@@ -983,6 +983,7 @@ async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle,
   // Videos included, and playable. Same cap of 12 as photos — a clip costs far
   // more to decode than a still, so the cap is the performance guard.
   const imgs = await _recapSources(moments, 12, { playable: true, beats, onUnplayable });
+  onLoaded?.(imgs.length);
   if (!imgs.length) return null;
   const DURATION = audioUrl ? 30 : 15;
   const tmpl = _VIDEO_TEMPLATES[template || "highlight"] || _VIDEO_TEMPLATES.highlight;
@@ -1146,22 +1147,32 @@ async function _shareScopedRecap({ scope, artist, night, moments, audioUrl, temp
 async function _shareRecapVideo({ moments, audioUrl, template, title, subtitle, accent, recap, format }) {
   const gate = _canShare(); if (!gate.allowed) { _showShareLimitToast(); return false; }
   _videoProgress(true, 0);
-  let blob, unplayable = 0;
+  let blob, unplayable = 0, loaded = 0;
   try {
     blob = await _renderRecapVideo({
       moments, audioUrl, template, title, subtitle, accent, recap, format,
       onProgress: (p) => _videoProgress(true, p),
       onUnplayable: () => { unplayable++; },
+      onLoaded: (n) => { loaded = n; },
     });
   } catch (e) { console.error("[plursky-video]", e); }
   _videoProgress(false);
   const clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
   if (!blob) {
-    try { window.plurskyToast?.(unplayable ? `Couldn't make the video: ${clips} can't be played here` : "Couldn't make the video. Try again", { error: true }); } catch {}
+    // Name the clips only when nothing else loaded: otherwise something else broke.
+    const why = loaded ? "Couldn't make the video. Try again"
+      : unplayable ? `Couldn't make the video: ${clips} can't be played here`
+      : "Nothing to make a video from yet";
+    try { window.plurskyToast?.(why, { error: true }); } catch {}
     return false;
   }
+  const sent = await _deliverRecapVideo(blob, format);
+  // After the share sheet, which would cover it.
   if (unplayable) { try { window.plurskyToast?.(`${clips} can't be played here, so the video leaves ${unplayable === 1 ? "it" : "them"} out`, { duration: 4000 }); } catch {} }
+  return sent;
+}
 
+async function _deliverRecapVideo(blob, format) {
   try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   const ext = /mp4/.test(blob.type || "") ? "mp4" : "webm";
   const filename = `plursky-recap${format === "story" ? "-story" : ""}.${ext}`;
