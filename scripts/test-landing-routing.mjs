@@ -39,10 +39,10 @@ const seed = (festivalId, artistId) => JSON.stringify({
 // 2026 ended (00:00 UTC Oct 12). Pin the page clock inside ACL Weekend 2
 // (Sat Oct 10, 6 pm CDT), the last state this file was green against.
 const AT = '2026-10-10T23:00:00Z';
-async function open(browser, { url = BASE, init = {}, width = 393 } = {}) {
+async function open(browser, { url = BASE, init = {}, width = 393, at = AT } = {}) {
   const ctx = await browser.newContext({ timezoneId: 'America/Los_Angeles', viewport: { width, height: 800 } });
   await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
-  await ctx.clock.install({ time: new Date(AT) });
+  await ctx.clock.install({ time: new Date(at) });
   await ctx.addInitScript((kv) => {
     // Seed ONCE. addInitScript runs on EVERY navigation, including the reload
     // that setActiveFestivalAndReload performs — re-seeding active_festival_id
@@ -108,6 +108,18 @@ try {
   // pass below) rather than by hoping the binaries agree.
   const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync);
   const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+
+  // ── 0. The Next up card prints a countdown figure before a festival too ───
+  // At AT a festival is live, where the card always has cells. Eight days
+  // before the next one it has the calendar count and nothing else to show.
+  {
+    const { ctx, page } = await open(browser, { at: '2026-12-22T18:00:00Z' });
+    const card = await page.evaluate(() => { const dl = document.querySelector('[data-landing-countdown] dl');
+      return dl && { label: dl.getAttribute('aria-label'), cells: [...dl.querySelectorAll('dd')].map(e => e.textContent.trim()) }; });
+    check(card && /starts in \d+ days/.test(card.label), `next up: this clock is days before a festival (got ${JSON.stringify(card)})`);
+    check(card && card.cells.length > 0 && card.cells.every(Boolean), `next up: the card shows a countdown figure (got ${JSON.stringify(card)})`);
+    await ctx.close();
+  }
 
   // ── 1. Root with no deep link shows General Home ─────────────────────────
   {

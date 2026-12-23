@@ -63,6 +63,14 @@ function posterCountdownModel(entry, now) {
     return out;
   }
   var ms = Math.max(0, (startMs || 0) - now);
+  var cal = typeof _festivalDaysToGo === "function" ? _festivalDaysToGo(c, now) : null;
+  if (cal != null && cal >= 1 && ms >= 86400000) {
+    out.big = String(cal);
+    out.unit = cal === 1 ? "DAY TO GO" : "DAYS TO GO";
+    out.cells = [];
+    out.caption = `${c.name} starts ${cal === 1 ? "tomorrow" : `in ${cal} days`}`;
+    return out;
+  }
   var days = Math.floor(ms / 86400000);
   var hrs = Math.floor(ms / 3600000) % 24;
   var mins = Math.floor(ms / 60000) % 60;
@@ -300,7 +308,7 @@ function PosterCountdown({
       flex: "0 1 auto",
       maxWidth: "100%"
     }
-  }, m.place)), React.createElement("div", {
+  }, m.place)), m.cells.length > 0 && React.createElement("div", {
     className: "pc-cells",
     "aria-hidden": "true",
     style: {
