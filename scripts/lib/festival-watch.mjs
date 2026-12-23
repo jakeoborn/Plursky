@@ -96,11 +96,16 @@ const SENTENCE = new Set(("is are was were be been has have had his her their it
 function blockHits(block, index) {
   const words = [];
   // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
-  block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, "\v")
+  block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, (label, at, text) => {
+      // ...unless the registry has the act with it: "HOAX (BE)", "BONES (UK)".
+      const before = normWords(text.slice(0, at)).split(" "), tag = normWords(label);
+      return !SET.test(tag) && [1, 2, 3, 4].some(n => n <= before.length && index.has(before.slice(-n).join(" ") + " " + tag)) ? label : "\v";
+    })
     .replace(/(?:^|(?<=[^\d:.]))(?:[01]?\d|2[0-3])[:h][0-5]\d(?:\s?[ap]\.?m\b\.?)?(?:\s*[-–—]\s*(?=\d))?/gi, "\v");
   // Odd parts are the edges: a word that sets names apart can be part of one ("Clips x Ahoy").
-  block.split(new RegExp(`(${EDGE.source})`, "iu")).forEach((part, entry) => { for (const w of normWords(part).split(" ")) if (w) words.push({ w, entry }); });
-  const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false);
+  const parts = block.split(new RegExp(`(${EDGE.source})`, "iu"));
+  parts.forEach((part, entry) => { for (const w of normWords(part).split(" ")) if (w) words.push({ w, entry }); });
+  const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false), joined = new Set(); // entries that are only part of a name: BONES in "BONES (UK)"
   // Full names first, over the whole block: a name may hold an edge itself
   // ("Tyler, The Creator", "Clips x Ahoy") or run over two tags.
   // Nothing but labels between word i and the edge of its entry, going back or forward.
@@ -111,22 +116,24 @@ function blockHits(block, index) {
     // Over an edge, a name fills the entries it touches: 'the "change sector" button' is not The Change.
     if (!hit || (words[i].entry !== words[i + n - 1].entry && !(edgeAt(i, -1) && edgeAt(i + n - 1, 1)))) continue;
     hits.add(hit); covered.fill(true, i, i + n);
+    if (words[i].entry !== words[i + n - 1].entry && !EDGE.test(hit.replace(/\([^()]*\)/g, ""))) for (let k = i; k < i + n; k++) joined.add(words[k].entry);
     // "Bad Boy Bill" is not also Bad Boy; "Ben Nicky Presents Xtreme" is also Ben Nicky.
     if (!EDGE.test(hit)) { i += n - 1; break; }
   }
-  const alone = i => words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]);
+  // A one-word act on a line or in a tag of its own is no part of a sentence; one between commas may be.
+  const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || d === "\v") && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]);
   const rest = all.filter((_, i) => !covered[i] && !alone(i));
   if (rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
   const inName = new Set(all.filter((_, i) => covered[i]));
   const entries = new Map();
   for (const { w, entry } of words) if (entry % 2 === 0) entries.set(entry, [...(entries.get(entry) || []), w]);
   const ones = []; let known = 0, total = 0;
-  for (const ws of entries.values()) {
+  for (const [entry, ws] of entries) {
     const own = ws.join(" ").replace(SET, "").split(" ").filter(w => w && !LABEL.test(w));
     if (!own.length) continue;
     total++;
     const one = own.length === 1 && index.get(own[0]);
-    if (one) ones.push(one);
+    if (one && !joined.has(entry)) ones.push(one);
     if (one || own.every(w => inName.has(w))) known++;
   }
   const marked = /[^\v]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
@@ -141,7 +148,8 @@ export function knownHits(html, index) {
   blocks.forEach((block, i) => {
     for (const h of blockHits(block, index)) out.add(h);
     // A name printed over two elements: "Charlotte" above "de Witte".
-    const over = i && index.get(normWords(blocks[i - 1] + " " + block));
+    const act = b => index.has(normWords(b));
+    const over = i && !act(blocks[i - 1]) && !act(block) && index.get(normWords(blocks[i - 1] + " " + block));
     if (over) out.add(over);
   });
   // "The Martinez Brothers" is also the act some bills print without the "The".
@@ -188,7 +196,8 @@ export function withoutMenuLinks(html, index) {
 // and their artists on the lineup page, and most of them are not on the bill
 // (Nocturnal Wonderland and Forbidden Kingdom, 2026-12-23).
 export function withoutPlayers(html) {
-  const OPEN = /<([a-z][a-z0-9-]*)\b[^>]*\bclass\s*=\s*["'](?:[^"']*[\s_-])?(?:songs?|playlist)(?:[\s_-][^"']*)?["'][^>]*>/i;
+  // "song" or "...__song-playlist" as a class of its own; "has-song" on an act's card is not a player.
+  const OPEN = /<(?!(?:html|body|main|section|article)\b)([a-z][a-z0-9-]*)\b[^>]*\bclass\s*=\s*["'](?:[^"']*\s)?(?:songs?|(?:[a-z]+__)?(?:song-)?playlist)(?:\s[^"']*)?["'][^>]*>/i;
   let out = "", rest = markupOnly(html);
   for (let m; (m = OPEN.exec(rest));) {
     out += rest.slice(0, m.index) + "<p>";

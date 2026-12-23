@@ -308,6 +308,14 @@ async function selfTest() {
     is("a comment that mentions a script", "<!-- moved the <script> down --><li>Kaskade</li><script>x</script>", "Kaskade");
     is("a WordPress menu inside <nav> that is the bill", `<nav><ul>${["Kaskade", "Cassius", "Subtronics", "Jayceeoh", "Chris Lake"].map(n => `<li class="menu-item"><a href="/${n}">${n}</a></li>`).join("")}</ul></nav>`, "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
     is("a name printed over two elements", "<div>Charlotte</div><div>de Witte</div>", "Charlotte de Witte");
+    is("a biography that lists one-word acts", "<p>His music has been supported by Tiësto, Kaskade, Subtronics, Cassius and Jayceeoh</p>", "");
+    is("a page or an act's card that only mentions a playlist is not a player", `<body class="page has-playlist"><section class="lineup playlist"><li class="artist has-song">Kaskade</li></section></body>`, "Kaskade");
+    {
+      const ix = buildNameIndex(["HOAX (BE)", "BONES (UK)", "Bones", "Da Tweekaz", "Darren Styles", "Da Tweekaz & Darren Styles"].map(name => ({ name, kind: "performer" })));
+      ok("a country that is part of a registry name stays part of it", knownHits("<li>HOAX (BE)</li><li>BONES (UK)</li>", ix).join() === "BONES (UK),HOAX (BE)");
+      ok("two acts listed one after the other are not also their joint billing", knownHits("<li>Da Tweekaz</li><li>Darren Styles</li>", ix).join() === "Da Tweekaz,Darren Styles");
+    }
+    is("a set in brackets still names the act, where the registry also has the set", "<li>Bonobo (DJ Set)</li>", "Bonobo");
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);
