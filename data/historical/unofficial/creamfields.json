@@ -327,6 +327,13 @@
     ],
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
-    }
+    },
+    "billingSpellings": {
+      "Saytex": "Saytek",
+      "Umex": "Umek",
+      "Callum Highboy": "callum Higby",
+      "High Contest": "High Contrast"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Saytex\" and \"Umex\" for the Saturday Steel Yard sets the festival's lineup bills as Saytek and Umek; each is one letter off. It also prints \"Callum Highboy\" and \"High Contest\" for callum Higby and High Contrast."
   }
 }

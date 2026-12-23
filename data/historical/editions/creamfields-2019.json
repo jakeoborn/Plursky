@@ -1092,11 +1092,11 @@
    ]
   },
   {
-   "id": "creamfields-2019:saytex",
-   "name": "Saytex",
-   "key": "saytex",
+   "id": "creamfields-2019:saytek",
+   "name": "Saytek",
+   "key": "saytek",
    "performers": [
-    "saytex"
+    "saytek"
    ]
   },
   {
@@ -1124,11 +1124,11 @@
    ]
   },
   {
-   "id": "creamfields-2019:umex",
-   "name": "Umex",
-   "key": "umex",
+   "id": "creamfields-2019:umek",
+   "name": "Umek",
+   "key": "umek",
    "performers": [
-    "umex"
+    "umek"
    ]
   },
   {
@@ -1412,11 +1412,11 @@
    ]
   },
   {
-   "id": "creamfields-2019:high-contest",
-   "name": "High Contest",
-   "key": "high-contest",
+   "id": "creamfields-2019:high-contrast",
+   "name": "High Contrast",
+   "key": "high-contrast",
    "performers": [
-    "high-contest"
+    "high-contrast"
    ]
   },
   {
@@ -2028,11 +2028,11 @@
    ]
   },
   {
-   "id": "creamfields-2019:callum-highboy",
-   "name": "Callum Highboy",
-   "key": "callum-highboy",
+   "id": "creamfields-2019:callum-higby",
+   "name": "callum Higby",
+   "key": "callum-higby",
    "performers": [
-    "callum-highboy"
+    "callum-higby"
    ]
   },
   {
@@ -2140,14 +2140,6 @@
    ]
   },
   {
-   "id": "creamfields-2019:callum-higby",
-   "name": "callum Higby",
-   "key": "callum-higby",
-   "performers": [
-    "callum-higby"
-   ]
-  },
-  {
    "id": "creamfields-2019:crystal-mad",
    "name": "Crystal Mad",
    "key": "crystal-mad",
@@ -2161,14 +2153,6 @@
    "key": "destruction-boys",
    "performers": [
     "destruction-boys"
-   ]
-  },
-  {
-   "id": "creamfields-2019:high-contrast",
-   "name": "High Contrast",
-   "key": "high-contrast",
-   "performers": [
-    "high-contrast"
    ]
   },
   {
@@ -2196,27 +2180,11 @@
    ]
   },
   {
-   "id": "creamfields-2019:saytek",
-   "name": "Saytek",
-   "key": "saytek",
-   "performers": [
-    "saytek"
-   ]
-  },
-  {
    "id": "creamfields-2019:skepsis",
    "name": "Skepsis",
    "key": "skepsis",
    "performers": [
     "skepsis"
-   ]
-  },
-  {
-   "id": "creamfields-2019:umek",
-   "name": "Umek",
-   "key": "umek",
-   "performers": [
-    "umek"
    ]
   }
  ],
@@ -3206,8 +3174,8 @@
    "end": "15:00"
   },
   {
-   "id": "creamfields-2019:d3:steel-yard:1500:saytex",
-   "artistId": "creamfields-2019:saytex",
+   "id": "creamfields-2019:d3:steel-yard:1500:saytek",
+   "artistId": "creamfields-2019:saytek",
    "day": 3,
    "stageId": "creamfields-2019:steel-yard",
    "start": "15:00",
@@ -3238,8 +3206,8 @@
    "end": "20:30"
   },
   {
-   "id": "creamfields-2019:d3:steel-yard:2030:umex",
-   "artistId": "creamfields-2019:umex",
+   "id": "creamfields-2019:d3:steel-yard:2030:umek",
+   "artistId": "creamfields-2019:umek",
    "day": 3,
    "stageId": "creamfields-2019:steel-yard",
    "start": "20:30",
@@ -3550,8 +3518,8 @@
    "end": "22:00"
   },
   {
-   "id": "creamfields-2019:d3:sub-aural:2200:high-contest",
-   "artistId": "creamfields-2019:high-contest",
+   "id": "creamfields-2019:d3:sub-aural:2200:high-contrast",
+   "artistId": "creamfields-2019:high-contrast",
    "day": 3,
    "stageId": "creamfields-2019:sub-aural",
    "start": "22:00",
@@ -4190,16 +4158,16 @@
    "end": "13:30"
   },
   {
-   "id": "creamfields-2019:d4:the-courtyard:1330:callum-highboy",
-   "artistId": "creamfields-2019:callum-highboy",
+   "id": "creamfields-2019:d4:the-courtyard:1330:callum-higby",
+   "artistId": "creamfields-2019:callum-higby",
    "day": 4,
    "stageId": "creamfields-2019:the-courtyard",
    "start": "13:30",
    "end": "14:30"
   },
   {
-   "id": "creamfields-2019:d4:the-courtyard:1430:callum-highboy",
-   "artistId": "creamfields-2019:callum-highboy",
+   "id": "creamfields-2019:d4:the-courtyard:1430:callum-higby",
+   "artistId": "creamfields-2019:callum-higby",
    "day": 4,
    "stageId": "creamfields-2019:the-courtyard",
    "start": "14:30",
@@ -4326,15 +4294,6 @@
    "end": "23:00"
   },
   {
-   "id": "creamfields-2019:d4:no-set-time-found:billed:callum-higby",
-   "artistId": "creamfields-2019:callum-higby",
-   "day": 4,
-   "stageId": "creamfields-2019:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "creamfields-2019:d4:no-set-time-found:billed:crystal-mad",
    "artistId": "creamfields-2019:crystal-mad",
    "day": 4,
@@ -4346,15 +4305,6 @@
   {
    "id": "creamfields-2019:d3:no-set-time-found:billed:destruction-boys",
    "artistId": "creamfields-2019:destruction-boys",
-   "day": 3,
-   "stageId": "creamfields-2019:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
-   "id": "creamfields-2019:d3:no-set-time-found:billed:high-contrast",
-   "artistId": "creamfields-2019:high-contrast",
    "day": 3,
    "stageId": "creamfields-2019:no-set-time-found",
    "start": null,
@@ -4389,26 +4339,8 @@
    "billedOnly": true
   },
   {
-   "id": "creamfields-2019:d3:no-set-time-found:billed:saytek",
-   "artistId": "creamfields-2019:saytek",
-   "day": 3,
-   "stageId": "creamfields-2019:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "creamfields-2019:d3:no-set-time-found:billed:skepsis",
    "artistId": "creamfields-2019:skepsis",
-   "day": 3,
-   "stageId": "creamfields-2019:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
-   "id": "creamfields-2019:d3:no-set-time-found:billed:umek",
-   "artistId": "creamfields-2019:umek",
    "day": 3,
    "stageId": "creamfields-2019:no-set-time-found",
    "start": null,
@@ -4452,7 +4384,7 @@
     "scope": "full",
     "sha256": "73ef1e48003e469ae6fc899cca58d2389f1a8f5455e7bd2278a381546d229ae5"
    },
-   "acts": 10
+   "acts": 6
   }
  }
 }

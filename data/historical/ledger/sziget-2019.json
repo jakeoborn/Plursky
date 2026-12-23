@@ -38,6 +38,11 @@
     "published": "2019-08-15"
   },
   "note": "612 sets on 21 stages.",
+  "billingSpellings": {
+    "Gangs of Youth": "Gang of Youths",
+    "IAMDBB": "IAMDDB"
+  },
+  "billingSpellingsWhy": "The timetable prints \"Gangs of Youth\" and \"IAMDBB\" for the acts the lineup bills as Gang of Youths and IAMDDB.",
   "excluded": [
     {
       "day": 2,
@@ -110,14 +115,6 @@
       "sheetSha256": "7ac8d2d84ad73ca1ad2ebc8834f058d3d855426471dc382e1f8c0d3b9862aca1"
     },
     "acts": [
-      {
-        "billing": "Gang of Youths",
-        "day": 3
-      },
-      {
-        "billing": "IAMDDB",
-        "day": 5
-      },
       {
         "billing": "Yellow Days",
         "day": 6

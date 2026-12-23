@@ -194,7 +194,11 @@
     ],
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
-    }
+    },
+    "billingSpellings": {
+      "J. Phlip": "J. Philip"
+    },
+    "billingSpellingsWhy": "The timetable prints \"J. Phlip\" for the act the lineup bills as J. Philip."
   },
   "ultra-miami-2010": {
     "festivalId": "ultra-miami",

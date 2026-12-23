@@ -31,6 +31,10 @@
     "published": "2026-11-04T03:10:48Z rev 1383677840"
   },
   "note": "170 sets on 10 stages (A State Of Trance, Carl Cox & Friends, Heineken Dome, Live Stage, Main Stage, Root Society, Tower of Ultra, UMF Brasil Root Society, UMF Ibiza Root Society, UMF Korea); per day {1: 43, 2: 63, 3: 64}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
+  "billingSpellings": {
+    "J. Phlip": "J. Philip"
+  },
+  "billingSpellingsWhy": "The timetable prints \"J. Phlip\" for the act the lineup bills as J. Philip.",
   "excluded": [
     {
       "day": 3,
@@ -79,10 +83,6 @@
       },
       {
         "billing": "Fresh",
-        "day": 2
-      },
-      {
-        "billing": "J. Philip",
         "day": 2
       },
       {
