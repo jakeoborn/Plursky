@@ -861,6 +861,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "creamfields-2019:d3:sub-aural:1900:yako-featuring-bridge",
+  "printed": "Yako (featuring Bridge)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "creamfields-2023:d2:mega-arena:1500:ian-redman-w-mc-cover",
   "printed": "Ian Redman (w/ MC Cover)",
   "reason": "parenthetical is not a known set tag",
@@ -6188,6 +6195,69 @@
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "untold-2024:d3:alchemy-stage:1815:stefan-costea-x-george-pitariu",
+  "printed": "Stefan Costea x George Pitariu",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d3:alchemy-stage:1850:candyboii-x-solomon",
+  "printed": "Candyboii x Solomon",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d3:alchemy-stage:2205:deliric-x-silent-strike-with-muse-orchestra",
+  "printed": "Deliric x Silent strike with Muse Orchestra",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d3:alchemy-stage:2320:dub-fx-feat-woodnote",
+  "printed": "Dub FX feat. Woodnote",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d3:day-dreaming-stage:0255:day-dreamers-marwan-dua-dub-fx-woodnote",
+  "printed": "Day Dreamers (Marwan Dua, Dub FX, Woodnote)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d3:day-dreaming-stage:0400:paax-tulum",
+  "printed": "Paax (Tulum)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "untold-2024:d4:mainstage:1800:afro-vibes-dj-dxnger-and-dj-papi-mc-mullan",
+  "printed": "Afro Vibes (DJ DXNGER & DJ Papi + MC Mullan)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d4:alchemy-stage:1940:marko-glass-ft-bvcovia",
+  "printed": "Marko Glass ft. BVCOVIA",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "untold-2024:d4:time-stage:1930:alexandru-demeter-untold-creators",
+  "printed": "Alexandru Demeter (Untold Creators)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "untold-2026:d1:main:2310:cancelled-music-kris-fade-and-dean-curtis",
   "printed": "CANCELLED MUSIC (KRIS FADE & DEAN CURTIS)",
   "reason": "parenthetical names people",
@@ -6860,6 +6930,20 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:tnt",
+  "printed": "TNT",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:ion",
+  "printed": "ION",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:b",
   "printed": "b.",
   "reason": "very short name billed at more than one festival brand",
@@ -7056,15 +7140,15 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:blk",
-  "printed": "blk.",
+  "id": "key:mkn",
+  "printed": "MKN",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:tnt",
-  "printed": "TNT",
+  "id": "key:blk",
+  "printed": "blk.",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -7392,15 +7476,15 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:ion",
-  "printed": "Ion",
+  "id": "key:m-i-a",
+  "printed": "M.I.A.",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
-  "id": "key:m-i-a",
-  "printed": "M.I.A.",
+  "id": "key:giz",
+  "printed": "GiZ",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
