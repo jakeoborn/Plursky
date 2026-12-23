@@ -247,10 +247,12 @@ async function selfTest() {
     const li = buildNameIndex(["Milagres", "Merchandise", "Damian Lazarus"].map(name => ({ name, kind: "performer" })));
     const hits = html => pageSignal(html, li, [2027]).hits.join();
     const bill = "<li>DAMIAN LAZARUS</li>";
-    ok("REAL: a menu label is not an act, in the menu or repeated in the footer (Day Zero's Milagres)",
-       hits(`<li id="menu-item-109" class="menu-item menu-item-type-post_type"><a href="/milagres/"><span>Milagres</span></a></li>${bill}<p><a href="/bali/">Bali</a><br /> <a href="/milagres/">Milagres</a></p>`) === "Damian Lazarus");
-    ok("a <nav> link is a menu label too (Merchandise)", hits(`<nav><a href="/shop">Merchandise</a></nav>${bill}`) === "Damian Lazarus");
-    ok("the same name on a bill, on a site with no such menu label, is an act", hits(`<nav><a href="/faq">FAQ</a></nav><li>Milagres</li>${bill}`) === "Damian Lazarus,Milagres");
+    const menu = `<li id="menu-item-109" class="menu-item menu-item-type-post_type"><a href="https://x.test/milagres/"><span>Milagres</span></a></li>`;
+    const footer = `<p><a href="https://x.test/bali/">Bali</a><br /> <a href="https://x.test/milagres/">Milagres</a></p>`;
+    ok("REAL: a menu link is not an act, in the menu or repeated in the footer (Day Zero's Milagres)", hits(menu + bill + footer) === "Damian Lazarus");
+    ok("a <nav> link is a menu link too (Merchandise)", hits(`<nav><a href="/shop">Merchandise</a></nav>${bill}`) === "Damian Lazarus");
+    ok("an act on the bill survives a menu link with the same name", hits(`${menu}${bill}<li>MILAGRES</li>${footer}`) === "Damian Lazarus,Milagres");
+    ok("...also when the bill links the act to its own page", hits(`${menu}${bill}<li><a href="https://x.test/artists/milagres/">Milagres</a></li>${footer}`) === "Damian Lazarus,Milagres");
   }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
   ok("REAL: an act billed as A + B is on the page when A and B are listed apart", actsOnPage(["John Askew + Simon Patterson"], ["John Askew", "Simon Patterson"]).length === 1 && !actsOnPage(["John Askew + Simon Patterson"], ["John Askew"]).length);

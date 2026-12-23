@@ -79,16 +79,24 @@ export function lineEntries(line) {
   return parts.map(p => normWords(p).replace(/ (?:live|dj set|live set)$/, ""));
 }
 
-// The labels of the site's own menus: the links inside <nav>, and WordPress menu
-// items. Day Zero's menu lists its other cities ("Bali", "Milagres"), and an act
-// is called Milagres; the footer repeats the labels outside any menu. So a line
-// that is only a menu label names a page of the site, wherever it is printed.
-export function menuLabels(html) {
-  const src = String(html).replace(/<!--[\s\S]*?-->/g, " ");
-  const menus = [...src.matchAll(/<nav\b[\s\S]*?<\/nav>/gi)].map(m => m[0]).join("\n");
-  const links = [...menus.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi),
-    ...src.matchAll(/<li\b[^>]*\bmenu-item\b[^>]*>\s*<a\b[^>]*>([\s\S]*?)<\/a>/gi)];
-  return new Set(links.map(m => normWords(visibleText(m[1]))).filter(Boolean));
+// The page without the links of its own menus: the links inside <nav>, WordPress
+// menu items, and any copy of one elsewhere (same words, same address), which is
+// how a footer repeats the menu. Day Zero's menu links its Brazil edition,
+// "Milagres", and an act has that name. Only the link goes, never the name: a
+// Milagres on the bill of the same page is still read.
+export function withoutMenuLinks(html) {
+  const LINK = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
+  const key = (attrs, inner) => {
+    const href = (/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs) || []).slice(1).find(Boolean);
+    return href ? href.trim().replace(/\/$/, "") + " " + normWords(visibleText(inner)) : null;
+  };
+  const menu = new Set();
+  const drop = part => part.replace(LINK, (_, attrs, inner) => { menu.add(key(attrs, inner)); return "\n"; });
+  const rest = String(html).replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<nav\b[\s\S]*?<\/nav>/gi, drop)
+    .replace(/<li\b[^>]*\bmenu-item\b[^>]*>\s*<a\b[^>]*>[\s\S]*?<\/a>/gi, drop);
+  menu.delete(null);
+  return rest.replace(LINK, (whole, attrs, inner) => menu.has(key(attrs, inner)) ? "\n" : whole);
 }
 
 // Every known name the text prints as an entry of its own, by registry name,
@@ -96,11 +104,10 @@ export function menuLabels(html) {
 // a sentence that happens to contain a word some act is named after ("we are
 // thrilled to share with you", "firelight, music, movement and connection")
 // does not name that act, and "CHLOÉ CAILLET" is not Chlöe.
-export function knownHits(text, index, labels = new Set()) {
+export function knownHits(text, index) {
   const out = new Set();
   // `{title}` is an unfilled template slot, not text.
   for (const line of String(text).replace(/\{[^{}\n]*\}/g, " ").split(/\n/)) {
-    if (labels.has(normWords(line))) continue;
     const whole = index.get(normWords(line).replace(/ (?:live|dj set|live set)$/, "")) || index.get(normWords(line));
     if (whole) { out.add(whole); continue; }
     const entries = lineEntries(line), hits = entries.map(e => index.get(e)).filter(Boolean);
@@ -169,7 +176,7 @@ export const READER = 2;
 // What one read of one page says.
 export function pageSignal(html, index, years) {
   const text = visibleText(html);
-  const hits = knownHits(text, index, menuLabels(html));
+  const hits = knownHits(visibleText(withoutMenuLinks(html)), index);
   const times = clockTimes(text);
   const words = normWords(text).split(" ").filter(Boolean).length;
   // Insomniac pages print the wall clock as a UTC epoch: its UTC date is the show date.

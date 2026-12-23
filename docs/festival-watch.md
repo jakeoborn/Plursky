@@ -34,9 +34,10 @@ names nobody. When these reading rules change, raise `READER` in
 `scripts/lib/festival-watch.mjs`: the next read of each page is then a new
 baseline instead of a list of names that seem to have come or gone.
 
-A label from the site's own menu (a link in `<nav>`, or a WordPress menu item) is
-never an act, wherever the page repeats it: Day Zero's menu links its Brazil
-edition, "Milagres", and an act has that name.
+A link in the site's own menu (inside `<nav>`, or a WordPress menu item) is not an
+act, and neither is a copy of that link elsewhere, such as in the footer: Day
+Zero's menu links its Brazil edition, "Milagres", and an act has that name. Only
+the link is dropped, so the same name on the bill still counts.
 
 A page that lists everyone who ever played (an artist archive) is not a source
 for one edition's lineup. Leave it out of the sources file and pin the entry.
