@@ -1147,7 +1147,7 @@ async function _shareScopedRecap({ scope, artist, night, moments, audioUrl, temp
 async function _shareRecapVideo({ moments, audioUrl, template, title, subtitle, accent, recap, format }) {
   const gate = _canShare(); if (!gate.allowed) { _showShareLimitToast(); return false; }
   _videoProgress(true, 0);
-  let blob, unplayable = 0, loaded = 0;
+  let blob, unplayable = 0, loaded = null;   // null: it broke before counting
   try {
     blob = await _renderRecapVideo({
       moments, audioUrl, template, title, subtitle, accent, recap, format,
@@ -1160,9 +1160,9 @@ async function _shareRecapVideo({ moments, audioUrl, template, title, subtitle, 
   const clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
   if (!blob) {
     // Name the clips only when nothing else loaded: otherwise something else broke.
-    const why = loaded ? "Couldn't make the video. Try again"
-      : unplayable ? `Couldn't make the video: ${clips} can't be played here`
-      : "Nothing to make a video from yet";
+    const why = loaded === 0 && unplayable ? `Couldn't make the video: ${clips} can't be played here`
+      : loaded === 0 && !moments?.length ? "Nothing to make a video from yet"
+      : "Couldn't make the video. Try again";
     try { window.plurskyToast?.(why, { error: true }); } catch {}
     return false;
   }

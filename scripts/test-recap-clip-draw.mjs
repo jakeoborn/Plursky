@@ -62,6 +62,9 @@ try {
     const go = moments => _shareRecapVideo({ moments, template: "highlight", title: "", subtitle: "" });
     const bad = { photoId: "bad", kind: "video" };
     await go([bad]); await go([]);
+    await go([{ photoId: "missing" }]);   // a photo that will not load
+    window._renderRecapVideo = async () => { throw new Error("broke early"); };
+    await go([]);
     // Photos loaded, one clip did not, and then the recorder failed.
     window._renderRecapVideo = async o => { o.onUnplayable(); o.onLoaded(3); return null; };
     await go([]);
@@ -74,7 +77,8 @@ try {
   });
   check(Object.keys(got).length === 6, `a photo and two clips load, with and without Plus (got ${Object.keys(got)})`);
   for (const [name, px] of Object.entries(got)) check(px.every(Boolean), `${name}: fills the frame at the left, middle and right (got ${px})`);
-  const want = ["Couldn't make the video: 1 clip can't be played here", "Nothing to make a video from yet", "Couldn't make the video. Try again", "SHEET", "CLOSED", "1 clip can't be played here, so the video leaves it out"];
+  const again = "Couldn't make the video. Try again";
+  const want = ["Couldn't make the video: 1 clip can't be played here", "Nothing to make a video from yet", again, again, again, "SHEET", "CLOSED", "1 clip can't be played here, so the video leaves it out"];
   want.forEach((w, i) => check(said[i] === w, `message ${i + 1} is "${w}" (got "${said[i]}")`));
   await browser.close();
 } finally { server.kill(); }

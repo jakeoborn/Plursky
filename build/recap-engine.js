@@ -1290,7 +1290,7 @@ async function _shareRecapVideo({
   _videoProgress(true, 0);
   var blob,
     unplayable = 0,
-    loaded = 0;
+    loaded = null;
   try {
     blob = await _renderRecapVideo({
       moments,
@@ -1315,7 +1315,7 @@ async function _shareRecapVideo({
   _videoProgress(false);
   var clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
   if (!blob) {
-    var why = loaded ? "Couldn't make the video. Try again" : unplayable ? `Couldn't make the video: ${clips} can't be played here` : "Nothing to make a video from yet";
+    var why = loaded === 0 && unplayable ? `Couldn't make the video: ${clips} can't be played here` : loaded === 0 && !moments?.length ? "Nothing to make a video from yet" : "Couldn't make the video. Try again";
     try {
       window.plurskyToast?.(why, {
         error: true
