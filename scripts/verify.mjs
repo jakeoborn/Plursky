@@ -3306,6 +3306,21 @@ for (const [script, label] of [
   }
 }
 
+// ── Recap clip draw ───────────────────────────────────────────────────────
+// A video clip fills its frame in the recap video, wide and tall, with and
+// without the Plus layer.
+{
+  console.log("▸ Recap clip draw — a video clip fills its frame in the recap video");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-recap-clip-draw.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`recap clip draw failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist photo reach ────────────────────────────────────────────────────
 // The batch 5 licensed portraits resolve by printed act name (the artist
 // screen's lookup), decode, are precached and show on their artist screen.

@@ -723,7 +723,9 @@ async function _recapSources(moments, cap, opts = {}) {
             el.onerror = () => r(null);
             el.src = URL.createObjectURL(blob);
           });
-          if (!v) return 0;
+          if (!v || !v.videoWidth) return 0;
+          v.width = v.videoWidth;
+          v.height = v.videoHeight;
           clip = _clipWindow(v.duration || m.duration, beats);
           try {
             v.currentTime = clip.start;

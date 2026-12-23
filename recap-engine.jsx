@@ -695,7 +695,10 @@ async function _recapSources(moments, cap, opts = {}) {
           el.onerror = () => r(null);
           el.src = URL.createObjectURL(blob);
         });
-        if (!v) continue;
+        if (!v || !v.videoWidth) continue;
+        // A <video> reports width 0 until the attribute is set, and the frame
+        // painter sizes every source from .width / .height.
+        v.width = v.videoWidth; v.height = v.videoHeight;
         clip = _clipWindow(v.duration || m.duration, beats);
         try { v.currentTime = clip.start; } catch {}
         img = v;
