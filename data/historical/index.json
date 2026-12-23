@@ -2783,7 +2783,12 @@
    "name": "Beyond Wonderland SoCal 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -2797,14 +2802,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 118,
-    "sets": 0
+    "stages": 6,
+    "artists": 120,
+    "sets": 108,
+    "billedOnly": 12
    },
    "top": [
-    "SLANDER",
-    "Subtronics",
-    "Alesso"
+    "Alesso",
+    "Zeds Dead",
+    "Coone"
    ]
   },
   {
@@ -6163,7 +6169,12 @@
    "name": "Creamfields 2019",
    "year": 2019,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -6187,14 +6198,15 @@
     }
    ],
    "counts": {
-    "stages": 29,
-    "artists": 266,
-    "sets": 0
+    "stages": 17,
+    "artists": 264,
+    "sets": 263,
+    "billedOnly": 10
    },
    "top": [
-    "Above & Beyond",
-    "Dillon Francis",
-    "Tiësto"
+    "Tiesto",
+    "Afrojack",
+    "Martin Garrix"
    ]
   },
   {
@@ -19144,7 +19156,12 @@
    "name": "Lollapalooza Brasil 2019",
    "year": 2019,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19164,13 +19181,14 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 70,
-    "sets": 0
+    "artists": 72,
+    "sets": 70,
+    "billedOnly": 2
    },
    "top": [
-    "ZHU",
-    "RL Grime",
-    "ODESZA"
+    "Arctic Monkeys",
+    "Kings of Leon",
+    "Sam Smith"
    ]
   },
   {
@@ -32225,7 +32243,12 @@
    "name": "Untold 2024",
    "year": 2024,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -32250,13 +32273,14 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 225,
-    "sets": 0
+    "artists": 227,
+    "sets": 236,
+    "billedOnly": 1
    },
    "top": [
-    "FISHER",
-    "SWEDISH HOUSE MAFIA",
-    "SAM SMITH"
+    "Steve Aoki",
+    "Martin Garrix",
+    "Dimitri Vegas & Like Mike"
    ]
   },
   {

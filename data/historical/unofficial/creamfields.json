@@ -299,5 +299,34 @@
       "Alessandria Roncone": "Alessandra Roncone"
     },
     "billingSpellingsWhy": "The page adds a letter to Alessandra Roncone, whom the official lineup bills as spelled here."
+  },
+  "creamfields-2019": {
+    "festivalId": "creamfields",
+    "name": "Creamfields 2019",
+    "year": 2019,
+    "timezone": "Europe/London",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2019-08-22",
+        "Thursday"
+      ],
+      [
+        "2019-08-23",
+        "Friday"
+      ],
+      [
+        "2019-08-24",
+        "Saturday"
+      ],
+      [
+        "2019-08-25",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
+    }
   }
 }
