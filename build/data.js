@@ -741,35 +741,6 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
-    id: "ultra-miami-2027",
-    officialEvent: {
-      website: "https://ultramusicfestival.com/",
-      tickets: "https://ultramusicfestival.com/tickets/miami/",
-      observedAt: "2026-12-03"
-    },
-    name: "Ultra Miami 2027",
-    shortName: "Ultra Miami",
-    brand: "Ultra",
-    tagline: "Three days on Biscayne Bay",
-    location: "Bayfront Park · Miami, FL",
-    locationShort: "Bayfront Park",
-    dates: "Mar 26–28, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://ultramusicfestival.com/",
-        observedAt: "2026-12-03"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#2CD0D6",
-  emoji: "🌊",
-  region: "North America"
-}, {
-  config: {
     id: "outside-lands-2027",
     officialEvent: {
       website: "https://sfoutsidelands.com/",
@@ -5153,7 +5124,7 @@ var UNPLACED_STAGE = {
   color: "#8a8580",
   size: 1
 };
-var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027"];
+var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027"];
 var _WAVE1 = typeof window !== "undefined" && window.PLURSKY_FESTIVALS || {};
 for (var _id of _WAVE1_IDS) {
   var _f = _WAVE1[_id];

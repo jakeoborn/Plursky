@@ -72,6 +72,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 
 | Festival | Id | Dates | Acts | Timed | No stage | Stages | Needs |
 |---|---|---|---|---|---|---|---|
+| Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
 | Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Bass Canyon 2027 | `bass-canyon-2027` | Aug 13–15, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Bass Coast 2027 | `bass-coast-2027` | Jul 9–12, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -110,7 +111,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Tomorrowland 2027 | `tomorrowland-2027` | Jul 16–18 & 23–25, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Europe 2027 | `ultra-europe-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | VELD Music Festival 2027 | `veld-2027` | Jul 30 – Aug 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
