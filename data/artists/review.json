@@ -105,6 +105,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "untold-2027:untold27-marko-glass-x-bvcovia",
+  "printed": "MARKO GLASS X BVCOVIA",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Untold 2027 prints the same billing as Untold's earlier \"Marko Glass x Bvcovia\" in capitals: left as printed, one act, like that entry. Who is behind the \"x\" is not sourced."
+ },
+ {
   "id": "acl-2012:d1:bud-light:1830:florence-the-machine",
   "printed": "Florence + The Machine",
   "reason": "\"+\" billing",
@@ -6538,6 +6545,20 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:idk",
+  "printed": "IDK",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:kia",
+  "printed": "Kia",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name: Bass Coast 2027's first wave prints Kia, and another festival brand bills a Kia too. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+ },
+ {
   "id": "key:wax",
   "printed": "WAX",
   "reason": "very short name billed at more than one festival brand",
@@ -6617,13 +6638,6 @@
  {
   "id": "key:o-a-r",
   "printed": "O.A.R.",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:idk",
-  "printed": "IDK",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."

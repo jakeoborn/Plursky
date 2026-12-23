@@ -73,9 +73,11 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Festival | Id | Dates | Acts | Timed | No stage | Stages | Needs |
 |---|---|---|---|---|---|---|---|
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
+| World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 43 | 0 | 43 | 0 | stage and time |
+| Bass Coast 2027 | `bass-coast-2027` | Jul 9–12, 2027 | 28 | 0 | 28 | 0 | stage and time |
+| Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 18 | 0 | 18 | 0 | stage and time |
 | Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Bass Canyon 2027 | `bass-canyon-2027` | Aug 13–15, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Bass Coast 2027 | `bass-coast-2027` | Jul 9–12, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Beyond Wonderland at The Gorge 2027 | `beyond-wonderland-gorge-2027` | Jun 26–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Beyond Wonderland Midwest 2027 | `beyond-wonderland-midwest-2027` | Jun 10–13, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Beyond Wonderland SoCal 2027 | `beyond-wonderland-socal-2027` | Mar 26–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -112,11 +114,9 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra Europe 2027 | `ultra-europe-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Ultra South Africa 2027 | `ultra-south-africa-2027` | Apr 30 – May 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | VELD Music Festival 2027 | `veld-2027` | Jul 30 – Aug 1, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Wasteland Southern California 2027 | `wasteland-2027` | Sep 3–4, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Wobbleland 2027 | `wobbleland-2027` | Aug 20–21, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 
 **Live (36)**
 

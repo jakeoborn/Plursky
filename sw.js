@@ -70,6 +70,9 @@ const LOCAL = [
   `./data/festivals/lightning-in-a-bottle-2027.js?v=${APP_VER}`,
   `./data/festivals/edc-mexico-2027.js?v=${APP_VER}`,
   `./data/festivals/ultra-miami-2027.js?v=${APP_VER}`,
+  `./data/festivals/untold-2027.js?v=${APP_VER}`,
+  `./data/festivals/world-club-dome-2027.js?v=${APP_VER}`,
+  `./data/festivals/bass-coast-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).

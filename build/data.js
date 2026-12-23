@@ -517,34 +517,6 @@ var FESTIVALS_REGISTRY = [{
   region: "Europe"
 }, {
   config: {
-    id: "untold-2027",
-    officialEvent: {
-      website: "https://untold.com/",
-      observedAt: "2026-11-11"
-    },
-    name: "Untold 2027",
-    shortName: "Untold",
-    brand: "Untold",
-    tagline: "Four nights in the heart of Transylvania",
-    location: "Cluj-Napoca, Romania",
-    locationShort: "Cluj-Napoca",
-    dates: "Aug 5–8, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://untold.com/",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#c084fc",
-  emoji: "🏰",
-  region: "Europe"
-}, {
-  config: {
     id: "creamfields-2027",
     officialEvent: {
       website: "https://www.creamfields.com/",
@@ -711,34 +683,6 @@ var FESTIVALS_REGISTRY = [{
   accent: "#f43f5e",
   emoji: "💘",
   region: "Europe"
-}, {
-  config: {
-    id: "bass-coast-2027",
-    officialEvent: {
-      website: "https://basscoast.ca/",
-      observedAt: "2026-11-11"
-    },
-    name: "Bass Coast 2027",
-    shortName: "Bass Coast",
-    brand: "Bass Coast",
-    tagline: "Bass music and art in the BC interior",
-    location: "Merritt, BC",
-    locationShort: "Merritt",
-    dates: "Jul 9–12, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://basscoast.ca/",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#14b8a6",
-  emoji: "🏔️",
-  region: "North America"
 }, {
   config: {
     id: "outside-lands-2027",
@@ -1162,34 +1106,6 @@ var FESTIVALS_REGISTRY = [{
   accent: "#eab308",
   emoji: "☂️",
   region: "North America"
-}, {
-  config: {
-    id: "world-club-dome-2027",
-    officialEvent: {
-      website: "https://www.worldclubdome.com/",
-      observedAt: "2026-11-17"
-    },
-    name: "World Club Dome 2027",
-    shortName: "World Club Dome",
-    brand: "World Club Dome",
-    tagline: "Three days of EDM inside Frankfurt's stadium",
-    location: "Deutsche Bank Park · Frankfurt, Germany",
-    locationShort: "Deutsche Bank Park",
-    dates: "Jun 4–6, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://www.worldclubdome.com/",
-        observedAt: "2026-11-17"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#6366f1",
-  emoji: "🏟️",
-  region: "Europe"
 }, {
   config: {
     id: "bass-canyon-2027",
@@ -5124,7 +5040,7 @@ var UNPLACED_STAGE = {
   color: "#8a8580",
   size: 1
 };
-var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027"];
+var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027"];
 var _WAVE1 = typeof window !== "undefined" && window.PLURSKY_FESTIVALS || {};
 for (var _id of _WAVE1_IDS) {
   var _f = _WAVE1[_id];
