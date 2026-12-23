@@ -13761,7 +13761,7 @@ function _computeRecap(state) {
   try {
     var cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
     var annotated = caughtArtists.map(a => {
-      var c = cache[a.name.toLowerCase()];
+      var c = nameLookupHeld(a.name) ? null : cache[a.name.toLowerCase()];
       return c?.popularity > 0 ? {
         ...a,
         _pop: c.popularity

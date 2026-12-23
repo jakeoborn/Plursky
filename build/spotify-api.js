@@ -308,7 +308,9 @@ function appleMusicFailureMessage(r) {
     case "empty":
       return r.source === "attended" ? "No sets marked as caught at this festival yet." : "Save sets first.";
     case "no_tracks":
-      return r.searchFailed ? "Couldn't reach Apple Music's catalog. Check your connection and try again." : `Apple Music has no songs credited to ${r.skipped?.length === 1 ? r.skipped[0].name : `your ${r.skipped?.length || 0} acts`}.`;
+      return r.searchFailed ? "Couldn't reach Apple Music's catalog. Check your connection and try again." : (looked => `Apple Music has no songs credited to ${looked.length === 1 ? looked[0].name : `your ${looked.length} acts`}.`)((r.skipped || []).filter(x => x.reason !== "unlinked"));
+    case "unlinked":
+      return "We haven't confirmed which artist profiles belong to the acts you saved.";
     case "reconnect":
       return "Apple Music sign-in expired. Tap to reconnect.";
     case "create_fail":
@@ -511,6 +513,11 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     }
   }
   var missed = skipped.filter(x => x.kind === "act" && x.reason !== "unlinked").length;
+  if (!tracks.length && !searches && skipped.length) return {
+    ok: false,
+    reason: "unlinked",
+    skipped
+  };
   if (!tracks.length) return {
     ok: false,
     reason: "no_tracks",
@@ -1299,6 +1306,7 @@ async function fetchSpotifyTopArtists(onProgress) {
   }
 }
 async function fetchPreviewUrl(artistName) {
+  if (nameLookupHeld(artistName)) return null;
   artistName = typeof _lookupName === "function" ? _lookupName(artistName) : artistName;
   var cacheKey = "preview_urls_v1";
   var cached = _prunePreviewCache()[artistName.toLowerCase()];

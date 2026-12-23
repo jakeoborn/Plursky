@@ -479,6 +479,7 @@ function SpiderWeb({ currentArtist, currentStage, similar, onSelectArtist }) {
     const sn = s.name.toLowerCase().trim();
     const edcArtist = ARTISTS.find(ar => {
       const an = ar.name.toLowerCase().trim();
+      if (nameLookupHeld(ar.name)) return false;   // a shared name is not this act
       return an === sn || an.includes(sn) || sn.includes(an);
     });
     const edcStage = edcArtist ? STAGES.find(st => st.id === edcArtist.stage) : null;
@@ -1142,12 +1143,17 @@ function ArtistScreen({ state, setState }) {
       setLfm(null); setSetlists(null); setYtVideo(null); setTmEvents([]); setMcTracks([]); setEdcTracklist(null);
       return;
     }
-    fetchLastfm(lookupName, a.genre).then(setLfm);
-    fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); });
-    fetchYouTubeSet(lookupName).then(setYtVideo).catch(() => { setYtVideo(null); setYtError(true); });
-    fetchTicketmaster(lookupName).then(setTmEvents).catch(() => { setTmEvents([]); setTmError(true); });
-    fetchMixcloud(lookupName).then(setMcTracks);
-    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(setEdcTracklist);
+    // The sheet stays mounted between artists: a late answer for the last one
+    // must not land on this one.
+    let live = true;
+    const on = fn => v => { if (live) fn(v); };
+    fetchLastfm(lookupName, a.genre).then(on(setLfm));
+    fetchSetlists(lookupName).then(on(setSetlists)).catch(on(() => { setSetlists([]); setSlError(true); }));
+    fetchYouTubeSet(lookupName).then(on(setYtVideo)).catch(on(() => { setYtVideo(null); setYtError(true); }));
+    fetchTicketmaster(lookupName).then(on(setTmEvents)).catch(on(() => { setTmEvents([]); setTmError(true); }));
+    fetchMixcloud(lookupName).then(on(setMcTracks));
+    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(on(setEdcTracklist));
+    return () => { live = false; };
   }, [a.id, activeB2B]);
 
   // Spotify stats: popularity, followers, genres — loaded from cache or fetched alongside photo
@@ -1253,9 +1259,14 @@ function ArtistScreen({ state, setState }) {
     return !!(token && expires && Date.now() < parseInt(expires));
   };
 
-  // Stop audio and reset when navigating away
+  // Stop audio and reset when navigating away, or to another artist: the sheet
+  // stays mounted between them.
+  const previewFor = React.useRef(null);
   React.useEffect(() => {
+    previewFor.current = lookupName;
+    setPreview(null); setPlaying(false);
     return () => {
+      previewFor.current = null;
       const audio = audioRef.current;
       if (audio) {
         let vol = audio.volume;
@@ -1267,7 +1278,7 @@ function ArtistScreen({ state, setState }) {
         audioRef.current = null;
       }
     };
-  }, []);
+  }, [a.id, activeB2B]);
 
   // Animate waveform while playing
   React.useEffect(() => {
@@ -1287,6 +1298,7 @@ function ArtistScreen({ state, setState }) {
     if (!preview) {
       setPreview("loading");
       const result = await fetchPreviewUrl(lookupName);
+      if (previewFor.current !== lookupName) return;   // moved on while it loaded
       if (!result) { setPreview("none"); return; }
       setPreview(result);
       audioRef.current = new Audio(result.url);

@@ -408,6 +408,7 @@ function SpiderWeb({
     var sn = s.name.toLowerCase().trim();
     var edcArtist = ARTISTS.find(ar => {
       var an = ar.name.toLowerCase().trim();
+      if (nameLookupHeld(ar.name)) return false;
       return an === sn || an.includes(sn) || sn.includes(an);
     });
     var edcStage = edcArtist ? STAGES.find(st => st.id === edcArtist.stage) : null;
@@ -1353,21 +1354,28 @@ function ArtistScreen({
       setEdcTracklist(null);
       return;
     }
-    fetchLastfm(lookupName, a.genre).then(setLfm);
-    fetchSetlists(lookupName).then(setSetlists).catch(() => {
+    var live = true;
+    var on = fn => v => {
+      if (live) fn(v);
+    };
+    fetchLastfm(lookupName, a.genre).then(on(setLfm));
+    fetchSetlists(lookupName).then(on(setSetlists)).catch(on(() => {
       setSetlists([]);
       setSlError(true);
-    });
-    fetchYouTubeSet(lookupName).then(setYtVideo).catch(() => {
+    }));
+    fetchYouTubeSet(lookupName).then(on(setYtVideo)).catch(on(() => {
       setYtVideo(null);
       setYtError(true);
-    });
-    fetchTicketmaster(lookupName).then(setTmEvents).catch(() => {
+    }));
+    fetchTicketmaster(lookupName).then(on(setTmEvents)).catch(on(() => {
       setTmEvents([]);
       setTmError(true);
-    });
-    fetchMixcloud(lookupName).then(setMcTracks);
-    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(setEdcTracklist);
+    }));
+    fetchMixcloud(lookupName).then(on(setMcTracks));
+    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(on(setEdcTracklist));
+    return () => {
+      live = false;
+    };
   }, [a.id, activeB2B]);
   var [spotifyStats, setSpotifyStats] = React.useState(null);
   var [saveCount, setSaveCount] = React.useState(null);
@@ -1477,8 +1485,13 @@ function ArtistScreen({
     var expires = localStorage.getItem("spotify_expires");
     return !!(token && expires && Date.now() < parseInt(expires));
   };
+  var previewFor = React.useRef(null);
   React.useEffect(() => {
+    previewFor.current = lookupName;
+    setPreview(null);
+    setPlaying(false);
     return () => {
+      previewFor.current = null;
       var audio = audioRef.current;
       if (audio) {
         var vol = audio.volume;
@@ -1493,7 +1506,7 @@ function ArtistScreen({
         audioRef.current = null;
       }
     };
-  }, []);
+  }, [a.id, activeB2B]);
   React.useEffect(() => {
     if (!playing) {
       setWaveHeights([5, 9, 14, 10, 18, 13, 8, 15, 18, 11, 6]);
@@ -1514,6 +1527,7 @@ function ArtistScreen({
     if (!preview) {
       setPreview("loading");
       var result = await fetchPreviewUrl(lookupName);
+      if (previewFor.current !== lookupName) return;
       if (!result) {
         setPreview("none");
         return;

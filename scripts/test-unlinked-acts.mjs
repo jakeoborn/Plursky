@@ -105,6 +105,34 @@ try {
   await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
   const f = await sheet(free.find(a => /whethan/i.test(a.name)) || free[0]);
   check(f.phase === "playing" && f.hits.length > 0, `control: a linked act's sheet still looks up and plays (got ${f.phase}, ${f.hits.length} lookups)`);
+
+  // The sheet stays mounted between artists: a slow answer for a linked act
+  // must not fill the unlinked act opened after it.
+  await ctx.route("https://api.mixcloud.com/**", async r => { await new Promise(ok => setTimeout(ok, 1200)); await r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ data: [{ key: "/x/late/", name: "LATE MIX", user: { name: "x" }, play_count: 5, audio_length: 60, created_time: "2026-01-01T00:00:00Z", pictures: {} }] }) }).catch(() => {}); });
+  const late = async (first, then) => {
+    await page.evaluate(id => window._pushNav({ artist: id }), first.id);
+    await page.waitForTimeout(250);
+    if (then) await page.evaluate(id => window._pushNav({ artist: id }), then.id);
+    await page.waitForTimeout(2600);
+    const seen = await page.evaluate(() => document.body.innerText.includes("LATE MIX"));
+    await page.evaluate(n => { for (let i = 0; i < n; i++) window._popNav(); }, then ? 2 : 1); await page.waitForTimeout(300);
+    return seen;
+  };
+  const fresh = free.filter(a => a !== free[0] && !/whethan/i.test(a.name));
+  check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");
+  check(!(await late(fresh[1], held[1])), "an unlinked act never shows the previous act's late answer");
+
+  // The recap reads cached Spotify numbers by name, and the playlist message
+  // speaks only for acts it searched.
+  const words = await page.evaluate(([h, f]) => {
+    localStorage.setItem("spotify_artist_data_v1", JSON.stringify({ [h.name.toLowerCase()]: { popularity: 9 }, [f.name.toLowerCase()]: { popularity: 50 } }));
+    window.markAttended(String(h.day), h.id); window.markAttended(String(f.day), f.id);
+    const r = _computeRecap({ saved: [] });
+    const msg = skipped => appleMusicFailureMessage({ ok: false, reason: "no_tracks", skipped });
+    return { caught: r.caughtArtists?.length, gem: r.hiddenGem?.name, top: r.topByPop?.name, msg: msg([{ name: "Held", reason: "unlinked" }, { name: "Asked", reason: "no_match" }]), none: appleMusicFailureMessage({ ok: false, reason: "unlinked" }) };
+  }, [held[0], free[0]]);
+  check(words.gem === free[0].name && words.top === free[0].name, `the recap ignores a namesake's popularity (got ${JSON.stringify(words)})`);
+  check(/credited to Asked\.$/.test(words.msg) && /haven't confirmed/.test(words.none), `the playlist message names only acts it searched (got ${words.msg})`);
   check(errors.length === 0, `no page errors (got ${JSON.stringify(errors.slice(0, 3))})`);
   if (process.argv[2]) {   // screenshots, by hand only
     const shot = async n => { await page.waitForTimeout(700); await page.screenshot({ path: join(process.argv[2], n + ".png") }); };
