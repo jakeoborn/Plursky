@@ -437,7 +437,18 @@ export function extract(id) {
     if (!existsSync(lf)) throw new Error(`${id}: billedWithoutTime needs the edition's lineup sheet ${lf}`);
     const snap = join(dir, "lineup-ledger.json"), prior = join(ROOT, "data", "historical", "ledger", `${id}.json`);
     let lineup = null;
-    if (existsSync(snap)) { const l = JSON.parse(readFileSync(snap, "utf8")); if (l.method !== METHOD) throw new Error(`${id}: ${snap} is not a lineup ledger`); lineup = { source: l.source, dates: l.datesFrom?.dates, emptyDays: l.emptyDays || [], cancelled: (l.cancelledDays || []).map(c => c.date) }; }
+    if (existsSync(snap)) {
+      const l = JSON.parse(readFileSync(snap, "utf8"));
+      if (l.method === METHOD) lineup = { source: l.source, dates: l.datesFrom?.dates, emptyDays: l.emptyDays || [], cancelled: (l.cancelledDays || []).map(c => c.date) };
+      // The festival's own lineup page, as the Wayback Machine archived it
+      // (an official lineup edition moved to a fan timetable): its capture is
+      // the lineup source, over the edition's own dates.
+      else if (l.method === "official_lineup_html" && /^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(l.archivedUrl || "") && l.official) {
+        const site = hostOf(l.official).replace(/^www\./, ""), at = String(l.chosen || "");
+        lineup = { source: { kind: "festival_site", site, url: l.archivedUrl, title: l.title || site, publisher: site, archivedAt: `${at.slice(0, 4)}-${at.slice(4, 6)}-${at.slice(6, 8)}`, fetchedVia: "wayback", scope: "full", sha256: l.sha256 },
+          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [] };
+      } else throw new Error(`${id}: ${snap} is not a lineup ledger`);
+    }
     else if (existsSync(prior)) lineup = JSON.parse(readFileSync(prior, "utf8")).billedWithoutTime?.lineup || null;
     if (!lineup?.source?.url || !lineup.dates) throw new Error(`${id}: billedWithoutTime needs the lineup's ledger saved as ${snap}`);
     const lineRows = readSheet(lf), sheetSha = sha256(readFileSync(lf));

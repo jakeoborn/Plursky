@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "America/Santiago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,357 +18,351 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lollapalooza-chile-2015:acer",
+   "name": "Acer"
+  },
+  {
+   "id": "lollapalooza-chile-2015:aldea-verde",
+   "name": "Aldea Verde"
+  },
+  {
+   "id": "lollapalooza-chile-2015:coca-cola",
+   "name": "Coca-Cola"
+  },
+  {
+   "id": "lollapalooza-chile-2015:kidzapalooza",
+   "name": "Kidzapalooza"
+  },
+  {
+   "id": "lollapalooza-chile-2015:lotus",
+   "name": "Lotus"
+  },
+  {
+   "id": "lollapalooza-chile-2015:one-love",
+   "name": "One Love"
+  },
+  {
+   "id": "lollapalooza-chile-2015:palooza",
+   "name": "Palooza"
+  },
+  {
+   "id": "lollapalooza-chile-2015:vtr",
+   "name": "VTR"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d-box",
+   "name": "d-Box"
+  },
+  {
+   "id": "lollapalooza-chile-2015:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "lollapalooza-chile-2015:jack-white",
-   "name": "JACK WHITE",
-   "key": "jack-white",
+   "id": "lollapalooza-chile-2015:abya-yala",
+   "name": "Abya Yala",
+   "key": "abya-yala",
    "performers": [
-    "jack-white"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:skrillex",
-   "name": "SKRILLEX",
-   "key": "skrillex",
-   "performers": [
-    "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:the-smashing-pumpkins",
-   "name": "THE SMASHING PUMPKINS",
-   "key": "the-smashing-pumpkins",
-   "performers": [
-    "the-smashing-pumpkins"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:foster-the-people",
-   "name": "FOSTER THE PEOPLE",
-   "key": "foster-the-people",
-   "performers": [
-    "foster-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:nicky-romero",
-   "name": "NICKY ROMERO",
-   "key": "nicky-romero",
-   "performers": [
-    "nicky-romero"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:the-kooks",
-   "name": "THE KOOKS",
-   "key": "the-kooks",
-   "performers": [
-    "the-kooks"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:st-vincent",
-   "name": "ST. VINCENT",
-   "key": "st-vincent",
-   "performers": [
-    "st-vincent"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:dillon-francis",
-   "name": "DILLON FRANCIS",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:molotov",
-   "name": "MOLOTOV",
-   "key": "molotov",
-   "performers": [
-    "molotov"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:donavon-frankenreiter",
-   "name": "DONAVON FRANKENREITER",
-   "key": "donavon-frankenreiter",
-   "performers": [
-    "donavon-frankenreiter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:carnage",
-   "name": "CARNAGE",
-   "key": "carnage",
-   "performers": [
-    "carnage"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:jorge-gonzalez",
-   "name": "JORGE GONZÁLEZ",
-   "key": "jorge-gonzalez",
-   "performers": [
-    "jorge-gonzalez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:congreso",
-   "name": "CONGRESO",
-   "key": "congreso",
-   "performers": [
-    "congreso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:familia-chilenita-del-funk",
-   "name": "FAMILIA CHILENITA DEL FUNK",
-   "key": "familia-chilenita-del-funk",
-   "performers": [
-    "familia-chilenita-del-funk"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:camila-moreno",
-   "name": "CAMILA MORENO",
-   "key": "camila-moreno",
-   "performers": [
-    "camila-moreno"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:fernando-milagros",
-   "name": "FERNANDO MILAGROS",
-   "key": "fernando-milagros",
-   "performers": [
-    "fernando-milagros"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:zaturno",
-   "name": "ZATURNO",
-   "key": "zaturno",
-   "performers": [
-    "zaturno"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:kill-the-noise",
-   "name": "KILL THE NOISE",
-   "key": "kill-the-noise",
-   "performers": [
-    "kill-the-noise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:ritmo-machine-with-sen-dog-and-sick-jacken",
-   "name": "RITMO MACHINE WITH SEN DOG & SICK JACKEN",
-   "key": "ritmo-machine-with-sen-dog-and-sick-jacken",
-   "performers": [
-    "ritmo-machine-with-sen-dog-and-sick-jacken"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:matanza",
-   "name": "MATANZA",
-   "key": "matanza",
-   "performers": [
-    "matanza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:lopez",
-   "name": "LÓPEZ",
-   "key": "lopez",
-   "performers": [
-    "lopez"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "abya-yala"
    ]
   },
   {
    "id": "lollapalooza-chile-2015:maxi-trusso",
-   "name": "MAXI TRUSSO",
+   "name": "Maxi Trusso",
    "key": "maxi-trusso",
    "performers": [
     "maxi-trusso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:javiera-y-los-imposibles",
-   "name": "JAVIERA Y LOS IMPOSIBLES",
-   "key": "javiera-y-los-imposibles",
+   "id": "lollapalooza-chile-2015:zaturno",
+   "name": "Zaturno",
+   "key": "zaturno",
    "performers": [
-    "javiera-y-los-imposibles"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "zaturno"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:chinoy",
-   "name": "CHINOY",
-   "key": "chinoy",
+   "id": "lollapalooza-chile-2015:camila-moreno",
+   "name": "Camila Moreno",
+   "key": "camila-moreno",
    "performers": [
-    "chinoy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "camila-moreno"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:hielo-negro",
-   "name": "HIELO NEGRO",
-   "key": "hielo-negro",
+   "id": "lollapalooza-chile-2015:familia-chilenita-del-funk",
+   "name": "Familia Chilenita del Funk",
+   "key": "familia-chilenita-del-funk",
    "performers": [
-    "hielo-negro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "familia-chilenita-del-funk"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:esteman",
-   "name": "ESTEMAN",
-   "key": "esteman",
+   "id": "lollapalooza-chile-2015:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
    "performers": [
-    "esteman"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "st-vincent"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:ana-tijoux",
+   "name": "Ana Tijoux",
+   "key": "ana-tijoux",
+   "performers": [
+    "ana-tijoux"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:ronaldo",
+   "name": "Ronaldo",
+   "key": "ronaldo",
+   "performers": [
+    "ronaldo"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:victor-jofre",
+   "name": "Victor Jofré",
+   "key": "victor-jofre",
+   "performers": [
+    "victor-jofre"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:los-piures-de-tuman",
+   "name": "Los Piures de Tumán",
+   "key": "los-piures-de-tuman",
+   "performers": [
+    "los-piures-de-tuman"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:dj-cruz",
+   "name": "DJ Cruz",
+   "key": "dj-cruz",
+   "performers": [
+    "dj-cruz"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:lopez",
+   "name": "López",
+   "key": "lopez",
+   "performers": [
+    "lopez"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:congreso",
+   "name": "Congreso",
+   "key": "congreso",
+   "performers": [
+    "congreso"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:molotov",
+   "name": "Molotov",
+   "key": "molotov",
+   "performers": [
+    "molotov"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:foster-the-people",
+   "name": "Foster the People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:la-ciscu-margaret",
+   "name": "La Ciscu Margaret",
+   "key": "la-ciscu-margaret",
+   "performers": [
+    "la-ciscu-margaret"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:3x7-veintiuna",
+   "name": "3x7 Veintiuna",
+   "key": "3x7-veintiuna",
+   "performers": [
+    "3x7-veintiuna"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:the-helmets",
+   "name": "The Helmets",
+   "key": "the-helmets",
+   "performers": [
+    "the-helmets"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:donavon-frankenreiter",
+   "name": "Donavon Frankenreiter",
+   "key": "donavon-frankenreiter",
+   "performers": [
+    "donavon-frankenreiter"
    ]
   },
   {
    "id": "lollapalooza-chile-2015:marineros",
-   "name": "MARINEROS",
+   "name": "Marineros",
    "key": "marineros",
    "performers": [
     "marineros"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:oh-margot",
+   "name": "Oh Margot!",
+   "key": "oh-margot",
+   "performers": [
+    "oh-margot"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:manu-da-banda",
+   "name": "Manu Da Banda",
+   "key": "manu-da-banda",
+   "performers": [
+    "manu-da-banda"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:hielo-negro",
+   "name": "Hielo Negro",
+   "key": "hielo-negro",
+   "performers": [
+    "hielo-negro"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:esteman",
+   "name": "Esteman",
+   "key": "esteman",
+   "performers": [
+    "esteman"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:chinoy",
+   "name": "Chinoy",
+   "key": "chinoy",
+   "performers": [
+    "chinoy"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:javiera-and-los-imposibles",
+   "name": "Javiera & Los Imposibles",
+   "key": "javiera-and-los-imposibles",
+   "performers": [
+    "javiera-and-los-imposibles"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:sargam",
+   "name": "Sargam",
+   "key": "sargam",
+   "performers": [
+    "sargam"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:wakanu-beat",
+   "name": "Wakanu Beat",
+   "key": "wakanu-beat",
+   "performers": [
+    "wakanu-beat"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:dijah-and-friends",
+   "name": "Dijah & Friends",
+   "key": "dijah-and-friends",
+   "performers": [
+    "dijah-and-friends"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:tiano-bless",
+   "name": "Tiano Bless",
+   "key": "tiano-bless",
+   "performers": [
+    "tiano-bless"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:hue-we-tl",
+   "name": "Hue We Tl",
+   "key": "hue-we-tl",
+   "performers": [
+    "hue-we-tl"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:orixango",
+   "name": "Orixangó",
+   "key": "orixango",
+   "performers": [
+    "orixango"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:fernando-milagros",
+   "name": "Fernando Milagros",
+   "key": "fernando-milagros",
+   "performers": [
+    "fernando-milagros"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:the-kooks",
+   "name": "The Kooks",
+   "key": "the-kooks",
+   "performers": [
+    "the-kooks"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:the-smashing-pumpkins",
+   "name": "The Smashing Pumpkins",
+   "key": "the-smashing-pumpkins",
+   "performers": [
+    "the-smashing-pumpkins"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:jack-white",
+   "name": "Jack White",
+   "key": "jack-white",
+   "performers": [
+    "jack-white"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:dj-caso",
+   "name": "DJ Caso",
+   "key": "dj-caso",
+   "performers": [
+    "dj-caso"
    ]
   },
   {
@@ -377,290 +371,102 @@
    "key": "mkrni",
    "performers": [
     "mkrni"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:manu-da-banda",
-   "name": "MANU DA BANDA",
-   "key": "manu-da-banda",
+   "id": "lollapalooza-chile-2015:matanza",
+   "name": "Matanza",
+   "key": "matanza",
    "performers": [
-    "manu-da-banda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "matanza"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:dj-caso",
-   "name": "DJ CASO",
-   "key": "dj-caso",
+   "id": "lollapalooza-chile-2015:kill-the-noise",
+   "name": "KILL THE NOISE",
+   "key": "kill-the-noise",
    "performers": [
-    "dj-caso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kill-the-noise"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:abya-yala",
-   "name": "ABYA YALA",
-   "key": "abya-yala",
+   "id": "lollapalooza-chile-2015:carnage",
+   "name": "Carnage",
+   "key": "carnage",
    "performers": [
-    "abya-yala"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "carnage"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:rootz-hi-fi",
-   "name": "ROOTZ HI-FI",
-   "key": "rootz-hi-fi",
+   "id": "lollapalooza-chile-2015:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
    "performers": [
-    "rootz-hi-fi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
+    "dillon-francis"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:oh-margot",
-   "name": "OH MARGOT",
-   "key": "oh-margot",
+   "id": "lollapalooza-chile-2015:ritmo-machine-with-sen-dog-with-sick-jacken",
+   "name": "Ritmo Machine with Sen Dog with Sick Jacken",
+   "key": "ritmo-machine-with-sen-dog-with-sick-jacken",
    "performers": [
-    "oh-margot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "ritmo-machine-with-sen-dog-with-sick-jacken"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:la-ciscu-margaret",
-   "name": "LA CISCU MARGARET",
-   "key": "la-ciscu-margaret",
+   "id": "lollapalooza-chile-2015:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
    "performers": [
-    "la-ciscu-margaret"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nicky-romero"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:3x7-veintiuna",
-   "name": "3X7 VEINTIUNA",
-   "key": "3x7-veintiuna",
+   "id": "lollapalooza-chile-2015:coffeehouse",
+   "name": "Coffeehouse",
+   "key": "coffeehouse",
    "performers": [
-    "3x7-veintiuna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "coffeehouse"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:the-helmets",
-   "name": "THE HELMETS",
-   "key": "the-helmets",
+   "id": "lollapalooza-chile-2015:portavoz",
+   "name": "Portavoz",
+   "key": "portavoz",
    "performers": [
-    "the-helmets"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "portavoz"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:power-peralta",
-   "name": "Power Peralta",
-   "key": "power-peralta",
+   "id": "lollapalooza-chile-2015:mass-mental",
+   "name": "Mass Mental",
+   "key": "mass-mental",
    "performers": [
-    "power-peralta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
+    "mass-mental"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:kings-of-leon",
-   "name": "KINGS OF LEON",
-   "key": "kings-of-leon",
+   "id": "lollapalooza-chile-2015:the-last-internationale",
+   "name": "The Last Internationale",
+   "key": "the-last-internationale",
    "performers": [
-    "kings-of-leon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-last-internationale"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:calvin-harris",
-   "name": "CALVIN HARRIS",
-   "key": "calvin-harris",
+   "id": "lollapalooza-chile-2015:chet-faker",
+   "name": "Chet Faker",
+   "key": "chet-faker",
    "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chet-faker"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:robert-plant-and-the-sensational-space-shifters",
-   "name": "ROBERT PLANT AND THE SENSATIONAL SPACE SHIFTERS",
-   "key": "robert-plant-and-the-sensational-space-shifters",
+   "id": "lollapalooza-chile-2015:damian-marley",
+   "name": "Damian Marley",
+   "key": "damian-marley",
    "performers": [
-    "robert-plant-and-the-sensational-space-shifters"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:alt-j",
-   "name": "ALT-J",
-   "key": "alt-j",
-   "performers": [
-    "alt-j"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:kasabian",
-   "name": "KASABIAN",
-   "key": "kasabian",
-   "performers": [
-    "kasabian"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:interpol",
-   "name": "INTERPOL",
-   "key": "interpol",
-   "performers": [
-    "interpol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:bastille",
-   "name": "BASTILLE",
-   "key": "bastille",
-   "performers": [
-    "bastille"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:major-lazer",
-   "name": "MAJOR LAZER",
-   "key": "major-lazer",
-   "performers": [
-    "major-lazer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:damian-jr-gong-marley",
-   "name": "DAMIAN “JR. GONG” MARLEY",
-   "key": "damian-jr-gong-marley",
-   "performers": [
-    "damian-jr-gong-marley"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:cypress-hill",
-   "name": "CYPRESS HILL",
-   "key": "cypress-hill",
-   "performers": [
-    "cypress-hill"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:the-specials",
-   "name": "THE SPECIALS",
-   "key": "the-specials",
-   "performers": [
-    "the-specials"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:rudimental",
-   "name": "RUDIMENTAL",
-   "key": "rudimental",
-   "performers": [
-    "rudimental"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "damian-marley"
    ]
   },
   {
@@ -669,102 +475,286 @@
    "key": "sbtrkt",
    "performers": [
     "sbtrkt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:nofx",
-   "name": "NOFX",
-   "key": "nofx",
+   "id": "lollapalooza-chile-2015:interpol",
+   "name": "Interpol",
+   "key": "interpol",
    "performers": [
-    "nofx"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "interpol"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:dj-snake",
-   "name": "DJ SNAKE",
-   "key": "dj-snake",
+   "id": "lollapalooza-chile-2015:sea-and-the-sun",
+   "name": "Sea & The Sun",
+   "key": "sea-and-the-sun",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sea-and-the-sun"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:cacho-de-cabra",
+   "name": "Cacho de Cabra",
+   "key": "cacho-de-cabra",
+   "performers": [
+    "cacho-de-cabra"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:edgar-van-de-wingard",
+   "name": "Edgar Van de Wingard",
+   "key": "edgar-van-de-wingard",
+   "performers": [
+    "edgar-van-de-wingard"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:dj-ital",
+   "name": "DJ Ital",
+   "key": "dj-ital",
+   "performers": [
+    "dj-ital"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:pedro-piedra",
+   "name": "Pedro Piedra",
+   "key": "pedro-piedra",
+   "performers": [
+    "pedro-piedra"
    ]
   },
   {
    "id": "lollapalooza-chile-2015:lumumba",
-   "name": "LUMUMBA",
+   "name": "Lumumba",
    "key": "lumumba",
    "performers": [
     "lumumba"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:astro",
-   "name": "ASTRO",
-   "key": "astro",
+   "id": "lollapalooza-chile-2015:alt-j",
+   "name": "alt-J",
+   "key": "alt-j",
    "performers": [
-    "astro"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "alt-j"
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:chet-faker",
-   "name": "CHET FAKER",
-   "key": "chet-faker",
+   "id": "lollapalooza-chile-2015:kasabian",
+   "name": "Kasabian",
+   "key": "kasabian",
    "performers": [
-    "chet-faker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kasabian"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:el-barco-volador",
+   "name": "El Barco Volador",
+   "key": "el-barco-volador",
+   "performers": [
+    "el-barco-volador"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:mosquitas-muertas",
+   "name": "Mosquitas Muertas",
+   "key": "mosquitas-muertas",
+   "performers": [
+    "mosquitas-muertas"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:los-plumabits",
+   "name": "Los Plumabits",
+   "key": "los-plumabits",
+   "performers": [
+    "los-plumabits"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:heavysaurios",
+   "name": "Heavysaurios",
+   "key": "heavysaurios",
+   "performers": [
+    "heavysaurios"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:farmacos",
+   "name": "Fármacos",
+   "key": "farmacos",
+   "performers": [
+    "farmacos"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:dead-christine",
+   "name": "Dead Christine",
+   "key": "dead-christine",
+   "performers": [
+    "dead-christine"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:lilits",
+   "name": "Lilits",
+   "key": "lilits",
+   "performers": [
+    "lilits"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:maria-magdalena",
+   "name": "María Magdalena",
+   "key": "maria-magdalena",
+   "performers": [
+    "maria-magdalena"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:miss-garrison",
+   "name": "Miss Garrison",
+   "key": "miss-garrison",
+   "performers": [
+    "miss-garrison"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:yajaira",
+   "name": "Yajaira",
+   "key": "yajaira",
+   "performers": [
+    "yajaira"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:nada-bindu",
+   "name": "Nāda Bindu",
+   "key": "nada-bindu",
+   "performers": [
+    "nada-bindu"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:shaiva-tabdar",
+   "name": "Shaiva Tabdar",
+   "key": "shaiva-tabdar",
+   "performers": [
+    "shaiva-tabdar"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:tropa-afro-fluor",
+   "name": "Tropa Afro Fluor",
+   "key": "tropa-afro-fluor",
+   "performers": [
+    "tropa-afro-fluor"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:om-bhakti",
+   "name": "Om Bhakti",
+   "key": "om-bhakti",
+   "performers": [
+    "om-bhakti"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:seba-tierra",
+   "name": "Seba Tierra",
+   "key": "seba-tierra",
+   "performers": [
+    "seba-tierra"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:la-nave",
+   "name": "La Nave",
+   "key": "la-nave",
+   "performers": [
+    "la-nave"
    ]
   },
   {
    "id": "lollapalooza-chile-2015:quique-neira",
-   "name": "QUIQUE NEIRA",
+   "name": "Quique Neira",
    "key": "quique-neira",
    "performers": [
     "quique-neira"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2015:pedropiedra",
-   "name": "PEDROPIEDRA",
-   "key": "pedropiedra",
+   "id": "lollapalooza-chile-2015:astro-cl",
+   "name": "Astro (CL)",
+   "key": "astro-cl",
    "performers": [
-    "pedropiedra"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "astro-cl"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:the-specials",
+   "name": "The Specials",
+   "key": "the-specials",
+   "performers": [
+    "the-specials"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:bastille",
+   "name": "Bastille",
+   "key": "bastille",
+   "performers": [
+    "bastille"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:robert-plant-and-the-sensational-space-shifters",
+   "name": "Robert Plant and the Sensational Space Shifters",
+   "key": "robert-plant-and-the-sensational-space-shifters",
+   "performers": [
+    "robert-plant-and-the-sensational-space-shifters"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:kings-of-leon",
+   "name": "Kings of Leon",
+   "key": "kings-of-leon",
+   "performers": [
+    "kings-of-leon"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:afrik",
+   "name": "Afrik",
+   "key": "afrik",
+   "performers": [
+    "afrik"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:atomtm",
+   "name": "Atom™",
+   "key": "atomtm",
+   "performers": [
+    "atomtm"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:rudimental",
+   "name": "Rudimental",
+   "key": "rudimental",
+   "performers": [
+    "rudimental"
    ]
   },
   {
@@ -773,11 +763,62 @@
    "key": "rvsb",
    "performers": [
     "rvsb"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:cypress-hill",
+   "name": "Cypress Hill",
+   "key": "cypress-hill",
+   "performers": [
+    "cypress-hill"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:jorge-gonzalez",
+   "name": "JORGE GONZÁLEZ",
+   "key": "jorge-gonzalez",
+   "performers": [
+    "jorge-gonzalez"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:rootz-hi-fi",
+   "name": "ROOTZ HI-FI",
+   "key": "rootz-hi-fi",
+   "performers": [
+    "rootz-hi-fi"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:power-peralta",
+   "name": "Power Peralta",
+   "key": "power-peralta",
+   "performers": [
+    "power-peralta"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2015:nofx",
+   "name": "NOFX",
+   "key": "nofx",
+   "performers": [
+    "nofx"
    ]
   },
   {
@@ -786,240 +827,854 @@
    "key": "tinariwen",
    "performers": [
     "tinariwen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:mass-mental",
-   "name": "MASS MENTAL",
-   "key": "mass-mental",
-   "performers": [
-    "mass-mental"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:atomtm",
-   "name": "ATOM™",
-   "key": "atomtm",
-   "performers": [
-    "atomtm"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:yajaira",
-   "name": "YAJAIRA",
-   "key": "yajaira",
-   "performers": [
-    "yajaira"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:maria-magdalena",
-   "name": "MARÍA MAGDALENA",
-   "key": "maria-magdalena",
-   "performers": [
-    "maria-magdalena"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:portavoz",
-   "name": "PORTAVOZ",
-   "key": "portavoz",
-   "performers": [
-    "portavoz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:farmacos",
-   "name": "FÁRMACOS",
-   "key": "farmacos",
-   "performers": [
-    "farmacos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:afrik",
-   "name": "AFRIK",
-   "key": "afrik",
-   "performers": [
-    "afrik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:coffeehouse",
-   "name": "COFFEEHOUSE",
-   "key": "coffeehouse",
-   "performers": [
-    "coffeehouse"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:miss-garrison",
-   "name": "MISS GARRISON",
-   "key": "miss-garrison",
-   "performers": [
-    "miss-garrison"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:edgar-van-de-wingard",
-   "name": "EDGAR VAN DE WINGARD",
-   "key": "edgar-van-de-wingard",
-   "performers": [
-    "edgar-van-de-wingard"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:dead-christine",
-   "name": "DEAD CHRISTINE",
-   "key": "dead-christine",
-   "performers": [
-    "dead-christine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:lilits",
-   "name": "LILITS",
-   "key": "lilits",
-   "performers": [
-    "lilits"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:heavysaurios",
-   "name": "HEAVYSAURIOS",
-   "key": "heavysaurios",
-   "performers": [
-    "heavysaurios"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:las-aventuras-del-barco-volador",
-   "name": "LAS AVENTURAS DEL BARCO VOLADOR",
-   "key": "las-aventuras-del-barco-volador",
-   "performers": [
-    "las-aventuras-del-barco-volador"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:mosquitas-muertas",
-   "name": "MOSQUITAS MUERTAS",
-   "key": "mosquitas-muertas",
-   "performers": [
-    "mosquitas-muertas"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2015:los-plumabits",
-   "name": "LOS PLUMABITS",
-   "key": "los-plumabits",
-   "performers": [
-    "los-plumabits"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:1230:abya-yala",
+   "artistId": "lollapalooza-chile-2015:abya-yala",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:1345:maxi-trusso",
+   "artistId": "lollapalooza-chile-2015:maxi-trusso",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:1500:zaturno",
+   "artistId": "lollapalooza-chile-2015:zaturno",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:1630:camila-moreno",
+   "artistId": "lollapalooza-chile-2015:camila-moreno",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:1800:familia-chilenita-del-funk",
+   "artistId": "lollapalooza-chile-2015:familia-chilenita-del-funk",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:1945:st-vincent",
+   "artistId": "lollapalooza-chile-2015:st-vincent",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:acer:2145:ana-tijoux",
+   "artistId": "lollapalooza-chile-2015:ana-tijoux",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:aldea-verde:1315:ronaldo",
+   "artistId": "lollapalooza-chile-2015:ronaldo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "13:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:aldea-verde:1615:victor-jofre",
+   "artistId": "lollapalooza-chile-2015:victor-jofre",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "16:15",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:aldea-verde:1745:los-piures-de-tuman",
+   "artistId": "lollapalooza-chile-2015:los-piures-de-tuman",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:aldea-verde:1900:dj-cruz",
+   "artistId": "lollapalooza-chile-2015:dj-cruz",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "19:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:coca-cola:1200:lopez",
+   "artistId": "lollapalooza-chile-2015:lopez",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:coca-cola:1330:congreso",
+   "artistId": "lollapalooza-chile-2015:congreso",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:coca-cola:1530:molotov",
+   "artistId": "lollapalooza-chile-2015:molotov",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:coca-cola:1730:foster-the-people",
+   "artistId": "lollapalooza-chile-2015:foster-the-people",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "17:30",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:coca-cola:2000:skrillex",
+   "artistId": "lollapalooza-chile-2015:skrillex",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:kidzapalooza:1245:la-ciscu-margaret",
+   "artistId": "lollapalooza-chile-2015:la-ciscu-margaret",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:kidzapalooza:1415:3x7-veintiuna",
+   "artistId": "lollapalooza-chile-2015:3x7-veintiuna",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:kidzapalooza:1600:the-helmets",
+   "artistId": "lollapalooza-chile-2015:the-helmets",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:kidzapalooza:1745:donavon-frankenreiter",
+   "artistId": "lollapalooza-chile-2015:donavon-frankenreiter",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:1230:marineros",
+   "artistId": "lollapalooza-chile-2015:marineros",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:1330:oh-margot",
+   "artistId": "lollapalooza-chile-2015:oh-margot",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:1430:manu-da-banda",
+   "artistId": "lollapalooza-chile-2015:manu-da-banda",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:1545:hielo-negro",
+   "artistId": "lollapalooza-chile-2015:hielo-negro",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:1700:esteman",
+   "artistId": "lollapalooza-chile-2015:esteman",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:1830:chinoy",
+   "artistId": "lollapalooza-chile-2015:chinoy",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:lotus:2015:javiera-and-los-imposibles",
+   "artistId": "lollapalooza-chile-2015:javiera-and-los-imposibles",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:one-love:1130:sargam",
+   "artistId": "lollapalooza-chile-2015:sargam",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "11:30",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:one-love:1330:wakanu-beat",
+   "artistId": "lollapalooza-chile-2015:wakanu-beat",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:one-love:1530:dijah-and-friends",
+   "artistId": "lollapalooza-chile-2015:dijah-and-friends",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:one-love:1730:tiano-bless",
+   "artistId": "lollapalooza-chile-2015:tiano-bless",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:palooza:1500:hue-we-tl",
+   "artistId": "lollapalooza-chile-2015:hue-we-tl",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:palooza",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:palooza:1645:orixango",
+   "artistId": "lollapalooza-chile-2015:orixango",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:palooza",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:vtr:1245:fernando-milagros",
+   "artistId": "lollapalooza-chile-2015:fernando-milagros",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:vtr:1430:donavon-frankenreiter",
+   "artistId": "lollapalooza-chile-2015:donavon-frankenreiter",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:vtr:1630:the-kooks",
+   "artistId": "lollapalooza-chile-2015:the-kooks",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:vtr:1845:the-smashing-pumpkins",
+   "artistId": "lollapalooza-chile-2015:the-smashing-pumpkins",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "18:45",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:vtr:2130:jack-white",
+   "artistId": "lollapalooza-chile-2015:jack-white",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:1300:dj-caso",
+   "artistId": "lollapalooza-chile-2015:dj-caso",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:1415:mkrni",
+   "artistId": "lollapalooza-chile-2015:mkrni",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:1515:matanza",
+   "artistId": "lollapalooza-chile-2015:matanza",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:1630:kill-the-noise",
+   "artistId": "lollapalooza-chile-2015:kill-the-noise",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:1745:carnage",
+   "artistId": "lollapalooza-chile-2015:carnage",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:1900:dillon-francis",
+   "artistId": "lollapalooza-chile-2015:dillon-francis",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:2015:ritmo-machine-with-sen-dog-with-sick-jacken",
+   "artistId": "lollapalooza-chile-2015:ritmo-machine-with-sen-dog-with-sick-jacken",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:d-box:2145:nicky-romero",
+   "artistId": "lollapalooza-chile-2015:nicky-romero",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "21:45",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:1215:coffeehouse",
+   "artistId": "lollapalooza-chile-2015:coffeehouse",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "12:15",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:1315:portavoz",
+   "artistId": "lollapalooza-chile-2015:portavoz",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:1430:mass-mental",
+   "artistId": "lollapalooza-chile-2015:mass-mental",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:1545:the-last-internationale",
+   "artistId": "lollapalooza-chile-2015:the-last-internationale",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:1715:chet-faker",
+   "artistId": "lollapalooza-chile-2015:chet-faker",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:1845:damian-marley",
+   "artistId": "lollapalooza-chile-2015:damian-marley",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:2030:sbtrkt",
+   "artistId": "lollapalooza-chile-2015:sbtrkt",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:acer:2200:interpol",
+   "artistId": "lollapalooza-chile-2015:interpol",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:acer",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:aldea-verde:1315:sea-and-the-sun",
+   "artistId": "lollapalooza-chile-2015:sea-and-the-sun",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "13:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:aldea-verde:1615:cacho-de-cabra",
+   "artistId": "lollapalooza-chile-2015:cacho-de-cabra",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "16:15",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:aldea-verde:1745:edgar-van-de-wingard",
+   "artistId": "lollapalooza-chile-2015:edgar-van-de-wingard",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:aldea-verde:1900:dj-ital",
+   "artistId": "lollapalooza-chile-2015:dj-ital",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:aldea-verde",
+   "start": "19:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:coca-cola:1245:pedro-piedra",
+   "artistId": "lollapalooza-chile-2015:pedro-piedra",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:coca-cola:1415:lumumba",
+   "artistId": "lollapalooza-chile-2015:lumumba",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:coca-cola:1615:alt-j",
+   "artistId": "lollapalooza-chile-2015:alt-j",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:coca-cola:1815:kasabian",
+   "artistId": "lollapalooza-chile-2015:kasabian",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:coca-cola:2045:calvin-harris",
+   "artistId": "lollapalooza-chile-2015:calvin-harris",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:coca-cola",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:kidzapalooza:1245:el-barco-volador",
+   "artistId": "lollapalooza-chile-2015:el-barco-volador",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:kidzapalooza:1415:mosquitas-muertas",
+   "artistId": "lollapalooza-chile-2015:mosquitas-muertas",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:kidzapalooza:1600:los-plumabits",
+   "artistId": "lollapalooza-chile-2015:los-plumabits",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:kidzapalooza:1745:heavysaurios",
+   "artistId": "lollapalooza-chile-2015:heavysaurios",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:kidzapalooza",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:lotus:1230:farmacos",
+   "artistId": "lollapalooza-chile-2015:farmacos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "12:30",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:lotus:1330:dead-christine",
+   "artistId": "lollapalooza-chile-2015:dead-christine",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:lotus:1430:lilits",
+   "artistId": "lollapalooza-chile-2015:lilits",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:lotus:1545:maria-magdalena",
+   "artistId": "lollapalooza-chile-2015:maria-magdalena",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:lotus:1700:miss-garrison",
+   "artistId": "lollapalooza-chile-2015:miss-garrison",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:lotus:1845:yajaira",
+   "artistId": "lollapalooza-chile-2015:yajaira",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:lotus",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:one-love:1130:nada-bindu",
+   "artistId": "lollapalooza-chile-2015:nada-bindu",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "11:30",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:one-love:1330:shaiva-tabdar",
+   "artistId": "lollapalooza-chile-2015:shaiva-tabdar",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:one-love:1530:hue-we-tl",
+   "artistId": "lollapalooza-chile-2015:hue-we-tl",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:one-love:1730:tropa-afro-fluor",
+   "artistId": "lollapalooza-chile-2015:tropa-afro-fluor",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:one-love",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:palooza:1330:om-bhakti",
+   "artistId": "lollapalooza-chile-2015:om-bhakti",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:palooza",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:palooza:1500:seba-tierra",
+   "artistId": "lollapalooza-chile-2015:seba-tierra",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:palooza",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:palooza:1645:la-nave",
+   "artistId": "lollapalooza-chile-2015:la-nave",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:palooza",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:vtr:1200:quique-neira",
+   "artistId": "lollapalooza-chile-2015:quique-neira",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:vtr:1330:astro-cl",
+   "artistId": "lollapalooza-chile-2015:astro-cl",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:vtr:1515:the-specials",
+   "artistId": "lollapalooza-chile-2015:the-specials",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:vtr:1715:bastille",
+   "artistId": "lollapalooza-chile-2015:bastille",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:vtr:1930:robert-plant-and-the-sensational-space-shifters",
+   "artistId": "lollapalooza-chile-2015:robert-plant-and-the-sensational-space-shifters",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:vtr:2200:kings-of-leon",
+   "artistId": "lollapalooza-chile-2015:kings-of-leon",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:vtr",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:1315:afrik",
+   "artistId": "lollapalooza-chile-2015:afrik",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:1430:atomtm",
+   "artistId": "lollapalooza-chile-2015:atomtm",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:1600:rudimental",
+   "artistId": "lollapalooza-chile-2015:rudimental",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:1715:rvsb",
+   "artistId": "lollapalooza-chile-2015:rvsb",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:1830:dj-snake",
+   "artistId": "lollapalooza-chile-2015:dj-snake",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:2015:cypress-hill",
+   "artistId": "lollapalooza-chile-2015:cypress-hill",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:d-box:2200:major-lazer",
+   "artistId": "lollapalooza-chile-2015:major-lazer",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:d-box",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:no-set-time-found:billed:jorge-gonzalez",
+   "artistId": "lollapalooza-chile-2015:jorge-gonzalez",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:no-set-time-found:billed:rootz-hi-fi",
+   "artistId": "lollapalooza-chile-2015:rootz-hi-fi",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2015:d1:no-set-time-found:billed:power-peralta",
+   "artistId": "lollapalooza-chile-2015:power-peralta",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:no-set-time-found:billed:nofx",
+   "artistId": "lollapalooza-chile-2015:nofx",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:no-set-time-found:billed:tinariwen",
+   "artistId": "lollapalooza-chile-2015:tinariwen",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:no-set-time-found:billed:power-peralta",
+   "artistId": "lollapalooza-chile-2015:power-peralta",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2015:d2:no-set-time-found:billed:rootz-hi-fi",
+   "artistId": "lollapalooza-chile-2015:rootz-hi-fi",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.lollapaloozacl.com/lineupdiario2015",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "tryhumble.com",
+   "url": "https://tryhumble.com/festivals/lollapalooza-chile-2015",
+   "title": "Lollapalooza Chile 2015 Set Times & Lineup — March 14 - 15, 2015 • Humble",
+   "publisher": "Humble (tryhumble.com)",
+   "fetchedAt": "2026-12-16",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "eb5d5fcb592193c5f5184d0487090c2e68f5ac4e45aaab74800e9083a1b60395",
+   "bytes": 14777
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20150214040606/http://www.lollapaloozacl.com/lineupdiario2015",
-    "captureTimestamp": "20150214040606",
-    "sha256": "ccff866756edd2b5377fd38f91c7581d288c38d78f93f72b385ade0c70b08771"
+    "page": "schedule",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2015",
+    "fetchedAt": "2026-12-16",
+    "sha256": "eb5d5fcb592193c5f5184d0487090c2e68f5ac4e45aaab74800e9083a1b60395"
    }
-  ]
- },
- "notes": [
-  {
-   "asOf": "2026-11-27",
-   "text": "The lineup as the festival's own page printed it on 14 February 2015, four weeks before the festival. Changes after that day are not shown.",
-   "source": "https://web.archive.org/web/20150214040606/http://www.lollapaloozacl.com/lineupdiario2015"
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "lollapaloozacl.com",
+    "url": "https://web.archive.org/web/20150214040606/http://www.lollapaloozacl.com/lineupdiario2015",
+    "title": "Lineup Diario | Lollapalooza Chile",
+    "publisher": "lollapaloozacl.com",
+    "archivedAt": "2015-02-14",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "ccff866756edd2b5377fd38f91c7581d288c38d78f93f72b385ade0c70b08771"
+   },
+   "acts": 7
   }
- ]
+ }
 }

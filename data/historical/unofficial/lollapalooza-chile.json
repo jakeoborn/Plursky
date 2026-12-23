@@ -264,5 +264,29 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-chile-2015": {
+    "festivalId": "lollapalooza-chile",
+    "name": "Lollapalooza Chile 2015",
+    "year": 2015,
+    "timezone": "America/Santiago",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2015-03-14",
+        "Saturday"
+      ],
+      [
+        "2015-03-15",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+      "sameAs": {
+        "DAMIAN “JR. GONG” MARLEY": "Damian Marley"
+      }
+    }
   }
 }
