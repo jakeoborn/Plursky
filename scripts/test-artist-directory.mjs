@@ -132,6 +132,9 @@ try {
         await page.fill('input[aria-label="Search artists"]', q); await page.clock.runFor(200); await page.waitForTimeout(150);
         check(await page.evaluate(() => !!document.querySelector('[data-artist-row="chris-stussy"]')), `${tag}: "${q}" does not find the renamed act by the name he goes by now`);
       }
+      await page.fill('input[aria-label="Search artists"]', 'BRUTALISMUS3000'); await page.clock.runFor(200); await page.waitForTimeout(150);
+      check(await page.evaluate(() => !!document.querySelector('[data-artist-row="brutalismus-3000"]')), `${tag}: a spelling one festival prints does not find the act`);
+      await page.fill('input[aria-label="Search artists"]', 'stassy'); await page.clock.runFor(200); await page.waitForTimeout(150);
       await page.click('[data-artist-row="chris-stussy"]'); await page.clock.runFor(400); await page.waitForTimeout(250);
       check(/Billed as chris stussy/i.test(await page.evaluate(() => document.querySelector('[data-artist-sheet="chris-stussy"]')?.innerText || '')), `${tag}: the festivals that printed the old name no longer say so`);
       await page.keyboard.press('Escape'); await page.clock.runFor(400); await page.waitForTimeout(250);
