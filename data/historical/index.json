@@ -3864,7 +3864,12 @@
    "name": "BottleRock Napa Valley 2022",
    "year": 2022,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -3883,14 +3888,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 77,
-    "sets": 0
+    "stages": 6,
+    "artists": 80,
+    "sets": 106
    },
    "top": [
-    "Kygo",
-    "Twenty One Pilots",
-    "Metallica"
+    "Metallica",
+    "Pink",
+    "21 Pilots"
    ]
   },
   {
@@ -5418,7 +5423,7 @@
    "top": [
     "Red Hot Chili Peppers",
     "Pretty Lights",
-    "Bassnectar"
+    "Nicky Romero"
    ]
   },
   {
@@ -6270,8 +6275,8 @@
    },
    "top": [
     "Above & Beyond",
-    "Dillon Francis",
-    "The Chainsmokers"
+    "Nicky Romero",
+    "Dillon Francis"
    ]
   },
   {
@@ -6317,7 +6322,7 @@
    "top": [
     "Tiësto",
     "Above & Beyond",
-    "Deorro"
+    "Nicky Romero"
    ]
   },
   {
@@ -6358,7 +6363,7 @@
    "top": [
     "Tiësto",
     "Above & Beyond",
-    "Dillon Francis"
+    "Nicky Romero"
    ]
   },
   {
@@ -6435,7 +6440,7 @@
    "top": [
     "Zedd",
     "Tiesto",
-    "Knife Party"
+    "Nicky Romero"
    ]
   },
   {
@@ -9644,8 +9649,8 @@
    },
    "top": [
     "Kaskade",
-    "Tiësto",
-    "Dillon Francis"
+    "Major Lazer",
+    "Tiësto"
    ]
   },
   {
@@ -9681,7 +9686,7 @@
    "top": [
     "Kaskade",
     "Skrillex",
-    "Steve Aoki"
+    "Nicky Romero"
    ]
   },
   {
@@ -12267,8 +12272,8 @@
     "sets": 0
    },
    "top": [
-    "BASSNECTAR",
     "Major Lazer",
+    "BASSNECTAR",
     "Lane 8"
    ]
   },
@@ -12883,8 +12888,8 @@
    },
    "top": [
     "Deorro",
-    "The Chainsmokers",
-    "Jack Ü"
+    "Nicky Romero",
+    "The Chainsmokers"
    ]
   },
   {
@@ -12964,9 +12969,9 @@
     "sets": 0
    },
    "top": [
+    "Nicky Romero",
     "Armin Van Buuren",
-    "Martin Garrix",
-    "Hardwell"
+    "Martin Garrix"
    ]
   },
   {
@@ -13005,9 +13010,9 @@
     "sets": 0
    },
    "top": [
+    "Nicky Romero",
     "Steve Aoki",
-    "Hardwell",
-    "W&W"
+    "Hardwell"
    ]
   },
   {
@@ -15351,7 +15356,12 @@
    "name": "HARD Summer 2018",
    "year": 2018,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -15365,14 +15375,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 82,
-    "sets": 0
+    "stages": 6,
+    "artists": 98,
+    "sets": 107,
+    "billedOnly": 1
    },
    "top": [
     "Marshmello",
-    "Travis Scott",
-    "Valentino Khan"
+    "Valentino Khan",
+    "Flosstradamus"
    ]
   },
   {
@@ -17756,8 +17767,8 @@
    },
    "top": [
     "Kaskade",
-    "Above & Beyond",
-    "Nicky Romero"
+    "Nicky Romero",
+    "Major Lazer"
    ]
   },
   {
@@ -18879,9 +18890,9 @@
     "sets": 0
    },
    "top": [
-    "Dillon Francis",
     "Skrillex",
-    "Major Lazer"
+    "Major Lazer",
+    "Jack White"
    ]
   },
   {
@@ -19291,9 +19302,9 @@
     "sets": 0
    },
    "top": [
-    "Dillon Francis",
     "Skrillex",
-    "Major Lazer"
+    "Major Lazer",
+    "Jack White"
    ]
   },
   {
@@ -19770,7 +19781,12 @@
    "name": "Lollapalooza Chile 2015",
    "year": 2015,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19784,14 +19800,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 75,
-    "sets": 0
+    "stages": 9,
+    "artists": 96,
+    "sets": 93,
+    "billedOnly": 7
    },
    "top": [
-    "KINGS OF LEON",
-    "DILLON FRANCIS",
-    "SKRILLEX"
+    "Kings of Leon",
+    "Jack White",
+    "Skrillex"
    ]
   },
   {
@@ -21872,9 +21889,9 @@
     "sets": 0
    },
    "top": [
+    "Nicky Romero",
     "Martin Garrix",
-    "Excision",
-    "Nicky Romero"
+    "Excision"
    ]
   },
   {
@@ -25880,8 +25897,8 @@
    },
    "top": [
     "Skrillex",
-    "Justice",
-    "Seth Troxler"
+    "Major Lazer",
+    "Justice"
    ]
   },
   {
@@ -28376,8 +28393,8 @@
    },
    "top": [
     "Zedd",
-    "Dillon Francis",
-    "Die Antwoord"
+    "Nicky Romero",
+    "Dillon Francis"
    ]
   },
   {
@@ -28441,9 +28458,9 @@
     "sets": 0
    },
    "top": [
+    "Kings of Leon",
     "Florence + The Machine",
-    "Ellie Goulding",
-    "Kings of Leon"
+    "Ellie Goulding"
    ]
   },
   {
@@ -28502,9 +28519,9 @@
     "sets": 0
    },
    "top": [
+    "Skrillex",
     "Deadmau5",
-    "Macklemore & Ryan Lewis",
-    "Skrillex"
+    "Macklemore & Ryan Lewis"
    ]
   },
   {
@@ -28553,8 +28570,8 @@
     "sets": 0
    },
    "top": [
-    "David Guetta",
     "Nicky Romero",
+    "David Guetta",
     "Nina Kraviz"
    ]
   },
@@ -28797,7 +28814,12 @@
    "name": "Time Warp Germany 2024",
    "year": 2024,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -28811,14 +28833,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 62,
-    "sets": 0
+    "stages": 6,
+    "artists": 60,
+    "sets": 59,
+    "billedOnly": 1
    },
    "top": [
-    "Mochakk",
-    "Adam Beyer",
-    "Loco Dice"
+    "ADAM BEYER",
+    "LOCO DICE",
+    "RICHIE HAWTIN"
    ]
   },
   {
@@ -31018,8 +31041,8 @@
    },
    "top": [
     "DJ Snake",
-    "Armin van Buuren",
-    "Steve Aoki"
+    "Nicky Romero",
+    "Armin van Buuren"
    ]
   },
   {
@@ -31137,7 +31160,7 @@
    "top": [
     "Pretty Lights",
     "Tiesto",
-    "Kill The Noise"
+    "Nicky Romero"
    ]
   },
   {
@@ -31167,8 +31190,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Knife Party",
-    "Avicii"
+    "Nicky Romero",
+    "Knife Party"
    ]
   },
   {
@@ -32042,8 +32065,8 @@
    },
    "top": [
     "Zedd",
-    "Tiësto",
-    "Skrillex"
+    "Skrillex",
+    "Tiësto"
    ]
   },
   {
@@ -32104,8 +32127,8 @@
    },
    "top": [
     "Tiësto",
-    "Afrojack",
-    "Martin Garrix"
+    "Nicky Romero",
+    "Afrojack"
    ]
   },
   {
@@ -32928,8 +32951,8 @@
    },
    "top": [
     "ZEDD",
-    "MARSHMELLO",
-    "DEADMAU5"
+    "NICKY ROMERO",
+    "MARSHMELLO"
    ]
   },
   {

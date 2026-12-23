@@ -1,36 +1,85 @@
 {
   "id": "hard-summer-2018",
-  "method": "official_lineup_html",
-  "official": "https://www.hardsummer.com/lineup/",
-  "chosen": "20180425085500",
-  "archivedUrl": "https://web.archive.org/web/20180425085500/https://www.hardsummer.com/lineup/",
-  "sha256": "78718d82f62c969354796c765e8892ca690228cffdcebf529efe4d00f3a1a7bc",
-  "title": "Lineup – HARD Summer 2018",
-  "relayedVia": "firecrawl",
-  "tabs": [
-    "Alphabetical 82",
-    "By Day 82"
-  ],
-  "stageOrder": [],
-  "crossTab": [],
-  "considered": [
-    {
-      "captureTimestamp": "20180425085500",
-      "archivedUrl": "https://web.archive.org/web/20180425085500/https://www.hardsummer.com/lineup/",
-      "sha256": "78718d82f62c969354796c765e8892ca690228cffdcebf529efe4d00f3a1a7bc",
-      "bytes": 588642,
-      "via": "firecrawl",
-      "title": "Lineup – HARD Summer 2018",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Saturday, August 04",
-        "Sunday, August 05"
-      ],
-      "billings": 82,
-      "diffVsChosen": []
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/hard-summer-2018",
+    "title": "Hard Summer 2018 Set Times & Lineup — August 4 - 5, 2018 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "2ecf389816375bd9ccfaae7269f5eb8fd35176762f3b277df59b1905adb853da",
+    "bytes": 18048
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, August 4",
+      "2": "Sunday, August 5"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "hard-summer",
+    "year": 2018,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2018-08-04..2018-08-05",
+    "evidence": "https://web.archive.org/web/20180425085500/https://www.hardsummer.com/lineup/",
+    "published": "2018-04-25"
+  },
+  "note": "108 sets on 6 stages (Corona Electric Beach, Green Stage, HARD Stage, HARDER Stage, Pink Stage, Purple Stage); per day {1: 55, 2: 53}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Corona Electric Beach",
+      "start": "15:30",
+      "end": "16:45",
+      "billing": "?????",
+      "why": "no billing printed"
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+    "sameAs": {
+      "2¢ (Craze & Four Color Zack)": "2 Cents"
+    },
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "hardsummer.com",
+        "url": "https://web.archive.org/web/20180425085500/https://www.hardsummer.com/lineup/",
+        "title": "Lineup – HARD Summer 2018",
+        "publisher": "hardsummer.com",
+        "archivedAt": "2018-04-25",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "78718d82f62c969354796c765e8892ca690228cffdcebf529efe4d00f3a1a7bc"
+      },
+      "dates": "2018-08-04..2018-08-05",
+      "sheetSha256": "1c2d1931f8bce701dc639fd226026c8e2d8e9816ee4acb500bc2c20968f527a8"
+    },
+    "acts": [
+      {
+        "billing": "Blackbear",
+        "day": 1
+      }
+    ]
+  },
+  "verified": {
+    "billings": 97,
+    "inSourceText": true,
+    "sets": 107
+  },
+  "stageOrder": [
+    "Corona Electric Beach",
+    "Green Stage",
+    "HARD Stage",
+    "HARDER Stage",
+    "Pink Stage",
+    "Purple Stage",
+    "No set time found"
   ],
   "dropped": []
 }

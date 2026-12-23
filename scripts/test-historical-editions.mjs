@@ -3019,6 +3019,14 @@ for (const [printed, date, year, dates, want] of [
 // A billed act the timetable never printed (billedWithoutTime): kept with no
 // time under "No set time found", named by the lineup source, never a set.
 {
+  // An official lineup edition moved to a fan timetable keeps the acts the
+  // timetable misses from the festival's own lineup page, as archived.
+  {
+    const hs = editions["hard-summer-2018"], src = hs?.provenance?.billedWithoutTime?.lineupSource;
+    if (hs) ok(src?.kind === "festival_site" && /^https:\/\/web\.archive\.org\/web\/\d{14}\/https?:\/\/(www\.)?hardsummer\.com\//.test(src.url) && src.site === "hardsummer.com"
+      && hs.provenance.billedWithoutTime.acts === hs.sets.filter(x => x.billedOnly).length && hs.sets.some(x => x.billedOnly),
+      "hard-summer-2018: billed acts come from the festival's own archived lineup page");
+  }
   const bw = editions["bumbershoot-2017"];
   ok(bw && bw.provenance?.billedWithoutTime?.acts === bw.sets.filter(s => s.billedOnly).length && bw.sets.some(s => s.billedOnly),
     "Bumbershoot 2017 keeps the lineup's acts its timetable leaves out, counted in its provenance");

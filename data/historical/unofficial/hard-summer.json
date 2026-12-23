@@ -193,5 +193,29 @@
         "Sunday"
       ]
     ]
+  },
+  "hard-summer-2018": {
+    "festivalId": "hard-summer",
+    "name": "HARD Summer 2018",
+    "year": 2018,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2018-08-04",
+        "Saturday"
+      ],
+      [
+        "2018-08-05",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+      "sameAs": {
+        "2¢ (Craze & Four Color Zack)": "2 Cents"
+      }
+    }
   }
 }
