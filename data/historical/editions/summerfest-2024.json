@@ -2551,27 +2551,27 @@
    "artistId": "summerfest-2024:kane-brown",
    "day": 1,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d1:american-family-insurance-amphitheater:1930:kameron-marlowe",
    "artistId": "summerfest-2024:kameron-marlowe",
    "day": 1,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d1:american-family-insurance-amphitheater:1930:nightly",
    "artistId": "summerfest-2024:nightly",
    "day": 1,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d1:american-family-insurance-house-stage:1200:djay-mando",
@@ -2929,27 +2929,27 @@
    "artistId": "summerfest-2024:motley-crue",
    "day": 2,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d2:american-family-insurance-amphitheater:1930:seether",
    "artistId": "summerfest-2024:seether",
    "day": 2,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d2:american-family-insurance-amphitheater:1930:buckcherry",
    "artistId": "summerfest-2024:buckcherry",
    "day": 2,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d2:miller-lite-oasis-stage:1300:micah-emrich",
@@ -2988,10 +2988,10 @@
    "openEnd": true
   },
   {
-   "id": "summerfest-2024:d2:american-family-insurance-amphitheater:1600:chelsea-cutler",
+   "id": "summerfest-2024:d2:american-family-insurance-house-stage:1600:chelsea-cutler",
    "artistId": "summerfest-2024:chelsea-cutler",
    "day": 2,
-   "stageId": "summerfest-2024:american-family-insurance-amphitheater",
+   "stageId": "summerfest-2024:american-family-insurance-house-stage",
    "start": "16:00",
    "end": null,
    "openEnd": true
@@ -3208,18 +3208,18 @@
    "artistId": "summerfest-2024:sza",
    "day": 3,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d3:american-family-insurance-amphitheater:1930:amine",
    "artistId": "summerfest-2024:amine",
    "day": 3,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d3:aurora-pavilion:1400:de-la-buena",
@@ -3478,27 +3478,27 @@
    "artistId": "summerfest-2024:illenium",
    "day": 4,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2024:d4:american-family-insurance-amphitheater:1900:disco-lines",
    "artistId": "summerfest-2024:disco-lines",
    "day": 4,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2024:d4:american-family-insurance-amphitheater:1900:midnight-kids",
    "artistId": "summerfest-2024:midnight-kids",
    "day": 4,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2024:d4:uline-warehouse-stage:1200:wht-rbbt-obj",
@@ -3856,27 +3856,27 @@
    "artistId": "summerfest-2024:tyler-childers",
    "day": 5,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d5:american-family-insurance-amphitheater:1930:s-g-goodman",
    "artistId": "summerfest-2024:s-g-goodman",
    "day": 5,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d5:american-family-insurance-amphitheater:1930:adeem-the-artist",
    "artistId": "summerfest-2024:adeem-the-artist",
    "day": 5,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d5:johnsonville-summerville:1200:7000apart",
@@ -4108,27 +4108,27 @@
    "artistId": "summerfest-2024:keith-urban",
    "day": 6,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d6:american-family-insurance-amphitheater:1930:needtobreathe",
    "artistId": "summerfest-2024:needtobreathe",
    "day": 6,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d6:american-family-insurance-amphitheater:1930:alana-springsteen",
    "artistId": "summerfest-2024:alana-springsteen",
    "day": 6,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d6:uline-warehouse-stage:1200:six-foot-blonde",
@@ -4450,27 +4450,27 @@
    "artistId": "summerfest-2024:ajr",
    "day": 7,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2024:d7:american-family-insurance-amphitheater:1900:carly-rae-jepsen",
    "artistId": "summerfest-2024:carly-rae-jepsen",
    "day": 7,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2024:d7:american-family-insurance-amphitheater:1900:mxmtoon",
    "artistId": "summerfest-2024:mxmtoon",
    "day": 7,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2024:d7:uline-warehouse-stage:1200:the-best-bees",
@@ -4828,18 +4828,18 @@
    "artistId": "summerfest-2024:maroon-5",
    "day": 8,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d8:american-family-insurance-amphitheater:1930:dasha",
    "artistId": "summerfest-2024:dasha",
    "day": 8,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d8:generac-power-stage:1200:the-cynthia-starich-band",
@@ -5161,45 +5161,45 @@
    "artistId": "summerfest-2024:rico-nasty",
    "day": 9,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d9:american-family-insurance-amphitheater:1930:jid",
    "artistId": "summerfest-2024:jid",
    "day": 9,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d9:american-family-insurance-amphitheater:1930:lightz",
    "artistId": "summerfest-2024:lightz",
    "day": 9,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d9:american-family-insurance-amphitheater:1930:lil-yachty",
    "artistId": "summerfest-2024:lil-yachty",
    "day": 9,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d9:american-family-insurance-amphitheater:1930:lil-uzi-vert",
    "artistId": "summerfest-2024:lil-uzi-vert",
    "day": 9,
    "stageId": "summerfest-2024:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2024:d9:uline-warehouse-stage:1200:joe-richter-band",
@@ -5550,5 +5550,23 @@
     "sha256": "ab810639d874f720e63e727744b29c8421f280df51551e783236cc036013186a"
    }
   ]
- }
+ },
+ "notes": [
+  {
+   "days": [
+    4
+   ],
+   "asOf": "2026-12-22",
+   "text": "June 27: published schedules disagree on when the amphitheater show started, so it has no time here.",
+   "report": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/"
+  },
+  {
+   "days": [
+    7
+   ],
+   "asOf": "2026-12-22",
+   "text": "July 4: published schedules disagree on when the amphitheater show started, so it has no time here.",
+   "report": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/"
+  }
+ ]
 }

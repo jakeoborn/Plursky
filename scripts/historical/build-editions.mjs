@@ -127,6 +127,20 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   };
   const ruledKeys = new Map();   // set → the performers its ruling credits
   assertPublicationExclusions(id, rows);
+  // A row the source files under the wrong stage (the registry's stageFixes,
+  // each naming the report that has it right); the sheet keeps what it printed.
+  for (const f of ed.stageFixes || []) {
+    const hit = rows.filter(r => +r.day === f.day && r.start === f.start && r.artist === f.billing && r.stage === f.from);
+    if (hit.length !== 1 || !f.why || !/^https:\/\//.test(f.report || "") || !rows.some(r => r.stage === f.to)) throw new Error(`${id}: the stage fix for ${f.billing} must match one printed row, name a stage the source prints, and cite its report`);
+    rows = rows.map(r => r === hit[0] ? { ...r, stage: f.to } : r);
+  }
+  // A stage whose source prints one time per bill and repeats it for every
+  // act on it (the registry's sharedBills): the acts that share a printed
+  // start carry it as billStart, with no start of their own.
+  const unconfirmedBill = (e, r) => (e.sharedBills?.stages || []).includes(r.stage) && (e.sharedBills.unconfirmed || []).some(u => u.day === +r.day && u.start === r.start);
+  for (const u of ed.sharedBills?.unconfirmed || []) if (!u.why || !rows.some(r => unconfirmedBill({ sharedBills: { stages: ed.sharedBills.stages, unconfirmed: [u] } }, r))) throw new Error(`${id}: the unconfirmed bill on day ${u.day} at ${u.start} matches no printed row or has no why`);
+  const billKey = r => `${r.day}|${r.stage}|${r.start}`, onBill = new Map();
+  for (const r of rows) if (r.start && !setDropReason(id, r) && (ed.sharedBills?.stages || []).includes(r.stage)) onBill.set(billKey(r), (onBill.get(billKey(r)) || 0) + 1);
   for (const r of rows) {
     if (setDropReason(id, r)) continue;
     const day = +r.day, stage = stageId(r.stage);
@@ -139,7 +153,16 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
     const untimed = billedOnly || (ed.untimedDays || []).includes(day);
     if (untimed && (r.start || r.end)) throw new Error(`${id}: day ${day} is untimed but ${r.artist} carries ${r.start}-${r.end}`);
     const base = untimed ? { day, stageId: stage, start: null, end: null, ...(billedOnly && { billedOnly: true }) } : { day, stageId: stage, start: r.start, end: r.end || null };
-    if (r.openEnd === "1") base.openEnd = true;
+    if (!untimed && onBill.get(billKey(r)) > 1) {
+      if (r.end) throw new Error(`${id}: ${r.artist} is on a shared bill but has its own end ${r.end}`);
+      base.start = null; base.billStart = r.start;
+    }
+    // Where other published schedules disagree on the bill or its time, or
+    // name openers this source leaves out, the act carries no time at all.
+    if (!untimed && unconfirmedBill(ed, r)) {
+      if (r.end) throw new Error(`${id}: ${r.artist} is on an unconfirmed bill but has its own end ${r.end}`);
+      base.start = null; delete base.billStart; base.timeUnconfirmed = true;
+    } else if (base.billStart) { /* a shared bill: no open end of its own */ } else if (r.openEnd === "1") base.openEnd = true;
     // A billed-only act came from a separate lineup sheet, not the timetable,
     // so the timetable's rulings do not file it.
     const ruled = !billedOnly && ruledBy.get(r.artist) || null;
@@ -186,6 +209,8 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
     // so (coverage.missing, from the registry) instead of claiming every stage.
     completeness: !sets.length ? "lineup_only" : ed.coverage ? "selected_stages" : "complete_schedule",
     ...(sets.length && ed.coverage && { coverage: ed.coverage }),
+    // An unofficial source that leaves some of the festival out says what.
+    ...(ed.partial && { partial: ed.partial }),
     // A canceled edition keeps every row it printed and says why it never ran.
     ...(ed.status && { status: ed.status, canceled: ed.canceled }),
     days, stages, artists, sets, provenance,

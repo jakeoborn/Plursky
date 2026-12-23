@@ -1751,7 +1751,8 @@ function _HistEdition({
     if (!e) return null;
     var artist = Object.fromEntries(e.artists.map(a => [a.id, a]));
     var stage = Object.fromEntries(e.stages.map(s => [s.id, s]));
-    var byTime = (a, b) => a.start == null || b.start == null ? (a.start == null) - (b.start == null) : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
+    var at = s => s.start ?? s.billStart ?? null;
+    var byTime = (a, b) => at(a) == null || at(b) == null ? (at(a) == null) - (at(b) == null) : _histMinutes(at(a), e.rolloverHour) - _histMinutes(at(b), e.rolloverHour);
     return {
       artist,
       stage,
@@ -1778,12 +1779,17 @@ function _HistEdition({
     d: "M12 11 V16.5 M12 7.6 V7.5"
   })));
   var query = _histFold(q.trim());
-  var time = s => s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
+  var time = s => s.billStart ? `Bill from ${fmt12(s.billStart)}` : s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
   var notes = (e?.notes || []).filter(n => !n.days || query || n.days.includes(day));
   var missing = e?.coverage?.missing || [];
   if (missing.length) notes.unshift({
     asOf: e.coverage.asOf,
     text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.`
+  });
+  if (e?.partial) notes.unshift(e.partial);
+  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({
+    asOf: e.provenance?.source?.fetchedAt,
+    text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act."
   });
   var noteBlock = notes.length > 0 && React.createElement("div", {
     "data-edition-notes": true,
