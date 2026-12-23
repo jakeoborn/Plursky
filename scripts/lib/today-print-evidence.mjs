@@ -71,9 +71,16 @@ export const faceEvidence = (page) => page.evaluate(() => {
     const r = el.getBoundingClientRect(); const ir = img && img.getBoundingClientRect();
     const box = q => [Math.round(q.left), Math.round(q.top), Math.round(q.width), Math.round(q.height)];
     return { name, source: el.dataset.photoSource || '', src: img ? img.getAttribute('src') : null, rect: box(r), imgRect: ir ? box(ir) : null,
-      // the portrait sits inside its face: same box within 1px (a face that loses its containing block lets the img spill over the pair)
-      imgFits: !ir || ['left', 'top', 'width', 'height'].every(k => Math.abs(ir[k] - r[k]) <= 1),
-      loaded: !!img && img.complete && img.naturalWidth > 0, ledger: row ? { asset: row.url, author: row.author, license: row.license, sourceUrl: row.sourceUrl } : null };
+      // the portrait sits inside its face (a face that loses its containing block lets the img spill over the pair).
+      // A photo aimed at a small face is zoomed by a transform, so its drawn box is bigger: then its layout box must
+      // still be the face, the face must clip it, and it must cover the whole face.
+      imgFits: !ir || ['left', 'top', 'width', 'height'].every(k => Math.abs(ir[k] - r[k]) <= 1)
+        || (getComputedStyle(img).transform !== 'none' && img.offsetParent === el
+          && Math.abs(img.offsetWidth - r.width) <= 1 && Math.abs(img.offsetHeight - r.height) <= 1
+          && Math.abs(img.offsetLeft + el.clientLeft) <= 1 && Math.abs(img.offsetTop + el.clientTop) <= 1
+          && /^(hidden|clip)$/.test(getComputedStyle(el).overflowX) && /^(hidden|clip)$/.test(getComputedStyle(el).overflowY)
+          && ir.left <= r.left + 1 && ir.top <= r.top + 1 && ir.right >= r.right - 1 && ir.bottom >= r.bottom - 1),
+      loaded: !!img && img.complete && img.naturalWidth > 0, ledger: row ? { asset: row.url, author: row.author, license: row.license, source: row.source, sourceUrl: row.sourceUrl } : null };
   });
   const pairs = [...np.querySelectorAll('.duo-avp[data-pair]')].filter(vis).map(p => {
     const [a, b] = [...p.querySelectorAll('.duo-av')].map(el => el.getBoundingClientRect());

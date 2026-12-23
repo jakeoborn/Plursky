@@ -26,7 +26,7 @@
 //     the hero paints that asset; every label on it reads AA against the
 //     pixels behind it; the name is Chivo 800 at 40px (32 b2b) with no shadow,
 //     white, on a neutral shade (no violet cast); the schedule range is one
-//     line at 28px (390) / 22px (320); the credit is visible with the licence
+//     line at 28px (390) / 22px (320); the credit is visible with the licence or source
 //   · the print accent ledger covers the whole roster, each row sourced and dated
 // Usage: NP_ROOT=dist node scripts/test-today-print.mjs [fixtureKey ... | heroes]
 import { chromium } from 'playwright';
@@ -310,7 +310,7 @@ try {
         check(r.journeyBox === 'hidden', `${tag}: the journey does not clip its overhang (${r.journeyBox})`);
         // Faces: a reviewed ledger row prints that portrait; otherwise initials, never an invented image.
         const auditFaces = (ev, where) => {
-          const badFace = ev.faces.filter(f => !f.imgFits || (f.ledger ? !(f.loaded && f.source === 'commons' && f.src && f.src.endsWith(f.ledger.asset.replace(/^\.\//, ''))) : f.source !== 'initials'));
+          const badFace = ev.faces.filter(f => !f.imgFits || (f.ledger ? !(f.loaded && f.source === f.ledger.source && f.src && f.src.endsWith(f.ledger.asset.replace(/^\.\//, ''))) : f.source !== 'initials'));
           check(!badFace.length, `${tag}${where}: faces: ${badFace.map(f => `${f.name}: ${!f.imgFits ? `portrait spills its face (img ${f.imgRect.join('×')} vs face ${f.rect.join('×')})` : f.ledger ? (f.loaded ? 'src ' + f.src : 'ledger row but no loaded portrait') : 'no ledger row but ' + f.source}`).join('; ').slice(0, 300)}`);
           const badPair = ev.pairs.filter(p => !p.a || !p.b || p.overlap > 0 || p.offscreen || p.nameClipped || !/ b\db | with |\s\+\d+$/i.test(p.nameText || ''));
           check(!badPair.length, `${tag}${where}: pairs: ${badPair.map(p => `${p.name}: ${!p.a || !p.b ? 'a face is missing' : p.overlap > 0 ? `faces overlap (${Math.round(p.overlap)}px²)` : p.offscreen ? 'off screen' : p.nameClipped ? 'name clipped' : `name reads "${p.nameText}"`}`).join('; ').slice(0, 300)}`);
@@ -547,7 +547,11 @@ try {
             `${tag}: the schedule range is ${t.clock.px}px, ${t.clock.lines} line(s)${t.clock.clipped ? ', clipped' : ''}, ${t.clock.family.split(',')[0]} "${t.clock.text}" (want one line at ${width === 390 ? 28 : 22}px, start → end)`);
           // The credit: author and licence visible under the hero.
           const row = await o.page.evaluate((n) => (window.PLURSKY_ARTIST_PHOTOS || {})[window.PlurskyArtistKey.artistKey(n)] || null, a.name);
-          check(!!t.credit && !!row && t.credit.includes(row.author) && /CC[0 ]|Public|Press/.test(t.credit), `${tag}: the credit reads "${t.credit}" (want ${row?.author} and the licence)`);
+          // A photo from the act's own site has no licence: it names its source, or the photographer via that source.
+          const official = row?.source === 'official';
+          const want = official ? (row.photographer ? `${row.author} · via ${row.publisher} · Cropped` : `Source: ${row.author} · Cropped`) : null;
+          check(!!t.credit && !!row && (official ? !!row.publisher && t.credit.trim() === want : t.credit.includes(row.author) && /CC[0 ]|Public|Press/.test(t.credit)),
+            `${tag}: the credit reads "${t.credit}" (want ${want || `${row?.author} and the licence`})`);
           const hf = await fontEvidence(o.page, HERO_FONT_SAMPLES);
           const wrong = hf.samples.filter(s => !s.absent && !s.ok);
           check(!wrong.length, `${tag}: hero type rendered with the wrong face: ${wrong.map(s => `${s.sel} → ${s.rendered}`).join('; ')}`);
