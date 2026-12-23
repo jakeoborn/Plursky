@@ -123,11 +123,11 @@
    ]
   },
   {
-   "id": "bumbershoot-2017:slusii",
-   "name": "Slusii",
-   "key": "slusii",
+   "id": "bumbershoot-2017:slushii",
+   "name": "Slushii",
+   "key": "slushii",
    "performers": [
-    "slusii"
+    "slushii"
    ]
   },
   {
@@ -771,14 +771,6 @@
    ]
   },
   {
-   "id": "bumbershoot-2017:slushii",
-   "name": "Slushii",
-   "key": "slushii",
-   "performers": [
-    "slushii"
-   ]
-  },
-  {
    "id": "bumbershoot-2017:ravyn-lenae",
    "name": "Ravyn Lenae",
    "key": "ravyn-lenae",
@@ -885,8 +877,8 @@
    "end": "19:05"
   },
   {
-   "id": "bumbershoot-2017:d1:key-arena:1920:slusii",
-   "artistId": "bumbershoot-2017:slusii",
+   "id": "bumbershoot-2017:d1:key-arena:1920:slushii",
+   "artistId": "bumbershoot-2017:slushii",
    "day": 1,
    "stageId": "bumbershoot-2017:key-arena",
    "start": "19:20",
@@ -1533,15 +1525,6 @@
    "end": "19:20"
   },
   {
-   "id": "bumbershoot-2017:d1:no-set-time-found:billed:slushii",
-   "artistId": "bumbershoot-2017:slushii",
-   "day": 1,
-   "stageId": "bumbershoot-2017:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "bumbershoot-2017:d1:no-set-time-found:billed:ravyn-lenae",
    "artistId": "bumbershoot-2017:ravyn-lenae",
    "day": 1,
@@ -1615,7 +1598,7 @@
     "sha256": "6324d5ea8e3446d61f49a53f1c0d52777dbe55b3db4d858f0e842d54f08ca71a",
     "bytes": 1747
    },
-   "acts": 5
+   "acts": 4
   }
  }
 }

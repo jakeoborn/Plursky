@@ -855,11 +855,11 @@
    ]
   },
   {
-   "id": "ultra-miami-2011:j-phlip",
-   "name": "J. Phlip",
-   "key": "j-phlip",
+   "id": "ultra-miami-2011:j-philip",
+   "name": "J. Philip",
+   "key": "j-philip",
    "performers": [
-    "j-phlip"
+    "j-philip"
    ]
   },
   {
@@ -1388,14 +1388,6 @@
    "key": "fresh",
    "performers": [
     "fresh"
-   ]
-  },
-  {
-   "id": "ultra-miami-2011:j-philip",
-   "name": "J. Philip",
-   "key": "j-philip",
-   "performers": [
-    "j-philip"
    ]
   },
   {
@@ -2249,8 +2241,8 @@
    "end": "20:30"
   },
   {
-   "id": "ultra-miami-2011:d2:umf-ibiza-root-society:2030:j-phlip",
-   "artistId": "ultra-miami-2011:j-phlip",
+   "id": "ultra-miami-2011:d2:umf-ibiza-root-society:2030:j-philip",
+   "artistId": "ultra-miami-2011:j-philip",
    "day": 2,
    "stageId": "ultra-miami-2011:umf-ibiza-root-society",
    "start": "20:30",
@@ -2822,15 +2814,6 @@
    "billedOnly": true
   },
   {
-   "id": "ultra-miami-2011:d2:no-set-time-found:billed:j-philip",
-   "artistId": "ultra-miami-2011:j-philip",
-   "day": 2,
-   "stageId": "ultra-miami-2011:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "ultra-miami-2011:d2:no-set-time-found:billed:remo",
    "artistId": "ultra-miami-2011:remo",
    "day": 2,
@@ -2895,7 +2878,7 @@
     "sha256": "6c463af82702dca5481a443372107d89400baa71a2bc5be1328ba9d9436290e3",
     "bytes": 3407
    },
-   "acts": 9
+   "acts": 8
   }
  }
 }

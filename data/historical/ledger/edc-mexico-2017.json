@@ -30,43 +30,6 @@
     "published": "2026-11-04T04:12:24Z rev 1383684436"
   },
   "note": "115 sets on 6 stages (Boombox Art Car, Dos Equis Stage, Upside-downHOUSE, kineticFIELD, neonGARDEN, wasteLAND); per day {1: 58, 2: 57}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing).",
-  "billedWithoutTime": {
-    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
-    "sameAs": {
-      "Nava & Lemaroy": "Jorge Nava & Lemarroy"
-    },
-    "lineup": {
-      "source": {
-        "kind": "press",
-        "site": "mehaceruido.com",
-        "url": "https://www.mehaceruido.com/2017/01/edc-mexico-2017/",
-        "title": "Cartel por día del EDC México 2017",
-        "publisher": "Me hace ruido",
-        "published": "2017-01-16",
-        "fetchedAt": "2026-12-03",
-        "fetchedVia": "exa",
-        "scope": "full",
-        "sha256": "56ac7a7512d9bd84fefda1e7ab15f509b0057e4a3c3c7715462044fd29b959b0",
-        "bytes": 2307
-      },
-      "dates": "2017-02-25..2017-02-26",
-      "sheetSha256": "12e7598eb75b69b355788c47c6c59a320d520bdab259884cf3d036855ceb6cc5"
-    },
-    "acts": [
-      {
-        "billing": "Ngtmre",
-        "day": 2
-      },
-      {
-        "billing": "Tayhanna",
-        "day": 2
-      },
-      {
-        "billing": "Uniqu3",
-        "day": 2
-      }
-    ]
-  },
   "verified": {
     "billings": 115,
     "inSourceText": true,
@@ -78,8 +41,7 @@
     "Upside-downHOUSE",
     "kineticFIELD",
     "neonGARDEN",
-    "wasteLAND",
-    "No set time found"
+    "wasteLAND"
   ],
   "dropped": [
     {

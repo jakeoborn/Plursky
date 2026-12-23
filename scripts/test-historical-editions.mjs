@@ -3027,6 +3027,16 @@ for (const [printed, date, year, dates, want] of [
       && hs.provenance.billedWithoutTime.acts === hs.sets.filter(x => x.billedOnly).length && hs.sets.some(x => x.billedOnly),
       "hard-summer-2018: billed acts come from the festival's own archived lineup page");
   }
+  // A timetable typo of a billed act is its set, not a second act
+  // (Creamfields 2019 prints Saytek as "Saytex", Umek as "Umex").
+  {
+    const cf = editions["creamfields-2019"];
+    if (cf) for (const n of ["Saytek", "Umek", "High Contrast"]) {
+      const a = cf.artists.find(x => x.name === n), on = a ? cf.sets.filter(x => x.artistId === a.id) : [];
+      ok(on.length && on.every(x => !x.billedOnly && x.start), `creamfields-2019: ${n} should play its timed set, not sit under "No set time found"`);
+    }
+    if (cf) ok(!cf.artists.some(x => ["Saytex", "Umex", "High Contest"].includes(x.name)), "creamfields-2019: a timetable misspelling is listed as its own act");
+  }
   const bw = editions["bumbershoot-2017"];
   ok(bw && bw.provenance?.billedWithoutTime?.acts === bw.sets.filter(s => s.billedOnly).length && bw.sets.some(s => s.billedOnly),
     "Bumbershoot 2017 keeps the lineup's acts its timetable leaves out, counted in its provenance");

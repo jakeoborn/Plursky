@@ -266711,7 +266711,7 @@
   "mainStage": null
  },
  {
-  "id": "bumbershoot-2017:d1:key-arena:1920:slusii",
+  "id": "bumbershoot-2017:d1:key-arena:1920:slushii",
   "source": "edition",
   "festivalId": "bumbershoot-2017",
   "festivalBrand": "bumbershoot",
@@ -266721,15 +266721,15 @@
   "stage": "Key Arena",
   "start": "19:20",
   "end": "20:05",
-  "printed": "Slusii",
+  "printed": "Slushii",
   "setTag": null,
   "performers": [
    {
-    "key": "slusii",
+    "key": "slushii",
     "role": "performer"
    }
   ],
-  "act": "slusii",
+  "act": "slushii",
   "closing": false,
   "stageLineage": "bumbershoot:key-arena",
   "mainStage": null
@@ -268652,30 +268652,6 @@
   "act": "smokey-brights",
   "closing": true,
   "stageLineage": "bumbershoot:kexp",
-  "mainStage": null
- },
- {
-  "id": "bumbershoot-2017:d1:no-set-time-found:billed:slushii",
-  "source": "edition",
-  "festivalId": "bumbershoot-2017",
-  "festivalBrand": "bumbershoot",
-  "year": 2017,
-  "date": "2017-09-01",
-  "day": 1,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Slushii",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "slushii",
-    "role": "performer"
-   }
-  ],
-  "act": "slushii",
-  "closing": null,
-  "stageLineage": "bumbershoot:no-set-time-found",
   "mainStage": null
  },
  {
@@ -408782,7 +408758,7 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d3:steel-yard:1500:saytex",
+  "id": "creamfields-2019:d3:steel-yard:1500:saytek",
   "source": "edition",
   "festivalId": "creamfields-2019",
   "festivalBrand": "creamfields",
@@ -408792,15 +408768,15 @@
   "stage": "Steel Yard",
   "start": "15:00",
   "end": "16:00",
-  "printed": "Saytex",
+  "printed": "Saytek",
   "setTag": null,
   "performers": [
    {
-    "key": "saytex",
+    "key": "saytek",
     "role": "performer"
    }
   ],
-  "act": "saytex",
+  "act": "saytek",
   "closing": false,
   "stageLineage": "creamfields:steel-yard",
   "mainStage": null
@@ -408878,7 +408854,7 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d3:steel-yard:2030:umex",
+  "id": "creamfields-2019:d3:steel-yard:2030:umek",
   "source": "edition",
   "festivalId": "creamfields-2019",
   "festivalBrand": "creamfields",
@@ -408888,15 +408864,15 @@
   "stage": "Steel Yard",
   "start": "20:30",
   "end": "22:00",
-  "printed": "Umex",
+  "printed": "Umek",
   "setTag": null,
   "performers": [
    {
-    "key": "umex",
+    "key": "umek",
     "role": "performer"
    }
   ],
-  "act": "umex",
+  "act": "umek",
   "closing": false,
   "stageLineage": "creamfields:steel-yard",
   "mainStage": null
@@ -409815,7 +409791,7 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d3:sub-aural:2200:high-contest",
+  "id": "creamfields-2019:d3:sub-aural:2200:high-contrast",
   "source": "edition",
   "festivalId": "creamfields-2019",
   "festivalBrand": "creamfields",
@@ -409825,15 +409801,15 @@
   "stage": "Sub Aural",
   "start": "22:00",
   "end": "23:00",
-  "printed": "High Contest",
+  "printed": "High Contrast",
   "setTag": null,
   "performers": [
    {
-    "key": "high-contest",
+    "key": "high-contrast",
     "role": "performer"
    }
   ],
-  "act": "high-contest",
+  "act": "high-contrast",
   "closing": false,
   "stageLineage": "creamfields:sub-aural-2",
   "mainStage": null
@@ -411735,7 +411711,7 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d4:the-courtyard:1330:callum-highboy",
+  "id": "creamfields-2019:d4:the-courtyard:1330:callum-higby",
   "source": "edition",
   "festivalId": "creamfields-2019",
   "festivalBrand": "creamfields",
@@ -411745,21 +411721,21 @@
   "stage": "The Courtyard",
   "start": "13:30",
   "end": "14:30",
-  "printed": "Callum Highboy",
+  "printed": "callum Higby",
   "setTag": null,
   "performers": [
    {
-    "key": "callum-highboy",
+    "key": "callum-higby",
     "role": "performer"
    }
   ],
-  "act": "callum-highboy",
+  "act": "callum-higby",
   "closing": false,
   "stageLineage": "creamfields:the-courtyard",
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d4:the-courtyard:1430:callum-highboy",
+  "id": "creamfields-2019:d4:the-courtyard:1430:callum-higby",
   "source": "edition",
   "festivalId": "creamfields-2019",
   "festivalBrand": "creamfields",
@@ -411769,15 +411745,15 @@
   "stage": "The Courtyard",
   "start": "14:30",
   "end": "15:30",
-  "printed": "Callum Highboy",
+  "printed": "callum Higby",
   "setTag": null,
   "performers": [
    {
-    "key": "callum-highboy",
+    "key": "callum-higby",
     "role": "performer"
    }
   ],
-  "act": "callum-highboy",
+  "act": "callum-higby",
   "closing": false,
   "stageLineage": "creamfields:the-courtyard",
   "mainStage": null
@@ -412143,30 +412119,6 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d4:no-set-time-found:billed:callum-higby",
-  "source": "edition",
-  "festivalId": "creamfields-2019",
-  "festivalBrand": "creamfields",
-  "year": 2019,
-  "date": "2019-08-25",
-  "day": 4,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "callum Higby",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "callum-higby",
-    "role": "performer"
-   }
-  ],
-  "act": "callum-higby",
-  "closing": null,
-  "stageLineage": "creamfields:no-set-time-found",
-  "mainStage": null
- },
- {
   "id": "creamfields-2019:d4:no-set-time-found:billed:crystal-mad",
   "source": "edition",
   "festivalId": "creamfields-2019",
@@ -412210,30 +412162,6 @@
    }
   ],
   "act": "destruction-boys",
-  "closing": null,
-  "stageLineage": "creamfields:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "creamfields-2019:d3:no-set-time-found:billed:high-contrast",
-  "source": "edition",
-  "festivalId": "creamfields-2019",
-  "festivalBrand": "creamfields",
-  "year": 2019,
-  "date": "2019-08-24",
-  "day": 3,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "High Contrast",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "high-contrast",
-    "role": "performer"
-   }
-  ],
-  "act": "high-contrast",
   "closing": null,
   "stageLineage": "creamfields:no-set-time-found",
   "mainStage": null
@@ -412311,30 +412239,6 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2019:d3:no-set-time-found:billed:saytek",
-  "source": "edition",
-  "festivalId": "creamfields-2019",
-  "festivalBrand": "creamfields",
-  "year": 2019,
-  "date": "2019-08-24",
-  "day": 3,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Saytek",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "saytek",
-    "role": "performer"
-   }
-  ],
-  "act": "saytek",
-  "closing": null,
-  "stageLineage": "creamfields:no-set-time-found",
-  "mainStage": null
- },
- {
   "id": "creamfields-2019:d3:no-set-time-found:billed:skepsis",
   "source": "edition",
   "festivalId": "creamfields-2019",
@@ -412354,30 +412258,6 @@
    }
   ],
   "act": "skepsis",
-  "closing": null,
-  "stageLineage": "creamfields:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "creamfields-2019:d3:no-set-time-found:billed:umek",
-  "source": "edition",
-  "festivalId": "creamfields-2019",
-  "festivalBrand": "creamfields",
-  "year": 2019,
-  "date": "2019-08-24",
-  "day": 3,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Umek",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "umek",
-    "role": "performer"
-   }
-  ],
-  "act": "umek",
   "closing": null,
   "stageLineage": "creamfields:no-set-time-found",
   "mainStage": null
@@ -665132,78 +665012,6 @@
   "act": "zomboy",
   "closing": true,
   "stageLineage": "edc-mexico:wasteland",
-  "mainStage": null
- },
- {
-  "id": "edc-mexico-2017:d2:no-set-time-found:billed:ngtmre",
-  "source": "edition",
-  "festivalId": "edc-mexico-2017",
-  "festivalBrand": "edc-mexico",
-  "year": 2017,
-  "date": "2017-02-26",
-  "day": 2,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Ngtmre",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "ngtmre",
-    "role": "performer"
-   }
-  ],
-  "act": "ngtmre",
-  "closing": null,
-  "stageLineage": "edc-mexico:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "edc-mexico-2017:d2:no-set-time-found:billed:tayhanna",
-  "source": "edition",
-  "festivalId": "edc-mexico-2017",
-  "festivalBrand": "edc-mexico",
-  "year": 2017,
-  "date": "2017-02-26",
-  "day": 2,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Tayhanna",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "tayhanna",
-    "role": "performer"
-   }
-  ],
-  "act": "tayhanna",
-  "closing": null,
-  "stageLineage": "edc-mexico:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "edc-mexico-2017:d2:no-set-time-found:billed:uniqu3",
-  "source": "edition",
-  "festivalId": "edc-mexico-2017",
-  "festivalBrand": "edc-mexico",
-  "year": 2017,
-  "date": "2017-02-26",
-  "day": 2,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Uniqu3",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "uniqu3",
-    "role": "performer"
-   }
-  ],
-  "act": "uniqu3",
-  "closing": null,
-  "stageLineage": "edc-mexico:no-set-time-found",
   "mainStage": null
  },
  {
@@ -1083084,7 +1082892,7 @@
   "mainStage": null
  },
  {
-  "id": "lollapalooza-argentina-2017:d2:alternative:1700:criollo",
+  "id": "lollapalooza-argentina-2017:d2:alternative:1700:criolo",
   "source": "edition",
   "festivalId": "lollapalooza-argentina-2017",
   "festivalBrand": "lollapalooza-argentina",
@@ -1083094,15 +1082902,15 @@
   "stage": "Alternative",
   "start": "17:00",
   "end": "17:45",
-  "printed": "Criollo",
+  "printed": "Criolo",
   "setTag": null,
   "performers": [
    {
-    "key": "criollo",
+    "key": "criolo",
     "role": "performer"
    }
   ],
-  "act": "criollo",
+  "act": "criolo",
   "closing": false,
   "stageLineage": "lollapalooza-argentina:alternative",
   "mainStage": null
@@ -1083415,30 +1083223,6 @@
    }
   ],
   "act": "dj-paul",
-  "closing": null,
-  "stageLineage": "lollapalooza-argentina:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "lollapalooza-argentina-2017:d2:no-set-time-found:billed:criolo",
-  "source": "edition",
-  "festivalId": "lollapalooza-argentina-2017",
-  "festivalBrand": "lollapalooza-argentina",
-  "year": 2017,
-  "date": "2017-04-01",
-  "day": 2,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Criolo",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "criolo",
-    "role": "performer"
-   }
-  ],
-  "act": "criolo",
   "closing": null,
   "stageLineage": "lollapalooza-argentina:no-set-time-found",
   "mainStage": null
@@ -1317469,30 +1317253,6 @@
   "mainStage": null
  },
  {
-  "id": "primavera-sound-2014:d2:no-set-time-found:billed:black-drawing-checks",
-  "source": "edition",
-  "festivalId": "primavera-sound-2014",
-  "festivalBrand": "primavera-sound",
-  "year": 2014,
-  "date": "2014-05-30",
-  "day": 2,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Black Drawing Checks",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "black-drawing-checks",
-    "role": "performer"
-   }
-  ],
-  "act": "black-drawing-checks",
-  "closing": null,
-  "stageLineage": "primavera-sound:no-set-time-found",
-  "mainStage": null
- },
- {
   "id": "primavera-sound-2014:d3:no-set-time-found:billed:zai",
   "source": "edition",
   "festivalId": "primavera-sound-2014",
@@ -1530477,7 +1530237,7 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2019:d3:a38:1830:gangs-of-youth",
+  "id": "sziget-2019:d3:a38:1830:gang-of-youths",
   "source": "edition",
   "festivalId": "sziget-2019",
   "festivalBrand": "sziget",
@@ -1530487,15 +1530247,15 @@
   "stage": "A38",
   "start": "18:30",
   "end": "19:45",
-  "printed": "Gangs of Youth",
+  "printed": "Gang of Youths",
   "setTag": null,
   "performers": [
    {
-    "key": "gangs-of-youth",
+    "key": "gang-of-youths",
     "role": "performer"
    }
   ],
-  "act": "gangs-of-youth",
+  "act": "gang-of-youths",
   "closing": false,
   "stageLineage": "sziget:a38",
   "mainStage": null
@@ -1534884,7 +1534644,7 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2019:d5:a38:1700:iamdbb",
+  "id": "sziget-2019:d5:a38:1700:iamddb",
   "source": "edition",
   "festivalId": "sziget-2019",
   "festivalBrand": "sziget",
@@ -1534894,15 +1534654,15 @@
   "stage": "A38",
   "start": "17:00",
   "end": "18:00",
-  "printed": "IAMDBB",
+  "printed": "IAMDDB",
   "setTag": null,
   "performers": [
    {
-    "key": "iamdbb",
+    "key": "iamddb",
     "role": "performer"
    }
   ],
-  "act": "iamdbb",
+  "act": "iamddb",
   "closing": false,
   "stageLineage": "sziget:a38",
   "mainStage": null
@@ -1541359,54 +1541119,6 @@
   "act": "hiroaki-umeda-median",
   "closing": true,
   "stageLineage": "sziget:theatre-and-dance-tent-tent",
-  "mainStage": null
- },
- {
-  "id": "sziget-2019:d3:no-set-time-found:billed:gang-of-youths",
-  "source": "edition",
-  "festivalId": "sziget-2019",
-  "festivalBrand": "sziget",
-  "year": 2019,
-  "date": "2019-08-09",
-  "day": 3,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Gang of Youths",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "gang-of-youths",
-    "role": "performer"
-   }
-  ],
-  "act": "gang-of-youths",
-  "closing": null,
-  "stageLineage": "sziget:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "sziget-2019:d5:no-set-time-found:billed:iamddb",
-  "source": "edition",
-  "festivalId": "sziget-2019",
-  "festivalBrand": "sziget",
-  "year": 2019,
-  "date": "2019-08-11",
-  "day": 5,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "IAMDDB",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "iamddb",
-    "role": "performer"
-   }
-  ],
-  "act": "iamddb",
-  "closing": null,
-  "stageLineage": "sziget:no-set-time-found",
   "mainStage": null
  },
  {
@@ -1807768,30 +1807480,6 @@
   "mainStage": null
  },
  {
-  "id": "tomorrowland-brasil-2016:d1:no-set-time-found:billed:sickddlliz",
-  "source": "edition",
-  "festivalId": "tomorrowland-brasil-2016",
-  "festivalBrand": "tomorrowland-brasil",
-  "year": 2016,
-  "date": "2016-04-21",
-  "day": 1,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "Sickddlliz",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "sickddlliz",
-    "role": "performer"
-   }
-  ],
-  "act": "sickddlliz",
-  "closing": null,
-  "stageLineage": "tomorrowland-brasil:no-set-time-found",
-  "mainStage": null
- },
- {
   "id": "tomorrowland-brasil-2016:d1:no-set-time-found:billed:mc-stretch",
   "source": "edition",
   "festivalId": "tomorrowland-brasil-2016",
@@ -1871720,7 +1871408,7 @@
   "mainStage": null
  },
  {
-  "id": "ultra-miami-2011:d2:umf-ibiza-root-society:2030:j-phlip",
+  "id": "ultra-miami-2011:d2:umf-ibiza-root-society:2030:j-philip",
   "source": "edition",
   "festivalId": "ultra-miami-2011",
   "festivalBrand": "ultra-miami",
@@ -1871730,15 +1871418,15 @@
   "stage": "UMF Ibiza Root Society",
   "start": "20:30",
   "end": "21:30",
-  "printed": "J. Phlip",
+  "printed": "J. Philip",
   "setTag": null,
   "performers": [
    {
-    "key": "j-phlip",
+    "key": "j-philip",
     "role": "performer"
    }
   ],
-  "act": "j-phlip",
+  "act": "j-philip",
   "closing": false,
   "stageLineage": "ultra-miami:umf-ibiza-root-society",
   "mainStage": null
@@ -1873419,30 +1873107,6 @@
    }
   ],
   "act": "fresh",
-  "closing": null,
-  "stageLineage": "ultra-miami:no-set-time-found",
-  "mainStage": null
- },
- {
-  "id": "ultra-miami-2011:d2:no-set-time-found:billed:j-philip",
-  "source": "edition",
-  "festivalId": "ultra-miami-2011",
-  "festivalBrand": "ultra-miami",
-  "year": 2011,
-  "date": "2011-03-26",
-  "day": 2,
-  "stage": "No set time found",
-  "start": null,
-  "end": null,
-  "printed": "J. Philip",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "j-philip",
-    "role": "performer"
-   }
-  ],
-  "act": "j-philip",
   "closing": null,
   "stageLineage": "ultra-miami:no-set-time-found",
   "mainStage": null
