@@ -588,29 +588,8 @@ const FESTIVALS_REGISTRY = [
     emoji:     "⚔️",
     region:    "Europe",
   },
-  {
-    // ── Untold 2027 — Cluj-Napoca, Romania ──
-    // Added 2026-11-11 as a gated preview. Dates from untold.com, read
-    // 2026-11-11: "5-8 August 2027, Cluj-Napoca, Romania". No 2027 lineup yet.
-    config: {
-      id:        "untold-2027",
-      officialEvent: { website: "https://untold.com/", observedAt: "2026-11-11" },
-      name:      "Untold 2027",
-      shortName: "Untold",
-      brand:     "Untold",
-      tagline:   "Four nights in the heart of Transylvania",
-      location:  "Cluj-Napoca, Romania",
-      locationShort: "Cluj-Napoca",
-      dates:     "Aug 5–8, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://untold.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#c084fc",
-    emoji:     "🏰",
-    region:    "Europe",
-  },
+  // untold-2027 is a festival module now: data/festivals/untold-2027.js
+  // (lineup read 2026-12-22 from its official page, gated until a flip PR).
   {
     // ── Creamfields 2027 — Daresbury, Cheshire UK ──
     // Added 2026-11-11 as a gated preview. Dates from creamfields.com, read
@@ -754,64 +733,10 @@ const FESTIVALS_REGISTRY = [
     emoji:     "💘",
     region:    "Europe",
   },
-  {
-    // ── Bass Coast 2027 — Merritt, BC ──
-    // Added 2026-11-11 as a gated preview. Dates from basscoast.ca, read
-    // 2026-11-11: "July 9-12 · Merritt, British Columbia · 2027". No 2027
-    // lineup yet.
-    config: {
-      id:        "bass-coast-2027",
-      officialEvent: { website: "https://basscoast.ca/", observedAt: "2026-11-11" },
-      name:      "Bass Coast 2027",
-      shortName: "Bass Coast",
-      brand:     "Bass Coast",
-      tagline:   "Bass music and art in the BC interior",
-      location:  "Merritt, BC",
-      locationShort: "Merritt",
-      dates:     "Jul 9–12, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://basscoast.ca/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#14b8a6",
-    emoji:     "🏔️",
-    region:    "North America",
-  },
-  {
-    // ── Ultra Miami 2027 — Bayfront Park, Miami FL ──
-    // Added 2026-12-03 as a gated preview. SOURCE ultramusicfestival.com,
-    // read 2026-12-03: the homepage hero prints "March 26.27.28 · Miami,
-    // Bayfront Park" and the Ultra Worldwide list "ULTRA Miami · Mar 26 • 27
-    // • 28, 2027 · Miami, FL"; the tickets page's description says "a 3 day
-    // music festival taking place in Downtown Miami on Mar. 26, 27, 28,
-    // 2027". GA and VIP passes are sold through
-    // ultramusicfestival.frontgatetickets.com (links on the tickets page).
-    // The site's lineup page shows a Phase 1 lineup (27 billings, no days,
-    // stages or set times). It is NOT loaded here: loading it means a
-    // festival module (data/festivals/ultra-miami-2027.js) with the billing
-    // rules the other lineup-only modules follow, which is its own task.
-    // The 2026 lineup (data/festivals/ultra-miami-2026.js) is never reused
-    // under this entry.
-    config: {
-      id:        "ultra-miami-2027",
-      officialEvent: { website: "https://ultramusicfestival.com/", tickets: "https://ultramusicfestival.com/tickets/miami/", observedAt: "2026-12-03" },
-      name:      "Ultra Miami 2027",
-      shortName: "Ultra Miami",
-      brand:     "Ultra",
-      tagline:   "Three days on Biscayne Bay",
-      location:  "Bayfront Park · Miami, FL",
-      locationShort: "Bayfront Park",
-      dates:     "Mar 26–28, 2027",
-      year:      2027,
-      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://ultramusicfestival.com/", observedAt: "2026-12-03" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#2CD0D6",
-    emoji:     "🌊",
-    region:    "North America",
-  },
+  // bass-coast-2027 is a festival module now: data/festivals/bass-coast-2027.js
+  // (lineup read 2026-12-22 from its official page, gated until a flip PR).
+  // ultra-miami-2027 is a festival module now: data/festivals/ultra-miami-2027.js
+  // (Phase 2 lineup read 2026-12-22, gated until a flip PR).
   {
     // ── Outside Lands 2027 — Golden Gate Park, San Francisco CA ──
     // Added 2026-12-03 as a gated preview. SOURCE sfoutsidelands.com, read
@@ -1192,30 +1117,8 @@ const FESTIVALS_REGISTRY = [
     emoji:     "☂️",
     region:    "North America",
   },
-  {
-    // ── World Club Dome 2027 — Deutsche Bank Park, Frankfurt ──
-    // Added 2026-11-17 as a gated preview. Dates and venue from worldclubdome.com, read 2026-11-17: page title
-    // "World Club Dome 2027 | Frankfurt, 4.–6. Juni" and "World Club Dome Festival
-    // 2027 im Deutsche Bank Park Frankfurt". No full 2027 lineup yet.
-    config: {
-      id:        "world-club-dome-2027",
-      officialEvent: { website: "https://www.worldclubdome.com/", observedAt: "2026-11-17" },
-      name:      "World Club Dome 2027",
-      shortName: "World Club Dome",
-      brand:     "World Club Dome",
-      tagline:   "Three days of EDM inside Frankfurt's stadium",
-      location:  "Deutsche Bank Park · Frankfurt, Germany",
-      locationShort: "Deutsche Bank Park",
-      dates:     "Jun 4–6, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.worldclubdome.com/", observedAt: "2026-11-17" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#6366f1",
-    emoji:     "🏟️",
-    region:    "Europe",
-  },
+  // world-club-dome-2027 is a festival module now: data/festivals/world-club-dome-2027.js
+  // (lineup read 2026-12-22 from its official page, gated until a flip PR).
   {
     // ── Excision's Bass Canyon 2027 — The Gorge Amphitheatre, George WA ──
     // Added 2026-11-17 as a gated preview. Dates and venue from basscanyon.com, read 2026-11-17: page title "Bass
@@ -5809,6 +5712,10 @@ const _WAVE1_IDS = [
   "ubbi-dubbi-2027",
   "lightning-in-a-bottle-2027",
   "edc-mexico-2027",
+  "ultra-miami-2027",
+  "untold-2027",
+  "world-club-dome-2027",
+  "bass-coast-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
