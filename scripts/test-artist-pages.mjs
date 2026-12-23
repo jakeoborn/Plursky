@@ -79,6 +79,11 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
     const s = JSON.stringify(d);
     if (/"sameAs"/.test(s)) out.push(`${k}: sameAs with no links ledger`);
     if (/"offers"/.test(s)) out.push(`${k}: offers in JSON-LD`);
+    // Google asks every Event for a description; it names the festival the event is at.
+    for (const ev of d.event || []) {
+      if (typeof ev.description !== 'string' || !ev.description.trim()) out.push(`${k}: event "${ev.name}" has no description`);
+      else if (!ev.description.startsWith(`${ev.name},`)) out.push(`${k}: event "${ev.name}" description does not name its event`);
+    }
   }
   // The artist's own name may hold one of these words (Sónar 2012 billed an act
   // named Clip), so it is taken out before the check.
@@ -142,6 +147,7 @@ const mutants = [
   ['"set times" on a page with no timed 2026 set', untimed26K, h => h.replace(/<title>([^<]*?) 2026 lineup:/, '<title>$1 set times 2026:')],
   ['a one-year range in the intro', pick((k, h) => /in Plursky's records, all in \d{4}/.test(h)), h => h.replace(/(<p class="intro">[^<]*in Plursky's records, )all in (\d{4})/, '$1$2 to $2')],
   ['an inflated edition count in the intro', pastOnlyK, h => h.replace(/(<p class="intro">[^<]*?is billed at )(\d+)( past festival edition)/, (x, p, n, q) => `${p}${+n + 1}${q}`)],
+  ['an event with no description', pick((k, h) => /"@type": "MusicEvent"/.test(h)), h => h.replace(/\n\s*"description": "[^"]*",/, '')],
   ['popularity copy', archivedK, h => h.replace('</h1>', '</h1><p>1,204 people saw this set.</p>')],
 ];
 let caught = 0;

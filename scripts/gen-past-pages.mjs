@@ -327,7 +327,8 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
       { '@type': 'ListItem', position: 2, name: 'Past festivals', item: `${ORIGIN}/past/` },
       { '@type': 'ListItem', position: 3, name: `${fest} ${year}`, item: url },
     ] },
-    { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url,
+    // Google asks every Event for a description: the page's own summary line.
+    { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url, description: desc,
       startDate: first, endDate: last, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
       ...(venue && { location: { '@type': 'Place', name: venue } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },

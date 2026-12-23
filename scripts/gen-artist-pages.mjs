@@ -241,7 +241,9 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
     const [h] = b.start.split(':').map(Number);
     const d = new Date(`${b.date}T00:00:00Z`); if (h < 8) d.setUTCDate(d.getUTCDate() + 1);
     const sign = off < 0 ? '-' : '+', oh = String(Math.floor(Math.abs(off))).padStart(2, '0'), om = String(Math.round((Math.abs(off) % 1) * 60)).padStart(2, '0');
-    return { '@type': 'MusicEvent', name: `${name} at ${b.fest.name}`, startDate: `${d.toISOString().slice(0, 10)}T${b.start}:00${sign}${oh}:${om}`,
+    // Google asks every Event for a description: the same day, stage and time
+    // the page's set list prints, and the festival's place.
+    return { '@type': 'MusicEvent', name: `${name} at ${b.fest.name}`, description: `${name} at ${b.fest.name}, ${whenLabel(b)}: ${setLine(b)}. ${cfg.location}.`, startDate: `${d.toISOString().slice(0, 10)}T${b.start}:00${sign}${oh}:${om}`,
       eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
       location: { '@type': 'Place', name: cfg.locationShort || cfg.location, address: cfg.location },
       performer: { '@type': 'MusicGroup', name } };
