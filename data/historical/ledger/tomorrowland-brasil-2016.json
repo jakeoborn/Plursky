@@ -33,6 +33,9 @@
   "note": "148 sets on 14 stages (ALOK presents Brazilian Bass, DJ Marky and Friends, Diynamic, Ferry Corsten pr. Full On, Fusion Pool Stage, Luv n' Beats, Mainstage, Protocol Records hosted by Green Valley, Psytrance, Q-Dance, Smash The House, Super You & Me, V Sessions hosted by Anzu, Warung); per day {1: 47, 2: 54, 3: 47}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (1).",
   "billedWithoutTime": {
     "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Sickddlliz": "SICKDDELLZ"
+    },
     "lineup": {
       "source": {
         "kind": "press",
@@ -51,10 +54,6 @@
       "sheetSha256": "71ceb3c6d6d2647a7b51e46aa173eb648690f770cdfbc769e231d3145422995e"
     },
     "acts": [
-      {
-        "billing": "Sickddlliz",
-        "day": 1
-      },
       {
         "billing": "Mc Stretch",
         "day": 1
