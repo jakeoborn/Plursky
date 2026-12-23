@@ -38,7 +38,9 @@ export function pickFace(boxes, width, height) {
   const all = union(group), mid = (all[0] + all[2] / 2) * width;
   const off = u => Math.abs((u[0] + u[2] / 2) * width - mid);
   const across = [...group].sort((a, b) => a[0] - b[0]);
-  let box = list[0], held = 1;
+  // No two fit: the member nearest the middle, or the larger of two about as near.
+  const near = Math.min(...group.map(off));
+  let box = group.find(b => off(b) <= near + min * 0.1), held = 1;
   for (let i = 0; i < across.length; i++) for (let k = across.length; k > i + 1; k--) {
     const u = union(across.slice(i, k));
     if (fits(u, across.slice(i, k)) && (k - i > held || (k - i === held && off(u) < off(box)))) { box = u; held = k - i; }

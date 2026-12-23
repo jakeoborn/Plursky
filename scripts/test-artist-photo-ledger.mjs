@@ -248,6 +248,8 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   // One face wins over a distant bystander; a group is framed together; specks are ignored.
   assert.deepEqual(pickFace([[0.4, 0.1, 0.2, 0.2], [0.9, 0.5, 0.05, 0.05]], 500, 500), [0.4, 0.1, 0.2, 0.2, 1]);
   assert.deepEqual(pickFace([[0.1, 0.2, 0.2, 0.2], [0.6, 0.2, 0.2, 0.2]], 500, 500), [0.1, 0.2, 0.7, 0.2, 1]);
+  // Three too far apart for any two to share the circle: the one in the middle, not the largest at the edge.
+  assert.deepEqual(pickFace([[0, 0.2, 0.09, 0.2], [0.46, 0.2, 0.08, 0.2], [0.92, 0.2, 0.08, 0.2]], 1600, 800).slice(0, 2), [0.46, 0.2]);
   // Two faces as wide apart as the square still fit a square, but not the circle: frame one, whole.
   assert.deepEqual(pickFace([[0, 0, 0.1, 0.1], [0.84, 0, 0.1, 0.1]], 500, 500).slice(2, 4), [0.1, 0.1]);
   assert.equal(pickFace([[0.5, 0.5, 0.01, 0.01]], 500, 500), null);
