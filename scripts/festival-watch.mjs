@@ -316,6 +316,27 @@ async function selfTest() {
       ok("two acts listed one after the other are not also their joint billing", knownHits("<li>Da Tweekaz</li><li>Darren Styles</li>", ix).join() === "Da Tweekaz,Darren Styles");
     }
     is("a set in brackets still names the act, where the registry also has the set", "<li>Bonobo (DJ Set)</li>", "Bonobo");
+    {
+      // Skyline and Nocturnal Wonderland lineup pages, 2026-12-23.
+      const names = ["Future", "future.666", "Nikita", "Nikita, the Wicked", "Tyler", "Skrillex", "Kaskade", "Skrillex, Kaskade"];
+      const read = (html, list = names) => knownHits(html, buildNameIndex(list.map(name => ({ name, kind: "performer" })))).join(" | ");
+      const page = `<li><a href="/artists/future666/">future.666</a></li><li>Nikita, the Wicked</li>`;
+      ok("REAL: future.666 is not also Future, nor Nikita, the Wicked also Nikita", read(page) === "future.666 | Nikita, the Wicked", read(page));
+      ok("...nor Future where the registry has no future.666", read("<li>future.666</li>", ["Future"]) === "");
+      ok("...and Future and Nikita billed beside them are read", read(page + "<li>Future</li><li>Nikita</li>") === "Future | future.666 | Nikita | Nikita, the Wicked");
+      ok("acts joined by a comma are each read", read("<li>Skrillex, Kaskade</li>") === "Kaskade | Skrillex | Skrillex, Kaskade");
+    }
+    is("an introduction and its list in one sentence", "<p>The first acts for our 2027 edition are: Kaskade, Subtronics, Cassius, Jayceeoh, Chris Lake</p>", "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("...or with bullets and no colon", "<p>These are the first acts of the 2027 edition • Kaskade • Subtronics • Cassius • Jayceeoh</p>", "Cassius | Jayceeoh | Kaskade | Subtronics");
+    for (const c of ["wp-playlist wp-audio-playlist", "artist-playlist", "playlist-wrapper", "artist-modal__playlist"]) is(`a player with the class "${c}"`, `<div class="${c}"><li>Cassius</li></div><li>Kaskade</li>`, "Kaskade");
+    {
+      const names = ["BONES (UK)", "Bones", "Rhome", "RHOME, TFTI", "RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)", "Raresh", "Rhadoo", "Petre Inspirescu"];
+      const read = html => knownHits(html, buildNameIndex(names.map(name => ({ name, kind: "performer" })))).join(" | ");
+      ok("a name over two elements, half of it an act", read("<div>BONES</div><div>(UK)</div>").includes("BONES (UK)"));
+      ok("REAL: two acts linked apart on Skyline, with a comma", read(`<li><a href="/artists/rhome/">RHOME</a>, <a href="/artists/tfti/">TFTI</a></li>`).includes("Rhome"));
+      ok("a named project also names its one-word members", /Raresh.*Rhadoo|Rhadoo.*Raresh/.test(read("<li>RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</li>").replace(/\([^)]*\)/, "")));
+    }
+    is("a biography with a colon in it", "<p>She has been a rising force in the scene since 2012. Her sound is built on many styles: house, techno and garage, with support from Kaskade, Cassius, Subtronics and Chris Lake for all of her releases</p>", "");
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);

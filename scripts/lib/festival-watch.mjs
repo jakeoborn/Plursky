@@ -94,6 +94,10 @@ const SENTENCE = new Set(("is are was were be been has have had his her their it
   "para los las que del con por una como und der die das mit pour les des dans avec").split(" "));
 
 function blockHits(block, index) {
+  // "The first acts for our 2027 edition are: Kaskade, Subtronics": the list is judged without its introduction.
+  const intro = /^([^:•|]+)(?::\s+|[•|]\s*)(?=\S)/.exec(block);
+  // One short sentence at the start; a biography with a colon in it is longer.
+  if (intro && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").filter(w => SENTENCE.has(w)).length > 1) return blockHits(block.slice(intro[0].length), index);
   const words = [];
   // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
   block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, (label, at, text) => {
@@ -108,6 +112,12 @@ function blockHits(block, index) {
   const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false), joined = new Set(); // entries that are only part of a name: BONES in "BONES (UK)"
   // Full names first, over the whole block: a name may hold an edge itself
   // ("Tyler, The Creator", "Clips x Ahoy") or run over two tags.
+  // A name of several acts: "Ben Nicky Presents Xtreme", "RPR SOUNDSYSTEM (RARESH, RHADOO)", not "BONES (UK)".
+  // A comma makes one only where each side is an act, or where the page sets the sides in tags of their own.
+  const joint = (hit, from, to) => {
+    const h = hit.replace(/\([A-Z]{2,3}\)/g, "");
+    return EDGE.test(h.replace(/,/g, " ")) || (h.includes(",") && (h.split(",").every(p => index.has(normWords(p))) || parts.slice(words[from].entry, words[to].entry).includes("\v")));
+  };
   // Nothing but labels between word i and the edge of its entry, going back or forward.
   const beside = w => LABEL.test(w) || /^(?:dj|set|hybrid|sunrise|sunset|extended|closing|opening)$/.test(w);
   const edgeAt = (i, step) => { const e = words[i].entry; for (i += step; words[i]?.entry === e; i += step) if (!beside(words[i].w)) return false; return true; };
@@ -116,12 +126,14 @@ function blockHits(block, index) {
     // Over an edge, a name fills the entries it touches: 'the "change sector" button' is not The Change.
     if (!hit || (words[i].entry !== words[i + n - 1].entry && !(edgeAt(i, -1) && edgeAt(i + n - 1, 1)))) continue;
     hits.add(hit); covered.fill(true, i, i + n);
-    if (words[i].entry !== words[i + n - 1].entry && !EDGE.test(hit.replace(/\([^()]*\)/g, ""))) for (let k = i; k < i + n; k++) joined.add(words[k].entry);
+    // One act, so its first word is not another: "future.666", "BONES (UK)", "Nikita, the Wicked".
+    const several = joint(hit, i, i + n - 1);
+    if (!several && !SET.test(normWords(hit))) for (let k = i; k < i + n; k++) joined.add(words[k].entry);
     // "Bad Boy Bill" is not also Bad Boy; "Ben Nicky Presents Xtreme" is also Ben Nicky.
-    if (!EDGE.test(hit)) { i += n - 1; break; }
+    if (!several) { i += n - 1; break; }
   }
   // A one-word act on a line or in a tag of its own is no part of a sentence; one between commas may be.
-  const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || d === "\v") && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]);
+  const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || /^[\v•·|/]$/.test(d)) && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]);
   const rest = all.filter((_, i) => !covered[i] && !alone(i));
   if (rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
   const inName = new Set(all.filter((_, i) => covered[i]));
@@ -132,7 +144,9 @@ function blockHits(block, index) {
     const own = ws.join(" ").replace(SET, "").split(" ").filter(w => w && !LABEL.test(w));
     if (!own.length) continue;
     total++;
-    const one = own.length === 1 && index.get(own[0]);
+    // "future.666" is not Future with a number beside it.
+    const glued = own.length === 1 && ws.length > 1 && parts[entry].split(/\s+/).some(t => { const n = normWords(t).split(" "); return n.length > 1 && n.includes(own[0]); });
+    const one = own.length === 1 && !glued && index.get(own[0]);
     if (one && !joined.has(entry)) ones.push(one);
     if (one || own.every(w => inName.has(w))) known++;
   }
@@ -149,7 +163,7 @@ export function knownHits(html, index) {
     for (const h of blockHits(block, index)) out.add(h);
     // A name printed over two elements: "Charlotte" above "de Witte".
     const act = b => index.has(normWords(b));
-    const over = i && !act(blocks[i - 1]) && !act(block) && index.get(normWords(blocks[i - 1] + " " + block));
+    const over = i && !(act(blocks[i - 1]) && act(block)) && index.get(normWords(blocks[i - 1] + " " + block));
     if (over) out.add(over);
   });
   // "The Martinez Brothers" is also the act some bills print without the "The".
@@ -196,8 +210,8 @@ export function withoutMenuLinks(html, index) {
 // and their artists on the lineup page, and most of them are not on the bill
 // (Nocturnal Wonderland and Forbidden Kingdom, 2026-12-23).
 export function withoutPlayers(html) {
-  // "song" or "...__song-playlist" as a class of its own; "has-song" on an act's card is not a player.
-  const OPEN = /<(?!(?:html|body|main|section|article)\b)([a-z][a-z0-9-]*)\b[^>]*\bclass\s*=\s*["'](?:[^"']*\s)?(?:songs?|(?:[a-z]+__)?(?:song-)?playlist)(?:\s[^"']*)?["'][^>]*>/i;
+  // A class with "song" or "playlist" in it; "has-song" on an act's card is not a player.
+  const OPEN = /<(?!(?:html|body|main|section|article)\b)([a-z][a-z0-9-]*)\b[^>]*\bclass\s*=\s*["'](?:[^"']*\s)?(?![^\s"']*(?:has|with|no)-(?:songs?|playlist))(?:[^\s"']*[_-])?(?:songs?|playlist)(?:[_-][^\s"']*)?(?:\s[^"']*)?["'][^>]*>/i;
   let out = "", rest = markupOnly(html);
   for (let m; (m = OPEN.exec(rest));) {
     out += rest.slice(0, m.index) + "<p>";
