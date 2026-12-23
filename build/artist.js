@@ -1154,7 +1154,7 @@ function SpotifyArtistPlayer({
       setPhase("playing");
       return;
     }
-    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string" || nameLookupHeld(name)) {
+    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string") {
       setPhase("missing");
       return;
     }
@@ -1167,8 +1167,9 @@ function SpotifyArtistPlayer({
       } else setPhase("missing");
     }).catch(() => setPhase("missing"));
   };
+  var held = !known && nameLookupHeld(name);
   return React.createElement("div", {
-    "data-spotify-player": phase,
+    "data-spotify-player": held ? "unlinked" : phase,
     style: {
       marginBottom: 18
     }
@@ -1189,7 +1190,7 @@ function SpotifyArtistPlayer({
       border: "none",
       borderRadius: 12
     }
-  }) : phase === "missing" ? React.createElement("div", {
+  }) : held || phase === "missing" ? React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",
@@ -1205,7 +1206,7 @@ function SpotifyArtistPlayer({
       fontSize: 13,
       color: "var(--ink-2)"
     }
-  }, "Couldn't find ", name, " on Spotify."), React.createElement("a", {
+  }, held ? "We haven't confirmed which Spotify profile is " + name + "'s." : "Couldn't find " + name + " on Spotify."), React.createElement("a", {
     href: searchUrl,
     target: "_blank",
     rel: "noopener noreferrer",
@@ -1345,10 +1346,10 @@ function ArtistScreen({
     setTmError(false);
     if (nameLookupHeld(lookupName)) {
       setLfm(null);
-      setSetlists([]);
+      setSetlists(null);
       setYtVideo(null);
       setTmEvents([]);
-      setMcTracks(null);
+      setMcTracks([]);
       setEdcTracklist(null);
       return;
     }
@@ -2114,7 +2115,7 @@ function ArtistScreen({
     }, {
       id: "artist-section-upcoming",
       label: "Upcoming"
-    }].filter(s => s.id !== "artist-section-upcoming" || TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0));
+    }].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName)).filter(s => s.id !== "artist-section-upcoming" || TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0));
     var [activeChip, setActiveChip] = React.useState(sections[0].id);
     React.useEffect(() => {
       if (!window.IntersectionObserver) return;
@@ -3308,7 +3309,7 @@ function ArtistScreen({
     }
   }, "Plursky may earn a commission on tickets, at no extra cost to you.")), React.createElement("div", {
     id: "artist-section-setlists"
-  }), SETLISTS_PROXY_URL && React.createElement("div", {
+  }), SETLISTS_PROXY_URL && !nameLookupHeld(lookupName) && React.createElement("div", {
     style: {
       marginBottom: 18
     }

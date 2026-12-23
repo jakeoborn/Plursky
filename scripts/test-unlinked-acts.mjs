@@ -62,22 +62,39 @@ try {
   check(probe.f?.url === FACE && probe.matchFree, "control: a linked act still gets its photo");
   check(probe.match === null, "an exact-name Spotify result is refused for an unlinked act");
 
+  // A namesake in the listener's library is not a match.
+  const lib = await page.evaluate(([h, f]) => matchLineupArtists([{ name: h }, { name: f }]).map(a => a.name), [held[0].name, free[0].name]);
+  check(lib.includes(free[0].name) && !lib.includes(held[0].name), `library match keeps the linked act and skips the unlinked one (got ${lib.join(", ")})`);
+
+  // The hold belongs to the billing: at another festival, a name our records
+  // give to someone else is looked up again; a name only Jackpot bills is not.
+  const away = await page.evaluate(() => {
+    const was = window.FESTIVAL_CONFIG; window.FESTIVAL_CONFIG = window._DATA_SETS["acl-2026"].config;
+    const acts = window._DATA_SETS["jackpot-2026"].artists.filter(a => a.unlinked);
+    const out = acts.map(a => ({ name: a.name, namesake: a.unlinked === "namesake", held: window.nameLookupHeld(a.name) }));
+    window.FESTIVAL_CONFIG = was; return out;
+  });
+  check(away.some(a => a.namesake) && away.every(a => a.held === !a.namesake), `at another festival only names with no other artist stay held (${away.filter(a => a.held === a.namesake).map(a => a.name).join(", ")})`);
+
   // The act sheet, with the player tapped.
   const sheet = async act => {
     asked.length = 0;
     await page.evaluate(id => window._pushNav({ artist: id }), act.id);
+    await page.locator("[data-spotify-player]").first().waitFor({ timeout: 15000 });
     const b = page.locator("[data-spotify-player] button").first();
-    await b.waitFor({ timeout: 15000 }); await b.scrollIntoViewIfNeeded(); await b.click();
-    await page.waitForFunction(() => /playing|missing/.test(document.querySelector("[data-spotify-player]")?.dataset.spotifyPlayer || ""), null, { timeout: 10000 }).catch(() => {});
+    if (await b.count()) { await b.scrollIntoViewIfNeeded(); await b.click(); }
+    await page.waitForFunction(() => /playing|missing|unlinked/.test(document.querySelector("[data-spotify-player]")?.dataset.spotifyPlayer || ""), null, { timeout: 10000 }).catch(() => {});
     await page.waitForTimeout(400);
-    const out = await page.evaluate(() => ({ phase: document.querySelector("[data-spotify-player]")?.dataset.spotifyPlayer, text: document.body.innerText }));
+    const out = await page.evaluate(() => ({ phase: document.querySelector("[data-spotify-player]")?.dataset.spotifyPlayer, text: document.body.innerText, mixes: !!document.querySelector("[data-mixcloud-search]") }));
     const word = act.name.toLowerCase().split(/\W+/)[0];
     const hits = asked.filter(u => u.toLowerCase().includes(word));
     await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
     return { ...out, hits };
   };
   const h = await sheet(held.find(a => /hollow/i.test(a.name)) || held[0]);
-  check(h.phase === "missing", `unlinked act: the player offers a search, not a namesake's songs (got ${h.phase})`);
+  check(h.phase === "unlinked", `unlinked act: the player offers a search, not a namesake's songs (got ${h.phase})`);
+  check(/confirmed which Spotify profile/i.test(h.text) && !/couldn't find|no setlists documented|no upcoming shows/i.test(h.text), "unlinked act: the sheet never reports a search it did not make");
+  check(h.mixes, "unlinked act: the Mixcloud section offers its search, not a bare heading");
   check(!/day tba|day, stage/i.test(h.text), "the act sheet shows the published day, not Day TBA");
   check(h.hits.length === 0, `unlinked act: its sheet looks nothing up by name (${h.hits.slice(0, 3).join(" ")})`);
   const f = await sheet(free.find(a => /whethan/i.test(a.name)) || free[0]);

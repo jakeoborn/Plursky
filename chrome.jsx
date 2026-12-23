@@ -618,13 +618,23 @@ function _spotifyNameKey(s) {
 // "Shogun"). Nothing is looked up by name for them, so the act shows initials
 // and its lineup facts. A wrong face is worse than none. A reviewed permanent
 // photo still shows (getPermanentArtistImage).
-let _heldNames = null, _heldNamesFor = null;
+// The hold belongs to the billing, not the name. At its own festival an
+// unlinked act is always held. Elsewhere the name is held only while nothing
+// else explains it: `unlinked: "namesake"` says our records already have
+// another artist by that name, and a linked act in any lineup says the same.
+let _heldNames = null, _heldNamesFor = null, _heldNamesFest = null;
 function nameLookupHeld(name) {
-  const sets = window._DATA_SETS;
+  const sets = window._DATA_SETS, fest = window.FESTIVAL_CONFIG?.id;
   if (!name || !sets) return false;
-  if (_heldNamesFor !== sets) {
-    _heldNamesFor = sets;
-    _heldNames = new Set(Object.values(sets).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => _spotifyNameKey(a.name))));
+  if (_heldNamesFor !== sets || _heldNamesFest !== fest) {
+    _heldNamesFor = sets; _heldNamesFest = fest;
+    const here = new Set(), only = new Set(), linked = new Set();
+    for (const [id, d] of Object.entries(sets)) for (const a of d.artists || []) {
+      const k = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(k);
+      else { if (id === fest) here.add(k); if (a.unlinked !== "namesake") only.add(k); }
+    }
+    _heldNames = new Set([...here, ...[...only].filter(k => !linked.has(k))]);
   }
   return _heldNames.has(_spotifyNameKey(name));
 }

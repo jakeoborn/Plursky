@@ -717,13 +717,26 @@ function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
 }
 var _heldNames = null,
-  _heldNamesFor = null;
+  _heldNamesFor = null,
+  _heldNamesFest = null;
 function nameLookupHeld(name) {
-  var sets = window._DATA_SETS;
+  var sets = window._DATA_SETS,
+    fest = window.FESTIVAL_CONFIG?.id;
   if (!name || !sets) return false;
-  if (_heldNamesFor !== sets) {
+  if (_heldNamesFor !== sets || _heldNamesFest !== fest) {
     _heldNamesFor = sets;
-    _heldNames = new Set(Object.values(sets).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => _spotifyNameKey(a.name))));
+    _heldNamesFest = fest;
+    var here = new Set(),
+      only = new Set(),
+      linked = new Set();
+    for (var [id, d] of Object.entries(sets)) for (var a of d.artists || []) {
+      var _k2 = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(_k2);else {
+        if (id === fest) here.add(_k2);
+        if (a.unlinked !== "namesake") only.add(_k2);
+      }
+    }
+    _heldNames = new Set([...here, ...[...only].filter(k => !linked.has(k))]);
   }
   return _heldNames.has(_spotifyNameKey(name));
 }
@@ -2365,7 +2378,7 @@ function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
       var v = attendanceVerdict(a, iv, c);
       if (v.verdict === "none") continue;
       var row = {};
-      for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];
+      for (var _k3 of _SET_SUMMARY_FIELDS) if (v[_k3] !== undefined) row[_k3] = v[_k3];
       out[a.id] = row;
     }
     if (Object.keys(out).length) {
@@ -2402,14 +2415,14 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (manual === "absent") return null;
   var kept = !manual && getSetSummary(cfg.id);
   if (kept && kept[a.id]) {
-    var _k3 = kept[a.id];
+    var _k4 = kept[a.id];
     return {
-      ..._k3,
+      ..._k4,
       span: null,
       manual: null,
       kept: true,
-      label: attendanceVerdictLabel(_k3),
-      receipt: attendanceReceipt(_k3)
+      label: attendanceVerdictLabel(_k4),
+      receipt: attendanceReceipt(_k4)
     };
   }
   var iv = setTrackEvidence(cfg);

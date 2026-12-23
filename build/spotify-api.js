@@ -471,11 +471,11 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     }
   }
   for (var a of sorted) {
-    if (typeof nameLookupHeld === "function" && nameLookupHeld(a.name)) {
+    if (nameLookupHeld(a.name)) {
       skipped.push({
         name: a.name,
         kind: "act",
-        reason: "no_match"
+        reason: "unlinked"
       });
       continue;
     }
@@ -510,7 +510,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       });
     }
   }
-  var missed = skipped.filter(x => x.kind === "act").length;
+  var missed = skipped.filter(x => x.kind === "act" && x.reason !== "unlinked").length;
   if (!tracks.length) return {
     ok: false,
     reason: "no_tracks",
@@ -1064,7 +1064,7 @@ async function fetchFollowedEdcArtists(savedIds) {
   var result = [];
   var seen = new Set();
   ARTISTS.forEach(a => {
-    if (seen.has(a.id)) return;
+    if (seen.has(a.id) || nameLookupHeld(a.name)) return;
     var parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
     var follows = parts.some(p => followedLower.some(f => f === p || f.includes(p) || p.includes(f)));
     if (follows && !savedIds.includes(a.id)) {
@@ -1342,7 +1342,7 @@ function matchLineupArtists(spotifyArtists) {
   var result = [];
   var seen = new Set();
   ARTISTS.forEach(a => {
-    if (seen.has(a.id)) return;
+    if (seen.has(a.id) || nameLookupHeld(a.name)) return;
     var parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
     var matches = parts.some(part => names.some(n => part.includes(n) || n.includes(part)));
     if (!matches) return;

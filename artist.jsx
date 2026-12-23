@@ -993,7 +993,7 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
   const id = known || foundId;
   const open = () => {
     if (id) { setPhase("playing"); return; }
-    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string" || nameLookupHeld(name)) { setPhase("missing"); return; }
+    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string") { setPhase("missing"); return; }
     setPhase("finding");
     fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name))
       .then(r => (r.ok ? r.json() : null))
@@ -1003,8 +1003,10 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
       })
       .catch(() => setPhase("missing"));
   };
+  // Never looked up, so never "couldn't find": say why and offer the search.
+  const held = !known && nameLookupHeld(name);
   return (
-    <div data-spotify-player={phase} style={{ marginBottom: 18 }}>
+    <div data-spotify-player={held ? "unlinked" : phase} style={{ marginBottom: 18 }}>
       <div className="duo-sect" style={{ marginBottom: 10 }}>Listen</div>
       {phase === "playing" && id ? (
         <iframe
@@ -1014,10 +1016,10 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
           style={{ display: "block", border: "none", borderRadius: 12 }}
         />
-      ) : phase === "missing" ? (
+      ) : held || phase === "missing" ? (
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
           padding: "12px 14px", borderRadius: 12, background: "var(--paper-2)", border: "1px solid var(--line-2)" }}>
-          <span style={{ fontSize: 13, color: "var(--ink-2)" }}>Couldn't find {name} on Spotify.</span>
+          <span style={{ fontSize: 13, color: "var(--ink-2)" }}>{held ? "We haven't confirmed which Spotify profile is " + name + "'s." : "Couldn't find " + name + " on Spotify."}</span>
           <a href={searchUrl} target="_blank" rel="noopener noreferrer" style={{
             fontSize: 13, fontWeight: 600, color: "var(--ink)", textDecoration: "none", whiteSpace: "nowrap" }}>Search ↗</a>
         </div>
@@ -1136,7 +1138,8 @@ function ArtistScreen({ state, setState }) {
     // An act no source ties to a profile: nothing is looked up by its name
     // (nameLookupHeld, chrome.jsx), so no namesake's gigs or videos show.
     if (nameLookupHeld(lookupName)) {
-      setLfm(null); setSetlists([]); setYtVideo(null); setTmEvents([]); setMcTracks(null); setEdcTracklist(null);
+      // null setlists hides that section; [] would claim we looked and found none.
+      setLfm(null); setSetlists(null); setYtVideo(null); setTmEvents([]); setMcTracks([]); setEdcTracklist(null);
       return;
     }
     fetchLastfm(lookupName, a.genre).then(setLfm);
@@ -1673,7 +1676,8 @@ function ArtistScreen({ state, setState }) {
             { id: "artist-section-setlists",   label: "Setlists" },
             { id: "artist-section-similar",    label: "Similar" },
             { id: "artist-section-upcoming",   label: "Upcoming" },
-          ].filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
+          ].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName))
+           .filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
           const [activeChip, setActiveChip] = React.useState(sections[0].id);
           React.useEffect(() => {
             if (!window.IntersectionObserver) return;
@@ -2343,7 +2347,7 @@ function ArtistScreen({ state, setState }) {
 
         {/* ── Setlist history ───────────────────────────────── */}
         <div id="artist-section-setlists" />
-        {SETLISTS_PROXY_URL && (
+        {SETLISTS_PROXY_URL && !nameLookupHeld(lookupName) && (
           <div style={{ marginBottom: 18 }}>
             <div className="duo-sect" style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
               Setlist history

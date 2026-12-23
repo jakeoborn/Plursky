@@ -10,6 +10,8 @@
 // UNLINKED ACTS (the `true` in mk): no source ties the name to a profile, so the
 // app does not look the act up by name (nameLookupHeld in chrome.jsx). It shows
 // initials and the lineup facts instead of a stranger's face, songs or gigs.
+// "namesake" marks a name our records already give to another artist, so the
+// hold applies at this festival only and that artist keeps their photo elsewhere.
 // Drop the flag for an act once a first-party page links it to a profile.
 //
 // ── SOURCE lineup + day split ──
@@ -45,7 +47,7 @@
     stage: null, day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #ff2d95, #1b0628)",
     bio: "Playing Jackpot Festival 2026. Stage and set time are not published yet.",
-    ...(unlinked ? { unlinked: true } : {}),
+    ...(unlinked ? { unlinked } : {}),
   });
   const ARTISTS = [
     // Saturday, December 26
@@ -57,7 +59,7 @@
     mk("jp26-hurtbox", "HURTBOX", 1),
     mk("jp26-jkyl-and-hyde", "JKYL & HYDE", 1),
     mk("jp26-junkie-kid", "JUNKIE KID", 1),
-    mk("jp26-shogun", "Shogun", 1, true),
+    mk("jp26-shogun", "Shogun", 1, "namesake"),
     mk("jp26-tynan", "TYNAN", 1),
     mk("jp26-xaebor", "XAEBOR", 1),
     mk("jp26-crunchi", "CRUNCHi", 1, true),
@@ -65,7 +67,7 @@
     mk("jp26-dubstep-degenerates", "Dubstep Degenerates", 1, true),
     mk("jp26-hollow", "hollow", 1, true),
     mk("jp26-pharma", "PHARMA", 1, true),
-    mk("jp26-stellar", "stellar", 1, true),
+    mk("jp26-stellar", "stellar", 1, "namesake"),
     // Sunday, December 27
     mk("jp26-griz", "GRiZ", 2),
     mk("jp26-levity", "Levity", 2),

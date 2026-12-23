@@ -436,7 +436,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
 
   // Resolve each saved artist to catalog song IDs, kept in set order.
   for (const a of sorted) {
-    if (typeof nameLookupHeld === "function" && nameLookupHeld(a.name)) { skipped.push({ name: a.name, kind: "act", reason: "no_match" }); continue; }
+    if (nameLookupHeld(a.name)) { skipped.push({ name: a.name, kind: "act", reason: "unlinked" }); continue; }
     prog(`Finding ${a.name}…`);
     searches++;
     try {
@@ -450,7 +450,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       if (!added) skipped.push({ name: a.name, kind: "act", reason: pool.length ? "duplicates_only" : "no_match" });
     } catch (e) { searchErrors++; skipped.push({ name: a.name, kind: "act", reason: `search_fail:${e.status || "network"}` }); }
   }
-  const missed = skipped.filter(x => x.kind === "act").length;
+  // An unlinked act was never searched, so it is not counted as missing.
+  const missed = skipped.filter(x => x.kind === "act" && x.reason !== "unlinked").length;
   if (!tracks.length) return { ok: false, reason: "no_tracks", skipped, searchFailed: searches > 0 && searchErrors === searches };
 
   prog("Creating playlist…");
@@ -1018,7 +1019,8 @@ async function fetchFollowedEdcArtists(savedIds) {
   const result = [];
   const seen = new Set();
   ARTISTS.forEach(a => {
-    if (seen.has(a.id)) return;
+    // A name in the listener's library says nothing about an unlinked act.
+    if (seen.has(a.id) || nameLookupHeld(a.name)) return;
     const parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
     const follows = parts.some(p => followedLower.some(f => f === p || f.includes(p) || p.includes(f)));
     if (follows && !savedIds.includes(a.id)) { seen.add(a.id); result.push(a); }
@@ -1295,7 +1297,8 @@ function matchLineupArtists(spotifyArtists) {
   const seen   = new Set();
 
   ARTISTS.forEach(a => {
-    if (seen.has(a.id)) return;
+    // A name in the listener's library says nothing about an unlinked act.
+    if (seen.has(a.id) || nameLookupHeld(a.name)) return;
     const parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
     const matches = parts.some(part => names.some(n => part.includes(n) || n.includes(part)));
     if (!matches) return;
