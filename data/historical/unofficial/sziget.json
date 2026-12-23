@@ -348,7 +348,12 @@
           "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
         }
       ]
-    }
+    },
+    "billingSpellings": {
+      "Flux Pavillion": "Flux Pavilion",
+      "Punanny Massif": "Punnany Massif"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Flux Pavillion\" and \"Punanny Massif\" for the acts the lineup bills as Flux Pavilion and Punnany Massif."
   },
   "sziget-2017": {
     "festivalId": "sziget",

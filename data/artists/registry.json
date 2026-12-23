@@ -168820,6 +168820,7 @@
    "nocturnal-wonderland-2018:d1:labyrinth:0100:flux-pavilion",
    "nocturnal-wonderland-2021:d2:wolves-den:2200:flux-pavilion",
    "shambhala-2011:d4:village:0200:flux-pavilion",
+   "sziget-2018:d2:bacardi-arena:0145:flux-pavilion",
    "sziget-2026:d5:bolt-night-stage:0400:flux-pavilion-b2b-jessica-audiffred",
    "tomorrowland-2017:d5:barong-family:2150:flux-pavilion",
    "tomorrowland-2019:d3:l-orangerie:1830:flux-pavilion",
@@ -168856,11 +168857,10 @@
   "projects": [],
   "billings": [
    "lollapalooza-2013:d1:perry-s:1900:flux-pavillion",
-   "sziget-2018:d2:bacardi-arena:0145:flux-pavillion",
    "world-club-dome-2014:d2:dubstep-floor-music-tent:1900:flux-pavillion"
   ],
   "firstSeen": "2013-08-02",
-  "lastSeen": "2018-08-09",
+  "lastSeen": "2014-06-01",
   "photo": null,
   "links": []
  },
@@ -367875,21 +367875,6 @@
   "links": []
  },
  {
-  "key": "punanny-massif",
-  "name": "Punanny Massif",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "sziget-2018:d4:dan-panaitescu-main-stage:1600:punanny-massif"
-  ],
-  "firstSeen": "2018-08-11",
-  "lastSeen": "2018-08-11",
-  "photo": null,
-  "links": []
- },
- {
   "key": "punch-brothers",
   "name": "Punch Brothers",
   "aliases": [],
@@ -367995,6 +367980,7 @@
   "projects": [],
   "billings": [
    "sziget-2017:d3:a38:2200:punnany-massif",
+   "sziget-2018:d4:dan-panaitescu-main-stage:1600:punnany-massif",
    "sziget-2019:d3:main-stage:1600:punnany-massif"
   ],
   "firstSeen": "2017-08-11",
@@ -494149,11 +494135,12 @@
    "parallel-worlds"
   ],
   "billings": [
+   "creamfields-2017:d3:nation:1530:will-rees",
    "creamfields-2023:d1:rong:1800:will-rees",
    "dreamstate-socal-2018:d1:the-dream:1700:will-rees",
    "dreamstate-socal-2021:d2:the-void:2000:will-rees"
   ],
-  "firstSeen": "2018-11-23",
+  "firstSeen": "2017-08-26",
   "lastSeen": "2023-08-24",
   "photo": null,
   "links": []
@@ -494733,21 +494720,6 @@
   ],
   "firstSeen": "2017-10-14",
   "lastSeen": "2017-10-14",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "willrees",
-  "name": "Willrees",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "creamfields-2017:d3:nation:1530:willrees"
-  ],
-  "firstSeen": "2017-08-26",
-  "lastSeen": "2017-08-26",
   "photo": null,
   "links": []
  },
