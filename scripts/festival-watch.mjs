@@ -259,10 +259,10 @@ async function selfTest() {
       "Kaskade", "Subtronics", "Charlotte de Witte", "12th Planet", "Tyler, The Creator", "DPMO Presents: beastboi.", "FuntCase", "Ben Nicky Presents Xtreme", "Ben Nicky", "The Martinez Brothers", "Martinez Brothers",
       "Bonobo", "Bonobo DJ Set", "AKA AKA", "Sterac", "Steve Rachmad", "Above & Beyond", "Movement", "Share", "Dubba D"].map(name => ({ name, kind: "performer" })));
     const is = (label, html, want) => { const got = pageSignal(html, li, [2027]).hits.join(" | "); ok(`${label} (read: ${got || "nothing"})`, got === want); };
-    is("REAL: A & B names both", "<li>Chris Lake &amp; Chris Lorenzo</li>", "Chris Lake | Chris Lorenzo");
+    is("A & B names both", "<li>Chris Lake &amp; Chris Lorenzo</li>", "Chris Lake | Chris Lorenzo");
     is("REAL: A & B with one act Plursky does not know names the other", "<li>Donato Dozzy &amp; Batu</li>", "Donato Dozzy");
-    is("REAL: A & B & C", "<li>Born Dirty &amp; Jaw &amp; Cassius</li>", "Born Dirty | Cassius");
-    is("REAL: an x inside a name beside an &", "<li>Jayceeoh &amp; Clips x Ahoy</li>", "Clips x Ahoy | Jayceeoh");
+    is("A & B & C", "<li>Born Dirty &amp; Jaw &amp; Cassius</li>", "Born Dirty | Cassius");
+    is("an x inside a name beside an &", "<li>Jayceeoh &amp; Clips x Ahoy</li>", "Clips x Ahoy | Jayceeoh");
     is("REAL: a named project also names its members", "<li>Collabs3000 (Chris Liebing &amp; Speedy J)</li>", "Chris Liebing | Collabs3000 (Chris Liebing & Speedy J) | Speedy J");
     is("an act whose own name has an & is one act", "<li>Above &amp; Beyond</li>", "Above & Beyond");
     is("an act whose own name has a comma, inside a comma list", "<p>Tyler, The Creator, Kaskade, Subtronics</p>", "Kaskade | Subtronics | Tyler, The Creator");
@@ -294,6 +294,20 @@ async function selfTest() {
     is("a biography names acts that are not on the bill", "<p>His music has been supported by Chris Lake, and he has shared the stage with some of the biggest names in the world, from Miami to Ibiza.</p>", "");
     is("a list in <nav> that is the bill", `<nav>${["Kaskade", "Chris Lake", "Subtronics", "12th Planet", "Jayceeoh"].map(n => `<a href="/${n}">${n}</a>`).join("")}</nav>`, "12th Planet | Chris Lake | Jayceeoh | Kaskade | Subtronics");
     is("a menu link to a headliner leaves a full name on the bill", `<nav><a href="/x">Tickets</a><a href="/chris-lake/">Chris Lake</a></nav><p><a href="/chris-lake/">Chris Lake</a></p>`, "Chris Lake");
+    // Markup of the lineup pages of Nocturnal Wonderland and Forbidden Kingdom (2026-12-23).
+    const song = (name, artist) => `<div class="song amplitude-song-container amplitude-play-pause" data-amplitude-song-index="0"><div class="song__meta"><div class="song__name">${name}</div><div class="song__artist">${artist}</div></div></div>`;
+    const player = `<div class="mp__song-playlist">${song("Bass Kick", "Jayceeoh &amp; Clips x Ahoy")}${song("Lose It", "Born Dirty &amp; Jaw &amp; Cassius")}</div>`;
+    is("REAL: the artists of the page's music player are not on the bill", `${player}<li>Kaskade</li>`, "Kaskade");
+    is("...and one of them billed elsewhere on the page is", `<li>Born Dirty</li>${player}<li>Kaskade</li>`, "Born Dirty | Kaskade");
+    is("a player element that is never closed does not hide the bill", `<div class="song"><li>Kaskade</li>`, "Kaskade");
+    is("a time, a label or a stage beside a name with an &", "<li>21:00 Above &amp; Beyond</li>", "Above & Beyond");
+    is("...after it", "<li>Above &amp; Beyond DJ Set</li>", "Above & Beyond");
+    is("a one-word act with its hours and stage", "<li><span>Kaskade</span><span>21:00 - 22:00</span><span>Kinetic Field</span></li>", "Kaskade");
+    is("a one-word act with its country, or as a guest", "<li>Kaskade (IE)</li><li>Subtronics (Special Guest)</li><li>Cassius (Day 1)</li>", "Cassius | Kaskade | Subtronics");
+    is("a sentence above the bill, in the same paragraph", "<p>The first acts for our 2027 edition are:<br>Kaskade<br>Subtronics<br>Chris Lake<br>Cassius<br>Jayceeoh</p>", "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("a comment that mentions a script", "<!-- moved the <script> down --><li>Kaskade</li><script>x</script>", "Kaskade");
+    is("a WordPress menu inside <nav> that is the bill", `<nav><ul>${["Kaskade", "Cassius", "Subtronics", "Jayceeoh", "Chris Lake"].map(n => `<li class="menu-item"><a href="/${n}">${n}</a></li>`).join("")}</ul></nav>`, "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("a name printed over two elements", "<div>Charlotte</div><div>de Witte</div>", "Charlotte de Witte");
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);

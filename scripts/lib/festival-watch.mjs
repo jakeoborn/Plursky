@@ -18,11 +18,10 @@ import { decode, performers, members } from "../audit-lineup-drift.mjs";
 
 // ---------- text ----------
 // Visible text only: <script> payloads keep stale names, <style> holds noise.
-// They go before comments: an old-style "<!--" inside a script would otherwise
-// swallow the page up to the next "-->".
+// Comments go in the same pass, whichever opens first: a script may hold "<!--"
+// and a comment may mention "<script>".
 const markupOnly = html => String(html)
-  .replace(/<(script|style|noscript|template|svg)\b[\s\S]*?<\/\1>/gi, " ")
-  .replace(/<!--[\s\S]*?-->/g, " ");
+  .replace(/<!--[\s\S]*?-->|<(script|style|noscript|template|svg)\b[\s\S]*?<\/\1>/gi, " ");
 export const visibleText = html => decode(markupOnly(html)
   .replace(/<br\s*\/?>|<\/(p|div|li|h\d|span|a|td|tr|section|article)>/gi, "\n")
   .replace(/<[^>]+>/g, " "));
@@ -96,22 +95,27 @@ const SENTENCE = new Set(("is are was were be been has have had his her their it
 
 function blockHits(block, index) {
   const words = [];
-  block = block.replace(/\([^()]*\bset\s*\)/gi, " | "); // "(K-Pop Set)" says how, not who
+  // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
+  block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, "\v")
+    .replace(/(?:^|(?<=[^\d:.]))(?:[01]?\d|2[0-3])[:h][0-5]\d(?:\s?[ap]\.?m\b\.?)?(?:\s*[-–—]\s*(?=\d))?/gi, "\v");
   // Odd parts are the edges: a word that sets names apart can be part of one ("Clips x Ahoy").
   block.split(new RegExp(`(${EDGE.source})`, "iu")).forEach((part, entry) => { for (const w of normWords(part).split(" ")) if (w) words.push({ w, entry }); });
   const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false);
   // Full names first, over the whole block: a name may hold an edge itself
   // ("Tyler, The Creator", "Clips x Ahoy") or run over two tags.
-  const cut = i => words[i - 1]?.entry !== words[i]?.entry; // an entry starts at word i
+  // Nothing but labels between word i and the edge of its entry, going back or forward.
+  const beside = w => LABEL.test(w) || /^(?:dj|set|hybrid|sunrise|sunset|extended|closing|opening)$/.test(w);
+  const edgeAt = (i, step) => { const e = words[i].entry; for (i += step; words[i]?.entry === e; i += step) if (!beside(words[i].w)) return false; return true; };
   for (let i = 0; i < all.length; i++) for (let n = Math.min(index.longest || 6, 9, all.length - i); n > 1; n--) {
     const hit = index.get(all.slice(i, i + n).join(" "));
     // Over an edge, a name fills the entries it touches: 'the "change sector" button' is not The Change.
-    if (!hit || (words[i].entry !== words[i + n - 1].entry && !(cut(i) && cut(i + n)))) continue;
+    if (!hit || (words[i].entry !== words[i + n - 1].entry && !(edgeAt(i, -1) && edgeAt(i + n - 1, 1)))) continue;
     hits.add(hit); covered.fill(true, i, i + n);
     // "Bad Boy Bill" is not also Bad Boy; "Ben Nicky Presents Xtreme" is also Ben Nicky.
     if (!EDGE.test(hit)) { i += n - 1; break; }
   }
-  const rest = all.filter((_, i) => !covered[i]);
+  const alone = i => words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]);
+  const rest = all.filter((_, i) => !covered[i] && !alone(i));
   if (rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
   const inName = new Set(all.filter((_, i) => covered[i]));
   const entries = new Map();
@@ -133,7 +137,13 @@ function blockHits(block, index) {
 // Every known name the page prints, by registry name, sorted.
 export function knownHits(html, index) {
   const out = new Set();
-  for (const block of blocksOf(html)) for (const h of blockHits(block, index)) out.add(h);
+  const blocks = blocksOf(html).filter(b => normWords(b));
+  blocks.forEach((block, i) => {
+    for (const h of blockHits(block, index)) out.add(h);
+    // A name printed over two elements: "Charlotte" above "de Witte".
+    const over = i && index.get(normWords(blocks[i - 1] + " " + block));
+    if (over) out.add(over);
+  });
   // "The Martinez Brothers" is also the act some bills print without the "The".
   for (const h of [...out]) { const n = normWords(h); if (/^the \S+ \S/.test(n) && index.has(n.slice(4))) out.add(index.get(n.slice(4))); }
   return [...out].sort((a, b) => a.localeCompare(b));
@@ -165,11 +175,32 @@ export function withoutMenuLinks(html, index) {
       menu.add(key(attrs, inner)); return "<br>";
     });
   };
+  const kept = []; // a <nav> that is the bill is set aside while the other menus go
   const rest = markupOnly(html)
-    .replace(/<nav\b[\s\S]*?<\/nav>/gi, drop)
+    .replace(/<nav\b[\s\S]*?<\/nav>/gi, nav => { const left = drop(nav); return left === nav ? `<x-kept-${kept.push(nav) - 1}>` : left; })
     .replace(/<li\b[^>]*\bmenu-item\b[^>]*>\s*<a\b[^>]*>[\s\S]*?<\/a>/gi, drop);
   menu.delete(null);
-  return rest.replace(LINK, (whole, attrs, inner) => menu.has(key(attrs, inner)) ? "<br>" : whole);
+  return rest.replace(LINK, (whole, attrs, inner) => menu.has(key(attrs, inner)) ? "<br>" : whole)
+    .replace(/<x-kept-(\d+)>/g, (_, i) => kept[i]);
+}
+
+// The page without its music player. Insomniac's sites list a playlist's tracks
+// and their artists on the lineup page, and most of them are not on the bill
+// (Nocturnal Wonderland and Forbidden Kingdom, 2026-12-23).
+export function withoutPlayers(html) {
+  const OPEN = /<([a-z][a-z0-9-]*)\b[^>]*\bclass\s*=\s*["'](?:[^"']*[\s_-])?(?:songs?|playlist)(?:[\s_-][^"']*)?["'][^>]*>/i;
+  let out = "", rest = markupOnly(html);
+  for (let m; (m = OPEN.exec(rest));) {
+    out += rest.slice(0, m.index) + "<p>";
+    rest = rest.slice(m.index + m[0].length);
+    // To the closing tag of that same element.
+    const tag = new RegExp(`<(/?)${m[1]}\\b[^>]*>`, "gi");
+    let depth = 1, end = rest.length;
+    for (let t; depth && (t = tag.exec(rest));) { depth += t[1] ? -1 : 1; end = tag.lastIndex; }
+    if (depth) end = 0; // never closed: drop the tag, not the rest of the page
+    rest = rest.slice(end);
+  }
+  return out + rest;
 }
 
 // Printed clock times: "9:30 PM", "9:30pm", "21:30", "21h30". Years, scores and
@@ -231,7 +262,7 @@ export const READER = 2;
 // What one read of one page says.
 export function pageSignal(html, index, years) {
   const text = visibleText(html);
-  const hits = knownHits(withoutMenuLinks(html, index), index);
+  const hits = knownHits(withoutMenuLinks(withoutPlayers(html), index), index);
   const times = clockTimes(text);
   const words = normWords(text).split(" ").filter(Boolean).length;
   // Insomniac pages print the wall clock as a UTC epoch: its UTC date is the show date.

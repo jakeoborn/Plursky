@@ -41,6 +41,9 @@ Zero's menu links its Brazil edition, "Milagres", and an act has that name. Only
 the link is dropped, so the same name on the bill still counts. A `<nav>` that is
 itself a list of acts is read as the bill.
 
+A page's music player is skipped: Insomniac's sites list a playlist's artists on the
+lineup page, and most of them are not on the bill.
+
 A page that lists everyone who ever played (an artist archive) is not a source
 for one edition's lineup. Leave it out of the sources file and pin the entry.
 
