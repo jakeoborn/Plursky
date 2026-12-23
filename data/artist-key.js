@@ -9,6 +9,7 @@
 //   splitSetTag(s)   lifts a trailing set tag ("(Sunrise Set)", "(live)",
 //                    "[LIVE]", "*Millennium set*", "– live"); a
 //                    parenthetical that names people, or any other one, stays
+//                    (a renamed act files under its first name: FILED_AS)
 //   artistKey(s)     foldKey of the billing without its set tag
 //
 // A billing that names several people ("A b2b B", "A presents B") keys as the
@@ -18,7 +19,18 @@
   var LETTERS = { "¥": "Y", "Ø": "O", "ø": "o", "Æ": "AE", "æ": "ae", "Œ": "OE", "œ": "oe", "ß": "ss", "Ł": "L", "ł": "l", "Đ": "D", "đ": "d", "Þ": "Th", "þ": "th", "Ð": "D", "ð": "d" };
   var SET_TAG = /^(?:.*\bset|sunrise|sunset|live|hybrid|in the round|unmasked)$/i;
   var PEOPLE_IN_PARENS = /\s[x×+]\s|\sb[23]b\s|,|\s&\s/i;
-  function foldKey(s) {
+  // One act, two names: the key a new or other spelling is filed under. An act
+  // keeps the key it was first recorded with, so its page, photo, career and
+  // saved tags all carry over. The source for each is in the display entry of
+  // data/artists/overrides.json, or in the note here.
+  var FILED_AS = {
+    "chris-stassy": "chris-stussy",          // renamed August 2026 (awakenings.com/en/artists/chris-stussy/248/)
+    "brutalismus3000": "brutalismus-3000"    // creamfields.com prints it without the space
+  };
+  function filedAs(key) { return Object.prototype.hasOwnProperty.call(FILED_AS, key) ? FILED_AS[key] : key; }
+  function foldKey(s) { return filedAs(printedKey(s)); }
+  // The name as printed, before FILED_AS.
+  function printedKey(s) {
     return String(s).replace(/[¥ØøÆæŒœßŁłĐđÞþÐð]/g, function (c) { return LETTERS[c]; })
       .normalize("NFKD").replace(/[̀-ͯ]/g, "")
       .toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "x";
@@ -43,5 +55,5 @@
     return { name: name, setTag: null, paren: PEOPLE_IN_PARENS.test(inner) ? "people" : "unknown" };
   }
   function artistKey(printed) { return foldKey(splitSetTag(printed).name); }
-  g.PlurskyArtistKey = { foldKey: foldKey, splitSetTag: splitSetTag, artistKey: artistKey };
+  g.PlurskyArtistKey = { foldKey: foldKey, printedKey: printedKey, filedAs: filedAs, splitSetTag: splitSetTag, artistKey: artistKey };
 })(typeof window !== "undefined" ? window : globalThis);

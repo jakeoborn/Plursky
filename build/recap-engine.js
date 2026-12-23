@@ -333,7 +333,7 @@ function _heroWrap(ctx, text, maxW) {
     return out;
   });
 }
-function _drawHeroCard(artist, source) {
+function _drawHeroCard(artist, source, face = null) {
   var W = HERO_CARD_W,
     H = HERO_CARD_H,
     PAD = 72;
@@ -346,7 +346,7 @@ function _drawHeroCard(artist, source) {
   ctx.fillStyle = "#141414";
   ctx.fillRect(0, 0, W, H);
   if (source) {
-    _drawCover(ctx, source, 0, 0, W, H);
+    _drawCover(ctx, source, 0, 0, W, H, face);
     var g = ctx.createLinearGradient(0, H * 0.4, 0, H);
     g.addColorStop(0, "rgba(8,8,8,0)");
     g.addColorStop(1, "rgba(8,8,8,0.88)");
@@ -404,7 +404,7 @@ async function _renderHeroPreview(artist) {
         im.onerror = rej;
         im.src = rec.url;
       });
-      var _c = _drawHeroCard(artist, img);
+      var _c = _drawHeroCard(artist, img, rec.face);
       _c.getContext("2d").getImageData(0, 0, 1, 1);
       _c._photoCredit = artistPhotoCredit(rec);
       return _c;
