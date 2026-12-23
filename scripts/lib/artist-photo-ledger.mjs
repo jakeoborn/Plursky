@@ -117,8 +117,7 @@ export function validatePhoto(rec, root) {
   else if (['publisher', 'publisherRole', 'roleEvidence', 'photographer', 'assetUrl', 'displayUse'].some(k => rec[k] !== undefined)) fail('only an official source carries official-publication fields');
   if (rec.source === 'press-kit' && /instagram\.com|spotify\.com/.test(new URL(rec.sourceUrl).hostname)) fail('platform content is not a press grant');
   // The measured face box: [x, y, w, h] as fractions of the image, then the image's aspect.
-  if (rec.face !== undefined) {
-    const f = rec.face;
+  for (const f of [rec.face, rec.group]) if (f !== undefined) {
     if (!Array.isArray(f) || f.length !== 5 || !f.every(Number.isFinite) || f[0] < 0 || f[1] < 0 || !(f[2] > 0) || !(f[3] > 0) || f[0] + f[2] > 1.001 || f[1] + f[3] > 1.001 || !(f[4] > 0.2 && f[4] < 5)) fail('face box must be [x, y, w, h, aspect] inside the image');
   }
   if (rec.allowExport !== false) fail('exports remain separately gated');

@@ -217,7 +217,7 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
 // The face-aware crop (Dec 2026): every measured face stays inside its avatar, worked out
 // from the CSS the app really emits, never from the crop code's own numbers.
 {
-  const { pickFace } = await import('./focus-artist-photos.mjs');
+  const { pickFace, pickGroup, BANNER } = await import('./focus-artist-photos.mjs');
   const { validatePhoto } = await import('./lib/artist-photo-ledger.mjs');
   const repo = new URL('..', import.meta.url).pathname;
   const ledger = JSON.parse(readFileSync(join(repo, 'data/artist-photos/ledger.json'), 'utf8'));
@@ -244,6 +244,17 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   assert.deepEqual(pickFace([[0.4, 0.1, 0.2, 0.2], [0.9, 0.5, 0.05, 0.05]], 500, 500), [0.4, 0.1, 0.2, 0.2, 1]);
   assert.deepEqual(pickFace([[0.1, 0.2, 0.2, 0.2], [0.6, 0.2, 0.2, 0.2]], 500, 500), [0.1, 0.2, 0.7, 0.2, 1]);
   assert.equal(pickFace([[0.5, 0.5, 0.01, 0.01]], 500, 500), null);
+  // Three across: two fit the avatar, all three fit the header, and the header shows them.
+  const trio = [[0.13, 0.12, 0.094, 0.14], [0.742, 0.19, 0.096, 0.14], [0.42, 0.34, 0.081, 0.12]];
+  assert.deepEqual(pickGroup(trio, 500, 332), [0.13, 0.12, 0.708, 0.34, 1.506]);
+  assert.equal(pickGroup([[0.1, 0.2, 0.2, 0.2], [0.6, 0.2, 0.2, 0.2]], 500, 500), null, 'no second box when the square holds everyone');
+  let groups = 0;
+  for (const r of ledger.filter(r => r.group)) {
+    const [x, , w, , ar] = r.group, seen = Math.min(1, BANNER / ar), left = pct(c.banner(r, BANNER, ''))[0] * (1 - seen);
+    assert.ok(x >= left - 0.002 && x + w <= left + seen + 0.002, `${r.artist}: the header cuts the group`); groups++;
+  }
+  assert.ok(ledger.find(r => r.artist === 'Above & Beyond').group, 'Above & Beyond are shown as three');
+  console.log(`Artist photo header: ${groups} bands shown with more members than the avatar fits`);
   const any = ledger.find(r => r.face);
   for (const face of [[0, 0, 1], [0.9, 0, 0.2, 0.1, 1], [0, 0, 0, 0.1, 1], ['0', 0, 0.1, 0.1, 1]]) assert.throws(() => validatePhoto({ ...any, face }, repo), /face box/);
   console.log(`Artist photo crop: ${measured} measured faces land inside the avatar`);
