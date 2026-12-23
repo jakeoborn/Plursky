@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,773 +23,39 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bottlerock-2022:allianz-stage",
+   "name": "Allianz Stage"
+  },
+  {
+   "id": "bottlerock-2022:jam-cellars-stage",
+   "name": "Jam Cellars Stage"
+  },
+  {
+   "id": "bottlerock-2022:truly-stage",
+   "name": "Truly Stage"
+  },
+  {
+   "id": "bottlerock-2022:verizon-stage",
+   "name": "Verizon Stage"
+  },
+  {
+   "id": "bottlerock-2022:jampad",
+   "name": "JaMPad"
+  },
+  {
+   "id": "bottlerock-2022:vip-village-stage",
+   "name": "VIP Village Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "bottlerock-2022:metallica",
-   "name": "Metallica",
-   "key": "metallica",
+   "id": "bottlerock-2022:peter-collins",
+   "name": "Peter Collins",
+   "key": "peter-collins",
    "performers": [
-    "metallica"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:p-nk",
-   "name": "P!NK",
-   "key": "p-nk",
-   "performers": [
-    "p-nk"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:twenty-one-pilots",
-   "name": "Twenty One Pilots",
-   "key": "twenty-one-pilots",
-   "performers": [
-    "twenty-one-pilots"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:luke-combs",
-   "name": "Luke Combs",
-   "key": "luke-combs",
-   "performers": [
-    "luke-combs"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:the-black-crowes",
-   "name": "The Black Crowes",
-   "key": "the-black-crowes",
-   "performers": [
-    "the-black-crowes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:kygo",
-   "name": "Kygo",
-   "key": "kygo",
-   "performers": [
-    "kygo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:pitbull",
-   "name": "Pitbull",
-   "key": "pitbull",
-   "performers": [
-    "pitbull"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:greta-van-fleet",
-   "name": "Greta Van Fleet",
-   "key": "greta-van-fleet",
-   "performers": [
-    "greta-van-fleet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:mount-westmore",
-   "name": "Mount Westmore",
-   "key": "mount-westmore",
-   "performers": [
-    "mount-westmore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:rainbow-kitten-surprise",
-   "name": "Rainbow Kitten Surprise",
-   "key": "rainbow-kitten-surprise",
-   "performers": [
-    "rainbow-kitten-surprise"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:chvrches",
-   "name": "Chvrches",
-   "key": "chvrches",
-   "performers": [
-    "chvrches"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:spoon",
-   "name": "Spoon",
-   "key": "spoon",
-   "performers": [
-    "spoon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:banks",
-   "name": "Banks",
-   "key": "banks",
-   "performers": [
-    "banks"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:alessia-cara",
-   "name": "Alessia Cara",
-   "key": "alessia-cara",
-   "performers": [
-    "alessia-cara"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:saint-jhn",
-   "name": "SAINt JHN",
-   "key": "saint-jhn",
-   "performers": [
-    "saint-jhn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:vance-joy",
-   "name": "Vance Joy",
-   "key": "vance-joy",
-   "performers": [
-    "vance-joy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:michael-franti-and-spearhead",
-   "name": "Michael Franti & Spearhead",
-   "key": "michael-franti-and-spearhead",
-   "performers": [
-    "michael-franti-and-spearhead"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:silversun-pickups",
-   "name": "Silversun Pickups",
-   "key": "silversun-pickups",
-   "performers": [
-    "silversun-pickups"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:the-wailers-ft-julian-marley",
-   "name": "The Wailers Ft. Julian Marley",
-   "key": "the-wailers-ft-julian-marley",
-   "performers": [
-    "the-wailers-ft-julian-marley"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:iration",
-   "name": "Iration",
-   "key": "iration",
-   "performers": [
-    "iration"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:greensky-bluegrass",
-   "name": "Greensky Bluegrass",
-   "key": "greensky-bluegrass",
-   "performers": [
-    "greensky-bluegrass"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:grandson",
-   "name": "Grandson",
-   "key": "grandson",
-   "performers": [
-    "grandson"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:amos-lee",
-   "name": "Amos Lee",
-   "key": "amos-lee",
-   "performers": [
-    "amos-lee"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:tai-verdes",
-   "name": "Tai Verdes",
-   "key": "tai-verdes",
-   "performers": [
-    "tai-verdes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:misterwives",
-   "name": "Misterwives",
-   "key": "misterwives",
-   "performers": [
-    "misterwives"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:marcus-king",
-   "name": "Marcus King",
-   "key": "marcus-king",
-   "performers": [
-    "marcus-king"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:fletcher",
-   "name": "Fletcher",
-   "key": "fletcher",
-   "performers": [
-    "fletcher"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:bahamas",
-   "name": "Bahamas",
-   "key": "bahamas",
-   "performers": [
-    "bahamas"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:noah-kahan",
-   "name": "Noah Kahan",
-   "key": "noah-kahan",
-   "performers": [
-    "noah-kahan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:marc-e-bassy",
-   "name": "Marc E. Bassy",
-   "key": "marc-e-bassy",
-   "performers": [
-    "marc-e-bassy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:fantastic-negrito",
-   "name": "Fantastic Negrito",
-   "key": "fantastic-negrito",
-   "performers": [
-    "fantastic-negrito"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:drew-holcomb-and-the-neighbors",
-   "name": "Drew Holcomb & The Neighbors",
-   "key": "drew-holcomb-and-the-neighbors",
-   "performers": [
-    "drew-holcomb-and-the-neighbors"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:skip-marley",
-   "name": "Skip Marley",
-   "key": "skip-marley",
-   "performers": [
-    "skip-marley"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:kikagaku-moyo",
-   "name": "Kikagaku Moyo",
-   "key": "kikagaku-moyo",
-   "performers": [
-    "kikagaku-moyo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:royal-and-the-serpent",
-   "name": "Royal & The Serpent",
-   "key": "royal-and-the-serpent",
-   "performers": [
-    "royal-and-the-serpent"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:aly-and-aj",
-   "name": "Aly & AJ",
-   "key": "aly-and-aj",
-   "performers": [
-    "aly-and-aj"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:justus-bennetts",
-   "name": "Justus Bennetts",
-   "key": "justus-bennetts",
-   "performers": [
-    "justus-bennetts"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:wild-rivers",
-   "name": "Wild Rivers",
-   "key": "wild-rivers",
-   "performers": [
-    "wild-rivers"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:kinky",
-   "name": "Kinky",
-   "key": "kinky",
-   "performers": [
-    "kinky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:tessa-violet",
-   "name": "Tessa Violet",
-   "key": "tessa-violet",
-   "performers": [
-    "tessa-violet"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:dorothy",
-   "name": "Dorothy",
-   "key": "dorothy",
-   "performers": [
-    "dorothy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:foy-vance",
-   "name": "Foy Vance",
-   "key": "foy-vance",
-   "performers": [
-    "foy-vance"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:the-brothers-comatose",
-   "name": "The Brothers Comatose",
-   "key": "the-brothers-comatose",
-   "performers": [
-    "the-brothers-comatose"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:jordy",
-   "name": "Jordy",
-   "key": "jordy",
-   "performers": [
-    "jordy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:blu-detiger",
-   "name": "Blu DeTiger",
-   "key": "blu-detiger",
-   "performers": [
-    "blu-detiger"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:jake-wesley-rogers",
-   "name": "Jake Wesley Rogers",
-   "key": "jake-wesley-rogers",
-   "performers": [
-    "jake-wesley-rogers"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:delta-goodrem",
-   "name": "Delta Goodrem",
-   "key": "delta-goodrem",
-   "performers": [
-    "delta-goodrem"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:the-happy-fits",
-   "name": "The Happy Fits",
-   "key": "the-happy-fits",
-   "performers": [
-    "the-happy-fits"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:djo",
-   "name": "DJO",
-   "key": "djo",
-   "performers": [
-    "djo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:ana-tijoux",
-   "name": "Ana Tijoux",
-   "key": "ana-tijoux",
-   "performers": [
-    "ana-tijoux"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:allison-ponthier",
-   "name": "Allison Ponthier",
-   "key": "allison-ponthier",
-   "performers": [
-    "allison-ponthier"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:hot-milk",
-   "name": "Hot Milk",
-   "key": "hot-milk",
-   "performers": [
-    "hot-milk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:diamante-electrico",
-   "name": "Diamante Eléctrico",
-   "key": "diamante-electrico",
-   "performers": [
-    "diamante-electrico"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:de-wayne",
-   "name": "De’Wayne",
-   "key": "de-wayne",
-   "performers": [
-    "de-wayne"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:madame-gandhi",
-   "name": "Madame Gandhi",
-   "key": "madame-gandhi",
-   "performers": [
-    "madame-gandhi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:liily",
-   "name": "Liily",
-   "key": "liily",
-   "performers": [
-    "liily"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:the-suffers",
-   "name": "The Suffers",
-   "key": "the-suffers",
-   "performers": [
-    "the-suffers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:motherfolk",
-   "name": "Motherfolk",
-   "key": "motherfolk",
-   "performers": [
-    "motherfolk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2022:eliza-and-the-delusionals",
-   "name": "Eliza & The Delusionals",
-   "key": "eliza-and-the-delusionals",
-   "performers": [
-    "eliza-and-the-delusionals"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "peter-collins"
    ]
   },
   {
@@ -798,154 +64,94 @@
    "key": "william-prince",
    "performers": [
     "william-prince"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bottlerock-2022:james-torme",
-   "name": "James Tormé",
-   "key": "james-torme",
+   "id": "bottlerock-2022:madame-gandhi",
+   "name": "Madame Gandhi",
+   "key": "madame-gandhi",
    "performers": [
-    "james-torme"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "madame-gandhi"
    ]
   },
   {
-   "id": "bottlerock-2022:taipei-houston",
-   "name": "Taipei Houston",
-   "key": "taipei-houston",
+   "id": "bottlerock-2022:diamonte-electrico",
+   "name": "Diamonte Electrico",
+   "key": "diamonte-electrico",
    "performers": [
-    "taipei-houston"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "diamonte-electrico"
    ]
   },
   {
-   "id": "bottlerock-2022:bastardane",
-   "name": "Bastardane",
-   "key": "bastardane",
+   "id": "bottlerock-2022:kikagaku-moyo",
+   "name": "Kikagaku Moyo",
+   "key": "kikagaku-moyo",
    "performers": [
-    "bastardane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kikagaku-moyo"
    ]
   },
   {
-   "id": "bottlerock-2022:ottto",
-   "name": "OTTTO",
-   "key": "ottto",
+   "id": "bottlerock-2022:skip-marley",
+   "name": "Skip Marley",
+   "key": "skip-marley",
    "performers": [
-    "ottto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "skip-marley"
    ]
   },
   {
-   "id": "bottlerock-2022:niko-rubio",
-   "name": "Niko Rubio",
-   "key": "niko-rubio",
+   "id": "bottlerock-2022:iration",
+   "name": "Iration",
+   "key": "iration",
    "performers": [
-    "niko-rubio"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "iration"
    ]
   },
   {
-   "id": "bottlerock-2022:peter-collins",
-   "name": "Peter Collins",
-   "key": "peter-collins",
+   "id": "bottlerock-2022:dorothy",
+   "name": "Dorothy",
+   "key": "dorothy",
    "performers": [
-    "peter-collins"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dorothy"
    ]
   },
   {
-   "id": "bottlerock-2022:jharrel-jerome",
-   "name": "Jharrel Jerome",
-   "key": "jharrel-jerome",
+   "id": "bottlerock-2022:fantastic-negrito",
+   "name": "Fantastic Negrito",
+   "key": "fantastic-negrito",
    "performers": [
-    "jharrel-jerome"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fantastic-negrito"
    ]
   },
   {
-   "id": "bottlerock-2022:ron-artis-ii-and-the-truth",
-   "name": "Ron Artis II & The Truth",
-   "key": "ron-artis-ii-and-the-truth",
+   "id": "bottlerock-2022:marcus-king",
+   "name": "Marcus King",
+   "key": "marcus-king",
    "performers": [
-    "ron-artis-ii-and-the-truth"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "marcus-king"
    ]
   },
   {
-   "id": "bottlerock-2022:moonalice",
-   "name": "Moonalice",
-   "key": "moonalice",
+   "id": "bottlerock-2022:spoon",
+   "name": "Spoon",
+   "key": "spoon",
    "performers": [
-    "moonalice"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "spoon"
    ]
   },
   {
-   "id": "bottlerock-2022:the-alive",
-   "name": "The Alive",
-   "key": "the-alive",
+   "id": "bottlerock-2022:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
    "performers": [
-    "the-alive"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "greta-van-fleet"
    ]
   },
   {
-   "id": "bottlerock-2022:jaleh",
-   "name": "Jaleh",
-   "key": "jaleh",
+   "id": "bottlerock-2022:metallica",
+   "name": "Metallica",
+   "key": "metallica",
    "performers": [
-    "jaleh"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "metallica"
    ]
   },
   {
@@ -954,24 +160,54 @@
    "key": "kosha-dillz",
    "performers": [
     "kosha-dillz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bottlerock-2022:great-northern",
-   "name": "Great Northern",
-   "key": "great-northern",
+   "id": "bottlerock-2022:bastardane",
+   "name": "Bastardane",
+   "key": "bastardane",
    "performers": [
-    "great-northern"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bastardane"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:liily",
+   "name": "Liily",
+   "key": "liily",
+   "performers": [
+    "liily"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:justus-bennetts",
+   "name": "Justus Bennetts",
+   "key": "justus-bennetts",
+   "performers": [
+    "justus-bennetts"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:djo",
+   "name": "Djo",
+   "key": "djo",
+   "performers": [
+    "djo"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:royal-and-the-serpent",
+   "name": "Royal & the Serpent",
+   "key": "royal-and-the-serpent",
+   "performers": [
+    "royal-and-the-serpent"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:fletcher",
+   "name": "FLETCHER",
+   "key": "fletcher",
+   "performers": [
+    "fletcher"
    ]
   },
   {
@@ -980,37 +216,46 @@
    "key": "mama-said",
    "performers": [
     "mama-said"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bottlerock-2022:chelsea-effect",
-   "name": "Chelsea Effect",
-   "key": "chelsea-effect",
+   "id": "bottlerock-2022:the-alive",
+   "name": "The Alive",
+   "key": "the-alive",
    "performers": [
-    "chelsea-effect"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-alive"
    ]
   },
   {
-   "id": "bottlerock-2022:the-silverado-pickups",
-   "name": "The Silverado Pickups",
-   "key": "the-silverado-pickups",
+   "id": "bottlerock-2022:misterwives",
+   "name": "MisterWives",
+   "key": "misterwives",
    "performers": [
-    "the-silverado-pickups"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "misterwives"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:saint-jhn",
+   "name": "SAINt JHN",
+   "key": "saint-jhn",
+   "performers": [
+    "saint-jhn"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:chvrches",
+   "name": "CHVRCHES",
+   "key": "chvrches",
+   "performers": [
+    "chvrches"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:kygo",
+   "name": "Kygo",
+   "key": "kygo",
+   "performers": [
+    "kygo"
    ]
   },
   {
@@ -1019,24 +264,1305 @@
    "key": "napa-valley-youth-symphony",
    "performers": [
     "napa-valley-youth-symphony"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "bottlerock-2022:chelsea-effect",
+   "name": "Chelsea Effect",
+   "key": "chelsea-effect",
+   "performers": [
+    "chelsea-effect"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-silverado-pickups",
+   "name": "The Silverado Pickups",
+   "key": "the-silverado-pickups",
+   "performers": [
+    "the-silverado-pickups"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:delta-goodrem",
+   "name": "Delta Goodrem",
+   "key": "delta-goodrem",
+   "performers": [
+    "delta-goodrem"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:kinky",
+   "name": "Kinky",
+   "key": "kinky",
+   "performers": [
+    "kinky"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:noah-kahan",
+   "name": "Noah Kahan",
+   "key": "noah-kahan",
+   "performers": [
+    "noah-kahan"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
+   "performers": [
+    "moonalice"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:ron-artis-ii-and-the-truth",
+   "name": "Ron Artis II & The Truth",
+   "key": "ron-artis-ii-and-the-truth",
+   "performers": [
+    "ron-artis-ii-and-the-truth"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-suffers",
+   "name": "The Suffers",
+   "key": "the-suffers",
+   "performers": [
+    "the-suffers"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:greensky-bluegrass",
+   "name": "Greensky Bluegrass",
+   "key": "greensky-bluegrass",
+   "performers": [
+    "greensky-bluegrass"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:rainbow-kitten-surprise",
+   "name": "Rainbow Kitten Surprise",
+   "key": "rainbow-kitten-surprise",
+   "performers": [
+    "rainbow-kitten-surprise"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-black-crowes",
+   "name": "The Black Crowes",
+   "key": "the-black-crowes",
+   "performers": [
+    "the-black-crowes"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:21-pilots",
+   "name": "21 Pilots",
+   "key": "21-pilots",
+   "performers": [
+    "21-pilots"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:great-northern",
+   "name": "Great Northern",
+   "key": "great-northern",
+   "performers": [
+    "great-northern"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:ottto",
+   "name": "OTTTO",
+   "key": "ottto",
+   "performers": [
+    "ottto"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:de-wayne",
+   "name": "DE'WAYNE",
+   "key": "de-wayne",
+   "performers": [
+    "de-wayne"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-happy-fits",
+   "name": "The Happy Fits",
+   "key": "the-happy-fits",
+   "performers": [
+    "the-happy-fits"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:jordy",
+   "name": "JORDY",
+   "key": "jordy",
+   "performers": [
+    "jordy"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:hot-milk",
+   "name": "Hot Milk",
+   "key": "hot-milk",
+   "performers": [
+    "hot-milk"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-brothers-comatose",
+   "name": "The Brothers Comatose",
+   "key": "the-brothers-comatose",
+   "performers": [
+    "the-brothers-comatose"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:motherfolk",
+   "name": "Motherfolk",
+   "key": "motherfolk",
+   "performers": [
+    "motherfolk"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:marc-e-bassy",
+   "name": "Marc E. Bassy",
+   "key": "marc-e-bassy",
+   "performers": [
+    "marc-e-bassy"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:bahamas",
+   "name": "Bahamas",
+   "key": "bahamas",
+   "performers": [
+    "bahamas"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:silversun-pickups",
+   "name": "Silversun Pickups",
+   "key": "silversun-pickups",
+   "performers": [
+    "silversun-pickups"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:banks",
+   "name": "Banks",
+   "key": "banks",
+   "performers": [
+    "banks"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:mount-westmore",
+   "name": "Mount Westmore",
+   "key": "mount-westmore",
+   "performers": [
+    "mount-westmore"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-brother-s-comatose",
+   "name": "The Brother's Comatose",
+   "key": "the-brother-s-comatose",
+   "performers": [
+    "the-brother-s-comatose"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:jharrel-jerome",
+   "name": "Jharrel Jerome",
+   "key": "jharrel-jerome",
+   "performers": [
+    "jharrel-jerome"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:james-torme",
+   "name": "James Torme",
+   "key": "james-torme",
+   "performers": [
+    "james-torme"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:foy-vance",
+   "name": "Foy Vance",
+   "key": "foy-vance",
+   "performers": [
+    "foy-vance"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:ana-tijoux",
+   "name": "Ana Tijoux",
+   "key": "ana-tijoux",
+   "performers": [
+    "ana-tijoux"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:drew-holcomb-and-the-neighbors",
+   "name": "Drew Holcomb & the Neighbors",
+   "key": "drew-holcomb-and-the-neighbors",
+   "performers": [
+    "drew-holcomb-and-the-neighbors"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:amos-lee",
+   "name": "Amos Lee",
+   "key": "amos-lee",
+   "performers": [
+    "amos-lee"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:the-wailers-ft-julian-marley",
+   "name": "The Wailers ft. Julian Marley",
+   "key": "the-wailers-ft-julian-marley",
+   "performers": [
+    "the-wailers-ft-julian-marley"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:jaleh",
+   "name": "Jaleh",
+   "key": "jaleh",
+   "performers": [
+    "jaleh"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:blu-de-tiger",
+   "name": "Blu De Tiger",
+   "key": "blu-de-tiger",
+   "performers": [
+    "blu-de-tiger"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:michael-franti-and-spearhead",
+   "name": "Michael Franti & Spearhead",
+   "key": "michael-franti-and-spearhead",
+   "performers": [
+    "michael-franti-and-spearhead"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:alessia-cara",
+   "name": "Alessia Cara",
+   "key": "alessia-cara",
+   "performers": [
+    "alessia-cara"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:bleachers",
+   "name": "Bleachers",
+   "key": "bleachers",
+   "performers": [
+    "bleachers"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:pink",
+   "name": "Pink",
+   "key": "pink",
+   "performers": [
+    "pink"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:niko-rubio",
+   "name": "Niko Rubio",
+   "key": "niko-rubio",
+   "performers": [
+    "niko-rubio"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:taipei-houston",
+   "name": "Taipei Houston",
+   "key": "taipei-houston",
+   "performers": [
+    "taipei-houston"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:tessa-violet",
+   "name": "Tessa Violet",
+   "key": "tessa-violet",
+   "performers": [
+    "tessa-violet"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:wild-rivers",
+   "name": "Wild RIvers",
+   "key": "wild-rivers",
+   "performers": [
+    "wild-rivers"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:eliza-and-the-delusionals",
+   "name": "Eliza & The Delusionals",
+   "key": "eliza-and-the-delusionals",
+   "performers": [
+    "eliza-and-the-delusionals"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:aly-and-aj",
+   "name": "Aly & AJ",
+   "key": "aly-and-aj",
+   "performers": [
+    "aly-and-aj"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:tai-verdes",
+   "name": "Tai Verdes",
+   "key": "tai-verdes",
+   "performers": [
+    "tai-verdes"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:allison-ponthier",
+   "name": "Allison Ponthier",
+   "key": "allison-ponthier",
+   "performers": [
+    "allison-ponthier"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:jake-wesley-rogers",
+   "name": "Jake Wesley Rogers",
+   "key": "jake-wesley-rogers",
+   "performers": [
+    "jake-wesley-rogers"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:grandson",
+   "name": "grandson",
+   "key": "grandson",
+   "performers": [
+    "grandson"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:vance-joy",
+   "name": "Vance Joy",
+   "key": "vance-joy",
+   "performers": [
+    "vance-joy"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:pitbull",
+   "name": "Pitbull",
+   "key": "pitbull",
+   "performers": [
+    "pitbull"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:luke-combs",
+   "name": "Luke Combs",
+   "key": "luke-combs",
+   "performers": [
+    "luke-combs"
+   ]
+  },
+  {
+   "id": "bottlerock-2022:warren-g",
+   "name": "Warren G",
+   "key": "warren-g",
+   "performers": [
+    "warren-g"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:1200:peter-collins",
+   "artistId": "bottlerock-2022:peter-collins",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "12:00",
+   "end": "12:50"
+  },
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:1315:william-prince",
+   "artistId": "bottlerock-2022:william-prince",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:1430:madame-gandhi",
+   "artistId": "bottlerock-2022:madame-gandhi",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:1545:diamonte-electrico",
+   "artistId": "bottlerock-2022:diamonte-electrico",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:1715:kikagaku-moyo",
+   "artistId": "bottlerock-2022:kikagaku-moyo",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:1845:skip-marley",
+   "artistId": "bottlerock-2022:skip-marley",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:allianz-stage:2030:iration",
+   "artistId": "bottlerock-2022:iration",
+   "day": 1,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:jam-cellars-stage:1200:dorothy",
+   "artistId": "bottlerock-2022:dorothy",
+   "day": 1,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:jam-cellars-stage:1330:fantastic-negrito",
+   "artistId": "bottlerock-2022:fantastic-negrito",
+   "day": 1,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:jam-cellars-stage:1500:marcus-king",
+   "artistId": "bottlerock-2022:marcus-king",
+   "day": 1,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:jam-cellars-stage:1630:spoon",
+   "artistId": "bottlerock-2022:spoon",
+   "day": 1,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:jam-cellars-stage:1800:greta-van-fleet",
+   "artistId": "bottlerock-2022:greta-van-fleet",
+   "day": 1,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:jam-cellars-stage:1945:metallica",
+   "artistId": "bottlerock-2022:metallica",
+   "day": 1,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "19:45",
+   "end": "21:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1200:kosha-dillz",
+   "artistId": "bottlerock-2022:kosha-dillz",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1300:bastardane",
+   "artistId": "bottlerock-2022:bastardane",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "13:00",
+   "end": "13:40"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1400:liily",
+   "artistId": "bottlerock-2022:liily",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1515:justus-bennetts",
+   "artistId": "bottlerock-2022:justus-bennetts",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1630:djo",
+   "artistId": "bottlerock-2022:djo",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1745:royal-and-the-serpent",
+   "artistId": "bottlerock-2022:royal-and-the-serpent",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:truly-stage:1900:fletcher",
+   "artistId": "bottlerock-2022:fletcher",
+   "day": 1,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:verizon-stage:1215:mama-said",
+   "artistId": "bottlerock-2022:mama-said",
+   "day": 1,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "12:15",
+   "end": "13:15"
+  },
+  {
+   "id": "bottlerock-2022:d1:verizon-stage:1345:the-alive",
+   "artistId": "bottlerock-2022:the-alive",
+   "day": 1,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:verizon-stage:1515:misterwives",
+   "artistId": "bottlerock-2022:misterwives",
+   "day": 1,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "bottlerock-2022:d1:verizon-stage:1645:saint-jhn",
+   "artistId": "bottlerock-2022:saint-jhn",
+   "day": 1,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:verizon-stage:1815:chvrches",
+   "artistId": "bottlerock-2022:chvrches",
+   "day": 1,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "bottlerock-2022:d1:verizon-stage:1945:kygo",
+   "artistId": "bottlerock-2022:kygo",
+   "day": 1,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "19:45",
+   "end": "21:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:jampad:1430:william-prince",
+   "artistId": "bottlerock-2022:william-prince",
+   "day": 1,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:jampad:1600:iration",
+   "artistId": "bottlerock-2022:iration",
+   "day": 1,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:jampad:1730:dorothy",
+   "artistId": "bottlerock-2022:dorothy",
+   "day": 1,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:jampad:1915:the-alive",
+   "artistId": "bottlerock-2022:the-alive",
+   "day": 1,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d1:vip-village-stage:1430:kosha-dillz",
+   "artistId": "bottlerock-2022:kosha-dillz",
+   "day": 1,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:vip-village-stage:1600:fantastic-negrito",
+   "artistId": "bottlerock-2022:fantastic-negrito",
+   "day": 1,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2022:d1:vip-village-stage:1730:misterwives",
+   "artistId": "bottlerock-2022:misterwives",
+   "day": 1,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d1:vip-village-stage:1915:spoon",
+   "artistId": "bottlerock-2022:spoon",
+   "day": 1,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:1200:napa-valley-youth-symphony",
+   "artistId": "bottlerock-2022:napa-valley-youth-symphony",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:1300:chelsea-effect",
+   "artistId": "bottlerock-2022:chelsea-effect",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:1430:the-silverado-pickups",
+   "artistId": "bottlerock-2022:the-silverado-pickups",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:1600:delta-goodrem",
+   "artistId": "bottlerock-2022:delta-goodrem",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:1730:kinky",
+   "artistId": "bottlerock-2022:kinky",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:1900:noah-kahan",
+   "artistId": "bottlerock-2022:noah-kahan",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:allianz-stage:2030:moonalice",
+   "artistId": "bottlerock-2022:moonalice",
+   "day": 2,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:jam-cellars-stage:1215:ron-artis-ii-and-the-truth",
+   "artistId": "bottlerock-2022:ron-artis-ii-and-the-truth",
+   "day": 2,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "12:15",
+   "end": "13:15"
+  },
+  {
+   "id": "bottlerock-2022:d2:jam-cellars-stage:1345:the-suffers",
+   "artistId": "bottlerock-2022:the-suffers",
+   "day": 2,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:jam-cellars-stage:1515:greensky-bluegrass",
+   "artistId": "bottlerock-2022:greensky-bluegrass",
+   "day": 2,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "bottlerock-2022:d2:jam-cellars-stage:1645:rainbow-kitten-surprise",
+   "artistId": "bottlerock-2022:rainbow-kitten-surprise",
+   "day": 2,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:jam-cellars-stage:1815:the-black-crowes",
+   "artistId": "bottlerock-2022:the-black-crowes",
+   "day": 2,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "bottlerock-2022:d2:jam-cellars-stage:2015:21-pilots",
+   "artistId": "bottlerock-2022:21-pilots",
+   "day": 2,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1200:great-northern",
+   "artistId": "bottlerock-2022:great-northern",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1300:ottto",
+   "artistId": "bottlerock-2022:ottto",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1415:de-wayne",
+   "artistId": "bottlerock-2022:de-wayne",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1530:the-happy-fits",
+   "artistId": "bottlerock-2022:the-happy-fits",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1645:jordy",
+   "artistId": "bottlerock-2022:jordy",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1800:hot-milk",
+   "artistId": "bottlerock-2022:hot-milk",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:truly-stage:1915:the-brothers-comatose",
+   "artistId": "bottlerock-2022:the-brothers-comatose",
+   "day": 2,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "bottlerock-2022:d2:verizon-stage:1245:motherfolk",
+   "artistId": "bottlerock-2022:motherfolk",
+   "day": 2,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "12:45",
+   "end": "13:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:verizon-stage:1415:marc-e-bassy",
+   "artistId": "bottlerock-2022:marc-e-bassy",
+   "day": 2,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "bottlerock-2022:d2:verizon-stage:1545:bahamas",
+   "artistId": "bottlerock-2022:bahamas",
+   "day": 2,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:verizon-stage:1715:silversun-pickups",
+   "artistId": "bottlerock-2022:silversun-pickups",
+   "day": 2,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "bottlerock-2022:d2:verizon-stage:1845:banks",
+   "artistId": "bottlerock-2022:banks",
+   "day": 2,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:verizon-stage:2030:mount-westmore",
+   "artistId": "bottlerock-2022:mount-westmore",
+   "day": 2,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:jampad:1300:jordy",
+   "artistId": "bottlerock-2022:jordy",
+   "day": 2,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "13:00",
+   "end": "13:30"
+  },
+  {
+   "id": "bottlerock-2022:d2:jampad:1430:chelsea-effect",
+   "artistId": "bottlerock-2022:chelsea-effect",
+   "day": 2,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:jampad:1630:the-suffers",
+   "artistId": "bottlerock-2022:the-suffers",
+   "day": 2,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:jampad:1730:marc-e-bassy",
+   "artistId": "bottlerock-2022:marc-e-bassy",
+   "day": 2,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:jampad:1915:ron-artis-ii-and-the-truth",
+   "artistId": "bottlerock-2022:ron-artis-ii-and-the-truth",
+   "day": 2,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:vip-village-stage:1315:the-happy-fits",
+   "artistId": "bottlerock-2022:the-happy-fits",
+   "day": 2,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "bottlerock-2022:d2:vip-village-stage:1430:silversun-pickups",
+   "artistId": "bottlerock-2022:silversun-pickups",
+   "day": 2,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:vip-village-stage:1630:noah-kahan",
+   "artistId": "bottlerock-2022:noah-kahan",
+   "day": 2,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:vip-village-stage:1730:the-brother-s-comatose",
+   "artistId": "bottlerock-2022:the-brother-s-comatose",
+   "day": 2,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d2:vip-village-stage:1915:rainbow-kitten-surprise",
+   "artistId": "bottlerock-2022:rainbow-kitten-surprise",
+   "day": 2,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:1200:jharrel-jerome",
+   "artistId": "bottlerock-2022:jharrel-jerome",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:1315:james-torme",
+   "artistId": "bottlerock-2022:james-torme",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:1445:foy-vance",
+   "artistId": "bottlerock-2022:foy-vance",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:1600:ana-tijoux",
+   "artistId": "bottlerock-2022:ana-tijoux",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:1730:drew-holcomb-and-the-neighbors",
+   "artistId": "bottlerock-2022:drew-holcomb-and-the-neighbors",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:1900:amos-lee",
+   "artistId": "bottlerock-2022:amos-lee",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:allianz-stage:2030:the-wailers-ft-julian-marley",
+   "artistId": "bottlerock-2022:the-wailers-ft-julian-marley",
+   "day": 3,
+   "stageId": "bottlerock-2022:allianz-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:jam-cellars-stage:1230:jaleh",
+   "artistId": "bottlerock-2022:jaleh",
+   "day": 3,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:jam-cellars-stage:1400:blu-de-tiger",
+   "artistId": "bottlerock-2022:blu-de-tiger",
+   "day": 3,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:jam-cellars-stage:1530:michael-franti-and-spearhead",
+   "artistId": "bottlerock-2022:michael-franti-and-spearhead",
+   "day": 3,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:jam-cellars-stage:1700:alessia-cara",
+   "artistId": "bottlerock-2022:alessia-cara",
+   "day": 3,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:jam-cellars-stage:1830:bleachers",
+   "artistId": "bottlerock-2022:bleachers",
+   "day": 3,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:jam-cellars-stage:2015:pink",
+   "artistId": "bottlerock-2022:pink",
+   "day": 3,
+   "stageId": "bottlerock-2022:jam-cellars-stage",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1200:niko-rubio",
+   "artistId": "bottlerock-2022:niko-rubio",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "12:00",
+   "end": "12:40"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1300:taipei-houston",
+   "artistId": "bottlerock-2022:taipei-houston",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1415:tessa-violet",
+   "artistId": "bottlerock-2022:tessa-violet",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1530:wild-rivers",
+   "artistId": "bottlerock-2022:wild-rivers",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1645:eliza-and-the-delusionals",
+   "artistId": "bottlerock-2022:eliza-and-the-delusionals",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1800:aly-and-aj",
+   "artistId": "bottlerock-2022:aly-and-aj",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "bottlerock-2022:d3:truly-stage:1915:tai-verdes",
+   "artistId": "bottlerock-2022:tai-verdes",
+   "day": 3,
+   "stageId": "bottlerock-2022:truly-stage",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:verizon-stage:1200:allison-ponthier",
+   "artistId": "bottlerock-2022:allison-ponthier",
+   "day": 3,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:verizon-stage:1330:jake-wesley-rogers",
+   "artistId": "bottlerock-2022:jake-wesley-rogers",
+   "day": 3,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:verizon-stage:1500:grandson",
+   "artistId": "bottlerock-2022:grandson",
+   "day": 3,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:verizon-stage:1630:vance-joy",
+   "artistId": "bottlerock-2022:vance-joy",
+   "day": 3,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:verizon-stage:1800:pitbull",
+   "artistId": "bottlerock-2022:pitbull",
+   "day": 3,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:verizon-stage:2000:luke-combs",
+   "artistId": "bottlerock-2022:luke-combs",
+   "day": 3,
+   "stageId": "bottlerock-2022:verizon-stage",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:jampad:1330:wild-rivers",
+   "artistId": "bottlerock-2022:wild-rivers",
+   "day": 3,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:jampad:1430:allison-ponthier",
+   "artistId": "bottlerock-2022:allison-ponthier",
+   "day": 3,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:jampad:1600:jake-wesley-rogers",
+   "artistId": "bottlerock-2022:jake-wesley-rogers",
+   "day": 3,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:jampad:1730:tai-verdes",
+   "artistId": "bottlerock-2022:tai-verdes",
+   "day": 3,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:jampad:1915:michael-franti-and-spearhead",
+   "artistId": "bottlerock-2022:michael-franti-and-spearhead",
+   "day": 3,
+   "stageId": "bottlerock-2022:jampad",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2022:d3:vip-village-stage:1330:jharrel-jerome",
+   "artistId": "bottlerock-2022:jharrel-jerome",
+   "day": 3,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "13:30",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:vip-village-stage:1430:eliza-and-the-delusionals",
+   "artistId": "bottlerock-2022:eliza-and-the-delusionals",
+   "day": 3,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:vip-village-stage:1600:warren-g",
+   "artistId": "bottlerock-2022:warren-g",
+   "day": 3,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2022:d3:vip-village-stage:1730:the-wailers-ft-julian-marley",
+   "artistId": "bottlerock-2022:the-wailers-ft-julian-marley",
+   "day": 3,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2022:d3:vip-village-stage:1915:grandson",
+   "artistId": "bottlerock-2022:grandson",
+   "day": 3,
+   "stageId": "bottlerock-2022:vip-village-stage",
+   "start": "19:15",
+   "end": "19:45"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.bottlerocknapavalley.com/2022-artists/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/bottlerocknapa2022/",
+   "title": "Bottlerock 2022 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2022-05-25",
+   "fetchedAt": "2026-12-15",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "efc8c497f157e6f112574b378f8e875d299726c5411dc4967848b1d9d331dd0f",
+   "bytes": 6032
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20220611152424/https://www.bottlerocknapavalley.com/2022-artists/",
-    "captureTimestamp": "20220611152424",
-    "sha256": "c3bbe6c604cdce1ae2f4b492d5f6ea7b1c276987955e74a8fdcd6860d57b8a44"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/bottlerocknapa2022/",
+    "fetchedAt": "2026-12-15",
+    "sha256": "efc8c497f157e6f112574b378f8e875d299726c5411dc4967848b1d9d331dd0f"
    }
   ]
  }

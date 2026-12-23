@@ -231,5 +231,33 @@
       ],
       "why": "the timetable also lists workshops, talks, theatre, comedy, film, sport and other activities that are not music sets"
     }
+  },
+  "bottlerock-2022": {
+    "festivalId": "bottlerock",
+    "name": "BottleRock Napa Valley 2022",
+    "year": 2022,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2022-05-27",
+        "Friday"
+      ],
+      [
+        "2022-05-28",
+        "Saturday"
+      ],
+      [
+        "2022-05-29",
+        "Sunday"
+      ]
+    ],
+    "exclude": {
+      "billings": [
+        "The Silent Disco"
+      ],
+      "why": "The Truly Stage's nightly silent disco is a party, not a billed act."
+    }
   }
 }

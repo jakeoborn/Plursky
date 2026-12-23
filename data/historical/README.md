@@ -1066,7 +1066,11 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   in `sameAs` (`{"lineup billing": "timetable billing"}`, both checked). The
   run stops when an act cannot be placed on a kept day, when its only
   timetable set is one the registry left out, or when nothing is missing.
-  A billed-only row is not a set in any count.
+  A billed-only row is not a set in any count. An official lineup edition
+  (`official_lineup_html`) moved to a fan timetable (2026-12-22) uses its own
+  ledger as `lineup-ledger.json`: the lineup source is then the festival's own
+  page as the Wayback Machine archived it (`festival_site`, the capture's
+  address and date), over the edition's dates.
 - A Clashfinder editor may enter every date the same number of days off.
   `dayShift` (`{ by, why }`) reads the headings `by` days earlier, and the run
   checks the shift against the lineup's own days (five acts at least, at most
