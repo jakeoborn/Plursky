@@ -71,10 +71,10 @@ can never overwrite good data.
 
 ## Alerts
 
-Off until the repository variable `FESTIVAL_WATCH_ALERTS` is `issue`. Then a
-run that finds something new opens one issue labelled `festival-watch` that
-mentions the repository owner; GitHub delivers it by email and as a push in the
-GitHub app. Everything is also in each run's summary and on the `watch-state`
+On since 2026-12-22 (Jake's word). A run that finds something new opens one
+issue labelled `festival-watch` that mentions the repository owner; GitHub
+delivers it by email and as a push in the GitHub app. Set the repository
+variable `FESTIVAL_WATCH_ALERTS` to `off` to stop them. Everything is also in each run's summary and on the `watch-state`
 branch (`latest-report.md`).
 
 ## Sources file
