@@ -77,7 +77,7 @@ const AS_OF = (() => { const d = new Date(`${LIB_LAST}T12:00:00Z`); d.setUTCDate
 // careers billing row: [id, festIdx, date, stage, start, end, setTag, role, closing,
 //   mainStage, partners, published, openEnd, liveId, date2?]
 const B = r => ({ id: r[0], fest: careers.festivals[r[1]], date: r[2], stage: r[3], start: r[4], end: r[5], setTag: r[6],
-  role: r[7], partners: r[10] || [], published: r[11], openEnd: !!r[12], liveId: r[13] });
+  role: r[7], partners: r[10] || [], published: r[11], openEnd: !!r[12], liveId: r[13], bill: r[15] });
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -148,7 +148,7 @@ function whenCell(b) {
 }
 
 function setLine(b) {
-  const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : 'billed, time TBA';
+  const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : b.bill ? `on a bill from ${clock(b.bill)}` : b.bill === 0 ? 'published times differ' : 'billed, time TBA';
   return [b.stage, time].filter(Boolean).join(' · ');
 }
 

@@ -125,6 +125,8 @@ function sourceLinks(ed) {
   for (const c of pv.captures || []) add(c.archivedUrl || c.url || c.pageUrl, c.archivedUrl ? 'Archived official page' : 'Source page');
   if (typeof pv.official === 'string') add(pv.official, 'Official site');
   if (pv.billedWithoutTime?.lineupSource?.url) add(pv.billedWithoutTime.lineupSource.url, pv.billedWithoutTime.lineupSource.title || 'Lineup source');
+  // The reports a note or a corrected stage rests on.
+  for (const n of ed.notes || []) if (n.report) add(n.report, `Report on ${new URL(n.report).hostname.replace(/^www\./, '')}`);
   return [...out].slice(0, 12);
 }
 

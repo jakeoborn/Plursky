@@ -184,10 +184,12 @@ export function buildCareers(registry, billings, rowById, festOf, festIx, pendin
   for (const r of registry) {
     if (!r.billings.length) continue;
     const b = r.billings.map(id => {
-      const x = billingById.get(id), row = rowById.get(id);
+      const x = billingById.get(id), row = rowById.get(id), bill = row.billStart || (row.timeUnconfirmed ? 0 : null);
       return [id, festOf(row), x.date, x.stage, x.start, x.end, x.setTag, x.performers.find(p => p.key === r.key)?.role || 'performer',
         x.closing, x.mainStage, x.performers.filter(p => p.key !== r.key).map(p => p.key), row.published || null, row.openEnd ? 1 : 0,
-        row.source === 'live' ? id.slice(row.festivalId.length + 1) : null, ...(row.date2 ? [row.date2] : [])];
+        row.source === 'live' ? id.slice(row.festivalId.length + 1) : null,
+        // Then, only where there is one: a second date, and a shared bill's start (0: published schedules disagree on the time).
+        ...(bill !== null ? [row.date2 || null, bill] : row.date2 ? [row.date2] : [])];
     }).sort((p, q) => String(p[2]).localeCompare(String(q[2])) || String(p[4]).localeCompare(String(q[4])) || p[0].localeCompare(q[0]));
     const out = { n: r.name, b };
     if (pendingKeys.has(r.key)) out.pending = 1;
@@ -316,7 +318,9 @@ export function build(root = ROOT, overrides = null) {
       rows.push({ id: s.id, source: 'edition', festivalId: ed.id, festivalBrand: brandOf(ed.festivalId || ed.id), year: ed.year,
         date: days.get(s.day) || null, day: s.day ?? null, stage: st.get(s.stageId) || null,
         start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || null, fanSrc: fanSourceOf(ed, s), festivalName: ed.name || ed.id,
-        published: published.get(s.day) || null, ...(s.openEnd ? { openEnd: true } : {}) });
+        published: published.get(s.day) || null, ...(s.openEnd ? { openEnd: true } : {}),
+        // A shared bill's start, or a time published schedules disagree on: known, but not this act's own.
+        ...(s.billStart ? { billStart: s.billStart } : {}), ...(s.timeUnconfirmed ? { timeUnconfirmed: true } : {}) });
     }
   }
 
@@ -352,10 +356,12 @@ export function build(root = ROOT, overrides = null) {
   const standalone = new Set();
   for (const r of counted) { const p = parseBilling(r.printed); if (!p.review && p.performers.length === 1 && p.performers[0].role === 'performer') standalone.add(p.performers[0].key); }
 
-  // Closing slot: the last start on that stage-night, timed rows only.
+  // Closing slot: the last start on that stage-night, timed rows only. A shared
+  // bill's start counts as a start (whoever opened before it did not close),
+  // and a night with an unconfirmed time has no known closer.
   const nightMin = t => { const [h, m] = t.split(':').map(Number); return (h < 8 ? h + 24 : h) * 60 + m; };
   const lastStart = new Map();
-  for (const r of counted) if (r.start && r.stage) { const k = `${r.festivalId}|${r.date || r.day}|${r.stage}`; lastStart.set(k, Math.max(lastStart.get(k) ?? -1, nightMin(r.start))); }
+  for (const r of counted) if (r.stage && (r.start || r.billStart || r.timeUnconfirmed)) { const k = `${r.festivalId}|${r.date || r.day}|${r.stage}`; lastStart.set(k, Math.max(lastStart.get(k) ?? -1, r.timeUnconfirmed ? Infinity : nightMin(r.start || r.billStart))); }
 
   const stagesIx = readStages(root);
   const unmappedStages = new Set();
@@ -379,7 +385,7 @@ export function build(root = ROOT, overrides = null) {
     billings.push({ id: r.id, source: r.source, festivalId: r.festivalId, festivalBrand: r.festivalBrand, year: r.year, date: r.date, day: r.day,
       stage: r.stage, start: r.start, end: r.end, printed: r.printed, setTag: p.setTag,
       performers: p.performers.map(({ key, role }) => ({ key, role })), act: p.act,
-      closing: r.start && r.stage ? nightMin(r.start) === lastStart.get(k) : null,
+      closing: r.start && r.stage && lastStart.get(k) !== Infinity ? nightMin(r.start) === lastStart.get(k) : null,
       stageLineage: (() => { const l = stagesIx.lineageOf(r.festivalBrand, r.stage); if (l === undefined) unmappedStages.add(`${r.festivalBrand}|${r.stage}`); return l ?? null; })(),
       // true / false only for an edition with a sourced main-stage ruling; null means no claim.
       mainStage: r.stage == null || !stagesIx.mainByEdition.has(r.festivalId) ? null : stagesIx.mainByEdition.get(r.festivalId) === stagesIx.lineageOf(r.festivalBrand, r.stage),
