@@ -72,7 +72,20 @@ const out = build();
   const cs = registry.find(r => r.key === 'chris-stussy');
   check(cs && cs.name === 'Chris Stassy' && cs.was === 'Chris Stussy' && !('was' in fc), `renamed act: ${JSON.stringify(cs && { name: cs.name, was: cs.was })}`);
   check(JSON.parse(readFileSync('data/artists/directory.json', 'utf8')).artists.find(a => a.k === 'chris-stussy')?.w === 'Chris Stussy', 'the directory row carries no old name for a renamed act');
-  check(/\[a\.n, a\.w \|\| "", /.test(readFileSync('artists.jsx', 'utf8')), 'the in-app artist search does not look at the old name');
+  // One key for every door: the photo and career lookups in the app call artistKey on whatever name is shown.
+  const K = globalThis.PlurskyArtistKey, photos = JSON.parse(readFileSync('data/artist-photos/ledger.json', 'utf8'));
+  for (const [now, was] of [['Chris Stassy', 'Chris Stussy'], ['CHRIS STASSY (live)', 'Chris Stussy'], ['BRUTALISMUS3000', 'Brutalismus 3000']]) {
+    const k = K.artistKey(now);
+    check(k === K.artistKey(was) && registry.some(r => r.key === k), `${now} and ${was} are not one artist (${k})`);
+    check(!registry.some(r => r.key === K.printedKey(K.splitSetTag(now).name)), `${now} still has a record of its own`);
+  }
+  check(photos.some(p => K.artistKey(p.artist) === K.artistKey('Chris Stassy')), 'the renamed act finds no photo under its new name');
+  for (const id of ['awakenings-2027:awk27-chris-stassy', 'creamfields-2027:cream27-brutalismus3000']) {
+    const b = billings.find(x => x.id === id);
+    check(b && b.performers.some(x => x.key === K.artistKey(b.printed)), `${id}: the career lookup finds no performer by the printed name`);
+  }
+  const cf = JSON.parse(readFileSync('data/historical/editions/creamfields-2026.json', 'utf8')).artists.find(a => a.key === 'chris-stussy');
+  check(cf && cf.id === 'creamfields-2026:chris-stassy' && cf.name === 'CHRIS STASSY', `Creamfields 2026 must keep the act id saved photos use, and the name it printed: ${JSON.stringify(cf)}`);
   check(/Formerly billed as Chris Stussy\./.test(readFileSync('artists/chris-stussy/index.html', 'utf8')), 'the page of a renamed act does not say its old name');
   // No email address in the public files ("Cigarettes @ Sunset" is a band).
   const email = /[\w.+-]+@[\w-]+\.[\w.]+/;
@@ -232,6 +245,11 @@ const out = build();
   const lasership = registry.find(r => r.key === 'lasership');
   check(lasership && lasership.kind === 'project' && lasership.parents.includes('levity'), `Lasership is not Levity's project: ${JSON.stringify(lasership)}`);
   const cl = billings.find(b => /Cloonee/i.test(b.printed) && b.source === 'live');
+  // Summerfest 2024: J.P. opened at 19:15 for a bill that starts 19:30, so he did not close; nobody on the bill is known to have.
+  const sf = (d, w) => billings.filter(b => b.festivalId === 'summerfest-2024' && b.stage === 'American Family Insurance Amphitheater' && b.day === d && w(b));
+  const jp = billings.find(b => b.festivalId === 'summerfest-2024' && b.printed === 'J.P.' && b.start === '19:15');
+  check(jp && jp.closing === false && sf(jp.day, b => !b.start).length > 1 && sf(jp.day, b => !b.start).every(b => b.closing === null), `a timed opener is recorded as closing over a later shared bill: ${JSON.stringify(jp)}`);
+  check([4, 7].every(d => sf(d, () => true).length && sf(d, b => b.closing).length === 0), 'a night whose time is disputed still names a closing set');
   check(cl && cl.closing !== null && cl.date, `control: a timed live billing has no closing flag or date: ${JSON.stringify(cl)}`);
 }
 
@@ -386,7 +404,7 @@ const out = build();
     check(artistKey(`A${pairs[i]}B`) === artistKey(`a${pairs[i + 1]}b`) && artistKey(`a${pairs[i]}b`) !== 'a-b', `${pairs[i]} / ${pairs[i + 1]} fold to different keys`);
   check(artistKey('DAÐI FREYR') === artistKey('Daði Freyr'), 'DAÐI FREYR and Daði Freyr are two keys');
   const plain = out.billings.map(b => b.printed).filter(t => !/[¥ØøÆæŒœßŁłĐđÞþÐð]/.test(t));
-  check(plain.every(t => keyOf(t) === slug(t)), 'keyOf drifted from the historical slug');
+  check(plain.every(t => keyOf(t) === globalThis.PlurskyArtistKey.filedAs(slug(t))), 'keyOf drifted from the historical slug');
 }
 
 // ── M4: stage overlay ─────────────────────────────────────────────────────
