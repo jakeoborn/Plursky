@@ -41,6 +41,11 @@
   "emptyDays": [
     "2018-08-15"
   ],
+  "billingSpellings": {
+    "Flux Pavillion": "Flux Pavilion",
+    "Punanny Massif": "Punnany Massif"
+  },
+  "billingSpellingsWhy": "The timetable prints \"Flux Pavillion\" and \"Punanny Massif\" for the acts the lineup bills as Flux Pavilion and Punnany Massif.",
   "excluded": [
     {
       "day": 1,

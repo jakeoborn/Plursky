@@ -363,6 +363,10 @@
     ],
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
-    }
+    },
+    "billingSpellings": {
+      "Willrees": "Will Rees"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Willrees\" for the act the lineup bills as Will Rees."
   }
 }
