@@ -6257,7 +6257,12 @@
    "name": "Creamfields 2017",
    "year": 2017,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -6281,14 +6286,15 @@
     }
    ],
    "counts": {
-    "stages": 27,
-    "artists": 250,
-    "sets": 0
+    "stages": 13,
+    "artists": 258,
+    "sets": 238,
+    "billedOnly": 27
    },
    "top": [
-    "Above & Beyond",
-    "Nicky Romero",
-    "Dillon Francis"
+    "Armin Van Buuren",
+    "Tiesto",
+    "Martin Garrix"
    ]
   },
   {
@@ -28232,10 +28238,10 @@
    "name": "Sziget 2018",
    "year": 2018,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "eFestivals",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -28273,22 +28279,18 @@
      "day": 7,
      "date": "2018-08-14",
      "label": "Tuesday"
-    },
-    {
-     "day": 8,
-     "date": "2018-08-15",
-     "label": "Wednesday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 187,
-    "sets": 0
+    "stages": 23,
+    "artists": 616,
+    "sets": 747,
+    "billedOnly": 5
    },
    "top": [
-    "Kendrick Lamar",
-    "Mumford & Sons",
-    "Above & Beyond"
+    "Above & Beyond",
+    "The Martinez Brothers",
+    "Borgore"
    ]
   },
   {
@@ -28764,7 +28766,7 @@
    "top": [
     "Tsubi",
     "The Wailers",
-    "Sikztah"
+    "Hot X"
    ]
   },
   {
