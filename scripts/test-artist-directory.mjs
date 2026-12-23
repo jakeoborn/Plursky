@@ -128,6 +128,14 @@ try {
       check(bkRow && /Also plays as [^·]*\bKey4050\b/.test(bkRow) && !/next:/.test(bkRow), `${tag}: Bryan Kearney reads ${JSON.stringify(bkRow)}`);
       // A renamed act is found by its old name, with its photo, and so are its projects.
       const renamed = DIR.artists.find(a => a.k === 'chris-stussy');
+      for (const q of ['stassy', 'chris stas', 'Chris Stassy']) {
+        await page.fill('input[aria-label="Search artists"]', q); await page.clock.runFor(200); await page.waitForTimeout(150);
+        check(await page.evaluate(() => !!document.querySelector('[data-artist-row="chris-stussy"]')), `${tag}: "${q}" does not find the renamed act by the name he goes by now`);
+      }
+      await page.click('[data-artist-row="chris-stussy"]'); await page.clock.runFor(400); await page.waitForTimeout(250);
+      check(/Billed as chris stussy/i.test(await page.evaluate(() => document.querySelector('[data-artist-sheet="chris-stussy"]')?.innerText || '')), `${tag}: the festivals that printed the old name no longer say so`);
+      await page.keyboard.press('Escape'); await page.clock.runFor(400); await page.waitForTimeout(250);
+      check(await page.evaluate(() => !document.querySelector('[data-artist-sheet]')), `${tag}: control: the sheet closed`);
       await page.fill('input[aria-label="Search artists"]', 'stussy'); await page.clock.runFor(200); await page.waitForTimeout(150);
       const found = await page.evaluate(() => [...document.querySelectorAll('[data-artist-row]')].map(r => ({ k: r.dataset.artistRow, text: r.textContent, img: !!r.querySelector('img') })));
       check(found.some(r => r.k === 'chris-stussy' && r.text.includes('Chris Stassy') && r.img), `${tag}: searching the old name does not show the renamed act with its photo: ${JSON.stringify(found)}`);

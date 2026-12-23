@@ -41,7 +41,7 @@ function _useArtSlice(url) {
   return [res, () => setAttempt(a => a + 1)];
 }
 var useArtistDirectory = () => _useArtSlice(_ART_DIR_URL);
-var _artFold = s => window.PlurskyArtistKey.foldKey(s);
+var _artFold = s => window.PlurskyArtistKey.printedKey(s);
 var _artFestShort = name => String(name).replace(/\s+20\d\d$/, "");
 function _artToday() {
   var d = new Date();

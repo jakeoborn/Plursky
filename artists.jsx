@@ -41,7 +41,9 @@ function _useArtSlice(url) {
 }
 const useArtistDirectory = () => _useArtSlice(_ART_DIR_URL);
 
-const _artFold = s => window.PlurskyArtistKey.foldKey(s);
+// The text of a name, folded for search and sorting. printedKey, not foldKey: a renamed
+// act's key is its first name, and folding by it would lose the name it goes by now.
+const _artFold = s => window.PlurskyArtistKey.printedKey(s);
 const _artFestShort = name => String(name).replace(/\s+20\d\d$/, "");
 function _artToday() {
   const d = new Date();
