@@ -1261,12 +1261,12 @@ function ArtistScreen({ state, setState }) {
 
   // Stop audio and reset when navigating away, or to another artist: the sheet
   // stays mounted between them.
-  const previewFor = React.useRef(null);
+  const previewVisit = React.useRef(null);   // a new object per visit: the same name can come back
   React.useEffect(() => {
-    previewFor.current = lookupName;
+    previewVisit.current = {};
     setPreview(null); setPlaying(false);
     return () => {
-      previewFor.current = null;
+      previewVisit.current = null;
       const audio = audioRef.current;
       if (audio) {
         let vol = audio.volume;
@@ -1297,8 +1297,9 @@ function ArtistScreen({ state, setState }) {
     // First tap — fetch the preview URL
     if (!preview) {
       setPreview("loading");
+      const visit = previewVisit.current;
       const result = await fetchPreviewUrl(lookupName);
-      if (previewFor.current !== lookupName) return;   // moved on while it loaded
+      if (!visit || previewVisit.current !== visit) return;   // moved on while it loaded
       if (!result) { setPreview("none"); return; }
       setPreview(result);
       audioRef.current = new Audio(result.url);

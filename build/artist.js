@@ -1485,13 +1485,13 @@ function ArtistScreen({
     var expires = localStorage.getItem("spotify_expires");
     return !!(token && expires && Date.now() < parseInt(expires));
   };
-  var previewFor = React.useRef(null);
+  var previewVisit = React.useRef(null);
   React.useEffect(() => {
-    previewFor.current = lookupName;
+    previewVisit.current = {};
     setPreview(null);
     setPlaying(false);
     return () => {
-      previewFor.current = null;
+      previewVisit.current = null;
       var audio = audioRef.current;
       if (audio) {
         var vol = audio.volume;
@@ -1526,8 +1526,9 @@ function ArtistScreen({
     }
     if (!preview) {
       setPreview("loading");
+      var visit = previewVisit.current;
       var result = await fetchPreviewUrl(lookupName);
-      if (previewFor.current !== lookupName) return;
+      if (!visit || previewVisit.current !== visit) return;
       if (!result) {
         setPreview("none");
         return;

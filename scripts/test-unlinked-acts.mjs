@@ -122,6 +122,36 @@ try {
   check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");
   check(!(await late(fresh[1], held[1])), "an unlinked act never shows the previous act's late answer");
 
+  // Previews: one visit, one sound. Leaving stops it, and an answer from an
+  // earlier visit to the same act never starts by itself.
+  await page.evaluate(() => {
+    window.__sounds = [];
+    window.Audio = class { constructor(u) { this.on = false; this.volume = 1; window.__sounds.push(this); } play() { this.on = true; return Promise.resolve(); } pause() { this.on = false; } };
+    window.fetchPreviewUrl = n => new Promise(ok => setTimeout(() => ok({ url: "data:,", name: n }), 700));
+    localStorage.setItem("spotify_token", "test"); localStorage.setItem("spotify_expires", String(Date.now() + 3600000));
+  });
+  const go = a => page.evaluate(id => window._pushNav({ artist: id }), a.id);
+  const sounding = () => page.evaluate(() => window.__sounds.filter(s => s.on).length);
+  const play = page.getByRole("button", { name: "Play preview" });
+  await go(fresh[2]); await play.click(); await page.waitForTimeout(1000);
+  check(await sounding() === 1, "control: the preview plays on a linked act");
+  await go(held[1]); await page.waitForTimeout(700);
+  check(await sounding() === 0 && await page.getByRole("button", { name: "Pause preview" }).count() === 0, "moving to an unlinked act stops the preview and its Pause button");
+  await go(fresh[3]); await play.click(); await go(held[1]); await page.waitForTimeout(100); await go(fresh[3]); await page.waitForTimeout(1100);
+  check(await sounding() === 0, "an abandoned request does not start playing on the next visit");
+  await page.evaluate(() => { for (let i = 0; i < 5; i++) window._popNav(); localStorage.removeItem("spotify_token"); }); await page.waitForTimeout(300);
+
+  // Last.fm's similar artists: a namesake is not the unlinked act.
+  const similar = (a, names) => page.evaluate(([a, names]) => {
+    const key = `lfm_${a.name.toLowerCase().replace(/\W+/g, "_")}_v2`;
+    localStorage.setItem(key, JSON.stringify({ fetchedAt: Date.now(), data: { listeners: 5, playcount: 5, tags: [], bio: "", similar: names.map(name => ({ name })), topTrackNames: [], url: null } }));
+  }, [a, names]);
+  await similar(fresh[4], [held[0].name, "Hollow", free[0].name]);
+  await go(fresh[4]); await page.waitForTimeout(700);
+  const web = await page.evaluate(() => document.body.innerText.match(/(\d+) also at/i)?.[1]);
+  check(web === "1", `the similar-artists web links the linked act only (got ${web})`);
+  await page.evaluate(() => window._popNav()); await page.waitForTimeout(300);
+
   // The recap reads cached Spotify numbers by name, and the playlist message
   // speaks only for acts it searched.
   const words = await page.evaluate(([h, f]) => {
