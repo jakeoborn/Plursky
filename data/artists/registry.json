@@ -706,6 +706,21 @@
   "links": []
  },
  {
+  "key": "1morning",
+  "name": "1morning",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "bass-coast-2027:bc27-1morning"
+  ],
+  "firstSeen": "2027-07-09",
+  "lastSeen": "2027-07-09",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "1tbsp",
   "name": "1Tbsp",
   "aliases": [
@@ -717,11 +732,12 @@
   "billings": [
    "iii-points-2026:iiip-1tbsp",
    "hard-summer-2026:hs2-1tbsp",
+   "bass-coast-2027:bc27-1tbsp",
    "portola-2025:d1:crane-stage:1330:1tbsp",
    "shambhala-2025:d4:living-room:2230:1tbsp"
   ],
   "firstSeen": "2025-07-27",
-  "lastSeen": "2026-10-16",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -1577,7 +1593,8 @@
   "key": "2manydjs",
   "name": "2manydjs - DJ set",
   "aliases": [
-   "2manydjs"
+   "2manydjs",
+   "2MANYDJS"
   ],
   "kind": "performer",
   "parents": [],
@@ -1585,6 +1602,7 @@
    "despacio"
   ],
   "billings": [
+   "ultra-miami-2027:ultra27-2manydjs",
    "coachella-2016:d1:sahara:1810:2manydjs-live",
    "coachella-2016:d4:sahara:1810:2manydjs-live",
    "coachella-2023:d3:gobi:1755:2manydjs",
@@ -1601,7 +1619,7 @@
    "ultra-miami-2014:d2:live-stage:2130:2manydjs"
   ],
   "firstSeen": "2012-03-24",
-  "lastSeen": "2026-08-15",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -6724,6 +6742,7 @@
   "billings": [
    "ultra-miami-2026:ul75",
    "groove-cruise-2027:gc-adam-beyer",
+   "ultra-miami-2027:ultra27-adam-beyer",
    "arc-2023:d1:the-grid:1700:adam-beyer",
    "arc-2025:d2:the-grid:1900:adam-beyer-b2b-layton-giordani",
    "awakenings-2018:d1:area-x:2100:adam-beyer",
@@ -6804,7 +6823,7 @@
    "world-club-dome-2022:d2:frankfurter-berg:2100:adam-beyer"
   ],
   "firstSeen": "2010-08-13",
-  "lastSeen": "2027-01-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -8608,6 +8627,7 @@
    "edc-orlando-2026:ecf2",
    "escape-halloween-2026:esc-adventure-club-d2",
    "ubbi-dubbi-2027:ud27-adventure-club-sunset-set",
+   "ultra-miami-2027:ultra27-adventure-club",
    "bass-canyon-2025:d1:canyon-stage:1940:adventure-club",
    "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:0030:adventure-club",
    "coachella-2014:d3:sahara:2110:adventure-club",
@@ -8640,7 +8660,7 @@
    "ultra-miami-2017:d1:worldwide-stage:2200:adventure-club"
   ],
   "firstSeen": "2012-06-08",
-  "lastSeen": "2026-11-06",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -9287,6 +9307,7 @@
    "tomorrowland-thailand-2026:tmlth-afrojack",
    "tomorrowland-winter-2027:tmlw27-afrojack-d1",
    "tomorrowland-winter-2027:tmlw27-afrojack-d3",
+   "ultra-miami-2027:ultra27-afrojack",
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:0030:afrojack",
    "coachella-2011:d1:sahara:1830:afrojack",
    "coachella-2012:d1:sahara:2135:afrojack",
@@ -9389,7 +9410,7 @@
    "untold-2026:d4:main:0040:afrojack-b2b-r3hab"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2027-03-22",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -9986,6 +10007,7 @@
   "billings": [
    "dwp-2026:dwp-agents-of-time",
    "tomorrowland-thailand-2026:tmlth-agents-of-time",
+   "ultra-miami-2027:ultra27-agents-of-time",
    "nocturnal-wonderland-2021:d2:owloch-grove:1930:agents-of-time",
    "parookaville-2026:d3:cloud-factory:2000:agents-of-time",
    "sziget-2025:d4:bolt-party-arena:0100:agents-of-time",
@@ -10010,7 +10032,7 @@
    "tomorrowland-winter-2026:d7:frozen-lotus:1600:agents-of-time"
   ],
   "firstSeen": "2016-07-23",
-  "lastSeen": "2026-12-13",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -10209,6 +10231,7 @@
   "projects": [],
   "billings": [
    "crssd-fall-2026:crssd-ahadadream",
+   "bass-coast-2027:bc27-ahadadream",
    "arc-2025:d1:area-909:1700:ahadadream-b2b-nikki-nair",
    "edc-thailand-2025:d2:stereo-bloom:1630:ahadadream",
    "hard-summer-2024:d2:pink-stage:1500:ahadadream",
@@ -10223,7 +10246,7 @@
    "ultra-miami-2025:d1:umf-radio:2130:ahadadream"
   ],
   "firstSeen": "2023-06-16",
-  "lastSeen": "2026-09-26",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -12099,6 +12122,7 @@
    "edc-orlando-2026:ecs3",
    "ultra-miami-2026:ul52",
    "tomorrowland-thailand-2026:tmlth-alan-walker",
+   "untold-2027:untold27-alan-walker",
    "beyond-wonderland-gorge-2021:d2:fractal-valley:2230:alan-walker",
    "beyond-wonderland-socal-2023:d2:queen-s-domain:0000:alan-walker",
    "coachella-2018:d1:sahara:1815:alan-walker",
@@ -12142,7 +12166,7 @@
    "untold-2026:d4:main:2150:alan-walker"
   ],
   "firstSeen": "2016-07-22",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -14846,17 +14870,20 @@
  },
  {
   "key": "alexandra-capitanescu",
-  "name": "ALEXANDRA CĂPITĂNESCU",
-  "aliases": [],
+  "name": "Alexandra Capitanescu",
+  "aliases": [
+   "ALEXANDRA CĂPITĂNESCU"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-alexandra-capitanescu",
    "untold-2026:d1:main:1830:alexandra-capitanescu",
    "untold-2026:d1:alchemy:1920:alexandra-capitanescu"
   ],
   "firstSeen": "2026-08-06",
-  "lastSeen": "2026-08-06",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -15337,6 +15364,21 @@
   ],
   "firstSeen": "2017-05-26",
   "lastSeen": "2023-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ali-rq",
+  "name": "ALI RQ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-ali-rq"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -15905,6 +15947,7 @@
    "edc-lv-2026:c25",
    "edc-orlando-2026:ecs4",
    "lollapalooza-2026:lo118",
+   "ultra-miami-2027:ultra27-alison-wonderland-b2b-tiffany-day",
    "acl-2017:d2:tito-s-handmade-vodka:1800:alison-wonderland",
    "acl-2021:d2:t-mobile:1920:alison-wonderland",
    "acl-2021:d5:t-mobile:1920:alison-wonderland",
@@ -15972,7 +16015,7 @@
    "ultra-miami-2022:d1:live-stage:2130:alison-wonderland"
   ],
   "firstSeen": "2015-04-11",
-  "lastSeen": "2026-11-07",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -16031,6 +16074,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-alix-perez",
    "edc-las-vegas-2022:d1:basspod:2040:alix-perez",
    "hard-summer-2014:d1:harder-stage:1220:alix-perez",
    "hard-summer-2023:d1:green-stage:1800:alix-perez",
@@ -16042,7 +16086,7 @@
    "tomorrowland-2022:d2:cage:2200:alix-perez"
   ],
   "firstSeen": "2012-07-28",
-  "lastSeen": "2024-09-21",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -17195,6 +17239,7 @@
    "tomorrowland-thailand-2026:tmlth-alok",
    "tomorrowland-winter-2027:tmlw27-alok-d5",
    "tomorrowland-winter-2027:tmlw27-alok-d7",
+   "world-club-dome-2027:wcd27-alok",
    "beyond-wonderland-socal-2023:d2:queen-s-domain:2200:alok",
    "beyond-wonderland-socal-2026:d2:queen-s-domain:2155:alok",
    "coachella-2025:d2:sahara:1610:alok",
@@ -17254,7 +17299,7 @@
    "world-club-dome-2026:d2:360-mainstage:2245:alok"
   ],
   "firstSeen": "2015-05-01",
-  "lastSeen": "2027-03-26",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -20901,6 +20946,7 @@
   "billings": [
    "tomorrowland-thailand-2026:tmlth-amy-wiles",
    "groove-cruise-2027:gc-amy-wiles",
+   "ultra-miami-2027:ultra27-amy-wiles",
    "creamfields-2023:d2:pepsi-max:1600:amy-wiles",
    "creamfields-2024:d3:pepsi-presents-rong:1800:amy-wiles",
    "creamfields-2026:d4:pepsi-max-presents-full-on:1345:amy-wiles",
@@ -20913,7 +20959,7 @@
    "tomorrowland-2023:d5:crystal-garden:1500:amy-wiles-b2b-leena-punks"
   ],
   "firstSeen": "2018-07-20",
-  "lastSeen": "2027-01-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -24954,6 +25000,23 @@
   "links": []
  },
  {
+  "key": "animal-talk",
+  "name": "Animal Talk",
+  "aliases": [],
+  "kind": "project",
+  "parents": [
+   "sofi-tukker"
+  ],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-sofi-tukker-presents-animal-talk"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "animal-trainer",
   "name": "Animal Trainer",
   "aliases": [],
@@ -25017,12 +25080,15 @@
  {
   "key": "animato",
   "name": "Animato",
-  "aliases": [],
+  "aliases": [
+   "ANIMATO"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-animato",
+   "ultra-miami-2027:ultra27-animato",
    "dreamstate-socal-2016:d1:timeless:0100:animato",
    "dreamstate-socal-2019:d2:the-sequence:2100:animato",
    "dreamstate-socal-2021:d2:the-sequence:2000:animato",
@@ -25032,7 +25098,7 @@
    "tomorrowland-2022:d4:kara-savi:2130:animato"
   ],
   "firstSeen": "2016-11-25",
-  "lastSeen": "2026-11-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -25047,6 +25113,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-anime",
    "creamfields-2023:d2:full-on:2200:anime",
    "defqon1-2015:d2:black:1530:anime",
    "defqon1-2017:d2:black:1600:anime",
@@ -25067,7 +25134,7 @@
    "tomorrowland-winter-2023:d5:youphoria:0100:anime"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2026-06-25",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -25556,12 +25623,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-anna-reusch",
    "parookaville-2019:d1:power-plant:1630:anna-reusch",
    "world-club-dome-2022:d1:frankfurter-berg:1800:anna-reusch",
    "world-club-dome-2026:d1:outdoor-mainstage:1800:anna-reusch-b2b-a-d-h-s"
   ],
   "firstSeen": "2019-07-19",
-  "lastSeen": "2026-06-05",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -29674,6 +29742,7 @@
    "ultra-miami-2026:ul13",
    "ultra-miami-2026:ul14",
    "ultra-miami-2026:ul56",
+   "ultra-miami-2027:ultra27-armin-van-buuren",
    "beyond-wonderland-socal-2012:d1:queen-s-domain:0000:armin-van-buuren",
    "beyond-wonderland-socal-2019:d1:queen-s-domain:2320:armin-van-buuren",
    "creamfields-2023:d3:mega-arena:2330:armin-van-buuren",
@@ -29798,7 +29867,7 @@
    "untold-2023:d4:mainstage:0300:armin-van-buuren"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2026-08-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -30438,6 +30507,7 @@
    "dwp-2026:dwp-artbat",
    "tomorrowland-thailand-2026:tmlth-artbat",
    "tomorrowland-thailand-2026:tmlth-artbat-b2b-r3hab",
+   "ultra-miami-2027:ultra27-artbat-b2b-r3hab",
    "awakenings-2019:d2:x-area:1200:artbat",
    "coachella-2022:d1:yuma:2315:artbat",
    "coachella-2022:d4:yuma:2315:artbat",
@@ -30475,7 +30545,7 @@
    "untold-2019:d3:galaxy:2100:artbat"
   ],
   "firstSeen": "2019-05-18",
-  "lastSeen": "2026-12-13",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -41786,6 +41856,7 @@
    "bart-skils-x-victor-ruiz"
   ],
   "billings": [
+   "ultra-miami-2027:ultra27-bart-skils",
    "awakenings-2018:d1:area-v:1345:bart-skils-b2b-2000-and-one",
    "awakenings-2022:d1:campsite-area-h:0300:bart-skils",
    "awakenings-2025:d3:area-v:1630:bart-skils",
@@ -41797,7 +41868,7 @@
    "tomorrowland-2024:d4:atmosphere:1730:bart-skils"
   ],
   "firstSeen": "2016-06-19",
-  "lastSeen": "2026-03-27",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -47973,6 +48044,7 @@
   "projects": [],
   "billings": [
    "escape-halloween-2026:esc-benny-benassi-d1",
+   "ultra-miami-2027:ultra27-benny-benassi",
    "beyond-wonderland-gorge-2021:d2:fractal-valley:1930:benny-benassi",
    "beyond-wonderland-socal-2015:d2:queen-s-domain:2200:benny-benassi",
    "beyond-wonderland-socal-2022:d1:queen-s-domain:2345:benny-benassi",
@@ -48012,7 +48084,7 @@
    "ultra-miami-2018:d2:ultra-worldwide:2100:benny-benassi"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2026-10-30",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -50648,11 +50720,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-big-tim",
    "world-club-dome-2026:d1:360-mainstage:1700:big-tim",
    "world-club-dome-2026:d2:bembel-stage:1700:big-tim"
   ],
   "firstSeen": "2026-06-05",
-  "lastSeen": "2026-06-06",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -51419,6 +51492,7 @@
    "edc-lv-2026:q13",
    "dreamstate-socal-2026:dssc-aly-and-fila-and-billy-gillies",
    "dwp-2026:dwp-billy-gillies",
+   "ultra-miami-2027:ultra27-billy-gillies",
    "beyond-wonderland-socal-2026:d2:cheshire-woods:2100:billy-gillies",
    "creamfields-2023:d3:pepsi-max:2145:billy-gillies",
    "creamfields-2024:d3:pepsi-presents-rong:2030:billy-gillies",
@@ -51435,7 +51509,7 @@
    "edc-thailand-2025:d2:circuit-grounds:1800:billy-gillies"
   ],
   "firstSeen": "2022-11-19",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -51859,18 +51933,21 @@
  },
  {
   "key": "biorhythm",
-  "name": "BioRhythm",
-  "aliases": [],
+  "name": "Biorhythm",
+  "aliases": [
+   "BioRhythm"
+  ],
   "kind": "project",
   "parents": [
    "miss-monique"
   ],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-miss-monique-presents-biorhythm",
    "tomorrowland-2026:d1:freedom-by-bud:1930:miss-monique-presents-biorhythm"
   ],
   "firstSeen": "2026-07-17",
-  "lastSeen": "2026-07-17",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -59672,6 +59749,9 @@
    "lollapalooza-2026:lo16",
    "outside-lands-2026:os126",
    "coachella-2027:coa27-boris-brejcha",
+   "ultra-miami-2027:ultra27-boris-brejcha-b2b-eric-prydz-presents-cirezd",
+   "untold-2027:untold27-boris-brejcha",
+   "world-club-dome-2027:wcd27-boris-brejcha",
    "arc-2022:d1:the-grid:2030:boris-brejcha",
    "arc-2023:d1:the-grid:1830:boris-brejcha",
    "awakenings-2018:d2:area-y:1415:boris-brejcha",
@@ -59711,7 +59791,7 @@
    "world-club-dome-2022:d1:pool-stage:2100:boris-brejcha"
   ],
   "firstSeen": "2018-04-07",
-  "lastSeen": "2027-04-11",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -60870,6 +60950,7 @@
    "arc-2026:arc-boys-noize-b2b-hiroko-yamamura-area909-d4",
    "lollapalooza-brasil-2027:lbr27-boys-noize",
    "lollapalooza-chile-2027:lcl27-boys-noize",
+   "ultra-miami-2027:ultra27-boys-noize",
    "arc-2023:d1:expansions:1900:boys-noize",
    "arc-2025:d2:area-909:1900:boys-noize-b2b-vtss",
    "beyond-wonderland-socal-2025:d1:the-looking-glass:2300:boys-noize",
@@ -60916,7 +60997,7 @@
    "ultra-miami-2015:d2:ultra-worldwide:2100:boys-noize"
   ],
   "firstSeen": "2010-08-12",
-  "lastSeen": "2027-03-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -61099,16 +61180,19 @@
  {
   "key": "bradeazy",
   "name": "Bradeazy",
-  "aliases": [],
+  "aliases": [
+   "BRADEAZY"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo62",
-   "ubbi-dubbi-2027:ud27-bradeazy"
+   "ubbi-dubbi-2027:ud27-bradeazy",
+   "ultra-miami-2027:ultra27-bradeazy"
   ],
   "firstSeen": "2026-07-31",
-  "lastSeen": "2026-07-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -67244,7 +67328,8 @@
   "name": "Bunt.",
   "aliases": [
    "BUNT.",
-   "BUNT"
+   "BUNT",
+   "Bunt"
   ],
   "kind": "performer",
   "parents": [],
@@ -67256,6 +67341,7 @@
    "decadence-arizona-2026:daz-bunt",
    "groove-cruise-2027:gc-bunt",
    "edc-mexico-2027:edcmx27-bunt",
+   "ultra-miami-2027:ultra27-bunt",
    "coachella-2026:d3:sahara:1645:bunt",
    "coachella-2026:d6:sahara:1645:bunt",
    "crssd-fall-2025:d1:ocean:1555:bunt",
@@ -67276,7 +67362,7 @@
    "ultra-europe-2026:d3:ultra-mainstage:2310:bunt"
   ],
   "firstSeen": "2024-02-25",
-  "lastSeen": "2027-02-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -70021,6 +70107,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-calvin-harris",
    "acl-2014:d3:honda:2000:calvin-harris",
    "acl-2014:d6:honda:2000:calvin-harris",
    "beyond-wonderland-socal-2011:d1:queen-s-domain:2015:calvin-harris",
@@ -70057,7 +70144,7 @@
    "ultra-miami-2024:d3:ultra-main-stage:2100:calvin-harris"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2026-08-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -73492,6 +73579,21 @@
   "links": []
  },
  {
+  "key": "caro-van-ee",
+  "name": "Caro van Ee",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-caro-van-ee"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "carol-ades",
   "name": "CAROL ADES",
   "aliases": [],
@@ -73825,10 +73927,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lightning-in-a-bottle-2027:lib27-carre"
+   "lightning-in-a-bottle-2027:lib27-carre",
+   "bass-coast-2027:bc27-carre"
   ],
-  "firstSeen": null,
-  "lastSeen": null,
+  "firstSeen": "2027-07-09",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -74129,11 +74232,12 @@
   "projects": [],
   "billings": [
    "escape-halloween-2026:esc-cascada-d1",
+   "world-club-dome-2027:wcd27-cascada",
    "parookaville-2025:d3:brainwash:1930:cascada",
    "parookaville-2026:d3:bill-s-factory:2330:cascada"
   ],
   "firstSeen": "2025-07-20",
-  "lastSeen": "2026-10-30",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -78121,12 +78225,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-charles-d-b2b-weska",
    "beyond-wonderland-socal-2023:d1:the-looking-glass:1700:charles-d",
    "das-energi-2025:d1:galactic-flats:1900:charles-d",
    "escape-halloween-2023:d2:sewer-district:1600:charles-d"
   ],
   "firstSeen": "2023-03-24",
-  "lastSeen": "2025-08-08",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -81671,6 +81776,7 @@
   "projects": [],
   "billings": [
    "arc-2026:arc-chris-avantgarde-b2b-kevin-de-vries-grid-d3",
+   "ultra-miami-2027:ultra27-chris-avantgarde-b2b-marco-faraone",
    "awakenings-2026:d3:area-c:1600:chris-avantgarde",
    "creamfields-2024:d3:warehouse:1700:chris-avantgarde",
    "edc-las-vegas-2025:d3:quantum-valley:0215:chris-avantgarde",
@@ -81686,7 +81792,7 @@
    "world-club-dome-2026:d2:outdoor-mainstage:1945:chris-avantgarde"
   ],
   "firstSeen": "2024-03-18",
-  "lastSeen": "2026-09-06",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -85091,6 +85197,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-boris-brejcha-b2b-eric-prydz-presents-cirezd",
    "arc-2021:d1:expansions:1900:cirez-d",
    "arc-2025:d1:expansions:1730:cirez-d",
    "coachella-2019:d3:yuma:2200:cirez-d",
@@ -85104,7 +85211,7 @@
    "ultra-miami-2014:d3:bayfront-stage:2100:cirez-d"
   ],
   "firstSeen": "2014-03-30",
-  "lastSeen": "2025-08-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -85227,6 +85334,21 @@
   ],
   "firstSeen": "2025-12-30",
   "lastSeen": "2025-12-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "citadelle",
+  "name": "CITADELLE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-citadelle"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -88632,6 +88754,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-coexist",
    "dreamstate-socal-2021:d2:the-sequence:1700:coexist",
    "dreamstate-socal-2022:d2:the-sequence:1700:coexist",
    "dreamstate-socal-2023:d2:the-sequence:1600:coexist",
@@ -88643,7 +88766,7 @@
    "ultra-miami-2025:d2:umf-radio:1500:coexist"
   ],
   "firstSeen": "2019-07-21",
-  "lastSeen": "2025-11-22",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -90492,12 +90615,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-conducta",
    "lightning-in-a-bottle-2026:d5:thunder:2035:conducta",
    "shambhala-2026:d2:grove:2245:conducta-b2b-dj-swisha",
    "sonar-2022:d2:sonarlab-by-resident-advisor:2340:conducta"
   ],
   "firstSeen": "2022-06-17",
-  "lastSeen": "2026-07-25",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -104798,6 +104922,7 @@
   "billings": [
    "dreamstate-socal-2026:dssc-dash-berlin",
    "edc-mexico-2027:edcmx27-dash-berlin",
+   "ultra-miami-2027:ultra27-dash-berlin",
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:2330:dash-berlin",
    "beyond-wonderland-socal-2018:d1:queen-s-domain:2245:dash-berlin",
    "creamfields-2024:d2:pepsi:1900:dash-berlin",
@@ -104825,7 +104950,7 @@
    "ultra-miami-2018:d3:main-stage:1610:dash-berlin"
   ],
   "firstSeen": "2011-06-26",
-  "lastSeen": "2027-02-19",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -106867,11 +106992,12 @@
   "projects": [],
   "billings": [
    "edc-mexico-2027:edcmx27-davyboi-b2b-mika-heggemann",
+   "world-club-dome-2027:wcd27-davyboi",
    "parookaville-2026:d1:desert-valley-stage-bu-cupra:1930:davyboi",
    "world-club-dome-2026:d2:unreal-stage:1830:johannes-schuster-b2b-davyboi"
   ],
   "firstSeen": "2026-06-06",
-  "lastSeen": "2027-02-21",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -109699,6 +109825,7 @@
   "projects": [],
   "billings": [
    "edc-mexico-2027:edcmx27-deborah-de-luca-b2b-eli-brown",
+   "world-club-dome-2027:wcd27-deborah-de-luca",
    "arc-2021:d1:expansions:1730:deborah-de-luca",
    "awakenings-2023:d2:v:1500:deborah-de-luca",
    "beyond-wonderland-socal-2025:d1:the-looking-glass:0030:deborah-de-luca",
@@ -109716,7 +109843,7 @@
    "ultra-miami-2019:d3:arrival:2000:deborah-de-luca"
   ],
   "firstSeen": "2019-03-31",
-  "lastSeen": "2027-02-19",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -113055,6 +113182,7 @@
    "edc-orlando-2026:ecu10",
    "nocturnal-wonderland-2026:nw-deorro",
    "ubbi-dubbi-2027:ud27-deorro",
+   "ultra-miami-2027:ultra27-deorro-b2b-dj-diesel",
    "beyond-wonderland-gorge-2024:d1:queen-s-valley:2020:deorro",
    "beyond-wonderland-socal-2016:d2:queen-s-domain:0030:deorro",
    "beyond-wonderland-socal-2019:d2:queen-s-domain:2210:deorro",
@@ -113118,7 +113246,7 @@
    "world-club-dome-2014:d2:main-stage:1100:deorro"
   ],
   "firstSeen": "2013-07-26",
-  "lastSeen": "2026-11-08",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -117468,6 +117596,7 @@
   "billings": [
    "dwp-2026:dwp-dimension",
    "ubbi-dubbi-2027:ud27-dimension",
+   "ultra-miami-2027:ultra27-dimension",
    "beyond-wonderland-gorge-2024:d1:mad-hatter-s-castle:2030:dimension",
    "beyond-wonderland-socal-2025:d2:mad-hatter-s-castle:2000:dimension",
    "countdown-nye-2016:d2:quantum:1800:dimension-b2b-1991",
@@ -117509,7 +117638,7 @@
    "ultra-miami-2025:d3:worldwide-stage:1730:dimension"
   ],
   "firstSeen": "2016-06-19",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -122846,6 +122975,7 @@
   "billings": [
    "edc-orlando-2026:ecu10",
    "countdown-nye-2026:cdny-dj-diesel",
+   "ultra-miami-2027:ultra27-deorro-b2b-dj-diesel",
    "beyond-wonderland-gorge-2024:d2:mad-hatter-s-castle:0030:dj-diesel",
    "beyond-wonderland-socal-2026:d2:mad-hatter-s-castle:0100:dj-diesel",
    "decadence-arizona-2018:d2:diamond-atrium:2320:dj-diesel",
@@ -122868,7 +122998,7 @@
    "tomorrowland-2024:d3:the-library:1700:dj-diesel"
   ],
   "firstSeen": "2016-07-22",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -123034,10 +123164,11 @@
    "live"
   ],
   "billings": [
+   "world-club-dome-2027:wcd27-dj-dreckisch",
    "parookaville-2026:d1:desert-valley-stage-bu-cupra:1630:dj-dreckisch"
   ],
   "firstSeen": "2026-07-17",
-  "lastSeen": "2026-07-17",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -128021,16 +128152,19 @@
  },
  {
   "key": "dj-pee-wee-aka-anderson-paak",
-  "name": "DJ Pee.Wee (aka Anderson .Paak)",
-  "aliases": [],
+  "name": "DJ Pee .Wee AKA Anderson .Paak",
+  "aliases": [
+   "DJ Pee.Wee (aka Anderson .Paak)"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-dj-pee-wee-aka-anderson-paak",
    "portola-2024:d2:crane-stage:1730:dj-pee-wee-aka-anderson-paak"
   ],
   "firstSeen": "2024-09-29",
-  "lastSeen": "2024-09-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -129737,6 +129871,7 @@
    "decadence-colorado-2026:dec-dj-snake",
    "countdown-nye-2026:cdny-dj-snake",
    "edc-thailand-2026:edcth-dj-snake",
+   "untold-2027:untold27-dj-snake",
    "beyond-wonderland-gorge-2025:d2:queen-s-valley:2305:dj-snake",
    "beyond-wonderland-socal-2022:d1:queen-s-domain:2245:dj-snake",
    "coachella-2015:d1:sahara:2030:dj-snake",
@@ -129812,7 +129947,7 @@
    "world-club-dome-2026:d1:360-mainstage:2100:dj-snake"
   ],
   "firstSeen": "2014-03-16",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -130459,16 +130594,19 @@
  },
  {
   "key": "dj-swisha",
-  "name": "DJ SWISHA",
-  "aliases": [],
+  "name": "DJ Swisha",
+  "aliases": [
+   "DJ SWISHA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-dj-swisha",
    "shambhala-2026:d2:grove:2245:conducta-b2b-dj-swisha"
   ],
   "firstSeen": "2026-07-25",
-  "lastSeen": "2026-07-25",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -131017,6 +131155,21 @@
   ],
   "firstSeen": "2022-07-09",
   "lastSeen": "2026-07-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-torke",
+  "name": "DJ Törke",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-dj-torke-b2b-lokimitdermaske"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -133681,6 +133834,7 @@
    "edc-thailand-2026:edcth-dom-dolla",
    "coachella-2027:coa27-dom-dolla",
    "edc-mexico-2027:edcmx27-dom-dolla",
+   "ultra-miami-2027:ultra27-dom-dolla",
    "acl-2024:d3:t-mobile:1945:dom-dolla",
    "acl-2024:d6:t-mobile:1945:dom-dolla",
    "arc-2024:d2:the-grid:2030:dom-dolla",
@@ -136373,7 +136527,8 @@
   "kind": "performer",
   "parents": [],
   "projects": [
-   "dr-donk-x-n-vitral"
+   "dr-donk-x-n-vitral",
+   "punk-zaag"
   ],
   "billings": [
    "defqon1-2025:d3:yellow:1245:dr-donk",
@@ -136794,6 +136949,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-dr-rude",
    "defqon1-2015:d2:uv:1500:dr-rude",
    "defqon1-2017:d2:white:1430:dr-rude",
    "defqon1-2018:d2:white:1400:dr-rude",
@@ -136811,7 +136967,7 @@
    "world-club-dome-2022:d3:zombie-stage:1500:dr-rude"
   ],
   "firstSeen": "2010-07-24",
-  "lastSeen": "2023-07-07",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -141385,12 +141541,13 @@
   "projects": [],
   "billings": [
    "outside-lands-2026:os26",
+   "ultra-miami-2027:ultra27-dylan-brady-b2b-nick-leon",
    "edc-las-vegas-2025:d2:bionic-jungle:2130:dylan-brady",
    "lollapalooza-2024:d3:sonny-s:1455:dylan-brady",
    "portola-2025:d2:ship-tent:1630:dylan-brady"
   ],
   "firstSeen": "2024-08-03",
-  "lastSeen": "2026-08-07",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -144290,10 +144447,11 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul150",
+   "ultra-miami-2027:ultra27-eera",
    "primavera-sound-2025:d1:pulse-by-cupra:1845:eera"
   ],
   "firstSeen": "2025-06-05",
-  "lastSeen": "2026-03-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -153832,6 +153990,21 @@
   "links": []
  },
  {
+  "key": "eurohead",
+  "name": "EUROHEAD",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-eurohead"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "europa",
   "name": "Europa",
   "aliases": [],
@@ -159974,6 +160147,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-felix-krocher",
    "edc-las-vegas-2012:d2:discoverystage:2300:felix-krocher",
    "nocturnal-wonderland-2010:d1:labyrinth:1730:felix-krocher",
    "parookaville-2018:d3:dessert-valley-stage:1730:felix-krocher",
@@ -159988,7 +160162,7 @@
    "world-club-dome-2026:d3:techno-bus:1700:felix-krocher"
   ],
   "firstSeen": "2010-09-25",
-  "lastSeen": "2026-06-07",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -173349,6 +173523,7 @@
    "escape-halloween-2026:esc-galantis-d2",
    "ubbi-dubbi-2027:ud27-galantis",
    "edc-mexico-2027:edcmx27-galantis",
+   "ultra-miami-2027:ultra27-galantis",
    "beyond-wonderland-socal-2016:d1:queen-s-domain:2215:galantis",
    "coachella-2014:d2:gobi:2135:galantis",
    "coachella-2014:d5:gobi:2135:galantis",
@@ -173392,7 +173567,7 @@
    "ultra-miami-2019:d1:live-arena:2330:galantis"
   ],
   "firstSeen": "2014-04-12",
-  "lastSeen": "2027-02-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -175657,6 +175832,7 @@
   "billings": [
    "crssd-fall-2026:crssd-genesi",
    "arc-2026:arc-meduza-b2b-genesi-midway-d1",
+   "ultra-miami-2027:ultra27-genesi-b2b-linska",
    "arc-2025:d1:elrow:1500:genesi",
    "coachella-2026:d2:yuma:1400:genesi",
    "coachella-2026:d5:yuma:1400:genesi",
@@ -175664,7 +175840,7 @@
    "lights-all-night-2025:d2:disco-rodeo:2200:genesi"
   ],
   "firstSeen": "2024-08-25",
-  "lastSeen": "2026-09-27",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -179190,6 +179366,7 @@
   ],
   "billings": [
    "edc-thailand-2026:edcth-giuseppe-ottaviani",
+   "ultra-miami-2027:ultra27-giuseppe-ottaviani-b2b-morten",
    "beyond-wonderland-socal-2022:d1:catepillar-s-garden:2100:giuseppe-ottaviani",
    "creamfields-2023:d3:pepsi-max:1800:giuseppe-ottaviani",
    "creamfields-2024:d2:pepsi:2000:giuseppe-ottaviani",
@@ -179216,7 +179393,7 @@
    "untold-2019:d4:fortune:0200:giuseppe-ottaviani"
   ],
   "firstSeen": "2011-07-24",
-  "lastSeen": "2026-12-19",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -183626,17 +183803,20 @@
  {
   "key": "grasu-xxl",
   "name": "Grasu XXL",
-  "aliases": [],
+  "aliases": [
+   "GRASU XXL"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [
    "grasu-xxl-x-guess-who"
   ],
   "billings": [
+   "untold-2027:untold27-grasu-xxl",
    "untold-2026:d4:main:1855:grasu-xxl"
   ],
   "firstSeen": "2026-08-09",
-  "lastSeen": "2026-08-09",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -186763,11 +186943,12 @@
    "grasu-xxl-x-guess-who"
   ],
   "billings": [
+   "untold-2027:untold27-guess-who",
    "untold-2026:d1:main:0120:guess-who",
    "untold-2026:d3:alchemy:2110:guess-who"
   ],
   "firstSeen": "2026-08-06",
-  "lastSeen": "2026-08-08",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -189010,13 +189191,14 @@
    "tomorrowland-thailand-2026:tmlth-halo-d1",
    "tomorrowland-thailand-2026:tmlth-halo-d3",
    "tomorrowland-winter-2027:tmlw27-halo",
+   "ultra-miami-2027:ultra27-halo",
    "tomorrowland-2025:d3:house-of-fortune-by-jbl:1600:halo",
    "tomorrowland-2026:d2:mainstage:1810:halo",
    "tomorrowland-2026:d4:the-great-library:2100:halo",
    "ultra-europe-2026:d1:ultra-mainstage:2105:halo"
   ],
   "firstSeen": "2025-07-20",
-  "lastSeen": "2027-03-23",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -190787,6 +190969,7 @@
    "the-rush-rumble"
   ],
   "billings": [
+   "world-club-dome-2027:wcd27-harris-ford",
    "parookaville-2022:d3:time-lab:2000:harris-and-ford",
    "parookaville-2023:d3:bill-s-factory:2330:harris-and-ford",
    "parookaville-2025:d2:bill-s-factory:1905:harris-and-ford",
@@ -190794,7 +190977,7 @@
    "world-club-dome-2022:d2:zombie-stage:1500:harris-and-ford"
   ],
   "firstSeen": "2022-06-04",
-  "lastSeen": "2026-07-18",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -196550,6 +196733,8 @@
    "ultra-miami-2026:ul128",
    "ubbi-dubbi-2027:ud27-holy-priest",
    "edc-mexico-2027:edcmx27-holy-priest",
+   "ultra-miami-2027:ultra27-holy-priest",
+   "untold-2027:untold27-holy-priest",
    "beyond-wonderland-socal-2026:d1:mad-hatter-s-castle:2140:holy-priest",
    "creamfields-2025:d2:teletech-arena:1845:holy-priest",
    "creamfields-2026:d2:steel-yard:2100:holy-priest",
@@ -196561,7 +196746,7 @@
    "world-club-dome-2026:d1:360-mainstage:2230:holy-priest"
   ],
   "firstSeen": "2025-07-18",
-  "lastSeen": "2027-02-20",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -201031,6 +201216,7 @@
    "edc-thailand-2026:edcth-i-hate-models",
    "time-warp-2027:tw27-i-hate-models",
    "edc-mexico-2027:edcmx27-i-hate-models",
+   "ultra-miami-2027:ultra27-i-hate-models",
    "awakenings-2018:d1:area-a:1500:i-hate-models",
    "awakenings-2019:d1:a-area:1945:i-hate-models",
    "awakenings-2022:d3:area-x:2130:i-hate-models",
@@ -201948,6 +202134,21 @@
   "links": []
  },
  {
+  "key": "identified-patient",
+  "name": "Identified Patient",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "bass-coast-2027:bc27-identified-patient"
+  ],
+  "firstSeen": "2027-07-09",
+  "lastSeen": "2027-07-09",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "idiot-savant",
   "name": "idiot Savant",
   "aliases": [],
@@ -201987,6 +202188,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-idk",
    "acl-2019:d6:bmi:1515:idk",
    "coachella-2023:d3:mojave:1505:idk",
    "coachella-2023:d6:mojave:1505:idk",
@@ -201996,7 +202198,7 @@
    "untold-2026:d2:alchemy:1920:idk"
   ],
   "firstSeen": "2019-05-30",
-  "lastSeen": "2026-08-07",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -204219,6 +204421,7 @@
    "edc-lv-2026:n17",
    "escape-halloween-2026:esc-indira-paganotto-d2",
    "time-warp-2027:tw27-indira-paganotto",
+   "ultra-miami-2027:ultra27-indira-paganotto",
    "awakenings-2022:d2:area-w:1300:indira-paganotto",
    "awakenings-2025:d1:area-v:2200:indira-paganotto",
    "awakenings-2026:d2:area-y:1630:indira-paganotto",
@@ -204441,6 +204644,7 @@
   "billings": [
    "dreamstate-socal-2026:dssc-infected-mushroom",
    "tomorrowland-thailand-2026:tmlth-infected-mushroom",
+   "ultra-miami-2027:ultra27-infected-mushroom",
    "beyond-wonderland-socal-2011:d1:mad-hatter-s-castle:2330:infected-mushroom",
    "beyond-wonderland-socal-2026:d2:cheshire-woods:2300:infected-mushroom",
    "coachella-2010:d3:sahara:1845:infected-mushroom",
@@ -204480,7 +204684,7 @@
    "world-club-dome-2022:d2:zombie-stage:1700:infected-mushroom"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -204859,12 +205063,13 @@
   "projects": [],
   "billings": [
    "lollapalooza-2026:lo174",
+   "ultra-miami-2027:ultra27-inji",
    "electric-forest-2026:d3:ranch-arena:1730:inji",
    "outside-lands-2025:d1:duboce-triangle:1700:inji-dj-set",
    "outside-lands-2025:d1:twin-peaks:1415:inji"
   ],
   "firstSeen": "2025-08-08",
-  "lastSeen": "2026-08-02",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -207250,6 +207455,7 @@
    "acl-2026:as37",
    "outside-lands-2026:os68",
    "decadence-colorado-2026:dec-its-murph",
+   "ultra-miami-2027:ultra27-it-s-murph",
    "beyond-wonderland-gorge-2025:d2:queen-s-valley:1855:it-s-murph",
    "beyond-wonderland-socal-2026:d1:queen-s-domain:2040:it-s-murph",
    "creamfields-2024:d3:steel-yard:1630:it-s-murph",
@@ -207268,7 +207474,7 @@
    "ubbi-dubbi-2024:d1:zoom-room:2130:it-s-murph"
   ],
   "firstSeen": "2024-05-25",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -211761,6 +211967,7 @@
    "nocturnal-wonderland-2026:nw-james-hype",
    "countdown-nye-2026:cdny-james-hype",
    "edc-thailand-2026:edcth-james-hype",
+   "ultra-miami-2027:ultra27-james-hype-b2b-oliver-heldens",
    "beyond-wonderland-gorge-2022:d1:caterpillar-s-garden:2200:james-hype",
    "beyond-wonderland-socal-2022:d1:queen-s-domain:1845:james-hype",
    "creamfields-2024:d4:our-house:2015:james-hype",
@@ -211807,7 +212014,7 @@
    "world-club-dome-2026:d2:360-mainstage:2115:james-hype"
   ],
   "firstSeen": "2018-07-22",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -215292,6 +215499,21 @@
   "links": []
  },
  {
+  "key": "jay-sync",
+  "name": "JAY SYNC",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-jay-sync"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "jay-vic",
   "name": "Jay Vic",
   "aliases": [],
@@ -218114,17 +218336,20 @@
  {
   "key": "jersey",
   "name": "Jersey",
-  "aliases": [],
+  "aliases": [
+   "JERSEY"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-jersey",
    "crssd-fall-2024:d1:ocean-view:1630:jersey",
    "portola-2024:d2:crane-stage:1510:jersey",
    "primavera-sound-2025:d3:levi-s-501-club:0000:jersey"
   ],
   "firstSeen": "2024-09-28",
-  "lastSeen": "2025-06-07",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -219136,10 +219361,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-jetset-jourdain",
    "world-club-dome-2026:d3:dixi-stage:1600:jetset-jourdain"
   ],
   "firstSeen": "2026-06-07",
-  "lastSeen": "2026-06-07",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -222617,12 +222843,13 @@
   "billings": [
    "edc-lv-2026:w3",
    "edc-mexico-2027:edcmx27-johannes-schuster",
+   "world-club-dome-2027:wcd27-johannes-schuster",
    "parookaville-2022:d3:desert-valley-stage:1500:johannes-schuster",
    "parookaville-2023:d2:cloud-factory:1700:johannes-schuster",
    "world-club-dome-2026:d2:unreal-stage:1830:johannes-schuster-b2b-davyboi"
   ],
   "firstSeen": "2022-07-24",
-  "lastSeen": "2027-02-19",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -229572,6 +229799,7 @@
    "brooks-x-julian-jordan"
   ],
   "billings": [
+   "ultra-miami-2027:ultra27-julian-jordan",
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:1830:julian-jordan",
    "edc-las-vegas-2013:d3:circuitgrounds:1900:julian-jordan",
    "edc-las-vegas-2016:d2:stage7:2230:julian-jordan",
@@ -229589,7 +229817,7 @@
    "ultra-miami-2022:d1:umf-radio:2115:julian-jordan"
   ],
   "firstSeen": "2013-03-16",
-  "lastSeen": "2023-07-22",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -230806,12 +231034,13 @@
    "escape-halloween-2026:esc-andruss-b2b-juos-d2",
    "escape-halloween-2026:esc-juos-d2",
    "ubbi-dubbi-2027:ud27-juos-b2b-rommii",
+   "ultra-miami-2027:ultra27-juos-b2b-rommii",
    "edc-orlando-2025:d2:casabacardi:2000:juos",
    "escape-halloween-2025:d2:casa-bacardi:0045:juos",
    "outside-lands-2025:d1:casa-bacardi:1830:juos"
   ],
   "firstSeen": "2025-08-08",
-  "lastSeen": "2026-11-07",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -231612,6 +231841,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-justin-martin",
    "arc-2022:d3:elrow:1730:justin-martin",
    "coachella-2016:d2:yuma:2245:justin-martin",
    "coachella-2016:d5:yuma:2130:justin-martin",
@@ -231657,7 +231887,7 @@
    "ultra-miami-2014:d2:bayfront-stage:1700:justin-martin"
   ],
   "firstSeen": "2011-03-26",
-  "lastSeen": "2026-07-24",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -231704,6 +231934,7 @@
    "justin-mylo-x-pontifexx"
   ],
   "billings": [
+   "ultra-miami-2027:ultra27-justin-mylo",
    "sziget-2019:d3:bacardi-arena:0200:justin-mylo",
    "tomorrowland-2017:d2:stmpd-rcrds:1500:justin-mylo",
    "tomorrowland-2018:d2:organ-of-harmony:1300:justin-mylo",
@@ -231711,7 +231942,7 @@
    "ultra-miami-2022:d1:umf-radio:2215:justin-mylo"
   ],
   "firstSeen": "2017-07-22",
-  "lastSeen": "2022-03-25",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -232313,6 +232544,7 @@
   "projects": [],
   "billings": [
    "portola-2026:pt1-jyoty",
+   "bass-coast-2027:bc27-jyoty",
    "crssd-fall-2024:d1:the-palms:1600:jyoty",
    "edc-las-vegas-2024:d1:bionic-jungle:2330:jyoty",
    "hard-summer-2024:d2:purple-stage:1700:jyoty",
@@ -232324,7 +232556,7 @@
    "sonar-2022:d3:sonarvillage-by-estrella-damm:1650:jyoty"
   ],
   "firstSeen": "2022-06-18",
-  "lastSeen": "2026-09-26",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -234743,6 +234975,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul114",
+   "ultra-miami-2027:ultra27-kapuchon",
    "tomorrowland-2023:d2:crystal-garden:1700:kapuchon",
    "tomorrowland-winter-2022:d6:crystal-garden:1500:kapuchon",
    "tomorrowland-winter-2023:d5:top-of-the-mountain:1500:kapuchon",
@@ -234752,7 +234985,7 @@
    "ultra-miami-2025:d2:ultra-main-stage:1335:kapuchon"
   ],
   "firstSeen": "2022-03-24",
-  "lastSeen": "2026-03-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -235746,6 +235979,7 @@
   "billings": [
    "ultra-miami-2026:ul80",
    "arc-2026:arc-korolova-b2b-kasia-midway-d1",
+   "ultra-miami-2027:ultra27-kasia",
    "awakenings-2025:d1:area-v:1600:kasia",
    "awakenings-2026:d1:area-c:1700:kasia",
    "edc-orlando-2025:d1:neongarden:1500:kasia",
@@ -235761,7 +235995,7 @@
    "world-club-dome-2026:d2:360-mainstage:1820:kasia"
   ],
   "firstSeen": "2023-03-25",
-  "lastSeen": "2026-09-04",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -235796,6 +236030,7 @@
    "edc-lv-2026:k17",
    "edc-orlando-2026:ecs20",
    "edc-thailand-2026:edcth-kaskade",
+   "ultra-miami-2027:ultra27-kaskade",
    "acl-2013:d1:honda:1900:kaskade",
    "acl-2013:d4:honda:1900:kaskade",
    "beyond-wonderland-gorge-2022:d1:fractal-valley:0000:kaskade",
@@ -235870,7 +236105,7 @@
    "ultra-miami-2018:d3:main-stage:1925:kaskade"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2026-12-19",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -236749,11 +236984,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-kaufmann-b2b-victor-ruiz",
    "awakenings-2026:d3:area-c:1300:kaufmann",
    "awakenings-2026:d3:stelz-boat:1530:kaufmann"
   ],
   "firstSeen": "2026-07-12",
-  "lastSeen": "2026-07-12",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -240411,11 +240647,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-kheli",
    "world-club-dome-2026:d1:outdoor-mainstage:1500:kheli",
    "world-club-dome-2026:d2:techno-bus:1300:kheli"
   ],
   "firstSeen": "2026-06-05",
-  "lastSeen": "2026-06-06",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -240708,10 +240945,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-kia",
    "primavera-sound-2025:d1:plenitude-by-nitsa:0015:kia"
   ],
   "firstSeen": "2025-06-05",
-  "lastSeen": "2025-06-05",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -242459,6 +242697,21 @@
   "links": []
  },
  {
+  "key": "kimj",
+  "name": "KIMJ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-kimj"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kimm",
   "name": "Kimm",
   "aliases": [
@@ -244180,6 +244433,8 @@
   "billings": [
    "edc-lv-2026:n19",
    "edc-orlando-2026:ecu20",
+   "ultra-miami-2027:ultra27-klangkuenstler",
+   "world-club-dome-2027:wcd27-klangkuenstler",
    "arc-2024:d3:area-909:1900:klangkuenstler",
    "awakenings-2022:d1:area-u:1600:klangkuenstler",
    "awakenings-2023:d2:y:1700:klangkuenstler",
@@ -244201,7 +244456,7 @@
    "ultra-miami-2024:d2:worldwide-stage:2030:klangkuenstler"
   ],
   "firstSeen": "2022-07-22",
-  "lastSeen": "2026-11-08",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -245672,6 +245927,8 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-kobosil",
+   "world-club-dome-2027:wcd27-kobosil",
    "awakenings-2018:d2:area-x:1400:kobosil",
    "awakenings-2019:d2:a-area:1600:kobosil",
    "awakenings-2022:d1:area-x:2300:kobosil",
@@ -245695,7 +245952,7 @@
    "tomorrowland-winter-2026:d7:cage:2230:kobosil"
   ],
   "firstSeen": "2018-07-01",
-  "lastSeen": "2026-07-26",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -247016,6 +247273,7 @@
    "tomorrowland-winter-2027:tmlw27-korolova-d1",
    "tomorrowland-winter-2027:tmlw27-korolova-d3",
    "edc-mexico-2027:edcmx27-korolova",
+   "ultra-miami-2027:ultra27-korolova",
    "edc-las-vegas-2023:d2:kinetic-field:1900:korolova",
    "edc-las-vegas-2025:d3:quantum-valley:0330:korolova",
    "edc-mexico-2024:d1:kineticfield:1750:korolova",
@@ -247032,7 +247290,7 @@
    "ultra-miami-2025:d2:the-cove:1900:korolova"
   ],
   "firstSeen": "2023-05-20",
-  "lastSeen": "2027-03-22",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -247262,12 +247520,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-nachtigaller-b2b-kotorri",
    "parookaville-2026:d3:ploom-heat-club:2145:kotorri",
    "world-club-dome-2026:d2:unreal-stage:1230:kotorri",
    "world-club-dome-2026:d2:schranz-kiosk:1600:kotorri-b2b-nachtigaller"
   ],
   "firstSeen": "2026-06-06",
-  "lastSeen": "2026-07-19",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -248591,11 +248850,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-krowdexx",
    "defqon1-2023:d3:indigo:1700:krowdexx",
    "electric-love-2026:d3:hard-dance-valley:0000:krowdexx"
   ],
   "firstSeen": "2023-06-24",
-  "lastSeen": "2026-07-11",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -249361,13 +249621,14 @@
   "billings": [
    "edc-lv-2026:w6",
    "edc-mexico-2027:edcmx27-kuko-b2b-onlynumbers",
+   "world-club-dome-2027:wcd27-kuko",
    "electric-love-2026:d1:club-circus:0200:kuko",
    "kappa-futurfestival-2026:d1:solar:1800:kuko",
    "time-warp-2026:d1:floor-3:0730:kuko-live",
    "tomorrowland-2026:d1:atmosphere:1830:kuko"
   ],
   "firstSeen": "2026-03-21",
-  "lastSeen": "2027-02-21",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -252933,20 +253194,21 @@
   "key": "ladymonix",
   "name": "Ladymonix",
   "aliases": [
-   "LadyMonix",
-   "LADYMONIX"
+   "LADYMONIX",
+   "LadyMonix"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-ladymonix",
    "movement-2022:d1:stargate-stage:1400:ladymonix",
    "movement-2023:d3:pyramid:1530:ladymonix",
    "movement-2024:d2:startgate:1400:ladymonix",
    "movement-2025:d1:stargate:1700:waajeed-b2b-ladymonix"
   ],
   "firstSeen": "2022-05-28",
-  "lastSeen": "2025-05-24",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -253586,6 +253848,21 @@
   ],
   "firstSeen": "2026-08-07",
   "lastSeen": "2026-08-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lamsi",
+  "name": "Lamsi",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "bass-coast-2027:bc27-lamsi"
+  ],
+  "firstSeen": "2027-07-09",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -256228,6 +256505,7 @@
   "billings": [
    "countdown-nye-2026:cdny-lavern",
    "ubbi-dubbi-2027:ud27-lavern",
+   "ultra-miami-2027:ultra27-lavern",
    "countdown-nye-2024:d1:the-mothership:1640:lavern",
    "edc-las-vegas-2025:d1:kinetic-field:1900:lavern",
    "edc-las-vegas-2025:d1:forest-house:0200:lavern",
@@ -256240,7 +256518,7 @@
    "tomorrowland-2024:d2:the-library:1400:lavern"
   ],
   "firstSeen": "2024-06-27",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -256256,6 +256534,21 @@
   ],
   "firstSeen": "2025-08-11",
   "lastSeen": "2025-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lavinia",
+  "name": "Lavinia",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-lavinia"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -256762,6 +257055,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-lazy-syrup-orchestra",
    "shambhala-2016:d3:grove:1530:lazy-syrup-orchestra",
    "shambhala-2022:d1:grove:1330:lazy-syrup-orchestra",
    "shambhala-2024:d2:grove:1330:lazy-syrup-orchestra",
@@ -256769,7 +257063,7 @@
    "shambhala-2026:d1:grove:1330:lazy-syrup-orchestra"
   ],
   "firstSeen": "2016-08-06",
-  "lastSeen": "2026-07-24",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -257182,6 +257476,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-le-shuuk",
    "parookaville-2018:d1:wacky-shack:0045:le-shuuk",
    "parookaville-2019:d1:time-lab:1900:le-shuuk",
    "parookaville-2022:d3:power-plant:2025:le-shuuk",
@@ -257198,7 +257493,7 @@
    "world-club-dome-2026:d3:le-shuuk-merch:1500:le-shuuk"
   ],
   "firstSeen": "2015-07-12",
-  "lastSeen": "2026-07-18",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -263382,6 +263677,7 @@
    "tomorrowland-thailand-2026:tmlth-linska",
    "tomorrowland-winter-2027:tmlw27-linska",
    "edc-mexico-2027:edcmx27-linska",
+   "ultra-miami-2027:ultra27-genesi-b2b-linska",
    "coachella-2026:d6:quasar:1600:linska",
    "edc-las-vegas-2025:d1:stereo-bloom:1900:linska",
    "groove-cruise-2026:d4:aqua-theatre:2130:linska",
@@ -263390,7 +263686,7 @@
    "tomorrowland-2026:d2:the-great-library:1600:linska"
   ],
   "firstSeen": "2025-05-16",
-  "lastSeen": "2027-03-23",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -263734,6 +264030,7 @@
    "edc-lv-2026:bp18",
    "lost-lands-2026:llf29",
    "escape-halloween-2026:esc-liquid-stranger-d2",
+   "ultra-miami-2027:ultra27-liquid-stranger",
    "bass-canyon-2021:d1:main-stage:2235:liquid-stranger",
    "bass-canyon-2023:d2:canyon-stage:2240:liquid-stranger",
    "bass-canyon-2025:d1:canyon-stage:2230:liquid-stranger",
@@ -263784,7 +264081,7 @@
    "ultra-miami-2023:d2:worldwide-stage:2200:liquid-stranger"
   ],
   "firstSeen": "2011-05-28",
-  "lastSeen": "2026-10-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -266320,6 +266617,21 @@
   "links": []
  },
  {
+  "key": "lokimitdermaske",
+  "name": "Lokimitdermaske",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-dj-torke-b2b-lokimitdermaske"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "lola",
   "name": "Lola",
   "aliases": [],
@@ -266331,6 +266643,21 @@
   ],
   "firstSeen": "2024-05-25",
   "lastSeen": "2024-05-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lola-cerise",
+  "name": "Lola Cerise",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-lola-cerise"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -268844,6 +269171,7 @@
    "tujamo-x-lost-identity"
   ],
   "billings": [
+   "world-club-dome-2027:wcd27-lost-identity",
    "defqon1-2022:d1:wasted-land-1:1400:lost-identity",
    "electric-love-2022:d2:hard-dance-factory:1800:lost-identity",
    "electric-love-2023:d2:hard-dance-factory:1700:lost-identity",
@@ -268869,7 +269197,7 @@
    "world-club-dome-2022:d2:zombie-stage:1300:lost-identity"
   ],
   "firstSeen": "2018-07-20",
-  "lastSeen": "2026-07-26",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -272082,15 +272410,18 @@
  {
   "key": "lucky",
   "name": "Lucky",
-  "aliases": [],
+  "aliases": [
+   "LUCKY"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "countdown-nye-2026:cdny-lucky"
+   "countdown-nye-2026:cdny-lucky",
+   "ultra-miami-2027:ultra27-lucky"
   ],
   "firstSeen": "2026-12-31",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -276201,6 +276532,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-machinedrum",
    "electric-forest-2017:d1:tripolee:2000:machinedrum",
    "electric-forest-2017:d7:tripolee:2215:machinedrum",
    "hard-summer-2021:d1:green:1645:machinedrum",
@@ -276210,7 +276542,7 @@
    "shambhala-2026:d3:living-room:2230:machinedrum"
   ],
   "firstSeen": "2016-10-07",
-  "lastSeen": "2026-07-26",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -276865,6 +277197,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-madam-x",
    "coachella-2019:d4:do-lab:1515:madam-x",
    "hard-summer-2017:d2:pink-stage:1400:madam-x",
    "hard-summer-2018:d2:pink-stage:1455:madam-x",
@@ -276873,7 +277206,7 @@
    "shambhala-2026:d1:grove:0230:madam-x"
   ],
   "firstSeen": "2017-08-06",
-  "lastSeen": "2026-07-24",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -276973,6 +277306,7 @@
    "ultra-miami-2026:ul117",
    "escape-halloween-2026:esc-maddix-d2",
    "dwp-2026:dwp-maddix",
+   "ultra-miami-2027:ultra27-maddix-b2b-the-rocketman",
    "beyond-wonderland-gorge-2025:d1:queen-s-valley:1925:maddix",
    "beyond-wonderland-socal-2025:d2:cheshire-woods:0100:maddix",
    "creamfields-2024:d3:pepsi-presents-rong:0130:maddix",
@@ -277015,7 +277349,7 @@
    "world-club-dome-2022:d3:cmc-mausio-and-friends:1715:maddix"
   ],
   "firstSeen": "2018-07-21",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -278760,6 +279094,7 @@
    "mahmut-orhan-x-shimza"
   ],
   "billings": [
+   "untold-2027:untold27-mahmut-orhan",
    "coachella-2024:d2:yuma:1500:mahmut-orhan",
    "coachella-2024:d5:yuma:1500:mahmut-orhan",
    "coachella-2026:d2:yuma:1615:mahmut-orhan",
@@ -278772,7 +279107,7 @@
    "ultra-miami-2024:d2:the-cove:1730:mahmut-orhan"
   ],
   "firstSeen": "2024-03-23",
-  "lastSeen": "2026-07-24",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -280545,6 +280880,7 @@
    "edc-lv-2026:c18",
    "edc-orlando-2026:ecf24",
    "escape-halloween-2026:esc-malugi-d2",
+   "ultra-miami-2027:ultra27-malugi",
    "arc-2025:d1:area-909:1900:interplanetary-criminal-b2b-malugi",
    "awakenings-2026:d2:area-a:2100:malugi",
    "edc-las-vegas-2025:d1:bionic-jungle:0030:malugi",
@@ -280562,7 +280898,7 @@
    "tomorrowland-winter-2026:d5:core:2300:malugi"
   ],
   "firstSeen": "2025-01-18",
-  "lastSeen": "2026-11-06",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -281036,6 +281372,7 @@
   "billings": [
    "tomorrowland-thailand-2026:tmlth-mandy",
    "tomorrowland-winter-2027:tmlw27-mandy",
+   "world-club-dome-2027:wcd27-mandy",
    "defqon1-2015:d2:purple:1500:mandy",
    "defqon1-2022:d4:uv:1245:mandy",
    "defqon1-2023:d3:uv:1230:mandy",
@@ -281078,7 +281415,7 @@
    "world-club-dome-2022:d2:zombie-stage:1400:mandy"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2027-03-26",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -283350,6 +283687,7 @@
   "billings": [
    "ultra-miami-2026:ul72",
    "groove-cruise-2027:gc-marco-faraone",
+   "ultra-miami-2027:ultra27-chris-avantgarde-b2b-marco-faraone",
    "awakenings-2018:d2:area-v:1200:marco-faraone",
    "awakenings-2026:d1:area-c:1830:marco-faraone",
    "edc-las-vegas-2017:d3:neongarden:2000:marco-faraone",
@@ -283360,7 +283698,7 @@
    "world-club-dome-2022:d2:pool-stage:1530:marco-faraone"
   ],
   "firstSeen": "2014-07-27",
-  "lastSeen": "2027-01-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -286165,15 +286503,18 @@
  {
   "key": "marko-glass-x-bvcovia",
   "name": "Marko Glass x Bvcovia",
-  "aliases": [],
+  "aliases": [
+   "MARKO GLASS X BVCOVIA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-marko-glass-x-bvcovia",
    "untold-2026:d1:alchemy:2015:marko-glass-x-bvcovia"
   ],
   "firstSeen": "2026-08-06",
-  "lastSeen": "2026-08-06",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -286847,6 +287188,7 @@
   "billings": [
    "decadence-colorado-2026:dec-marshmello",
    "countdown-nye-2026:cdny-marshmello",
+   "ultra-miami-2027:ultra27-marshmello-b2b-subtronics",
    "beyond-wonderland-socal-2016:d1:queen-s-domain:2100:marshmello",
    "bumbershoot-2016:d2:keyarena:1850:marshmello",
    "coachella-2017:d3:sahara:2155:marshmello",
@@ -286887,7 +287229,7 @@
    "untold-2026:d2:main:0240:marshmello"
   ],
   "firstSeen": "2016-03-18",
-  "lastSeen": "2027-01-01",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -287208,6 +287550,7 @@
    "tomorrowland-thailand-2026:tmlth-martin-garrix",
    "coachella-2027:coa27-martin-garrix",
    "edc-mexico-2027:edcmx27-martin-garrix",
+   "ultra-miami-2027:ultra27-martin-garrix",
    "acl-2017:d1:homeaway:1915:martin-garrix",
    "acl-2017:d4:homeaway:untimed:martin-garrix",
    "coachella-2014:d1:sahara:2045:martin-garrix",
@@ -290933,6 +291276,7 @@
    "arc-2026:arc-mau-p-grid-d2",
    "edc-thailand-2026:edcth-mau-p",
    "time-warp-2027:tw27-mau-p",
+   "ultra-miami-2027:ultra27-mau-p",
    "arc-2024:d2:the-grid:1730:mau-p",
    "awakenings-2025:d2:area-b:1500:mau-p",
    "awakenings-2026:d3:area-b:1800:mau-p",
@@ -293801,6 +294145,7 @@
    "ultra-miami-2026:ul154",
    "hard-summer-2026:hs2-mcr-t",
    "arc-2026:arc-mcr-t-area909-d3",
+   "ultra-miami-2027:ultra27-mcr-t-b2b-salome",
    "crssd-fall-2025:d1:city:1645:dj-gigola-b2b-mcr-t",
    "edc-las-vegas-2025:d2:bionic-jungle:0315:mcr-t",
    "electric-forest-2026:d1:honeycomb:0030:mcr-t",
@@ -293811,7 +294156,7 @@
    "tomorrowland-2024:d2:cage:1500:mcr-t"
   ],
   "firstSeen": "2024-07-20",
-  "lastSeen": "2026-09-06",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -296684,6 +297029,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-mersiv-b2b-tape-b",
    "bass-canyon-2026:d1:canyon:1950:mersiv-sunset-set",
    "bumbershoot-2018:d3:exhibition-hall:1600:mersiv",
    "coachella-2019:d4:do-lab:1215:mersiv",
@@ -296710,7 +297056,7 @@
    "ultra-miami-2024:d2:worldwide-stage:1700:mersiv"
   ],
   "firstSeen": "2018-06-29",
-  "lastSeen": "2026-08-14",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -298143,6 +298489,7 @@
   "billings": [
    "arc-2026:arc-michael-bibi-grid-d4",
    "edc-mexico-2027:edcmx27-michael-bibi",
+   "ultra-miami-2027:ultra27-michael-bibi",
    "coachella-2022:d3:yuma:2200:michael-bibi",
    "coachella-2022:d6:yuma:1900:michael-bibi",
    "coachella-2024:d2:quasar:1915:michael-bibi",
@@ -298162,7 +298509,7 @@
    "ultra-miami-2023:d1:megastructure:2015:maceo-plex-b2b-michael-bibi"
   ],
   "firstSeen": "2019-07-27",
-  "lastSeen": "2027-02-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -309869,6 +310216,7 @@
    "tomorrowland-thailand-2026:tmlth-kevin-de-vries-b2b-morten",
    "tomorrowland-winter-2027:tmlw27-morten-d1",
    "tomorrowland-winter-2027:tmlw27-morten-d2",
+   "ultra-miami-2027:ultra27-giuseppe-ottaviani-b2b-morten",
    "countdown-nye-2023:d1:mothership:1840:morten",
    "decadence-colorado-2024:d2:motherboard-stage:2025:morten",
    "edc-las-vegas-2016:d1:stage7:2030:morten",
@@ -309908,7 +310256,7 @@
    "world-club-dome-2022:d2:outdoor-stage:1820:morten"
   ],
   "firstSeen": "2014-05-24",
-  "lastSeen": "2027-03-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -313974,15 +314322,18 @@
  {
   "key": "musclecars",
   "name": "Musclecars",
-  "aliases": [],
+  "aliases": [
+   "musclecars"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-musclecars",
    "movement-2024:d2:startgate:1600:musclecars"
   ],
   "firstSeen": "2024-05-26",
-  "lastSeen": "2024-05-26",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -315372,6 +315723,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul48",
+   "ultra-miami-2027:ultra27-mykris",
    "ultra-europe-2015:d3:main-stage:1805:mykris",
    "ultra-europe-2022:d2:main-stage:1900:mykris",
    "ultra-europe-2023:d2:ultra-mainstage:2000:mykris",
@@ -315394,7 +315746,7 @@
    "ultra-miami-2025:d3:ultra-main-stage:1305:mykris"
   ],
   "firstSeen": "2012-03-25",
-  "lastSeen": "2026-07-10",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -316662,10 +317014,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-nachtigaller-b2b-kotorri",
    "world-club-dome-2026:d2:schranz-kiosk:1600:kotorri-b2b-nachtigaller"
   ],
   "firstSeen": "2026-06-06",
-  "lastSeen": "2026-06-06",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -320429,18 +320782,21 @@
  },
  {
   "key": "nell",
-  "name": "NELL",
-  "aliases": [],
+  "name": "Nell",
+  "aliases": [
+   "NELL"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-nell",
    "world-club-dome-2026:d2:vip-floor:1430:nell",
    "world-club-dome-2026:d3:entreluz-kiosk:1600:nell",
    "world-club-dome-2026:d3:water-stage:1300:nell"
   ],
   "firstSeen": "2026-06-06",
-  "lastSeen": "2026-06-07",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -323335,6 +323691,7 @@
   "billings": [
    "iii-points-2026:iiip-nick-leon",
    "hard-summer-2026:hs1-nick-leon",
+   "ultra-miami-2027:ultra27-dylan-brady-b2b-nick-leon",
    "iii-points-2015:d1:main-frame:1800:nick-leon",
    "iii-points-2016:d3:isotropic:1600:nick-leon",
    "iii-points-2017:d2:main-frame:1900:nick-leon",
@@ -323349,7 +323706,7 @@
    "sonar-2023:d3:sonarvillage:1815:nick-leon"
   ],
   "firstSeen": "2015-10-09",
-  "lastSeen": "2026-10-17",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -323977,6 +324334,7 @@
    "tomorrowland-winter-2027:tmlw27-nico-moreno-d4",
    "tomorrowland-winter-2027:tmlw27-nico-moreno-d5",
    "edc-mexico-2027:edcmx27-nico-moreno",
+   "ultra-miami-2027:ultra27-nico-moreno-b2b-novah",
    "arc-2024:d3:area-909:2030:nico-moreno",
    "awakenings-2026:d2:area-y:1815:nico-moreno",
    "beyond-wonderland-socal-2026:d2:the-looking-glass:0030:nico-moreno",
@@ -324005,7 +324363,7 @@
    "ultra-miami-2025:d3:the-cove:2030:nico-moreno"
   ],
   "firstSeen": "2022-07-01",
-  "lastSeen": "2027-03-24",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -328001,6 +328359,21 @@
   "links": []
  },
  {
+  "key": "noam-leshem",
+  "name": "Noam Leshem",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-noam-leshem"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nobiblack",
   "name": "Nobiblack",
   "aliases": [],
@@ -328185,6 +328558,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-noel-holler",
    "parookaville-2023:d3:power-plant:1500:noel-holler",
    "parookaville-2025:d1:bill-s-factory:1500:noel-holler",
    "parookaville-2026:d2:time-lab:2000:noel-holler",
@@ -328192,7 +328566,7 @@
    "world-club-dome-2026:d1:secret-stage:1730:noel-holler"
   ],
   "firstSeen": "2023-07-23",
-  "lastSeen": "2026-07-18",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -328882,6 +329256,7 @@
   "projects": [],
   "billings": [
    "tomorrowland-thailand-2026:tmlth-nome",
+   "ultra-miami-2027:ultra27-nome",
    "tomorrowland-2025:d1:the-rave-cave:1830:nome",
    "tomorrowland-2026:d4:the-great-library:1400:nome",
    "tomorrowland-winter-2026:d1:cage:1900:nome",
@@ -328890,7 +329265,7 @@
    "ultra-europe-2025:d1:umf-radio-stage:0100:nome"
   ],
   "firstSeen": "2022-07-08",
-  "lastSeen": "2026-12-12",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -330552,6 +330927,7 @@
    "tomorrowland-winter-2027:tmlw27-novah-d3",
    "tomorrowland-winter-2027:tmlw27-novah-d6",
    "edc-mexico-2027:edcmx27-novah",
+   "ultra-miami-2027:ultra27-nico-moreno-b2b-novah",
    "awakenings-2025:d3:area-y:1430:novah",
    "awakenings-2026:d3:area-y:1730:novah",
    "beyond-wonderland-socal-2026:d2:the-looking-glass:2000:novah",
@@ -330882,10 +331258,11 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-nrg2000",
-   "edc-mexico-2027:edcmx27-nrg2000"
+   "edc-mexico-2027:edcmx27-nrg2000",
+   "ultra-miami-2027:ultra27-nrg2000"
   ],
   "firstSeen": "2026-11-20",
-  "lastSeen": "2027-02-20",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -331397,6 +331774,21 @@
   ],
   "firstSeen": "2019-05-09",
   "lastSeen": "2019-05-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "numa-crew",
+  "name": "Numa Crew",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "bass-coast-2027:bc27-numa-crew"
+  ],
+  "firstSeen": "2027-07-09",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -334829,6 +335221,7 @@
    "countdown-nye-2026:cdny-oliver-heldens",
    "tomorrowland-winter-2027:tmlw27-oliver-heldens",
    "tomorrowland-winter-2027:tmlw27-oliver-heldens-b2b-tchami",
+   "ultra-miami-2027:ultra27-james-hype-b2b-oliver-heldens",
    "beyond-wonderland-socal-2018:d1:queen-s-domain:2145:oliver-heldens",
    "coachella-2015:d1:sahara:1800:oliver-heldens",
    "coachella-2015:d4:sahara:1800:oliver-heldens",
@@ -334901,7 +335294,7 @@
    "world-club-dome-2014:d1:neonsplash-music-tent:1900:oliver-heldens"
   ],
   "firstSeen": "2014-05-31",
-  "lastSeen": "2027-03-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -335488,6 +335881,21 @@
   ],
   "firstSeen": "2024-02-23",
   "lastSeen": "2024-02-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "olswel",
+  "name": "OLSWEL",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-olswel"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -336096,6 +336504,7 @@
   "projects": [],
   "billings": [
    "edc-mexico-2027:edcmx27-omiki",
+   "ultra-miami-2027:ultra27-omiki",
    "dreamstate-socal-2022:d2:the-sequence:2030:omiki",
    "dreamstate-socal-2023:d2:the-sequence:1915:omiki",
    "dreamstate-socal-2024:d1:the-sequence:1900:omiki",
@@ -336106,7 +336515,7 @@
    "ultra-miami-2025:d2:umf-radio:1800:omiki"
   ],
   "firstSeen": "2022-11-19",
-  "lastSeen": "2027-02-20",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -337458,6 +337867,7 @@
   "billings": [
    "hard-summer-2026:hs2-oppidan",
    "tomorrowland-thailand-2026:tmlth-oppidan",
+   "bass-coast-2027:bc27-oppidan",
    "arc-2024:d2:the-grid:1500:oppidan",
    "creamfields-2025:d2:the-forest:2130:oppidan",
    "creamfields-2026:d4:fatboy-slim-loves:1930:oppidan",
@@ -337469,7 +337879,7 @@
    "shambhala-2025:d4:amp:2245:oppidan"
   ],
   "firstSeen": "2024-08-31",
-  "lastSeen": "2026-12-11",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -338608,10 +339018,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-oscar-l-b2b-sam-wolfe",
    "tomorrowland-2023:d5:atmosphere:1730:oscar-l"
   ],
   "firstSeen": "2023-07-29",
-  "lastSeen": "2023-07-29",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -341298,16 +341709,19 @@
  },
  {
   "key": "padre-guilherme",
-  "name": "PADRE GUILHERME",
-  "aliases": [],
+  "name": "Padre Guilherme",
+  "aliases": [
+   "PADRE GUILHERME"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-padre-guilherme",
    "untold-2026:d4:main:0345:padre-guilherme"
   ],
   "firstSeen": "2026-08-09",
-  "lastSeen": "2026-08-09",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -342989,16 +343403,19 @@
  },
  {
   "key": "paracek",
-  "name": "PARAÇEK",
-  "aliases": [],
+  "name": "Paraçek",
+  "aliases": [
+   "PARAÇEK"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-paracek",
    "world-club-dome-2026:d3:forest-stage:1845:paracek"
   ],
   "firstSeen": "2026-06-07",
-  "lastSeen": "2026-06-07",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -344107,10 +344524,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-party-monster",
    "tomorrowland-2025:d3:rise-by-coca-cola:1430:party-monster"
   ],
   "firstSeen": "2025-07-20",
-  "lastSeen": "2025-07-20",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -348522,6 +348940,7 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-perfect-stranger",
+   "ultra-miami-2027:ultra27-perfect-stranger",
    "dreamstate-socal-2016:d2:the-sequence:2000:perfect-stranger",
    "dreamstate-socal-2019:d1:the-sequence:1900:perfect-stranger",
    "dreamstate-socal-2023:d1:the-sequence:1800:perfect-stranger",
@@ -348530,7 +348949,7 @@
    "shambhala-2013:d4:labyrinth:2300:perfect-stranger"
   ],
   "firstSeen": "2013-08-11",
-  "lastSeen": "2026-11-21",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -353136,10 +353555,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-pitbull",
    "bottlerock-2022:d3:verizon-stage:1800:pitbull"
   ],
   "firstSeen": "2022-05-29",
-  "lastSeen": "2022-05-29",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -353842,6 +354262,7 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul139",
+   "ultra-miami-2027:ultra27-plastik-funk",
    "parookaville-2018:d1:electrisize-bunker:2330:plastik-funk",
    "parookaville-2022:d2:power-plant:1600:plastik-funk",
    "parookaville-2023:d2:power-plant:1900:plastik-funk",
@@ -353861,7 +354282,7 @@
    "ultra-miami-2014:d2:stage-7:2100:plastik-funk"
   ],
   "firstSeen": "2014-03-29",
-  "lastSeen": "2026-07-18",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -354017,6 +354438,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-player-dave",
    "hard-summer-2025:d2:purple-stage:1515:player-dave",
    "iii-points-2024:d2:r-c-9-5:1930:player-dave",
    "lightning-in-a-bottle-2018:d3:pagoda-bar:1700:player-dave",
@@ -354027,7 +354449,7 @@
    "shambhala-2026:d3:grove:0400:player-dave"
   ],
   "firstSeen": "2018-05-26",
-  "lastSeen": "2026-07-26",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -356501,12 +356923,13 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul8",
+   "world-club-dome-2027:wcd27-prada2000",
    "edc-mexico-2026:d3:bionicjungle:1930:fenrick-b2b-prada2000",
    "parookaville-2025:d2:time-lab:1800:prada2000",
    "tomorrowland-winter-2026:d5:core:2100:emilija-b2b-prada2000"
   ],
   "firstSeen": "2025-07-19",
-  "lastSeen": "2026-03-27",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -356956,6 +357379,7 @@
   "projects": [],
   "billings": [
    "lightning-in-a-bottle-2027:lib27-pretty-lights",
+   "ultra-miami-2027:ultra27-pretty-lights",
    "acl-2011:d1:google:1930:pretty-lights",
    "acl-2024:d2:honda:2010:pretty-lights",
    "acl-2024:d5:honda:2010:pretty-lights",
@@ -356984,7 +357408,7 @@
    "ultra-miami-2012:d1:live-stage:2300:pretty-lights"
   ],
   "firstSeen": "2010-03-26",
-  "lastSeen": "2024-10-12",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -359520,6 +359944,24 @@
   "links": []
  },
  {
+  "key": "punk-zaag",
+  "name": "Punk Zaag",
+  "aliases": [],
+  "kind": "project",
+  "parents": [
+   "dr-donk",
+   "stvw"
+  ],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-dr-donk-stvw-pres-punk-zaag"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "punkybutter",
   "name": "Punkybutter",
   "aliases": [],
@@ -360096,11 +360538,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-puya",
    "untold-2023:d4:alchemy:2005:puya",
    "untold-2026:d2:main:1840:puya"
   ],
   "firstSeen": "2023-08-06",
-  "lastSeen": "2026-08-07",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -361897,6 +362340,7 @@
    "dwp-2026:dwp-r3hab",
    "tomorrowland-thailand-2026:tmlth-r3hab",
    "tomorrowland-thailand-2026:tmlth-artbat-b2b-r3hab",
+   "ultra-miami-2027:ultra27-artbat-b2b-r3hab",
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:2230:r3hab",
    "beyond-wonderland-socal-2018:d2:mad-hatter-s-castle:2300:r3hab",
    "coachella-2012:d1:sahara:1315:r3hab",
@@ -361950,7 +362394,7 @@
    "untold-2026:d4:main:0040:afrojack-b2b-r3hab"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -364895,6 +365339,21 @@
   "links": []
  },
  {
+  "key": "ranyo",
+  "name": "RANYO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-ranyo"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "raoul",
   "name": "Raoul",
   "aliases": [],
@@ -365550,16 +366009,19 @@
  {
   "key": "rava",
   "name": "Rava",
-  "aliases": [],
+  "aliases": [
+   "RAVA"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-rava",
    "untold-2023:d2:alchemy:2100:rava",
    "untold-2026:d4:alchemy:2205:rava"
   ],
   "firstSeen": "2023-08-04",
-  "lastSeen": "2026-08-09",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -377598,12 +378060,13 @@
    "escape-halloween-2026:esc-rommii-d2",
    "ubbi-dubbi-2027:ud27-juos-b2b-rommii",
    "edc-mexico-2027:edcmx27-rommii",
+   "ultra-miami-2027:ultra27-juos-b2b-rommii",
    "das-energi-2025:d2:galactic-flats:1900:rommii",
    "edc-las-vegas-2024:d2:house-of-dunkin:2100:rommii",
    "ubbi-dubbi-2024:d1:zoom-room:1745:rommii"
   ],
   "firstSeen": "2024-05-18",
-  "lastSeen": "2027-02-20",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -377669,6 +378132,7 @@
   "projects": [],
   "billings": [
    "outside-lands-2026:os44",
+   "ultra-miami-2027:ultra27-romy",
    "coachella-2023:d3:gobi:1645:romy",
    "coachella-2023:d6:gobi:1645:romy",
    "crssd-fall-2022:d2:the-palms:1600:romy",
@@ -377680,7 +378144,7 @@
    "primavera-sound-2024:d3:amazon-music:0005:romy"
   ],
   "firstSeen": "2021-10-22",
-  "lastSeen": "2026-08-07",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -379763,6 +380227,7 @@
    "countdown-nye-2026:cdny-rz",
    "decadence-arizona-2026:daz-roz",
    "edc-thailand-2026:edcth-roz",
+   "ultra-miami-2027:ultra27-roz",
    "coachella-2026:d3:sonora:1840:r-z",
    "coachella-2026:d6:sonora:1840:r-z",
    "edc-mexico-2025:d3:dos-equis-stage:1800:r-z",
@@ -379773,7 +380238,7 @@
    "ultra-south-africa-2023:d1:clubhouse:1600:r-z"
   ],
   "firstSeen": "2023-03-11",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -384161,6 +384626,21 @@
   "links": []
  },
  {
+  "key": "saika",
+  "name": "Saika",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-saika"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "saiko",
   "name": "Saiko",
   "aliases": [],
@@ -384939,6 +385419,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-mcr-t-b2b-salome",
    "primavera-sound-2024:d1:cupra:0420:herrensauna-cem-b2b-mcmlxxxv-b2b-salome-b2b-spfdj",
    "sonar-2022:d2:sonarcar:0000:herrensauna-xxl-salome-b2b-cadency-b2b-cem-b2b-mcmlxxxv-6h-set",
    "sonar-2026:d3:sonarlab-x-rinse:0355:salome",
@@ -384946,7 +385427,7 @@
    "tomorrowland-2022:d4:cage:1700:salome"
   ],
   "firstSeen": "2022-06-17",
-  "lastSeen": "2026-06-20",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -385860,10 +386341,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-oscar-l-b2b-sam-wolfe",
    "edc-orlando-2023:d1:rynobus-art-car:2300:sam-wolfe"
   ],
   "firstSeen": "2023-11-10",
-  "lastSeen": "2023-11-10",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -388320,6 +388802,21 @@
   "links": []
  },
  {
+  "key": "sara-landry-divine-intervention",
+  "name": "Sara Landry Divine Intervention",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-sara-landry-divine-intervention"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sara-landry-s-blood-oath",
   "name": "Sara Landry's Blood Oath",
   "aliases": [],
@@ -389297,18 +389794,20 @@
   "name": "Satra B.E.N.Z",
   "aliases": [
    "Satra B.E.N.Z.",
-   "Șatra B.E.N.Z."
+   "Șatra B.E.N.Z.",
+   "ȘATRA B.E.N.Z."
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "untold-2027:untold27-satra-b-e-n-z",
    "untold-2019:d1:alchemy:2100:satra-b-e-n-z",
    "untold-2023:d2:alchemy:2240:satra-b-e-n-z",
    "untold-2026:d4:alchemy:2300:satra-b-e-n-z"
   ],
   "firstSeen": "2019-08-01",
-  "lastSeen": "2026-08-09",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -389352,6 +389851,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-saturna",
    "bass-coast-2026:d1:slay-bay:0500:saturna",
    "lightning-in-a-bottle-2026:d4:the-stacks:2200:saturna",
    "lost-lands-2025:d3:the-crater:2220:saturna",
@@ -389361,7 +389861,7 @@
    "shambhala-2026:d2:grove:0315:chmura-b2b-saturna"
   ],
   "firstSeen": "2023-07-23",
-  "lastSeen": "2026-07-25",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -391025,12 +391525,13 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-schrotthagen",
+   "world-club-dome-2027:wcd27-schrotthagen",
    "parookaville-2025:d1:mainstage:1605:schrotthagen",
    "ultra-miami-2025:d1:worldwide-stage:1600:schrotthagen",
    "world-club-dome-2026:d1:outdoor-mainstage:1930:schrotthagen"
   ],
   "firstSeen": "2025-03-28",
-  "lastSeen": "2026-11-20",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -394690,11 +395191,12 @@
   "projects": [],
   "billings": [
    "lost-lands-2026:llf43",
+   "ultra-miami-2027:ultra27-seth-david",
    "bass-canyon-2026:d3:hilltop:1825:seth-david",
    "electric-forest-2025:d1:the-observatory:2000:smoakland-b2b-seth-david"
   ],
   "firstSeen": "2025-06-19",
-  "lastSeen": "2026-09-18",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -400187,6 +400689,7 @@
   "projects": [],
   "billings": [
    "edc-thailand-2026:edcth-sickmode",
+   "world-club-dome-2027:wcd27-sickmode",
    "creamfields-2026:d4:pepsi-max-presents-full-on:2200:sickmode",
    "defqon1-2023:d4:blue:2200:sickmode",
    "defqon1-2024:d2:blue-raw-hardstyle-hosted-by-livid:2030:sickmode",
@@ -400198,7 +400701,7 @@
    "tomorrowland-2023:d1:youphoria:2230:sickmode"
   ],
   "firstSeen": "2023-06-25",
-  "lastSeen": "2026-12-20",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -404077,6 +404580,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-skiitour",
    "shambhala-2013:d1:amphitheatre:1330:skiitour",
    "shambhala-2014:d1:amphitheatre:1800:skiitour",
    "shambhala-2015:d1:amphitheatre:1500:skiitour",
@@ -404092,7 +404596,7 @@
    "shambhala-2026:d3:fractal-forest:2000:skiitour"
   ],
   "firstSeen": "2013-08-08",
-  "lastSeen": "2026-07-26",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -408624,6 +409128,7 @@
   "kind": "performer",
   "parents": [],
   "projects": [
+   "animal-talk",
    "dj-set"
   ],
   "billings": [
@@ -418424,6 +418929,7 @@
    "tomorrowland-thailand-2026:tmlth-steve-aoki",
    "tomorrowland-winter-2027:tmlw27-steve-aoki",
    "ubbi-dubbi-2027:ud27-steve-aoki",
+   "ultra-miami-2027:ultra27-steve-aoki",
    "beyond-wonderland-gorge-2021:d2:fractal-valley:2330:steve-aoki",
    "beyond-wonderland-socal-2012:d1:caterpillars-garden:0045:steve-aoki",
    "countdown-nye-2016:d1:resolution:2330:steve-aoki",
@@ -418515,7 +419021,7 @@
    "world-club-dome-2026:d3:360-mainstage:2045:steve-aoki"
   ],
   "firstSeen": "2010-03-27",
-  "lastSeen": "2027-03-23",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -421078,7 +421584,8 @@
   "kind": "performer",
   "parents": [],
   "projects": [
-   "live"
+   "live",
+   "punk-zaag"
   ],
   "billings": [
    "parookaville-2025:d3:bill-s-factory:1500:stvw-live"
@@ -421553,6 +422060,8 @@
    "tomorrowland-winter-2027:tmlw27-sub-zero-project-d1",
    "tomorrowland-winter-2027:tmlw27-sub-zero-project-d2",
    "edc-mexico-2027:edcmx27-sub-zero-project",
+   "ultra-miami-2027:ultra27-sub-zero-project-b2b-timmy-trumpet",
+   "world-club-dome-2027:wcd27-sub-zero-project",
    "beyond-wonderland-socal-2022:d2:catepillar-s-garden:2000:sub-zero-project",
    "beyond-wonderland-socal-2023:d1:cheshire-woods:2200:sub-zero-project",
    "beyond-wonderland-socal-2026:d1:cheshire-woods:2300:sub-zero-project",
@@ -421609,7 +422118,7 @@
    "world-club-dome-2022:d2:zombie-stage:2000:sub-zero-project"
   ],
   "firstSeen": "2016-07-22",
-  "lastSeen": "2027-03-21",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -422276,6 +422785,7 @@
    "countdown-nye-2026:cdny-subtronics",
    "lights-all-night-2026:lan-subtronics",
    "edc-thailand-2026:edcth-subtronics-sunset-set",
+   "ultra-miami-2027:ultra27-marshmello-b2b-subtronics",
    "bass-canyon-2021:d3:main-stage:2100:subtronics",
    "bass-canyon-2022:d2:canyon-stage:2350:subtronics",
    "beyond-wonderland-gorge-2025:d2:queen-s-valley:0015:subtronics",
@@ -422336,7 +422846,7 @@
    "ultra-miami-2025:d1:ultra-main-stage:1755:subtronics"
   ],
   "firstSeen": "2018-09-16",
-  "lastSeen": "2026-12-31",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -422957,6 +423467,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-sully",
    "bass-canyon-2021:d2:hilltop-stage:1500:sully",
    "bass-canyon-2025:d2:starlight-stage:1900:sully",
    "forbidden-kingdom-2021:d2:forbidden-stage:1445:sully",
@@ -422966,7 +423477,7 @@
    "lost-lands-2025:d1:forest:0300:sully"
   ],
   "firstSeen": "2021-06-12",
-  "lastSeen": "2025-09-19",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -430340,6 +430851,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "ultra-miami-2027:ultra27-mersiv-b2b-tape-b",
    "bass-canyon-2023:d2:starlight-stage:1730:tape-b",
    "bass-canyon-2025:d3:canyon-stage:2045:tape-b",
    "das-energi-2023:d1:galactic-flats:1800:tape-b",
@@ -430369,7 +430881,7 @@
    "ubbi-dubbi-2026:d1:ubbi-stage:2140:tape-b"
   ],
   "firstSeen": "2021-11-12",
-  "lastSeen": "2026-04-24",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -432776,6 +433288,21 @@
   ],
   "firstSeen": "2024-06-08",
   "lastSeen": "2024-10-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "teletimmy",
+  "name": "Teletimmy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-teletimmy"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -435542,6 +436069,21 @@
   ],
   "firstSeen": "2024-07-05",
   "lastSeen": "2024-07-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "the-bausa",
+  "name": "The Bausa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "world-club-dome-2027:wcd27-the-bausa"
+  ],
+  "firstSeen": "2027-06-04",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -439694,6 +440236,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-the-funk-hunters",
    "bass-coast-2026:d3:somewhere:0200:the-funk-hunters",
    "beyond-wonderland-gorge-2022:d2:cheshire-woods:1900:the-funk-hunters",
    "coachella-2016:d2:do-lab:1500:the-funk-hunters",
@@ -439718,7 +440261,7 @@
    "shambhala-2026:d1:fractal-forest:0100:the-funk-hunters"
   ],
   "firstSeen": "2011-08-04",
-  "lastSeen": "2026-07-24",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -442336,6 +442879,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-the-librarian",
    "bass-coast-2026:d1:somewhere:2230:the-librarian",
    "beyond-wonderland-gorge-2022:d1:fractal-valley:1600:the-librarian",
    "bumbershoot-2017:d1:key-arena:1645:the-librarian",
@@ -442358,7 +442902,7 @@
    "shambhala-2025:d2:grove:2030:the-librarian"
   ],
   "firstSeen": "2012-08-09",
-  "lastSeen": "2026-07-10",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -446193,13 +446737,14 @@
   "billings": [
    "dreamstate-socal-2026:dssc-the-rocketman",
    "edc-mexico-2027:edcmx27-the-rocketman",
+   "ultra-miami-2027:ultra27-maddix-b2b-the-rocketman",
    "creamfields-2026:d4:pepsi-max-presents-full-on:1900:the-rocketman",
    "electric-love-2026:d1:club-circus:2230:the-rocketman",
    "tomorrowland-2025:d1:the-rave-cave:2200:the-rocketman",
    "tomorrowland-2026:d6:house-of-fortune-by-jbl:2100:the-rocketman"
   ],
   "firstSeen": "2025-07-18",
-  "lastSeen": "2027-02-20",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -447840,13 +448385,14 @@
    "jackpot-1-live"
   ],
   "billings": [
+   "world-club-dome-2027:wcd27-the-straikerz",
    "defqon1-2022:d2:indigo:2100:the-straikerz",
    "defqon1-2025:d3:blue:1815:the-straikerz",
    "electric-love-2026:d1:hard-dance-valley:2300:the-straikerz",
    "tomorrowland-2026:d6:the-rose-garden:2215:the-straikerz"
   ],
   "firstSeen": "2022-06-24",
-  "lastSeen": "2026-07-26",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -450388,6 +450934,21 @@
   "links": []
  },
  {
+  "key": "theo-rose",
+  "name": "Theo Rose",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "untold-2027:untold27-theo-rose"
+  ],
+  "firstSeen": "2027-08-05",
+  "lastSeen": "2027-08-05",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "theo-tzu",
   "name": "Theo Tzu",
   "aliases": [],
@@ -452589,6 +453150,7 @@
   "projects": [],
   "billings": [
    "coachella-2027:coa27-tiffany-day",
+   "ultra-miami-2027:ultra27-alison-wonderland-b2b-tiffany-day",
    "electric-forest-2026:d3:the-observatory:1630:tiffany-day"
   ],
   "firstSeen": "2026-06-27",
@@ -453541,6 +454103,8 @@
   "projects": [],
   "billings": [
    "tomorrowland-winter-2027:tmlw27-timmy-trumpet",
+   "ultra-miami-2027:ultra27-sub-zero-project-b2b-timmy-trumpet",
+   "untold-2027:untold27-timmy-trumpet",
    "beyond-wonderland-gorge-2025:d1:queen-s-valley:2125:timmy-trumpet",
    "beyond-wonderland-socal-2019:d1:queen-s-domain:2020:timmy-trumpet",
    "beyond-wonderland-socal-2022:d2:queen-s-domain:2300:timmy-trumpet",
@@ -453597,7 +454161,7 @@
    "world-club-dome-2022:d2:main-stage:2035:timmy-trumpet"
   ],
   "firstSeen": "2016-07-22",
-  "lastSeen": "2027-03-24",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
@@ -467537,13 +468101,14 @@
    "pipipipi-live"
   ],
   "billings": [
+   "world-club-dome-2027:wcd27-unicorn-on-k",
    "defqon1-2025:d4:uv:2215:unicorn-on-k",
    "tomorrowland-2022:d3:cage:2300:unicorn-on-k",
    "tomorrowland-2024:d1:cage:2200:unicorn-on-k",
    "tomorrowland-2025:d1:cage:2200:unicorn-on-k"
   ],
   "firstSeen": "2022-07-17",
-  "lastSeen": "2025-07-18",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -471719,11 +472284,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "bass-coast-2027:bc27-verraco",
    "iii-points-2025:d2:s3quenc3:2200:verraco",
    "primavera-sound-2023:d1:pull-and-bear:2020:verraco"
   ],
   "firstSeen": "2023-06-01",
-  "lastSeen": "2025-10-18",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -472786,6 +473352,7 @@
    "bart-skils-x-victor-ruiz"
   ],
   "billings": [
+   "ultra-miami-2027:ultra27-kaufmann-b2b-victor-ruiz",
    "dreamstate-socal-2024:d2:the-dream:1700:victor-ruiz",
    "dreamstate-socal-2025:d2:the-void:2000:victor-ruiz",
    "edc-las-vegas-2025:d1:quantum-valley:2200:victor-ruiz",
@@ -472797,7 +473364,7 @@
    "ultra-miami-2024:d3:the-cove:1600:victor-ruiz"
   ],
   "firstSeen": "2017-07-29",
-  "lastSeen": "2025-11-22",
+  "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
  },
@@ -475547,6 +476114,7 @@
   "billings": [
    "edc-lv-2026:c5",
    "arc-2026:arc-walker-and-royce-b2b-vnssa-midway-d3",
+   "bass-coast-2027:bc27-vnssa",
    "bass-coast-2026:d1:slay-bay:0000:vnssa",
    "beyond-wonderland-socal-2025:d2:caterpillar-s-garden:0000:walker-and-royce-b2b-vnssa",
    "coachella-2018:d6:mojave:1130:vnssa",
@@ -475577,7 +476145,7 @@
    "ultra-miami-2023:d3:the-cove:1730:vnssa"
   ],
   "firstSeen": "2018-04-22",
-  "lastSeen": "2026-09-06",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -476780,6 +477348,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-w-w",
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:2030:w-and-w",
    "countdown-nye-2016:d2:resolution:2100:w-and-w",
    "countdown-nye-2017:d2:infinity-stage:0045:w-and-w",
@@ -476843,7 +477412,7 @@
    "world-club-dome-2022:d3:main-stage:1835:w-and-w"
   ],
   "firstSeen": "2010-07-24",
-  "lastSeen": "2026-07-18",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -480478,6 +481047,21 @@
   "links": []
  },
  {
+  "key": "weska",
+  "name": "Weska",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "ultra-miami-2027:ultra27-charles-d-b2b-weska"
+  ],
+  "firstSeen": "2027-03-26",
+  "lastSeen": "2027-03-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "wesley-bray-and-the-disciples-of-joy",
   "name": "Wesley Bray and the Disciples of Joy",
   "aliases": [
@@ -483829,13 +484413,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-winson",
    "creamfields-2026:d2:steel-yard:2200:winson",
    "electric-love-2026:d3:club-circus:0000:winson",
    "sziget-2025:d1:yettel-colosseum:2000:winson",
    "world-club-dome-2026:d3:unreal-stage:1530:winson"
   ],
   "firstSeen": "2025-08-06",
-  "lastSeen": "2026-08-28",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -485710,6 +486295,7 @@
   "projects": [],
   "billings": [
    "lost-lands-2026:lls59",
+   "bass-coast-2027:bc27-wraz",
    "lightning-in-a-bottle-2023:d5:the-stacks:2100:wraz",
    "lightning-in-a-bottle-2024:d4:the-stacks:2045:wraz",
    "lost-lands-2025:d3:the-crater:1530:wraz",
@@ -485717,7 +486303,7 @@
    "shambhala-2023:d3:amp:1930:wraz"
   ],
   "firstSeen": "2022-07-23",
-  "lastSeen": "2026-09-19",
+  "lastSeen": "2027-07-09",
   "photo": null,
   "links": []
  },
@@ -488089,11 +488675,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "world-club-dome-2027:wcd27-yann-hendriksen",
    "world-club-dome-2026:d2:360-mainstage:1600:yann-hendriksen",
    "world-club-dome-2026:d3:entreluz-kiosk:1700:yann-hendriksen"
   ],
   "firstSeen": "2026-06-06",
-  "lastSeen": "2026-06-07",
+  "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
  },
@@ -490294,6 +490881,7 @@
    "iii-points-2026:iiip-u-uk-uk1mat-u",
    "hard-summer-2026:hs1-u-uk-uk1mat-u",
    "decadence-colorado-2026:dec-yousuke-yukimatsu",
+   "untold-2027:untold27-yousuke-yuk1matsu",
    "coachella-2026:d2:sahara:1815:u-uk-uk1mat-u",
    "coachella-2026:d5:sahara:1815:u-uk-uk1mat-u",
    "dwp-2025:d3:garuda-land:1935:u-uk-uk1mat-u",
@@ -490306,7 +490894,7 @@
    "sziget-2026:d2:yettel-colosseum:0130:u-uk-uk1mat-u"
   ],
   "firstSeen": "2024-06-13",
-  "lastSeen": "2026-12-30",
+  "lastSeen": "2027-08-05",
   "photo": null,
   "links": []
  },
