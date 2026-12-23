@@ -112,7 +112,7 @@ export const ledgerActs = (page) => page.evaluate(() => {
   // (reviewedBy "Commons pipeline: ...") covers the whole artist catalog,
   // past editions included, so only the ones a reachable lineup shows are
   // drawn here; the rest are checked by test-artist-photo-ledger.
-  const handReviewed = (r) => !/^Commons pipeline/.test(r.reviewedBy || '');
+  const handReviewed = (r) => !/^(Commons|Artist site) pipeline/.test(r.reviewedBy || '');
   return { acts: out, ledgerNames: Object.values(led).filter(handReviewed).map(r => r.artist) };
 });
 

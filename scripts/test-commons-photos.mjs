@@ -21,6 +21,10 @@ const music = { ...person, P18: ['Act.jpg'] };
 eq(pickEntity('GRiZ', [ent('Q1', 'Griz', music)]).image, 'Act.jpg', 'case-folded label matches');
 eq(pickEntity('Tiësto', [ent('Q2', 'Tiesto', music)]).entity?.id, 'Q2', 'accent-folded label matches');
 eq(pickEntity('ISOxo', [ent('Q3', 'Someone Else', music, ['ISOxo'])]).entity?.id, 'Q3', 'an alias matches');
+// A name spelled the same in every language carries only Wikidata's "mul" label (Dec 2026).
+const mul = { ...ent('Q40', '', music), labels: { mul: { value: 'Dua Lipa' } } };
+eq(pickEntity('Dua Lipa', [mul]).entity?.id, 'Q40', 'a label kept only under "mul" matches');
+eq(pickEntity('Dua Lipo', [mul]).reason, 'no-item', 'a "mul" label is held to the same key');
 // Refusals.
 eq(pickEntity('Kasbo', [ent('Q4', 'Kasbon', music)]).reason, 'no-item', 'near name is not a match');
 eq(pickEntity('Daniel Allan', [ent('Q12', 'Daniel Allan', { P31: [{ id: 'Q5' }], P106: [{ id: 'Q130857' }], P18: ['DJ.jpg'] })]).image, 'DJ.jpg', 'a DJ occupation counts as music');

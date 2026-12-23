@@ -415,6 +415,42 @@ function getPermanentArtistImage(name) {
   return rec;
 }
 
+// Where to aim a photo. `face` on a ledger row is the measured box of the face
+// (or the group of faces) as fractions of the image, plus the image's own
+// aspect: [x, y, w, h, aspect] (scripts/focus-artist-photos.mjs). Without it a
+// photo keeps the old fixed crop.
+const _clamp01 = v => Math.min(1, Math.max(0, v));
+const _pct = v => Math.round(_clamp01(v) * 1000) / 10 + "%";
+// A square avatar: centre the face, and zoom in (2x at most) when it is small.
+function artistFaceStyle(rec) {
+  const f = rec && rec.face;
+  if (!f) return null;
+  const [x, y, w, h, ar] = f;
+  // Units: the photo's short side is 1.
+  const W = Math.max(ar, 1), H = Math.max(1 / ar, 1);
+  const side = Math.min(1, Math.max(0.5, Math.max(w * W, h * H) * 2.4));
+  const X = Math.min(W - side, Math.max(0, (x + w / 2) * W - side / 2));
+  const Y = Math.min(H - side, Math.max(0, (y + h / 2) * H - side * 0.46));
+  // The browser's own cover square, then a zoom inside it.
+  const ox = Math.min(W - 1, Math.max(0, X + side / 2 - 0.5)), oy = Math.min(H - 1, Math.max(0, Y + side / 2 - 0.5));
+  const out = { objectPosition: `${W > 1 ? _pct(ox / (W - 1)) : "50%"} ${H > 1 ? _pct(oy / (H - 1)) : "50%"}` };
+  if (side < 0.98) {
+    out.transform = `scale(${Math.round(100 / side) / 100})`;
+    out.transformOrigin = `${_pct((X - ox) / (1 - side))} ${_pct((Y - oy) / (1 - side))}`;
+  }
+  return out;
+}
+// A wide banner (the artist page, the welcome card): the face sits above the
+// middle, clear of the name printed along the bottom.
+function artistBannerPosition(rec, boxAspect, fallback) {
+  const f = rec && rec.face;
+  if (!f) return fallback;
+  const [x, y, w, h, ar] = f;
+  const vw = Math.min(1, boxAspect / ar), vh = Math.min(1, ar / boxAspect);
+  const at = (c, seen, target) => seen > 0.999 ? "50%" : _pct((c - seen * target) / (1 - seen));
+  return `${at(x + w / 2, vw, 0.5)} ${at(y + h / 2, vh, 0.4)}`;
+}
+
 // The entry to SHOW for an artist, or null (missing, expired, or unknown).
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
@@ -831,6 +867,7 @@ function useArtistPhoto(name) {
 // falls back to gradient + initials.
 function ArtistSwatch({ artist, size = 44 }) {
   const photo = useArtistPhoto(artist.name);
+  const rec = getArtistImage(artist.name);
   // Letters and digits only: "Wooli (Sunset Set)" is "WS", not "W(".
   const initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return (
@@ -850,6 +887,7 @@ function ArtistSwatch({ artist, size = 44 }) {
         ? <img src={photo} alt={artist.name} style={{
             position: "absolute", inset: 0, width: "100%", height: "100%",
             objectFit: "cover", objectPosition: "center 15%",
+            ...(rec && rec.url === photo ? artistFaceStyle(rec) : null),
           }}/>
         : initials}
     </div>
@@ -1021,7 +1059,7 @@ function DuoFace({ name, size, ring = "", style, className = "" }) {
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
       data-photo-source={photo ? (rec?.source || "") : "initials"}
       style={{ ...(!photo && _duoFaceAccent() ? { "--face-acc": _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
-      {photo ? <img src={photo} alt="" onError={() => setFailed(photo)} /> : _duoInitials(name)}
+      {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
 }
@@ -4054,7 +4092,7 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistBannerPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,

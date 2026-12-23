@@ -102,7 +102,8 @@ function _ArtFace({
     }
   }, rec ? React.createElement("img", {
     src: rec.url,
-    alt: ""
+    alt: "",
+    style: artistFaceStyle(rec)
   }) : _duoInitials(name));
 }
 function ArtistsDirectoryScreen({
