@@ -482,6 +482,21 @@ function preEventCountdown(savedIds) {
     mins: Math.floor(diff / 60000 % 60),
     secs: Math.floor(diff / 1000 % 60),
     weekend: FESTIVAL_CONFIG.weekendStartMs ? targetMs === FESTIVAL_CONFIG.weekendStartMs?.W2 ? "W2" : "W1" : null,
+    calDays: (() => {
+      if (typeof _calendarDaysUntil !== "function") return null;
+      var ymd = null;
+      try {
+        if (FESTIVAL_CONFIG.tz) ymd = new Intl.DateTimeFormat("en-CA", {
+          timeZone: FESTIVAL_CONFIG.tz,
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit"
+        }).format(targetMs);
+      } catch (e) {
+        ymd = null;
+      }
+      return ymd ? _calendarDaysUntil(ymd, now) : null;
+    })(),
     targetMs
   };
 }
@@ -2052,6 +2067,11 @@ function HomeScreen({
       ...state,
       tab: "map"
     })
+  }, !isPostFestival && _officialTicketsUrl() && {
+    id: "tickets",
+    label: "Tickets",
+    sub: "Official",
+    href: _officialTicketsUrl()
   }, !isPostFestival && {
     id: "tonight",
     label: "Sun & weather",
@@ -2160,7 +2180,7 @@ function HomeScreen({
   var tba = typeof isScheduleTBA === "function" && isScheduleTBA(FESTIVAL_CONFIG.id);
   var savedRows = activeLineup(savedIds).filter(a => savedIds.includes(a.id)).sort((a, b) => (a.day ?? 99) - (b.day ?? 99) || (a.start ? toNightMin(a.start) : 9999) - (b.start ? toNightMin(b.start) : 9999));
   var liveCount = liveStrip.filter(s => s.artist).length;
-  var stampText = countdown ? countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN` : "";
+  var stampText = countdown ? countdown.days > 0 && countdown.calDays > 0 ? `IN ${countdown.calDays} DAY${countdown.calDays === 1 ? "" : "S"}` : countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN` : "";
   var steps = [{
     id: "people",
     title: ["Pick your", "people."],
@@ -2202,12 +2222,14 @@ function HomeScreen({
     id,
     label,
     sub,
-    onClick
+    onClick,
+    href
   }) => ({
     id,
     label: label.toUpperCase(),
     sub: sub ? sub.toUpperCase() : null,
-    onClick
+    onClick,
+    href
   }));
   var claim = isLive ? React.createElement(NpClaim, {
     eyebrow: `${liveCount} LIVE NOW / NO SETS SAVED`,
@@ -2453,8 +2475,8 @@ function HeadlinerHighlights({
       paddingRight: 16
     }
   }, dayGroups.map(g => {
-    var gateMs = g.meta?.midnightUtc ? g.meta.midnightUtc + 18 * 3600000 : 0;
-    var daysUntil = gateMs > Date.now() ? Math.ceil((gateMs - Date.now()) / 86400000) : 0;
+    var ymd = g.meta && g.meta.y ? `${g.meta.y}-${String(g.meta.m + 1).padStart(2, "0")}-${String(g.meta.d).padStart(2, "0")}` : null;
+    var daysUntil = Math.max(0, _calendarDaysUntil(ymd, Date.now()) || 0);
     return React.createElement("div", {
       key: g.day,
       style: {
@@ -5100,6 +5122,10 @@ function NpGallery() {
     }
   })))))));
 }
+function _officialTicketsUrl() {
+  var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.officialEvent && FESTIVAL_CONFIG.officialEvent.tickets;
+  return typeof u === "string" && /^https:\/\//.test(u) ? u : null;
+}
 function NpUtility({
   eyebrow,
   links
@@ -5113,7 +5139,17 @@ function NpUtility({
   }, eyebrow), React.createElement("div", {
     className: "np-links",
     "data-today-essentials": true
-  }, links.map(l => React.createElement("button", {
+  }, links.map(l => l.href ? React.createElement("a", {
+    key: l.id,
+    className: "np-link",
+    "data-np-link": l.id,
+    href: l.href,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": `${l.sub ? `${l.label}, ${l.sub}` : l.label} (opens the festival's site)`
+  }, React.createElement("span", null, l.label, l.sub && React.createElement("b", null, l.sub)), React.createElement("span", {
+    "aria-hidden": "true"
+  }, "↗")) : React.createElement("button", {
     type: "button",
     key: l.id,
     className: "np-link",

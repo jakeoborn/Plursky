@@ -79,6 +79,19 @@ function posterCountdownModel(entry, now) {
     return out;
   }
   const ms = Math.max(0, (startMs || 0) - now);
+  // A day or more out, the numeral is CALENDAR days to the first printed day
+  // (data.jsx _festivalDaysToGo), the rule the Coming up cards and the /f/
+  // pages use, and there is no hours grid: startMs is gates for some
+  // festivals and local midnight for others (DWP), so a clock to it showed
+  // "1 DAY TO GO" over a card reading "In 3 days" (board W02). Inside the
+  // last 24 hours the clock to startMs is the useful thing and it stays.
+  const cal = typeof _festivalDaysToGo === "function" ? _festivalDaysToGo(c, now) : null;
+  if (cal != null && cal >= 1 && ms >= 86400000) {
+    out.big = String(cal); out.unit = cal === 1 ? "DAY TO GO" : "DAYS TO GO";
+    out.cells = [];
+    out.caption = `${c.name} starts ${cal === 1 ? "tomorrow" : `in ${cal} days`}`;
+    return out;
+  }
   const days = Math.floor(ms / 86400000);
   const hrs = Math.floor(ms / 3600000) % 24;
   const mins = Math.floor(ms / 60000) % 60;
@@ -239,9 +252,9 @@ function PosterCountdown({ target, onEnter }) {
               {m.place && <span className="pc-dm" style={{ marginLeft: "auto", paddingBottom: 2, textAlign: "right", flex: "0 1 auto", maxWidth: "100%" }}>{m.place}</span>}
             </div>
           )}
-          <div className="pc-cells" aria-hidden="true" style={{ "--pc-n": m.cells.length }}>
+          {m.cells.length > 0 && <div className="pc-cells" aria-hidden="true" style={{ "--pc-n": m.cells.length }}>
             {m.cells.map(([k, v]) => <span key={k}><span className="pc-k">{k}</span><b>{v}</b></span>)}
-          </div>
+          </div>}
           <button type="button" className="pc-go" onClick={() => onEnter && onEnter(c.id)}>
             <span>{label}</span>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12 H19" /><path d="M13 6 L19 12 L13 18" /></svg>

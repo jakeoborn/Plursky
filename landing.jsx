@@ -638,15 +638,18 @@ function _spotlightWhen(entry, now) {
   if (phase === "live") return { live: true, label: "Happening now" };
   const start = entry?.config?.startMs;
   if (!start) return { live: false, label: entry?.config?.dates || "Upcoming" };
-  // Counted the way the festival's own Today hero counts (whole days down),
-  // so the card and the screen it opens never disagree by a day.
+  // Calendar days to the first printed day (_festivalDaysToGo, data.jsx), not
+  // whole 24-hour periods to startMs: startMs is gates for some festivals and
+  // local midnight for others, which put DWP and Tomorrowland Thailand (both
+  // Dec 11-13) a day apart side by side (board W02). Hours only on the day.
   const ms = start - now;
-  const days = Math.floor(ms / 86400000);
+  const cal = typeof _festivalDaysToGo === "function" ? _festivalDaysToGo(entry.config, now) : null;
+  const days = cal == null || cal < 0 ? Math.floor(ms / 86400000) : cal;
   if (days <= 0) {
     const hrs = Math.floor(ms / 3600000);
     return { live: false, label: hrs > 0 ? `In ${hrs} hr` : "Starting soon" };
   }
-  if (days === 1) return { live: false, label: "In 1 day" };
+  if (days === 1) return { live: false, label: "Tomorrow" };
   if (days < 14) return { live: false, label: `In ${days} days` };
   if (days < 63) return { live: false, label: `In ${Math.round(days / 7)} weeks` };
   return { live: false, label: `In ${Math.round(days / 30.4)} months` };
@@ -1100,7 +1103,8 @@ function LandingNextUp({ target, onEnter }) {
   const words = typeof npWords === "function" ? npWords(c.name) : [{ w: c.name }];
   const shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
   const nb = typeof npNoBreak === "function" ? npNoBreak : (x) => x;
-  const cells = m.cells || [];
+  // A day or more out the model has no clock, only the calendar count: show that.
+  const cells = m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
   return (
     <section className="np-poster lp-ticket" data-landing-countdown={c.id} data-np-accent={sk ? sk.acc : "none"}
       style={sk ? { "--np-rule": sk.acc } : undefined} aria-label={`${eyebrow}: ${c.name}`}>
