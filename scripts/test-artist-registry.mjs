@@ -225,6 +225,11 @@ const out = build();
   const lasership = registry.find(r => r.key === 'lasership');
   check(lasership && lasership.kind === 'project' && lasership.parents.includes('levity'), `Lasership is not Levity's project: ${JSON.stringify(lasership)}`);
   const cl = billings.find(b => /Cloonee/i.test(b.printed) && b.source === 'live');
+  // Summerfest 2024: J.P. opened at 19:15 for a bill that starts 19:30, so he did not close; nobody on the bill is known to have.
+  const sf = (d, w) => billings.filter(b => b.festivalId === 'summerfest-2024' && b.stage === 'American Family Insurance Amphitheater' && b.day === d && w(b));
+  const jp = billings.find(b => b.festivalId === 'summerfest-2024' && b.printed === 'J.P.' && b.start === '19:15');
+  check(jp && jp.closing === false && sf(jp.day, b => !b.start).length > 1 && sf(jp.day, b => !b.start).every(b => b.closing === null), `a timed opener is recorded as closing over a later shared bill: ${JSON.stringify(jp)}`);
+  check([4, 7].every(d => sf(d, () => true).length && sf(d, b => b.closing).length === 0), 'a night whose time is disputed still names a closing set');
   check(cl && cl.closing !== null && cl.date, `control: a timed live billing has no closing flag or date: ${JSON.stringify(cl)}`);
 }
 

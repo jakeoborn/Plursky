@@ -143,6 +143,21 @@ const tileK = pick((k, h) => /class="tile"/.test(h));
 const photoK = pick((k, h) => /<img /.test(h));
 const pastOnlyK = pick((k, h) => /is billed at \d+ past festival edition/.test(h));
 const untimed26K = pick(k => !timed26Of(k) && careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026));
+{ // A past set whose bill start is known says so, never "time TBA".
+  const h = readFileSync(join(DIR, 'halsey', 'index.html'), 'utf8'), li = (h.match(/<li>[^\n]*Summerfest 2022[^\n]*/) || [''])[0];
+  if (/on a bill from 7:30 PM/.test(li) && !/time TBA/.test(li)) ok(); else fail(`Halsey's Summerfest 2022 row does not say when the bill started: ${li}`);
+}
+{ // The look-back and the history say the same of one set, in every artist page.
+  const bad = []; let seen = 0;
+  for (const [k, { b: rows }] of Object.entries(careers.artists)) {
+    const known = rows.filter(r => !r[4] && r[15] != null);
+    if (!known.length || !existsSync(join(ROOT, 'artists', k, 'index.html'))) continue;
+    const page = readFileSync(join(ROOT, 'artists', k, 'index.html'), 'utf8'), chips = page.match(/<span class="tm">[^<]*<\/span>/g) || [];
+    const all = rows.filter(r => !r[4]);
+    if (all.length === known.length && chips.length) { seen++; if (chips.some(c => /time TBA/.test(c))) bad.push(k); }
+  }
+  if (seen >= 5 && !bad.length) ok(); else fail(`the look-back says "time TBA" where the history knows more (${seen} pages checked): ${bad.slice(0, 5).join(', ')}`);
+}
 const untimedDayK = pick((k, h) => /<li><time datetime="[^"]*">[^\n]*billed, time TBA/.test(h));
 const read = k => readFileSync(join(DIR, k, 'index.html'), 'utf8');
 const mutants = [

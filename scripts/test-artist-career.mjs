@@ -195,7 +195,8 @@ function judge(fx, v, tag) {
     if (/^First /.test(c.text) && !/in our records/.test(c.text)) p.push(`"${c.text}" is a first not scoped "in our records"`);
     if (c.kind === 'billing') {
       const x = rows[0];
-      if (!x[4] && !c.text.includes('time TBA')) p.push(`untimed ${x[0]} does not read "time TBA"`);
+      const want = x[15] ? 'on a bill from ' : x[15] === 0 ? 'published times differ' : 'time TBA';
+      if (!x[4] && !c.text.includes(want)) p.push(`untimed ${x[0]} does not read "${want}"`);
       if (x[11] && !c.text.includes('as published')) p.push(`archived ${x[0]} does not say "as published"`);
     }
   }

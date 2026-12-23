@@ -77,7 +77,7 @@ const AS_OF = (() => { const d = new Date(`${LIB_LAST}T12:00:00Z`); d.setUTCDate
 // careers billing row: [id, festIdx, date, stage, start, end, setTag, role, closing,
 //   mainStage, partners, published, openEnd, liveId, date2?]
 const B = r => ({ id: r[0], fest: careers.festivals[r[1]], date: r[2], stage: r[3], start: r[4], end: r[5], setTag: r[6],
-  role: r[7], partners: r[10] || [], published: r[11], openEnd: !!r[12], liveId: r[13] });
+  role: r[7], partners: r[10] || [], published: r[11], openEnd: !!r[12], liveId: r[13], bill: r[15] });
 
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -148,7 +148,7 @@ function whenCell(b) {
 }
 
 function setLine(b) {
-  const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : 'billed, time TBA';
+  const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : untimed(b.bill) || 'billed, time TBA';
   return [b.stage, time].filter(Boolean).join(' · ');
 }
 
@@ -310,15 +310,20 @@ ${hours.map((h, i) => `        <span class="grid" style="top:${top(h)}%"></span>
 
 // One line per distinct set in a year: a set printed the same on both
 // weekends (ACL, Coachella) reads once, with "both weekends" or "×N".
+// What is known of a set with no start of its own: when its bill began, or
+// that published times differ. One wording for the history and the look-back.
+function untimed(bill) {
+  return bill ? `on a bill from ${clock(bill)}` : bill === 0 ? 'published times differ' : '';
+}
 function setChips(sets) {
   const groups = [];
   for (const x of sets) {
-    const g = groups.find(g => g.x.stage === x.stage && g.x.start === x.start && g.x.end === x.end && g.x.closing === x.closing && g.x.main === x.main);
+    const g = groups.find(g => g.x.stage === x.stage && g.x.start === x.start && g.x.end === x.end && g.x.bill === x.bill && g.x.closing === x.closing && g.x.main === x.main);
     if (g) { g.n++; g.dates.push(x.date); } else groups.push({ x, n: 1, dates: [x.date] });
   }
   return groups.map(({ x, n, dates }) => {
     const weeks = n === 2 && dates[0] && dates[1] && Math.abs(Date.parse(dates[1]) - Date.parse(dates[0])) === 7 * 864e5;
-    const t = x.start ? `${clock(x.start)}${x.end && !x.openEnd ? `–${clock(x.end)}` : ''}` : 'time TBA';
+    const t = x.start ? `${clock(x.start)}${x.end && !x.openEnd ? `–${clock(x.end)}` : ''}` : untimed(x.bill) || 'time TBA';
     return `<span class="set"><span class="stg">${esc(x.stage || 'Stage TBA')}</span><span class="tm">${esc(t)}</span>${weeks ? '<span class="rep">both weekends</span>' : n > 1 ? `<span class="rep">×${n}</span>` : ''}${x.main ? '<span class="tag">main stage</span>' : ''}${x.closing ? '<span class="tag close">closed the stage</span>' : ''}</span>`;
   }).join('');
 }
