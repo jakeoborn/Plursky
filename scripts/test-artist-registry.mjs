@@ -67,6 +67,13 @@ const out = build();
   check([...byFold.values()].every(n => n === 1), `spelling variants left as separate artists: ${[...byFold].filter(([, n]) => n > 1).slice(0, 5).map(([f]) => f)}`);
   const fc = registry.find(r => r.key === 'fcukers');
   check(fc && fc.name === 'Fcukers' && fc.aliases.includes('FCUKERS'), `display name: fcukers → ${JSON.stringify(fc && { name: fc.name, aliases: fc.aliases })}`);
+  // A renamed act keeps its old name for the page and the in-app search, which
+  // must look at it; a respelled one (Fcukers) has no old name.
+  const cs = registry.find(r => r.key === 'chris-stussy');
+  check(cs && cs.name === 'Chris Stassy' && cs.was === 'Chris Stussy' && !('was' in fc), `renamed act: ${JSON.stringify(cs && { name: cs.name, was: cs.was })}`);
+  check(JSON.parse(readFileSync('data/artists/directory.json', 'utf8')).artists.find(a => a.k === 'chris-stussy')?.w === 'Chris Stussy', 'the directory row carries no old name for a renamed act');
+  check(/\[a\.n, a\.w \|\| "", /.test(readFileSync('artists.jsx', 'utf8')), 'the in-app artist search does not look at the old name');
+  check(/Formerly billed as Chris Stussy\./.test(readFileSync('artists/chris-stussy/index.html', 'utf8')), 'the page of a renamed act does not say its old name');
   // No email address in the public files ("Cigarettes @ Sunset" is a band).
   const email = /[\w.+-]+@[\w-]+\.[\w.]+/;
   check(!email.test(JSON.stringify(registry)) && !email.test(JSON.stringify(billings)), 'an email address in the generated artist files');

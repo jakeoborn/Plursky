@@ -232,7 +232,7 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const openHref = open ? `/?f=${esc(open.fest.id)}&amp;artist=${esc(open.liveId)}` : '/';
 
   const url = `${ORIGIN}/artists/${key}/`;
-  const ld = { '@context': 'https://schema.org', '@type': 'MusicGroup', name, url };
+  const ld = { '@context': 'https://schema.org', '@type': 'MusicGroup', name, ...(r.was ? { alternateName: r.was } : {}), url };
   const events = now.filter(b => b.start).map(b => {
     const cfg = cfgOf.get(b.fest.id)?.config || {};
     const off = Number.isFinite(cfg.utcOffsetHours) ? cfg.utcOffsetHours : null;
@@ -258,7 +258,7 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   <div class="head">${pic}<div>
   <h1>${esc(name)}</h1>
   <p class="intro">${esc(intro)}</p>
-${heroStats(L, bs)}${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.</p>\n` : ''}  <p class="go"><a class="btn primary" href="${openHref}">Open in Plursky</a></p>
+${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${heroStats(L, bs)}${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.</p>\n` : ''}  <p class="go"><a class="btn primary" href="${openHref}">Open in Plursky</a></p>
   </div></div>
 </div></div>
 <div class="wrap">
