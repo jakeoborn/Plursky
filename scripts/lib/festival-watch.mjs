@@ -79,15 +79,28 @@ export function lineEntries(line) {
   return parts.map(p => normWords(p).replace(/ (?:live|dj set|live set)$/, ""));
 }
 
+// The labels of the site's own menus: the links inside <nav>, and WordPress menu
+// items. Day Zero's menu lists its other cities ("Bali", "Milagres"), and an act
+// is called Milagres; the footer repeats the labels outside any menu. So a line
+// that is only a menu label names a page of the site, wherever it is printed.
+export function menuLabels(html) {
+  const src = String(html).replace(/<!--[\s\S]*?-->/g, " ");
+  const menus = [...src.matchAll(/<nav\b[\s\S]*?<\/nav>/gi)].map(m => m[0]).join("\n");
+  const links = [...menus.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/gi),
+    ...src.matchAll(/<li\b[^>]*\bmenu-item\b[^>]*>\s*<a\b[^>]*>([\s\S]*?)<\/a>/gi)];
+  return new Set(links.map(m => normWords(visibleText(m[1]))).filter(Boolean));
+}
+
 // Every known name the text prints as an entry of its own, by registry name,
 // sorted. A bill sets each act apart (its own element, or commas, slashes, B2B);
 // a sentence that happens to contain a word some act is named after ("we are
 // thrilled to share with you", "firelight, music, movement and connection")
 // does not name that act, and "CHLOÉ CAILLET" is not Chlöe.
-export function knownHits(text, index) {
+export function knownHits(text, index, labels = new Set()) {
   const out = new Set();
   // `{title}` is an unfilled template slot, not text.
   for (const line of String(text).replace(/\{[^{}\n]*\}/g, " ").split(/\n/)) {
+    if (labels.has(normWords(line))) continue;
     const whole = index.get(normWords(line).replace(/ (?:live|dj set|live set)$/, "")) || index.get(normWords(line));
     if (whole) { out.add(whole); continue; }
     const entries = lineEntries(line), hits = entries.map(e => index.get(e)).filter(Boolean);
@@ -156,7 +169,7 @@ export const READER = 2;
 // What one read of one page says.
 export function pageSignal(html, index, years) {
   const text = visibleText(html);
-  const hits = knownHits(text, index);
+  const hits = knownHits(text, index, menuLabels(html));
   const times = clockTimes(text);
   const words = normWords(text).split(" ").filter(Boolean).length;
   // Insomniac pages print the wall clock as a UTC epoch: its UTC date is the show date.

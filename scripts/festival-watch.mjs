@@ -243,6 +243,15 @@ async function selfTest() {
   ok("REAL: CHLOÉ CAILLET is not Chlöe, and SECRET ECHOES (LIVE) is not Echoes", reads("<li>CHLOÉ CAILLET</li><li>SECRET ECHOES (LIVE)</li>") === "Chloé Caillet,Secret Echoes");
   ok("REAL: names set apart on one line all count (parentheses, commas, B2B, a leading +)",
      reads("<li>RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</li><li>SATORI (LIVE)</li><li>+ Simon Patterson</li><li>DPMO Presents: beastboi. B2B FuntCase B2B Versa</li>") === "FuntCase,Raresh,Rhadoo,Satori,Simon Patterson,Versa");
+  {
+    const li = buildNameIndex(["Milagres", "Merchandise", "Damian Lazarus"].map(name => ({ name, kind: "performer" })));
+    const hits = html => pageSignal(html, li, [2027]).hits.join();
+    const bill = "<li>DAMIAN LAZARUS</li>";
+    ok("REAL: a menu label is not an act, in the menu or repeated in the footer (Day Zero's Milagres)",
+       hits(`<li id="menu-item-109" class="menu-item menu-item-type-post_type"><a href="/milagres/"><span>Milagres</span></a></li>${bill}<p><a href="/bali/">Bali</a><br /> <a href="/milagres/">Milagres</a></p>`) === "Damian Lazarus");
+    ok("a <nav> link is a menu label too (Merchandise)", hits(`<nav><a href="/shop">Merchandise</a></nav>${bill}`) === "Damian Lazarus");
+    ok("the same name on a bill, on a site with no such menu label, is an act", hits(`<nav><a href="/faq">FAQ</a></nav><li>Milagres</li>${bill}`) === "Damian Lazarus,Milagres");
+  }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
   ok("REAL: an act billed as A + B is on the page when A and B are listed apart", actsOnPage(["John Askew + Simon Patterson"], ["John Askew", "Simon Patterson"]).length === 1 && !actsOnPage(["John Askew + Simon Patterson"], ["John Askew"]).length);
   ok("a member of a billed project is not a new name", hitsNotInActs(["Raresh", "Rhadoo", "Satori"], ["RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)"]).join() === "Satori");
