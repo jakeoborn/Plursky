@@ -127,6 +127,14 @@ export function billOrder(x, y) {
 // opens deadmau5, The Strokes, The Black Keys; Lollapalooza 2010 The Strokes,
 // Arcade Fire, The Black Keys; Sziget 2022 RÜFÜS DU SOL, Dua Lipa, Calvin Harris.
 export const NEAR = 2;
+// Every performer an edition credits for each of its acts: the act's own, plus
+// any a set credits itself (build-editions.mjs settleCredits). Counting years
+// and bookings reads this; the bill, its links and its order read the act.
+export function creditKeys(edition) {
+  const out = new Map((edition.artists || []).map(a => [a.id, [...(a.performers && a.performers.length ? a.performers : a.key ? [a.key] : [])]]));
+  for (const s of edition.sets || []) for (const k of s.performers || []) if (out.has(s.artistId) && !out.get(s.artistId).includes(k)) out.get(s.artistId).push(k);
+  return out;
+}
 const soloKey = a => (a.performers && a.performers.length ? (a.performers.length === 1 ? a.performers[0] : null) : a.key || null);
 // performer key → the years it played a headline slot, newest first.
 export function headYears(editions) {
