@@ -87,7 +87,7 @@ can never overwrite good data.
 
 ## Alerts
 
-On since 2026-12-22 (Jake's word). A run that finds something new opens one
+Off at the moment. When on, a run that finds something new opens one
 issue labelled `festival-watch` that mentions the repository owner; GitHub
 delivers it by email and as a push in the GitHub app. Set the repository
 variable `FESTIVAL_WATCH_ALERTS` to `off` to stop them. Everything is also in each run's summary and on the `watch-state`

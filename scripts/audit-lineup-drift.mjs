@@ -51,7 +51,7 @@ export const performers = name => decode(name).replace(/\s*\([^)]*\)\s*/g, " ")
 // not reporting a missing act.
 export const members = name => {
   const d = decode(name), out = [];
-  for (const m of d.matchAll(/\(([^)]*)\)/g)) out.push(...m[1].split(/\s*,\s*|\s+(?:b2b|b3b|x|&)\s+/i));
+  for (const m of d.matchAll(/\(([^)]*)\)/g)) out.push(...m[1].split(/\s*,\s*|\s+(?:b2b|b3b|x|&|\+)\s+/i));
   out.push(...d.replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+presents?:?.*$/i, "").split(/\s+(?:x|\+)\s+/i));
   return out.map(s => s.trim()).filter(Boolean);
 };

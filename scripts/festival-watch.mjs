@@ -171,8 +171,8 @@ async function run(eds, index, state, nowMs, all) {
     }
     const cur = pageSignal(r.html, index, years);
     // A failed read in between does not count as the "before": compare with the last good read.
-    // One made by older reading rules is a new baseline, not a "before".
-    const before = prev?.hits && prev.reader === READER ? prev : null;
+    // compareSignals sets its names aside if older reading rules made it.
+    const before = prev?.hits ? prev : null;
     for (const e of compareSignals(ed, url, before, cur)) events.push({ edition: ed.id, name: ed.name, ...e });
     if (/data-timestamp-start=/.test(r.html) && !ed.timed) {
       const { parseDay } = await import("./fetch-insomniac-settimes.mjs");
@@ -254,10 +254,42 @@ async function selfTest() {
     ok("an act on the bill survives a menu link with the same name", hits(`${menu}${bill}<li>MILAGRES</li>${footer}`) === "Damian Lazarus,Milagres");
     ok("...also when the bill links the act to its own page", hits(`${menu}${bill}<li><a href="https://x.test/artists/milagres/">Milagres</a></li>${footer}`) === "Damian Lazarus,Milagres");
   }
+  {
+    const li = buildNameIndex(["Chris Lake", "Chris Lorenzo", "Donato Dozzy", "Batu Khan", "Born Dirty", "Cassius", "Jayceeoh", "Clips x Ahoy", "Collabs3000 (Chris Liebing & Speedy J)", "Chris Liebing", "Speedy J",
+      "Kaskade", "Subtronics", "Charlotte de Witte", "12th Planet", "Tyler, The Creator", "DPMO Presents: beastboi.", "FuntCase", "Ben Nicky Presents Xtreme", "Ben Nicky", "The Martinez Brothers", "Martinez Brothers",
+      "Bonobo", "Bonobo DJ Set", "AKA AKA", "Sterac", "Steve Rachmad", "Above & Beyond", "Movement", "Share", "Dubba D"].map(name => ({ name, kind: "performer" })));
+    const is = (label, html, want) => { const got = pageSignal(html, li, [2027]).hits.join(" | "); ok(`${label} (read: ${got || "nothing"})`, got === want); };
+    is("REAL: A & B names both", "<li>Chris Lake &amp; Chris Lorenzo</li>", "Chris Lake | Chris Lorenzo");
+    is("REAL: A & B with one act Plursky does not know names the other", "<li>Donato Dozzy &amp; Batu</li>", "Donato Dozzy");
+    is("REAL: A & B & C", "<li>Born Dirty &amp; Jaw &amp; Cassius</li>", "Born Dirty | Cassius");
+    is("REAL: an x inside a name beside an &", "<li>Jayceeoh &amp; Clips x Ahoy</li>", "Clips x Ahoy | Jayceeoh");
+    is("REAL: a named project also names its members", "<li>Collabs3000 (Chris Liebing &amp; Speedy J)</li>", "Chris Liebing | Collabs3000 (Chris Liebing & Speedy J) | Speedy J");
+    is("an act whose own name has an & is one act", "<li>Above &amp; Beyond</li>", "Above & Beyond");
+    is("an act whose own name has a comma, inside a comma list", "<p>Tyler, The Creator, Kaskade, Subtronics</p>", "Kaskade | Subtronics | Tyler, The Creator");
+    is("REAL: a name holding 'Presents', in a B2B", "<li>DPMO Presents: beastboi. B2B FuntCase</li>", "DPMO Presents: beastboi. | FuntCase");
+    is("REAL: 'A Presents B' names A", "<li>Ben Nicky Presents Xtreme</li>", "Ben Nicky | Ben Nicky Presents Xtreme");
+    is("REAL: with and without 'The'", "<li>The Martinez Brothers</li>", "Martinez Brothers | The Martinez Brothers");
+    is("REAL: 'aka' separates two names, and is part of one", "<li>Sterac aka Steve Rachmad</li><li>AKA AKA feat. Thalstroem</li>", "AKA AKA | Sterac | Steve Rachmad");
+    is("REAL: a line that starts with B2B", "<div>Kaskade</div><div>B2B Dubba D</div>", "Dubba D | Kaskade");
+    is("a clock time beside the name", "<li>21:00 Kaskade</li><li>Subtronics 9:30 PM</li>", "Kaskade | Subtronics");
+    is("a name wrapped in the source, over spans, or over a <br>", "<h3>Charlotte\n   de Witte</h3>", "Charlotte de Witte");
+    is("...over spans", "<h3><span>Charlotte</span> <span>de Witte</span></h3>", "Charlotte de Witte");
+    is("...over a <br>", "<h3>Charlotte<br>de Witte</h3>", "Charlotte de Witte");
+    is("<br> also sets two acts apart", "<p>Kaskade<br>Subtronics<br>Chris Lake</p>", "Chris Lake | Kaskade | Subtronics");
+    is("buttons, bold runs, definition lists and opening blocks end a line", "<button>Kaskade</button><button>Subtronics</button><strong>Chris Lake</strong><strong>Born Dirty</strong><dl><dt>Cassius</dt><dd>Jayceeoh</dd></dl><div>Hello there everyone <h3>Speedy J</h3></div>", "Born Dirty | Cassius | Chris Lake | Jayceeoh | Kaskade | Speedy J | Subtronics");
+    is("a name that starts with a digit", "<p>12th Planet, Subtronics, Kaskade</p>", "12th Planet | Kaskade | Subtronics");
+    is("a day and a stage beside the name", "<li>Kaskade | Saturday | Main Stage</li><li>Subtronics (Main Stage, Friday)</li>", "Kaskade | Subtronics");
+    is("w/ separates two names", "<li>Kaskade w/ Subtronics</li>", "Kaskade | Subtronics");
+    is("a set label after the name, bracketed or not", "<li>Kaskade Sunrise Set</li><li>Subtronics (Extended Set)</li><li>Bonobo DJ Set</li>", "Bonobo | Bonobo DJ Set | Kaskade | Subtronics");
+    is("a menu that lists the bill's own acts leaves the bill alone", `<nav><a href="/artists/kaskade">Kaskade</a></nav><p><a href="/artists/kaskade">Kaskade</a></p>`, "Kaskade");
+    is("an old '<!--' inside a script does not swallow the page", "<script><!--\nx</script><li>Kaskade</li><!-- end -->", "Kaskade");
+    is("two ordinary words, one of them an act's name, are not a bill", "<p>Yoga, Movement</p><p>Share: Facebook</p><button>Share</button>", "");
+    ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);
+  }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
   ok("REAL: an act billed as A + B is on the page when A and B are listed apart", actsOnPage(["John Askew + Simon Patterson"], ["John Askew", "Simon Patterson"]).length === 1 && !actsOnPage(["John Askew + Simon Patterson"], ["John Askew"]).length);
   ok("a member of a billed project is not a new name", hitsNotInActs(["Raresh", "Rhadoo", "Satori"], ["RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)"]).join() === "Satori");
-  ok("every read says which rules made it, so a rule change starts a new baseline", sig([]).reader === READER);
+  ok("every read says which rules made it", sig([]).reader === READER);
   ok("clock times are counted; years, prices and scores are not", sig([], "<p>9:30 PM 21:30 10h15 2027 $129.99 3-1 24:00</p>").times === 3);
   const stub = { id: "x-2027", year: 2027, acts: [], timed: 0, prevLineup: ["Kaskade", "Zedd", "RL Grime", "ISOxo", "Level Up", "Ocean", "Odesza", "Fisher", "Mau P", "Subtronics", "Dom Dolla", "Chris Lake", "Charlotte de Witte"] };
   const teaser = sig(["Fred again..", "Peggy Gou"]);
@@ -317,6 +349,14 @@ async function selfTest() {
   ok("MUTATION: a festival with times in does not get 'published' again", !compareSignals({ ...have, timed: 40 }, "u", noTimes, withTimes).some(e => e.type === "set-times-published"));
   const moved = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(23) + "<span>11:45 PM</span>");
   ok("an imported timetable whose times moved is SET-TIMES-CHANGED", compareSignals({ ...have, timed: 40 }, "u", withTimes, moved).some(e => e.type === "set-times-changed"));
+  {
+    const old = r => ({ ...r, reader: READER - 1 });
+    const c = compareSignals({ ...have, timed: 40 }, "u", old(withTimes), moved);
+    ok("after a reader change, names start a new baseline but a moved timetable is still reported", c.length === 1 && c[0].type === "set-times-changed");
+    const p = compareSignals({ ...have, acts: ["Fisher"] }, "u", old(noTimes), withTimes).find(e => e.type === "set-times-published");
+    ok("...and a timetable that goes up in that same hour is news, not 'already there'", p && !p.firstSight);
+    ok("...while its names are not reported as new", !compareSignals(have, "u", old(p1), p2).some(e => /^lineup-/.test(e.type)));
+  }
   const ed = (acts, timed, days) => ({ acts, timed, startMs: Date.UTC(2027, 0, 1) + days * 864e5 });
   const now = Date.UTC(2027, 0, 1);
   ok("cadence: a stub inside 240 days every 2 h, beyond every 12 h", cadenceHours(ed([], 0, 100), now) === 2 && cadenceHours(ed([], 0, 300), now) === 12);

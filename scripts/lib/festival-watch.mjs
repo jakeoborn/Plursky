@@ -18,10 +18,20 @@ import { decode, performers, members } from "../audit-lineup-drift.mjs";
 
 // ---------- text ----------
 // Visible text only: <script> payloads keep stale names, <style> holds noise.
-export const visibleText = html => decode(String(html)
+// They go before comments: an old-style "<!--" inside a script would otherwise
+// swallow the page up to the next "-->".
+const markupOnly = html => String(html)
   .replace(/<(script|style|noscript|template|svg)\b[\s\S]*?<\/\1>/gi, " ")
-  .replace(/<!--[\s\S]*?-->/g, " ")
-  .replace(/<br\s*\/?>|<\/(p|div|li|h\d|span|a|td|tr|section|article)>/gi, "\n")
+  .replace(/<!--[\s\S]*?-->/g, " ");
+// Line breaks come from the markup, not from how the source is wrapped. A block
+// ends the line ("\n"). A <br>, a closed <span> or two bold runs side by side
+// may be one name on two lines or two names, so they leave a soft break ("\v")
+// that the name reader tries both ways.
+const BLOCK = /<\/?(?:p|div|li|ul|ol|dl|dt|dd|h\d|table|thead|tbody|tr|td|th|section|article|header|footer|main|aside|nav|figure|figcaption|button|option|label|blockquote)\b[^>]*>|<\/a>/gi;
+export const visibleText = html => decode(markupOnly(html)
+  .replace(/\s+/g, " ")
+  .replace(BLOCK, "\n")
+  .replace(/<br\s*\/?>|<\/(?:span|time)>|<\/(?:strong|b|em|i)>(?=\s*[<\n])/gi, "\v")
   .replace(/<[^>]+>/g, " "));
 
 // "Chloé Caillet", "CHLOE CAILLET" and "chloe-caillet" all read "chloe caillet".
@@ -45,7 +55,9 @@ const PAGE_WORDS = new Set(("lineup line up tickets ticket camping faq info abou
   "previous page legal imprint accessibility support help gallery photos videos video photo artists artist " +
   "lineups radio podcast tour world wide global united states america europe asia water food drink drinks " +
   "bar bars art arts love peace unity respect dance night day days dawn dusk heaven paradise wonderland " +
-  "forest river beach desert city cities summer winter spring autumn fall").split(" "));
+  "forest river beach desert city cities summer winter spring autumn fall tuesday wednesday january february " +
+  "march april june july august september october november december share health copyright merchandise " +
+  "application cancel").split(" "));
 
 // The registry names, ready for word-for-word lookup.
 export function buildNameIndex(registry) {
@@ -68,35 +80,102 @@ export function buildNameIndex(registry) {
 }
 
 // How a bill separates acts on one line, and what it prints beside a name.
-const BETWEEN = /\s*[,;·•|/()[\]:]\s*|\s+[–—-]\s+|\s+(?:b2b|b3b|b4b|f2f|vs\.?|feat\.?|ft\.?|with|presents?:?|pres\.?|x|\+)\s+|&(?=\S)(?<=\S&)/i;
-const BESIDE = /^(?:live|dj set|live set|dj|hybrid set|sunrise set|sunset set|official|[a-z]{2,3}|\d.*)$/i;
+const BETWEEN = /\s+w\/\s*|\s*[,;·•|/()[\]:]\s*|\s+[–—-]\s+|\s+(?:b2b|b3b|b4b|f2f|vs\.?|feat\.?|ft\.?|with|presents?:?|pres\.?|(?<!^\s*aka\s+)aka(?!\s+aka\b)|x|\+)\s+|&(?=\S)(?<=\S&)/i;
+const BILLED = /\s(?:b2b|b3b|b4b|f2f|w\/)\s?/i; // only a bill prints these
+const SET_LABEL = "live|dj set|live set|hybrid set|sunrise set|sunset set|extended set|closing set|opening set";
+const BESIDE = new RegExp(`^(?:${SET_LABEL}|dj|official|[a-z]{2,3}|\\d.*)$`, "i");
+const LABEL_END = new RegExp(` (?:${SET_LABEL})$`);
+const HOUR = /(?<![\d:.])(?:(?:[01]?\d|2[0-3])[:h][0-5]\d(?:\s?[ap]\.?m\b\.?)?|1?\d\s?[ap]\.?m\b\.?)(?![\d:])/gi;
 
-// The entries a line lists: "RPR SOUNDSYSTEM (RARESH, RHADOO)" is three,
-// "SATORI (LIVE)" is one, a sentence is itself.
-export function lineEntries(line) {
-  const parts = String(line).split(BETWEEN).map(p => p.trim())
-    .filter(p => normWords(p) && !BESIDE.test(p));
-  return parts.map(p => normWords(p).replace(/ (?:live|dj set|live set)$/, ""));
+// The registry name a piece of text is, with or without a set label or a leading "The".
+const named = (text, index) => {
+  const n = normWords(text), bare = n.replace(LABEL_END, "");
+  return index.get(n) || index.get(bare) || (bare.startsWith("the ") ? index.get(bare.slice(4)) : null) || null;
+};
+// A label, a day, a stage word or a number: beside a name, never an act itself.
+const isLabel = part => BESIDE.test(part) || normWords(part).split(" ").every(w => PAGE_WORDS.has(w) || /^\d+$/.test(w));
+
+// Split on a separator, keeping where each piece sat, so neighbours can be read
+// together again with what stood between them.
+function piecesOf(line, sep) {
+  const re = new RegExp(sep.source, "gi"), out = [];
+  let at = 0;
+  const push = end => { if (normWords(line.slice(at, end))) out.push([at, end]); };
+  for (const m of line.matchAll(re)) { if (!m[0]) continue; push(m.index); at = m.index + m[0].length; }
+  push(line.length);
+  return out;
+}
+// Name the pieces of a line, longest run first, so an act whose own name holds
+// the separator ("Tyler, The Creator", "DPMO Presents: beastboi.") is still one act.
+function nameRuns(line, pieces, index) {
+  const out = [];
+  for (let i = 0; i < pieces.length;) {
+    let n = Math.min(4, pieces.length - i), hit = null;
+    for (; n > 0 && !(hit = named(line.slice(pieces[i][0], pieces[i + n - 1][1]), index)); n--);
+    out.push({ part: line.slice(...pieces[i]).trim(), hit });
+    i += hit ? n : 1;
+  }
+  return out;
+}
+const AND = /\s+(?:&|and)\s+/i;
+
+// The acts one line of a bill names. In a list most entries are acts; in a
+// sentence with commas one word is.
+function lineActs(raw, index) {
+  const line = ` ${raw.replace(HOUR, " | ")} `; // spaces at both ends: a line may start with "B2B"
+  const pieces = piecesOf(line, BETWEEN);
+  const whole = named(line, index);
+  if (whole) {
+    // A billing that is a registry name of its own ("Ben Nicky Presents Xtreme",
+    // "Bonobo DJ Set", "Collabs3000 (Chris Liebing & Speedy J)") still names the acts in it.
+    const each = pieces.flatMap(p => {
+      const part = line.slice(...p), one = named(part, index), sides = one ? [] : part.split(AND).map(s => named(s, index));
+      return sides.length > 1 && sides.every(Boolean) ? sides : [one];
+    });
+    const inside = pieces.length > 1 ? each.filter(h => h && (each.every(Boolean) || normWords(h).includes(" "))) : [];
+    return [whole, index.get(normWords(line).replace(LABEL_END, "")), ...inside].filter(Boolean);
+  }
+  // "Jayceeoh & Clips x Ahoy": both sides of the & are names as they stand.
+  const sides = line.split(AND);
+  if (sides.length > 1 && sides.every(p => named(p, index))) return sides.map(p => named(p, index));
+  const hits = []; let unknown = 0;
+  for (const { part, hit } of nameRuns(line, pieces, index)) {
+    if (hit) { hits.push(hit); continue; }
+    if (isLabel(part)) continue;
+    // "Chris Lake & Chris Lorenzo", "A, B and C": only once the entry is no name itself.
+    const sub = piecesOf(part, AND);
+    if (sub.length === 1 || sub.some(p => normWords(part.slice(...p)).split(" ").length > 5)) { unknown++; continue; }
+    for (const r of nameRuns(part, sub, index)) if (r.hit) hits.push(r.hit); else if (!isLabel(r.part)) unknown++;
+  }
+  if (!unknown || BILLED.test(line)) return hits;
+  if (hits.length < unknown) return [];
+  // One ordinary word out of two ("Yoga, Movement") is not a bill; a full name is.
+  const wordList = /,|\s(?:&|and)\s/i.test(line);
+  return hits.length > 1 || !wordList ? hits : hits.filter(h => normWords(h).includes(" "));
 }
 
 // The page without the links of its own menus: the links inside <nav>, WordPress
 // menu items, and any copy of one elsewhere (same words, same address), which is
 // how a footer repeats the menu. Day Zero's menu links its Brazil edition,
 // "Milagres", and an act has that name. Only the link goes, never the name: a
-// Milagres on the bill of the same page is still read.
+// Milagres on the bill of the same page is still read. A link to an artist's own
+// page (/artists/kaskade) is only dropped inside the menu: a menu may list acts
+// the bill links to the same address.
+const ACT_PAGE = /\/(?:artists?|acts?|djs?|line-?up|performers?)\/[^/]+$/i;
 export function withoutMenuLinks(html) {
   const LINK = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
   const key = (attrs, inner) => {
     const href = (/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs) || []).slice(1).find(Boolean);
-    return href ? href.trim().replace(/\/$/, "") + " " + normWords(visibleText(inner)) : null;
+    const to = href && href.trim().replace(/[?#].*$/, "").replace(/\/$/, "");
+    return to && !ACT_PAGE.test(to) ? to + " " + normWords(visibleText(inner)) : null;
   };
   const menu = new Set();
-  const drop = part => part.replace(LINK, (_, attrs, inner) => { menu.add(key(attrs, inner)); return "\n"; });
-  const rest = String(html).replace(/<!--[\s\S]*?-->/g, " ")
+  const drop = part => part.replace(LINK, (_, attrs, inner) => { menu.add(key(attrs, inner)); return "<br>"; });
+  const rest = markupOnly(html)
     .replace(/<nav\b[\s\S]*?<\/nav>/gi, drop)
     .replace(/<li\b[^>]*\bmenu-item\b[^>]*>\s*<a\b[^>]*>[\s\S]*?<\/a>/gi, drop);
   menu.delete(null);
-  return rest.replace(LINK, (whole, attrs, inner) => menu.has(key(attrs, inner)) ? "\n" : whole);
+  return rest.replace(LINK, (whole, attrs, inner) => menu.has(key(attrs, inner)) ? "<br>" : whole);
 }
 
 // Every known name the text prints as an entry of its own, by registry name,
@@ -107,13 +186,13 @@ export function withoutMenuLinks(html) {
 export function knownHits(text, index) {
   const out = new Set();
   // `{title}` is an unfilled template slot, not text.
-  for (const line of String(text).replace(/\{[^{}\n]*\}/g, " ").split(/\n/)) {
-    const whole = index.get(normWords(line).replace(/ (?:live|dj set|live set)$/, "")) || index.get(normWords(line));
-    if (whole) { out.add(whole); continue; }
-    const entries = lineEntries(line), hits = entries.map(e => index.get(e)).filter(Boolean);
-    // In a list most entries are acts; in a sentence with commas one word is.
-    if (hits.length && hits.length * 2 >= entries.length) for (const h of hits) out.add(h);
+  for (const line of String(text).replace(/\{[^{}\n]*\}/g, " ").split("\n")) {
+    // Pieces a <br> or a closed <span> set apart: one name over two lines, or two names.
+    for (const { part, hit } of nameRuns(line, piecesOf(line, /\v+/), index))
+      for (const h of [hit, ...lineActs(part, index)]) if (h) out.add(h);
   }
+  // "The Martinez Brothers" is also the act some bills print without the "The".
+  for (const h of [...out]) { const n = normWords(h); if (/^the \S+ \S/.test(n) && index.has(n.slice(4))) out.add(index.get(n.slice(4))); }
   return [...out].sort((a, b) => a.localeCompare(b));
 }
 
@@ -230,8 +309,10 @@ export const T = {
 export function compareSignals(ed, url, prev, cur) {
   const ev = [];
   if (!cur) return ev;
-  const firstSight = !prev;
-  const prevHits = new Set(prev?.hits || []);
+  // Names read by older rules are not a "before"; the printed times still are.
+  const names = prev && prev.reader === cur.reader ? prev : null;
+  const firstSight = !names;
+  const prevHits = new Set(names?.hits || []);
   const fresh = cur.hits.filter(h => !prevHits.has(h));
 
   // 1. A lineup for an edition Plursky has none for.
@@ -239,7 +320,7 @@ export function compareSignals(ed, url, prev, cur) {
   if (!ed.acts.length) {
     // A page that turned from last year's to this year's counts in full, even
     // where the two bills share names.
-    const turned = prev && verdict === "this" && editionVerdict(ed, prev) === "other";
+    const turned = names && verdict === "this" && editionVerdict(ed, names) === "other";
     const candidates = firstSight || turned ? cur.hits : fresh;
     if (candidates.length >= T.announceMin) {
       const prevSet = new Set((ed.prevLineup || []).map(normWords));
@@ -253,7 +334,7 @@ export function compareSignals(ed, url, prev, cur) {
         count: cur.hits.length, newNames: candidates.length, overlapWithLastEdition: +overlap.toFixed(2),
         heading: (cur.heads || [])[0] || null, sample: strongestFirst(candidates).slice(0, 25) });
     }
-  } else if (prev) {
+  } else if (names) {
     // 2. Names added to / dropped from a lineup Plursky already has.
     const added = hitsNotInActs(fresh, ed.acts);
     if (added.length >= T.addedMin) ev.push({ type: "lineup-added", url, names: added });
@@ -268,8 +349,8 @@ export function compareSignals(ed, url, prev, cur) {
   // Insomniac sites replace last edition's timetable in place, so a changed
   // timetable that was not already this edition's counts as newly published.
   const replaced = prev && prev.times >= T.timesOn && prev.timesHash !== cur.timesHash && editionVerdict(ed, prev) !== "this";
-  if (!ed.timed && timetable && (firstSight || (prev.times || 0) < T.timesOff || replaced) && verdict !== "other")
-    ev.push({ type: "set-times-published", url, firstSight, edition: verdict, times: cur.times, hits: cur.hits.length });
+  if (!ed.timed && timetable && (!prev || (prev.times || 0) < T.timesOff || replaced) && verdict !== "other")
+    ev.push({ type: "set-times-published", url, firstSight: !prev, edition: verdict, times: cur.times, hits: cur.hits.length });
   if (ed.timed && prev && timetable && prev.times >= T.timesOn && prev.timesHash !== cur.timesHash)
     ev.push({ type: "set-times-changed", url, times: cur.times, before: prev.times });
   return ev;
