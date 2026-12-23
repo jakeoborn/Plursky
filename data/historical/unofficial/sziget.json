@@ -204,7 +204,7 @@
     "year": 2018,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-08-08",
@@ -233,12 +233,122 @@
       [
         "2018-08-14",
         "Tuesday"
-      ],
-      [
-        "2018-08-15",
-        "Wednesday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "Borns": "Børns"
+      }
+    },
+    "exclude": {
+      "why": "Film screenings, talks, workshops, cooking sessions, crowd parties and funfair games the timetable lists beside the music; they are not acts.",
+      "stages": [
+        "Cinema Hungary/TEDxBudapest Salon",
+        "NGO Island - Agora",
+        "Sziget Beach - Cökxpôn Chill Garden Workshops (Garden)",
+        "Sziget Beach - Cökxpôn Chill Garden Workshops (Tent)",
+        "Travelling Funfair"
+      ],
+      "billings": [
+        "Special Party: Ball Party",
+        "Special Party: Flag Party",
+        "Special Party: Freedom Party",
+        "Special Party: Glowsticks Party",
+        "Special Party: Love Party",
+        "Special Party: Pom-Pom Party",
+        "Special Party: Sing-Along Party",
+        "Ballet Camara Afro Drumb Workshop",
+        "Egyptian Belly Dance Workshop",
+        "Joga - Cserző Luca",
+        "Salsa Tropical Dance School - José Rey and Kiss Beáta",
+        "Africa Unites - The Unifying Message of Mankind's Mothership",
+        "Equal Rights & Justice - Human and Civil Rights",
+        "Go Green - Eco Conscious Living",
+        "I-Tal Is Vital - Vegan Revolution",
+        "Soul Rebels - Spiritual Revolution",
+        "Survival - New Social & Economical Models",
+        "Think Global Act Local - Activism & Grassroots Movements",
+        "Tastes of the World: Cooking Dal Masoor & Chapatti",
+        "BCUC Makes Chakalaka",
+        "Cooking Uova in Agrodolce",
+        "Nadara Makes Mush",
+        "Parno Graszt Cooks Lecso",
+        "The Alaev Family Cooks",
+        "Transylvania (Tony Gatlif)",
+        "A Fantastic Woman",
+        "The Cakemaker",
+        "Tom of Finland",
+        "How is fake news and disinformation affecting us?",
+        "#GayTravel",
+        "Vallas Es Homoszexualitas",
+        "Szabadsag Testveriseg, Melegseg",
+        "Gay Közel-Kelet - Hassan Dibbs (aka Cupcake)",
+        "Falura, Meleg! - Alec Furtek",
+        "A vágyálmok határain innen és túl",
+        "FAMEfatal - Open Rehearsal",
+        "Gonzo Visuals",
+        "VJ Anima"
+      ],
+      "sets": [
+        {
+          "day": 1,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Chily Team",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 2,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Chily Team",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 3,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Mantracadabra DJ's - Kimón",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 3,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "08:00",
+          "billing": "Mantracadabra DJ's - Dorombal",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 4,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Moosz",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 5,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Garpo & Laslo",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 6,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Genuma",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        },
+        {
+          "day": 7,
+          "stage": "Sziget Beach - Cökxpôn Chill Garden",
+          "start": "06:00",
+          "billing": "Krisz Deak (Live) b2b Zol (Live) Technodub Seance",
+          "why": "A sunrise set in the Chill Garden that the timetable lists under the night before and that runs from 06:00 to 08:00 or 10:00 the next morning, past the hour that splits one festival day from the next, so it cannot be placed on either day."
+        }
+      ]
+    }
   },
   "sziget-2017": {
     "festivalId": "sziget",
