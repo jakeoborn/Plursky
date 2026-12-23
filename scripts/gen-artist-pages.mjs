@@ -139,7 +139,12 @@ function tbaDates(festId) {
   const c = cfgOf.get(festId)?.config, v = Object.values(c?.dayDates || {});
   return v.length === 1 && v[0].short === 'TBA' && c.dates ? c.dates : null;
 }
-const whenLabel = b => { const t = b.fest && tbaDates(b.fest.id); return t ? `${t} (day TBA)` : dayLabel(b.date); };
+// The date cell of a row. <time datetime> states one exact day to anything
+// reading the markup, so a row whose day is not published carries none.
+function whenCell(b) {
+  const t = b.fest && tbaDates(b.fest.id);
+  return t ? `<span class="tba">${esc(t)} (day TBA)</span>` : `<time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time>`;
+}
 
 function setLine(b) {
   const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : 'billed, time TBA';
@@ -181,14 +186,14 @@ function artistPage(key) {
     const head = hasFestPage(f.id) ? `<a href="/f/${esc(f.id)}/">${esc(f.name)}</a>` : esc(f.name);
     return `    <h3>${head}</h3>
     <ul class="sets">
-${rows.map(b => `      <li><time datetime="${esc(b.date)}">${esc(whenLabel(b))}</time><span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${rows.map(b => `      <li>${whenCell(b)}<span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 ${srcLine ? `    <p class="note">${srcLine}</p>\n` : ''}`;
   }).join('');
 
   // Editions after 2026: lineups announced, listed as billed.
   const upcoming = later.length ? `    <ul class="sets">
-${later.map(b => `      <li><time datetime="${esc(b.date)}">${esc(whenLabel(b))}</time><span><strong>${hasFestPage(b.fest.id) ? `<a href="/f/${esc(b.fest.id)}/">${esc(b.fest.name)}</a>` : esc(b.fest.name)}</strong> · ${esc(setLine(b))}</span></li>`).join('\n')}
+${later.map(b => `      <li>${whenCell(b)}<span><strong>${hasFestPage(b.fest.id) ? `<a href="/f/${esc(b.fest.id)}/">${esc(b.fest.name)}</a>` : esc(b.fest.name)}</strong> · ${esc(setLine(b))}</span></li>`).join('\n')}
     </ul>
 ` : '';
 
@@ -198,7 +203,7 @@ ${later.map(b => `      <li><time datetime="${esc(b.date)}">${esc(whenLabel(b))}
   const archived = past.some(b => b.published);
   const history = [...byYear.keys()].sort((x, y) => y - x).map(y => `    <h3>${y}</h3>
     <ul class="sets">
-${byYear.get(y).map(b => `      <li><time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time><span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published ${esc(dayLabel(b.published))}</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published ${esc(dayLabel(b.published))}</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 `).join('');
 
@@ -474,7 +479,7 @@ h3 { font-size:18px; font-weight:600; margin:26px 0 6px; }
 .foot { margin-top:36px; }
 ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
 ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; }
-ul.sets li time { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
+ul.sets li time, ul.sets li .tba { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
 .via { color:var(--text-3); font-size:12px; font-style:italic; }
 dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
