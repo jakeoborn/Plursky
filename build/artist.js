@@ -1753,7 +1753,7 @@ function ArtistScreen({
       backgroundColor: "var(--media-ground)",
       backgroundImage: heroPhoto ? `url(${heroPhoto})` : `linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
       backgroundSize: "cover",
-      backgroundPosition: artistBannerPosition(heroCacheRec && heroCacheRec.url === heroPhoto ? heroCacheRec : null, 390 / 330, "center 20%"),
+      backgroundPosition: "center 20%",
       transform: `translateY(${heroParallax}px)`,
       willChange: "transform"
     }

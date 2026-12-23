@@ -440,16 +440,6 @@ function artistFaceStyle(rec) {
   }
   return out;
 }
-// A wide banner (the artist page, the welcome card): the face sits above the
-// middle, clear of the name printed along the bottom.
-function artistBannerPosition(rec, boxAspect, fallback) {
-  const f = rec && rec.face;
-  if (!f) return fallback;
-  const [x, y, w, h, ar] = f;
-  const vw = Math.min(1, boxAspect / ar), vh = Math.min(1, ar / boxAspect);
-  const at = (c, seen, target) => seen > 0.999 ? "50%" : _pct((c - seen * target) / (1 - seen));
-  return `${at(x + w / 2, vw, 0.5)} ${at(y + h / 2, vh, 0.4)}`;
-}
 
 // The entry to SHOW for an artist, or null (missing, expired, or unknown).
 function getArtistImage(name, now = Date.now()) {
@@ -4092,7 +4082,7 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistBannerPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,

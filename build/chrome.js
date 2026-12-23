@@ -541,15 +541,6 @@ function artistFaceStyle(rec) {
   }
   return out;
 }
-function artistBannerPosition(rec, boxAspect, fallback) {
-  var f = rec && rec.face;
-  if (!f) return fallback;
-  var [x, y, w, h, ar] = f;
-  var vw = Math.min(1, boxAspect / ar),
-    vh = Math.min(1, ar / boxAspect);
-  var at = (c, seen, target) => seen > 0.999 ? "50%" : _pct((c - seen * target) / (1 - seen));
-  return `${at(x + w / 2, vw, 0.5)} ${at(y + h / 2, vh, 0.4)}`;
-}
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   var permanent = getPermanentArtistImage(name);
@@ -5581,7 +5572,6 @@ Object.assign(window, {
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
   artistFaceStyle,
-  artistBannerPosition,
   getArtistImage,
   getShareableArtistImage,
   putArtistImage,

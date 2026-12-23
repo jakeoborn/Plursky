@@ -221,7 +221,7 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   const { validatePhoto } = await import('./lib/artist-photo-ledger.mjs');
   const repo = new URL('..', import.meta.url).pathname;
   const ledger = JSON.parse(readFileSync(join(repo, 'data/artist-photos/ledger.json'), 'utf8'));
-  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;this.banner=artistBannerPosition;', c);
+  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;', c);
   const pct = s => s.split(' ').map(v => parseFloat(v) / 100);
   // Where a point of the image lands in a unit square box, 0..1 each way.
   const lands = (rec, px, py) => {
@@ -239,7 +239,6 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   }
   assert.ok(measured > ledger.length * 0.7, `most portraits carry a measured face (${measured} of ${ledger.length})`);
   assert.equal(c.face(null), null); assert.equal(c.face({ url: 'x' }), null, 'no measured face keeps the fixed crop');
-  assert.equal(c.banner(null, 1.2, 'center 20%'), 'center 20%');
   // One face wins over a distant bystander; a group is framed together; specks are ignored.
   assert.deepEqual(pickFace([[0.4, 0.1, 0.2, 0.2], [0.9, 0.5, 0.05, 0.05]], 500, 500), [0.4, 0.1, 0.2, 0.2, 1]);
   assert.deepEqual(pickFace([[0.1, 0.2, 0.2, 0.2], [0.6, 0.2, 0.2, 0.2]], 500, 500), [0.1, 0.2, 0.7, 0.2, 1]);

@@ -34,13 +34,13 @@ import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
 import { serverReady } from './lib/server-ready.mjs';
 import { wireVendor } from './lib/vendor-cdn.mjs';
-import { fontEvidence, faceEvidence, heroEvidence, ledgerActs, HERO_FONT_SAMPLES } from './lib/today-print-evidence.mjs';
+import { fontEvidence, faceEvidence, badZoomEvidence, heroEvidence, ledgerActs, HERO_FONT_SAMPLES } from './lib/today-print-evidence.mjs';
 import { existsSync } from 'node:fs';
 import { runOnce, ownedContext } from './lib/retry-once.mjs';
 
 const ONLY = process.argv.slice(2);
 const problems = []; let checks = 0;
-let fontSamples = 0, portraits = 0, pairsSeen = 0, heroesSeen = 0, heroLabels = 0; const initialsFaces = new Set();
+let fontSamples = 0, portraits = 0, pairsSeen = 0, heroesSeen = 0, heroLabels = 0, badZooms = null; const initialsFaces = new Set();
 const check = (ok, msg) => { checks++; if (!ok) problems.push(msg); };
 const reservePort = () => new Promise((res, rej) => { const s = createServer(); s.once('error', rej); s.listen(0, '127.0.0.1', () => { const a = s.address(); s.close(e => e ? rej(e) : res(a.port)); }); });
 
@@ -318,6 +318,10 @@ try {
           for (const f of ev.faces) if (!f.loaded) initialsFaces.add(f.name);
         };
         auditFaces(await faceEvidence(page), '');
+        if (!badZooms) {
+          badZooms = await badZoomEvidence(page);
+          if (badZooms) check(badZooms.restored && badZooms.out.every(b => !b.passed), `${tag}: a turned, skewed, flipped or squashed portrait passes the face check: ${badZooms.out.filter(b => b.passed).map(b => b.t).join(' · ') || 'not restored'}`);
+        }
         if (await page.$('[data-duo-stages-toggle]')) {
           await page.click('[data-duo-stages-toggle]'); await page.waitForTimeout(150);
           auditFaces(await faceEvidence(page), ' (every stage)');
@@ -595,7 +599,8 @@ try {
     check(!bad.length, `ledger: ${bad.length} edition(s) without a sourced, dated print row: ${bad.map(b => b.id).join(', ')}`);
     check(!led.missingFromSets.length, `ledger: data sets not in the registry: ${led.missingFromSets.join(', ')}`);
     const gaps = led.rows.filter(r => r.ok && r.hex === null).map(r => r.id);
-    console.log(`  evidence: ${fontSamples} font samples rendered with Chivo or Geologica; ${portraits} portrait prints from the ledger; ${pairsSeen} b2b pairs whole; initials on ${initialsFaces.size} act(s): ${[...initialsFaces].join(', ') || 'none'}`);
+    if (!ONLY.length) check(!!badZooms, 'no zoomed portrait was found, so the turned-portrait examples never ran');
+    console.log(`  evidence: ${badZooms ? badZooms.out.length : 0} bad zooms caught; ${fontSamples} font samples rendered with Chivo or Geologica; ${portraits} portrait prints from the ledger; ${pairsSeen} b2b pairs whole; initials on ${initialsFaces.size} act(s): ${[...initialsFaces].join(', ') || 'none'}`);
     console.log(`  ledger: ${led.rows.length} editions, ${led.rows.filter(r => r.hex).length} with a first-party accent, ${gaps.length} neutral (${gaps.join(', ') || 'none'})`);
     await ctx.close();
   }
