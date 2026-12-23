@@ -436,6 +436,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
 
   // Resolve each saved artist to catalog song IDs, kept in set order.
   for (const a of sorted) {
+    if (typeof nameLookupHeld === "function" && nameLookupHeld(a.name)) { skipped.push({ name: a.name, kind: "act", reason: "no_match" }); continue; }
     prog(`Finding ${a.name}…`);
     searches++;
     try {

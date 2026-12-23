@@ -1154,7 +1154,7 @@ function SpotifyArtistPlayer({
       setPhase("playing");
       return;
     }
-    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string") {
+    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string" || nameLookupHeld(name)) {
       setPhase("missing");
       return;
     }
@@ -1343,6 +1343,15 @@ function ArtistScreen({
     setSlError(false);
     setYtError(false);
     setTmError(false);
+    if (nameLookupHeld(lookupName)) {
+      setLfm(null);
+      setSetlists([]);
+      setYtVideo(null);
+      setTmEvents([]);
+      setMcTracks(null);
+      setEdcTracklist(null);
+      return;
+    }
     fetchLastfm(lookupName, a.genre).then(setLfm);
     fetchSetlists(lookupName).then(setSetlists).catch(() => {
       setSetlists([]);
@@ -1368,6 +1377,11 @@ function ArtistScreen({
     }
   }, [a.id]);
   React.useEffect(() => {
+    if (nameLookupHeld(lookupName)) {
+      setSpotifyStats(null);
+      heroPhotoMachine.report(null);
+      return;
+    }
     var hasCachedStats = false;
     try {
       var cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
@@ -1492,6 +1506,10 @@ function ArtistScreen({
   var handlePreview = async () => {
     if (!isSpotifyConnected()) return;
     if (preview === "loading" || preview === "none") return;
+    if (nameLookupHeld(lookupName)) {
+      setPreview("none");
+      return;
+    }
     if (!preview) {
       setPreview("loading");
       var result = await fetchPreviewUrl(lookupName);

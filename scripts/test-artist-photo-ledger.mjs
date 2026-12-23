@@ -163,9 +163,10 @@ const { runInNewContext } = await import('node:vm');
 const source = readFileSync(new URL('../chrome.jsx', import.meta.url), 'utf8');
 const start = source.indexOf('const ARTIST_IMAGES_KEY');
 const end = source.indexOf('// Drops expired Spotify');
-const store = {'temporary':{url:'https://spotify.example/photo.jpg',source:'spotify',fetchedAt:1000}};
+const spotifyPhoto = {url:'https://spotify.example/photo.jpg',source:'spotify',fetchedAt:1000};
+const store = {'temporary':spotifyPhoto,'held act':spotifyPhoto};
 const permanent = {...row,url:'./artist-photos/test-artist.png'};
-const sandbox = {window:{PLURSKY_ARTIST_PHOTOS:{'test artist':permanent}},localStorage:{getItem:()=>JSON.stringify(store)},Date};
+const sandbox = {window:{PLURSKY_ARTIST_PHOTOS:{'test artist':permanent}},localStorage:{getItem:()=>JSON.stringify(store)},Date,nameLookupHeld:n=>/^(held act|test artist)$/i.test(n)};
 runInNewContext(readFileSync(new URL('../data/artist-key.js', import.meta.url),'utf8'),sandbox);
 sandbox.window.PLURSKY_ARTIST_PHOTOS={'test-artist':permanent};
 runInNewContext(source.slice(start,end)+';this.get = getArtistImage;this.share=getShareableArtistImage;',sandbox);
@@ -174,6 +175,7 @@ assert.equal(sandbox.share('Test Artist'),null);
 assert.equal(sandbox.get('temporary',1001).source,'spotify');
 assert.equal(sandbox.get('temporary',1000+24*60*60*1000),null);
 assert.equal(sandbox.share('temporary'),null);
+assert.equal(sandbox.get('held act',1001),null);   // no source ties the name to a profile; the reviewed photo above still shows
 assert.equal(sandbox.get('Unknown Artist'),null);
 // An official row displays (the app's source list matches the ledger's) and is never shareable.
 { const {license, licenseUrl, ...noLic} = permanent;

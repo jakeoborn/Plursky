@@ -2,10 +2,15 @@
 // JACKPOT FESTIVAL 2026 — The Llama Lot · Downtown Las Vegas, NV
 // Sat Dec 26 – Sun Dec 27, 2026
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP BY DAY, GATED (available: false). The organizer names the acts and
+// LINEUP-ONLY, OPEN (available: true, scheduleTBA: true). The organizer names the acts and
 // the day each plays. No stage names, stage assignments, set times or site map
-// are published, so those stay empty and none are inferred. Switching it on in
-// the app is a flip: its own PR (AGENTS.md "Festival flips").
+// are published, so those stay empty and none are inferred.
+// When they publish, set scheduleTBA: false in the same PR as the times.
+//
+// UNLINKED ACTS (the `true` in mk): no source ties the name to a profile, so the
+// app does not look the act up by name (nameLookupHeld in chrome.jsx). It shows
+// initials and the lineup facts instead of a stranger's face, songs or gigs.
+// Drop the flag for an act once a first-party page links it to a profile.
 //
 // ── SOURCE lineup + day split ──
 // jackpotfestlv.com/lineup/, read 2026-12-23. The page prints the lineup only
@@ -35,12 +40,12 @@
   const STAGES = [];
   const AMENITIES = [];
   const OFF = -8;
-  const mk = (id, name, day) => ({
+  const mk = (id, name, day, unlinked) => ({
     id, name, genre: "—", country: "—",
     stage: null, day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #ff2d95, #1b0628)",
     bio: "Playing Jackpot Festival 2026. Stage and set time are not published yet.",
-    provisional: true,
+    ...(unlinked ? { unlinked: true } : {}),
   });
   const ARTISTS = [
     // Saturday, December 26
@@ -48,19 +53,19 @@
     mk("jp26-ganja-white-night", "Ganja White Night", 1),
     mk("jp26-alleycvt", "ALLEYCVT", 1),
     mk("jp26-cutdwn", "CUTDWN", 1),
-    mk("jp26-gothparade", "gothparade", 1),
+    mk("jp26-gothparade", "gothparade", 1, true),
     mk("jp26-hurtbox", "HURTBOX", 1),
     mk("jp26-jkyl-and-hyde", "JKYL & HYDE", 1),
     mk("jp26-junkie-kid", "JUNKIE KID", 1),
-    mk("jp26-shogun", "Shogun", 1),
+    mk("jp26-shogun", "Shogun", 1, true),
     mk("jp26-tynan", "TYNAN", 1),
     mk("jp26-xaebor", "XAEBOR", 1),
-    mk("jp26-crunchi", "CRUNCHi", 1),
-    mk("jp26-christian-huerta", "Christian Huerta", 1),
-    mk("jp26-dubstep-degenerates", "Dubstep Degenerates", 1),
-    mk("jp26-hollow", "hollow", 1),
-    mk("jp26-pharma", "PHARMA", 1),
-    mk("jp26-stellar", "stellar", 1),
+    mk("jp26-crunchi", "CRUNCHi", 1, true),
+    mk("jp26-christian-huerta", "Christian Huerta", 1, true),
+    mk("jp26-dubstep-degenerates", "Dubstep Degenerates", 1, true),
+    mk("jp26-hollow", "hollow", 1, true),
+    mk("jp26-pharma", "PHARMA", 1, true),
+    mk("jp26-stellar", "stellar", 1, true),
     // Sunday, December 27
     mk("jp26-griz", "GRiZ", 2),
     mk("jp26-levity", "Levity", 2),
@@ -73,12 +78,12 @@
     mk("jp26-mongrel", "mongrel", 2),
     mk("jp26-otsukare", "otsukare", 2),
     mk("jp26-richard-finger", "RICHARD FINGER", 2),
-    mk("jp26-urboin8", "URBOIN8", 2),
-    mk("jp26-aint-that-miller", "AIN'T THAT MILLER", 2),
-    mk("jp26-echoes-lab", "ECHOES LAB", 2),
-    mk("jp26-kredose", "KREDOSE", 2),
-    mk("jp26-monstr", "MONSTR", 2),
-    mk("jp26-zodlz", "ZODLZ", 2),
+    mk("jp26-urboin8", "URBOIN8", 2, true),
+    mk("jp26-aint-that-miller", "AIN'T THAT MILLER", 2, true),
+    mk("jp26-echoes-lab", "ECHOES LAB", 2, true),
+    mk("jp26-kredose", "KREDOSE", 2, true),
+    mk("jp26-monstr", "MONSTR", 2, true),
+    mk("jp26-zodlz", "ZODLZ", 2, true),
   ];
 
   const CONFIG = {
@@ -113,6 +118,9 @@
     venue: {
       name: "The Llama Lot",
       address: "900 E Fremont St, Las Vegas, NV 89101",
+      // The organizer's FAQ prints the street address; the /f/ page and its event
+      // markup show it only where this field is set.
+      streetAddress: "900 E Fremont St", postalCode: "89101",
       terrain: "paved downtown lot",
       footprint: [
         [36.1673318, -115.1359580], [36.1683066, -115.1353480], [36.1679329, -115.1344345], [36.1669378, -115.1350352], [36.1673318, -115.1359580],
@@ -124,12 +132,11 @@
     mapPrintsStageNames: false,
     mapArtIsGeoregistered: false,
     setTimesProvisional: true,
-    policies: { minimumAge: 18 },
+    policies: { minimumAge: 18, reentry: false },
   };
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["jackpot-2026"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#ff2d95", emoji: "🎰", region: "North America" },
+    registry: { available: true, scheduleTBA: true, accent: "#ff2d95", emoji: "🎰", region: "North America" },
   };
 })();

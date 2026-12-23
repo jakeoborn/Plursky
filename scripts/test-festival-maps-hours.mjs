@@ -97,6 +97,13 @@ for (const e of REG) {
   if (MAPS[id]) check(html.includes(`<li>Map: <a href="${MAPS[id][0].replace(/&/g, '&amp;')}"`), `${id}: Sources has no Map row for ${MAPS[id][0]}`);
 }
 
+// Address and age beside the hours, and the street in the event markup.
+{
+  const html = readFileSync(path.join(ROOT, 'f', 'jackpot-2026', 'index.html'), 'utf8');
+  check(html.includes('each day. The Llama Lot, 900 E Fremont St, Las Vegas, NV 89101. Ages 18+.'), 'jackpot-2026: the hours line lacks the address or the age limit');
+  check(/"streetAddress": "900 E Fremont St"/.test(html) && /"postalCode": "89101"/.test(html), 'jackpot-2026: the event markup lacks the street address');
+}
+
 // The edition gate itself, on the real blocks.
 const CD = 'Dec 31, 2026 – Jan 1, 2027', DS = 'Nov 20–21, 2026';
 const cdHours = { label: 'Festival', open: '16:00', close: '02:00', url: 'https://countdownnye.com/guide/hours-and-info/', observedAt: '2026-09-24' };

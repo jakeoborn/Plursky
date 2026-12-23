@@ -420,6 +420,8 @@ function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   const permanent = getPermanentArtistImage(name);
   if (permanent) return permanent;
+  // Another screen can cache a namesake (the listener's own top artists).
+  if (nameLookupHeld(name)) return null;
   const rec = _artistImageRecord(_readArtistImageStore()[String(name).toLowerCase()]);
   return _artistImageShowable(rec, now) ? rec : null;
 }
@@ -611,16 +613,32 @@ function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "")
     .toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
 }
+// Acts a festival lists with `unlinked: true`: no source ties the name to a
+// profile, and an exact-name match can still be a stranger ("hollow",
+// "Shogun"). Nothing is looked up by name for them, so the act shows initials
+// and its lineup facts. A wrong face is worse than none. A reviewed permanent
+// photo still shows (getPermanentArtistImage).
+let _heldNames = null, _heldNamesFor = null;
+function nameLookupHeld(name) {
+  const sets = window._DATA_SETS;
+  if (!name || !sets) return false;
+  if (_heldNamesFor !== sets) {
+    _heldNamesFor = sets;
+    _heldNames = new Set(Object.values(sets).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => _spotifyNameKey(a.name))));
+  }
+  return _heldNames.has(_spotifyNameKey(name));
+}
 // Spotify's first artist whose name is this act's name, accents, case and
 // punctuation aside. No partial or first-result fallback.
 function _spotifyExactArtist(items, name) {
+  if (nameLookupHeld(name)) return null;
   const k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
 // The proxy's answer for one name: { url, spotifyId } or null. Stores the URL
 // (24 h) so every face of this act picks it up.
 function _fetchProxyPhoto(name) {
-  if (!_photoProxyUsable()) return Promise.resolve(null);
+  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) { _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60); return null; }
     if (r.status === 404 || r.status === 503) { _photoProxyOff = true; return null; }
@@ -654,6 +672,7 @@ function _drainPhotoQueue() {
 }
 
 function _queuePhoto(name) {
+  if (nameLookupHeld(name)) return Promise.resolve(null);
   return new Promise(resolve => { _photoQueue.push({ name, resolve }); _drainPhotoQueue(); });
 }
 
@@ -4055,7 +4074,7 @@ function plurskyHaptic(style = "LIGHT") {
 Object.assign(window, {
   Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
   useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
-  SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, _photoProxyUsable, _spotifyExactArtist,
+  SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
   getAllAttended, getAttendedStore, getAttendedForNight, getAttendedCount, markAttended, unmarkAttended,

@@ -993,7 +993,7 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
   const id = known || foundId;
   const open = () => {
     if (id) { setPhase("playing"); return; }
-    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string") { setPhase("missing"); return; }
+    if (typeof SPOTIFY_PHOTO_PROXY_URL !== "string" || nameLookupHeld(name)) { setPhase("missing"); return; }
     setPhase("finding");
     fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name))
       .then(r => (r.ok ? r.json() : null))
@@ -1133,6 +1133,12 @@ function ArtistScreen({ state, setState }) {
     setLfm(undefined); setSetlists(undefined); setYtVideo(undefined); setTmEvents(undefined);
     setMcTracks(undefined); setEdcTracklist(undefined);
     setSlError(false); setYtError(false); setTmError(false);
+    // An act no source ties to a profile: nothing is looked up by its name
+    // (nameLookupHeld, chrome.jsx), so no namesake's gigs or videos show.
+    if (nameLookupHeld(lookupName)) {
+      setLfm(null); setSetlists([]); setYtVideo(null); setTmEvents([]); setMcTracks(null); setEdcTracklist(null);
+      return;
+    }
     fetchLastfm(lookupName, a.genre).then(setLfm);
     fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); });
     fetchYouTubeSet(lookupName).then(setYtVideo).catch(() => { setYtVideo(null); setYtError(true); });
@@ -1154,6 +1160,7 @@ function ArtistScreen({ state, setState }) {
   }, [a.id]);
 
   React.useEffect(() => {
+    if (nameLookupHeld(lookupName)) { setSpotifyStats(null); heroPhotoMachine.report(null); return; }
     // Load stats from cache immediately (no network needed)
     let hasCachedStats = false;
     try {
@@ -1272,6 +1279,7 @@ function ArtistScreen({ state, setState }) {
     if (!isSpotifyConnected()) return;
     if (preview === "loading" || preview === "none") return;
 
+    if (nameLookupHeld(lookupName)) { setPreview("none"); return; }
     // First tap — fetch the preview URL
     if (!preview) {
       setPreview("loading");
