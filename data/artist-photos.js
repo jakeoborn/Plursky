@@ -261,13 +261,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.162,
       1.497
     ],
-    "group": [
-      0.214,
-      0.38,
-      0.636,
-      0.187,
-      1.497
-    ],
     "url": "./artist-photos/da-tweekaz.webp"
   },
   "chuckie": {
@@ -1409,13 +1402,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.484,
       1.269
     ],
-    "group": [
-      0.123,
-      0.237,
-      0.81,
-      0.484,
-      1.269
-    ],
     "url": "./artist-photos/10-000-maniacs.webp"
   },
   "100-gecs": {
@@ -1437,13 +1423,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.148,
       0.159,
       0.24,
-      1.511
-    ],
-    "group": [
-      0.138,
-      0.148,
-      0.665,
-      0.318,
       1.511
     ],
     "url": "./artist-photos/100-gecs.webp"
@@ -1738,13 +1717,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.275,
       1.506
     ],
-    "group": [
-      0.13,
-      0.124,
-      0.708,
-      0.339,
-      1.506
-    ],
     "url": "./artist-photos/above-and-beyond.webp"
   },
   "absolutely": {
@@ -1880,13 +1852,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.414,
       0.152,
       0.403,
-      0.196,
-      1.779
-    ],
-    "group": [
-      0.215,
-      0.152,
-      0.601,
       0.196,
       1.779
     ],
@@ -3734,13 +3699,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.333,
       1.502
     ],
-    "group": [
-      0.213,
-      0.09,
-      0.634,
-      0.498,
-      1.502
-    ],
     "url": "./artist-photos/beats-antique.webp"
   },
   "beck": {
@@ -4038,13 +3996,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.064,
       0.052,
       0.078,
-      1.497
-    ],
-    "group": [
-      0.213,
-      0.064,
-      0.629,
-      0.226,
       1.497
     ],
     "url": "./artist-photos/big-gigantic.webp"
@@ -4393,13 +4344,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.155,
       0.237,
       0.497,
-      0.152,
-      1.497
-    ],
-    "group": [
-      0.155,
-      0.237,
-      0.698,
       0.152,
       1.497
     ],
@@ -4948,13 +4892,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.323,
       3.311
     ],
-    "group": [
-      0.052,
-      0.105,
-      0.303,
-      0.598,
-      3.311
-    ],
     "url": "./artist-photos/brockhampton.webp"
   },
   "broken-bells": {
@@ -5435,13 +5372,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.471,
       0.116,
       0.374,
-      0.207,
-      1.502
-    ],
-    "group": [
-      0.199,
-      0.116,
-      0.646,
       0.207,
       1.502
     ],
@@ -6017,13 +5947,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.352,
       0.208,
       0.507,
-      0.484,
-      1.397
-    ],
-    "group": [
-      0.112,
-      0.208,
-      0.747,
       0.484,
       1.397
     ],
@@ -8048,13 +7971,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.241,
       0.394,
       0.251,
-      1.506
-    ],
-    "group": [
-      0.043,
-      0.241,
-      0.628,
-      0.294,
       1.506
     ],
     "url": "./artist-photos/dr-dog.webp"
@@ -11124,13 +11040,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.097,
       1.502
     ],
-    "group": [
-      0.175,
-      0.129,
-      0.666,
-      0.111,
-      1.502
-    ],
     "url": "./artist-photos/i-dle.webp"
   },
   "i-hate-models": {
@@ -12594,13 +12503,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.272,
       0.505,
       0.183,
-      1.534
-    ],
-    "group": [
-      0.302,
-      0.272,
-      0.648,
-      0.654,
       1.534
     ],
     "url": "./artist-photos/joywave.webp"
@@ -14127,13 +14029,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.152,
       1.724
     ],
-    "group": [
-      0.151,
-      0.175,
-      0.581,
-      0.249,
-      1.724
-    ],
     "url": "./artist-photos/lewis-del-mar.webp"
   },
   "lexa-gates": {
@@ -14435,13 +14330,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.153,
       1.333
     ],
-    "group": [
-      0.106,
-      0.468,
-      0.831,
-      0.153,
-      1.333
-    ],
     "url": "./artist-photos/live.webp"
   },
   "living-colour": {
@@ -14462,13 +14350,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.2,
       0.394,
       0.526,
-      0.136,
-      1.333
-    ],
-    "group": [
-      0.2,
-      0.394,
-      0.723,
       0.136,
       1.333
     ],
@@ -16088,13 +15969,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.177,
       1.778
     ],
-    "group": [
-      0.234,
-      0.452,
-      0.591,
-      0.194,
-      1.778
-    ],
     "url": "./artist-photos/mind-enterprises.webp"
   },
   "mindi-abair": {
@@ -16185,13 +16059,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.625,
       0.628,
       0.375,
-      1.309
-    ],
-    "group": [
-      0.166,
-      0.611,
-      0.834,
-      0.389,
       1.309
     ],
     "url": "./artist-photos/mister-g.webp"
@@ -18654,13 +18521,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.048,
       1.502
     ],
-    "group": [
-      0.096,
-      0.381,
-      0.644,
-      0.067,
-      1.502
-    ],
     "url": "./artist-photos/portugal-the-man.webp"
   },
   "pretty-lights": {
@@ -19174,13 +19034,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.272,
       0.569,
       0.288,
-      1.299
-    ],
-    "group": [
-      0.09,
-      0.272,
-      0.727,
-      0.308,
       1.299
     ],
     "url": "./artist-photos/red-jumpsuit-apparatus.webp"
@@ -20553,13 +20406,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.218,
       1.534
     ],
-    "group": [
-      0.017,
-      0.154,
-      0.71,
-      0.218,
-      1.534
-    ],
     "url": "./artist-photos/sheppard.webp"
   },
   "shermanology": {
@@ -21634,13 +21480,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.143,
       1.319
     ],
-    "group": [
-      0.126,
-      0.451,
-      0.75,
-      0.146,
-      1.319
-    ],
     "url": "./artist-photos/state-champs.webp"
   },
   "steelism": {
@@ -21972,13 +21811,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.249,
       1.502
     ],
-    "group": [
-      0.153,
-      0.135,
-      0.693,
-      0.294,
-      1.502
-    ],
     "url": "./artist-photos/swedish-house-mafia.webp"
   },
   "sylvan-esso": {
@@ -22023,13 +21855,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.207,
       0.109,
       0.193,
-      1.779
-    ],
-    "group": [
-      0.221,
-      0.207,
-      0.569,
-      0.2,
       1.779
     ],
     "url": "./artist-photos/tag-team.webp"
@@ -22634,13 +22459,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.238,
       1.333
     ],
-    "group": [
-      0.118,
-      0.199,
-      0.801,
-      0.319,
-      1.333
-    ],
     "url": "./artist-photos/the-breeders.webp"
   },
   "the-bright-light-social-hour": {
@@ -22870,13 +22688,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.127,
       0.116,
       0.6,
-      0.209,
-      1.305
-    ],
-    "group": [
-      0.127,
-      0.116,
-      0.763,
       0.209,
       1.305
     ],
@@ -23282,13 +23093,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.349,
       1.502
     ],
-    "group": [
-      0.154,
-      0.105,
-      0.719,
-      0.349,
-      1.502
-    ],
     "url": "./artist-photos/the-naked-and-famous.webp"
   },
   "the-national": {
@@ -23367,13 +23171,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.286,
       0.563,
       0.247,
-      1.5
-    ],
-    "group": [
-      0.199,
-      0.261,
-      0.705,
-      0.272,
       1.5
     ],
     "url": "./artist-photos/the-nightowls.webp"
@@ -23482,13 +23279,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.379,
       0.413,
       0.255,
-      1.502
-    ],
-    "group": [
-      0.073,
-      0.331,
-      0.647,
-      0.303,
       1.502
     ],
     "url": "./artist-photos/the-paper-kites.webp"
@@ -23838,13 +23628,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.122,
       1.493
     ],
-    "group": [
-      0.186,
-      0.381,
-      0.642,
-      0.122,
-      1.493
-    ],
     "url": "./artist-photos/the-teskey-brothers.webp"
   },
   "the-thrillseekers": {
@@ -23888,13 +23671,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.132,
       0.134,
       0.492,
-      0.564,
-      1.484
-    ],
-    "group": [
-      0.132,
-      0.134,
-      0.712,
       0.564,
       1.484
     ],
@@ -24075,13 +23851,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.295,
       0.199,
       0.272,
-      1.366
-    ],
-    "group": [
-      0.179,
-      0.295,
-      0.794,
-      0.335,
       1.366
     ],
     "url": "./artist-photos/thirty-seconds-to-mars.webp"
@@ -25181,13 +24950,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.141,
       1.506
     ],
-    "group": [
-      0.038,
-      0.237,
-      0.67,
-      0.37,
-      1.506
-    ],
     "url": "./artist-photos/viagra-boys.webp"
   },
   "vic-mensa": {
@@ -25604,13 +25366,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.126,
       1.466
     ],
-    "group": [
-      0.092,
-      0.368,
-      0.652,
-      0.172,
-      1.466
-    ],
     "url": "./artist-photos/wet-leg.webp"
   },
   "weyes-blood": {
@@ -25816,13 +25571,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.334,
       0.393,
       0.116,
-      1.333
-    ],
-    "group": [
-      0.122,
-      0.225,
-      0.743,
-      0.225,
       1.333
     ],
     "url": "./artist-photos/wild-belle.webp"
@@ -26093,13 +25841,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.406,
       0.179,
       0.367,
-      0.208,
-      2.008
-    ],
-    "group": [
-      0.277,
-      0.179,
-      0.496,
       0.208,
       2.008
     ],
@@ -26638,13 +26379,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.275,
       0.06,
       0.418,
-      0.195,
-      1.754
-    ],
-    "group": [
-      0.275,
-      0.06,
-      0.606,
       0.195,
       1.754
     ],
@@ -27512,13 +27246,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.501,
       2.075
     ],
-    "group": [
-      0.342,
-      0.069,
-      0.494,
-      0.513,
-      2.075
-    ],
     "url": "./artist-photos/nct.webp"
   },
   "tiffany-day": {
@@ -27564,13 +27291,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.193,
       0.118,
       0.414,
-      0.218,
-      1.905
-    ],
-    "group": [
-      0.193,
-      0.118,
-      0.567,
       0.218,
       1.905
     ],
@@ -27640,13 +27360,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.183,
       0.106,
       0.483,
-      0.211,
-      1.779
-    ],
-    "group": [
-      0.077,
-      0.106,
-      0.589,
       0.211,
       1.779
     ],
@@ -28065,13 +27778,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.461,
       0.204,
       0.355,
-      0.427,
-      1.91
-    ],
-    "group": [
-      0.461,
-      0.204,
-      0.539,
       0.427,
       1.91
     ],
@@ -28976,13 +28682,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.379,
       0.119,
       0.179,
-      1.502
-    ],
-    "group": [
-      0.221,
-      0.323,
-      0.666,
-      0.235,
       1.502
     ],
     "url": "./artist-photos/adriatique.webp"
@@ -31146,13 +30845,6 @@ window.PLURSKY_ARTIST_PHOTOS = {
       0.415,
       0.363,
       0.431,
-      2.069
-    ],
-    "group": [
-      0.311,
-      0.408,
-      0.487,
-      0.438,
       2.069
     ],
     "url": "./artist-photos/midnight-generation.webp"

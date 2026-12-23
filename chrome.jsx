@@ -441,10 +441,9 @@ function artistFaceStyle(rec) {
   return out;
 }
 // A wide banner (the artist page, the welcome card): the face sits above the
-// middle, clear of the name printed along the bottom. `group` is a wider box,
-// on a row only when this frame shows more of the band than a square can.
+// middle, clear of the name printed along the bottom.
 function artistBannerPosition(rec, boxAspect, fallback) {
-  const f = rec && (rec.group || rec.face);
+  const f = rec && rec.face;
   if (!f) return fallback;
   const [x, y, w, h, ar] = f;
   const vw = Math.min(1, boxAspect / ar), vh = Math.min(1, ar / boxAspect);

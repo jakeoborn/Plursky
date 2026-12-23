@@ -542,7 +542,7 @@ function artistFaceStyle(rec) {
   return out;
 }
 function artistBannerPosition(rec, boxAspect, fallback) {
-  var f = rec && (rec.group || rec.face);
+  var f = rec && rec.face;
   if (!f) return fallback;
   var [x, y, w, h, ar] = f;
   var vw = Math.min(1, boxAspect / ar),
