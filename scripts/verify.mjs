@@ -2902,6 +2902,22 @@ for (const [script, label] of [
   }
 }
 
+// The hourly festival watch (festival-watch.yml): reads official lineup and
+// set-times pages and reports announcements and changes. Its self-test proves
+// each verdict offline: an announcement, last year's lineup left up, a teaser,
+// added and dropped names, a timetable going up and moving, and the cadence.
+{
+  console.log("▸ Festival watch gate — announcements, changes and last year's pages told apart");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/festival-watch.mjs", "--self-test"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
+    process.stdout.write("  " + out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`festival watch self-test failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // The daily live-site watchdog (site-watchdog.yml) walks every sitemap that
 // robots.txt names on plursky.com. Its offline test serves it a local site:
 // clean passes, and each planted defect (404, redirect, broken link or asset,
