@@ -337,15 +337,29 @@ const FESTIVAL_CONFIG = {
   // onset + spectral-shape correlation places it. Shipping rule: >= 3 clips
   // from different parts of the set agreeing within 1.5 s, AND Shazam's own
   // song for each clip falls under the matching cue on this clock.
+  // recordingMs is the upload's length: no cue is SYNCED after it ends.
   setClocks: {
     // Charlotte de Witte, kineticFIELD night 1. Four clips (04:39 to 05:25)
     // agree on 04:13:51.3 PDT to 0.76 s; Shazam heard Hi-Gate, Overdrive and
     // GALLO, each inside its 1001tracklists cue window on this clock (3/3).
     // Crowd-to-PA sound delay is NOT corrected (no surveyed PA position):
     // every vote runs late by the same ~0.3-0.5 s, far below a song's length.
-    k9: { wallZeroMs: 1778930031265, spreadMs: 760, n: 4,
+    k9: { wallZeroMs: 1778930031265, spreadMs: 760, n: 4, recordingMs: 4431000,
           recording: "https://www.youtube.com/watch?v=is834eCbUD4",
           tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+          measuredAt: "2026-12-18", source: "jake-edc2026-clips" },
+    // The Chainsmokers, kineticFIELD night 1. Four clips (01:20 to 01:24)
+    // agree on 00:31:59.8 PDT to 0.88 s, each decisive on its own (z 25-75,
+    // onset and spectral shape agree). Two of them carry a Shazam song, inside
+    // its 1001tracklists cue window on this clock: b2b at 48:22 (47:54-49:19)
+    // and Choosin' Texas at 51:40 (51:13-53:20). A separate 00:47:55 clip heard
+    // Roses, at 15:55 (12:52-18:00); its own alignment was not decisive, so it
+    // supports the song check but is not one of the four votes.
+    // The upload ends 1:08:25 in, before the set did (recordingMs), so a 01:40
+    // photo is never SYNCED. Sound delay as k9: not corrected.
+    k6: { wallZeroMs: 1778916719810, spreadMs: 880, n: 4, recordingMs: 4105000,
+          recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+          tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
           measuredAt: "2026-12-18", source: "jake-edc2026-clips" },
   },
 
@@ -590,30 +604,8 @@ const FESTIVALS_REGISTRY = [
   },
   // untold-2027 is a festival module now: data/festivals/untold-2027.js
   // (lineup read 2026-12-22 from its official page, gated until a flip PR).
-  {
-    // ── Creamfields 2027 — Daresbury, Cheshire UK ──
-    // Added 2026-11-11 as a gated preview. Dates from creamfields.com, read
-    // 2026-11-11: "Thu 26 – Sun 29 August 2027, Daresbury Cheshire". No 2027
-    // lineup yet.
-    config: {
-      id:        "creamfields-2027",
-      officialEvent: { website: "https://www.creamfields.com/", observedAt: "2026-11-11" },
-      name:      "Creamfields 2027",
-      shortName: "Creamfields",
-      brand:     "Creamfields",
-      tagline:   "Bank holiday weekend in the Cheshire fields",
-      location:  "Daresbury · Cheshire, UK",
-      locationShort: "Daresbury",
-      dates:     "Aug 26–29, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.creamfields.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#a855f7",
-    emoji:     "🍦",
-    region:    "Europe",
-  },
+  // creamfields-2027 is a festival module now: data/festivals/creamfields-2027.js
+  // (lineup read 2026-12-23 from its official page, gated until a flip PR).
   {
     // ── Kappa FuturFestival 2027 — Parco Dora, Turin ──
     // Added 2026-11-11 as a gated preview. Dates and venue from
@@ -661,30 +653,8 @@ const FESTIVALS_REGISTRY = [
     emoji:     "⛵",
     region:    "Europe",
   },
-  {
-    // ── Awakenings 2027 — Hilvarenbeek, Netherlands ──
-    // Added 2026-11-11 as a gated preview. Dates from awakenings.com's 2027
-    // event page, read 2026-11-11: "Friday July 09 2027 - Sunday July 11
-    // 2027 … at Hilvarenbeek". No 2027 lineup yet.
-    config: {
-      id:        "awakenings-2027",
-      officialEvent: { website: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", observedAt: "2026-11-11" },
-      name:      "Awakenings Festival 2027",
-      shortName: "Awakenings",
-      brand:     "Awakenings",
-      tagline:   "Three days of techno in the Dutch countryside",
-      location:  "Hilvarenbeek, Netherlands",
-      locationShort: "Hilvarenbeek",
-      dates:     "Jul 9–11, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#e5e7eb",
-    emoji:     "🌘",
-    region:    "Europe",
-  },
+  // awakenings-2027 is a festival module now: data/festivals/awakenings-2027.js
+  // (lineup read 2026-12-23 from its official page, gated until a flip PR).
   {
     // ── Parookaville 2027 — Airport Weeze, Germany ──
     // Added 2026-11-11 as a gated preview. Dates and venue from
@@ -919,32 +889,8 @@ const FESTIVALS_REGISTRY = [
     region:    "Europe",
   },
   // time-warp-2027 is a festival module now: data/festivals/time-warp-2027.js
-  {
-    // ── Sónar Barcelona 2027 — Barcelona, Spain ──
-    // Added 2026-11-12 as a gated preview. Dates from sonar.es, read
-    // 2026-11-12: "Sónar - 17.18.19 June 2027"; "Sónar by Day on 17th, 18th
-    // and 19th June 2027 and ... Sónar by Night on 18th and 19th June 2027".
-    // The 2027 format and sites are changing, so no venue is loaded. Only
-    // first acts are announced, so no lineup yet.
-    config: {
-      id:        "sonar-2027",
-      officialEvent: { website: "https://sonar.es/en", observedAt: "2026-11-12" },
-      name:      "Sónar Barcelona 2027",
-      shortName: "Sónar",
-      brand:     "Sónar",
-      tagline:   "Music, creativity and technology in Barcelona",
-      location:  "Barcelona, Spain",
-      locationShort: "Barcelona",
-      dates:     "Jun 17–19, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://sonar.es/en", observedAt: "2026-11-12" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#facc15",
-    emoji:     "🔊",
-    region:    "Europe",
-  },
+  // sonar-2027 is a festival module now: data/festivals/sonar-2027.js
+  // (lineup read 2026-12-23 from its official page, gated until a flip PR).
   {
     // ── O.Z.O.R.A. Festival 2027 — Hungary ──
     // Added 2026-11-12 as a gated preview. Dates from the official ticket
@@ -2165,6 +2111,24 @@ function _festivalEventDates(cfg) {
     return { start: f(dd[0]), end: f(dd[dd.length - 1]) };
   }
   return null;
+}
+
+// Whole calendar days from the viewer's today to a festival's first printed
+// day: 0 = starts today, 1 = tomorrow, null = no dates. Every "In N days"
+// label counts with this (board W02). startMs cannot be the input: it is gates
+// where a festival published hours (Tomorrowland Thailand, 13:00 ICT) and
+// local midnight where it did not (DWP), so subtracting it put two festivals
+// with the same printed dates a day apart. Same rule as the static /f/ pages'
+// "N days to go": the printed date against the viewer's own calendar.
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  const [y, m, d] = ymd.split("-").map(Number);
+  const t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  const ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
 }
 
 // A festival's window for ordering: its real startMs/endMs when it has both,
@@ -5716,6 +5680,9 @@ const _WAVE1_IDS = [
   "untold-2027",
   "world-club-dome-2027",
   "bass-coast-2027",
+  "awakenings-2027",
+  "sonar-2027",
+  "creamfields-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {

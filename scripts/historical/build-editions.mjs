@@ -21,7 +21,7 @@ import { slug } from "./lib.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, sourceShort } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD } from "./live-dataset.mjs";
 import { writeHistory } from "./build-artist-history.mjs";
-import { nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
+import { creditKeys, nightClosers, billOrder, headYears, headsNear, notAct } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -46,8 +46,69 @@ export const droppedRows = (rows, id) => rows.flatMap(r => {
   return why ? [{ day: +r.day, stage: r.stage, start: r.start, end: r.end || null, billing: r.artist, ...why }] : [];
 });
 
-export function buildEdition(id, rows, ledger) {
+// A fan timetable can print every act in a house style ("Diplo (Moombahton/
+// Electronic/Trap House)", Groove Cruise 2024). Each such billing is ruled in
+// data/artists/overrides.json, citing the timetable itself: one act, a duo,
+// a b2b (each artist credited) or an act with a guest. The artist is filed
+// under the ruled name(s); the set keeps its printed billing. Only a ruling
+// that cites this edition's own timetable is applied here.
+const RULINGS = (() => {
+  const f = join(ROOT, "data/artists/overrides.json");
+  return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")).billing || [] : [];
+})();
+// The ruled reading, written the way a lineup would print it.
+export function ruledBilling(o) {
+  const by = r => o.performers.filter(p => p.role === r).map(p => p.name);
+  const roles = new Set(o.performers.map(p => p.role));
+  if (o.performers.length === 1 && roles.has("performer")) return o.performers[0].name;
+  if ([...roles].every(r => r === "b2b")) return by("b2b").join(" b2b ");
+  if ([...roles].every(r => r === "performer" || r === "guest") && by("performer").length === 1) return [by("performer")[0], ...by("guest")].join(" w/ ");
+  return null;
+}
+// The page a fan timetable's rows were recorded from, or null. Only a fan
+// timetable (a press schedule is not one) and only a one-page one: a multipart
+// timetable (Tomorrowland 2025's two weekends) does not say which page each
+// row came from, so it files nothing by house style.
+export function filingSource(source) {
+  return source?.kind === "fan_timetable" && source.url && !(source.parts && source.parts.length) ? source.url : null;
+}
+
+// A ruling a fan timetable can back: no set tag, and a shape a lineup prints
+// (one act, a b2b, or a performer with guests). The registry applies the same
+// test, so both sides agree on what a fan page can rule.
+export function fanFilable(o) {
+  return !o.setTag && ruledBilling(o) !== null;
+}
+
+// The rulings a fan timetable files by house style, by printing: only those
+// citing this edition's own page, in a shape a lineup prints.
+export function houseStyleRulings(src, rulings = RULINGS) {
+  const m = new Map();
+  if (src) for (const o of rulings) if ([].concat(o.source).includes(src) && fanFilable(o)) m.set(o.printed, o);
+  return m;
+}
+export function houseStyleNames(src, rulings = RULINGS) {
+  return new Map([...houseStyleRulings(src, rulings)].map(([k, o]) => [k, ruledBilling(o)]));
+}
+
+// Who each billing credits, whatever order the rows came in. A ruled billing
+// credits the ruling's own performers (host and guest each, as the registry
+// does); any other row reads its name as printed. An act every row of which is
+// ruled carries the ruling's credits. When a plain row prints the same name,
+// the act keeps the plain reading and each ruled set carries its own
+// `performers`: one act on the bill, each set credited as its source says.
+export function settleCredits(artists, sets, ruledKeys) {
+  for (const a of artists) {
+    const mine = sets.filter(s => s.artistId === a.id), ruled = mine.filter(s => ruledKeys.has(s));
+    if (!ruled.length) continue;
+    if (ruled.length === mine.length) a.performers = ruled.map(s => ruledKeys.get(s)).sort((x, y) => x.join("+") < y.join("+") ? -1 : 1)[0];
+    for (const s of ruled) if (ruledKeys.get(s).join("+") !== a.performers.join("+")) s.performers = ruledKeys.get(s);
+  }
+}
+
+export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   const ed = EDITIONS[id];
+  const ruledBy = houseStyleRulings(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null, rulings);
   const stages = [], artists = [], sets = [];
   const stageId = name => {
     let s = stages.find(x => x.name === name);
@@ -57,12 +118,29 @@ export function buildEdition(id, rows, ledger) {
   // One act, one artist, however a source cased it: Escape 2019's page prints
   // "NuKid" on Friday and its graphic "NUKID" on Saturday. The artist keeps
   // its first printing; a set printed differently keeps its own `billing`.
+  // Its credits are settled after the last row (settleCredits), so they never
+  // depend on which row came first.
   const artistId = name => {
     let a = artists.find(x => x.key === artistKey(name));
     if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: performerKeys(name) });
     return a;
   };
+  const ruledKeys = new Map();   // set → the performers its ruling credits
   assertPublicationExclusions(id, rows);
+  // A row the source files under the wrong stage (the registry's stageFixes,
+  // each naming the report that has it right); the sheet keeps what it printed.
+  for (const f of ed.stageFixes || []) {
+    const hit = rows.filter(r => +r.day === f.day && r.start === f.start && r.artist === f.billing && r.stage === f.from);
+    if (hit.length !== 1 || !f.why || !/^https:\/\//.test(f.report || "") || !rows.some(r => r.stage === f.to)) throw new Error(`${id}: the stage fix for ${f.billing} must match one printed row, name a stage the source prints, and cite its report`);
+    rows = rows.map(r => r === hit[0] ? { ...r, stage: f.to } : r);
+  }
+  // A stage whose source prints one time per bill and repeats it for every
+  // act on it (the registry's sharedBills): the acts that share a printed
+  // start carry it as billStart, with no start of their own.
+  const unconfirmedBill = (e, r) => (e.sharedBills?.stages || []).includes(r.stage) && (e.sharedBills.unconfirmed || []).some(u => u.day === +r.day && u.start === r.start);
+  for (const u of ed.sharedBills?.unconfirmed || []) if (!u.why || !rows.some(r => unconfirmedBill({ sharedBills: { stages: ed.sharedBills.stages, unconfirmed: [u] } }, r))) throw new Error(`${id}: the unconfirmed bill on day ${u.day} at ${u.start} matches no printed row or has no why`);
+  const billKey = r => `${r.day}|${r.stage}|${r.start}`, onBill = new Map();
+  for (const r of rows) if (r.start && !setDropReason(id, r) && (ed.sharedBills?.stages || []).includes(r.stage)) onBill.set(billKey(r), (onBill.get(billKey(r)) || 0) + 1);
   for (const r of rows) {
     if (setDropReason(id, r)) continue;
     const day = +r.day, stage = stageId(r.stage);
@@ -75,10 +153,24 @@ export function buildEdition(id, rows, ledger) {
     const untimed = billedOnly || (ed.untimedDays || []).includes(day);
     if (untimed && (r.start || r.end)) throw new Error(`${id}: day ${day} is untimed but ${r.artist} carries ${r.start}-${r.end}`);
     const base = untimed ? { day, stageId: stage, start: null, end: null, ...(billedOnly && { billedOnly: true }) } : { day, stageId: stage, start: r.start, end: r.end || null };
-    if (r.openEnd === "1") base.openEnd = true;
-    const a = artistId(r.artist);
+    if (!untimed && onBill.get(billKey(r)) > 1) {
+      if (r.end) throw new Error(`${id}: ${r.artist} is on a shared bill but has its own end ${r.end}`);
+      base.start = null; base.billStart = r.start;
+    }
+    // Where other published schedules disagree on the bill or its time, or
+    // name openers this source leaves out, the act carries no time at all.
+    if (!untimed && unconfirmedBill(ed, r)) {
+      if (r.end) throw new Error(`${id}: ${r.artist} is on an unconfirmed bill but has its own end ${r.end}`);
+      base.start = null; delete base.billStart; base.timeUnconfirmed = true;
+    } else if (base.billStart) { /* a shared bill: no open end of its own */ } else if (r.openEnd === "1") base.openEnd = true;
+    // A billed-only act came from a separate lineup sheet, not the timetable,
+    // so the timetable's rulings do not file it.
+    const ruled = !billedOnly && ruledBy.get(r.artist) || null;
+    const a = artistId(ruled ? ruledBilling(ruled) : r.artist);
     sets.push({ id: `${id}:d${day}:${slug(r.stage)}:${billedOnly ? "billed" : untimed ? "untimed" : r.start.replace(":", "")}:${slug(r.artist)}`, artistId: a.id, ...base, ...(a.name !== r.artist && { billing: r.artist }) });
+    if (ruled) ruledKeys.set(sets[sets.length - 1], ruled.performers.map(p => artistKey(p.name)));
   }
+  settleCredits(artists, sets, ruledKeys);
   const days = ed.dates.map(([date, weekday], i) => ({ day: i + 1, date, label: ed.dayLabels?.[i] || weekday,
     ...((ed.untimedDays || []).includes(i + 1) && { untimed: true }) }));
   // A live_dataset edition (live-dataset.mjs) names the live dataset it was
@@ -117,6 +209,8 @@ export function buildEdition(id, rows, ledger) {
     // so (coverage.missing, from the registry) instead of claiming every stage.
     completeness: !sets.length ? "lineup_only" : ed.coverage ? "selected_stages" : "complete_schedule",
     ...(sets.length && ed.coverage && { coverage: ed.coverage }),
+    // An unofficial source that leaves some of the festival out says what.
+    ...(ed.partial && { partial: ed.partial }),
     // A canceled edition keeps every row it printed and says why it never ran.
     ...(ed.status && { status: ed.status, canceled: ed.canceled }),
     days, stages, artists, sets, provenance,
@@ -211,7 +305,7 @@ export function topActs(editions) {
   for (const e of editions.filter(listedEdition)) {
     const fid = e.festivalId || e.id.replace(/-\d{4}$/, "");
     const seen = new Set();
-    for (const a of e.artists || []) for (const k of keysOf(a)) if (k) seen.add(k);
+    for (const ks of creditKeys(e).values()) for (const k of ks) seen.add(k);
     for (const k of seen) {
       total.set(k, (total.get(k) || 0) + 1);
       const hk = `${fid}|${k}`;

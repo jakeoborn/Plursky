@@ -208,8 +208,19 @@ var FESTIVAL_CONFIG = {
       wallZeroMs: 1778930031265,
       spreadMs: 760,
       n: 4,
+      recordingMs: 4431000,
       recording: "https://www.youtube.com/watch?v=is834eCbUD4",
       tracklistUrl: "https://www.1001tracklists.com/tracklist/1bjg9vut/charlotte-de-witte-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
+      measuredAt: "2026-12-18",
+      source: "jake-edc2026-clips"
+    },
+    k6: {
+      wallZeroMs: 1778916719810,
+      spreadMs: 880,
+      n: 4,
+      recordingMs: 4105000,
+      recording: "https://www.youtube.com/watch?v=3AQ_Srbe1lQ",
+      tracklistUrl: "https://www.1001tracklists.com/tracklist/m7df3c1/the-chainsmokers-kineticfield-edc-las-vegas-united-states-2026-05-15.html",
       measuredAt: "2026-12-18",
       source: "jake-edc2026-clips"
     }
@@ -517,34 +528,6 @@ var FESTIVALS_REGISTRY = [{
   region: "Europe"
 }, {
   config: {
-    id: "creamfields-2027",
-    officialEvent: {
-      website: "https://www.creamfields.com/",
-      observedAt: "2026-11-11"
-    },
-    name: "Creamfields 2027",
-    shortName: "Creamfields",
-    brand: "Creamfields",
-    tagline: "Bank holiday weekend in the Cheshire fields",
-    location: "Daresbury · Cheshire, UK",
-    locationShort: "Daresbury",
-    dates: "Aug 26–29, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://www.creamfields.com/",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#a855f7",
-  emoji: "🍦",
-  region: "Europe"
-}, {
-  config: {
     id: "kappa-futurfestival-2027",
     officialEvent: {
       website: "https://www.kappafuturfestival.it/",
@@ -598,34 +581,6 @@ var FESTIVALS_REGISTRY = [{
   available: false,
   accent: "#3b82f6",
   emoji: "⛵",
-  region: "Europe"
-}, {
-  config: {
-    id: "awakenings-2027",
-    officialEvent: {
-      website: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/",
-      observedAt: "2026-11-11"
-    },
-    name: "Awakenings Festival 2027",
-    shortName: "Awakenings",
-    brand: "Awakenings",
-    tagline: "Three days of techno in the Dutch countryside",
-    location: "Hilvarenbeek, Netherlands",
-    locationShort: "Hilvarenbeek",
-    dates: "Jul 9–11, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#e5e7eb",
-  emoji: "🌘",
   region: "Europe"
 }, {
   config: {
@@ -879,34 +834,6 @@ var FESTIVALS_REGISTRY = [{
   available: false,
   accent: "#ef4444",
   emoji: "🏝️",
-  region: "Europe"
-}, {
-  config: {
-    id: "sonar-2027",
-    officialEvent: {
-      website: "https://sonar.es/en",
-      observedAt: "2026-11-12"
-    },
-    name: "Sónar Barcelona 2027",
-    shortName: "Sónar",
-    brand: "Sónar",
-    tagline: "Music, creativity and technology in Barcelona",
-    location: "Barcelona, Spain",
-    locationShort: "Barcelona",
-    dates: "Jun 17–19, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://sonar.es/en",
-        observedAt: "2026-11-12"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#facc15",
-  emoji: "🔊",
   region: "Europe"
 }, {
   config: {
@@ -2014,6 +1941,16 @@ function _festivalEventDates(cfg) {
     };
   }
   return null;
+}
+function _calendarDaysUntil(ymd, now) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd || "")) return null;
+  var [y, m, d] = ymd.split("-").map(Number);
+  var t = new Date(now);
+  return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(t.getFullYear(), t.getMonth(), t.getDate())) / 86400000);
+}
+function _festivalDaysToGo(cfg, now) {
+  var ev = cfg ? _festivalEventDates(cfg) : null;
+  return ev ? _calendarDaysUntil(ev.start, now) : null;
 }
 function _festivalWindow(c) {
   if (!c) return null;
@@ -5040,7 +4977,7 @@ var UNPLACED_STAGE = {
   color: "#8a8580",
   size: 1
 };
-var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027"];
+var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027"];
 var _WAVE1 = typeof window !== "undefined" && window.PLURSKY_FESTIVALS || {};
 for (var _id of _WAVE1_IDS) {
   var _f = _WAVE1[_id];

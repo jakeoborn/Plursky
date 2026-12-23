@@ -36,7 +36,7 @@ h3 { font-size:18px; font-weight:600; margin:26px 0 6px; }
 .foot { margin-top:36px; }
 ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
 ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; }
-ul.sets li time { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
+ul.sets li time, ul.sets li .tba { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
 .via { color:var(--text-3); font-size:12px; font-style:italic; }
 dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }

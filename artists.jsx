@@ -113,7 +113,7 @@ function ArtistsDirectoryScreen({ state, setState }) {
       // name that only plays as a project (Bryan Kearney as Key4050) is not.
       if (playing && !a.b.some(b => { const d = _artUpcoming(b, today); return d && d.startsWith(year); })) return false;
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
-      if (fq && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq))) return false;
+      if (fq && ![a.n, a.w || "", ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq))) return false;
       return true;
     }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
   }, [data, q, playing, fest, today, year]);

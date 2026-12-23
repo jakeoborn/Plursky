@@ -44,7 +44,7 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { dropReason } from './historical/editions.mjs';
-import { listedEdition } from './historical/build-editions.mjs';
+import { listedEdition, filingSource, fanFilable } from './historical/build-editions.mjs';
 
 const ROOT = process.cwd();
 
@@ -206,6 +206,26 @@ export function buildCareers(registry, billings, rowById, festOf, festIx, pendin
   return { version: 1, festivals: festIx, artists, names };
 }
 
+// The fan timetable a row was recorded from, or null. The same test as the
+// edition filing (filingSource): a fan timetable only, never a press schedule,
+// and a one-page one, since a multipart timetable (Tomorrowland 2025's two
+// weekends) does not say which page each row came from. A billed-only act was
+// added from a separate lineup sheet, so it was not recorded from the
+// timetable either.
+export function fanSourceOf(ed, s = {}) {
+  return ed.provenance?.unofficial && !s.billedOnly ? filingSource(ed.provenance.source) : null;
+}
+
+// A ruling backed by an organizer page applies wherever its printing appears,
+// as before. A ruling that cites only fan timetables applies only to rows
+// recorded from one of those timetables: the same printing on another
+// edition's page is not covered by it.
+export function rulingApplies(o, r, organizerPages) {
+  const cites = [].concat(o.source || []);
+  if (cites.some(u => organizerPages.has(u))) return true;
+  return !!r.fanSrc && cites.includes(r.fanSrc) && fanFilable(o);
+}
+
 // A hold names exactly one printed row: the id matches one row, the printed
 // name is that row's, and the source is the organizer page that row was
 // recorded from (a prefix check alone would accept any URL).
@@ -295,7 +315,7 @@ export function build(root = ROOT, overrides = null) {
       const a = art.get(s.artistId);
       rows.push({ id: s.id, source: 'edition', festivalId: ed.id, festivalBrand: brandOf(ed.festivalId || ed.id), year: ed.year,
         date: days.get(s.day) || null, day: s.day ?? null, stage: st.get(s.stageId) || null,
-        start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || null, festivalName: ed.name || ed.id,
+        start: s.start || null, end: s.end || null, printed: s.billing || (a ? a.name : s.artistId), genre: null, src: ed.provenance?.official || null, fanSrc: fanSourceOf(ed, s), festivalName: ed.name || ed.id,
         published: published.get(s.day) || null, ...(s.openEnd ? { openEnd: true } : {}) });
     }
   }
@@ -313,8 +333,11 @@ export function build(root = ROOT, overrides = null) {
   const stageLabelled = r => { const v = stageLabels.get(`${r.festivalId}|${r.stage}`); return !!v && v.n >= 10 && v.labels.size <= 2; };
 
   // Where each printed billing was recorded from (rulings must cite one of these).
+  // A fan timetable counts: its rows were recorded from its own page. It is
+  // kept apart from the organizer page (`src`), which alone can back a hold.
   const sources = new Map();
-  for (const r of rows) { if (!sources.has(r.printed)) sources.set(r.printed, new Set()); if (r.src) sources.get(r.printed).add(r.src); }
+  for (const r of rows) { if (!sources.has(r.printed)) sources.set(r.printed, new Set()); for (const u of [r.src, r.fanSrc]) if (u) sources.get(r.printed).add(u); }
+  const organizerPages = new Set(rows.map(r => r.src).filter(Boolean));
 
   // A sourced ruling replaces the parser's reading of that printing.
   const ruled = (o, printed) => {
@@ -337,6 +360,7 @@ export function build(root = ROOT, overrides = null) {
   const stagesIx = readStages(root);
   const unmappedStages = new Set();
   const billings = [], review = [], excluded = [];
+  let ruledApplied = 0; // rows a ruling actually covered, not every row sharing its printing
   const reg = new Map();
   const touch = (key, kind) => { if (!reg.has(key)) reg.set(key, { key, kind, parents: new Set(), projects: new Set(), printings: new Map(), billings: [], dates: [], families: new Set(), festivals: new Set() }); return reg.get(key); };
   for (const r of rows) {
@@ -344,12 +368,14 @@ export function build(root = ROOT, overrides = null) {
     const drop = (held ? { category: 'identity-hold', reason: HOLD_REASON, source: held.source } : null)
       || dropReason(r.printed, r.stage || '') || (notAnAct.has(keyOf(r.printed)) ? { category: 'not-an-act', reason: 'override: not an act' } : null);
     if (drop) { excluded.push({ id: r.id, printed: r.printed, stage: r.stage, ...drop }); continue; }
-    const p = billingOv.has(r.printed) ? ruled(billingOv.get(r.printed), r.printed) : parseBilling(r.printed, standalone);
+    const ruling = billingOv.has(r.printed) && rulingApplies(billingOv.get(r.printed), r, organizerPages) ? billingOv.get(r.printed) : null;
+    const p = ruling ? ruled(ruling, r.printed) : parseBilling(r.printed, standalone);
     // #308: a b2b whose every part is unnamed ("Special Guest b2b Special
     // Guest") names nobody. It is an unnamed slot, not a billing with no one in it.
-    if (!billingOv.has(r.printed) && p.performers.length === 0) { excluded.push({ id: r.id, printed: r.printed, stage: r.stage, category: 'unnamed-slot', reason: 'unnamed slot: no performer was billed' }); continue; }
+    if (!ruling && p.performers.length === 0) { excluded.push({ id: r.id, printed: r.printed, stage: r.stage, category: 'unnamed-slot', reason: 'unnamed slot: no performer was billed' }); continue; }
     if (p.review) review.push({ id: r.id, printed: r.printed, reason: p.review });
     const k = `${r.festivalId}|${r.date || r.day}|${r.stage}`;
+    if (ruling) ruledApplied++;
     billings.push({ id: r.id, source: r.source, festivalId: r.festivalId, festivalBrand: r.festivalBrand, year: r.year, date: r.date, day: r.day,
       stage: r.stage, start: r.start, end: r.end, printed: r.printed, setTag: p.setTag,
       performers: p.performers.map(({ key, role }) => ({ key, role })), act: p.act,
@@ -392,7 +418,10 @@ export function build(root = ROOT, overrides = null) {
     const mixed = printings.find(([s]) => isMixed(s));
     const name = displayOv.get(rec.key) || (mixed ? mixed[0] : printings[0][0]);
     const dates = rec.dates.sort();
-    return { key: rec.key, name, aliases: printings.map(([s]) => s).filter(s => s !== name), kind: rec.kind, parents: [...rec.parents].sort(), projects: [...rec.projects].sort(),
+    // Renamed act: the record keeps the key of the old name (Chris Stussy, now
+    // Chris Stassy), so pages and search can still say and find it.
+    const was = keyOf(name) !== rec.key ? (printings.find(([s]) => isMixed(s) && keyOf(s) === rec.key) || [])[0] : null;
+    return { key: rec.key, name, ...(was ? { was } : {}), aliases: printings.map(([s]) => s).filter(s => s !== name), kind: rec.kind, parents: [...rec.parents].sort(), projects: [...rec.projects].sort(),
       billings: rec.billings, firstSeen: dates[0] || null, lastSeen: dates[dates.length - 1] || null, photo: null, links: [] };
   });
   // The in-app Artists directory slice (M5), loaded on demand, never
@@ -415,7 +444,7 @@ export function build(root = ROOT, overrides = null) {
         // An optional ninth field is the same set's second date (ACL's "both" weekends).
         return [festOf(row), b.date, b.stage, b.start, b.setTag, role, b.printed, row.source === 'live' ? id.slice(row.festivalId.length + 1) : null, ...(row.date2 ? [row.date2] : [])]; })
         .sort((a, b) => String(a[1]).localeCompare(String(b[1])) || String(a[3]).localeCompare(String(b[3])));
-      return { k: r.key, n: r.name, ...(r.parents.length ? { m: r.parents.map(k => nameOf.get(k) || k) } : {}), ...(r.projects.length ? { p: r.projects.map(k => nameOf.get(k) || k) } : {}), ...(pendingKeys.has(r.key) ? { pending: 1 } : {}), b: bs };
+      return { k: r.key, n: r.name, ...(r.was ? { w: r.was } : {}), ...(r.parents.length ? { m: r.parents.map(k => nameOf.get(k) || k) } : {}), ...(r.projects.length ? { p: r.projects.map(k => nameOf.get(k) || k) } : {}), ...(pendingKeys.has(r.key) ? { pending: 1 } : {}), b: bs };
     }),
   };
   directory.festivals = festIx;
@@ -423,7 +452,7 @@ export function build(root = ROOT, overrides = null) {
   const unruled = review.filter(r => !r.pending).length;
   const stageErrors = [...stagesIx.errors, ...[...unmappedStages].map(k => `printed stage not in ${STAGES_FILE}: ${k.replace('|', ' → ')} (run --seed-stages, then join with a source)`)];
   return { registry, billings, review, excluded, directory, careers, sources, overrides: ov, stageErrors, rows,
-    counts: { rows: rows.length, billings: billings.length, excluded: excluded.length, review: review.length, pending: review.length - unruled, unruled, ruled: billings.filter(b => billingOv.has(b.printed)).length, artists: registry.length } };
+    counts: { rows: rows.length, billings: billings.length, excluded: excluded.length, review: review.length, pending: review.length - unruled, unruled, ruled: ruledApplied, artists: registry.length } };
 }
 
 if (import.meta.url === `file://${process.argv[1]}` && process.argv[2] === '--seed-stages') {

@@ -74,9 +74,11 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 |---|---|---|---|---|---|---|---|
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
 | World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 43 | 0 | 43 | 0 | stage and time |
+| Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 29 | 0 | 29 | 0 | stage and time |
+| Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 24 | 0 | 24 | 0 | stage and time |
 | Bass Coast 2027 | `bass-coast-2027` | Jul 9–12, 2027 | 28 | 0 | 28 | 0 | stage and time |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 18 | 0 | 18 | 0 | stage and time |
-| Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
+| Creamfields 2027 | `creamfields-2027` | Aug 26–29, 2027 | 68 | 0 | 68 | 0 | stage and time |
 | Bass Canyon 2027 | `bass-canyon-2027` | Aug 13–15, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Beyond Wonderland at The Gorge 2027 | `beyond-wonderland-gorge-2027` | Jun 26–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Beyond Wonderland Midwest 2027 | `beyond-wonderland-midwest-2027` | Jun 10–13, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -84,7 +86,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Boom Festival 2027 | `boom-festival-2027` | Jul 18–25, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | BottleRock Napa Valley 2027 | `bottlerock-2027` | May 28–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Bumbershoot 2027 | `bumbershoot-2027` | Sep 4–5, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Creamfields 2027 | `creamfields-2027` | Aug 26–29, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Das Energi 2027 | `das-energi-2027` | Aug 6–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Defqon.1 2027 | `defqon1-2027` | Jun 24–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | EDC Las Vegas 2027 | `edc-lv-2027` | May 14–16 & 21–23, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
@@ -107,7 +108,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Project GLOW 2027 | `project-glow-2027` | Jun 5–6, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Shambhala 2027 | `shambhala-2027` | Jul 23–26, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sueños Music Festival 2027 | `suenos-2027` | May 29–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sziget 2027 | `sziget-2027` | Aug 10–14, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Tomorrowland 2027 | `tomorrowland-2027` | Jul 16–18 & 23–25, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |

@@ -696,7 +696,17 @@
       "Weekend 3 · Thursday",
       "Weekend 3 · Friday",
       "Weekend 3 · Saturday"
-    ]
+    ],
+    "sharedBills": {
+      "stages": [
+        "American Family Insurance Amphitheater"
+      ],
+      "why": "The source prints one start time for the whole amphitheater bill and repeats it for every act, so it is when the bill starts, not when each act played."
+    },
+    "partial": {
+      "asOf": "2026-12-09",
+      "text": "Not every stage is here. The source lists the eight main stages and has no Johnson Controls World Sound Stage acts for Thursday, July 7."
+    }
   },
   "summerfest-2023": {
     "festivalId": "summerfest",
@@ -766,7 +776,69 @@
       "Johnsonville Summer Ville": "Johnsonville Summerville",
       "Briggs and Stratton Big Backyard": "Briggs & Stratton Big Backyard",
       "BMO PAVILION": "BMO Pavilion"
-    }
+    },
+    "sharedBills": {
+      "stages": [
+        "American Family Insurance Amphitheater"
+      ],
+      "why": "The source prints one start time for the whole amphitheater bill and repeats it for every act, so it is when the bill starts, not when each act played.",
+      "unconfirmed": [
+        {
+          "day": 8,
+          "start": "19:30",
+          "why": "Milwaukee Record prints 7:30 p.m. for Zach Bryan with Charles Wesley Godwin, who is not in this source, so it is the start of the show, not of Zach Bryan's set."
+        },
+        {
+          "day": 9,
+          "start": "19:00",
+          "why": "Milwaukee Record prints 7 p.m. for Imagine Dragons with Benson Boone and The Moss, who are not in this source, so it is the start of the show, not of Imagine Dragons' set."
+        }
+      ]
+    },
+    "publicationExclusions": {
+      "category": "did-not-play",
+      "why": "Canceled before the show. Organizer statement of July 2, 2023 (tmj4.com, July 3) and Milwaukee Record's updated schedule: Yung Gravy played July 6 in place of Jimmy Buffett; Benson Boone and The Moss opened July 8 in place of AJR.",
+      "sets": [
+        {
+          "day": 7,
+          "stage": "American Family Insurance Amphitheater",
+          "start": "19:30",
+          "billing": "Jimmy Buffett"
+        },
+        {
+          "day": 9,
+          "stage": "American Family Insurance Amphitheater",
+          "start": "19:00",
+          "billing": "AJR"
+        }
+      ]
+    },
+    "notes": [
+      {
+        "days": [
+          7
+        ],
+        "asOf": "2026-12-22",
+        "text": "July 6: Jimmy Buffett was on the published amphitheater schedule and canceled. Yung Gravy played a free show there instead.",
+        "report": "https://www.tmj4.com/news/local-news/ajr-cancels-summerfest-show-yung-gravy-subs-in-for-july-6-concert"
+      },
+      {
+        "days": [
+          8
+        ],
+        "asOf": "2026-12-22",
+        "text": "July 7: another published schedule also lists Charles Wesley Godwin on Zach Bryan's amphitheater show, so no set time is given.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2023-summerfest-lineup/"
+      },
+      {
+        "days": [
+          9
+        ],
+        "asOf": "2026-12-22",
+        "text": "July 8: AJR was on the published amphitheater schedule and canceled. Benson Boone and The Moss are listed with Imagine Dragons instead, so no set time is given.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2023-summerfest-lineup/"
+      }
+    ]
   },
   "summerfest-2024": {
     "festivalId": "summerfest",
@@ -828,7 +900,54 @@
       "Briggs & Stratton, Big Backyard": "Briggs & Stratton Big Backyard",
       "Uscellular Connection Stage": "UScellular Connection Stage",
       "UScellular Stage": "UScellular Connection Stage"
-    }
+    },
+    "sharedBills": {
+      "stages": [
+        "American Family Insurance Amphitheater"
+      ],
+      "why": "The source prints one start time for the whole amphitheater bill and repeats it for every act, so it is when the bill starts, not when each act played.",
+      "unconfirmed": [
+        {
+          "day": 4,
+          "start": "19:00",
+          "why": "Published schedules disagree on when this show started."
+        },
+        {
+          "day": 7,
+          "start": "19:00",
+          "why": "Milwaukee Magazine prints 7 p.m. and Milwaukee Record prints 7:30 p.m. for this show."
+        }
+      ]
+    },
+    "notes": [
+      {
+        "days": [
+          4
+        ],
+        "asOf": "2026-12-22",
+        "text": "June 27: published schedules disagree on when the amphitheater show started, so it has no time here.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/"
+      },
+      {
+        "days": [
+          7
+        ],
+        "asOf": "2026-12-22",
+        "text": "July 4: published schedules disagree on when the amphitheater show started, so it has no time here.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/"
+      }
+    ],
+    "stageFixes": [
+      {
+        "day": 2,
+        "start": "16:00",
+        "billing": "Chelsea Cutler",
+        "from": "American Family Insurance Amphitheater",
+        "to": "American Family Insurance House Stage",
+        "why": "Milwaukee Record prints Chelsea Cutler at 4 p.m. on the American Family Insurance House Stage, and at 9:30 p.m. on the Generac Power Stage.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2024-summerfest-lineup/"
+      }
+    ]
   },
   "summerfest-2025": {
     "festivalId": "summerfest",
@@ -891,6 +1010,42 @@
       "American Family Insurance House Saga": "American Family Insurance House Stage",
       "Uline Warehouse Saga": "Uline Warehouse Stage",
       "Uline Insurance Stage": "Uline Warehouse Stage"
-    }
+    },
+    "sharedBills": {
+      "stages": [
+        "American Family Insurance Amphitheater"
+      ],
+      "why": "The source prints one start time for the whole amphitheater bill and repeats it for every act, so it is when the bill starts, not when each act played.",
+      "unconfirmed": [
+        {
+          "day": 3,
+          "start": "19:00",
+          "why": "Published schedules disagree on when this show started: 7 p.m. or 7:30 p.m."
+        },
+        {
+          "day": 7,
+          "start": "19:30",
+          "why": "Published schedules disagree on which acts were on this bill."
+        }
+      ]
+    },
+    "notes": [
+      {
+        "days": [
+          3
+        ],
+        "asOf": "2026-12-22",
+        "text": "June 21: published schedules disagree on when the amphitheater show started, so it has no time here.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/"
+      },
+      {
+        "days": [
+          7
+        ],
+        "asOf": "2026-12-22",
+        "text": "July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here.",
+        "report": "https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/"
+      }
+    ]
   }
 }
