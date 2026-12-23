@@ -112,6 +112,13 @@
   "why": "Untold 2027 prints the same billing as Untold's earlier \"Marko Glass x Bvcovia\" in capitals: left as printed, one act, like that entry. Who is behind the \"x\" is not sourced."
  },
  {
+  "id": "sonar-2027:sonar27-collabs3000-chris-liebing-and-speedy-j",
+  "printed": "Collabs3000 (Chris Liebing & Speedy J)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "acl-2012:d1:bud-light:1830:florence-the-machine",
   "printed": "Florence + The Machine",
   "reason": "\"+\" billing",
@@ -6846,6 +6853,13 @@
   "why": "Short name: Bass Coast 2027's first wave prints Kia, and another festival brand bills a Kia too. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
+  "id": "key:tdj",
+  "printed": "TDJ",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:wax",
   "printed": "WAX",
   "reason": "very short name billed at more than one festival brand",
@@ -7443,13 +7457,6 @@
  {
   "id": "key:ltn",
   "printed": "LTN",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:tdj",
-  "printed": "TDJ",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
