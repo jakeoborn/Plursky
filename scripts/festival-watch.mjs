@@ -35,7 +35,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { freshFetch } from "./lib/fresh-fetch.mjs";
-import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, knownHits, hitsNotInActs, actsOnPage, READER, visibleText, T } from "./lib/festival-watch.mjs";
+import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, knownHits, hitsNotInActs, actsOnPage, READER, T } from "./lib/festival-watch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
@@ -236,7 +236,7 @@ async function selfTest() {
   ok("a one-word name under 5 letters is not counted (Zedd): too many page words look like one", !sig(["Zedd"]).hits.includes("Zedd"));
   // Real lines from dayzerofestival.com/tulum/ and mexico.edc.com (2026-12-23).
   const lineIndex = buildNameIndex(["Share", "Movement", "SACRED", "THE CHANGE", "Title", "Chlöe", "Chloé Caillet", "Raresh", "Rhadoo", "Satori", "Simon Patterson", "Echoes", "Secret Echoes", "Versa", "FuntCase"].map(name => ({ name, kind: "performer" })));
-  const reads = html => knownHits(visibleText(html), lineIndex).join();
+  const reads = html => knownHits(html, lineIndex).join();
   ok("REAL: a sentence that contains a word an act is named after names no act",
      reads("<p>We are thrilled to share with you an exclusive livestream.</p><p>Firelight, first light, music, movement and human connection come together.</p><p>A sacred ritual where sound, nature and humans meet.</p><p>click the “change sector” button</p>") === "");
   ok("REAL: an unfilled {title} placeholder is not an act", reads("<h3>{title}</h3>") === "");
@@ -284,6 +284,18 @@ async function selfTest() {
     is("a menu that lists the bill's own acts leaves the bill alone", `<nav><a href="/artists/kaskade">Kaskade</a></nav><p><a href="/artists/kaskade">Kaskade</a></p>`, "Kaskade");
     is("an old '<!--' inside a script does not swallow the page", "<script><!--\nx</script><li>Kaskade</li><!-- end -->", "Kaskade");
     is("two ordinary words, one of them an act's name, are not a bill", "<p>Yoga, Movement</p><p>Share: Facebook</p><button>Share</button>", "");
+    // One bill, however a site marks it up: every way must read the same names.
+    const names = ["Kaskade", "Chris Lake", "Subtronics", "12th Planet"], want = [...names].sort((x, y) => x.localeCompare(y)).join(" | ");
+    for (const sep of [", ", " / ", " | ", " • ", " &bull; ", " &middot; ", " &ndash; ", " - ", " ★ ", " * ", " ~ ", " ∙ ", " ► ", " + ", " &amp; ", " and ", " x ", " b2b ", "<br>", "<br/>", '<br class="mobile">', "</span><span>", "</strong> <strong>", "</a><a href=\"/x\">", "</small><small>", "</li><li>", "\n"])
+      is(`a bill set apart by ${JSON.stringify(sep)}`, sep === "\n" ? `<pre>${names.join(sep)}</pre>` : `<p>${names.join(sep)}</p>`, want);
+    for (const [label, html] of [["a country", "<h3>Kaskade <span>US</span></h3>"], ["a stage", "<li>Kaskade <small>Main Stage</small></li>"], ["a day", "<li>Friday <strong>Kaskade</strong></li>"], ["a kind of set", "<li>Kaskade (K-Pop Set)</li>"]]) is(`${label} beside a name`, html, "Kaskade");
+    is("an ordinary word beside a page word", "<p>Music and Movement</p><p>Art, Movement</p><p>Stay connected with Friends</p>", "");
+    is("a longer name is not also the shorter one inside it", "<li>Kaskade Chris</li><li>The Movement Project</li>", "");
+    is("a biography names acts that are not on the bill", "<p>His music has been supported by Chris Lake, and he has shared the stage with some of the biggest names in the world, from Miami to Ibiza.</p>", "");
+    is("a list in <nav> that is the bill", `<nav>${["Kaskade", "Chris Lake", "Subtronics", "12th Planet", "Jayceeoh"].map(n => `<a href="/${n}">${n}</a>`).join("")}</nav>`, "12th Planet | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("a menu link to a headliner leaves a full name on the bill", `<nav><a href="/x">Tickets</a><a href="/chris-lake/">Chris Lake</a></nav><p><a href="/chris-lake/">Chris Lake</a></p>`, "Chris Lake");
+    const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
+    for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);
   }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
@@ -352,10 +364,13 @@ async function selfTest() {
   {
     const old = r => ({ ...r, reader: READER - 1 });
     const c = compareSignals({ ...have, timed: 40 }, "u", old(withTimes), moved);
-    ok("after a reader change, names start a new baseline but a moved timetable is still reported", c.length === 1 && c[0].type === "set-times-changed");
+    ok("after a change of reading rules, a moved timetable is still reported", c.length === 1 && c[0].type === "set-times-changed");
     const p = compareSignals({ ...have, acts: ["Fisher"] }, "u", old(noTimes), withTimes).find(e => e.type === "set-times-published");
     ok("...and a timetable that goes up in that same hour is news, not 'already there'", p && !p.firstSight);
-    ok("...while its names are not reported as new", !compareSignals(have, "u", old(p1), p2).some(e => /^lineup-/.test(e.type)));
+    const names = compareSignals(have, "u", old(p1), p2);
+    ok("...a name added in that hour is reported; one the new rules no longer read is not reported as dropped", names.some(e => e.type === "lineup-added") && !names.some(e => e.type === "lineup-dropped"));
+    ok("...a lineup that drops in that hour is news", compareSignals(stub, "u", old(teaser), full)[0]?.type === "lineup-announced" && !compareSignals(stub, "u", old(teaser), full)[0].firstSight);
+    ok("...a bill the older rules already read is not", compareSignals(stub, "u", old(full), full).every(e => e.firstSight));
   }
   const ed = (acts, timed, days) => ({ acts, timed, startMs: Date.UTC(2027, 0, 1) + days * 864e5 });
   const now = Date.UTC(2027, 0, 1);

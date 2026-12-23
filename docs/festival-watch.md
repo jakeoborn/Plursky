@@ -26,18 +26,20 @@ word against the ~27,000 names in `data/artists/registry.json`), how many
 registry instead of each site's markup means one reader works on every site;
 the three site-specific parsers in `audit-lineup-drift.mjs` stay for exact diffs.
 
-A name counts only as an **entry of its own**: its own element or line, or one
-item of a list set apart by commas, slashes, parentheses, B2B and the like,
-where at least half the items are known artists. Many artists are named after
-ordinary words, so a sentence that contains one ("thrilled to share with you")
-names nobody. When these reading rules change, raise `READER` in
-`scripts/lib/festival-watch.mjs`: the next read of each page is then a new
-baseline instead of a list of names that seem to have come or gone.
+A full name ("Chris Lake") counts wherever a block of the page prints it,
+whatever separates it from the next one. Two exceptions. Prose names nobody: a
+biography or a news item mentions acts that are not on the bill. And many artists
+are named after ordinary words ("Movement"), so a one-word name counts only as an
+entry of its own, in a block that is mostly names. When these rules change, raise
+`READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved
+between the two reads are still reported, but names the new rules no longer read
+are not reported as dropped.
 
-A link in the site's own menu (inside `<nav>`, or a WordPress menu item) is not an
-act, and neither is a copy of that link elsewhere, such as in the footer: Day
+A one-word link in the site's own menu (inside `<nav>`, or a WordPress menu item)
+is not an act, nor is a copy of it in the footer (same words, same address): Day
 Zero's menu links its Brazil edition, "Milagres", and an act has that name. Only
-the link is dropped, so the same name on the bill still counts.
+the link is dropped, so the same name on the bill still counts. A `<nav>` that is
+itself a list of acts is read as the bill.
 
 A page that lists everyone who ever played (an artist archive) is not a source
 for one edition's lineup. Leave it out of the sources file and pin the entry.
