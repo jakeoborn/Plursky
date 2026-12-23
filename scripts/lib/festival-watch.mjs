@@ -94,10 +94,10 @@ const SENTENCE = new Set(("is are was were be been has have had his her their it
   "para los las que del con por una como und der die das mit pour les des dans avec").split(" "));
 
 function blockHits(block, index) {
-  // "The first acts for our 2027 edition are: Kaskade, Subtronics": the list is judged without its introduction.
+  // "The first acts for our 2027 edition are: Kaskade, Subtronics": the list is judged apart from its introduction.
   const intro = /^([^:•|]+)(?::\s+|[•|]\s*)(?=\S)/.exec(block);
-  // One short sentence at the start; a biography with a colon in it is longer.
-  if (intro && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").filter(w => SENTENCE.has(w)).length > 1) return blockHits(block.slice(intro[0].length), index);
+  // One short sentence about a lineup; "For fans of: Kaskade" is not, and a biography is longer.
+  if (intro && /\b(?:line-?up|acts?|artists?|editions?|headliners?|names|phase|wave)\b/i.test(intro[1]) && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").filter(w => SENTENCE.has(w)).length > 1) return new Set([...blockHits(intro[1], index), ...blockHits(block.slice(intro[0].length), index)]);
   const words = [];
   // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
   block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, (label, at, text) => {
@@ -112,11 +112,11 @@ function blockHits(block, index) {
   const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false), joined = new Set(); // entries that are only part of a name: BONES in "BONES (UK)"
   // Full names first, over the whole block: a name may hold an edge itself
   // ("Tyler, The Creator", "Clips x Ahoy") or run over two tags.
-  // A name of several acts: "Ben Nicky Presents Xtreme", "RPR SOUNDSYSTEM (RARESH, RHADOO)", not "BONES (UK)".
-  // A comma makes one only where each side is an act, or where the page sets the sides in tags of their own.
+  // A name of several acts: "Ben Nicky Presents Xtreme", "RPR SOUNDSYSTEM (RARESH, RHADOO)", not "BONES (UK)" or "Catalyst (Warface)".
+  // A comma makes one only where each side is an act (or too short a word for the index), or where the page sets the sides in tags of their own.
   const joint = (hit, from, to) => {
-    const h = hit.replace(/\([A-Z]{2,3}\)/g, "");
-    return EDGE.test(h.replace(/,/g, " ")) || (h.includes(",") && (h.split(",").every(p => index.has(normWords(p))) || parts.slice(words[from].entry, words[to].entry).includes("\v")));
+    const h = hit.replace(/\(([^()]*)\)/g, (all, inner) => /[,&+]|\b(?:x|b2b|vs|and)\b/i.test(inner) ? all : "");
+    return EDGE.test(h.replace(/,/g, " ")) || (h.includes(",") && (h.split(",").every(p => index.has(normWords(p)) || /^\S{1,4}$/.test(normWords(p))) || parts.slice(words[from].entry, words[to].entry).includes("\v")));
   };
   // Nothing but labels between word i and the edge of its entry, going back or forward.
   const beside = w => LABEL.test(w) || /^(?:dj|set|hybrid|sunrise|sunset|extended|closing|opening)$/.test(w);

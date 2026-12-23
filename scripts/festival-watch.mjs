@@ -337,6 +337,14 @@ async function selfTest() {
       ok("a named project also names its one-word members", /Raresh.*Rhadoo|Rhadoo.*Raresh/.test(read("<li>RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</li>").replace(/\([^)]*\)/, "")));
     }
     is("a biography with a colon in it", "<p>She has been a rising force in the scene since 2012. Her sound is built on many styles: house, techno and garage, with support from Kaskade, Cassius, Subtronics and Chris Lake for all of her releases</p>", "");
+    is("acts named in the sentence before a colon", "<p>Chris Lake, Speedy J and Donato Dozzy are the first headliners of 2027: tickets on sale Friday</p>", "Chris Lake | Donato Dozzy | Speedy J");
+    is("a short line about an act's taste", "<p>For fans of: Kaskade, Subtronics, Cassius</p><p>He has played with: Kaskade, Subtronics, Cassius</p>", "");
+    {
+      const names = ["Catalyst (Warface)", "Warface", "Rhome", "RHOME, TFTI"];
+      const read = html => knownHits(html, buildNameIndex(names.map(name => ({ name, kind: "performer" })))).join(" | ");
+      ok("an act with its group in brackets is not also the group", read("<li>Catalyst (Warface)</li>") === "Catalyst (Warface)", read("<li>Catalyst (Warface)</li>"));
+      ok("two acts in plain text with a comma, one too short for the index", read("<li>RHOME, TFTI</li>").includes("Rhome"));
+    }
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);
