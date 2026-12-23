@@ -36,7 +36,11 @@
     ],
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
-    }
+    },
+    "billingSpellings": {
+      "Criollo": "Criolo"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Criollo\" for the act the lineup bills as Criolo."
   },
   "lollapalooza-argentina-2018": {
     "festivalId": "lollapalooza-argentina",

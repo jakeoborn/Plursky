@@ -43,6 +43,9 @@
   ],
   "billedWithoutTime": {
     "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "J. Philip": "J. Phlip"
+    },
     "lineup": {
       "source": {
         "kind": "press",
@@ -79,10 +82,6 @@
       },
       {
         "billing": "Fresh",
-        "day": 2
-      },
-      {
-        "billing": "J. Philip",
         "day": 2
       },
       {
