@@ -111,9 +111,9 @@ export const badZoomEvidence = async (page) => {
     const np = document.querySelector('[data-night-print]') || document;
     const img = [...np.querySelectorAll('.duo-av[data-face]')].filter(el => el.getClientRects().length > 0)[i].querySelector('img');
     if (t) { img.dataset.was = img.getAttribute('style') || ''; img.style.transition = 'none'; img.style.transformOrigin = '50% 50%'; img.style.transform = t; }
-    else { img.setAttribute('style', img.dataset.was); delete img.dataset.was; }
-    // The page gives everything a 0.01ms transition under reduced motion: let it land before reading.
-    return new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)));
+    // Put it back with transitions still off and let that style land: the page gives everything a
+    // 0.01ms transition under reduced motion, and a read during it would still see the turned photo.
+    else { const was = img.dataset.was; delete img.dataset.was; img.setAttribute('style', `${was};transition:none`); void getComputedStyle(img).transform; img.setAttribute('style', was); void getComputedStyle(img).transform; }
   }, [pick, t]);
   const out = [];
   for (const t of BAD_ZOOMS) { await set(t); out.push({ t, passed: (await faceEvidence(page)).faces[pick].imgFits }); await set(null); }
