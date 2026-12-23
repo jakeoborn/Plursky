@@ -748,9 +748,6 @@ export const EDITIONS = {
   // plays and, where it pairs them, its stage. The page prints weekdays
   // only; the dates are the run the census's dated post-event report gives
   // for that year, and the page's four weekdays must be that run's.
-  "creamfields-2017": { festivalId: "creamfields", name: "Creamfields 2017", year: 2017,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2017-08-24", "Thursday"], ["2017-08-25", "Friday"], ["2017-08-26", "Saturday"], ["2017-08-27", "Sunday"]] },
   "creamfields-2018": { festivalId: "creamfields", name: "Creamfields 2018", year: 2018,
     timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2018-08-23", "Thursday"], ["2018-08-24", "Friday"], ["2018-08-25", "Saturday"], ["2018-08-26", "Sunday"]] },
