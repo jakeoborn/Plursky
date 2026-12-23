@@ -97,6 +97,12 @@ try {
   check(h.mixes, "unlinked act: the Mixcloud section offers its search, not a bare heading");
   check(!/day tba|day, stage/i.test(h.text), "the act sheet shows the published day, not Day TBA");
   check(h.hits.length === 0, `unlinked act: its sheet looks nothing up by name (${h.hits.slice(0, 3).join(" ")})`);
+  // The guide says "Save the acts you want to see": saving works with no set times.
+  await page.evaluate(id => window._pushNav({ artist: id }), free[0].id);
+  await page.getByRole("button", { name: /add to lineup/i }).first().click();
+  await page.waitForFunction(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id], { timeout: 5000 }).catch(() => {});
+  check(await page.evaluate(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id]), "an act with no set time can be saved");
+  await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
   const f = await sheet(free.find(a => /whethan/i.test(a.name)) || free[0]);
   check(f.phase === "playing" && f.hits.length > 0, `control: a linked act's sheet still looks up and plays (got ${f.phase}, ${f.hits.length} lookups)`);
   check(errors.length === 0, `no page errors (got ${JSON.stringify(errors.slice(0, 3))})`);

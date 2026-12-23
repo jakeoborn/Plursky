@@ -730,13 +730,13 @@ function nameLookupHeld(name) {
       only = new Set(),
       linked = new Set();
     for (var [id, d] of Object.entries(sets)) for (var a of d.artists || []) {
-      var _k2 = _spotifyNameKey(a.name);
-      if (!a.unlinked) linked.add(_k2);else {
-        if (id === fest) here.add(_k2);
-        if (a.unlinked !== "namesake") only.add(_k2);
+      var billed = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(billed);else {
+        if (id === fest) here.add(billed);
+        if (a.unlinked !== "namesake") only.add(billed);
       }
     }
-    _heldNames = new Set([...here, ...[...only].filter(k => !linked.has(k))]);
+    _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
   }
   return _heldNames.has(_spotifyNameKey(name));
 }
@@ -2378,7 +2378,7 @@ function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
       var v = attendanceVerdict(a, iv, c);
       if (v.verdict === "none") continue;
       var row = {};
-      for (var _k3 of _SET_SUMMARY_FIELDS) if (v[_k3] !== undefined) row[_k3] = v[_k3];
+      for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];
       out[a.id] = row;
     }
     if (Object.keys(out).length) {
@@ -2415,14 +2415,14 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (manual === "absent") return null;
   var kept = !manual && getSetSummary(cfg.id);
   if (kept && kept[a.id]) {
-    var _k4 = kept[a.id];
+    var _k3 = kept[a.id];
     return {
-      ..._k4,
+      ..._k3,
       span: null,
       manual: null,
       kept: true,
-      label: attendanceVerdictLabel(_k4),
-      receipt: attendanceReceipt(_k4)
+      label: attendanceVerdictLabel(_k3),
+      receipt: attendanceReceipt(_k3)
     };
   }
   var iv = setTrackEvidence(cfg);

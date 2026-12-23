@@ -630,11 +630,11 @@ function nameLookupHeld(name) {
     _heldNamesFor = sets; _heldNamesFest = fest;
     const here = new Set(), only = new Set(), linked = new Set();
     for (const [id, d] of Object.entries(sets)) for (const a of d.artists || []) {
-      const k = _spotifyNameKey(a.name);
-      if (!a.unlinked) linked.add(k);
-      else { if (id === fest) here.add(k); if (a.unlinked !== "namesake") only.add(k); }
+      const billed = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(billed);
+      else { if (id === fest) here.add(billed); if (a.unlinked !== "namesake") only.add(billed); }
     }
-    _heldNames = new Set([...here, ...[...only].filter(k => !linked.has(k))]);
+    _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
   }
   return _heldNames.has(_spotifyNameKey(name));
 }

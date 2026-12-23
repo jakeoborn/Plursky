@@ -1174,7 +1174,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const desc = hasTimes
     ? `${cfg.name} set times and lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
     : names.length
-      ? `${cfg.name} lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Save the acts you want to see and share your weekend with Plursky.`
+      ? `${cfg.name} lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. ${cfg.id === 'jackpot-2026' ? 'Save the acts you want to see' : 'Build your schedule'} and share your weekend with Plursky.`
       : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
 
   // Real URLs from our data only (GSC Events, 2026-11-11). https or nothing.
@@ -1631,7 +1631,7 @@ ${bodyHtml}
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, ${mapBacked ? 'find stages on a live map, ' : ''}meet your crew, and turn the weekend into a shareable recap.</p>
 ${entry.available
   ? (entry.scheduleTBA
-      ? (cfg.id === 'iii-points-2026' ? `    <p class="note">The full stage timetable is on this website. The app uses the same stage timetable.</p>\n` : `    <p class="note">${esc(cfg.name)} is open in the app with the lineup announced so far. ${officialTimes ? 'The organizer schedule is linked above and is not yet in the app.' : 'Save the acts you want to see. No set times are in the app yet.'}</p>\n`)
+      ? (cfg.id === 'iii-points-2026' ? `    <p class="note">The full stage timetable is on this website. The app uses the same stage timetable.</p>\n` : `    <p class="note">${esc(cfg.name)} is open in the app with the lineup announced so far. ${officialTimes ? 'The organizer schedule is linked above and is not yet in the app.' : cfg.id === 'jackpot-2026' ? 'Save the acts you want to see. No set times are in the app yet.' : 'Set times appear as soon as the festival publishes them.'}</p>\n`)
       : '')
   : `    <p class="note">${esc(cfg.name)} is not switchable in the app yet — it goes live once the official schedule is published. The links above open Plursky on the current festival.</p>\n`}${isPast && entry.available ? `    <p><a href="/?f=${esc(id)}&amp;tab=memories">Your ${esc(cfg.name)} Memories in Plursky</a>${next ? ` · Next edition: <a href="/f/${esc(next.config.id)}/">${esc(next.config.name)}</a>` : ''}</p>\n` : ''}  </section>
 
