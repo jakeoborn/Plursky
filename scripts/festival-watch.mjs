@@ -374,11 +374,17 @@ async function selfTest() {
       ok(`${(bills.length + promos.length * (1 + links.length)) * lists.length * marks.length} introductions and promo lines`, !wrong.length, `${wrong.length} wrong:\n      ` + wrong.slice(0, 14).join("\n      "));
       const read = line => knownHits(`<p>${line}</p>`, li).join(" | "), theme = [
         ["Fans of techno can look forward to Chris Lake, Speedy J and Donato Dozzy.", "Chris Lake | Donato Dozzy | Speedy J"], ["If you love house, don't miss Chris Lake", "Chris Lake"],
-        ["A new stage inspired by nature, with Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Fans of Speedy J will love Chris Lake", "Chris Lake"], ["Fans of techno will love acts like Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Influenced by artists like Speedy J and Chris Lake", ""]];
+        ["A new stage inspired by nature, with Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Fans of Speedy J will love Chris Lake", "Chris Lake"], ["Fans of techno will love acts like Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Influenced by artists like Speedy J and Chris Lake", ""],
+        ["Collaborations with Rihanna, Drake and Chris Lake", ""], ["Shared stages with the legendary Chris Lake", ""], ["Has remixed Rihanna, Drake, Speedy J and Chris Lake", ""]];
       const off = theme.filter(([line, want]) => read(line) !== want).map(([line]) => line + " => " + read(line));
       ok("a promo line about a genre or a theme still bills its acts", !off.length, off.join("; "));
       const both = knownHits("<p>Chris Lake is back. For fans of Kaskade, Cassius and Speedy J.</p><li>Kaskade</li>", li).join(" | ");
       ok("an act named in a promo line and billed elsewhere counts, as does the act before it", both === "Chris Lake | Kaskade", both);
+    }
+    {
+      const t0 = Date.now();
+      for (const t of ["he has also ".repeat(20000), "fans of the big sound ".repeat(20000), "word ".repeat(60000)]) knownHits(`<p>${t}</p>`, li);
+      ok("very long text is read in seconds, not minutes", Date.now() - t0 < 10000);
     }
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
