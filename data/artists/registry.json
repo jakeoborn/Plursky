@@ -31262,6 +31262,7 @@
    "movement-2015:d2:movement-stage:1930:art-department",
    "movement-2016:d2:thump:1930:art-department",
    "movement-2019:d1:pyramid:1730:art-department",
+   "sziget-2018:d7:bacardi-arena:0000:sziget-closing-party-by-elrow-art-deptartment",
    "tomorrowland-2013:d1:jamie-jones-pr-paradise:2130:art-department",
    "tomorrowland-2014:d1:jamie-jones-pr-paradise:2130:art-department",
    "tomorrowland-2014:d4:jamie-jones-pr-paradise:2130:art-department",
@@ -110911,6 +110912,7 @@
    "arc-2022:d1:elrow:1400:de-la-swing",
    "arc-2022:d2:elrow:1600:de-la-swing",
    "arc-2022:d3:elrow:1400:de-la-swing",
+   "sziget-2018:d7:bacardi-arena:0130:sziget-closing-party-by-elrow-de-la-swing",
    "sziget-2019:d2:bacardi-arena:0330:de-la-swing",
    "tomorrowland-2017:d1:elrow:1700:de-la-swing"
   ],
@@ -168820,6 +168822,7 @@
    "nocturnal-wonderland-2018:d1:labyrinth:0100:flux-pavilion",
    "nocturnal-wonderland-2021:d2:wolves-den:2200:flux-pavilion",
    "shambhala-2011:d4:village:0200:flux-pavilion",
+   "sziget-2018:d2:bacardi-arena:0145:flux-pavilion",
    "sziget-2026:d5:bolt-night-stage:0400:flux-pavilion-b2b-jessica-audiffred",
    "tomorrowland-2017:d5:barong-family:2150:flux-pavilion",
    "tomorrowland-2019:d3:l-orangerie:1830:flux-pavilion",
@@ -168856,11 +168859,10 @@
   "projects": [],
   "billings": [
    "lollapalooza-2013:d1:perry-s:1900:flux-pavillion",
-   "sziget-2018:d2:bacardi-arena:0145:flux-pavillion",
    "world-club-dome-2014:d2:dubstep-floor-music-tent:1900:flux-pavillion"
   ],
   "firstSeen": "2013-08-02",
-  "lastSeen": "2018-08-09",
+  "lastSeen": "2014-06-01",
   "photo": null,
   "links": []
  },
@@ -217550,6 +217552,7 @@
    "movement-2014:d3:red-bull:1930:jamie-jones",
    "movement-2017:d3:stargate-stage:2130:jamie-jones",
    "nocturnal-wonderland-2012:d2:upside-down-room:1900:jamie-jones",
+   "sziget-2018:d7:bacardi-arena:0300:sziget-closing-party-by-elrow-jamie-jones",
    "time-warp-2018:d1:stage-4:0600:jamie-jones",
    "time-warp-2024:d2:floor-3:0800:jamie-jones-b2b-stevie-martinez",
    "time-warp-2024:d2:floor-3:1200:marco-carola-b2b-jamie-jones-b2b-seth-troxler-b2b-stevie-martinez",
@@ -367875,21 +367878,6 @@
   "links": []
  },
  {
-  "key": "punanny-massif",
-  "name": "Punanny Massif",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "sziget-2018:d4:dan-panaitescu-main-stage:1600:punanny-massif"
-  ],
-  "firstSeen": "2018-08-11",
-  "lastSeen": "2018-08-11",
-  "photo": null,
-  "links": []
- },
- {
   "key": "punch-brothers",
   "name": "Punch Brothers",
   "aliases": [],
@@ -367995,6 +367983,7 @@
   "projects": [],
   "billings": [
    "sziget-2017:d3:a38:2200:punnany-massif",
+   "sziget-2018:d4:dan-panaitescu-main-stage:1600:punnany-massif",
    "sziget-2019:d3:main-stage:1600:punnany-massif"
   ],
   "firstSeen": "2017-08-11",
@@ -437980,66 +437969,6 @@
   "links": []
  },
  {
-  "key": "sziget-closing-party-by-elrow-art-deptartment",
-  "name": "Sziget Closing Party by Elrow: Art Deptartment",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "sziget-2018:d7:bacardi-arena:0000:sziget-closing-party-by-elrow-art-deptartment"
-  ],
-  "firstSeen": "2018-08-14",
-  "lastSeen": "2018-08-14",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "sziget-closing-party-by-elrow-de-la-swing",
-  "name": "Sziget Closing Party by Elrow: De La Swing",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "sziget-2018:d7:bacardi-arena:0130:sziget-closing-party-by-elrow-de-la-swing"
-  ],
-  "firstSeen": "2018-08-14",
-  "lastSeen": "2018-08-14",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "sziget-closing-party-by-elrow-jamie-jones",
-  "name": "Sziget Closing Party by Elrow: Jamie Jones",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "sziget-2018:d7:bacardi-arena:0300:sziget-closing-party-by-elrow-jamie-jones"
-  ],
-  "firstSeen": "2018-08-14",
-  "lastSeen": "2018-08-14",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "sziget-closing-party-by-elrow-tini-gessler",
-  "name": "Sziget Closing Party by Elrow: Tini Gessler",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "sziget-2018:d7:bacardi-arena:2200:sziget-closing-party-by-elrow-tini-gessler"
-  ],
-  "firstSeen": "2018-08-14",
-  "lastSeen": "2018-08-14",
-  "photo": null,
-  "links": []
- },
- {
   "key": "sziget-special",
   "name": "Sziget Special",
   "aliases": [],
@@ -464490,6 +464419,7 @@
    "kappa-futurfestival-2025:d2:futur:1700:tini-gessler",
    "kappa-futurfestival-2026:d1:futur:1300:tini-gessler",
    "medusa-2024:d3:resonance:2230:tini-gessler-b2b-anna-tur",
+   "sziget-2018:d7:bacardi-arena:2200:sziget-closing-party-by-elrow-tini-gessler",
    "sziget-2019:d2:bacardi-arena:2200:tini-gessler",
    "tomorrowland-2017:d4:elrow:1230:tini-gessler",
    "tomorrowland-2019:d4:casa-corona:1800:tini-gessler-b2b-toni-varga",
@@ -494149,11 +494079,12 @@
    "parallel-worlds"
   ],
   "billings": [
+   "creamfields-2017:d3:nation:1530:will-rees",
    "creamfields-2023:d1:rong:1800:will-rees",
    "dreamstate-socal-2018:d1:the-dream:1700:will-rees",
    "dreamstate-socal-2021:d2:the-void:2000:will-rees"
   ],
-  "firstSeen": "2018-11-23",
+  "firstSeen": "2017-08-26",
   "lastSeen": "2023-08-24",
   "photo": null,
   "links": []
@@ -494733,21 +494664,6 @@
   ],
   "firstSeen": "2017-10-14",
   "lastSeen": "2017-10-14",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "willrees",
-  "name": "Willrees",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "creamfields-2017:d3:nation:1530:willrees"
-  ],
-  "firstSeen": "2017-08-26",
-  "lastSeen": "2017-08-26",
   "photo": null,
   "links": []
  },

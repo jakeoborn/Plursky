@@ -409542,7 +409542,7 @@
   "mainStage": null
  },
  {
-  "id": "creamfields-2017:d3:nation:1530:willrees",
+  "id": "creamfields-2017:d3:nation:1530:will-rees",
   "source": "edition",
   "festivalId": "creamfields-2017",
   "festivalBrand": "creamfields",
@@ -409552,15 +409552,15 @@
   "stage": "Nation",
   "start": "15:30",
   "end": "16:30",
-  "printed": "Willrees",
+  "printed": "Will Rees",
   "setTag": null,
   "performers": [
    {
-    "key": "willrees",
+    "key": "will-rees",
     "role": "performer"
    }
   ],
-  "act": "willrees",
+  "act": "will-rees",
   "closing": false,
   "stageLineage": "creamfields:nation",
   "mainStage": null
@@ -1534796,7 +1534796,7 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d2:bacardi-arena:0145:flux-pavillion",
+  "id": "sziget-2018:d2:bacardi-arena:0145:flux-pavilion",
   "source": "edition",
   "festivalId": "sziget-2018",
   "festivalBrand": "sziget",
@@ -1534806,15 +1534806,15 @@
   "stage": "Bacardi Arena",
   "start": "01:45",
   "end": "03:00",
-  "printed": "Flux Pavillion",
+  "printed": "Flux Pavilion",
   "setTag": null,
   "performers": [
    {
-    "key": "flux-pavillion",
+    "key": "flux-pavilion",
     "role": "performer"
    }
   ],
-  "act": "flux-pavillion",
+  "act": "flux-pavilion",
   "closing": false,
   "stageLineage": "sziget:bacardi-arena",
   "mainStage": null
@@ -1539745,7 +1539745,7 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d4:dan-panaitescu-main-stage:1600:punanny-massif",
+  "id": "sziget-2018:d4:dan-panaitescu-main-stage:1600:punnany-massif",
   "source": "edition",
   "festivalId": "sziget-2018",
   "festivalBrand": "sziget",
@@ -1539755,15 +1539755,15 @@
   "stage": "Dan Panaitescu Main Stage",
   "start": "16:00",
   "end": "17:15",
-  "printed": "Punanny Massif",
+  "printed": "Punnany Massif",
   "setTag": null,
   "performers": [
    {
-    "key": "punanny-massif",
+    "key": "punnany-massif",
     "role": "performer"
    }
   ],
-  "act": "punanny-massif",
+  "act": "punnany-massif",
   "closing": false,
   "stageLineage": "sziget:dan-panaitescu-main-stage",
   "mainStage": null
@@ -1548437,10 +1548437,10 @@
   "start": "22:00",
   "end": "00:00",
   "printed": "Sziget Closing Party by Elrow: Tini Gessler",
-  "setTag": null,
+  "setTag": "Sziget Closing Party by Elrow",
   "performers": [
    {
-    "key": "sziget-closing-party-by-elrow-tini-gessler",
+    "key": "tini-gessler",
     "role": "performer"
    }
   ],
@@ -1548461,10 +1548461,10 @@
   "start": "00:00",
   "end": "01:30",
   "printed": "Sziget Closing Party by Elrow: Art Deptartment",
-  "setTag": null,
+  "setTag": "Sziget Closing Party by Elrow",
   "performers": [
    {
-    "key": "sziget-closing-party-by-elrow-art-deptartment",
+    "key": "art-department",
     "role": "performer"
    }
   ],
@@ -1548485,10 +1548485,10 @@
   "start": "01:30",
   "end": "03:00",
   "printed": "Sziget Closing Party by Elrow: De La Swing",
-  "setTag": null,
+  "setTag": "Sziget Closing Party by Elrow",
   "performers": [
    {
-    "key": "sziget-closing-party-by-elrow-de-la-swing",
+    "key": "de-la-swing",
     "role": "performer"
    }
   ],
@@ -1548509,10 +1548509,10 @@
   "start": "03:00",
   "end": "04:30",
   "printed": "Sziget Closing Party by Elrow: Jamie Jones",
-  "setTag": null,
+  "setTag": "Sziget Closing Party by Elrow",
   "performers": [
    {
-    "key": "sziget-closing-party-by-elrow-jamie-jones",
+    "key": "jamie-jones",
     "role": "performer"
    }
   ],
