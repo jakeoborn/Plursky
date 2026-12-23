@@ -65,6 +65,20 @@ function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, build
   const perf = name => shapes.artists.find(x => x.name === name)?.performers?.join("+");
   want(perf("Host w/ Guest") === ["Host", "Guest"].map(keyOf).join("+"), `a host-with-guest ruling credits host and guest as the registry does (got ${perf("Host w/ Guest")})`);
   want(perf("One b2b Two") === ["One", "Two"].map(keyOf).join("+"), `a b2b ruling credits each artist as the registry does (got ${perf("One b2b Two")})`);
+  // The same act name as a plain row and as a ruled one: each row keeps its own
+  // credits, whichever the source lists first, and the artist ids do not move.
+  const plain = { day: "1", stage: "Main", artist: "Host w/ Guest", start: "18:00", end: "19:00" };
+  const ruledRow = { day: "1", stage: "Main", artist: "Host w/ Guest (Trance)", start: "20:00", end: "21:00" };
+  const both = [[plain, ruledRow], [ruledRow, plain]].map(rows => {
+    const e = buildEdition(FIX, rows, { source: { kind: "fan_timetable", url: A } }, RULINGS);
+    return Object.fromEntries(e.sets.map(s => { const a = e.artists.find(x => x.id === s.artistId); return [s.start, `${a.id}|${a.performers.join("+")}`]; }));
+  });
+  const credits = x => String(x).split("|")[1];
+  for (const [i, first] of ["plain", "ruled"].entries()) {
+    want(credits(both[i]["20:00"]) === ["Host", "Guest"].map(keyOf).join("+"), `${first} row first: the ruled row credits host and guest (got ${both[i]["20:00"]})`);
+    want(credits(both[i]["18:00"]) === artistKey("Host w/ Guest"), `${first} row first: the plain row keeps its own reading (got ${both[i]["18:00"]})`);
+  }
+  want(both[0]["18:00"] === both[1]["18:00"] && both[0]["20:00"] === both[1]["20:00"], "artist ids and credits do not depend on row order");
   // Every real ruling a fan page could back keys its performers the same way on both paths.
   const off = REAL.filter(fanFilable).flatMap(o => o.performers).filter(p => artistKey(p.name) !== keyOf(p.name)).map(p => p.name);
   want(off.length === 0, `edition and registry key these ruled performers differently: ${off.slice(0, 5).join(", ")}`);
@@ -90,7 +104,8 @@ const MUTANTS = [
   ["a guest is dropped", 'return [by("performer")[0], ...by("guest")].join(" w/ ");', 'return by("performer")[0];'],
   ["a multipart timetable files from its first page", "source.url && !(source.parts && source.parts.length) ? source.url : null;", "source.url ? source.url : null;"],
   ["billed-only rows are filed too", "const ruled = !billedOnly && ruledBy.get(r.artist) || null;", "const ruled = ruledBy.get(r.artist) || null;"],
-  ["a ruled billing is keyed as one composite act", "performers: ruled ? ruled.performers.map(p => artistKey(p.name)) : performerKeys(name)", "performers: performerKeys(name)"],
+  ["a ruled billing is keyed as one composite act", "performers = ruled ? ruled.performers.map(p => artistKey(p.name)) : read;", "performers = read;"],
+  ["a ruled act shares the plain act of its name (first row wins)", "own ? x.id === own : x.key === artistKey(name) && !apart.has(x.id)", "x.key === artistKey(name)"],
   ["every shape is filed", "  return null;\n}", '  return o.performers.map(p => p.name).join(" + ");\n}'],
 ];
 let caught = 0;
