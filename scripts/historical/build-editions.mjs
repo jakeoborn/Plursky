@@ -94,7 +94,7 @@ export function houseStyleNames(src, rulings = RULINGS) {
 export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   const ed = EDITIONS[id];
   const ruledBy = houseStyleRulings(ed.method === SCHEDULE_METHOD ? filingSource(ledger?.source) : null, rulings);
-  const stages = [], artists = [], sets = [];
+  const stages = [], artists = [], sets = [], apart = new Set();
   const stageId = name => {
     let s = stages.find(x => x.name === name);
     if (!s) stages.push(s = { id: `${id}:${slug(name)}`, name });
@@ -104,10 +104,16 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
   // "NuKid" on Friday and its graphic "NUKID" on Saturday. The artist keeps
   // its first printing; a set printed differently keeps its own `billing`.
   // A ruled billing credits the ruling's own performers (host and guest each,
-  // as the registry does); anything else splits on b2b as printed.
+  // as the registry does); anything else splits on b2b as printed. When those
+  // credits differ from how the ruled name itself reads ("Host w/ Guest" is
+  // one act as printed), the ruled act is its own artist, so a plain row of
+  // the same name keeps its own credits whichever row comes first.
   const artistId = (name, ruled = null) => {
-    let a = artists.find(x => x.key === artistKey(name));
-    if (!a) artists.push(a = { id: `${id}:${slug(name)}`, name, key: artistKey(name), performers: ruled ? ruled.performers.map(p => artistKey(p.name)) : performerKeys(name) });
+    const read = performerKeys(name), performers = ruled ? ruled.performers.map(p => artistKey(p.name)) : read;
+    const aid = `${id}:${slug(name)}`, own = performers.join("+") === read.join("+") ? null : `${aid}-as-${performers.map(slug).join("-")}`;
+    let a = artists.find(x => own ? x.id === own : x.key === artistKey(name) && !apart.has(x.id));
+    if (!a) artists.push(a = { id: own || aid, name, key: artistKey(name), performers });
+    if (own) apart.add(own);
     return a;
   };
   assertPublicationExclusions(id, rows);
