@@ -105,8 +105,8 @@ function blockHits(block, index) {
   const starts = item => { const w = normWords(item).split(" "); return [1, 2, 3, 4, 5].some(n => n <= w.length && index.has(w.slice(0, n).join(" "))); };
   block = block.replace(TASTE, (whole, phrase, named) => {
     // Past work never bills, whoever is named first: "Collaborations with Rihanna, Drake and Chris Lake".
-    if (!/play|tour|work|collab|perform|shared|remix|influences/i.test(phrase) && !named.split(",").slice(0, 2).some(starts)) return whole;
-    const bill = named.search(/\b(?:(?:will|you'?ll|you’ll|are\s+going\s+to)\s+love|(?:can|should)\s+look|look\s+out|(?:don'?t|don’t)\s+miss|check\s+out|catch|featuring|joined\s+by)\b/i);
+    if (!/play|tour|work|collaborated|collaborations|perform|shared|remix|influences/i.test(phrase) && !named.split(",").slice(0, 2).some(starts)) return whole;
+    const bill = named.search(/\b(?:(?:will|you'?ll|you’ll|are\s+going\s+to)\s+love|(?:can|should)\s+look|look\s+out|(?:don'?t|don’t)\s+miss|check\s+out|catch|featuring|joined\s+by|(?:we|proudly)\s+(?:present|bring|welcome)|presents|brings|welcomes)\b/i);
     return " \v " + (bill < 0 ? "" : named.slice(bill));
   });
   // "The first DJs to join us are: Kaskade, Subtronics": the list is judged apart from its introduction,

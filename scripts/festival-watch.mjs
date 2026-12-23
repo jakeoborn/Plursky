@@ -375,7 +375,7 @@ async function selfTest() {
       const read = line => knownHits(`<p>${line}</p>`, li).join(" | "), theme = [
         ["Fans of techno can look forward to Chris Lake, Speedy J and Donato Dozzy.", "Chris Lake | Donato Dozzy | Speedy J"], ["If you love house, don't miss Chris Lake", "Chris Lake"],
         ["A new stage inspired by nature, with Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Fans of Speedy J will love Chris Lake", "Chris Lake"], ["Fans of techno will love acts like Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Influenced by artists like Speedy J and Chris Lake", ""],
-        ["Collaborations with Rihanna, Drake and Chris Lake", ""], ["Shared stages with the legendary Chris Lake", ""], ["Has remixed Rihanna, Drake, Speedy J and Chris Lake", ""]];
+        ["Collaborations with Rihanna, Drake and Chris Lake", ""], ["Shared stages with the legendary Chris Lake", ""], ["In collaboration with Factory 93, we present Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["In collaboration with Speedy J, we present Chris Lake", "Chris Lake"], ["Has remixed Rihanna, Drake, Speedy J and Chris Lake", ""]];
       const off = theme.filter(([line, want]) => read(line) !== want).map(([line]) => line + " => " + read(line));
       ok("a promo line about a genre or a theme still bills its acts", !off.length, off.join("; "));
       const both = knownHits("<p>Chris Lake is back. For fans of Kaskade, Cassius and Speedy J.</p><li>Kaskade</li>", li).join(" | ");
