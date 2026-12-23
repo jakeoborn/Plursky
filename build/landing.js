@@ -798,7 +798,8 @@ function _spotlightWhen(entry, now) {
     label: entry?.config?.dates || "Upcoming"
   };
   var ms = start - now;
-  var days = Math.floor(ms / 86400000);
+  var cal = typeof _festivalDaysToGo === "function" ? _festivalDaysToGo(entry.config, now) : null;
+  var days = cal == null || cal < 0 ? Math.floor(ms / 86400000) : cal;
   if (days <= 0) {
     var hrs = Math.floor(ms / 3600000);
     return {
@@ -808,7 +809,7 @@ function _spotlightWhen(entry, now) {
   }
   if (days === 1) return {
     live: false,
-    label: "In 1 day"
+    label: "Tomorrow"
   };
   if (days < 14) return {
     live: false,
@@ -1378,7 +1379,7 @@ function LandingNextUp({
   }];
   var shortName = typeof duoFestivalName === "function" ? duoFestivalName(c.name) : c.name;
   var nb = typeof npNoBreak === "function" ? npNoBreak : x => x;
-  var cells = m.cells || [];
+  var cells = m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
   return React.createElement("section", {
     className: "np-poster lp-ticket",
     "data-landing-countdown": c.id,
