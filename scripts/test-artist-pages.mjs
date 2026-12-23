@@ -143,6 +143,10 @@ const tileK = pick((k, h) => /class="tile"/.test(h));
 const photoK = pick((k, h) => /<img /.test(h));
 const pastOnlyK = pick((k, h) => /is billed at \d+ past festival edition/.test(h));
 const untimed26K = pick(k => !timed26Of(k) && careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026));
+{ // A past set whose bill start is known says so, never "time TBA".
+  const h = readFileSync(join(DIR, 'halsey', 'index.html'), 'utf8'), li = (h.match(/<li>[^\n]*Summerfest 2022[^\n]*/) || [''])[0];
+  if (/on a bill from 7:30 PM/.test(li) && !/time TBA/.test(li)) ok(); else fail(`Halsey's Summerfest 2022 row does not say when the bill started: ${li}`);
+}
 const untimedDayK = pick((k, h) => /<li><time datetime="[^"]*">[^\n]*billed, time TBA/.test(h));
 const read = k => readFileSync(join(DIR, k, 'index.html'), 'utf8');
 const mutants = [

@@ -139,6 +139,15 @@ if (sample) {
   ];
   for (const [what, mut] of MUTANTS) check(problems(row, mut(html)).length > 0, `mutation not caught: ${what}`);
 } else check(false, 'no unofficial timed edition to mutate');
+{ // Every report a note rests on is linked on its page.
+  let n = 0;
+  for (const row of idx) { const f = join(ROOT, 'past', row.id, 'index.html'), ep = join(ROOT, 'data/historical/editions', `${row.id}.json`);
+    if (!existsSync(f) || !existsSync(ep)) continue;
+    const reps = (JSON.parse(readFileSync(ep, 'utf8')).notes || []).map(x => x.report).filter(Boolean); if (!reps.length) continue;
+    const html = readFileSync(f, 'utf8');
+    for (const r of reps) { n++; check(html.includes(`href="${r}"`), `${row.id}: a note rests on ${r}, which the page does not link`); } }
+  check(n >= 8, `expected the Summerfest reports, found ${n}`);
+}
 { // A shared bill's start shown as each act's own time must fail.
   const row = idx.find(r => r.id === 'summerfest-2022'), html = row && readFileSync(join(ROOT, 'past', row.id, 'index.html'), 'utf8');
   check(!!html && problems(row, html).length === 0 && problems(row, html.replace('>Bill from 19:30<', '>19:30<')).length > 0, "mutation not caught: a shared bill's start as an act's own");

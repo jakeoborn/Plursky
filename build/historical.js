@@ -1806,7 +1806,14 @@ function _HistEdition({
       lineHeight: "18px",
       color: "var(--text-2)"
     }
-  }, n.text, " ", React.createElement("span", {
+  }, n.text, n.report && React.createElement(React.Fragment, null, " ", React.createElement("a", {
+    href: n.report,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    style: {
+      color: "var(--ink)"
+    }
+  }, n.report.split("/")[2].replace(/^www\./, ""))), " ", React.createElement("span", {
     style: {
       color: "var(--text-3)"
     }

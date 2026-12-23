@@ -257,8 +257,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.214,
       0.38,
-      0.108,
-      0.162,
+      0.636,
+      0.187,
       1.497
     ],
     "url": "./artist-photos/da-tweekaz.webp"
@@ -468,10 +468,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a775e2caf24f242deed36c2ea54be3455394903faa9747254a1680480c71f1d1",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
     "face": [
-      0.184,
-      0,
-      0.629,
-      0.565,
+      0.394,
+      0.225,
+      0.419,
+      0.322,
       0.77
     ],
     "url": "./artist-photos/lil-kim.webp"
@@ -1511,10 +1511,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4641147",
     "face": [
-      0.211,
-      0.125,
-      0.638,
-      0.185,
+      0.373,
+      0.148,
+      0.475,
+      0.162,
       1.462
     ],
     "url": "./artist-photos/5-seconds-of-summer.webp"
@@ -3378,10 +3378,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4671711",
     "face": [
-      0,
+      0.154,
       0.217,
-      0.388,
-      0.273,
+      0.203,
+      0.189,
       0.928
     ],
     "url": "./artist-photos/baauer.webp"
@@ -3516,10 +3516,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q806235",
     "face": [
-      0.092,
-      0.172,
-      0.526,
-      0.311,
+      0.317,
+      0.33,
+      0.301,
+      0.153,
       1.773
     ],
     "url": "./artist-photos/band-of-horses.webp"
@@ -3693,10 +3693,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4877283",
     "face": [
-      0.35,
+      0.213,
       0.09,
-      0.496,
-      0.333,
+      0.634,
+      0.498,
       1.502
     ],
     "url": "./artist-photos/beats-antique.webp"
@@ -4955,10 +4955,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16208058",
     "face": [
-      0.316,
+      0.751,
       0.082,
-      0.495,
-      0.121,
+      0.06,
+      0.081,
       1.344
     ],
     "url": "./artist-photos/brothers-osborne.webp"
@@ -7024,8 +7024,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.093,
       0.086,
-      0.321,
-      0.557,
+      0.055,
+      0.085,
       1.543
     ],
     "url": "./artist-photos/death-cab-for-cutie.webp"
@@ -7045,10 +7045,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3020722",
     "face": [
-      0,
-      0.163,
-      0.615,
-      0.405,
+      0.432,
+      0.296,
+      0.568,
+      0.272,
       1.333
     ],
     "url": "./artist-photos/death-grips.webp"
@@ -7967,10 +7967,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1253851",
     "face": [
-      0.277,
+      0.043,
       0.241,
-      0.394,
-      0.251,
+      0.628,
+      0.294,
       1.506
     ],
     "url": "./artist-photos/dr-dog.webp"
@@ -9312,9 +9312,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q483718",
     "face": [
-      0.114,
+      0.259,
       0.159,
-      0.705,
+      0.56,
       0.175,
       1.33
     ],
@@ -10772,10 +10772,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q117025323",
     "face": [
-      0.133,
+      0.661,
       0.146,
-      0.619,
-      0.367,
+      0.092,
+      0.138,
       1.502
     ],
     "url": "./artist-photos/hermanos-gutierrez.webp"
@@ -10859,8 +10859,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.131,
       0.139,
-      0.562,
-      0.11,
+      0.066,
+      0.1,
       1.502
     ],
     "url": "./artist-photos/hinds.webp"
@@ -10926,10 +10926,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19880303",
     "face": [
-      0.261,
+      0.748,
       0.044,
-      0.543,
-      0.129,
+      0.056,
+      0.077,
       1.374
     ],
     "url": "./artist-photos/holychild.webp"
@@ -13745,10 +13745,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16065508",
     "face": [
-      0.122,
-      0.082,
-      0.721,
-      0.152,
+      0.301,
+      0.113,
+      0.543,
+      0.121,
       1.179
     ],
     "url": "./artist-photos/lake-street-dive.webp"
@@ -13840,9 +13840,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
     "face": [
       0.144,
-      0.078,
-      0.677,
-      0.329,
+      0.121,
+      0.503,
+      0.287,
       1.25
     ],
     "url": "./artist-photos/laundry-day.webp"
@@ -14280,7 +14280,7 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.341,
       0.142,
-      0.526,
+      0.414,
       0.128,
       1.779
     ],
@@ -14349,7 +14349,7 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.2,
       0.394,
-      0.526,
+      0.723,
       0.136,
       1.333
     ],
@@ -15740,8 +15740,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.214,
       0.195,
-      0.621,
-      0.175,
+      0.053,
+      0.075,
       1.408
     ],
     "url": "./artist-photos/middle-kids.webp"
@@ -16056,9 +16056,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "wikidata": "Q6880126",
     "face": [
       0.283,
-      0.625,
-      0.628,
-      0.375,
+      0.672,
+      0.417,
+      0.308,
       1.309
     ],
     "url": "./artist-photos/mister-g.webp"
@@ -18515,10 +18515,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q606879",
     "face": [
-      0.708,
-      0.399,
-      0.032,
-      0.048,
+      0.096,
+      0.381,
+      0.644,
+      0.067,
       1.502
     ],
     "url": "./artist-photos/portugal-the-man.webp"
@@ -19032,8 +19032,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.09,
       0.272,
-      0.569,
-      0.288,
+      0.727,
+      0.308,
       1.299
     ],
     "url": "./artist-photos/red-jumpsuit-apparatus.webp"
@@ -19263,9 +19263,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "wikidata": "Q121075203",
     "face": [
       0.426,
-      0.07,
-      0.504,
-      0.137,
+      0.095,
+      0.355,
+      0.111,
       1.859
     ],
     "url": "./artist-photos/riize.webp"
@@ -21136,9 +21136,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7562293",
     "face": [
-      0.329,
+      0.16,
       0.105,
-      0.592,
+      0.535,
       0.609,
       1.515
     ],
@@ -21474,10 +21474,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17063207",
     "face": [
-      0.284,
+      0.126,
       0.451,
-      0.591,
-      0.143,
+      0.75,
+      0.146,
       1.319
     ],
     "url": "./artist-photos/state-champs.webp"
@@ -21613,9 +21613,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "wikidata": "Q46134670",
     "face": [
       0.39,
-      0.157,
-      0.465,
-      0.12,
+      0.161,
+      0.371,
+      0.116,
       2.016
     ],
     "url": "./artist-photos/stray-kids.webp"
@@ -22236,9 +22236,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "wikidata": "Q1015241",
     "face": [
       0.212,
-      0.172,
-      0.544,
-      0.193,
+      0.218,
+      0.332,
+      0.147,
       1.502
     ],
     "url": "./artist-photos/thao-and-the-get-down-stay-down.webp"
@@ -22304,10 +22304,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q131686933",
     "face": [
-      0.107,
-      0.053,
-      0.087,
-      0.64,
+      0.111,
+      0.567,
+      0.084,
+      0.125,
       1.502
     ],
     "url": "./artist-photos/the-army-the-navy.webp"
@@ -22685,10 +22685,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2076097",
     "face": [
-      0.127,
-      0.116,
-      0.6,
-      0.209,
+      0.292,
+      0.189,
+      0.598,
+      0.136,
       1.305
     ],
     "url": "./artist-photos/the-head-and-the-heart.webp"
@@ -22731,10 +22731,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125241468",
     "face": [
-      0.201,
-      0.069,
-      0.544,
-      0.433,
+      0.401,
+      0.329,
+      0.343,
+      0.172,
       1.493
     ],
     "url": "./artist-photos/the-james-hunter-six.webp"
@@ -23087,9 +23087,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1970633",
     "face": [
-      0.312,
+      0.154,
       0.105,
-      0.561,
+      0.492,
       0.349,
       1.502
     ],
@@ -23275,10 +23275,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15052869",
     "face": [
-      0.306,
-      0.379,
-      0.413,
-      0.255,
+      0.073,
+      0.331,
+      0.647,
+      0.303,
       1.502
     ],
     "url": "./artist-photos/the-paper-kites.webp"
@@ -23355,8 +23355,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.117,
       0.123,
-      0.608,
-      0.263,
+      0.116,
+      0.174,
       1.502
     ],
     "url": "./artist-photos/the-raconteurs.webp"
@@ -23376,9 +23376,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1066024",
     "face": [
-      0.146,
+      0.755,
       0.264,
-      0.655,
+      0.046,
       0.066,
       1.429
     ],
@@ -23622,9 +23622,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65122368",
     "face": [
-      0.355,
+      0.186,
       0.381,
-      0.473,
+      0.642,
       0.122,
       1.493
     ],
@@ -25361,9 +25361,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "wikidata": "Q107475751",
     "face": [
       0.092,
-      0.414,
-      0.086,
-      0.126,
+      0.368,
+      0.652,
+      0.172,
       1.466
     ],
     "url": "./artist-photos/wet-leg.webp"
@@ -25546,8 +25546,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.317,
       0.113,
-      0.595,
-      0.243,
+      0.427,
+      0.195,
       1.502
     ],
     "url": "./artist-photos/wilco.webp"
@@ -25723,8 +25723,8 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.269,
       0.15,
-      0.526,
-      0.245,
+      0.406,
+      0.237,
       1.603
     ],
     "url": "./artist-photos/wolf-alice.webp"
@@ -26376,10 +26376,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135668928",
     "face": [
-      0.275,
-      0.06,
-      0.418,
-      0.195,
+      0.45,
+      0.118,
+      0.431,
+      0.138,
       1.754
     ],
     "url": "./artist-photos/cortis.webp"
@@ -27240,10 +27240,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23725822",
     "face": [
-      0.342,
+      0.211,
       0.074,
-      0.426,
-      0.501,
+      0.345,
+      0.504,
       2.075
     ],
     "url": "./artist-photos/nct.webp"
@@ -27288,9 +27288,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d57f4678545a77f385e419e6e4825249666fddf23ef263896d1acd327387ced3",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
     "face": [
-      0.193,
+      0.35,
       0.118,
-      0.414,
+      0.41,
       0.218,
       1.905
     ],
@@ -27357,9 +27357,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q115967938",
     "face": [
-      0.183,
+      0.077,
       0.106,
-      0.483,
+      0.459,
       0.211,
       1.779
     ],
@@ -27777,7 +27777,7 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "face": [
       0.461,
       0.204,
-      0.355,
+      0.539,
       0.427,
       1.91
     ],
@@ -27844,10 +27844,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1125836",
     "face": [
-      0.236,
+      0.322,
       0.151,
-      0.499,
-      0.189,
+      0.414,
+      0.176,
       1.866
     ],
     "url": "./artist-photos/congreso.webp"
@@ -28679,9 +28679,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ffd5558d5b6ca64384ba2286b5e22adf3407f8bd3ef5faffe6265decf028940c",
     "face": [
       0.221,
-      0.379,
-      0.119,
-      0.179,
+      0.323,
+      0.666,
+      0.235,
       1.502
     ],
     "url": "./artist-photos/adriatique.webp"
@@ -29016,10 +29016,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/modern-english.webp",
     "sha256": "f94621578b34d5b4f2c8c105a9c4e49fe9481e36d3603ba18927e2d54bd711c9",
     "face": [
-      0.23,
-      0.07,
-      0.525,
-      0.181,
+      0.701,
+      0.168,
+      0.055,
+      0.083,
       1.52
     ],
     "url": "./artist-photos/modern-english.webp"
@@ -30642,9 +30642,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ae84456677fab2b3ddfb7146e0d7bd64509b6f9f3f5b3e7aa74d13b4b8628bb5",
     "face": [
       0.278,
-      0.126,
-      0.521,
-      0.408,
+      0.398,
+      0.362,
+      0.135,
       1.5
     ],
     "url": "./artist-photos/lowdown-brass-band.webp"
@@ -30842,9 +30842,9 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ab6d644ba4a216584d7d4e77076100f6076079e685595ba6f9f0794f4f8bb9ab",
     "face": [
       0.311,
-      0.415,
-      0.363,
-      0.431,
+      0.408,
+      0.487,
+      0.438,
       2.069
     ],
     "url": "./artist-photos/midnight-generation.webp"
@@ -30941,10 +30941,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/snacktime.webp",
     "sha256": "007d6c1e972169eb58fed9c54ec1225d240679fc47060e17b37b8b8ab2e237b2",
     "face": [
-      0.124,
+      0.239,
       0.147,
-      0.621,
-      0.664,
+      0.663,
+      0.617,
       1.5
     ],
     "url": "./artist-photos/snacktime.webp"

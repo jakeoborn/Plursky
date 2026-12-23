@@ -13,6 +13,7 @@
 // These files live apart from data/festivals/ and _DATA_SETS on purpose: a
 // historical edition can never become the active festival.
 
+import "../../data/artist-key.js";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -36,8 +37,10 @@ export function readSheet(file) {
 // A B2B billing is one set but several performers; each gets its own key so a
 // later solo slot joins their history. An unnamed partner (Orlando 2021's
 // "DRINKURWATER B2B Special Guest") stays in the billing but is no performer.
-export const artistKey = name => slug(name);
-export const performerKeys = name => name.split(/\s+(?:B2B|B3B)\s+/i).filter(p => !dropReason(p, "")).map(slug).filter(Boolean);
+// A renamed act files under its first name, as everywhere (data/artist-key.js);
+// its id and name in an edition stay as that edition printed them.
+export const artistKey = name => globalThis.PlurskyArtistKey.filedAs(slug(name));
+export const performerKeys = name => name.split(/\s+(?:B2B|B3B)\s+/i).filter(p => !dropReason(p, "")).map(p => slug(p) && artistKey(p)).filter(Boolean);
 
 // Printed rows the library does not keep (editions.mjs DROP_RULES/ACTIVITIES),
 // with the reason, in sheet order. build writes them to ledger/<id>.json.

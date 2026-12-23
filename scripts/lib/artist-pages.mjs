@@ -6,7 +6,7 @@
 // off disk (which would make the two depend on the order they were run in).
 //
 // careers.json billing row: [id, festIdx, date, stage, start, end, setTag, role,
-//   closing, mainStage, partners, published, openEnd, liveId, date2?]
+//   closing, mainStage, partners, published, openEnd, liveId, date2?, billStart? (0: time disputed)]
 
 // Indexed: a timed 2026 set, or billings in two or more editions. Collisions
 // under review get no page.
