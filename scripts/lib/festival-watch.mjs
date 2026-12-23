@@ -94,12 +94,20 @@ const SENTENCE = new Set(("is are was were be been has have had his her their it
   "para los las que del con por una como und der die das mit pour les des dans avec").split(" "));
 
 // From the phrase to the end of its sentence, or to a colon that comes later.
-const TASTE = new RegExp("(?:\\b(?:he|she|they|who|has|have|had|also|recently|previously)\\s+)*\\b(?:(?:for\\s+)?(?:fans|lovers)\\s+of|if\\s+you\\s+(?:like|love)|sounds\\s+like|similar\\s+to|" +
+const TASTE = new RegExp("((?:\\b(?:he|she|they|who|has|have|had|also|recently|previously)\\s+)*\\b(?:(?:for\\s+)?(?:fans|lovers)\\s+of|if\\s+you\\s+(?:like|love)|sounds\\s+like|similar\\s+to|" +
   "(?:influenced|inspired)\\s+by|influences(?:\\s+(?:are|include|from))?|(?:played|toured|worked|collaborated|performed)\\s+(?:with|alongside)|collaborat(?:ions?|ing|es)\\s+with|" +
-  "shared\\s+(?:the\\s+)?(?:stages?|decks|bills?)\\s+with|(?:has|have|he|she|they)\\s+remixed|remix(?:es|ed)?\\s+(?:for|of|by))\\b[\\s:]*(?:[^:.!?]|[:.!?](?=\\S))*", "gi");
+  "shared\\s+(?:the\\s+)?(?:stages?|decks|bills?)\\s+with|(?:has|have|he|she|they)\\s+remixed|remix(?:es|ed)?\\s+(?:for|of|by))\\b[\\s:]*" +
+  // "...artists like:", "...house acts such as", "...the likes of"; not "...techno will love acts like"
+  "(?:(?:(?!(?:will|can|should|love|with)\\b)[\\p{L}\\p{N}&'’-]+\\s+){0,4}(?:likes\\s+of|like|such\\s+as|including)\\b[\\s:]*)?)((?:[^:.!?]|[:.!?](?=\\S))*)", "giu");
 function blockHits(block, index) {
   // Acts named for an act's taste or past are not billed: "For fans of: Kaskade", "He has remixed Cassius".
-  block = block.replace(TASTE, " \v ");
+  // Only names straight after the phrase: "Fans of techno can look forward to Chris Lake" bills him.
+  const starts = item => { const w = normWords(item).split(" "); return [1, 2, 3, 4, 5].some(n => n <= w.length && index.has(w.slice(0, n).join(" "))); };
+  block = block.replace(TASTE, (whole, phrase, named) => {
+    if (!named.split(",").slice(0, 2).some(starts)) return whole;
+    const bill = named.search(/\b(?:(?:will|you'?ll|you’ll|are\s+going\s+to)\s+love|(?:can|should)\s+look|look\s+out|(?:don'?t|don’t)\s+miss|check\s+out|catch|featuring|joined\s+by)\b/i);
+    return " \v " + (bill < 0 ? "" : named.slice(bill));
+  });
   // "The first DJs to join us are: Kaskade, Subtronics": the list is judged apart from its introduction,
   // which is one short sentence; a biography with a colon in it is longer.
   const intro = /^([^:•|]+)(?::\s+|[•|]\s*)(?=\S)/.exec(block);

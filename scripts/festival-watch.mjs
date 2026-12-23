@@ -364,7 +364,19 @@ async function selfTest() {
         for (const t of bills) { const got = knownHits(`<p>${t}${mark(list)}</p>`, li).join(" | "); if (got !== want) wrong.push(`${t}${mark(list)} => ${got}`); }
         for (const t of promos) { const got = knownHits(`<p>${t}${mark(list)}</p>`, li).join(" | "); if (got) wrong.push(`${t}${mark(list)} => ${got}`); }
       }
-      ok(`${(bills.length + promos.length) * lists.length * marks.length} introductions and promo lines`, !wrong.length, `${wrong.length} wrong:\n      ` + wrong.slice(0, 14).join("\n      "));
+      const links = ["artists like: ", "artists like ", "acts such as: ", "house acts such as ", "names including: ", "the likes of ", "the likes of: ", "other great DJs like: "];
+      for (const list of lists) for (const mark of marks) for (const t of promos) for (const link of links) {
+        const line = `<p>${t.replace(/[:\s]+$/, " ")}${link}${mark(list)}</p>`, got = knownHits(line, li).join(" | ");
+        if (got) wrong.push(`${line} => ${got}`);
+        const also = knownHits(line + "<li>Chris Lorenzo</li><li>Speedy J</li>", li).join(" | ");
+        if (also !== "Chris Lorenzo | Speedy J") wrong.push(`${line} + billed => ${also}`);
+      }
+      ok(`${(bills.length + promos.length * (1 + links.length)) * lists.length * marks.length} introductions and promo lines`, !wrong.length, `${wrong.length} wrong:\n      ` + wrong.slice(0, 14).join("\n      "));
+      const read = line => knownHits(`<p>${line}</p>`, li).join(" | "), theme = [
+        ["Fans of techno can look forward to Chris Lake, Speedy J and Donato Dozzy.", "Chris Lake | Donato Dozzy | Speedy J"], ["If you love house, don't miss Chris Lake", "Chris Lake"],
+        ["A new stage inspired by nature, with Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Fans of Speedy J will love Chris Lake", "Chris Lake"], ["Fans of techno will love acts like Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Influenced by artists like Speedy J and Chris Lake", ""]];
+      const off = theme.filter(([line, want]) => read(line) !== want).map(([line]) => line + " => " + read(line));
+      ok("a promo line about a genre or a theme still bills its acts", !off.length, off.join("; "));
       const both = knownHits("<p>Chris Lake is back. For fans of Kaskade, Cassius and Speedy J.</p><li>Kaskade</li>", li).join(" | ");
       ok("an act named in a promo line and billed elsewhere counts, as does the act before it", both === "Chris Lake | Kaskade", both);
     }
