@@ -451,10 +451,14 @@ if (typeof S._landingPrimary === "function") {
                 3: { y: 2027, m: 0, d: 23, midnightUtc: start + 2 * day } } } };
   const now = start - (10 * day + 5 * 36e5 + 3 * 6e4);
   const m = S.posterCountdownModel(fx, now);
-  check(m && m.big === "10" && m.unit === "DAYS TO GO",
-    `countdown: the hero numeral is whole days down (got ${m && m.big} ${m && m.unit})`);
-  check(m && JSON.stringify(m.cells) === JSON.stringify([["DAYS", "10"], ["HRS", "05"], ["MIN", "03"]]),
-    `countdown: days, hours and minutes in the grid (got ${JSON.stringify(m && m.cells)})`);
+  // A day or more out the numeral is calendar days to the first printed day in
+  // the viewer's zone (board W02), so it is computed here the same way, and the
+  // hours grid is gone (startMs is gates for some festivals, midnight for others).
+  const nd = new Date(now), cal = Math.round((Date.UTC(2027, 0, 21) - Date.UTC(nd.getFullYear(), nd.getMonth(), nd.getDate())) / day);
+  check(m && m.big === String(cal) && m.unit === "DAYS TO GO",
+    `countdown: the hero numeral is calendar days to the first day (got ${m && m.big} ${m && m.unit}, want ${cal})`);
+  check(m && Array.isArray(m.cells) && m.cells.length === 0,
+    `countdown: no hours grid a day or more out (got ${JSON.stringify(m && m.cells)})`);
   check(m && m.dates && m.dates.from.d === 21 && m.dates.to.d === 23 && m.dates.from.m === 0,
     "countdown: the date numerals are the festival's own first and last day");
   const h = S.posterCountdownModel(fx, start - 6 * 36e5);

@@ -22,6 +22,7 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { slug } from './historical/lib.mjs';
+import { creditKeys } from './historical/night-closers.mjs';
 
 const root = process.cwd();
 const FIXTURE = `${root}/data/artists/census.json`;
@@ -52,7 +53,8 @@ for (const r of rows) for (const p of performers(r.name)) {
 const H = `${root}/data/historical/editions`;
 const editions = readdirSync(H).filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(readFileSync(`${H}/${f}`, 'utf8')));
 const hist = new Map();
-for (const e of editions) for (const a of e.artists) for (const p of a.performers) {
+// An act with no named performer counts nobody.
+for (const e of editions) for (const [i, ks] of [...creditKeys(e).values()].entries()) for (const p of e.artists[i].performers.length ? ks : []) {
   if (!hist.has(p)) hist.set(p, new Set());
   hist.get(p).add(e.id);
 }

@@ -22,7 +22,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, unlinkSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { headYears } from "./night-closers.mjs";
+import { creditKeys, headYears } from "./night-closers.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const H = p => join(ROOT, "data/historical", p);
@@ -37,7 +37,7 @@ export function buildHistory(editions) {
     const f = byFest.get(fid);
     f.years.add(e.year);
     const seen = new Set();
-    for (const a of e.artists || []) for (const k of (a.performers && a.performers.length ? a.performers : [a.key])) {
+    for (const ks of creditKeys(e).values()) for (const k of ks) {
       if (!k || seen.has(k)) continue;
       seen.add(k);
       if (!f.keys.has(k)) f.keys.set(k, new Set());
