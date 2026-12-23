@@ -496,6 +496,10 @@ export function extract(id) {
     for (const r of lineRows) {
       if (isTimed(r.artist) || seenAct.has(`${fold(r.artist)}|${r.day}`)) continue;
       if (exBillings.has(r.artist)) { notPlaced.push({ billing: r.artist, why: "the registry excludes it" }); continue; }
+      // A lineup row the edition's drop rules never keep as an act (an
+      // unnamed slot, an opening ceremony) is not a billed act either.
+      const notAct = setDropReason(id, { day: +r.day || 0, stage: r.stage || "", start: "", artist: r.artist });
+      if (notAct) { notPlaced.push({ billing: r.artist, why: `not an act (${notAct.category})` }); continue; }
       // Its only timetable set was left out (a stage or set the registry
       // excludes): listing it as "no set time found" would be untrue.
       if (isIn(r.artist, gone_)) { notPlaced.push({ billing: r.artist, why: "its timetable set is left out" }); continue; }
@@ -508,7 +512,7 @@ export function extract(id) {
     // Every act the lineup billed stays on the record: one this cannot place
     // on a kept day (no lineup day, or a day the timetable does not keep)
     // stops the run, never silently drops out.
-    const lost = notPlaced.filter(x => x.why !== "the registry excludes it");
+    const lost = notPlaced.filter(x => x.why !== "the registry excludes it" && !x.why.startsWith("not an act"));
     if (lost.length) throw new Error(`${id}: billedWithoutTime cannot place ${lost.length} billed act(s): ${lost.map(x => `${x.billing} (${x.why})`).join("; ")}`);
     if (!acts.length) throw new Error(`${id}: billedWithoutTime is set but the timetable already holds every billed act; remove it`);
     rows.push(...acts);

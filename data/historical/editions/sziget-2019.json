@@ -1281,11 +1281,11 @@
    ]
   },
   {
-   "id": "sziget-2019:gangs-of-youth",
-   "name": "Gangs of Youth",
-   "key": "gangs-of-youth",
+   "id": "sziget-2019:gang-of-youths",
+   "name": "Gang of Youths",
+   "key": "gang-of-youths",
    "performers": [
-    "gangs-of-youth"
+    "gang-of-youths"
    ]
   },
   {
@@ -2338,11 +2338,11 @@
    ]
   },
   {
-   "id": "sziget-2019:iamdbb",
-   "name": "IAMDBB",
-   "key": "iamdbb",
+   "id": "sziget-2019:iamddb",
+   "name": "IAMDDB",
+   "key": "iamddb",
    "performers": [
-    "iamdbb"
+    "iamddb"
    ]
   },
   {
@@ -3858,22 +3858,6 @@
    ]
   },
   {
-   "id": "sziget-2019:gang-of-youths",
-   "name": "Gang of Youths",
-   "key": "gang-of-youths",
-   "performers": [
-    "gang-of-youths"
-   ]
-  },
-  {
-   "id": "sziget-2019:iamddb",
-   "name": "IAMDDB",
-   "key": "iamddb",
-   "performers": [
-    "iamddb"
-   ]
-  },
-  {
    "id": "sziget-2019:yellow-days",
    "name": "Yellow Days",
    "key": "yellow-days",
@@ -5116,8 +5100,8 @@
    "end": "18:00"
   },
   {
-   "id": "sziget-2019:d3:a38:1830:gangs-of-youth",
-   "artistId": "sziget-2019:gangs-of-youth",
+   "id": "sziget-2019:d3:a38:1830:gang-of-youths",
+   "artistId": "sziget-2019:gang-of-youths",
    "day": 3,
    "stageId": "sziget-2019:a38",
    "start": "18:30",
@@ -6580,8 +6564,8 @@
    "end": "23:00"
   },
   {
-   "id": "sziget-2019:d5:a38:1700:iamdbb",
-   "artistId": "sziget-2019:iamdbb",
+   "id": "sziget-2019:d5:a38:1700:iamddb",
+   "artistId": "sziget-2019:iamddb",
    "day": 5,
    "stageId": "sziget-2019:a38",
    "start": "17:00",
@@ -8732,24 +8716,6 @@
    "end": "00:00"
   },
   {
-   "id": "sziget-2019:d3:no-set-time-found:billed:gang-of-youths",
-   "artistId": "sziget-2019:gang-of-youths",
-   "day": 3,
-   "stageId": "sziget-2019:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
-   "id": "sziget-2019:d5:no-set-time-found:billed:iamddb",
-   "artistId": "sziget-2019:iamddb",
-   "day": 5,
-   "stageId": "sziget-2019:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "sziget-2019:d6:no-set-time-found:billed:yellow-days",
    "artistId": "sziget-2019:yellow-days",
    "day": 6,
@@ -8796,7 +8762,7 @@
     "sha256": "6169cc510bbaf1ae0a461fc94f92d2f897bf130caae2b2c4f39ac10afee33047",
     "bytes": 2504
    },
-   "acts": 3
+   "acts": 1
   }
  }
 }

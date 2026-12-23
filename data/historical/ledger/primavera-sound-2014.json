@@ -210,6 +210,9 @@
   ],
   "billedWithoutTime": {
     "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Black Drawing Checks": "Black Drawing Chalks"
+    },
     "lineup": {
       "source": {
         "kind": "press",
@@ -242,10 +245,6 @@
       },
       {
         "billing": "the Last 3 Lines",
-        "day": 2
-      },
-      {
-        "billing": "Black Drawing Checks",
         "day": 2
       },
       {

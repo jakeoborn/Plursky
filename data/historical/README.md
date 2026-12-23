@@ -1070,7 +1070,9 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   (`official_lineup_html`) moved to a fan timetable (2026-12-22) uses its own
   ledger as `lineup-ledger.json`: the lineup source is then the festival's own
   page as the Wayback Machine archived it (`festival_site`, the capture's
-  address and date), over the edition's dates.
+  address and date), over the edition's dates. A lineup row the edition's
+  drop rules would never keep as an act (an unnamed slot such as "To Be
+  Announced", an opening ceremony) is not kept as a billed act either.
 - A Clashfinder editor may enter every date the same number of days off.
   `dayShift` (`{ by, why }`) reads the headings `by` days earlier, and the run
   checks the shift against the lineup's own days (five acts at least, at most
