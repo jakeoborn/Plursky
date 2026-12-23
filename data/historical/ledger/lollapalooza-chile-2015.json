@@ -1,58 +1,102 @@
 {
   "id": "lollapalooza-chile-2015",
-  "method": "official_lineup_html",
-  "format": "lollacl-por-dia",
-  "official": "http://www.lollapaloozacl.com/lineupdiario2015",
-  "window": [
-    "20150101",
-    "20150315"
-  ],
-  "chosen": "20150214040606",
-  "archivedUrl": "https://web.archive.org/web/20150214040606/http://www.lollapaloozacl.com/lineupdiario2015",
-  "sha256": "ccff866756edd2b5377fd38f91c7581d288c38d78f93f72b385ade0c70b08771",
-  "title": "Lineup Diario | Lollapalooza Chile",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20150128025951",
-      "notFiled": "relay: capture 20150128025951 of http://www.lollapaloozacl.com/lineupdiario2015 was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20150202091112",
-      "notFiled": "relay: capture 20150202091112 of http://www.lollapaloozacl.com/lineupdiario2015 was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20150206075109",
-      "notFiled": "relay: capture 20150206075109 of http://www.lollapaloozacl.com/lineupdiario2015 was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20150214040606",
-      "archivedUrl": "https://web.archive.org/web/20150214040606/http://www.lollapaloozacl.com/lineupdiario2015",
-      "sha256": "ccff866756edd2b5377fd38f91c7581d288c38d78f93f72b385ade0c70b08771",
-      "bytes": 141200,
-      "via": "firecrawl",
-      "title": "Lineup Diario | Lollapalooza Chile",
-      "valid": true,
-      "days": [
-        "Saturday 14 March 2015",
-        "Sunday 15 March 2015"
-      ],
-      "printed": {
-        "dates": "14 & 15 de marzo 2015 - Parque O'Higgins",
-        "lists": [
-          "Sábado 14",
-          "Domingo 15"
-        ]
-      },
-      "billings": 75
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "tryhumble.com",
+    "url": "https://tryhumble.com/festivals/lollapalooza-chile-2015",
+    "title": "Lollapalooza Chile 2015 Set Times & Lineup — March 14 - 15, 2015 • Humble",
+    "publisher": "Humble (tryhumble.com)",
+    "fetchedAt": "2026-12-16",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "eb5d5fcb592193c5f5184d0487090c2e68f5ac4e45aaab74800e9083a1b60395",
+    "bytes": 14777
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday, March 14",
+      "2": "Sunday, March 15"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-03-14..2015-03-15",
+    "evidence": "https://www.cnnchile.com/pais/el-balance-de-lollapalooza-chile-2015/",
+    "published": "2015-03-16"
+  },
+  "note": "93 sets on 9 stages (Acer, Aldea Verde, Coca-Cola, Kidzapalooza, Lotus, One Love, Palooza, VTR, d-Box); per day {1: 46, 2: 47}. Day, stage, start and end read from the page's embedded schedule data; the page's visible text names only some acts, so source.txt adds one line per set copied from the embedded data (start, end, stage, billing). Left out: no artist (8).",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+    "sameAs": {
+      "DAMIAN “JR. GONG” MARLEY": "Damian Marley"
+    },
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "lollapaloozacl.com",
+        "url": "https://web.archive.org/web/20150214040606/http://www.lollapaloozacl.com/lineupdiario2015",
+        "title": "Lineup Diario | Lollapalooza Chile",
+        "publisher": "lollapaloozacl.com",
+        "archivedAt": "2015-02-14",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "ccff866756edd2b5377fd38f91c7581d288c38d78f93f72b385ade0c70b08771"
+      },
+      "dates": "2015-03-14..2015-03-15",
+      "sheetSha256": "72330614f15b0b58df03c9d7d8dbc313c745e8e13c883989a0396373fdbd92bb"
+    },
+    "acts": [
+      {
+        "billing": "JORGE GONZÁLEZ",
+        "day": 1
+      },
+      {
+        "billing": "ROOTZ HI-FI",
+        "day": 1
+      },
+      {
+        "billing": "Power Peralta",
+        "day": 1
+      },
+      {
+        "billing": "NOFX",
+        "day": 2
+      },
+      {
+        "billing": "TINARIWEN",
+        "day": 2
+      },
+      {
+        "billing": "Power Peralta",
+        "day": 2
+      },
+      {
+        "billing": "ROOTZ HI-FI",
+        "day": 2
+      }
+    ]
+  },
+  "verified": {
+    "billings": 91,
+    "inSourceText": true,
+    "sets": 93
+  },
+  "stageOrder": [
+    "Acer",
+    "Aldea Verde",
+    "Coca-Cola",
+    "Kidzapalooza",
+    "Lotus",
+    "One Love",
+    "Palooza",
+    "VTR",
+    "d-Box",
+    "No set time found"
   ],
   "dropped": []
 }

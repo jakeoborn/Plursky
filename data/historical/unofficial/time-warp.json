@@ -54,5 +54,26 @@
         "Saturday"
       ]
     ]
+  },
+  "time-warp-2024": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2024",
+    "year": 2024,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2024-04-05",
+        "Friday"
+      ],
+      [
+        "2024-04-06",
+        "Saturday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
+    }
   }
 }

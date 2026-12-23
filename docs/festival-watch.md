@@ -1,0 +1,95 @@
+# Festival watch
+
+Keeps Plursky current on every upcoming festival's lineup, stages and set
+times, and says so the hour an organizer publishes. Script:
+`scripts/festival-watch.mjs` (logic in `scripts/lib/festival-watch.mjs`).
+Workflow: `.github/workflows/festival-watch.yml`, hourly.
+
+## Where festivals publish first
+
+| What | First place | Checkable from a job? | How the watch reads it |
+| --- | --- | --- | --- |
+| Lineup announcement | Official Instagram / X / TikTok post, the same minute as the official site's lineup page | Social: no (sign-in walls, terms). Site: yes | The official lineup page (`data/watch/sources.json`) |
+| Lineup phases and changes | Official lineup page; drops and cancellations often only there | Yes | Same page, compared with the last read and with Plursky's acts |
+| Stages | With the set times (Insomniac, Tomorrowland, Clashfinder), or a stage-by-day lineup page | Yes | The timetable reads below; stage matching stays with the importer |
+| Set times | Official app first, official site set-times page the same day (Insomniac `/lineup/set-times/day-N/` carries machine-readable epochs) | Site: yes. App: no | Set-times / timetable pages; exact sets on Insomniac sites |
+| Set times (fast second) | Clashfinder, usually within hours | Yes | Used by import threads as a labelled secondary source, never as the trigger |
+| Ticketing pages | Lineup images and dates | Rarely parseable | Not watched |
+
+News write-ups are never a source: they arrive later and copy the official page.
+
+## How it decides
+
+Each page becomes a signal: the **known artists it prints** (matched word for
+word against the ~27,000 names in `data/artists/registry.json`), how many
+**clock times** it prints, and which **years** it mentions. Matching against the
+registry instead of each site's markup means one reader works on every site;
+the three site-specific parsers in `audit-lineup-drift.mjs` stay for exact diffs.
+
+| Event | Rule |
+| --- | --- |
+| lineup-announced | An edition Plursky has no lineup for newly prints 12+ known artists, and the page is not last edition's bill (mentions the edition's year; on first sight, under half the names match the last edition in `data/historical`) |
+| lineup-added | 3+ known artists new since the last read that Plursky does not list |
+| lineup-dropped | Acts Plursky lists that the page printed last time and no longer does (ignored if the page lost 40%+ of its names: that is a broken page, not a change) |
+| set-times-published | An edition with no set times: a page with the lineup now prints 20+ clock times (it printed under 10) |
+| set-times-changed | Imported set times: the page's printed times changed |
+| insomniac-set-times | An Insomniac-platform set-times page went live with this edition's dates |
+| old-lineup-on-page | Information only: the page still shows last edition's lineup |
+
+Which edition a page is about comes from the page's own words, in this order:
+"coming soon / stay tuned / to be announced" next to lineup or set times
+(another edition); an Insomniac active day button or set-time epochs against
+the edition's dates; a heading or title pairing a year with lineup / set times
+("2026 Lineup"); bare years in h1-h3 (never the `<title>` alone, which is often
+a template: lasvegas.edc.com showed last May's set times under "Set Times – EDC
+Las Vegas 2027" on 2026-12-22). Footer years ("© 2026") are never read.
+
+The first read of a page is "already there", never an alert, so turning the
+watch on does not flood anyone.
+
+## Cadence
+
+Runs hourly; each edition is read only when due:
+
+| Edition | Every |
+| --- | --- |
+| No lineup yet, starts within 240 days | 2 h |
+| Lineup, no set times, starts within 30 days | 1 h |
+| Lineup, no set times, within 90 days | 6 h |
+| Set times in, within 14 days or on now | 1 h |
+| Anything else | 12 h |
+
+At most one request per second per site. The repository is public, so the
+Actions minutes cost nothing; no Claude task runs on a schedule for this.
+
+## Review before anything goes live
+
+The watch only reports. Festival data still lands through
+`fetch-insomniac-settimes.mjs` / `import-set-times.mjs` (every row validated
+against the lineup) or a lineup edit, in a PR that passes sanity. A bad read
+can never overwrite good data.
+
+## Alerts
+
+Off until the repository variable `FESTIVAL_WATCH_ALERTS` is `issue`. Then a
+run that finds something new opens one issue labelled `festival-watch` that
+mentions the repository owner; GitHub delivers it by email and as a push in the
+GitHub app. Everything is also in each run's summary and on the `watch-state`
+branch (`latest-report.md`).
+
+## Sources file
+
+`data/watch/sources.json` lists, per edition, the lineup and set-times pages
+to read. `node scripts/festival-watch.mjs --discover` rebuilds it by probing the
+registry's `officialEvent.website`, `lineupSource.url` and the usual paths
+(`/lineup`, `/line-up`, `/en/line-up/`, `/lineup/set-times/day-1/`, `/timetable`…),
+keeping each distinct page that loads. Review the diff; `"pinned": true` keeps a
+hand-edited entry. A new festival in the registry needs a `--discover` run (a
+PR touching the watch runs one live and attaches the result).
+
+## Proving it
+
+- `node scripts/festival-watch.mjs --self-test`: every rule, offline (verify runs it).
+- `node scripts/festival-watch.mjs --replay before.html after.html --edition <id> [--as-stub]`:
+  one comparison on saved pages, e.g. an archived lineup page from before and
+  after a real announcement.
