@@ -412,6 +412,14 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     if (!Number.isInteger(s.day) || s.day < 1 || s.day > e.days.length) p.push(`${tag}: day ${s.day} is not an edition day`);
     if (!stageIds.has(s.stageId)) p.push(`${tag}: unknown stage ${s.stageId}`);
     if (!artistIds.has(s.artistId)) p.push(`${tag}: unknown artist ${s.artistId}`);
+    // A set's own credits: only where a fan timetable's ruling reads the
+    // billing differently from the act's name (build-editions.mjs settleCredits).
+    if ("performers" in s) {
+      const own = e.artists.find(a => a.id === s.artistId)?.performers || [];
+      if (e.provenance?.extractionMethod !== SCHEDULE_METHOD) p.push(`${tag}: a set carries its own credits outside an unofficial schedule`);
+      if (!Array.isArray(s.performers) || !s.performers.length || s.performers.some(k => typeof k !== "string" || !k)) p.push(`${tag}: a set's own credits must name at least one performer`);
+      else if (s.performers.join("+") === own.join("+")) p.push(`${tag}: a set repeats its act's credits`);
+    }
     // A billed act the timetable source never placed: kept from the official
     // lineup with no time and no real stage, never a guessed one.
     if (s.billedOnly) {
