@@ -345,6 +345,12 @@ async function selfTest() {
       ok("an act with its group in brackets is not also the group", read("<li>Catalyst (Warface)</li>") === "Catalyst (Warface)", read("<li>Catalyst (Warface)</li>"));
       ok("two acts in plain text with a comma, one too short for the index", read("<li>RHOME, TFTI</li>").includes("Rhome"));
     }
+    {
+      const names = ["Hybrid Minds", "Hybrid Minds (w/ Tempza)", "Myd", "Bonobo", "Bonobo (live band)", "Max Cooper", "Max Cooper (Live/AV)"];
+      const read = html => knownHits(html, buildNameIndex(names.map(name => ({ name, kind: "performer" })))).join(" | ");
+      ok("an act with a guest or a format in brackets is still the act", read("<li>Hybrid Minds (w/ Tempza)</li><li>Bonobo (live band)</li><li>Max Cooper (Live/AV)</li>")
+        === "Bonobo | Bonobo (live band) | Hybrid Minds | Hybrid Minds (w/ Tempza) | Max Cooper | Max Cooper (Live/AV)", read("<li>Hybrid Minds (w/ Tempza)</li><li>Bonobo (live band)</li><li>Max Cooper (Live/AV)</li>"));
+    }
     const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);

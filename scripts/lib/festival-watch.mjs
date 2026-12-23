@@ -115,7 +115,7 @@ function blockHits(block, index) {
   // A name of several acts: "Ben Nicky Presents Xtreme", "RPR SOUNDSYSTEM (RARESH, RHADOO)", not "BONES (UK)" or "Catalyst (Warface)".
   // A comma makes one only where each side is an act (or too short a word for the index), or where the page sets the sides in tags of their own.
   const joint = (hit, from, to) => {
-    const h = hit.replace(/\(([^()]*)\)/g, (all, inner) => /[,&+]|\b(?:x|b2b|vs|and)\b/i.test(inner) ? all : "");
+    const h = hit.replace(/\(([^()]*)\)/g, (all, inner) => /[,&+/]|\b(?:x|b2b|vs|and|w|with|feat|ft)\b/i.test(inner) ? all : "");
     return EDGE.test(h.replace(/,/g, " ")) || (h.includes(",") && (h.split(",").every(p => index.has(normWords(p)) || /^\S{1,4}$/.test(normWords(p))) || parts.slice(words[from].entry, words[to].entry).includes("\v")));
   };
   // Nothing but labels between word i and the edge of its entry, going back or forward.
@@ -128,6 +128,9 @@ function blockHits(block, index) {
     hits.add(hit); covered.fill(true, i, i + n);
     // One act, so its first word is not another: "future.666", "BONES (UK)", "Nikita, the Wicked".
     const several = joint(hit, i, i + n - 1);
+    // "Myd (live band)" is also Myd; "BONES (UK)" is not Bones.
+    const plain = !several && !/\([A-Z]{2,3}\)/.test(hit) && hit.includes("(") && index.get(normWords(hit.replace(/\([^()]*\)/g, "")));
+    if (plain) hits.add(plain);
     if (!several && !SET.test(normWords(hit))) for (let k = i; k < i + n; k++) joined.add(words[k].entry);
     // "Bad Boy Bill" is not also Bad Boy; "Ben Nicky Presents Xtreme" is also Ben Nicky.
     if (!several) { i += n - 1; break; }
