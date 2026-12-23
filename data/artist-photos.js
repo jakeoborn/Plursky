@@ -1698,24 +1698,24 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "above-and-beyond": {
     "artist": "Above & Beyond",
-    "author": "Anjunabeats",
+    "author": "Peter Drier",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Above_%26_Beyond_2011.jpg",
-    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
-    "reviewedAt": "2026-12-22T18:58:41.284Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paavo_Siljamaki_Tony_McGuinness_cropped.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-11-11T02:20:38.316Z",
     "allowExport": false,
     "asset": "artist-photos/above-and-beyond.webp",
-    "sha256": "5acb797831f7741774d6a228315f7db369b58406eea78051c91d0977c35a8117",
-    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "455b92ec3ac07a05976b42e0ee9337984a03f8431d095ed8edc26d073ba99e3b",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q323187",
     "face": [
-      0.42,
-      0.188,
-      0.418,
-      0.275,
-      1.506
+      0.474,
+      0.172,
+      0.299,
+      0.387,
+      1.684
     ],
     "url": "./artist-photos/above-and-beyond.webp"
   },
@@ -10857,10 +10857,10 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19540128",
     "face": [
-      0.131,
-      0.139,
-      0.066,
-      0.1,
+      0.647,
+      0.179,
+      0.046,
+      0.069,
       1.502
     ],
     "url": "./artist-photos/hinds.webp"

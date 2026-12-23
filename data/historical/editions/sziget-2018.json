@@ -759,11 +759,11 @@
    ]
   },
   {
-   "id": "sziget-2018:flux-pavillion",
-   "name": "Flux Pavillion",
-   "key": "flux-pavillion",
+   "id": "sziget-2018:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
    "performers": [
-    "flux-pavillion"
+    "flux-pavilion"
    ]
   },
   {
@@ -2143,11 +2143,11 @@
    ]
   },
   {
-   "id": "sziget-2018:punanny-massif",
-   "name": "Punanny Massif",
-   "key": "punanny-massif",
+   "id": "sziget-2018:punnany-massif",
+   "name": "Punnany Massif",
+   "key": "punnany-massif",
    "performers": [
-    "punanny-massif"
+    "punnany-massif"
    ]
   },
   {
@@ -5667,8 +5667,8 @@
    "end": "01:45"
   },
   {
-   "id": "sziget-2018:d2:bacardi-arena:0145:flux-pavillion",
-   "artistId": "sziget-2018:flux-pavillion",
+   "id": "sziget-2018:d2:bacardi-arena:0145:flux-pavilion",
+   "artistId": "sziget-2018:flux-pavilion",
    "day": 2,
    "stageId": "sziget-2018:bacardi-arena",
    "start": "01:45",
@@ -7315,8 +7315,8 @@
    "end": "06:00"
   },
   {
-   "id": "sziget-2018:d4:dan-panaitescu-main-stage:1600:punanny-massif",
-   "artistId": "sziget-2018:punanny-massif",
+   "id": "sziget-2018:d4:dan-panaitescu-main-stage:1600:punnany-massif",
+   "artistId": "sziget-2018:punnany-massif",
    "day": 4,
    "stageId": "sziget-2018:dan-panaitescu-main-stage",
    "start": "16:00",
