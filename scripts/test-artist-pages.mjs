@@ -165,8 +165,33 @@ for (const [label, k, mut] of mutants) {
   if (checkPage(photoK, withCaption('https://label.example/press?id=1&artist=3'), rows).length) ok(); else fail('a caption linking the wrong URL passes');
   if (checkPage(photoK, withCaption('https://label.example/other').replace('</h1>', `</h1><a href="${esc(row.sourceUrl)}">x</a>`), rows).length) ok(); else fail('the right URL outside the caption passes');
 }
+// A festival that published its lineup with no day split (one dayDates
+// bucket, short "TBA") is never shown as an opening-day appearance (Codex,
+// #798): its rows read "<festival dates> (day TBA)".
+{
+  const { loadRegistry } = await import('./lib/load-registry.mjs');
+  const MONS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const tba = loadRegistry(ROOT).REG.map(e => e.config).filter(c => { const v = Object.values(c.dayDates || {}); return v.length === 1 && v[0].short === 'TBA'; });
+  const reOf = c => { const d = c.dayDates[1]; const nm = c.name.replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); return new RegExp(`>${MONS[d.m]} ${d.d}, ${d.y}</time><span><strong>(<a href="/f/${c.id}/">)?${nm}<`); };
+  const scan = html => tba.filter(c => reOf(c).test(html)).map(c => c.id);
+  let rows = 0, wrong = [];
+  for (const k of dirs) {
+    const h = read(k);
+    if (!/\(day TBA\)/.test(h) && !tba.some(c => h.includes(`/f/${c.id}/`))) continue;
+    rows += (h.match(/\(day TBA\)<\/time>/g) || []).length;
+    for (const id of scan(h)) wrong.push(`${k} (${id})`);
+  }
+  if (wrong.length) fail(`${wrong.length} page(s) show a no-day-split festival as an opening-day date: ${wrong.slice(0, 3).join(', ')}`); else ok();
+  if (tba.length && !rows) fail('no page prints "(day TBA)" though festivals publish no day split'); else ok();
+  const k = [...dirs].find(k => /\(day TBA\)<\/time>/.test(read(k)));
+  if (k) {
+    const c = tba.find(c => read(k).includes(`/f/${c.id}/`)), d = c && c.dayDates[1];
+    const m = d && read(k).replace(/>[^<]*\(day TBA\)<\/time>/, `>${MONS[d.m]} ${d.d}, ${d.y}</time>`);
+    if (m && scan(m).length) { caught++; ok(); } else fail(`mutation "an opening-day date for a no-day-split festival" on ${k}: NOT caught`);
+  }
+}
 const pendingK = Object.keys(careers.artists).find(k => careers.artists[k].pending);
 if (pendingK && !want(pendingK)) { caught++; ok(); } else fail('mutation "a page for a key under review": the coverage rule would not catch it');
 
 if (failed) { console.log(`  ✗ artist pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ artist pages: ${checks} checks across ${pages} pages (${withPhoto} with a licensed photo, ${withArchive} with archived billings, ${untimed26} with untimed 2026 billings only; ${caught}/${mutants.length + 1} mutations caught)`);
+console.log(`  ✓ artist pages: ${checks} checks across ${pages} pages (${withPhoto} with a licensed photo, ${withArchive} with archived billings, ${untimed26} with untimed 2026 billings only; ${caught}/${mutants.length + 2} mutations caught)`);
