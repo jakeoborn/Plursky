@@ -575,14 +575,6 @@
    ]
   },
   {
-   "id": "sziget-2018:chily-team",
-   "name": "Chily Team",
-   "key": "chily-team",
-   "performers": [
-    "chily-team"
-   ]
-  },
-  {
    "id": "sziget-2018:tilos-radio-dj-s-nixon-clairvo",
    "name": "Tilos Radio DJ's Nixon, Clairvo",
    "key": "tilos-radio-dj-s-nixon-clairvo",
@@ -1367,6 +1359,14 @@
    ]
   },
   {
+   "id": "sziget-2018:chily-team",
+   "name": "Chily Team",
+   "key": "chily-team",
+   "performers": [
+    "chily-team"
+   ]
+  },
+  {
    "id": "sziget-2018:vad-fruttik",
    "name": "Vad Fruttik",
    "key": "vad-fruttik",
@@ -2092,22 +2092,6 @@
    "key": "elias-aguirre-shy-blue",
    "performers": [
     "elias-aguirre-shy-blue"
-   ]
-  },
-  {
-   "id": "sziget-2018:mantracadabra-dj-s-kimon",
-   "name": "Mantracadabra DJ's - Kimón",
-   "key": "mantracadabra-dj-s-kimon",
-   "performers": [
-    "mantracadabra-dj-s-kimon"
-   ]
-  },
-  {
-   "id": "sziget-2018:mantracadabra-dj-s-dorombal",
-   "name": "Mantracadabra DJ's - Dorombal",
-   "key": "mantracadabra-dj-s-dorombal",
-   "performers": [
-    "mantracadabra-dj-s-dorombal"
    ]
   },
   {
@@ -3527,14 +3511,6 @@
    ]
   },
   {
-   "id": "sziget-2018:garpo-and-laslo",
-   "name": "Garpo & Laslo",
-   "key": "garpo-and-laslo",
-   "performers": [
-    "garpo-and-laslo"
-   ]
-  },
-  {
    "id": "sziget-2018:tilos-radio-dj-s-papa-and-alagi",
    "name": "Tilos Radio DJ's Papa&Alagi",
    "key": "tilos-radio-dj-s-papa-and-alagi",
@@ -4288,14 +4264,6 @@
    ]
   },
   {
-   "id": "sziget-2018:genuma",
-   "name": "Genuma",
-   "key": "genuma",
-   "performers": [
-    "genuma"
-   ]
-  },
-  {
    "id": "sziget-2018:tilos-radio-dj-s-lejon-and-minek-and-minich",
    "name": "Tilos Radio DJ's Lejon & Minek & Minich",
    "key": "tilos-radio-dj-s-lejon-and-minek-and-minich",
@@ -4977,15 +4945,6 @@
    ]
   },
   {
-   "id": "sziget-2018:krisz-deak-live-b2b-zol-live-technodub-seance",
-   "name": "Krisz Deak (Live) b2b Zol (Live) Technodub Seance",
-   "key": "krisz-deak-live-b2b-zol-live-technodub-seance",
-   "performers": [
-    "krisz-deak-live",
-    "zol-live-technodub-seance"
-   ]
-  },
-  {
    "id": "sziget-2018:dj-second-face",
    "name": "DJ Second Face",
    "key": "dj-second-face",
@@ -5522,14 +5481,6 @@
    "stageId": "sziget-2018:fidelio-theatre-and-dance-tent-outdoor",
    "start": "19:30",
    "end": "20:30"
-  },
-  {
-   "id": "sziget-2018:d1:sziget-beach-cokxpon-chill-garden:0600:chily-team",
-   "artistId": "sziget-2018:chily-team",
-   "day": 1,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "10:00"
   },
   {
    "id": "sziget-2018:d1:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-nixon-clairvo",
@@ -6362,14 +6313,6 @@
    "stageId": "sziget-2018:fidelio-theatre-and-dance-tent-outdoor",
    "start": "22:45",
    "end": "00:00"
-  },
-  {
-   "id": "sziget-2018:d2:sziget-beach-cokxpon-chill-garden:0600:chily-team",
-   "artistId": "sziget-2018:chily-team",
-   "day": 2,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "10:00"
   },
   {
    "id": "sziget-2018:d2:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-dj-cue-tew-lee",
@@ -7308,22 +7251,6 @@
    "end": "00:00"
   },
   {
-   "id": "sziget-2018:d3:sziget-beach-cokxpon-chill-garden:0600:mantracadabra-dj-s-kimon",
-   "artistId": "sziget-2018:mantracadabra-dj-s-kimon",
-   "day": 3,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "08:00"
-  },
-  {
-   "id": "sziget-2018:d3:sziget-beach-cokxpon-chill-garden:0800:mantracadabra-dj-s-dorombal",
-   "artistId": "sziget-2018:mantracadabra-dj-s-dorombal",
-   "day": 3,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "08:00",
-   "end": "10:00"
-  },
-  {
    "id": "sziget-2018:d3:sziget-beach-cokxpon-chill-garden:1000:dj-sztyepp",
    "artistId": "sziget-2018:dj-sztyepp",
    "day": 3,
@@ -8244,14 +8171,6 @@
    "end": "00:00"
   },
   {
-   "id": "sziget-2018:d4:sziget-beach-cokxpon-chill-garden:0600:moosz",
-   "artistId": "sziget-2018:moosz",
-   "day": 4,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "10:00"
-  },
-  {
    "id": "sziget-2018:d4:sziget-beach-cokxpon-chill-garden:1000:dj-milendee",
    "artistId": "sziget-2018:dj-milendee",
    "day": 4,
@@ -9162,14 +9081,6 @@
    "stageId": "sziget-2018:fidelio-theatre-and-dance-tent-outdoor",
    "start": "22:45",
    "end": "00:00"
-  },
-  {
-   "id": "sziget-2018:d5:sziget-beach-cokxpon-chill-garden:0600:garpo-and-laslo",
-   "artistId": "sziget-2018:garpo-and-laslo",
-   "day": 5,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "10:00"
   },
   {
    "id": "sziget-2018:d5:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-papa-and-alagi",
@@ -10100,14 +10011,6 @@
    "end": "00:00"
   },
   {
-   "id": "sziget-2018:d6:sziget-beach-cokxpon-chill-garden:0600:genuma",
-   "artistId": "sziget-2018:genuma",
-   "day": 6,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "10:00"
-  },
-  {
    "id": "sziget-2018:d6:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-lejon-and-minek-and-minich",
    "artistId": "sziget-2018:tilos-radio-dj-s-lejon-and-minek-and-minich",
    "day": 6,
@@ -10978,14 +10881,6 @@
    "stageId": "sziget-2018:fidelio-theatre-and-dance-tent-outdoor",
    "start": "22:45",
    "end": "00:00"
-  },
-  {
-   "id": "sziget-2018:d7:sziget-beach-cokxpon-chill-garden:0600:krisz-deak-live-b2b-zol-live-technodub-seance",
-   "artistId": "sziget-2018:krisz-deak-live-b2b-zol-live-technodub-seance",
-   "day": 7,
-   "stageId": "sziget-2018:sziget-beach-cokxpon-chill-garden",
-   "start": "06:00",
-   "end": "10:00"
   },
   {
    "id": "sziget-2018:d7:sziget-beach-cokxpon-chill-garden:1000:dj-second-face",

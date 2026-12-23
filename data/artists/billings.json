@@ -1534243,30 +1534243,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d1:sziget-beach-cokxpon-chill-garden:0600:chily-team",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-08",
-  "day": 1,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "10:00",
-  "printed": "Chily Team",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "chily-team",
-    "role": "performer"
-   }
-  ],
-  "act": "chily-team",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d1:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-nixon-clairvo",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1534359,7 +1534335,7 @@
    }
   ],
   "act": "ambient-radio",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null
  },
@@ -1536766,30 +1536742,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d2:sziget-beach-cokxpon-chill-garden:0600:chily-team",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-09",
-  "day": 2,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "10:00",
-  "printed": "Chily Team",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "chily-team",
-    "role": "performer"
-   }
-  ],
-  "act": "chily-team",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d2:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-dj-cue-tew-lee",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1536905,7 +1536857,7 @@
    }
   ],
   "act": "chily-team",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null
  },
@@ -1539601,54 +1539553,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d3:sziget-beach-cokxpon-chill-garden:0600:mantracadabra-dj-s-kimon",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-10",
-  "day": 3,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "08:00",
-  "printed": "Mantracadabra DJ's - Kimón",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "mantracadabra-dj-s-kimon",
-    "role": "performer"
-   }
-  ],
-  "act": "mantracadabra-dj-s-kimon",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
-  "id": "sziget-2018:d3:sziget-beach-cokxpon-chill-garden:0800:mantracadabra-dj-s-dorombal",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-10",
-  "day": 3,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "08:00",
-  "end": "10:00",
-  "printed": "Mantracadabra DJ's - Dorombal",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "mantracadabra-dj-s-dorombal",
-    "role": "performer"
-   }
-  ],
-  "act": "mantracadabra-dj-s-dorombal",
-  "closing": false,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d3:sziget-beach-cokxpon-chill-garden:1000:dj-sztyepp",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1539836,7 +1539740,7 @@
    }
   ],
   "act": "nameless-city",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null
  },
@@ -1542411,30 +1542315,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d4:sziget-beach-cokxpon-chill-garden:0600:moosz",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-11",
-  "day": 4,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "10:00",
-  "printed": "Moosz",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "moosz",
-    "role": "performer"
-   }
-  ],
-  "act": "moosz",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d4:sziget-beach-cokxpon-chill-garden:1000:dj-milendee",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1542622,7 +1542502,7 @@
    }
   ],
   "act": "puti-putte",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null
  },
@@ -1545175,30 +1545055,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d5:sziget-beach-cokxpon-chill-garden:0600:garpo-and-laslo",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-12",
-  "day": 5,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "10:00",
-  "printed": "Garpo & Laslo",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "garpo-and-laslo",
-    "role": "performer"
-   }
-  ],
-  "act": "garpo-and-laslo",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d5:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-papa-and-alagi",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1545388,7 +1545244,7 @@
    }
   ],
   "act": "duel",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null
  },
@@ -1547993,30 +1547849,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d6:sziget-beach-cokxpon-chill-garden:0600:genuma",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-13",
-  "day": 6,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "10:00",
-  "printed": "Genuma",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "genuma",
-    "role": "performer"
-   }
-  ],
-  "act": "genuma",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d6:sziget-beach-cokxpon-chill-garden:1000:tilos-radio-dj-s-lejon-and-minek-and-minich",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1548204,7 +1548036,7 @@
    }
   ],
   "act": "peter-bernath-and-royalvic-rts-fm",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null,
   "review": "parenthetical is not a known set tag"
@@ -1550641,34 +1550473,6 @@
   "mainStage": null
  },
  {
-  "id": "sziget-2018:d7:sziget-beach-cokxpon-chill-garden:0600:krisz-deak-live-b2b-zol-live-technodub-seance",
-  "source": "edition",
-  "festivalId": "sziget-2018",
-  "festivalBrand": "sziget",
-  "year": 2018,
-  "date": "2018-08-14",
-  "day": 7,
-  "stage": "Sziget Beach - Cökxpôn Chill Garden",
-  "start": "06:00",
-  "end": "10:00",
-  "printed": "Krisz Deak (Live) b2b Zol (Live) Technodub Seance",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "krisz-deak-live",
-    "role": "b2b"
-   },
-   {
-    "key": "zol-live-technodub-seance",
-    "role": "b2b"
-   }
-  ],
-  "act": "krisz-deak-live-b2b-zol-live-technodub-seance",
-  "closing": true,
-  "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
-  "mainStage": null
- },
- {
   "id": "sziget-2018:d7:sziget-beach-cokxpon-chill-garden:1000:dj-second-face",
   "source": "edition",
   "festivalId": "sziget-2018",
@@ -1550857,7 +1550661,7 @@
    }
   ],
   "act": "the-invasion-diodelidas-leche-dj-set-manesdesidia-mark-ico",
-  "closing": false,
+  "closing": true,
   "stageLineage": "sziget:sziget-beach-cokxpon-chill-garden",
   "mainStage": null
  },
