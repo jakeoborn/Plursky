@@ -51,6 +51,7 @@ const want = k => {
 const unescape = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const captionLinks = html => [...((html.match(/<figcaption>[\s\S]*?<\/figcaption>/) || [''])[0]).matchAll(/<a href="([^"]*)"/g)].map(m => unescape(m[1]));
 
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const out = [], a = careers.artists[k];
   if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-artist">')) out.push(`${k}: no Smart App Banner meta`);
@@ -74,11 +75,23 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
       ? !html.includes(`/${p.asset}`) || !links.includes(p.sourceUrl) || !text.includes(p.photographer ? `Photo: ${p.author}, via ${p.publisher}` : `Source: ${p.publisher}`)
       : !html.includes(`/${p.asset}`) || !text.includes(`Photo: ${p.author}`) || !links.includes(p.licenseUrl)) out.push(`${k}: image without its credit line`);
   } else if (!/class="tile"/.test(html)) out.push(`${k}: neither a photo nor the letter tile`);
+  const ldTypes = [];
   for (const m of html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)) {
     let d; try { d = JSON.parse(m[1]); } catch { out.push(`${k}: JSON-LD does not parse`); continue; }
     const s = JSON.stringify(d);
+    ldTypes.push(d['@type']);
+    if (/"@type":"[A-Za-z]*Event"|"event":/.test(s)) out.push(`${k}: event markup on an artist profile`);
     if (/"sameAs"/.test(s)) out.push(`${k}: sameAs with no links ledger`);
     if (/"offers"/.test(s)) out.push(`${k}: offers in JSON-LD`);
+  }
+  if (ldTypes.sort().join() !== 'BreadcrumbList,MusicGroup') out.push(`${k}: JSON-LD is ${ldTypes.join(', ') || 'missing'}, not one MusicGroup and one BreadcrumbList`);
+  // Every billing row carries its day: a <time> whose datetime is the day it
+  // prints, or plain text where the festival has not published the day.
+  const rowsAll = [...html.matchAll(/<ul class="sets">([\s\S]*?)<\/ul>/g)].flatMap(m => m[1].match(/<li>[^\n]*/g) || []);
+  for (const r of rowsAll) {
+    if (/^<li><span class="tba">[^<]*\(day TBA\)<\/span>/.test(r)) continue;
+    const t = r.match(/^<li><time datetime="(\d{4})-(\d\d)-(\d\d)">([^<]*)<\/time>/);
+    if (!t || t[4] !== `${MON[+t[2] - 1]} ${+t[3]}, ${t[1]}`) { out.push(`${k}: a row with a known day and no matching <time datetime>: ${r.slice(0, 80)}`); break; }
   }
   // The artist's own name may hold one of these words (Sónar 2012 billed an act
   // named Clip), so it is taken out before the check.
@@ -130,6 +143,7 @@ const tileK = pick((k, h) => /class="tile"/.test(h));
 const photoK = pick((k, h) => /<img /.test(h));
 const pastOnlyK = pick((k, h) => /is billed at \d+ past festival edition/.test(h));
 const untimed26K = pick(k => !timed26Of(k) && careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026));
+const untimedDayK = pick((k, h) => /<li><time datetime="[^"]*">[^\n]*billed, time TBA/.test(h));
 const read = k => readFileSync(join(DIR, k, 'index.html'), 'utf8');
 const mutants = [
   ['the Smart App Banner dropped', archivedK, h => h.replace(/<meta name="apple-itunes-app"[^>]*>\n/, '')],
@@ -139,6 +153,11 @@ const mutants = [
   ['an image on a letter-tile artist', tileK, h => h.replace('<div class="tile"', '<img src="/x.webp" alt=""><div class="tile"')],
   ['a photo without its credit line', photoK, h => h.replace(/<figcaption>[\s\S]*?<\/figcaption>/, '')],
   ['sameAs in JSON-LD', archivedK, h => h.replace('"@type": "MusicGroup",', '"@type": "MusicGroup", "sameAs": ["https://example.com"],')],
+  ['event markup on a profile', archivedK, h => h.replace('"@type": "MusicGroup",', '"@type": "MusicGroup", "event": [{ "@type": "MusicEvent", "name": "x" }],')],
+  ['the MusicGroup markup dropped', archivedK, h => h.replace(/<script type="application\/ld\+json">\s*\{[^}]*"MusicGroup"[\s\S]*?<\/script>/, '')],
+  ['a known day with no datetime, untimed set', untimedDayK, h => h.replace(/<li><time datetime="[^"]*">([^<]*)<\/time>(?=[^\n]*billed, time TBA)/, '<li><span class="tba">$1</span>')],
+  ['a blank date cell', archivedK, h => h.replace(/<li><time datetime="[^"]*">[^<]*<\/time>/, '<li><time datetime=""></time>')],
+  ['a datetime that is not the day printed', archivedK, h => h.replace(/<li><time datetime="[^"]*">/, '<li><time datetime="2001-01-01">')],
   ['"set times" on a page with no timed 2026 set', untimed26K, h => h.replace(/<title>([^<]*?) 2026 lineup:/, '<title>$1 set times 2026:')],
   ['a one-year range in the intro', pick((k, h) => /in Plursky's records, all in \d{4}/.test(h)), h => h.replace(/(<p class="intro">[^<]*in Plursky's records, )all in (\d{4})/, '$1$2 to $2')],
   ['an inflated edition count in the intro', pastOnlyK, h => h.replace(/(<p class="intro">[^<]*?is billed at )(\d+)( past festival edition)/, (x, p, n, q) => `${p}${+n + 1}${q}`)],
@@ -187,7 +206,7 @@ for (const [label, k, mut] of mutants) {
   if (wrong.length) fail(`${wrong.length} page(s) show a no-day-split festival as an opening-day date: ${wrong.slice(0, 3).join(', ')}`); else ok();
   if (dated.length) fail(`${dated.length} page(s) give a day-TBA row a machine-readable day: ${dated.slice(0, 3).join(', ')}`); else ok();
   if (tba.length && !rows) fail('no page prints "(day TBA)" though festivals publish no day split'); else ok();
-  const k = [...dirs].find(k => /\(day TBA\)<\/span>/.test(read(k)));
+  const k = [...dirs].find(k => tba.some(c => new RegExp(`\\(day TBA\\)</span><span><strong><a href="/f/${c.id}/"`).test(read(k))));
   if (k) {
     const c = tba.find(c => read(k).includes(`/f/${c.id}/`)), d = c && c.dayDates[1];
     const m = d && read(k).replace(/<span class="tba">[^<]*\(day TBA\)<\/span>/, `<time>${MONS[d.m]} ${d.d}, ${d.y}</time>`);

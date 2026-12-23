@@ -140,9 +140,10 @@ function tbaDates(festId) {
   return v.length === 1 && v[0].short === 'TBA' && c.dates ? c.dates : null;
 }
 // The date cell of a row. <time datetime> states one exact day to anything
-// reading the markup, so a row whose day is not published carries none.
+// reading the markup, so a row whose day is not published carries none: the
+// festival has no day split (tbaDates), or this act has no day in it.
 function whenCell(b) {
-  const t = b.fest && tbaDates(b.fest.id);
+  const t = b.fest && (tbaDates(b.fest.id) || (!b.date && cfgOf.get(b.fest.id)?.config?.dates));
   return t ? `<span class="tba">${esc(t)} (day TBA)</span>` : `<time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time>`;
 }
 
@@ -237,21 +238,9 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const openHref = open ? `/?f=${esc(open.fest.id)}&amp;artist=${esc(open.liveId)}` : '/';
 
   const url = `${ORIGIN}/artists/${key}/`;
+  // A profile, not an event page: the sets are listed as text, and event
+  // markup belongs to the festival guides (/f/, /past/).
   const ld = { '@context': 'https://schema.org', '@type': 'MusicGroup', name, url };
-  const events = now.filter(b => b.start).map(b => {
-    const cfg = cfgOf.get(b.fest.id)?.config || {};
-    const off = Number.isFinite(cfg.utcOffsetHours) ? cfg.utcOffsetHours : null;
-    if (off == null || !cfg.location) return null;
-    // A set after midnight belongs to the festival day it is billed on.
-    const [h] = b.start.split(':').map(Number);
-    const d = new Date(`${b.date}T00:00:00Z`); if (h < 8) d.setUTCDate(d.getUTCDate() + 1);
-    const sign = off < 0 ? '-' : '+', oh = String(Math.floor(Math.abs(off))).padStart(2, '0'), om = String(Math.round((Math.abs(off) % 1) * 60)).padStart(2, '0');
-    return { '@type': 'MusicEvent', name: `${name} at ${b.fest.name}`, startDate: `${d.toISOString().slice(0, 10)}T${b.start}:00${sign}${oh}:${om}`,
-      eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-      location: { '@type': 'Place', name: cfg.locationShort || cfg.location, address: cfg.location },
-      performer: { '@type': 'MusicGroup', name } };
-  }).filter(Boolean);
-  if (events.length) ld.event = events;
   const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Plursky', item: `${ORIGIN}/` },
     { '@type': 'ListItem', position: 2, name: 'Artists', item: `${ORIGIN}/artists/` },
