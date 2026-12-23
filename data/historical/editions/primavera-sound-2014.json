@@ -1815,14 +1815,6 @@
    ]
   },
   {
-   "id": "primavera-sound-2014:black-drawing-checks",
-   "name": "Black Drawing Checks",
-   "key": "black-drawing-checks",
-   "performers": [
-    "black-drawing-checks"
-   ]
-  },
-  {
    "id": "primavera-sound-2014:zai",
    "name": "Zai",
    "key": "zai",
@@ -3789,15 +3781,6 @@
    "billedOnly": true
   },
   {
-   "id": "primavera-sound-2014:d2:no-set-time-found:billed:black-drawing-checks",
-   "artistId": "primavera-sound-2014:black-drawing-checks",
-   "day": 2,
-   "stageId": "primavera-sound-2014:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "primavera-sound-2014:d3:no-set-time-found:billed:zai",
    "artistId": "primavera-sound-2014:zai",
    "day": 3,
@@ -3845,7 +3828,7 @@
     "sha256": "a6764cf42ac53a5ba1bc3004de2b426e97b740ed8c2bb945261dba875552dde1",
     "bytes": 3487
    },
-   "acts": 6
+   "acts": 5
   }
  }
 }

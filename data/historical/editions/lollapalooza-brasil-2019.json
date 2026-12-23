@@ -5,7 +5,7 @@
  "year": 2019,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,20 +25,24 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-brasil-2019:palco-budweiser",
-   "name": "Palco Budweiser"
+   "id": "lollapalooza-brasil-2019:budweiser",
+   "name": "Budweiser"
   },
   {
-   "id": "lollapalooza-brasil-2019:palco-onix",
-   "name": "Palco Onix"
+   "id": "lollapalooza-brasil-2019:onix",
+   "name": "Onix"
   },
   {
-   "id": "lollapalooza-brasil-2019:palco-adidas",
-   "name": "Palco Adidas"
+   "id": "lollapalooza-brasil-2019:adidas",
+   "name": "Adidas"
   },
   {
-   "id": "lollapalooza-brasil-2019:perry-s-by-doritos",
-   "name": "Perry’s by Doritos"
+   "id": "lollapalooza-brasil-2019:perry-s",
+   "name": "Perry’s"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
@@ -48,40 +52,6 @@
    "key": "brvnks",
    "performers": [
     "brvnks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:foals",
-   "name": "Foals",
-   "key": "foals",
-   "performers": [
-    "foals"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:tribalistas",
-   "name": "TRIBALISTAS",
-   "key": "tribalistas",
-   "performers": [
-    "tribalistas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
    ]
   },
   {
@@ -90,12 +60,22 @@
    "key": "scalene",
    "performers": [
     "scalene"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:foals",
+   "name": "Foals",
+   "key": "foals",
+   "performers": [
+    "foals"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:tribalistas",
+   "name": "TRIBALISTAS",
+   "key": "tribalistas",
+   "performers": [
+    "tribalistas"
    ]
   },
   {
@@ -104,54 +84,6 @@
    "key": "arctic-monkeys",
    "performers": [
     "arctic-monkeys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:the-1975",
-   "name": "The 1975",
-   "key": "the-1975",
-   "performers": [
-    "the-1975"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:sam-smith",
-   "name": "Sam Smith",
-   "key": "sam-smith",
-   "performers": [
-    "sam-smith"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:portugal-the-man",
-   "name": "Portugal. The Man",
-   "key": "portugal-the-man",
-   "performers": [
-    "portugal-the-man"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
    ]
   },
   {
@@ -160,12 +92,30 @@
    "key": "autoramas",
    "performers": [
     "autoramas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:portugal-the-man",
+   "name": "Portugal. The Man",
+   "key": "portugal-the-man",
+   "performers": [
+    "portugal-the-man"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
+   "performers": [
+    "the-1975"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:sam-smith",
+   "name": "Sam Smith",
+   "key": "sam-smith",
+   "performers": [
+    "sam-smith"
    ]
   },
   {
@@ -174,40 +124,6 @@
    "key": "molho-negro",
    "performers": [
     "molho-negro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:st-vincent",
-   "name": "St. Vincent",
-   "key": "st-vincent",
-   "performers": [
-    "st-vincent"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:troye-sivan",
-   "name": "Troye Sivan",
-   "key": "troye-sivan",
-   "performers": [
-    "troye-sivan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
    ]
   },
   {
@@ -216,12 +132,22 @@
    "key": "the-fever-333",
    "performers": [
     "the-fever-333"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:troye-sivan",
+   "name": "Troye Sivan",
+   "key": "troye-sivan",
+   "performers": [
+    "troye-sivan"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
+   "performers": [
+    "st-vincent"
    ]
   },
   {
@@ -230,54 +156,6 @@
    "key": "macklemore",
    "performers": [
     "macklemore"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:bruno-be",
-   "name": "Bruno Be",
-   "key": "bruno-be",
-   "performers": [
-    "bruno-be"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:zhu",
-   "name": "ZHU",
-   "key": "zhu",
-   "performers": [
-    "zhu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:dashdot",
-   "name": "Dashdot",
-   "key": "dashdot",
-   "performers": [
-    "dashdot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
@@ -286,26 +164,6 @@
    "key": "maz",
    "performers": [
     "maz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:loud-luxury",
-   "name": "Loud Luxury",
-   "key": "loud-luxury",
-   "performers": [
-    "loud-luxury"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
@@ -314,26 +172,30 @@
    "key": "elekfantz",
    "performers": [
     "elekfantz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:tiesto",
-   "name": "Tiësto",
-   "key": "tiesto",
+   "id": "lollapalooza-brasil-2019:dashdot",
+   "name": "Dashdot",
+   "key": "dashdot",
    "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+    "dashdot"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:bruno-be",
+   "name": "Bruno Be",
+   "key": "bruno-be",
+   "performers": [
+    "bruno-be"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:loud-luxury",
+   "name": "Loud Luxury",
+   "key": "loud-luxury",
+   "performers": [
+    "loud-luxury"
    ]
   },
   {
@@ -342,12 +204,14 @@
    "key": "fisher",
    "performers": [
     "fisher"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:zhu",
+   "name": "ZHU",
+   "key": "zhu",
+   "performers": [
+    "zhu"
    ]
   },
   {
@@ -356,68 +220,14 @@
    "key": "kshmr",
    "performers": [
     "kshmr"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:rashid",
-   "name": "Rashid",
-   "key": "rashid",
+   "id": "lollapalooza-brasil-2019:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
    "performers": [
-    "rashid"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:lenny-kravitz",
-   "name": "Lenny Kravitz",
-   "key": "lenny-kravitz",
-   "performers": [
-    "lenny-kravitz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:kings-of-leon",
-   "name": "Kings Of Leon",
-   "key": "kings-of-leon",
-   "performers": [
-    "kings-of-leon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:snow-patrol",
-   "name": "Snow Patrol",
-   "key": "snow-patrol",
-   "performers": [
-    "snow-patrol"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
+    "tiesto"
    ]
   },
   {
@@ -426,12 +236,38 @@
    "key": "carne-doce",
    "performers": [
     "carne-doce"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:rashid",
+   "name": "Rashid",
+   "key": "rashid",
+   "performers": [
+    "rashid"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:snow-patrol",
+   "name": "Snow Patrol",
+   "key": "snow-patrol",
+   "performers": [
+    "snow-patrol"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:lenny-kravitz",
+   "name": "Lenny Kravitz",
+   "key": "lenny-kravitz",
+   "performers": [
+    "lenny-kravitz"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:kings-of-leon",
+   "name": "Kings of Leon",
+   "key": "kings-of-leon",
+   "performers": [
+    "kings-of-leon"
    ]
   },
   {
@@ -440,54 +276,14 @@
    "key": "catavento",
    "performers": [
     "catavento"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:bring-me-the-horizon",
-   "name": "Bring Me The Horizon",
-   "key": "bring-me-the-horizon",
+   "id": "lollapalooza-brasil-2019:liniker",
+   "name": "Liniker",
+   "key": "liniker",
    "performers": [
-    "bring-me-the-horizon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:liniker-e-os-caramelows",
-   "name": "Liniker e os Caramelows",
-   "key": "liniker-e-os-caramelows",
-   "performers": [
-    "liniker-e-os-caramelows"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:post-malone",
-   "name": "Post Malone",
-   "key": "post-malone",
-   "performers": [
-    "post-malone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
+    "liniker"
    ]
   },
   {
@@ -496,26 +292,38 @@
    "key": "silva",
    "performers": [
     "silva"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:odesza",
-   "name": "ODESZA",
-   "key": "odesza",
+   "id": "lollapalooza-brasil-2019:bring-me-the-horizon",
+   "name": "Bring me the Horizon",
+   "key": "bring-me-the-horizon",
    "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
+    "bring-me-the-horizon"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:post-malone",
+   "name": "Post Malone",
+   "key": "post-malone",
+   "performers": [
+    "post-malone"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:duda-beat",
+   "name": "Duda Beat",
+   "key": "duda-beat",
+   "performers": [
+    "duda-beat"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:lany",
+   "name": "Lany",
+   "key": "lany",
+   "performers": [
+    "lany"
    ]
   },
   {
@@ -524,26 +332,6 @@
    "key": "jain",
    "performers": [
     "jain"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:duda-beat",
-   "name": "DUDA BEAT",
-   "key": "duda-beat",
-   "performers": [
-    "duda-beat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
    ]
   },
   {
@@ -552,26 +340,38 @@
    "key": "jorja-smith",
    "performers": [
     "jorja-smith"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:lany",
-   "name": "LANY",
-   "key": "lany",
+   "id": "lollapalooza-brasil-2019:odesza",
+   "name": "ODESZA",
+   "key": "odesza",
    "performers": [
-    "lany"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
+    "odesza"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:illuzionize",
+   "name": "Illuzionize",
+   "key": "illuzionize",
+   "performers": [
+    "illuzionize"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:liu",
+   "name": "liu",
+   "key": "liu",
+   "performers": [
+    "liu"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:dubdogz",
+   "name": "Dubdogz",
+   "key": "dubdogz",
+   "performers": [
+    "dubdogz"
    ]
   },
   {
@@ -580,54 +380,6 @@
    "key": "chemical-surf",
    "performers": [
     "chemical-surf"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:valentino-khan",
-   "name": "Valentino Khan",
-   "key": "valentino-khan",
-   "performers": [
-    "valentino-khan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
-   "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:dubdogz-feat-vitor-kley",
-   "name": "Dubdogz feat. Vitor Kley",
-   "key": "dubdogz-feat-vitor-kley",
-   "performers": [
-    "dubdogz-feat-vitor-kley"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
@@ -636,26 +388,22 @@
    "key": "gryffin",
    "performers": [
     "gryffin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "lollapalooza-brasil-2019:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+    "valentino-khan"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
    ]
   },
   {
@@ -664,82 +412,14 @@
    "key": "kungs",
    "performers": [
     "kungs"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:liu",
-   "name": "Liu",
-   "key": "liu",
+   "id": "lollapalooza-brasil-2019:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
    "performers": [
-    "liu"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:illusionize",
-   "name": "Illusionize",
-   "key": "illusionize",
-   "performers": [
-    "illusionize"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:kendrick-lamar",
-   "name": "Kendrick Lamar",
-   "key": "kendrick-lamar",
-   "performers": [
-    "kendrick-lamar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:greta-van-fleet",
-   "name": "Greta Van Fleet",
-   "key": "greta-van-fleet",
-   "performers": [
-    "greta-van-fleet"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:bk",
-   "name": "BK’",
-   "key": "bk",
-   "performers": [
-    "bk"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
+    "steve-aoki"
    ]
   },
   {
@@ -748,12 +428,14 @@
    "key": "alafia",
    "performers": [
     "alafia"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:bk",
+   "name": "BK\"",
+   "key": "bk",
+   "performers": [
+    "bk"
    ]
   },
   {
@@ -762,68 +444,30 @@
    "key": "the-struts",
    "performers": [
     "the-struts"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-budweiser"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:gabriel-o-pensador",
-   "name": "Gabriel, O Pensador",
-   "key": "gabriel-o-pensador",
+   "id": "lollapalooza-brasil-2019:greta-van-fleet",
+   "name": "Greta Van Fleet",
+   "key": "greta-van-fleet",
    "performers": [
-    "gabriel-o-pensador"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
+    "greta-van-fleet"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:interpol",
-   "name": "Interpol",
-   "key": "interpol",
+   "id": "lollapalooza-brasil-2019:kendrick-lamar",
+   "name": "Kendrick Lamar",
+   "key": "kendrick-lamar",
    "performers": [
-    "interpol"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
+    "kendrick-lamar"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:e-a-terra-nunca-me-pareceu-tao-distante",
-   "name": "E a terra nunca me pareceu tão distante",
-   "key": "e-a-terra-nunca-me-pareceu-tao-distante",
+   "id": "lollapalooza-brasil-2019:e-a-terrra-nunca-me-pareceu",
+   "name": "E a terrra nunca me pareceu",
+   "key": "e-a-terrra-nunca-me-pareceu",
    "performers": [
-    "e-a-terra-nunca-me-pareceu-tao-distante"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:twenty-ne-pil-ts",
-   "name": "TWENTY ØNE PILØTS",
-   "key": "twenty-ne-pil-ts",
-   "performers": [
-    "twenty-ne-pil-ts"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
+    "e-a-terrra-nunca-me-pareceu"
    ]
   },
   {
@@ -832,12 +476,30 @@
    "key": "the-inspector-cluzo",
    "performers": [
     "the-inspector-cluzo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-onix"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:gabriel-o-pensador",
+   "name": "Gabriel o Pensador",
+   "key": "gabriel-o-pensador",
+   "performers": [
+    "gabriel-o-pensador"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:interpol",
+   "name": "interpol",
+   "key": "interpol",
+   "performers": [
+    "interpol"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:top",
+   "name": "TOP",
+   "key": "top",
+   "performers": [
+    "top"
    ]
   },
   {
@@ -846,54 +508,6 @@
    "key": "luiza-lian",
    "performers": [
     "luiza-lian"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:years-and-years",
-   "name": "Years & Years",
-   "key": "years-and-years",
-   "performers": [
-    "years-and-years"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:rufus-du-sol",
-   "name": "RÜFÜS DU SOL",
-   "key": "rufus-du-sol",
-   "performers": [
-    "rufus-du-sol"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:iza",
-   "name": "IZA",
-   "key": "iza",
-   "performers": [
-    "iza"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
    ]
   },
   {
@@ -902,110 +516,38 @@
    "key": "letrux",
    "performers": [
     "letrux"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:palco-adidas"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:bhaskar",
-   "name": "Bhaskar",
-   "key": "bhaskar",
+   "id": "lollapalooza-brasil-2019:iza",
+   "name": "IZA",
+   "key": "iza",
    "performers": [
-    "bhaskar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+    "iza"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:don-diablo",
-   "name": "Don Diablo",
-   "key": "don-diablo",
+   "id": "lollapalooza-brasil-2019:rufus-du-sol",
+   "name": "RUFUS DU SOL",
+   "key": "rufus-du-sol",
    "performers": [
-    "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+    "rufus-du-sol"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas & Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
+   "id": "lollapalooza-brasil-2019:years-and-years",
+   "name": "Years and years",
+   "key": "years-and-years",
    "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+    "years-and-years"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2019:pontifexx",
-   "name": "Pontifexx",
-   "key": "pontifexx",
+   "id": "lollapalooza-brasil-2019:pontifex",
+   "name": "Pontifex",
+   "key": "pontifex",
    "performers": [
-    "pontifexx"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:gta",
-   "name": "GTA",
-   "key": "gta",
-   "performers": [
-    "gta"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:groove-delight",
-   "name": "Groove Delight",
-   "key": "groove-delight",
-   "performers": [
-    "groove-delight"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2019:rl-grime",
-   "name": "RL Grime",
-   "key": "rl-grime",
-   "performers": [
-    "rl-grime"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+    "pontifex"
    ]
   },
   {
@@ -1014,26 +556,690 @@
    "key": "kvsh",
    "performers": [
     "kvsh"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-brasil-2019:perry-s-by-doritos"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:groove-deight",
+   "name": "Groove deight",
+   "key": "groove-deight",
+   "performers": [
+    "groove-deight"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:bhaskar",
+   "name": "Bhaskar",
+   "key": "bhaskar",
+   "performers": [
+    "bhaskar"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:e-a-terra-nunca-me-pareceu-tao-distante",
+   "name": "E a terra nunca me pareceu tão distante",
+   "key": "e-a-terra-nunca-me-pareceu-tao-distante",
+   "performers": [
+    "e-a-terra-nunca-me-pareceu-tao-distante"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2019:twenty-ne-pil-ts",
+   "name": "TWENTY ØNE PILØTS",
+   "key": "twenty-ne-pil-ts",
+   "performers": [
+    "twenty-ne-pil-ts"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2019:d1:budweiser:1240:brvnks",
+   "artistId": "lollapalooza-brasil-2019:brvnks",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "12:40",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:budweiser:1410:scalene",
+   "artistId": "lollapalooza-brasil-2019:scalene",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "14:10",
+   "end": "14:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:budweiser:1605:foals",
+   "artistId": "lollapalooza-brasil-2019:foals",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "16:05",
+   "end": "17:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:budweiser:1815:tribalistas",
+   "artistId": "lollapalooza-brasil-2019:tribalistas",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:budweiser:2100:arctic-monkeys",
+   "artistId": "lollapalooza-brasil-2019:arctic-monkeys",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "21:00",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:onix:1320:autoramas",
+   "artistId": "lollapalooza-brasil-2019:autoramas",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "13:20",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:onix:1455:portugal-the-man",
+   "artistId": "lollapalooza-brasil-2019:portugal-the-man",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "14:55",
+   "end": "15:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:onix:1705:the-1975",
+   "artistId": "lollapalooza-brasil-2019:the-1975",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "17:05",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:onix:1930:sam-smith",
+   "artistId": "lollapalooza-brasil-2019:sam-smith",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "19:30",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:adidas:1230:molho-negro",
+   "artistId": "lollapalooza-brasil-2019:molho-negro",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "12:30",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:adidas:1400:the-fever-333",
+   "artistId": "lollapalooza-brasil-2019:the-fever-333",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:adidas:1555:troye-sivan",
+   "artistId": "lollapalooza-brasil-2019:troye-sivan",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:adidas:1820:st-vincent",
+   "artistId": "lollapalooza-brasil-2019:st-vincent",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:adidas:2100:macklemore",
+   "artistId": "lollapalooza-brasil-2019:macklemore",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "21:00",
+   "end": "22:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1200:maz",
+   "artistId": "lollapalooza-brasil-2019:maz",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "12:00",
+   "end": "12:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1300:elekfantz",
+   "artistId": "lollapalooza-brasil-2019:elekfantz",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1400:dashdot",
+   "artistId": "lollapalooza-brasil-2019:dashdot",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1515:bruno-be",
+   "artistId": "lollapalooza-brasil-2019:bruno-be",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1630:loud-luxury",
+   "artistId": "lollapalooza-brasil-2019:loud-luxury",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1745:fisher",
+   "artistId": "lollapalooza-brasil-2019:fisher",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:1900:zhu",
+   "artistId": "lollapalooza-brasil-2019:zhu",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:2015:kshmr",
+   "artistId": "lollapalooza-brasil-2019:kshmr",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d1:perry-s:2130:tiesto",
+   "artistId": "lollapalooza-brasil-2019:tiesto",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:budweiser:1230:carne-doce",
+   "artistId": "lollapalooza-brasil-2019:carne-doce",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "12:30",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:budweiser:1410:rashid",
+   "artistId": "lollapalooza-brasil-2019:rashid",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "14:10",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:budweiser:1610:snow-patrol",
+   "artistId": "lollapalooza-brasil-2019:snow-patrol",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:budweiser:1820:lenny-kravitz",
+   "artistId": "lollapalooza-brasil-2019:lenny-kravitz",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "18:20",
+   "end": "19:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:budweiser:2100:kings-of-leon",
+   "artistId": "lollapalooza-brasil-2019:kings-of-leon",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:onix:1150:catavento",
+   "artistId": "lollapalooza-brasil-2019:catavento",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "11:50",
+   "end": "12:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:onix:1315:liniker",
+   "artistId": "lollapalooza-brasil-2019:liniker",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "13:15",
+   "end": "14:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:onix:1505:silva",
+   "artistId": "lollapalooza-brasil-2019:silva",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:onix:1715:bring-me-the-horizon",
+   "artistId": "lollapalooza-brasil-2019:bring-me-the-horizon",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:onix:1940:post-malone",
+   "artistId": "lollapalooza-brasil-2019:post-malone",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "19:40",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:adidas:1230:duda-beat",
+   "artistId": "lollapalooza-brasil-2019:duda-beat",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "12:30",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:adidas:1410:lany",
+   "artistId": "lollapalooza-brasil-2019:lany",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "14:10",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:adidas:1610:jain",
+   "artistId": "lollapalooza-brasil-2019:jain",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:adidas:1820:jorja-smith",
+   "artistId": "lollapalooza-brasil-2019:jorja-smith",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:adidas:2100:odesza",
+   "artistId": "lollapalooza-brasil-2019:odesza",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1200:illuzionize",
+   "artistId": "lollapalooza-brasil-2019:illuzionize",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1300:liu",
+   "artistId": "lollapalooza-brasil-2019:liu",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1400:dubdogz",
+   "artistId": "lollapalooza-brasil-2019:dubdogz",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1515:chemical-surf",
+   "artistId": "lollapalooza-brasil-2019:chemical-surf",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1630:gryffin",
+   "artistId": "lollapalooza-brasil-2019:gryffin",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1745:valentino-khan",
+   "artistId": "lollapalooza-brasil-2019:valentino-khan",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:1900:vintage-culture",
+   "artistId": "lollapalooza-brasil-2019:vintage-culture",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:2015:kungs",
+   "artistId": "lollapalooza-brasil-2019:kungs",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d2:perry-s:2130:steve-aoki",
+   "artistId": "lollapalooza-brasil-2019:steve-aoki",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:budweiser:1235:alafia",
+   "artistId": "lollapalooza-brasil-2019:alafia",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "12:35",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:budweiser:1410:bk",
+   "artistId": "lollapalooza-brasil-2019:bk",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "14:10",
+   "end": "14:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:budweiser:1605:the-struts",
+   "artistId": "lollapalooza-brasil-2019:the-struts",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "16:05",
+   "end": "17:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:budweiser:1815:greta-van-fleet",
+   "artistId": "lollapalooza-brasil-2019:greta-van-fleet",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "18:15",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:budweiser:2100:kendrick-lamar",
+   "artistId": "lollapalooza-brasil-2019:kendrick-lamar",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:budweiser",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:onix:1155:e-a-terrra-nunca-me-pareceu",
+   "artistId": "lollapalooza-brasil-2019:e-a-terrra-nunca-me-pareceu",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "11:55",
+   "end": "12:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:onix:1320:the-inspector-cluzo",
+   "artistId": "lollapalooza-brasil-2019:the-inspector-cluzo",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "13:20",
+   "end": "14:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:onix:1500:gabriel-o-pensador",
+   "artistId": "lollapalooza-brasil-2019:gabriel-o-pensador",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:onix:1710:interpol",
+   "artistId": "lollapalooza-brasil-2019:interpol",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "17:10",
+   "end": "18:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:onix:1925:top",
+   "artistId": "lollapalooza-brasil-2019:top",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:onix",
+   "start": "19:25",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:adidas:1235:luiza-lian",
+   "artistId": "lollapalooza-brasil-2019:luiza-lian",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "12:35",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:adidas:1410:letrux",
+   "artistId": "lollapalooza-brasil-2019:letrux",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "14:10",
+   "end": "14:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:adidas:1605:iza",
+   "artistId": "lollapalooza-brasil-2019:iza",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "16:05",
+   "end": "17:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:adidas:1815:rufus-du-sol",
+   "artistId": "lollapalooza-brasil-2019:rufus-du-sol",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "18:15",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:adidas:2100:years-and-years",
+   "artistId": "lollapalooza-brasil-2019:years-and-years",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:adidas",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:1300:pontifex",
+   "artistId": "lollapalooza-brasil-2019:pontifex",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:1400:kvsh",
+   "artistId": "lollapalooza-brasil-2019:kvsh",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:1500:groove-deight",
+   "artistId": "lollapalooza-brasil-2019:groove-deight",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:1615:gta",
+   "artistId": "lollapalooza-brasil-2019:gta",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:1730:bhaskar",
+   "artistId": "lollapalooza-brasil-2019:bhaskar",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:1845:don-diablo",
+   "artistId": "lollapalooza-brasil-2019:don-diablo",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:2000:rl-grime",
+   "artistId": "lollapalooza-brasil-2019:rl-grime",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:perry-s:2115:dimitri-vegas-and-like-mike",
+   "artistId": "lollapalooza-brasil-2019:dimitri-vegas-and-like-mike",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:perry-s",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:no-set-time-found:billed:e-a-terra-nunca-me-pareceu-tao-distante",
+   "artistId": "lollapalooza-brasil-2019:e-a-terra-nunca-me-pareceu-tao-distante",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-brasil-2019:d3:no-set-time-found:billed:twenty-ne-pil-ts",
+   "artistId": "lollapalooza-brasil-2019:twenty-ne-pil-ts",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2019:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.lollapaloozabr.com/lineup-2019/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "fan_timetable",
+   "site": "clashfinder.com",
+   "url": "https://clashfinder.com/m/lollapaloozabrasil2019/",
+   "title": "Lollapalooza Brasil 2019 Line-Up",
+   "publisher": "Clashfinder (fan-made)",
+   "edited": "2019-03-18",
+   "fetchedAt": "2026-12-11",
+   "fetchedVia": "firecrawl",
+   "scope": "full",
+   "sha256": "22c51836252064259c2744d47306f346059d25188ac1c2b7a17d108ef1cd1ad5",
+   "bytes": 4968
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20190405144206/https://www.lollapaloozabr.com/lineup-2019/",
-    "captureTimestamp": "20190405144206",
-    "sha256": "50a42bc75f3f182ab88a7b909790bbec99ba2cce2b40b32a5a1044c40b0ab105"
+    "page": "schedule",
+    "url": "https://clashfinder.com/m/lollapaloozabrasil2019/",
+    "fetchedAt": "2026-12-11",
+    "sha256": "22c51836252064259c2744d47306f346059d25188ac1c2b7a17d108ef1cd1ad5"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "lollapaloozabr.com",
+    "url": "https://web.archive.org/web/20190405144206/https://www.lollapaloozabr.com/lineup-2019/",
+    "title": "LineUp-2019 – Lollapalooza Brasil",
+    "publisher": "lollapaloozabr.com",
+    "archivedAt": "2019-04-05",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "50a42bc75f3f182ab88a7b909790bbec99ba2cce2b40b32a5a1044c40b0ab105"
+   },
+   "acts": 2
+  }
  }
 }
