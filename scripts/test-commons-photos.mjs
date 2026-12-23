@@ -3,7 +3,7 @@
 // (scripts/find-commons-photos.mjs), offline. A wrong face is worse than
 // initials, so each rule has a case that must be refused.
 import assert from 'node:assert/strict';
-import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, parseArgs } from './find-commons-photos.mjs';
+import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, ruleDrop, parseArgs } from './find-commons-photos.mjs';
 
 let checks = 0;
 const ok = (v, m) => { checks++; assert.ok(v, m); };
@@ -47,6 +47,12 @@ eq(pickEntity('SJ', [ent('Q22', 'Super Junior', { P31: [{ id: 'Q215380' }], P18:
 eq(pickEntity('Q', [ent('Q23', 'Quincy Jones', music, ['Q'])]).reason, 'no-item', 'a one-letter alias is not a match');
 eq(pickEntity('Duo Act', [ent('Q24', 'Duo Act', { P31: [{ id: 'Q9212979' }], P18: ['Duo.jpg'] })]).image, 'Duo.jpg', 'a musical duo counts');
 ok(isMusicAct(ent('Q25', 'X', music)) && !isMusicAct(ent('Q26', 'X', { P434: ['m'] })), 'a music id alone is not a musical act');
+{ // A photo chosen by eye outlives the automatic rules, not the hold list.
+  const other = ent('Q28', 'Other'), row = by => ({ artist: 'Kasbo', wikidata: 'Q28', reviewedBy: by }), eye = "Commons pipeline: chosen by eye from the act's Commons files (Claude, 2026-12-23)";
+  ok(ruleDrop(row('Commons pipeline: Wikidata match'), other, new Set()) === 'no-item', 'an automatic match with another name is dropped');
+  ok(ruleDrop(row(eye), other, new Set()) === null, 'a photo chosen by eye is kept');
+  ok(ruleDrop(row(eye), other, new Set(['Q28'])) === 'held', 'the hold list still removes it');
+}
 ok(namesBilling('Kasbo', ent('Q27', 'Kasbo')) && !namesBilling('Kasbo', ent('Q28', 'Other', {}, ['Kasb'])), 'label match, near alias refused');
 
 // The recheck's over-correction: real acts Wikidata types loosely.

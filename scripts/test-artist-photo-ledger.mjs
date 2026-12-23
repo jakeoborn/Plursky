@@ -231,17 +231,25 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
     assert.ok(z >= 1 && z <= 2.01, 'zoom stays between 1x and 2x');
     return [(x - u) * z + u, (y - v) * z + v];
   };
-  let measured = 0;
+  let measured = 0, groups = 0;
   for (const r of ledger.filter(r => r.face)) {
     const [x, y, w, h] = r.face, [cx, cy] = lands(r, x + w / 2, y + h / 2);
+    // The avatar is a circle: both ends of the box keep to it, so the outer members of a group are not cut off.
+    if (w * r.face[4] > h * 1.5) for (const px of [x + h / r.face[4] * 0.2, x + w - h / r.face[4] * 0.2]) {
+      const [ex, ey] = lands(r, px, y + h / 2); assert.ok(Math.hypot(ex - 0.5, ey - 0.5) <= 0.5, `${r.artist}: a member at the edge of the group is outside the round avatar`);
+      groups++;
+    }
     assert.ok(cx > 0.1 && cx < 0.9 && cy > 0.1 && cy < 0.9, `${r.artist}: the face is outside its avatar (${cx.toFixed(2)}, ${cy.toFixed(2)})`);
     measured++;
   }
+  assert.ok(groups > 100, `groups measured: ${groups}`);
   assert.ok(measured > ledger.length * 0.7, `most portraits carry a measured face (${measured} of ${ledger.length})`);
   assert.equal(c.face(null), null); assert.equal(c.face({ url: 'x' }), null, 'no measured face keeps the fixed crop');
   // One face wins over a distant bystander; a group is framed together; specks are ignored.
   assert.deepEqual(pickFace([[0.4, 0.1, 0.2, 0.2], [0.9, 0.5, 0.05, 0.05]], 500, 500), [0.4, 0.1, 0.2, 0.2, 1]);
   assert.deepEqual(pickFace([[0.1, 0.2, 0.2, 0.2], [0.6, 0.2, 0.2, 0.2]], 500, 500), [0.1, 0.2, 0.7, 0.2, 1]);
+  // Two faces as wide apart as the square still fit a square, but not the circle: frame one, whole.
+  assert.deepEqual(pickFace([[0, 0, 0.1, 0.1], [0.84, 0, 0.1, 0.1]], 500, 500).slice(2, 4), [0.1, 0.1]);
   assert.equal(pickFace([[0.5, 0.5, 0.01, 0.01]], 500, 500), null);
   const any = ledger.find(r => r.face);
   for (const face of [[0, 0, 1], [0.9, 0, 0.2, 0.1, 1], [0, 0, 0, 0.1, 1], ['0', 0, 0.1, 0.1, 1]]) assert.throws(() => validatePhoto({ ...any, face }, repo), /face box/);

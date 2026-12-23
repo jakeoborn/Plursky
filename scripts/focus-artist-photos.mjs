@@ -12,8 +12,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-// One face, or as many of the group as fit one square. "The group" is every face at least
-// 0.6 the size of the largest; of the squares that hold the most of them, the one nearest
+// One face, or as many of the group as fit one round avatar. "The group" is every face at least
+// 0.6 the size of the largest; of the crops that hold the most of them, the one nearest
 // the middle of the group wins, so a band is never cropped to one member at its edge.
 export function pickFace(boxes, width, height) {
   const min = Math.min(width, height), px = b => b[2] * width;
@@ -24,14 +24,24 @@ export function pickFace(boxes, width, height) {
     const x = Math.min(...g.map(b => b[0])), y = Math.min(...g.map(b => b[1]));
     return [x, y, Math.max(...g.map(b => b[0] + b[2])) - x, Math.max(...g.map(b => b[1] + b[3])) - y];
   };
-  const fits = u => u[2] * width <= min * 0.94 && u[3] * height <= min * 0.94;
+  // The crop the app makes for a box (artistFaceStyle in chrome.jsx), then whether every
+  // face in it lands inside the circle cut from that crop: its middle 60%, each way. All of
+  // it would drop one half of a duo (Deep Dish) to save the edge of an ear.
+  const MOST = 0.3;
+  const W = width / min, H = height / min;
+  const fits = (u, faces) => {
+    const side = Math.min(1, Math.max(0.5, Math.max(u[2] * W, u[3] * H) * 2.4));
+    const X = Math.min(W - side, Math.max(0, (u[0] + u[2] / 2) * W - side / 2)), Y = Math.min(H - side, Math.max(0, (u[1] + u[3] / 2) * H - side * 0.46));
+    const inside = (x, y) => Math.hypot((x * W - X) / side - 0.5, (y * H - Y) / side - 0.5) <= 0.49;
+    return faces.every(([x, y, w, h]) => [[-1, 0], [1, 0], [0, -1], [0, 1]].every(([i, k]) => inside(x + w / 2 + i * w * MOST, y + h / 2 + k * h * MOST)));
+  };
   const all = union(group), mid = (all[0] + all[2] / 2) * width;
   const off = u => Math.abs((u[0] + u[2] / 2) * width - mid);
   const across = [...group].sort((a, b) => a[0] - b[0]);
   let box = list[0], held = 1;
   for (let i = 0; i < across.length; i++) for (let k = across.length; k > i + 1; k--) {
     const u = union(across.slice(i, k));
-    if (fits(u) && (k - i > held || (k - i === held && off(u) < off(box)))) { box = u; held = k - i; }
+    if (fits(u, across.slice(i, k)) && (k - i > held || (k - i === held && off(u) < off(box)))) { box = u; held = k - i; }
   }
   const c = v => Math.min(1, Math.max(0, v)), r = v => Math.round(v * 1000) / 1000;
   const [bx, by] = [c(box[0]), c(box[1])];

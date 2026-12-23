@@ -222,6 +222,14 @@ export function partitionCommonsRows(commonsRows, pageFor, dropped = [], review 
   }
   return { dropped, review };
 }
+// Why a recheck drops a pipeline row by its Wikidata item, or null. The name and
+// occupation rules stand in for a person looking, so a photo chosen by eye is
+// held only to the hold list (and, below, to Commons' own status).
+export function ruleDrop(r, e, hold) {
+  if (hold.has(r.wikidata)) return 'held';
+  if (/^Commons pipeline: chosen by eye/.test(r.reviewedBy || '')) return null;
+  return !namesBilling(r.artist, e) ? 'no-item' : !isMusicAct(e) ? 'no-music-item' : null;
+}
 // The ledger a recheck writes, and the files it unlinks: ONLY dropped rows.
 // A pipeline row dropped by rules 1-2 goes; a hand-reviewed row goes only on
 // Commons' own status. Nothing in review is ever removed.
@@ -398,7 +406,8 @@ export function parseArgs(argv) {
 
 // --recheck: hold every pipeline row already in the ledger to the current
 // rules 1 and 2, by its recorded Wikidata item, and drop (row and asset) any
-// that no longer clears them. Hand-reviewed rows are never touched.
+// that no longer clears them. Hand-reviewed rows are never touched, and a row
+// chosen by eye goes only if its item is on the hold list.
 async function recheck(args) {
   const ledger = JSON.parse(readFileSync(LEDGER, 'utf8'));
   const pipeline = ledger.filter(r => /^Commons pipeline/.test(r.reviewedBy || '') && r.wikidata);
@@ -413,7 +422,7 @@ async function recheck(args) {
     const e = ents.get(r.wikidata);
     if (!e || e.missing === '') continue;   // not fetched: leave it, report nothing
     kept.push({ artist: r.artist, wikidata: r.wikidata, description: describe(e) });
-    const reason = hold.has(r.wikidata) ? 'held' : !namesBilling(r.artist, e) ? 'no-item' : !isMusicAct(e) ? 'no-music-item' : null;
+    const reason = ruleDrop(r, e, hold);
     if (reason) dropped.push({ artist: r.artist, wikidata: r.wikidata, reason, asset: r.asset, description: describe(e) });
   }
   // Rule 5 holds for every Commons row, hand-reviewed ones too: a deletion
