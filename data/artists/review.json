@@ -553,6 +553,20 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "bottlerock-2022:d3:allianz-stage:2030:the-wailers-ft-julian-marley",
+  "printed": "The Wailers ft. Julian Marley",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "bottlerock-2022:d3:vip-village-stage:1730:the-wailers-ft-julian-marley",
+  "printed": "The Wailers ft. Julian Marley",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "bottlerock-2024:d3:prudential-stage:1900:the-soul-rebels-with-talib-kweli",
   "printed": "The Soul Rebels with Talib Kweli",
   "reason": "feat / with billing",
@@ -2653,6 +2667,13 @@
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
  },
  {
+  "id": "hard-summer-2018:d2:green-stage:1700:judge-dj",
+  "printed": "Judge (DJ)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "hard-summer-2019:d1:purple-tent:1830:2-craze-and-four-color-zack",
   "printed": "2¢ (Craze & Four Color Zack)",
   "reason": "parenthetical names people",
@@ -3481,6 +3502,20 @@
  {
   "id": "lollapalooza-chile-2014:d2:paris:1230:rama-cl",
   "printed": "Rama (CL)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "lollapalooza-chile-2015:d1:d-box:2015:ritmo-machine-with-sen-dog-with-sick-jacken",
+  "printed": "Ritmo Machine with Sen Dog with Sick Jacken",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "lollapalooza-chile-2015:d2:vtr:1330:astro-cl",
+  "printed": "Astro (CL)",
   "reason": "parenthetical is not a known set tag",
   "pending": true,
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
@@ -5572,6 +5607,13 @@
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "time-warp-2024:d2:floor-5:0730:seth-troxler-b2b-golfos-dennis-cruz-b2b-pawsa",
+  "printed": "SETH TROXLER B2B GOLFOS (DENNIS CRUZ B2B PAWSA)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "tomorrowland-2010:d1:i-love-the-90-s:2330:johan-gielen-and-cor-fijneman-back2back-airscape",
   "printed": "Johan Gielen & Cor Fijneman back2back (Airscape)",
   "reason": "parenthetical is not a known set tag",
@@ -7462,6 +7504,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:nto",
+  "printed": "NTO",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:c-me",
   "printed": "C-ME",
   "reason": "very short name billed at more than one festival brand",
@@ -7478,13 +7527,6 @@
  {
   "id": "key:sea",
   "printed": "séa",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:nto",
-  "printed": "NTO",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
