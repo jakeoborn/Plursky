@@ -1,45 +1,78 @@
 {
   "id": "time-warp-2024",
-  "method": "official_lineup_html",
-  "official": "https://www.time-warp.de/germany/lineup/index_eng.html",
-  "format": "timewarp-subsite",
-  "window": {
-    "from": "20240408",
-    "to": "20240630",
-    "why": "the page keeps its header after the festival: the weeks after it"
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/timewarpgermany2024/",
+    "title": "Time Warp Germany 2024 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2024-04-03",
+    "fetchedAt": "2026-12-09",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "f8d5345992286390d8345aabc2faeff663727bf17bcb1e00226cb5ed01ffbdce",
+    "bytes": 4721
   },
-  "chosen": "20240415131029",
-  "archivedUrl": "https://web.archive.org/web/20240415131029/https://www.time-warp.de/germany/lineup/index_eng.html",
-  "sha256": "787fadcbce541e5f49c2728e41a1f057d1123b71cca4cc71539757a5907ced1d",
-  "title": "Lineup",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20240415131029",
-      "archivedUrl": "https://web.archive.org/web/20240415131029/https://www.time-warp.de/germany/lineup/index_eng.html",
-      "sha256": "787fadcbce541e5f49c2728e41a1f057d1123b71cca4cc71539757a5907ced1d",
-      "bytes": 51323,
-      "via": "firecrawl",
-      "title": "Lineup",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Friday 5 April 2024",
-        "Saturday 6 April 2024"
-      ],
-      "printed": {
-        "edition": "Germany",
-        "dates": "5 & 6 April 2024",
-        "city": "Mannheim",
-        "lists": [
-          "Fr 05.04.24",
-          "Sa 06.04.24"
-        ]
+  "printed": {
+    "title": "Time Warp Germany 2024",
+    "days": [
+      "Friday 5th April",
+      "Saturday 6th April"
+    ],
+    "clock": "24-hour"
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2024,
+    "lifecycle": "occurred",
+    "dates": "2024-04-05..2024-04-07",
+    "evidence": "https://www.presseportal.de/blaulicht/pm/14915/5752449",
+    "published": "2024-04-08"
+  },
+  "note": "Time Warp Mannheim. 59 sets on 6 floors (Floor 1 - Floor 6): Fri 5 Apr (19), Sat 6 Apr (40). Edit date 2024-04-03 is two days before the festival. Only Mannheim 2024 version found; https://clashfinder.com/m/tw20242d2c/ is a different October event.",
+  "emptyDays": [
+    "2024-04-07"
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "time-warp.de",
+        "url": "https://web.archive.org/web/20240415131029/https://www.time-warp.de/germany/lineup/index_eng.html",
+        "title": "Lineup",
+        "publisher": "time-warp.de",
+        "archivedAt": "2024-04-15",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "787fadcbce541e5f49c2728e41a1f057d1123b71cca4cc71539757a5907ced1d"
       },
-      "billings": 62
-    }
+      "dates": "2024-04-05..2024-04-06",
+      "sheetSha256": "5dc3a5e602f4701cf8f37253c7153b82108d5961b627732e11c3a15a0ff63c5e"
+    },
+    "acts": [
+      {
+        "billing": "Gerd Janson",
+        "day": 2
+      }
+    ]
+  },
+  "verified": {
+    "billings": 59,
+    "inSourceText": true,
+    "sets": 59
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Floor 6",
+    "No set time found"
   ],
   "dropped": []
 }
