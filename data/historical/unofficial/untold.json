@@ -236,5 +236,34 @@
         "Sunday"
       ]
     ]
+  },
+  "untold-2024": {
+    "festivalId": "untold",
+    "name": "Untold 2024",
+    "year": 2024,
+    "timezone": "Europe/Bucharest",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2024-08-08",
+        "Thursday"
+      ],
+      [
+        "2024-08-09",
+        "Friday"
+      ],
+      [
+        "2024-08-10",
+        "Saturday"
+      ],
+      [
+        "2024-08-11",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
+    }
   }
 }

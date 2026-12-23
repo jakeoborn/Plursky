@@ -754,9 +754,6 @@ export const EDITIONS = {
   "creamfields-2018": { festivalId: "creamfields", name: "Creamfields 2018", year: 2018,
     timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2018-08-23", "Thursday"], ["2018-08-24", "Friday"], ["2018-08-25", "Saturday"], ["2018-08-26", "Sunday"]] },
-  "creamfields-2019": { festivalId: "creamfields", name: "Creamfields 2019", year: 2019,
-    timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2019-08-22", "Thursday"], ["2019-08-23", "Friday"], ["2019-08-24", "Saturday"], ["2019-08-25", "Sunday"]] },
   "creamfields-2021": { festivalId: "creamfields", name: "Creamfields 2021", year: 2021,
     timezone: "Europe/London", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2021-08-26", "Thursday"], ["2021-08-27", "Friday"], ["2021-08-28", "Saturday"], ["2021-08-29", "Sunday"]] },
@@ -787,9 +784,6 @@ export const EDITIONS = {
     dates: [["2018-03-23", "Friday"], ["2018-03-24", "Saturday"], ["2018-03-25", "Sunday"]],
     notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 1 February 2018, seven weeks before the festival. Changes after that day are not shown.",
       source: "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/" }] },
-  "lollapalooza-brasil-2019": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2019", year: 2019,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2019-04-05", "Friday"], ["2019-04-06", "Saturday"], ["2019-04-07", "Sunday"]] },
   // Lollapalooza Chile 2014-2016 (Parque O'Higgins, Santiago) and
   // Lollapalooza Argentina 2015-2016 (Hipódromo de San Isidro): the
   // festivals' own day-by-day lineup pages on lollapaloozacl.com and
@@ -822,11 +816,6 @@ export const EDITIONS = {
   // embedded data lists every performance with its festival day's date, a
   // numbered day label and its stage. The page's dates must be the census's
   // dated run. Earlier years' pages load their lineup by script.
-  "untold-2024": { festivalId: "untold", name: "Untold 2024", year: 2024,
-    timezone: "Europe/Bucharest", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-08-08", "Thursday"], ["2024-08-09", "Friday"], ["2024-08-10", "Saturday"], ["2024-08-11", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own Artists page printed it on 4 August 2024, four days before the festival. Changes after that day are not shown.",
-      source: "https://web.archive.org/web/20240804135444/https://untold.com/artists" }] },
   "untold-2025": { festivalId: "untold", name: "Untold 2025", year: 2025,
     timezone: "Europe/Bucharest", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2025-08-07", "Thursday"], ["2025-08-08", "Friday"], ["2025-08-09", "Saturday"], ["2025-08-10", "Sunday"]],
@@ -936,9 +925,6 @@ export const EDITIONS = {
   // Lineup only: these editions' set-times pages were never archived, so the
   // library carries their official lineup page (billing, and the day and
   // stage it printed) and no times (extract-insomniac-lineup.mjs).
-  "beyond-wonderland-socal-2024": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2024", year: 2024,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2024-03-22", "Friday"], ["2024-03-23", "Saturday"]] },
   "nocturnal-wonderland-2023": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2023", year: 2023,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2023-09-16", "Saturday"], ["2023-09-17", "Sunday"]] },

@@ -177,7 +177,11 @@
     ],
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
-    }
+    },
+    "billingSpellings": {
+      "Slusii": "Slushii"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Slusii\" for the act the lineup bills as Slushii."
   },
   "bumbershoot-2018": {
     "festivalId": "bumbershoot",

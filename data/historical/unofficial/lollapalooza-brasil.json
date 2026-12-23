@@ -187,5 +187,30 @@
         "Sunday"
       ]
     ]
+  },
+  "lollapalooza-brasil-2019": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2019",
+    "year": 2019,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2019-04-05",
+        "Friday"
+      ],
+      [
+        "2019-04-06",
+        "Saturday"
+      ],
+      [
+        "2019-04-07",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
+    }
   }
 }

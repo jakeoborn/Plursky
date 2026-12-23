@@ -10,11 +10,11 @@
 # The last reads live on the `watch-state` branch (state.json + the latest
 # report), never on main, so the hourly run does not redeploy plursky.com.
 #
-# Alerts: off until the repository variable FESTIVAL_WATCH_ALERTS is set to
-# `issue`. Then each run that finds something new opens one issue labelled
-# festival-watch that mentions the repository owner, which GitHub delivers as
-# an email and a GitHub-app push. Without it, the news is only in the run's
-# summary and on the watch-state branch.
+# Alerts: on (Jake, 2026-12-22: "Turn on alerts"). Each run that finds
+# something new opens one issue labelled festival-watch that mentions the
+# repository owner, which GitHub delivers as an email and a GitHub-app push.
+# Setting the repository variable FESTIVAL_WATCH_ALERTS to `off` stops them;
+# the news then stays in the run's summary and on the watch-state branch.
 #
 # A pull request that changes the watch runs it live once (--all, with the
 # committed sources, plus a fresh discovery beside them) and attaches the report, also pushed to the
@@ -137,8 +137,8 @@ jobs:
           git commit -q -m "festival watch $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "No change."; exit 0; }
           git push -q origin HEAD:refs/heads/watch-state
 
-      - name: Alert (FESTIVAL_WATCH_ALERTS=issue)
-        if: github.event_name != 'pull_request' && vars.FESTIVAL_WATCH_ALERTS == 'issue'
+      - name: Alert (off when FESTIVAL_WATCH_ALERTS=off)
+        if: github.event_name != 'pull_request' && vars.FESTIVAL_WATCH_ALERTS != 'off'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
