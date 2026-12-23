@@ -1,0 +1,157 @@
+# Festival watch: keeps Plursky current on every upcoming festival's lineup,
+# stages and set times by reading the organizers' own pages (docs/festival-watch.md).
+#
+# Hourly, scripts/festival-watch.mjs reads the official pages each edition in
+# data/watch/sources.json is due for (every 1-12 h, tightest around the weeks
+# lineups and set times usually land), compares them with the last read and
+# writes a report. It never writes festival data: imports still go through
+# import-set-times.mjs and a reviewed PR.
+#
+# The last reads live on the `watch-state` branch (state.json + the latest
+# report), never on main, so the hourly run does not redeploy plursky.com.
+#
+# Alerts: off until the repository variable FESTIVAL_WATCH_ALERTS is set to
+# `issue`. Then each run that finds something new opens one issue labelled
+# festival-watch that mentions the repository owner, which GitHub delivers as
+# an email and a GitHub-app push. Without it, the news is only in the run's
+# summary and on the watch-state branch.
+#
+# A pull request that changes the watch runs it live once (--all, with the
+# committed sources, plus a fresh discovery beside them) and attaches the report, also pushed to the
+# watch-preview/pr-N branch, so a change to the watch is proved against the
+# real sites before it merges. No state is saved and no alert is sent from a
+# pull request.
+name: festival watch
+
+on:
+  schedule:
+    # :23 past every hour, off the top of the hour (the most contended slot,
+    # where skipped scheduled runs come from).
+    - cron: '23 * * * *'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Check every festival now, ignoring the cadence'
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - scripts/festival-watch.mjs
+      - scripts/lib/festival-watch.mjs
+      - data/watch/**
+      - .github/workflows/festival-watch.yml
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: festival-watch-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Watch self-test (no network)
+        run: node scripts/festival-watch.mjs --self-test
+
+      - name: Load the last reads (watch-state branch)
+        if: github.event_name != 'pull_request'
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          if git fetch --depth=1 origin watch-state 2>/dev/null; then
+            git show FETCH_HEAD:state.json > "$RUNNER_TEMP/state.json"
+            echo "Loaded state from watch-state."
+          else
+            echo "{}" > "$RUNNER_TEMP/state.json"
+            echo "No watch-state branch yet: first run, everything on the pages is reported as already there."
+          fi
+
+      # The committed sources are checked in full; a fresh discovery is written
+      # beside them, so a reviewer can diff what the sites look like today.
+      - name: Check every festival with the committed sources, and rediscover (pull request only)
+        if: github.event_name == 'pull_request'
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          echo "{}" > "$RUNNER_TEMP/state.json"
+          node scripts/festival-watch.mjs --state "$RUNNER_TEMP/state.json" --report-dir "$RUNNER_TEMP/out" --all
+          cp data/watch/sources.json "$RUNNER_TEMP/out/sources.discovered.json"
+          node scripts/festival-watch.mjs --discover --sources "$RUNNER_TEMP/out/sources.discovered.json"
+
+      - name: Watch
+        if: github.event_name != 'pull_request'
+        run: >
+          node scripts/festival-watch.mjs --state "$RUNNER_TEMP/state.json" --report-dir "$RUNNER_TEMP/out"
+          ${{ inputs.all && '--all' || '' }}
+
+      - name: Report to the run summary
+        if: always()
+        run: '[ -f "$RUNNER_TEMP/out/festival-watch.md" ] && cat "$RUNNER_TEMP/out/festival-watch.md" >> "$GITHUB_STEP_SUMMARY" || true'
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: festival-watch-report
+          path: ${{ runner.temp }}/out
+          retention-days: 14
+
+      # Artifacts are awkward to read from a phone or a review session, so a pull
+      # request's live run is also pushed to a preview branch (never main).
+      - name: Publish the pull request's live run to watch-preview/pr-N
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -e
+          dir="$RUNNER_TEMP/preview"
+          git config --global user.name "festival-watch[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add --orphan -b preview-tmp "$dir"
+          cp "$RUNNER_TEMP/out/"* "$dir/"
+          cd "$dir"
+          git add -A
+          git commit -q -m "festival watch preview for PR ${{ github.event.pull_request.number }}"
+          git push -q -f origin HEAD:refs/heads/watch-preview/pr-${{ github.event.pull_request.number }}
+
+      - name: Save the reads to watch-state
+        if: github.event_name != 'pull_request'
+        run: |
+          set -e
+          dir="$RUNNER_TEMP/state-branch"
+          git config --global user.name "festival-watch[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth=1 origin watch-state 2>/dev/null; then
+            git worktree add "$dir" FETCH_HEAD --detach
+          else
+            git worktree add --orphan -b watch-state-new "$dir"
+          fi
+          cp "$RUNNER_TEMP/state.json" "$dir/state.json"
+          cp "$RUNNER_TEMP/out/festival-watch.md" "$dir/latest-report.md"
+          cd "$dir"
+          git add state.json latest-report.md
+          git commit -q -m "festival watch $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "No change."; exit 0; }
+          git push -q origin HEAD:refs/heads/watch-state
+
+      - name: Alert (FESTIVAL_WATCH_ALERTS=issue)
+        if: github.event_name != 'pull_request' && vars.FESTIVAL_WATCH_ALERTS == 'issue'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -e
+          n=$(node -e 'console.log(require(process.argv[1]).alerts.length)' "$RUNNER_TEMP/out/festival-watch-alerts.json")
+          [ "$n" -gt 0 ] || { echo "Nothing new, no alert."; exit 0; }
+          title=$(node -e '
+            const a = require(process.argv[1]).alerts;
+            const L = { "lineup-announced": "lineup announced", "lineup-added": "lineup update", "lineup-dropped": "lineup update",
+              "set-times-published": "set times out", "insomniac-set-times": "set times out", "set-times-changed": "set times changed" };
+            const first = a[0];
+            console.log(`Festival watch: ${first.name} ${L[first.type] || first.type}${a.length > 1 ? ` (+${a.length - 1} more)` : ""}`);' "$RUNNER_TEMP/out/festival-watch-alerts.json")
+          { echo "@${OWNER} the festival watch found something new."; echo; cat "$RUNNER_TEMP/out/festival-watch.md"; echo; echo "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"; } > "$RUNNER_TEMP/body.md"
+          gh label create festival-watch --color 1f6feb --description "Festival watch alerts" 2>/dev/null || true
+          gh issue create --title "$title" --body-file "$RUNNER_TEMP/body.md" --label festival-watch
