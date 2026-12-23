@@ -29,6 +29,22 @@ EDITIONS[FIX] = { ...EDITIONS["groove-cruise-2025"], id: FIX, billedWithoutTime:
 
 // The registry's key for a performer name, to check both paths credit the same artists.
 const { keyOf } = await import(pathToFileURL(join(ROOT, "scripts/build-artist-registry.mjs")).href);
+const { creditKeys } = await import(pathToFileURL(join(ROOT, "scripts/historical/night-closers.mjs")).href);
+const { validateEdition } = await import(pathToFileURL(join(ROOT, "scripts/historical/validate.mjs")).href);
+const { buildHistory } = await import(pathToFileURL(join(ROOT, "scripts/historical/build-artist-history.mjs")).href);
+// The real page renderer (gen-past-pages.mjs), given the fixture edition in
+// place of a file and stopped before it writes anything.
+const renderPage = await (async () => {
+  const text = readFileSync(join(ROOT, "scripts/gen-past-pages.mjs"), "utf8");
+  const read = "const ed = readJson(path.join(HIST, 'editions', `${row.id}.json`));", end = "function indexPage() {";
+  if (text.split(read).length !== 2 || text.split(end).length !== 2) { console.error("  ✗ house-style filing: gen-past-pages.mjs no longer matches the fixture hook"); process.exit(1); }
+  const tmp = join(ROOT, `scripts/.house-style-page-${process.pid}.mjs`);
+  writeFileSync(tmp, text.split(end)[0].replace(read, "const ed = row.ed;") + "\nexport { editionPage };\n");
+  try {
+    const { editionPage } = await import(pathToFileURL(tmp).href);
+    return e => editionPage({ id: e.id, ed: e, festivalId: e.festivalId, festivalName: "House Style Fixture", year: e.year, completeness: e.completeness, top: [] });
+  } finally { rmSync(tmp, { force: true }); }
+})();
 const REAL = JSON.parse(readFileSync(join(ROOT, "data/artists/overrides.json"), "utf8")).billing || [];
 
 function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, buildEdition, artistKey }) {
@@ -65,20 +81,41 @@ function checks({ ruledBilling, houseStyleNames, filingSource, fanFilable, build
   const perf = name => shapes.artists.find(x => x.name === name)?.performers?.join("+");
   want(perf("Host w/ Guest") === ["Host", "Guest"].map(keyOf).join("+"), `a host-with-guest ruling credits host and guest as the registry does (got ${perf("Host w/ Guest")})`);
   want(perf("One b2b Two") === ["One", "Two"].map(keyOf).join("+"), `a b2b ruling credits each artist as the registry does (got ${perf("One b2b Two")})`);
-  // The same act name as a plain row and as a ruled one: each row keeps its own
-  // credits, whichever the source lists first, and the artist ids do not move.
+  // The same act name as a plain row and as a ruled one, in both row orders:
+  // one act on the bill with the plain reading, two sets with fixed ids, and
+  // the ruled set credits host and guest itself.
   const plain = { day: "1", stage: "Main", artist: "Host w/ Guest", start: "18:00", end: "19:00" };
   const ruledRow = { day: "1", stage: "Main", artist: "Host w/ Guest (Trance)", start: "20:00", end: "21:00" };
-  const both = [[plain, ruledRow], [ruledRow, plain]].map(rows => {
-    const e = buildEdition(FIX, rows, { source: { kind: "fan_timetable", url: A } }, RULINGS);
-    return Object.fromEntries(e.sets.map(s => { const a = e.artists.find(x => x.id === s.artistId); return [s.start, `${a.id}|${a.performers.join("+")}`]; }));
-  });
-  const credits = x => String(x).split("|")[1];
+  const canon = ["Host", "Guest"].map(keyOf), asPrinted = [artistKey("Host w/ Guest")];
+  const both = [[plain, ruledRow], [ruledRow, plain]].map(rows => buildEdition(FIX, rows, { source: { kind: "fan_timetable", url: A } }, RULINGS));
   for (const [i, first] of ["plain", "ruled"].entries()) {
-    want(credits(both[i]["20:00"]) === ["Host", "Guest"].map(keyOf).join("+"), `${first} row first: the ruled row credits host and guest (got ${both[i]["20:00"]})`);
-    want(credits(both[i]["18:00"]) === artistKey("Host w/ Guest"), `${first} row first: the plain row keeps its own reading (got ${both[i]["18:00"]})`);
+    const e = both[i], at = t => e.sets.find(s => s.start === t), act = e.artists[0];
+    want(e.artists.length === 1 && act.id === `${FIX}:host-w-guest` && act.name === "Host w/ Guest", `${first} row first: one act on the bill (got ${e.artists.map(a => a.id).join(", ")})`);
+    want(act.performers.join("+") === asPrinted.join("+") && !("performers" in at("18:00")) && !("billing" in at("18:00")), `${first} row first: the plain row keeps its own reading (got ${act.performers.join("+")})`);
+    want(at("20:00").performers?.join("+") === canon.join("+") && at("20:00").billing === ruledRow.artist, `${first} row first: the ruled set credits host and guest and keeps its printing (got ${at("20:00").performers?.join("+")})`);
+    want(at("18:00").id === `${FIX}:d1:main:1800:host-w-guest` && at("20:00").id === `${FIX}:d1:main:2000:host-w-guest-trance`, `${first} row first: two sets with fixed ids`);
+    want(creditKeys(e).get(act.id).slice().sort().join("+") === [...asPrinted, ...canon].sort().join("+"), `${first} row first: the act counts for everyone its sets credit`);
+    // Years at the festival: host and guest each gain the year.
+    const hist = buildHistory([e])[e.festivalId].artists;
+    want([...canon, ...asPrinted].every(k => hist[k]?.y.join() === String(e.year)) && Object.keys(hist).length === 3, `${first} row first: the history gives host and guest the year (got ${Object.keys(hist).join(", ")})`);
+    // The public page: the act once in the A to Z, the count and the event data.
+    const page = renderPage(e);
+    const az = page.body.split('<ul class="acts">')[1].split("</ul>")[0];
+    want((az.match(/<li>/g) || []).length === 1 && page.body.includes("1 act, A to Z.") && !az.includes("/artists/"), `${first} row first: the page lists the act once, with no composite artist link`);
+    want(page.ld.find(x => x["@type"] === "MusicEvent").performer.map(x => x.name).join() === "Host w/ Guest", `${first} row first: the event data names the act once`);
+    want((page.body.match(/<time datetime="[^"]*T(18|20):00"/g) || []).length === 2, `${first} row first: both sets are in the schedule`);
   }
-  want(both[0]["18:00"] === both[1]["18:00"] && both[0]["20:00"] === both[1]["20:00"], "artist ids and credits do not depend on row order");
+  // The validator's rules for a set's own credits.
+  const creditProblems = edit => {
+    const m = structuredClone(both[0]); edit(m, m.sets.find(x => x.start === "20:00"));
+    return validateEdition(m, {}).filter(x => /credits/.test(x)).length;
+  };
+  want(creditProblems(() => {}) === 0, "the validator accepts a ruled set's own credits");
+  want(creditProblems((m, s) => { s.performers = []; }) === 1, "the validator refuses empty credits on a set");
+  want(creditProblems((m, s) => { s.performers = [...asPrinted]; }) === 1, "the validator refuses credits that repeat the act's");
+  want(creditProblems(m => { m.provenance.extractionMethod = "structured_html"; }) === 1, "the validator refuses a set's own credits outside an unofficial schedule");
+  const flat = e => JSON.stringify([e.artists, [...e.sets].sort((x, y) => x.id < y.id ? -1 : 1)]);
+  want(flat(both[0]) === flat(both[1]), "acts, sets and credits do not depend on row order");
   // Every real ruling a fan page could back keys its performers the same way on both paths.
   const off = REAL.filter(fanFilable).flatMap(o => o.performers).filter(p => artistKey(p.name) !== keyOf(p.name)).map(p => p.name);
   want(off.length === 0, `edition and registry key these ruled performers differently: ${off.slice(0, 5).join(", ")}`);
@@ -104,8 +141,10 @@ const MUTANTS = [
   ["a guest is dropped", 'return [by("performer")[0], ...by("guest")].join(" w/ ");', 'return by("performer")[0];'],
   ["a multipart timetable files from its first page", "source.url && !(source.parts && source.parts.length) ? source.url : null;", "source.url ? source.url : null;"],
   ["billed-only rows are filed too", "const ruled = !billedOnly && ruledBy.get(r.artist) || null;", "const ruled = ruledBy.get(r.artist) || null;"],
-  ["a ruled billing is keyed as one composite act", "performers = ruled ? ruled.performers.map(p => artistKey(p.name)) : read;", "performers = read;"],
-  ["a ruled act shares the plain act of its name (first row wins)", "own ? x.id === own : x.key === artistKey(name) && !apart.has(x.id)", "x.key === artistKey(name)"],
+  ["a ruled billing is keyed as one composite act", "  settleCredits(artists, sets, ruledKeys);\n", ""],
+  ["a ruled set loses its own credits", "s.performers = ruledKeys.get(s);", ";"],
+  ["the ruling's credits replace the plain act's", "if (ruled.length === mine.length) a.performers", "if (ruled.length) a.performers"],
+  ["the first row decides the credits", "if (ruled.length === mine.length) a.performers", "if (ruled[0] === mine[0]) a.performers"],
   ["every shape is filed", "  return null;\n}", '  return o.performers.map(p => p.name).join(" + ");\n}'],
 ];
 let caught = 0;
