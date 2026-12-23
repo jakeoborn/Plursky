@@ -723,7 +723,10 @@ async function _recapSources(moments, cap, opts = {}) {
             el.onerror = () => r(null);
             el.src = URL.createObjectURL(blob);
           });
-          if (!v || !v.videoWidth) return 0;
+          if (!v || !v.videoWidth) {
+            opts.onUnplayable?.(m);
+            return 0;
+          }
           v.width = v.videoWidth;
           v.height = v.videoHeight;
           clip = _clipWindow(v.duration || m.duration, beats);
@@ -1039,6 +1042,7 @@ async function _renderRecapVideo({
   totemUrl,
   recap,
   onProgress,
+  onUnplayable,
   format
 }) {
   var story = format === "story";
@@ -1053,7 +1057,8 @@ async function _renderRecapVideo({
   var beats = audioUrl ? await _detectBeats(audioUrl) : [];
   var imgs = await _recapSources(moments, 12, {
     playable: true,
-    beats
+    beats,
+    onUnplayable
   });
   if (!imgs.length) return null;
   var DURATION = audioUrl ? 30 : 15;
@@ -1281,7 +1286,8 @@ async function _shareRecapVideo({
     return false;
   }
   _videoProgress(true, 0);
-  var blob;
+  var blob,
+    unplayable = 0;
   try {
     blob = await _renderRecapVideo({
       moments,
@@ -1292,13 +1298,31 @@ async function _shareRecapVideo({
       accent,
       recap,
       format,
-      onProgress: p => _videoProgress(true, p)
+      onProgress: p => _videoProgress(true, p),
+      onUnplayable: () => {
+        unplayable++;
+      }
     });
   } catch (e) {
     console.error("[plursky-video]", e);
   }
   _videoProgress(false);
-  if (!blob) return false;
+  var clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
+  if (!blob) {
+    try {
+      window.plurskyToast?.(unplayable ? `Couldn't make the video: ${clips} can't be played here` : "Couldn't make the video. Try again", {
+        error: true
+      });
+    } catch {}
+    return false;
+  }
+  if (unplayable) {
+    try {
+      window.plurskyToast?.(`${clips} can't be played here, so the video leaves ${unplayable === 1 ? "it" : "them"} out`, {
+        duration: 4000
+      });
+    } catch {}
+  }
   try {
     window.plurskyHaptic?.("MEDIUM");
   } catch {}

@@ -26,7 +26,7 @@ try {
   const page = await ctx.newPage();
   await page.goto(`http://127.0.0.1:${PORT}/index.html`, { waitUntil: "domcontentloaded" });
   await page.waitForFunction(() => window.ARTISTS?.length && typeof window._renderRecapVideo === "function" && typeof _recapSources === "function", null, { timeout: 60000 });
-  const got = await page.evaluate(async () => {
+  const { out: got, said } = await page.evaluate(async () => {
     const record = (w, h) => new Promise(done => {
       const c = document.createElement("canvas"); c.width = w; c.height = h;
       const x = c.getContext("2d"), rec = new MediaRecorder(c.captureStream(20)), parts = [];
@@ -55,10 +55,21 @@ try {
       }
     }
     window._isPlusSub = plus;
-    return out;
+    // A clip this browser cannot play: say so, whether it was the only one or not.
+    blobs.bad = new Blob(["not a video"], { type: "video/mp4" });
+    const said = []; window.plurskyToast = m => said.push(m);
+    const realRender = window._renderRecapVideo;
+    await _shareRecapVideo({ moments: [{ photoId: "bad", kind: "video" }], template: "highlight", title: "", subtitle: "" });
+    window._renderRecapVideo = async o => { o.onUnplayable(); return new Blob(["x"], { type: "video/mp4" }); };
+    HTMLAnchorElement.prototype.click = () => {};
+    await _shareRecapVideo({ moments: [], template: "highlight", title: "", subtitle: "" });
+    window._renderRecapVideo = realRender;
+    return { out, said };
   });
   check(Object.keys(got).length === 6, `a photo and two clips load, with and without Plus (got ${Object.keys(got)})`);
   for (const [name, px] of Object.entries(got)) check(px.every(Boolean), `${name}: fills the frame at the left, middle and right (got ${px})`);
+  check(/^Couldn't make the video: 1 clip can't be played here$/.test(said[0]), `an unplayable clip on its own gets a message (got ${JSON.stringify(said)})`);
+  check(/^1 clip can't be played here, so the video leaves it out$/.test(said[1]), `a skipped clip is mentioned when the video is still made (got ${JSON.stringify(said)})`);
   await browser.close();
 } finally { server.kill(); }
 console.log(`  ${failed ? "✗" : "✓"}  recap clip draw: ${checks - failed}/${checks} checks`);
