@@ -94,7 +94,11 @@ async function get(url) {
 const RENDER_BELOW = 3;
 let browserP = null;
 async function browser() {
-  if (browserP === null) browserP = import(process.env.WATCH_PLAYWRIGHT || "playwright").then(m => m.chromium.launch()).catch(() => false);
+  if (browserP === null) browserP = import(process.env.WATCH_PLAYWRIGHT || "playwright").then(m => {
+    // GitHub's runner image carries Google Chrome; Playwright's own browser download does not support every runner OS.
+    const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
+    return m.chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  }).catch(e => { console.log(`No browser for rendering: ${String(e.message || e).split("\n")[0].slice(0, 160)}`); return false; });
   return browserP;
 }
 export async function closeBrowser() { const b = await browserP; if (b) await b.close(); }
