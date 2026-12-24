@@ -40,6 +40,7 @@ function boot({ native, plugin, store = {}, hostname = "localhost" }) {
   const calls = { authorize: 0, tokens: 0, scripts: 0, fetches: [] };
   const el = () => ({ style: {}, setAttribute: noop, appendChild: noop, addEventListener: noop });
   const ctx = {
+    nameLookupHeld: () => false,   // chrome.jsx; every act here is a linked one
     console: { log: noop, warn: noop, error: noop, info: noop }, Intl, URL, URLSearchParams, TextEncoder,
     Uint32Array, Uint8Array, ArrayBuffer, DataView, Promise, Date, Math, JSON, Object, Array, String, Number, Set, Map,
     setTimeout: (f) => { f(); return 0; }, clearTimeout: noop,

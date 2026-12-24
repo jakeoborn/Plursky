@@ -415,11 +415,39 @@ function getPermanentArtistImage(name) {
   return rec;
 }
 
+// Where to aim a photo. `face` on a ledger row is the measured box of the face
+// (or the group of faces) as fractions of the image, plus the image's own
+// aspect: [x, y, w, h, aspect] (scripts/focus-artist-photos.mjs). Without it a
+// photo keeps the old fixed crop.
+const _clamp01 = v => Math.min(1, Math.max(0, v));
+const _pct = v => Math.round(_clamp01(v) * 1000) / 10 + "%";
+// A square avatar: centre the face, and zoom in (2x at most) when it is small.
+function artistFaceStyle(rec) {
+  const f = rec && rec.face;
+  if (!f) return null;
+  const [x, y, w, h, ar] = f;
+  // Units: the photo's short side is 1.
+  const W = Math.max(ar, 1), H = Math.max(1 / ar, 1);
+  const side = Math.min(1, Math.max(0.5, Math.max(w * W, h * H) * 2.4));
+  const X = Math.min(W - side, Math.max(0, (x + w / 2) * W - side / 2));
+  const Y = Math.min(H - side, Math.max(0, (y + h / 2) * H - side * 0.46));
+  // The browser's own cover square, then a zoom inside it.
+  const ox = Math.min(W - 1, Math.max(0, X + side / 2 - 0.5)), oy = Math.min(H - 1, Math.max(0, Y + side / 2 - 0.5));
+  const out = { objectPosition: `${W > 1 ? _pct(ox / (W - 1)) : "50%"} ${H > 1 ? _pct(oy / (H - 1)) : "50%"}` };
+  if (side < 0.98) {
+    out.transform = `scale(${Math.round(100 / side) / 100})`;
+    out.transformOrigin = `${_pct((X - ox) / (1 - side))} ${_pct((Y - oy) / (1 - side))}`;
+  }
+  return out;
+}
+
 // The entry to SHOW for an artist, or null (missing, expired, or unknown).
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   const permanent = getPermanentArtistImage(name);
   if (permanent) return permanent;
+  // Another screen can cache a namesake (the listener's own top artists).
+  if (nameLookupHeld(name)) return null;
   const rec = _artistImageRecord(_readArtistImageStore()[String(name).toLowerCase()]);
   return _artistImageShowable(rec, now) ? rec : null;
 }
@@ -611,16 +639,42 @@ function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "")
     .toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
 }
+// Acts a festival lists with `unlinked: true`: no source ties the name to a
+// profile, and an exact-name match can still be a stranger ("hollow",
+// "Shogun"). Nothing is looked up by name for them, so the act shows initials
+// and its lineup facts. A wrong face is worse than none. A reviewed permanent
+// photo still shows (getPermanentArtistImage).
+// The hold belongs to the billing, not the name. At its own festival an
+// unlinked act is always held. Elsewhere the name is held only while nothing
+// else explains it: `unlinked: "namesake"` says our records already have
+// another artist by that name, and a linked act in any lineup says the same.
+let _heldNames = null, _heldNamesFor = null, _heldNamesFest = null;
+function nameLookupHeld(name) {
+  const sets = window._DATA_SETS, fest = window.FESTIVAL_CONFIG?.id;
+  if (!name || !sets) return false;
+  if (_heldNamesFor !== sets || _heldNamesFest !== fest) {
+    _heldNamesFor = sets; _heldNamesFest = fest;
+    const here = new Set(), only = new Set(), linked = new Set();
+    for (const [id, d] of Object.entries(sets)) for (const a of d.artists || []) {
+      const billed = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(billed);
+      else { if (id === fest) here.add(billed); if (a.unlinked !== "namesake") only.add(billed); }
+    }
+    _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
+  }
+  return _heldNames.has(_spotifyNameKey(name));
+}
 // Spotify's first artist whose name is this act's name, accents, case and
 // punctuation aside. No partial or first-result fallback.
 function _spotifyExactArtist(items, name) {
+  if (nameLookupHeld(name)) return null;
   const k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
 // The proxy's answer for one name: { url, spotifyId } or null. Stores the URL
 // (24 h) so every face of this act picks it up.
 function _fetchProxyPhoto(name) {
-  if (!_photoProxyUsable()) return Promise.resolve(null);
+  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) { _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60); return null; }
     if (r.status === 404 || r.status === 503) { _photoProxyOff = true; return null; }
@@ -654,6 +708,7 @@ function _drainPhotoQueue() {
 }
 
 function _queuePhoto(name) {
+  if (nameLookupHeld(name)) return Promise.resolve(null);
   return new Promise(resolve => { _photoQueue.push({ name, resolve }); _drainPhotoQueue(); });
 }
 
@@ -831,6 +886,7 @@ function useArtistPhoto(name) {
 // falls back to gradient + initials.
 function ArtistSwatch({ artist, size = 44 }) {
   const photo = useArtistPhoto(artist.name);
+  const rec = getArtistImage(artist.name);
   // Letters and digits only: "Wooli (Sunset Set)" is "WS", not "W(".
   const initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return (
@@ -850,6 +906,7 @@ function ArtistSwatch({ artist, size = 44 }) {
         ? <img src={photo} alt={artist.name} style={{
             position: "absolute", inset: 0, width: "100%", height: "100%",
             objectFit: "cover", objectPosition: "center 15%",
+            ...(rec && rec.url === photo ? artistFaceStyle(rec) : null),
           }}/>
         : initials}
     </div>
@@ -1021,7 +1078,7 @@ function DuoFace({ name, size, ring = "", style, className = "" }) {
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
       data-photo-source={photo ? (rec?.source || "") : "initials"}
       style={{ ...(!photo && _duoFaceAccent() ? { "--face-acc": _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
-      {photo ? <img src={photo} alt="" onError={() => setFailed(photo)} /> : _duoInitials(name)}
+      {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
 }
@@ -4054,8 +4111,8 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
-  SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, _photoProxyUsable, _spotifyExactArtist,
+  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
   getAllAttended, getAttendedStore, getAttendedForNight, getAttendedCount, markAttended, unmarkAttended,

@@ -1116,6 +1116,16 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
 - When a reviewed source sheet already includes a printed row, `publicationExclusions`
   can exclude that exact `day`, `stage`, `start` and `billing` from the published
   edition while keeping the source sheet and recording the rationale in `dropped`.
+  Its optional `category` says why; `did-not-play` is an act the source printed
+  that canceled, with the outside report named in `why`.
+- `sharedBills` names the stages whose source prints one start for a whole bill:
+  acts sharing a start get `billStart` and no `start`. A bill in its
+  `unconfirmed` list (`day`, `start`, `why`) gets `timeUnconfirmed` and no time,
+  because other published schedules disagree on it or name more acts.
+- `stageFixes` moves one printed row to the stage a cited `report` puts it on; the
+  sheet keeps what the source printed.
+- An unofficial schedule's `notes` may cite the published report behind them as
+  `report` (a full link) where an official edition's cite an archived `source`.
 - An edition's line in `expected-counts.json` changes only with `--relock`,
   after the source was re-reviewed; a lineup's line is replaced without it
   when the edition becomes a schedule.

@@ -1582,7 +1582,7 @@ function LineupScreen({ state, setState }) {
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
             <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want and the schedule fills itself in as soon as {FESTIVAL_CONFIG.shortName || "the festival"} publishes it.
+              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
             </div>
           </div>
         )}

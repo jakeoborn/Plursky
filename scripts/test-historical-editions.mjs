@@ -3055,6 +3055,44 @@ for (const [printed, date, year, dates, want] of [
   }
 }
 
+// A source that prints one start for a whole bill (sharedBills): each act
+// carries the bill's start as billStart and no time of its own; an act alone
+// on that stage, or printed at its own time, keeps its start.
+{
+  const acts = e => Object.fromEntries(e.artists.map(a => [a.id, a.name]));
+  const want = { "summerfest-2022": [21, "Halsey"], "summerfest-2023": [15, "Odesza"], "summerfest-2024": [21, "SZA"], "summerfest-2025": [16, "Hozier"] };
+  for (const [id, [n, act]] of Object.entries(want)) {
+    const e = editions[id], name = acts(e), bill = e.sets.filter(s => s.billStart);
+    ok(bill.length === n && bill.every(s => s.start === null && s.end === null), `${id}: ${n} acts on shared bills carry no time of their own (got ${bill.length})`);
+    ok(bill.some(s => name[s.artistId] === act), `${id}: ${act} is on a shared bill`);
+  }
+  const e = editions["summerfest-2022"], name = acts(e), of = (ed, n) => ed.sets.find(s => acts(ed)[s.artistId] === n);
+  ok(of(e, "Backstreet Boys")?.start === "19:30" && !of(e, "Backstreet Boys").billStart, "a solo amphitheater show keeps its start");
+  ok(of(editions["summerfest-2024"], "414bigfrank")?.start === "19:00", "an act printed at its own time on that stage keeps it");
+  ok(e.partial?.text.includes("July 7"), "Summerfest 2022 says what its source leaves out");
+  // Published schedules disagree on these bills, or name openers the source
+  // leaves out: no time at all. An act that canceled is not in the edition.
+  for (const [id, want] of [["summerfest-2023", "Imagine Dragons|Zach Bryan"], ["summerfest-2024", "AJR|Carly Rae Jepsen|Disco Lines|Illenium|Midnight Kids|Mxmtoon"], ["summerfest-2025", "Benson Boone|Bishop Briggs|James Taylor|Jason Mraz|Tiny Habits"]]) {
+    const u = editions[id].sets.filter(s => s.timeUnconfirmed), n = acts(editions[id]);
+    ok(u.map(s => n[s.artistId]).sort().join("|") === want && u.every(s => s.start === null && s.end === null && !s.billStart), `${id}: acts on unconfirmed bills carry no time (${u.map(s => n[s.artistId]).sort().join("|")})`);
+  }
+  const names23 = Object.values(acts(editions["summerfest-2023"]));
+  ok(!names23.includes("Jimmy Buffett") && !names23.includes("AJR"), "Summerfest 2023 leaves out the two acts that canceled");
+  ok(["414bigfrank", "J.P."].every(x => of(editions["summerfest-2024"], x)?.start), "2024's separately printed starts survive");
+  const cc = of(editions["summerfest-2024"], "Chelsea Cutler");
+  ok(cc?.start === "16:00" && /insurance-house-stage$/.test(cc.stageId), "Chelsea Cutler's 16:00 set is on the House Stage, where the cited report has it");
+  const u24 = editions["summerfest-2024"], uf = m => m.sets.find(s => s.timeUnconfirmed);
+  mustFail("an unconfirmed act given a time", m => { uf(m).start = "19:00"; }, u24, () => {}, /unconfirmed act carries a time/);
+  mustFail("a report that is not a link", m => { m.notes[0].report = "tmj4"; }, u24, () => {}, /not a full https link/);
+  mustFail("an unconfirmed act given a bill start", m => { const s = uf(m); delete s.timeUnconfirmed; s.billStart = "19:00"; }, u24, () => {}, /differs from the registry/);
+  const b = m => m.sets.find(s => s.billStart);
+  mustFail("a shared bill's act with its own time", m => { b(m).start = "19:30"; }, e, () => {}, /carries its own time/);
+  mustFail("a shared start given as each act's own", m => { for (const s of m.sets) if (s.billStart) { s.start = s.billStart; delete s.billStart; } }, e, () => {}, /given as the act's own/);
+  mustFail("a shared bill with one act", m => { const x = b(m); m.sets = m.sets.filter(s => s === x || s.billStart !== x.billStart || s.day !== x.day); }, e, () => {}, /shared bill with one act/);
+  mustFail("a bill start on another stage", m => { const s = m.sets.find(x => !x.billStart); s.billStart = s.start; s.start = s.end = null; delete s.openEnd; }, e, () => {}, /lists no shared bills/);
+  mustFail("a partial note that is not the registry's", m => { delete m.partial; }, e, () => {}, /partial note differs/);
+}
+
 // Own process: it isolates the cache dir and stubs fetch.
 {
   checks++;

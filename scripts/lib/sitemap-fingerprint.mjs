@@ -109,6 +109,8 @@ export const FINGERPRINTED_CONFIG_FIELDS = [
   'weekendStartMs',  // weekend headings, per-weekend rows and the weekends answer
   'officialEvent',   // the official-site link in Sources and on a no-lineup page
   'lineupSource',    // the Lineup row in Sources
+  'venue',           // street address: the hours line and the JSON-LD PostalAddress
+  'policies',        // the age limit beside the hours
   'stageScope',      // qualifies the stage-count answer (published-timetable scope)
 ];
 
@@ -195,6 +197,9 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     lineupSource: cfg.lineupSource || null,
     // Qualifies the stage-count answer; only a festival that sets it adds the key.
     ...(cfg.stageScope ? { stageScope: cfg.stageScope } : {}),
+    // Only a festival that records them adds the keys.
+    ...(cfg.venue ? { venue: cfg.venue } : {}),
+    ...(cfg.policies ? { policies: cfg.policies } : {}),
     // Page sections fed from outside the registry, through the SAME helpers
     // the generator renders with (scripts/lib/festival-page-data.mjs).
     plate: (() => { const p = plateFor(cfg); return p ? [p.file, p.w, p.h, fp(p.svg)] : null; })(),

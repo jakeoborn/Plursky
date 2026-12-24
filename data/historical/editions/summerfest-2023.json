@@ -1509,14 +1509,6 @@
    ]
   },
   {
-   "id": "summerfest-2023:jimmy-buffett",
-   "name": "Jimmy Buffett",
-   "key": "jimmy-buffett",
-   "performers": [
-    "jimmy-buffett"
-   ]
-  },
-  {
    "id": "summerfest-2023:lifeguard",
    "name": "Lifeguard",
    "key": "lifeguard",
@@ -1941,14 +1933,6 @@
    ]
   },
   {
-   "id": "summerfest-2023:ajr",
-   "name": "AJR",
-   "key": "ajr",
-   "performers": [
-    "ajr"
-   ]
-  },
-  {
    "id": "summerfest-2023:imagine-dragons",
    "name": "Imagine Dragons",
    "key": "imagine-dragons",
@@ -2187,18 +2171,18 @@
    "artistId": "summerfest-2023:eric-church",
    "day": 1,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d1:american-family-insurance-amphitheater:1930:ellie-king",
    "artistId": "summerfest-2023:ellie-king",
    "day": 1,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d1:uline-warehouse-stage:1345:tommy-odetto",
@@ -2484,18 +2468,18 @@
    "artistId": "summerfest-2023:zac-brown-band",
    "day": 2,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d2:american-family-insurance-amphitheater:1930:the-marcus-king-band",
    "artistId": "summerfest-2023:the-marcus-king-band",
    "day": 2,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d2:uline-warehouse-stage:1200:diet-lite",
@@ -2772,18 +2756,18 @@
    "artistId": "summerfest-2023:james-taylor",
    "day": 3,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:00"
   },
   {
    "id": "summerfest-2023:d3:american-family-insurance-amphitheater:1900:sheryl-crow",
    "artistId": "summerfest-2023:sheryl-crow",
    "day": 3,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:00"
   },
   {
    "id": "summerfest-2023:d3:uline-warehouse-stage:1200:palm-ghosts",
@@ -3339,45 +3323,45 @@
    "artistId": "summerfest-2023:odesza",
    "day": 5,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d5:american-family-insurance-amphitheater:1930:olan",
    "artistId": "summerfest-2023:olan",
    "day": 5,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d5:american-family-insurance-amphitheater:1930:bonobo",
    "artistId": "summerfest-2023:bonobo",
    "day": 5,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d5:american-family-insurance-amphitheater:1930:drama",
    "artistId": "summerfest-2023:drama",
    "day": 5,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d5:american-family-insurance-amphitheater:1930:qrtr",
    "artistId": "summerfest-2023:qrtr",
    "day": 5,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d5:amfam-house-stage:1400:nicky-youre",
@@ -3591,36 +3575,36 @@
    "artistId": "summerfest-2023:a-boogie-wit-da-hoodie",
    "day": 6,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d6:american-family-insurance-amphitheater:1930:trippie-redd",
    "artistId": "summerfest-2023:trippie-redd",
    "day": 6,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d6:american-family-insurance-amphitheater:1930:city-girls",
    "artistId": "summerfest-2023:city-girls",
    "day": 6,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d6:american-family-insurance-amphitheater:1930:kia-rap-princess",
    "artistId": "summerfest-2023:kia-rap-princess",
    "day": 6,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "billStart": "19:30"
   },
   {
    "id": "summerfest-2023:d6:amfam-house-stage:1400:flyleaf-with-lacey-sturm",
@@ -3835,15 +3819,6 @@
    "day": 6,
    "stageId": "summerfest-2023:miller-lite-oasis-stage",
    "start": "22:15",
-   "end": null,
-   "openEnd": true
-  },
-  {
-   "id": "summerfest-2023:d7:american-family-insurance-amphitheater:1930:jimmy-buffett",
-   "artistId": "summerfest-2023:jimmy-buffett",
-   "day": 7,
-   "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
    "end": null,
    "openEnd": true
   },
@@ -4095,9 +4070,9 @@
    "artistId": "summerfest-2023:zach-bryan",
    "day": 8,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:30",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2023:d8:generac-power-stage:1200:the-cuz",
@@ -4352,22 +4327,13 @@
    "openEnd": true
   },
   {
-   "id": "summerfest-2023:d9:american-family-insurance-amphitheater:1900:ajr",
-   "artistId": "summerfest-2023:ajr",
-   "day": 9,
-   "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:00",
-   "end": null,
-   "openEnd": true
-  },
-  {
    "id": "summerfest-2023:d9:american-family-insurance-amphitheater:1900:imagine-dragons",
    "artistId": "summerfest-2023:imagine-dragons",
    "day": 9,
    "stageId": "summerfest-2023:american-family-insurance-amphitheater",
-   "start": "19:00",
+   "start": null,
    "end": null,
-   "openEnd": true
+   "timeUnconfirmed": true
   },
   {
    "id": "summerfest-2023:d9:uline-warehouse-stage:1200:rj-griffith",
@@ -4664,5 +4630,31 @@
     "sha256": "1696c6f7cba0fe6cb94b6a95dadbfd28e68bcdbbbca4b8fe431724ca32f25a76"
    }
   ]
- }
+ },
+ "notes": [
+  {
+   "days": [
+    7
+   ],
+   "asOf": "2026-12-22",
+   "text": "July 6: Jimmy Buffett was on the published amphitheater schedule and canceled. Yung Gravy played a free show there instead.",
+   "report": "https://www.tmj4.com/news/local-news/ajr-cancels-summerfest-show-yung-gravy-subs-in-for-july-6-concert"
+  },
+  {
+   "days": [
+    8
+   ],
+   "asOf": "2026-12-22",
+   "text": "July 7: another published schedule also lists Charles Wesley Godwin on Zach Bryan's amphitheater show, so no set time is given.",
+   "report": "https://milwaukeerecord.com/music/hey-heres-the-2023-summerfest-lineup/"
+  },
+  {
+   "days": [
+    9
+   ],
+   "asOf": "2026-12-22",
+   "text": "July 8: AJR was on the published amphitheater schedule and canceled. Benson Boone and The Moss are listed with Imagine Dragons instead, so no set time is given.",
+   "report": "https://milwaukeerecord.com/music/hey-heres-the-2023-summerfest-lineup/"
+  }
+ ]
 }

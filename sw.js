@@ -51,6 +51,7 @@ const LOCAL = [
   `./data/festivals/escape-halloween-2026.js?v=${APP_VER}`,
   `./data/festivals/dreamstate-socal-2026.js?v=${APP_VER}`,
   `./data/festivals/decadence-colorado-2026.js?v=${APP_VER}`,
+  `./data/festivals/jackpot-2026.js?v=${APP_VER}`,
   `./data/festivals/countdown-nye-2026.js?v=${APP_VER}`,
   `./data/festivals/lights-all-night-2026.js?v=${APP_VER}`,
   `./data/festivals/decadence-arizona-2026.js?v=${APP_VER}`,
@@ -73,6 +74,9 @@ const LOCAL = [
   `./data/festivals/untold-2027.js?v=${APP_VER}`,
   `./data/festivals/world-club-dome-2027.js?v=${APP_VER}`,
   `./data/festivals/bass-coast-2027.js?v=${APP_VER}`,
+  `./data/festivals/awakenings-2027.js?v=${APP_VER}`,
+  `./data/festivals/sonar-2027.js?v=${APP_VER}`,
+  `./data/festivals/creamfields-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).

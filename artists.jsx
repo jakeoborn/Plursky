@@ -41,7 +41,9 @@ function _useArtSlice(url) {
 }
 const useArtistDirectory = () => _useArtSlice(_ART_DIR_URL);
 
-const _artFold = s => window.PlurskyArtistKey.foldKey(s);
+// The text of a name, folded for search and sorting. printedKey, not foldKey: a renamed
+// act's key is its first name, and folding by it would lose the name it goes by now.
+const _artFold = s => window.PlurskyArtistKey.printedKey(s);
 const _artFestShort = name => String(name).replace(/\s+20\d\d$/, "");
 function _artToday() {
   const d = new Date();
@@ -89,7 +91,7 @@ function _ArtFace({ name, size = 40 }) {
   const rec = typeof getPermanentArtistImage === "function" ? getPermanentArtistImage(name) : null;
   return (
     <span className="duo-av" aria-hidden="true" style={{ width: size, height: size, fontSize: Math.round(size * 0.32) }}>
-      {rec ? <img src={rec.url} alt="" /> : _duoInitials(name)}
+      {rec ? <img src={rec.url} alt="" style={artistFaceStyle(rec)} /> : _duoInitials(name)}
     </span>
   );
 }
@@ -107,13 +109,17 @@ function ArtistsDirectoryScreen({ state, setState }) {
   const list = React.useMemo(() => {
     if (!data) return [];
     const fq = q.trim() ? _artFold(q.trim()) : "";
+    // Another spelling of a whole name ("BRUTALISMUS3000") finds the act it is filed under.
+    const fk = fq && window.PlurskyArtistKey.artistKey(q.trim());
     const fi = fest === "" ? -1 : +fest;
+    // A renamed act is also found by its old name, on the rows of its projects too.
+    const old = new Map(data.artists.filter(a => a.w).map(a => [a.n, a.w]));
     return data.artists.filter(a => {
       // Playing this year: a billing of its own, dated, still to come. A
       // name that only plays as a project (Bryan Kearney as Key4050) is not.
       if (playing && !a.b.some(b => { const d = _artUpcoming(b, today); return d && d.startsWith(year); })) return false;
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
-      if (fq && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq))) return false;
+      if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || (old.has(s) && _artFold(old.get(s)).includes(fq)))) return false;
       return true;
     }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
   }, [data, q, playing, fest, today, year]);
@@ -337,6 +343,8 @@ function _ArtistBillingsSheet({ a, fests, today, onClose, onOpenBilling }) {
 // attended store.
 const _crYear = (x, fests) => (x[2] || "").slice(0, 4) || String(fests[x[1]].year || "");
 const _crTime = t => (t && typeof fmt12 === "function" ? fmt12(t) : t);
+// x[15]: the start of a bill several acts shared, or 0 where published schedules disagree on the time.
+const _crWhen = x => x[4] ? _crTime(x[4]) : x[15] ? `on a bill from ${_crTime(x[15])}` : x[15] === 0 ? "published times differ" : "time TBA";
 function _crPublished(ymd) {
   try { return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" }); } catch { return ymd; }
 }
@@ -399,7 +407,7 @@ function _careerModel(c, fests, today) {
 
 function _CareerNode({ x, fests }) {
   const main = x[9] === true, closing = x[8] === true, timed = !!x[4], split = timed && _crIsPartnerRole(x) && x[10].length > 0;
-  const label = [fests[x[1]].name, x[3] || "stage TBA", timed ? _crTime(x[4]) : "time TBA", main && "main stage", closing && "closed the stage", split && "B2B"].filter(Boolean).join(", ");
+  const label = [fests[x[1]].name, x[3] || "stage TBA", _crWhen(x), main && "main stage", closing && "closed the stage", split && "B2B"].filter(Boolean).join(", ");
   return (
     <svg data-ladder-node data-billings={x[0]} role="img" aria-label={label} width="20" height="20" viewBox="0 0 20 20" style={{ flex: "none", display: "block" }}>
       {timed ? <circle cx="10" cy="10" r="6" fill={main ? "var(--signal)" : "var(--ink-2)"} /> : <circle cx="10" cy="10" r="3" fill="var(--ink-3)" />}
@@ -481,7 +489,7 @@ function _CareerLadder({ m, fests }) {
       </div>
       <div className="cr-legend">
         <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="var(--ink-2)" /></svg>a set</span>
-        <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4" fill="var(--ink-3)" /></svg>time TBA</span>
+        <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="4" fill="var(--ink-3)" /></svg>no set time</span>
         {all.some(x => x[9] === true) && <span style={{ color: "var(--signal-ink)" }}><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7" fill="var(--signal)" /></svg>main stage</span>}
         {all.some(x => x[8] === true) && <span><svg aria-hidden="true" width="10" height="10" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="var(--signal)" strokeWidth="2.5" /></svg>closed the stage</span>}
         {all.some(x => x[4] && _crIsPartnerRole(x) && x[10].length) && <span>⊘ B2B</span>}
@@ -553,7 +561,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
     const f = fests[x[1]], live = x[13];
     const can = (live && f.id === festivalId && live !== artistId) || !live;
     const when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
-    const line = [when, x[3] || "stage TBA", x[4] ? _crTime(x[4]) : "time TBA", x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
+    const line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
     const with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     const body = (
       <span style={{ flex: 1, minWidth: 0 }}>

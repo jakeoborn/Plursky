@@ -4,11 +4,13 @@
 // holds every claim to the rows it names).
 //
 // careers billing row: [id, festIdx, date, stage, start, end, setTag, role,
-//   closing, mainStage, partners, published, openEnd, liveId, date2?]
+//   closing, mainStage, partners, published, openEnd, liveId, date2?,
+//   bill?] (bill: when the act's shared bill started, 0 where published times differ)
 //
 // Rules:
 //   - Only timed rows feed a time, a shift or the chart. An untimed billing
-//     is listed as "time TBA" and never compared.
+//     is listed with what is known (its bill's start, that published times
+//     differ, or "time TBA") and never compared.
 //   - A start before 08:00 belongs to the night before (the festival day it
 //     is billed on), so 1:00 AM reads as later than 11:00 PM.
 //   - "Main stage" only where the row carries a sourced ruling (r[9] true).
@@ -58,7 +60,7 @@ export function lookback(rows, festivals, asOf) {
   const R = rows.map(r => {
     const f = festivals[r[1]] || {};
     return { id: r[0], fest: f, brand: f.brand, year: f.year || Number(String(r[2] || '').slice(0, 4)) || null, date: r[2], stage: r[3],
-      start: r[4], end: r[5], openEnd: !!r[12], closing: r[8] === true, main: r[9] === true, n: nightMinutes(r[4]) };
+      start: r[4], end: r[5], openEnd: !!r[12], closing: r[8] === true, main: r[9] === true, bill: r[15], n: nightMinutes(r[4]) };
   });
   const played = R.filter(x => x.date ? x.date < asOf : x.year && String(x.year) < asOf.slice(0, 4));
   const timed = played.filter(x => x.n != null);

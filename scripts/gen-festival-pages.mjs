@@ -114,6 +114,9 @@ function place(cfg, region) {
     else addr.addressCountry = parts[0];
   }
   if (!addr.addressCountry && region === 'North America') addr.addressCountry = 'US';
+  // Street and postcode only where the edition records them from its organizer.
+  if (cfg.venue?.streetAddress) addr.streetAddress = cfg.venue.streetAddress;
+  if (cfg.venue?.postalCode) addr.postalCode = cfg.venue.postalCode;
   return { venue, addr };
 }
 
@@ -574,10 +577,13 @@ function planSection(entry, amenities) {
   const cfg = entry.config;
   const eh = editionHours(cfg), hours = hoursLine(eh);
   if (!amenities.length && !hours) return '';
+  // Read from the same organizer page as the hours, so it sits under their citation.
+  const door = hours && cfg.venue?.streetAddress
+    ? ` ${cfg.venue.name}, ${cfg.venue.address}.${cfg.policies?.minimumAge ? ` Ages ${cfg.policies.minimumAge}+.` : ''}` : '';
   return `
   <section aria-labelledby="plan-h">
     <h2 id="plan-h">Plan your day at ${esc(cfg.name)}</h2>
-${hours ? `    <p class="hours">${esc(hours)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>, checked ${esc(eh.observedAt)}.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
+${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>, checked ${esc(eh.observedAt)}.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
 }
 
 // ── Eat nearby (Dim Hour) ─────────────────────────────────────────────
@@ -1168,7 +1174,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const desc = hasTimes
     ? `${cfg.name} set times and lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
     : names.length
-      ? `${cfg.name} lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Build your schedule and share your weekend with Plursky.`
+      ? `${cfg.name} lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. ${cfg.id === 'jackpot-2026' ? 'Save the acts you want to see' : 'Build your schedule'} and share your weekend with Plursky.`
       : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
 
   // Real URLs from our data only (GSC Events, 2026-11-11). https or nothing.
@@ -1625,7 +1631,7 @@ ${bodyHtml}
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, ${mapBacked ? 'find stages on a live map, ' : ''}meet your crew, and turn the weekend into a shareable recap.</p>
 ${entry.available
   ? (entry.scheduleTBA
-      ? (cfg.id === 'iii-points-2026' ? `    <p class="note">The full stage timetable is on this website. The app uses the same stage timetable.</p>\n` : `    <p class="note">${esc(cfg.name)} is open in the app with the lineup announced so far. ${officialTimes ? 'The organizer schedule is linked above and is not yet in the app.' : 'Set times appear as soon as the festival publishes them.'}</p>\n`)
+      ? (cfg.id === 'iii-points-2026' ? `    <p class="note">The full stage timetable is on this website. The app uses the same stage timetable.</p>\n` : `    <p class="note">${esc(cfg.name)} is open in the app with the lineup announced so far. ${officialTimes ? 'The organizer schedule is linked above and is not yet in the app.' : cfg.id === 'jackpot-2026' ? 'Save the acts you want to see. No set times are in the app yet.' : 'Set times appear as soon as the festival publishes them.'}</p>\n`)
       : '')
   : `    <p class="note">${esc(cfg.name)} is not switchable in the app yet — it goes live once the official schedule is published. The links above open Plursky on the current festival.</p>\n`}${isPast && entry.available ? `    <p><a href="/?f=${esc(id)}&amp;tab=memories">Your ${esc(cfg.name)} Memories in Plursky</a>${next ? ` · Next edition: <a href="/f/${esc(next.config.id)}/">${esc(next.config.name)}</a>` : ''}</p>\n` : ''}  </section>
 
