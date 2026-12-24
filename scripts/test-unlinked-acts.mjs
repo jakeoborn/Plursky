@@ -121,6 +121,14 @@ try {
     return seen;
   };
   const fresh = free.filter(a => a !== free[0] && !/whethan/i.test(a.name));
+  // A mix is an act's own only when its title or its uploader carries the whole
+  // name: "Dj Kofland" is not Kofla, and accents and "&" do not hide a match.
+  const own = await page.evaluate(() => [
+    [{ name: "Summer set", user: { name: "Dj Kofland" } }, "Kofla", false], [{ name: "Kofla at EDC", user: { name: "x" } }, "Kofla", true],
+    [{ name: "x", user: { name: "TIËSTO" } }, "Tiesto", true], [{ name: "Above and Beyond, Group Therapy", user: null }, "Above & Beyond", true],
+    [{ name: "Chris at Lake Como", user: { name: "x" } }, "Chris Lake", false], [{ name: "anything", user: { name: "x" } }, "", false],
+  ].filter(([it, act, want]) => _mixNames(it, act) !== want).map(([it, act]) => `${act}: ${it.name} / ${it.user?.name}`));
+  check(own.length === 0, `a mix belongs to the act it names (${own.join("; ")})`);
   check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");
   check(!(await late(fresh[1], held[1])), "an unlinked act never shows the previous act's late answer");
 
