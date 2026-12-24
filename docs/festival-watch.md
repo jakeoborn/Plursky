@@ -42,9 +42,14 @@ a full name and is mostly acts. A day header, a date or a shop link does not.
 
 A one-word name the page prints without clearly billing it is kept as `unclear`: a
 label anywhere else, a heading over several acts, a menu link that shares an act's
-name. A new one is listed in the report as names-to-check, for a person to look at,
-and is never an alert. An act kept as `unclear` is not reported as dropped, and one
-that later counts is not reported as added.
+name. No rule can always tell the stage Nebula from the act Nebula, so the reader's
+guess never decides alone:
+
+- `lineup-added` needs three new names, and one of them a full name or an act linked
+  to its own artist page. Stages, cities and footer words are not enough.
+- Any other change to a one-word name is listed in the report as names-to-check, for
+  a person to look at, and is never an alert: a new one, one that counts now, and one
+  of Plursky's acts that is no longer clearly billed or no longer printed.
 
 When these rules change, raise
 `READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved

@@ -86,15 +86,17 @@ export function buildNameIndex(registry) {
 // of its own, in a block that is mostly names.
 const INLINE = /^(?:span|a|b|strong|em|i|small|sup|sub|time|mark|u|s|br|wbr|font|label|abbr|cite|data|img)$/i;
 // "\n" where a new block starts, "\v" at any other tag or a line break in the source.
-// Each block keeps the tag it follows; a list item also keeps which list it is in.
+// Each block keeps the tag it follows, and the list whose item it is in, however deep.
 const taggedBlocks = html => {
-  const at = [{ tag: "", group: "" }]; let list = 0;
+  const at = [{ tag: "", list: 0 }], open = []; let lists = 0;
   const text = decode(markupOnly(html).replace(/\s*\n\s*/g, "\v")
     .replace(/<(\/?)([a-z][a-z0-9-]*)\b[^>]*>/gi, (_, end, tag) => {
       if (INLINE.test(tag)) return "\v";
-      if (/^[uo]l$/i.test(tag)) list++;
       const name = end + tag.toLowerCase();
-      at.push({ tag: name, group: name === "li" ? "li#" + list : name });
+      if (/^[uo]l$/.test(name)) open.push({ id: ++lists, item: false });
+      else if (/^\/[uo]l$/.test(name)) open.pop();
+      else if (/^\/?li$/.test(name)) { if (!open.length) open.push({ id: ++lists }); open.at(-1).item = !end; }
+      at.push({ tag: name, list: open.at(-1)?.item ? open.at(-1).id : 0 });
       return "\n";
     }).replace(/<[^>]+>/g, " ").replace(/\n/g, "\u0001"))
     .replace(/[\r\n]+/g, "\v")               // a line break written as an entity
@@ -186,9 +188,10 @@ function blockHits(block, index, page = NO_PAGE) {
   for (const [entry, ws] of entries) {
     if (DAYISH.test(ws[0]) && !joined.has(entry)) days.add(entry);
     const own = ws.join(" ").replace(SET, "").split(" ").filter(w => w && !LABEL.test(w));
-    const word = own.length === 1 ? own[0] : ws.length === 1 ? ws[0] : ""; // LABEL takes a day out of `own`
+    const core = ws.filter(w => !/^\d+(?:am|pm|h)$/.test(w)); // "Wednesday 9PM"
+    const word = own.length === 1 ? own[0] : core.length === 1 ? core[0] : ""; // LABEL takes a day out of `own`
     if (index.labels?.has(word) && !joined.has(entry)) {
-      if (!(CALENDAR.test(word) && ws.some(w => /\d/.test(w)))) { labels.push({ entry, w: word }); order.set(entry, "label"); } // "April 25" is a date
+      if (!(CALENDAR.test(word) && ws.some(w => /^\d+(?:st|nd|rd|th)?$/.test(w)))) { labels.push({ entry, w: word }); order.set(entry, "label"); } // "April 25" is a date
       continue;
     }
     if (!own.length) continue;
@@ -203,7 +206,7 @@ function blockHits(block, index, page = NO_PAGE) {
   }
   const marked = /[^\v]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
   const listed = known === total || BILLED.test(block) || (known * 2 >= total && (known > 1 || !marked)) || (known > 2 && known * 3 >= total);
-  for (const h of ones) (listed ? hits : page.unclear).add(h);
+  for (const h of ones) (listed || page.linked.has(normWords(h)) ? hits : page.unclear).add(h);
   // A label ("HEALTH") counts only as one more name of a line of acts, set apart by the same
   // mark on both sides, or in a B2B. "Merchandise: Kaskade" and "Wednesday feat. Kaskade" do not.
   const seq = [...entries.keys()].filter(e => order.has(e)).sort((a, b) => a - b);
@@ -244,7 +247,10 @@ export function linkedActs(html, index) {
   const acts = [...under].filter(n => full.has(n) || (index.has(n) && !index.labels?.has(n))).length;
   const bill = full.size >= 3 && acts * 2 >= under.size;
   const days = new Set(slugs.map(s => s.name).filter(n => CALENDAR.test(n)));
-  return new Set(slugs.filter(s => index.has(s.name) && (s.lineup ? bill && !index.labels?.has(s.name) : !BUTTONS.has(s.name) && !(CALENDAR.test(s.name) && days.size > 1))).map(s => s.name));
+  const own = slugs.filter(s => index.has(s.name) && !s.lineup && !BUTTONS.has(s.name) && !(CALENDAR.test(s.name) && days.size > 1));
+  const linked = new Set([...own, ...slugs.filter(s => s.lineup && bill && index.has(s.name) && !index.labels?.has(s.name))].map(s => s.name));
+  linked.own = new Set(own.map(s => s.name)); // under /artists/ and the like, where no stage is
+  return linked;
 }
 
 // Every known name the page bills, by registry name, sorted; and `unclear`, the
@@ -268,7 +274,7 @@ export function readNames(html, index, linked = linkedActs(html, index)) {
   const put = (map, key, i) => { if (!map.has(key)) map.set(key, []); map.get(key).push(i); };
   tagged.forEach((b, i) => {
     put(tags, b.tag, i);
-    if (untimed(b.text).split(" ").some(w => w && (!LABEL.test(w) || label(w)))) put(groups, b.group, i); // not a time or a stage alone
+    if (untimed(b.text).split(" ").some(w => w && (!LABEL.test(w) || label(w)))) put(groups, b.list, i); // not a time or a stage alone
   });
   const acts = new Map([...tags].map(([tag, at]) => [tag, new Set(at.filter(isAct).map(i => lone[i] || i))]));
   // How many acts stand under a heading, up to the next one of its level.
@@ -287,16 +293,16 @@ export function readNames(html, index, linked = linkedActs(html, index)) {
     return rooms.get(tag);
   };
   const billed = i => {
-    const w = lone[i], { tag, group } = tagged[i];
+    const w = lone[i], { tag, list } = tagged[i];
     if (page.linked.has(w)) return true;
     // A label counts only in a list that is a bill: a full name in it, and mostly acts.
     // Footers and menus list one-word names ("Shipping", "Austin") but never "Chris Lake".
     if (label(w)) {
-      if (tag !== "li") return false;
-      const at = groups.get(group), k = at.indexOf(i), known = at.filter(isAct);
+      if (!list) return false;
+      const at = groups.get(list), k = at.indexOf(i), known = at.filter(isAct);
       if (at.filter(j => lone[j] === w).length > 1 || known.length < 2 || known.length * 2 < at.length - 1) return false;
       if (!known.some(j => [...hits[j]].some(h => normWords(h).includes(" ")))) return false;
-      return CALENDAR.test(w) ? isAct(at[k - 1]) && (k === at.length - 1 || isAct(at[k + 1])) && !tagged.some((b, j) => b.group === group && j !== i && DAYISH.test(normWords(b.text).split(" ")[0])) : true;
+      return CALENDAR.test(w) ? isAct(at[k - 1]) && (k === at.length - 1 || isAct(at[k + 1])) && !tagged.some((b, j) => b.list === list && j !== i && DAYISH.test(normWords(b.text).split(" ")[0])) : true;
     }
     // Any other word: another act under the same tag, or no other text under it. A
     // heading over several acts may be a stage ("Nebula"), and one over a text a topic.
@@ -342,7 +348,7 @@ export function withoutMenuLinks(html, index, linked = linkedActs(html, index), 
       if (/ /.test(normWords(act(inner) || ""))) return whole;
       const n = normWords(visibleText(inner));
       if (linked.has(n) && slugOf(hrefOf(attrs), index)?.name === n) return whole; // names its own artist page
-      if (act(inner) && !index.labels?.has(n)) gone.add(act(inner));
+      if (act(inner)) gone.add(act(inner));
       menu.add(key(attrs, inner)); return "<br>";
     });
   };
@@ -443,7 +449,7 @@ export function pageSignal(html, index, years) {
   const epochDays = [...new Set([...String(html).matchAll(/data-timestamp-start="(\d+)"/g)]
     .map(m => new Date(+m[1] * 1000).toISOString().slice(0, 10)))].sort().slice(0, 12);
   return {
-    reader: READER, hits, unclear, times: times.length,
+    reader: READER, hits, unclear, own: hits.filter(h => linked.own.has(normWords(h))), times: times.length,
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
     title: normWords(visibleText((/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html) || [])[1] || "")) || null,
@@ -522,10 +528,10 @@ export function compareSignals(ed, url, prev, cur) {
     }
   } else if (names) {
     // 2. Names added to / dropped from a lineup Plursky already has.
-    // One the last read already listed to check is no news; it stays a name to check.
-    const listed = new Set(prev?.unclear || []);
-    const added = hitsNotInActs(fresh.filter(h => !listed.has(h)), ed.acts);
-    if (added.length >= T.addedMin) ev.push({ type: "lineup-added", url, names: added });
+    // Stages, cities and menu words are acts' names too, so an alert needs one name that is
+    // no ordinary word: a full name, or one linked to its own artist page.
+    const added = hitsNotInActs(fresh, ed.acts), own = new Set(cur.own || []);
+    if (added.length >= T.addedMin && added.some(n => own.has(n) || normWords(n).includes(" "))) ev.push({ type: "lineup-added", url, names: added });
     // An act still printed where it is no longer clear that it is billed was not dropped.
     const onBefore = actsOnPage(ed.acts, prev.hits), onNow = new Set(actsOnPage(ed.acts, [...cur.hits, ...(cur.unclear || [])]));
     const dropped = onBefore.filter(a => !onNow.has(a));
@@ -533,12 +539,21 @@ export function compareSignals(ed, url, prev, cur) {
     if (sameRules && dropped.length && cur.hits.length >= prev.hits.length * 0.6) ev.push({ type: "lineup-dropped", url, names: dropped });
   }
 
-  // A one-word name the page newly prints that may be an act or only a word: listed
-  // for a person to look at, never an alert.
-  if (sameRules && prev.unclear) {
-    const before = new Set([...prev.hits, ...prev.unclear]);
-    const unsure = hitsNotInActs((cur.unclear || []).filter(n => !before.has(n)), ed.acts);
-    if (unsure.length) ev.push({ type: "names-to-check", url, names: unsure });
+  // Whatever else changed about a one-word name is listed for a person to look at, never
+  // an alert: a new word that may be an act, one that counts now, one that no longer does,
+  // and one of Plursky's acts that was unclear and is gone.
+  if (sameRules && prev.unclear && !firstSight) {
+    const state = sig => new Map([...(sig.unclear || []).map(n => [n, "unclear"]), ...sig.hits.map(n => [n, "billed"])]);
+    const was = state(prev), is = state(cur), told = new Set(ev.flatMap(e => e.names || []).map(normWords));
+    const broken = cur.hits.length < prev.hits.length * 0.6; // as above
+    const ours = new Set([...was.keys(), ...is.keys()].filter(n => !hitsNotInActs([n], ed.acts).length));
+    const moved = [...new Set([...was.keys(), ...is.keys()])].filter(n => {
+      const a = was.get(n), b = is.get(n);
+      if (a === b || told.has(normWords(n)) || normWords(n).includes(" ")) return false;
+      if (ours.has(n)) return !broken && (b === "unclear" ? a === "billed" : !b && a === "unclear");
+      return b === "unclear" ? !a : b === "billed" && ed.acts.length > 0;
+    });
+    if (moved.length) ev.push({ type: "names-to-check", url, names: moved.sort((a, b) => a.localeCompare(b)) });
   }
 
   // 3. Set times: a timetable appearing, or one already imported changing.

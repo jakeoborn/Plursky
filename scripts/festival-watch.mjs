@@ -471,7 +471,24 @@ async function selfTest() {
       const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake", "HEALTH", "Kaskade", "Alesso"], timed: 0, prevLineup: [] };
       const at = html => pageSignal(html, li, [2027]), was = at("<p>Chris Lake, HEALTH, Kaskade, Alesso</p>");
       const now = at("<p>Chris Lake, Kaskade, Alesso</p><p>Health</p>"), gone = at("<p>Chris Lake, Kaskade, Alesso</p>");
-      ok("an act still printed, no longer clearly billed, is not LINEUP-DROPPED", was.hits.includes("HEALTH") && !now.hits.includes("HEALTH") && compareSignals(ed, "u", was, now).length === 0);
+      const said = (a, b, of = ed) => compareSignals(of, "u", a, b).map(e => `${e.type}: ${e.names}`).join("; ");
+      ok("an act still printed, no longer clearly billed, is listed to check, not LINEUP-DROPPED", was.hits.includes("HEALTH") && said(was, now) === "names-to-check: HEALTH", said(was, now));
+      ok("...and is listed again when the page stops printing it", said(now, gone) === "names-to-check: HEALTH", said(now, gone));
+      // Third review: every change is an alert or listed to check, and words alone are never an alert.
+      const bill = `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH"])}</ul>`, plusWords = html => said(at(bill), at(bill + html));
+      for (const [how, html] of [["a footer", `<footer><ul>${items(["Movement", "Diplo", "Subtronics", "Contact"])}</ul></footer>`], ["stages with a description", ["Movement", "Diplo", "Subtronics"].map(n => `<h3>${n}</h3><p>A new home for house.</p>`).join("")],
+        ["stages with one act each", ["Movement", "Diplo", "Subtronics"].map(n => `<h2>${n}</h2><ul><li>Kaskade</li></ul>`).join("")]])
+        ok(`words that are also acts, in ${how}, are listed to check and no alert`, plusWords(html) === "names-to-check: Diplo,Movement,Subtronics", plusWords(html));
+      ok("three acts added, one by its full name, are LINEUP-ADDED", plusWords(`<ul>${items(["La June", "Diplo", "Subtronics"])}</ul>`) === "lineup-added: Diplo,La June,Subtronics", plusWords(`<ul>${items(["La June", "Diplo", "Subtronics"])}</ul>`));
+      const linkedBill = n => `<ul>${["Chris Lake", "La June", "JUNE OF 44"].map(x => `<li><a href="/lineup/${x.toLowerCase().replace(/ /g, "-")}/">${x}</a></li>`).join("")}</ul>${n}`, all = { ...ed, acts: ["Chris Lake", "La June", "JUNE OF 44"] };
+      const st = said(at(linkedBill("")), at(linkedBill(`<nav>${["movement", "diplo", "subtronics"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>`)), all);
+      ok("stage links under /lineup/ beside a linked bill are no alert", st === "names-to-check: Diplo,Movement,Subtronics", st);
+      const heads = at(["Movement", "Diplo", "Subtronics"].map(n => `<h3>${n}</h3><ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH"])}</ul>`).join("")), full = at(`<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement", "Diplo", "Subtronics"])}</ul>`);
+      ok("headliners over a support list, later billed in the list, are listed to check", said(heads, full) === "names-to-check: Diplo,Movement,Subtronics", said(heads, full));
+      const lost = said(at(bill + "<h1>Movement</h1><ul><li>La June</li><li>JUNE OF 44</li></ul>"), at("<p>Page not found</p>"), { ...ed, acts: [...ed.acts, "Movement", "La June", "JUNE OF 44"] });
+      ok("a page that lost most of its names broke, and lists nothing", lost === "", lost);
+      const nav = `<nav><a href="/movement/">Movement</a></nav>`, mine = { ...ed, acts: [...ed.acts, "Movement"] }, off = said(at(nav + `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement"])}</ul>`), at(nav + bill), mine);
+      ok("an act taken off the bill, its name still in the menu, is listed to check", off === "names-to-check: Movement", off);
       ok("...and one the page no longer prints is", compareSignals(ed, "u", was, gone).map(e => e.type + e.names).join() === "lineup-droppedHEALTH");
       const check = compareSignals(ed, "u", gone, at("<p>Chris Lake, Kaskade, Alesso</p><h2>Movement</h2><p>Join us</p>"));
       ok("a new word that may be an act is listed to check, and is no alert", check.length === 1 && check[0].type === "names-to-check" && check[0].names.join() === "Movement" && !ALERT_TYPES.has("names-to-check"));
@@ -504,9 +521,16 @@ async function selfTest() {
         ok("...and is no alert", compareSignals(ed, "u", at(stages("")), at(stages(under))).length === 0);
       }
       const was = at("<h1>Movement</h1><ul>" + items(["Chris Lake", "Kaskade"]) + "</ul>"), sure = { ...was, hits: [...was.hits, "Movement", "Alesso", "Diplo"], unclear: [] };
-      ok("names already listed to check are not alerted as added", !compareSignals(ed, "u", { ...was, unclear: ["Movement", "Alesso", "Diplo"] }, sure).some(e => ALERT_TYPES.has(e.type)));
+      ok("names listed to check that now count are no alert", !compareSignals(ed, "u", { ...was, unclear: ["Movement", "Alesso", "Diplo"] }, sure).some(e => ALERT_TYPES.has(e.type)));
       ok("stage links in a menu are no alert", !compareSignals(ed, "u", at(bill), at(`<nav>${["movement", "subtronics", "diplo"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>${bill}`)).some(e => ALERT_TYPES.has(e.type)));
     }
+    for (const [how, html] of [["in a list", items(["Chris Lake 8PM", "Wednesday 9PM", "Kaskade 10PM"])], ["on one line", "<p>Chris Lake 8PM, Wednesday 9PM, Kaskade 10PM</p>"]]) {
+      const got = pageSignal(html, li, [2027]); ok(`an act named after a day, with its hour ${how}, is never lost`, [...got.hits, ...got.unclear].includes("Wednesday"));
+    }
+    unsure("a label the menu links to the same address as the bill", `<nav><a href="/health">HEALTH</a></nav><ul>${items(["Chris Lake", '<a href="/health">HEALTH</a>', "Kaskade"])}</ul>`, "HEALTH");
+    for (const tag of ["div", "h3", "p"]) is(`a bill whose items wrap the name in <${tag}>`, `<ul>${["Chris Lake", "HEALTH", "Kaskade", "Alesso"].map(n => `<li><${tag}>${n}</${tag}></li>`).join("")}</ul>`, "Alesso | Chris Lake | HEALTH | Kaskade");
+    is("a list inside a list item", `<ul><li>Chris Lake<ul><li>Yoga</li></ul></li>${items(["HEALTH", "Kaskade", "Alesso"])}</ul>`, "Alesso | Chris Lake | HEALTH | Kaskade");
+    for (const rest of [" - deep hypnotic grooves", " | Melodic Techno | Berlin based duo"]) is(`a linked act with "${rest}" beside it`, `<p>${link("Movement")}${rest}</p>`, "Movement");
     is("a heading linked to the act's own page", `<h2>${link("Movement")}</h2><p>Plays on the main stage.</p>`, "Movement");
   }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
