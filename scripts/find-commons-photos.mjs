@@ -59,7 +59,8 @@ const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const LEDGER = join(ROOT, 'data/artist-photos/ledger.json');
 // Generic, per Wikimedia's User-Agent policy (a name and what it does).
-const UA = 'ArtistPhotoLedgerBot/1.0 (openly licensed artist portraits; low rate)';
+// COMMONS_UA names the operator instead, which raises the limit from 10 to 200 requests a minute (then pass --gap 350).
+const UA = process.env.COMMONS_UA || 'ArtistPhotoLedgerBot/1.0 (openly licensed artist portraits; low rate)';
 
 // Music databases: an item with one of these is a musical act.
 // P434 MusicBrainz artist, P1953 Discogs artist, P1902 Spotify artist,
@@ -221,6 +222,14 @@ export function partitionCommonsRows(commonsRows, pageFor, dropped = [], review 
   }
   return { dropped, review };
 }
+// Why a recheck drops a pipeline row by its Wikidata item, or null. The name and
+// occupation rules stand in for a person looking, so a photo chosen by eye is
+// held only to the hold list (and, below, to Commons' own status).
+export function ruleDrop(r, e, hold) {
+  if (hold.has(r.wikidata)) return 'held';
+  if (/^Commons pipeline: chosen by eye/.test(r.reviewedBy || '')) return null;
+  return !namesBilling(r.artist, e) ? 'no-item' : !isMusicAct(e) ? 'no-music-item' : null;
+}
 // The ledger a recheck writes, and the files it unlinks: ONLY dropped rows.
 // A pipeline row dropped by rules 1-2 goes; a hand-reviewed row goes only on
 // Commons' own status. Nothing in review is ever removed.
@@ -275,7 +284,9 @@ const claimIds = (ent, p) => ((ent.claims || {})[p] || [])
   .filter(c => c.rank !== 'deprecated' && c.mainsnak && c.mainsnak.snaktype === 'value')
   .sort((a, b) => (b.rank === 'preferred') - (a.rank === 'preferred'))
   .map(c => c.mainsnak.datavalue.value);
-const label = ent => (ent.labels && ent.labels.en && ent.labels.en.value) || '';
+// Wikidata keeps a name spelled the same in every language once, under "mul", with no English
+// label at all (Dua Lipa, Dec 2026). Reading English alone called every such act unnamed.
+const label = ent => ent.labels?.en?.value || ent.labels?.mul?.value || '';
 const aliases = ent => Object.values(ent.aliases || {}).flat().map(a => a.value);
 const describe = ent => (ent.descriptions && ent.descriptions.en && ent.descriptions.en.value) || '';
 
@@ -334,13 +345,16 @@ async function wmFetch(url) {
   throw new Error('request failed (' + last + '): ' + url.slice(0, 120));
 }
 async function api(base, params) {
-  const url = base + '?' + new URLSearchParams({ format: 'json', maxlag: '20', ...params });
+  let url = base + '?' + new URLSearchParams({ format: 'json', maxlag: '20', ...params });
   // maxlag: the servers ask bots to pause while replication is behind. Reads
   // here use 20 s, since Wikidata's lag often sits near 10 s for long spells.
   // Wikidata often lags for minutes, so wait it out (up to ~10 minutes).
   for (let i = 0; i < 40; i++) {
     const j = await (await wmFetch(url)).json();
     if (!j.error || j.error.code !== 'maxlag') return j;
+    // The Wikidata QUERY SERVICE running behind (an hour, Dec 22 2026) is counted as lag so that
+    // editing bots pause. These are reads and never touch it: ask again without maxlag, same pace.
+    if (j.error.type === 'wikibase-queryservice') { url = base + '?' + new URLSearchParams({ format: 'json', ...params }); continue; }
     if (i % 6 === 0) console.log(`maxlag: ${j.error.lag ?? '?'} s behind, waiting`);
     nextAt = Date.now() + 15000;
   }
@@ -392,14 +406,15 @@ export function parseArgs(argv) {
 
 // --recheck: hold every pipeline row already in the ledger to the current
 // rules 1 and 2, by its recorded Wikidata item, and drop (row and asset) any
-// that no longer clears them. Hand-reviewed rows are never touched.
+// that no longer clears them. Hand-reviewed rows are never touched, and a row
+// chosen by eye goes only if its item is on the hold list.
 async function recheck(args) {
   const ledger = JSON.parse(readFileSync(LEDGER, 'utf8'));
   const pipeline = ledger.filter(r => /^Commons pipeline/.test(r.reviewedBy || '') && r.wikidata);
   if (args.gap) GAP = args.gap;
   const ents = new Map(), ids = [...new Set(pipeline.map(r => r.wikidata))];
   for (let i = 0; i < ids.length; i += 50) {
-    const j = await api(WD, { action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|aliases|claims|descriptions', languages: 'en' });
+    const j = await api(WD, { action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|aliases|claims|descriptions', languages: 'en|mul' });
     for (const [id, e] of Object.entries(j.entities || {})) ents.set(id, e);
   }
   const dropped = [], review = [], kept = [], hold = loadHold();
@@ -407,7 +422,7 @@ async function recheck(args) {
     const e = ents.get(r.wikidata);
     if (!e || e.missing === '') continue;   // not fetched: leave it, report nothing
     kept.push({ artist: r.artist, wikidata: r.wikidata, description: describe(e) });
-    const reason = hold.has(r.wikidata) ? 'held' : !namesBilling(r.artist, e) ? 'no-item' : !isMusicAct(e) ? 'no-music-item' : null;
+    const reason = ruleDrop(r, e, hold);
     if (reason) dropped.push({ artist: r.artist, wikidata: r.wikidata, reason, asset: r.asset, description: describe(e) });
   }
   // Rule 5 holds for every Commons row, hand-reviewed ones too: a deletion
@@ -455,7 +470,7 @@ async function main() {
   // 2. Fetch every candidate item, 50 per request.
   const ids = [...new Set([...cands.values()].flat())], ents = new Map();
   for (let i = 0; i < ids.length; i += 50) {
-    const j = await api(WD, { action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|aliases|claims|descriptions', languages: 'en' });
+    const j = await api(WD, { action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|aliases|claims|descriptions', languages: 'en|mul' });
     for (const [id, e] of Object.entries(j.entities || {})) ents.set(id, e);
   }
   // 3. Apply the match rule.

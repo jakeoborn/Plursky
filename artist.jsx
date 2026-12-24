@@ -479,6 +479,7 @@ function SpiderWeb({ currentArtist, currentStage, similar, onSelectArtist }) {
     const sn = s.name.toLowerCase().trim();
     const edcArtist = ARTISTS.find(ar => {
       const an = ar.name.toLowerCase().trim();
+      if (nameLookupHeld(ar.name)) return false;   // a shared name is not this act
       return an === sn || an.includes(sn) || sn.includes(an);
     });
     const edcStage = edcArtist ? STAGES.find(st => st.id === edcArtist.stage) : null;
@@ -1003,8 +1004,10 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
       })
       .catch(() => setPhase("missing"));
   };
+  // Never looked up, so never "couldn't find": say why and offer the search.
+  const held = !known && nameLookupHeld(name);
   return (
-    <div data-spotify-player={phase} style={{ marginBottom: 18 }}>
+    <div data-spotify-player={held ? "unlinked" : phase} style={{ marginBottom: 18 }}>
       <div className="duo-sect" style={{ marginBottom: 10 }}>Listen</div>
       {phase === "playing" && id ? (
         <iframe
@@ -1014,10 +1017,10 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
           style={{ display: "block", border: "none", borderRadius: 12 }}
         />
-      ) : phase === "missing" ? (
+      ) : held || phase === "missing" ? (
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
           padding: "12px 14px", borderRadius: 12, background: "var(--paper-2)", border: "1px solid var(--line-2)" }}>
-          <span style={{ fontSize: 13, color: "var(--ink-2)" }}>Couldn't find {name} on Spotify.</span>
+          <span style={{ fontSize: 13, color: "var(--ink-2)" }}>{held ? "We haven't confirmed which Spotify profile is " + name + "'s." : "Couldn't find " + name + " on Spotify."}</span>
           <a href={searchUrl} target="_blank" rel="noopener noreferrer" style={{
             fontSize: 13, fontWeight: 600, color: "var(--ink)", textDecoration: "none", whiteSpace: "nowrap" }}>Search ↗</a>
         </div>
@@ -1133,12 +1136,24 @@ function ArtistScreen({ state, setState }) {
     setLfm(undefined); setSetlists(undefined); setYtVideo(undefined); setTmEvents(undefined);
     setMcTracks(undefined); setEdcTracklist(undefined);
     setSlError(false); setYtError(false); setTmError(false);
-    fetchLastfm(lookupName, a.genre).then(setLfm);
-    fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); });
-    fetchYouTubeSet(lookupName).then(setYtVideo).catch(() => { setYtVideo(null); setYtError(true); });
-    fetchTicketmaster(lookupName).then(setTmEvents).catch(() => { setTmEvents([]); setTmError(true); });
-    fetchMixcloud(lookupName).then(setMcTracks);
-    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(setEdcTracklist);
+    // An act no source ties to a profile: nothing is looked up by its name
+    // (nameLookupHeld, chrome.jsx), so no namesake's gigs or videos show.
+    if (nameLookupHeld(lookupName)) {
+      // null setlists hides that section; [] would claim we looked and found none.
+      setLfm(null); setSetlists(null); setYtVideo(null); setTmEvents([]); setMcTracks([]); setEdcTracklist(null);
+      return;
+    }
+    // The sheet stays mounted between artists: a late answer for the last one
+    // must not land on this one.
+    let live = true;
+    const on = fn => v => { if (live) fn(v); };
+    fetchLastfm(lookupName, a.genre).then(on(setLfm));
+    fetchSetlists(lookupName).then(on(setSetlists)).catch(on(() => { setSetlists([]); setSlError(true); }));
+    fetchYouTubeSet(lookupName).then(on(setYtVideo)).catch(on(() => { setYtVideo(null); setYtError(true); }));
+    fetchTicketmaster(lookupName).then(on(setTmEvents)).catch(on(() => { setTmEvents([]); setTmError(true); }));
+    fetchMixcloud(lookupName).then(on(setMcTracks));
+    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(on(setEdcTracklist));
+    return () => { live = false; };
   }, [a.id, activeB2B]);
 
   // Spotify stats: popularity, followers, genres — loaded from cache or fetched alongside photo
@@ -1154,6 +1169,7 @@ function ArtistScreen({ state, setState }) {
   }, [a.id]);
 
   React.useEffect(() => {
+    if (nameLookupHeld(lookupName)) { setSpotifyStats(null); heroPhotoMachine.report(null); return; }
     // Load stats from cache immediately (no network needed)
     let hasCachedStats = false;
     try {
@@ -1243,9 +1259,14 @@ function ArtistScreen({ state, setState }) {
     return !!(token && expires && Date.now() < parseInt(expires));
   };
 
-  // Stop audio and reset when navigating away
+  // Stop audio and reset when navigating away, or to another artist: the sheet
+  // stays mounted between them.
+  const previewVisit = React.useRef(null);   // a new object per visit: the same name can come back
   React.useEffect(() => {
+    previewVisit.current = {};
+    setPreview(null); setPlaying(false);
     return () => {
+      previewVisit.current = null;
       const audio = audioRef.current;
       if (audio) {
         let vol = audio.volume;
@@ -1257,7 +1278,7 @@ function ArtistScreen({ state, setState }) {
         audioRef.current = null;
       }
     };
-  }, []);
+  }, [a.id, activeB2B]);
 
   // Animate waveform while playing
   React.useEffect(() => {
@@ -1272,10 +1293,13 @@ function ArtistScreen({ state, setState }) {
     if (!isSpotifyConnected()) return;
     if (preview === "loading" || preview === "none") return;
 
+    if (nameLookupHeld(lookupName)) { setPreview("none"); return; }
     // First tap — fetch the preview URL
     if (!preview) {
       setPreview("loading");
+      const visit = previewVisit.current;
       const result = await fetchPreviewUrl(lookupName);
+      if (!visit || previewVisit.current !== visit) return;   // moved on while it loaded
       if (!result) { setPreview("none"); return; }
       setPreview(result);
       audioRef.current = new Audio(result.url);
@@ -1665,7 +1689,8 @@ function ArtistScreen({ state, setState }) {
             { id: "artist-section-setlists",   label: "Setlists" },
             { id: "artist-section-similar",    label: "Similar" },
             { id: "artist-section-upcoming",   label: "Upcoming" },
-          ].filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
+          ].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName))
+           .filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
           const [activeChip, setActiveChip] = React.useState(sections[0].id);
           React.useEffect(() => {
             if (!window.IntersectionObserver) return;
@@ -2335,7 +2360,7 @@ function ArtistScreen({ state, setState }) {
 
         {/* ── Setlist history ───────────────────────────────── */}
         <div id="artist-section-setlists" />
-        {SETLISTS_PROXY_URL && (
+        {SETLISTS_PROXY_URL && !nameLookupHeld(lookupName) && (
           <div style={{ marginBottom: 18 }}>
             <div className="duo-sect" style={{ marginBottom: 10, display: "flex", alignItems: "center", gap: 8 }}>
               Setlist history

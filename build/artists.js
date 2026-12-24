@@ -41,7 +41,7 @@ function _useArtSlice(url) {
   return [res, () => setAttempt(a => a + 1)];
 }
 var useArtistDirectory = () => _useArtSlice(_ART_DIR_URL);
-var _artFold = s => window.PlurskyArtistKey.foldKey(s);
+var _artFold = s => window.PlurskyArtistKey.printedKey(s);
 var _artFestShort = name => String(name).replace(/\s+20\d\d$/, "");
 function _artToday() {
   var d = new Date();
@@ -102,7 +102,8 @@ function _ArtFace({
     }
   }, rec ? React.createElement("img", {
     src: rec.url,
-    alt: ""
+    alt: "",
+    style: artistFaceStyle(rec)
   }) : _duoInitials(name));
 }
 function ArtistsDirectoryScreen({
@@ -121,14 +122,16 @@ function ArtistsDirectoryScreen({
   var list = React.useMemo(() => {
     if (!data) return [];
     var fq = q.trim() ? _artFold(q.trim()) : "";
+    var fk = fq && window.PlurskyArtistKey.artistKey(q.trim());
     var fi = fest === "" ? -1 : +fest;
+    var old = new Map(data.artists.filter(a => a.w).map(a => [a.n, a.w]));
     return data.artists.filter(a => {
       if (playing && !a.b.some(b => {
         var d = _artUpcoming(b, today);
         return d && d.startsWith(year);
       })) return false;
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
-      if (fq && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq))) return false;
+      if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || old.has(s) && _artFold(old.get(s)).includes(fq))) return false;
       return true;
     }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
   }, [data, q, playing, fest, today, year]);

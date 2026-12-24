@@ -318,7 +318,7 @@ function _heroWrap(ctx, text, maxW) {
   });
 }
 
-function _drawHeroCard(artist, source) {
+function _drawHeroCard(artist, source, face = null) {
   const W = HERO_CARD_W, H = HERO_CARD_H, PAD = 72;
   const CFG = window.FESTIVAL_CONFIG || {};
   const stage = (window.STAGES || []).find(s => s.id === artist.stage);
@@ -328,7 +328,7 @@ function _drawHeroCard(artist, source) {
   ctx.fillStyle = "#141414";
   ctx.fillRect(0, 0, W, H);
   if (source) {
-    _drawCover(ctx, source, 0, 0, W, H);
+    _drawCover(ctx, source, 0, 0, W, H, face);
     const g = ctx.createLinearGradient(0, H * 0.4, 0, H);
     g.addColorStop(0, "rgba(8,8,8,0)");
     g.addColorStop(1, "rgba(8,8,8,0.88)");
@@ -387,7 +387,7 @@ async function _renderHeroPreview(artist) {
         const im = new Image(); im.crossOrigin = "anonymous";
         im.onload = () => res(im); im.onerror = rej; im.src = rec.url;
       });
-      const c = _drawHeroCard(artist, img);
+      const c = _drawHeroCard(artist, img, rec.face);
       c.getContext("2d").getImageData(0, 0, 1, 1);
       // A licensed ledger photo carries its credit to whoever shows the canvas.
       c._photoCredit = artistPhotoCredit(rec);

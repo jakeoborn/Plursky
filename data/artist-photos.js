@@ -12,6 +12,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/skrillex.webp",
     "sha256": "ef2751f76a907b73476d24dcf92b506a049e4abb43795c5f944a52bc9de19648",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.263,
+      0.446,
+      0.232,
+      0.172,
+      0.738
+    ],
     "url": "./artist-photos/skrillex.webp"
   },
   "lorde": {
@@ -27,6 +34,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/lorde.webp",
     "sha256": "6091532108e72678d2be189c6aa0990a460713c12dc15bfb147b1a0ab078f72b",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.276,
+      0.16,
+      0.337,
+      0.253,
+      0.75
+    ],
     "url": "./artist-photos/lorde.webp"
   },
   "charli-xcx": {
@@ -42,6 +56,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/charli-xcx.webp",
     "sha256": "247f369eaa95bc8434731559497cf6c3dd15604cfaa3f09aee64cf8d84b844b0",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.265,
+      0.188,
+      0.339,
+      0.278,
+      0.819
+    ],
     "url": "./artist-photos/charli-xcx.webp"
   },
   "amyl-and-the-sniffers": {
@@ -57,21 +78,35 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/amyl-and-the-sniffers.webp",
     "sha256": "5d4dd7b34b1454ad2cd6165b670b83114825bbf71e46c2830c96143a5a081183",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.271,
+      0.146,
+      0.043,
+      0.065,
+      1.501
+    ],
     "url": "./artist-photos/amyl-and-the-sniffers.webp"
   },
   "the-war-on-drugs": {
     "artist": "The War On Drugs",
-    "author": "Jeff Marquis",
+    "author": "Julio Enriquez",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_War_on_Drugs_in_Berkeley_CA_on_10-6-17.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_War_on_Drugs_Ogden_Theatre_10.10.14_(15505954752).jpg",
     "reviewedBy": "Plursky artwork research",
-    "reviewedAt": "2026-10-03T17:01:26Z",
+    "reviewedAt": "2026-12-22T18:58:41.280Z",
     "allowExport": false,
     "asset": "artist-photos/the-war-on-drugs.webp",
-    "sha256": "aa929d1e9803fcfe202c3b9039b24a56eea30d15414b0fed196bc80cc1a222f6",
-    "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "sha256": "6fda485c001cf90f17cc055e5d54cda2b9d74f787d74a00d730663d2feee1130",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.483,
+      0.308,
+      0.084,
+      0.127,
+      1.502
+    ],
     "url": "./artist-photos/the-war-on-drugs.webp"
   },
   "kings-of-leon": {
@@ -87,6 +122,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/kings-of-leon.webp",
     "sha256": "4f172fd34812eebe41186a9e0710c665fa595c265174719d391afec47784ef2f",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.454,
+      0.148,
+      0.289,
+      0.107,
+      1.778
+    ],
     "url": "./artist-photos/kings-of-leon.webp"
   },
   "john-summit": {
@@ -102,6 +144,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/john-summit.webp",
     "sha256": "63a5878562ec882de76d7a91094cb7af5f292a3318c813e5334f49712e4150b2",
     "changes": "Rotated to the file's EXIF orientation (6; the 2026-10-04 copy had shipped sideways), cropped to the face (1300px square of the 2419px original at 551,230), resized to 1024px and converted to WebP on 2026-10-11. Display may crop and overlay.",
+    "face": [
+      0.387,
+      0.398,
+      0.263,
+      0.263,
+      1
+    ],
     "url": "./artist-photos/john-summit.webp"
   },
   "laidback-luke": {
@@ -117,6 +166,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/laidback-luke.webp",
     "sha256": "0da163ccc24d92fce772c57fc29ac61a7a97f7360ca203d964d057cf0129fbb4",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.649,
+      0.411,
+      0.085,
+      0.127,
+      1.501
+    ],
     "url": "./artist-photos/laidback-luke.webp"
   },
   "tiesto": {
@@ -132,6 +188,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/tiesto.webp",
     "sha256": "e45f058a6e1a2e021fd430eeb406e5aa246e20bd89a4c7d9fab8d30beecb2b04",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.171,
+      0.219,
+      0.476,
+      0.351,
+      0.737
+    ],
     "url": "./artist-photos/tiesto.webp"
   },
   "ki-ki": {
@@ -147,6 +210,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/ki-ki.webp",
     "sha256": "95acfd67419a9c4251f781b47dbc4973d7ae77c141691a2a3b10e1861dfba365",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.45,
+      0.258,
+      0.042,
+      0.066,
+      1.566
+    ],
     "url": "./artist-photos/ki-ki.webp"
   },
   "luciano": {
@@ -162,21 +232,35 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/luciano.webp",
     "sha256": "5fd3c44c907b7bc9bd5ad0ada71e3abafef5bc911fd3a9487a22a957106ebdbc",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.422,
+      0.493,
+      0.055,
+      0.083,
+      1.501
+    ],
     "url": "./artist-photos/luciano.webp"
   },
   "da-tweekaz": {
     "artist": "Da Tweekaz",
-    "author": "KaiKnight2",
+    "author": "Stefan Brending ( 2eight )",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DaTweekazTomorrowland2024.jpg",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Open_Beatz_-_Da_Tweekaz_-_by_2eight_-DSC_4580.jpg",
     "reviewedBy": "Plursky artwork research",
-    "reviewedAt": "2026-10-11T14:34:23Z",
+    "reviewedAt": "2026-12-22T18:58:41.282Z",
     "allowExport": false,
     "asset": "artist-photos/da-tweekaz.webp",
-    "sha256": "f72ab4c7ffeebc7a892cb42c34aabf8578d3d2de7e0566b2440d14726e1c6f90",
-    "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "sha256": "b7fa7a51e63faf2570481624a3bd60dccdbf663c7782b2249d1f3f690c0dc3cb",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.214,
+      0.38,
+      0.636,
+      0.187,
+      1.497
+    ],
     "url": "./artist-photos/da-tweekaz.webp"
   },
   "chuckie": {
@@ -192,21 +276,28 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/chuckie.webp",
     "sha256": "4193ff217a7ec94b66ce1e629d8baea71cd11066f73a38d917196ccca78e8fce",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.267,
+      0.213,
+      0.395,
+      0.263,
+      0.666
+    ],
     "url": "./artist-photos/chuckie.webp"
   },
   "bone-thugs-n-harmony": {
     "artist": "Bone Thugs-N-Harmony",
-    "author": "Kmilo from NY/TX",
+    "author": "The Come Up Show",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bone_Thugs_N_Harmony.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krayzie_Bone_-_Bone_Thugs-n-Harmony_(21365737206)_(cropped).jpg",
     "reviewedBy": "Plursky artwork research",
-    "reviewedAt": "2026-10-19T13:44:39Z",
+    "reviewedAt": "2026-12-22T18:58:41.282Z",
     "allowExport": false,
     "asset": "artist-photos/bone-thugs-n-harmony.webp",
-    "sha256": "ee16dd1ab1ee894799a4dbc6c1f586961290cce817486e514104848904c13fec",
-    "changes": "Converted to WebP. Display may crop and overlay.",
+    "sha256": "3ce459ead36d02d75f53604a546d0af2cd2c720ed569dd58be7c565493ca7c0e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "url": "./artist-photos/bone-thugs-n-harmony.webp"
   },
   "connan-mockasin": {
@@ -222,6 +313,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/connan-mockasin.webp",
     "sha256": "65899ec5fd0c2b0c627e9b71f96958fd09a47adc0b1c75e3983f2d12d43df8b6",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.419,
+      0.163,
+      0.172,
+      0.115,
+      0.666
+    ],
     "url": "./artist-photos/connan-mockasin.webp"
   },
   "danny-brown": {
@@ -237,6 +335,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/danny-brown.webp",
     "sha256": "8618f2ee94b596e9b55b928db54b27d5191b4295e6cab95879ed20fd5d7b573a",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.46,
+      0.089,
+      0.22,
+      0.147,
+      0.667
+    ],
     "url": "./artist-photos/danny-brown.webp"
   },
   "dj-harvey": {
@@ -252,6 +357,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/dj-harvey.webp",
     "sha256": "021c009da868fd82e59c239bc120e0393eb48bd0424e00c7a355fa3415989e70",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.429,
+      0.21,
+      0.178,
+      0.299,
+      1.676
+    ],
     "url": "./artist-photos/dj-harvey.webp"
   },
   "floating-points": {
@@ -267,6 +379,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/floating-points.webp",
     "sha256": "5ef18d0627f25671809c6d2e5102b6aa03af4b34f2af719bc036646273b10e28",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.681,
+      0.222,
+      0.119,
+      0.163,
+      1.371
+    ],
     "url": "./artist-photos/floating-points.webp"
   },
   "flying-lotus": {
@@ -282,6 +401,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/flying-lotus.webp",
     "sha256": "00f05eb036377e4a9cfecad9b07b7fbad002ba0f34e2d9f10c1332a2b262adc3",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.252,
+      0.328,
+      0.466,
+      0.311,
+      0.667
+    ],
     "url": "./artist-photos/flying-lotus.webp"
   },
   "honey-dijon": {
@@ -297,6 +423,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/honey-dijon.webp",
     "sha256": "c0bc48ebed78cf14ffbf8accfa1713a1d6e3737c134d56eaf0d3a95af59386a9",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.253,
+      0.204,
+      0.433,
+      0.447,
+      1.034
+    ],
     "url": "./artist-photos/honey-dijon.webp"
   },
   "jane-remover": {
@@ -312,6 +445,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/jane-remover.webp",
     "sha256": "6cf4e76713c197da36f77a674676add998137043c8cb5a43eec003ec61e5a115",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.275,
+      0.166,
+      0.238,
+      0.148,
+      0.623
+    ],
     "url": "./artist-photos/jane-remover.webp"
   },
   "lil-kim": {
@@ -327,6 +467,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/lil-kim.webp",
     "sha256": "a775e2caf24f242deed36c2ea54be3455394903faa9747254a1680480c71f1d1",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.394,
+      0.225,
+      0.419,
+      0.322,
+      0.77
+    ],
     "url": "./artist-photos/lil-kim.webp"
   },
   "men-i-trust": {
@@ -342,6 +489,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/men-i-trust.webp",
     "sha256": "a17ac6fc8af89568f3862002dfde98e98661af7152f65fdc23f6f9c883e2c85d",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.281,
+      0.153,
+      0.506,
+      0.172,
+      1.448
+    ],
     "url": "./artist-photos/men-i-trust.webp"
   },
   "parcels": {
@@ -357,21 +511,35 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/parcels.webp",
     "sha256": "beab847b2e8d7dd9ed05e8b040c301d3ffa1d2412064f468c68a0796f8550de5",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.281,
+      0.192,
+      0.529,
+      0.337,
+      1.373
+    ],
     "url": "./artist-photos/parcels.webp"
   },
   "purity-ring": {
     "artist": "Purity Ring",
-    "author": "Henry Laurisch",
+    "author": "Levi Manchak",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melt_2013_-_Purity_Ring-14.jpg",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Purity_Ring_(20279511676).jpg",
     "reviewedBy": "Plursky artwork research",
-    "reviewedAt": "2026-10-19T13:44:39Z",
+    "reviewedAt": "2026-12-22T18:58:41.283Z",
     "allowExport": false,
     "asset": "artist-photos/purity-ring.webp",
-    "sha256": "d4d87444a3f76de01da4a31e04023a72520d72d52fb6c3440059f90d47014949",
-    "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "sha256": "dd6d8854af160be9b1e07812eb16bda3483d38c9d3ae19d830dea631a4ce3f21",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.59,
+      0.495,
+      0.076,
+      0.114,
+      1.497
+    ],
     "url": "./artist-photos/purity-ring.webp"
   },
   "tokischa": {
@@ -387,6 +555,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/tokischa.webp",
     "sha256": "36046d2433d3b4d36f802cc535403b0d5f3ac3040e09dec1e0e8849c43692fe7",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.255,
+      0.153,
+      0.511,
+      0.448,
+      0.876
+    ],
     "url": "./artist-photos/tokischa.webp"
   },
   "charlotte-de-witte": {
@@ -402,6 +577,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/charlotte-de-witte.webp",
     "sha256": "c4f24080a6049bf54cb1b9e4fd44379a2647f4c5f13ffe587c02582df3c37d22",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.464,
+      0.45,
+      0.118,
+      0.095,
+      0.804
+    ],
     "url": "./artist-photos/charlotte-de-witte.webp"
   },
   "four-tet": {
@@ -417,6 +599,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/four-tet.webp",
     "sha256": "585a6deed5a2a118360628221c496c39f8369906019aae3ee0dc822a4f0409f2",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.258,
+      0.249,
+      0.241,
+      0.191,
+      0.795
+    ],
     "url": "./artist-photos/four-tet.webp"
   },
   "kelela": {
@@ -432,6 +621,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/kelela.webp",
     "sha256": "add8921416ab8411e455f56a39ffb1f690e28a9f51b46a7f35425ecdfea2dddf",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.342,
+      0.183,
+      0.337,
+      0.506,
+      1.499
+    ],
     "url": "./artist-photos/kelela.webp"
   },
   "marco-carola": {
@@ -447,6 +643,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/marco-carola.webp",
     "sha256": "8946d0597da0924356f008dc3f27520a0258250a404f64beed37b8a4e2c6e5f3",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.427,
+      0.431,
+      0.236,
+      0.355,
+      1.501
+    ],
     "url": "./artist-photos/marco-carola.webp"
   },
   "rusowsky": {
@@ -477,6 +680,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/seth-troxler.webp",
     "sha256": "01e283141cbaa8d09e44214abaef2a855d81eb7cc5cfe493b7417a6d64177f2b",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.396,
+      0.215,
+      0.132,
+      0.197,
+      1.497
+    ],
     "url": "./artist-photos/seth-troxler.webp"
   },
   "tricky": {
@@ -492,6 +702,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/tricky.webp",
     "sha256": "5f425b459421a151f018dde6ca10e039fb004e186e01e4d43fe17457522c944e",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.559,
+      0.23,
+      0.173,
+      0.115,
+      0.664
+    ],
     "url": "./artist-photos/tricky.webp"
   },
   "underworld": {
@@ -507,6 +724,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/underworld.webp",
     "sha256": "af35e1532903cd415a80c2fdb7c4eac307d90ac23213e3edda25a7c6fc1443e1",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.601,
+      0.187,
+      0.043,
+      0.065,
+      1.51
+    ],
     "url": "./artist-photos/underworld.webp"
   },
   "steve-aoki": {
@@ -522,6 +746,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/steve-aoki.webp",
     "sha256": "1eb79a7119ef186f3dffcc39e0394ffd95d2bb18d4c8f2a895d757e128d455dc",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.313,
+      0.138,
+      0.303,
+      0.249,
+      0.821
+    ],
     "url": "./artist-photos/steve-aoki.webp"
   },
   "zedd": {
@@ -537,6 +768,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/zedd.webp",
     "sha256": "9d04a6fe8986c8b3a71c17e0e8dccef8167df53ea0205411353a34abb7b21368",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.224,
+      0.198,
+      0.495,
+      0.387,
+      0.781
+    ],
     "url": "./artist-photos/zedd.webp"
   },
   "excision": {
@@ -552,6 +790,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/excision.webp",
     "sha256": "c645fe66b3acd747468008f554cad0c59a2bd6329a85a91a33a91c52b2b79dc8",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.389,
+      0.248,
+      0.123,
+      0.194,
+      1.579
+    ],
     "url": "./artist-photos/excision.webp"
   },
   "dimitri-vegas-and-like-mike": {
@@ -567,6 +812,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/dimitri-vegas-and-like-mike.webp",
     "sha256": "f135bbbf0812c3ab7dd2d79bf8e2939f159f1a898d72b4554648b78cc3db2280",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.357,
+      0.398,
+      0.324,
+      0.185,
+      1.501
+    ],
     "url": "./artist-photos/dimitri-vegas-and-like-mike.webp"
   },
   "nina-kraviz": {
@@ -582,6 +834,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/nina-kraviz.webp",
     "sha256": "b3b50a9855c64e381890bd16c66e51a3e5dbaa5f473da0a8fbc9a4d7766cc8f9",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.527,
+      0.235,
+      0.262,
+      0.175,
+      0.667
+    ],
     "url": "./artist-photos/nina-kraviz.webp"
   },
   "richie-hawtin": {
@@ -597,6 +856,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/richie-hawtin.webp",
     "sha256": "ecc3bc3bccfb4ee52b2799c654c555c6735b8a57bbba6c83342a615710c3138c",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.408,
+      0.348,
+      0.16,
+      0.24,
+      1.501
+    ],
     "url": "./artist-photos/richie-hawtin.webp"
   },
   "alok": {
@@ -612,6 +878,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/alok.webp",
     "sha256": "bc5c7de4cd1d00d63313fde056f89931f819e843ebff1920c7a90d5c97947752",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.223,
+      0.225,
+      0.426,
+      0.326,
+      0.765
+    ],
     "url": "./artist-photos/alok.webp"
   },
   "galantis": {
@@ -627,6 +900,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/galantis.webp",
     "sha256": "7451d2c196d52697f730b891705819182381a26ffdbd6ef0a32f19e59c11695f",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.633,
+      0.553,
+      0.046,
+      0.079,
+      1.721
+    ],
     "url": "./artist-photos/galantis.webp"
   },
   "cascada": {
@@ -642,6 +922,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/cascada.webp",
     "sha256": "e9a42903850e0f4289b339160fdc1c62246a2586c74d46c425a275d42319f8f5",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.334,
+      0.182,
+      0.341,
+      0.227,
+      0.666
+    ],
     "url": "./artist-photos/cascada.webp"
   },
   "martin-garrix": {
@@ -657,6 +944,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/martin-garrix.webp",
     "sha256": "58bea8d3f214ca97a93de245028b29bb4235c00c26da630532bfb2fb536c3d84",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.455,
+      0.23,
+      0.16,
+      0.151,
+      0.944
+    ],
     "url": "./artist-photos/martin-garrix.webp"
   },
   "hardwell": {
@@ -672,6 +966,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/hardwell.webp",
     "sha256": "3036b8aefd7bb4a96c09eb1895acd61201c0b85729e9d98a8b85597fd3affc65",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.384,
+      0.384,
+      0.173,
+      0.123,
+      0.707
+    ],
     "url": "./artist-photos/hardwell.webp"
   },
   "kaskade": {
@@ -687,6 +988,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/kaskade.webp",
     "sha256": "28a60775a3683831eb7daf861ddef80a6605765b9929400be8afd0ef398b8b4e",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.322,
+      0.211,
+      0.476,
+      0.357,
+      0.749
+    ],
     "url": "./artist-photos/kaskade.webp"
   },
   "afrojack": {
@@ -702,6 +1010,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/afrojack.webp",
     "sha256": "5b6745f4badcfcb1f77d82f6224798271823c89c2cc727bed9817d3547af3238",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.245,
+      0.352,
+      0.36,
+      0.343,
+      1.443
+    ],
     "url": "./artist-photos/afrojack.webp"
   },
   "alesso": {
@@ -717,6 +1032,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/alesso.webp",
     "sha256": "941bd2f3e6d2fa7d47daba09aed8a05f092f15b6199fde478e6ec23e53ca50d9",
     "changes": "Converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.493,
+      0.169,
+      0.129,
+      0.193,
+      1.504
+    ],
     "url": "./artist-photos/alesso.webp"
   },
   "alan-walker": {
@@ -732,6 +1054,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/alan-walker.webp",
     "sha256": "3687e34e396cee5b1d5ad861c419c9e42b679dd423f3061dc708134610b880de",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.47,
+      0.292,
+      0.36,
+      0.275,
+      0.763
+    ],
     "url": "./artist-photos/alan-walker.webp"
   },
   "alison-wonderland": {
@@ -747,6 +1076,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/alison-wonderland.webp",
     "sha256": "48e6d440a109eed48277d4fdedf7c21ea6c6f01c035403927c7fe321314b5a6c",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.453,
+      0.136,
+      0.126,
+      0.079,
+      0.628
+    ],
     "url": "./artist-photos/alison-wonderland.webp"
   },
   "deorro": {
@@ -762,6 +1098,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/deorro.webp",
     "sha256": "b93d1ec1ace043867a81c96f2bc8767e8d4703fec0e19b62fcd99c63edba74f5",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.24,
+      0.207,
+      0.104,
+      0.155,
+      1.501
+    ],
     "url": "./artist-photos/deorro.webp"
   },
   "boys-noize": {
@@ -777,6 +1120,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/boys-noize.webp",
     "sha256": "d9a47813e7aa99f7f7d8eb68e47c22e88c35b859fc8880dd41405fc32651f338",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.368,
+      0.498,
+      0.25,
+      0.166,
+      0.666
+    ],
     "url": "./artist-photos/boys-noize.webp"
   },
   "slander": {
@@ -792,6 +1142,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/slander.webp",
     "sha256": "401308a7a27b70ed7d818a7eab0ec92893b5b031e406463c6dead32924f203af",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.235,
+      0.532,
+      0.537,
+      0.241,
+      1.499
+    ],
     "url": "./artist-photos/slander.webp"
   },
   "marshmello": {
@@ -822,6 +1179,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/dj-snake.webp",
     "sha256": "9604f8b4ec4a0b57b119ceda110318568e6110b769e34f68f4bfce4f9e27f1ac",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.214,
+      0.372,
+      0.572,
+      0.37,
+      0.647
+    ],
     "url": "./artist-photos/dj-snake.webp"
   },
   "lane-8": {
@@ -837,6 +1201,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/lane-8.webp",
     "sha256": "d7bad009ab4081269259867e07ccc3f864a442bb34d4d698618827a96341f3cf",
     "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.408,
+      0.276,
+      0.285,
+      0.215,
+      0.755
+    ],
     "url": "./artist-photos/lane-8.webp"
   },
   "bleachers": {
@@ -852,6 +1223,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/bleachers.webp",
     "sha256": "71a69a05aeceab1953344ce029ae1b4b7d76ed7935953ffc114e564514386603",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.11,
+      0.202,
+      0.73,
+      0.37,
+      1.198
+    ],
     "url": "./artist-photos/bleachers.webp"
   },
   "brandon-flowers": {
@@ -867,6 +1245,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/brandon-flowers.webp",
     "sha256": "b8e90f83d675e8911e49b762eb6c0ebcaaba171fdb8b24b267e06661a2fb6c5f",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.405,
+      0.165,
+      0.206,
+      0.155,
+      0.754
+    ],
     "url": "./artist-photos/brandon-flowers.webp"
   },
   "rebecca-black": {
@@ -882,6 +1267,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/rebecca-black.webp",
     "sha256": "9b5bc00f11ae30899a0fe17b0b4f71625ed4606ce04512a013c49e09ff641a3f",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.424,
+      0.106,
+      0.249,
+      0.234,
+      0.939
+    ],
     "url": "./artist-photos/rebecca-black.webp"
   },
   "sofi-tukker": {
@@ -897,6 +1289,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/sofi-tukker.webp",
     "sha256": "cd50ec28af30e122226bfb9b03ac32f78a8a9b17ebb00507f2f8d41b31354f8a",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.136,
+      0.193,
+      0.569,
+      0.595,
+      1.401
+    ],
     "url": "./artist-photos/sofi-tukker.webp"
   },
   "the-chainsmokers": {
@@ -912,6 +1311,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/the-chainsmokers.webp",
     "sha256": "0398bbaeb9908c96f3ad8cc6a30b4db725b93e1e940f0e1d9948be309e695e89",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.398,
+      0.236,
+      0.262,
+      0.52,
+      1.501
+    ],
     "url": "./artist-photos/the-chainsmokers.webp"
   },
   "the-xx": {
@@ -927,22 +1333,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/the-xx.webp",
     "sha256": "bcdccd0ec04bbf87205c3b0dcfff048a531b97619a1fc359cd40651c7d9e207b",
     "changes": "Resized to 1024px on the long edge and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.252,
+      0.325,
+      0.075,
+      0.113,
+      1.504
+    ],
     "url": "./artist-photos/the-xx.webp"
   },
   "zeds-dead": {
     "artist": "Zeds Dead",
-    "author": "NSR257",
+    "author": "swimfinfan from Chicago",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeds_deaddddddd.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-10T23:27:45.376Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeds_Dead_au_festival_de_musique_North_Coast.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.284Z",
     "allowExport": false,
     "asset": "artist-photos/zeds-dead.webp",
-    "sha256": "1d83fb0fd08d492a145b501a26c9a19dd0fa7f2c6f84cf1f195131158d481ade",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "f2268ce51b591dffbe7374db35b3a10e2eea28d0bc930b9bb67153ef365a7d83",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3005564",
+    "face": [
+      0.411,
+      0.249,
+      0.106,
+      0.19,
+      1.799
+    ],
     "url": "./artist-photos/zeds-dead.webp"
   },
   "070-shake": {
@@ -975,6 +1395,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "852557f420851a324a9857a3b5e31f2b086871cafdf75587e7e23a2e46641501",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q163819",
+    "face": [
+      0.228,
+      0.237,
+      0.705,
+      0.484,
+      1.269
+    ],
     "url": "./artist-photos/10-000-maniacs.webp"
   },
   "100-gecs": {
@@ -991,6 +1418,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8ae8602b9293c543f0177cef90ca19eddade910a93b611aa4eb7e2caa5921e0d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q67556784",
+    "face": [
+      0.645,
+      0.148,
+      0.159,
+      0.24,
+      1.511
+    ],
     "url": "./artist-photos/100-gecs.webp"
   },
   "2hollis": {
@@ -1007,6 +1441,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b2bb9c716a5ad6605521d874512ed83ba7db359aa9307e5f28e537887ef098fb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q127977668",
+    "face": [
+      0.512,
+      0.155,
+      0.286,
+      0.228,
+      0.8
+    ],
     "url": "./artist-photos/2hollis.webp"
   },
   "3lau": {
@@ -1023,6 +1464,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1ec84d6e62f623a675ab61116afd3723475361557f67e506608ef68d14d2dfde",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16148031",
+    "face": [
+      0.271,
+      0.254,
+      0.44,
+      0.327,
+      0.744
+    ],
     "url": "./artist-photos/3lau.webp"
   },
   "4-strings": {
@@ -1039,6 +1487,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "abfeef2c4c5feeac46805ec30bf6f8ea43e5574a8e0892f34748a6f007c70e3e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q238267",
+    "face": [
+      0.123,
+      0.103,
+      0.529,
+      0.443,
+      0.98
+    ],
     "url": "./artist-photos/4-strings.webp"
   },
   "5-seconds-of-summer": {
@@ -1055,6 +1510,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "75be5a0a738f4389aae10f5c94b749a459ffa6d961a9477c3c51bc7f9755fcb7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4641147",
+    "face": [
+      0.373,
+      0.148,
+      0.475,
+      0.162,
+      1.462
+    ],
     "url": "./artist-photos/5-seconds-of-summer.webp"
   },
   "6lack": {
@@ -1071,6 +1533,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ab0f41137bbc5cdea1c994957a62d4642340eb98dc239113624aace2f9da83dd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27886640",
+    "face": [
+      0.413,
+      0.137,
+      0.116,
+      0.09,
+      0.774
+    ],
     "url": "./artist-photos/6lack.webp"
   },
   "a-ap-ferg": {
@@ -1087,6 +1556,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f93106c57af525b9f8b43a1efd191862f19c069bab518f733bffab8b3a8907c4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15648254",
+    "face": [
+      0.342,
+      0.248,
+      0.335,
+      0.224,
+      0.667
+    ],
     "url": "./artist-photos/a-ap-ferg.webp"
   },
   "a-ap-rocky": {
@@ -1103,6 +1579,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "53407039f6cde78460c6fc410ec8e818da45e6616bed8f246c43f7fe1da4f29e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q129910",
+    "face": [
+      0.357,
+      0.252,
+      0.473,
+      0.347,
+      0.734
+    ],
     "url": "./artist-photos/a-ap-rocky.webp"
   },
   "a-j-croce": {
@@ -1119,6 +1602,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8fc20d87da5f8e16ea70777769db3015edd27684a3f1f767dbe1ba567acd04c6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4647901",
+    "face": [
+      0.299,
+      0.253,
+      0.326,
+      0.435,
+      1.333
+    ],
     "url": "./artist-photos/a-j-croce.webp"
   },
   "a-r-i-z-o-n-a": {
@@ -1135,6 +1625,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "adcd24321f0d0d49001700505fb76fed984c41d9374f471e71c86dca7fadb803",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28606306",
+    "face": [
+      0.395,
+      0.195,
+      0.416,
+      0.256,
+      1.767
+    ],
     "url": "./artist-photos/a-r-i-z-o-n-a.webp"
   },
   "a-thousand-horses": {
@@ -1167,6 +1664,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "25654ea890f2fb437015c2b38a097b95ac110c2b723e54de8463050d4cf6c73b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q277976",
+    "face": [
+      0.428,
+      0.262,
+      0.19,
+      0.225,
+      1.188
+    ],
     "url": "./artist-photos/a-trak.webp"
   },
   "abhi-the-nomad": {
@@ -1183,6 +1687,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d83cfee0edd450b520203bcdc8524fc835881d64b90e87232a22cfaa890c5eba",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113195586",
+    "face": [
+      0.367,
+      0.094,
+      0.3,
+      0.347,
+      1.157
+    ],
     "url": "./artist-photos/abhi-the-nomad.webp"
   },
   "above-and-beyond": {
@@ -1199,6 +1710,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "455b92ec3ac07a05976b42e0ee9337984a03f8431d095ed8edc26d073ba99e3b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q323187",
+    "face": [
+      0.474,
+      0.172,
+      0.299,
+      0.387,
+      1.684
+    ],
     "url": "./artist-photos/above-and-beyond.webp"
   },
   "absolutely": {
@@ -1215,6 +1733,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ed9fcbe5d5074be84ee22c78042f6ef98d505440864e81229926e4b83de161dd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q133639851",
+    "face": [
+      0.377,
+      0.159,
+      0.245,
+      0.243,
+      0.992
+    ],
     "url": "./artist-photos/absolutely.webp"
   },
   "ace-ventura": {
@@ -1231,6 +1756,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8ab9095ed649e155ec5d70363a327095129f13d3dea72a1155d1e078ea3a1b4c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135932234",
+    "face": [
+      0.386,
+      0.62,
+      0.117,
+      0.088,
+      0.75
+    ],
     "url": "./artist-photos/ace-ventura.webp"
   },
   "adam-beyer": {
@@ -1247,54 +1779,82 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "105822a63f93492228466a19a6f6a11bd5f56c55d69492d889a5972c312975b6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q261641",
+    "face": [
+      0.583,
+      0.204,
+      0.264,
+      0.175,
+      0.666
+    ],
     "url": "./artist-photos/adam-beyer.webp"
   },
   "adia-victoria": {
     "artist": "Adia Victoria",
-    "author": "Andy Witchger",
+    "author": "iZilla at flickR",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adia_Victoria_(48166736116).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:21:10.836Z",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adia_Victoria_at_Privatclub_(32506631337).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.285Z",
     "allowExport": false,
     "asset": "artist-photos/adia-victoria.webp",
-    "sha256": "f6fb80c6c90dd8b2ff81363c1638c7d134cc8539610e729e8fdabe7f44e71c83",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "e0b6279f9283074c0a4640d077600aee89f431384fb50a60f195bf8a9ae5e478",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24005919",
+    "face": [
+      0.178,
+      0.05,
+      0.2,
+      0.266,
+      1.333
+    ],
     "url": "./artist-photos/adia-victoria.webp"
   },
   "afi": {
     "artist": "AFI",
-    "author": "SomewhatDamaged2",
+    "author": "Moses",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AFI_in_concert,_July_2006.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:21:23.817Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_moses_namkung_-_AFI-5.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.285Z",
     "allowExport": false,
     "asset": "artist-photos/afi.webp",
-    "sha256": "111627308604632db67466e6b9c4ecb527c76ce0f7df7e6c1cce4cb54209aaa8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "328ea9825086ab68e304080d335b81691e62fe566e1c2ed1f00902db3787fc14",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q292061",
+    "face": [
+      0.39,
+      0.144,
+      0.1,
+      0.15,
+      1.502
+    ],
     "url": "./artist-photos/afi.webp"
   },
   "ajr": {
     "artist": "AJR",
-    "author": "Elsi Delgado",
+    "author": "The NEW 96.5",
     "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AJR_Bang_Powidz_2023.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:21:30.354Z",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AJR_in_2022.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.285Z",
     "allowExport": false,
     "asset": "artist-photos/ajr.webp",
-    "sha256": "bca4e4bd3c022420ea5748c0ed4dcbd07566bf870cd4cbe6c20820759d09105d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1741c1fd5f28352763706a23fc6443582b1a1f9a50d3c7577b808f5bee816f73",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16154058",
+    "face": [
+      0.414,
+      0.152,
+      0.403,
+      0.196,
+      1.779
+    ],
     "url": "./artist-photos/ajr.webp"
   },
   "ak1200": {
@@ -1311,6 +1871,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bd6483c407d7210c0acebd7cdf78a1aa9e560169a3742d85fa4b6a58ca08f759",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4652137",
+    "face": [
+      0.61,
+      0.195,
+      0.39,
+      0.396,
+      0.909
+    ],
     "url": "./artist-photos/ak1200.webp"
   },
   "alabama-shakes": {
@@ -1327,6 +1894,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "38c127cbc8570b46f8fcffa4fbb0d7d2a4df24377f6a36e8c968f7afb181a09f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1933051",
+    "face": [
+      0.185,
+      0.129,
+      0.664,
+      0.349,
+      0.943
+    ],
     "url": "./artist-photos/alabama-shakes.webp"
   },
   "alan-fitzpatrick": {
@@ -1343,6 +1917,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "da8e79c40d9309633f585c082fb3db671642f6e40b8356b957680e519dc81ee2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19959454",
+    "face": [
+      0.44,
+      0.24,
+      0.201,
+      0.201,
+      1
+    ],
     "url": "./artist-photos/alan-fitzpatrick.webp"
   },
   "alanis-morissette": {
@@ -1359,6 +1940,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "130e7d7782955d6df4def35d1b077301bef9e520a7181321d9f2177e11bc5fad",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q130742",
+    "face": [
+      0.154,
+      0.113,
+      0.434,
+      0.342,
+      0.789
+    ],
     "url": "./artist-photos/alanis-morissette.webp"
   },
   "albert-hammond-jr": {
@@ -1375,6 +1963,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b88ce5508c6a8e3e14d73d0350b02d175e3bc67a930c2f65ac9fec9473cab18b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q597936",
+    "face": [
+      0.362,
+      0.187,
+      0.234,
+      0.193,
+      0.824
+    ],
     "url": "./artist-photos/albert-hammond-jr.webp"
   },
   "aldo-nova": {
@@ -1391,6 +1986,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3fe0512c94b6869ae41ca535fb268a5447a7c861de74c6a8e229e710d1699283",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q717638",
+    "face": [
+      0.472,
+      0.191,
+      0.091,
+      0.068,
+      0.75
+    ],
     "url": "./artist-photos/aldo-nova.webp"
   },
   "alejandro-escovedo": {
@@ -1407,6 +2009,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6734fff324fccd8f9ab6ac4d46377279727547a63278fb48577ff24d904def46",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q974936",
+    "face": [
+      0.186,
+      0.269,
+      0.419,
+      0.314,
+      0.75
+    ],
     "url": "./artist-photos/alejandro-escovedo.webp"
   },
   "alessia-cara": {
@@ -1423,6 +2032,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0584d2f59e1b67706346afb1fd862bfde5231a6bee2602a8fe9a0f7e51bd2568",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20090091",
+    "face": [
+      0.333,
+      0.087,
+      0.335,
+      0.212,
+      0.634
+    ],
     "url": "./artist-photos/alessia-cara.webp"
   },
   "alex-m-o-r-p-h": {
@@ -1439,6 +2055,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e6acbc564a8abb7f687e53a841c6937086aaf57e6d690e86f6da8d807a40b1d3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106025",
+    "face": [
+      0.181,
+      0.204,
+      0.314,
+      0.559,
+      1.779
+    ],
     "url": "./artist-photos/alex-m-o-r-p-h.webp"
   },
   "alex-warren": {
@@ -1455,6 +2078,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a9cd69dd21279171f5c428b3b74867db509143493b6f64dd14820766ec9870fa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q121842162",
+    "face": [
+      0.474,
+      0.157,
+      0.237,
+      0.166,
+      0.702
+    ],
     "url": "./artist-photos/alex-warren.webp"
   },
   "ali-sethi": {
@@ -1471,6 +2101,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6d7f2f3b6436986f9122e860cdb56ec7320d3b03a050d7fc3a42f4220eb7a2b8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20979380",
+    "face": [
+      0.425,
+      0.216,
+      0.143,
+      0.107,
+      0.75
+    ],
     "url": "./artist-photos/ali-sethi.webp"
   },
   "alice-merton": {
@@ -1487,6 +2124,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "44678cf87df1027f3607dc756553551c11af8d1e97fb5ce4fd091feb59742ef2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29016765",
+    "face": [
+      0.248,
+      0.241,
+      0.447,
+      0.335,
+      0.75
+    ],
     "url": "./artist-photos/alice-merton.webp"
   },
   "aliyah-s-interlude": {
@@ -1503,6 +2147,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5dae6eb8ca8ccea57bf46d6c946ccd6b68cc4988ca24ba8507c04d66de742def",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q123230271",
+    "face": [
+      0.419,
+      0.26,
+      0.444,
+      0.327,
+      0.736
+    ],
     "url": "./artist-photos/aliyah-s-interlude.webp"
   },
   "all-time-low": {
@@ -1535,6 +2186,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "323348e9d3aed5212d0ad32e18613299ca63c112bb49748844ac1146634e2281",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29035316",
+    "face": [
+      0.334,
+      0.144,
+      0.226,
+      0.181,
+      0.799
+    ],
     "url": "./artist-photos/allan-rayman.webp"
   },
   "allison-ponthier": {
@@ -1551,6 +2209,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "dd618e61f998a7957f071a60b72fe49cc1bae53369581890b3d3cd247b9d9a6e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q108655440",
+    "face": [
+      0.401,
+      0.099,
+      0.187,
+      0.149,
+      0.8
+    ],
     "url": "./artist-photos/allison-ponthier.webp"
   },
   "alpha-9": {
@@ -1567,6 +2232,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2882ebb4b8f2219977233888839a465c0b7776bf8487074c6ad323292ad3208b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q715890",
+    "face": [
+      0.427,
+      0.197,
+      0.199,
+      0.147,
+      0.741
+    ],
     "url": "./artist-photos/alpha-9.webp"
   },
   "alphabet-rockers": {
@@ -1583,21 +2255,28 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a2ac4bba021a21c574698796d7d8ddab46929257c03267535ae5d2274953e32c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q131926903",
+    "face": [
+      0.192,
+      0.144,
+      0.583,
+      0.482,
+      1.582
+    ],
     "url": "./artist-photos/alphabet-rockers.webp"
   },
   "alt-j": {
     "artist": "alt-J",
-    "author": "Josh Torn",
+    "author": "Drew de F Fawkes",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alt-J_Fall_Tour_2015_live_in_Charlotte.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:23:33.880Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alt-J,_Pryzm,_Kingston_(52132709047).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.285Z",
     "allowExport": false,
     "asset": "artist-photos/alt-j.webp",
-    "sha256": "67b0edf03bd471b31b44b6fab1ea8a784380b3f7c2f92d61cfb628dd6aed82c8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "487777d6c51e4c949d70332101243606708fc7c71bde1adcfe6863a4ba019c02",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q47996",
     "url": "./artist-photos/alt-j.webp"
   },
@@ -1615,6 +2294,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4bcb8fe7eeb5c58ce9030d20885848a5f47898dd90afeb2c0822d67977f1a829",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17437642",
+    "face": [
+      0.096,
+      0.272,
+      0.519,
+      0.173,
+      1.502
+    ],
     "url": "./artist-photos/alvvays.webp"
   },
   "aly-and-fila": {
@@ -1631,6 +2317,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "54cc0e431a090858879ade1f9a0b29a0574539453af3f406c5eced69a4743b2f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q449985",
+    "face": [
+      0.122,
+      0.377,
+      0.128,
+      0.244,
+      1.915
+    ],
     "url": "./artist-photos/aly-and-fila.webp"
   },
   "amaarae": {
@@ -1639,14 +2332,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmaaraeLive.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:23:53.420Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmaaraeLive_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.286Z",
     "allowExport": false,
     "asset": "artist-photos/amaarae.webp",
-    "sha256": "a2b77e81c957e1a7663f8e372052488f3266954dfeefca9a78e1018b24183bed",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "69bd4c2df7c9672cdd7b8858d92de9881ba55184d3d8669b9620b781ba1f672d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q72516952",
+    "face": [
+      0.338,
+      0.175,
+      0.199,
+      0.168,
+      0.843
+    ],
     "url": "./artist-photos/amaarae.webp"
   },
   "amanda-shires": {
@@ -1663,6 +2363,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d49efad49f33a092006b64dd86745800e9f095062fb91148528efb7b41f86be7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4739762",
+    "face": [
+      0.26,
+      0.126,
+      0.304,
+      0.197,
+      0.647
+    ],
     "url": "./artist-photos/amanda-shires.webp"
   },
   "amason": {
@@ -1679,6 +2386,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e4b8223d2f1e70dbb2c24559a1c52ff81c088d146f902b215ec3e44e97d13266",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15944662",
+    "face": [
+      0.38,
+      0.14,
+      0.211,
+      0.173,
+      0.82
+    ],
     "url": "./artist-photos/amason.webp"
   },
   "amber-mark": {
@@ -1695,6 +2409,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f86ca7cda4f7fe7f20c9378407f233ea6a8c969e2646f4a73780a578c45e209f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q76995134",
+    "face": [
+      0.436,
+      0.163,
+      0.293,
+      0.236,
+      0.805
+    ],
     "url": "./artist-photos/amber-mark.webp"
   },
   "amelie-lens": {
@@ -1711,6 +2432,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e0c36615123d274bf7c3ffc13ca6fc82637478fd592867e9b2ff367de01da9e3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27902902",
+    "face": [
+      0.151,
+      0.285,
+      0.421,
+      0.286,
+      1.366
+    ],
     "url": "./artist-photos/amelie-lens.webp"
   },
   "amen-dunes": {
@@ -1727,6 +2455,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ce60c81a3033928512a770831d2b6e6afd5c44346e59896bc229b7f72156024c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24077684",
+    "face": [
+      0.539,
+      0.188,
+      0.069,
+      0.103,
+      1.502
+    ],
     "url": "./artist-photos/amen-dunes.webp"
   },
   "american-aquarium": {
@@ -1743,6 +2478,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5b413bcbda971d5a6f110a0a299b110ff186a42e78d74a88f25d8437c18f09fc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16970749",
+    "face": [
+      0.162,
+      0.54,
+      0.338,
+      0.092,
+      1.333
+    ],
     "url": "./artist-photos/american-aquarium.webp"
   },
   "amira-elfeky": {
@@ -1759,6 +2501,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "60aa1e158a1826056a93792f83510d82a65363b53e91990fe65eaa8446a57cad",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q133818873",
+    "face": [
+      0.415,
+      0.156,
+      0.256,
+      0.192,
+      0.75
+    ],
     "url": "./artist-photos/amira-elfeky.webp"
   },
   "amy-shark": {
@@ -1775,6 +2524,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1a34ae9b73d05c41772ac9333b3612eae0abd0b5bbc5475c5a37a527160afefe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28530098",
+    "face": [
+      0.335,
+      0.128,
+      0.262,
+      0.194,
+      0.741
+    ],
     "url": "./artist-photos/amy-shark.webp"
   },
   "anabel-englund": {
@@ -1791,6 +2547,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "41018671782381390d4013d0f39be6f20d1fb3c01f0e1d2e659a91c429b2f1fe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q58501689",
+    "face": [
+      0.335,
+      0.364,
+      0.182,
+      0.301,
+      1.65
+    ],
     "url": "./artist-photos/anabel-englund.webp"
   },
   "anderson-east": {
@@ -1807,6 +2570,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d0b0ebc7cfc40e866d539aca1b8f45ccd6d14fec0c373c063dd5815b4c2b3eb0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19665390",
+    "face": [
+      0.465,
+      0.118,
+      0.279,
+      0.157,
+      0.562
+    ],
     "url": "./artist-photos/anderson-east.webp"
   },
   "andra-day": {
@@ -1823,6 +2593,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1d2deb88b36c6ceccc832a6a6928b38c812ccddce411f77cc809133de739c87e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21004826",
+    "face": [
+      0.255,
+      0.226,
+      0.424,
+      0.318,
+      0.75
+    ],
     "url": "./artist-photos/andra-day.webp"
   },
   "andrew-bayer": {
@@ -1839,6 +2616,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ebaf2cfc92d10a0009c2014bc7b43bf4b3537ab59499a16794056a3db3bf8fee",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23710573",
+    "face": [
+      0.426,
+      0.308,
+      0.177,
+      0.265,
+      1.497
+    ],
     "url": "./artist-photos/andrew-bayer.webp"
   },
   "andrew-bird": {
@@ -1855,6 +2639,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "32da9d64c5df47dbc0849174d281c9a1b8e8faaa5c31123d8883aef2dfcb0474",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q503783",
+    "face": [
+      0.354,
+      0.234,
+      0.233,
+      0.233,
+      1
+    ],
     "url": "./artist-photos/andrew-bird.webp"
   },
   "andrew-rayel": {
@@ -1871,6 +2662,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7f089018e53e03089f0aa136910e45f5c74af18ea88be5284d0830fbd431fd07",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1095397",
+    "face": [
+      0.463,
+      0.4,
+      0.148,
+      0.119,
+      0.806
+    ],
     "url": "./artist-photos/andrew-rayel.webp"
   },
   "andromedik": {
@@ -1887,6 +2685,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "65452bc0124a2c1e8bc8a946b3c3f133cc793487ade152853a4901bde7a16ca2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124027031",
+    "face": [
+      0.562,
+      0.347,
+      0.108,
+      0.101,
+      0.936
+    ],
     "url": "./artist-photos/andromedik.webp"
   },
   "andy-c": {
@@ -1903,6 +2708,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3fe1d77e16b474a8666d720d49aef051729193bf5590d2d0b62e4a6416c36e26",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q387288",
+    "face": [
+      0.013,
+      0.277,
+      0.987,
+      0.505,
+      0.497
+    ],
     "url": "./artist-photos/andy-c.webp"
   },
   "anetha": {
@@ -1935,6 +2747,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "03d60c379882d9b32c39542710899434dc62a331dfce267320ec826c82830d88",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q108201194",
+    "face": [
+      0.279,
+      0.248,
+      0.497,
+      0.331,
+      0.667
+    ],
     "url": "./artist-photos/anfisa-letyago.webp"
   },
   "angel-olsen": {
@@ -1951,6 +2770,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "45fdb9c5f937795ce503a186b08bfbf082aa306139044593e4060baf64cc331c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6462653",
+    "face": [
+      0.364,
+      0.166,
+      0.112,
+      0.168,
+      1.502
+    ],
     "url": "./artist-photos/angel-olsen.webp"
   },
   "angerfist": {
@@ -1983,6 +2809,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e177c1c5a99a8a73f74ce39aecc4eeca97a154118b94da3c0736ba97f6498921",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q99678050",
+    "face": [
+      0.508,
+      0.286,
+      0.228,
+      0.158,
+      0.693
+    ],
     "url": "./artist-photos/anyma.webp"
   },
   "apashe": {
@@ -1999,38 +2832,59 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "032497c1f1a2343c4f2790bb68a927baf6622abb0151eb7376b7784cf25474e7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q59459300",
+    "face": [
+      0.43,
+      0.489,
+      0.167,
+      0.134,
+      0.8
+    ],
     "url": "./artist-photos/apashe.webp"
   },
   "arctic-monkeys": {
     "artist": "Arctic Monkeys",
-    "author": "Bill Ebbesen",
+    "author": "Raph_PH",
     "source": "commons",
-    "license": "CC-BY-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arctic_Monkeys_-_Orange_Stage_-_Roskilde_Festival_2014.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:26:22.946Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ArcticMonkeysRAH070618_(12)_(42624122242).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.286Z",
     "allowExport": false,
     "asset": "artist-photos/arctic-monkeys.webp",
-    "sha256": "5013ecbd4861ecc48ef61f3c876a502f57e1a519b87c6b2c82ddf25919817dfa",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "f8d46d8ba98cbbf3c8532a51e79d5a40c1f6d566941d243a365dcf7a9070ab0b",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q170599",
+    "face": [
+      0.491,
+      0.146,
+      0.049,
+      0.087,
+      1.786
+    ],
     "url": "./artist-photos/arctic-monkeys.webp"
   },
   "arkells": {
     "artist": "Arkells",
-    "author": "Arun Agrawal",
+    "author": "Levi Manchak",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Band_Stage_(83567095).jpeg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:26:29.484Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arkells_(30835015197).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.286Z",
     "allowExport": false,
     "asset": "artist-photos/arkells.webp",
-    "sha256": "90d333caca8edeac1cc669ca131cce76824e932ac71e971dfae46f7ddeaae149",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "eb101d9a4cd8d73219cdf8bb978464d72961687a0f2eb4ebe0bf2588827a41d9",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2861571",
+    "face": [
+      0.299,
+      0.204,
+      0.044,
+      0.066,
+      1.497
+    ],
     "url": "./artist-photos/arkells.webp"
   },
   "arlo-parks": {
@@ -2047,6 +2901,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bf0d1143c9dcaae266db3c6fc8fa25488a74c2087fa4a12e60cf3be3d304bca5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q79097672",
+    "face": [
+      0.249,
+      0.185,
+      0.455,
+      0.342,
+      0.752
+    ],
     "url": "./artist-photos/arlo-parks.webp"
   },
   "armand-van-helden": {
@@ -2063,6 +2924,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "42fd165d99fb73eb9f3ba8a520230bf7bd0c3644290a81da8de1cfd6618ce43c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q437559",
+    "face": [
+      0.401,
+      0.274,
+      0.149,
+      0.119,
+      0.801
+    ],
     "url": "./artist-photos/armand-van-helden.webp"
   },
   "armani-white": {
@@ -2079,6 +2947,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f2442efab24461016d68633a3cac5c365d5d628db49805fc07c1b4e9d0141d73",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113953210",
+    "face": [
+      0.241,
+      0.21,
+      0.345,
+      0.274,
+      0.795
+    ],
     "url": "./artist-photos/armani-white.webp"
   },
   "armin-van-buuren": {
@@ -2095,6 +2970,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "22938429d07df9d3116de3e72e0ee6d3e0b0d5f8b5be8ad147fc4e9bc3357f99",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q62617",
+    "face": [
+      0.464,
+      0.145,
+      0.186,
+      0.138,
+      0.742
+    ],
     "url": "./artist-photos/armin-van-buuren.webp"
   },
   "armnhmr": {
@@ -2111,6 +2993,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4afc247ec788d97f30acc6b411757267aad4d4ed90c1cd77f5623fbbeb26462f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q122570791",
+    "face": [
+      0.4,
+      0.327,
+      0.265,
+      0.142,
+      1.502
+    ],
     "url": "./artist-photos/armnhmr.webp"
   },
   "arty": {
@@ -2127,6 +3016,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2882ebb4b8f2219977233888839a465c0b7776bf8487074c6ad323292ad3208b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q715890",
+    "face": [
+      0.427,
+      0.197,
+      0.199,
+      0.147,
+      0.741
+    ],
     "url": "./artist-photos/arty.webp"
   },
   "arum-rae": {
@@ -2143,6 +3039,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "54b6c372a4cc489cc994a867141f4fdb9f4f5c3542a9a68da29d36d4be1ef42f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26258465",
+    "face": [
+      0.31,
+      0.183,
+      0.147,
+      0.175,
+      1.188
+    ],
     "url": "./artist-photos/arum-rae.webp"
   },
   "asgeir": {
@@ -2159,6 +3062,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "adc4434e20cbc22b350fcc25acdb75c2bafc76207221b4f94381242f0ec725f6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q8077002",
+    "face": [
+      0.276,
+      0.16,
+      0.181,
+      0.169,
+      0.938
+    ],
     "url": "./artist-photos/asgeir.webp"
   },
   "asha-banks": {
@@ -2175,6 +3085,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c933d64ee27c7692b572088ced9d8c86797e70aa24f8d868b01516baf4b8fae0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113336396",
+    "face": [
+      0.423,
+      0.244,
+      0.434,
+      0.264,
+      0.608
+    ],
     "url": "./artist-photos/asha-banks.webp"
   },
   "ashley-cleveland": {
@@ -2191,6 +3108,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d9fafc2b68b50d78d196c97d8f40439b011aa0c5d629b3f5dcb90131389d6c21",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4805393",
+    "face": [
+      0.356,
+      0.218,
+      0.2,
+      0.133,
+      0.665
+    ],
     "url": "./artist-photos/ashley-cleveland.webp"
   },
   "astrix": {
@@ -2207,6 +3131,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c848c396e3328e2659b2cac4cb7c543ea9e2e2f75d89d6530ffe505e603dc7a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2292862",
+    "face": [
+      0.291,
+      0.452,
+      0.21,
+      0.151,
+      0.723
+    ],
     "url": "./artist-photos/astrix.webp"
   },
   "atb": {
@@ -2223,22 +3154,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "83a6110636c950dc32a4a4a7af93c459ec4953dd2fe6faed31f620db9d418a44",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q77002",
+    "face": [
+      0.443,
+      0.249,
+      0.157,
+      0.125,
+      0.797
+    ],
     "url": "./artist-photos/atb.webp"
   },
   "atlas-genius": {
     "artist": "Atlas Genius",
-    "author": "Nan Palmero",
+    "author": "Neon Tommy",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Genius_April_2013.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:28:07.022Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Genius_2013.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.286Z",
     "allowExport": false,
     "asset": "artist-photos/atlas-genius.webp",
-    "sha256": "08cdb3926026b1fa131fb90b301835db71341ab567fbe2bad257d536b20779f2",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1b7e39e6a12b4c3302103e93ba796c3b8bc5079be8b7b768d71b563bdbd32c19",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4816806",
+    "face": [
+      0.357,
+      0.168,
+      0.045,
+      0.068,
+      1.502
+    ],
     "url": "./artist-photos/atlas-genius.webp"
   },
   "atmozfears": {
@@ -2255,6 +3200,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "23176eeb908499cbffa098a9fbca340e5f340e6c2501775821dfeb7331cff9b8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q13430882",
+    "face": [
+      0.552,
+      0.422,
+      0.296,
+      0.198,
+      0.671
+    ],
     "url": "./artist-photos/atmozfears.webp"
   },
   "atoms-for-peace": {
@@ -2287,6 +3239,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9eefd855542d5562f015f846644c45906417ca2d9ef3c16399a8a9f2410f1b72",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q58040765",
+    "face": [
+      0.295,
+      0.251,
+      0.52,
+      0.416,
+      0.8
+    ],
     "url": "./artist-photos/au5.webp"
   },
   "audien": {
@@ -2303,6 +3262,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "81706af48a2dfa7b22b8d9babd8561a74bec4f0d8c3ca7a226b8f298ea29837c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16146616",
+    "face": [
+      0.255,
+      0.209,
+      0.227,
+      0.152,
+      0.667
+    ],
     "url": "./artist-photos/audien.webp"
   },
   "audrey-hobert": {
@@ -2319,6 +3285,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b81bd5668b8a227395f728075b8d7888cdc80b81fd305d5bc9f3174a34021aab",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q134452289",
+    "face": [
+      0.17,
+      0.105,
+      0.64,
+      0.216,
+      1.247
+    ],
     "url": "./artist-photos/audrey-hobert.webp"
   },
   "audrey-nuna": {
@@ -2335,6 +3308,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "772a2424afec1975fe31187515794f50bd9f9edff417f54cbd2181c2578de758",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105538243",
+    "face": [
+      0.463,
+      0.118,
+      0.119,
+      0.095,
+      0.8
+    ],
     "url": "./artist-photos/audrey-nuna.webp"
   },
   "autre-ne-veut": {
@@ -2351,22 +3331,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "951953f2e187900f7dc586369c78b9f6e9af587b8fb068986f3f2a58bb837ee0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16150375",
+    "face": [
+      0.401,
+      0.249,
+      0.086,
+      0.114,
+      1.333
+    ],
     "url": "./artist-photos/autre-ne-veut.webp"
   },
   "awolnation": {
     "artist": "Awolnation",
-    "author": "Jtan484",
+    "author": "Gretchen McCarty",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AWOLNATION_in_performance_(Los_Angeles,_2012).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:28:59.039Z",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Awolnation_at_Spangdahlem_Air_Base_9180205_(Aaron_Bruno).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.287Z",
     "allowExport": false,
     "asset": "artist-photos/awolnation.webp",
-    "sha256": "fb987ce343a283fb3eaf57787e285030e9502d70d1775236fce1d937c8cc69f4",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "dd136d7ea6f0e3758d44096bff5d123554d3c876969606a327d1df6014705676",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q66413",
+    "face": [
+      0.348,
+      0.157,
+      0.327,
+      0.245,
+      0.751
+    ],
     "url": "./artist-photos/awolnation.webp"
   },
   "baauer": {
@@ -2383,6 +3377,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8f846b1715ce09caba253d0fa99af54acadf098e75f3b5137f82de9132cdbb5b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4671711",
+    "face": [
+      0.154,
+      0.217,
+      0.203,
+      0.189,
+      0.928
+    ],
     "url": "./artist-photos/baauer.webp"
   },
   "baby-jesus": {
@@ -2399,6 +3400,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a73a0bc8d325585681cec85aecf7a91d94038fb796a1d1a2034f948c53f565da",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q62107457",
+    "face": [
+      0.283,
+      0.21,
+      0.529,
+      0.349,
+      0.66
+    ],
     "url": "./artist-photos/baby-jesus.webp"
   },
   "bad-nerves": {
@@ -2407,30 +3415,44 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Nerves_2026-8.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:29:25.099Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Nerves_2026-7.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.287Z",
     "allowExport": false,
     "asset": "artist-photos/bad-nerves.webp",
-    "sha256": "2be98dd0a4d72b1d78288d8707ca16451e6db74276dc3dd326a3307769dd35c9",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1b54920280259a8875665b9fb11403b405d974d3fc7cac8623d34b7649f941c5",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q136378455",
+    "face": [
+      0.492,
+      0.217,
+      0.134,
+      0.107,
+      0.8
+    ],
     "url": "./artist-photos/bad-nerves.webp"
   },
   "bad-suns": {
     "artist": "Bad Suns",
-    "author": "Floatjon",
+    "author": "Steve",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Suns_in_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:29:31.512Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Suns-1.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.287Z",
     "allowExport": false,
     "asset": "artist-photos/bad-suns.webp",
-    "sha256": "c392c36ec0649d065243dafbd52b7ff69461910b8b1baf2301c746b5ea4d7927",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "64fecef44b88c9ef54a78cd97dc6782566462d17ae17d50dcc13b0896a1a96f2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17514497",
+    "face": [
+      0.399,
+      0.188,
+      0.155,
+      0.103,
+      0.667
+    ],
     "url": "./artist-photos/bad-suns.webp"
   },
   "badbadnotgood": {
@@ -2447,6 +3469,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "36d057a0256b59fa08c329a316ca29a07fb7df5a50ca4c5d213ef012a9979962",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4840142",
+    "face": [
+      0.1,
+      0.129,
+      0.369,
+      0.217,
+      2.336
+    ],
     "url": "./artist-photos/badbadnotgood.webp"
   },
   "bahamas": {
@@ -2463,6 +3492,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "56fbeef087a742e7b046b41b12f80be5f6d27e2264dd68a1129328864c76b352",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4842324",
+    "face": [
+      0.332,
+      0.127,
+      0.194,
+      0.151,
+      0.776
+    ],
     "url": "./artist-photos/bahamas.webp"
   },
   "band-of-horses": {
@@ -2479,6 +3515,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5df354bba77a20181846ee74ef9fcb69ca3d08c2693da03cdaf50c5f255ef542",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q806235",
+    "face": [
+      0.317,
+      0.33,
+      0.301,
+      0.153,
+      1.773
+    ],
     "url": "./artist-photos/band-of-horses.webp"
   },
   "banks-and-steelz": {
@@ -2511,6 +3554,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ee2b42f9e0bde5bfb5dd37bf794dcae0e5150f0fd4cd5f7eb2bc196a9bbcdf48",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2886780",
+    "face": [
+      0.279,
+      0.215,
+      0.275,
+      0.22,
+      0.8
+    ],
     "url": "./artist-photos/basia-bulat.webp"
   },
   "bass-drum-of-death": {
@@ -2527,6 +3577,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bbfcb7d5ec06ebd7141924a4da69ac36942cf28e955af6e7789182ce76fa7959",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4867915",
+    "face": [
+      0.136,
+      0.316,
+      0.038,
+      0.067,
+      1.779
+    ],
     "url": "./artist-photos/bass-drum-of-death.webp"
   },
   "bassnectar": {
@@ -2543,6 +3600,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "853ab4cf1f37baae4a291cce2b671bff127efecb544dfdffb142b18bb2cd8691",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4868181",
+    "face": [
+      0.551,
+      0.205,
+      0.082,
+      0.124,
+      1.502
+    ],
     "url": "./artist-photos/bassnectar.webp"
   },
   "bea-miller": {
@@ -2559,6 +3623,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "afdaf0652264167d58fdcbfbeb3fff62d83c3fb230efacecae7343d846e29ec7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16240326",
+    "face": [
+      0.304,
+      0.136,
+      0.208,
+      0.151,
+      0.727
+    ],
     "url": "./artist-photos/bea-miller.webp"
   },
   "beabadoobee": {
@@ -2575,6 +3646,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "03c74d8a7ad4f5d102e4ad34c4a48bedcdc263d6e17f2be8d3cb05312efd3b33",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q66817366",
+    "face": [
+      0.483,
+      0.135,
+      0.314,
+      0.251,
+      0.8
+    ],
     "url": "./artist-photos/beabadoobee.webp"
   },
   "bear-hands": {
@@ -2591,6 +3669,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "022b7653a2a03e3772d96cc9380d02b6c69c9d7864fc355ef927bba05aef4403",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15052989",
+    "face": [
+      0.183,
+      0.225,
+      0.035,
+      0.052,
+      1.502
+    ],
     "url": "./artist-photos/bear-hands.webp"
   },
   "beats-antique": {
@@ -2607,6 +3692,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f6079eff46e00d219f1d895e87a9cec8040c85842d9e505b4231d62dc74e11e9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4877283",
+    "face": [
+      0.213,
+      0.09,
+      0.634,
+      0.498,
+      1.502
+    ],
     "url": "./artist-photos/beats-antique.webp"
   },
   "beck": {
@@ -2623,6 +3715,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f0d5233439ef80569aff2ceba37d7989ab7767baee0853cc4457a5dc2ac745bd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q11901",
+    "face": [
+      0.385,
+      0.084,
+      0.2,
+      0.138,
+      0.69
+    ],
     "url": "./artist-photos/beck.webp"
   },
   "becky-hill": {
@@ -2639,6 +3738,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5c900d2eec0b3732114970bb4ee4afab3c0bed1027ef9769aa7ea3650d8badf2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16236194",
+    "face": [
+      0.228,
+      0.114,
+      0.412,
+      0.264,
+      0.641
+    ],
     "url": "./artist-photos/becky-hill.webp"
   },
   "bella-kay": {
@@ -2655,6 +3761,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a3819a6753822d5d6d0b5c9918a1b875f49ccf3f49f0081407fc8149ac4df162",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q138337412",
+    "face": [
+      0.335,
+      0.211,
+      0.239,
+      0.179,
+      0.75
+    ],
     "url": "./artist-photos/bella-kay.webp"
   },
   "ben-bohmer": {
@@ -2671,6 +3784,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "622908c95957148e9be4a6192aa8b64eb7cbcd16774cdac3d82a1d252c22c54d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q52160540",
+    "face": [
+      0.434,
+      0.151,
+      0.144,
+      0.096,
+      0.667
+    ],
     "url": "./artist-photos/ben-bohmer.webp"
   },
   "ben-howard": {
@@ -2687,6 +3807,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "dadb440b7931ce93796270be52a35b940ae98abf02bf7f3f96f80108dd453d59",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q816518",
+    "face": [
+      0.422,
+      0.34,
+      0.114,
+      0.076,
+      0.667
+    ],
     "url": "./artist-photos/ben-howard.webp"
   },
   "benee": {
@@ -2703,6 +3830,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b7cb07b042b56cc15b382a056c15c450bdd9d11e703fb849d6f98fe7e05b8dc0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61749159",
+    "face": [
+      0.333,
+      0.143,
+      0.298,
+      0.212,
+      0.713
+    ],
     "url": "./artist-photos/benee.webp"
   },
   "benjamin-booker": {
@@ -2719,6 +3853,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "46b78ab326cbe9830280675e478442881565a0ce5b3f2858b751b5199cb59d8c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17305706",
+    "face": [
+      0.29,
+      0.178,
+      0.168,
+      0.112,
+      0.667
+    ],
     "url": "./artist-photos/benjamin-booker.webp"
   },
   "benny-benassi": {
@@ -2735,6 +3876,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9eb0370e0067865c6c7bf735b8c2bf8022c22b49fc48fabffecec8a5fc345b18",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q311842",
+    "face": [
+      0.438,
+      0.198,
+      0.145,
+      0.218,
+      1.502
+    ],
     "url": "./artist-photos/benny-benassi.webp"
   },
   "benson-boone": {
@@ -2751,6 +3899,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8a41e56710c9a92e16342ec0c410c6ddd374467efb203efc0f26453258c9cad8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110008128",
+    "face": [
+      0.304,
+      0.205,
+      0.369,
+      0.296,
+      0.802
+    ],
     "url": "./artist-photos/benson-boone.webp"
   },
   "bibi-bourelly": {
@@ -2767,6 +3922,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "38b80c443c7d5bc1bce14690795cd9d2c27e06c1f81d3d9e7249dafe55e044d7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21037966",
+    "face": [
+      0.404,
+      0.163,
+      0.175,
+      0.128,
+      0.729
+    ],
     "url": "./artist-photos/bibi-bourelly.webp"
   },
   "big-boi": {
@@ -2783,6 +3945,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fbe6e99c1c62debd38933d962122d4c2dd30accadc15c6d88b257127d62a2820",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q371202",
+    "face": [
+      0.282,
+      0.152,
+      0.255,
+      0.206,
+      0.808
+    ],
     "url": "./artist-photos/big-boi.webp"
   },
   "big-daddy-kane": {
@@ -2799,6 +3968,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "172a1e1f1523feb86686060b54948f903dbc9b70555c2771864d92c18c98d107",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q535972",
+    "face": [
+      0.353,
+      0.147,
+      0.187,
+      0.154,
+      0.824
+    ],
     "url": "./artist-photos/big-daddy-kane.webp"
   },
   "big-gigantic": {
@@ -2815,22 +3991,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7165eda9a6c6b7141c3b795cdcfa3d58f5f962e6e746a93733f0d0d8bd4546b4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4905764",
+    "face": [
+      0.213,
+      0.064,
+      0.052,
+      0.078,
+      1.497
+    ],
     "url": "./artist-photos/big-gigantic.webp"
   },
   "big-thief": {
     "artist": "Big Thief",
-    "author": "Rebecca Sowell",
-    "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Thief_performing_at_The_National's_Homecoming_festival_in_Cincinnati,_Ohio_-_April_29,_2018.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:32:27.099Z",
+    "publisher": "Big Thief",
+    "publisherRole": "artist",
+    "author": "Big Thief",
+    "source": "official",
+    "sourceUrl": "https://bigthief.net/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/682b591ca861f62f3fcc88f8/e86b5ad0-791c-47de-8a25-81d502ef2c8c/big-thief-alexa-viscius-010.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/big-thief.webp",
-    "sha256": "4689adcb4bdaeb9484baa642c59d91e434a5cb0d8cfca9d377c787ba3d269f6d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q28228836",
+    "sha256": "e80c85553ea8993094c6cddcbd7e9fe4ce80f9eb1bd7b98e2bf2d17e188dce01",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.404,
+      0.214,
+      0.292,
+      0.218,
+      0.663
+    ],
     "url": "./artist-photos/big-thief.webp"
   },
   "big-wild": {
@@ -2847,6 +4039,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d98fc9fa09fdbd5be0e16fe5f58677e69965bc1a95ff7efc6c48f479333f7266",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29917279",
+    "face": [
+      0.569,
+      0.346,
+      0.152,
+      0.228,
+      1.502
+    ],
     "url": "./artist-photos/big-wild.webp"
   },
   "bigxthaplug": {
@@ -2863,6 +4062,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c798e7c580a90245e778ac2bfc65121b7b0692c69c9af7618bb8eb15d6a20fae",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124750337",
+    "face": [
+      0.344,
+      0.225,
+      0.385,
+      0.337,
+      0.876
+    ],
     "url": "./artist-photos/bigxthaplug.webp"
   },
   "bill-patrick": {
@@ -2879,6 +4085,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d14fe25db25e11a68dbf31a5815fe2d2643cde5d83c5798397dd44e22b04b691",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135311811",
+    "face": [
+      0.386,
+      0.307,
+      0.148,
+      0.099,
+      0.667
+    ],
     "url": "./artist-photos/bill-patrick.webp"
   },
   "billie-marten": {
@@ -2895,6 +4108,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "56ed6e3e7f709ce2c33dacf7fb0a62e3a84a4de73bf617de121724bebe396ba8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22056270",
+    "face": [
+      0.493,
+      0.204,
+      0.219,
+      0.164,
+      0.75
+    ],
     "url": "./artist-photos/billie-marten.webp"
   },
   "billy-idol": {
@@ -2911,6 +4131,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d32605a97ad0cb1a5cedc5823c924531358cd1ff899a7fbcb18539f0daf69b0f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q73437",
+    "face": [
+      0.366,
+      0.172,
+      0.102,
+      0.076,
+      0.75
+    ],
     "url": "./artist-photos/billy-idol.webp"
   },
   "billy-strings": {
@@ -2927,6 +4154,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3758956c62e25733ebfaa552582e7865ec0c99c4764680200da152ff73938a16",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q52004084",
+    "face": [
+      0.41,
+      0.302,
+      0.133,
+      0.128,
+      0.965
+    ],
     "url": "./artist-photos/billy-strings.webp"
   },
   "bishop-briggs": {
@@ -2943,6 +4177,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5177d733f725b61d9299bd4195c6b27380d8e2f352c94514738613794f90153f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24207153",
+    "face": [
+      0.295,
+      0.082,
+      0.276,
+      0.221,
+      0.8
+    ],
     "url": "./artist-photos/bishop-briggs.webp"
   },
   "black-coffee": {
@@ -2967,14 +4208,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Pumas_(53973773545).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:33:32.111Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Pumas_(53973660879).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.287Z",
     "allowExport": false,
     "asset": "artist-photos/black-pumas.webp",
-    "sha256": "6ade82db3fb9637fe607338e0f7a8bc12d38c699916789841e4cea99ca0c63fe",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "39b3941a136aee069e256da0816f2d4460e805eac26928f74e2e369cf88ded37",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q76668702",
+    "face": [
+      0.469,
+      0.184,
+      0.092,
+      0.137,
+      1.502
+    ],
     "url": "./artist-photos/black-pumas.webp"
   },
   "black-sun-empire": {
@@ -2995,17 +4243,17 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "black-tiger-sex-machine": {
     "artist": "Black Tiger Sex Machine",
-    "author": "Bull-Doser",
+    "author": "Karel Chladek",
     "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Tiger_Sex_Machine_au_Belmont.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:33:45.189Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1P0A6233-3.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.287Z",
     "allowExport": false,
     "asset": "artist-photos/black-tiger-sex-machine.webp",
-    "sha256": "11dbf87b84c2fb321a19588d98c6deb12a7fa43e912e11de45502fd3e7676fae",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "a94c1685c01284ba0bd878bba1166fafc99375949d09515f3a3aef9bc789bad2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22906792",
     "url": "./artist-photos/black-tiger-sex-machine.webp"
   },
@@ -3023,6 +4271,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4013971c00789a86c339dfac02d3d003725b0c072985208d740d5fa4a37e03fb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4035173",
+    "face": [
+      0.832,
+      0.326,
+      0.095,
+      0.126,
+      1.333
+    ],
     "url": "./artist-photos/blackberry-smoke.webp"
   },
   "blackchild": {
@@ -3039,6 +4294,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "853abc71d7303a34a49918242ada8fe3256a141e1698ebaae72dc9e8573029fd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q727151",
+    "face": [
+      0.466,
+      0.144,
+      0.131,
+      0.083,
+      0.637
+    ],
     "url": "./artist-photos/blackchild.webp"
   },
   "bladee": {
@@ -3055,6 +4317,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "81a1b8e504198db32c173f4719a10489da0eb231839b04e6d72475f638e0676a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55433897",
+    "face": [
+      0.381,
+      0.12,
+      0.203,
+      0.14,
+      0.69
+    ],
     "url": "./artist-photos/bladee.webp"
   },
   "blank-range": {
@@ -3071,6 +4340,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4fec6a1a9b25dae8cf38b78b670e3bb97668f5c94944ad4d4056260899c49b27",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22073564",
+    "face": [
+      0.155,
+      0.237,
+      0.497,
+      0.152,
+      1.497
+    ],
     "url": "./artist-photos/blank-range.webp"
   },
   "blastoyz": {
@@ -3087,6 +4363,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ea899fdcd33aa2e543f2136352f39231025de616b3f7130cda9a18e0f6653ea4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q118682168",
+    "face": [
+      0.45,
+      0.393,
+      0.091,
+      0.085,
+      0.933
+    ],
     "url": "./artist-photos/blastoyz.webp"
   },
   "blond-ish": {
@@ -3103,6 +4386,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cc265a10a981cea47a5475ec7e4de1b4fc3c41666425ef7624bcb1350e96dcb8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19667739",
+    "face": [
+      0.235,
+      0.198,
+      0.161,
+      0.121,
+      0.75
+    ],
     "url": "./artist-photos/blond-ish.webp"
   },
   "blood-orange": {
@@ -3119,6 +4409,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ca724162141509da0f5f3ce05967829bc90299fc27cf28805fd8cbd880c2386a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2311177",
+    "face": [
+      0.229,
+      0.233,
+      0.248,
+      0.181,
+      0.727
+    ],
     "url": "./artist-photos/blood-orange.webp"
   },
   "boa": {
@@ -3135,6 +4432,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fd9e86c706a2475ac4b2b67bd0bf61752cdcb64bc3e2d3ee50c67fc7b79f7967",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q232449",
+    "face": [
+      0.292,
+      0.144,
+      0.457,
+      0.347,
+      0.758
+    ],
     "url": "./artist-photos/boa.webp"
   },
   "bodeans": {
@@ -3151,6 +4455,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4ea9ea60c8f45e102a5f01f193c45389fe4fe188aed484624500856c001c1973",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q887304",
+    "face": [
+      0.254,
+      0.202,
+      0.561,
+      0.125,
+      1.33
+    ],
     "url": "./artist-photos/bodeans.webp"
   },
   "bomba-estereo": {
@@ -3167,6 +4478,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f35c37256dfd1a7034da2331b91d9618a4c515b2a5dcdb246effa370676a0f59",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q887911",
+    "face": [
+      0.25,
+      0.476,
+      0.291,
+      0.1,
+      1.502
+    ],
     "url": "./artist-photos/bomba-estereo.webp"
   },
   "bombino": {
@@ -3183,6 +4501,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e15d351a2447b12d552330f7fa7ba476e86bc1a19a8ab79107fee9e6f79482f9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q891919",
+    "face": [
+      0.191,
+      0.235,
+      0.644,
+      0.429,
+      0.667
+    ],
     "url": "./artist-photos/bombino.webp"
   },
   "bones-uk": {
@@ -3191,14 +4516,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bones-10_(38513621871).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:35:03.200Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bones-12_(38513620801).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.287Z",
     "allowExport": false,
     "asset": "artist-photos/bones-uk.webp",
-    "sha256": "f1f16f278cda547e4bd5d26a70d2f8af57bf3fdf43e018d6474ac82c1accb5a9",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "0b6ebce6fea3bac074deeaee5a936d57f52cb6e5315d61764681f8f0110c21b3",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28340958",
+    "face": [
+      0.206,
+      0.37,
+      0.394,
+      0.321,
+      1.502
+    ],
     "url": "./artist-photos/bones-uk.webp"
   },
   "bonobo": {
@@ -3215,6 +4547,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bf43372179e46575878e87128580d469ccb5a88317583b35ed09a75aa584e0e1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q707967",
+    "face": [
+      0.421,
+      0.324,
+      0.114,
+      0.171,
+      1.502
+    ],
     "url": "./artist-photos/bonobo.webp"
   },
   "booker-t-jones": {
@@ -3231,6 +4570,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a51f06167f7e27ed292bcb14d13b923e48d696034f98bc1a24359a77576fbfbe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q703767",
+    "face": [
+      0.312,
+      0.23,
+      0.221,
+      0.234,
+      1.057
+    ],
     "url": "./artist-photos/booker-t-jones.webp"
   },
   "boombox-cartel": {
@@ -3247,6 +4593,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0d747d357b6077eb819e672a190237b7e61fd0aa7944c7838315e4e353f5af82",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q53341957",
+    "face": [
+      0.489,
+      0.234,
+      0.22,
+      0.176,
+      0.8
+    ],
     "url": "./artist-photos/boombox-cartel.webp"
   },
   "borgore": {
@@ -3263,6 +4616,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a2427389bc0e8c9f3003e23c95e4ec450d4466180dc2bd56d8de6167868580ab",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q50674",
+    "face": [
+      0.162,
+      0.235,
+      0.625,
+      0.41,
+      0.657
+    ],
     "url": "./artist-photos/borgore.webp"
   },
   "boris-brejcha": {
@@ -3295,6 +4655,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3a33b10b24d54cc3cfdc3b81c06537fa8b30ec4a41232bc049cf787925015ecd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19873750",
+    "face": [
+      0.371,
+      0.132,
+      0.232,
+      0.173,
+      0.745
+    ],
     "url": "./artist-photos/borns.webp"
   },
   "bossman-dlow": {
@@ -3311,6 +4678,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "916e66928390ccba08c731dc0e47eaa2d334a51aee34bb71fee122cb79c5edab",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125145666",
+    "face": [
+      0.284,
+      0.194,
+      0.383,
+      0.307,
+      0.8
+    ],
     "url": "./artist-photos/bossman-dlow.webp"
   },
   "brand-new": {
@@ -3327,6 +4701,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "48f78fc4ec3d6d419243b97f0eef4d0064a25646d058e0e7631b792211e0dcdc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q897754",
+    "face": [
+      0.053,
+      0.18,
+      0.68,
+      0.47,
+      1.092
+    ],
     "url": "./artist-photos/brand-new.webp"
   },
   "brandi-carlile": {
@@ -3343,6 +4724,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "67eb46bae3ac66120b1f6868cd04352863460ffe1fbed45fd4558631b741498d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q164060",
+    "face": [
+      0.306,
+      0.143,
+      0.254,
+      0.182,
+      0.719
+    ],
     "url": "./artist-photos/brandi-carlile.webp"
   },
   "brandi-cyrus": {
@@ -3359,6 +4747,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "131bb8e4df989f62df83badefa0fe485d5d5ed6147bb6c0efc88ce59d47f93ef",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17312598",
+    "face": [
+      0.318,
+      0.114,
+      0.353,
+      0.27,
+      0.765
+    ],
     "url": "./artist-photos/brandi-cyrus.webp"
   },
   "brennan-heart": {
@@ -3375,6 +4770,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e6f6256c179eba03274e9b4afb9b5c19ac7f32dd3ddc1000db0ab35a24dabe0a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q909017",
+    "face": [
+      0.23,
+      0.387,
+      0.255,
+      0.17,
+      0.667
+    ],
     "url": "./artist-photos/brennan-heart.webp"
   },
   "brett-dennen": {
@@ -3391,6 +4793,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ae3125ce3e78ce6d88eabbd63c82fb170c742511a6a32bfa4d5a7f2d025c3ffe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q648640",
+    "face": [
+      0.484,
+      0.137,
+      0.23,
+      0.153,
+      0.667
+    ],
     "url": "./artist-photos/brett-dennen.webp"
   },
   "briston-maroney": {
@@ -3407,6 +4816,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0f1cb903a9fc0ad1658c0a3f46153de33fd718b110444785f8af9b06d43a6eaa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65643395",
+    "face": [
+      0.425,
+      0.223,
+      0.128,
+      0.072,
+      0.563
+    ],
     "url": "./artist-photos/briston-maroney.webp"
   },
   "brittany-howard": {
@@ -3423,6 +4839,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c048c1c3bcc92b5241f685f2ebe2f0cc6ffa33f88b8c4dc97d63c6c991d81c0e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19572136",
+    "face": [
+      0.281,
+      0.336,
+      0.362,
+      0.452,
+      1.25
+    ],
     "url": "./artist-photos/brittany-howard.webp"
   },
   "brittney-spencer": {
@@ -3439,6 +4862,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8d5c62c04c878ed7158365c00474c847cd24f0680a48ea8279cabcd2923a19d9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111031703",
+    "face": [
+      0.331,
+      0.175,
+      0.244,
+      0.183,
+      0.75
+    ],
     "url": "./artist-photos/brittney-spencer.webp"
   },
   "brockhampton": {
@@ -3455,6 +4885,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c74508b6b158d7e23a7c67383e53639a667372fe33a726cff02d5b1f59e21e79",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30612260",
+    "face": [
+      0.141,
+      0.105,
+      0.214,
+      0.323,
+      3.311
+    ],
     "url": "./artist-photos/brockhampton.webp"
   },
   "broken-bells": {
@@ -3471,6 +4908,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "da854014533a13c51ea896f207791cd414cf6d4579db20f7bb995b2122b56772",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q925677",
+    "face": [
+      0.166,
+      0.217,
+      0.45,
+      0.098,
+      1.333
+    ],
     "url": "./artist-photos/broken-bells.webp"
   },
   "broods": {
@@ -3487,6 +4931,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5cb4703a4d84c64ab7a4a35d0a19fa4b407f70beacad8440168fe2f059ab2e54",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15379163",
+    "face": [
+      0.244,
+      0.135,
+      0.545,
+      0.172,
+      1.362
+    ],
     "url": "./artist-photos/broods.webp"
   },
   "brothers-osborne": {
@@ -3503,6 +4954,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "00ece5f49f8c59b58297e392703e76f1655c998c70e423337958bcbbbf9192aa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16208058",
+    "face": [
+      0.751,
+      0.082,
+      0.06,
+      0.081,
+      1.344
+    ],
     "url": "./artist-photos/brothers-osborne.webp"
   },
   "bryan-kearney": {
@@ -3519,6 +4977,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f4db34da98ec1d4c8d58393446d745233077a3ede6d5838fd0acac3b5d002086",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4980192",
+    "face": [
+      0.55,
+      0.224,
+      0.09,
+      0.135,
+      1.502
+    ],
     "url": "./artist-photos/bryan-kearney.webp"
   },
   "buckcherry": {
@@ -3535,6 +5000,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ae198792b2ed98fd53d9459bae58acc6efa947566c5c8d6bcd0417b6d1e6e359",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q430224",
+    "face": [
+      0.371,
+      0.308,
+      0.04,
+      0.06,
+      1.506
+    ],
     "url": "./artist-photos/buckcherry.webp"
   },
   "buju-banton": {
@@ -3551,6 +5023,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c5e979e3f0622e895945769a93d192923db100d65f65e590fc29eb47e5ce428b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q560642",
+    "face": [
+      0.298,
+      0.123,
+      0.361,
+      0.506,
+      0.75
+    ],
     "url": "./artist-photos/buju-banton.webp"
   },
   "bunt": {
@@ -3567,6 +5046,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ad48beb881f210d0ca443d32ae90faf707bbd543b94a62e39d98a7ba5a9665cd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q57447106",
+    "face": [
+      0.354,
+      0.229,
+      0.264,
+      0.195,
+      0.738
+    ],
     "url": "./artist-photos/bunt.webp"
   },
   "ca7riel-and-paco-amoroso": {
@@ -3583,6 +5069,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fa4a2765c0dacd8832cae8be7c3eadb26442f9e38cfc68e50cb475aecf679144",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q84042159",
+    "face": [
+      0.289,
+      0.108,
+      0.491,
+      0.235,
+      0.89
+    ],
     "url": "./artist-photos/ca7riel-and-paco-amoroso.webp"
   },
   "camila-cabello": {
@@ -3599,6 +5092,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6bdba5cec1ecb1c9da149fc3e022fe9dac59a983e687b0bc749fc8693c8489dd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18810940",
+    "face": [
+      0.348,
+      0.201,
+      0.252,
+      0.194,
+      0.767
+    ],
     "url": "./artist-photos/camila-cabello.webp"
   },
   "candlebox": {
@@ -3615,6 +5115,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "579301c6c777f5b5961a75d38e47091017ddf2514dc9db8dc6cd70f45c3e8771",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1033047",
+    "face": [
+      0.334,
+      0.085,
+      0.192,
+      0.099,
+      0.515
+    ],
     "url": "./artist-photos/candlebox.webp"
   },
   "cannons": {
@@ -3631,22 +5138,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d063e2ef526fe722aa9f161488d4b9fba18803c14a5f6d46beb436e20f39ac72",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105080423",
+    "face": [
+      0.095,
+      0.249,
+      0.407,
+      0.183,
+      1.351
+    ],
     "url": "./artist-photos/cannons.webp"
   },
   "capital-cities": {
     "artist": "Capital Cities",
-    "author": "Yahoo! Blog",
+    "author": "Dulcetia",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capital_Cities_rockin'_the_'hoo!.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:38:05.243Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sebu_Simonian_at_TRX_NYE_2024_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.288Z",
     "allowExport": false,
     "asset": "artist-photos/capital-cities.webp",
-    "sha256": "545518a99b6548f83ad1bb382aad1ed7964a2c306a7ddcaf651f64a8c0fe514d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "3fb74a92e3da59a10faaca9c5b492767994e703658a6e350479d3ecd80554d75",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5035696",
+    "face": [
+      0.201,
+      0.159,
+      0.391,
+      0.311,
+      0.796
+    ],
     "url": "./artist-photos/capital-cities.webp"
   },
   "car-seat-headrest": {
@@ -3663,6 +5184,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "27fbf50f5d13eb29a9c350f3511330763ac58b18a1bdf11219fea4f1b1f32a10",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22080761",
+    "face": [
+      0.296,
+      0.155,
+      0.122,
+      0.183,
+      1.497
+    ],
     "url": "./artist-photos/car-seat-headrest.webp"
   },
   "cardi-b": {
@@ -3679,6 +5207,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "025d1a10ce73bcd4ce6095aa2f78e3cc1153057e57427976f78b9f22f421367a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29033668",
+    "face": [
+      0.192,
+      0.168,
+      0.451,
+      0.333,
+      0.737
+    ],
     "url": "./artist-photos/cardi-b.webp"
   },
   "carin-leon": {
@@ -3695,6 +5230,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "baeeea97cb28b9a0c005ead2023eaccdc3995bd7bcf6536f9e3e447e9851360c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q97014977",
+    "face": [
+      0.39,
+      0.263,
+      0.336,
+      0.224,
+      0.667
+    ],
     "url": "./artist-photos/carin-leon.webp"
   },
   "carl-cox": {
@@ -3711,6 +5253,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "df0384c41ec9e00a6a07f4e34af54e262723592f950fefe37dc07a72ec29e952",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q319719",
+    "face": [
+      0.376,
+      0.242,
+      0.372,
+      0.307,
+      0.826
+    ],
     "url": "./artist-photos/carl-cox.webp"
   },
   "carl-craig": {
@@ -3727,6 +5276,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "92b7dcef4571a9de2e79e17ebce7cdee72d7617d9ed139f2c1e68ae83cd897b3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q962197",
+    "face": [
+      0.277,
+      0.287,
+      0.454,
+      0.303,
+      0.667
+    ],
     "url": "./artist-photos/carl-craig.webp"
   },
   "carly-rae-jepsen": {
@@ -3743,6 +5299,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c76a19d8cb844248de968981872cfdbefc96c30db582447415f4ba425f30b41b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q52583",
+    "face": [
+      0.379,
+      0.131,
+      0.261,
+      0.209,
+      0.8
+    ],
     "url": "./artist-photos/carly-rae-jepsen.webp"
   },
   "caroline-rose": {
@@ -3759,6 +5322,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a59d25e38c5fdd9254ae1e597c7ba03ca937ab0c56956cbcfbe652e97beceee",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55397080",
+    "face": [
+      0.273,
+      0.153,
+      0.275,
+      0.215,
+      0.779
+    ],
     "url": "./artist-photos/caroline-rose.webp"
   },
   "carter-vail": {
@@ -3775,6 +5345,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c13c191de81f5c91487ce7dd07f1fe23ee74488c9ed8dce35b8ec5c259dbe1a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q126209756",
+    "face": [
+      0.361,
+      0.182,
+      0.236,
+      0.222,
+      0.945
+    ],
     "url": "./artist-photos/carter-vail.webp"
   },
   "cash-cash": {
@@ -3791,6 +5368,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "809d90018009053422305dd128e27f3da61d17419d148cbba094f058cd157e92",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1047317",
+    "face": [
+      0.471,
+      0.116,
+      0.374,
+      0.207,
+      1.502
+    ],
     "url": "./artist-photos/cash-cash.webp"
   },
   "cassandra-jenkins": {
@@ -3807,6 +5391,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "95c1a6ad160eef1fc0faf8cfe50cd9caaa76f70091d912f36fe593e80d5e3d5b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105635611",
+    "face": [
+      0.394,
+      0.185,
+      0.235,
+      0.314,
+      1.333
+    ],
     "url": "./artist-photos/cassandra-jenkins.webp"
   },
   "catfish-and-the-bottlemen": {
@@ -3823,6 +5414,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "94c068d216a6307ec13b115082af468bd176cadde3f1e4fbdcb70a9ee20e9c58",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16825909",
+    "face": [
+      0.288,
+      0.268,
+      0.172,
+      0.235,
+      0.852
+    ],
     "url": "./artist-photos/catfish-and-the-bottlemen.webp"
   },
   "cautious-clay": {
@@ -3839,6 +5437,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "548a08d67d8be00a707255e28d6b002f7cd1767e07daa118133ceb535911040c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65589640",
+    "face": [
+      0.437,
+      0.345,
+      0.087,
+      0.13,
+      1.502
+    ],
     "url": "./artist-photos/cautious-clay.webp"
   },
   "cedric-gervais": {
@@ -3855,6 +5460,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "73742cb5f2d4c6e7ecb18403584514c038da80298dad8efb8328f087d6bdfadb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5057106",
+    "face": [
+      0.464,
+      0.259,
+      0.09,
+      0.096,
+      1.059
+    ],
     "url": "./artist-photos/cedric-gervais.webp"
   },
   "chachi": {
@@ -3871,22 +5483,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d4e17dca7071a898020482ea98c18a446c699ec7d93f74446c455d70d4c70726",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16223891",
+    "face": [
+      0.524,
+      0.112,
+      0.283,
+      0.203,
+      0.718
+    ],
     "url": "./artist-photos/chachi.webp"
   },
   "chairlift": {
     "artist": "Chairlift",
-    "author": "thezenderagenda.com",
+    "author": "Adam Shoesmith",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chairlift_band.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:39:42.789Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chairlift_100_club.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.288Z",
     "allowExport": false,
     "asset": "artist-photos/chairlift.webp",
-    "sha256": "d77e92f6f8a61ea8d02334e74e5742e726386ecf31e56b3ad4cf2eef253b748b",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "8fa1627d3ed6bb586c2961ad59c8aad8dd60f0dc5b77c50af5e3dc86af6c3c76",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q762601",
+    "face": [
+      0.108,
+      0.169,
+      0.124,
+      0.185,
+      1.493
+    ],
     "url": "./artist-photos/chairlift.webp"
   },
   "chance-the-rapper": {
@@ -3903,6 +5529,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e21699560dde453a680bf88e18c52801f6adf93f66432f841ceaf96686dc7c62",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q12470060",
+    "face": [
+      0.383,
+      0.12,
+      0.175,
+      0.117,
+      0.667
+    ],
     "url": "./artist-photos/chance-the-rapper.webp"
   },
   "chanel-west-coast": {
@@ -3919,6 +5552,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eb309afb5f7ba841e2b79ebe9837d5492c875ea2da8c331bb1cc605444989217",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5071540",
+    "face": [
+      0.406,
+      0.135,
+      0.232,
+      0.163,
+      0.702
+    ],
     "url": "./artist-photos/chanel-west-coast.webp"
   },
   "charley-crockett": {
@@ -3935,6 +5575,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7f4c6849a4679cec924bb7841bd7b73a5019bbb5a45497a9a0006064304b239e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61731634",
+    "face": [
+      0.43,
+      0.286,
+      0.279,
+      0.209,
+      0.75
+    ],
     "url": "./artist-photos/charley-crockett.webp"
   },
   "charlie-wilson": {
@@ -3951,6 +5598,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "47bf45fb4896ba33bbd30f58c460dbcb249f852c94c07cae9e3f8606c31f06cd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1067043",
+    "face": [
+      0.453,
+      0.182,
+      0.228,
+      0.19,
+      0.831
+    ],
     "url": "./artist-photos/charlie-wilson.webp"
   },
   "charlotte-oc": {
@@ -3967,22 +5621,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b553d894085ce3f0fdb95fd2e59441469914a798b212da7b6a76c40427ca3cf1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17811849",
+    "face": [
+      0.684,
+      0.124,
+      0.134,
+      0.108,
+      0.8
+    ],
     "url": "./artist-photos/charlotte-oc.webp"
   },
   "chase-and-status": {
     "artist": "Chase & Status",
-    "author": "Sven Volkens",
+    "author": "Amnesia Ibiza from Ibiza, Spain",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chase_and_Status-SMS-2018-15.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:40:21.801Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chase_%26_Status_on_the_decks!_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.288Z",
     "allowExport": false,
     "asset": "artist-photos/chase-and-status.webp",
-    "sha256": "dbcf33ca2d225ef3ceba4518304e270e3464bea100146ee69b757bba9f9d797c",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "d9da0bf18b6a5833590fbc3819e9caca1a09c7d9499af9cc87d09b7ddca175de",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1067983",
+    "face": [
+      0.279,
+      0.27,
+      0.483,
+      0.176,
+      1.506
+    ],
     "url": "./artist-photos/chase-and-status.webp"
   },
   "chase-b": {
@@ -3999,6 +5667,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0d211221b8614338d003765e617bc61bb8c72749221562d97bed7d01f57c71ad",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q118134638",
+    "face": [
+      0.462,
+      0.114,
+      0.175,
+      0.175,
+      1
+    ],
     "url": "./artist-photos/chase-b.webp"
   },
   "cherry-glazerr": {
@@ -4015,6 +5690,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2b0852a1b9acdd74fb8696d0207c2ef80debbf7816a65ab3b8c1815059106301",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28457035",
+    "face": [
+      0.487,
+      0.184,
+      0.051,
+      0.076,
+      1.502
+    ],
     "url": "./artist-photos/cherry-glazerr.webp"
   },
   "chet-faker": {
@@ -4031,6 +5713,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3d7747473b771c28fd93b426885aaf0b31053634a9e2990d6cb1f2fac9d86198",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5094088",
+    "face": [
+      0.275,
+      0.231,
+      0.487,
+      0.362,
+      0.743
+    ],
     "url": "./artist-photos/chet-faker.webp"
   },
   "chicane": {
@@ -4047,6 +5736,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f84f5ebbef715d1a1e3f64c9e26ced1327c312120e3202ade885df10d66463a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q76913",
+    "face": [
+      0.552,
+      0.508,
+      0.103,
+      0.103,
+      1
+    ],
     "url": "./artist-photos/chicane.webp"
   },
   "chris-lake": {
@@ -4063,6 +5759,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3e65b89a0c1648e1eb0c945ae0b72892e313a95e7524e8897626909d0cc7da03",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q958543",
+    "face": [
+      0.411,
+      0.265,
+      0.147,
+      0.118,
+      0.8
+    ],
     "url": "./artist-photos/chris-lake.webp"
   },
   "chris-liebing": {
@@ -4079,6 +5782,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "27c44cfb4b02d1b1d3e28957856b632ae6205b5b760541731f586318400cfe95",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q67372",
+    "face": [
+      0.385,
+      0.183,
+      0.102,
+      0.17,
+      1.661
+    ],
     "url": "./artist-photos/chris-liebing.webp"
   },
   "chris-stapleton": {
@@ -4095,6 +5805,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2d6240671c7c928c5177df23a4844b53d334001eb26d7050490eea05b27cbb2f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5108148",
+    "face": [
+      0.264,
+      0.227,
+      0.374,
+      0.281,
+      0.75
+    ],
     "url": "./artist-photos/chris-stapleton.webp"
   },
   "chris-stussy": {
@@ -4111,6 +5828,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a22ec38ff4eb3b292e8654d46b9e5b77cbc81da840f6c96b1a09c7650ff19f86",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125928984",
+    "face": [
+      0.431,
+      0.602,
+      0.078,
+      0.068,
+      0.864
+    ],
     "url": "./artist-photos/chris-stussy.webp"
   },
   "christone-kingfish-ingram": {
@@ -4127,6 +5851,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "936cb39460d62235b48e0041f63aa169306ee3d7d3740a26fdfd13a0315c5513",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q54861657",
+    "face": [
+      0.424,
+      0.187,
+      0.098,
+      0.134,
+      1.362
+    ],
     "url": "./artist-photos/christone-kingfish-ingram.webp"
   },
   "christopher-cross": {
@@ -4143,6 +5874,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "78a6575e1fdb8e6ecf6ad771138cec84b43e8afc536b60a07abe0d6ca4653c46",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q445438",
+    "face": [
+      0.17,
+      0.322,
+      0.535,
+      0.378,
+      0.707
+    ],
     "url": "./artist-photos/christopher-cross.webp"
   },
   "christopher-lawrence": {
@@ -4151,14 +5889,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattaya_Music_Festival,_Christopher_Lawrence,_trance_music.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:41:33.327Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattaya_Music_Festival,_Christopher_Lawrence.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.288Z",
     "allowExport": false,
     "asset": "artist-photos/christopher-lawrence.webp",
-    "sha256": "696d6763dc019d50a1f3db90e7c9fd5075681e1aadcd0e51ecef93cc09f414d8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "b8378d351acd81bac8da33e29491075043cd2fbb9169fd4eb8c1b544582c942f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q33465",
+    "face": [
+      0.366,
+      0.079,
+      0.082,
+      0.123,
+      1.502
+    ],
     "url": "./artist-photos/christopher-lawrence.webp"
   },
   "chromeo": {
@@ -4175,6 +5920,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7fc3a7260aabc98c39feea5a6cb5ce76901413b3f1d10b0346e6e4cde335abf6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1087706",
+    "face": [
+      0.208,
+      0.4,
+      0.478,
+      0.421,
+      1.506
+    ],
     "url": "./artist-photos/chromeo.webp"
   },
   "chvrches": {
@@ -4191,6 +5943,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d0eef0002fd3c261645b14fed41a9203e83a11dd1ac96cd107f29917db0253d3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5118436",
+    "face": [
+      0.352,
+      0.208,
+      0.507,
+      0.484,
+      1.397
+    ],
     "url": "./artist-photos/chvrches.webp"
   },
   "cigarettes-after-sex": {
@@ -4207,6 +5966,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fd190cf86042193b2714eb5375df1a68fecc7fbf970d2ea3c8cfdbc69acc3eda",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q25349372",
+    "face": [
+      0.548,
+      0.214,
+      0.138,
+      0.208,
+      1.502
+    ],
     "url": "./artist-photos/cigarettes-after-sex.webp"
   },
   "cimafunk": {
@@ -4223,6 +5989,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "679b7a9ccae8131df5499f61cbf67ae1a3595dc5c91c6e640b1a75edd749b532",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106209391",
+    "face": [
+      0.424,
+      0.21,
+      0.155,
+      0.155,
+      1
+    ],
     "url": "./artist-photos/cimafunk.webp"
   },
   "cirez-d": {
@@ -4239,6 +6012,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b0285801649ae8d503cfac2649e1476dc44f3762821a2a4b4174d334473ca1a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q155141",
+    "face": [
+      0.363,
+      0.232,
+      0.23,
+      0.154,
+      0.671
+    ],
     "url": "./artist-photos/cirez-d.webp"
   },
   "city-and-colour": {
@@ -4255,6 +6035,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "810c33c85f12ce9644d9f6d1d9d6901ad788c30f3cb354c475186e2e1d4e8c23",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1094052",
+    "face": [
+      0.171,
+      0.094,
+      0.399,
+      0.267,
+      0.669
+    ],
     "url": "./artist-photos/city-and-colour.webp"
   },
   "claire-rosinkranz": {
@@ -4271,6 +6058,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fd24a7e42db3c4ed9f36d6595d8667f025ea238d1e7e3f2a56cb72ffb9a4d204",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q112741332",
+    "face": [
+      0.32,
+      0.18,
+      0.224,
+      0.179,
+      0.8
+    ],
     "url": "./artist-photos/claire-rosinkranz.webp"
   },
   "clairo": {
@@ -4287,22 +6081,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4eec534b7d8f2ebbea0b25a02dd3c6ccb466bf1083dd8cb9ca60f27bba1f9d28",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q52433533",
+    "face": [
+      0.431,
+      0.182,
+      0.32,
+      0.239,
+      0.747
+    ],
     "url": "./artist-photos/clairo.webp"
   },
   "claptone": {
     "artist": "Claptone",
-    "author": "radio saturn",
+    "author": "Tadeáš Bednarz",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claptone-coachella2016-gv-1.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:42:31.852Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claptone,_Beats_for_Love_2019_01.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.289Z",
     "allowExport": false,
     "asset": "artist-photos/claptone.webp",
-    "sha256": "a2b6e7ae700b9e784b0fbb3ba31d9d1b53ac352220278b28f39dbaac70a0f8ac",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "146c3ccc866a4eaf682375ced87950d518ab8da1ad93e3ea82de374a329e527f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q32541800",
+    "face": [
+      0.453,
+      0.299,
+      0.096,
+      0.145,
+      1.502
+    ],
     "url": "./artist-photos/claptone.webp"
   },
   "classixx": {
@@ -4335,6 +6143,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3099d5c32cbf73fa73671a76d8ed52e8efbddd3e9a5eae984fb3cdf2fc9a54c7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60753978",
+    "face": [
+      0.163,
+      0.128,
+      0.037,
+      0.065,
+      1.779
+    ],
     "url": "./artist-photos/cleopatrick.webp"
   },
   "clipse": {
@@ -4351,6 +6166,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "26b3125b14f3bb6b3767310f312876914fd2c432255583ccdfb540601b45d5f8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q744772",
+    "face": [
+      0.446,
+      0.263,
+      0.393,
+      0.173,
+      1.506
+    ],
     "url": "./artist-photos/clipse.webp"
   },
   "cmat": {
@@ -4367,6 +6189,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "af338901042384f44c6287ee2e0ddaf1268c546e7415971757166f7b3ccf33c3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q97579029",
+    "face": [
+      0.298,
+      0.195,
+      0.211,
+      0.152,
+      0.72
+    ],
     "url": "./artist-photos/cmat.webp"
   },
   "code-black": {
@@ -4383,6 +6212,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0ed53fa7325ec1bfba0c195592c3c1193cd2ec25ed7d2b5bede4fdbcd2f88b85",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q13472456",
+    "face": [
+      0.517,
+      0.179,
+      0.181,
+      0.136,
+      0.75
+    ],
     "url": "./artist-photos/code-black.webp"
   },
   "coi-leray": {
@@ -4399,6 +6235,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "851f65f425e373fd497276a3b30b193cc178f623e4a276665b20133d8a9d509b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106376206",
+    "face": [
+      0.471,
+      0.178,
+      0.21,
+      0.14,
+      0.667
+    ],
     "url": "./artist-photos/coi-leray.webp"
   },
   "colby-acuff": {
@@ -4415,6 +6258,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c45f6e0e6d65ea13686017fad52f70a10172b6d2fa68d615ac1de82973384320",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q122781212",
+    "face": [
+      0.403,
+      0.29,
+      0.358,
+      0.337,
+      0.942
+    ],
     "url": "./artist-photos/colby-acuff.webp"
   },
   "cold-war-kids": {
@@ -4431,22 +6281,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f5cb053dd3b092d5c12e5d350dc8f0667390f5357528b1194a9bdd91703bc987",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1107911",
+    "face": [
+      0.867,
+      0.203,
+      0.06,
+      0.097,
+      1.623
+    ],
     "url": "./artist-photos/cold-war-kids.webp"
   },
   "colony-house": {
     "artist": "Colony House",
-    "author": "Devin Harvey",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colony_House_Performing_in_2018.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:43:30.396Z",
+    "publisher": "Colony House",
+    "publisherRole": "artist",
+    "author": "Colony House",
+    "source": "official",
+    "sourceUrl": "https://www.colonyhousemusic.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/686af5fc18f03c4699af9b8d/6b83ab93-e6e2-4aaf-b163-d101e081f6a1/ch-bg-1.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/colony-house.webp",
-    "sha256": "354f7b2003b16e6e7b0d2f08a07e0bb853e9185a6f2413f3c13150b4a4153d2f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q18330910",
+    "sha256": "8b784ac1e42bc166af948a4af28695ad774a07912efc97402c7bfecb9b8e369d",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.24,
+      0.227,
+      0.398,
+      0.309,
+      0.667
+    ],
     "url": "./artist-photos/colony-house.webp"
   },
   "common": {
@@ -4463,6 +6329,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a721c9a480adcef8908b5ac4269e1eacb7fcc86993c970040ea9cf678c6f6afc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q286022",
+    "face": [
+      0.265,
+      0.21,
+      0.371,
+      0.248,
+      0.667
+    ],
     "url": "./artist-photos/common.webp"
   },
   "conan-gray": {
@@ -4479,6 +6352,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "52640bbfa7853f654f909868c85262cf9e62564ad921348878dd4be51dcae38f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65214814",
+    "face": [
+      0.484,
+      0.186,
+      0.204,
+      0.153,
+      0.75
+    ],
     "url": "./artist-photos/conan-gray.webp"
   },
   "confidence-man": {
@@ -4495,6 +6375,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "11bfe89297ff45846ca50fca553be3eb5fb97c335f9f8a08f3cba97135365ba5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56276615",
+    "face": [
+      0.219,
+      0.112,
+      0.597,
+      0.196,
+      1.171
+    ],
     "url": "./artist-photos/confidence-man.webp"
   },
   "connor-price": {
@@ -4511,6 +6398,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "10a96c6cb8c7264ce9c405b875613666879febd4762d03411fd56960c236ceee",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3687084",
+    "face": [
+      0.177,
+      0.198,
+      0.684,
+      0.486,
+      1.333
+    ],
     "url": "./artist-photos/connor-price.webp"
   },
   "conor-oberst": {
@@ -4527,6 +6421,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4e190061afaca7c8e6e54a5439c063505ff413cdcbb9bf5da83bfd90c00f488d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q550900",
+    "face": [
+      0.429,
+      0.34,
+      0.312,
+      0.444,
+      1.425
+    ],
     "url": "./artist-photos/conor-oberst.webp"
   },
   "coone": {
@@ -4543,6 +6444,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c65e69f89d50644a5620cf5ab86622623feadfa8b6ec0d97859c20bce91264bb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q922397",
+    "face": [
+      0.407,
+      0.233,
+      0.243,
+      0.162,
+      0.667
+    ],
     "url": "./artist-photos/coone.webp"
   },
   "corinne-bailey-rae": {
@@ -4559,6 +6467,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "861ceaddb42f9df4644d59d3b816b27d0bdb47959088dc79151489b3c7af85db",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q231472",
+    "face": [
+      0.315,
+      0.19,
+      0.244,
+      0.162,
+      0.664
+    ],
     "url": "./artist-photos/corinne-bailey-rae.webp"
   },
   "cory-henry": {
@@ -4575,6 +6490,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "91f2a1ff70dee7f85baf5eb8b10f237d0b525d661123ba5ad2436edf0f6b2182",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23664218",
+    "face": [
+      0.539,
+      0.195,
+      0.098,
+      0.12,
+      1.232
+    ],
     "url": "./artist-photos/cory-henry.webp"
   },
   "cosmic-gate": {
@@ -4591,6 +6513,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eccfe3d3315ef961e13524619cc52c0cc2109da6b39e49f4a6982fe3100d6ecb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q312112",
+    "face": [
+      0.371,
+      0.24,
+      0.313,
+      0.193,
+      1.603
+    ],
     "url": "./artist-photos/cosmic-gate.webp"
   },
   "court-yard-hounds": {
@@ -4607,6 +6536,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a986e1ff95b91fdad2d55d58cfdd6459411585e601bccbdef3c9a96716064bde",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5178291",
+    "face": [
+      0.208,
+      0.3,
+      0.527,
+      0.246,
+      1.548
+    ],
     "url": "./artist-photos/court-yard-hounds.webp"
   },
   "cuco": {
@@ -4623,6 +6559,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b2cf06ef3d08b00dff6f2b0cb2e53f5304ae4ceb78ab2149e5c5718b78ebb29c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q66551093",
+    "face": [
+      0.333,
+      0.252,
+      0.265,
+      0.24,
+      0.907
+    ],
     "url": "./artist-photos/cuco.webp"
   },
   "cults": {
@@ -4639,6 +6582,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8ad672e96878ab9ec6dfc1b4062bcf3548508becee7881f563b58e02dc1edb76",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2612153",
+    "face": [
+      0.278,
+      0.161,
+      0.092,
+      0.137,
+      1.497
+    ],
     "url": "./artist-photos/cults.webp"
   },
   "curtis-harding": {
@@ -4655,22 +6605,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d8b59ac6c3b8b790c8dd3aafd1070842d276f8d3db0a440fb7c2c4adfba53e3d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q45059763",
+    "face": [
+      0.308,
+      0.166,
+      0.134,
+      0.238,
+      1.779
+    ],
     "url": "./artist-photos/curtis-harding.webp"
   },
   "cut-copy": {
     "artist": "Cut Copy",
-    "author": "FXR",
+    "author": "Bruce from Sydney, Australia",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cut-copy1.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:45:20.897Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cut_Copy_(45668055275).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.289Z",
     "allowExport": false,
     "asset": "artist-photos/cut-copy.webp",
-    "sha256": "7b751517d16e45eddcb0c85921b84fe76dae4ad45dbad0d5ffcc9cb90624bbc8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "f05ee32df1a9c6b93f2431eced5ab931f0ed9e08429ae505cc4eb18a1ef6861b",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q573168",
+    "face": [
+      0.548,
+      0.204,
+      0.117,
+      0.152,
+      1.309
+    ],
     "url": "./artist-photos/cut-copy.webp"
   },
   "d-arcy-drollinger": {
@@ -4687,6 +6651,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8ccce646f698870c6d9918d5d3c74b8a285f7685567dbb564cd37f45a4cbd318",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24565290",
+    "face": [
+      0.131,
+      0.173,
+      0.569,
+      0.313,
+      0.693
+    ],
     "url": "./artist-photos/d-arcy-drollinger.webp"
   },
   "damiano-david": {
@@ -4703,6 +6674,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cc64d2580423211b5b9bac5448dc542569fa406afd04be54e26fb17059789d68",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q57415344",
+    "face": [
+      0.294,
+      0.166,
+      0.275,
+      0.261,
+      0.949
+    ],
     "url": "./artist-photos/damiano-david.webp"
   },
   "damon-sharpe": {
@@ -4719,6 +6697,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3329e8d79199839df849da672f38423ff1321027beeb9296a78e7b70e00aa6fb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5212883",
+    "face": [
+      0.326,
+      0.167,
+      0.355,
+      0.236,
+      0.667
+    ],
     "url": "./artist-photos/damon-sharpe.webp"
   },
   "dan-croll": {
@@ -4735,6 +6720,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "df38508d38672f9b889cda39b767e86f84ee5ba8da9603ae8bff2393a29eb01e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4166246",
+    "face": [
+      0.415,
+      0.214,
+      0.13,
+      0.086,
+      0.664
+    ],
     "url": "./artist-photos/dan-croll.webp"
   },
   "danielle-ponder": {
@@ -4751,6 +6743,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "009677898d04e4f67c79e12737ceb7c45f11c0c1a0d5346c41f9883bd6e8512c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q121421519",
+    "face": [
+      0.526,
+      0.289,
+      0.247,
+      0.211,
+      0.858
+    ],
     "url": "./artist-photos/danielle-ponder.webp"
   },
   "danny-avila": {
@@ -4767,6 +6766,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8128f83ec8655b0f75f13f04caea6ab2910ab94aed9b26ec6e13bfdc04904281",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5799013",
+    "face": [
+      0.65,
+      0.328,
+      0.085,
+      0.108,
+      1.269
+    ],
     "url": "./artist-photos/danny-avila.webp"
   },
   "danny-byrd": {
@@ -4783,6 +6789,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4649c2e5f6a7b160d1cd41d1f0d21bc06e0ffef9d214199f20f7d582fd11cacd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q506026",
+    "face": [
+      0.32,
+      0.185,
+      0.192,
+      0.118,
+      0.613
+    ],
     "url": "./artist-photos/danny-byrd.webp"
   },
   "darude": {
@@ -4799,6 +6812,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c1d65ed36c37ec15c7fec85c1075b9e7dcf42880d91e5f3b807df02ff7673d34",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q360591",
+    "face": [
+      0.342,
+      0.207,
+      0.356,
+      0.232,
+      0.653
+    ],
     "url": "./artist-photos/darude.webp"
   },
   "datsik": {
@@ -4815,6 +6835,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "afabcceebdff106330e769c71042f80412dff3e89db69a4503674f675a36674b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1998551",
+    "face": [
+      0.287,
+      0.336,
+      0.319,
+      0.229,
+      0.716
+    ],
     "url": "./artist-photos/datsik.webp"
   },
   "david-byrne": {
@@ -4831,6 +6858,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f183e7f8604246d0365c04fa1f02d85b7c7250a67ba4447c7067c7a36ae1ef0c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q336640",
+    "face": [
+      0.305,
+      0.144,
+      0.302,
+      0.234,
+      0.776
+    ],
     "url": "./artist-photos/david-byrne.webp"
   },
   "david-lee-roth": {
@@ -4847,6 +6881,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "21f26b463c64c3145fbb20661a31082de6b0c2a916bade1283e660f015ef9ae0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q313992",
+    "face": [
+      0.181,
+      0.316,
+      0.684,
+      0.456,
+      0.667
+    ],
     "url": "./artist-photos/david-lee-roth.webp"
   },
   "dawes": {
@@ -4863,22 +6904,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9b19767a62a00672ce0db346eb7c6929555c938382c0c2e68eb94a8fe1f949f4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q373954",
+    "face": [
+      0.24,
+      0.124,
+      0.415,
+      0.276,
+      1.502
+    ],
     "url": "./artist-photos/dawes.webp"
   },
   "dawn-and-hawkes": {
     "artist": "Dawn and Hawkes",
-    "author": "Sunglassesandkeys",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawnandhawkeslive.jpeg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:46:45.467Z",
+    "publisher": "Dawn and Hawkes",
+    "publisherRole": "artist",
+    "author": "Dawn and Hawkes",
+    "source": "official",
+    "sourceUrl": "https://www.dawnandhawkes.com/",
+    "assetUrl": "https://static1.squarespace.com/static/55c13295e4b070b48685e60c/t/5b3b7de8f950b77a262395f7/1530625548310/profilesquare.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/dawn-and-hawkes.webp",
-    "sha256": "05b5c54ab36b19b968fb90f4c27e53036d988ba0955895286d208bc35f19abb5",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q18712183",
+    "sha256": "51bd86b0b66b5bd7c83e68989fd9a1c575551f2b22e4b5d9e0539faae58b6ea3",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.366,
+      0.111,
+      0.297,
+      0.298,
+      1
+    ],
     "url": "./artist-photos/dawn-and-hawkes.webp"
   },
   "dayglow": {
@@ -4895,6 +6952,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "60f2b6a50f5b3cacf6cc7173f2f0c5c649aa93a532885dcedda27902466aead3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105277210",
+    "face": [
+      0.33,
+      0.241,
+      0.084,
+      0.065,
+      0.776
+    ],
     "url": "./artist-photos/dayglow.webp"
   },
   "deadmau5": {
@@ -4911,6 +6975,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a69290a4be7700b865bca037b1ec59c437057fca4f8fbd9d9d8deb877b56e13f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q49009",
+    "face": [
+      0.445,
+      0.284,
+      0.193,
+      0.137,
+      0.71
+    ],
     "url": "./artist-photos/deadmau5.webp"
   },
   "deap-vally": {
@@ -4927,6 +6998,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2da3b42b7a62a9b5add111e21b85e08e9f5db6190cfcb3bd6e9e50f81ffa8b68",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5246801",
+    "face": [
+      0.213,
+      0.121,
+      0.08,
+      0.156,
+      1.953
+    ],
     "url": "./artist-photos/deap-vally.webp"
   },
   "death-cab-for-cutie": {
@@ -4943,6 +7021,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "40126a487f51728fbb68cd4b1e0fba1b6f20a28f46ecc4576551b7bc62841973",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16414",
+    "face": [
+      0.093,
+      0.086,
+      0.055,
+      0.085,
+      1.543
+    ],
     "url": "./artist-photos/death-cab-for-cutie.webp"
   },
   "death-grips": {
@@ -4959,6 +7044,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bf53d74d9579bafde8a1bf5c4d1772217917ddc2ea85b153e6daa4b780f8d13c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3020722",
+    "face": [
+      0.432,
+      0.296,
+      0.568,
+      0.272,
+      1.333
+    ],
     "url": "./artist-photos/death-grips.webp"
   },
   "deathbyromy": {
@@ -4975,6 +7067,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "40e1704b7b44b8fcefcae3b4b086fbbe89ff6f7943324b61313e33f9cc743762",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q117475435",
+    "face": [
+      0.536,
+      0.189,
+      0.182,
+      0.137,
+      0.752
+    ],
     "url": "./artist-photos/deathbyromy.webp"
   },
   "deborah-de-luca": {
@@ -4991,6 +7090,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b0d4af5996c02a7bc30dc904470bb671a1408af2772871bcb2416651eb0525d0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28053409",
+    "face": [
+      0.323,
+      0.199,
+      0.266,
+      0.177,
+      0.667
+    ],
     "url": "./artist-photos/deborah-de-luca.webp"
   },
   "dee-jay-silver": {
@@ -5007,6 +7113,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "45eca6ac37dcc7a176f16d9326a694b71f8728c7ca6948739676523677c47f0f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q140006165",
+    "face": [
+      0.445,
+      0.231,
+      0.263,
+      0.189,
+      0.719
+    ],
     "url": "./artist-photos/dee-jay-silver.webp"
   },
   "deer-tick": {
@@ -5023,6 +7136,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8b2337fdd7d031360f38cf3eb9579a4e893b7c55184eb0b83b88e55cbe4acf51",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1182489",
+    "face": [
+      0.27,
+      0.289,
+      0.432,
+      0.262,
+      1.333
+    ],
     "url": "./artist-photos/deer-tick.webp"
   },
   "del-water-gap": {
@@ -5039,6 +7159,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6f74e6c1800501ad369d8061fa86730fda9050580dc3089a4f61730bf4b6c9d2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111203209",
+    "face": [
+      0.581,
+      0.179,
+      0.251,
+      0.189,
+      0.75
+    ],
     "url": "./artist-photos/del-water-gap.webp"
   },
   "delacey": {
@@ -5055,6 +7182,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8781610624e006be8fd96dd3612123871d8dd7c61f7f7fe1f474dfd1ba08e583",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105200127",
+    "face": [
+      0.483,
+      0.232,
+      0.129,
+      0.086,
+      0.667
+    ],
     "url": "./artist-photos/delacey.webp"
   },
   "delta-heavy": {
@@ -5071,22 +7205,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "81e6a3b9d0cf0e2f047b06736c1788aa17928011bec654f326169f0d4e26a751",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16864855",
+    "face": [
+      0.487,
+      0.397,
+      0.078,
+      0.118,
+      1.502
+    ],
     "url": "./artist-photos/delta-heavy.webp"
   },
   "delta-rae": {
     "artist": "Delta Rae",
-    "author": "BruceC007",
+    "author": "Cindy Stuntz",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Rae_Oct_2012.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:48:09.985Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Rae_at_Bunbury_Music_Festival_2013_(9312547954).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.289Z",
     "allowExport": false,
     "asset": "artist-photos/delta-rae.webp",
-    "sha256": "e376ec50c3e4c9fc359d56b4f647942b0224fcd107c98388f685e4472038687b",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "022ae1a4bdc68d0b7cd6a0185783badcc53d44c799a49b9e32a373780a562036",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5254728",
+    "face": [
+      0.701,
+      0.339,
+      0.255,
+      0.183,
+      1.333
+    ],
     "url": "./artist-photos/delta-rae.webp"
   },
   "dennis-cruz": {
@@ -5103,6 +7251,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "41014c7556631b1319dd31beb4b72562bd1b0b794325dfcfe4180cd558343f7a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q130677389",
+    "face": [
+      0.441,
+      0.272,
+      0.096,
+      0.143,
+      1.497
+    ],
     "url": "./artist-photos/dennis-cruz.webp"
   },
   "denzel-curry": {
@@ -5119,6 +7274,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9e99e29299fc9fbad2ff73becae0a869ea7935850893fdb85413e0870aa4edf5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17517049",
+    "face": [
+      0.392,
+      0.142,
+      0.393,
+      0.281,
+      0.714
+    ],
     "url": "./artist-photos/denzel-curry.webp"
   },
   "depeche-mode": {
@@ -5135,6 +7297,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "537f7698884825de0cedf55a1042042d6d58e33ccd0dadad0474fe8566ce9302",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q482964",
+    "face": [
+      0.167,
+      0.167,
+      0.616,
+      0.158,
+      1
+    ],
     "url": "./artist-photos/depeche-mode.webp"
   },
   "dermot-kennedy": {
@@ -5151,6 +7320,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0a3b5a6b324467b57c1ee77dd0b3e069db0a863a0b600d4cc5e48f9621e9a155",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61983346",
+    "face": [
+      0.426,
+      0.237,
+      0.156,
+      0.234,
+      1.502
+    ],
     "url": "./artist-photos/dermot-kennedy.webp"
   },
   "derrick-carter": {
@@ -5167,6 +7343,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9f02189c6dc8b084cc21985a171f9120db4125653ca6a3c09c5faf29e2bbd790",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3023973",
+    "face": [
+      0.432,
+      0.17,
+      0.192,
+      0.195,
+      1.012
+    ],
     "url": "./artist-photos/derrick-carter.webp"
   },
   "desert-noises": {
@@ -5183,6 +7366,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "aa1d134de0c28889b2793f2fee39dc509bd804efe8df7e39a943a46cd0a04c1a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19630469",
+    "face": [
+      0.189,
+      0.334,
+      0.028,
+      0.042,
+      1.502
+    ],
     "url": "./artist-photos/desert-noises.webp"
   },
   "die-antwoord": {
@@ -5199,6 +7389,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c109b23253f6ecdf80e20f6cac9ba04969f5782435a095c5695b8000f25752c5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23376",
+    "face": [
+      0.442,
+      0.307,
+      0.162,
+      0.151,
+      1.502
+    ],
     "url": "./artist-photos/die-antwoord.webp"
   },
   "die-spitz": {
@@ -5231,6 +7428,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ddf907c7a519d09bd251b4c762b13c8789319dee5d05859a5ef90c3239536c6b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3027518",
+    "face": [
+      0.56,
+      0.315,
+      0.102,
+      0.137,
+      1.333
+    ],
     "url": "./artist-photos/dieselboy.webp"
   },
   "dillon-francis": {
@@ -5247,6 +7451,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "68284ce8cb9466ad827abdc958a02614d005cb531decc8f0daad2467ff78544b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5276931",
+    "face": [
+      0.479,
+      0.229,
+      0.2,
+      0.148,
+      0.741
+    ],
     "url": "./artist-photos/dillon-francis.webp"
   },
   "dimension": {
@@ -5263,6 +7474,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5fead9fdcf21475cdfaa17e441c3e7ec0690858c54f744fc382f53721033232c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q112913243",
+    "face": [
+      0.489,
+      0.268,
+      0.243,
+      0.19,
+      0.784
+    ],
     "url": "./artist-photos/dimension.webp"
   },
   "dimitri-vegas": {
@@ -5279,6 +7497,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4056f1b8346aec4e3fc1daa76378fe94a6233b46e0e55c91389be67c46dbdc6f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q12308641",
+    "face": [
+      0.464,
+      0.407,
+      0.124,
+      0.186,
+      1.502
+    ],
     "url": "./artist-photos/dimitri-vegas.webp"
   },
   "diplo": {
@@ -5295,6 +7520,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e5bebdcd2e230f1f1d3d08826c4d0620d6741b426250c364a95e2793bafd4f42",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q533781",
+    "face": [
+      0.325,
+      0.208,
+      0.413,
+      0.309,
+      0.749
+    ],
     "url": "./artist-photos/diplo.webp"
   },
   "dirtyphonics": {
@@ -5311,6 +7543,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d23281f985439a640e0e281deff13e75d4f8770ef59382f559a57406e3da74a3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3029750",
+    "face": [
+      0.256,
+      0.126,
+      0.525,
+      0.212,
+      1
+    ],
     "url": "./artist-photos/dirtyphonics.webp"
   },
   "disco-fries": {
@@ -5327,6 +7566,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3d3e3b15b4be6ad2e7abe5358ae9eb4c5d7b53f711bce3fcea7d4835ae44cb22",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16954438",
+    "face": [
+      0.144,
+      0.404,
+      0.779,
+      0.316,
+      1
+    ],
     "url": "./artist-photos/disco-fries.webp"
   },
   "disturbed": {
@@ -5359,6 +7605,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f5e352832b96c530b4c3086271bd2f54b7098f1d37738110931cd67371e212c6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5284089",
+    "face": [
+      0.803,
+      0.327,
+      0.056,
+      0.085,
+      1.502
+    ],
     "url": "./artist-photos/divine-fits.webp"
   },
   "dj-heather": {
@@ -5375,6 +7628,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c871e0bad170cd49d83862a513c89953a23b8634ef29d7dde13e14e588313969",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111047933",
+    "face": [
+      0.231,
+      0.208,
+      0.276,
+      0.214,
+      0.776
+    ],
     "url": "./artist-photos/dj-heather.webp"
   },
   "dj-icey": {
@@ -5391,6 +7651,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4452eeee458366710035ee2a802e243ed104c55f6cc68556455efbb74c897358",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5205343",
+    "face": [
+      0.263,
+      0.1,
+      0.305,
+      0.239,
+      0.782
+    ],
     "url": "./artist-photos/dj-icey.webp"
   },
   "dj-isaac": {
@@ -5407,6 +7674,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a099231fa8b5a0c6cc4b3ede5c4679c75ab4b0db42629f144ec41dd3e5c0798f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2530924",
+    "face": [
+      0.393,
+      0.189,
+      0.244,
+      0.244,
+      1
+    ],
     "url": "./artist-photos/dj-isaac.webp"
   },
   "dj-minx": {
@@ -5423,6 +7697,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1535fd44fd06c02b492b2df5068b4483d90e08cca31d9e3ef4b1111800bf1c15",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105094912",
+    "face": [
+      0.387,
+      0.17,
+      0.124,
+      0.186,
+      1.497
+    ],
     "url": "./artist-photos/dj-minx.webp"
   },
   "dj-tennis": {
@@ -5439,6 +7720,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "89c70718f0f2f8cd486ee47b3c9f69ea82e04f8ad1590520f9875de3165acd5e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65558243",
+    "face": [
+      0.298,
+      0.273,
+      0.378,
+      0.283,
+      0.75
+    ],
     "url": "./artist-photos/dj-tennis.webp"
   },
   "doechii": {
@@ -5455,6 +7743,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "374cb009dbf78ffcbc14bf5c0cfa9ec70436027b6c146b59caafb076c800e081",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106629186",
+    "face": [
+      0.287,
+      0.121,
+      0.266,
+      0.214,
+      0.804
+    ],
     "url": "./artist-photos/doechii.webp"
   },
   "dom-dolla": {
@@ -5471,6 +7766,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f18bac11b45e42d7c20078c65ab14f821a551e7394a7e5accaa3894bf5416763",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q58007869",
+    "face": [
+      0.35,
+      0.332,
+      0.116,
+      0.174,
+      1.502
+    ],
     "url": "./artist-photos/dom-dolla.webp"
   },
   "dominic-fike": {
@@ -5487,6 +7789,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "31de10e9911624d8fbfa8a636e1b1c8ae7f0241bf7e790caf6fc5dd0897ec28a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61906153",
+    "face": [
+      0.371,
+      0.183,
+      0.257,
+      0.194,
+      0.754
+    ],
     "url": "./artist-photos/dominic-fike.webp"
   },
   "domo-genesis": {
@@ -5503,6 +7812,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "84235ab9aaf923635be80719733604ccad9f8b7fc01bf95cf31ce2c3ba2914f5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4249819",
+    "face": [
+      0.515,
+      0.279,
+      0.319,
+      0.367,
+      1.149
+    ],
     "url": "./artist-photos/domo-genesis.webp"
   },
   "don-diablo": {
@@ -5519,6 +7835,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4a188507d797e1a28c9e640d72d70d0038b7ae5a941f83debba3836982e51325",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2464558",
+    "face": [
+      0.437,
+      0.136,
+      0.196,
+      0.162,
+      0.831
+    ],
     "url": "./artist-photos/don-diablo.webp"
   },
   "don-felder": {
@@ -5535,6 +7858,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1d903b182bfda2f0f3bddb3c6e94209eca2b4621c6dbe2fdc233bb05f5b756e8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q704399",
+    "face": [
+      0.167,
+      0.269,
+      0.609,
+      0.392,
+      0.643
+    ],
     "url": "./artist-photos/don-felder.webp"
   },
   "donald-glaude": {
@@ -5551,6 +7881,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e2074c700718fc32204bf797257d59850ceeb335bc0015104aca9fa07b63cec5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5294423",
+    "face": [
+      0.321,
+      0.194,
+      0.199,
+      0.237,
+      1.19
+    ],
     "url": "./artist-photos/donald-glaude.webp"
   },
   "donna-missal": {
@@ -5567,6 +7904,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1d4ef7a510e37c79aff70d631c254535bcc173a21cff867a0788ecaf2139e9c6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60895918",
+    "face": [
+      0.371,
+      0.126,
+      0.249,
+      0.199,
+      0.8
+    ],
     "url": "./artist-photos/donna-missal.webp"
   },
   "dope-lemon": {
@@ -5599,6 +7943,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "04c8228f3f137f97447ac308b6881fdd821a768babf534ddb0cae293bebc3e63",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110929580",
+    "face": [
+      0.669,
+      0.2,
+      0.152,
+      0.222,
+      1.462
+    ],
     "url": "./artist-photos/dora-jar.webp"
   },
   "dr-dog": {
@@ -5615,6 +7966,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "63f7834acd16204c409699245cb12effa7fb97d750a045e0d238564c67df3ee6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1253851",
+    "face": [
+      0.043,
+      0.241,
+      0.628,
+      0.294,
+      1.506
+    ],
     "url": "./artist-photos/dr-dog.webp"
   },
   "drake": {
@@ -5631,6 +7989,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "80237a732e127d2e632958da6b7515ea04989c3de4fe7cd16fb5f46a1b7a4613",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q33240",
+    "face": [
+      0.378,
+      0.128,
+      0.265,
+      0.206,
+      0.778
+    ],
     "url": "./artist-photos/drake.webp"
   },
   "drew-holcomb-and-the-neighbors": {
@@ -5647,6 +8012,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0cd8dc93bed7551b8e06dfad2e914094afc05f9d75d31bbf5bb2c421b1ca8731",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q96210270",
+    "face": [
+      0.203,
+      0.325,
+      0.483,
+      0.17,
+      1.502
+    ],
     "url": "./artist-photos/drew-holcomb-and-the-neighbors.webp"
   },
   "droeloe": {
@@ -5663,6 +8035,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f784c52f9b286a32ba385004384706f43b0b0cc40263248bc648ae137c781d50",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q57950965",
+    "face": [
+      0.527,
+      0.242,
+      0.164,
+      0.164,
+      1
+    ],
     "url": "./artist-photos/droeloe.webp"
   },
   "dua-saleh": {
@@ -5679,6 +8058,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b6d0b6229289fa46fb3277822d4015a71219f8f3f39cccc64320cb49f2332f9f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q84766127",
+    "face": [
+      0.22,
+      0.27,
+      0.558,
+      0.507,
+      0.909
+    ],
     "url": "./artist-photos/dua-saleh.webp"
   },
   "duck-sauce": {
@@ -5695,6 +8081,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "42fd165d99fb73eb9f3ba8a520230bf7bd0c3644290a81da8de1cfd6618ce43c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1165307",
+    "face": [
+      0.401,
+      0.274,
+      0.149,
+      0.119,
+      0.801
+    ],
     "url": "./artist-photos/duck-sauce.webp"
   },
   "duke-dumont": {
@@ -5711,6 +8104,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3ca51c77f608334f3612b09edb754dee1ae2551e71c875ede2fcb8164497c448",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q9637045",
+    "face": [
+      0.439,
+      0.198,
+      0.172,
+      0.158,
+      0.916
+    ],
     "url": "./artist-photos/duke-dumont.webp"
   },
   "durand-jones-and-the-indications": {
@@ -5727,22 +8127,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "838b937e867ef31e11d4d2d88f7d20327a8ddf0a10261fd4682a4a483398c838",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q98280682",
+    "face": [
+      0.571,
+      0.113,
+      0.287,
+      0.494,
+      1.502
+    ],
     "url": "./artist-photos/durand-jones-and-the-indications.webp"
   },
   "dustin-kensrue": {
     "artist": "DUSTIN KENSRUE",
-    "author": "Dave Shearn from Southampton, UK",
-    "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dustin_Kensrue.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:53:15.646Z",
+    "publisher": "DUSTIN KENSRUE",
+    "publisherRole": "artist",
+    "author": "DUSTIN KENSRUE",
+    "source": "official",
+    "sourceUrl": "https://dustinkensrue.com/",
+    "assetUrl": "https://dustinkensrue.com/wp-content/uploads/2026/10/Dustin-Kensrue-Press-Photo.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/dustin-kensrue.webp",
-    "sha256": "8277f6780b6cc01646d91e20efe0ba5642ae938295a68b7797c69f8c1bde4c92",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q1028899",
+    "sha256": "7c3af55946b67fd64a73056b99fc7a7a4d1179cf3b4b55118d256a18a3a6f205",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.345,
+      0.325,
+      0.308,
+      0.308,
+      1
+    ],
     "url": "./artist-photos/dustin-kensrue.webp"
   },
   "dwight-yoakam": {
@@ -5759,22 +8175,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5038e0d6eca6594b40f3e1e86a85d74a3086d1b9f42a722f5b2f1d0f7e240bf2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q713099",
+    "face": [
+      0.397,
+      0.167,
+      0.296,
+      0.232,
+      0.785
+    ],
     "url": "./artist-photos/dwight-yoakam.webp"
   },
   "eagles-of-death-metal": {
     "artist": "Eagles of Death Metal",
-    "author": "Andreas Lawen, Fotandi",
+    "author": "f_mafra",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagles_of_Death_Metal_-_Rock_am_Ring_2019-5704.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:53:28.602Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eodm.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.289Z",
     "allowExport": false,
     "asset": "artist-photos/eagles-of-death-metal.webp",
-    "sha256": "0769bf04a52ebab5e291c11ac019db9eaa1b0bf415aa6a3397e0443d7b667859",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1890f743cf4c4b2ceb34de24cee869293fc020d1b242454f0c3ee2eae92334d7",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1276886",
+    "face": [
+      0.22,
+      0.165,
+      0.434,
+      0.324,
+      1.506
+    ],
     "url": "./artist-photos/eagles-of-death-metal.webp"
   },
   "early-james": {
@@ -5791,6 +8221,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0fac3641276aedc26f8e71c2ce47221cf2b4b5226cb38135ec7a21ab476abef6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q89442693",
+    "face": [
+      0.523,
+      0.175,
+      0.106,
+      0.071,
+      0.667
+    ],
     "url": "./artist-photos/early-james.webp"
   },
   "eats-everything": {
@@ -5811,18 +8248,25 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "echo-and-the-bunnymen": {
     "artist": "Echo & The Bunnymen",
-    "author": "GothEric",
+    "author": "Ferran from Amposta",
     "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunnymen_2005-08-06.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:53:48.151Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Primavera_Sound_2011_-_May_25_-_Echo_%26_The_Bunnymen_(5796291330).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.290Z",
     "allowExport": false,
     "asset": "artist-photos/echo-and-the-bunnymen.webp",
-    "sha256": "af7a927f5623e696cf01a4a0a7a6efde0df579bf9f119df4e4521e1038ae14fb",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "d28b7b28081b82ba388af7fcde9a126766c33f62ac7ae15b7d3865d263a4b99c",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q925641",
+    "face": [
+      0.398,
+      0.205,
+      0.122,
+      0.087,
+      0.716
+    ],
     "url": "./artist-photos/echo-and-the-bunnymen.webp"
   },
   "echosmith": {
@@ -5839,6 +8283,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "57769a32dfa991343543102dc49a4e12c225695c4d92bc6fddedada538ca6ec6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15044343",
+    "face": [
+      0.302,
+      0.178,
+      0.459,
+      0.221,
+      1.502
+    ],
     "url": "./artist-photos/echosmith.webp"
   },
   "ed-sheeran": {
@@ -5855,6 +8306,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "45d9c6ec8f55bf84ac9f149c4e06a2404bc393a09676c9a1a43800dfa6e7525a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q47447",
+    "face": [
+      0.335,
+      0.274,
+      0.429,
+      0.339,
+      0.791
+    ],
     "url": "./artist-photos/ed-sheeran.webp"
   },
   "eddie-halliwell": {
@@ -5871,6 +8329,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "da074ecc598268d80d4146de7e54af08ea0e96e123c89167e322409152783fe0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125887603",
+    "face": [
+      0,
+      0.179,
+      0.798,
+      0.375,
+      0.47
+    ],
     "url": "./artist-photos/eddie-halliwell.webp"
   },
   "edx": {
@@ -5887,6 +8352,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2c5c671b1eebe273bdf9d600f09fb98e88668dc18065db44d8f5a2d39fa0aaba",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1274384",
+    "face": [
+      0.489,
+      0.262,
+      0.127,
+      0.19,
+      1.497
+    ],
     "url": "./artist-photos/edx.webp"
   },
   "elderbrook": {
@@ -5903,6 +8375,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "21a417427bd4d59428fd9737b8cb93dbbb2a5230a16569d917513d1c0e80011b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q44613326",
+    "face": [
+      0.424,
+      0.251,
+      0.138,
+      0.207,
+      1.502
+    ],
     "url": "./artist-photos/elderbrook.webp"
   },
   "electric-guest": {
@@ -5919,6 +8398,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0c37c7175c599d348cb5a3c9babdd1403db319163ffd7492e8db4a53e69c42ba",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1653349",
+    "face": [
+      0.465,
+      0.308,
+      0.188,
+      0.283,
+      1.502
+    ],
     "url": "./artist-photos/electric-guest.webp"
   },
   "electric-six": {
@@ -5935,6 +8421,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "054d336caa5cb9da958c854ddb811b698fc6da2fafb92ca06dc907dcee1e9030",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q545536",
+    "face": [
+      0.392,
+      0.494,
+      0.033,
+      0.047,
+      1.412
+    ],
     "url": "./artist-photos/electric-six.webp"
   },
   "elephante": {
@@ -5951,6 +8444,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "541e97830378a8f9822e090d66443782f9dd299964474acbedee96c25ab2fd86",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27998922",
+    "face": [
+      0.26,
+      0.289,
+      0.464,
+      0.329,
+      0.709
+    ],
     "url": "./artist-photos/elephante.webp"
   },
   "eliot-sumner": {
@@ -5967,6 +8467,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "58258ebc9583c960f0982fdf833f68db53f453a10a5ddfa4d23592908ac35941",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q262772",
+    "face": [
+      0.442,
+      0.24,
+      0.18,
+      0.135,
+      0.751
+    ],
     "url": "./artist-photos/eliot-sumner.webp"
   },
   "elle-king": {
@@ -5983,6 +8490,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "59e5fde598a17c97c68020bb076b1383cb584e9aea4923bbe1b76046c4fbe34c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5364665",
+    "face": [
+      0.275,
+      0.134,
+      0.199,
+      0.159,
+      0.797
+    ],
     "url": "./artist-photos/elle-king.webp"
   },
   "ellen-allien": {
@@ -5999,6 +8513,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b51eacff1ffa1518b6ec1a45b8aaa0ec3ceb2716859e4c68911fd9305d7affb2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60760",
+    "face": [
+      0.528,
+      0.158,
+      0.135,
+      0.203,
+      1.502
+    ],
     "url": "./artist-photos/ellen-allien.webp"
   },
   "elyanna": {
@@ -6015,6 +8536,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b02df43a27d2dbf07a467b597592ba92661d7496e3a92421ddc56f9d02e75bdb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q108124205",
+    "face": [
+      0.17,
+      0.222,
+      0.435,
+      0.29,
+      0.667
+    ],
     "url": "./artist-photos/elyanna.webp"
   },
   "emily-wolfe": {
@@ -6031,6 +8559,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c4115f414417af9994fedadb3d6a17268aba7b63ccb3f7b660bc9673d16f5b41",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23761354",
+    "face": [
+      0.211,
+      0.126,
+      0.143,
+      0.215,
+      1.502
+    ],
     "url": "./artist-photos/emily-wolfe.webp"
   },
   "eminem": {
@@ -6047,6 +8582,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "34e8cbee64965c93dbb3de5cfeae9dd97b83de2c20c85f53221435d7bc0618cf",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5608",
+    "face": [
+      0.244,
+      0.286,
+      0.414,
+      0.313,
+      0.756
+    ],
     "url": "./artist-photos/eminem.webp"
   },
   "emisunshine": {
@@ -6063,22 +8605,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ed8967b19cc9f8d0ab2551637d54f7fab52fb415a76f20bcfaf13d347fb2cf29",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21063602",
+    "face": [
+      0.216,
+      0.169,
+      0.524,
+      0.234,
+      0.8
+    ],
     "url": "./artist-photos/emisunshine.webp"
   },
   "empress-of": {
     "artist": "EMPRESS OF",
-    "author": "Bull-Doser",
+    "author": "Julio Enriquez",
     "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empress_Of_chez_Rialto_--_1.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:55:38.682Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empress_Of_Underground_Music_Showcase_2019_(48484272147).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.290Z",
     "allowExport": false,
     "asset": "artist-photos/empress-of.webp",
-    "sha256": "ac434e1a54c1232145a055b49a5a658507055d7101e4249928a4c3db42d740ef",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "baa48745a1118fd066679706bb6234b3022c67c981fc3face51ff7f081218800",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20684061",
+    "face": [
+      0.309,
+      0.263,
+      0.118,
+      0.122,
+      1.037
+    ],
     "url": "./artist-photos/empress-of.webp"
   },
   "eric-church": {
@@ -6095,6 +8651,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "765a93c4418087156c33b92d9af39f721400508e0c9dbe823ace28353d665390",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q975911",
+    "face": [
+      0.418,
+      0.139,
+      0.204,
+      0.162,
+      0.795
+    ],
     "url": "./artist-photos/eric-church.webp"
   },
   "eric-prydz": {
@@ -6111,6 +8674,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b0285801649ae8d503cfac2649e1476dc44f3762821a2a4b4174d334473ca1a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q155141",
+    "face": [
+      0.363,
+      0.232,
+      0.23,
+      0.154,
+      0.671
+    ],
     "url": "./artist-photos/eric-prydz.webp"
   },
   "eric-tessmer": {
@@ -6127,6 +8697,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "af2806a904e6037fef233084a493e20479fa442ac62f2061b161385e0bf57bdf",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64853178",
+    "face": [
+      0.463,
+      0.283,
+      0.116,
+      0.174,
+      1.497
+    ],
     "url": "./artist-photos/eric-tessmer.webp"
   },
   "erykah-badu": {
@@ -6143,6 +8720,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c26f1788f9317c07ae29707d4c5f3c9557a75bf8335af1eae386ccdb1cb7c2a9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q223875",
+    "face": [
+      0.295,
+      0.36,
+      0.35,
+      0.245,
+      0.7
+    ],
     "url": "./artist-photos/erykah-badu.webp"
   },
   "ethel-cain": {
@@ -6159,6 +8743,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7ae8649fc9bae83f9f88fae5cbb31cb844019072a176ca0847778298a1593351",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105581073",
+    "face": [
+      0.541,
+      0.154,
+      0.131,
+      0.105,
+      0.8
+    ],
     "url": "./artist-photos/ethel-cain.webp"
   },
   "eyedress": {
@@ -6175,6 +8766,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ca0aa06fed0e324f2311fd66cc4aae87b06ee65bf585e238513069047b8f418a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29534117",
+    "face": [
+      0.327,
+      0.179,
+      0.447,
+      0.333,
+      0.744
+    ],
     "url": "./artist-photos/eyedress.webp"
   },
   "faouzia": {
@@ -6191,6 +8789,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "202ddafe9641f0cbbda7402cd19b7ab49f409ec1a602f4ca88c67970c17bb761",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56281603",
+    "face": [
+      0.46,
+      0.127,
+      0.258,
+      0.172,
+      0.667
+    ],
     "url": "./artist-photos/faouzia.webp"
   },
   "fatboy-slim": {
@@ -6207,6 +8812,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1487cbe838259fe9454c403563d92b27f9ab90feee84bb4d0511908d518dbec6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q272619",
+    "face": [
+      0.251,
+      0.164,
+      0.5,
+      0.326,
+      0.653
+    ],
     "url": "./artist-photos/fatboy-slim.webp"
   },
   "father-john-misty": {
@@ -6223,6 +8835,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c1195dd2eb65b0b592da7305fc875ded6d3a30d4d99bd2b86d1bafaf35cb6e85",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6107266",
+    "face": [
+      0.394,
+      0.122,
+      0.19,
+      0.208,
+      1.096
+    ],
     "url": "./artist-photos/father-john-misty.webp"
   },
   "faye-webster": {
@@ -6239,6 +8858,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f6bedf48fde7985bfc4372ef70d5703b142267d7c82dfeaf27e0ec83358f4705",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64010780",
+    "face": [
+      0.411,
+      0.138,
+      0.101,
+      0.152,
+      1.502
+    ],
     "url": "./artist-photos/faye-webster.webp"
   },
   "fcukers": {
@@ -6247,14 +8873,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fcukers_at_Trans_Musicales_2024,_2.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T02:57:03.205Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fcukers_at_Trans_Musicales_2024,_3.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.290Z",
     "allowExport": false,
     "asset": "artist-photos/fcukers.webp",
-    "sha256": "b6b880df41e3f07151ff0e83745a1868158c936d7b429e16653f680e8bf20f78",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "8015dd64e798af520ef6176286386c6e9da192716e579331550c92cb99184050",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q130223625",
+    "face": [
+      0.326,
+      0.253,
+      0.199,
+      0.299,
+      1.502
+    ],
     "url": "./artist-photos/fcukers.webp"
   },
   "feid": {
@@ -6271,6 +8904,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5fe5394d6db7f0d5e090eba327d47687a8a0dfe95f38ff840c3ddc7bb49a3df9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29649988",
+    "face": [
+      0.386,
+      0.193,
+      0.3,
+      0.225,
+      0.75
+    ],
     "url": "./artist-photos/feid.webp"
   },
   "felix-da-housecat": {
@@ -6287,6 +8927,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5e2cd143b91129a4bfedb00be332b8bd0b7486ca99c36f18c598e3f77eeaba10",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q518662",
+    "face": [
+      0.567,
+      0.366,
+      0.164,
+      0.142,
+      0.868
+    ],
     "url": "./artist-photos/felix-da-housecat.webp"
   },
   "ferry-corsten": {
@@ -6303,6 +8950,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c8da25767c3f922ecab805e8916f135a89bd5ed809ea358db116c2c7e87ce4ea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q311157",
+    "face": [
+      0.446,
+      0.41,
+      0.148,
+      0.111,
+      0.75
+    ],
     "url": "./artist-photos/ferry-corsten.webp"
   },
   "fickle-friends": {
@@ -6319,6 +8973,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "aac32bedc9d27f33f6265384c9c0698eea9f0419e4424679a076a8f44d801f51",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24895505",
+    "face": [
+      0.85,
+      0.485,
+      0.032,
+      0.042,
+      1.333
+    ],
     "url": "./artist-photos/fickle-friends.webp"
   },
   "fidlar": {
@@ -6335,6 +8996,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ce04ca3523436fb5a73ad93cf6f9c5fddc9b5ecab8f78ce2c0298f6093420ec1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4038524",
+    "face": [
+      0.436,
+      0.182,
+      0.425,
+      0.347,
+      1.502
+    ],
     "url": "./artist-photos/fidlar.webp"
   },
   "fightmaster": {
@@ -6351,6 +9019,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d1ef31a3b66cb594abd361d6b75e94ea9b8203d98ae67d9a993a38a46ed6204e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q93767201",
+    "face": [
+      0.288,
+      0.149,
+      0.274,
+      0.182,
+      0.667
+    ],
     "url": "./artist-photos/fightmaster.webp"
   },
   "finneas": {
@@ -6367,6 +9042,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e7a98a0099f3213800289548ef35ca4d1ef23a40bfe026087dfd48b61ad68019",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20029978",
+    "face": [
+      0.341,
+      0.144,
+      0.3,
+      0.24,
+      0.8
+    ],
     "url": "./artist-photos/finneas.webp"
   },
   "firebeatz": {
@@ -6399,22 +9081,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5904f48669f1317970f58fbc4abb533af05dd6d9063ccfe45e28c46b351371cb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q975437",
+    "face": [
+      0.223,
+      0.148,
+      0.449,
+      0.292,
+      1.502
+    ],
     "url": "./artist-photos/first-aid-kit.webp"
   },
   "fitz-and-the-tantrums": {
     "artist": "Fitz & The Tantrums",
-    "author": "Erin Mc",
+    "author": "Vbrunophotog",
     "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitz_and_The_Tantrums_2025.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:48:48.650Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Fitzpatrick_of_Fitz_and_the_Tantrums_at_the_2025_ITHF_Induction_Ceremony.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.291Z",
     "allowExport": false,
     "asset": "artist-photos/fitz-and-the-tantrums.webp",
-    "sha256": "e165e121ff53999f4152eaf5b5feaebbedeeed767c97087b15c770e5145fb950",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "016390ff2ddd2fba3c137d95a205fe0e88c17628dec65ed597ed2951fd4669e3",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3746211",
+    "face": [
+      0.534,
+      0.325,
+      0.122,
+      0.157,
+      1.279
+    ],
     "url": "./artist-photos/fitz-and-the-tantrums.webp"
   },
   "fletcher": {
@@ -6431,6 +9127,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eda494b1dacbc2fe0e3e2c5a0472add75e34a163e23c0b0ba535976250d6e6a6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61996247",
+    "face": [
+      0.235,
+      0.133,
+      0.372,
+      0.277,
+      0.745
+    ],
     "url": "./artist-photos/fletcher.webp"
   },
   "flight-facilities": {
@@ -6447,6 +9150,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "43770e801fd3d3053463097e09c6d751d7077c13259505244feb4203359380dd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3793151",
+    "face": [
+      0.327,
+      0.223,
+      0.12,
+      0.158,
+      1.319
+    ],
     "url": "./artist-photos/flight-facilities.webp"
   },
   "flora-cash": {
@@ -6463,6 +9173,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b182745ece03d2b75a662c03ff8a75d092a062a2aed46e2799aa380e6bf8810b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q58032719",
+    "face": [
+      0.692,
+      0.117,
+      0.047,
+      0.07,
+      1.502
+    ],
     "url": "./artist-photos/flora-cash.webp"
   },
   "florence-the-machine": {
@@ -6479,22 +9196,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "be038bf7128f5b679ab431f752938b7240ff66b4de406ff56230becbab861743",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q217360",
+    "face": [
+      0.496,
+      0.152,
+      0.128,
+      0.105,
+      0.817
+    ],
     "url": "./artist-photos/florence-the-machine.webp"
   },
   "flosstradamus": {
     "artist": "Flosstradamus",
-    "author": "swimfinfan from Chicago",
+    "author": "YungJulian",
     "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curt_Cameruci_Spring_Awakening_Music_Festival_6_15_2013_(9120585055).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:49:27.666Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curt_Cameruci_Wynn_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.291Z",
     "allowExport": false,
     "asset": "artist-photos/flosstradamus.webp",
-    "sha256": "aecd7fc222ce17d0861532eb8fc82fcb357091a5269088a8b8a5d49c07f0ffd5",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "18f1d12da65b42a6fbceba7743a16240752a9a2565177fd1cc2b785005deed1b",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5461990",
+    "face": [
+      0.454,
+      0.253,
+      0.287,
+      0.261,
+      0.907
+    ],
     "url": "./artist-photos/flosstradamus.webp"
   },
   "flume": {
@@ -6511,6 +9242,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ae9e60b25fdbeb52c2515d72f4090b767411a113bd2b2a83b388353490891577",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4038837",
+    "face": [
+      0.305,
+      0.284,
+      0.395,
+      0.283,
+      0.717
+    ],
     "url": "./artist-photos/flume.webp"
   },
   "flux-pavilion": {
@@ -6527,22 +9265,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "27bba7aeefb4360e56f9695824d067b53efcaa7cd575cdf7c047bf183fc5accc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20926",
+    "face": [
+      0.401,
+      0.161,
+      0.043,
+      0.076,
+      1.779
+    ],
     "url": "./artist-photos/flux-pavilion.webp"
   },
   "foals": {
     "artist": "Foals",
-    "author": "Bill Ebbesen",
+    "author": "Raph_PH",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foals_-_Roskilde_Festival_2011_-_Arena_Stage.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:49:47.171Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boardmaster21_(96)_(51385985911)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.291Z",
     "allowExport": false,
     "asset": "artist-photos/foals.webp",
-    "sha256": "0d2db74e27cf5103e931eb2482fcda64cc56c00d017339bbf0e0b8c80aceb699",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "ed02166ef3fa4c426a967d2d2db2da45ef8362c9229844f2a77fbf3cd40c0c71",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q728958",
+    "face": [
+      0.339,
+      0.185,
+      0.16,
+      0.214,
+      1.333
+    ],
     "url": "./artist-photos/foals.webp"
   },
   "foo-fighters": {
@@ -6559,6 +9311,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "90d72559598a028d0b585b09dafe5d2ea90f1bd7afc1d2943035d25bd010de37",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q483718",
+    "face": [
+      0.259,
+      0.159,
+      0.56,
+      0.175,
+      1.33
+    ],
     "url": "./artist-photos/foo-fighters.webp"
   },
   "foster-the-people": {
@@ -6575,6 +9334,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "141fe2012b24e37a57563fdcadd9a7a189e819e39ef03390b7a3e741f2db4546",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61113",
+    "face": [
+      0.292,
+      0.226,
+      0.077,
+      0.11,
+      1.42
+    ],
     "url": "./artist-photos/foster-the-people.webp"
   },
   "foxygen": {
@@ -6591,6 +9357,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eacb299cbff5f55a87e47103fa31cb5b1b51d05ca49563b8bef2df9b23acb457",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5477342",
+    "face": [
+      0.315,
+      0.292,
+      0.328,
+      0.28,
+      1.502
+    ],
     "url": "./artist-photos/foxygen.webp"
   },
   "foy-vance": {
@@ -6607,6 +9380,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "47af03743f1e366742a547546c32c79e9886e4079fabfec8521d93ea4e65a165",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5477365",
+    "face": [
+      0.409,
+      0.275,
+      0.197,
+      0.263,
+      1.333
+    ],
     "url": "./artist-photos/foy-vance.webp"
   },
   "frances-forever": {
@@ -6623,6 +9403,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "61ec9e8f895ba1531111015334e20e18c0f20abf8f76d6ca75c8b5a908649f86",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105104714",
+    "face": [
+      0.527,
+      0.224,
+      0.262,
+      0.198,
+      0.753
+    ],
     "url": "./artist-photos/frances-forever.webp"
   },
   "frankie-bones": {
@@ -6639,6 +9426,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ed0fc3fad29f6d68ad6c842dab542bf046a5b071b65305c9175d1500373e1b31",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4141264",
+    "face": [
+      0.143,
+      0.367,
+      0.792,
+      0.579,
+      0.731
+    ],
     "url": "./artist-photos/frankie-bones.webp"
   },
   "freddie-gibbs": {
@@ -6655,6 +9449,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cee80de5db3e3fa5778cc2d83cad29b2d4aac4784574716e60bc21187a923f3c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1246237",
+    "face": [
+      0.112,
+      0.293,
+      0.884,
+      0.579,
+      0.655
+    ],
     "url": "./artist-photos/freddie-gibbs.webp"
   },
   "freddy-jones-band": {
@@ -6671,6 +9472,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1290d824f29ee06de2a9a79728c5ca1e611998898a7e53445ff6d33d356c4935",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5496876",
+    "face": [
+      0.214,
+      0.137,
+      0.086,
+      0.057,
+      0.667
+    ],
     "url": "./artist-photos/freddy-jones-band.webp"
   },
   "frightened-rabbit": {
@@ -6687,6 +9495,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ae865e4f6f24a2ed27449bc55fceb3211e31ff0fdd85a75d5b360e8abb25b22b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1464866",
+    "face": [
+      0.27,
+      0.124,
+      0.107,
+      0.143,
+      1.333
+    ],
     "url": "./artist-photos/frightened-rabbit.webp"
   },
   "frontliner": {
@@ -6703,6 +9518,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "03b6cd53478ca399a98d177ec1e5ae6f9cd908025bdd6cf5cead4f9d23891ab8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2682241",
+    "face": [
+      0.456,
+      0.367,
+      0.188,
+      0.141,
+      0.75
+    ],
     "url": "./artist-photos/frontliner.webp"
   },
   "frost-children": {
@@ -6735,22 +9557,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e101736eac325fc593f851048884354e2cebcc5093bb5409e70601174c3503d5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q838984",
+    "face": [
+      0.617,
+      0.453,
+      0.176,
+      0.183,
+      1.037
+    ],
     "url": "./artist-photos/fun.webp"
   },
   "future-islands": {
     "artist": "FUTURE ISLANDS",
-    "author": "Roger Zender",
+    "author": "Florian Koppe",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Future_Islands_at_the_Beachland_Tavern_in_Cleveland.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:51:18.200Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Future_Islands,_Kosmonaut_Festival_2015_13_(cropped).JPG",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.291Z",
     "allowExport": false,
     "asset": "artist-photos/future-islands.webp",
-    "sha256": "23c81d361400a7808b160b452640faa5d03bd76e716179353d82515eb65d2ba5",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "ca9ed695149d7634fe8f4d85ec2078108eccc356f4e899a8089e284f60370cb3",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3091284",
+    "face": [
+      0.302,
+      0.243,
+      0.369,
+      0.269,
+      0.73
+    ],
     "url": "./artist-photos/future-islands.webp"
   },
   "fyutch": {
@@ -6767,6 +9603,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "def5e85395ea99c0d78053d0fb8fea8530fc594021deb51f46fe8db19af18135",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5427433",
+    "face": [
+      0.265,
+      0.403,
+      0.381,
+      0.254,
+      0.667
+    ],
     "url": "./artist-photos/fyutch.webp"
   },
   "g-eazy": {
@@ -6783,6 +9626,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8a9ea212b77c362473f815e2b215db5fb209800b552637eb19da3938fdebee9c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5511893",
+    "face": [
+      0.213,
+      0.241,
+      0.466,
+      0.371,
+      0.796
+    ],
     "url": "./artist-photos/g-eazy.webp"
   },
   "gabriel-and-dresden": {
@@ -6799,6 +9649,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fc8e751e648e2f06006163d6cc1d895d1c9575926b54752c397a3cdb2e55d6cb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1488859",
+    "face": [
+      0.289,
+      0.209,
+      0.585,
+      0.217,
+      0.667
+    ],
     "url": "./artist-photos/gabriel-and-dresden.webp"
   },
   "gammer": {
@@ -6815,6 +9672,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7fc6bd457114f2ca1e1cd186a240f49e2e4c383e21c6514d52e4edfac650feed",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3095041",
+    "face": [
+      0.179,
+      0.35,
+      0.442,
+      0.21,
+      0.994
+    ],
     "url": "./artist-photos/gammer.webp"
   },
   "gang-of-youths": {
@@ -6831,6 +9695,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9095cf0ce79f4d8518c25e2bb469664ea28f59d79f0b217eaa7964e9d6d8ed26",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22080817",
+    "face": [
+      0.457,
+      0.107,
+      0.097,
+      0.146,
+      1.502
+    ],
     "url": "./artist-photos/gang-of-youths.webp"
   },
   "gary-clark-jr": {
@@ -6847,6 +9718,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "43d51d250cb1a8f703e8d731dd14512ea0d27b745d334c694e69c64a45a07af8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1153310",
+    "face": [
+      0.378,
+      0.084,
+      0.143,
+      0.133,
+      0.935
+    ],
     "url": "./artist-photos/gary-clark-jr.webp"
   },
   "geese": {
@@ -6855,14 +9733,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geese_(Band)_Philadelphia_August_2024.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:52:23.212Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cameron_Winter_with_Geese,_Boston_2024_(cropped2).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.291Z",
     "allowExport": false,
     "asset": "artist-photos/geese.webp",
-    "sha256": "f4f9e22e9bfe5b9787dfd1276c24a66ca27a172192b912b8ffc7b131043ade71",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "40f5ef2e0df3a13bba885934ec25ce38f004b9b5d02571040b4dda047b86babd",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110565450",
+    "face": [
+      0.545,
+      0.139,
+      0.239,
+      0.18,
+      0.75
+    ],
     "url": "./artist-photos/geese.webp"
   },
   "genesis-owusu": {
@@ -6879,6 +9764,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d16cee7f077eee5db5ef801a626d72f95d27a984426f86b5a99198340a81535a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q70855114",
+    "face": [
+      0.27,
+      0.204,
+      0.447,
+      0.297,
+      0.666
+    ],
     "url": "./artist-photos/genesis-owusu.webp"
   },
   "george-ezra": {
@@ -6895,6 +9787,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "11b3985ed271be75f1953c4ca6306c2fdc3caede1f718f3bf368b70c4daa42b7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15459513",
+    "face": [
+      0.355,
+      0.114,
+      0.135,
+      0.238,
+      1.767
+    ],
     "url": "./artist-photos/george-ezra.webp"
   },
   "george-strait": {
@@ -6911,6 +9810,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "297a0ece7aad2281ac8f05c48fd0ee147dea1e8976ed8bb9102231927819c969",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q366584",
+    "face": [
+      0.373,
+      0.089,
+      0.26,
+      0.173,
+      0.667
+    ],
     "url": "./artist-photos/george-strait.webp"
   },
   "gesaffelstein": {
@@ -6927,6 +9833,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a54ba80935e5e836edc4fbcf20e59b720cccbc0ab67b8702f95bc65eb0ce6380",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q381562",
+    "face": [
+      0.308,
+      0.202,
+      0.285,
+      0.187,
+      0.655
+    ],
     "url": "./artist-photos/gesaffelstein.webp"
   },
   "getter": {
@@ -6943,6 +9856,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "11907c0d0d2c2df0361a356b31a992e6bf880ed7aaf3d645148fe2db178450cd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27914910",
+    "face": [
+      0.341,
+      0.224,
+      0.225,
+      0.189,
+      0.842
+    ],
     "url": "./artist-photos/getter.webp"
   },
   "gg-magree": {
@@ -6959,6 +9879,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ba9c57e0ba502d6976d97adaa63d7eab04e4ea5d310b42a5df930c47ca186ed5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64743664",
+    "face": [
+      0.332,
+      0.123,
+      0.229,
+      0.159,
+      0.694
+    ],
     "url": "./artist-photos/gg-magree.webp"
   },
   "ghastly": {
@@ -6975,6 +9902,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "26a31a4afca123b9f39ea0b0c5165d8d471c8527642166b635c5b37e1e143f32",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28373766",
+    "face": [
+      0.47,
+      0.303,
+      0.138,
+      0.207,
+      1.502
+    ],
     "url": "./artist-photos/ghastly.webp"
   },
   "ghostface-killah": {
@@ -6991,6 +9925,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "209459b82ba3fb11301ecc222851f294d3e33014c940b49f57870095c6242337",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q323463",
+    "face": [
+      0.264,
+      0.185,
+      0.295,
+      0.215,
+      0.727
+    ],
     "url": "./artist-photos/ghostface-killah.webp"
   },
   "gigi-perez": {
@@ -7007,6 +9948,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b1e7ed90a6070da7d7fe5802055fcaa36f60ae4b99908f6d2f27f097c323746b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q130235359",
+    "face": [
+      0.256,
+      0.112,
+      0.155,
+      0.233,
+      1.502
+    ],
     "url": "./artist-photos/gigi-perez.webp"
   },
   "girl-in-red": {
@@ -7023,6 +9971,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "40065a61ff770b29ed9f31dfcc3bcb36e186fb53c2ec6a0e2d60f4452c8bf239",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q62140662",
+    "face": [
+      0.283,
+      0.161,
+      0.189,
+      0.181,
+      0.956
+    ],
     "url": "./artist-photos/girl-in-red.webp"
   },
   "glaive": {
@@ -7071,6 +10026,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b700975ee999c697cec025d9500c9f8ce7b3619b67d9b404c6f092a1968f66e8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q114132368",
+    "face": [
+      0.352,
+      0.15,
+      0.235,
+      0.183,
+      0.78
+    ],
     "url": "./artist-photos/glorilla.webp"
   },
   "gms": {
@@ -7087,6 +10049,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "536fe6ce2459bbf07ea6bb6d1eeb0cf0bb796e1c9b2fa933a11304a1e7007cd6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1547848",
+    "face": [
+      0,
+      0.395,
+      0.592,
+      0.395,
+      0.667
+    ],
     "url": "./artist-photos/gms.webp"
   },
   "goldfinger": {
@@ -7103,6 +10072,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "795b111b9d4a3c93a10b3a7343b31fdaa834feb13b98ec6f663d0a3c078eb0f0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1064319",
+    "face": [
+      0.568,
+      0.817,
+      0.04,
+      0.073,
+      1.812
+    ],
     "url": "./artist-photos/goldfinger.webp"
   },
   "goldie-boutilier": {
@@ -7119,6 +10095,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "012723d0a98674d3ea1be0b56dd5f0627f70aa972e668dad74ceaf7d627cc0f0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6380134",
+    "face": [
+      0.49,
+      0.297,
+      0.268,
+      0.394,
+      1.471
+    ],
     "url": "./artist-photos/goldie-boutilier.webp"
   },
   "goodnight-texas": {
@@ -7135,6 +10118,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b0ad239507fd16c524edcb4133a62fca1f6bb2f4ed655fad4cc698bb765170d4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5583504",
+    "face": [
+      0.3,
+      0.455,
+      0.4,
+      0.15,
+      1.502
+    ],
     "url": "./artist-photos/goodnight-texas.webp"
   },
   "gorillaz": {
@@ -7143,14 +10133,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorillaz,_Brixton_Academy,_London_(34377484273).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:54:39.756Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorillaz,_Brixton_Academy,_London_(34342295764).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.292Z",
     "allowExport": false,
     "asset": "artist-photos/gorillaz.webp",
-    "sha256": "b7b93ed90770428e66e18c782e9b424717fbfa95271ea050dc4e2ef5f2a882ba",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "e2f965001c8b210746d535d77a153252e1c2ca174bfe55c260a8589777321b1a",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q189991",
+    "face": [
+      0.288,
+      0.296,
+      0.531,
+      0.151,
+      1.333
+    ],
     "url": "./artist-photos/gorillaz.webp"
   },
   "grace-ives": {
@@ -7167,6 +10164,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "74c1136ab25402dd844407197f81768340e372b78e12c7e37684a5ffe19722e6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q112712642",
+    "face": [
+      0.312,
+      0.224,
+      0.142,
+      0.113,
+      0.8
+    ],
     "url": "./artist-photos/grace-ives.webp"
   },
   "grace-mitchell": {
@@ -7183,6 +10187,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1bfcf0b67357173b77d6d51c1d46f534aa8a7c6ddce24d883945ee7b6be34522",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24005286",
+    "face": [
+      0.349,
+      0.113,
+      0.202,
+      0.149,
+      0.741
+    ],
     "url": "./artist-photos/grace-mitchell.webp"
   },
   "grace-vanderwaal": {
@@ -7199,6 +10210,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "175c07a3318f4bcb960d09cc3927fd316af6505df16bc373148b443b402699c7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26897673",
+    "face": [
+      0.366,
+      0.122,
+      0.283,
+      0.202,
+      0.714
+    ],
     "url": "./artist-photos/grace-vanderwaal.webp"
   },
   "gracie-abrams": {
@@ -7215,6 +10233,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "55141ab9ac2dc1b866be5843a87a1ed64f8c36fd1830f780cc8c49bf09ef9648",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106301562",
+    "face": [
+      0.212,
+      0.278,
+      0.422,
+      0.287,
+      0.678
+    ],
     "url": "./artist-photos/gracie-abrams.webp"
   },
   "gramatik": {
@@ -7231,22 +10256,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d7b84ba82823460851b141425fb09bfa10c8971427818a3dc5114b760b5cbe92",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q14623663",
+    "face": [
+      0.462,
+      0.406,
+      0.05,
+      0.066,
+      1.333
+    ],
     "url": "./artist-photos/gramatik.webp"
   },
   "greensky-bluegrass": {
     "artist": "Greensky Bluegrass",
-    "author": "Mr.schultz",
+    "author": "cp_thornton",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greensky_Bluegrass_at_Delfest.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:55:18.809Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Hoffman_(mandolin)_-_Greensky_Bluegrass_-_The_Westcott_Theater,_Syracuse,_NY_-_2015-02-05_22.22.17_(by_cp_thornton).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.292Z",
     "allowExport": false,
     "asset": "artist-photos/greensky-bluegrass.webp",
-    "sha256": "2101bc2fb51bd78f7cd3260b536a8e6fe35aad65e3f628fda42b653faba91af3",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "13850abe7a02010f9a35269608252186633661134834aac6a11ade991cb9381e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5604524",
+    "face": [
+      0.313,
+      0.216,
+      0.595,
+      0.224,
+      1.057
+    ],
     "url": "./artist-photos/greensky-bluegrass.webp"
   },
   "gregory-alan-isakov": {
@@ -7263,6 +10302,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c85e9c4bb59d21bac6b3f3dee5919ab4431e60a050b3627fe8c3ac0f083f6f25",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3266712",
+    "face": [
+      0.393,
+      0.117,
+      0.107,
+      0.071,
+      0.668
+    ],
     "url": "./artist-photos/gregory-alan-isakov.webp"
   },
   "gregory-porter": {
@@ -7279,22 +10325,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "90bf4595b765c34c188b1b6a1590a7e4516274f8ae44de276384287a88904825",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3116385",
+    "face": [
+      0.397,
+      0.179,
+      0.218,
+      0.279,
+      1.279
+    ],
     "url": "./artist-photos/gregory-porter.webp"
   },
   "greta-van-fleet": {
     "artist": "GRETA VAN FLEET",
-    "author": "Hoebele",
+    "author": "Troy Larson",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinkpop_2018_-_Greta_Van_Fleet.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:55:38.308Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greta_Van_Fleet.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.292Z",
     "allowExport": false,
     "asset": "artist-photos/greta-van-fleet.webp",
-    "sha256": "2b03c4a7ae00ac6a79d16a88afda2a0fd0ea2626fd3ce6130ce6011bbb8cee96",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "147633708e2165e13773c97ebef23e8956505476d9462f16de43b3c3fb644be7",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30636835",
+    "face": [
+      0.173,
+      0.315,
+      0.347,
+      0.073,
+      1.608
+    ],
     "url": "./artist-photos/greta-van-fleet.webp"
   },
   "grimes": {
@@ -7311,6 +10371,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fc788044a510f0979f8f5033a34dc7fc4133a6aa584ac100fc77308789d34507",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q117970",
+    "face": [
+      0.5,
+      0.102,
+      0.289,
+      0.219,
+      0.758
+    ],
     "url": "./artist-photos/grimes.webp"
   },
   "groove-armada": {
@@ -7327,22 +10394,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1509ea573f740471ee348e557f7ca8c2447c9d98641ce54547bc247f3b5eeba6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q117522",
+    "face": [
+      0.295,
+      0.128,
+      0.295,
+      0.202,
+      1.608
+    ],
     "url": "./artist-photos/groove-armada.webp"
   },
   "grouplove": {
     "artist": "Grouplove",
-    "author": "Shannon Kringen",
+    "author": "Shannon Kringen from USA",
     "source": "commons",
     "license": "CC-BY-SA-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grouplove_in_Seattle_9-30-11.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:55:57.832Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grouplove_Vera_Project_Seattle.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.292Z",
     "allowExport": false,
     "asset": "artist-photos/grouplove.webp",
-    "sha256": "80527cbff7a563a91d9e3716de13ff250f6947a77c0ec61a71d7b0b418b01ca9",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "db2e25e8434049915a0e5a48aae01d00ad6bfca3ecd0035ea6f436a1f090d808",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1153346",
+    "face": [
+      0.254,
+      0.027,
+      0.069,
+      0.277,
+      1.572
+    ],
     "url": "./artist-photos/grouplove.webp"
   },
   "gryffin": {
@@ -7359,6 +10440,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "34aaa63b25c8575c5386a2cc2662388832e6695a8020cdeb9d1aeb1eb4ee4893",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27956380",
+    "face": [
+      0.338,
+      0.317,
+      0.217,
+      0.173,
+      0.8
+    ],
     "url": "./artist-photos/gryffin.webp"
   },
   "guns-n-roses": {
@@ -7375,6 +10463,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ad490bf5cac5d63c57a931373e94d962a4f93c6bcf5fa80d0167e9ab52b1344b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q11895",
+    "face": [
+      0.204,
+      0.341,
+      0.361,
+      0.093,
+      1.852
+    ],
     "url": "./artist-photos/guns-n-roses.webp"
   },
   "gus-dapperton": {
@@ -7391,22 +10486,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8cbf5bcb19ba56a9c6fa2529b49a5cc9891cc8fe9dd9763a85848c6e1872e106",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q51858412",
+    "face": [
+      0.38,
+      0.13,
+      0.184,
+      0.156,
+      0.845
+    ],
     "url": "./artist-photos/gus-dapperton.webp"
   },
   "haerts": {
     "artist": "Haerts",
-    "author": "Haertsmusic",
+    "author": "Justin Higuchi",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haerts_at_Webster_Hall.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:56:23.814Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haerts_07_25_2017_-1_(36212812825).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.293Z",
     "allowExport": false,
     "asset": "artist-photos/haerts.webp",
-    "sha256": "11a06dd48395ae69e1f83f0ff5dc4937a67dd5ae5dd4e5280b53f705838e4af1",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1bfcd853a463a0051dd5b9323e361cbe360a5bba0139c3e63b6b6ad907fcdc70",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16840758",
+    "face": [
+      0.165,
+      0.122,
+      0.616,
+      0.271,
+      1.425
+    ],
     "url": "./artist-photos/haerts.webp"
   },
   "haim": {
@@ -7423,6 +10532,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "038a691e09aa6ed5fcd2b4a75a67e7eb6e4431274001c79d11f68ece551355fc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q868810",
+    "face": [
+      0.183,
+      0.17,
+      0.341,
+      0.113,
+      1.805
+    ],
     "url": "./artist-photos/haim.webp"
   },
   "halestorm": {
@@ -7455,6 +10571,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "48b5c7b871ab6c72f9e90104972457681f344aceab922ee726126c12a65b7fd1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3194919",
+    "face": [
+      0.296,
+      0.123,
+      0.199,
+      0.111,
+      0.558
+    ],
     "url": "./artist-photos/haliene.webp"
   },
   "hamilton-leithauser": {
@@ -7471,6 +10594,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "959b9cd7c2fb56bd40b88f05afa5a75eb8e21bf787edc8c32fee33414226786e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17037824",
+    "face": [
+      0.386,
+      0.13,
+      0.073,
+      0.106,
+      1.449
+    ],
     "url": "./artist-photos/hamilton-leithauser.webp"
   },
   "hardy": {
@@ -7487,6 +10617,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8d0d088afa3c4751f3566fc3dbcc7782abd026a3b1cafa714ce62b61f4af7990",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q63341424",
+    "face": [
+      0.354,
+      0.165,
+      0.191,
+      0.172,
+      0.901
+    ],
     "url": "./artist-photos/hardy.webp"
   },
   "harper-o-neill": {
@@ -7519,6 +10656,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "67536056e58bc9d10a3b11fecc1349b1cd14fc42b363d98b016a11486987dc6a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q118256148",
+    "face": [
+      0.138,
+      0.19,
+      0.551,
+      0.372,
+      0.676
+    ],
     "url": "./artist-photos/hayla.webp"
   },
   "haywyre": {
@@ -7535,22 +10679,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1379d7c6a33b1584a23f1f8fe88d6e91124e6323c5baf181624e031bbb1c7596",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24286784",
+    "face": [
+      0.353,
+      0.184,
+      0.214,
+      0.145,
+      0.676
+    ],
     "url": "./artist-photos/haywyre.webp"
   },
   "heartless-bastards": {
     "artist": "HEARTLESS BASTARDS",
-    "author": "B L Zebubba",
+    "author": "Lex in the City",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heartless_Bastards_live_in_2012.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:57:28.850Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erika_Wennerstrom.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.293Z",
     "allowExport": false,
     "asset": "artist-photos/heartless-bastards.webp",
-    "sha256": "ddf3167d9fbd4a6ad266ee4e8a5a56fcba51c059b281ba46288ba26e6fdb8e3d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "c90659d6f270e1059d8942935da7c99add7f69e3d77e355c542743c54b6d7206",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5692913",
+    "face": [
+      0.176,
+      0.106,
+      0.287,
+      0.192,
+      0.667
+    ],
     "url": "./artist-photos/heartless-bastards.webp"
   },
   "helena-hauff": {
@@ -7567,6 +10725,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "92c4544dfd13681cc18b28fcd3b8586eb1f4689947aa520e43dc57902ac9d427",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28312805",
+    "face": [
+      0.418,
+      0.192,
+      0.111,
+      0.168,
+      1.52
+    ],
     "url": "./artist-photos/helena-hauff.webp"
   },
   "hemlocke-springs": {
@@ -7583,6 +10748,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "99f4864e30ed889d3a5c825cd92e1252d1d918f4318f20e0bb2bd5f20da3a612",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q115483976",
+    "face": [
+      0.397,
+      0.222,
+      0.231,
+      0.158,
+      0.685
+    ],
     "url": "./artist-photos/hemlocke-springs.webp"
   },
   "hermanos-gutierrez": {
@@ -7599,6 +10771,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4137fda49362a622038ca5ce05ca058bc4b5e637ea0da93bb16012bbe2c7fdae",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q117025323",
+    "face": [
+      0.661,
+      0.146,
+      0.092,
+      0.138,
+      1.502
+    ],
     "url": "./artist-photos/hermanos-gutierrez.webp"
   },
   "hi-lo": {
@@ -7615,6 +10794,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d5ecd31bbd0fc114fef843f1dfd8034104213f3b4b48334f26d72d6ba46de306",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16667903",
+    "face": [
+      0.224,
+      0.198,
+      0.399,
+      0.299,
+      0.75
+    ],
     "url": "./artist-photos/hi-lo.webp"
   },
   "high-vis": {
@@ -7635,18 +10821,25 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "highly-suspect": {
     "artist": "Highly Suspect",
-    "author": "Roberta",
+    "author": "Abby Gillardi",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highly_Suspect_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:58:07.843Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Highly_Suspect-2307_(18812726726).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.293Z",
     "allowExport": false,
     "asset": "artist-photos/highly-suspect.webp",
-    "sha256": "245504cf5a6fafe1ed4237a4e87a266194304e4b6fb424dc6a140917156c393f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "50559e72d9ef74ad494c7d5bf27621762d058b89314cf87f784e235312acc9d3",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20527609",
+    "face": [
+      0.383,
+      0.256,
+      0.151,
+      0.227,
+      1.502
+    ],
     "url": "./artist-photos/highly-suspect.webp"
   },
   "hinds": {
@@ -7663,6 +10856,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c82b75fa6d2301b50bec496c505c4fa2e3f5cd4114a842321d8535247c4a7368",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19540128",
+    "face": [
+      0.647,
+      0.179,
+      0.046,
+      0.069,
+      1.502
+    ],
     "url": "./artist-photos/hinds.webp"
   },
   "holly-humberstone": {
@@ -7679,6 +10879,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8981f3488d421871f22af6718e2d4f6ad9203a50b450ed9747b940defb46ffa6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q96217225",
+    "face": [
+      0.361,
+      0.224,
+      0.286,
+      0.206,
+      0.723
+    ],
     "url": "./artist-photos/holly-humberstone.webp"
   },
   "holly-williams": {
@@ -7695,6 +10902,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6db735fa838f8fbda546befdffdb06b1063496020eb44fce8e3e8d9c155c5a0f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q293149",
+    "face": [
+      0.43,
+      0.137,
+      0.164,
+      0.117,
+      0.717
+    ],
     "url": "./artist-photos/holly-williams.webp"
   },
   "holychild": {
@@ -7711,6 +10925,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2abad915046230e0e1cb75a9052434043f78fe4f0317116d46521dfe26059db5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19880303",
+    "face": [
+      0.748,
+      0.044,
+      0.056,
+      0.077,
+      1.374
+    ],
     "url": "./artist-photos/holychild.webp"
   },
   "hot-mulligan": {
@@ -7743,6 +10964,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2f3e956a3c2b5c65bbcdde59f531d7f534475bb00511c7978ea0b76e0fb0cdfa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16233232",
+    "face": [
+      0.391,
+      0.166,
+      0.144,
+      0.126,
+      0.876
+    ],
     "url": "./artist-photos/hozier.webp"
   },
   "hudson-westbrook": {
@@ -7759,22 +10987,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e8e33f16d2c2bc814b16c7517835b665d391b0c6eb3611a4fc684a5333897619",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q134125831",
+    "face": [
+      0.29,
+      0.176,
+      0.407,
+      0.271,
+      0.667
+    ],
     "url": "./artist-photos/hudson-westbrook.webp"
   },
   "hundred-waters": {
     "artist": "Hundred Waters",
-    "author": "Tonje Thilesen",
+    "author": "iZilla at flickR",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Band_photo_of_Hundred_Waters.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:58:59.880Z",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hundred_Waters_at_Musik_%26_Frieden_(52100753128).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.293Z",
     "allowExport": false,
     "asset": "artist-photos/hundred-waters.webp",
-    "sha256": "f4d48e35dd38aa49faaf3ae45da3e25ea3949dc7e1cbd997bfe5789d5dad0544",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "2fe1aa2ee314cdf98c50a3e0da3ce6465976f322824964f8d58c24b6eddeabaa",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16845562",
+    "face": [
+      0.67,
+      0.121,
+      0.114,
+      0.171,
+      1.497
+    ],
     "url": "./artist-photos/hundred-waters.webp"
   },
   "i-dle": {
@@ -7791,6 +11033,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bc2b4a03159596e7439fe70f39c62e092620289237dcd2f3d3f8922bbb54ae61",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q51885404",
+    "face": [
+      0.328,
+      0.143,
+      0.514,
+      0.097,
+      1.502
+    ],
     "url": "./artist-photos/i-dle.webp"
   },
   "i-hate-models": {
@@ -7799,14 +11048,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_Hate_Models_Babcock_Festival.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T05:59:19.423Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_Hate_Models_Contours_(cropped).png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.293Z",
     "allowExport": false,
     "asset": "artist-photos/i-hate-models.webp",
-    "sha256": "35b1df95966d0cb0d09164e4184cede24d33e91943cc388b10b4def0c9100a00",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "71447a79326fec8a50bb6b956ca9f47d0c190aacea6db494843552c51d3fa510",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124450041",
+    "face": [
+      0.469,
+      0.225,
+      0.055,
+      0.055,
+      1
+    ],
     "url": "./artist-photos/i-hate-models.webp"
   },
   "iamddb": {
@@ -7823,6 +11079,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a6fbcf23e932fc8262bc3ca099c524ee64464299630a617d832e524be3ef0e76",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60401547",
+    "face": [
+      0.394,
+      0.272,
+      0.282,
+      0.201,
+      0.713
+    ],
     "url": "./artist-photos/iamddb.webp"
   },
   "ice-cube": {
@@ -7839,6 +11102,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eb9f0dac83213915810f998ea1cf2242fb378802e7fbce168e28b3adfd955eae",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q173637",
+    "face": [
+      0.196,
+      0.203,
+      0.514,
+      0.343,
+      0.667
+    ],
     "url": "./artist-photos/ice-cube.webp"
   },
   "icona-pop": {
@@ -7855,6 +11125,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3fc3ee50ef90107bc5ad450b45b7acd18a12f40517608ca06bc76c6eaba98bd5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q808703",
+    "face": [
+      0.259,
+      0.321,
+      0.423,
+      0.135,
+      0.713
+    ],
     "url": "./artist-photos/icona-pop.webp"
   },
   "ida-engberg": {
@@ -7871,6 +11148,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2eec4c87e950b103c631f8f5e1f886152c051aa6a3c246888548d8e095043ae4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q14847912",
+    "face": [
+      0.538,
+      0.161,
+      0.062,
+      0.061,
+      0.977
+    ],
     "url": "./artist-photos/ida-engberg.webp"
   },
   "idk": {
@@ -7887,6 +11171,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b6363cb880fde886e97205d6eb0567332f86c634888f6b996eac8695dd8012ed",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28967759",
+    "face": [
+      0.04,
+      0.343,
+      0.573,
+      0.419,
+      0.731
+    ],
     "url": "./artist-photos/idk.webp"
   },
   "idkhow": {
@@ -7907,18 +11198,25 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "idles": {
     "artist": "IDLES",
-    "author": "Alexander Kellner",
+    "author": "Thomson200",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idles_am_Haldern_Pop_Festival_2019_-_25_-_Foto_Alexander_Kellner.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:00:04.907Z",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Shaky_Knees_-_Idles_(6).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.293Z",
     "allowExport": false,
     "asset": "artist-photos/idles.webp",
-    "sha256": "96d17653ffab226e049c4a7a892efa6e9df5b8c7804ba47f2a9350b5adf490d3",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "c1c515896363ee61601d6d862e213f0341edd5574fd1dc09c92fa447560f7d54",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q39070668",
+    "face": [
+      0.473,
+      0.28,
+      0.363,
+      0.111,
+      1.333
+    ],
     "url": "./artist-photos/idles.webp"
   },
   "iggy-azalea": {
@@ -7935,6 +11233,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "17d8ee48d647c76563d90c34b567ed70a1ca7ec0b480beef5d2f6c92fa9ca646",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2748803",
+    "face": [
+      0.001,
+      0.218,
+      0.746,
+      0.498,
+      0.668
+    ],
     "url": "./artist-photos/iggy-azalea.webp"
   },
   "illenium": {
@@ -7951,6 +11256,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3907c45ae4d0b38af9837bbf70ae3c617a48bcdda3691d6fa5648a7cdd3a6a26",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27662462",
+    "face": [
+      0.43,
+      0.191,
+      0.135,
+      0.108,
+      0.8
+    ],
     "url": "./artist-photos/illenium.webp"
   },
   "imanbek": {
@@ -7967,6 +11279,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "31c409a9eae9bb763cccc6b257c361f508e887c230d0a515fe68aaad0a62252a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q83688261",
+    "face": [
+      0.125,
+      0.257,
+      0.809,
+      0.516,
+      0.638
+    ],
     "url": "./artist-photos/imanbek.webp"
   },
   "imelda-may": {
@@ -7983,6 +11302,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "73b2c6223d6176501dad92ca10116f8adb83300f33666f32d816c47a5f1bfaa8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q260354",
+    "face": [
+      0.174,
+      0.315,
+      0.232,
+      0.209,
+      0.904
+    ],
     "url": "./artist-photos/imelda-may.webp"
   },
   "infected-mushroom": {
@@ -7999,6 +11325,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9d7bc4fde932c93db2d50ce0d49c2d6884a76ce093d37c739b359d9424bd41be",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q548994",
+    "face": [
+      0.207,
+      0.223,
+      0.611,
+      0.187,
+      1.333
+    ],
     "url": "./artist-photos/infected-mushroom.webp"
   },
   "ingrid-andress": {
@@ -8015,6 +11348,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4708e070b2c874c5a805e146f8055eb01691239aa956d6e03deb17a0ee0ac1a7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q71746387",
+    "face": [
+      0.335,
+      0.229,
+      0.374,
+      0.368,
+      0.984
+    ],
     "url": "./artist-photos/ingrid-andress.webp"
   },
   "inji": {
@@ -8031,6 +11371,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a1323c6c51f3d8b7c325e069fe3cf241340309f0ca5567e6c5dbc8b8a3bbb9f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q120984163",
+    "face": [
+      0.484,
+      0.249,
+      0.161,
+      0.182,
+      1.129
+    ],
     "url": "./artist-photos/inji.webp"
   },
   "isaiah-rashad": {
@@ -8047,6 +11394,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f8dbc68ee8f67798251039f491eb246bba870005e9f579f33f91652465160397",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16199520",
+    "face": [
+      0.515,
+      0.154,
+      0.172,
+      0.129,
+      0.753
+    ],
     "url": "./artist-photos/isaiah-rashad.webp"
   },
   "israel-nash": {
@@ -8063,6 +11417,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "51a7dcd3b9d4dd89da9c44aaa2f30b9ab47f33083817f8daba3ac40cc847d5ca",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2598662",
+    "face": [
+      0.491,
+      0.172,
+      0.185,
+      0.166,
+      0.899
+    ],
     "url": "./artist-photos/israel-nash.webp"
   },
   "ja-rule": {
@@ -8079,6 +11440,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a8efb13c504dbf65168b0ee88eaeed16390fe96e1d5bd58e691012170fa1e74d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q309843",
+    "face": [
+      0.284,
+      0.139,
+      0.244,
+      0.21,
+      0.861
+    ],
     "url": "./artist-photos/ja-rule.webp"
   },
   "jack-beats": {
@@ -8095,6 +11463,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ca93e5cfff05d19a28c99c376d3085cc3b2d2ff501f61ecce797ec3afe97fd40",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7205605",
+    "face": [
+      0.485,
+      0.389,
+      0.07,
+      0.106,
+      1.502
+    ],
     "url": "./artist-photos/jack-beats.webp"
   },
   "jack-garratt": {
@@ -8111,6 +11486,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5778f1c3ce97092c28e3bfd215be674508bb337341236211c190d9f417077b51",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21618845",
+    "face": [
+      0.37,
+      0.189,
+      0.216,
+      0.198,
+      0.917
+    ],
     "url": "./artist-photos/jack-garratt.webp"
   },
   "jackie-venson": {
@@ -8127,6 +11509,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "84aea726bcbb51b9c34c23cf5baab362a3c98626142b5f1421fa95b7b67c1bea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21063218",
+    "face": [
+      0.332,
+      0.143,
+      0.115,
+      0.173,
+      1.502
+    ],
     "url": "./artist-photos/jackie-venson.webp"
   },
   "jacob-banks": {
@@ -8143,6 +11532,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "60f509c1ecbc96d1593f432849ebb0c7076a202c1a0fe19ca04d2aabe78f1ec2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16995276",
+    "face": [
+      0.429,
+      0.251,
+      0.153,
+      0.23,
+      1.502
+    ],
     "url": "./artist-photos/jacob-banks.webp"
   },
   "jade-bird": {
@@ -8159,6 +11555,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e13ba180971fa7b6370aadcc2129758cb0049558b9262c14c1cce19e4d7412e5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q42517649",
+    "face": [
+      0.36,
+      0.144,
+      0.251,
+      0.186,
+      0.741
+    ],
     "url": "./artist-photos/jade-bird.webp"
   },
   "jake-bugg": {
@@ -8175,6 +11578,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4e4ff8ff48a10fb4f9d25ecde5703b7eb2875c4b9211a6081f1ae6ceabc06c85",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1320912",
+    "face": [
+      0.36,
+      0.256,
+      0.237,
+      0.158,
+      0.667
+    ],
     "url": "./artist-photos/jake-bugg.webp"
   },
   "jake-wesley-rogers": {
@@ -8191,6 +11601,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cddc643941a5e93f758fa3241cdc5fa889a6c09fff63e89c42663defdb5da521",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q107313703",
+    "face": [
+      0.365,
+      0.204,
+      0.141,
+      0.117,
+      0.833
+    ],
     "url": "./artist-photos/jake-wesley-rogers.webp"
   },
   "james-bay": {
@@ -8207,6 +11624,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "56c21a1f6439f7904a88bcf7b23ebc4dd674e32775259f614275c10d9795fb73",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17811637",
+    "face": [
+      0.373,
+      0.254,
+      0.216,
+      0.18,
+      0.833
+    ],
     "url": "./artist-photos/james-bay.webp"
   },
   "james-blake": {
@@ -8223,6 +11647,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6be483a3cc786543ef254405b5a361a402c3d6d17579e470bc54838aa499349e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q350362",
+    "face": [
+      0.306,
+      0.236,
+      0.165,
+      0.121,
+      0.734
+    ],
     "url": "./artist-photos/james-blake.webp"
   },
   "james-hype": {
@@ -8239,6 +11670,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4d956de923953c38270f8dcbf4a964bfbf3feb3c3e38ac0fcb0446696ff0a325",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q47472388",
+    "face": [
+      0.14,
+      0.189,
+      0.425,
+      0.391,
+      0.746
+    ],
     "url": "./artist-photos/james-hype.webp"
   },
   "james-vincent-mcmorrow": {
@@ -8255,6 +11693,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a192d01ddca94b8aa622cfaa9f03b87305be30d0589703914ffaa76e708bf177",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3161463",
+    "face": [
+      0.306,
+      0.263,
+      0.332,
+      0.222,
+      0.667
+    ],
     "url": "./artist-photos/james-vincent-mcmorrow.webp"
   },
   "jamestown-revival": {
@@ -8271,6 +11716,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "97383e15754ce9e8eb52bea2eaefbf4ee2e27a7d07ba45ef15ed923c34450138",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20684229",
+    "face": [
+      0.27,
+      0.203,
+      0.367,
+      0.365,
+      0.998
+    ],
     "url": "./artist-photos/jamestown-revival.webp"
   },
   "jamila-woods": {
@@ -8287,6 +11739,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "231ac489d758715a6d0f984bb51a76188c8adb4a52a748790a6829b0661efd13",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23761865",
+    "face": [
+      0.431,
+      0.517,
+      0.069,
+      0.104,
+      1.502
+    ],
     "url": "./artist-photos/jamila-woods.webp"
   },
   "janelle-monae": {
@@ -8303,6 +11762,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9ad62b1d5950fc5a6f576e298320aaffdb4e9c527cd94b40e63c0aa2467d5507",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q234356",
+    "face": [
+      0.16,
+      0.288,
+      0.73,
+      0.544,
+      0.745
+    ],
     "url": "./artist-photos/janelle-monae.webp"
   },
   "jauz": {
@@ -8319,6 +11785,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a10320ffe80cb5fb1c2adefc0ede0d501a1a2952a361b45293df6043f13d9295",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28053503",
+    "face": [
+      0.414,
+      0.259,
+      0.194,
+      0.258,
+      1.333
+    ],
     "url": "./artist-photos/jauz.webp"
   },
   "jazmine-sullivan": {
@@ -8335,6 +11808,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0d4af27c39f1cc25be36922c111ae7cf2f1509bbe30294ddac8b4ecb5d47380c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q267070",
+    "face": [
+      0.277,
+      0.175,
+      0.453,
+      0.302,
+      0.667
+    ],
     "url": "./artist-photos/jazmine-sullivan.webp"
   },
   "jazz-cartier": {
@@ -8351,6 +11831,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8d42a32f548efc8b9aab5df6811410667ca6e66ca9348bdf87304b45fbcdf069",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20630682",
+    "face": [
+      0.31,
+      0.166,
+      0.217,
+      0.148,
+      0.682
+    ],
     "url": "./artist-photos/jazz-cartier.webp"
   },
   "jean-dawson": {
@@ -8367,6 +11854,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4de70af19f6d39fda2c7e50580b9110178a38b6eeff7968b2ee897d8fff69a8e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113375223",
+    "face": [
+      0.379,
+      0.142,
+      0.283,
+      0.309,
+      1.092
+    ],
     "url": "./artist-photos/jean-dawson.webp"
   },
   "jeezy": {
@@ -8383,6 +11877,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "df360f1e49f0e8cf591096e8253899a241bc01b03d4a2ebc201e1c14a794fd1f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q342447",
+    "face": [
+      0.424,
+      0.179,
+      0.357,
+      0.252,
+      0.706
+    ],
     "url": "./artist-photos/jeezy.webp"
   },
   "jeffrey-sutorius": {
@@ -8399,6 +11900,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "69120d9b10b5b724335fbeec65bc5a959ad71ab3dc096e807a98f8daeb3a9349",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56246452",
+    "face": [
+      0.258,
+      0.273,
+      0.601,
+      0.147,
+      1.506
+    ],
     "url": "./artist-photos/jeffrey-sutorius.webp"
   },
   "jelly-roll": {
@@ -8415,6 +11923,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "592c30017cc42138a8ffa15f89a420b72c07b83593e65dd44bc81a7dadb142f0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6176881",
+    "face": [
+      0.306,
+      0.208,
+      0.226,
+      0.169,
+      0.75
+    ],
     "url": "./artist-photos/jelly-roll.webp"
   },
   "jennie": {
@@ -8431,6 +11946,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "13ec463df879b9ec03bd9717b62aed1c15b5337decf7dcd894fc10d584ef8cf7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26262599",
+    "face": [
+      0.368,
+      0.205,
+      0.41,
+      0.293,
+      0.715
+    ],
     "url": "./artist-photos/jennie.webp"
   },
   "jenny-lewis": {
@@ -8447,6 +11969,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a18fd8a9c37b07ba715dfbda011c6a27383ecec30cd2633b4a876008af3f0f3a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q435968",
+    "face": [
+      0.347,
+      0.098,
+      0.124,
+      0.162,
+      1.305
+    ],
     "url": "./artist-photos/jenny-lewis.webp"
   },
   "jensen-mcrae": {
@@ -8463,6 +11992,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c4d9e162c7b3a058f3f026392e08a8a0ec9ae56c71dcaaba3dff5ac67649769d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106464283",
+    "face": [
+      0.515,
+      0.124,
+      0.253,
+      0.181,
+      0.714
+    ],
     "url": "./artist-photos/jensen-mcrae.webp"
   },
   "jess-glynne": {
@@ -8479,6 +12015,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3ef499f15af068f9b2bfc9694636eb78ed67f2d74861503c762be833146dc795",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15744507",
+    "face": [
+      0.3,
+      0.172,
+      0.285,
+      0.19,
+      0.667
+    ],
     "url": "./artist-photos/jess-glynne.webp"
   },
   "jess-williamson": {
@@ -8495,6 +12038,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8f4ce4850407bc30d939baa7831a77720280b4c95f19036fd642e81259411331",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65743087",
+    "face": [
+      0.351,
+      0.058,
+      0.141,
+      0.212,
+      1.506
+    ],
     "url": "./artist-photos/jess-williamson.webp"
   },
   "jesse-welles": {
@@ -8511,6 +12061,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0a42a81dac597b38082b0cb4eece5a3ce82c6cf2d51f5c58bcf02f29d5687636",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30599643",
+    "face": [
+      0.464,
+      0.336,
+      0.065,
+      0.092,
+      1.425
+    ],
     "url": "./artist-photos/jesse-welles.webp"
   },
   "jessie-murph": {
@@ -8527,6 +12084,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f6a9194492192ba4e8901622416d358a880e148bb97a449a6874c7ae76149922",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q122157373",
+    "face": [
+      0.389,
+      0.217,
+      0.262,
+      0.178,
+      0.678
+    ],
     "url": "./artist-photos/jessie-murph.webp"
   },
   "jessie-ware": {
@@ -8543,6 +12107,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "12d14ffce1b38a443ec843f341bddf86feda51e25c9d1ffea57e3368e3a78d7e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q218042",
+    "face": [
+      0.001,
+      0.276,
+      0.537,
+      0.248,
+      0.697
+    ],
     "url": "./artist-photos/jessie-ware.webp"
   },
   "jhene-aiko": {
@@ -8559,6 +12130,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fd1db798da16f0e4912d6044c36f2aa958d0bb89d8b7fc9faafbd4cf22b343e2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15929781",
+    "face": [
+      0.225,
+      0.263,
+      0.478,
+      0.357,
+      0.745
+    ],
     "url": "./artist-photos/jhene-aiko.webp"
   },
   "jimmy-cliff": {
@@ -8575,22 +12153,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "24f58264fb7e4e9be879047ff386d2bda17600fab4dff1599bfa05de11007bae",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109063",
+    "face": [
+      0.355,
+      0.122,
+      0.238,
+      0.218,
+      0.914
+    ],
     "url": "./artist-photos/jimmy-cliff.webp"
   },
   "jimmy-eat-world": {
     "artist": "Jimmy Eat World",
-    "author": "Stefan Brending ( 2eight )",
+    "author": "Mr. Rossi",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_RiP_-_Jimmy_Eat_World_-_by_2eight_-_8SC8095.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:05:10.523Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jimmy_Eat_World_-_Southside_Festival_2022_-_IMG_5404_-_1.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.294Z",
     "allowExport": false,
     "asset": "artist-photos/jimmy-eat-world.webp",
-    "sha256": "0b9210ebe5ac2f03731e3627361baf9fcae3795409f396e564b166375edd8441",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "0c00ad872b7281f852620eb560ba4abe0f05692fe1c91c6e44b53b4dd2a069dc",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q642988",
+    "face": [
+      0.428,
+      0.115,
+      0.078,
+      0.118,
+      1.502
+    ],
     "url": "./artist-photos/jimmy-eat-world.webp"
   },
   "joanie-leeds": {
@@ -8607,6 +12199,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a41fcf43f55ef4ad66e423cd7ccb946f86aaa1554f546557d4b7e94fbc52bf1e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6205698",
+    "face": [
+      0.227,
+      0.097,
+      0.458,
+      0.343,
+      0.75
+    ],
     "url": "./artist-photos/joanie-leeds.webp"
   },
   "joel-corry": {
@@ -8623,6 +12222,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2686d3cecc1c9329e3641fe9c02f50ba87f6ac836cc2ca361b6b742096320a0c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q67172196",
+    "face": [
+      0.134,
+      0.238,
+      0.563,
+      0.326,
+      0.579
+    ],
     "url": "./artist-photos/joel-corry.webp"
   },
   "joey-valence-and-brae": {
@@ -8631,14 +12237,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joey_Valence_and_Brae_performing_at_House_of_Vans_London_in_2022.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:05:43.054Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joey_Valence_%26_Brae,_House_of_Vans,_London.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.294Z",
     "allowExport": false,
     "asset": "artist-photos/joey-valence-and-brae.webp",
-    "sha256": "d0f66d771faf3706ab54425669f7420c39285317ad4f088c730eee9e5fe438b0",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "391f84df9637e5b777e6c493bdba806651fb1069dfd81c70f78c3c6490d514f3",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q120068486",
+    "face": [
+      0.397,
+      0.431,
+      0.068,
+      0.091,
+      1.333
+    ],
     "url": "./artist-photos/joey-valence-and-brae.webp"
   },
   "johan-gielen": {
@@ -8655,6 +12268,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "477458a26a4b6cc3442a777c64f40fab31fb44c94a6bff1f8ece05d7bf292a98",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q716946",
+    "face": [
+      0.425,
+      0.41,
+      0.144,
+      0.108,
+      0.75
+    ],
     "url": "./artist-photos/johan-gielen.webp"
   },
   "jon-batiste": {
@@ -8671,6 +12291,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1c14330e91a6a03c50d935ad4a23d5e78ce14cf7642110c6346fdc3300d651a1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6272528",
+    "face": [
+      0.301,
+      0.209,
+      0.344,
+      0.229,
+      0.667
+    ],
     "url": "./artist-photos/jon-batiste.webp"
   },
   "jon-batiste-and-stay-human": {
@@ -8687,6 +12314,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "dde1395f560fbb750ec9f35d2472791015a4906a4d4953863ca14f907f3f7d27",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20685658",
+    "face": [
+      0.179,
+      0.091,
+      0.382,
+      0.186,
+      1.548
+    ],
     "url": "./artist-photos/jon-batiste-and-stay-human.webp"
   },
   "jon-pardi": {
@@ -8703,6 +12337,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5485f35948d6700b3d8114c36a0c4b1fcba914e187ce3b7fda93e69646909a69",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6271354",
+    "face": [
+      0.154,
+      0.211,
+      0.33,
+      0.251,
+      0.76
+    ],
     "url": "./artist-photos/jon-pardi.webp"
   },
   "jonas-blue": {
@@ -8719,6 +12360,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "459226ec44984bb20a1bf44bcd317156698c17e987526a5416f0ec3ebac3895f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22246459",
+    "face": [
+      0.41,
+      0.168,
+      0.311,
+      0.227,
+      0.73
+    ],
     "url": "./artist-photos/jonas-blue.webp"
   },
   "jorn-van-deynhoven": {
@@ -8735,22 +12383,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "52fa14592d771c12d0dc020fe01df0bd91dd3c2d2dad75a6e7683e85269d27fa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16216521",
+    "face": [
+      0.348,
+      0.276,
+      0.122,
+      0.09,
+      0.738
+    ],
     "url": "./artist-photos/jorn-van-deynhoven.webp"
   },
   "jose-gonzalez": {
     "artist": "José González",
-    "author": "Bertrand",
+    "author": "Bene Riobó",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Gonzales_at_La_Route_du_Rock_2008,_b.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:06:28.546Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Gonz%C3%A1lez.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.294Z",
     "allowExport": false,
     "asset": "artist-photos/jose-gonzalez.webp",
-    "sha256": "7c478c316744d607c76e65ead0a14b43185c347458dafef676e2fb0cafdd3798",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "056906e8c191d3d8e538cd51cd5689875e86845a52370bbf5ba49e29e2ab23b5",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q315107",
+    "face": [
+      0.443,
+      0.231,
+      0.09,
+      0.136,
+      1.502
+    ],
     "url": "./artist-photos/jose-gonzalez.webp"
   },
   "joseph-capriati": {
@@ -8767,6 +12429,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4028fe46f54f90b29bcecf962e87e1ccf461a70a64a5283be88c6e3fd5c85ea5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16844889",
+    "face": [
+      0.322,
+      0.201,
+      0.382,
+      0.293,
+      0.768
+    ],
     "url": "./artist-photos/joseph-capriati.webp"
   },
   "joy-oladokun": {
@@ -8783,6 +12452,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "952f79e645d1fc90a064b24f9ee20c743c9644ce350decc794b2382035012a9d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q97630757",
+    "face": [
+      0.383,
+      0.167,
+      0.247,
+      0.219,
+      0.887
+    ],
     "url": "./artist-photos/joy-oladokun.webp"
   },
   "joyryde": {
@@ -8799,6 +12475,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "065d4ab94e841aa9e28e86c8a192d7833c3fcab7e65f2afdcc6606f5b5c9029c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q5398138",
+    "face": [
+      0.448,
+      0.03,
+      0.304,
+      0.203,
+      0.667
+    ],
     "url": "./artist-photos/joyryde.webp"
   },
   "joywave": {
@@ -8815,6 +12498,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4f8f4aaf2cdad2f52397a836d9f1b42cf577ac2c0c9a52d2123574177e7c8ea8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18153761",
+    "face": [
+      0.302,
+      0.272,
+      0.505,
+      0.183,
+      1.534
+    ],
     "url": "./artist-photos/joywave.webp"
   },
   "jp-saxe": {
@@ -8831,6 +12521,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fda204913e0bbd30de3178456e202f1ec4bfa823260f476f709c26d0683d1305",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q86009464",
+    "face": [
+      0.469,
+      0.138,
+      0.121,
+      0.091,
+      0.75
+    ],
     "url": "./artist-photos/jp-saxe.webp"
   },
   "jpegmafia": {
@@ -8847,6 +12544,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2aa3e1cee20f151c4954867abe9411f275d662b5cba342485accc4b11c29a95c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q50415953",
+    "face": [
+      0.244,
+      0.228,
+      0.433,
+      0.294,
+      0.679
+    ],
     "url": "./artist-photos/jpegmafia.webp"
   },
   "jr-jr": {
@@ -8863,6 +12567,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0ec5784740e8d9c244aebdab350192b1442bb9a6401e200295b96ebfd9fddbb9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1157840",
+    "face": [
+      0.238,
+      0.144,
+      0.414,
+      0.124,
+      1.502
+    ],
     "url": "./artist-photos/jr-jr.webp"
   },
   "juanes": {
@@ -8879,6 +12590,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8e5235990be708bd4381d226a0e4183d4e12bf251a1ada0880ca3cd9d8c45365",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q43189",
+    "face": [
+      0.163,
+      0.242,
+      0.473,
+      0.355,
+      0.75
+    ],
     "url": "./artist-photos/juanes.webp"
   },
   "judah-and-the-lion": {
@@ -8887,14 +12605,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:J%26TL_Live.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:07:40.121Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Judah_%26_the_Lion.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.294Z",
     "allowExport": false,
     "asset": "artist-photos/judah-and-the-lion.webp",
-    "sha256": "e1f1a162738434c39a587b2e3feeb544cdf16b5c298aec74e3ba7bfdf75d4e92",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "592887312b8157756a3100f881e5a2253ccd37d0d98f3854018f92e64bf731aa",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16850984",
+    "face": [
+      0.214,
+      0.238,
+      0.565,
+      0.524,
+      1
+    ],
     "url": "./artist-photos/judah-and-the-lion.webp"
   },
   "judge-jules": {
@@ -8911,6 +12636,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "35b27deebbd2fad7108386d6bbf07294c6ebba98c83ac58565062b15a9d23914",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1710967",
+    "face": [
+      0.389,
+      0.233,
+      0.232,
+      0.155,
+      0.667
+    ],
     "url": "./artist-photos/judge-jules.webp"
   },
   "judy-blank": {
@@ -8927,6 +12659,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f72fb5973f81bc325816582f24d7bf2113f4ddeefbea404ca3e686f45d0e7228",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20020005",
+    "face": [
+      0.28,
+      0.263,
+      0.486,
+      0.323,
+      0.666
+    ],
     "url": "./artist-photos/judy-blank.webp"
   },
   "julia-jacklin": {
@@ -8943,6 +12682,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6463bf25874ed0ce23e962e9efc7fe6d2c7b77e5856d3f3eb9b0ff283f106f64",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27573883",
+    "face": [
+      0.362,
+      0.195,
+      0.195,
+      0.292,
+      1.502
+    ],
     "url": "./artist-photos/julia-jacklin.webp"
   },
   "julia-wolf": {
@@ -8959,22 +12705,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6d43873eca6c5b1f480e1752a8712169f5e9215c8af45ee6989414779fcc38bc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q136653809",
+    "face": [
+      0.53,
+      0.08,
+      0.248,
+      0.198,
+      0.8
+    ],
     "url": "./artist-photos/julia-wolf.webp"
   },
   "july-talk": {
     "artist": "JULY TALK",
-    "author": "Tabercil",
+    "author": "Schorle",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:July_Talk_RFE2018.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:08:12.574Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:July_Talk_OBSF_(5).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.295Z",
     "allowExport": false,
     "asset": "artist-photos/july-talk.webp",
-    "sha256": "b16bd196b048b2463dddcf46c5d86edcd245e1a650039d0a4fd861d6e4f2fc87",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "97167b8918b5ba31ad392ac37ee5bf2c66c97bf8e0080472527e03b7cd1a46d7",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6310677",
+    "face": [
+      0.577,
+      0.081,
+      0.238,
+      0.159,
+      0.667
+    ],
     "url": "./artist-photos/july-talk.webp"
   },
   "jungle": {
@@ -9007,6 +12767,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "71fca2a11baabbd5907f7c036d88453c9a6db9a0307fe73b18fca8715d659dc6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21062706",
+    "face": [
+      0.355,
+      0.153,
+      0.285,
+      0.364,
+      1.279
+    ],
     "url": "./artist-photos/justine-skye.webp"
   },
   "jxdn": {
@@ -9039,6 +12806,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "41e68796740e64ba65937d7a11b2f8a9779d429c5002fbd8cf37ebaa68839be2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135298172",
+    "face": [
+      0.316,
+      0.327,
+      0.408,
+      0.272,
+      0.667
+    ],
     "url": "./artist-photos/jyoty.webp"
   },
   "k-flay": {
@@ -9055,6 +12829,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6c775ab8a40b5962166033d3b9c9a5b6f4db0492f75c68a34b5a1464a49042c8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6322943",
+    "face": [
+      0.415,
+      0.153,
+      0.142,
+      0.093,
+      0.657
+    ],
     "url": "./artist-photos/k-flay.webp"
   },
   "kacey-musgraves": {
@@ -9071,6 +12852,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ad7002e9333e1687269fbc15ae8f4427c4c9ba571625b4ebaf888a68c2ec94b3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2783855",
+    "face": [
+      0.405,
+      0.147,
+      0.262,
+      0.174,
+      0.667
+    ],
     "url": "./artist-photos/kacey-musgraves.webp"
   },
   "kaleo": {
@@ -9103,6 +12891,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "302c18bc38168c0d138c0a23a77a376996c0ed9c3d9a2500ccd0d768c7955141",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19004484",
+    "face": [
+      0.512,
+      0.184,
+      0.366,
+      0.281,
+      0.768
+    ],
     "url": "./artist-photos/kali-uchis.webp"
   },
   "karen-elson": {
@@ -9119,6 +12914,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8b4d63536da9ba3d98c1901760123931e2b0dce1297ef1a17e8220293bf8ab8a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2076087",
+    "face": [
+      0.48,
+      0.217,
+      0.197,
+      0.131,
+      0.664
+    ],
     "url": "./artist-photos/karen-elson.webp"
   },
   "karol-g": {
@@ -9135,6 +12937,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f7c3a7ca37b9f937972902149354c2cc296a9f0652542bf2401bc261cc1dc971",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22001324",
+    "face": [
+      0.381,
+      0.118,
+      0.34,
+      0.244,
+      0.715
+    ],
     "url": "./artist-photos/karol-g.webp"
   },
   "kat-dahlia": {
@@ -9151,6 +12960,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "007a75b8f8681a73b4cb972b8313413667e2ffad18d243768802c6d4ef2dc318",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6374952",
+    "face": [
+      0.288,
+      0.26,
+      0.446,
+      0.432,
+      0.969
+    ],
     "url": "./artist-photos/kat-dahlia.webp"
   },
   "katie-pruitt": {
@@ -9167,6 +12983,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c659450e38f2fd1951c3a1d887fdf7fc876ca30be92247dcc0af6c016a298fa7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q86475154",
+    "face": [
+      0.321,
+      0.081,
+      0.246,
+      0.168,
+      0.685
+    ],
     "url": "./artist-photos/katie-pruitt.webp"
   },
   "kaytranada": {
@@ -9183,6 +13006,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "08675e72e4c3288a72c21115641acecab2f0ebc85e36cbcc00f7eb6d6a76ea6b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17153342",
+    "face": [
+      0.181,
+      0.347,
+      0.341,
+      0.249,
+      0.728
+    ],
     "url": "./artist-photos/kaytranada.webp"
   },
   "kehlani": {
@@ -9199,6 +13029,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8f7f15aa789dbd57074f98550cde743d2018da44ff4f7da42c4b1464fe5baef6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20657541",
+    "face": [
+      0.4,
+      0.161,
+      0.259,
+      0.222,
+      0.856
+    ],
     "url": "./artist-photos/kehlani.webp"
   },
   "kenny-beats": {
@@ -9215,6 +13052,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "efb3f516b62aa7a0c5b3374a0dfc5e51f1d9256cdebc03210060b84bb76e037f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65580480",
+    "face": [
+      0.486,
+      0.218,
+      0.145,
+      0.13,
+      0.896
+    ],
     "url": "./artist-photos/kenny-beats.webp"
   },
   "kenny-mason": {
@@ -9231,6 +13075,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9c7bd237e6196f8edf86834e5475e24ca1b63e1fe6ba2142c752392c75e0480c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111856925",
+    "face": [
+      0.456,
+      0.143,
+      0.099,
+      0.149,
+      1.506
+    ],
     "url": "./artist-photos/kenny-mason.webp"
   },
   "kevin-abstract": {
@@ -9247,6 +13098,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5d4984b230b824a94b27ced9d031394c193063b7bfde9f461166dc2504faa89c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21004712",
+    "face": [
+      0.289,
+      0.372,
+      0.401,
+      0.31,
+      0.773
+    ],
     "url": "./artist-photos/kevin-abstract.webp"
   },
   "kevin-garrett": {
@@ -9263,6 +13121,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7bce16703acc59f8b778763e9f3372ae545445f4e1148491c44a92e5fa9860b3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21286615",
+    "face": [
+      0.581,
+      0.183,
+      0.056,
+      0.074,
+      1.333
+    ],
     "url": "./artist-photos/kevin-garrett.webp"
   },
   "kevin-kaarl": {
@@ -9279,6 +13144,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1b8f4107645608a8c352b35187b1cca923de34a2244a353a6a2e2b7982291f44",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110261472",
+    "face": [
+      0.318,
+      0.154,
+      0.154,
+      0.102,
+      0.661
+    ],
     "url": "./artist-photos/kevin-kaarl.webp"
   },
   "kevin-morby": {
@@ -9295,6 +13167,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "43f5ecac8ef07f0491ca3f1a26f3b88770f94f4ac2b297baa85ca87d11b31307",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15615094",
+    "face": [
+      0.396,
+      0.217,
+      0.223,
+      0.168,
+      0.75
+    ],
     "url": "./artist-photos/kevin-morby.webp"
   },
   "key-glock": {
@@ -9311,6 +13190,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "89d50c48a7b2d35dcc52937749ccebba1a84ff407fb9f05324cdff3445126d7e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q70235526",
+    "face": [
+      0.403,
+      0.292,
+      0.506,
+      0.401,
+      0.792
+    ],
     "url": "./artist-photos/key-glock.webp"
   },
   "keys-n-krates": {
@@ -9327,6 +13213,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1f73492c228a610f85fcd965103b6d997fbd3e1630174edc5a604d9d59d3b8b6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16852093",
+    "face": [
+      0.19,
+      0.208,
+      0.558,
+      0.128,
+      1.453
+    ],
     "url": "./artist-photos/keys-n-krates.webp"
   },
   "khalid": {
@@ -9343,23 +13236,14 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fd89a3133777ea7b16dfde6a263fdfe781a2503b05a2647ae9ed1691ceaa592e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28816483",
+    "face": [
+      0.328,
+      0.276,
+      0.439,
+      0.339,
+      0.773
+    ],
     "url": "./artist-photos/khalid.webp"
-  },
-  "khrome": {
-    "artist": "KHROME",
-    "author": "Marcus Shootster",
-    "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khrome_-_2020_-_2.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:11:01.683Z",
-    "allowExport": false,
-    "asset": "artist-photos/khrome.webp",
-    "sha256": "b3ec1c99ee84f34ce8a731f41574d63b4f909fe4f70b57dffc513ce027246a56",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q97570572",
-    "url": "./artist-photos/khrome.webp"
   },
   "khruangbin": {
     "artist": "Khruangbin",
@@ -9375,6 +13259,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5dcaebfe72e9f023c48938af834c826e38cc1db0798e561fc3fc040759439eb0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q54555985",
+    "face": [
+      0.038,
+      0.414,
+      0.05,
+      0.089,
+      1.779
+    ],
     "url": "./artist-photos/khruangbin.webp"
   },
   "kill-the-noise": {
@@ -9391,6 +13282,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f606960478cb635f019ab204bffb28690957a84fd4a2355ac81e3d6bad21b76f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q557415",
+    "face": [
+      0.381,
+      0.33,
+      0.2,
+      0.297,
+      1.484
+    ],
     "url": "./artist-photos/kill-the-noise.webp"
   },
   "kim-gordon": {
@@ -9407,6 +13305,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8e83c6b3bdad977279eb956733f504edd8f4cc95cffe35bfc234ae89261d6d26",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q240570",
+    "face": [
+      0.384,
+      0.176,
+      0.178,
+      0.118,
+      0.667
+    ],
     "url": "./artist-photos/kim-gordon.webp"
   },
   "king-princess": {
@@ -9423,6 +13328,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7f3ca8d89073d909cb4391c30a692db0a5c9ca6e0ea654131b6f4e248b320043",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55006878",
+    "face": [
+      0.229,
+      0.216,
+      0.507,
+      0.337,
+      0.666
+    ],
     "url": "./artist-photos/king-princess.webp"
   },
   "klangkuenstler": {
@@ -9439,6 +13351,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cef8c8b4860a3a407d7f96a88f5e8ea23c9b41dd800f2d2fe37453e3d41f04c6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111655138",
+    "face": [
+      0.308,
+      0.207,
+      0.179,
+      0.177,
+      0.988
+    ],
     "url": "./artist-photos/klangkuenstler.webp"
   },
   "kobosil": {
@@ -9455,22 +13374,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a6eeced5e822550f05c1151985bfc50cd517bb88f6ed34d4d289e23c27da9f61",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113698510",
+    "face": [
+      0.374,
+      0.309,
+      0.219,
+      0.162,
+      0.739
+    ],
     "url": "./artist-photos/kobosil.webp"
   },
   "kodaline": {
     "artist": "Kodaline",
-    "author": "Kathi Rudminat",
+    "author": "Drew de F Fawkes",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaline_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:11:53.658Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kodaline,_V_Festival_2014,_Chelmsford_(14788722189).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.295Z",
     "allowExport": false,
     "asset": "artist-photos/kodaline.webp",
-    "sha256": "586078020496f24e8564d81f3a2949a9dcff47595d865a626e6bb118dabbb917",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "066d7118c157224a90427a3bd18a432ebccc55e7d8d0a52da9428f9189383751",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2482563",
+    "face": [
+      0.535,
+      0.248,
+      0.115,
+      0.154,
+      1.34
+    ],
     "url": "./artist-photos/kodaline.webp"
   },
   "koffee": {
@@ -9487,6 +13420,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c853bec68dc8f14036087d147c828760fea75680a21fc3da57b724cbc2a55dab",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60926853",
+    "face": [
+      0.447,
+      0.269,
+      0.294,
+      0.222,
+      0.755
+    ],
     "url": "./artist-photos/koffee.webp"
   },
   "kolsch": {
@@ -9503,22 +13443,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "14ca711dede991c359f20bdcbfb8a8ddec1a960e302afe1cfa63dcbbda54907e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3816143",
+    "face": [
+      0.498,
+      0.225,
+      0.221,
+      0.221,
+      1
+    ],
     "url": "./artist-photos/kolsch.webp"
   },
   "kongos": {
     "artist": "KONGOS",
-    "author": "Steve from Austin, TX, USA",
+    "author": "Drew de F Fawkes",
     "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongos_2013.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:12:13.197Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kongos,_Islington_Academy,_London_(30264398494).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.296Z",
     "allowExport": false,
     "asset": "artist-photos/kongos.webp",
-    "sha256": "6c9d18d6be0d86c3fee804bb0fd676cc6dadbbf813f6c7dfa284b8570bfe2e39",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "3e348f7262228c44890101cf8d381784a1470ebc4fc28b4d33cfc5f3d49b7dbe",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6429225",
+    "face": [
+      0.476,
+      0.133,
+      0.146,
+      0.109,
+      0.75
+    ],
     "url": "./artist-photos/kongos.webp"
   },
   "koo-koo-kanga-roo": {
@@ -9535,6 +13489,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d4ff2c8133c67043a75a65f24868941de8415d11fcf543f17f6f616c8e553e3c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16858516",
+    "face": [
+      0.455,
+      0.617,
+      0.199,
+      0.123,
+      1.502
+    ],
     "url": "./artist-photos/koo-koo-kanga-roo.webp"
   },
   "kream": {
@@ -9551,22 +13512,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8d4e3d41daa97b80bf64a0a3f7fcb803a6cd97316e6d6899415a18556490e1bb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27916259",
+    "face": [
+      0.255,
+      0.229,
+      0.472,
+      0.254,
+      1.073
+    ],
     "url": "./artist-photos/kream.webp"
   },
   "krewella": {
     "artist": "Krewella",
-    "author": "MitchDoner",
+    "author": "Medusa Festival",
     "source": "commons",
-    "license": "CC-BY-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krewella_Indy500_20120527_1.JPG",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:12:32.683Z",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krewella_2025_Medusa_Festival_interview.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.296Z",
     "allowExport": false,
     "asset": "artist-photos/krewella.webp",
-    "sha256": "72c0eeead4b2eed163b7b95cccced8ddf1d0372e4edbf0f60209e5e3df9c3b55",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "d60b6e75b2afdde3d7b00368358f9c9071649d655797220aab649c8247984fc8",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q72349",
+    "face": [
+      0.341,
+      0.174,
+      0.299,
+      0.305,
+      1.333
+    ],
     "url": "./artist-photos/krewella.webp"
   },
   "kt-tunstall": {
@@ -9583,6 +13558,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5f38848d8607cc152a320fae9702dcbb0cca332820b503af8a429da4c4be1f72",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q230601",
+    "face": [
+      0.405,
+      0.105,
+      0.202,
+      0.162,
+      0.8
+    ],
     "url": "./artist-photos/kt-tunstall.webp"
   },
   "kungs": {
@@ -9599,6 +13581,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e1c05439d51c65c39fc3486d8c90d533df2b3d7e89c562cbc3d6e5527b154597",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23826199",
+    "face": [
+      0.559,
+      0.279,
+      0.273,
+      0.251,
+      0.919
+    ],
     "url": "./artist-photos/kungs.webp"
   },
   "kutski": {
@@ -9615,6 +13604,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c50ac0344a7a46b9646a37e2284b73a6d4a6bc29aaf59485884747247e373d6b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6448538",
+    "face": [
+      0.509,
+      0.249,
+      0.196,
+      0.196,
+      1
+    ],
     "url": "./artist-photos/kutski.webp"
   },
   "kwn": {
@@ -9631,6 +13627,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2f4bfca43a414840da479fb981ca0d81dcbebab5068ab8a2914794e8a405f624",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q134966312",
+    "face": [
+      0.431,
+      0.189,
+      0.247,
+      0.196,
+      0.792
+    ],
     "url": "./artist-photos/kwn.webp"
   },
   "kygo": {
@@ -9647,22 +13650,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3ae24c7d909eace02772639c6253ec04db134be470d0c57a6849b1ce6b347e80",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16845512",
+    "face": [
+      0.207,
+      0.246,
+      0.311,
+      0.238,
+      0.765
+    ],
     "url": "./artist-photos/kygo.webp"
   },
   "l-imperatrice": {
     "artist": "L'IMPÉRATRICE",
-    "author": "Selbymay",
-    "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDLE2025LImperatrice_4.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:13:11.696Z",
+    "publisher": "L'IMPÉRATRICE",
+    "publisherRole": "artist",
+    "author": "L'IMPÉRATRICE",
+    "source": "official",
+    "sourceUrl": "https://l-imperatrice.cool/",
+    "assetUrl": "https://l-imperatrice.cool/uploads/2025/05/og.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/l-imperatrice.webp",
-    "sha256": "ef1afa1da3ef1eaf1ba52907514981c247b5d001717712b20986177459f1c924",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q48754425",
+    "sha256": "c2b40cc1fad18bb7db6720931c0cd019f17d549ab94f2a4e645eddeda4dc1068",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.465,
+      0.136,
+      0.401,
+      0.797,
+      1.905
+    ],
     "url": "./artist-photos/l-imperatrice.webp"
   },
   "la-femme": {
@@ -9679,6 +13698,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "85561ad005e362d80e43b80df9ec315519e0ed6b350eba1174ba132c85b7b8d3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q13038522",
+    "face": [
+      0.586,
+      0.148,
+      0.058,
+      0.073,
+      1.25
+    ],
     "url": "./artist-photos/la-femme.webp"
   },
   "labrinth": {
@@ -9695,6 +13721,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b9e07bb76c4fa168de03ca1ecba21094bcf470b576166e362fdfaac541af2570",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q48959",
+    "face": [
+      0.289,
+      0.247,
+      0.417,
+      0.309,
+      0.741
+    ],
     "url": "./artist-photos/labrinth.webp"
   },
   "lake-street-dive": {
@@ -9711,6 +13744,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5c12cc6e5484752e9cd8b7b92e7275478444b5a823e892e62c623b1b4eb51af0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16065508",
+    "face": [
+      0.301,
+      0.113,
+      0.543,
+      0.121,
+      1.179
+    ],
     "url": "./artist-photos/lake-street-dive.webp"
   },
   "lana-del-rey": {
@@ -9727,6 +13767,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "397e9147d4d1a81771ddea16c9b0e0ef3e7ae9ad8f79bee7e91559cb720fb908",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q37150",
+    "face": [
+      0.429,
+      0.209,
+      0.322,
+      0.27,
+      0.839
+    ],
     "url": "./artist-photos/lana-del-rey.webp"
   },
   "landon-barker": {
@@ -9743,6 +13790,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "dd3550281bb4c60e58a1e3bdcdfddf3fe8a18a01a57a262f44b43d3ad15e3f81",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q115626511",
+    "face": [
+      0.261,
+      0.259,
+      0.417,
+      0.313,
+      0.75
+    ],
     "url": "./artist-photos/landon-barker.webp"
   },
   "larry-june": {
@@ -9759,22 +13813,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "84233ac492f202427d8abd222bc0aa59740a78fc37a302e72ff39d51de3611da",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27975347",
+    "face": [
+      0.3,
+      0.196,
+      0.254,
+      0.169,
+      0.667
+    ],
     "url": "./artist-photos/larry-june.webp"
   },
   "laundry-day": {
     "artist": "LAUNDRY DAY",
-    "author": "Leafy46",
-    "source": "commons",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laundry_Day_band_in_August_2024.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:13:57.244Z",
+    "publisher": "LAUNDRY DAY",
+    "publisherRole": "artist",
+    "author": "LAUNDRY DAY",
+    "source": "official",
+    "sourceUrl": "https://www.daundrylay.com/",
+    "assetUrl": "https://static.wixstatic.com/media/87513f_e57abcf092e54ddcbef4dbcae6d8dc65~mv2.jpg/v1/fill/w_1090,h_872,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC03443_edited.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/laundry-day.webp",
-    "sha256": "afd648fb26e7103141907616b3ae820a0434b253fa9689ae0b341293ae3831a6",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q104855140",
+    "sha256": "328df2a02c55da4b257b0f9765d46518126b4baa8d007f85aa218dc0039b6adf",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.144,
+      0.121,
+      0.503,
+      0.287,
+      1.25
+    ],
     "url": "./artist-photos/laundry-day.webp"
   },
   "lauren-daigle": {
@@ -9791,6 +13861,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c9efc81487d97de8fb11c63656e2f3e07857d83bfa4e92e2b70b79b34a7178a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18685595",
+    "face": [
+      0.216,
+      0.212,
+      0.591,
+      0.446,
+      0.754
+    ],
     "url": "./artist-photos/lauren-daigle.webp"
   },
   "lauren-sanderson": {
@@ -9807,6 +13884,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "178b238f3680890f2ef67df74ea9a06d9f71a522ea031c524a316a5c70e8af56",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q90785738",
+    "face": [
+      0.372,
+      0.383,
+      0.195,
+      0.253,
+      1.299
+    ],
     "url": "./artist-photos/lauren-sanderson.webp"
   },
   "leann-rimes": {
@@ -9823,6 +13907,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f197d994c0f5cc498f550c8fd134ba877119091afc77c4aa59bdbe401473b01d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q120533",
+    "face": [
+      0.373,
+      0.134,
+      0.252,
+      0.244,
+      0.969
+    ],
     "url": "./artist-photos/leann-rimes.webp"
   },
   "lee-foss": {
@@ -9839,6 +13930,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6e20eac4a755e0bd3a176c26a541a66a09ca09235b5572825f015928fad24287",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q12324127",
+    "face": [
+      0.37,
+      0.351,
+      0.182,
+      0.273,
+      1.502
+    ],
     "url": "./artist-photos/lee-foss.webp"
   },
   "lemaitre": {
@@ -9847,14 +13945,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemaitre_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:14:29.745Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemaitre%40Rickshaw_stop_(16595664729).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.296Z",
     "allowExport": false,
     "asset": "artist-photos/lemaitre.webp",
-    "sha256": "5ba4a7ccf6d19e1d16d59292ebc0bbcc43d262dd516fe1c41e3cbcde322cfe35",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "55c4ff9ead9dd1807f3461b1d81cb383de443bd9d68b1a805ba3e26103f393e2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15052758",
+    "face": [
+      0.616,
+      0.368,
+      0.07,
+      0.104,
+      1.497
+    ],
     "url": "./artist-photos/lemaitre.webp"
   },
   "len-faki": {
@@ -9871,22 +13976,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a895499f6f63cb102edb41aa5243f1e7981769b3001e69bc03286fa330808b3f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1817211",
+    "face": [
+      0.562,
+      0.259,
+      0.113,
+      0.169,
+      1.502
+    ],
     "url": "./artist-photos/len-faki.webp"
   },
   "leon-bridges": {
     "artist": "Leon Bridges",
-    "author": "Brianga",
+    "author": "Cal Quinn",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leon_Bridges_at_Webster_Hall,_21_October_2015.JPG",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:14:42.721Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leon-Bridges_(cropped_again).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.297Z",
     "allowExport": false,
     "asset": "artist-photos/leon-bridges.webp",
-    "sha256": "70615c200a892a621441bcf58f8a8ccbb5f2028f2d2e5d0a332aa43b8754d94e",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "846c4d569188a4281ed81253fbc6b450bdee9df9a4d50d86f7e27c1b858b9c2b",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19364967",
+    "face": [
+      0.482,
+      0.269,
+      0.148,
+      0.143,
+      0.965
+    ],
     "url": "./artist-photos/leon-bridges.webp"
   },
   "lewis-del-mar": {
@@ -9903,6 +14022,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bb089fd48d512e6dae026cdf65397ef894aa56b56b3d21368da72b1995ac484b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24259944",
+    "face": [
+      0.151,
+      0.175,
+      0.088,
+      0.152,
+      1.724
+    ],
     "url": "./artist-photos/lewis-del-mar.webp"
   },
   "lexa-gates": {
@@ -9919,6 +14045,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d1d74cf1761fd6c7dc658a4b7f2c6c5f41c3b95d3f77a82f47b25bd100544c47",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125436157",
+    "face": [
+      0.247,
+      0,
+      0.465,
+      0.634,
+      1.362
+    ],
     "url": "./artist-photos/lexa-gates.webp"
   },
   "lido": {
@@ -9935,6 +14068,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "64d6c1f916f6481faf119c6908f4a01e79de035e1f17f8697e8a870dc13b0354",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6543718",
+    "face": [
+      0.097,
+      0.193,
+      0.791,
+      0.362,
+      0.909
+    ],
     "url": "./artist-photos/lido.webp"
   },
   "lido-pimienta": {
@@ -9951,6 +14091,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d0c47a03c7946c3880844e056a84e0d7984bacbdeef325b2995479c8a591825c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q33026662",
+    "face": [
+      0.35,
+      0.269,
+      0.286,
+      0.2,
+      0.701
+    ],
     "url": "./artist-photos/lido-pimienta.webp"
   },
   "light-asylum": {
@@ -9999,6 +14146,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f2ecf2f4c15c8c217c5eab290d34ddeff7cc917a1f714df232eb1ca798e454ea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q62591281",
+    "face": [
+      0.253,
+      0.284,
+      0.499,
+      0.374,
+      0.75
+    ],
     "url": "./artist-photos/lil-nas-x.webp"
   },
   "lil-yachty": {
@@ -10015,6 +14169,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "74d15004b6079ba4d991504e7aba24ac0443d9693ffb027e24df43687337cee5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23772141",
+    "face": [
+      0.449,
+      0.135,
+      0.197,
+      0.131,
+      0.667
+    ],
     "url": "./artist-photos/lil-yachty.webp"
   },
   "lilly-palmer": {
@@ -10031,6 +14192,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b4d9ec635862bf6943a2936a2a427d560fb1a91b82e906c368de9bd3549a5654",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124439719",
+    "face": [
+      0.385,
+      0.248,
+      0.162,
+      0.121,
+      0.751
+    ],
     "url": "./artist-photos/lilly-palmer.webp"
   },
   "lily-allen": {
@@ -10047,6 +14215,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "01214039aca258c51b42e8242d992a030d159a5001ee6e647ba7e501ed288c9e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q58735",
+    "face": [
+      0.318,
+      0.253,
+      0.356,
+      0.272,
+      0.762
+    ],
     "url": "./artist-photos/lily-allen.webp"
   },
   "lincoln-durham": {
@@ -10079,6 +14254,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "79ffac3f09463b0bfa7c832944ed7979416503bc019c70fe6e6d743fab400b88",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20684511",
+    "face": [
+      0.154,
+      0.122,
+      0.502,
+      0.403,
+      0.891
+    ],
     "url": "./artist-photos/lion-babe.webp"
   },
   "little-green-cars": {
@@ -10095,6 +14277,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "078c8da304ba01aac96c85f213ef494120fc5c7cbd20422ef443f9eacc56bf74",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q13232253",
+    "face": [
+      0.341,
+      0.142,
+      0.414,
+      0.128,
+      1.779
+    ],
     "url": "./artist-photos/little-green-cars.webp"
   },
   "little-simz": {
@@ -10111,6 +14300,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f41f50f55a8cd46408a2575ed260a9281ade74c63dad3a2932283ac430dfb46b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6547427",
+    "face": [
+      0.356,
+      0.289,
+      0.163,
+      0.152,
+      0.933
+    ],
     "url": "./artist-photos/little-simz.webp"
   },
   "live": {
@@ -10127,22 +14323,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "609c0f6ba1486917c028292926492bd32f34b7b7dd2960eef2b8d748db37f920",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q165714",
+    "face": [
+      0.281,
+      0.468,
+      0.656,
+      0.153,
+      1.333
+    ],
     "url": "./artist-photos/live.webp"
   },
   "living-colour": {
     "artist": "Living Colour",
-    "author": "Alex Lozupone",
+    "author": "Clemens Stockner",
     "source": "commons",
     "license": "CC-BY-SA-3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loz_livingcolour_mmm.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:16:26.808Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Living_Colour_Graz_2010-crop.JPG",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.297Z",
     "allowExport": false,
     "asset": "artist-photos/living-colour.webp",
-    "sha256": "2592d2814e4804610816303c3b2ec5c67a76b232758fd7761b90f8ad8e8cbb7e",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "abc49f050ac28c4dfa574ba6aecaaeb4745debc7bbfd8f504f3a5a74c1bfe3a9",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1478077",
+    "face": [
+      0.2,
+      0.394,
+      0.723,
+      0.136,
+      1.333
+    ],
     "url": "./artist-photos/living-colour.webp"
   },
   "liz-cooper-and-the-stampede": {
@@ -10159,6 +14369,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ffc5d39bcd73cf2a5583e6046e5de97d108b4467d5222b01628e0f6ff61bc62c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q48699549",
+    "face": [
+      0.159,
+      0.632,
+      0.615,
+      0.116,
+      1.502
+    ],
     "url": "./artist-photos/liz-cooper-and-the-stampede.webp"
   },
   "liza-anne": {
@@ -10175,6 +14392,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "045fbf2aab4f177f320668fa6350b0b0c44f856f8f7aae2d735015fc4199a098",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21665807",
+    "face": [
+      0.461,
+      0.199,
+      0.113,
+      0.164,
+      1.453
+    ],
     "url": "./artist-photos/liza-anne.webp"
   },
   "lizzo": {
@@ -10191,6 +14415,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f3e41c5ebf9c4d2d72dc021de253ac2d75d1adbeb4200f0019f016745ea991da",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16232225",
+    "face": [
+      0.168,
+      0.172,
+      0.477,
+      0.35,
+      0.734
+    ],
     "url": "./artist-photos/lizzo.webp"
   },
   "local-natives": {
@@ -10207,6 +14438,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "09f7b09baca35483ae219cee9a51e2aa8b2469c593a631729dd4a69ba2a59eb7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2613632",
+    "face": [
+      0.263,
+      0.074,
+      0.042,
+      0.074,
+      1.779
+    ],
     "url": "./artist-photos/local-natives.webp"
   },
   "loco-dice": {
@@ -10223,6 +14461,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d6b10e5d69d7529c16f75ec3e07fb5c5672e0140fc1963336fb0548f5bf7f129",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1867690",
+    "face": [
+      0.555,
+      0.24,
+      0.143,
+      0.158,
+      1.099
+    ],
     "url": "./artist-photos/loco-dice.webp"
   },
   "lord-huron": {
@@ -10239,6 +14484,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "89665a5fc21c932c8d1d01bf7fc86250c4d7b906ee96f40592dcacc09271f841",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6679405",
+    "face": [
+      0.465,
+      0.232,
+      0.091,
+      0.137,
+      1.502
+    ],
     "url": "./artist-photos/lord-huron.webp"
   },
   "lost-frequencies": {
@@ -10255,6 +14507,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6788d195e33edc342b6af0750ab7ef6ddda0bec0e4165241fa3502737ddff98a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18857432",
+    "face": [
+      0.474,
+      0.159,
+      0.189,
+      0.189,
+      1
+    ],
     "url": "./artist-photos/lost-frequencies.webp"
   },
   "loud-luxury": {
@@ -10271,6 +14530,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "67ed59775082690df454cb1b9966fb0ee617370f4890de61a68d4ab3ad46f200",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q48697885",
+    "face": [
+      0.296,
+      0.174,
+      0.392,
+      0.217,
+      0.967
+    ],
     "url": "./artist-photos/loud-luxury.webp"
   },
   "louis-tomlinson": {
@@ -10287,22 +14553,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "43e6fac698973fed67aa5c7b08c38432f7614445cbffbc5e003cb59281909749",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3624971",
+    "face": [
+      0.35,
+      0.332,
+      0.65,
+      0.449,
+      0.631
+    ],
     "url": "./artist-photos/louis-tomlinson.webp"
   },
   "lovelytheband": {
     "artist": "lovelytheband",
-    "author": "Blervis",
+    "author": "Caroline H. Lui",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lovelytheband_Columbus_OH_2018.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:17:31.815Z",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitchy_Collins_-_lovelytheband_-_CVN_76.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.297Z",
     "allowExport": false,
     "asset": "artist-photos/lovelytheband.webp",
-    "sha256": "0919d54dc651bef32d36efedd185a89372e5c19204e669cc91311ffb1df0d961",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "4ab1e6bcc406737852a21c3df39a98508b2450af1506ee38ea95e98e5d9a1e52",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q48699526",
+    "face": [
+      0.282,
+      0.282,
+      0.085,
+      0.127,
+      1.497
+    ],
     "url": "./artist-photos/lovelytheband.webp"
   },
   "luca-lush": {
@@ -10319,6 +14599,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a0ae0fb57208c8a135e3608b36975f3d3c1e5db32ac4ad6beb90ee303cc4950",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q41435635",
+    "face": [
+      0.438,
+      0.479,
+      0.141,
+      0.119,
+      0.842
+    ],
     "url": "./artist-photos/luca-lush.webp"
   },
   "lucie-silvas": {
@@ -10335,22 +14622,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c192eaaee73770c64f03cfb8b5a46ca12e2e35e9b22e21da10710947439964c6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q241989",
+    "face": [
+      0.416,
+      0.2,
+      0.158,
+      0.119,
+      0.75
+    ],
     "url": "./artist-photos/lucie-silvas.webp"
   },
   "lucky-diaz-and-the-family-jam-band": {
     "artist": "Lucky Diaz and the Family Jam Band",
-    "author": "Brian McCarthy",
-    "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucky_Diaz_and_the_Family_Jam_Band.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:17:57.847Z",
+    "publisher": "Lucky Diaz and the Family Jam Ba",
+    "publisherRole": "artist",
+    "author": "Lucky Diaz and the Family Jam Ba",
+    "source": "official",
+    "sourceUrl": "https://www.luckydiazmusic.com/about",
+    "assetUrl": "https://static1.squarespace.com/static/5159cac2e4b00d7f19c9152f/t/608ec31c1386580ab22ff0bd/1619968807480/LDFJB_2021_ldscp_5_Carson_Sargent_WEB.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/lucky-diaz-and-the-family-jam-band.webp",
-    "sha256": "c0556c641ce8429609310581b5aabdf66add88de19f497936abe3a3c096d0b1b",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q56280990",
+    "sha256": "0f34978cd392747fcc97ef3b28e08b95fdc7edc246be19c5597f1b5ebc54127e",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.376,
+      0.243,
+      0.201,
+      0.187,
+      1.475
+    ],
     "url": "./artist-photos/lucky-diaz-and-the-family-jam-band.webp"
   },
   "ludacris": {
@@ -10367,6 +14670,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e45367b48deb93024bd12d3f4c43bf33b9bdc7afedfd865485cf47095c24c772",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q193676",
+    "face": [
+      0.089,
+      0.194,
+      0.693,
+      0.471,
+      0.679
+    ],
     "url": "./artist-photos/ludacris.webp"
   },
   "luis-coronel": {
@@ -10383,6 +14693,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7ae64b8df5f6cd668272aa5bfc2988355f6bc823e73716b961190975bea4a1a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17486480",
+    "face": [
+      0.381,
+      0.248,
+      0.387,
+      0.395,
+      1.02
+    ],
     "url": "./artist-photos/luis-coronel.webp"
   },
   "lukas-nelson-and-promise-of-the-real": {
@@ -10399,6 +14716,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4709d61a9e088e45878179b3f94d4e3ef003fde8281c99e4f7da6261d461304a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6701696",
+    "face": [
+      0.34,
+      0.118,
+      0.172,
+      0.131,
+      0.762
+    ],
     "url": "./artist-photos/lukas-nelson-and-promise-of-the-real.webp"
   },
   "luke-combs": {
@@ -10415,6 +14739,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bc53c349b4206cfb00783ed0ab717b2eb51a87b1cc1e3a6d4d694c1f2fa46327",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23884740",
+    "face": [
+      0.31,
+      0.137,
+      0.33,
+      0.33,
+      1
+    ],
     "url": "./artist-photos/luke-combs.webp"
   },
   "luke-winslow-king": {
@@ -10431,6 +14762,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "914731628209fe9bf395e47ff542d99d7b9ecd1bf5733e0a1f9f6aef3c4a66ed",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21285662",
+    "face": [
+      0.564,
+      0.074,
+      0.136,
+      0.204,
+      1.502
+    ],
     "url": "./artist-photos/luke-winslow-king.webp"
   },
   "mac-demarco": {
@@ -10447,6 +14785,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "00ad40cabf171946bea4dab82c102671b9f5b7f701744659f1bbea8a70f16b62",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q14517",
+    "face": [
+      0.385,
+      0.131,
+      0.173,
+      0.15,
+      0.87
+    ],
     "url": "./artist-photos/mac-demarco.webp"
   },
   "maceo-plex": {
@@ -10463,6 +14808,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c2f7fd7a8f29ef1f597e4da2ea02c9d91e01b8f403093a0f1a9aa978b9e17ad3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16661959",
+    "face": [
+      0.311,
+      0.234,
+      0.266,
+      0.451,
+      1.502
+    ],
     "url": "./artist-photos/maceo-plex.webp"
   },
   "madeon": {
@@ -10471,14 +14823,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madeon_(color_corrected).png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:18:56.403Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madeon_(17089901832)_(cropped)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.297Z",
     "allowExport": false,
     "asset": "artist-photos/madeon.webp",
-    "sha256": "223ff06f0b68510d8ce66288c8e1e57239aa6eb638c1a408c64a17a438d233cd",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "0c6f587b58fa859f855169f68110da2112f2068c27ff0109ecb1537e78ed4067",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1355154",
+    "face": [
+      0.356,
+      0.197,
+      0.389,
+      0.287,
+      0.737
+    ],
     "url": "./artist-photos/madeon.webp"
   },
   "madison-beer": {
@@ -10495,6 +14854,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "26c3ed2b8a6437dc81205153f9f9727210186bb8f0648a92f755c1d115165229",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15059490",
+    "face": [
+      0.356,
+      0.075,
+      0.253,
+      0.19,
+      0.751
+    ],
     "url": "./artist-photos/madison-beer.webp"
   },
   "madison-cunningham": {
@@ -10511,6 +14877,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c776d644cc06fd1759ca04b09a899430fad928d9cf41afcc040f236770dcc31b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q90422576",
+    "face": [
+      0.308,
+      0.109,
+      0.112,
+      0.168,
+      1.502
+    ],
     "url": "./artist-photos/madison-cunningham.webp"
   },
   "magdalena-bay": {
@@ -10527,6 +14900,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5891d9d96db6e1e766123808a0b209a58863eb4fb902c0895a7c2dcfb79990f3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q97123456",
+    "face": [
+      0.61,
+      0.193,
+      0.078,
+      0.117,
+      1.502
+    ],
     "url": "./artist-photos/magdalena-bay.webp"
   },
   "maggie-koerner": {
@@ -10543,6 +14923,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d6217c3f3fd70e09f496a30b675257b135efebeba3fe1ccf74d49bd66afa5a73",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64877536",
+    "face": [
+      0.34,
+      0.282,
+      0.273,
+      0.678,
+      1.33
+    ],
     "url": "./artist-photos/maggie-koerner.webp"
   },
   "maggie-rogers": {
@@ -10559,6 +14946,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "265eba7518021a76b968d86b06efdeb265c47e3ee2fefe843618ec3347963123",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28769131",
+    "face": [
+      0.302,
+      0.206,
+      0.353,
+      0.263,
+      0.745
+    ],
     "url": "./artist-photos/maggie-rogers.webp"
   },
   "maggie-rose": {
@@ -10575,6 +14969,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9e0088f82c76314234b2c6eae4c195215e8e16410aa1f753e98c18303c58f106",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6730304",
+    "face": [
+      0.417,
+      0.119,
+      0.199,
+      0.142,
+      0.714
+    ],
     "url": "./artist-photos/maggie-rose.webp"
   },
   "mahalia": {
@@ -10591,6 +14992,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "df939350b16c4f9198ec141ea2576791752a907eea1033e0531165a1936dc61f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29189033",
+    "face": [
+      0.291,
+      0.196,
+      0.258,
+      0.207,
+      0.8
+    ],
     "url": "./artist-photos/mahalia.webp"
   },
   "major": {
@@ -10607,6 +15015,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6e5bc704771195057e7dc9ea493eb2c231800ee9c16e35fbbfbc09b23148caa0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q37320664",
+    "face": [
+      0.453,
+      0.175,
+      0.205,
+      0.137,
+      0.667
+    ],
     "url": "./artist-photos/major.webp"
   },
   "major-lazer": {
@@ -10623,6 +15038,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4948ad369789bec2f09ce9bc9ca9f7929dbdbbc6eb10107d92554b498d38bd4a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2604214",
+    "face": [
+      0.217,
+      0.116,
+      0.568,
+      0.175,
+      1.344
+    ],
     "url": "./artist-photos/major-lazer.webp"
   },
   "malaa": {
@@ -10655,6 +15077,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4ed94d8553ec41a4c8dcc139ed3eaab3981c9f901074e8ba5362c70a708496a6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q133336769",
+    "face": [
+      0.403,
+      0.146,
+      0.157,
+      0.134,
+      0.856
+    ],
     "url": "./artist-photos/malcolm-todd.webp"
   },
   "manchester-orchestra": {
@@ -10671,6 +15100,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bc106ae24544ea1978a8e1319fbe1a4bd640a03a369cab4f07339de104066ab9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3544284",
+    "face": [
+      0.144,
+      0.136,
+      0.055,
+      0.083,
+      1.502
+    ],
     "url": "./artist-photos/manchester-orchestra.webp"
   },
   "marc-rebillet": {
@@ -10687,6 +15123,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ac5efab9b8a06e131484284c2e968a992f0722f062b68a78d53c35bae3b8c7ce",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64996108",
+    "face": [
+      0.255,
+      0.15,
+      0.234,
+      0.364,
+      1.553
+    ],
     "url": "./artist-photos/marc-rebillet.webp"
   },
   "marc-scibilia": {
@@ -10703,6 +15146,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7453d38935155862c4abff4610e55e33a113d8945f860d4f3a197de077bc47e9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6755868",
+    "face": [
+      0.31,
+      0.172,
+      0.165,
+      0.145,
+      0.876
+    ],
     "url": "./artist-photos/marc-scibilia.webp"
   },
   "marcus-mumford": {
@@ -10719,6 +15169,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bda5d3124530f80cf78cba04ef219d59e5a4f829a22dd38c89b7db3fa47c0995",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q25554",
+    "face": [
+      0.385,
+      0.2,
+      0.1,
+      0.133,
+      1.333
+    ],
     "url": "./artist-photos/marcus-mumford.webp"
   },
   "maren-morris": {
@@ -10735,6 +15192,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f7b4549c089697baac87198b2a7985a596830ed1e4854444a209b3942a79ea2a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21622122",
+    "face": [
+      0.273,
+      0.287,
+      0.464,
+      0.348,
+      0.75
+    ],
     "url": "./artist-photos/maren-morris.webp"
   },
   "margaret-glaspy": {
@@ -10751,6 +15215,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b2a9f9173e863c908da28ccfd9f8803a30bb6886901e2f960189ee5c992ab174",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24886765",
+    "face": [
+      0.442,
+      0.089,
+      0.277,
+      0.185,
+      0.668
+    ],
     "url": "./artist-photos/margaret-glaspy.webp"
   },
   "margo-price": {
@@ -10767,6 +15238,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5655411ec43e39d7a0a5d5f0cb97b837c2565ae858cb477fd3af80bd729e2873",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22073688",
+    "face": [
+      0.331,
+      0.088,
+      0.18,
+      0.135,
+      0.75
+    ],
     "url": "./artist-photos/margo-price.webp"
   },
   "mariah-the-scientist": {
@@ -10783,6 +15261,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7b13e94ba914d22a91b214b5068725e9e93281deba2ec4f44cf8d645f8635230",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q84356665",
+    "face": [
+      0.349,
+      0.112,
+      0.167,
+      0.119,
+      0.712
+    ],
     "url": "./artist-photos/mariah-the-scientist.webp"
   },
   "marian-hill": {
@@ -10799,6 +15284,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0cdcc8c5404b941dbafaac75bcd5cf3970ac34ca42114f856e00dbe749a044b4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20858093",
+    "face": [
+      0.119,
+      0.18,
+      0.546,
+      0.26,
+      1.126
+    ],
     "url": "./artist-photos/marian-hill.webp"
   },
   "marina": {
@@ -10815,6 +15307,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2068d08628be238cffc72ecff6c749154b7c67ea65832f7affa71dc5dd805e82",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q234174",
+    "face": [
+      0.402,
+      0.127,
+      0.206,
+      0.165,
+      0.8
+    ],
     "url": "./artist-photos/marina.webp"
   },
   "mark-ambor": {
@@ -10831,6 +15330,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fc550e06279f11950280ab07e25178e42957ba7d3a74c4581c1699f763e563ec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q123899629",
+    "face": [
+      0.224,
+      0.235,
+      0.497,
+      0.372,
+      0.75
+    ],
     "url": "./artist-photos/mark-ambor.webp"
   },
   "marten-horger": {
@@ -10847,6 +15353,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "447434e3feb26b2cc694231200a8732c858810085b97ce04e814102dda280079",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22947113",
+    "face": [
+      0.317,
+      0.147,
+      0.247,
+      0.208,
+      0.842
+    ],
     "url": "./artist-photos/marten-horger.webp"
   },
   "masego": {
@@ -10863,6 +15376,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "52dc0a8bc97eb433ef9e4be53ffbc902f5395d7b69812a5c228ba71ba21a7f4c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55622353",
+    "face": [
+      0.414,
+      0.278,
+      0.149,
+      0.223,
+      1.502
+    ],
     "url": "./artist-photos/masego.webp"
   },
   "mat-zo": {
@@ -10879,6 +15399,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5fc631ef7970030e1dace6b0d63c4394ab334675c65fb2e2b28a44ab05cf6ce3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1229914",
+    "face": [
+      0.491,
+      0.228,
+      0.187,
+      0.267,
+      1.43
+    ],
     "url": "./artist-photos/mat-zo.webp"
   },
   "mattiel": {
@@ -10895,6 +15422,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2130d19c0a161d1d0f13b38f70698fcc329b520bca88517f020dc1a49eb7c33c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q72759626",
+    "face": [
+      0.368,
+      0.194,
+      0.125,
+      0.188,
+      1.502
+    ],
     "url": "./artist-photos/mattiel.webp"
   },
   "mau-p": {
@@ -10911,6 +15445,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eb2ecf223f053f042543784eb4abd7f51ebc75d21a8884527e18d10ebb104c43",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q68837280",
+    "face": [
+      0.307,
+      0.191,
+      0.24,
+      0.227,
+      0.945
+    ],
     "url": "./artist-photos/mau-p.webp"
   },
   "maude-latour": {
@@ -10927,6 +15468,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0a70e53c366f2bb60f3c0109c0a987e24f3c84ea474c40cf61222eec95d7b1f3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113133789",
+    "face": [
+      0.382,
+      0.197,
+      0.123,
+      0.185,
+      1.502
+    ],
     "url": "./artist-photos/maude-latour.webp"
   },
   "max-frost": {
@@ -10943,6 +15491,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7dafd1ee6f4d210878f5664753338416886e91b6e030d568e8988ea5ac981d1f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16729112",
+    "face": [
+      0.355,
+      0.232,
+      0.322,
+      0.248,
+      0.771
+    ],
     "url": "./artist-photos/max-frost.webp"
   },
   "max-jury": {
@@ -10959,6 +15514,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bd5daa0ea0617d184b533cbe56bdb8c77e701b49261265d79d20516df2d9cfc5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27063853",
+    "face": [
+      0.419,
+      0.201,
+      0.232,
+      0.228,
+      0.984
+    ],
     "url": "./artist-photos/max-jury.webp"
   },
   "mednas": {
@@ -10975,6 +15537,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2fa8e64d580f0e981ef3f6004e7e12793ee452a59cfa1fe0b9c260c9290dc1a7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6807244",
+    "face": [
+      0.338,
+      0.293,
+      0.197,
+      0.131,
+      0.667
+    ],
     "url": "./artist-photos/mednas.webp"
   },
   "meg-myers": {
@@ -10991,6 +15560,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b26f1a123043e4328f21ca7aaedb3e559800406e2fc3514de2482b60abcda221",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6808002",
+    "face": [
+      0.389,
+      0.083,
+      0.113,
+      0.141,
+      1.25
+    ],
     "url": "./artist-photos/meg-myers.webp"
   },
   "mega-ran": {
@@ -11023,6 +15599,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fe814b7ebf0a030a1fc239b7b445e63cd56c6464332a78342b2d0cb466e8be12",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q59268408",
+    "face": [
+      0.45,
+      0.198,
+      0.345,
+      0.225,
+      0.651
+    ],
     "url": "./artist-photos/megan-thee-stallion.webp"
   },
   "melanie-c": {
@@ -11039,6 +15622,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5b35496ce2ebe6a1d34a89e0fbd1ca504fbc1852fb6f78493e7b8db9bf6c3496",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q151830",
+    "face": [
+      0.235,
+      0.188,
+      0.594,
+      0.488,
+      0.821
+    ],
     "url": "./artist-photos/melanie-c.webp"
   },
   "menno-de-jong": {
@@ -11055,22 +15645,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "675cddbbc64d408b16931d9eb7c269830d6b1af598c9fff73b8393bcd9e092d2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1241387",
+    "face": [
+      0.427,
+      0.148,
+      0.126,
+      0.19,
+      1.503
+    ],
     "url": "./artist-photos/menno-de-jong.webp"
   },
   "mestiza": {
     "artist": "Mestiza",
-    "author": "MËSTIZA(DJs)",
+    "author": "Mestizaexperience",
     "source": "commons",
-    "license": "CC0-1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%8BSTIZA.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:23:03.423Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%8BSTIZA.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.297Z",
     "allowExport": false,
     "asset": "artist-photos/mestiza.webp",
-    "sha256": "6e72ff282f67013f3ab34e90dc98966e3706c562da759ae66274317dbd69b282",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "0129b99a19a68ed44efd749d528b4d298d04b612ac837104c77512589e560fb9",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q132976053",
+    "face": [
+      0.327,
+      0.122,
+      0.35,
+      0.231,
+      1.502
+    ],
     "url": "./artist-photos/mestiza.webp"
   },
   "methyl-ethel": {
@@ -11087,6 +15691,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9bd3ebb549ee45c05ac29f9511cd2ce43a4d4f0730e1cc451bf749a0baf24e78",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30069921",
+    "face": [
+      0.207,
+      0.121,
+      0.085,
+      0.128,
+      1.497
+    ],
     "url": "./artist-photos/methyl-ethel.webp"
   },
   "mickey-guyton": {
@@ -11103,6 +15714,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "69ea678a7d7f419507183a01cd229c4cdd10b7ca241d6dc2f1699b45c189fd4c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18921828",
+    "face": [
+      0.442,
+      0.108,
+      0.277,
+      0.231,
+      0.833
+    ],
     "url": "./artist-photos/mickey-guyton.webp"
   },
   "middle-kids": {
@@ -11119,22 +15737,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cd1f43af71af90dd650676c2449d84968aa06132ad00be3e8893c0d36f7298d8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q48697943",
+    "face": [
+      0.214,
+      0.195,
+      0.053,
+      0.075,
+      1.408
+    ],
     "url": "./artist-photos/middle-kids.webp"
   },
   "midland": {
     "artist": "Midland",
-    "author": "Elstad Ranch",
+    "author": "Rickmunroe",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Midland_in_concert_-_NYS_Fair.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:23:42.421Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Wystrach.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.298Z",
     "allowExport": false,
     "asset": "artist-photos/midland.webp",
-    "sha256": "e1088283bfea3b07c9fc352bfda1762e8fe65689ad3e85dba4a1b902ea761188",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "4689e701a48ceb404c9e899973a81be80c9d1b3d75a1c60340810ded6df5582d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30603462",
+    "face": [
+      0.425,
+      0.177,
+      0.17,
+      0.257,
+      1.506
+    ],
     "url": "./artist-photos/midland.webp"
   },
   "mihalis-safras": {
@@ -11151,6 +15783,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "712d4eb5f96d1d1a306904efe9a592ae61a6256e2787b6e5e3a908242b0e7b5b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6845227",
+    "face": [
+      0.422,
+      0.233,
+      0.438,
+      0.313,
+      0.714
+    ],
     "url": "./artist-photos/mihalis-safras.webp"
   },
   "mikaela-davis": {
@@ -11167,6 +15806,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b591a31ad341e55a9fa7f79ddffb3b0f72cf8639b3d9ed14f8320f2c4fd277d8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q122852380",
+    "face": [
+      0.57,
+      0.33,
+      0.276,
+      0.187,
+      0.677
+    ],
     "url": "./artist-photos/mikaela-davis.webp"
   },
   "mike-will-made-it": {
@@ -11183,6 +15829,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7bf2a7f0f72a82c145ecc12acdf4a6c8394afb778653e06dd10fbec80ddb7063",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6849262",
+    "face": [
+      0.207,
+      0.297,
+      0.506,
+      0.376,
+      0.742
+    ],
     "url": "./artist-photos/mike-will-made-it.webp"
   },
   "mikky-ekko": {
@@ -11215,6 +15868,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "08c6163da5bba6c98848b9dcb564c725447d71bd9d67ec57f69cbc041d9ef68f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4235",
+    "face": [
+      0.356,
+      0.105,
+      0.315,
+      0.219,
+      0.693
+    ],
     "url": "./artist-photos/miley-cyrus.webp"
   },
   "milky-chance": {
@@ -11231,6 +15891,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "57bd4d527106ee9b049cce7b0f31a787da50cd938f635e41b994e6c43876d4af",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q14623684",
+    "face": [
+      0.283,
+      0.154,
+      0.394,
+      0.296,
+      1.502
+    ],
     "url": "./artist-photos/milky-chance.webp"
   },
   "milo-greene": {
@@ -11247,6 +15914,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b5fc3e23516371f7809b3aeabddc6f4248a1547ebbedebe3008a03b02edc33f1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6860315",
+    "face": [
+      0.391,
+      0.104,
+      0.353,
+      0.234,
+      1.779
+    ],
     "url": "./artist-photos/milo-greene.webp"
   },
   "mimi-webb": {
@@ -11263,22 +15937,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "05890dce7d0957241525b34e9158a78b35fc6a5c4d5e75163f8a9f44e652f177",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106613064",
+    "face": [
+      0.257,
+      0.081,
+      0.126,
+      0.158,
+      1.25
+    ],
     "url": "./artist-photos/mimi-webb.webp"
   },
   "mind-enterprises": {
     "artist": "Mind Enterprises",
-    "author": "MFonzatti",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trans_2025_Mind_Enterprises_002.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:24:40.985Z",
+    "publisher": "Mind Enterprises",
+    "publisherRole": "artist",
+    "author": "Mind Enterprises",
+    "source": "official",
+    "sourceUrl": "https://mindenterprises.co.uk/",
+    "assetUrl": "https://mindenterprises.co.uk/cdn/shop/files/Screenshot_2026-09-18_at_14.55.03.png?v=1789739717&width=1500",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/mind-enterprises.webp",
-    "sha256": "7d40e6c264f5bd9219d419d29382398125125a801108d57f8b2a9a085f381b5a",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q138030988",
+    "sha256": "f3cc80b2544e18c946f5a4292add0087cf1f4d09320d98d9438c90e520f58961",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.726,
+      0.47,
+      0.099,
+      0.177,
+      1.778
+    ],
     "url": "./artist-photos/mind-enterprises.webp"
   },
   "mindi-abair": {
@@ -11295,6 +15985,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eb44c52d2713e66a117bf4cf4e69f1a9d9545daa49bb9a481aba34da95f1c036",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q441677",
+    "face": [
+      0.345,
+      0.128,
+      0.243,
+      0.162,
+      0.667
+    ],
     "url": "./artist-photos/mindi-abair.webp"
   },
   "miss-k8": {
@@ -11311,6 +16008,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "36298022d5fbf75c76bf43da16488ad295271808179e6938883d4825b06821ff",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17425403",
+    "face": [
+      0.446,
+      0.368,
+      0.109,
+      0.193,
+      1.779
+    ],
     "url": "./artist-photos/miss-k8.webp"
   },
   "miss-monique": {
@@ -11327,6 +16031,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b7fc0c357a0e09ca6700c6308d743d85ee45648517cc8c491bbd1227e8f4cb08",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111208579",
+    "face": [
+      0.412,
+      0.34,
+      0.096,
+      0.148,
+      1.548
+    ],
     "url": "./artist-photos/miss-monique.webp"
   },
   "mister-g": {
@@ -11343,6 +16054,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6fb669d134b4dd49df421ff37d0d2eb27f1ca2fa123abd038a783f5705882bef",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6880126",
+    "face": [
+      0.283,
+      0.672,
+      0.417,
+      0.308,
+      1.309
+    ],
     "url": "./artist-photos/mister-g.webp"
   },
   "misterwives": {
@@ -11359,6 +16077,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1d05e703c49e4e14e195c444f4ffea324f6d29406349f800ee6fd89650c84ed5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18608997",
+    "face": [
+      0.189,
+      0.277,
+      0.549,
+      0.198,
+      1.502
+    ],
     "url": "./artist-photos/misterwives.webp"
   },
   "mj-lenderman": {
@@ -11375,6 +16100,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8062378c1a20da5be426e98bed6e2288ba9fa2c50e6607c66b61044fa3b8828d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q118994568",
+    "face": [
+      0.389,
+      0.252,
+      0.095,
+      0.07,
+      0.734
+    ],
     "url": "./artist-photos/mj-lenderman.webp"
   },
   "mk-gee": {
@@ -11391,6 +16123,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f9ab9e3991b4fbb65cc0f36fa05e8fec9087d09e26046ff2974b16e5dce1c5a2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q112323444",
+    "face": [
+      0.459,
+      0.154,
+      0.071,
+      0.053,
+      0.749
+    ],
     "url": "./artist-photos/mk-gee.webp"
   },
   "ml-buch": {
@@ -11407,22 +16146,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "11f6fd69b0459ac237ea62fe665b3445b7b7d779cb3d0b17f85a33daf9b46ec0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q126902082",
+    "face": [
+      0.344,
+      0.272,
+      0.184,
+      0.135,
+      0.733
+    ],
     "url": "./artist-photos/ml-buch.webp"
   },
   "modest-mouse": {
     "artist": "Modest Mouse",
-    "author": "John",
+    "author": "J James Joiner",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Modest_Mouse_UPT.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:25:39.470Z",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isaac_Brock_of_Modest_Mouse.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.298Z",
     "allowExport": false,
     "asset": "artist-photos/modest-mouse.webp",
-    "sha256": "cf02660422ac60503e60569e253b2d6598286c48eb0ae3ac296c13237bdbd192",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "7dc70aa06abb7c361ee3abc6c8b9490035cd0488bc350daa3a11b1994e0be94f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q431355",
+    "face": [
+      0.216,
+      0.522,
+      0.119,
+      0.079,
+      0.667
+    ],
     "url": "./artist-photos/modest-mouse.webp"
   },
   "modestep": {
@@ -11439,6 +16192,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b0dfda233a78e70d1a8607d3c253a8f130512d0cb882ae9773167ba6f9b8a47a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1860033",
+    "face": [
+      0.46,
+      0.138,
+      0.175,
+      0.263,
+      1.506
+    ],
     "url": "./artist-photos/modestep.webp"
   },
   "molly-burch": {
@@ -11455,6 +16215,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f9835f2e46e9d2580a927d3e9be33c52b6ffe7ab915032592c2bb3c7aff8058c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29016909",
+    "face": [
+      0.502,
+      0.262,
+      0.079,
+      0.119,
+      1.502
+    ],
     "url": "./artist-photos/molly-burch.webp"
   },
   "momma": {
@@ -11487,6 +16254,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1a80ff89692c227f3fa4758445ec162687636e960fda6ca68c89e6edef72c23c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q108825023",
+    "face": [
+      0.435,
+      0.179,
+      0.277,
+      0.278,
+      1.004
+    ],
     "url": "./artist-photos/monaleo.webp"
   },
   "mondo-cozmo": {
@@ -11503,6 +16277,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "aaf7e4d0d3bdb095fe4b5f7ff7371813fc8b4ce897a9ff7f1ba2c98bbc8ab750",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6289221",
+    "face": [
+      0.412,
+      0.112,
+      0.259,
+      0.207,
+      0.8
+    ],
     "url": "./artist-photos/mondo-cozmo.webp"
   },
   "monika-kruse": {
@@ -11519,22 +16300,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6b3b80e32d17f8e877d48c3ce9d7bcb4ab0cabea612e104d495220e8655b4011",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q71376",
+    "face": [
+      0.529,
+      0.261,
+      0.195,
+      0.165,
+      0.845
+    ],
     "url": "./artist-photos/monika-kruse.webp"
   },
   "monsieur-perine": {
     "artist": "Monsieur Periné",
-    "author": "rs-foto",
+    "author": "Rs-foto",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizonte_2013_1678.JPG",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T06:26:24.994Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bardentreffen_2014_So_2064.JPG",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.298Z",
     "allowExport": false,
     "asset": "artist-photos/monsieur-perine.webp",
-    "sha256": "ae3967f716db1d02f783828ea7f7eb8784acf8b68df5d433efd5a16c814b2470",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "50d6a5f1c307f434d2ac14fe2886f9e390e0474b455e5333a0656b7aed9fee1c",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15712185",
+    "face": [
+      0.255,
+      0.139,
+      0.149,
+      0.225,
+      1.506
+    ],
     "url": "./artist-photos/monsieur-perine.webp"
   },
   "moon-taxi": {
@@ -11567,6 +16362,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "11ba14a85acd74deab6c58588fd3f269c62771bbf3c4bac70b13288619a14803",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109106357",
+    "face": [
+      0.492,
+      0.204,
+      0.128,
+      0.118,
+      0.923
+    ],
     "url": "./artist-photos/morgan-wade.webp"
   },
   "moses-sumney": {
@@ -11583,6 +16385,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "484836dc3f1827831d5ecb7b33aa12be02f4a39c9f6c43502d27eb0807f024f2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q45844539",
+    "face": [
+      0.354,
+      0.21,
+      0.191,
+      0.138,
+      0.723
+    ],
     "url": "./artist-photos/moses-sumney.webp"
   },
   "mother-mother": {
@@ -11591,14 +16400,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mother_Mother_O2_Academy_Brixton_2025-7-16_68.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:18:07.315Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mother_Mother_O2_Academy_Brixton_2025-7-16_60.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.298Z",
     "allowExport": false,
     "asset": "artist-photos/mother-mother.webp",
-    "sha256": "e9deea3abfa04203224126e879b5e201a785173b61c4dc42482361445ab92402",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "21c6355f42c875fa9b50447bea86e6de9d5c0754496d06646c3f9da6184a203e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2739716",
+    "face": [
+      0.332,
+      0.206,
+      0.368,
+      0.355,
+      1.502
+    ],
     "url": "./artist-photos/mother-mother.webp"
   },
   "movements": {
@@ -11619,18 +16435,25 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "ms-mr": {
     "artist": "MS MR",
-    "author": "LakeviewEN",
+    "author": "Stefan Brending ( 2eight )",
     "source": "commons",
     "license": "CC-BY-SA-3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MS_MR_StyleNite.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:18:20.346Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_RiP_Ms_Mr_-_Lizzy_Plapinger_by_2eight_-_8SC0582.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.299Z",
     "allowExport": false,
     "asset": "artist-photos/ms-mr.webp",
-    "sha256": "7cb3cb1ecdc91caab9ab8ac1acfe7deeda08b3fb01dac0894c342a7e7f962d62",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "fd36450ef5ed20058bd261e1374606deca643ab70c6abc3871e8f6936d192e89",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1267478",
+    "face": [
+      0.498,
+      0.181,
+      0.309,
+      0.206,
+      0.668
+    ],
     "url": "./artist-photos/ms-mr.webp"
   },
   "mstrkrft": {
@@ -11647,6 +16470,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2c997c098b94498f823f94e0f364493d00d94fbb81ad0fba5a2bc1d930eda35a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1811235",
+    "face": [
+      0.164,
+      0.252,
+      0.454,
+      0.484,
+      1.582
+    ],
     "url": "./artist-photos/mstrkrft.webp"
   },
   "muddy-magnolias": {
@@ -11663,22 +16493,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "87e349cd8c98531d92e2fca20834aad273ba202a8de5940b31c777fb9afabfde",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24895516",
+    "face": [
+      0.363,
+      0.338,
+      0.399,
+      0.136,
+      1.495
+    ],
     "url": "./artist-photos/muddy-magnolias.webp"
   },
   "mumford-and-sons": {
     "artist": "Mumford & Sons",
-    "author": "Stefan Schäfer, Lich",
+    "author": "Andrea Sartorati",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mumford_%26_Sons,_performing_at_Aviemore,_Scotland_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:18:46.344Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mumford_%26_Sons_-_Teatro_Romano,_Verona_-_2_luglio_2012_(7498903466).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.299Z",
     "allowExport": false,
     "asset": "artist-photos/mumford-and-sons.webp",
-    "sha256": "53e37491b02109b3b4a95a2e98294df08017adc7ca581c128b865c0b91c40069",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "5e79b840e2ab5e49ff0822c1721fc89ec40e4e8f2e2d094c8bdaf34be5de0eef",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q953918",
+    "face": [
+      0.051,
+      0.178,
+      0.596,
+      0.125,
+      1.214
+    ],
     "url": "./artist-photos/mumford-and-sons.webp"
   },
   "must-die": {
@@ -11695,6 +16539,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "710e6c47ad2f4f74ed024853aec87e19be3a1fadd3879c4d8f13859ec28aa7de",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17306320",
+    "face": [
+      0.415,
+      0.201,
+      0.165,
+      0.261,
+      1.587
+    ],
     "url": "./artist-photos/must-die.webp"
   },
   "mustard": {
@@ -11711,6 +16562,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "29829e260d3f20d7ee086541e6666470315654b43cc2eb8b7b0ea0e94fdd12b5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15941115",
+    "face": [
+      0.184,
+      0.194,
+      0.635,
+      0.424,
+      0.668
+    ],
     "url": "./artist-photos/mustard.webp"
   },
   "mutemath": {
@@ -11727,6 +16585,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "619b2681b684d079e1325485417d55074eea20a7c64be8de365ef01be2a15055",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q926269",
+    "face": [
+      0.489,
+      0.221,
+      0.113,
+      0.17,
+      1.502
+    ],
     "url": "./artist-photos/mutemath.webp"
   },
   "myles-smith": {
@@ -11743,6 +16608,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "74cc0ad18d631566959a2cbf77119f3b6cd4e1b84011c70080304b59ca5e4cea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q126076580",
+    "face": [
+      0.285,
+      0.183,
+      0.164,
+      0.246,
+      1.502
+    ],
     "url": "./artist-photos/myles-smith.webp"
   },
   "naked-giants": {
@@ -11759,6 +16631,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7acff2048e3b1d64a13c66c8cd45a0993ecd170d29d5eb35345d31da1aea0b1c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60787557",
+    "face": [
+      0.279,
+      0.099,
+      0.094,
+      0.141,
+      1.502
+    ],
     "url": "./artist-photos/naked-giants.webp"
   },
   "nane": {
@@ -11775,6 +16654,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c5d1099ab4463cba8eb65a2cdddb2587e67cad120498651aa545a447c769b979",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q100347166",
+    "face": [
+      0.356,
+      0.339,
+      0.316,
+      0.316,
+      1
+    ],
     "url": "./artist-photos/nane.webp"
   },
   "naomi-scott": {
@@ -11791,6 +16677,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "52d3b69b5d52fe5e59df91362c880f8a3aecfada2fd0a0598ecae457b495a61a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q254894",
+    "face": [
+      0.297,
+      0.214,
+      0.516,
+      0.358,
+      0.693
+    ],
     "url": "./artist-photos/naomi-scott.webp"
   },
   "natalia-lafourcade": {
@@ -11807,6 +16700,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "76e71bc61f0b5a3233fcc746e1223dc67e4ba8787132d03b201f878d68c77dc6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3298047",
+    "face": [
+      0.292,
+      0.151,
+      0.334,
+      0.255,
+      0.762
+    ],
     "url": "./artist-photos/natalia-lafourcade.webp"
   },
   "natalie-prass": {
@@ -11823,6 +16723,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bbf1052ba2c320b28aec926ec9e50bf3b982438276f0d1212459c4aa51075878",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18913336",
+    "face": [
+      0.458,
+      0.238,
+      0.087,
+      0.058,
+      0.667
+    ],
     "url": "./artist-photos/natalie-prass.webp"
   },
   "nate-ruess": {
@@ -11839,6 +16746,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ac047e2fac4f930b2cf0186f54bc6b1068154ea05158f237193a048111bd9607",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2760347",
+    "face": [
+      0.456,
+      0.18,
+      0.212,
+      0.14,
+      0.66
+    ],
     "url": "./artist-photos/nate-ruess.webp"
   },
   "nessa-barrett": {
@@ -11855,6 +16769,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4c8ff48c9e5de5d4e682d669a68df314aba6b4ebe991ea58cfea63ea9f0a092f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q107413717",
+    "face": [
+      0.409,
+      0.198,
+      0.267,
+      0.209,
+      0.784
+    ],
     "url": "./artist-photos/nessa-barrett.webp"
   },
   "netsky": {
@@ -11871,6 +16792,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "76a387603dfb65b8c1b60c791703ad6f4ddeae35c57471b90d94b6c22a80baa3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q44399",
+    "face": [
+      0.715,
+      0.31,
+      0.094,
+      0.14,
+      1.502
+    ],
     "url": "./artist-photos/netsky.webp"
   },
   "nettspend": {
@@ -11887,6 +16815,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7cabcd5cc8bd716a3fd45afe2b02fb02d5d840fd10d0248014bf4a6d66f5b01d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125255581",
+    "face": [
+      0.243,
+      0.315,
+      0.41,
+      0.274,
+      0.667
+    ],
     "url": "./artist-photos/nettspend.webp"
   },
   "newdad": {
@@ -11895,14 +16830,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NewDad_-_band_in_2025_03.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:20:49.898Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NewDad_-_band_in_2025_09.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.299Z",
     "allowExport": false,
     "asset": "artist-photos/newdad.webp",
-    "sha256": "2734082440c98efd7faf443d8e1d5d25f7398e39ea36c6861c595f555ec25640",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "ec16dd8e9805336a2484249fb9c4b5d95b5c1cc8e0b216a4cbcbda02653493eb",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109975983",
+    "face": [
+      0.351,
+      0.091,
+      0.127,
+      0.19,
+      1.502
+    ],
     "url": "./artist-photos/newdad.webp"
   },
   "nezza": {
@@ -11919,6 +16861,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4e718b0000d097ad5896cbd7c110bd5db3fb32f00ef050f6cddb3171aa4170d3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q134996844",
+    "face": [
+      0.37,
+      0.135,
+      0.204,
+      0.153,
+      0.75
+    ],
     "url": "./artist-photos/nezza.webp"
   },
   "nf": {
@@ -11935,6 +16884,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b09d5620a35d4c2426eeb94ecc09f0f8a66ff4a316e117cb6125eefd7cc3d61c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19571648",
+    "face": [
+      0.22,
+      0.263,
+      0.446,
+      0.298,
+      0.667
+    ],
     "url": "./artist-photos/nf.webp"
   },
   "nghtmre": {
@@ -11951,6 +16907,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5dd46ae782e361b3e1fd16973595d0db74d2bcbed2aa4febcdf4fdef4df869e6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28056193",
+    "face": [
+      0.275,
+      0.203,
+      0.568,
+      0.442,
+      0.779
+    ],
     "url": "./artist-photos/nghtmre.webp"
   },
   "nia-archives": {
@@ -11967,6 +16930,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "55ff486000b2ecde22c4043c3b50376522eb658805b086f82c4ddf80ceab48c7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q115955868",
+    "face": [
+      0.485,
+      0.136,
+      0.164,
+      0.216,
+      1.319
+    ],
     "url": "./artist-photos/nia-archives.webp"
   },
   "nicky-romero": {
@@ -11983,6 +16953,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6dee25aaba964eb10530ce2c2c8a5c3bd94d079be0b806d5b1c62f09ac5ab561",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q260214",
+    "face": [
+      0.176,
+      0.394,
+      0.431,
+      0.333,
+      1.026
+    ],
     "url": "./artist-photos/nicky-romero.webp"
   },
   "nico-moreno": {
@@ -11999,22 +16976,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3590293cbe3fdabd657ea56ad933b30471aadb7ad0a443814c7fcd661f2d6559",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135474848",
+    "face": [
+      0.373,
+      0.276,
+      0.26,
+      0.26,
+      1
+    ],
     "url": "./artist-photos/nico-moreno.webp"
   },
   "nico-vega": {
     "artist": "NICO VEGA",
-    "author": "Alexandrafiveseven",
+    "author": "Justin Higuchi",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nico_Vega.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:21:35.412Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nico_Vega_%40_Moroccan_04_03_2024_(53836370573).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.299Z",
     "allowExport": false,
     "asset": "artist-photos/nico-vega.webp",
-    "sha256": "3f08e08af68ce68978a50251ddbc2cde6a337148d1e3bba3d218023505bdd6d8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "d89d5e49f9eaffa99aab57874906680b8ea4e62aec1d114b635660b6cfc30a17",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7028847",
+    "face": [
+      0.353,
+      0.122,
+      0.231,
+      0.185,
+      0.8
+    ],
     "url": "./artist-photos/nico-vega.webp"
   },
   "nicole-atkins": {
@@ -12031,22 +17022,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "716eee7867e4733b09d7495fce4268463e3ffbec92aba5e9b445dcde8bebf4ea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3300166",
+    "face": [
+      0.451,
+      0.224,
+      0.189,
+      0.236,
+      1.25
+    ],
     "url": "./artist-photos/nicole-atkins.webp"
   },
   "nicole-moudaber": {
     "artist": "Nicole Moudaber",
-    "author": "Krd",
-    "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicole_Moudaber_03.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:21:48.403Z",
+    "publisher": "Nicole Moudaber",
+    "publisherRole": "artist",
+    "author": "Nicole Moudaber",
+    "source": "official",
+    "sourceUrl": "https://nicolemoudaber.com/",
+    "assetUrl": "https://nicolemoudaber.com/wp-content/uploads/2026/11/image-0016.webp",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/nicole-moudaber.webp",
-    "sha256": "eab07bd51cb5386983477765664df493d666a87b7cd529b20a378d0c13ab062c",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q16732919",
+    "sha256": "e01e522b0b45027ef8994ffdb036294b4900fe4b2ae8bea0e7a798a05668a84a",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.471,
+      0.321,
+      0.123,
+      0.219,
+      1.778
+    ],
     "url": "./artist-photos/nicole-moudaber.webp"
   },
   "nifra": {
@@ -12063,6 +17070,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1409bf282055b6d1ab1ecb55a42eb9e799f7fc66bf74bbf9673e7de711fdf63f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15138301",
+    "face": [
+      0.356,
+      0.136,
+      0.283,
+      0.245,
+      0.865
+    ],
     "url": "./artist-photos/nifra.webp"
   },
   "nikki-lane": {
@@ -12079,6 +17093,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b30351e862b11c0d86ed25818809088c2f77cd74774856f297befe70869c38aa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19668846",
+    "face": [
+      0.472,
+      0.309,
+      0.064,
+      0.096,
+      1.502
+    ],
     "url": "./artist-photos/nikki-lane.webp"
   },
   "nilufer-yanya": {
@@ -12095,6 +17116,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "44bc5c93ddb7e881136be066aaf726873cb57c00373046aaf51f8b2187a2ef27",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q51138872",
+    "face": [
+      0.354,
+      0.179,
+      0.231,
+      0.347,
+      1.502
+    ],
     "url": "./artist-photos/nilufer-yanya.webp"
   },
   "ninajirachi": {
@@ -12111,22 +17139,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "34a5e88d7653a14e52d5f5a7d0080599feca4cd7778b88ecd844c4eeaa592ff9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q77201716",
+    "face": [
+      0.515,
+      0.372,
+      0.096,
+      0.072,
+      0.75
+    ],
     "url": "./artist-photos/ninajirachi.webp"
   },
   "noah-and-the-whale": {
     "artist": "Noah and the Whale",
-    "author": "Mike Mantin from Bristol, UK",
+    "author": "Anna Hanks",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noah_and_the_Whale.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:22:20.913Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Positivus_2013-_Friday_%26_Saturday_Noah_and_the_Whale_(9808308244).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.299Z",
     "allowExport": false,
     "asset": "artist-photos/noah-and-the-whale.webp",
-    "sha256": "ecfdd51d7df14d8005fe4b76f91b2f1ac06b4450b59a3d8293746d5eb9f095a0",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "4c68dae120dc732aebd1dcd4e0ebbdb29e1dbb71c84bc684a35bf928d9c0bdc2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1811037",
+    "face": [
+      0.348,
+      0.13,
+      0.107,
+      0.16,
+      1.502
+    ],
     "url": "./artist-photos/noah-and-the-whale.webp"
   },
   "noah-cyrus": {
@@ -12143,6 +17185,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "05b1cc9c993e0788679707b4c97d9562dbbc12c79ced594ea3ab573ef2f12b16",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q54868",
+    "face": [
+      0.288,
+      0.204,
+      0.61,
+      0.426,
+      0.698
+    ],
     "url": "./artist-photos/noah-cyrus.webp"
   },
   "noah-kahan": {
@@ -12159,6 +17208,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "06b1dce8c2f52135b9562ec79c626a867ed5fc7d1560fdb4f4443c09fb3fb6e8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q53832755",
+    "face": [
+      0.374,
+      0.073,
+      0.215,
+      0.145,
+      0.672
+    ],
     "url": "./artist-photos/noah-kahan.webp"
   },
   "noga-erez": {
@@ -12175,6 +17231,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "435f87aad87b63a9655557013453305c186079c5c9d4dfc398ccd30a313f8ee9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q40856678",
+    "face": [
+      0.306,
+      0.126,
+      0.22,
+      0.146,
+      0.667
+    ],
     "url": "./artist-photos/noga-erez.webp"
   },
   "noisia": {
@@ -12207,6 +17270,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "25b43239aaeb2c95cf386bbd00109b600aa5de6c0641bb7fa722e146866a0295",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20684992",
+    "face": [
+      0.324,
+      0.175,
+      0.322,
+      0.249,
+      0.775
+    ],
     "url": "./artist-photos/noname.webp"
   },
   "nora-en-pure": {
@@ -12223,6 +17293,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8827cfa08235223e81b02f860af97ac24bee721c68273f0d9af23688bee956b2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21484134",
+    "face": [
+      0.401,
+      0.161,
+      0.228,
+      0.192,
+      0.843
+    ],
     "url": "./artist-photos/nora-en-pure.webp"
   },
   "norah-jones": {
@@ -12239,6 +17316,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "71aa37c60219be9b6779ea628314cad9049fb7fff976e5d324525aa06b2b2433",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q549981",
+    "face": [
+      0.355,
+      0.249,
+      0.437,
+      0.291,
+      0.666
+    ],
     "url": "./artist-photos/norah-jones.webp"
   },
   "not-for-radio": {
@@ -12255,22 +17339,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "06b56ed5d0495601818c8b7dfa04683a8b83c5de47d2bbebaf701edc3c4b0e0c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q136479092",
+    "face": [
+      0.569,
+      0.229,
+      0.097,
+      0.146,
+      1.502
+    ],
     "url": "./artist-photos/not-for-radio.webp"
   },
   "nothing-but-thieves": {
     "artist": "Nothing But Thieves",
-    "author": "Fernando",
+    "author": "Drew de F Fawkes",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothing_but_Thieves_Mad_Cool_2016.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:23:19.418Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothing_But_Thieves,_All_Points_East_Festival,_London_(48099573658).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.299Z",
     "allowExport": false,
     "asset": "artist-photos/nothing-but-thieves.webp",
-    "sha256": "aaefabd0ba351ac9748d191b0ee8b637b99eb60f3436390fce074f8d4d44603a",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "91b939dad0d042b9ffe22ea59185567196e0d94c77343b9cafd40f275db7c737",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20684996",
+    "face": [
+      0.383,
+      0.334,
+      0.14,
+      0.186,
+      1.333
+    ],
     "url": "./artist-photos/nothing-but-thieves.webp"
   },
   "ocean-alley": {
@@ -12287,54 +17385,75 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1caa4dbb7f9f102e21928d0e5ee876d88d8680a00c6b71b48688f19ff42d017e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q47509361",
+    "face": [
+      0.274,
+      0.211,
+      0.063,
+      0.094,
+      1.502
+    ],
     "url": "./artist-photos/ocean-alley.webp"
   },
   "odesza": {
     "artist": "ODESZA",
-    "author": "Jacob Penderworth",
+    "author": "Adinda Uneputty",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odesza_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:23:45.436Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odesza_2014.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.300Z",
     "allowExport": false,
     "asset": "artist-photos/odesza.webp",
-    "sha256": "fc7b270e64f6e4e95d3079128302a92c6cc4db8d6a020bd30c6f605487611a84",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "62a02e05e897ac0f628b1c543f188df094af8d7c2c37a57c10b13f8504ecc723",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15964414",
+    "face": [
+      0.254,
+      0.256,
+      0.05,
+      0.075,
+      1.502
+    ],
     "url": "./artist-photos/odesza.webp"
   },
   "of-monsters-and-men": {
     "artist": "Of Monsters and Men",
-    "author": "Mohamed El Amin Nogdalla",
+    "author": "Drew de F Fawkes",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Of_Monsters_and_Men.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:23:51.955Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Of_Monsters_and_Men,_Kentish_Town_Forum,_London_(18870441636).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.300Z",
     "allowExport": false,
     "asset": "artist-photos/of-monsters-and-men.webp",
-    "sha256": "fc53676ce618ff1403886c1bd28b03bbbf0e866359ce846ed1c7f6fa39dffd18",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "d78d48c5cdc73b9805c30765843f4c6a5e202f80b8f1c628288f8c16c2b64e61",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q509702",
     "url": "./artist-photos/of-monsters-and-men.webp"
   },
   "oh-wonder": {
     "artist": "Oh Wonder",
-    "author": "Justin Higuchi",
+    "author": "Drew de F Fawkes",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oh_Wonder_2016.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:23:58.461Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oh_Wonder,_Pryzm,_Kingston_(52625071870).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.300Z",
     "allowExport": false,
     "asset": "artist-photos/oh-wonder.webp",
-    "sha256": "33116e44a32df6d2ead211b50f45d8e25dba88795e80f6ecd2e333b1ec45a59d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "12f25f916900e649539fabcd5b2162a3e910c0d55767e7118797202fe4c5946f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21452721",
+    "face": [
+      0.752,
+      0.217,
+      0.066,
+      0.087,
+      1.333
+    ],
     "url": "./artist-photos/oh-wonder.webp"
   },
   "oklou": {
@@ -12351,6 +17470,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "00d13f5e4c49a382a668ac4106e5de2a368cf1aaac7750929f052df39de77881",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64746371",
+    "face": [
+      0.384,
+      0.224,
+      0.086,
+      0.064,
+      0.75
+    ],
     "url": "./artist-photos/oklou.webp"
   },
   "old-97-s": {
@@ -12367,6 +17493,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cf14b58560588abd9a63c341e68b971c74b9b8118f31b69d5362acd9ceee5eb4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3881496",
+    "face": [
+      0.574,
+      0.392,
+      0.039,
+      0.059,
+      1.502
+    ],
     "url": "./artist-photos/old-97-s.webp"
   },
   "oliver-heldens": {
@@ -12383,6 +17516,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d5ecd31bbd0fc114fef843f1dfd8034104213f3b4b48334f26d72d6ba46de306",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16667903",
+    "face": [
+      0.224,
+      0.198,
+      0.399,
+      0.299,
+      0.75
+    ],
     "url": "./artist-photos/oliver-heldens.webp"
   },
   "olivia-dean": {
@@ -12399,6 +17539,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f1d7238605385cf662b702d860f05081af8e9f7ab8abdfb23a99c552a8a5767a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q108106738",
+    "face": [
+      0.409,
+      0.183,
+      0.266,
+      0.203,
+      0.765
+    ],
     "url": "./artist-photos/olivia-dean.webp"
   },
   "olivia-lunny": {
@@ -12415,6 +17562,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "28675c749c157b7ef9d2f126ea66dd086afd146cc59f0052f7266599ba96a0fa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q104870352",
+    "face": [
+      0.565,
+      0.083,
+      0.171,
+      0.114,
+      0.667
+    ],
     "url": "./artist-photos/olivia-lunny.webp"
   },
   "omah-lay": {
@@ -12431,6 +17585,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "de4783dfb9196d15f0f35eede51560a57bf0dce435b52f6a1b7a3643bef47cae",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106558182",
+    "face": [
+      0.351,
+      0.344,
+      0.155,
+      0.124,
+      0.8
+    ],
     "url": "./artist-photos/omah-lay.webp"
   },
   "omar-apollo": {
@@ -12447,6 +17608,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cccbb0d4ee4d68bd58ddf316a95c4e2c67e4546071b70c7baac66786fa561550",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65675682",
+    "face": [
+      0.292,
+      0.256,
+      0.411,
+      0.306,
+      0.744
+    ],
     "url": "./artist-photos/omar-apollo.webp"
   },
   "ookay": {
@@ -12463,6 +17631,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "62bc46a6daea7096fbc422c9e8dcd89e909e34ddaf18cce4071db2dd8f6c317c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26406018",
+    "face": [
+      0.361,
+      0.064,
+      0.202,
+      0.154,
+      0.763
+    ],
     "url": "./artist-photos/ookay.webp"
   },
   "orion-sun": {
@@ -12479,6 +17654,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b42c685d23e8a3344375671149a2482400e3912f723d63e30c2cee94a1a77e00",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q107404523",
+    "face": [
+      0.398,
+      0.273,
+      0.277,
+      0.196,
+      0.707
+    ],
     "url": "./artist-photos/orion-sun.webp"
   },
   "orkidea": {
@@ -12495,6 +17677,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ee922d2355e4bbfd5663d6bb885a7cede69741b596044b89d5c510dbebbf8501",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q505081",
+    "face": [
+      0.538,
+      0.192,
+      0.125,
+      0.194,
+      1.548
+    ],
     "url": "./artist-photos/orkidea.webp"
   },
   "orla-gartland": {
@@ -12511,6 +17700,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9357056af0a0060d71361a57f20e5cb16c387d838f2d571992b148de190f0ff7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15556718",
+    "face": [
+      0.33,
+      0.156,
+      0.258,
+      0.166,
+      0.644
+    ],
     "url": "./artist-photos/orla-gartland.webp"
   },
   "orville-peck": {
@@ -12543,6 +17739,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "280f56660b19349cc001d7cd6dffe139924ce1f188abade9648a0a418b119227",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30935263",
+    "face": [
+      0.415,
+      0.266,
+      0.422,
+      0.226,
+      1.873
+    ],
     "url": "./artist-photos/otoboke-beaver.webp"
   },
   "outkast": {
@@ -12559,6 +17762,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d0fcf37a5ac1d42d1e23a1c179311dc67f371e796f3bf47c8d655f7cee5a5fe0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q472595",
+    "face": [
+      0.199,
+      0.108,
+      0.455,
+      0.092,
+      1.235
+    ],
     "url": "./artist-photos/outkast.webp"
   },
   "ozomatli": {
@@ -12575,6 +17785,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "19736f9b73de8484c162e38a842fe6ed03a04aa68fbf9b0358541bfa5c87a240",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q678338",
+    "face": [
+      0.784,
+      0.338,
+      0.028,
+      0.061,
+      2.212
+    ],
     "url": "./artist-photos/ozomatli.webp"
   },
   "paco-osuna": {
@@ -12591,6 +17808,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cebe7fe0c9b6eea0a676b1bb18b96aa67a9d2053df342796dbbf88acb2eaf796",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2045748",
+    "face": [
+      0.442,
+      0.237,
+      0.127,
+      0.217,
+      1.712
+    ],
     "url": "./artist-photos/paco-osuna.webp"
   },
   "pan-pot": {
@@ -12607,6 +17831,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "dc870d26600208e1a6fbb25578c4521d46ac55e95a9c61124952688e0adf24ec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2048748",
+    "face": [
+      0.427,
+      0.211,
+      0.219,
+      0.265,
+      1.502
+    ],
     "url": "./artist-photos/pan-pot.webp"
   },
   "panda-bear": {
@@ -12623,6 +17854,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eb1f9ddc531eb655e9ed461ca6135ad2c71422839bba8bd5e7898b86d1f23148",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2096837",
+    "face": [
+      0.36,
+      0.214,
+      0.151,
+      0.123,
+      0.812
+    ],
     "url": "./artist-photos/panda-bear.webp"
   },
   "panic-shack": {
@@ -12631,14 +17869,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panic_Shock_(51845058661).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:26:28.091Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panic_Shack_(52611702592).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.300Z",
     "allowExport": false,
     "asset": "artist-photos/panic-shack.webp",
-    "sha256": "9beac21768859a88d815a21d0fce8cd1a55cc74453499f80cf8dfa52d5dac1f3",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "af1223fab6ba3e3af52dafec35aa90203fdad21dd132f7c940eb2ce96c27f7e2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q116783016",
+    "face": [
+      0.338,
+      0.178,
+      0.113,
+      0.17,
+      1.502
+    ],
     "url": "./artist-photos/panic-shack.webp"
   },
   "paolo-nutini": {
@@ -12655,6 +17900,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ba9823d85283c333ddcc7ba02c68b7d6f991d68a5bbcbabc7ef8ca8b1424e97a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q313704",
+    "face": [
+      0.287,
+      0.207,
+      0.476,
+      0.317,
+      0.666
+    ],
     "url": "./artist-photos/paolo-nutini.webp"
   },
   "paris-paloma": {
@@ -12671,6 +17923,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2832e0fb2a26a101f0fe18956d8bc66be13499fe0d8d2291298037f53f4ffb5a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q119586368",
+    "face": [
+      0.404,
+      0.161,
+      0.288,
+      0.206,
+      0.714
+    ],
     "url": "./artist-photos/paris-paloma.webp"
   },
   "parquet-courts": {
@@ -12687,6 +17946,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b5a9f5e63133d092c2de0f029cca498ab49067f9165035d1208b2fb7a8614e90",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16740568",
+    "face": [
+      0.306,
+      0.236,
+      0.078,
+      0.117,
+      1.502
+    ],
     "url": "./artist-photos/parquet-courts.webp"
   },
   "partiboi69": {
@@ -12703,6 +17969,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "251e89da7a6321cc1447e34a9bd8bb1fbc98f3a171189fd1beb9884d88a8d1cd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q98140164",
+    "face": [
+      0.346,
+      0.211,
+      0.124,
+      0.124,
+      1
+    ],
     "url": "./artist-photos/partiboi69.webp"
   },
   "passion-pit": {
@@ -12719,6 +17992,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7c5b69a4b90597c9857d85bff40c2a1138867845724eb11198127174fba6dccd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1784022",
+    "face": [
+      0.205,
+      0.361,
+      0.488,
+      0.11,
+      1.502
+    ],
     "url": "./artist-photos/passion-pit.webp"
   },
   "patrick-topping": {
@@ -12735,6 +18015,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ee0d5b531352035a268c981e92b51811bb9619b0e814984680372f7a15c2ea28",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20687412",
+    "face": [
+      0.711,
+      0.254,
+      0.12,
+      0.144,
+      1.193
+    ],
     "url": "./artist-photos/patrick-topping.webp"
   },
   "paul-cauthen": {
@@ -12751,6 +18038,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a7445a38afa7615fdb3791c066c9c5ac7642863d5b222e42e174afcb07184a1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q68866747",
+    "face": [
+      0.446,
+      0.265,
+      0.156,
+      0.092,
+      0.59
+    ],
     "url": "./artist-photos/paul-cauthen.webp"
   },
   "paul-kelly": {
@@ -12767,6 +18061,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0d41e11a596f8536fbd5987c74b1aac9b3446293cf85b72cb52a6a8ce076e9fc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q952656",
+    "face": [
+      0.461,
+      0.24,
+      0.201,
+      0.295,
+      1.466
+    ],
     "url": "./artist-photos/paul-kelly.webp"
   },
   "paul-mccartney": {
@@ -12783,6 +18084,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6671c34f80605960cfa073f11e4eddaca718d0978114f514ad710f754d044fce",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2599",
+    "face": [
+      0.267,
+      0.26,
+      0.444,
+      0.33,
+      0.744
+    ],
     "url": "./artist-photos/paul-mccartney.webp"
   },
   "paul-oakenfold": {
@@ -12799,6 +18107,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b64f9501b1b32c1b1a7e2b1cbf4740fbf6c9e2a4e61e8db88f06513d755f9c5c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q321339",
+    "face": [
+      0.47,
+      0.302,
+      0.205,
+      0.307,
+      1.497
+    ],
     "url": "./artist-photos/paul-oakenfold.webp"
   },
   "paul-van-dyk": {
@@ -12815,6 +18130,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d1f02a1f593ef8459dc8896d33878e093d545b442e9c6bf7777eece0b77b6ac2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q77034",
+    "face": [
+      0.294,
+      0.152,
+      0.197,
+      0.127,
+      0.645
+    ],
     "url": "./artist-photos/paul-van-dyk.webp"
   },
   "pearl-charles": {
@@ -12831,22 +18153,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9e475faa1a6f3ae5f73cfa647cac728ee90f3b99e4c097dbe3f3996ac8f19f14",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q57306179",
+    "face": [
+      0.509,
+      0.081,
+      0.201,
+      0.155,
+      0.769
+    ],
     "url": "./artist-photos/pearl-charles.webp"
   },
   "peggy-gou": {
     "artist": "Peggy Gou",
-    "author": "DAVIDE GUIDONE",
+    "author": "jurawatches",
     "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peggy_Gou_2019.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:27:59.021Z",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jura_Watches_-_Peggy_Gou_for_TAG_Heuer_(C5x4h04f-pQ_-_1264x711_-_0m53s).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/peggy-gou.webp",
-    "sha256": "c493469cfc94e0bbbfa1ebd659ec5d2896f88ebbaa7ce6c314bda7a3d19596f3",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "7fbe07ee9d72bc882b8990d54e68762711eb3e93817f2f77fc589cdbbf574e8a",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64158576",
+    "face": [
+      0.311,
+      0.175,
+      0.349,
+      0.448,
+      1.285
+    ],
     "url": "./artist-photos/peggy-gou.webp"
   },
   "pete-yorn": {
@@ -12863,6 +18199,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "23f575d7fa36794d18c47d8cc5735c05756a58adbb854fb73b7bcb4c7118f2e0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q939105",
+    "face": [
+      0.552,
+      0.149,
+      0.126,
+      0.101,
+      0.801
+    ],
     "url": "./artist-photos/pete-yorn.webp"
   },
   "phantogram": {
@@ -12879,6 +18222,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c0401c67b11e7cce325c5c346019bab6706d67b9456db76853be42e2768a1d0c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4046815",
+    "face": [
+      0.191,
+      0.395,
+      0.582,
+      0.213,
+      1.359
+    ],
     "url": "./artist-photos/phantogram.webp"
   },
   "phoebe-bridgers": {
@@ -12895,54 +18245,82 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7479e6768b81260e33eac3831328a0b97a199b93de691945b3a75ee9f1b12834",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24883319",
+    "face": [
+      0.18,
+      0.241,
+      0.53,
+      0.398,
+      0.75
+    ],
     "url": "./artist-photos/phoebe-bridgers.webp"
   },
   "phoenix": {
     "artist": "Phoenix",
-    "author": "Danilo Samà · www.danilosama.ph",
+    "author": "Bruce from Sydney, Australia",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix,_%E2%80%9CAlpha_Zulu_Tour%E2%80%9D,_29_November_2022,_Olympia,_Paris,_France_(29-11-2022)_%C2%B7_%C2%A9_Danilo_Sam%C3%A0.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:28:25.020Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_(40466511062).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/phoenix.webp",
-    "sha256": "c1205fd8b95960653b3956504b9a1ff51d83fdda5cb0b6136b69c942ff45361f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "6d8259e4fe7a496ff896dadf46fe2a569c76147242b0d5e6ea2487ca6f9974e2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1045752",
+    "face": [
+      0.443,
+      0.309,
+      0.129,
+      0.171,
+      1.326
+    ],
     "url": "./artist-photos/phoenix.webp"
   },
   "pierce-the-veil": {
     "artist": "Pierce the Veil",
-    "author": "Photographer Nicole Rork",
+    "author": "Goroth",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PiercetheVeil.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:28:31.544Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pierce_The_Veil_2016_K%C3%B6ln_1.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/pierce-the-veil.webp",
-    "sha256": "a168073c41363759a146391776dc1885e33488cead5e33ba71c7e84dabf12f92",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "02e9467d702d00de69cc95ccf13babdcfca469a83d147a2da69831dd09b9e0d9",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1169219",
+    "face": [
+      0.343,
+      0.069,
+      0.065,
+      0.098,
+      1.511
+    ],
     "url": "./artist-photos/pierce-the-veil.webp"
   },
   "pinback": {
     "artist": "Pinback",
-    "author": "Travis Rigel Lukas Hornung",
+    "author": "Mackenzie Kosut",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC02933_(1085977398).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:28:38.062Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinback.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/pinback.webp",
-    "sha256": "f41547d02fcfab5e3bd16d446ba2092a52c57a895c40404c577bbc7d217747d9",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "e572f2607582f39bbd3c5ae9f0228ff14946d49f60c57fce554aeab66f5abb38",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1455399",
+    "face": [
+      0.275,
+      0.05,
+      0.476,
+      0.369,
+      1.337
+    ],
     "url": "./artist-photos/pinback.webp"
   },
   "pink-sweat": {
@@ -12959,6 +18337,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d9ddee96c73f41dbd576b48ce2b506619124f5c3948b2a052afd538166112486",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60688836",
+    "face": [
+      0.446,
+      0.307,
+      0.229,
+      0.286,
+      1.25
+    ],
     "url": "./artist-photos/pink-sweat.webp"
   },
   "pinkpantheress": {
@@ -12975,6 +18360,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0776295be36f2d39b60dafc261a86f7188a6b1c8b1d5236738b66b47f3bd6f83",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q107570416",
+    "face": [
+      0.345,
+      0.191,
+      0.328,
+      0.262,
+      0.8
+    ],
     "url": "./artist-photos/pinkpantheress.webp"
   },
   "playboi-carti": {
@@ -12991,6 +18383,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2df665936867f552a0f123889e02bc195adff3d638c030e774473245d3130a63",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27671080",
+    "face": [
+      0.389,
+      0.222,
+      0.156,
+      0.125,
+      0.8
+    ],
     "url": "./artist-photos/playboi-carti.webp"
   },
   "poi-dog-pondering": {
@@ -13007,22 +18406,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c8743120f3c3ef508d0ac25b0e1ce06b6de51d10a812e92c90a69b7e5e33fd60",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7207811",
+    "face": [
+      0.051,
+      0.286,
+      0.505,
+      0.159,
+      1.333
+    ],
     "url": "./artist-photos/poi-dog-pondering.webp"
   },
   "polica": {
     "artist": "Poliça",
-    "author": "Alfred Hermida",
+    "author": "Andy Witchger",
     "source": "commons",
-    "license": "CC-BY-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poli%C3%A7a_live_in_Vancouver.JPG",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:29:10.552Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channy_leaneagh_-_Polica_-_Poli%C3%A7a_-_Minneapolis,_Minnesota_(29061347217).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/polica.webp",
-    "sha256": "b7c648b2cfc033a321f63cdeea3d0b9ee0d943cfe68d75ede578d3d4e2e090a6",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "e5bde3a0b7d196b4183e156ffa8b0fdf0b12dc304c7f27cb6b44a20ce0af549e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q977253",
+    "face": [
+      0.404,
+      0.194,
+      0.153,
+      0.238,
+      1.558
+    ],
     "url": "./artist-photos/polica.webp"
   },
   "polo-and-pan": {
@@ -13043,18 +18456,25 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "polo-g": {
     "artist": "POLO G",
-    "author": "Miami County Sheriff's Office",
+    "author": "Lou Wop",
     "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polo_G_mugshot.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:29:23.581Z",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polo_G_in_2022.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/polo-g.webp",
-    "sha256": "5e3a0116fe0ac559d3c76b3b73a836408384e0f6bf4dbe1c764eb2bc153be166",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1fd9710e07a8a7f70370a71ac3d449a3ac52467e218599caacfe1958f79ee179",
+    "changes": "Wikimedia 500px thumbnail, black bars cropped off, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q62953486",
+    "face": [
+      0.417,
+      0.331,
+      0.212,
+      0.385,
+      1.818
+    ],
     "url": "./artist-photos/polo-g.webp"
   },
   "porter-robinson": {
@@ -13071,6 +18491,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b7fb8ca41f9c08fbb24726622bfc5627779cc5bd83c7e809c6a3573c097b271a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21084",
+    "face": [
+      0.391,
+      0.359,
+      0.174,
+      0.131,
+      0.751
+    ],
     "url": "./artist-photos/porter-robinson.webp"
   },
   "portugal-the-man": {
@@ -13087,6 +18514,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1ad083e7a2224c7c8e730f81e6f27979d7f5912bdba34569cb4843b8af7e4078",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q606879",
+    "face": [
+      0.096,
+      0.381,
+      0.644,
+      0.067,
+      1.502
+    ],
     "url": "./artist-photos/portugal-the-man.webp"
   },
   "pretty-lights": {
@@ -13103,22 +18537,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "816a85afd5e68f6ba011853c706f01d1bd10dda78a01ab4f4be0996a5c06abe1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q370375",
+    "face": [
+      0.357,
+      0.329,
+      0.055,
+      0.073,
+      1.333
+    ],
     "url": "./artist-photos/pretty-lights.webp"
   },
   "pretty-pink": {
     "artist": "Pretty Pink",
-    "author": "Alexander Schmidt / Wecamz",
+    "author": "Denis Apel",
     "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pretty_Pink_at_Tomorrowland_2022.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:29:50.304Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sterne_und_Bass-Feb_2017-Pretty_Pink-Flyingpixel-8401.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.301Z",
     "allowExport": false,
     "asset": "artist-photos/pretty-pink.webp",
-    "sha256": "1520e38b44a3e985d3af7707205232a56e63f2e0a15c9a1721bdbc720ca382be",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "3bc35521c2dcfd5816d6f4214c43195b7b9d5e4f2c8287324a4d0d1837d873d2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20752262",
+    "face": [
+      0.362,
+      0.204,
+      0.152,
+      0.229,
+      1.502
+    ],
     "url": "./artist-photos/pretty-pink.webp"
   },
   "princess-nokia": {
@@ -13135,6 +18583,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1d82ed5289281890147f29910d0be91c0ac1b5465d26c164ca7d2143924504e0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16235152",
+    "face": [
+      0.352,
+      0.078,
+      0.241,
+      0.193,
+      0.8
+    ],
     "url": "./artist-photos/princess-nokia.webp"
   },
   "pryda": {
@@ -13151,6 +18606,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b0285801649ae8d503cfac2649e1476dc44f3762821a2a4b4174d334473ca1a5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q155141",
+    "face": [
+      0.363,
+      0.232,
+      0.23,
+      0.154,
+      0.671
+    ],
     "url": "./artist-photos/pryda.webp"
   },
   "pumarosa": {
@@ -13159,14 +18621,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumarosa_at_Rough_Trade_East_(49076412897).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:30:09.099Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meltdown_Festival_Pumarosa_(29137032008).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.302Z",
     "allowExport": false,
     "asset": "artist-photos/pumarosa.webp",
-    "sha256": "d0664f359727a95823048c5212a02276ae10c155b5fc46dde170327fb1ed5468",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "58a130ebb08057f21bb19430ab31b1fd0a116a39343e462d548bdb9b25dbcd83",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111693580",
+    "face": [
+      0.744,
+      0.287,
+      0.038,
+      0.056,
+      1.502
+    ],
     "url": "./artist-photos/pumarosa.webp"
   },
   "quadeca": {
@@ -13183,6 +18652,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "14104da38fc2a172bfb1464aa5072f87686b1fcac6401248729109142261f0ba",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q59161718",
+    "face": [
+      0.303,
+      0.216,
+      0.268,
+      0.202,
+      0.752
+    ],
     "url": "./artist-photos/quadeca.webp"
   },
   "quarters-of-change": {
@@ -13215,6 +18691,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6eb2b5e4f364157cc9366084a8532a93ff0f925bf90e5654aec947c7d650dc35",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q44304560",
+    "face": [
+      0.428,
+      0.158,
+      0.145,
+      0.117,
+      0.81
+    ],
     "url": "./artist-photos/qveen-herby.webp"
   },
   "ra-ra-riot": {
@@ -13231,6 +18714,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bea4221eff089b0dd1050a42a4c23edcef7e0ba2d11dafc8e3cf9866fbc3068d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3928454",
+    "face": [
+      0.101,
+      0.396,
+      0.577,
+      0.177,
+      1.506
+    ],
     "url": "./artist-photos/ra-ra-riot.webp"
   },
   "rachel-chinouriri": {
@@ -13247,6 +18737,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "df016bbc1c822f460e9f20c3d07c9305780fbd864543816bc3873102c6ea3ef6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111317463",
+    "face": [
+      0.347,
+      0.104,
+      0.339,
+      0.24,
+      0.708
+    ],
     "url": "./artist-photos/rachel-chinouriri.webp"
   },
   "racing-mount-pleasant": {
@@ -13263,6 +18760,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8601bd68f266dd964ae6650cf5afea87df1884dd08e7ca9f697ae29f8d14b198",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135005389",
+    "face": [
+      0.21,
+      0.411,
+      0.082,
+      0.123,
+      1.502
+    ],
     "url": "./artist-photos/racing-mount-pleasant.webp"
   },
   "radical-redemption": {
@@ -13279,54 +18783,82 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a5a42c15848ccc8ddc2eba08ca871ace914b08726759473f6dbcba07cb65a180",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q33692845",
+    "face": [
+      0.436,
+      0.286,
+      0.092,
+      0.138,
+      1.502
+    ],
     "url": "./artist-photos/radical-redemption.webp"
   },
   "radio-radio": {
     "artist": "Radio Radio",
-    "author": "L'Aristocrate",
+    "author": "Jeangagnon",
     "source": "commons",
     "license": "CC-BY-SA-3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radioradio.JPG",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:31:20.611Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radio_Radio_2011-06-18.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.302Z",
     "allowExport": false,
     "asset": "artist-photos/radio-radio.webp",
-    "sha256": "d63ca36ef9730dead68587dceb278ae4ba59a8e6fa824cb2660094e46611a13f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "deecf767fe8c4a6eb0277ffcc913947e5b7028fa5933f6b7b2e1133cf388fda8",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q686416",
+    "face": [
+      0.176,
+      0.376,
+      0.243,
+      0.099,
+      1.333
+    ],
     "url": "./artist-photos/radio-radio.webp"
   },
   "rainbow-kitten-surprise": {
     "artist": "Rainbow Kitten Surprise",
-    "author": "Eddie891",
+    "author": "friedoxygen",
     "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Kitten_Surprise_(Beak_%26_Skiff,_2025)_(cropped).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:31:27.105Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Kitten_Surprise_(33453163331).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.302Z",
     "allowExport": false,
     "asset": "artist-photos/rainbow-kitten-surprise.webp",
-    "sha256": "a143b12e5fbe148881fd278fefe1462d86f3d4ec49f63edea7deb7f2736ba576",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "45b1d4747248ef13ae6d8514712ad694f3e02096969bbb0c9de1ea540b75e4e9",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65090692",
+    "face": [
+      0.469,
+      0.522,
+      0.081,
+      0.121,
+      1.502
+    ],
     "url": "./artist-photos/rainbow-kitten-surprise.webp"
   },
   "ratboys": {
     "artist": "RATBOYS",
-    "author": "Andise1",
+    "author": "DavidPMaynard",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ratboys_performing_live.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:31:33.730Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ratboys_at_Mutations_Festival_Brighton,_7_November_2025_02.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.302Z",
     "allowExport": false,
     "asset": "artist-photos/ratboys.webp",
-    "sha256": "d234a0e431d65fc69dda4991679f9a754a9f32624cffc8b57fe755b3daf05694",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "2bc04b7e5626c7430961a571f52aa2c8f41b9971c5f14d607eebe09390ae38cd",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21074270",
+    "face": [
+      0.416,
+      0.109,
+      0.07,
+      0.105,
+      1.502
+    ],
     "url": "./artist-photos/ratboys.webp"
   },
   "raury": {
@@ -13343,6 +18875,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a5f102a9f0e601bdac7af72fadc8a69e33932555ec37ca007467159e69693c9f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19363198",
+    "face": [
+      0.377,
+      0.341,
+      0.245,
+      0.368,
+      1.502
+    ],
     "url": "./artist-photos/raury.webp"
   },
   "ravyn-lenae": {
@@ -13359,6 +18898,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "81c107a2657d14d614128371755dc1d692c76cbd5279ec79bf190b9fc98116ea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28962463",
+    "face": [
+      0.271,
+      0.25,
+      0.365,
+      0.292,
+      0.8
+    ],
     "url": "./artist-photos/ravyn-lenae.webp"
   },
   "raye": {
@@ -13375,6 +18921,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0db0bc1eb884c39f41d80a5539740b7eca8573248e8b99c858d3f72abc7d620a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28071144",
+    "face": [
+      0.4,
+      0.143,
+      0.321,
+      0.277,
+      0.864
+    ],
     "url": "./artist-photos/raye.webp"
   },
   "rayland-baxter": {
@@ -13391,6 +18944,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4fc35782a7887b6af0ca787f40295b2b709f87c482183db4e109ab9c56f1016d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19560050",
+    "face": [
+      0.38,
+      0.269,
+      0.362,
+      0.119,
+      0.802
+    ],
     "url": "./artist-photos/rayland-baxter.webp"
   },
   "real-estate": {
@@ -13407,22 +18967,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2c35137ad6392131eeec284c5bdfbd747e7345963656d27243ee8011dd822d18",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q782763",
+    "face": [
+      0.4,
+      0.439,
+      0.511,
+      0.211,
+      1.502
+    ],
     "url": "./artist-photos/real-estate.webp"
   },
   "rebelution": {
     "artist": "Rebelution",
-    "author": "Abby Gillardi",
+    "author": "Constantino14",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rebelution.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:32:12.650Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rebelution_-_Ovation_Hall.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.302Z",
     "allowExport": false,
     "asset": "artist-photos/rebelution.webp",
-    "sha256": "e095c9f4d95a84a9bc59a7abb965b00f8aa2eab248654dbae0195bfdca912a7d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "5f5a59e91c6d713db1a7222036f990b12231f785cc27c1c7f116fbde1dafea47",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3421778",
+    "face": [
+      0.158,
+      0.234,
+      0.041,
+      0.055,
+      1.333
+    ],
     "url": "./artist-photos/rebelution.webp"
   },
   "red-hot-chili-peppers": {
@@ -13455,6 +19029,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7c709b091e050fc1a856fed317503ca481f5717c555ad20e7aa1cfd49476155e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q869693",
+    "face": [
+      0.09,
+      0.272,
+      0.727,
+      0.308,
+      1.299
+    ],
     "url": "./artist-photos/red-jumpsuit-apparatus.webp"
   },
   "reignwolf": {
@@ -13487,6 +19068,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "495ecfeebaa50dd68ed39542f45caab086d9dc4e221272ac6c2e94a57b2ce1a9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109450915",
+    "face": [
+      0.441,
+      0.324,
+      0.132,
+      0.135,
+      1.027
+    ],
     "url": "./artist-photos/reinier-zonneveld.webp"
   },
   "remi-wolf": {
@@ -13503,6 +19091,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "28b0f5690497ff7af444d85c839356304316bf9ebd704c48baed3eca188dec8b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q98445880",
+    "face": [
+      0.328,
+      0.139,
+      0.511,
+      0.423,
+      0.828
+    ],
     "url": "./artist-photos/remi-wolf.webp"
   },
   "renee-rapp": {
@@ -13519,6 +19114,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "84dfbb1032bb31e7d572770e44250bead0784dbc39066764d374829c6324883c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q64733275",
+    "face": [
+      0.353,
+      0.129,
+      0.264,
+      0.2,
+      0.76
+    ],
     "url": "./artist-photos/renee-rapp.webp"
   },
   "residente": {
@@ -13535,6 +19137,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8acbe5a0ba7f8536067d3ecd980b68afe53cbafc58c28508b1edd13042620ff6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2062208",
+    "face": [
+      0.529,
+      0.285,
+      0.253,
+      0.181,
+      0.713
+    ],
     "url": "./artist-photos/residente.webp"
   },
   "rev-run": {
@@ -13551,6 +19160,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3d086ae94038e38789d50a3fe6dad960305e9f30630458efb03c7c81301777c3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q742642",
+    "face": [
+      0.27,
+      0.217,
+      0.488,
+      0.39,
+      0.8
+    ],
     "url": "./artist-photos/rev-run.webp"
   },
   "rey-pila": {
@@ -13599,6 +19215,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9aca2560dd9df068c666f3f3cc3b5f4060adafdc11a959d06b3e743cf749b1e7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7320514",
+    "face": [
+      0.224,
+      0.24,
+      0.102,
+      0.152,
+      1.497
+    ],
     "url": "./artist-photos/rhiannon-giddens.webp"
   },
   "rhye": {
@@ -13607,14 +19230,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhye_Piknik_i_Parken_2018_(174556).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:33:37.162Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mike_Milosh_Piknik_i_Parken_2018_(173222).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.302Z",
     "allowExport": false,
     "asset": "artist-photos/rhye.webp",
-    "sha256": "8310ee0accd6379c9d48948d011181a304986ffdc50adbee441022479d47d084",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "5eec93f23b5087153e845878480db5573f7d8a01f6a0a4258289bcbce3a9896a",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q6540184",
+    "face": [
+      0.486,
+      0.294,
+      0.15,
+      0.226,
+      1.502
+    ],
     "url": "./artist-photos/rhye.webp"
   },
   "riize": {
@@ -13631,6 +19261,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e30e5aeef7b0fb912f6badffe3c14634b973767aa94e460effb119646e13f5fa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q121075203",
+    "face": [
+      0.426,
+      0.095,
+      0.355,
+      0.111,
+      1.859
+    ],
     "url": "./artist-photos/riize.webp"
   },
   "rina-sawayama": {
@@ -13647,6 +19284,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "17b3471710a0e696de5512e4d3b8992f36b44109ef4c42f67005e16318222c72",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28840001",
+    "face": [
+      0.429,
+      0.166,
+      0.355,
+      0.284,
+      0.8
+    ],
     "url": "./artist-photos/rina-sawayama.webp"
   },
   "riot-ten": {
@@ -13663,6 +19307,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "401b530abfa964cae295f23617c5295ba9334193d0aaa56daa5da80568b0e0ed",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q37467126",
+    "face": [
+      0.355,
+      0.198,
+      0.156,
+      0.104,
+      0.667
+    ],
     "url": "./artist-photos/riot-ten.webp"
   },
   "ritmo": {
@@ -13679,6 +19330,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4916320f80db64b2e5a53778aaae2cc7d947d04af4b316f49012e55f2c5270db",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135023275",
+    "face": [
+      0.42,
+      0.457,
+      0.058,
+      0.044,
+      0.75
+    ],
     "url": "./artist-photos/ritmo.webp"
   },
   "rl-grime": {
@@ -13695,6 +19353,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f970146d98105e63b97bd856e3551cc8d32460cf0b1d0df7f5d9f542d08aba3d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16234136",
+    "face": [
+      0.406,
+      0.177,
+      0.277,
+      0.271,
+      0.977
+    ],
     "url": "./artist-photos/rl-grime.webp"
   },
   "robbie-rivera": {
@@ -13711,6 +19376,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "73220f2c1468a806257ae2126c9cdcdd50a5068dc9c789bdb08d005c912a83a0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q776897",
+    "face": [
+      0.243,
+      0.429,
+      0.078,
+      0.127,
+      1.629
+    ],
     "url": "./artist-photos/robbie-rivera.webp"
   },
   "robert-glasper": {
@@ -13727,6 +19399,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4ec1af450ce2fbd2e4ba8b91d108653229471974129bd07511973a5311728d9b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1370642",
+    "face": [
+      0.375,
+      0.121,
+      0.23,
+      0.153,
+      0.667
+    ],
     "url": "./artist-photos/robert-glasper.webp"
   },
   "robert-hood": {
@@ -13743,6 +19422,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e98bea8de17a841b0ba6c9be3bd9955dc1659912e48c1a118523facdf731e305",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q582813",
+    "face": [
+      0.457,
+      0.248,
+      0.148,
+      0.198,
+      1.333
+    ],
     "url": "./artist-photos/robert-hood.webp"
   },
   "robyn": {
@@ -13759,6 +19445,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "25f81c30fc5a2bca3d588c8ae1b4e03c2e403c8fa42a380bcb7c4cf1679a9c8c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q229445",
+    "face": [
+      0.143,
+      0.281,
+      0.592,
+      0.415,
+      0.7
+    ],
     "url": "./artist-photos/robyn.webp"
   },
   "roger-sanchez": {
@@ -13775,6 +19468,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "564da6eb99c6dd7544987451ae0b7eaabc8e68218b277577843949f275541c0c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q714423",
+    "face": [
+      0.392,
+      0.107,
+      0.273,
+      0.325,
+      1.19
+    ],
     "url": "./artist-photos/roger-sanchez.webp"
   },
   "roman-flugel": {
@@ -13791,6 +19491,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9fc0b521e18732dd6e12b5f758184ec72adba5ff24f5d9156c258dd789bdd8d8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2164562",
+    "face": [
+      0.23,
+      0.088,
+      0.77,
+      0.534,
+      0.675
+    ],
     "url": "./artist-photos/roman-flugel.webp"
   },
   "ron-gallo": {
@@ -13807,6 +19514,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c5b580fd7110efa827ceae545d4b1aa008cb7d7141cafd0599800c4ad23c0ecb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30315658",
+    "face": [
+      0.398,
+      0.349,
+      0.171,
+      0.257,
+      1.502
+    ],
     "url": "./artist-photos/ron-gallo.webp"
   },
   "rosalia": {
@@ -13823,6 +19537,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "236e5086902dffe72272243e88dc29e6ae6b606add7e2b165c9c0b61c5c4fcba",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28843759",
+    "face": [
+      0.396,
+      0.274,
+      0.486,
+      0.364,
+      0.75
+    ],
     "url": "./artist-photos/rosalia.webp"
   },
   "rossy": {
@@ -13839,6 +19560,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e92252b8008a74e11b853f713244ff42626da86970e84c4b745474347d6d9f63",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4027440",
+    "face": [
+      0.388,
+      0.214,
+      0.32,
+      0.211,
+      0.658
+    ],
     "url": "./artist-photos/rossy.webp"
   },
   "royal-and-the-serpent": {
@@ -13855,6 +19583,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0c549f65817264925c7dc3d140196c05a6afee3dfbcb263b23def7aa6b92baec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105443414",
+    "face": [
+      0.503,
+      0.101,
+      0.106,
+      0.086,
+      0.81
+    ],
     "url": "./artist-photos/royal-and-the-serpent.webp"
   },
   "royal-blood": {
@@ -13871,6 +19606,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6e7b5568d8656fd813d45f0e5efe5a6c5aa04505618936f02f8ed3585a36bc0e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16632343",
+    "face": [
+      0.166,
+      0.248,
+      0.801,
+      0.224,
+      0.667
+    ],
     "url": "./artist-photos/royal-blood.webp"
   },
   "ruen-brothers": {
@@ -13887,6 +19629,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a0b2c2334b63b8425bd9e0b48f1c9cc5d3eac70d01f4c4708947d10046d919d3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124459272",
+    "face": [
+      0.65,
+      0.457,
+      0.031,
+      0.047,
+      1.497
+    ],
     "url": "./artist-photos/ruen-brothers.webp"
   },
   "rufus-du-sol": {
@@ -13919,6 +19668,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "08cd8088d0791f159434b32d558bc4633df84018b6d89f6e122c1bb4ac9906a6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q974298",
+    "face": [
+      0.356,
+      0.179,
+      0.328,
+      0.219,
+      0.666
+    ],
     "url": "./artist-photos/rusko.webp"
   },
   "russell-dickerson": {
@@ -13935,6 +19691,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3f144188464e6f8fce51c874a93e6925735971c8bb1a2d395469d1768ab0d21a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24572267",
+    "face": [
+      0.158,
+      0.335,
+      0.607,
+      0.502,
+      0.827
+    ],
     "url": "./artist-photos/russell-dickerson.webp"
   },
   "ruston-kelly": {
@@ -13951,6 +19714,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1459a5ab0c7576d1795a84c4467cff18121ccdad6ff12536de050ec59828290a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61814989",
+    "face": [
+      0.417,
+      0.199,
+      0.14,
+      0.157,
+      1.119
+    ],
     "url": "./artist-photos/ruston-kelly.webp"
   },
   "ryan-adams": {
@@ -13967,6 +19737,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "61e71ca31b8adfa546cb850952d751109c63c0a5d72f5538c523af2b8f3dd407",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q437970",
+    "face": [
+      0.429,
+      0.239,
+      0.112,
+      0.14,
+      1.25
+    ],
     "url": "./artist-photos/ryan-adams.webp"
   },
   "ryan-beatty": {
@@ -13983,6 +19760,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b25b98f1fe184ca4ed3d375d43eb1a65b9e19f339d9d215ac51a138a7c54d263",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7383866",
+    "face": [
+      0.527,
+      0.214,
+      0.083,
+      0.111,
+      1.333
+    ],
     "url": "./artist-photos/ryan-beatty.webp"
   },
   "ryn-weaver": {
@@ -13999,6 +19783,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "651fbe03f5173017120e7e97d7b8d6fc11167881e32ca9bbef349a1b286d012c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19325230",
+    "face": [
+      0.469,
+      0.101,
+      0.21,
+      0.138,
+      0.657
+    ],
     "url": "./artist-photos/ryn-weaver.webp"
   },
   "s-g-goodman": {
@@ -14015,6 +19806,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ef942336d154ff85e75ea92519700ef68134b512d02c8f93051e8ec6be6fd4c5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q99675031",
+    "face": [
+      0.515,
+      0.204,
+      0.384,
+      0.504,
+      0.75
+    ],
     "url": "./artist-photos/s-g-goodman.webp"
   },
   "sabrina-claudio": {
@@ -14031,6 +19829,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a5dd3d1a154e340d1a45fc86762820ed9793227a09d9151bb0a5664cc3c683b4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q39058258",
+    "face": [
+      0.456,
+      0.096,
+      0.214,
+      0.146,
+      0.68
+    ],
     "url": "./artist-photos/sabrina-claudio.webp"
   },
   "saeed-younan": {
@@ -14047,6 +19852,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "80ecc5f74db955d200dbf1093969aad16cf0cc2e1c691a707f4f2ffca2d9a300",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q12334333",
+    "face": [
+      0.169,
+      0.209,
+      0.443,
+      0.478,
+      1.08
+    ],
     "url": "./artist-photos/saeed-younan.webp"
   },
   "sahbabii": {
@@ -14063,22 +19875,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6b63913b96ec33d70ac9096a98bc2b8167059f5c42c21ed9b899db51a089acb5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q39086692",
+    "face": [
+      0.299,
+      0.236,
+      0.191,
+      0.212,
+      1.111
+    ],
     "url": "./artist-photos/sahbabii.webp"
   },
   "saint-motel": {
     "artist": "Saint Motel",
-    "author": "Erin Mc",
+    "author": "Justin Higuchi",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Motel_2025.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:36:58.731Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint_Motel_%40_The_Bellwether_09_22_2023_(53416535374).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.303Z",
     "allowExport": false,
     "asset": "artist-photos/saint-motel.webp",
-    "sha256": "6e6b34ab710e51a2504796f78470e82ba5ccc695c813fd0ab717a4678a39fee1",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "eab19c5fa03690fc779c1f8af905992d15c2438e4749791fb18f651f06906098",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7401935",
+    "face": [
+      0.16,
+      0.12,
+      0.348,
+      0.172,
+      1.502
+    ],
     "url": "./artist-photos/saint-motel.webp"
   },
   "salvatore-ganacci": {
@@ -14095,6 +19921,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "de3f9514a898660394da71fe7c61b4a0f56ea91e19fa89cf56ee555ac5ff88a0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23882773",
+    "face": [
+      0.49,
+      0.232,
+      0.056,
+      0.046,
+      0.816
+    ],
     "url": "./artist-photos/salvatore-ganacci.webp"
   },
   "sam-dew": {
@@ -14111,6 +19944,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8f59360ad52dbe42d148355144b1cfa3dbe77baeaf216e993d0da8f10c245918",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20685408",
+    "face": [
+      0.305,
+      0.29,
+      0.409,
+      0.379,
+      0.928
+    ],
     "url": "./artist-photos/sam-dew.webp"
   },
   "sam-smith": {
@@ -14127,6 +19967,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "868a422215abf2f151a4791b18f7c385978dbc6a594149f7a97f5540bf2f06d6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15123969",
+    "face": [
+      0.278,
+      0.162,
+      0.493,
+      0.328,
+      0.666
+    ],
     "url": "./artist-photos/sam-smith.webp"
   },
   "san-holo": {
@@ -14143,6 +19990,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "82244d06f25cb888b94c391649a37403c8b8596e63d67830e06da006f91b91fd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21621487",
+    "face": [
+      0.321,
+      0.236,
+      0.459,
+      0.344,
+      0.75
+    ],
     "url": "./artist-photos/san-holo.webp"
   },
   "sandy-alex-g": {
@@ -14159,6 +20013,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7355c9a2baec12b3b0a806428271bdb2421bb45b2b4a7b60f1c327f2b22bd91f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20709155",
+    "face": [
+      0.379,
+      0.14,
+      0.125,
+      0.105,
+      0.842
+    ],
     "url": "./artist-photos/sandy-alex-g.webp"
   },
   "santigold": {
@@ -14175,22 +20036,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fc1196df2dc7d98c81fd62c07c1a2da1ad23e1c28fa55fcc8cb29f099c5e9471",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q240343",
+    "face": [
+      0.277,
+      0.316,
+      0.516,
+      0.337,
+      0.653
+    ],
     "url": "./artist-photos/santigold.webp"
   },
   "sara-landry": {
     "artist": "Sara Landry",
-    "author": "DrAttendoloSforza",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sara_Landry_verknipt_2023_strijkviertelplas.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:37:44.243Z",
+    "publisher": "Sara Landry",
+    "publisherRole": "artist",
+    "author": "Sara Landry",
+    "source": "official",
+    "sourceUrl": "https://www.saralandry.com/",
+    "assetUrl": "https://cdn.prod.website-files.com/6abae6727ee07500fc946225/6abeeb4b5fcc229ca0cc886a_high-contrast%20full-height%20portrait.png",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/sara-landry.webp",
-    "sha256": "8981534a6e2ee56da89a7b6f2b70deea6fa7f076e980cf2a8a005773fcaf0b9d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q123146576",
+    "sha256": "50b88ed3f7e3a5c5bed3a03ba1adcb87fdee32cf6cd898c1ee281858a24b44fe",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.513,
+      0.195,
+      0.137,
+      0.126,
+      0.924
+    ],
     "url": "./artist-photos/sara-landry.webp"
   },
   "sarah-kinsley": {
@@ -14207,6 +20084,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "96aaea29b49942a790ff54e65ea75b466d7610fdf339f386275f2fa13d5d7ebd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113252257",
+    "face": [
+      0.594,
+      0.12,
+      0.073,
+      0.091,
+      1.25
+    ],
     "url": "./artist-photos/sarah-kinsley.webp"
   },
   "sarz": {
@@ -14223,6 +20107,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "26019f21d3d48ec63fc26965907c26c5bc4ab18b7dc4108795d10f0c2cc04f8e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20685445",
+    "face": [
+      0,
+      0.17,
+      0.245,
+      0.37,
+      1.511
+    ],
     "url": "./artist-photos/sarz.webp"
   },
   "savannah-conley": {
@@ -14239,6 +20130,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "eb167fb9c1595b23011f58b3e107387b9c983d768a396ef0e87cba8aa564372c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q58009269",
+    "face": [
+      0.128,
+      0.241,
+      0.486,
+      0.513,
+      1.055
+    ],
     "url": "./artist-photos/savannah-conley.webp"
   },
   "schoolboy-q": {
@@ -14255,6 +20153,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c832f415ee27e11b9b216f375bb29be421d4c15a32ee0eb5b28d53db9ab607a1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q168633",
+    "face": [
+      0.452,
+      0.29,
+      0.186,
+      0.149,
+      0.8
+    ],
     "url": "./artist-photos/schoolboy-q.webp"
   },
   "sean-paul": {
@@ -14271,6 +20176,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "009f27de83354052dc215505e20f9d8cfdf0d8a2c90b10573c71750c5dc8e27f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20781862",
+    "face": [
+      0.305,
+      0.138,
+      0.254,
+      0.181,
+      0.713
+    ],
     "url": "./artist-photos/sean-paul.webp"
   },
   "sean-tyas": {
@@ -14287,6 +20199,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5e22a5fd51f58aedb2c80591958ad62717372ab71a8d85e8ff8a71c0fd9d9310",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q693671",
+    "face": [
+      0.579,
+      0.449,
+      0.222,
+      0.334,
+      1.502
+    ],
     "url": "./artist-photos/sean-tyas.webp"
   },
   "sebastian-ingrosso": {
@@ -14303,6 +20222,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a442fc4e6f4387c07d9b168c959f307c0a7675cb8cfe1452a612b00ffc2cedc7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20717",
+    "face": [
+      0.29,
+      0.191,
+      0.441,
+      0.279,
+      0.632
+    ],
     "url": "./artist-photos/sebastian-ingrosso.webp"
   },
   "sebastien-tellier": {
@@ -14335,6 +20261,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e7b2e76082b2af1eb23b67beb4150c8de438a960edb2ea939cdd49c929022ec0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60426261",
+    "face": [
+      0.448,
+      0.318,
+      0.082,
+      0.123,
+      1.502
+    ],
     "url": "./artist-photos/sg-lewis.webp"
   },
   "shaed": {
@@ -14351,6 +20284,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1131b9d19c3b368eb794be95c41976872075879aa09b9bec89c5fed504565658",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60643444",
+    "face": [
+      0.284,
+      0.165,
+      0.455,
+      0.25,
+      1.25
+    ],
     "url": "./artist-photos/shaed.webp"
   },
   "shakey-graves": {
@@ -14367,6 +20307,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3612df9318f8598d12e37d7deced9a4e8bf63e404e73bb7f9862b3402f1df649",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19663917",
+    "face": [
+      0.42,
+      0.114,
+      0.146,
+      0.159,
+      1.089
+    ],
     "url": "./artist-photos/shakey-graves.webp"
   },
   "shandon-sahm": {
@@ -14383,6 +20330,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "11e48b0f17a009131b584a68d30c9b91381cf1acdd78d51289c5381eb9d3f82c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18473178",
+    "face": [
+      0.478,
+      0.366,
+      0.133,
+      0.1,
+      0.75
+    ],
     "url": "./artist-photos/shandon-sahm.webp"
   },
   "sharon-van-etten": {
@@ -14399,6 +20353,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "15219c8b702f26b1b27b4aeeb65a1035cd7c6df261b64a368a3b327fe598c169",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q14538",
+    "face": [
+      0.379,
+      0.123,
+      0.135,
+      0.076,
+      0.562
+    ],
     "url": "./artist-photos/sharon-van-etten.webp"
   },
   "shawn-mendes": {
@@ -14415,6 +20376,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "acc6e49d57b16aa0841f3b2ed13a1f7c13259f12dc045abfcd4b73738c6a8bd8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17198340",
+    "face": [
+      0.186,
+      0.165,
+      0.436,
+      0.286,
+      0.655
+    ],
     "url": "./artist-photos/shawn-mendes.webp"
   },
   "sheppard": {
@@ -14431,6 +20399,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e4354f3e95c1c7d857d2675cef9d2e7749ee420b0b101d3eb562fa07689f58c8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16739933",
+    "face": [
+      0.141,
+      0.154,
+      0.586,
+      0.218,
+      1.534
+    ],
     "url": "./artist-photos/sheppard.webp"
   },
   "shermanology": {
@@ -14447,6 +20422,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f0c0c30830f7774f09318a8541f6185466129ffeea59a537ce6bf1cb9da55b24",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20993828",
+    "face": [
+      0.805,
+      0.344,
+      0.045,
+      0.06,
+      1.333
+    ],
     "url": "./artist-photos/shermanology.webp"
   },
   "shinyribs": {
@@ -14463,6 +20445,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "316d8460bdc58cd66303d91c88fd5278ad0d0fbbe80e558e06b8a82fead0e036",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24759170",
+    "face": [
+      0.549,
+      0.357,
+      0.028,
+      0.055,
+      1.969
+    ],
     "url": "./artist-photos/shinyribs.webp"
   },
   "shovels-and-rope": {
@@ -14479,6 +20468,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3386494ae60c310ea1915c66849b1b39552dbb0fa329edca22b719a1dcda7c78",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7502880",
+    "face": [
+      0.393,
+      0.261,
+      0.252,
+      0.191,
+      1.506
+    ],
     "url": "./artist-photos/shovels-and-rope.webp"
   },
   "showtek": {
@@ -14495,6 +20491,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0870f3f4238a58630c41caa8606fa3baa82c119fde30d0ff2a192cb73c4bccaf",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1067714",
+    "face": [
+      0.127,
+      0.3,
+      0.531,
+      0.183,
+      1.14
+    ],
     "url": "./artist-photos/showtek.webp"
   },
   "shpongle": {
@@ -14511,6 +20514,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9b0d4a66e86a688ca07a0000520d41647627a24566c3f5bead6c14e4b8a90bea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1134411",
+    "face": [
+      0.407,
+      0.224,
+      0.089,
+      0.119,
+      1.333
+    ],
     "url": "./artist-photos/shpongle.webp"
   },
   "shuggie-otis": {
@@ -14527,6 +20537,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b10ac022ac29f1b5b5f182bc99cd6e9e2966702c23e1649bb292652e311e8c3c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q939121",
+    "face": [
+      0.322,
+      0.102,
+      0.122,
+      0.183,
+      1.502
+    ],
     "url": "./artist-photos/shuggie-otis.webp"
   },
   "shy-fx": {
@@ -14543,6 +20560,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cef556cb8394d3fdbca5e94bebce0cd0c8a1a8cbfc7ebe778700b89f0f421fde",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q720649",
+    "face": [
+      0.491,
+      0.297,
+      0.234,
+      0.174,
+      0.744
+    ],
     "url": "./artist-photos/shy-fx.webp"
   },
   "sienna-spiro": {
@@ -14559,6 +20583,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "15b5c6ddd473c3491307c6cceb39e6fc1c18bf8bc683cf77abe8d9b139e4a448",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q131631266",
+    "face": [
+      0.287,
+      0.219,
+      0.28,
+      0.244,
+      0.871
+    ],
     "url": "./artist-photos/sienna-spiro.webp"
   },
   "sierra-ferrell": {
@@ -14575,6 +20606,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7bd24096381df44f03475f7b3af5e5b772c7ed570e315bb6e9d5ceb8bad519a4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110877092",
+    "face": [
+      0.4,
+      0.257,
+      0.382,
+      0.382,
+      1
+    ],
     "url": "./artist-photos/sierra-ferrell.webp"
   },
   "sigrid": {
@@ -14591,22 +20629,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e5cf96c7152aa22de331e2fb6a23cde848aa8b2de75668787ef371e50fbab354",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28864768",
+    "face": [
+      0.278,
+      0.179,
+      0.18,
+      0.18,
+      1
+    ],
     "url": "./artist-photos/sigrid.webp"
   },
   "silversun-pickups": {
     "artist": "Silversun Pickups",
-    "author": "Jandy Stone",
+    "author": "Nan Palmero",
     "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silversun_Pickups_at_Coachella_2009.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:40:46.271Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silversun_Pickups_at_Edgefest_(26839910306).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.303Z",
     "allowExport": false,
     "asset": "artist-photos/silversun-pickups.webp",
-    "sha256": "8d18f0dffa192e42a7fd140ed6fc6e558fc736625c09d41fd0f7b49f196c272a",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "dbd8e4f6ad82e727abd6f28c639ee7659bce161c3d903a3f724b05c27a365b69",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q312275",
+    "face": [
+      0.394,
+      0.223,
+      0.098,
+      0.148,
+      1.502
+    ],
     "url": "./artist-photos/silversun-pickups.webp"
   },
   "sir-sly": {
@@ -14623,22 +20675,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7261ea2a2c1178df8998f51e9ab5169eee80492c1c57dba5d748d48f93de8eb1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16217394",
+    "face": [
+      0.067,
+      0.428,
+      0.407,
+      0.062,
+      1.333
+    ],
     "url": "./artist-photos/sir-sly.webp"
   },
   "sister-hazel": {
     "artist": "Sister Hazel",
-    "author": "highlander411 from USA",
+    "author": "Voice of America",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sister_Hazel_(2174716298).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:40:59.325Z",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alternative_Rock_Band,_Sister_Hazel_sits_down_with_Border_Crossings_host_Larry_London.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.303Z",
     "allowExport": false,
     "asset": "artist-photos/sister-hazel.webp",
-    "sha256": "9bd35e2b4fb66f755842b50328ab36cac5c86287993cf52da7a36228d508767f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "f7f418e7a34431b2ebba9041968b863d7d60dceaa4a13bf68c68273b6cf91635",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1968924",
+    "face": [
+      0.509,
+      0.21,
+      0.415,
+      0.18,
+      1.754
+    ],
     "url": "./artist-photos/sister-hazel.webp"
   },
   "sister-sparrow-and-the-dirty-birds": {
@@ -14655,6 +20721,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "953c69f0d5f2914112714dc759c632911019dfee3470d97c58b15eaf699d383b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7531191",
+    "face": [
+      0.569,
+      0.123,
+      0.358,
+      0.33,
+      1.866
+    ],
     "url": "./artist-photos/sister-sparrow-and-the-dirty-birds.webp"
   },
   "six-sex": {
@@ -14671,6 +20744,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e97479c2f59cb50c4af25d5d26feb83c1f511e6955dbcb4d3685a3a3660598b6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q133452011",
+    "face": [
+      0.37,
+      0.246,
+      0.191,
+      0.144,
+      0.75
+    ],
     "url": "./artist-photos/six-sex.webp"
   },
   "skepta": {
@@ -14687,6 +20767,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0f420b8b0546ddcd79f6830afce50e35fc5892319af277234f090c789e7aa939",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q164446",
+    "face": [
+      0.502,
+      0.367,
+      0.238,
+      0.157,
+      0.659
+    ],
     "url": "./artist-photos/skepta.webp"
   },
   "skip-marley": {
@@ -14703,6 +20790,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "62581d9484a079537bbaa45aa2dc50946cfafcf177234eb49f48efd3b02d27b4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21621948",
+    "face": [
+      0.313,
+      0.168,
+      0.318,
+      0.31,
+      0.977
+    ],
     "url": "./artist-photos/skip-marley.webp"
   },
   "skream": {
@@ -14719,6 +20813,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "028e196cafe27b08fcef92d47c6db96f5a47b2dc8bbf8ded59f25f57de6df0b2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q734062",
+    "face": [
+      0.419,
+      0.329,
+      0.314,
+      0.479,
+      1.524
+    ],
     "url": "./artist-photos/skream.webp"
   },
   "skrilla": {
@@ -14735,6 +20836,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "be9a9ea270d197cb9e7f32ba20c52fce1c3c410422e637b06046b87c7352fb9b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q131140212",
+    "face": [
+      0.326,
+      0.203,
+      0.415,
+      0.294,
+      0.709
+    ],
     "url": "./artist-photos/skrilla.webp"
   },
   "skyler-day": {
@@ -14751,6 +20859,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "338087870a453073b1b09a4c29feae54b0ae2e74202ae5b071b3916510864203",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7537849",
+    "face": [
+      0.221,
+      0.249,
+      0.558,
+      0.469,
+      0.84
+    ],
     "url": "./artist-photos/skyler-day.webp"
   },
   "sloppy-jane": {
@@ -14767,6 +20882,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7002d92a77baa7818bf353e69b5c2c164fadd320d834420ab7fea9efe93108f5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110269436",
+    "face": [
+      0.326,
+      0.115,
+      0.417,
+      0.136,
+      1.25
+    ],
     "url": "./artist-photos/sloppy-jane.webp"
   },
   "slushii": {
@@ -14783,6 +20905,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "520d6334252cb659978f25a0e98b3575075fef34f39b33bb81b5e19497ba8c49",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q25714017",
+    "face": [
+      0.421,
+      0.35,
+      0.18,
+      0.279,
+      1.548
+    ],
     "url": "./artist-photos/slushii.webp"
   },
   "smino": {
@@ -14799,6 +20928,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "96f17433743907ac4d2685239a071ebf2cd377745d576227d069f60d8fcb8450",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26209487",
+    "face": [
+      0.379,
+      0.21,
+      0.447,
+      0.341,
+      0.765
+    ],
     "url": "./artist-photos/smino.webp"
   },
   "smith-westerns": {
@@ -14815,6 +20951,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6bcdfc2b813ad48644ec2a81e7e88773657f17faa58e78d98420350e1dae82b2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1338886",
+    "face": [
+      0.191,
+      0.281,
+      0.027,
+      0.035,
+      1.333
+    ],
     "url": "./artist-photos/smith-westerns.webp"
   },
   "snooper": {
@@ -14823,14 +20966,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sn%C3%B4%C3%B4per_(54544001093).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:42:36.869Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sn%C3%B4%C3%B4per_(54543764071).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.304Z",
     "allowExport": false,
     "asset": "artist-photos/snooper.webp",
-    "sha256": "40070badedbe53c0d45a4c3e9b96291e9913ed1c6c76e2b8104213f0d606361f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "08bce12774baf034659a67e230b4be32f55b452a5e0e897abc08d8b983cf65a9",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q120655251",
+    "face": [
+      0.469,
+      0.087,
+      0.091,
+      0.061,
+      0.667
+    ],
     "url": "./artist-photos/snooper.webp"
   },
   "sofaygo": {
@@ -14847,6 +20997,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "201683cfbacb32ae6632be0fd3cebabfec0d5eb91d0b9f2e872e9d9d71fda26f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106583774",
+    "face": [
+      0.306,
+      0.171,
+      0.283,
+      0.211,
+      0.747
+    ],
     "url": "./artist-photos/sofaygo.webp"
   },
   "sofia-camara": {
@@ -14863,6 +21020,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "15f244ea88b96cba6d1fb404011f7de8034f2848094feff89a328f6f6996587f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135766417",
+    "face": [
+      0.357,
+      0.078,
+      0.165,
+      0.123,
+      0.745
+    ],
     "url": "./artist-photos/sofia-camara.webp"
   },
   "solya": {
@@ -14879,6 +21043,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d285eab17cebf3b7ab403d7755a8d0a902fc8730f65dbd2eec27bda671299ffb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q140133752",
+    "face": [
+      0.415,
+      0.2,
+      0.154,
+      0.115,
+      0.75
+    ],
     "url": "./artist-photos/solya.webp"
   },
   "something-corporate": {
@@ -14895,6 +21066,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3f9e7ef517b31bb9a041cc29dae0ed54784fae148d7f8340b66b75dd453fa8b3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1543137",
+    "face": [
+      0.478,
+      0.187,
+      0.097,
+      0.145,
+      1.502
+    ],
     "url": "./artist-photos/something-corporate.webp"
   },
   "son-little": {
@@ -14911,6 +21089,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "aeb74bc5ac2227fc9edd48bc204c5584739f977aacdb3892947b972284d2610e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21189773",
+    "face": [
+      0.093,
+      0.138,
+      0.572,
+      0.418,
+      0.667
+    ],
     "url": "./artist-photos/son-little.webp"
   },
   "songhoy-blues": {
@@ -14927,6 +21112,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2f61c2693d313429acd4467048cb9a07e249043a7683f8925f39c173612270c7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23541226",
+    "face": [
+      0.703,
+      0.114,
+      0.05,
+      0.075,
+      1.502
+    ],
     "url": "./artist-photos/songhoy-blues.webp"
   },
   "sons-of-bill": {
@@ -14943,6 +21135,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1296f8ffaed3ec8a88b9cc998ddca635454ce233422e918b4a329350b1866d7b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7562293",
+    "face": [
+      0.16,
+      0.105,
+      0.535,
+      0.609,
+      1.515
+    ],
     "url": "./artist-photos/sons-of-bill.webp"
   },
   "sons-of-fathers": {
@@ -14959,6 +21158,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a7445a38afa7615fdb3791c066c9c5ac7642863d5b222e42e174afcb07184a1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q68866747",
+    "face": [
+      0.446,
+      0.265,
+      0.156,
+      0.092,
+      0.59
+    ],
     "url": "./artist-photos/sons-of-fathers.webp"
   },
   "soul-asylum": {
@@ -14975,6 +21181,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c3a5966a82a4ddc698f12a3f2ec338fbee47e71c9e90de78d21ea2035da9459c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q512312",
+    "face": [
+      0.61,
+      0.23,
+      0.117,
+      0.146,
+      1.684
+    ],
     "url": "./artist-photos/soul-asylum.webp"
   },
   "soulwax": {
@@ -14991,6 +21204,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cb4d061ed5bee668c73aa10ed1d9b068169515625e90bebecee4cc7354ff4e58",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1288216",
+    "face": [
+      0.245,
+      0.411,
+      0.403,
+      0.355,
+      1.502
+    ],
     "url": "./artist-photos/soulwax.webp"
   },
   "sound-rush": {
@@ -15007,6 +21227,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "95cc4056d47d73b2e6040371df61e355fb6cf9f205c8d25bc753b199e3e9665e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65169266",
+    "face": [
+      0.28,
+      0.292,
+      0.493,
+      0.276,
+      1.502
+    ],
     "url": "./artist-photos/sound-rush.webp"
   },
   "south-arcade": {
@@ -15039,6 +21266,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d816ae35242b756826c907131a5bb710c0680d4a3629d81d0695271dfb2ccffe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q115948567",
+    "face": [
+      0.571,
+      0.222,
+      0.066,
+      0.05,
+      0.75
+    ],
     "url": "./artist-photos/spill-tab.webp"
   },
   "spin-doctors": {
@@ -15055,6 +21289,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4d27381302726b9317abc824c5ca877ba6a87934d08203c08471e9c489682884",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q909483",
+    "face": [
+      0.431,
+      0.232,
+      0.058,
+      0.084,
+      1.445
+    ],
     "url": "./artist-photos/spin-doctors.webp"
   },
   "spinall": {
@@ -15071,22 +21312,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f628323fe54e29d025fc85c454195b98f6d339a735195c46ed664acd81915bcb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21063945",
+    "face": [
+      0.35,
+      0.268,
+      0.273,
+      0.432,
+      1.582
+    ],
     "url": "./artist-photos/spinall.webp"
   },
   "spoon": {
     "artist": "Spoon",
-    "author": "Zachary Ground from Austin, US",
+    "author": "erintheredmc",
     "source": "commons",
-    "license": "CC-BY-SA-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spoon1.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:44:40.393Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spoon_-_First_Avenue_-_4-24-2022_-_003.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.304Z",
     "allowExport": false,
     "asset": "artist-photos/spoon.webp",
-    "sha256": "f41df728efe520fc8649ead6043efd0327f8b683e4a09ef6540a7f789dd74b45",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "9b86012dc2a60a06e1913c3c600f66db2a4d1671a1bedf9609355080ba56727d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1155915",
+    "face": [
+      0.414,
+      0.266,
+      0.053,
+      0.095,
+      1.779
+    ],
     "url": "./artist-photos/spoon.webp"
   },
   "squirrel-flower": {
@@ -15103,6 +21358,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6d417719baf9f58554b687ce34ae95f2abd191a4ef80fcfd6a79da1dba1e1569",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q86959387",
+    "face": [
+      0.407,
+      0.144,
+      0.103,
+      0.155,
+      1.502
+    ],
     "url": "./artist-photos/squirrel-flower.webp"
   },
   "st-lucia": {
@@ -15119,6 +21381,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5befec35707c1da95e5714dfd84d1d697be9fed3c6a491477d8c6cde75822b52",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16204945",
+    "face": [
+      0.441,
+      0.158,
+      0.127,
+      0.177,
+      1.397
+    ],
     "url": "./artist-photos/st-lucia.webp"
   },
   "st-paul-and-the-broken-bones": {
@@ -15135,6 +21404,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fa794715141ead38f2f57a18d3ad33871052cca3c8ff01ef693c96848f11315b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17108875",
+    "face": [
+      0.58,
+      0.219,
+      0.178,
+      0.268,
+      1.502
+    ],
     "url": "./artist-photos/st-paul-and-the-broken-bones.webp"
   },
   "st-vincent": {
@@ -15151,6 +21427,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4a9b7d34d1da5d509dfff0bdf5bdfdf43fc5682c6df7d70a3228a9da80d37a10",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q238795",
+    "face": [
+      0.19,
+      0.246,
+      0.632,
+      0.468,
+      0.741
+    ],
     "url": "./artist-photos/st-vincent.webp"
   },
   "star-bandz": {
@@ -15167,6 +21450,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "31c8d6cf6a829da2dcbfac5e1a3cafa71e020d5e746832a9649e7085bd0a2ab7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q126917882",
+    "face": [
+      0.157,
+      0.141,
+      0.362,
+      0.204,
+      0.562
+    ],
     "url": "./artist-photos/star-bandz.webp"
   },
   "state-champs": {
@@ -15183,6 +21473,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cee67229b15d00d137c565ed42f58d615af17c1187811695a4430e8425422e04",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17063207",
+    "face": [
+      0.126,
+      0.451,
+      0.75,
+      0.146,
+      1.319
+    ],
     "url": "./artist-photos/state-champs.webp"
   },
   "steelism": {
@@ -15199,6 +21496,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "467efe0c28deb05a2cc55b1ff2cf0a1ad9f218ad05f9623acd3bd00fd6a783ff",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30524772",
+    "face": [
+      0.18,
+      0.148,
+      0.625,
+      0.302,
+      1.385
+    ],
     "url": "./artist-photos/steelism.webp"
   },
   "stella-lefty": {
@@ -15215,6 +21519,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "22bf05be1944eeacf54eb3ae9c9fd0b314a7b232777f7c766377c511b6a098f4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q139917009",
+    "face": [
+      0.129,
+      0.263,
+      0.454,
+      0.349,
+      0.768
+    ],
     "url": "./artist-photos/stella-lefty.webp"
   },
   "stephen-marley": {
@@ -15231,6 +21542,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "29a11bf44367567309bb66a0e47698e9dfa5a831042aa8a01d5bcbc6d4482fac",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q468677",
+    "face": [
+      0.394,
+      0.147,
+      0.202,
+      0.226,
+      1.119
+    ],
     "url": "./artist-photos/stephen-marley.webp"
   },
   "stephen-sanchez": {
@@ -15247,6 +21565,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fd9426dc07d0016947c0ce3f668067c474f3cfeca97c80e4b1bb21d92f515ccc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q113023532",
+    "face": [
+      0.37,
+      0.199,
+      0.365,
+      0.275,
+      0.752
+    ],
     "url": "./artist-photos/stephen-sanchez.webp"
   },
   "steve-angello": {
@@ -15263,6 +21588,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "aebf3222c823b4fe586fbbb2cc712c0cced548f01a6f04e48a788edbd9ad461b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20715",
+    "face": [
+      0.19,
+      0.155,
+      0.602,
+      0.454,
+      0.754
+    ],
     "url": "./artist-photos/steve-angello.webp"
   },
   "stray-kids": {
@@ -15279,6 +21611,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0054e4becbdd9bb974430379afb1a8946ed36737c38db33e8072a4793e045d7c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q46134670",
+    "face": [
+      0.39,
+      0.161,
+      0.371,
+      0.116,
+      2.016
+    ],
     "url": "./artist-photos/stray-kids.webp"
   },
   "sturgill-simpson": {
@@ -15295,6 +21634,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e05d45b5090882ca54dee797700cadcb54f5754ee8527717bd43175cd787f70f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16736403",
+    "face": [
+      0.308,
+      0.216,
+      0.373,
+      0.363,
+      0.975
+    ],
     "url": "./artist-photos/sturgill-simpson.webp"
   },
   "sub-focus": {
@@ -15311,6 +21657,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "874022e83102bda5e0bdeef15f234c2c07db33d62c627195f1f635a0997370e9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1848854",
+    "face": [
+      0.538,
+      0.135,
+      0.109,
+      0.112,
+      1.029
+    ],
     "url": "./artist-photos/sub-focus.webp"
   },
   "sub-zero-project": {
@@ -15327,6 +21680,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "36368efed6030ee22bda099b4869881556bf906450c57927012db2bd439b0ec8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55073852",
+    "face": [
+      0.277,
+      0.362,
+      0.499,
+      0.245,
+      1.779
+    ],
     "url": "./artist-photos/sub-zero-project.webp"
   },
   "sudan-archives": {
@@ -15343,6 +21703,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e3a579a7cee03d0697b1ba5f248a76fd2f729d88a7c1784a00d08fd97f9a869a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55634161",
+    "face": [
+      0.418,
+      0.141,
+      0.165,
+      0.248,
+      1.502
+    ],
     "url": "./artist-photos/sudan-archives.webp"
   },
   "sultan-shepard": {
@@ -15359,6 +21726,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bde0987b4307806798e08a1e3e6a0bb017095ac6245fd27be72c3e024662c2ea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7636582",
+    "face": [
+      0.244,
+      0.275,
+      0.483,
+      0.307,
+      1.502
+    ],
     "url": "./artist-photos/sultan-shepard.webp"
   },
   "sunflower-bean": {
@@ -15407,6 +21781,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bb97c693e099eb992ec7f9a882e23813144b0bdaeef5da60c4648a9870712592",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q132730667",
+    "face": [
+      0.354,
+      0.133,
+      0.268,
+      0.237,
+      0.882
+    ],
     "url": "./artist-photos/suzanne-grzanna.webp"
   },
   "swedish-house-mafia": {
@@ -15423,22 +21804,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0c53294190c6e4d589a2d56a559ed62c709dfbc9c9a7c6ccf8be055ef6914779",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20709",
+    "face": [
+      0.444,
+      0.179,
+      0.402,
+      0.249,
+      1.502
+    ],
     "url": "./artist-photos/swedish-house-mafia.webp"
   },
   "sylvan-esso": {
     "artist": "Sylvan Esso",
-    "author": "Philipp Geisler",
+    "author": "friedoxygen",
     "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sylvan_Esso,_MS_Dockville,_August_2015.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:47:29.456Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sylvan_Esso_(33541555976)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.304Z",
     "allowExport": false,
     "asset": "artist-photos/sylvan-esso.webp",
-    "sha256": "4a70943eaa33d5efa2a8eff7edc839bb9b10b814fea9a1b2b170963af3df9779",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1c9c467c32a6c785d7e809118df8721d8512e3ba2e6c3eb4b49216b3f1a07d6b",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17388812",
+    "face": [
+      0.476,
+      0.121,
+      0.243,
+      0.149,
+      0.613
+    ],
     "url": "./artist-photos/sylvan-esso.webp"
   },
   "tag-team": {
@@ -15455,6 +21850,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "db7cb8ad11309e9aa6e972c1da742ea244612f874b2dc31f6eff8e84b785f678",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q9081459",
+    "face": [
+      0.221,
+      0.207,
+      0.109,
+      0.193,
+      1.779
+    ],
     "url": "./artist-photos/tag-team.webp"
   },
   "tai-verdes": {
@@ -15471,6 +21873,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f287cabc3167bd28bbc0bbc995e0fa0317e0f1ed47dc7663f2f86f90ee39c20f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109426057",
+    "face": [
+      0.279,
+      0.273,
+      0.298,
+      0.199,
+      0.667
+    ],
     "url": "./artist-photos/tai-verdes.webp"
   },
   "talla-2xlc": {
@@ -15487,6 +21896,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "29ac90d104378adb3686d4078f32417c4afd5d59622c7e40c89fc64e87d0f9f9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q78252",
+    "face": [
+      0.368,
+      0.183,
+      0.104,
+      0.145,
+      1.401
+    ],
     "url": "./artist-photos/talla-2xlc.webp"
   },
   "tame-impala": {
@@ -15503,6 +21919,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c718255b93107cf2be0cec4646ff6fc3e744328df16b9f368d17d55b0ae7fcac",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q9619",
+    "face": [
+      0.791,
+      0.259,
+      0.044,
+      0.065,
+      1.502
+    ],
     "url": "./artist-photos/tame-impala.webp"
   },
   "tamino": {
@@ -15519,22 +21942,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "95a2d8d0abdeee4998f039f551d0cab8eac2a84ab4eccc348e8b31172d4da15a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30301517",
+    "face": [
+      0.281,
+      0.207,
+      0.459,
+      0.344,
+      0.75
+    ],
     "url": "./artist-photos/tamino.webp"
   },
   "tank-and-the-bangas": {
     "artist": "Tank and The Bangas",
-    "author": "Nick Amoscato",
+    "author": "Carnaval.com Studios",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tank_and_the_Bangas.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:48:08.518Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tank_and_the_Bangas_at_French_Quarter_Festival_2022_-_04.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.305Z",
     "allowExport": false,
     "asset": "artist-photos/tank-and-the-bangas.webp",
-    "sha256": "b1054f380c5cf5e37e66a14f0cb4a76640e86c654955310ab5b30f5b23d178f9",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "b6bbec625a99b97ac05795ffb855b5bfd7dfb103574f026102b90fc4f5ecf20b",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30593184",
+    "face": [
+      0.571,
+      0.279,
+      0.126,
+      0.167,
+      1.33
+    ],
     "url": "./artist-photos/tank-and-the-bangas.webp"
   },
   "tanya-tucker": {
@@ -15551,6 +21988,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f19de42a7134860718791f557dbdaa1556295f28b231f5878d25616acc96901f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q463983",
+    "face": [
+      0.398,
+      0.126,
+      0.179,
+      0.134,
+      0.75
+    ],
     "url": "./artist-photos/tanya-tucker.webp"
   },
   "tash-sultana": {
@@ -15567,6 +22011,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f083db7bdae5cab79eb5445d20c2a2b3aef30cc994959fc1c4cd99b319404890",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27671324",
+    "face": [
+      0.395,
+      0.195,
+      0.204,
+      0.13,
+      0.636
+    ],
     "url": "./artist-photos/tash-sultana.webp"
   },
   "tate-mcrae": {
@@ -15583,6 +22034,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5df80ced8f9a495c346683d4b026db1989b59779ce261f004c7a8b7eacd006bd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q95129121",
+    "face": [
+      0.327,
+      0.149,
+      0.379,
+      0.255,
+      0.672
+    ],
     "url": "./artist-photos/tate-mcrae.webp"
   },
   "tchami": {
@@ -15599,6 +22057,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5e2023adef7a3685228ada79b19395638f02e44b5a3802a2a3656ea0fd79e948",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17151338",
+    "face": [
+      0.456,
+      0.351,
+      0.091,
+      0.097,
+      1.068
+    ],
     "url": "./artist-photos/tchami.webp"
   },
   "teddy-pain": {
@@ -15615,6 +22080,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f9b16e4036f5b9a0da0e5da54a27e12ba56d950af1f91540dc18a058ff957a5f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q221155",
+    "face": [
+      0.513,
+      0.086,
+      0.173,
+      0.145,
+      0.833
+    ],
     "url": "./artist-photos/teddy-pain.webp"
   },
   "teddy-swims": {
@@ -15631,6 +22103,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6ce57166794adab76950c89cf8087c00d7288b17e5e0e6334062f53238279b02",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q105542333",
+    "face": [
+      0.426,
+      0.128,
+      0.146,
+      0.109,
+      0.75
+    ],
     "url": "./artist-photos/teddy-swims.webp"
   },
   "teezo-touchdown": {
@@ -15647,6 +22126,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bdffced46d1a740f4b8ccea2483abaa51f69a737687050c3ab8ae81ce63af153",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111394891",
+    "face": [
+      0.315,
+      0.224,
+      0.275,
+      0.232,
+      0.846
+    ],
     "url": "./artist-photos/teezo-touchdown.webp"
   },
   "temples": {
@@ -15663,6 +22149,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5268939e7a6e399fa719e70848659880e11fe0d47d89e00f7fe5c9a9171196ef",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q14832136",
+    "face": [
+      0.432,
+      0.156,
+      0.368,
+      0.127,
+      1.502
+    ],
     "url": "./artist-photos/temples.webp"
   },
   "ten-fe": {
@@ -15695,6 +22188,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5b29561634d1e59f3d01588b9527c3c0f283f28ab720ac44a33597564f3c3f9b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q78159813",
+    "face": [
+      0.38,
+      0.265,
+      0.112,
+      0.168,
+      1.502
+    ],
     "url": "./artist-photos/tenille-arts.webp"
   },
   "testpilot": {
@@ -15711,6 +22211,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a69290a4be7700b865bca037b1ec59c437057fca4f8fbd9d9d8deb877b56e13f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q49009",
+    "face": [
+      0.445,
+      0.284,
+      0.193,
+      0.137,
+      0.71
+    ],
     "url": "./artist-photos/testpilot.webp"
   },
   "thao-and-the-get-down-stay-down": {
@@ -15727,6 +22234,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "497484f2d5e1e738f1aec41b001d22346e77cf27608130d26fefe5d3943fb894",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1015241",
+    "face": [
+      0.212,
+      0.218,
+      0.332,
+      0.147,
+      1.502
+    ],
     "url": "./artist-photos/thao-and-the-get-down-stay-down.webp"
   },
   "that-mexican-ot": {
@@ -15743,6 +22257,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a1475526c6bd618ff6e19d3ae01d154736f3bfb4de6e5845b84dc19a2070de76",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q122637522",
+    "face": [
+      0.212,
+      0.277,
+      0.516,
+      0.344,
+      0.666
+    ],
     "url": "./artist-photos/that-mexican-ot.webp"
   },
   "the-amazons": {
@@ -15759,6 +22280,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "20975a936bcd9e8c2d66cfeb2dbde0647e574b13e99e4c954e1f3203833e4ae0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28754328",
+    "face": [
+      0.31,
+      0.167,
+      0.057,
+      0.077,
+      1.333
+    ],
     "url": "./artist-photos/the-amazons.webp"
   },
   "the-army-the-navy": {
@@ -15775,6 +22303,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2783d72fa5c86e491353054291affd31e208b9c9741be2e6f8ba1eb71d6be432",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q131686933",
+    "face": [
+      0.111,
+      0.567,
+      0.084,
+      0.125,
+      1.502
+    ],
     "url": "./artist-photos/the-army-the-navy.webp"
   },
   "the-avett-brothers": {
@@ -15791,6 +22326,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bfd73db3000c31e0b13f611b0c56d1725593d356baff3980ab6d616485f3f9dd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q123320",
+    "face": [
+      0.478,
+      0.403,
+      0.05,
+      0.075,
+      1.502
+    ],
     "url": "./artist-photos/the-avett-brothers.webp"
   },
   "the-band-camino": {
@@ -15811,18 +22353,27 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "the-beths": {
     "artist": "The Beths",
-    "author": "Jwslubbock",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Beths,_Primavera_Sound_2019_02.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:50:05.511Z",
+    "publisher": "The Beths",
+    "publisherRole": "artist",
+    "author": "The Beths",
+    "source": "official",
+    "sourceUrl": "https://www.thebeths.com/about",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/67c23bb82bd86a2141c35359/bad8621b-8418-4396-b13b-fdfc789895a2/No+Joy+-+250204_TheBeths_0736_Credit+Frances+Carter.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/the-beths.webp",
-    "sha256": "515e86bde4c475ddcae0dfbdd1b562b39e15a6870d57f32140ce39dd152a7502",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q60752980",
+    "sha256": "2a3ceae277001d889dd00b14030ddb3f97afd41b66fee68b998bdd228b1926ce",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.278,
+      0.251,
+      0.447,
+      0.25,
+      1.5
+    ],
     "url": "./artist-photos/the-beths.webp"
   },
   "the-black-angels": {
@@ -15855,6 +22406,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "968aec5515d06018c82dbb40e814133073dadd39bc1fb87cfd2ecfe6640b657c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60736200",
+    "face": [
+      0.413,
+      0.288,
+      0.173,
+      0.147,
+      0.852
+    ],
     "url": "./artist-photos/the-blessed-madonna.webp"
   },
   "the-blind-boys-of-alabama": {
@@ -15871,6 +22429,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ed4f2ebfdbae9fa0600aac3b552c40cb6074d8aa0909365fe1b01b33b52c545b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2092670",
+    "face": [
+      0.558,
+      0.354,
+      0.251,
+      0.166,
+      1.502
+    ],
     "url": "./artist-photos/the-blind-boys-of-alabama.webp"
   },
   "the-breeders": {
@@ -15887,6 +22452,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6337799ab49e7693ade4aef5f3d1e389d5d851ac2752152b209bd59103c07029",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1332134",
+    "face": [
+      0.483,
+      0.279,
+      0.435,
+      0.238,
+      1.333
+    ],
     "url": "./artist-photos/the-breeders.webp"
   },
   "the-bright-light-social-hour": {
@@ -15919,22 +22491,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "93472b7e172b6f4bf657e2ec8173f01be2b212187002560f7adb1293e3af79fe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7721988",
+    "face": [
+      0.422,
+      0.299,
+      0.314,
+      0.209,
+      0.667
+    ],
     "url": "./artist-photos/the-chain-gang-of-1974.webp"
   },
   "the-comet-is-coming": {
     "artist": "The Comet Is Coming",
-    "author": "Edwardx",
+    "author": "Simoncromptonreid",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Comet_is_Coming_2019_Glastonbury_Festival_03.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:50:51.045Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Comet_Is_Coming_West_Holts_Stage_Glastonbury_2019_-003.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.305Z",
     "allowExport": false,
     "asset": "artist-photos/the-comet-is-coming.webp",
-    "sha256": "c22820b4abe393384fb5927cc684caf91363940ff6ae2789cf24807a955974a3",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "a9215ec7b5da8553230e94822adf9edac30c0684a121bf8945a5610b8bb1aecc",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21585350",
+    "face": [
+      0.558,
+      0.205,
+      0.16,
+      0.241,
+      1.502
+    ],
     "url": "./artist-photos/the-comet-is-coming.webp"
   },
   "the-coronas": {
@@ -15943,45 +22529,59 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coronas_blacksheep_2016_6412.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:50:57.560Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coronas_blacksheep_2016_5926.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.305Z",
     "allowExport": false,
     "asset": "artist-photos/the-coronas.webp",
-    "sha256": "9515ad03f3b558e70799c52e6d5cd72bad278f97b4b26f86ca28c0683802fd92",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "c24bbcb7213cc003df57ede777fb398d8a552ce6b9061795456ef930d463cc32",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1058492",
+    "face": [
+      0.256,
+      0.152,
+      0.125,
+      0.188,
+      1.506
+    ],
     "url": "./artist-photos/the-coronas.webp"
   },
   "the-cure": {
     "artist": "The Cure",
-    "author": "momento mori",
+    "author": "Mooncure 1970",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Cure_Live_in_Singapore_2-_1st_August_2007.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:51:04.051Z",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_cure_en_el_paso_TXs.JPG",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.305Z",
     "allowExport": false,
     "asset": "artist-photos/the-cure.webp",
-    "sha256": "c65b454e50cf798f5964b5a75fb644ae2c8c46679920f5322661e2dc49b852fb",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "77fc0bfdfa749b218789c401285ad8096c2802512ee8cbf0ecc9d8b1022e9d18",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q484427",
+    "face": [
+      0.214,
+      0.455,
+      0.56,
+      0.223,
+      1.333
+    ],
     "url": "./artist-photos/the-cure.webp"
   },
   "the-districts": {
     "artist": "The Districts",
-    "author": "S. Bollmann",
+    "author": "Alexander Kellner",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Districts_Melt!_2015_10.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:51:10.513Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Districts_am_Haldern_Pop_Festival_2019_-_07_-_Foto_Alexander_Kellner.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.305Z",
     "allowExport": false,
     "asset": "artist-photos/the-districts.webp",
-    "sha256": "871a8bb9070fe5e5502763695ab9b806739abed758dc51f709c926d1242cafdc",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "908f16efba982865454dafc23d73e158de02ba6da1f0290e2f27477f2a267f21",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19879329",
     "url": "./artist-photos/the-districts.webp"
   },
@@ -15999,6 +22599,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "124ae783cf460cca836d87bbfba12d8575050d64a6d8e4adf65c56ad174b54bc",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7735357",
+    "face": [
+      0.845,
+      0.223,
+      0.042,
+      0.063,
+      1.506
+    ],
     "url": "./artist-photos/the-front-bottoms.webp"
   },
   "the-gaslight-anthem": {
@@ -16031,6 +22638,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cf22a04497573ed64da991f2e499a2024cbb65045f1297a18871fc1c1f00029a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q771912",
+    "face": [
+      0.072,
+      0.47,
+      0.437,
+      0.076,
+      1.701
+    ],
     "url": "./artist-photos/the-glitch-mob.webp"
   },
   "the-growlers": {
@@ -16047,6 +22661,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1b769b6b3934da59bc31b791aa1bc8c915c523a413bde2470d32d756de459233",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3521167",
+    "face": [
+      0.4,
+      0.329,
+      0.512,
+      0.367,
+      1.502
+    ],
     "url": "./artist-photos/the-growlers.webp"
   },
   "the-head-and-the-heart": {
@@ -16063,22 +22684,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "445c5dabee9f5dc46d4bbd3bd7dbe7c8ad7caba5f0559dc0b83185af465d00d4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2076097",
+    "face": [
+      0.292,
+      0.189,
+      0.598,
+      0.136,
+      1.305
+    ],
     "url": "./artist-photos/the-head-and-the-heart.webp"
   },
   "the-hu": {
     "artist": "THE HU",
-    "author": "Stefan Brending ( 2eight )",
+    "author": "Elekes Andor",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_RiP_The_Hu_-_by_2eight_-_ZSC2060.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:51:49.523Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gala_-.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-hu.webp",
-    "sha256": "003fc73cffb169db96cb35880e1c38f76813707bf15e88e3a95f92befc47a2a7",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "3062302952f3daac532a34590a4cb7ccfdf8703017bd25b00ef301a34faffc75",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60582604",
+    "face": [
+      0.235,
+      0.247,
+      0.216,
+      0.162,
+      0.75
+    ],
     "url": "./artist-photos/the-hu.webp"
   },
   "the-james-hunter-six": {
@@ -16095,6 +22730,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8301f4bf5738ae6f82bb498d6bc89cd280b54e241ef95b6e5b549c834b945a23",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125241468",
+    "face": [
+      0.401,
+      0.329,
+      0.343,
+      0.172,
+      1.493
+    ],
     "url": "./artist-photos/the-james-hunter-six.webp"
   },
   "the-japanese-house": {
@@ -16111,21 +22753,28 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "448b56d1fa31c5cffa09f3eecef7bf844d79c2a46e568b184abd7d8e7a9361a6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28739912",
+    "face": [
+      0.492,
+      0.213,
+      0.147,
+      0.222,
+      1.506
+    ],
     "url": "./artist-photos/the-japanese-house.webp"
   },
   "the-jayhawks": {
     "artist": "The Jayhawks",
-    "author": "Paul Carless",
+    "author": "Teresa Sedó",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Jayhawks_-_6013336426.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:52:09.033Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Jayhawks_-_8026195851.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-jayhawks.webp",
-    "sha256": "2c8172b11bcd9c3b6796ec71c9db048af0ae3e365fc0acd6ddcbbd3b32688901",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "ff559addef730912efa2ba6c6fad72713a0cec067385bc8fde3f60c01548147e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1508351",
     "url": "./artist-photos/the-jayhawks.webp"
   },
@@ -16143,22 +22792,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a4a4f065bdcaffd6c8ed00c145e1a25fda79d0e6cb6cdc74e716a9487f583ea",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1417601",
+    "face": [
+      0.333,
+      0.062,
+      0.173,
+      0.114,
+      0.662
+    ],
     "url": "./artist-photos/the-jon-spencer-blues-explosion.webp"
   },
   "the-joy-formidable": {
     "artist": "The Joy Formidable",
-    "author": "SafeForWork",
+    "author": "Paul Hudson from United Kingdom",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TheJoyFormidableAtMetro.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:52:22.124Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SXSW_2019_-_The_Joy_Formidable_(46707889064).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-joy-formidable.webp",
-    "sha256": "97487679c0529e1528dce604627511e1bfe5a45e5878e88149bd888ae1a5b4f8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "002951a972def11e4cbf3594a284ac8fbc3949eb224b5586db705ffa792f9e75",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q953993",
+    "face": [
+      0.508,
+      0.252,
+      0.05,
+      0.074,
+      1.502
+    ],
     "url": "./artist-photos/the-joy-formidable.webp"
   },
   "the-juliana-theory": {
@@ -16175,6 +22838,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e19c8d683a64f09feade3ad84d230c605f9d58dd31b26d16343a56ad6f259cca",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1280360",
+    "face": [
+      0.732,
+      0.293,
+      0.089,
+      0.083,
+      0.926
+    ],
     "url": "./artist-photos/the-juliana-theory.webp"
   },
   "the-killers": {
@@ -16195,18 +22865,25 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "the-lemon-twigs": {
     "artist": "The Lemon Twigs",
-    "author": "Kont Dracula",
+    "author": "ZachMcDowell",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Lemon_Twigs_in_London,_2017.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:52:41.581Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon_Twigs_Chicago_IL_September_2023.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-lemon-twigs.webp",
-    "sha256": "233707d5002af16ee6c574f5c816ed3b4ebac0d4f1d6678b71cac33ef7395af5",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "db9e9a4acafa8dff62051a5e2a8c976ddb5fb69fa08738f650ee6daf308f76cb",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27858268",
+    "face": [
+      0.739,
+      0.497,
+      0.032,
+      0.042,
+      1.333
+    ],
     "url": "./artist-photos/the-lemon-twigs.webp"
   },
   "the-lonely-biscuits": {
@@ -16239,22 +22916,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c5907b7aef85b100cea9d3e4f26074f29f6e119fcfb1a45c52d995d345cdeb11",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q496101",
+    "face": [
+      0.147,
+      0.187,
+      0.423,
+      0.112,
+      1.502
+    ],
     "url": "./artist-photos/the-lumineers.webp"
   },
   "the-maccabees": {
     "artist": "The Maccabees",
-    "author": "Ames from New York, NY, USA",
+    "author": "Christopher Johnson",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maccabees_tixgirl.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:53:01.088Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Maccabees_carry_Brit_rock_flame_at_Frequency_Festival_in_Austria_(7845578256).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-maccabees.webp",
-    "sha256": "7fd97f9e381a7f5fee244947072d5956177e75177bb8295ff1c3a854d59feb4a",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "25f0d3a9f05f1c5a43890c2f2a39f0ec3a1f207dcd52312fde0d5645b85fd88e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q174627",
+    "face": [
+      0.43,
+      0.214,
+      0.127,
+      0.164,
+      1.292
+    ],
     "url": "./artist-photos/the-maccabees.webp"
   },
   "the-marcus-king-band": {
@@ -16287,6 +22978,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b7506bae824f0e8638b42c89403dc3b76175097c695edbf2b873b0dce2730491",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q85807852",
+    "face": [
+      0.454,
+      0.156,
+      0.068,
+      0.103,
+      1.502
+    ],
     "url": "./artist-photos/the-marias.webp"
   },
   "the-martinez-brothers": {
@@ -16303,6 +23001,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b59f6bc1065586e42e2721f9cf0aceae8f6522d617192c3b7a5ca07fabb688ff",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20687342",
+    "face": [
+      0.397,
+      0.18,
+      0.324,
+      0.204,
+      1.506
+    ],
     "url": "./artist-photos/the-martinez-brothers.webp"
   },
   "the-midnight": {
@@ -16319,70 +23024,98 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ec1a2820ceab126d7735f95adf77e2db9b7959f527d310c39407ba5d3b89078c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q48700546",
+    "face": [
+      0.28,
+      0.303,
+      0.406,
+      0.16,
+      1.773
+    ],
     "url": "./artist-photos/the-midnight.webp"
   },
   "the-mountain-goats": {
     "artist": "The Mountain Goats",
-    "author": "Lauren from Ann Arbor, USA",
+    "author": "Iain",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mountain_Goats.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:53:33.560Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mountain_Goats_%40_The_Cambridge_Hotel_Newcastle,_20081206.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-mountain-goats.webp",
-    "sha256": "992fa04d1687acd3135ec591360880659e9e8c9cbe0c52bff7f7d4527a2eb40c",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "4d2ef05772474633b5b212ae744342537d1ba2a9f3a9ca4402523fe589d6cd1f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q145515",
+    "face": [
+      0.495,
+      0.335,
+      0.069,
+      0.052,
+      0.75
+    ],
     "url": "./artist-photos/the-mountain-goats.webp"
   },
   "the-mowgli-s": {
     "artist": "The Mowgli's",
-    "author": "ArizonaGeek",
+    "author": "Justin Higuchi",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mowgli's_May_2014_at_the_Musical_Instrument_Museum,_Phoenix,_Az.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:53:40.102Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mowgli's_12_10_2015_-3_(23099981644).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.306Z",
     "allowExport": false,
     "asset": "artist-photos/the-mowgli-s.webp",
-    "sha256": "a38810c864dec78708aef71c3985bf6179f70bb1f12fff11b866bd3d830d3c85",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "d85a1864060b8becdc6d5dfa867070b08ca463800c02c785a4caa7624de1318f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15052766",
     "url": "./artist-photos/the-mowgli-s.webp"
   },
   "the-naked-and-famous": {
     "artist": "The Naked And Famous",
-    "author": "Jax 0677",
+    "author": "kris krüg",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Naked_And_Famous_2016_001.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:53:46.613Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Naked_and_Famous_2011.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.307Z",
     "allowExport": false,
     "asset": "artist-photos/the-naked-and-famous.webp",
-    "sha256": "33a0495d106a89f23e44c04e8f9fba3c6f3756aca070edd9d4cfd5502b773d86",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "580ce959fae509ab2ccfdefbe63355c400cfa9dc90f89e500598208975c919de",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1970633",
+    "face": [
+      0.154,
+      0.105,
+      0.492,
+      0.349,
+      1.502
+    ],
     "url": "./artist-photos/the-naked-and-famous.webp"
   },
   "the-national": {
     "artist": "The National",
-    "author": "Kenny Chung",
+    "author": "Raph_PH",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_National_at_Brooklyn_Academy_of_Music.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:53:53.081Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllPointsEastAug2022_(198_of_385)_(52327076416).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.307Z",
     "allowExport": false,
     "asset": "artist-photos/the-national.webp",
-    "sha256": "b1c6ac3125dadb336f92d4ad56074c1f2a9bdf4c406ae4d2239f77b6bb2b2a3e",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "cc95b7ca96de27276e3cdf03a0279100e0ce08b63dc0df4f7f3efc0b55eb9d00",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1142566",
+    "face": [
+      0.437,
+      0.19,
+      0.133,
+      0.238,
+      1.786
+    ],
     "url": "./artist-photos/the-national.webp"
   },
   "the-national-parks": {
@@ -16419,34 +23152,50 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "the-nightowls": {
     "artist": "THE NIGHTOWLS",
-    "author": "David R AustinTx",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nightowls_stubbs5.jpeg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:54:12.603Z",
+    "publisher": "THE NIGHTOWLS",
+    "publisherRole": "artist",
+    "author": "THE NIGHTOWLS",
+    "source": "official",
+    "sourceUrl": "https://www.wearethenightowls.com/",
+    "assetUrl": "https://static1.squarespace.com/static/6973b74b6158893cf5d05432/t/6976e174028f182e8bff3bb4/1769398644719/NightowlsPromoEDITED-5.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/the-nightowls.webp",
-    "sha256": "c14b089b39cdf98306f9a9c45378e3b31db1c588e035c21cba2b3ba00de0e295",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q20858158",
+    "sha256": "da13757d442ab42e41d9c8a04a8a6d779415281f251b67717c592a6ede4c68c6",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.199,
+      0.286,
+      0.563,
+      0.247,
+      1.5
+    ],
     "url": "./artist-photos/the-nightowls.webp"
   },
   "the-nude-party": {
     "artist": "The Nude Party",
-    "author": "Erin Mc",
+    "author": "erintheredmc",
     "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Nude_Party_2024.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:54:19.097Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Nude_Part_-_First_Avenue_-_6-5-022_-_008.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.307Z",
     "allowExport": false,
     "asset": "artist-photos/the-nude-party.webp",
-    "sha256": "c03d7afdf5dddd15cfb2cc360a2e047f9b70722e67b3dda2283c89ba9a11d207",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "54e4f57cfaf2e64b123a1328d36f234a43062a55bfced69390801ff1ed35b34d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106611133",
+    "face": [
+      0.509,
+      0.231,
+      0.466,
+      0.099,
+      1.779
+    ],
     "url": "./artist-photos/the-nude-party.webp"
   },
   "the-ocean-blue": {
@@ -16463,6 +23212,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "17b83ee0fd999f5136d7df494164812783a80e3f5e589097330344c51977f68b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7754662",
+    "face": [
+      0.175,
+      0.125,
+      0.62,
+      0.094,
+      1.202
+    ],
     "url": "./artist-photos/the-ocean-blue.webp"
   },
   "the-okee-dokee-brothers": {
@@ -16479,6 +23235,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e7d6ca3d4f1da7df7d7e2e95a8ceb179bbb8260849c06e39b4d0806397c29f96",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7754781",
+    "face": [
+      0.201,
+      0.174,
+      0.556,
+      0.12,
+      1.188
+    ],
     "url": "./artist-photos/the-okee-dokee-brothers.webp"
   },
   "the-orwells": {
@@ -16511,6 +23274,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0e6ff01c264aa226d07d46ac4ae8352cdb7c2250cd62152380dfabd792478b54",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15052869",
+    "face": [
+      0.073,
+      0.331,
+      0.647,
+      0.303,
+      1.502
+    ],
     "url": "./artist-photos/the-paper-kites.webp"
   },
   "the-preatures": {
@@ -16527,21 +23297,28 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7976904186432e4f1c3ec6cd6018ec27503a7c2f87046f0d4aa535124be5b1ce",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16873323",
+    "face": [
+      0.536,
+      0.357,
+      0.065,
+      0.093,
+      1.42
+    ],
     "url": "./artist-photos/the-preatures.webp"
   },
   "the-prodigy": {
     "artist": "The Prodigy",
-    "author": "Herr Stern",
+    "author": "Kevin Lakhani",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prodigy-rock-am-ring-2009.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:54:58.099Z",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maxim_Reality_The_Prodigy_Philadelphia.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.307Z",
     "allowExport": false,
     "asset": "artist-photos/the-prodigy.webp",
-    "sha256": "35a067ad264cb4fd86f2ee04de1ac0594939095a3b57e16862ff903704097693",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "a127c3cbfe240e40f6e8a293973a10c2395d06315a2e60bf520fc1b0b02147ec",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7256860",
     "url": "./artist-photos/the-prodigy.webp"
   },
@@ -16575,6 +23352,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1a505e8667ce0565510483f7ff03b53eeb01d727629f2d780fbf68e4f5fa90e2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q912909",
+    "face": [
+      0.117,
+      0.123,
+      0.116,
+      0.174,
+      1.502
+    ],
     "url": "./artist-photos/the-raconteurs.webp"
   },
   "the-replacements": {
@@ -16591,6 +23375,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "54dc963e8d8694f255f3c6f1f7a0e846eba75f2b9bb02f641e91fe805c7c3532",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1066024",
+    "face": [
+      0.755,
+      0.264,
+      0.046,
+      0.066,
+      1.429
+    ],
     "url": "./artist-photos/the-replacements.webp"
   },
   "the-revivalists": {
@@ -16607,6 +23398,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "21ad56297045d6499bbdf8ff79c6c9b72eaab851794aa563f3622d4bf86c5d1d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16929773",
+    "face": [
+      0.285,
+      0.228,
+      0.472,
+      0.079,
+      1.502
+    ],
     "url": "./artist-photos/the-revivalists.webp"
   },
   "the-revolution": {
@@ -16623,6 +23421,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a24f1d4ebb8e5c87a1a810eae2298e495dcddacc9c93447e1150a444dcc8bf9d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q519725",
+    "face": [
+      0.265,
+      0.208,
+      0.155,
+      0.099,
+      0.64
+    ],
     "url": "./artist-photos/the-revolution.webp"
   },
   "the-rosebuds": {
@@ -16639,6 +23444,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f3ade202a37785f9bd1cae2490295a36ee989fb62fceb5c3a3ab0313b2941e6f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7761573",
+    "face": [
+      0.428,
+      0.268,
+      0.235,
+      0.311,
+      1.502
+    ],
     "url": "./artist-photos/the-rosebuds.webp"
   },
   "the-score": {
@@ -16655,6 +23467,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "253b80682df399de2d3f01b6df3da67f510f72e95ebfa8f2b7ffd7b68ff9fd9f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q21189752",
+    "face": [
+      0.027,
+      0.245,
+      0.229,
+      0.418,
+      1.825
+    ],
     "url": "./artist-photos/the-score.webp"
   },
   "the-shelters": {
@@ -16671,22 +23490,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f627b50770fda87d391b3eec9627215e45994bcb30fdd734c206c7122b88d9ec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23772257",
+    "face": [
+      0.226,
+      0.319,
+      0.626,
+      0.109,
+      0.667
+    ],
     "url": "./artist-photos/the-shelters.webp"
   },
   "the-smashing-pumpkins": {
     "artist": "The Smashing Pumpkins",
-    "author": "Schnékert",
+    "author": "Summerbrize",
     "source": "commons",
-    "license": "CC-BY-SA-3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smashing_Pumpkins_den_Atelier,Luxembourg.JPG",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:55:56.620Z",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Billy_Corgan_von_The_Smashing_Pumpkins.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.307Z",
     "allowExport": false,
     "asset": "artist-photos/the-smashing-pumpkins.webp",
-    "sha256": "eca2c6d31c27f50982d23e155044134b25cb25a96dbfcb612f075a4bbadfd577",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "e8a370ba7e5c991f9194dfcd1a7078e4544624f5d371bdbcba9b29b36d494314",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q184217",
+    "face": [
+      0.443,
+      0.224,
+      0.087,
+      0.076,
+      0.865
+    ],
     "url": "./artist-photos/the-smashing-pumpkins.webp"
   },
   "the-story-so-far": {
@@ -16695,14 +23528,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-SA-3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olgas_Rock_2015_The_Story_So_Far_02.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:56:03.155Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olgas_Rock_2015_The_Story_So_Far_03.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.307Z",
     "allowExport": false,
     "asset": "artist-photos/the-story-so-far.webp",
-    "sha256": "0efb676c4d8bab075aaeee2649271cc128b6546d44b1221fccb018190ef1a697",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "f9c88dee00e2343d1a7cc08f2fe072f9779fb127b59de679084eef442990efbe",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7766730",
+    "face": [
+      0.464,
+      0.088,
+      0.116,
+      0.077,
+      0.667
+    ],
     "url": "./artist-photos/the-story-so-far.webp"
   },
   "the-strokes": {
@@ -16723,34 +23563,48 @@ window.PLURSKY_ARTIST_PHOTOS = {
   },
   "the-struts": {
     "artist": "The Struts",
-    "author": "Andreas Lawen, Fotandi",
+    "author": "erintheredmc",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Struts_-_Rock_am_Ring_2019-3899.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:56:16.181Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Struts_-_First_Avenue_-_6-22-2023_-_002.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/the-struts.webp",
-    "sha256": "8ea854d6a109357247940aa7d13543acdfea4d087de92d6a3e845e94a921f3c0",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "b7a8712956eca2201ac7d63d516c419303a6d1aa2ec1d02049d5cccfb88f7029",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17587679",
+    "face": [
+      0.402,
+      0.255,
+      0.066,
+      0.117,
+      1.779
+    ],
     "url": "./artist-photos/the-struts.webp"
   },
   "the-temper-trap": {
     "artist": "The Temper Trap",
-    "author": "underwhelmer on Flickr",
+    "author": "Drew de F Fawkes",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temper_Trap_Brooklyn_2009.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:56:22.616Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Temper_Trap,_Old_Market,_Brighton_(Great_Escape_2016_-_Secret_Show)_(27227984096).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/the-temper-trap.webp",
-    "sha256": "499d24b10c01c4f501e5f2696f3b36c37e0c342341c0b0faf67bde7cc9509f5b",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "1ca62b335055632fbe84fbbc6f2d65e4c59f6a12bc3cb941929274d4f84b8b79",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q690404",
+    "face": [
+      0.401,
+      0.156,
+      0.12,
+      0.16,
+      1.333
+    ],
     "url": "./artist-photos/the-temper-trap.webp"
   },
   "the-teskey-brothers": {
@@ -16767,6 +23621,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4152bdbeb43d4edb59e05ac90b7ccbf9aa98d5c99bea5668560cfe41b07b6749",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65122368",
+    "face": [
+      0.186,
+      0.381,
+      0.642,
+      0.122,
+      1.493
+    ],
     "url": "./artist-photos/the-teskey-brothers.webp"
   },
   "the-thrillseekers": {
@@ -16783,6 +23644,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bab462b49a7e5af4dac41b98b711dd6f0fe97d969dffffea978f44742d065d9b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q328453",
+    "face": [
+      0.406,
+      0.233,
+      0.15,
+      0.257,
+      1.718
+    ],
     "url": "./artist-photos/the-thrillseekers.webp"
   },
   "the-ventures": {
@@ -16799,6 +23667,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d256f9c3e92fd0fe00f984db8028b7b636183b0b35270bafaa3bd424c848c30a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q770732",
+    "face": [
+      0.132,
+      0.134,
+      0.492,
+      0.564,
+      1.484
+    ],
     "url": "./artist-photos/the-ventures.webp"
   },
   "the-verve-pipe": {
@@ -16831,6 +23706,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2e6bad4c9e5bfdaa1e51bc4ceab18296b2814fc8a86d649f590a18f705d9435f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1850330",
+    "face": [
+      0.436,
+      0.33,
+      0.03,
+      0.048,
+      1.603
+    ],
     "url": "./artist-photos/the-walkmen.webp"
   },
   "the-weather-station": {
@@ -16847,38 +23729,61 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8e6649d8d88a26f8baa17bbb8f5de7bcdce60768aea8d0619f7c9a1be6cde9c7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20687557",
+    "face": [
+      0.368,
+      0.206,
+      0.194,
+      0.129,
+      0.667
+    ],
     "url": "./artist-photos/the-weather-station.webp"
   },
   "the-weeks": {
     "artist": "The Weeks",
-    "author": "Tyler Blankenship",
+    "author": "Roberta",
     "source": "commons",
-    "license": "Public-Domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theweeks.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:57:08.212Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Weeks-14_(24640842228).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/the-weeks.webp",
-    "sha256": "dd65e0c3c4557f57383443926d60a002ea1c37c0ad220ce53f8d2efcfcaf64b5",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "90f90ea2bfaa3f3785df5f0660329d5e1b3c6d6290c6f49e9787510285ae5b49",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7774150",
+    "face": [
+      0.493,
+      0.251,
+      0.266,
+      0.516,
+      1.502
+    ],
     "url": "./artist-photos/the-weeks.webp"
   },
   "the-wind-and-the-wave": {
     "artist": "The Wind and The Wave",
-    "author": "NAS89",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Wind_%2B_The_Wave.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:57:14.683Z",
+    "publisher": "The Wind and The Wave",
+    "publisherRole": "artist",
+    "author": "The Wind and The Wave",
+    "source": "official",
+    "sourceUrl": "https://www.thewindandthewave.com/gallery",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/5deea7e631a1cc1ad795dced/1580173129492-XRYCI0WHUF47OHY8JOZL/image-asset.jpeg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/the-wind-and-the-wave.webp",
-    "sha256": "181cd17833cde8b273cd5163b503e06778bce6b44d5bc838068560587a27ab9f",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q18156909",
+    "sha256": "15e9e40991784236af24e478145f97a19bd062179ae4972847d484a8cad36a94",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.273,
+      0.296,
+      0.431,
+      0.367,
+      1.5
+    ],
     "url": "./artist-photos/the-wind-and-the-wave.webp"
   },
   "the-wombats": {
@@ -16895,38 +23800,59 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "39a3d17a35c80ff9f5d84bfaac01732abb7ae9b8dd04e858fc2aad2cc3a38030",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1347289",
+    "face": [
+      0.247,
+      0.319,
+      0.506,
+      0.254,
+      1.506
+    ],
     "url": "./artist-photos/the-wombats.webp"
   },
   "third-eye-blind": {
     "artist": "Third Eye Blind",
-    "author": "Benjamin D. Esham ( bdesham )",
+    "author": "Nan Palmero",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Third_Eye_Blind_at_SUNY_Geneseo.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:57:27.676Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stephan_Jenkins_2012.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/third-eye-blind.webp",
-    "sha256": "7ea4e07a45089401b836892b13c1ab042aff53ae93c9196a0f04a44e72f653e8",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "f998ef24a5d711d5cf8f15dc59fe4f6485c583f51810c636608e4024cd9cf3f5",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1155385",
+    "face": [
+      0.472,
+      0.151,
+      0.235,
+      0.265,
+      1.124
+    ],
     "url": "./artist-photos/third-eye-blind.webp"
   },
   "thirty-seconds-to-mars": {
     "artist": "THIRTY SECONDS TO MARS",
-    "author": "Pawel Maryanov",
+    "author": "JASON ANFINSEN",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirty_Seconds_to_Mars,_Moscow_(3).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:57:34.172Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leto_brothers_2009_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/thirty-seconds-to-mars.webp",
-    "sha256": "739b5a9f1464b7ae01e6255825217a89003492a7cf43d89cdcb6b1409446e4b1",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "dddfd5e993e2fe3064878a6f0fca4894b17d22454ac9e806ade894009628cd3d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q40585",
+    "face": [
+      0.179,
+      0.295,
+      0.199,
+      0.272,
+      1.366
+    ],
     "url": "./artist-photos/thirty-seconds-to-mars.webp"
   },
   "three-6-mafia": {
@@ -16943,6 +23869,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fbf5df5a3ee5ac3776fb3e591d8201ad899b7ef299d92b42161a55c39d7d459d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1027165",
+    "face": [
+      0.368,
+      0.1,
+      0.1,
+      0.153,
+      1.529
+    ],
     "url": "./artist-photos/three-6-mafia.webp"
   },
   "thunderpussy": {
@@ -16959,6 +23892,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3a7071cf32ee48fd49fbba372d7a3fb8105720540651bf05693f133ecad8657b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56290619",
+    "face": [
+      0.615,
+      0.36,
+      0.053,
+      0.066,
+      1.25
+    ],
     "url": "./artist-photos/thunderpussy.webp"
   },
   "tierra-whack": {
@@ -16975,6 +23915,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cfe2c4a403cc1d2773452ff74824a96f4fc53778aad8aec20d2ab1b3bc93dbeb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56292576",
+    "face": [
+      0.429,
+      0.403,
+      0.183,
+      0.129,
+      0.707
+    ],
     "url": "./artist-photos/tierra-whack.webp"
   },
   "tiga": {
@@ -16991,22 +23938,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4061f05cf640858990b37391d714ed9b5e0342540372b2dfc6a46d6b1c65769d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q725341",
+    "face": [
+      0.286,
+      0.057,
+      0.118,
+      0.158,
+      1.333
+    ],
     "url": "./artist-photos/tiga.webp"
   },
   "timmy-trumpet": {
     "artist": "Timmy Trumpet",
-    "author": "Q1q2q3qwertz",
+    "author": "Lennert Kools",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timmy_Trumpet_%40_Airbeat_One_2017.png",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T09:58:13.256Z",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timmy-Trumpet-WIkipedia.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/timmy-trumpet.webp",
-    "sha256": "3e547549c11717fe9b87d58ab055f1a60286e7d45aef740432095a619c54a9a2",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "74f6f94c67d4057be332adc41dadd79e6e711bb568a13fb75715e57ee87502a0",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7806850",
+    "face": [
+      0.426,
+      0.111,
+      0.198,
+      0.158,
+      0.8
+    ],
     "url": "./artist-photos/timmy-trumpet.webp"
   },
   "tkay-maidza": {
@@ -17023,6 +23984,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e8e5cbb76753184abee165e6f8f103278063d48ccd15106b0dde0702df605e10",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19666630",
+    "face": [
+      0.256,
+      0.379,
+      0.138,
+      0.156,
+      1.129
+    ],
     "url": "./artist-photos/tkay-maidza.webp"
   },
   "todd-terry": {
@@ -17039,6 +24007,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a54900169eeb7d38047361c5e574a663493ec3076b0ae2d2dc2d23975dd34d9b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1253645",
+    "face": [
+      0.195,
+      0.245,
+      0.632,
+      0.442,
+      0.7
+    ],
     "url": "./artist-photos/todd-terry.webp"
   },
   "tokimonsta": {
@@ -17071,6 +24046,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1074e686d44b1b4643c6ac64f89322ee346bd90dcace08ead484de5996a7caf5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4027095",
+    "face": [
+      0.423,
+      0.302,
+      0.206,
+      0.138,
+      0.667
+    ],
     "url": "./artist-photos/tom-odell.webp"
   },
   "toman": {
@@ -17087,6 +24069,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "05708dabe1a79e7afd42283b9e9be6c9f735a746dec9461e7639c785e1c8c9ec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q134367438",
+    "face": [
+      0.284,
+      0.195,
+      0.136,
+      0.204,
+      1.502
+    ],
     "url": "./artist-photos/toman.webp"
   },
   "tony-junior": {
@@ -17103,6 +24092,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cba4ae4e58a9a3772150c9084a2ebb7213caedaf6a59f67d765715f0f31c30ba",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17332887",
+    "face": [
+      0.641,
+      0.206,
+      0.067,
+      0.101,
+      1.502
+    ],
     "url": "./artist-photos/tony-junior.webp"
   },
   "too-hort": {
@@ -17119,6 +24115,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c27040b04a2e26424807863a53edf61eabc4cd82dee81982d5bc4a9f7f972790",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q158223",
+    "face": [
+      0.224,
+      0.152,
+      0.177,
+      0.142,
+      0.8
+    ],
     "url": "./artist-photos/too-hort.webp"
   },
   "toosii": {
@@ -17135,6 +24138,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "21f3fe0141f002a2f38c3f15cad5695faedef00610c750ca95f316518e0de9da",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q106725126",
+    "face": [
+      0.538,
+      0.361,
+      0.321,
+      0.285,
+      0.889
+    ],
     "url": "./artist-photos/toosii.webp"
   },
   "topaz-jones": {
@@ -17151,6 +24161,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "294a09d2f82aaa00de37d095ce0156a4877542eff0f81167b265d92e3a7637fb",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q114267567",
+    "face": [
+      0.365,
+      0.222,
+      0.135,
+      0.092,
+      0.681
+    ],
     "url": "./artist-photos/topaz-jones.webp"
   },
   "tor-miller": {
@@ -17167,6 +24184,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0d1f13f08053f43bf910d76ae70e19632d62404ab9c831240a342fb6e636c1f7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19667496",
+    "face": [
+      0.553,
+      0.295,
+      0.033,
+      0.049,
+      1.462
+    ],
     "url": "./artist-photos/tor-miller.webp"
   },
   "toro-y-moi": {
@@ -17183,6 +24207,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d3b7b938647740b88d81fb7438c9693845d0f6d636541c8da8214bde23f1cb0e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1590013",
+    "face": [
+      0.236,
+      0.214,
+      0.322,
+      0.272,
+      0.843
+    ],
     "url": "./artist-photos/toro-y-moi.webp"
   },
   "totally-enormous-extinct-dinosaurs": {
@@ -17199,6 +24230,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "06923898400126bd26ee124e54b99e6be7b791ab1c4f445aef6b4d4a76d97030",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7828198",
+    "face": [
+      0.286,
+      0.292,
+      0.177,
+      0.14,
+      0.795
+    ],
     "url": "./artist-photos/totally-enormous-extinct-dinosaurs.webp"
   },
   "tove-lo": {
@@ -17215,6 +24253,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "46cf628a5b48cb76d6fb836ff378a762cfa5775182ac67d0c063fa1d5d7e19ca",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15948790",
+    "face": [
+      0.289,
+      0.216,
+      0.32,
+      0.213,
+      0.667
+    ],
     "url": "./artist-photos/tove-lo.webp"
   },
   "tracy-bonham": {
@@ -17231,6 +24276,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "14e9e8758cf8d360c30fd5df53801b8df2ed1003bf73672f6809cec335f93add",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2957248",
+    "face": [
+      0.388,
+      0.146,
+      0.15,
+      0.095,
+      0.633
+    ],
     "url": "./artist-photos/tracy-bonham.webp"
   },
   "trampled-by-turtles": {
@@ -17247,6 +24299,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "94def34c6e89d3c69f26a18b14144a3bbbceab14e3c443efd787c661504c48aa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3537022",
+    "face": [
+      0.408,
+      0.107,
+      0.382,
+      0.278,
+      1.497
+    ],
     "url": "./artist-photos/trampled-by-turtles.webp"
   },
   "travis-scott": {
@@ -17263,6 +24322,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4905fae16efb8ed284ba95ba061de9feecddf9e330af4544f3fcb961b333d182",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q13605596",
+    "face": [
+      0.216,
+      0.215,
+      0.364,
+      0.242,
+      0.666
+    ],
     "url": "./artist-photos/travis-scott.webp"
   },
   "tritonal": {
@@ -17279,6 +24345,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f574f0cc77ffe1f3488ad4ca27b21349ca788edfa87e2b8c824f4e354217b0fd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4051786",
+    "face": [
+      0.252,
+      0.318,
+      0.391,
+      0.262,
+      1.502
+    ],
     "url": "./artist-photos/tritonal.webp"
   },
   "trixie-mattel": {
@@ -17295,6 +24368,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "50924100dd57b0f0440ac49526f87f68c743811e6e7f8c2c5c5ba053165e252f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23905339",
+    "face": [
+      0.294,
+      0.176,
+      0.198,
+      0.18,
+      0.911
+    ],
     "url": "./artist-photos/trixie-mattel.webp"
   },
   "troyboi": {
@@ -17311,6 +24391,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1417ae189f0363c757eb0110c2cee7e82cde190f5ad490bfe20cb771f291e779",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26214698",
+    "face": [
+      0.49,
+      0.251,
+      0.107,
+      0.099,
+      0.923
+    ],
     "url": "./artist-photos/troyboi.webp"
   },
   "tucker-beathard": {
@@ -17327,6 +24414,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4b3743f5eaa378b2933e829422c719fbacfe2fad152b0a16194525293ebd682d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23887725",
+    "face": [
+      0.589,
+      0.149,
+      0.111,
+      0.118,
+      1.064
+    ],
     "url": "./artist-photos/tucker-beathard.webp"
   },
   "tune-yards": {
@@ -17343,6 +24437,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d7ba8a6415b58063498c7db70befaf1ad6f2bd87319926a2bb2d9b739bc37523",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2120656",
+    "face": [
+      0.464,
+      0.203,
+      0.389,
+      0.389,
+      1
+    ],
     "url": "./artist-photos/tune-yards.webp"
   },
   "turnover": {
@@ -17359,6 +24460,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "351bc7d06cffb1c2ef2dbc6156154fd81b71ec3ae960219db19400abb975510c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18719132",
+    "face": [
+      0.49,
+      0.085,
+      0.093,
+      0.139,
+      1.497
+    ],
     "url": "./artist-photos/turnover.webp"
   },
   "turnpike-troubadours": {
@@ -17375,6 +24483,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1478ac43ac7d2f6686fef83ae2505eb36e01816954d3590cd9bade23b5a7bca7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7856100",
+    "face": [
+      0.424,
+      0.31,
+      0.517,
+      0.203,
+      1.779
+    ],
     "url": "./artist-photos/turnpike-troubadours.webp"
   },
   "twenty-one-pilots": {
@@ -17391,6 +24506,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "3e1dd3b41e028edf21bf8bcb1d218a4b58954c40107d5705da2b08a4dc9ea537",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7857806",
+    "face": [
+      0.255,
+      0.162,
+      0.433,
+      0.169,
+      0.75
+    ],
     "url": "./artist-photos/twenty-one-pilots.webp"
   },
   "twin-forks": {
@@ -17407,6 +24529,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "c745ce40628b804c1d5fc046793af943eb5991c45988904e900b5f4a6fbc7445",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16744049",
+    "face": [
+      0.1,
+      0.076,
+      0.6,
+      0.299,
+      0.951
+    ],
     "url": "./artist-photos/twin-forks.webp"
   },
   "twin-shadow": {
@@ -17423,22 +24552,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "38ac8424d6b9bf9864a82151261531a8f222967c43379e16f511614410277ed2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q605129",
+    "face": [
+      0.292,
+      0.268,
+      0.2,
+      0.155,
+      0.773
+    ],
     "url": "./artist-photos/twin-shadow.webp"
   },
   "two-door-cinema-club": {
     "artist": "Two Door Cinema Club",
-    "author": "Gertrude Key",
+    "author": "Anna Hanks",
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_door_cinema_club,_Kitsune,_bluebird.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:54:37.728Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Positivus_2013_Two_Door_Cinema_Club_(9958251134).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.308Z",
     "allowExport": false,
     "asset": "artist-photos/two-door-cinema-club.webp",
-    "sha256": "83a3a87060504e3e058deae2474e21d0ab3bc423b76ebff50f99d59b451b8056",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "47c96d53435e776302b9ce75893afdb84ea048e734c7b953a73db99c8e7077cc",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q777302",
+    "face": [
+      0.357,
+      0.21,
+      0.093,
+      0.139,
+      1.502
+    ],
     "url": "./artist-photos/two-door-cinema-club.webp"
   },
   "tydi": {
@@ -17455,6 +24598,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fbf9c0d30a94ca2bb46aa2370e9d8068c6616ef387bc3e3babd1ae07ba431159",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q288904",
+    "face": [
+      0.365,
+      0.286,
+      0.137,
+      0.109,
+      0.795
+    ],
     "url": "./artist-photos/tydi.webp"
   },
   "tyla-yaweh": {
@@ -17471,6 +24621,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "bdc511a9aca03e9b27299d41010d9124d0f696c832294c58a7a4c45208cc0664",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q61978150",
+    "face": [
+      0.324,
+      0.224,
+      0.171,
+      0.115,
+      0.668
+    ],
     "url": "./artist-photos/tyla-yaweh.webp"
   },
   "tyler-childers": {
@@ -17487,6 +24644,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6323672b0b490885b0ce1cc8fb6938708b2dd898375c4ecba1249fa9f4decc33",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q41278078",
+    "face": [
+      0.31,
+      0.364,
+      0.349,
+      0.232,
+      0.667
+    ],
     "url": "./artist-photos/tyler-childers.webp"
   },
   "tyler-hubbard": {
@@ -17503,6 +24667,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1a723dbc012fb9980db48ceebc0a23baf23b75f905644bbcd78345af2603bf21",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20740966",
+    "face": [
+      0.391,
+      0.219,
+      0.189,
+      0.189,
+      1
+    ],
     "url": "./artist-photos/tyler-hubbard.webp"
   },
   "tyler-the-creator": {
@@ -17519,6 +24690,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7066a98b5c0036dbd58622c700607cc843695b0e32fe0355ec6dc141a73b00df",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q167635",
+    "face": [
+      0.326,
+      0.269,
+      0.507,
+      0.367,
+      0.724
+    ],
     "url": "./artist-photos/tyler-the-creator.webp"
   },
   "ucast": {
@@ -17535,6 +24713,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7a0fbcf68dd211d8f3063de253486f4788c493bbc88f8b453c7d985a849ccb7f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17513738",
+    "face": [
+      0.334,
+      0.148,
+      0.309,
+      0.232,
+      0.75
+    ],
     "url": "./artist-photos/ucast.webp"
   },
   "uncle-waffles": {
@@ -17551,6 +24736,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "862fe58ae66a631b5d6c41c26a517113b89eba546ea49dbb6a9625bbbbf2fc95",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109406884",
+    "face": [
+      0.418,
+      0.327,
+      0.142,
+      0.113,
+      0.8
+    ],
     "url": "./artist-photos/uncle-waffles.webp"
   },
   "underscores": {
@@ -17567,6 +24759,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "829f7c1983b32569b830973423b0f7ca1c4b02e571fdab5d58d4dd783aaa18d6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110852201",
+    "face": [
+      0.203,
+      0.257,
+      0.262,
+      0.17,
+      0.651
+    ],
     "url": "./artist-photos/underscores.webp"
   },
   "unknown-mortal-orchestra": {
@@ -17583,6 +24782,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "1715f93dc1788d22f02a91d5723d897dd947a58c9d38774528d49e727fc0d268",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7896966",
+    "face": [
+      0.261,
+      0.145,
+      0.24,
+      0.16,
+      0.665
+    ],
     "url": "./artist-photos/unknown-mortal-orchestra.webp"
   },
   "valentino-khan": {
@@ -17599,6 +24805,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d60878c1ae231a678f3ccb7a1811a104a98dd378cd7354d82e6f97f57c261dc6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22005805",
+    "face": [
+      0.254,
+      0.193,
+      0.185,
+      0.152,
+      0.825
+    ],
     "url": "./artist-photos/valentino-khan.webp"
   },
   "valerie-june": {
@@ -17615,6 +24828,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "826411e3855dd7bde97e23a515aade551bfdac16f5116e2dbb88316eff75a937",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7911294",
+    "face": [
+      0.369,
+      0.32,
+      0.267,
+      0.189,
+      0.706
+    ],
     "url": "./artist-photos/valerie-june.webp"
   },
   "vance-joy": {
@@ -17631,6 +24851,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d53cb2f106f4770ee961ae76072f7e5acb2ed7c90bf8b7c7bbfe2bc53245ebce",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15044005",
+    "face": [
+      0.405,
+      0.114,
+      0.196,
+      0.13,
+      0.667
+    ],
     "url": "./artist-photos/vance-joy.webp"
   },
   "vanessa-zamora": {
@@ -17647,6 +24874,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fcf0b5e8a1c6b45984e44d60e38e8f45e2df870fb92f1ad3f25d195db15193aa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q19004550",
+    "face": [
+      0.504,
+      0.147,
+      0.32,
+      0.213,
+      0.667
+    ],
     "url": "./artist-photos/vanessa-zamora.webp"
   },
   "verite": {
@@ -17663,22 +24897,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "99862ce2c20e5b92b275c5fdd61df586448b3ba816a28733c7f1600b6fc89ca9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q20880877",
+    "face": [
+      0.478,
+      0.073,
+      0.209,
+      0.167,
+      0.8
+    ],
     "url": "./artist-photos/verite.webp"
   },
   "vertical-horizon": {
     "artist": "Vertical Horizon",
-    "author": "Mira Hartford",
+    "author": "Andrew Skiver",
     "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vertical_Horizon_in_2010.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:56:15.203Z",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vertical_Horizon_at_4th_of_July_Celebration_at_MCB_Camp_Lejeune_(Matt_Scannell).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.309Z",
     "allowExport": false,
     "asset": "artist-photos/vertical-horizon.webp",
-    "sha256": "b9bc06a77c6e1b4f3e54b2023e2b3afc100794adc25fb141d462c25d4f3646ea",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "8f1126bf5499a9c884150c91e17365d990c5c72d9dec85b99adb9579f42f7bff",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2061582",
+    "face": [
+      0.476,
+      0.2,
+      0.161,
+      0.107,
+      0.667
+    ],
     "url": "./artist-photos/vertical-horizon.webp"
   },
   "viagra-boys": {
@@ -17695,6 +24943,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "61f70b015f3653cc766bd929dd258f7a3816723d33a47634c36d54f1a64a73ec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q60970146",
+    "face": [
+      0.613,
+      0.237,
+      0.094,
+      0.141,
+      1.506
+    ],
     "url": "./artist-photos/viagra-boys.webp"
   },
   "vic-mensa": {
@@ -17711,6 +24966,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "dddb763370ff5b3825f6d7f375cdb8d54d1c6e78247027e15c0216e563c4bfec",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16235952",
+    "face": [
+      0.271,
+      0.17,
+      0.224,
+      0.225,
+      1.004
+    ],
     "url": "./artist-photos/vic-mensa.webp"
   },
   "vieze-asbak": {
@@ -17727,6 +24989,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "19151fc547ef2e6f02eca7631b9321fa9c1af132017432912c2794106ecc4d40",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124337632",
+    "face": [
+      0.621,
+      0.302,
+      0.096,
+      0.064,
+      0.667
+    ],
     "url": "./artist-photos/vieze-asbak.webp"
   },
   "vince-staples": {
@@ -17743,6 +25012,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d74391e66766ccfb2f38e314b510075d823d5792dcbe8b5e7206687cbc2f41dd",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q16235863",
+    "face": [
+      0.368,
+      0.245,
+      0.263,
+      0.227,
+      0.864
+    ],
     "url": "./artist-photos/vince-staples.webp"
   },
   "vintage-trouble": {
@@ -17759,6 +25035,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d8671ed4c1f1ed7f507eaef0307bf2207ab63e5c6f56d4e5ac9d0f4ecae24f2e",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7932854",
+    "face": [
+      0.131,
+      0.288,
+      0.657,
+      0.085,
+      1.25
+    ],
     "url": "./artist-photos/vintage-trouble.webp"
   },
   "virtual-riot": {
@@ -17775,6 +25058,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9976c863a78d0f5a9c189298e402c3d45c45979ef91bf42362391b5b926970b2",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17125764",
+    "face": [
+      0.267,
+      0.224,
+      0.511,
+      0.368,
+      0.72
+    ],
     "url": "./artist-photos/virtual-riot.webp"
   },
   "vlad-holiday": {
@@ -17791,6 +25081,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e5b3d8cbdef1bdccdf0e8027e32836aef370bf3e439f9874f6c560a02eeb1fc0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q29452206",
+    "face": [
+      0.426,
+      0.226,
+      0.156,
+      0.234,
+      1.502
+    ],
     "url": "./artist-photos/vlad-holiday.webp"
   },
   "vulfpeck": {
@@ -17807,22 +25104,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9c2a10df2c193dfd68b3c0332362fa7b274330dc37dd17df7a07261fc7c96777",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17091147",
+    "face": [
+      0.182,
+      0.266,
+      0.094,
+      0.12,
+      1.282
+    ],
     "url": "./artist-photos/vulfpeck.webp"
   },
   "w-and-w": {
     "artist": "W&W",
-    "author": "Q1q2q3qwertz",
+    "author": "Bulatrus",
     "source": "commons",
     "license": "CC-BY-SA-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:W%26W_%40_Airbeat_One_2016.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:57:20.232Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DJ-duo_W%26W.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.309Z",
     "allowExport": false,
     "asset": "artist-photos/w-and-w.webp",
-    "sha256": "5a0641b9cfb4dc2079cac9b727cae85e30aa0b512eeab8b8acdf0ba86c228b9d",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "0958783d10c8e631e4f52afe7359f8881aba5cbb8798ba71af9c45e8b77f3e6e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1891477",
+    "face": [
+      0.125,
+      0.288,
+      0.684,
+      0.085,
+      0.8
+    ],
     "url": "./artist-photos/w-and-w.webp"
   },
   "walk-off-the-earth": {
@@ -17839,22 +25150,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "06d78cd8fbcc0104a2cfa24393c7029c40855328fea4dc19041a45963523e26a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q373962",
+    "face": [
+      0.213,
+      0.208,
+      0.625,
+      0.124,
+      0.667
+    ],
     "url": "./artist-photos/walk-off-the-earth.webp"
   },
   "walk-the-moon": {
     "artist": "WALK THE MOON",
-    "author": "Danazar",
+    "author": "Neon Tommy",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walk_the_Moon_-_2019_Houston_Love_Street_Music_Fest.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:57:33.237Z",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walk_The_Moon_Poses_For_Cameras.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.310Z",
     "allowExport": false,
     "asset": "artist-photos/walk-the-moon.webp",
-    "sha256": "962ced0a3f553efdb19386ef16d21757b06422da53ca3b12164c603609048d45",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "0d9a51c4755bda71bd8a083180556ab48de0bb92a2321e4d4bf3a56f336e1a0d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3653206",
+    "face": [
+      0.219,
+      0.232,
+      0.591,
+      0.201,
+      1.333
+    ],
     "url": "./artist-photos/walk-the-moon.webp"
   },
   "wallows": {
@@ -17871,6 +25196,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4c4647509b28ba21453c2a56d46a9b792f9deb90251f77aedcbfcefa32668a0c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55184769",
+    "face": [
+      0.211,
+      0.231,
+      0.49,
+      0.258,
+      1.502
+    ],
     "url": "./artist-photos/wallows.webp"
   },
   "walt-disco": {
@@ -17887,6 +25219,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "09a3e0d8bd429f09cb7743265da3b193c84a8e76a797616da1bf19f23868a51c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q137842967",
+    "face": [
+      0.174,
+      0.136,
+      0.466,
+      0.125,
+      1.502
+    ],
     "url": "./artist-photos/walt-disco.webp"
   },
   "wasia-project": {
@@ -17903,6 +25242,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8c3223b6da2454b20339f836d1c1da58ee705f8256b66082dc3f7a7de91105b8",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q111865044",
+    "face": [
+      0.284,
+      0.269,
+      0.458,
+      0.234,
+      1.779
+    ],
     "url": "./artist-photos/wasia-project.webp"
   },
   "wasted-penguinz": {
@@ -17919,6 +25265,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "164a7f5d97dd4c8fb9d4f224d0fa7c9289d4eee2ecb58cb963833c47adccfec0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2547746",
+    "face": [
+      0.216,
+      0.168,
+      0.513,
+      0.176,
+      0.667
+    ],
     "url": "./artist-photos/wasted-penguinz.webp"
   },
   "waxahatchee": {
@@ -17935,6 +25288,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0e988727b8dd4c89637fdf9e8de34b507a2830ae97bc17936b6ae11cda07cca0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7975703",
+    "face": [
+      0.379,
+      0.259,
+      0.081,
+      0.122,
+      1.502
+    ],
     "url": "./artist-photos/waxahatchee.webp"
   },
   "waylon-wyatt": {
@@ -17951,38 +25311,61 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "b8f278bcf3bde01574250f246e950236337da0f42247881cc840b8a0f948d5f5",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q136352160",
+    "face": [
+      0.397,
+      0.188,
+      0.303,
+      0.17,
+      0.562
+    ],
     "url": "./artist-photos/waylon-wyatt.webp"
   },
   "welshly-arms": {
     "artist": "Welshly Arms",
-    "author": "Stefan Brending ( 2eight )",
-    "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_RiP_-_Welshly_Arms_-_by_2eight_-_DSC0141.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:58:18.734Z",
+    "publisher": "Welshly Arms",
+    "publisherRole": "artist",
+    "author": "Welshly Arms",
+    "source": "official",
+    "sourceUrl": "https://www.welshlyarms.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/62c87ef46230a00a72983732/1531532e-3d0e-4086-8dda-045378fc82bd/welshly+4.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/welshly-arms.webp",
-    "sha256": "9bdf8d8e9b4ac94f71af0634f77a8e7d099e88d7341daf1f14978518fe927cd0",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q28452843",
+    "sha256": "ceb5772e5902a01a076dc53245e3b6f6802a88d71e254393bb516d42a7793acf",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.239,
+      0.317,
+      0.485,
+      0.142,
+      1.5
+    ],
     "url": "./artist-photos/welshly-arms.webp"
   },
   "wet-leg": {
     "artist": "Wet Leg",
     "author": "Raph_PH",
     "source": "commons",
-    "license": "CC-BY-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wet_Leg_-_Royal_Albert_Hall_-_Thursday_13th_November_2025.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:58:25.252Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wet_Leg_(2022).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.310Z",
     "allowExport": false,
     "asset": "artist-photos/wet-leg.webp",
-    "sha256": "2446c3a47b8700b98d7f36a0c680b3287a5c0e9001ea710740af7ef03a38e9eb",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "b56f1c9355ab30e8bc5debea63f118dc92fcfa0c76d27dc239eafbba847b11e5",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q107475751",
+    "face": [
+      0.092,
+      0.368,
+      0.652,
+      0.172,
+      1.466
+    ],
     "url": "./artist-photos/wet-leg.webp"
   },
   "weyes-blood": {
@@ -17999,6 +25382,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "70ad00a594b769178892a90f4bcfb98c8ab7380cabd17fc07a39479fd282edcf",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q26924937",
+    "face": [
+      0.23,
+      0.135,
+      0.184,
+      0.179,
+      0.973
+    ],
     "url": "./artist-photos/weyes-blood.webp"
   },
   "whethan": {
@@ -18015,6 +25405,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "9762ef2b94383d9f7295900ca2a60f357ddef59713f93674ba658bcfb1413da0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28748039",
+    "face": [
+      0.59,
+      0.296,
+      0.054,
+      0.082,
+      1.502
+    ],
     "url": "./artist-photos/whethan.webp"
   },
   "whiskey-myers": {
@@ -18031,22 +25428,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "658983292e7c8625bf02d125d4d3a6ad7fc374210b68bf39cc1868bc1a0bd092",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7993887",
+    "face": [
+      0.124,
+      0.226,
+      0.758,
+      0.214,
+      1
+    ],
     "url": "./artist-photos/whiskey-myers.webp"
   },
   "white-denim": {
     "artist": "White Denim",
-    "author": "Crunchcrackle",
+    "author": "Man Alive!",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WhiteDenimAtThaliaHall2016.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:58:51.271Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Denim_BML_2011.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.310Z",
     "allowExport": false,
     "asset": "artist-photos/white-denim.webp",
-    "sha256": "80f562de7441f4e83655b3ca77c48f2442b37a74792d55c2ba3f5906fcc34430",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "4bc11791e1b638d2ab6c53434e021e741ba9473bf6840101073890dcc878b834",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4053105",
+    "face": [
+      0.279,
+      0.107,
+      0.183,
+      0.244,
+      1.333
+    ],
     "url": "./artist-photos/white-denim.webp"
   },
   "white-reaper": {
@@ -18063,22 +25474,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "07b5c4873c3e6ba2921b1b6ceb717c9544e9f6db670cc61ce3d0e641a9c2ea3c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q22026280",
+    "face": [
+      0.217,
+      0.34,
+      0.578,
+      0.165,
+      1.502
+    ],
     "url": "./artist-photos/white-reaper.webp"
   },
   "whomadewho": {
     "artist": "WHOMADEWHO",
-    "author": "Kai kestner",
+    "author": "User:JoeJoeJoe93",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:15-07-31_Rocken_am_Brocken_Whomadewho_13.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:59:04.286Z",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WhoMadeWho_(10).JPG",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.310Z",
     "allowExport": false,
     "asset": "artist-photos/whomadewho.webp",
-    "sha256": "0e8ce737578b1ed055b9f9f33dc2e2b53cc1f63d26044b443daccf110d280884",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "b56e99b39023cf18dd2235daef719ff231dc043cf59f4815a13aaac88e14bfbe",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1545212",
+    "face": [
+      0.194,
+      0.201,
+      0.056,
+      0.084,
+      1.502
+    ],
     "url": "./artist-photos/whomadewho.webp"
   },
   "widowspeak": {
@@ -18087,14 +25512,21 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "source": "commons",
     "license": "CC-BY-2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Widowspeak_2024_in_the_UK.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T10:59:10.797Z",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Widowspeak_(53618701982).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.310Z",
     "allowExport": false,
     "asset": "artist-photos/widowspeak.webp",
-    "sha256": "93277fac658907b5c0e1c168869741b04eb45edf3e8d26bedb389de86f9fb28e",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "c6e193bc80e39398eaf5794321b6260af4b269b4fec1e684141d079ec9653cf1",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q7998825",
+    "face": [
+      0.176,
+      0.084,
+      0.401,
+      0.209,
+      1.502
+    ],
     "url": "./artist-photos/widowspeak.webp"
   },
   "wilco": {
@@ -18111,6 +25543,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "78796256b85cd273fc2e64e14bea21c61503828dd8d1059b065c3ed7dadec3a1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q637771",
+    "face": [
+      0.317,
+      0.113,
+      0.427,
+      0.195,
+      1.502
+    ],
     "url": "./artist-photos/wilco.webp"
   },
   "wild-belle": {
@@ -18127,6 +25566,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "cea0bf3be0f9fd08f35c76d3f4653bb8e5905c115392e4558dfc350f532d8233",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q8000526",
+    "face": [
+      0.472,
+      0.334,
+      0.393,
+      0.116,
+      1.333
+    ],
     "url": "./artist-photos/wild-belle.webp"
   },
   "wild-cub": {
@@ -18159,6 +25605,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ffd506d2f1f71f6662a7b43d5db267f8edaddde215c114113050126abdf2d93b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q4019781",
+    "face": [
+      0.335,
+      0.104,
+      0.113,
+      0.17,
+      1.497
+    ],
     "url": "./artist-photos/wild-nothing.webp"
   },
   "wilderado": {
@@ -18175,6 +25628,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "374adb3346478b30359de4f144bffb7dbe0a0fb590aef56b400376e15896c8e3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q65044474",
+    "face": [
+      0.333,
+      0.151,
+      0.396,
+      0.667,
+      1.355
+    ],
     "url": "./artist-photos/wilderado.webp"
   },
   "wildstylez": {
@@ -18191,6 +25651,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "29cc984af5f8a9c4e02fc97b899823cd48fb182292b2299fee8d1508bba66675",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1395589",
+    "face": [
+      0.225,
+      0.288,
+      0.273,
+      0.41,
+      1.502
+    ],
     "url": "./artist-photos/wildstylez.webp"
   },
   "willie-nelson": {
@@ -18207,6 +25674,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "6c0537d90920da01d8821ea87de2b26cb165a2a9772683352eb34ef3a6fadaa9",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q206112",
+    "face": [
+      0.416,
+      0.185,
+      0.172,
+      0.146,
+      0.85
+    ],
     "url": "./artist-photos/willie-nelson.webp"
   },
   "wizthemc": {
@@ -18223,6 +25697,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fab343ccfc3700f96fdb9bc989565d14f07801aade38c3d72ecb3ce941c07305",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q116754008",
+    "face": [
+      0.435,
+      0.308,
+      0.066,
+      0.037,
+      0.562
+    ],
     "url": "./artist-photos/wizthemc.webp"
   },
   "wolf-alice": {
@@ -18239,6 +25720,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2f56f94b17fd52aa0e7b454d9503b6b85ae7f1869d9bea458fd35afb23ab9966",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q8029799",
+    "face": [
+      0.269,
+      0.15,
+      0.406,
+      0.237,
+      1.603
+    ],
     "url": "./artist-photos/wolf-alice.webp"
   },
   "wrabel": {
@@ -18255,6 +25743,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "0cb77112fbc6d5759ac37ed91e409091f7f859dbd38a67bf55d8459bb00d3fe1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15844825",
+    "face": [
+      0.399,
+      0.26,
+      0.162,
+      0.13,
+      0.8
+    ],
     "url": "./artist-photos/wrabel.webp"
   },
   "wuki": {
@@ -18271,22 +25766,38 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "573e621e4679c07d6e1a000a97917f333af5c28c2cda16850ec7471e9c5e6a28",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q36065176",
+    "face": [
+      0.394,
+      0.211,
+      0.273,
+      0.411,
+      1.502
+    ],
     "url": "./artist-photos/wuki.webp"
   },
   "x-ambassadors": {
     "artist": "X Ambassadors",
-    "author": "Abby Gillardi",
-    "source": "commons",
-    "license": "CC-BY-2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:X_Ambassadors-3296_(23671542379).jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T11:00:35.309Z",
+    "publisher": "X Ambassadors",
+    "publisherRole": "artist",
+    "author": "X Ambassadors",
+    "source": "official",
+    "sourceUrl": "https://xambassadors.com/",
+    "assetUrl": "https://xambassadors.com/wp-content/uploads/2023/03/Guys_Website-Banner-2-1024x576.png",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
     "allowExport": false,
     "asset": "artist-photos/x-ambassadors.webp",
-    "sha256": "ca74a7839cb6612aad049ffb43c457abf3d6c4700a1ccbedb402ef3a16e9903b",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
-    "wikidata": "Q15963313",
+    "sha256": "48031d1985b9794a2ab2f1bf3a18194b3293dd78e85d7f3e86f96b0815a0397a",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.501,
+      0.27,
+      0.285,
+      0.268,
+      1.778
+    ],
     "url": "./artist-photos/x-ambassadors.webp"
   },
   "xaviersobased": {
@@ -18303,6 +25814,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "58450c462560fb277a78d2e6c1d4f2ba4cafb485646c0e04cc05c7098be33a7c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q122731572",
+    "face": [
+      0.297,
+      0.296,
+      0.289,
+      0.288,
+      0.996
+    ],
     "url": "./artist-photos/xaviersobased.webp"
   },
   "xdinary-heroes": {
@@ -18319,6 +25837,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a1b059927818484d7f3ef738ae21bd42ac20d8325b55bf8d11496c5782e49dc7",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q109579414",
+    "face": [
+      0.406,
+      0.179,
+      0.367,
+      0.208,
+      2.008
+    ],
     "url": "./artist-photos/xdinary-heroes.webp"
   },
   "xilent": {
@@ -18335,6 +25860,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "17aa2a380b3d66d1a71838761d41b8345be204045697b51749d10a1863ea51b0",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q8044430",
+    "face": [
+      0.28,
+      0.549,
+      0.434,
+      0.434,
+      1
+    ],
     "url": "./artist-photos/xilent.webp"
   },
   "xilla": {
@@ -18351,6 +25883,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d3435574b7e48cb3ba4972b248ebf8244644b8276f4664412c9f861674d64045",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q141554101",
+    "face": [
+      0.251,
+      0.354,
+      0.427,
+      0.427,
+      1
+    ],
     "url": "./artist-photos/xilla.webp"
   },
   "yard-act": {
@@ -18367,6 +25906,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "5e3107f43a404d596057a80fec15b9f980f9da07040cdca8b12a1346d54d8eca",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110269845",
+    "face": [
+      0.225,
+      0.154,
+      0.256,
+      0.168,
+      1.502
+    ],
     "url": "./artist-photos/yard-act.webp"
   },
   "yeah-yeah-yeahs": {
@@ -18383,22 +25929,36 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "e73415f289cae6b91e1d3fa393029a1bf830ed27b1564d52cdb0498bf01fde66",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q641858",
+    "face": [
+      0.236,
+      0.137,
+      0.475,
+      0.268,
+      1.445
+    ],
     "url": "./artist-photos/yeah-yeah-yeahs.webp"
   },
   "years-and-years": {
     "artist": "Years & Years",
-    "author": "Sno",
+    "author": "Krists Luhaers",
     "source": "commons",
-    "license": "CC-BY-SA-4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Years_%26_Years_Murcia_SRN.jpg",
-    "reviewedBy": "Commons pipeline: Wikidata match",
-    "reviewedAt": "2026-11-11T11:01:27.327Z",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:POS16_F6_YEARS_%26_YEARS_7_(28134399220).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T18:58:41.310Z",
     "allowExport": false,
     "asset": "artist-photos/years-and-years.webp",
-    "sha256": "c5745fda3d4ed3d56432163008aa70cb618f8f321943b051b8e9c5e29baa8bb5",
-    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "sha256": "ae7af8d23547c8fdc32865b5fdf59cbdd5018201eddcd9120610a08257adcbcc",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q18608591",
+    "face": [
+      0.598,
+      0.215,
+      0.281,
+      0.422,
+      1.502
+    ],
     "url": "./artist-photos/years-and-years.webp"
   },
   "yellow-claw": {
@@ -18415,6 +25975,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "a6f4b0e7f0254238ff77ccec57100e9af617300b4e0aa5009f19b2c1fe6432da",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15613707",
+    "face": [
+      0.242,
+      0.364,
+      0.262,
+      0.299,
+      1.333
+    ],
     "url": "./artist-photos/yellow-claw.webp"
   },
   "yoasobi": {
@@ -18431,6 +25998,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f928fd11b28a6f74f191e1b960e9f729b3ef7e5bce4100152d638521176abf9b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q95688943",
+    "face": [
+      0.25,
+      0.126,
+      0.429,
+      0.157,
+      0.667
+    ],
     "url": "./artist-photos/yoasobi.webp"
   },
   "yoji-biomehanika": {
@@ -18447,6 +26021,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f0757e9202468d9a6ba2702cf5180cd750f908d4e04ce92b91f126d9d5eced69",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q709234",
+    "face": [
+      0.459,
+      0.268,
+      0.304,
+      0.457,
+      1.502
+    ],
     "url": "./artist-photos/yoji-biomehanika.webp"
   },
   "yolanda-be-cool": {
@@ -18463,6 +26044,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fdd66303a2a373caed4d4ee799c0fa3d7a241ed5bb3bfce6d8c2dc82b487aa1a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q1058926",
+    "face": [
+      0.311,
+      0.237,
+      0.47,
+      0.18,
+      1.502
+    ],
     "url": "./artist-photos/yolanda-be-cool.webp"
   },
   "yotto": {
@@ -18479,6 +26067,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "76c9bb8a417f3b16607ff52f7dfdbf842f4b2c2a982aa378e543f59eb42e2416",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q23664961",
+    "face": [
+      0.43,
+      0.395,
+      0.224,
+      0.336,
+      1.502
+    ],
     "url": "./artist-photos/yotto.webp"
   },
   "you-uk-yuk1mat-u": {
@@ -18495,6 +26090,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7b4447d7c55e98dd669adf8c3b72030d7be6554184838667bc9a9782561f718a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125789914",
+    "face": [
+      0.277,
+      0.259,
+      0.458,
+      0.323,
+      0.706
+    ],
     "url": "./artist-photos/you-uk-yuk1mat-u.webp"
   },
   "young-and-sick": {
@@ -18511,6 +26113,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2b75e5560bd45cfb41d2c5edef8f7fe053c06f274a5e2c77f8799ce65cf52daa",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q8057878",
+    "face": [
+      0.307,
+      0.258,
+      0.383,
+      0.388,
+      1.012
+    ],
     "url": "./artist-photos/young-and-sick.webp"
   },
   "young-the-giant": {
@@ -18527,6 +26136,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fc08a479bcf36f1f243379ecbb4e1cdc686cb367285eb7fe7d5c185b346a6abe",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q2499094",
+    "face": [
+      0.021,
+      0.515,
+      0.029,
+      0.057,
+      1.953
+    ],
     "url": "./artist-photos/young-the-giant.webp"
   },
   "yousuke-yukimatsu": {
@@ -18543,6 +26159,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7b4447d7c55e98dd669adf8c3b72030d7be6554184838667bc9a9782561f718a",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q125789914",
+    "face": [
+      0.277,
+      0.259,
+      0.458,
+      0.323,
+      0.706
+    ],
     "url": "./artist-photos/yousuke-yukimatsu.webp"
   },
   "yungblud": {
@@ -18559,6 +26182,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8a826ed62dd504e1b780f2ba64b8986aa2e8d4c1678df2d180d80dc523df314c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q47500295",
+    "face": [
+      0.432,
+      0.206,
+      0.301,
+      0.226,
+      0.751
+    ],
     "url": "./artist-photos/yungblud.webp"
   },
   "yves-tumor": {
@@ -18575,6 +26205,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "50f5b8f4b8a1a628c790fbc71271f148e8c1c5e387fbe77d110b9498bedec44c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56486752",
+    "face": [
+      0.61,
+      0.219,
+      0.229,
+      0.218,
+      0.952
+    ],
     "url": "./artist-photos/yves-tumor.webp"
   },
   "z-trip": {
@@ -18591,6 +26228,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "4ec7707ec6e7f104ed1f7f7acbb3cbbfce09a6e0d8c101ffa100517e8af6fb74",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q3700448",
+    "face": [
+      0.064,
+      0.338,
+      0.075,
+      0.194,
+      1.497
+    ],
     "url": "./artist-photos/z-trip.webp"
   },
   "zack-fox": {
@@ -18607,6 +26251,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "2d7052dc82dd62689297df5ce74ded29a63855daf66287313d957c68de417e06",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q66187282",
+    "face": [
+      0.383,
+      0.512,
+      0.049,
+      0.037,
+      0.75
+    ],
     "url": "./artist-photos/zack-fox.webp"
   },
   "zella-day": {
@@ -18639,6 +26290,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "53c4e062f26ad9c1fe5f450683e36a460e2043f630eace298b20c192f536f458",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q17649109",
+    "face": [
+      0.342,
+      0.291,
+      0.216,
+      0.359,
+      1.667
+    ],
     "url": "./artist-photos/zhu.webp"
   },
   "zoe-ko": {
@@ -18655,6 +26313,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "54490486663fe36fb2a1d93801c9fc732978bcc6a5edc7216d8f4378a3a3c73c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q123413872",
+    "face": [
+      0.481,
+      0.073,
+      0.149,
+      0.119,
+      0.8
+    ],
     "url": "./artist-photos/zoe-ko.webp"
   },
   "barry-can-t-swim": {
@@ -18671,6 +26336,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "f9f43557b7c56c4d41346aaffaf4d7708a9e3ae5a53600c2e17173991d2618c6",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q124098371",
+    "face": [
+      0.482,
+      0.153,
+      0.325,
+      0.231,
+      0.712
+    ],
     "url": "./artist-photos/barry-can-t-swim.webp"
   },
   "bayonne": {
@@ -18703,6 +26375,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d0be90af895b07e2d16a122eccd061aa5e6484df5a292fb4330605bf922fa42c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135668928",
+    "face": [
+      0.45,
+      0.118,
+      0.431,
+      0.138,
+      1.754
+    ],
     "url": "./artist-photos/cortis.webp"
   },
   "djo": {
@@ -18719,6 +26398,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "06dfcfa176d87c827d0ca79683a784321e8b1924f4f03ec2fe484b15b7451f22",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q27064031",
+    "face": [
+      0.119,
+      0.261,
+      0.531,
+      0.354,
+      0.666
+    ],
     "url": "./artist-photos/djo.webp"
   },
   "eric-slick": {
@@ -18735,6 +26421,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "77eabd67031913b6b7872c7cad5cce2c0aaebb048b36fb47ca5e86eaf8499bb3",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q51336785",
+    "face": [
+      0.353,
+      0.243,
+      0.23,
+      0.316,
+      1.377
+    ],
     "url": "./artist-photos/eric-slick.webp"
   },
   "fkj": {
@@ -18751,6 +26444,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d8f7272184aedc8065af4ee5f0a6c3a9c1f964ed7e746ca7e07b90b1752dac5d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q30457256",
+    "face": [
+      0.407,
+      0.324,
+      0.091,
+      0.142,
+      1.563
+    ],
     "url": "./artist-photos/fkj.webp"
   },
   "gelli-haha": {
@@ -18767,6 +26467,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "55ccd19fd4a09fefc4c5140c1da21ebcc63bf7a7b4746aaa10489727fad5f46b",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q135431515",
+    "face": [
+      0.342,
+      0.213,
+      0.268,
+      0.186,
+      0.692
+    ],
     "url": "./artist-photos/gelli-haha.webp"
   },
   "idriss-d": {
@@ -18783,6 +26490,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "d2d756f0934fd207df1f68362ca23ba8263fee91ecfd322f97757147d2518cde",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q110396410",
+    "face": [
+      0.468,
+      0.425,
+      0.058,
+      0.089,
+      1.538
+    ],
     "url": "./artist-photos/idriss-d.webp"
   },
   "injury-reserve": {
@@ -18799,6 +26513,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "fc2e6fe0d665bfccfe4d93ef1f8512e06fd5f16582190e9154ab00943110d410",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q24075128",
+    "face": [
+      0.222,
+      0.259,
+      0.108,
+      0.162,
+      1.502
+    ],
     "url": "./artist-photos/injury-reserve.webp"
   },
   "japanese-breakfast": {
@@ -18815,6 +26536,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "99c14246e4425694bc5863486e9fb223cce1c9c518b0c0880d59a8289c147589",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q28104185",
+    "face": [
+      0.311,
+      0.11,
+      0.086,
+      0.108,
+      1.25
+    ],
     "url": "./artist-photos/japanese-breakfast.webp"
   },
   "lp-giobbi": {
@@ -18831,6 +26559,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "7b4d8e0b641399204d00faa94c4e63620b4c0b95cc2af63bb4d2b4e4c5ad516d",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q123348009",
+    "face": [
+      0.555,
+      0.22,
+      0.156,
+      0.17,
+      1.089
+    ],
     "url": "./artist-photos/lp-giobbi.webp"
   },
   "michael-bibi": {
@@ -18863,6 +26598,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "88003c1ab4f339c9a62206d8a4f40c2ca7504253deb82d028d5e3d296ef95d08",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q66846517",
+    "face": [
+      0.426,
+      0.239,
+      0.162,
+      0.108,
+      0.667
+    ],
     "url": "./artist-photos/moon-boots.webp"
   },
   "o-a-r": {
@@ -18895,6 +26637,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "351a5a3997fdab7ad2f61933fc3bcc5f6dc4f80250422efa0ad3d6b2db29aaf1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q56377659",
+    "face": [
+      0.535,
+      0.218,
+      0.074,
+      0.111,
+      1.511
+    ],
     "url": "./artist-photos/olly-james.webp"
   },
   "ownboss": {
@@ -18911,6 +26660,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ae6753c19a9ab61f23387cc749dfc5fdbe7a54f2fd490a413c8dac99d04e6818",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q112075901",
+    "face": [
+      0.279,
+      0.148,
+      0.45,
+      0.801,
+      1.779
+    ],
     "url": "./artist-photos/ownboss.webp"
   },
   "p-nk": {
@@ -18927,6 +26683,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "8cd4210bbc2c1a74434e7a8a0d14ac7c7b350d7c44b5912fa126e9d91d0a4ac4",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q160009",
+    "face": [
+      0.166,
+      0.282,
+      0.409,
+      0.327,
+      0.8
+    ],
     "url": "./artist-photos/p-nk.webp"
   },
   "sb19": {
@@ -18943,6 +26706,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "33dc633e2077be3d9bc16c832a35d10cdf4022b533baccff45a0249044768a1c",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q75905366",
+    "face": [
+      0.267,
+      0.18,
+      0.456,
+      0.178,
+      1.779
+    ],
     "url": "./artist-photos/sb19.webp"
   },
   "sodown": {
@@ -18959,6 +26729,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "838b6f2d02994c28dffe661980d2a0fe6a7fffe0c50bc2d3c135b40241daae7f",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q55633386",
+    "face": [
+      0.344,
+      0.356,
+      0.084,
+      0.126,
+      1.502
+    ],
     "url": "./artist-photos/sodown.webp"
   },
   "sunday-1994": {
@@ -18975,6 +26752,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "14351d824aa44db0c78b0b6fe1c3bf8ef535bf9dab16c267e95dd9af67585695",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q134287184",
+    "face": [
+      0.501,
+      0.205,
+      0.063,
+      0.102,
+      1.603
+    ],
     "url": "./artist-photos/sunday-1994.webp"
   },
   "thundercat": {
@@ -18991,6 +26775,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "sha256": "ba974c8875a161381b954c948f27effef5adde271eadf5de275a5590e9e26ba1",
     "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
     "wikidata": "Q15285290",
+    "face": [
+      0.423,
+      0.172,
+      0.157,
+      0.145,
+      0.919
+    ],
     "url": "./artist-photos/thundercat.webp"
   },
   "conrad-taylor": {
@@ -19006,6 +26797,13 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/conrad-taylor.webp",
     "sha256": "9a4de1cdaccb2e3b4f2844efc25d647a1712389e95bdc124e07d9fceee3ed114",
     "changes": "Cropped to bring the face closer, resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.404,
+      0.101,
+      0.191,
+      0.153,
+      0.8
+    ],
     "url": "./artist-photos/conrad-taylor.webp"
   },
   "you-uke-yuk1mat-u": {
@@ -19021,6 +26819,5428 @@ window.PLURSKY_ARTIST_PHOTOS = {
     "asset": "artist-photos/you-uke-yuk1mat-u.webp",
     "sha256": "f727c6dc2ffef7984d0c5e43b719bba10dbbcddf2243ed2a7349729c0533da93",
     "changes": "Source portrait cropped from the Montreux #04 original on Commons; resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.276,
+      0.26,
+      0.46,
+      0.325,
+      0.706
+    ],
     "url": "./artist-photos/you-uke-yuk1mat-u.webp"
+  },
+  "angine-de-poitrine": {
+    "artist": "Angine De Poitrine",
+    "author": "p_a_h",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angine_de_Poitrine_in_May_2026_at_the_Great_Escape_53.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:09.106Z",
+    "allowExport": false,
+    "asset": "artist-photos/angine-de-poitrine.webp",
+    "sha256": "a9866a8177844a9c353e2cc77a4e4b3585e2d6c594906eef1a1af25647527a8c",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q138112351",
+    "url": "./artist-photos/angine-de-poitrine.webp"
+  },
+  "atarashii-gakko": {
+    "artist": "ATARASHII GAKKO!",
+    "author": "Sleepyfill99",
+    "source": "commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atarashii_Gakko!_performing_in_London._10th_June_2024.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:09.322Z",
+    "allowExport": false,
+    "asset": "artist-photos/atarashii-gakko.webp",
+    "sha256": "45013371f496f375b3b2b37b286f7eea1d29f73eb51cc819a08ccbd3aec46c3c",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q30937273",
+    "face": [
+      0.073,
+      0.236,
+      0.049,
+      0.106,
+      2.174
+    ],
+    "url": "./artist-photos/atarashii-gakko.webp"
+  },
+  "daddy-yankee": {
+    "artist": "Daddy Yankee",
+    "author": "Jorge Jaramillo",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0319_-_Daddy_Yankee.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:09.700Z",
+    "allowExport": false,
+    "asset": "artist-photos/daddy-yankee.webp",
+    "sha256": "73ae2e8fb214d52b5621096a6a29608533de03498c3e41bd6ccff673fabac7db",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q272591",
+    "face": [
+      0.404,
+      0.334,
+      0.166,
+      0.111,
+      0.667
+    ],
+    "url": "./artist-photos/daddy-yankee.webp"
+  },
+  "diljit-dosanjh": {
+    "artist": "Diljit Dosanjh",
+    "author": "Bollywood Hungama",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diljit_Dosanjh_grace_the_media_meet_of_Phillauri_4_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:10.247Z",
+    "allowExport": false,
+    "asset": "artist-photos/diljit-dosanjh.webp",
+    "sha256": "a85bcc5093fe602bbad47419e9d9c7d8425516e726cfd77acea5c8924322a4f9",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q5276830",
+    "face": [
+      0.297,
+      0.159,
+      0.303,
+      0.255,
+      0.842
+    ],
+    "url": "./artist-photos/diljit-dosanjh.webp"
+  },
+  "fetty-wap": {
+    "artist": "Fetty Wap",
+    "publisher": "Fetty Wap",
+    "publisherRole": "artist",
+    "author": "Fetty Wap",
+    "source": "official",
+    "sourceUrl": "https://fettywap.com/",
+    "assetUrl": "https://fettywap.com/wp-content/uploads/2026/12/Fetty-Wap-1536x1100.webp",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/fetty-wap.webp",
+    "sha256": "a4c074eab664b93be81e0416aaba33de8d268f25d592548f85272a04cdf89953",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.354,
+      0.352,
+      0.289,
+      0.403,
+      1.395
+    ],
+    "url": "./artist-photos/fetty-wap.webp"
+  },
+  "jacob-lusk": {
+    "artist": "Jacob Lusk",
+    "author": "UKinUSA",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacob_Lusk_Gershwin_Prize_2024_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:10.724Z",
+    "allowExport": false,
+    "asset": "artist-photos/jacob-lusk.webp",
+    "sha256": "99117e07c20b096c71f3c158d0532b867a16d96881b632334f2099f9462b1131",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q12486938",
+    "face": [
+      0.241,
+      0.204,
+      0.48,
+      0.363,
+      0.756
+    ],
+    "url": "./artist-photos/jacob-lusk.webp"
+  },
+  "jisoo": {
+    "artist": "JISOO",
+    "author": "티비텐 TV10",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_(12).png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:11.084Z",
+    "allowExport": false,
+    "asset": "artist-photos/jisoo.webp",
+    "sha256": "02ee18c9dadabbb2dbe016ecfcc57afa0596c124b445c8d2c41ecdcaa3019414",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q27655361",
+    "face": [
+      0.354,
+      0.109,
+      0.278,
+      0.179,
+      0.642
+    ],
+    "url": "./artist-photos/jisoo.webp"
+  },
+  "leenalchi": {
+    "artist": "LEENALCHI",
+    "author": "Stephen and Helen Jones",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leenalchi_-_WOMAD_2023_(53093069725).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:11.809Z",
+    "allowExport": false,
+    "asset": "artist-photos/leenalchi.webp",
+    "sha256": "19b5355fd2b4ded7bd73c03b0aad53525df99d68e5b8bacf270f551d0e7c3eb9",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q108208363",
+    "url": "./artist-photos/leenalchi.webp"
+  },
+  "madonna": {
+    "artist": "Madonna",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:12.138Z",
+    "allowExport": false,
+    "asset": "artist-photos/madonna.webp",
+    "sha256": "b28cbd411e928634cb021af7563f757fe1222e5c371225f165e344c541aecb8c",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q1744",
+    "face": [
+      0.428,
+      0.102,
+      0.235,
+      0.147,
+      0.625
+    ],
+    "url": "./artist-photos/madonna.webp"
+  },
+  "milo-j": {
+    "artist": "Milo J",
+    "author": "Jorge Jaramillo",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:27th_Annual_Latin_GRAMMY_Awards_-_Press_room_-_Milo_J_-_JJxFile_0021_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:12.483Z",
+    "allowExport": false,
+    "asset": "artist-photos/milo-j.webp",
+    "sha256": "2b184270f19988cc36b33aec73a669ca5e64eecfbb8631b943e19e14a2aeea73",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q120734926",
+    "face": [
+      0.308,
+      0.382,
+      0.479,
+      0.319,
+      0.667
+    ],
+    "url": "./artist-photos/milo-j.webp"
+  },
+  "pinegrove": {
+    "artist": "Pinegrove",
+    "author": "Will Fisher",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinegrove.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:12.833Z",
+    "allowExport": false,
+    "asset": "artist-photos/pinegrove.webp",
+    "sha256": "47545d85e50d446c2bdd118d590047b578aab3e37b6a70810851d8877f3a4a7d",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q21189689",
+    "face": [
+      0.461,
+      0.135,
+      0.104,
+      0.156,
+      1.502
+    ],
+    "url": "./artist-photos/pinegrove.webp"
+  },
+  "social-distortion": {
+    "artist": "Social Distortion",
+    "author": "IllaZilla",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Social_Distortion_2011-12-11_04.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:13.172Z",
+    "allowExport": false,
+    "asset": "artist-photos/social-distortion.webp",
+    "sha256": "87af04fe108be3828f92c330e785243a67f70ebab95a7066d09e646631ca4850",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q976882",
+    "url": "./artist-photos/social-distortion.webp"
+  },
+  "the-damned": {
+    "artist": "The Damned",
+    "author": "Amber",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Damned.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:13.898Z",
+    "allowExport": false,
+    "asset": "artist-photos/the-damned.webp",
+    "sha256": "b6c5915255ed82fb8ba965db7e5d22e33eb2db75f652a4e7bd23640e1bd134f0",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q940536",
+    "face": [
+      0.137,
+      0.342,
+      0.034,
+      0.045,
+      1.333
+    ],
+    "url": "./artist-photos/the-damned.webp"
+  },
+  "violet-grohl": {
+    "artist": "Violet Grohl",
+    "publisher": "Violet Grohl",
+    "publisherRole": "artist",
+    "author": "Violet Grohl",
+    "source": "official",
+    "sourceUrl": "https://www.violetgrohl.com/",
+    "assetUrl": "https://www.violetgrohl.com/wp-content/uploads/sites/20195/2026/01/hero-desktop-21-compressed-scaled.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/violet-grohl.webp",
+    "sha256": "0077a8f9378bfbaae1d79be9cb0a90823d991efe626507f59e8fe162d473c6ae",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.244,
+      0.143,
+      0.356,
+      0.694,
+      1.951
+    ],
+    "url": "./artist-photos/violet-grohl.webp"
+  },
+  "bad-gyal": {
+    "artist": "Bad Gyal",
+    "author": "Pedro J Pacheco",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_Bad_Gyal-2_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:14.598Z",
+    "allowExport": false,
+    "asset": "artist-photos/bad-gyal.webp",
+    "sha256": "0f0be60c7aa20197a4e2d831b27609b7602b3a2ad654f5eec42023daa798f772",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q25432114",
+    "face": [
+      0.222,
+      0.286,
+      0.516,
+      0.387,
+      0.75
+    ],
+    "url": "./artist-photos/bad-gyal.webp"
+  },
+  "basement": {
+    "artist": "Basement",
+    "author": "Stephanie Hahne",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basement_playing_in_Sao_Paulo,_2017.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:14.970Z",
+    "allowExport": false,
+    "asset": "artist-photos/basement.webp",
+    "sha256": "bca85450484995939021d48b2ab9e34be6d24b8d81f21ba680d6c642a005a72d",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q4866689",
+    "face": [
+      0.323,
+      0.131,
+      0.308,
+      0.291,
+      1.502
+    ],
+    "url": "./artist-photos/basement.webp"
+  },
+  "boy-harsher": {
+    "artist": "Boy Harsher",
+    "author": "GRIT PHOTOZINE",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boy_Harsher_live_at_Mars_Pub_in_February_2014.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:15.332Z",
+    "allowExport": false,
+    "asset": "artist-photos/boy-harsher.webp",
+    "sha256": "5f2a76c6cc1865949119ba4cf69ee81024f891e0f23a216ac5f4d6aa572aa08a",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q60834610",
+    "face": [
+      0.846,
+      0.458,
+      0.053,
+      0.071,
+      1.326
+    ],
+    "url": "./artist-photos/boy-harsher.webp"
+  },
+  "maneskin": {
+    "artist": "Måneskin",
+    "author": "Paolo Santambrogio",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maneskin_2018.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:15.637Z",
+    "allowExport": false,
+    "asset": "artist-photos/maneskin.webp",
+    "sha256": "e059f9a0f00631b7e0e08d6e0dc69f9d8d1537db04f878a5394996058a49f671",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q56884561",
+    "face": [
+      0.189,
+      0.219,
+      0.503,
+      0.229,
+      1.497
+    ],
+    "url": "./artist-photos/maneskin.webp"
+  },
+  "nct": {
+    "artist": "NCT",
+    "author": "뉴스인스타 (News In Star)",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NCT_going_to_a_Music_Bank_recording_in_April_2018_01.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:16.005Z",
+    "allowExport": false,
+    "asset": "artist-photos/nct.webp",
+    "sha256": "623d34c47494717a7a9c4a8cf4bf9ad262264cd6727de842cc5884b05e7fe2aa",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q23725822",
+    "face": [
+      0.211,
+      0.074,
+      0.345,
+      0.504,
+      2.075
+    ],
+    "url": "./artist-photos/nct.webp"
+  },
+  "tiffany-day": {
+    "artist": "Tiffany Day",
+    "author": "Tiffany Day",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiffany_Day_-_No_Luck_2.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:16.344Z",
+    "allowExport": false,
+    "asset": "artist-photos/tiffany-day.webp",
+    "sha256": "fc675427a250494ba9241dbbba9eb966389d970b621a7466141e996f136eddf9",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q139037843",
+    "face": [
+      0.334,
+      0.244,
+      0.326,
+      0.239,
+      0.734
+    ],
+    "url": "./artist-photos/tiffany-day.webp"
+  },
+  "weezer": {
+    "artist": "Weezer",
+    "publisher": "Weezer",
+    "publisherRole": "artist",
+    "author": "Weezer",
+    "source": "official",
+    "sourceUrl": "https://weezer.com/",
+    "assetUrl": "https://static1.squarespace.com/static/589f920415d5dbc3dda9ace2/t/6a2060c0baf50828b89c066d/1780506816189/weezer_social.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/weezer.webp",
+    "sha256": "d57f4678545a77f385e419e6e4825249666fddf23ef263896d1acd327387ced3",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.35,
+      0.118,
+      0.41,
+      0.218,
+      1.905
+    ],
+    "url": "./artist-photos/weezer.webp"
+  },
+  "akriila": {
+    "artist": "AKRIILA",
+    "author": "Barcex",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_Pride_2025_-_Akriila_-_250705_222418.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:17.065Z",
+    "allowExport": false,
+    "asset": "artist-photos/akriila.webp",
+    "sha256": "ae64c906b6924aba1160bfdcba91d882ed14cd574fa59082840dd4969eef00f5",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q135005550",
+    "face": [
+      0.661,
+      0.21,
+      0.107,
+      0.08,
+      0.75
+    ],
+    "url": "./artist-photos/akriila.webp"
+  },
+  "ayra-starr": {
+    "artist": "Ayra Starr",
+    "author": "Capital FM Kenya",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayra_Starr_performing_in_2023_at_Shoke_Shoke_Festival.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:17.392Z",
+    "allowExport": false,
+    "asset": "artist-photos/ayra-starr.webp",
+    "sha256": "d76556ca68384580c98aafae79af986c94da22025d073af16a8c6e096cf18aa0",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q106462586",
+    "face": [
+      0.531,
+      0.176,
+      0.192,
+      0.169,
+      0.88
+    ],
+    "url": "./artist-photos/ayra-starr.webp"
+  },
+  "babymonster": {
+    "artist": "BABYMONSTER",
+    "author": "David Lee",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BABYMONSTER_in_Seattle.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:17.760Z",
+    "allowExport": false,
+    "asset": "artist-photos/babymonster.webp",
+    "sha256": "dcab202da1dddb6ffaf73451698686d60382af7569a19af8803e8888f64b764e",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q115967938",
+    "face": [
+      0.077,
+      0.106,
+      0.459,
+      0.211,
+      1.779
+    ],
+    "url": "./artist-photos/babymonster.webp"
+  },
+  "becky-g": {
+    "artist": "Becky G",
+    "author": "Shan BOODY",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Becky_G_2023_01_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:18.136Z",
+    "allowExport": false,
+    "asset": "artist-photos/becky-g.webp",
+    "sha256": "5a00931028f398dda4fbfe7edb2024aa4184fb992ec109e0d368b2216b49935c",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q1393997",
+    "face": [
+      0.192,
+      0.231,
+      0.324,
+      0.258,
+      0.795
+    ],
+    "url": "./artist-photos/becky-g.webp"
+  },
+  "fat-dog": {
+    "artist": "Fat Dog",
+    "author": "Halfwaypints",
+    "source": "commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FatDogIMG_0905.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:18.470Z",
+    "allowExport": false,
+    "asset": "artist-photos/fat-dog.webp",
+    "sha256": "97e288e3fa29b14aa11d7959afad136318e91733dd5dbf1251bc1f2fe1579b3d",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q124785392",
+    "face": [
+      0.162,
+      0.187,
+      0.529,
+      0.465,
+      1.232
+    ],
+    "url": "./artist-photos/fat-dog.webp"
+  },
+  "jorja-smith": {
+    "artist": "Jorja Smith",
+    "author": "Vbrunophotog",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jorja_Smith_at_2025_Newport_Jazz_Festival_03.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:18.837Z",
+    "allowExport": false,
+    "asset": "artist-photos/jorja-smith.webp",
+    "sha256": "c268fa93ea5ee8a37e22fcc11a8b5eca6b27fb729e5b4f1b76aee8ff98be0d44",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q29452199",
+    "face": [
+      0.438,
+      0.197,
+      0.217,
+      0.253,
+      1.166
+    ],
+    "url": "./artist-photos/jorja-smith.webp"
+  },
+  "the-avalanches": {
+    "artist": "The Avalanches",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:StrokesRosendal080622-2_(52144817677).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:19.847Z",
+    "allowExport": false,
+    "asset": "artist-photos/the-avalanches.webp",
+    "sha256": "afaebe97655da4980cffa4a1570c1b8094d4a15c5d3fe579ce5f563021354e0b",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q2000851",
+    "face": [
+      0.372,
+      0.176,
+      0.37,
+      0.155,
+      1.786
+    ],
+    "url": "./artist-photos/the-avalanches.webp"
+  },
+  "victoria-monet": {
+    "artist": "Victoria Monét",
+    "author": "Emma",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_Monet_(33269922475)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:20.219Z",
+    "allowExport": false,
+    "asset": "artist-photos/victoria-monet.webp",
+    "sha256": "856945d343e2f9436855075fbf81f74f81950fe8193e7ca42ed62b8e3307d88a",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q19864989",
+    "face": [
+      0.243,
+      0.186,
+      0.313,
+      0.222,
+      0.707
+    ],
+    "url": "./artist-photos/victoria-monet.webp"
+  },
+  "surf-mesa": {
+    "artist": "Surf Mesa",
+    "author": "Lobotras",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Surf_Mesa_Powell_Adderley.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:20.974Z",
+    "allowExport": false,
+    "asset": "artist-photos/surf-mesa.webp",
+    "sha256": "6ba65df5c172161fd6e9cdb8cf9c6852a88105741bbedb295bd33cd22ba63d39",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q93771412",
+    "face": [
+      0.462,
+      0.193,
+      0.18,
+      0.129,
+      0.715
+    ],
+    "url": "./artist-photos/surf-mesa.webp"
+  },
+  "bipolar-sunshine": {
+    "artist": "Bipolar Sunshine",
+    "author": "Cihatkoyuncu",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bipolarsunshine.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:21.291Z",
+    "allowExport": false,
+    "asset": "artist-photos/bipolar-sunshine.webp",
+    "sha256": "4cf7268bc9760b3cba0fa026745d073a4277a98091747bbeedf34807be9ee3a6",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q16727521",
+    "face": [
+      0.241,
+      0.38,
+      0.602,
+      0.602,
+      1
+    ],
+    "url": "./artist-photos/bipolar-sunshine.webp"
+  },
+  "nakadia": {
+    "artist": "Nakadia",
+    "author": "Nakadiadj",
+    "source": "commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nakadia_Thai_Techno_Dj_and_producer.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:21.615Z",
+    "allowExport": false,
+    "asset": "artist-photos/nakadia.webp",
+    "sha256": "1953c2255ae6569e81ffd6bcc82a735294beff26399353e83c6ef217a43e162f",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q31211839",
+    "face": [
+      0.456,
+      0.175,
+      0.329,
+      0.329,
+      1
+    ],
+    "url": "./artist-photos/nakadia.webp"
+  },
+  "sam-feldt": {
+    "artist": "Sam Feldt",
+    "author": "The Media Nanny",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SamFeldt2020_2_srgb_crop.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:23.042Z",
+    "allowExport": false,
+    "asset": "artist-photos/sam-feldt.webp",
+    "sha256": "6cc22e7b2ba7c292f920f8fad0ec07f360b1d3c27d267748c2648cb7dd10c9c9",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q20972330",
+    "face": [
+      0.404,
+      0.179,
+      0.314,
+      0.314,
+      1
+    ],
+    "url": "./artist-photos/sam-feldt.webp"
+  },
+  "basement-jaxx": {
+    "artist": "Basement Jaxx",
+    "author": "Tore Sætre",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basement_Jaxx_(205218).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:23.362Z",
+    "allowExport": false,
+    "asset": "artist-photos/basement-jaxx.webp",
+    "sha256": "e48338f7b9364a42f6fb474dadc169dc8354c4422601c432e38ec36c6522cae0",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q544018",
+    "face": [
+      0.24,
+      0.271,
+      0.515,
+      0.212,
+      1.272
+    ],
+    "url": "./artist-photos/basement-jaxx.webp"
+  },
+  "teed": {
+    "artist": "TEED",
+    "author": "Irma Puškarević, EXIT Photo Team",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EXIT_2012_Totally_Enormous_Extinct_Dinosaurs.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:23.748Z",
+    "allowExport": false,
+    "asset": "artist-photos/teed.webp",
+    "sha256": "06923898400126bd26ee124e54b99e6be7b791ab1c4f445aef6b4d4a76d97030",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q7828198",
+    "face": [
+      0.286,
+      0.292,
+      0.177,
+      0.14,
+      0.795
+    ],
+    "url": "./artist-photos/teed.webp"
+  },
+  "suki-waterhouse": {
+    "artist": "Suki Waterhouse",
+    "author": "Xfranksun",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suki_Waterhouse_2015_(crop).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:24.481Z",
+    "allowExport": false,
+    "asset": "artist-photos/suki-waterhouse.webp",
+    "sha256": "53f7531b327e22f3f71d4f648390f957c94ff0080b8a6a5eec13248963a585cb",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q16235151",
+    "face": [
+      0.285,
+      0.301,
+      0.522,
+      0.416,
+      0.796
+    ],
+    "url": "./artist-photos/suki-waterhouse.webp"
+  },
+  "tomora": {
+    "artist": "TOMORA",
+    "author": "Reubenreu",
+    "source": "commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomora_2026_London.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:24.797Z",
+    "allowExport": false,
+    "asset": "artist-photos/tomora.webp",
+    "sha256": "101c09ff73f570acc1ca4b2c8db416c137ff7426a0911f049bd93d3e21ed713d",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q139385591",
+    "face": [
+      0.792,
+      0.382,
+      0.049,
+      0.081,
+      1.672
+    ],
+    "url": "./artist-photos/tomora.webp"
+  },
+  "nacao-zumbi": {
+    "artist": "NAÇÃO ZUMBI",
+    "author": "Silvio Tanaka",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Na%C3%A7%C3%A3o_Zumbi_%40_Maquin%C3%A1ria_Festival_01.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:25.137Z",
+    "allowExport": false,
+    "asset": "artist-photos/nacao-zumbi.webp",
+    "sha256": "9232b8a84cf51ecdbe19bbaf5829f40fca51eb28b1c14fc0d55af2ec2c62efef",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q6983583",
+    "face": [
+      0.275,
+      0.17,
+      0.337,
+      0.223,
+      0.662
+    ],
+    "url": "./artist-photos/nacao-zumbi.webp"
+  },
+  "el-efecto": {
+    "artist": "EL EFECTO",
+    "publisher": "EL EFECTO",
+    "publisherRole": "artist",
+    "author": "EL EFECTO",
+    "source": "official",
+    "sourceUrl": "https://www.elefecto.com.br/",
+    "assetUrl": "https://www.elefecto.com.br/images/aBandaProfilePicture-300x300_2023.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/el-efecto.webp",
+    "sha256": "875e2f0b30aa43e7f48ad43aa64b24480e7b1daeef1059048a30abbed7e350fb",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.049,
+      0.311,
+      0.885,
+      0.106,
+      1
+    ],
+    "url": "./artist-photos/el-efecto.webp"
+  },
+  "rodrigo-amarante": {
+    "artist": "RODRIGO AMARANTE",
+    "author": "Yann Caradec",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodrigo_Amarante_2013.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:26.207Z",
+    "allowExport": false,
+    "asset": "artist-photos/rodrigo-amarante.webp",
+    "sha256": "225702f6504def5948ed08808f1652002aedc279483ca1a7fed485f601b9e58b",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q7357291",
+    "face": [
+      0.472,
+      0.187,
+      0.087,
+      0.116,
+      1.333
+    ],
+    "url": "./artist-photos/rodrigo-amarante.webp"
+  },
+  "santos-bravos": {
+    "artist": "SANTOS BRAVOS",
+    "author": "IdkSGM",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santos_Bravos_en_el_Tecate_Emblema_2026_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:26.501Z",
+    "allowExport": false,
+    "asset": "artist-photos/santos-bravos.webp",
+    "sha256": "022efcb0f1c70be62e5fe1eb4f379b41a414d887559db868b24b040c4d4165d4",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q137397652",
+    "face": [
+      0.125,
+      0.128,
+      0.571,
+      0.133,
+      1.244
+    ],
+    "url": "./artist-photos/santos-bravos.webp"
+  },
+  "fontaines-d-c": {
+    "artist": "FONTAINES D.C.",
+    "publisher": "FONTAINES D.C.",
+    "publisherRole": "artist",
+    "author": "FONTAINES D.C.",
+    "source": "official",
+    "sourceUrl": "https://fontainesdc.com/",
+    "assetUrl": "https://fontainesdc.com/cdn/shop/files/fdcshare.webp?v=1786997962",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/fontaines-d-c.webp",
+    "sha256": "e1d9a29b53e6b8c6982c0b2485df354b1fdc99bc1feaf2077f84b5a3c681d88d",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.461,
+      0.204,
+      0.539,
+      0.427,
+      1.91
+    ],
+    "url": "./artist-photos/fontaines-d-c.webp"
+  },
+  "amaia": {
+    "artist": "AMAIA",
+    "author": "Pedro J Pacheco",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_Amaia_Romero_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:27.237Z",
+    "allowExport": false,
+    "asset": "artist-photos/amaia.webp",
+    "sha256": "8c0bb4e77bb51c020bdf7cc5e961c842c1db7fbb11818991ab0c6cec4564c9ea",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q45212227",
+    "face": [
+      0.311,
+      0.239,
+      0.412,
+      0.306,
+      0.743
+    ],
+    "url": "./artist-photos/amaia.webp"
+  },
+  "leo-rey": {
+    "artist": "LEO REY",
+    "author": "Carlos Figueroa",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Expo_Quillota_20200129_13.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:27.621Z",
+    "allowExport": false,
+    "asset": "artist-photos/leo-rey.webp",
+    "sha256": "0134be0846a8b70c1e648d42281481cc131db560185dddca930c13942f01214e",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q6524166",
+    "face": [
+      0.362,
+      0.273,
+      0.226,
+      0.232,
+      1.027
+    ],
+    "url": "./artist-photos/leo-rey.webp"
+  },
+  "congreso": {
+    "artist": "CONGRESO",
+    "author": "Tommy Boy",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grupo_Congreso_2012.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:27.972Z",
+    "allowExport": false,
+    "asset": "artist-photos/congreso.webp",
+    "sha256": "1ece5e96a03a6561e76020597ce9cc76acac7c9cd99409a1b80cd64d2a8f0f3f",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q1125836",
+    "face": [
+      0.322,
+      0.151,
+      0.414,
+      0.176,
+      1.866
+    ],
+    "url": "./artist-photos/congreso.webp"
+  },
+  "we-are-the-grand": {
+    "artist": "WE ARE THE GRAND",
+    "author": "Elsebalira",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:We_Are_The_Grand.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:28.310Z",
+    "allowExport": false,
+    "asset": "artist-photos/we-are-the-grand.webp",
+    "sha256": "0e5dd8cc60997de98e286a926dc7a66a87f40d6889ba0477cd83ee7d7caf068d",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q20016198",
+    "face": [
+      0.245,
+      0.093,
+      0.487,
+      0.178,
+      1.502
+    ],
+    "url": "./artist-photos/we-are-the-grand.webp"
+  },
+  "alex-anwandter": {
+    "artist": "ALEX ANWANDTER",
+    "author": "Puma Lab",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81lex_Anwandter_(6555717877).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:28.650Z",
+    "allowExport": false,
+    "asset": "artist-photos/alex-anwandter.webp",
+    "sha256": "0ac68e7006392890f99dee6e6d071db4ed19bc789f9fbf0ed971cbe68bcc491f",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q5665975",
+    "face": [
+      0.304,
+      0.168,
+      0.482,
+      0.323,
+      0.669
+    ],
+    "url": "./artist-photos/alex-anwandter.webp"
+  },
+  "javiera-mena": {
+    "artist": "JAVIERA MENA",
+    "publisher": "JAVIERA MENA",
+    "publisherRole": "artist",
+    "author": "JAVIERA MENA",
+    "source": "official",
+    "sourceUrl": "https://www.javieramena.com/",
+    "assetUrl": "https://static1.squarespace.com/static/5ae0923baf20963afb3cb603/t/66b394c563f2e30daba2a81a/1723045061388/Captura+de+Pantalla+2022-09-06+a+las+11.09.08.png?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/javiera-mena.webp",
+    "sha256": "e448a0b89f2b160732daea8825cdbec17c68a1a8229bb4679b040d22abc733ce",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.316,
+      0.161,
+      0.227,
+      0.196,
+      0.863
+    ],
+    "url": "./artist-photos/javiera-mena.webp"
+  },
+  "ela-taubert": {
+    "artist": "ELA TAUBERT",
+    "author": "Alex Diaz",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ela_Taubert.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:29.371Z",
+    "allowExport": false,
+    "asset": "artist-photos/ela-taubert.webp",
+    "sha256": "56f481dfd865fd53e61af7def1e19557c4d10bc8534e641847f0da8e30b372b5",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q131301337",
+    "face": [
+      0.294,
+      0.111,
+      0.406,
+      0.368,
+      0.906
+    ],
+    "url": "./artist-photos/ela-taubert.webp"
+  },
+  "los-tetas": {
+    "artist": "LOS TETAS",
+    "author": "Originaltm",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Los_Tetas.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:29.714Z",
+    "allowExport": false,
+    "asset": "artist-photos/los-tetas.webp",
+    "sha256": "185182100b9b8b69a871b52c8f034badfbc566b6d2f2ba14a593c5b53140cd88",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q8273049",
+    "face": [
+      0.356,
+      0.4,
+      0.03,
+      0.045,
+      1.502
+    ],
+    "url": "./artist-photos/los-tetas.webp"
+  },
+  "natalia-lacunza": {
+    "artist": "NATALIA LACUNZA",
+    "author": "Natalia Lacunza",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Natalia_Lacunza-2019.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:30.166Z",
+    "allowExport": false,
+    "asset": "artist-photos/natalia-lacunza.webp",
+    "sha256": "f18e0b8df91dae28bac40583d4be28c9aa204c438aa4716e64e206bddbf97554",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q61061921",
+    "face": [
+      0.204,
+      0.265,
+      0.408,
+      0.314,
+      0.768
+    ],
+    "url": "./artist-photos/natalia-lacunza.webp"
+  },
+  "francisca-valenzuela": {
+    "artist": "Francisca Valenzuela",
+    "author": "Jorge Jaramillo",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0588_-_Francisca_Valenzuela.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:30.448Z",
+    "allowExport": false,
+    "asset": "artist-photos/francisca-valenzuela.webp",
+    "sha256": "de105b30191296a7e43fba5c6d7728dbd7da418e2a281573538b561645f5b8b6",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q4383494",
+    "face": [
+      0.369,
+      0.279,
+      0.17,
+      0.113,
+      0.667
+    ],
+    "url": "./artist-photos/francisca-valenzuela.webp"
+  },
+  "cuarteto-de-nos": {
+    "artist": "CUARTETO DE NOS",
+    "author": "Anarkangel",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuarteto-de-Nos.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:30.749Z",
+    "allowExport": false,
+    "asset": "artist-photos/cuarteto-de-nos.webp",
+    "sha256": "0eea359474ba1b70e53fc9d06024f950bc1620a27ce5ce369586a1ae639a19c4",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q16366",
+    "face": [
+      0.323,
+      0.16,
+      0.394,
+      0.22,
+      1.374
+    ],
+    "url": "./artist-photos/cuarteto-de-nos.webp"
+  },
+  "pedro-capo": {
+    "artist": "PEDRO CAPÓ",
+    "author": "CIEN+",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Cap%C3%B3_2015.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:31.139Z",
+    "allowExport": false,
+    "asset": "artist-photos/pedro-capo.webp",
+    "sha256": "de5a2aa881f08e16eacbb562b190463ee4b1cdbb7b4b19c0e9fd1b7fd16d109e",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q7159501",
+    "face": [
+      0.32,
+      0.151,
+      0.352,
+      0.27,
+      0.767
+    ],
+    "url": "./artist-photos/pedro-capo.webp"
+  },
+  "princesa-alba": {
+    "artist": "PRINCESA ALBA",
+    "author": "Carlos Figueroa Rojas",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Premios_Pulsar_2019_32.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:31.467Z",
+    "allowExport": false,
+    "asset": "artist-photos/princesa-alba.webp",
+    "sha256": "ee9884e6015d4484696f1f020cdb1e2d1344dfa76f22f529274d2a26df5660ac",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q64692767",
+    "face": [
+      0.353,
+      0.287,
+      0.149,
+      0.146,
+      0.984
+    ],
+    "url": "./artist-photos/princesa-alba.webp"
+  },
+  "sama-abdulhadi": {
+    "artist": "SAMA' ABDULHADI",
+    "publisher": "SAMA' ABDULHADI",
+    "publisherRole": "artist",
+    "author": "SAMA' ABDULHADI",
+    "source": "official",
+    "sourceUrl": "https://www.samaabdulhadi.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/5610384de4b0c37386da2c7e/1647260976671-SLKMUNX8HMFM97VPS5KI/SAMA-JK-HD-3-.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/sama-abdulhadi.webp",
+    "sha256": "42b0924dcaee3755b125be8be165a5536e6d728074590c6f67bcbe1af96cbddd",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.427,
+      0.257,
+      0.18,
+      0.271,
+      1.5
+    ],
+    "url": "./artist-photos/sama-abdulhadi.webp"
+  },
+  "sven-vath": {
+    "artist": "Sven Väth",
+    "author": "SvenVaeth",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A4th_0047.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:32.141Z",
+    "allowExport": false,
+    "asset": "artist-photos/sven-vath.webp",
+    "sha256": "6505a075b3bb15bc77144381cf128296c003f509a30c90dc1a4ec2653cb8391c",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q61011",
+    "face": [
+      0.362,
+      0.175,
+      0.319,
+      0.307,
+      0.962
+    ],
+    "url": "./artist-photos/sven-vath.webp"
+  },
+  "henri-pfr": {
+    "artist": "Henri PFR",
+    "author": "Mickaël Schauli",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henri_-_ZEVENT_2026_par_Micka%C3%ABl_Schauli.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:32.529Z",
+    "allowExport": false,
+    "asset": "artist-photos/henri-pfr.webp",
+    "sha256": "fd363ae6ad598f557803cbcb64a9063d8ff61231da2ef0cff857d10816835870",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q44738788",
+    "face": [
+      0.446,
+      0.185,
+      0.171,
+      0.257,
+      1.502
+    ],
+    "url": "./artist-photos/henri-pfr.webp"
+  },
+  "john-newman": {
+    "artist": "John Newman",
+    "author": "Adam Bielawski",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John-Newman_2014-01-18_1846_photoby-Adam-Bielawski.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:33.455Z",
+    "allowExport": false,
+    "asset": "artist-photos/john-newman.webp",
+    "sha256": "81bb63454850551363cb472585f9df4f58fefd0baf3253f40861b1e63f62b6eb",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q12433089",
+    "face": [
+      0.235,
+      0.285,
+      0.576,
+      0.384,
+      0.667
+    ],
+    "url": "./artist-photos/john-newman.webp"
+  },
+  "bassjackers": {
+    "artist": "Bassjackers",
+    "author": "Bassjackers",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bassjackers_HighRes--1_(1).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:33.519Z",
+    "allowExport": false,
+    "asset": "artist-photos/bassjackers.webp",
+    "sha256": "ba0f946d742dc19c1bc0beda1af52f16677faf8bfb50497eece271055e81549d",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q21008009",
+    "face": [
+      0.316,
+      0.159,
+      0.333,
+      0.271,
+      1.502
+    ],
+    "url": "./artist-photos/bassjackers.webp"
+  },
+  "kryder": {
+    "artist": "Kryder",
+    "author": "Tadeáš Bednarz",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kryder,_Beats_for_Love_2019_03.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:33.886Z",
+    "allowExport": false,
+    "asset": "artist-photos/kryder.webp",
+    "sha256": "f5305b42b0ccee54b0ede3b21f622080fe05d9a0c82fac8a5e9441ab9feaede7",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q20666841",
+    "face": [
+      0.383,
+      0.288,
+      0.106,
+      0.159,
+      1.502
+    ],
+    "url": "./artist-photos/kryder.webp"
+  },
+  "dubvision": {
+    "artist": "Dubvision",
+    "author": "Sebastian Judtmann",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DubVision_%40_Surf_Worldcup_Podersdorf_2013.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:34.575Z",
+    "allowExport": false,
+    "asset": "artist-photos/dubvision.webp",
+    "sha256": "51c24d819726f83b70ce49923f65a9616bfdd84d6a4e8355064adef6a9ae5dea",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q17629510",
+    "face": [
+      0.163,
+      0.369,
+      0.154,
+      0.287,
+      1.866
+    ],
+    "url": "./artist-photos/dubvision.webp"
+  },
+  "dvbbs": {
+    "artist": "DVBBS",
+    "author": "Strvctvre",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DVBBS_2016.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:34.944Z",
+    "allowExport": false,
+    "asset": "artist-photos/dvbbs.webp",
+    "sha256": "ecb9b1a05116d3c7ee87ab71f7b7093a56a239038b7b0288c0d1836383c6b6e8",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q15052698",
+    "face": [
+      0.226,
+      0.134,
+      0.665,
+      0.288,
+      0.667
+    ],
+    "url": "./artist-photos/dvbbs.webp"
+  },
+  "third-party": {
+    "artist": "Third Party",
+    "author": "Neodimio18",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Third_Party.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:35.287Z",
+    "allowExport": false,
+    "asset": "artist-photos/third-party.webp",
+    "sha256": "09dddac1ee48ef4565b248f2a0a074cf32773c2594df1ce2ecc4eaf85786a381",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q30597951",
+    "face": [
+      0.251,
+      0.188,
+      0.477,
+      0.226,
+      1.348
+    ],
+    "url": "./artist-photos/third-party.webp"
+  },
+  "yves-v": {
+    "artist": "Yves V",
+    "author": "Ruben Ortega",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yves_en_Alicante_(Espa%C3%B1a).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:35.670Z",
+    "allowExport": false,
+    "asset": "artist-photos/yves-v.webp",
+    "sha256": "0ac0c33d8475b2b207b4fd31499f90ce82d3d936460319e58fbbb93188762082",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q2761783",
+    "face": [
+      0.378,
+      0.302,
+      0.112,
+      0.114,
+      1.022
+    ],
+    "url": "./artist-photos/yves-v.webp"
+  },
+  "angemi": {
+    "artist": "Angemi",
+    "author": "Angemi",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ANGEMI_in_concerto.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:35.989Z",
+    "allowExport": false,
+    "asset": "artist-photos/angemi.webp",
+    "sha256": "3e0815eaa84f009c031b8a52b65676328b8e6e92d13ef6d7a81afce1a83b5707",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q96471910",
+    "face": [
+      0.475,
+      0.724,
+      0.032,
+      0.051,
+      1.603
+    ],
+    "url": "./artist-photos/angemi.webp"
+  },
+  "matisse-and-sadko": {
+    "artist": "Matisse & Sadko",
+    "author": "Rafael Gadelshin",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matisse_%26_Sadko_live_%40_Novouralsk_2014.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:36.667Z",
+    "allowExport": false,
+    "asset": "artist-photos/matisse-and-sadko.webp",
+    "sha256": "391eb53d6a25b55471513124ea900cdc071fc583b279611704347bfa9b99a93e",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q20726172",
+    "face": [
+      0.232,
+      0.276,
+      0.524,
+      0.223,
+      1.52
+    ],
+    "url": "./artist-photos/matisse-and-sadko.webp"
+  },
+  "quintino": {
+    "artist": "Quintino",
+    "author": "Richard Broekhuijzen",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quintino_-_KingsDay_Groningen_2014.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:37.067Z",
+    "allowExport": false,
+    "asset": "artist-photos/quintino.webp",
+    "sha256": "7f657338d5ede94f7a7e40c26a5d991a1c4450326b62f49de50e88fa7d0db780",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q2201526",
+    "face": [
+      0.701,
+      0.376,
+      0.069,
+      0.103,
+      1.497
+    ],
+    "url": "./artist-photos/quintino.webp"
+  },
+  "blasterjaxx": {
+    "artist": "Blasterjaxx",
+    "author": "swimfinfan",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blasterjaxx_at_Spring_Awakening.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:37.379Z",
+    "allowExport": false,
+    "asset": "artist-photos/blasterjaxx.webp",
+    "sha256": "5f794be1b566d99a4facc1616376bf40e10e0b657e764d03039c6d23bd324bec",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q16319658",
+    "face": [
+      0.31,
+      0.401,
+      0.484,
+      0.201,
+      1.736
+    ],
+    "url": "./artist-photos/blasterjaxx.webp"
+  },
+  "mosimann": {
+    "artist": "Mosimann",
+    "publisher": "Mosimann",
+    "publisherRole": "artist",
+    "author": "Mosimann",
+    "source": "official",
+    "sourceUrl": "https://quentinmosimann.com/",
+    "assetUrl": "https://quentinmosimann.com/wp-content/uploads/2026/10/mosi_expt_prgm-1.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:14:03.037Z",
+    "allowExport": false,
+    "asset": "artist-photos/mosimann.webp",
+    "sha256": "14bb3822fb0e84a270289802aed5ed54f6d10228ac7dd52a9f6ec66a251456dd",
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "face": [
+      0.267,
+      0.2,
+      0.428,
+      0.321,
+      0.75
+    ],
+    "url": "./artist-photos/mosimann.webp"
+  },
+  "gregor-salto": {
+    "artist": "Gregor Salto",
+    "author": "djackson_photos",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gregor_Salto_2008.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:38.072Z",
+    "allowExport": false,
+    "asset": "artist-photos/gregor-salto.webp",
+    "sha256": "fef0caa3ae6cb53deffc12d6b5bb4d65a40ea536bc6b190e7e909a4c35f46eeb",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q1930700",
+    "face": [
+      0.361,
+      0.262,
+      0.575,
+      0.412,
+      0.716
+    ],
+    "url": "./artist-photos/gregor-salto.webp"
+  },
+  "mariana-bo": {
+    "artist": "Mariana Bo",
+    "author": "Perfilartist1",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mariana_BO.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T22:17:38.431Z",
+    "allowExport": false,
+    "asset": "artist-photos/mariana-bo.webp",
+    "sha256": "cdf84627fc6928260fce9cf2c1a6d11a3d58b6a1031b14710ce2c91549baff75",
+    "changes": "Wikimedia 480px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q104667018",
+    "face": [
+      0.38,
+      0.193,
+      0.212,
+      0.173,
+      0.817
+    ],
+    "url": "./artist-photos/mariana-bo.webp"
+  },
+  "odd-mob": {
+    "artist": "ODD MOB",
+    "wikidata": "Q27817534",
+    "author": "Nil NZ",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odd_Mob_2.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/odd-mob.webp",
+    "sha256": "91b3ba1cc5f689f81bcf2b0b43afbfecd5794fd13e6b8b8b39164407c813aad0",
+    "face": [
+      0.455,
+      0.386,
+      0.078,
+      0.117,
+      1.502
+    ],
+    "url": "./artist-photos/odd-mob.webp"
+  },
+  "murda-beatz": {
+    "artist": "Murda Beatz",
+    "wikidata": "Q27970613",
+    "author": "HOTSPOTATL",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murda_Beatz_2022.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/murda-beatz.webp",
+    "sha256": "6ef3b13cb8ffc51daeae14766d31de15fc70e635942befe53563a2bda1062171",
+    "face": [
+      0.242,
+      0.123,
+      0.198,
+      0.153,
+      0.772
+    ],
+    "url": "./artist-photos/murda-beatz.webp"
+  },
+  "odeal": {
+    "artist": "Odeal",
+    "wikidata": "Q135909319",
+    "author": "Davidwave4",
+    "source": "commons",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odeal-10-18-25.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/odeal.webp",
+    "sha256": "62e20051ab9800aa0643be418fec3d79174ab62453bc3b2a8c3b905188dc0b7b",
+    "face": [
+      0.458,
+      0.353,
+      0.107,
+      0.06,
+      0.562
+    ],
+    "url": "./artist-photos/odeal.webp"
+  },
+  "empire-of-the-sun": {
+    "artist": "Empire of the Sun",
+    "wikidata": "Q1141426",
+    "author": "Stusev",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empireofthesun1.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/empire-of-the-sun.webp",
+    "sha256": "60619ba82a6dc6d59472d359b4c6265758ec0b822ca42de4a011f140d711fd74",
+    "face": [
+      0.479,
+      0.247,
+      0.049,
+      0.073,
+      1.506
+    ],
+    "url": "./artist-photos/empire-of-the-sun.webp"
+  },
+  "gorgon-city": {
+    "artist": "Gorgon City",
+    "wikidata": "Q16839700",
+    "author": "InvadingInvader",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorgon_City_LIV_Miami.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/gorgon-city.webp",
+    "sha256": "4cf27ea3aac754b530f12216574855c4f806f0aa35b0fce21f948c613f09d8ed",
+    "face": [
+      0.261,
+      0.467,
+      0.361,
+      0.047,
+      0.562
+    ],
+    "url": "./artist-photos/gorgon-city.webp"
+  },
+  "disclosure": {
+    "artist": "Disclosure (DJ Set)",
+    "wikidata": "Q1228440",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boardmasters2022_(121_of_246)_(52301199576).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/disclosure.webp",
+    "sha256": "fcdbc3bbb34ed528971918602708e7247e3a6095cba39b91c3e15a26cbe2b441",
+    "face": [
+      0.325,
+      0.299,
+      0.29,
+      0.099,
+      1.773
+    ],
+    "url": "./artist-photos/disclosure.webp"
+  },
+  "dash-berlin": {
+    "artist": "Dash Berlin",
+    "wikidata": "Q1171857",
+    "author": "Alexander Reshnya",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dash_Berlin.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dash-berlin.webp",
+    "sha256": "3adb5a809d41525c4638db59fd7b001d82fbfdab1cd3a95af630ee467850945b",
+    "face": [
+      0.259,
+      0.274,
+      0.598,
+      0.146,
+      1.506
+    ],
+    "url": "./artist-photos/dash-berlin.webp"
+  },
+  "novah": {
+    "artist": "NOVAH",
+    "wikidata": "Q131806290",
+    "author": "Pierre204891",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Novah_au_warehouse_09-10-2026.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/novah.webp",
+    "sha256": "5d2a4a07e8a403c66ab735095959084d827a26b3207303d68c2b8e18967e8a3c",
+    "face": [
+      0.559,
+      0.263,
+      0.182,
+      0.144,
+      0.79
+    ],
+    "url": "./artist-photos/novah.webp"
+  },
+  "adriatique": {
+    "artist": "Adriatique",
+    "wikidata": "Q60743679",
+    "author": "EGilham",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adriatique_at_2026_Montreux_Jazz_Festival_04.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/adriatique.webp",
+    "sha256": "ffd5558d5b6ca64384ba2286b5e22adf3407f8bd3ef5faffe6265decf028940c",
+    "face": [
+      0.221,
+      0.323,
+      0.666,
+      0.235,
+      1.502
+    ],
+    "url": "./artist-photos/adriatique.webp"
+  },
+  "richard-vission": {
+    "artist": "Richard Vission",
+    "wikidata": "Q1763213",
+    "author": "RealTVfilms",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Richard_Vission_on_RealTVfilms.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/richard-vission.webp",
+    "sha256": "176c4ee7f47b951c6a6bff520517c6b04ee75292a7d4c0e53ccf286e6d39c64c",
+    "face": [
+      0.177,
+      0.172,
+      0.402,
+      0.297,
+      0.74
+    ],
+    "url": "./artist-photos/richard-vission.webp"
+  },
+  "the-dare": {
+    "artist": "The Dare",
+    "wikidata": "Q118918072",
+    "author": "Ryan Cybreco",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Dare_Header_Image_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/the-dare.webp",
+    "sha256": "4f6ef2f13a199ad0c267cec66a97ebf4fef75df5019518a7c9b1635e48a1771a",
+    "url": "./artist-photos/the-dare.webp"
+  },
+  "spacey-jane": {
+    "artist": "Spacey Jane",
+    "wikidata": "Q83601061",
+    "author": "Bruce from Sydney, Australia",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spacey_Jane_(50117382163).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/spacey-jane.webp",
+    "sha256": "27463b797ca442dda3810946ee85181da8139424080a425bf648dc3b8c69d204",
+    "face": [
+      0.419,
+      0.329,
+      0.07,
+      0.106,
+      1.502
+    ],
+    "url": "./artist-photos/spacey-jane.webp"
+  },
+  "thee-sacred-souls": {
+    "artist": "Thee Sacred Souls",
+    "wikidata": "Q122926905",
+    "author": "Vbrunophotog",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Josh_Lane_of_TheeSacredSouls_at_the_2025_Newport_Jazz_Festival_-_1.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/thee-sacred-souls.webp",
+    "sha256": "9903474984351a336ee36f4f96e60f3da1990f1a963d9fbc78525131b97cd3c0",
+    "face": [
+      0.385,
+      0.279,
+      0.202,
+      0.247,
+      1.22
+    ],
+    "url": "./artist-photos/thee-sacred-souls.webp"
+  },
+  "markus-schulz": {
+    "artist": "Markus Schulz",
+    "wikidata": "Q57784",
+    "author": "Tony Nungaray",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Markus_Schulz_Sutra.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/markus-schulz.webp",
+    "sha256": "02f15d622db1692e4052b6114a929574aa5c18fb6ce2fead4a5a9a78fded165f",
+    "face": [
+      0.465,
+      0.229,
+      0.098,
+      0.147,
+      1.502
+    ],
+    "url": "./artist-photos/markus-schulz.webp"
+  },
+  "jacques-greene": {
+    "artist": "Jacques Greene",
+    "wikidata": "Q19665126",
+    "author": "Bull-Doser",
+    "source": "commons",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques_Greene.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/jacques-greene.webp",
+    "sha256": "368e0ca51dc05a1e497f6b3e7987c59b803a160a315f7e9ccd3f748da1580f19",
+    "face": [
+      0.1,
+      0.221,
+      0.474,
+      0.267,
+      0.563
+    ],
+    "url": "./artist-photos/jacques-greene.webp"
+  },
+  "skye-newman": {
+    "artist": "Skye Newman",
+    "wikidata": "Q134583468",
+    "author": "jus10h",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skye_Newman_%40_Troubadour_02-12-2026_03.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/skye-newman.webp",
+    "sha256": "d5e2d6e058cda894eff46462bd44a8813b1f17ea65c6dc13ea6071b809e99564",
+    "face": [
+      0.329,
+      0.191,
+      0.131,
+      0.105,
+      0.8
+    ],
+    "url": "./artist-photos/skye-newman.webp"
+  },
+  "turnstile": {
+    "artist": "Turnstile",
+    "wikidata": "Q18719133",
+    "author": "Caitlin Ison",
+    "source": "commons",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turnstile_(40225914001).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/turnstile.webp",
+    "sha256": "90b45ce24632516d30cef78325ff01a247323136ec1237f5ee8038d750bc839e",
+    "face": [
+      0.349,
+      0.106,
+      0.092,
+      0.138,
+      1.502
+    ],
+    "url": "./artist-photos/turnstile.webp"
+  },
+  "water-from-your-eyes": {
+    "artist": "Water From Your Eyes",
+    "wikidata": "Q116482745",
+    "author": "Slamforeman",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Water_From_Your_Eyes_Rachel_Brown.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/water-from-your-eyes.webp",
+    "sha256": "fe773d4be14909ae7e108b907ee8ea5e4b3718bfa25e4b79128f6b55806d53cf",
+    "face": [
+      0.061,
+      0.167,
+      0.442,
+      0.343,
+      0.737
+    ],
+    "url": "./artist-photos/water-from-your-eyes.webp"
+  },
+  "cage-the-elephant": {
+    "artist": "Cage The Elephant",
+    "wikidata": "Q68061",
+    "author": "Caitlin Ison",
+    "source": "commons",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cage_the_Elephant_(28446478569).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/cage-the-elephant.webp",
+    "sha256": "ad1a4d0ccf5df8739a3aa88a71bae653075469cec780dfd37be7e4027196d756",
+    "face": [
+      0.243,
+      0.219,
+      0.226,
+      0.15,
+      0.667
+    ],
+    "url": "./artist-photos/cage-the-elephant.webp"
+  },
+  "ana-tijoux": {
+    "artist": "Ana Tijoux",
+    "wikidata": "Q954372",
+    "author": "Felipe Cantillana",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anita_tijoux.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/ana-tijoux.webp",
+    "sha256": "285a2dfbfe2178b382043473d34f794a79d2bbf8b5a6b2fadb7280f7bff60c02",
+    "face": [
+      0.438,
+      0.27,
+      0.229,
+      0.152,
+      0.664
+    ],
+    "url": "./artist-photos/ana-tijoux.webp"
+  },
+  "chezile": {
+    "artist": "Chezile",
+    "wikidata": "Q140310468",
+    "author": "Quejaytee",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chezile_at_the_2026_Montreux_Jazz_Festival_06.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/chezile.webp",
+    "sha256": "1e88218b97c98684e7a753113d1220eac5094c2d4b678c6147dc4b1654590bb7",
+    "face": [
+      0.39,
+      0.165,
+      0.172,
+      0.215,
+      1.25
+    ],
+    "url": "./artist-photos/chezile.webp"
+  },
+  "silvana-estrada": {
+    "artist": "Silvana Estrada",
+    "wikidata": "Q62066618",
+    "author": "Jorge Jaramillo",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:27th_Annual_Latin_GRAMMY_Awards_-_Press_room_-_Silvana_Estrada_-_JJxFile_0054_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/silvana-estrada.webp",
+    "sha256": "b702d21df0d042ba166c17d1867f76c4b04cff5e0cf7393f2ce2340fc81a91a1",
+    "face": [
+      0.378,
+      0.165,
+      0.302,
+      0.243,
+      0.803
+    ],
+    "url": "./artist-photos/silvana-estrada.webp"
+  },
+  "infinity-song": {
+    "artist": "Infinity Song",
+    "wikidata": "Q125867376",
+    "author": "Danielle G. Campbell",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalia_Mozia_Boyd_at_EssenceFest_2025.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/infinity-song.webp",
+    "sha256": "23246d99367173ace468027564dae3fafa3d10814ab87b27c6feec8b5d263d9c",
+    "face": [
+      0.435,
+      0.205,
+      0.15,
+      0.225,
+      1.502
+    ],
+    "url": "./artist-photos/infinity-song.webp"
+  },
+  "modern-english": {
+    "artist": "Modern English",
+    "wikidata": "Q1691644",
+    "author": "RealTVfilms",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Modern_English_on_RealTVfilms_01.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/modern-english.webp",
+    "sha256": "f94621578b34d5b4f2c8c105a9c4e49fe9481e36d3603ba18927e2d54bd711c9",
+    "face": [
+      0.701,
+      0.168,
+      0.055,
+      0.083,
+      1.52
+    ],
+    "url": "./artist-photos/modern-english.webp"
+  },
+  "tyrese": {
+    "artist": "Tyrese",
+    "wikidata": "Q311232",
+    "author": "Shaun Dawson from New York, USA",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyrese_Gibson_(21479937550)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/tyrese.webp",
+    "sha256": "980c2d2d65cf77f49e7e4d02601986ace1b8c29303935c5ac4d8266720b2a072",
+    "face": [
+      0.441,
+      0.115,
+      0.289,
+      0.306,
+      1.057
+    ],
+    "url": "./artist-photos/tyrese.webp"
+  },
+  "braid": {
+    "artist": "Braid",
+    "wikidata": "Q4955640",
+    "author": "Roniius",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Todd_Bell_2024.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/braid.webp",
+    "sha256": "57b83f4046ad290a9778da01bfc594c5bd66f6ec7166ffb0227185d781c47556",
+    "face": [
+      0.222,
+      0.367,
+      0.436,
+      0.327,
+      0.75
+    ],
+    "url": "./artist-photos/braid.webp"
+  },
+  "robert-randolph-and-the-family-band": {
+    "artist": "Robert Randolph & The Family Band",
+    "wikidata": "Q1550716",
+    "author": "Stuart Sevastos",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Randolph_and_The_Family_Band_%40_Fremantle_Park_(17_4_2011)_(5648771674).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/robert-randolph-and-the-family-band.webp",
+    "sha256": "b47d542701e65bc266b975ad11e701119b4dafe6a104feadda4b1618b8c8eece",
+    "face": [
+      0.227,
+      0.179,
+      0.13,
+      0.195,
+      1.502
+    ],
+    "url": "./artist-photos/robert-randolph-and-the-family-band.webp"
+  },
+  "cody-johnson": {
+    "artist": "Cody Johnson",
+    "wikidata": "Q17916913",
+    "author": "Scotty Kay",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cody_Johnson_in_2024.png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/cody-johnson.webp",
+    "sha256": "4326bb807032ec929ed298aa073c02fc24a14a4ebaacf89246cf9fd227abc7ea",
+    "face": [
+      0.444,
+      0.291,
+      0.293,
+      0.189,
+      0.645
+    ],
+    "url": "./artist-photos/cody-johnson.webp"
+  },
+  "sons-of-the-silent-age": {
+    "artist": "Sons Of The Silent Age",
+    "wikidata": "Q116722962",
+    "author": "swimfinfan",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sons_of_the_Silent_Age,_at_The_Metro,_Chicago,_Illinois,_United_States_(2015-12-09)_06.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/sons-of-the-silent-age.webp",
+    "sha256": "ff379217c6cc67a6f38c7db79e3ad005ae3e83e8f12f41257ac5ee64024293c6",
+    "face": [
+      0.474,
+      0.107,
+      0.118,
+      0.126,
+      1.068
+    ],
+    "url": "./artist-photos/sons-of-the-silent-age.webp"
+  },
+  "dylan-schneider": {
+    "artist": "Dylan Schneider",
+    "wikidata": "Q29572979",
+    "author": "jenniferlinneaphotography",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dylan_Schneider_%2B_Tyler_Rich_(31108565637).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dylan-schneider.webp",
+    "sha256": "485fdc68a76b92231c20278bc5604d3c35829a5702081fa2dbffae81d339920a",
+    "face": [
+      0.293,
+      0.26,
+      0.099,
+      0.149,
+      1.502
+    ],
+    "url": "./artist-photos/dylan-schneider.webp"
+  },
+  "little-feat": {
+    "artist": "Little Feat",
+    "wikidata": "Q946124",
+    "author": "Sangki Kwon",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bill_Payne_2010.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/little-feat.webp",
+    "sha256": "b0d0962ed6cd62d639b2fcf43280d083d53802e3ee29b1087ada366b1603c2e9",
+    "face": [
+      0.261,
+      0.404,
+      0.12,
+      0.154,
+      1.292
+    ],
+    "url": "./artist-photos/little-feat.webp"
+  },
+  "gin-blossoms": {
+    "artist": "Gin Blossoms",
+    "wikidata": "Q2394249",
+    "author": "Shutterbug459",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jesse_Valenzuela_of_the_Gin_Blossoms.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/gin-blossoms.webp",
+    "sha256": "1ba9ad8e935e8d4ae5e7a81b1b57e04a09c2fd0a6f1ca30ce8dc9abb8f83e345",
+    "face": [
+      0.327,
+      0.139,
+      0.188,
+      0.148,
+      0.787
+    ],
+    "url": "./artist-photos/gin-blossoms.webp"
+  },
+  "dj-jazzy-jeff": {
+    "artist": "DJ Jazzy Jeff",
+    "wikidata": "Q553846",
+    "author": "Dopefish",
+    "source": "commons",
+    "license": "Public-Domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jazzyjeff_061111_(cropped).png",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dj-jazzy-jeff.webp",
+    "sha256": "221eeae8b31ae5e39ce3e32615617e9c8043bfe8a4ffc2d1e8f9126793c2e58d",
+    "face": [
+      0.335,
+      0.259,
+      0.152,
+      0.219,
+      1.437
+    ],
+    "url": "./artist-photos/dj-jazzy-jeff.webp"
+  },
+  "ken-pomeroy": {
+    "artist": "Ken Pomeroy",
+    "wikidata": "Q136735631",
+    "author": "Reid Simpson",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ken_Pomeroy_-_05_Dec_2026_-_7R404728_(55692389972).jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/ken-pomeroy.webp",
+    "sha256": "c4e7010b7faf6256f5d9cd93956464f65d2ee052ea50693cf1d283f5e4055603",
+    "face": [
+      0.446,
+      0.177,
+      0.181,
+      0.12,
+      0.667
+    ],
+    "url": "./artist-photos/ken-pomeroy.webp"
+  },
+  "sunami": {
+    "artist": "Sunami",
+    "wikidata": "Q122363008",
+    "author": "Ian D'Andrea",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mike_Durrett.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/sunami.webp",
+    "sha256": "4becd19bd28e611bf8e0b33d71b3d93b1c8730a9f71afbe95b171421bd3ae650",
+    "face": [
+      0.44,
+      0.068,
+      0.158,
+      0.107,
+      0.674
+    ],
+    "url": "./artist-photos/sunami.webp"
+  },
+  "kerry-king": {
+    "artist": "Kerry King",
+    "wikidata": "Q297210",
+    "author": "Jonas Rogowski",
+    "source": "commons",
+    "license": "CC-BY-SA-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:01-08-2014-Kerry_King_with_Slayer_at_Wacken_Open_Air-JonasR.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/kerry-king.webp",
+    "sha256": "0f367398987331d8c619fffcc471aa018dc497e5f337998f3d6f045392ee8564",
+    "face": [
+      0.524,
+      0.218,
+      0.094,
+      0.134,
+      1.433
+    ],
+    "url": "./artist-photos/kerry-king.webp"
+  },
+  "carolina-liar": {
+    "artist": "Carolina Liar",
+    "wikidata": "Q948216",
+    "author": "Kevin Paul",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chad_Wolf_at_Los_Angeles_Comic_Con_2026-2.jpg",
+    "reviewedBy": "Commons pipeline: chosen by eye from the act's Commons files",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/carolina-liar.webp",
+    "sha256": "9bf7dad1abdb89c5e0f20e80937c133089361453fa2e758a63ca3e600f682f29",
+    "face": [
+      0.443,
+      0.188,
+      0.163,
+      0.244,
+      1.502
+    ],
+    "url": "./artist-photos/carolina-liar.webp"
+  },
+  "ella-mai": {
+    "artist": "Ella Mai",
+    "publisher": "Ella Mai",
+    "publisherRole": "artist",
+    "author": "Ella Mai",
+    "source": "official",
+    "sourceUrl": "https://www.ellamai.com/",
+    "assetUrl": "https://www.ellamai.com/wp-content/uploads/sites/20051/2025/11/Rectangle-8.png",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/ella-mai.webp",
+    "sha256": "c55e562bf5bcd4e7bfd509030eb72c7bbf27084f64251a338f09912a336e047b",
+    "face": [
+      0.715,
+      0.282,
+      0.114,
+      0.083,
+      0.726
+    ],
+    "url": "./artist-photos/ella-mai.webp"
+  },
+  "wally-lopez": {
+    "artist": "Wally Lopez",
+    "publisher": "Wally Lopez",
+    "publisherRole": "artist",
+    "author": "Wally Lopez",
+    "source": "official",
+    "sourceUrl": "https://wallylopez.com/biografia/",
+    "assetUrl": "https://wallylopez.com/wp-content/uploads/2026/12/wally-lopez-01.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/wally-lopez.webp",
+    "sha256": "76b82b3ed8e819a2779c871e7e56b8b2cbfe6f9e9666631657133d19e234f856",
+    "face": [
+      0.399,
+      0.373,
+      0.206,
+      0.137,
+      0.667
+    ],
+    "url": "./artist-photos/wally-lopez.webp"
+  },
+  "disco-lines": {
+    "artist": "Disco Lines",
+    "publisher": "Disco Lines",
+    "publisherRole": "artist",
+    "author": "Disco Lines",
+    "source": "official",
+    "sourceUrl": "https://discolines.com/",
+    "assetUrl": "https://discolines.com/wp-content/uploads/2024/11/Photo-Feb-28-2024-9-43-12-PM.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/disco-lines.webp",
+    "sha256": "7093b4cbf8c80af4bfaa171ca6f112a438c8df87d22f5f7d8241dd385f5b81a7",
+    "face": [
+      0.499,
+      0.455,
+      0.103,
+      0.153,
+      1.485
+    ],
+    "url": "./artist-photos/disco-lines.webp"
+  },
+  "mc-stretch": {
+    "artist": "MC Stretch",
+    "publisher": "MC Stretch",
+    "publisherRole": "artist",
+    "author": "MC Stretch",
+    "source": "official",
+    "sourceUrl": "https://www.mcstretch.com/",
+    "assetUrl": "https://www.mcstretch.com/images/slide01.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/mc-stretch.webp",
+    "sha256": "9a00aa0490bc934e2a772f8ceb80ce588f6bd35472bd6f612a44f2527341acd6",
+    "face": [
+      0.422,
+      0.375,
+      0.114,
+      0.229,
+      2.017
+    ],
+    "url": "./artist-photos/mc-stretch.webp"
+  },
+  "mary-droppinz": {
+    "artist": "Mary Droppinz",
+    "publisher": "Mary Droppinz",
+    "publisherRole": "artist",
+    "author": "Mary Droppinz",
+    "source": "official",
+    "sourceUrl": "https://www.marydroppinz.com/photos",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6161dde70a1fd561e806ed13/09f35ee1-112f-4862-b541-3b7303875a31/Droppinz-1100-3.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/mary-droppinz.webp",
+    "sha256": "215cf4254185a7e1584978c1589aa9ec91dd95f3681c59b0613c01d26d287da2",
+    "face": [
+      0.162,
+      0.305,
+      0.49,
+      0.327,
+      0.667
+    ],
+    "url": "./artist-photos/mary-droppinz.webp"
+  },
+  "acraze": {
+    "artist": "ACRAZE",
+    "publisher": "ACRAZE",
+    "publisherRole": "artist",
+    "author": "ACRAZE",
+    "source": "official",
+    "sourceUrl": "https://www.acrazemusic.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6511d1e70238d14dd4858816/3fffec93-9239-485e-a71a-48f52f4e5327/TYPICALTOM26-131.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/acraze.webp",
+    "sha256": "fa082a437d6562b7f5d4e4945500bf91a6ff4f15595ef4231b28f93638156a97",
+    "face": [
+      0.399,
+      0.294,
+      0.269,
+      0.201,
+      0.75
+    ],
+    "url": "./artist-photos/acraze.webp"
+  },
+  "max-styler": {
+    "artist": "Max Styler",
+    "publisher": "Max Styler",
+    "publisherRole": "artist",
+    "author": "Max Styler",
+    "source": "official",
+    "sourceUrl": "https://www.maxstyler.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/684aa514cf72046806a5f016/1e5fdbd8-b8e8-4b1d-a9af-e392d4ee7cce/25.07.29_MAXSTYLERPRESS_FINALS-3+%281%29.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/max-styler.webp",
+    "sha256": "47aa69d2ef514a4ac7001c317867ff9bd746089685165a8ad1f5c390510b00ca",
+    "face": [
+      0.438,
+      0.127,
+      0.181,
+      0.145,
+      0.8
+    ],
+    "url": "./artist-photos/max-styler.webp"
+  },
+  "jan-v": {
+    "artist": "Jan V",
+    "publisher": "Jan V",
+    "publisherRole": "artist",
+    "author": "Jan V",
+    "source": "official",
+    "sourceUrl": "https://www.dj-janv.com/",
+    "assetUrl": "https://impro.usercontent.one/appid/oneComWsb/domain/dj-janv.com/media/dj-janv.com/onewebmedia/F706AA05-95E6-4326-B802-65698E14610E.png?etag=%2214581b-69fb4e6c%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=1023%2B1254",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/jan-v.webp",
+    "sha256": "989729e21962610f7a2c91c04378647afb180a0cd3d807e05b7a47b1ee468027",
+    "face": [
+      0.272,
+      0.131,
+      0.25,
+      0.204,
+      0.817
+    ],
+    "url": "./artist-photos/jan-v.webp"
+  },
+  "walker-and-royce": {
+    "artist": "Walker & Royce",
+    "publisher": "Walker & Royce",
+    "publisherRole": "artist",
+    "author": "Walker & Royce",
+    "source": "official",
+    "sourceUrl": "https://www.walkerandroyce.com/about",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/572c14493c44d8f220573f05/1566975099630-O3RLS896WFHTNKP9RSO0/IMG_7555.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/walker-and-royce.webp",
+    "sha256": "b2a2a78375cbd7361a024a78c128f5b15d818881afadea35dbeaa2f628e83c3b",
+    "face": [
+      0.37,
+      0.229,
+      0.213,
+      0.182,
+      1.5
+    ],
+    "url": "./artist-photos/walker-and-royce.webp"
+  },
+  "damian-lazarus": {
+    "artist": "Damian Lazarus",
+    "publisher": "Damian Lazarus",
+    "publisherRole": "artist",
+    "author": "Damian Lazarus",
+    "source": "official",
+    "sourceUrl": "https://damianlazarus.com/about/",
+    "assetUrl": "https://damianlazarus.com/wp-content/uploads/damian-about-new-e1595993048724.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/damian-lazarus.webp",
+    "sha256": "b928c4a7aeccdf0ec6bce0576d7bd6d62b5450ffa0326dc948aeb51cf885e915",
+    "face": [
+      0.332,
+      0.324,
+      0.332,
+      0.246,
+      0.739
+    ],
+    "url": "./artist-photos/damian-lazarus.webp"
+  },
+  "beauz": {
+    "artist": "Beauz",
+    "publisher": "Beauz",
+    "publisherRole": "artist",
+    "author": "Beauz",
+    "source": "official",
+    "sourceUrl": "https://beauz.world/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/55b6d7ffe4b0f4fbddc32d65/5949399e-bce2-40a2-9bd5-e4e43561ec94/BEAUZ_2026_Homepage_IMG_8625.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/beauz.webp",
+    "sha256": "c7668e5473c007a21185e5e105ddb27619778a391c2826a4b5dc4bb96ff7dd6b",
+    "face": [
+      0.265,
+      0.222,
+      0.479,
+      0.35,
+      0.8
+    ],
+    "url": "./artist-photos/beauz.webp"
+  },
+  "agents-of-time": {
+    "artist": "Agents of Time",
+    "publisher": "Agents of Time",
+    "publisherRole": "artist",
+    "author": "Agents of Time",
+    "source": "official",
+    "sourceUrl": "https://agentsoftime.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/573c5c8f45bf21715994b612/1710700010061-N08WIC1E5RAIB9TIKWAS/00.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/agents-of-time.webp",
+    "sha256": "a74ac7c90945c5497cc632e931c5ef5e9688fafdfadaef723893716226499222",
+    "face": [
+      0.361,
+      0.232,
+      0.352,
+      0.229,
+      1.497
+    ],
+    "url": "./artist-photos/agents-of-time.webp"
+  },
+  "dual-damage": {
+    "artist": "Dual Damage",
+    "publisher": "Dual Damage",
+    "publisherRole": "artist",
+    "author": "Dual Damage",
+    "source": "official",
+    "sourceUrl": "https://www.dualdamage.dj/",
+    "assetUrl": "https://www.dualdamage.dj/wp-content/uploads/2026/02/2026-02-11-16.58.28-580x900.webp",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dual-damage.webp",
+    "sha256": "5701dbc25076b2c4d01a8d5db4d988abdfb77ae02806ec109f5960cc1efae1c0",
+    "face": [
+      0.375,
+      0.364,
+      0.364,
+      0.268,
+      1.326
+    ],
+    "url": "./artist-photos/dual-damage.webp"
+  },
+  "david-guetta": {
+    "artist": "David Guetta",
+    "publisher": "David Guetta",
+    "publisherRole": "artist",
+    "author": "David Guetta",
+    "source": "official",
+    "sourceUrl": "https://davidguetta.com/image-gallery/",
+    "assetUrl": "https://davidguetta.com/wp-content/uploads/2020/06/014.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/david-guetta.webp",
+    "sha256": "5eecbeb0d022ff55a6c38c5063b2a5692075573fdc68d4d9db7618ae40a468a5",
+    "face": [
+      0.324,
+      0.17,
+      0.361,
+      0.244,
+      0.675
+    ],
+    "url": "./artist-photos/david-guetta.webp"
+  },
+  "dj-licious": {
+    "artist": "DJ Licious",
+    "publisher": "DJ Licious",
+    "publisherRole": "artist",
+    "author": "DJ Licious",
+    "source": "official",
+    "sourceUrl": "https://www.djlicious.be/",
+    "assetUrl": "https://www.djlicious.be/sites/default/files/styles/facebook_share/public/2025-03/nightlife-avater-NOTEXT-800-800.jpg?h=fbf7a813&itok=hhps68Kb",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dj-licious.webp",
+    "sha256": "84c9da9cadba5daf3df7598a40551472abb9fe3ba10f4f9bda36ba84cb798fb4",
+    "face": [
+      0.301,
+      0.003,
+      0.229,
+      0.438,
+      1.91
+    ],
+    "url": "./artist-photos/dj-licious.webp"
+  },
+  "will-clarke": {
+    "artist": "WILL CLARKE",
+    "publisher": "WILL CLARKE",
+    "publisherRole": "artist",
+    "author": "WILL CLARKE",
+    "source": "official",
+    "sourceUrl": "https://www.djwillclarke.com/about",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/65777915b36271753deccace/da6c16f2-ae19-45b4-9d59-9272e643e6b6/HERO+PRESS+SHOT+WEEKEND+LOVE.png?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/will-clarke.webp",
+    "sha256": "44b59a3f3fdb224c749826176425f16f9d72cccabafe4212b013d27ab6ca448b",
+    "face": [
+      0.52,
+      0.105,
+      0.224,
+      0.224,
+      1
+    ],
+    "url": "./artist-photos/will-clarke.webp"
+  },
+  "giorgio-moroder": {
+    "artist": "Giorgio Moroder",
+    "publisher": "Giorgio Moroder",
+    "publisherRole": "artist",
+    "author": "Giorgio Moroder",
+    "source": "official",
+    "sourceUrl": "https://www.giorgiomoroder.com/about/",
+    "assetUrl": "https://www.giorgiomoroder.com/wp-content/uploads/2014/11/giorgio-moroder-photos-2.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/giorgio-moroder.webp",
+    "sha256": "57d6ac4b0b67feb3ca77f138082d393fa518e723d97dbb74de898a3aae61bd79",
+    "face": [
+      0.364,
+      0.383,
+      0.372,
+      0.279,
+      0.75
+    ],
+    "url": "./artist-photos/giorgio-moroder.webp"
+  },
+  "this-is-lorelei": {
+    "artist": "This Is Lorelei",
+    "publisher": "This Is Lorelei",
+    "publisherRole": "artist",
+    "author": "This Is Lorelei",
+    "source": "official",
+    "sourceUrl": "https://thisislorelei.com/",
+    "assetUrl": "https://thisislorelei.com/opengraph-image.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/this-is-lorelei.webp",
+    "sha256": "de6a3bd53b9a8f97e6ba8b3e3198d54668f0825064bce09bd2ec07625e49cf04",
+    "face": [
+      0.27,
+      0.319,
+      0.336,
+      0.64,
+      1.905
+    ],
+    "url": "./artist-photos/this-is-lorelei.webp"
+  },
+  "the-womack-sisters": {
+    "artist": "The Womack Sisters",
+    "publisher": "The Womack Sisters",
+    "publisherRole": "artist",
+    "author": "The Womack Sisters",
+    "source": "official",
+    "sourceUrl": "https://www.thewomacksisters.com/about-2-1",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/689b543b43a01e2f1ae3f459/17a0408f-c4cc-4faa-8db0-739de64c9335/The+Womack+Sisters.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/the-womack-sisters.webp",
+    "sha256": "71ca368ef2421f092069bd8eae8ead46a1332e6778747d3dea890e2b88a3197d",
+    "face": [
+      0.234,
+      0.213,
+      0.517,
+      0.637,
+      1
+    ],
+    "url": "./artist-photos/the-womack-sisters.webp"
+  },
+  "zimmer90": {
+    "artist": "Zimmer90",
+    "publisher": "Zimmer90",
+    "publisherRole": "artist",
+    "photographer": "Lisa Nguyen",
+    "author": "Lisa Nguyen",
+    "source": "official",
+    "sourceUrl": "https://www.zimmer90.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/63c19f818e4f2b72b552c928/53f635d3-06e7-4c1a-b599-034ffc7807ab/LisaNguyen_Zimmer90_Pressebilder_FInal_250630_4851.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/zimmer90.webp",
+    "sha256": "72a71b51373a4c5ec0d17ba2b64ab2b5413ee5fe32d314b1cfceff0508f18aa0",
+    "face": [
+      0.237,
+      0.289,
+      0.574,
+      0.176,
+      1.333
+    ],
+    "url": "./artist-photos/zimmer90.webp"
+  },
+  "joshua-slone": {
+    "artist": "Joshua Slone",
+    "publisher": "Joshua Slone",
+    "publisherRole": "artist",
+    "author": "Joshua Slone",
+    "source": "official",
+    "sourceUrl": "https://www.joshuasloneofficial.com/",
+    "assetUrl": "https://static.wixstatic.com/media/e33386_89f591fecf2140cd9c933f67334206b1~mv2.jpg/v1/crop/x_0,y_383,w_4343,h_3606/fill/w_1284,h_1066,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1083_0003_.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/joshua-slone.webp",
+    "sha256": "c6f42bf357275c9479b022a7955e51a249d326ec447dc2b289de1ba02e11ef46",
+    "face": [
+      0.461,
+      0.098,
+      0.088,
+      0.106,
+      1.204
+    ],
+    "url": "./artist-photos/joshua-slone.webp"
+  },
+  "ahee": {
+    "artist": "AHEE",
+    "publisher": "AHEE",
+    "publisherRole": "artist",
+    "author": "AHEE",
+    "source": "official",
+    "sourceUrl": "https://aheebass.com/pages/ahee-bio",
+    "assetUrl": "https://aheebass.com/cdn/shop/files/AHEE_EDCMEXICO_MAKOMEDIAOFFICIAL-6.jpg?v=1790097077&width=1600",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/ahee.webp",
+    "sha256": "7e8bc77a1c4249d344182a7bf77e980415724a84b280db9bd077ed2d6cf6a1cf",
+    "face": [
+      0.502,
+      0.306,
+      0.199,
+      0.133,
+      0.667
+    ],
+    "url": "./artist-photos/ahee.webp"
+  },
+  "dj-guestlist": {
+    "artist": "DJ Guestlist",
+    "publisher": "DJ Guestlist",
+    "publisherRole": "artist",
+    "author": "DJ Guestlist",
+    "source": "official",
+    "sourceUrl": "https://www.djguestlist.com/",
+    "assetUrl": "https://www.djguestlist.com/img/cov_releases.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dj-guestlist.webp",
+    "sha256": "8c9f77263fd09883e41b9ce81e30b9ce17eec114263c24011b78492f464b0d00",
+    "face": [
+      0.41,
+      0.212,
+      0.219,
+      0.219,
+      1
+    ],
+    "url": "./artist-photos/dj-guestlist.webp"
+  },
+  "matroda": {
+    "artist": "Matroda",
+    "publisher": "Matroda",
+    "publisherRole": "artist",
+    "author": "Matroda",
+    "source": "official",
+    "sourceUrl": "https://matrodamusic.com/",
+    "assetUrl": "https://matrodamusic.com/wp-content/uploads/2023/08/login.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/matroda.webp",
+    "sha256": "ab3cccb839509cb7477ed3da12080d84f123b6438ea15f78e880b04053f8b931",
+    "face": [
+      0.318,
+      0.243,
+      0.166,
+      0.166,
+      1
+    ],
+    "url": "./artist-photos/matroda.webp"
+  },
+  "rinzen": {
+    "artist": "Rinzen",
+    "publisher": "Rinzen",
+    "publisherRole": "artist",
+    "author": "Rinzen",
+    "source": "official",
+    "sourceUrl": "https://www.rinzenmusic.com/",
+    "assetUrl": "https://www.rinzenmusic.com/cdn/shop/files/Rinzen_Qrion_-_Rapid_Eye_Movement_large.jpg?v=1775160098",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/rinzen.webp",
+    "sha256": "3c70618f94542c5f58328d12597959fcbc16c481b01c9022ab098f03073280eb",
+    "face": [
+      0.506,
+      0.295,
+      0.255,
+      0.255,
+      1
+    ],
+    "url": "./artist-photos/rinzen.webp"
+  },
+  "victor-calderone": {
+    "artist": "Victor Calderone",
+    "publisher": "Victor Calderone",
+    "publisherRole": "artist",
+    "author": "Victor Calderone",
+    "source": "official",
+    "sourceUrl": "https://www.victorcalderone.com/our-services-1",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6451614e070c85329f973a54/b7e0358f-ebee-4ff6-949a-5af232121a44/PHILIPP_PAULUS_2023_04_VICTOR_CALDERONE_04_0939_BW_SRGB.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/victor-calderone.webp",
+    "sha256": "de054d2b92c5d0a8a1c10518b4248799aff08275b1e3f8a865bcc5c1ac0e864c",
+    "face": [
+      0.239,
+      0.178,
+      0.32,
+      0.214,
+      0.667
+    ],
+    "url": "./artist-photos/victor-calderone.webp"
+  },
+  "john-00-fleming": {
+    "artist": "John 00 Fleming",
+    "publisher": "John 00 Fleming",
+    "publisherRole": "artist",
+    "author": "John 00 Fleming",
+    "source": "official",
+    "sourceUrl": "https://www.john00fleming.com/bio",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/60815bf40843e1096e05fc93/1619153955280-17G26OQVP1EN6U0DOWXW/3.+John+00+Fleming.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/john-00-fleming.webp",
+    "sha256": "962d2f56f855dc063bd5633be93a419d1456a45484cf7a637f65bce4c8564f89",
+    "face": [
+      0.108,
+      0.078,
+      0.351,
+      0.526,
+      1.5
+    ],
+    "url": "./artist-photos/john-00-fleming.webp"
+  },
+  "schrotthagen": {
+    "artist": "Schrotthagen",
+    "publisher": "Schrotthagen",
+    "publisherRole": "artist",
+    "author": "Schrotthagen",
+    "source": "official",
+    "sourceUrl": "https://www.schrotthagen.com/",
+    "assetUrl": "https://irp.cdn-website.com/c2653de8/dms3rep/multi/opt/cfebbc5e7d04319781eabbfaba11110c42b79e9ed97dc316f0a68d1a16b03090_w2880_h1800_r0-0-5549-3468_q70-640w.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/schrotthagen.webp",
+    "sha256": "83a5a00e71dade011ae1e44c3f764dbc79f6d6b0c26afdc0ded038ce59c530d0",
+    "face": [
+      0.384,
+      0.139,
+      0.321,
+      0.168,
+      1.6
+    ],
+    "url": "./artist-photos/schrotthagen.webp"
+  },
+  "eli-and-fur": {
+    "artist": "Eli & Fur",
+    "publisher": "Eli & Fur",
+    "publisherRole": "artist",
+    "author": "Eli & Fur",
+    "source": "official",
+    "sourceUrl": "https://www.eliandfur.com/",
+    "assetUrl": "https://static.wixstatic.com/media/65ebfa_f3e2ec4f1f9f489abdc6fd33ab95acbe~mv2.jpg/v1/crop/x_488,y_69,w_3604,h_2098/fill/w_1962,h_1142,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/FINAL%20BLUE%20SHOT.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/eli-and-fur.webp",
+    "sha256": "6a8b61adb5ca72805948e42744e2f51dc142e24e64637d9e958b4d320e56280b",
+    "face": [
+      0.185,
+      0.228,
+      0.507,
+      0.176,
+      1.718
+    ],
+    "url": "./artist-photos/eli-and-fur.webp"
+  },
+  "fatima-hajji": {
+    "artist": "Fatima Hajji",
+    "publisher": "Fatima Hajji",
+    "publisherRole": "artist",
+    "author": "Fatima Hajji",
+    "source": "official",
+    "sourceUrl": "https://fatimahajji.com/",
+    "assetUrl": "https://fatimahajji.com/media/og-2026.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/fatima-hajji.webp",
+    "sha256": "36d406ab4f2ad08cfa9518ec969c45e963ee949ce7e2706ab94ec7260e727c54",
+    "face": [
+      0.307,
+      0.148,
+      0.403,
+      0.768,
+      1.905
+    ],
+    "url": "./artist-photos/fatima-hajji.webp"
+  },
+  "adina-butar": {
+    "artist": "Adina Butar",
+    "publisher": "Adina Butar",
+    "publisherRole": "artist",
+    "author": "Adina Butar",
+    "source": "official",
+    "sourceUrl": "https://www.adinabutar.com/",
+    "assetUrl": "https://www.adinabutar.com/adina-butar.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/adina-butar.webp",
+    "sha256": "8f694b505799426d597a84408829c30b6eaf5a6dd60d7fa066d0bf884b382fb7",
+    "face": [
+      0.246,
+      0.237,
+      0.425,
+      0.351,
+      0.825
+    ],
+    "url": "./artist-photos/adina-butar.webp"
+  },
+  "amprs-and-nd": {
+    "artist": "AMPRS&ND",
+    "publisher": "AMPRS&ND",
+    "publisherRole": "artist",
+    "author": "AMPRS&ND",
+    "source": "official",
+    "sourceUrl": "https://www.amprsndmusic.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/4ffdd724c4aa4bff484cc2a9/1624238627855-NF3K2VL15KP7K5Z72MZK/AMPRS%26ND+face+pic+greyed.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/amprs-and-nd.webp",
+    "sha256": "0291635d5ffbc203f21ebec80451e10251aabe7e17e292670007c68b028a9fb1",
+    "face": [
+      0.215,
+      0.35,
+      0.608,
+      0.608,
+      1
+    ],
+    "url": "./artist-photos/amprs-and-nd.webp"
+  },
+  "laura-van-dam": {
+    "artist": "Laura van Dam",
+    "publisher": "Laura van Dam",
+    "publisherRole": "artist",
+    "author": "Laura van Dam",
+    "source": "official",
+    "sourceUrl": "https://lauravandam.nl/",
+    "assetUrl": "https://impro.usercontent.one/appid/hostnetWsb/domain/lauravandam.nl/media/lauravandam.nl/onewebmedia/Laura%20van%20Dan%201.jpg?etag=W%2F%221bf144-19b7017a748%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=1290%2B1934&extract=0%2B108%2B1290%2B1560&quality=85",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/laura-van-dam.webp",
+    "sha256": "ce3b4674df6c0ca9b3613a18f72ef8a259f12bd819324d1acb7b16ae3a4081a6",
+    "face": [
+      0.352,
+      0.148,
+      0.297,
+      0.246,
+      0.828
+    ],
+    "url": "./artist-photos/laura-van-dam.webp"
+  },
+  "scotty-boy": {
+    "artist": "Scotty Boy",
+    "publisher": "Scotty Boy",
+    "publisherRole": "artist",
+    "author": "Scotty Boy",
+    "source": "official",
+    "sourceUrl": "https://scottyboy.com/",
+    "assetUrl": "https://scottyboy.com/wp-content/uploads/2017/06/Scotty4-1024x683.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/scotty-boy.webp",
+    "sha256": "4dcc1c66f7fbcecb92000bf2e043173cf2e37c69d456223a90c33f18ff67cbe1",
+    "face": [
+      0.229,
+      0.237,
+      0.292,
+      0.438,
+      1.5
+    ],
+    "url": "./artist-photos/scotty-boy.webp"
+  },
+  "fcukers-djs": {
+    "artist": "Fcukers (DJs)",
+    "publisher": "Fcukers",
+    "publisherRole": "artist",
+    "author": "Fcukers",
+    "source": "official",
+    "sourceUrl": "https://fcukers.net/",
+    "assetUrl": "https://fcukers.net/media/site/c022bad45d-315532801/pack-1200x630-crop.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/fcukers-djs.webp",
+    "sha256": "40a42bf9c6975ee4947ef85babc3ecaf6fd06bff0f16ced3597fa176e2854ec5",
+    "face": [
+      0.206,
+      0.223,
+      0.363,
+      0.159,
+      1.905
+    ],
+    "url": "./artist-photos/fcukers-djs.webp"
+  },
+  "mia-koden": {
+    "artist": "Mia Koden",
+    "publisher": "Mia Koden",
+    "publisherRole": "artist",
+    "author": "Mia Koden",
+    "source": "official",
+    "sourceUrl": "https://www.miakoden.com/",
+    "assetUrl": "https://static1.squarespace.com/static/63a3851f75ad2776703dc114/t/6a7e1007ee0be16754873dad/1786646535840/MIAKODEN_PRESS2026_SHOTBYMELISSA_29.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/mia-koden.webp",
+    "sha256": "c1f85ad60caafb8679c3a053afd04829ae56bf52f97a486a96804a03bed6490b",
+    "face": [
+      0.263,
+      0.323,
+      0.151,
+      0.121,
+      0.8
+    ],
+    "url": "./artist-photos/mia-koden.webp"
+  },
+  "finn-wolfhard": {
+    "artist": "Finn Wolfhard",
+    "publisher": "Finn Wolfhard",
+    "publisherRole": "artist",
+    "author": "Finn Wolfhard",
+    "source": "official",
+    "sourceUrl": "https://www.finnwolfhardmusic.com/",
+    "assetUrl": "https://static1.squarespace.com/static/66303c2ee5fa807e61d720b7/t/69cd5cbf04b2410b05328319/1775066303776/instaxsquare36.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/finn-wolfhard.webp",
+    "sha256": "870fb3a23583278ce3cc293d924fbec4c211d184baf4084515320bf8c3ab5600",
+    "face": [
+      0.316,
+      0.308,
+      0.331,
+      0.283,
+      0.854
+    ],
+    "url": "./artist-photos/finn-wolfhard.webp"
+  },
+  "fernanda-martins": {
+    "artist": "FERNANDA MARTINS",
+    "publisher": "FERNANDA MARTINS",
+    "publisherRole": "artist",
+    "author": "FERNANDA MARTINS",
+    "source": "official",
+    "sourceUrl": "https://www.djfernandamartins.com/about/espa%C3%B1ol",
+    "assetUrl": "https://www.djfernandamartins.com/pictures/block_pictures_thumbs/142/IMG-1080-final-copia.jpg?v20180319141020",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/fernanda-martins.webp",
+    "sha256": "5c5f20348bb978cb95bc7c8a2cde32ca18f06372af76e5bbe9e98f105698335e",
+    "face": [
+      0.448,
+      0.188,
+      0.081,
+      0.121,
+      1.5
+    ],
+    "url": "./artist-photos/fernanda-martins.webp"
+  },
+  "the-alive": {
+    "artist": "THE ALIVE!",
+    "publisher": "THE ALIVE!",
+    "publisherRole": "artist",
+    "author": "THE ALIVE!",
+    "source": "official",
+    "sourceUrl": "https://www.thealive.net/",
+    "assetUrl": "https://static.wixstatic.com/media/9b3a96_68e054ff08a3447e83af1d11015e21b4~mv2.jpg/v1/fit/w_480,h_855,q_90,enc_avif,quality_auto/9b3a96_68e054ff08a3447e83af1d11015e21b4~mv2.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/the-alive.webp",
+    "sha256": "972e5c5ba6742f062a457def222645b08cedd6c8c4d565b75ebbd9b6afce3956",
+    "face": [
+      0.461,
+      0.377,
+      0.102,
+      0.153,
+      1.5
+    ],
+    "url": "./artist-photos/the-alive.webp"
+  },
+  "megan-moroney": {
+    "artist": "Megan Moroney",
+    "publisher": "Megan Moroney",
+    "publisherRole": "artist",
+    "author": "Megan Moroney",
+    "source": "official",
+    "sourceUrl": "https://www.meganmoroney.com/",
+    "assetUrl": "https://www.meganmoroney.com/images/mm-amiok-bg.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/megan-moroney.webp",
+    "sha256": "884bdc570c7d20d45d1364786d6592f97011f77c994fe31c541823b92e4f0adc",
+    "face": [
+      0.45,
+      0.334,
+      0.207,
+      0.368,
+      1.778
+    ],
+    "url": "./artist-photos/megan-moroney.webp"
+  },
+  "steph-strings": {
+    "artist": "Steph Strings",
+    "publisher": "Steph Strings",
+    "publisherRole": "artist",
+    "author": "Steph Strings",
+    "source": "official",
+    "sourceUrl": "https://stephstrings.com/",
+    "assetUrl": "https://stephstrings.com/wp-content/uploads/2025/12/Steph-Strings-Mobile-1450-4.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/steph-strings.webp",
+    "sha256": "7f4f01a6e6987ee1dbf18451a89f6d082dae6ed9cbd985c6c32efcc693de3fd4",
+    "face": [
+      0.62,
+      0.182,
+      0.155,
+      0.13,
+      0.839
+    ],
+    "url": "./artist-photos/steph-strings.webp"
+  },
+  "nobro": {
+    "artist": "NOBRO",
+    "publisher": "NOBRO",
+    "publisherRole": "artist",
+    "author": "NOBRO",
+    "source": "official",
+    "sourceUrl": "https://www.nobroband.com/about",
+    "assetUrl": "https://static1.squarespace.com/static/64ce7830984f0a20b9adef6f/t/691bca682a89150293a2fb80/1763428968329/NOBRO%40Houseshoe+March%2725+%28Portrait%29-1.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/nobro.webp",
+    "sha256": "7425f6f8cace754f9fed3c5c1270be8159e466c0738ec625805f04e69a7efd3e",
+    "face": [
+      0.149,
+      0.173,
+      0.683,
+      0.279,
+      0.8
+    ],
+    "url": "./artist-photos/nobro.webp"
+  },
+  "emmitt-james": {
+    "artist": "Emmitt James",
+    "publisher": "Emmitt James",
+    "publisherRole": "artist",
+    "author": "Emmitt James",
+    "source": "official",
+    "sourceUrl": "https://www.emmittjames.com/about",
+    "assetUrl": "https://static1.squarespace.com/static/54f3580ae4b0a87b1adc688f/t/63996a6089f7c63d121863e7/1670998624478/090822_MG_EJ-Cleveland-13.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/emmitt-james.webp",
+    "sha256": "834206c9fa9e895af930795cca6513defbbb9e60d0bc8ad5418e06b8b65acbbf",
+    "face": [
+      0.18,
+      0.231,
+      0.548,
+      0.438,
+      0.8
+    ],
+    "url": "./artist-photos/emmitt-james.webp"
+  },
+  "dexter-and-the-moonrocks": {
+    "artist": "Dexter And The Moonrocks",
+    "publisher": "Dexter And The Moonrocks",
+    "publisherRole": "artist",
+    "author": "Dexter And The Moonrocks",
+    "source": "official",
+    "sourceUrl": "https://www.dexterandthemoonrocks.com/",
+    "assetUrl": "https://static1.squarespace.com/static/63766a51cbaa3c7b558d43a6/t/6a85deea00c198483eb7e9a1/1787158250126/WebsiteUse.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/dexter-and-the-moonrocks.webp",
+    "sha256": "80fcfe12cafbefbae58de3682c468291d5b23f70ee4dd003ad091d43d3785007",
+    "face": [
+      0.128,
+      0.158,
+      0.432,
+      0.159,
+      1.778
+    ],
+    "url": "./artist-photos/dexter-and-the-moonrocks.webp"
+  },
+  "mccoy-moore": {
+    "artist": "McCoy Moore",
+    "publisher": "McCoy Moore",
+    "publisherRole": "artist",
+    "author": "McCoy Moore",
+    "source": "official",
+    "sourceUrl": "https://www.mccoymooremusic.com/",
+    "assetUrl": "https://www.mccoymooremusic.com/assets/img/og.jpg?v=a0a0a1a3",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/mccoy-moore.webp",
+    "sha256": "a6d426e4e28dd6f76ee3b17595fe57fc1ca2e2bea5896b44a9c292887026d294",
+    "face": [
+      0.279,
+      0.188,
+      0.078,
+      0.148,
+      1.905
+    ],
+    "url": "./artist-photos/mccoy-moore.webp"
+  },
+  "the-band-loula": {
+    "artist": "The Band Loula",
+    "publisher": "The Band Loula",
+    "publisherRole": "artist",
+    "author": "The Band Loula",
+    "source": "official",
+    "sourceUrl": "https://www.thebandloula.com/",
+    "assetUrl": "https://www.thebandloula.com/sites/g/files/g2000018346/files/2026-03/TBL_MobileWebHeader_1290x2068.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/the-band-loula.webp",
+    "sha256": "698e0ad89c802db9799e2888bbcacada3d3aee84970645c11f9a5f65e77ca6bc",
+    "face": [
+      0.245,
+      0.361,
+      0.474,
+      0.161,
+      0.625
+    ],
+    "url": "./artist-photos/the-band-loula.webp"
+  },
+  "carter-faith": {
+    "artist": "Carter Faith",
+    "publisher": "Carter Faith",
+    "publisherRole": "artist",
+    "author": "Carter Faith",
+    "source": "official",
+    "sourceUrl": "https://www.carterfaith.com/about/",
+    "assetUrl": "https://www.carterfaith.com/wp-content/uploads/sites/2716/2024/08/Vi97Z1b6.-compressed.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/carter-faith.webp",
+    "sha256": "289b3a0d94480dfeb5061b2b86f165a5439ec2366d41654e1c9d99cbaab3a011",
+    "face": [
+      0.441,
+      0.316,
+      0.116,
+      0.089,
+      0.761
+    ],
+    "url": "./artist-photos/carter-faith.webp"
+  },
+  "alannah-mccready": {
+    "artist": "Alannah McCready",
+    "publisher": "Alannah McCready",
+    "publisherRole": "artist",
+    "author": "Alannah McCready",
+    "source": "official",
+    "sourceUrl": "https://www.alannahmccready.com/bio",
+    "assetUrl": "https://static.wixstatic.com/media/d77ae1_3ece876923a14917b14b04c8b4cd7a09%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/d77ae1_3ece876923a14917b14b04c8b4cd7a09%7Emv2.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/alannah-mccready.webp",
+    "sha256": "30447a109766c54ddcf78fbbd929c9d1a5cac527b48f6c7044728d3dcf147a74",
+    "face": [
+      0.336,
+      0.199,
+      0.343,
+      0.391,
+      1.141
+    ],
+    "url": "./artist-photos/alannah-mccready.webp"
+  },
+  "king-buffalo": {
+    "artist": "King Buffalo",
+    "publisher": "King Buffalo",
+    "publisherRole": "artist",
+    "author": "King Buffalo",
+    "source": "official",
+    "sourceUrl": "https://kingbuffalo.com/band",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/572b72ab4c2f853655f1bb0d/1779208896669-FVR4FBZ17YAHPCR62N6Y/IMG_4848.JPEG",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/king-buffalo.webp",
+    "sha256": "f7adaa4d96d78cf381c9972058e2eb305efbf1ef2a8353e3be90e665d3d5f949",
+    "face": [
+      0.267,
+      0.327,
+      0.305,
+      0.286,
+      1.5
+    ],
+    "url": "./artist-photos/king-buffalo.webp"
+  },
+  "lindsey-lomis": {
+    "artist": "Lindsey Lomis",
+    "publisher": "Lindsey Lomis",
+    "publisherRole": "artist",
+    "author": "Lindsey Lomis",
+    "source": "official",
+    "sourceUrl": "https://www.lindseylomis.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/650929bd6f294974debedc17/f1d82270-a1d5-4c01-b617-bb6ae5279123/IMG_8330.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/lindsey-lomis.webp",
+    "sha256": "eee3a2f7ddbb4d771a00670b905115bcb3cf9d39825de92d70dcc9c3d36fde1a",
+    "face": [
+      0.257,
+      0.245,
+      0.287,
+      0.287,
+      1
+    ],
+    "url": "./artist-photos/lindsey-lomis.webp"
+  },
+  "blondshell": {
+    "artist": "Blondshell",
+    "publisher": "Blondshell",
+    "publisherRole": "artist",
+    "author": "Blondshell",
+    "source": "official",
+    "sourceUrl": "https://www.blondshellmusic.com/",
+    "assetUrl": "https://static1.squarespace.com/static/62c5e930a7fabc72bdc99ed1/t/6a3d0faa20576953b7a66943/1782386602769/RL_2026_BLONDSHELL_0719+3.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/blondshell.webp",
+    "sha256": "e11d2cfecbcb0469485f70e841c670f67a350a06c4e36002c1e21ff73f380bcf",
+    "face": [
+      0.488,
+      0.055,
+      0.085,
+      0.127,
+      1.5
+    ],
+    "url": "./artist-photos/blondshell.webp"
+  },
+  "neal-francis": {
+    "artist": "Neal Francis",
+    "publisher": "Neal Francis",
+    "publisherRole": "artist",
+    "author": "Neal Francis",
+    "source": "official",
+    "sourceUrl": "https://www.nealfrancis.com/bio",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/5afef293da02bca5055b23b6/3d61ae9a-c6ff-4f5d-a56a-d27165fda6e8/RTZ+Press+Photo+1+credit+Jack+Karnatz+WEB+REZ+.png?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/neal-francis.webp",
+    "sha256": "7f52d7d58f052aa5f4010c87fcb84d504a1559a8a479c3f8f42bf593a7843559",
+    "face": [
+      0.336,
+      0.11,
+      0.101,
+      0.156,
+      1.555
+    ],
+    "url": "./artist-photos/neal-francis.webp"
+  },
+  "lowdown-brass-band": {
+    "artist": "LowDown Brass Band",
+    "publisher": "LowDown Brass Band",
+    "publisherRole": "artist",
+    "author": "LowDown Brass Band",
+    "source": "official",
+    "sourceUrl": "https://www.lowdownbrassband.com/press-photos",
+    "assetUrl": "https://static.wixstatic.com/media/6d1584_5e9b9149e0184ff788d45d78a90215c6~mv2.jpg/v1/fill/w_501,h_334,q_90,enc_avif,quality_auto/6d1584_5e9b9149e0184ff788d45d78a90215c6~mv2.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/lowdown-brass-band.webp",
+    "sha256": "ae84456677fab2b3ddfb7146e0d7bd64509b6f9f3f5b3e7aa74d13b4b8628bb5",
+    "face": [
+      0.278,
+      0.398,
+      0.362,
+      0.135,
+      1.5
+    ],
+    "url": "./artist-photos/lowdown-brass-band.webp"
+  },
+  "romeo-blanco": {
+    "artist": "Romeo Blanco",
+    "publisher": "Romeo Blanco",
+    "publisherRole": "artist",
+    "author": "Romeo Blanco",
+    "source": "official",
+    "sourceUrl": "https://romeoblanco.com/about/",
+    "assetUrl": "https://romeoblanco.com/wp-content/uploads/2026/03/10-smaller-size-e1773835423390.webp",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/romeo-blanco.webp",
+    "sha256": "b09e10eafdb4f95e5d250cefd75ed100c440285d30b2139449ae4496ab5e36a5",
+    "face": [
+      0.313,
+      0.191,
+      0.231,
+      0.184,
+      0.797
+    ],
+    "url": "./artist-photos/romeo-blanco.webp"
+  },
+  "carly-wilford": {
+    "artist": "Carly Wilford",
+    "publisher": "Carly Wilford",
+    "publisherRole": "artist",
+    "author": "Carly Wilford",
+    "source": "official",
+    "sourceUrl": "https://www.carlywilford.com/about",
+    "assetUrl": "https://static1.squarespace.com/static/6630d5cc5600b55d40e614cc/t/69f862d6cb74e00622c46636/1777885910354/Carly+Wilford+-+Chemistry+-+High+Res.png?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/carly-wilford.webp",
+    "sha256": "535bde742a3c5ad06cc2685230eaacb4a5c323366ded4d7b288b6ce1e8cb29ae",
+    "face": [
+      0.277,
+      0.181,
+      0.142,
+      0.252,
+      1.778
+    ],
+    "url": "./artist-photos/carly-wilford.webp"
+  },
+  "kaleena-zanders": {
+    "artist": "Kaleena Zanders",
+    "publisher": "Kaleena Zanders",
+    "publisherRole": "artist",
+    "author": "Kaleena Zanders",
+    "source": "official",
+    "sourceUrl": "https://www.kaleenazanders.com/",
+    "assetUrl": "https://www.kaleenazanders.com/assets/KaleenaZanders_AnythingGoesTour_11by17.png",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/kaleena-zanders.webp",
+    "sha256": "0d3c823feb844897ad947ef7efb6e2f8db23bd99d01fba4084b6fb015728e375",
+    "face": [
+      0.366,
+      0.329,
+      0.17,
+      0.11,
+      0.647
+    ],
+    "url": "./artist-photos/kaleena-zanders.webp"
+  },
+  "tvboo": {
+    "artist": "TVBOO",
+    "publisher": "TVBOO",
+    "publisherRole": "artist",
+    "author": "TVBOO",
+    "source": "official",
+    "sourceUrl": "https://tvboomusic.com/",
+    "assetUrl": "https://tvboomusic.com/cdn/shop/files/IMG_4418.jpg?v=1793646385&width=165",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/tvboo.webp",
+    "sha256": "a3e90ea7a645f4a353f605f606a0466f3323ac72aa2b581b2ef797a817088ffa",
+    "face": [
+      0.387,
+      0.182,
+      0.198,
+      0.148,
+      0.75
+    ],
+    "url": "./artist-photos/tvboo.webp"
+  },
+  "alleycvt": {
+    "artist": "ALLEYCVT",
+    "publisher": "ALLEYCVT",
+    "publisherRole": "artist",
+    "author": "ALLEYCVT",
+    "source": "official",
+    "sourceUrl": "https://alleycvt.com/",
+    "assetUrl": "https://alleycvt.com/assets/img/hero/banner3-desktop-1600.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/alleycvt.webp",
+    "sha256": "bdd439e84b6edd2e616080683c879f53929396f53b4efd38f4f1970eeb5824cd",
+    "face": [
+      0.453,
+      0.395,
+      0.045,
+      0.06,
+      1.333
+    ],
+    "url": "./artist-photos/alleycvt.webp"
+  },
+  "marlon-funaki": {
+    "artist": "Marlon Funaki",
+    "publisher": "Marlon Funaki",
+    "publisherRole": "artist",
+    "author": "Marlon Funaki",
+    "source": "official",
+    "sourceUrl": "https://www.marlonfunaki.com/",
+    "assetUrl": "https://static1.squarespace.com/static/65eb81343898873d56d4b1e4/t/66107e7f72c82113437cb9ac/1712357005837/AV+9-28-17.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/marlon-funaki.webp",
+    "sha256": "1efc6df38c05b41f598ba3aa2cb06ac83e02a47be7b01f9f34c106f1a89c9cf5",
+    "face": [
+      0.412,
+      0.252,
+      0.098,
+      0.153,
+      1.558
+    ],
+    "url": "./artist-photos/marlon-funaki.webp"
+  },
+  "azzecca": {
+    "artist": "AZZECCA",
+    "publisher": "AZZECCA",
+    "publisherRole": "artist",
+    "author": "AZZECCA",
+    "source": "official",
+    "sourceUrl": "https://azzecca.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/68f11ce9e92f256d91c29c89/eeed4905-8acd-4b9c-b208-6ea6f990289c/IMG_1729.JPG?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/azzecca.webp",
+    "sha256": "001019c2783b6dcad904a44c98c8b75ddc33eda179289f6889249094c4d65695",
+    "face": [
+      0.504,
+      0.358,
+      0.238,
+      0.159,
+      0.667
+    ],
+    "url": "./artist-photos/azzecca.webp"
+  },
+  "midnight-generation": {
+    "artist": "Midnight Generation",
+    "publisher": "Midnight Generation",
+    "publisherRole": "artist",
+    "author": "Midnight Generation",
+    "source": "official",
+    "sourceUrl": "https://www.midnightgeneration.com/",
+    "assetUrl": "https://static.wixstatic.com/media/fa1201_7fda7bca746d438ea75aefa03754ae3b~mv2.jpg/v1/fill/w_1920,h_927,fp_0.56_0.35,q_90,enc_avif,quality_auto/fa1201_7fda7bca746d438ea75aefa03754ae3b~mv2.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/midnight-generation.webp",
+    "sha256": "ab6d644ba4a216584d7d4e77076100f6076079e685595ba6f9f0794f4f8bb9ab",
+    "face": [
+      0.311,
+      0.408,
+      0.487,
+      0.438,
+      2.069
+    ],
+    "url": "./artist-photos/midnight-generation.webp"
+  },
+  "flipturn": {
+    "artist": "Flipturn",
+    "publisher": "Flipturn",
+    "publisherRole": "artist",
+    "author": "Flipturn",
+    "source": "official",
+    "sourceUrl": "https://flipturn.band/pages/media",
+    "assetUrl": "https://flipturn.band/cdn/shop/files/flipturn_press_photo_c__Amanda_Laferriere_1_1200x1200.jpg?v=1760027361",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/flipturn.webp",
+    "sha256": "e65545f9bdb2ba89ba4fe0b5727411a4c21cc8381563cdd33a86388d0bdf5465",
+    "face": [
+      0.315,
+      0.235,
+      0.299,
+      0.409,
+      1.341
+    ],
+    "url": "./artist-photos/flipturn.webp"
+  },
+  "linney": {
+    "artist": "Linney",
+    "publisher": "Linney",
+    "publisherRole": "artist",
+    "author": "Linney",
+    "source": "official",
+    "sourceUrl": "https://www.linneyofficial.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/574a897bf699bbded7dacf78/1704316695041-NEUTVE9K1SZ903FN0MPJ/IMG_5657.JPG",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/linney.webp",
+    "sha256": "06c402e38eb48716eaf28aed7c9a464ba20e64a67911bbb112b4a2127d6580d5",
+    "face": [
+      0.52,
+      0.362,
+      0.128,
+      0.086,
+      0.668
+    ],
+    "url": "./artist-photos/linney.webp"
+  },
+  "miss-tutti-and-the-fruity-band": {
+    "artist": "Miss Tutti & The Fruity Band",
+    "publisher": "Miss Tutti & The Fruity Band",
+    "publisherRole": "artist",
+    "author": "Miss Tutti & The Fruity Band",
+    "source": "official",
+    "sourceUrl": "https://www.misstuttiandthefruityband.com/",
+    "assetUrl": "https://static.wixstatic.com/media/039c8b_cb955368cda74b29875a40d95e7c4bcf~mv2.jpg/v1/crop/x_1,y_0,w_2998,h_2000/fill/w_1570,h_1042,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/rectangle%203.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/miss-tutti-and-the-fruity-band.webp",
+    "sha256": "9cb796e01b5ca9c4591ed5eedc7e176899184d7f351ec7b60bda8e1d8621c17a",
+    "face": [
+      0.146,
+      0.081,
+      0.608,
+      0.805,
+      1.506
+    ],
+    "url": "./artist-photos/miss-tutti-and-the-fruity-band.webp"
+  },
+  "snacktime": {
+    "artist": "Snacktime",
+    "publisher": "Snacktime",
+    "publisherRole": "artist",
+    "author": "Snacktime",
+    "source": "official",
+    "sourceUrl": "https://snacktimephilly.com/",
+    "assetUrl": "https://snacktimephilly.com/cdn/shop/files/SNACKTIME_CIWYS_Press_Photo_1_Credit__AnthonyMulcahy_2048x2048.jpg?v=1787936548",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/snacktime.webp",
+    "sha256": "007d6c1e972169eb58fed9c54ec1225d240679fc47060e17b37b8b8ab2e237b2",
+    "face": [
+      0.239,
+      0.147,
+      0.663,
+      0.617,
+      1.5
+    ],
+    "url": "./artist-photos/snacktime.webp"
+  },
+  "evan-honer": {
+    "artist": "Evan Honer",
+    "publisher": "Evan Honer",
+    "publisherRole": "artist",
+    "author": "Evan Honer",
+    "source": "official",
+    "sourceUrl": "https://www.evanhoner.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6449ddd279f66a379a004feb/2ac54510-57dc-4dc7-b686-fc99a5b3301d/Evan+Nature+1.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/evan-honer.webp",
+    "sha256": "d8461c55980af678106d96a317776f4017d5ee46e1e49326e2a08749b03353dd",
+    "face": [
+      0.449,
+      0.271,
+      0.155,
+      0.103,
+      0.667
+    ],
+    "url": "./artist-photos/evan-honer.webp"
+  },
+  "a-little-sound": {
+    "artist": "A Little Sound",
+    "publisher": "A Little Sound",
+    "publisherRole": "artist",
+    "author": "A Little Sound",
+    "source": "official",
+    "sourceUrl": "https://www.alittlesound.uk/",
+    "assetUrl": "https://cdn-p.smehost.net/sites/5cfaf3980b294dd89a79248f35560b2f/wp-content/uploads/2023/12/als-profile-1.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/a-little-sound.webp",
+    "sha256": "5d40201d630f90574dcadc0e109f98a237bc8b0fc266791d2ee45c8e3ec84e00",
+    "face": [
+      0.423,
+      0.277,
+      0.201,
+      0.201,
+      1
+    ],
+    "url": "./artist-photos/a-little-sound.webp"
+  },
+  "craymak": {
+    "artist": "CRaymak",
+    "publisher": "CRaymak",
+    "publisherRole": "artist",
+    "author": "CRaymak",
+    "source": "official",
+    "sourceUrl": "https://www.craymak.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6370239d3ba84c2d83bd4ba2/f8fc4b6f-5bed-452c-a1e1-c5e1bce84915/DSC09591-Edit.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/craymak.webp",
+    "sha256": "056f2019a601c85a4b7ff4808ead7da4b438ec40a0f9649c5f0266a6fedc9177",
+    "face": [
+      0.35,
+      0.342,
+      0.202,
+      0.313,
+      1.548
+    ],
+    "url": "./artist-photos/craymak.webp"
+  },
+  "the-backfires": {
+    "artist": "The Backfires",
+    "publisher": "The Backfires",
+    "publisherRole": "artist",
+    "author": "The Backfires",
+    "source": "official",
+    "sourceUrl": "https://thebackfires.com/",
+    "assetUrl": "https://thebackfires.com/cdn/shop/files/Photo_Mar_15_2026_11_33_07_PM_8.jpg?v=1796139234&width=1600",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/the-backfires.webp",
+    "sha256": "34508b48f3dfc385d0a6e94af5fbb5885951e1c17288151648d3fde429a1f333",
+    "face": [
+      0.079,
+      0.474,
+      0.056,
+      0.085,
+      1.5
+    ],
+    "url": "./artist-photos/the-backfires.webp"
+  },
+  "partyof2": {
+    "artist": "partyof2",
+    "publisher": "partyof2",
+    "publisherRole": "artist",
+    "author": "partyof2",
+    "source": "official",
+    "sourceUrl": "https://www.partyof2.org/",
+    "assetUrl": "https://www.partyof2.org/wp-content/uploads/sites/2815/2025/10/og-share-compressed.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/partyof2.webp",
+    "sha256": "a359dc7e8e8fde37323b7933f42a55e5fae798f9d1e327a4d4686f36689f0e33",
+    "face": [
+      0.304,
+      0.157,
+      0.372,
+      0.249,
+      1.905
+    ],
+    "url": "./artist-photos/partyof2.webp"
+  },
+  "emi-grace": {
+    "artist": "Emi Grace",
+    "publisher": "Emi Grace",
+    "publisherRole": "artist",
+    "author": "Emi Grace",
+    "source": "official",
+    "sourceUrl": "https://emi-grace.com/",
+    "assetUrl": "https://emi-grace.com/cdn/shop/files/IMG_7264.jpg?v=1776894288&width=1600",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/emi-grace.webp",
+    "sha256": "e05aa5473b772346cfb0ffee1b8e0a13b0d7f9d7da6bdf61eeb4474fd99dcb80",
+    "face": [
+      0.567,
+      0.447,
+      0.122,
+      0.17,
+      1.398
+    ],
+    "url": "./artist-photos/emi-grace.webp"
+  },
+  "new-constellations": {
+    "artist": "New Constellations",
+    "publisher": "New Constellations",
+    "publisherRole": "artist",
+    "author": "New Constellations",
+    "source": "official",
+    "sourceUrl": "https://newconstellations.band/",
+    "assetUrl": "https://newconstellations.band/cdn/shop/files/NC13.jpg?v=1773697681&width=1600",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/new-constellations.webp",
+    "sha256": "8eeea0b8044bd6b04fba503a99af3e3be2cc962c137c0ff02901785023f58088",
+    "face": [
+      0.293,
+      0.204,
+      0.295,
+      0.117,
+      1
+    ],
+    "url": "./artist-photos/new-constellations.webp"
+  },
+  "magnus-ferrell": {
+    "artist": "Magnus Ferrell",
+    "publisher": "Magnus Ferrell",
+    "publisherRole": "artist",
+    "author": "Magnus Ferrell",
+    "source": "official",
+    "sourceUrl": "https://www.magnusferrell.com/",
+    "assetUrl": "https://static1.squarespace.com/static/640778e99d7257074d88d4df/t/6a5fe7e7663b577797689bfe/1784670183313/NEWEDIT-27.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/magnus-ferrell.webp",
+    "sha256": "b62824b2a4f1647e5e4879b714ad9eb50e4b851cf838f8dfdfde94692fd7ee3c",
+    "face": [
+      0.397,
+      0.28,
+      0.113,
+      0.141,
+      1.25
+    ],
+    "url": "./artist-photos/magnus-ferrell.webp"
+  },
+  "cruz-beckham": {
+    "artist": "Cruz Beckham",
+    "publisher": "Cruz Beckham",
+    "publisherRole": "artist",
+    "author": "Cruz Beckham",
+    "source": "official",
+    "sourceUrl": "https://www.cruzbeckham.co.uk/",
+    "assetUrl": "https://www.cruzbeckham.co.uk/wp-content/uploads/sites/20117/2026/02/OGShareImage-cruzbeckham.png",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/cruz-beckham.webp",
+    "sha256": "0fe53b0bffdfce8100d48d70735a4cecd8324364e9f82e6ec838883857130c26",
+    "face": [
+      0.269,
+      0.149,
+      0.441,
+      0.785,
+      1.778
+    ],
+    "url": "./artist-photos/cruz-beckham.webp"
+  },
+  "airwolf-paradise": {
+    "artist": "AIRWOLF PARADISE",
+    "publisher": "AIRWOLF PARADISE",
+    "publisherRole": "artist",
+    "author": "AIRWOLF PARADISE",
+    "source": "official",
+    "sourceUrl": "https://www.airwolfparadise.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/65f77a634aae7500fb205141/b20158ab-cd73-428f-9b30-5d9929c8973b/55.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/airwolf-paradise.webp",
+    "sha256": "74ae34c8439e65c3ae44bcccfec4cbc528782b196beb261889e7f07d0a36f2ad",
+    "face": [
+      0.397,
+      0.286,
+      0.147,
+      0.261,
+      1.778
+    ],
+    "url": "./artist-photos/airwolf-paradise.webp"
+  },
+  "channel-tres": {
+    "artist": "CHANNEL TRES",
+    "publisher": "CHANNEL TRES",
+    "publisherRole": "artist",
+    "author": "CHANNEL TRES",
+    "source": "official",
+    "sourceUrl": "https://www.channeltres.net/",
+    "assetUrl": "https://www.channeltres.net/og_image.webp",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/channel-tres.webp",
+    "sha256": "2c2301f792d496a218558123e7f32fa22351bfe888e4242617f50b41b8430131",
+    "face": [
+      0.411,
+      0.285,
+      0.131,
+      0.131,
+      1
+    ],
+    "url": "./artist-photos/channel-tres.webp"
+  },
+  "taylor-acorn": {
+    "artist": "Taylor Acorn",
+    "publisher": "Taylor Acorn",
+    "publisherRole": "artist",
+    "author": "Taylor Acorn",
+    "source": "official",
+    "sourceUrl": "https://www.tayloracorn.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/650a7c3b68aebc2342cf0413/c15ef58b-42ee-4003-ab98-2abdd01b77ee/01.jpeg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/taylor-acorn.webp",
+    "sha256": "8850e6227019c0387202286b72fd36803172f3c527ac89f2a79b48fe48e6061a",
+    "face": [
+      0.203,
+      0.105,
+      0.046,
+      0.07,
+      1.5
+    ],
+    "url": "./artist-photos/taylor-acorn.webp"
+  },
+  "brady-lee": {
+    "artist": "Brady Lee",
+    "publisher": "Brady Lee",
+    "publisherRole": "artist",
+    "author": "Brady Lee",
+    "source": "official",
+    "sourceUrl": "https://www.thomasbradylee.com/",
+    "assetUrl": "https://static1.squarespace.com/static/5f26248fdda38d7a38d749dd/t/645a56702b5f474d34036c12/1683641972586/bradylee16824.jpeg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/brady-lee.webp",
+    "sha256": "5717b6037d86291b74835d33347bed9047c5ce8ebb2729abff3d29a1e50695a8",
+    "face": [
+      0.343,
+      0.235,
+      0.165,
+      0.248,
+      1.5
+    ],
+    "url": "./artist-photos/brady-lee.webp"
+  },
+  "queen-drie": {
+    "artist": "Queen Drie",
+    "publisher": "Queen Drie",
+    "publisherRole": "artist",
+    "author": "Queen Drie",
+    "source": "official",
+    "sourceUrl": "https://www.queendrie.com/gallery",
+    "assetUrl": "https://static1.squarespace.com/static/5f1ab47171b21d40a62e5f1d/t/64cc295137d3717146e6bc30/1691101534156/DSC01630.JPG?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/queen-drie.webp",
+    "sha256": "b462cee414fb3faa995b047c991fbf4022af7871a548de60937d810ef49e0138",
+    "face": [
+      0.286,
+      0.329,
+      0.193,
+      0.129,
+      0.668
+    ],
+    "url": "./artist-photos/queen-drie.webp"
+  },
+  "sarah-krohn": {
+    "artist": "Sarah Krohn",
+    "publisher": "Sarah Krohn",
+    "publisherRole": "artist",
+    "photographer": "Zack Miskie",
+    "author": "Zack Miskie",
+    "source": "official",
+    "sourceUrl": "https://www.sarahkrohnmusic.com/about",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6a91907ed6120d7cb8f37db0/2b6f9221-2d73-4c78-be0c-6b50dd3a35ab/SK+ZM?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/sarah-krohn.webp",
+    "sha256": "8280a823a3be90852d28904d0c770cfc5834dff9074d7b2cfa972ec3f71e5f0b",
+    "face": [
+      0.32,
+      0.138,
+      0.108,
+      0.14,
+      1.295
+    ],
+    "url": "./artist-photos/sarah-krohn.webp"
+  },
+  "altered-by-mom": {
+    "artist": "Altered By Mom",
+    "publisher": "Altered By Mom",
+    "publisherRole": "artist",
+    "author": "Altered By Mom",
+    "source": "official",
+    "sourceUrl": "https://www.alteredbymom.com/about/",
+    "assetUrl": "https://www.alteredbymom.com/wp-content/uploads/2026/02/ABM2025JulesCollarilechair2-1366x2048.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/altered-by-mom.webp",
+    "sha256": "a49cadd4fab3f9145b8f8549c71fe869075e188c02200ac9c9fd30dde5002856",
+    "face": [
+      0.053,
+      0.17,
+      0.848,
+      0.248,
+      0.667
+    ],
+    "url": "./artist-photos/altered-by-mom.webp"
+  },
+  "trapper-schoepp": {
+    "artist": "Trapper Schoepp",
+    "publisher": "Trapper Schoepp",
+    "publisherRole": "artist",
+    "author": "Trapper Schoepp",
+    "source": "official",
+    "sourceUrl": "https://trapperschoepp.com/photos/",
+    "assetUrl": "https://trapperschoepp.com/wp-content/uploads/2025/05/5.-TrapperPromo2025-CreditBennettYoung-641x962.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/trapper-schoepp.webp",
+    "sha256": "4e606b757e5ec2d57e60c2739abd333026500a92552c25076760fd925fc457e1",
+    "face": [
+      0.252,
+      0.408,
+      0.22,
+      0.147,
+      0.667
+    ],
+    "url": "./artist-photos/trapper-schoepp.webp"
+  },
+  "pat-mccurdy": {
+    "artist": "Pat McCurdy",
+    "publisher": "Pat McCurdy",
+    "publisherRole": "artist",
+    "author": "Pat McCurdy",
+    "source": "official",
+    "sourceUrl": "https://patmccurdy.com/media-kit.php",
+    "assetUrl": "https://patmccurdy.com/images/Pat-McCurdy-white-brick.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/pat-mccurdy.webp",
+    "sha256": "61b37c2465206a5e8e00f39def0b2cd03e8c8aba28d1ae2508737f6ff75d4d05",
+    "face": [
+      0.564,
+      0.129,
+      0.092,
+      0.139,
+      1.5
+    ],
+    "url": "./artist-photos/pat-mccurdy.webp"
+  },
+  "boy-golden": {
+    "artist": "Boy Golden",
+    "publisher": "Boy Golden",
+    "publisherRole": "artist",
+    "author": "Boy Golden",
+    "source": "official",
+    "sourceUrl": "https://www.boygolden.ca/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/68965e9683ebb72cce569bb3/8368f225-7cf2-47cc-9eac-d17297708d71/BOOPL+FINAL4000x4000px.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/boy-golden.webp",
+    "sha256": "6e011a3e90971525a792b0b9ac92b5cb17b2a2f9976ec01587dd4114f70f2a6f",
+    "face": [
+      0.414,
+      0.425,
+      0.219,
+      0.219,
+      1
+    ],
+    "url": "./artist-photos/boy-golden.webp"
+  },
+  "lisa-loeb": {
+    "artist": "Lisa Loeb",
+    "publisher": "Lisa Loeb",
+    "publisherRole": "artist",
+    "photographer": "Juan Patino",
+    "author": "Juan Patino",
+    "source": "official",
+    "sourceUrl": "https://www.lisaloeb.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/58eac4d88419c2d993e74f57/1575602323270-3DEIMCRMKDGBEFTNBWBE/0407+LISA+LOEB+Shoot+Tribeca+Film+Festival+2019+%C2%A92019+Juan+Patino+Photography+Neutral+Hi-Res+Ultra+FINAL+Dec+4+QUAL+98++%281st+of+Bonus+10pk%29.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/lisa-loeb.webp",
+    "sha256": "77778300c6aa5b7c2a68e36caeaf70d9ef74ae18f2e3963e14acc6602362729d",
+    "face": [
+      0.436,
+      0.164,
+      0.284,
+      0.19,
+      0.667
+    ],
+    "url": "./artist-photos/lisa-loeb.webp"
+  },
+  "haley-johnsen": {
+    "artist": "Haley Johnsen",
+    "publisher": "Haley Johnsen",
+    "publisherRole": "artist",
+    "author": "Haley Johnsen",
+    "source": "official",
+    "sourceUrl": "https://www.haleyjohnsenmusic.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/54f671ace4b023b479e40cc7/efb46d5f-ab40-4801-99ed-309322b584b5/HALEYJ-134-eb.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/haley-johnsen.webp",
+    "sha256": "424fe3155e96613881ff1e27db15bf9b381880740243a065e27e5b797ab8e05f",
+    "face": [
+      0.464,
+      0.273,
+      0.136,
+      0.204,
+      1.5
+    ],
+    "url": "./artist-photos/haley-johnsen.webp"
+  },
+  "jobi-riccio": {
+    "artist": "Jobi Riccio",
+    "publisher": "Jobi Riccio",
+    "publisherRole": "artist",
+    "author": "Jobi Riccio",
+    "source": "official",
+    "sourceUrl": "https://www.jobiriccio.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/647124b3c10a1b4c18fa1a48/d4557ac1-4069-43c4-abe5-317578991e11/JR-3-+Credit_Rett_Rogers.JPG?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/jobi-riccio.webp",
+    "sha256": "53a0e1ccae518a7cebb962e83dd39079f172f7ac9ce77e4ad9ffeaf72d513441",
+    "face": [
+      0.37,
+      0.41,
+      0.064,
+      0.042,
+      0.667
+    ],
+    "url": "./artist-photos/jobi-riccio.webp"
+  },
+  "six-foot-blonde": {
+    "artist": "Six Foot Blonde",
+    "publisher": "Six Foot Blonde",
+    "publisherRole": "artist",
+    "author": "Six Foot Blonde",
+    "source": "official",
+    "sourceUrl": "https://www.sixftblonde.com/",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/6670d413e331ec687406530e/a2d5846a-0969-4e8c-9e80-3f57e8dfe23e/000083640010.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/six-foot-blonde.webp",
+    "sha256": "170874290aeaf8e4a68bb60e3aee94118123e914b3177b2e8c5d5b85198965ad",
+    "face": [
+      0.21,
+      0.259,
+      0.61,
+      0.426,
+      1.509
+    ],
+    "url": "./artist-photos/six-foot-blonde.webp"
+  },
+  "the-heavy-heavy": {
+    "artist": "The Heavy Heavy",
+    "publisher": "The Heavy Heavy",
+    "publisherRole": "artist",
+    "author": "The Heavy Heavy",
+    "source": "official",
+    "sourceUrl": "https://www.theheavyheavy.com/bio",
+    "assetUrl": "https://static1.squarespace.com/static/62322fa809a3831917ac00b9/t/68c9b0498328676059d4b90c/1758048329662/The+Heavy+Heavy+2025+Press+Photo+3+credit+Nick+O%27Donnell.jpg?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/the-heavy-heavy.webp",
+    "sha256": "38770508042ce229b784ae2c000855a31c151561627904e4cb3ba6875d7c2f54",
+    "face": [
+      0.321,
+      0.187,
+      0.268,
+      0.198,
+      1.5
+    ],
+    "url": "./artist-photos/the-heavy-heavy.webp"
+  },
+  "manny-torres": {
+    "artist": "Manny Torres",
+    "publisher": "Manny Torres",
+    "publisherRole": "artist",
+    "photographer": "Chollette",
+    "author": "Chollette",
+    "source": "official",
+    "sourceUrl": "https://mannytorresmusic.com/photos",
+    "assetUrl": "https://images.squarespace-cdn.com/content/v1/611d9899749af332ee3b676a/7e640e03-b20c-40fd-9019-bd9846eb3dac/manny-torres-graf.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/manny-torres.webp",
+    "sha256": "910c52bd91c7963f3ffaf9588ded47cab3cb6cfd94b8033666363ae1b0bed4a6",
+    "face": [
+      0.358,
+      0.3,
+      0.196,
+      0.294,
+      1.5
+    ],
+    "url": "./artist-photos/manny-torres.webp"
+  },
+  "afrobeta": {
+    "artist": "Afrobeta",
+    "publisher": "Afrobeta",
+    "publisherRole": "artist",
+    "author": "Afrobeta",
+    "source": "official",
+    "sourceUrl": "https://www.afrobeta.com/",
+    "assetUrl": "https://static1.squarespace.com/static/65e32cf29c369e2c7546b475/t/65e4cb0edbb1c310cd10b653/1709493015454/%C2%A9Duque_Mendoza_Afrobeta.png?format=1500w",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/afrobeta.webp",
+    "sha256": "fa7e08e93fc217f36b8bf6d10e6d2daccd6a29a3d7b8568c0f01353d49b6f8f4",
+    "face": [
+      0.235,
+      0.127,
+      0.377,
+      0.2,
+      1.778
+    ],
+    "url": "./artist-photos/afrobeta.webp"
+  },
+  "deep-dish": {
+    "artist": "Deep Dish",
+    "publisher": "Deep Dish",
+    "publisherRole": "artist",
+    "author": "Deep Dish",
+    "source": "official",
+    "sourceUrl": "https://deepdish.com/",
+    "assetUrl": "https://deepdish.com/wp-content/uploads/2024/10/Bandsintown.png",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/deep-dish.webp",
+    "sha256": "ebb3bf8cd95840851e64d1b0e5db9698fe8190150f54bb08a46842b7c44a47d8",
+    "face": [
+      0.228,
+      0.085,
+      0.501,
+      0.218,
+      1.5
+    ],
+    "url": "./artist-photos/deep-dish.webp"
+  },
+  "juliet-fox": {
+    "artist": "Juliet Fox",
+    "publisher": "Juliet Fox",
+    "publisherRole": "artist",
+    "author": "Juliet Fox",
+    "source": "official",
+    "sourceUrl": "https://julietfox.com/impressum/",
+    "assetUrl": "https://www.julietfox.com/assets/img/juliet-fox-2026-1200.jpg",
+    "retrievedAt": "2026-12-22",
+    "displayUse": "artist-portrait",
+    "reviewedBy": "Artist site pipeline: chosen by eye from the act's own website",
+    "reviewedAt": "2026-12-22T23:12:26.651Z",
+    "allowExport": false,
+    "changes": "Resized and converted to WebP. Display may crop and overlay.",
+    "asset": "artist-photos/juliet-fox.webp",
+    "sha256": "115e8558c64998763df564e1411e431a661648f0ae0c5ff1cb671c830d9c1c2a",
+    "face": [
+      0.363,
+      0.33,
+      0.286,
+      0.196,
+      0.686
+    ],
+    "url": "./artist-photos/juliet-fox.webp"
+  },
+  "brutalismus-3000": {
+    "artist": "BRUTALISMUS 3000",
+    "author": "LimettenSaft",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brutalismus_3000_bei_Europatr%C3%A4ume_Tour_in_Frankfurt_2024.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:13.145Z",
+    "allowExport": false,
+    "asset": "artist-photos/brutalismus-3000.webp",
+    "sha256": "3c17a8ded278eb4372754f4331352800289605d7e819372440d20a4911cbcecd",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q114458165",
+    "face": [
+      0.242,
+      0.328,
+      0.059,
+      0.044,
+      0.751
+    ],
+    "url": "./artist-photos/brutalismus-3000.webp"
+  },
+  "dua-lipa": {
+    "artist": "Dua Lipa",
+    "author": "Harald Krichel",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:13.275Z",
+    "allowExport": false,
+    "asset": "artist-photos/dua-lipa.webp",
+    "sha256": "cbd041ba9401e8e3d865acffebd085462a72113d02768a948d869881d7dc01d3",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q21914464",
+    "face": [
+      0.242,
+      0.218,
+      0.535,
+      0.348,
+      0.65
+    ],
+    "url": "./artist-photos/dua-lipa.webp"
+  },
+  "steve-lacy": {
+    "artist": "Steve Lacy",
+    "author": "Moyopoyo",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steve_Lacy_at_Icebox_in_2019.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:13.947Z",
+    "allowExport": false,
+    "asset": "artist-photos/steve-lacy.webp",
+    "sha256": "9ba25934ef20d6e6acbc8613ed37396535ab0610c908db32ddedf50e7fb0a6a6",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q56733980",
+    "face": [
+      0.246,
+      0.15,
+      0.402,
+      0.447,
+      1.111
+    ],
+    "url": "./artist-photos/steve-lacy.webp"
+  },
+  "zara-larsson": {
+    "artist": "Zara Larsson",
+    "author": "Hellomoto100",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zara_Larsson_Midnight_Sun_European_Tour_(cropped)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:14.347Z",
+    "allowExport": false,
+    "asset": "artist-photos/zara-larsson.webp",
+    "sha256": "88d00450598f38c1b3f7511127fcbb5fef567571ad6e80e6463fce288548d51a",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q4177928",
+    "face": [
+      0.331,
+      0.184,
+      0.327,
+      0.246,
+      0.752
+    ],
+    "url": "./artist-photos/zara-larsson.webp"
+  },
+  "role-model": {
+    "artist": "Role Model",
+    "author": "Heynmynameisemily",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tucker_Pillsbury_(edited)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:14.638Z",
+    "allowExport": false,
+    "asset": "artist-photos/role-model.webp",
+    "sha256": "9eaf1bd387efb8fc30ee2da054ad1b595769fdce4c6db5d4cda8e831dab6805f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q110732557",
+    "face": [
+      0.48,
+      0.121,
+      0.193,
+      0.159,
+      0.828
+    ],
+    "url": "./artist-photos/role-model.webp"
+  },
+  "don-toliver": {
+    "artist": "Don Toliver",
+    "author": "Sanchez Productions",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Don_Toliver_by_Sanchez_Productions.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:14.986Z",
+    "allowExport": false,
+    "asset": "artist-photos/don-toliver.webp",
+    "sha256": "d0811d401e0ad6a3ea540f8444ba0c290a1ac1153558977ab29394d59426f11d",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q56513383",
+    "face": [
+      0.248,
+      0.22,
+      0.324,
+      0.296,
+      0.916
+    ],
+    "url": "./artist-photos/don-toliver.webp"
+  },
+  "sza": {
+    "artist": "SZA",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-19_-_54683179509_(cropped)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:16.133Z",
+    "allowExport": false,
+    "asset": "artist-photos/sza.webp",
+    "sha256": "1da5a40ccab16c4669c82617abcdd9b2fab22ddeef2d39c4a79b0ea9adfd1d4a",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q16210722",
+    "face": [
+      0.298,
+      0.096,
+      0.199,
+      0.133,
+      0.668
+    ],
+    "url": "./artist-photos/sza.webp"
+  },
+  "baby-keem": {
+    "artist": "Baby Keem",
+    "author": "Joseph Higgins",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baby_Keep_2022_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:16.832Z",
+    "allowExport": false,
+    "asset": "artist-photos/baby-keem.webp",
+    "sha256": "5d972093c585443fb2756f5f1ae4a154005bc6372cec8a0b19c8eb219d6e9014",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q70063212",
+    "face": [
+      0.57,
+      0.208,
+      0.175,
+      0.129,
+      0.734
+    ],
+    "url": "./artist-photos/baby-keem.webp"
+  },
+  "slayyyter": {
+    "artist": "Slayyyter",
+    "author": "Justin Higuchi",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slayyyter_%40_The_Novo_11_11_2023_(53426916559).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:17.183Z",
+    "allowExport": false,
+    "asset": "artist-photos/slayyyter.webp",
+    "sha256": "2bc4e77682623b36d1a99a544150f048bc81d9599a438b5ff4ddf64b21dab099",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q61732169",
+    "face": [
+      0.531,
+      0.175,
+      0.182,
+      0.13,
+      0.714
+    ],
+    "url": "./artist-photos/slayyyter.webp"
+  },
+  "tom-higgenson": {
+    "artist": "Tom Higgenson",
+    "author": "Kayla Underwood",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom_Higgenson_of_the_Plain_White_T's.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:17.560Z",
+    "allowExport": false,
+    "asset": "artist-photos/tom-higgenson.webp",
+    "sha256": "5bb859a4a37c080fa6ad23781ba3d62d070cfa2d8b08589515b959d08c493ace",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q3530746",
+    "url": "./artist-photos/tom-higgenson.webp"
+  },
+  "david-vunk": {
+    "artist": "David Vunk",
+    "author": "Judith van Dongen",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Vunk.jpeg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:17.874Z",
+    "allowExport": false,
+    "asset": "artist-photos/david-vunk.webp",
+    "sha256": "53b4cbcf2f6ac63a01fd1170d64098dc71bbbafa9e96f57b8d132036b2a3dceb",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q106642688",
+    "face": [
+      0.237,
+      0.384,
+      0.197,
+      0.263,
+      1.333
+    ],
+    "url": "./artist-photos/david-vunk.webp"
+  },
+  "leon-vynehall": {
+    "artist": "Leon Vynehall",
+    "author": "Phil Sharp",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leon_Vynehall_Press_Shot_Credit_Phil_Sharp.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:18.184Z",
+    "allowExport": false,
+    "asset": "artist-photos/leon-vynehall.webp",
+    "sha256": "67a68bb89726f62ac12b231a59ce2e51cdb25712e410d5aa62792da1ebe1b8c8",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q19664759",
+    "face": [
+      0.325,
+      0.346,
+      0.134,
+      0.178,
+      1.326
+    ],
+    "url": "./artist-photos/leon-vynehall.webp"
+  },
+  "ella-red": {
+    "artist": "Ella Red",
+    "author": "Justin Higuchi",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ella_Red_%40_Constellation_Room_08_09_2026_(55510886769).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:18.991Z",
+    "allowExport": false,
+    "asset": "artist-photos/ella-red.webp",
+    "sha256": "03a569ada5ef6a0f7da14c11a27c7a84b4e876eed22e3fb4d64afc27939d29fe",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q141205747",
+    "face": [
+      0.431,
+      0.117,
+      0.174,
+      0.139,
+      0.8
+    ],
+    "url": "./artist-photos/ella-red.webp"
+  },
+  "bbno": {
+    "artist": "bbno$",
+    "author": "Esfand",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bbno%24_in_2022.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:19.286Z",
+    "allowExport": false,
+    "asset": "artist-photos/bbno.webp",
+    "sha256": "aecf11f8a8d8729beb003f812c774a2688c8ddf5bfea2cf3e9389e2298a265f5",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q66938171",
+    "face": [
+      0.196,
+      0.203,
+      0.28,
+      0.217,
+      0.776
+    ],
+    "url": "./artist-photos/bbno.webp"
+  },
+  "aespa": {
+    "artist": "aespa",
+    "author": "David Lee",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aespa_01.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:19.577Z",
+    "allowExport": false,
+    "asset": "artist-photos/aespa.webp",
+    "sha256": "c23c65184eb8c4d71dd2991bd79cef729b11295eb164a0193daf4de0d7b6a30f",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q100877982",
+    "face": [
+      0.143,
+      0.111,
+      0.451,
+      0.216,
+      1.779
+    ],
+    "url": "./artist-photos/aespa.webp"
+  },
+  "lola-young": {
+    "artist": "Lola Young",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:LolaYoungKings170925_(11_of_26)_-_54793834792_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:19.941Z",
+    "allowExport": false,
+    "asset": "artist-photos/lola-young.webp",
+    "sha256": "e7c9bbd3915efe7d364638a4b9917ca5a45eaffc0cb4ca20e813972888b441da",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q115869427",
+    "face": [
+      0.411,
+      0.16,
+      0.374,
+      0.275,
+      0.735
+    ],
+    "url": "./artist-photos/lola-young.webp"
+  },
+  "queens-of-the-stone-age": {
+    "artist": "Queens of the Stone Age",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queens_of_the_Stone_Age_-_SSE_Arena_Wembley_-_Saturday_18th_November_2017_QOTSAWembley181117-29_(24730972488)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:20.610Z",
+    "allowExport": false,
+    "asset": "artist-photos/queens-of-the-stone-age.webp",
+    "sha256": "644ec071da93628e2157abebde761fcd0d38a17eb446b3eb1e20153ce2895a87",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q1243718",
+    "face": [
+      0.367,
+      0.3,
+      0.032,
+      0.059,
+      1.838
+    ],
+    "url": "./artist-photos/queens-of-the-stone-age.webp"
+  },
+  "lucy-dacus": {
+    "artist": "Lucy Dacus",
+    "author": "Raph_PH",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AllPointsEastAug2022_(123_of_385)_(52327381009).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:21.005Z",
+    "allowExport": false,
+    "asset": "artist-photos/lucy-dacus.webp",
+    "sha256": "818f47d0cd38dd4826d9245204bc8844748af236147cd26b4ad9d4448cb86573",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q27967785",
+    "face": [
+      0.314,
+      0.137,
+      0.12,
+      0.18,
+      1.502
+    ],
+    "url": "./artist-photos/lucy-dacus.webp"
+  },
+  "two-feet": {
+    "artist": "Two Feet",
+    "author": "3voor12",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Feet_performing_at_Lowlands_2019.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:21.464Z",
+    "allowExport": false,
+    "asset": "artist-photos/two-feet.webp",
+    "sha256": "289bea9f1b7b97b60838908a13b9519348bad7afef0bcfd1047ffc78d00d193e",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q48742776",
+    "face": [
+      0.324,
+      0.125,
+      0.189,
+      0.146,
+      0.772
+    ],
+    "url": "./artist-photos/two-feet.webp"
+  },
+  "post-malone": {
+    "artist": "Post Malone",
+    "author": "Chrisallmeid",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Post_Malone_July_2021_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:21.716Z",
+    "allowExport": false,
+    "asset": "artist-photos/post-malone.webp",
+    "sha256": "0f4e665433821567e616ae9db1d3e57ccf4294ef60f9c2874e6a06c6f257f1c2",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q21621919",
+    "face": [
+      0.784,
+      0.15,
+      0.126,
+      0.096,
+      0.763
+    ],
+    "url": "./artist-photos/post-malone.webp"
+  },
+  "wolfmother": {
+    "artist": "Wolfmother",
+    "author": "mrmatt",
+    "source": "commons",
+    "license": "CC-BY-SA-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolfmother2.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:22.137Z",
+    "allowExport": false,
+    "asset": "artist-photos/wolfmother.webp",
+    "sha256": "e70a1e6472b1e3b4fce5e054f1d3f3d7c3baa4ed0a376074aa23b620e92d46df",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q736766",
+    "face": [
+      0.215,
+      0.352,
+      0.282,
+      0.212,
+      0.75
+    ],
+    "url": "./artist-photos/wolfmother.webp"
+  },
+  "the-movement": {
+    "artist": "The Movement",
+    "author": "GDlux",
+    "source": "commons",
+    "license": "CC-BY-3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The-Movement_Josh-Swain.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:22.460Z",
+    "allowExport": false,
+    "asset": "artist-photos/the-movement.webp",
+    "sha256": "cc3058d162fcdb99207abc480dd1d07258e814e3068a917c72d20c64f190edb7",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q7752529",
+    "face": [
+      0.165,
+      0.297,
+      0.172,
+      0.107,
+      0.62
+    ],
+    "url": "./artist-photos/the-movement.webp"
+  },
+  "temper-city": {
+    "artist": "Temper City",
+    "author": "Dominacorta",
+    "source": "commons",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temper_City_-_Milan_opening_for_Lewis_Capaldi.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:22.794Z",
+    "allowExport": false,
+    "asset": "artist-photos/temper-city.webp",
+    "sha256": "958afc313c27fc4be97b861147e6f7f6f7f6ee92280aea235355cb9a8632feea",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q139393967",
+    "face": [
+      0.202,
+      0.384,
+      0.464,
+      0.105,
+      0.971
+    ],
+    "url": "./artist-photos/temper-city.webp"
+  },
+  "flo-rida": {
+    "artist": "Flo Rida",
+    "author": "Gage Skidmore",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flo_Rida_(55415823772)_(cropped).jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:23.191Z",
+    "allowExport": false,
+    "asset": "artist-photos/flo-rida.webp",
+    "sha256": "5ad011bb9721af529fcb06e6661220d65a0a5fd95a76af68d6184bf09062f1a4",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q213538",
+    "face": [
+      0.249,
+      0.099,
+      0.421,
+      0.3,
+      0.712
+    ],
+    "url": "./artist-photos/flo-rida.webp"
+  },
+  "amber-broos": {
+    "artist": "Amber Broos",
+    "author": "Tgsflash",
+    "source": "commons",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amber_Broos_2022.png",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:24.188Z",
+    "allowExport": false,
+    "asset": "artist-photos/amber-broos.webp",
+    "sha256": "fd601a161b308e0d8faaa7f9f518984af624909452ef52f1ee58eb0cd6df9580",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q108524006",
+    "face": [
+      0.576,
+      0.224,
+      0.116,
+      0.206,
+      1.779
+    ],
+    "url": "./artist-photos/amber-broos.webp"
+  },
+  "kapuchon": {
+    "artist": "Kapuchon",
+    "author": "Michael Grech",
+    "source": "commons",
+    "license": "CC-BY-2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afrojack_close_up_2011.jpg",
+    "reviewedBy": "Commons pipeline: Wikidata match",
+    "reviewedAt": "2026-12-22T23:27:24.494Z",
+    "allowExport": false,
+    "asset": "artist-photos/kapuchon.webp",
+    "sha256": "c3ec9e3a801c70001d01113a33a4b7d329fa132939294301f70890f162bf80c1",
+    "changes": "Wikimedia 500px thumbnail, converted to WebP. Display may crop and overlay.",
+    "wikidata": "Q349041",
+    "face": [
+      0.256,
+      0.351,
+      0.354,
+      0.334,
+      1.441
+    ],
+    "url": "./artist-photos/kapuchon.webp"
   }
 };
