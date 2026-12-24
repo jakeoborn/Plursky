@@ -47,7 +47,8 @@ guess never decides alone:
 
 - `lineup-added` (three new names) and `lineup-announced` (twelve) need at least one
   name of several words, or an act linked to its own artist page. Stages, cities and
-  footer words are not enough, nor is a place or genre of two words ("New York").
+  footer words are not enough, nor is an everyday phrase an act is named
+  after ("New York", "Doors Open"; the list is `PHRASES`).
 - Any other change to a one-word name is listed in full in the report as
   names-to-check, for a person to look at, and is never an alert: a new one, one that
   counts now, and one of Plursky's acts that is no longer clearly billed or is gone.

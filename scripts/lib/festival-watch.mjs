@@ -115,6 +115,8 @@ const SET = /(?:^| )(?:(?:dj|live|hybrid|sunrise|sunset|extended|closing|opening
 const SENTENCE = new Set(("is are was were be been has have had his her their its our your you we they to of by for from that which who this these as at on in into it he she not will can " +
   "para los las que del con por una como und der die das mit pour les des dans avec").split(" "));
 
+// "Overmono (Live)" is one word and a set label.
+const severalWords = n => n.replace(/ (?:live|set|(?:dj|live|hybrid) set)$/, "").includes(" ");
 const NO_PAGE = { linked: new Set(), unclear: new Set(), full: new Set() };
 
 // From the phrase to the end of its sentence, or to a colon that comes later.
@@ -150,6 +152,7 @@ function blockHits(block, index, page = NO_PAGE) {
     })
     .replace(/(?:^|(?<=[^\d:.]))(?:[01]?\d|2[0-3])[:h][0-5]\d(?:\s?[ap]\.?m\b\.?)?(?:\s*[-–—]\s*(?=\d))?/gi, "\v");
   // Odd parts are the edges: a word that sets names apart can be part of one ("Clips x Ahoy").
+  const full = []; // kept only if the block turns out to be no sentence
   const parts = block.split(new RegExp(`(${EDGE.source})`, "iu"));
   parts.forEach((part, entry) => { for (const w of normWords(part).split(" ")) if (w) words.push({ w, entry }); });
   const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false), joined = new Set(); // entries that are only part of a name: BONES in "BONES (UK)"
@@ -168,12 +171,12 @@ function blockHits(block, index, page = NO_PAGE) {
     const hit = index.get(all.slice(i, i + n).join(" "));
     // Over an edge, a name fills the entries it touches: 'the "change sector" button' is not The Change.
     if (!hit || (words[i].entry !== words[i + n - 1].entry && !(edgeAt(i, -1) && edgeAt(i + n - 1, 1)))) continue;
-    hits.add(hit); page.full.add(hit); covered.fill(true, i, i + n);
+    hits.add(hit); if (severalWords(all.slice(i, i + n).join(" "))) full.push(hit); covered.fill(true, i, i + n);
     // One act, so its first word is not another: "future.666", "BONES (UK)", "Nikita, the Wicked".
     const several = joint(hit, i, i + n - 1);
     // "Myd (live band)" is also Myd; "BONES (UK)" is not Bones.
     const plain = !several && !/\([A-Z]{2,3}\)/.test(hit) && hit.includes("(") && index.get(normWords(hit.replace(/\([^()]*\)/g, "")));
-    if (plain) { hits.add(plain); if (normWords(plain).includes(" ")) page.full.add(plain); }
+    if (plain) { hits.add(plain); if (severalWords(normWords(plain))) full.push(plain); }
     if (!several && !SET.test(normWords(hit))) for (let k = i; k < i + n; k++) joined.add(words[k].entry);
     // "Bad Boy Bill" is not also Bad Boy; "Ben Nicky Presents Xtreme" is also Ben Nicky.
     if (!several) { i += n - 1; break; }
@@ -182,6 +185,7 @@ function blockHits(block, index, page = NO_PAGE) {
   const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || /^[\v•·|/]$/.test(d)) && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]) && !index.labels?.has(all[i]);
   const rest = all.filter((_, i) => !covered[i] && !alone(i));
   if (rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
+  for (const h of full) page.full.add(h);
   const inName = new Set(all.filter((_, i) => covered[i]));
   const entries = new Map();
   for (const { w, entry } of words) if (entry % 2 === 0) { if (entries.has(entry)) entries.get(entry).push(w); else entries.set(entry, [w]); }
@@ -200,14 +204,14 @@ function blockHits(block, index, page = NO_PAGE) {
     // "future.666" is not Future with a number beside it.
     const glued = own.length === 1 && ws.length > 1 && parts[entry].split(/\s+/).some(t => { const n = normWords(t).split(" "); return n.length > 1 && n.includes(own[0]); });
     const one = own.length === 1 && !glued && index.get(own[0]);
-    if (one && !joined.has(entry)) ones.push(one);
+    if (one && !joined.has(entry)) { ones.push(one); if (page.linked.has(own[0])) hits.add(one); }
     const isKnown = one || own.every(w => inName.has(w));
     if (isKnown) known++;
     order.set(entry, isKnown ? "act" : "other");
   }
   const marked = /[^\v]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
   const listed = known === total || BILLED.test(block) || (known * 2 >= total && (known > 1 || !marked)) || (known > 2 && known * 3 >= total);
-  for (const h of ones) (listed || page.linked.has(normWords(h)) ? hits : page.unclear).add(h);
+  for (const h of ones) (listed ? hits : page.unclear).add(h);
   // A label ("HEALTH") counts only as one more name of a line of acts, set apart by the same
   // mark on both sides, or in a B2B. "Merchandise: Kaskade" and "Wednesday feat. Kaskade" do not.
   const seq = [...entries.keys()].filter(e => order.has(e)).sort((a, b) => a - b);
@@ -250,7 +254,7 @@ export function linkedActs(html, index) {
   const days = new Set(slugs.map(s => s.name).filter(n => CALENDAR.test(n)));
   const own = slugs.filter(s => index.has(s.name) && !s.lineup && !BUTTONS.has(s.name) && !(CALENDAR.test(s.name) && days.size > 1));
   const linked = new Set([...own, ...slugs.filter(s => s.lineup && bill && index.has(s.name) && !index.labels?.has(s.name))].map(s => s.name));
-  linked.own = new Set(own.map(s => s.name)); // under /artists/ and the like, where no stage is
+  linked.own = new Set(own.map(s => index.get(s.name))); // registry names, under /artists/ and the like, where no stage is
   return linked;
 }
 
@@ -317,7 +321,7 @@ export function readNames(html, index, linked = linkedActs(html, index)) {
     // A name printed over two elements: "Charlotte" above "de Witte".
     const act = b => index.has(normWords(b));
     const over = i && !(act(blocks[i - 1]) && act(block)) && index.get(normWords(blocks[i - 1] + " " + block));
-    if (over) { out.add(over); page.full.add(over); }
+    if (over) { out.add(over); if (severalWords(normWords(blocks[i - 1] + " " + block))) page.full.add(over); }
   });
   // "The Martinez Brothers" is also the act some bills print without the "The".
   for (const h of [...out]) { const n = normWords(h); if (/^the \S+ \S/.test(n) && index.has(n.slice(4))) { out.add(index.get(n.slice(4))); page.full.add(index.get(n.slice(4))); } }
@@ -450,7 +454,7 @@ export function pageSignal(html, index, years) {
   const epochDays = [...new Set([...String(html).matchAll(/data-timestamp-start="(\d+)"/g)]
     .map(m => new Date(+m[1] * 1000).toISOString().slice(0, 10)))].sort().slice(0, 12);
   return {
-    reader: READER, hits, unclear, single, own: hits.filter(h => linked.own.has(normWords(h))), times: times.length,
+    reader: READER, hits, unclear, single, own: hits.filter(h => linked.own.has(h)), times: times.length,
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
     title: normWords(visibleText((/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html) || [])[1] || "")) || null,
@@ -494,8 +498,10 @@ export const T = {
 // prev/cur: pageSignal of the same URL (prev null on first sight).
 // Returns events: { type, url, ...detail }. `firstSight` marks a state that was
 // already on the page when the watch first looked (it is reported, not "new").
-// Two words that are also a place or a genre a page prints.
-const PLACES = new Set(["new york", "house music", "deep house", "the garden", "the loft"]);
+// Acts named after what any festival page prints: every such name in the registry, 2026-12-24.
+const PHRASES = new Set(("new york|the garden|the loft|the pier|level one|level up|bass temple|house music|afro house|deep house|drum n bass|dj set|dj session|trance set|sunset set|" +
+  "doors open|morning yoga|opening party|closing party|closing show|special party|black party|beach day|after midnight|vip happy hour|welcome ceremony|" +
+  "secret guests|secret special guest|special guest star|surprise guests|surprise set|surprise sunset|surprise tba").split("|"));
 export function compareSignals(ed, url, prev, cur) {
   const ev = [];
   if (!cur) return ev;
@@ -511,8 +517,8 @@ export function compareSignals(ed, url, prev, cur) {
   const fresh = cur.hits.filter(h => !prevHits.has(h));
   // Stages, cities and menu words are acts' names too, so news about a lineup needs one name
   // that is no ordinary word: one of several words, or one linked to its own artist page.
-  const single = new Set(cur.single || []), own = new Set(cur.own || []);
-  const sure = list => list.some(n => own.has(n) || (!single.has(n) && !PLACES.has(normWords(n))));
+  const single = new Set(cur.single || []);
+  const sure = (list, sig) => list.some(n => sig.own.includes(n) || (!sig.single.includes(n) && !PHRASES.has(normWords(n))));
 
   // 1. A lineup for an edition Plursky has none for.
   const verdict = editionVerdict(ed, cur);
@@ -520,8 +526,10 @@ export function compareSignals(ed, url, prev, cur) {
     // A page that turned from last year's to this year's counts in full, even
     // where the two bills share names.
     const turned = names && verdict === "this" && editionVerdict(ed, names) === "other";
-    const candidates = firstSight || turned ? cur.hits : fresh;
-    if (candidates.length >= T.announceMin && sure(candidates)) {
+    // So does one that had no sure name until now, and could not be announced.
+    const held = prev && !firstSight && prev.single && prev.hits.length >= T.announceMin && !sure(prev.hits, prev);
+    const candidates = firstSight || turned || held ? cur.hits : fresh;
+    if (candidates.length >= T.announceMin && sure(candidates, cur)) {
       const prevSet = new Set((ed.prevLineup || []).map(normWords));
       const overlap = prevSet.size ? cur.hits.filter(h => prevSet.has(normWords(h))).length / cur.hits.length : 0;
       // The page's own title and headings decide when they name an edition.
@@ -536,7 +544,7 @@ export function compareSignals(ed, url, prev, cur) {
   } else if (names) {
     // 2. Names added to / dropped from a lineup Plursky already has.
     const added = hitsNotInActs(fresh, ed.acts);
-    if (added.length >= T.addedMin && sure(added)) ev.push({ type: "lineup-added", url, names: added });
+    if (added.length >= T.addedMin && sure(added, cur)) ev.push({ type: "lineup-added", url, names: added });
     // An act still printed where it is no longer clear that it is billed was not dropped.
     const onBefore = actsOnPage(ed.acts, prev.hits), onNow = new Set(actsOnPage(ed.acts, [...cur.hits, ...(cur.unclear || [])]));
     const dropped = onBefore.filter(a => !onNow.has(a));
@@ -547,15 +555,16 @@ export function compareSignals(ed, url, prev, cur) {
   // Whatever else changed about a one-word name is listed for a person to look at, never
   // an alert: a new one, one that counts now, and one of Plursky's acts that no longer
   // clearly does. After a change of rules only the names that count can be compared.
-  if (names) {
+  if (prev) {
     const told = new Set(ev.flatMap(e => e.names || (e.count ? cur.hits : [])).map(normWords));
-    const word = new Set([...(prev.single || []), ...single, ...(prev.unclear || []), ...(cur.unclear || [])].filter(n => !told.has(normWords(n))));
+    const word = new Set([...(prev.single || []), ...single, ...(prev.unclear || []), ...(cur.unclear || []), ...cur.hits.filter(n => PHRASES.has(normWords(n)))].filter(n => !told.has(normWords(n))));
+    const seen = new Set(prev.hits);
     const ours = n => !hitsNotInActs([n], ed.acts).length;
     const billed = new Set(cur.hits), unsure = new Set(cur.unclear || []), before = new Set(prev.unclear || []);
     const broken = cur.hits.length < prev.hits.length * 0.6; // as above
     const moved = [...word].filter(n => ours(n)
-      ? sameRules && !broken && (prevHits.has(n) || before.has(n)) && !billed.has(n) && !(before.has(n) && unsure.has(n))
-      : (billed.has(n) && !prevHits.has(n)) || (sameRules && unsure.has(n) && !prevHits.has(n) && !before.has(n)));
+      ? sameRules && !broken && (seen.has(n) || before.has(n)) && !billed.has(n) && !(before.has(n) && unsure.has(n))
+      : (billed.has(n) && !seen.has(n)) || (sameRules && unsure.has(n) && !seen.has(n) && !before.has(n)));
     if (moved.length) ev.push({ type: "names-to-check", url, names: moved.sort((a, b) => a.localeCompare(b)) });
   }
 

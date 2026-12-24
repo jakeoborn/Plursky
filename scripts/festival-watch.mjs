@@ -501,6 +501,21 @@ async function selfTest() {
         const words = see("<p>Soon</p>", `<ul>${items(many)}</ul>`, none), real = see("<p>Soon</p>", `<ul>${items([...many, "Chris Lake"])}</ul>`, none);
         ok("one-word names alone never announce a lineup", words === "names-to-check:14", words);
         ok("...and with a full name among them they do", real.startsWith("lineup-announced"), real);
+        // Fifth review.
+        const far = buildNameIndex([...acts, ...many, "Doors Open", "Overmono", "Fjaak"].map(name => ({ name, kind: "performer" })).concat([["2manydjs - DJ set", "2MANYDJS"], ["Overmono", "Overmono Live"], ["Fjaak", "Fjaak Live"]].map(([name, a]) => ({ name, aliases: [a], kind: "performer" }))));
+        const page = html => pageSignal(html, far, [2027]), ul = names => `<ul>${items(names)}</ul>`, tell = (a, b, of) => compareSignals(of, "u", a, b).map(e => `${e.type}: ${e.names || e.newNames}`).join("; ");
+        const door = tell(page(bill), page(bill + ul(["Doors Open", "Movement", "Diplo"])), ed);
+        ok("an everyday phrase that is also an act does not make an alert", door === "names-to-check: Diplo,Doors Open,Movement", door);
+        const step = page(ul(many)), later = tell(step, page(ul([...many, "Chris Lake", "La June"])), none);
+        ok("a lineup published in two steps, one-word names first, is announced in full", later === "lineup-announced: 16", later);
+        ok("...and once only", tell(page(ul([...many, "Chris Lake"])), page(ul([...many, "Chris Lake", "La June"])), none) === "");
+        const prose = "<p>Fjaak live is a show you must not miss, it will be at the club and you can see it there</p>", talk = tell(page(prose + bill), page(prose + bill + ul(["Fjaak", "Movement", "Diplo"])), ed);
+        ok("a longer name in a sentence does not make the one word sure", talk === "names-to-check: Diplo,Fjaak,Movement", talk);
+        const { reader: r1, unclear: u1, own: o1, single: s1, ...was14 } = step, rules = tell({ ...was14, reader: 1 }, page(ul([...many, "Movement", "Diplo"])), none);
+        ok("one-word names added across a change of rules, on a page with no lineup in Plursky", rules === "names-to-check: Diplo,Movement", rules);
+        for (const card of ["<li>Overmono (Live)</li>", "<h3>Overmono</h3><p>Live</p>"]) { const got = tell(page(bill), page(bill + card), ed); ok(`a set label is not a second word: ${card}`, got === "names-to-check: Overmono", got); }
+        const alias = tell(page(bill), page(bill + `<ul><li><a href="/artists/2manydjs/">2MANYDJS</a></li>${items(["Movement", "Diplo"])}</ul>`), ed);
+        ok("an artist page linked under another spelling of the name", alias.startsWith("lineup-added"), alias);
         const row = renderReport({ events: [{ type: "names-to-check", name: "X", edition: "x", url: "u", names: Array.from({ length: 45 }, (_, i) => "N" + i) }], checked: [], failed: [], reads: 0 }, "now").md;
         ok("the report prints every name to check", row.includes("N44"));
       }
