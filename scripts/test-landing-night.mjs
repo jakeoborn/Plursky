@@ -93,6 +93,17 @@ async function behaviour() {
   check(String(await mix(1)) === '1,1', 'it ends at sunrise');
   check(await page.evaluate(() => [...document.querySelectorAll('.lp-sky img')].every(i => i.naturalWidth > 0)), 'all three hours load');
   check(await page.evaluate(() => { const b = document.querySelector('[data-np-step="gallery"]').getBoundingClientRect(); return document.elementFromPoint(b.x + 40, b.bottom - 80)?.closest('[data-np-step]')?.dataset.npStep; }) === 'gallery', 'a step on the scene can be tapped');
+  // The film has no pause button, so it plays once (WCAG 2.2.2: under five
+  // seconds), rests on its last frame, and scrolling never starts it again.
+  await mix(0);
+  const film = () => page.evaluate(() => { const v = document.querySelector('.lp-sky video'); return { loop: v.loop, ended: v.ended, paused: v.paused, len: v.duration, src: v.currentSrc }; });
+  await page.waitForFunction(() => { const v = document.querySelector('.lp-sky video'); return v.ended; }, null, { timeout: 12000 }).catch(() => {});
+  let f = await film();
+  check(!f.loop && f.ended, `the film plays once and stops (${JSON.stringify(f)})`);
+  check(f.len > 0 && f.len <= 5, `the film lasts ${f.len}s, needs 5s or less`);
+  await mix(0.55); await mix(0.02); await mix(0); await page.waitForTimeout(400);
+  f = await film();
+  check(f.ended && f.paused, 'scrolling away and back does not start the film again');
   // Battery saver stops the film while the page is open, and gives it back.
   await page.evaluate(() => setBatterySaverMode('on')); await page.waitForTimeout(150);
   check(await page.$('.lp-sky video') === null, 'battery saver leaves the still picture');
