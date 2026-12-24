@@ -91,7 +91,7 @@ const taggedBlocks = html => {
   const at = [{ tag: "", list: 0 }], open = []; let lists = 0;
   const text = decode(markupOnly(html).replace(/\s*\n\s*/g, "\v")
     .replace(/<(\/?)([a-z][a-z0-9-]*)\b[^>]*>/gi, (_, end, tag) => {
-      if (INLINE.test(tag)) return "\v";
+      if (INLINE.test(tag)) return /^br$/i.test(tag) ? "\f" : "\v";
       const name = end + tag.toLowerCase();
       if (/^[uo]l$/.test(name)) open.push({ id: ++lists, item: false });
       else if (/^\/[uo]l$/.test(name)) open.pop();
@@ -106,7 +106,7 @@ const taggedBlocks = html => {
 };
 export const blocksOf = html => taggedBlocks(html).map(b => b.text);
 // What stands between two entries of a block: a tag, a mark, or a word a bill uses there.
-const EDGE = /[\v,;:|/()[\]]|(?<=[\s\v]|^)[^\p{L}\p{N}\s$]+|[^\p{L}\p{N}\s$.!?'’"”]+(?=\s|$)|(?<=\s|^)(?:b2b|b3b|b4b|f2f|w|vs|feat|ft|with|presents?|pres|aka|x|and)(?=[\s.:/]|$)/iu;
+const EDGE = /[\v\f,;:|/()[\]]|(?<=[\s\v]|^)[^\p{L}\p{N}\s$]+|[^\p{L}\p{N}\s$.!?'’"”]+(?=\s|$)|(?<=\s|^)(?:b2b|b3b|b4b|f2f|w|vs|feat|ft|with|presents?|pres|aka|x|and)(?=[\s.:/]|$)/iu;
 const BILLED = /(?<=[\s\v]|^)(?:b2b|b3b|b4b|f2f|w\/|feat|ft|presents)(?=[\s.:]|$)/i; // only a bill prints these
 // Beside a name, never an entry itself: a day, stage word, set label, hour, number or country.
 const LABEL = /^(?:\d+(?:am|pm|st|nd|rd|th|h\d*)?|am|pm|us|usa|uk|nl|be|de|fr|it|es|ca|au|br|mx|(?:mon|tues|wednes|thurs|fri|satur|sun)day|stages?|main|live|official)$/;
@@ -126,8 +126,17 @@ const TASTE = new RegExp("((?:\\b(?:he|she|they|who|has|have|had|also|recently|p
   // "...artists like:", "...house acts such as", "...the likes of"; not "...techno will love acts like"
   "(?:(?:(?!(?:will|can|should|love|with)\\b)[\\p{L}\\p{N}&'’-]+\\s+){0,4}(?:likes\\s+of|like|such\\s+as|including)\\b[\\s:]*)?)((?:[^:.!?]|[:.!?](?=\\S))*)", "giu");
 const THEME = /\bwith\b|^\s*(?:techno|house|trance|bass|dubstep|disco|drum|edm|electronic|dance|hip|music|raving)\b/i;
-// "...a waterfront experience featuring Alesso, Disco Lines, Alok": a sentence that ends in its bill, not in an album's guests.
-const BILLS = /\b(?:featuring|joined\s+by|with)\s+/gi, RECORD = /\b(?:albums?|eps?|singles?|tracks?|songs?|remix\w*|releases?d?|records?|collaborat\w+|toured|played|worked|studio)\b/i;
+// "Join us February 20-21 for a waterfront experience featuring Alesso, Disco Lines, ACRAZE" bills them; news of an album or a series does not.
+const BILLS = /\b(?:featuring|joined\s+by|with)\s+/gi;
+const INVITE = /\bjoin\s+us\b|\bline-?up\b|\b(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*\.?\s+\d/i;
+const RECORD = /\b(?:albums?|compilations?|eps?|singles?|tracks?|songs?|remix\w*|releases?d?|records?|out now|episodes?|series|films?|documentary|interviews?|podcasts?|mix(?:es|tape)?|collaborat\w+|toured|played|worked|studio|nominees?|tagged)\b/i;
+// Many short entries set apart by one mark are a bill, whatever its acts are called ("Hijos de la Luna, Banda del Sol"),
+// unless they are tracks: "1. Chris Lake – Turn Off the Lights", "The new album, Chris Lake". An act may be named Lemurian Folk Songs.
+const isList = block => [/\f/, /,/, /[•·|]/, /\s\/\s/].some(mark => {
+  const entries = block.split(mark).filter(e => normWords(e)), sizes = entries.map(e => normWords(e).split(" ").length);
+  return entries.length >= 8 && !RECORD.test(entries[0]) && Math.max(...sizes) <= 8 && sizes.filter(n => n <= 5).length >= sizes.length * 0.9 &&
+    entries.filter(e => /^\s*\d+[.)]\s|\s[–—-]\s+["“]?\p{L}/u.test(e)).length <= entries.length / 2;
+});
 // `page.linked`: the names the page links to their own pages. `page.full` collects the names
 // printed in more than one word, whatever the registry calls them ("BJARKI" is "Bjarki - Live"). `page.unclear` collects
 // the one-word names this block prints without clearly billing them.
@@ -148,11 +157,6 @@ function blockHits(block, index, page = NO_PAGE) {
   const intro = /^([^:•|]+)(?::\s+|[•|]\s*)(?=\S)/.exec(block);
   if (intro && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").some(w => SENTENCE.has(w)))
     return new Set([...blockHits(intro[1], index, page), ...blockHits(block.slice(intro[0].length), index, page)]);
-  for (const m of intro ? [] : block.matchAll(BILLS)) {
-    const named = block.slice(m.index + m[0].length);
-    if (!RECORD.test(block) && named.split(/,|&/).slice(0, 3).filter(x => index.has(normWords(x))).length === 3)
-      return new Set([...blockHits(block.slice(0, m.index), index, page), ...blockHits(named, index, page)]);
-  }
   const words = [];
   // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
   block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, (label, at, text) => {
@@ -172,7 +176,7 @@ function blockHits(block, index, page = NO_PAGE) {
   // A comma makes one only where each side is an act (or too short a word for the index), or where the page sets the sides in tags of their own.
   const joint = (hit, from, to) => {
     const h = hit.replace(/\(([^()]*)\)/g, (all, inner) => /[,&+/]|\b(?:x|b2b|vs|and|w|with|feat|ft)\b/i.test(inner) ? all : "");
-    return EDGE.test(h.replace(/,/g, " ")) || (h.includes(",") && (h.split(",").every(p => index.has(normWords(p)) || /^\S{1,4}$/.test(normWords(p))) || parts.slice(words[from].entry, words[to].entry).includes("\v")));
+    return EDGE.test(h.replace(/,/g, " ")) || (h.includes(",") && (h.split(",").every(p => index.has(normWords(p)) || /^\S{1,4}$/.test(normWords(p))) || parts.slice(words[from].entry, words[to].entry).some(d => d === "\v" || d === "\f")));
   };
   // Nothing but labels between word i and the edge of its entry, going back or forward.
   const beside = w => LABEL.test(w) || /^(?:dj|set|hybrid|sunrise|sunset|extended|closing|opening)$/.test(w);
@@ -197,12 +201,16 @@ function blockHits(block, index, page = NO_PAGE) {
     if (!several) { i += n - 1; break; }
   }
   // A one-word act on a line or in a tag of its own is no part of a sentence; one between commas may be.
-  const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || /^[\v•·|/]$/.test(d)) && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]) && !index.labels?.has(all[i]);
+  const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || /^[\v\f•·|/]$/.test(d)) && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]) && !index.labels?.has(all[i]);
   const rest = all.filter((_, i) => !covered[i] && !alone(i));
-  // Many short entries are a bill, whatever its acts are called: "Hijos de la Luna, Banda del Sol".
-  const lengths = parts.filter((_, i) => i % 2 === 0).map(p => normWords(p).split(" ").filter(Boolean).length).filter(Boolean);
-  const listing = lengths.length >= 8 && lengths.filter(n => n <= 5).length >= lengths.length * 0.9 && Math.max(...lengths) <= 8;
-  if (!listing && rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
+  if (!isList(block) && rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) {
+    // Prose names nobody, except in the bill an announcement ends with.
+    for (const m of INVITE.test(block) && !RECORD.test(block) ? block.matchAll(BILLS) : []) {
+      const from = m.index + m[0].length, named = block.slice(from);
+      if (block.slice(from, from + 300).split(/,|&/).slice(0, 3).filter(x => index.has(normWords(x))).length === 3) return blockHits(named, index, page);
+    }
+    return [];
+  }
   for (const h of full) page.full.add(h);
   const inName = new Set(all.filter((_, i) => covered[i]));
   const entries = new Map();
@@ -227,7 +235,7 @@ function blockHits(block, index, page = NO_PAGE) {
     if (isKnown) known++;
     order.set(entry, isKnown ? "act" : "other");
   }
-  const marked = /[^\v]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
+  const marked = /[^\v\f]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
   const listed = known === total || BILLED.test(block) || (known * 2 >= total && (known > 1 || !marked)) || (known > 2 && known * 3 >= total);
   for (const h of ones) (listed ? hits : page.unclear).add(h);
   // A label ("HEALTH") counts only as one more name of a line of acts, set apart by the same

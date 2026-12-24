@@ -527,6 +527,22 @@ async function selfTest() {
           ok("a biography still bills nobody: " + bio.slice(0, 30), read(`<p>${bio}</p>`) === "", read(`<p>${bio}</p>`));
         const songs = `<p>Zq Oaks makes energetic, celebratory music blending Euro-dance, electro-house, trance, garage, disco, funk, soul, techno, jazz, dub, rap, grime, folk, rock, ska, punk, metal, blues, and pop. The Austrian-born, Berlin-based producer emerged in 2021, but his career truly took off a few years later, when songs like 2023's "Spectrum (Chris Lake) " and 2024's "Tsunami" (with Alok) streamed in the millions. He scored success in the U.K. and Germany with his 2025 singles "Running" and<br>"Borderline" (with Lavinia), and continued issuing songs like "Oh's" (with Dom Dolla)</p>`;
         ok("a biography of many short pieces is still a biography", read(songs) === "", read(songs));
+        // Seventh review: Ultra's own news pages.
+        const tracks = ["Chris Lake vs. Da Zq – Meet Her", "Dom Dolla &amp; Zqo – Maldad", "Alesso – In the Zq", "Sara Landry – Of the Night", "Zq One – To Be", "Kaskade – On It", "Zq Two – By You", "OceanLab – Her"];
+        const others = "Hijos de la Luna, Banda del Sol, Voces del Rio, Los Primos, Grupo de la Costa, Zq Uno";
+        for (const [what, news] of [["a numbered track list", tracks.map((t, i) => `${i + 1}. ${t}`).join("<br>")], ["a track list", tracks.join("<br>")], ["the acts of an album", `The new album, Chris Lake, Dom Dolla, ${others}, Alesso`],
+          ["a sentence of linked names", `Out now is the one that you and they have been on: <a>Chris Lake</a> <a>Dom Dolla</a> <a>Alesso</a> <a>Zq</a> <a>of the</a> <a>Zqa</a> <a>for you</a> <a>Zqb</a> <a>by</a> <a>Zqc</a> <a>to the</a> <a>Zqd</a> <a>from</a> <a>Zqe</a>`],
+          ["short tracks", ["Chris Lake – To Her", "Dom Dolla – Of It", "Alesso – In the Zq", "Sara Landry – By You", "Zqa – To Be", "Kaskade – On It", "Zqb – By You", "OceanLab – For Her"].join("<br>")],
+          ["a sentence with one long part", "Chris Lake, Zqa, Zqb, Zqc, Zqd, Zqe, Zqf, Zqg, Zqh, Zqi, Zqj, Zqk, and that is all we can say for now of the plans they have for this year in the city by the sea with you"],
+          ["a sentence of middling parts", "It was for the Zqa team, Chris Lake, and for the Zqb team, Dom Dolla, but they were of one mind, and she had to go, so he was in the lead, as it is in life, for they are what they are"],
+          ["a film", "Go behind the scenes with the people who built it for you, featuring Chris Lake, Dom Dolla, Alesso."],
+          ["a video series", "Part 2 of the Zq TV show, UNCUT MIAMI is out now featuring Chris Lake, Dom Dolla, Alesso, Zq James. They unveil their lives before they become the legendary DJs they are today."]])
+          ok(`not a bill: ${what}`, read(`<p>${news}</p>`) === "", read(`<p>${news}</p>`));
+        ok("an act named for its songs hides no bill", read(`<p>${latin.concat("Lemurian Folk Songs").join(", ")}</p>`) === "Chris Lake,Dom Dolla,Sara Landry");
+        const long = "Join us June 5, she has been with you and for the " + "with them of the ".repeat(8000), began = Date.now(); read(`<p>${long}</p>`);
+        ok("a long text is read in good time", Date.now() - began < 3000, `${Date.now() - began} ms`);
+        const withs = "Chris Lake, Dom Dolla, Zq One, Sara Landry, Zq Two, with Alesso, Kaskade, ACRAZE, and Disco Lines";
+        ok("a bill that says with before its last names keeps them all", read(`<p>${withs}</p>`) === read(`<p>${withs.replace("with ", "")}</p>`) && read(`<p>${withs}</p>`).split(",").length === 7, read(`<p>${withs}</p>`));
         for (const [text, want] of [["Above &amp; Beyond Acoustic", "Above & Beyond"], ["Above &amp; Beyond present OceanLab", "Above & Beyond,OceanLab"], ["Fri Chase &amp; Status", "Chase & Status"], ["Chase &amp; Status present RTRN II Jungle", "Chase & Status"], ['The "change sector" button', ""]])
           ok(`a name with a mark in it, beside another word: ${text}`, read(`<li>${text}</li>`) === want, read(`<li>${text}</li>`));
         for (const open of ["A weekend inspired by nature with", "A new stage inspired by Berlin with", "A weekend inspired by nature,", "For lovers of techno,", "FOR FANS OF TECHNO,"])
