@@ -445,7 +445,8 @@ async function selfTest() {
     // Found by review of the first version of these rules, 2026-12-24.
     const bill = `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "Diplo"])}</ul>`, four = "Alesso | Chris Lake | Diplo | Kaskade", plus = n => sorted(["Alesso", "Chris Lake", "Diplo", "Kaskade", n]);
     is("a stage link in the menu", `<nav><a href="/lineup/movement/">Movement</a></nav>${bill}`, four);
-    is("...and menu links to acts under /lineup/", `<nav>${["alesso", "diplo", "movement"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>`, "Alesso | Diplo | Movement");
+    unsure("...and menu links under /lineup/ that may be stages", `<nav>${["alesso", "diplo", "movement"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>`, "Alesso | Diplo | Movement");
+    is("...with full names among them, so a bill", `<nav>${["chris-lake", "la-june", "june-of-44", "alesso", "movement"].map(n => `<a href="/lineup/${n}/">${n.replace(/-/g, " ")}</a>`).join("")}</nav>`, "Alesso | Chris Lake | JUNE OF 44 | La June | Movement");
     is("an application form and days under /artists/", `<nav>${link("Share")}${link("Wednesday")}<a href="/artists/thursday/">Thursday</a></nav>${bill}`, four);
     for (const n of ["Merchandise", "Share"]) is(`${n} right after the last act`, `<div>Kaskade</div><div>Alesso</div><div>${n}</div><p>Kaskade<br>Alesso<br>Diplo<br>${n}</p>`, "Alesso | Diplo | Kaskade");
     is("Wednesday on Friday's bill", `<h2>Friday</h2><ul>${items(["Chris Lake", "Wednesday", "Kaskade"])}</ul>`, "Chris Lake | Kaskade | Wednesday");
@@ -460,9 +461,10 @@ async function selfTest() {
     for (const [how, html] of [["marks", "<p>Wednesday | Kaskade | Alesso | Diplo</p>"], ["list items", `<ul>${items(["Wednesday", "Kaskade", "Alesso", "Diplo"])}</ul>`], ["blocks", ["Wednesday", "Kaskade", "Alesso", "Diplo"].map(n => `<div>${n}</div>`).join("")]])
       is(`a day over its acts, in the same ${how}`, html, "Alesso | Diplo | Kaskade");
     for (const [how, html] of [["after the name", items(["Chris Lake 20:00", "HEALTH 21:00", "Kaskade 22:00"])], ["before it", items(["9:00 PM Chris Lake", "10:00 PM HEALTH", "11:00 PM Kaskade"])],
-      ["in a tag of its own", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<li><span>21:00</span><span>${n}</span></li>`).join("")], ["in a table cell", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<tr><td>21:00</td><td>${n}</td></tr>`).join("")]])
+      ["in a tag of its own", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<li><span>21:00</span><span>${n}</span></li>`).join("")]])
       is(`a label with its set time ${how}`, `<table>${html}</table>`, "Chris Lake | HEALTH | Kaskade");
-    is("a class of its own on each act", ["Kaskade", "HEALTH", "Alesso"].map(n => `<div class="artist artist-${n.toLowerCase()}">${n}</div>`).join(""), "Alesso | HEALTH | Kaskade");
+    unsure("a label in a table cell", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<tr><td>21:00</td><td>${n}</td></tr>`).join(""), "HEALTH");
+    unsure("a label in a block of its own, outside a list", ["Kaskade", "HEALTH", "Alesso"].map(n => `<div class="artist artist-${n.toLowerCase()}">${n}</div>`).join(""), "HEALTH");
     for (const href of ["/artists/m%C3%B6vement/", "/artists/movement-2/", "/artists/movement.html"]) is(`an artist page at ${href}`, `<h2><a href="${href}">Movement</a></h2>`, "Movement");
     is("...without quotes around the address", "<nav><a href=/artists/movement/>Movement</a></nav>", "Movement");
     {
@@ -474,7 +476,37 @@ async function selfTest() {
       const check = compareSignals(ed, "u", gone, at("<p>Chris Lake, Kaskade, Alesso</p><h2>Movement</h2><p>Join us</p>"));
       ok("a new word that may be an act is listed to check, and is no alert", check.length === 1 && check[0].type === "names-to-check" && check[0].names.join() === "Movement" && !ALERT_TYPES.has("names-to-check"));
     }
-    is("a set label beside a word that is also a label", "<li>HEALTH (LIVE)</li><li>Kaskade</li><li>Alesso</li>", "Alesso | HEALTH | Kaskade");
+    is("a set label beside a word that is also a label", "<li>HEALTH (LIVE)</li><li>Kaskade</li><li>Chris Lake</li>", "Chris Lake | HEALTH | Kaskade");
+    // Found by the second review, 2026-12-24.
+    for (const nl of ["&#10;", "&#xA;", "&#13;&#10;"]) is(`acts set apart by ${nl}`, `<p>Kaskade${nl}Subtronics${nl}Alesso</p>`, "Alesso | Kaskade | Subtronics");
+    for (const [how, html] of [["words after the other day", ["Tuesday Pre-Party", "Kaskade", "Wednesday", "Alesso", "Chris Lake", "Thursday - Day 2", "Diplo"].map(n => `<div>${n}</div>`).join("")],
+      ["a list with short days", `<ul>${items(["Thu", "Kaskade", "Alesso", "Wednesday", "Chris Lake", "Diplo"])}</ul>`], ["short days in a paragraph", "<p>Tue: Kaskade, Alesso<br>Wednesday: Chris Lake, Diplo</p>"]])
+      { is(`a day header, ${how}`, html, four); unsure("...and the day is listed to check", html, "Wednesday"); }
+    unsure("a month header", ["Chris Lake", "April", "Kaskade", "May 2027", "Alesso"].map(n => `<div>${n}</div>`).join(""), "April");
+    is("a footer with a word that is also an act", `${bill}<ul>${items(["Contact", "Movement", "Merchandise", "Health"])}</ul>`, plus("Movement"));
+    is("...in blocks after the acts", ["Chris Lake", "Kaskade", "Alesso", "Diplo", "Health", "Zqx", "Contact"].map(n => `<div>${n}</div>`).join(""), four);
+    is("a shop heading inside a paragraph", "<p>Chris Lake, Kaskade<br>Merchandise: Alesso, Diplo</p>", four);
+    unsure("...set apart by another mark than the acts", "<p>Chris Lake, Kaskade - Merchandise: Alesso, Diplo</p>", "Merchandise");
+    unsure("two days between commas", "<p>Chris Lake, Thu, Kaskade, Wednesday, Alesso, Diplo</p>", "Wednesday");
+    unsure("a list of one-word names only, as footers have", `${bill}<ul>${items(["Movement", "Subtronics", "Merchandise"])}</ul>`, "Merchandise");
+    is("a day's programme", `<ul>${items(["Wednesday feat. Chris Lake", "Friday feat. Kaskade"])}</ul><p>April w/ Alesso</p><p>Wednesday presents Diplo</p>`, four);
+    is("a shop menu of words that are also acts", `<nav><ul>${["Movement", "Merchandise", "Health", "Share", "April", "Tickets", "FAQ"].map(n => `<li><a href="/${n.toLowerCase()}">${n}</a></li>`).join("")}</ul></nav>${bill}`, four);
+    is("a sentence with a label after a taste phrase", "<p>If you love Wednesday nights, come see Chris Lake</p><p>If you like April showers, join Chris Lake</p>", "Chris Lake");
+    unsure("an act on the bill that the menu links to the same address", `<nav><a href=/kaskade/>Kaskade</a></nav><li><a href=/kaskade/>Kaskade</a></li><li>Chris Lake</li><li>Alesso</li>`, "Kaskade");
+    {
+      const few = ["Kaskade", "Alesso", "Diplo", "Subtronics", "Movement"], more = [...acts.map(name => ({ name, kind: "performer" })), { name: "House Music", kind: "performer" }];
+      const cards = pageSignal(few.map(n => `<h3>${n}</h3><p>House Music</p>`).join(""), buildNameIndex(more), [2027]).hits.join(" | ");
+      ok("acts on cards, each over a genre that is also an act's name", few.every(n => cards.includes(n)), cards);
+      const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake", "La June", "Kaskade", "JUNE OF 44"], timed: 0, prevLineup: [] }, at = html => pageSignal(html, li, [2027]);
+      const stages = under => ["Movement", "Alesso", "Diplo"].map(n => `<h2>${n}</h2>${under}<ul>${items(["Chris Lake", "La June", "Kaskade", "JUNE OF 44"])}</ul>`).join("");
+      for (const under of ["<div>14:00 - 23:00</div>", "<p>Hosted by us</p>"]) {
+        ok("a line under a stage's name does not make it an act", at(stages(under)).unclear.length === 3, at(stages(under)).hits.join());
+        ok("...and is no alert", compareSignals(ed, "u", at(stages("")), at(stages(under))).length === 0);
+      }
+      const was = at("<h1>Movement</h1><ul>" + items(["Chris Lake", "Kaskade"]) + "</ul>"), sure = { ...was, hits: [...was.hits, "Movement", "Alesso", "Diplo"], unclear: [] };
+      ok("names already listed to check are not alerted as added", !compareSignals(ed, "u", { ...was, unclear: ["Movement", "Alesso", "Diplo"] }, sure).some(e => ALERT_TYPES.has(e.type)));
+      ok("stage links in a menu are no alert", !compareSignals(ed, "u", at(bill), at(`<nav>${["movement", "subtronics", "diplo"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>${bill}`)).some(e => ALERT_TYPES.has(e.type)));
+    }
     is("a heading linked to the act's own page", `<h2>${link("Movement")}</h2><p>Plays on the main stage.</p>`, "Movement");
   }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");

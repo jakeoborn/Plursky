@@ -36,12 +36,15 @@ page must bill it: another act under the same tag, or a link to its own page
 heading right over a list of acts may be a stage.
 
 A few acts are named after labels a page prints ("HEALTH", "Wednesday", "April",
-"Merchandise"). They count among other acts of the same list or line, or linked to
-an artist page. A day first on its line, a date or a Share button does not.
+"Merchandise"). They count only linked to an artist page, in a B2B, or as one more
+name of a bill: a line of acts with the same mark on both sides, or a list that holds
+a full name and is mostly acts. A day header, a date or a shop link does not.
 
-A one-word name the page prints without clearly billing it is kept as `unclear`. A
-new one is listed in the report as names-to-check, for a person to look at, and is
-never an alert. An act kept as `unclear` is not reported as dropped.
+A one-word name the page prints without clearly billing it is kept as `unclear`: a
+label anywhere else, a heading over several acts, a menu link that shares an act's
+name. A new one is listed in the report as names-to-check, for a person to look at,
+and is never an alert. An act kept as `unclear` is not reported as dropped, and one
+that later counts is not reported as added.
 
 When these rules change, raise
 `READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved
