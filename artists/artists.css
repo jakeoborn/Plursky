@@ -176,3 +176,16 @@ dl.facts dd.sub { grid-area:2/1; font:400 13px/1.4 var(--f-ui); text-align:left;
   dl.facts div { display:flex; flex-direction:column; align-items:flex-start; border:0; padding:18px 0; }
   dl.facts dt { order:2; margin-top:8px; font-size:14px; } dl.facts dd { order:1; font-size:26px; text-align:left; min-height:2.2em; display:flex; align-items:flex-end; } dl.facts dd.sub { order:3; min-height:0; display:block; }
 }
+/* The chart sits on the sky of each hour; sets are lights in it. */
+figure.chart { background:none; border:0; padding:0; }
+.plot { height:300px; margin:8px 0 0 48px; background:var(--sky,#0B1226); border-radius:6px; }
+.plot .grid { border-color:rgba(245,243,237,.09); }
+.plot .yl { left:-48px; width:40px; }
+.plot .dot { background:#F5F3ED; opacity:.95; width:7px; height:7px; margin:-3.5px 0 0 -3.5px; box-shadow:0 0 8px 2px rgba(245,243,237,.35); }
+.plot .dot.close { background:var(--flare); box-shadow:0 0 12px 4px rgba(255,197,69,.5); width:9px; height:9px; margin:-4.5px 0 0 -4.5px; }
+.plot .dot.main { background:var(--signal); box-shadow:0 0 12px 4px rgba(136,215,200,.55); }
+.plot polyline { opacity:.75; }
+.xl { margin:6px 0 0 48px; }
+figure.chart figcaption { margin-left:0; }
+.dot-k { background:#F5F3ED; } .close-k { background:var(--flare); border:0; }
+@media (max-width:640px) { .plot { height:260px; } }
