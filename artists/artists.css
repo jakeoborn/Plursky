@@ -122,7 +122,7 @@ body { font-family:var(--f-ui); }
 .hero .btn { text-shadow:none; }
 .hero nav.crumbs, .hero nav.crumbs a, .hero .intro, .hero .meta, .hero .note, .hero .checked { color:#F5F3ED; }
 nav.crumbs { font-size:14px; }
-.hero h1 { font:800 clamp(38px,13.4vw,104px)/1 var(--f-title); letter-spacing:-.035em; max-width:11ch; overflow-wrap:anywhere; margin:26px 0 18px; }
+.hero h1 { font:800 clamp(38px,12.5vw,104px)/1 var(--f-title); letter-spacing:-.035em; max-width:12.5ch; overflow-wrap:anywhere; margin:26px 0 18px; }
 .hero .intro { font-size:17px; line-height:1.5; max-width:34ch; }
 .hero .stamp { border:0; padding:0; margin:0; font:600 15px/1.4 var(--f-ui); letter-spacing:0; text-transform:none; color:#F5F3ED; }
 .hero .stamp + h1 { margin-top:8px; }

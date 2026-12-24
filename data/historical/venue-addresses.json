@@ -1,0 +1,148 @@
+{
+ "note": "Street addresses for past editions whose venue is on record. venue must equal the venue in scan-calendar.json; editionSource says the edition was there, addressSources give the address. Read 2026-12-24.",
+ "editions": {
+  "dwp-2018": {
+   "venue": "GWK Cultural Park",
+   "address": {
+    "streetAddress": "Jl. Raya Uluwatu, Ungasan",
+    "addressLocality": "Badung",
+    "addressRegion": "Bali",
+    "postalCode": "80364",
+    "addressCountry": "ID"
+   },
+   "editionSource": "https://www.bandwagon.asia/articles/dwpx-a-3-night-edm-epic-festival-report",
+   "addressSources": [
+    "https://www.gwkbali.com/",
+    "https://www.cvent.com/venues/bali/entertainment-venue/garuda-wisnu-kencana-cultural-park/venue-9204f4aa-4c40-46f6-8fed-d130765f9b71"
+   ]
+  },
+  "dwp-2023": {
+   "venue": "GWK Cultural Park",
+   "address": {
+    "streetAddress": "Jl. Raya Uluwatu, Ungasan",
+    "addressLocality": "Badung",
+    "addressRegion": "Bali",
+    "postalCode": "80364",
+    "addressCountry": "ID"
+   },
+   "editionSource": "https://indonesiaexpat.id/lifestyle/arts-entertainment/djakarta-warehouse-project-xv-soars-to-new-heights-with-a-triumphant-extravaganza-in-the-island-of-the-gods/",
+   "addressSources": [
+    "https://www.gwkbali.com/",
+    "https://www.cvent.com/venues/bali/entertainment-venue/garuda-wisnu-kencana-cultural-park/venue-9204f4aa-4c40-46f6-8fed-d130765f9b71"
+   ]
+  },
+  "dwp-2025": {
+   "venue": "GWK Cultural Park",
+   "address": {
+    "streetAddress": "Jl. Raya Uluwatu, Ungasan",
+    "addressLocality": "Badung",
+    "addressRegion": "Bali",
+    "postalCode": "80364",
+    "addressCountry": "ID"
+   },
+   "editionSource": "https://denpasar.kompas.com/read/2025/12/15/194459378/3-hari-di-gwk-bali-dwp-2025-dan-cerita-yang-tertinggal-di-hati",
+   "addressSources": [
+    "https://www.gwkbali.com/",
+    "https://www.cvent.com/venues/bali/entertainment-venue/garuda-wisnu-kencana-cultural-park/venue-9204f4aa-4c40-46f6-8fed-d130765f9b71"
+   ]
+  },
+  "edc-orlando-2011": {
+   "venue": "Tinker Field",
+   "address": {
+    "streetAddress": "287 S Tampa Ave",
+    "addressLocality": "Orlando",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+   },
+   "editionSource": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+   "addressSources": [
+    "https://en.wikipedia.org/wiki/Tinker_Field",
+    "https://www.springtrainingonline.com/features/tinker-field.htm"
+   ]
+  },
+  "edc-orlando-2012": {
+   "venue": "Tinker Field",
+   "address": {
+    "streetAddress": "287 S Tampa Ave",
+    "addressLocality": "Orlando",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+   },
+   "editionSource": "https://en.wikipedia.org/wiki/Electric_Daisy_Carnival",
+   "addressSources": [
+    "https://en.wikipedia.org/wiki/Tinker_Field",
+    "https://www.springtrainingonline.com/features/tinker-field.htm"
+   ]
+  },
+  "lights-all-night-2022": {
+   "venue": "Dallas Market Hall",
+   "address": {
+    "streetAddress": "2200 N Stemmons Fwy",
+    "addressLocality": "Dallas",
+    "addressRegion": "TX",
+    "postalCode": "75207",
+    "addressCountry": "US"
+   },
+   "editionSource": "https://www.ultra5280.com/music/2023/1/8/lights-all-night-dallas-market-hall-december-29-30",
+   "addressSources": [
+    "https://www.dallasites101.com/event/lights-all-night-festival/3829/",
+    "https://www.jambase.com/festival/lights-all-night-2022"
+   ]
+  },
+  "suenos-2024": {
+   "venue": "Grant Park",
+   "address": {
+    "streetAddress": "331 E Randolph St",
+    "addressLocality": "Chicago",
+    "addressRegion": "IL",
+    "postalCode": "60601",
+    "addressCountry": "US"
+   },
+   "editionSource": "https://chicago.suntimes.com/music/suenos-music-festival-chicago/2024/05/28/suenos-fest-attendees-respond-to-ticket-refunds-for-sundays-partial-rain-out",
+   "addressSources": [
+    "https://www.chicagoparkdistrict.com/parks-facilities/grant-ulysses-park"
+   ]
+  },
+  "sunset-on-the-river-2013": {
+   "venue": "Raymond James Stadium",
+   "address": {
+    "streetAddress": "4201 N Dale Mabry Hwy",
+    "addressLocality": "Tampa",
+    "addressRegion": "FL",
+    "postalCode": "33607",
+    "addressCountry": "US"
+   },
+   "editionSource": "https://liveforlivemusic.com/features/reviews/sunset-music-festival-2013-review/",
+   "addressSources": [
+    "https://raymondjamesstadium.com/gettinghere"
+   ]
+  },
+  "ultra-europe-2017": {
+   "venue": "Poljud Stadium",
+   "address": {
+    "streetAddress": "8. Mediteranskih igara 2",
+    "addressLocality": "Split",
+    "postalCode": "21000",
+    "addressCountry": "HR"
+   },
+   "editionSource": "https://www.ravejungle.com/2017/07/21/ultra-europe-2017-fifth-anniversary/",
+   "addressSources": [
+    "https://hajduk.hr/klub/kontakt"
+   ]
+  },
+  "ultra-miami-2025": {
+   "venue": "Bayfront Park",
+   "address": {
+    "streetAddress": "301 Biscayne Blvd",
+    "addressLocality": "Miami",
+    "addressRegion": "FL",
+    "postalCode": "33132",
+    "addressCountry": "US"
+   },
+   "editionSource": "https://dancingastronaut.com/2025/04/ultras-milestone-25th-anniversary-was-a-definitive-reminder-of-its-greatness-review/",
+   "addressSources": [
+    "https://www.bayfrontparkmiami.com/contact"
+   ]
+  }
+ }
+}
