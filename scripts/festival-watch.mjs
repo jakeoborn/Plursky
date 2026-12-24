@@ -390,6 +390,51 @@ async function selfTest() {
     for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
     ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);
   }
+  {
+    // Links to an act's own page, acts named after ordinary words, and words that stand alone.
+    const acts = ["Alesso", "Diplo", "Kaskade", "Subtronics", "Chris Lake", "Movement", "HEALTH", "Wednesday", "April", "Merchandise", "Share", "JUNE OF 44", "La June"];
+    const li = buildNameIndex(acts.map(name => ({ name, kind: "performer" })));
+    const read = html => pageSignal(html, li, [2027]).hits.join(" | ");
+    const is = (label, html, want) => { const got = read(html); ok(`${label} (read: ${got || "nothing"})`, got === want); };
+    const link = n => `<a href="/artists/${n.toLowerCase().replace(/ /g, "-")}/">${n}</a>`;
+    const items = names => names.map(n => `<li>${n}</li>`).join("");
+    const sorted = names => [...names].sort((a, b) => a.localeCompare(b)).join(" | ");
+    for (const names of [["Alesso"], ["Alesso", "Diplo", "Kaskade"], ["Alesso", "Diplo", "Kaskade", "Subtronics"], ["HEALTH", "Movement"]])
+      is(`${names.length} links to acts' own pages in a menu`, `<nav><a href="/">Home</a><a href="/tickets/">Tickets</a>${names.map(link).join("")}</nav>`, sorted(names));
+    is("...in a WordPress menu", `<ul>${["Alesso", "Diplo"].map(n => `<li class="menu-item">${link(n)}</li>`).join("")}</ul>`, "Alesso | Diplo");
+    is("a menu link whose address is not that act's page", `<nav><a href="/artists/">Movement</a><a href="/artists/wellness/">Movement</a><a href="/lineup/wednesday/">Wednesday</a></nav>`, "");
+    {
+      const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake"], timed: 0, prevLineup: [] };
+      const at = names => pageSignal(`<nav>${names.map(link).join("")}</nav>`, li, [2027]);
+      const ev = compareSignals(ed, "u", at(["Chris Lake"]), at(["Chris Lake", "Alesso", "Diplo", "Kaskade"]));
+      ok("three acts added to a menu of artist links are LINEUP-ADDED", ev.length === 1 && ev[0].type === "lineup-added" && ev[0].names.length === 3);
+    }
+    for (const n of ["HEALTH", "Wednesday", "April", "Merchandise", "Share", "JUNE OF 44", "La June"]) {
+      const want = sorted(["Chris Lake", "Kaskade", "Subtronics", n]);
+      is(`${n} billed in a list`, items(["Chris Lake", n, "Kaskade", "Subtronics"]), want);
+      is(`${n} billed between commas`, `<p>Chris Lake, ${n}, Kaskade, Subtronics</p>`, want);
+      is(`${n} billed first`, `<p>${n}, Chris Lake, Kaskade, Subtronics</p>`, want);
+      is(`${n} billed last in a list`, items(["Chris Lake", "Kaskade", "Subtronics", n]), want);
+      is(`${n} linked to its own page`, `<div>${link(n)}</div>`, n);
+    }
+    is("the same words as labels", items(["Health", "Safety", "Wednesday", "April", "Merchandise", "Share"]) + "<p>Health, Safety, Merchandise</p><button>Share</button>", "");
+    is("a day over its acts", "<h3>Wednesday</h3><ul>" + items(["Kaskade", "Alesso"]) + "</ul><h3>Thursday</h3><ul>" + items(["Diplo"]) + "</ul>", "Alesso | Diplo | Kaskade");
+    is("a day before its acts on one line", "<p>Wednesday: Kaskade, Alesso, Diplo</p><p>Wednesday<br>Kaskade<br>Alesso<br>Diplo</p>", "Alesso | Diplo | Kaskade");
+    is("days between acts in the same markup", ["Kaskade", "Wednesday", "Alesso", "Thursday", "Diplo"].map(n => `<div>${n}</div>`).join(""), "Alesso | Diplo | Kaskade");
+    is("...set apart by line breaks", "<p>Kaskade<br>Wednesday<br>Alesso<br>Thursday<br>Diplo</p>", "Alesso | Diplo | Kaskade");
+    is("a Share button on every act's card", ["Kaskade", "Alesso", "Diplo"].map(n => `<div>${n}</div><div>Share</div>`).join(""), "Alesso | Diplo | Kaskade");
+    is("a shop heading under the bill", items(["Kaskade", "Alesso"]) + "<h2>Merchandise</h2><h2>Health</h2>", "Alesso | Kaskade");
+    is("a heading that is only a word", "<h2>Movement</h2><p>Join our wellness team for yoga and breathwork.</p>", "");
+    is("...with a remark, among other headings", "<h2>Movement (wellness)</h2><h2>Yoga</h2><h2>Movement</h2><h2>Food</h2>", "");
+    is("...on a page with a bill", items(["Chris Lake", "Kaskade", "Alesso"]) + "<h2>Movement</h2><p>Join our wellness team.</p>", "Alesso | Chris Lake | Kaskade");
+    is("...in a list of activities", items(["Yoga", "Movement", "Sauna"]), "");
+    is("acts as headings, each over its biography", ["Kaskade", "Movement", "Chris Lake"].map(n => `<h3>${n}</h3><p>Plays on the main stage.</p>`).join(""), "Chris Lake | Kaskade | Movement");
+    is("REAL: the date of a set-times tab (Forbidden Kingdom)", `<div><a href="/lineup/set-times/day-1/">Saturday, April 25</a><a href="/lineup/set-times/day-2/">Sunday, April 26</a></div>`, "");
+    is("REAL: a stage named like an act, over its acts (Countdown NYE's Nebula)", `<ul>${items(["Alesso", "Diplo"])}</ul><h2 class="lineup__stage_name">Movement</h2><ul>${items(["Kaskade"])}</ul>`, "Alesso | Diplo | Kaskade");
+    is("REAL: an act's card, linked as a whole to its page (bbno$)", `<div><a href="/en/lineup/movement"><img alt=""><div>Movement</div><div>Rap</div></a></div><div>Friday</div>`, "Movement");
+    is("a set label beside a word that is also a label", "<li>HEALTH (LIVE)</li><li>Kaskade</li><li>Alesso</li>", "Alesso | HEALTH | Kaskade");
+    is("a heading linked to the act's own page", `<h2>${link("Movement")}</h2><p>Plays on the main stage.</p>`, "Movement");
+  }
   ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
   ok("REAL: an act billed as A + B is on the page when A and B are listed apart", actsOnPage(["John Askew + Simon Patterson"], ["John Askew", "Simon Patterson"]).length === 1 && !actsOnPage(["John Askew + Simon Patterson"], ["John Askew"]).length);
   ok("a member of a billed project is not a new name", hitsNotInActs(["Raresh", "Rhadoo", "Satori"], ["RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)"]).join() === "Satori");

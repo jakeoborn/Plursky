@@ -30,7 +30,14 @@ A full name ("Chris Lake") counts wherever a block of the page prints it,
 whatever separates it from the next one. Two exceptions. Prose names nobody: a
 biography or a news item mentions acts that are not on the bill. And many artists
 are named after ordinary words ("Movement"), so a one-word name counts only as an
-entry of its own, in a block that is mostly names. When these rules change, raise
+entry of its own, in a block that is mostly names. Where it is the whole block, the
+page must bill it: another act near it under the same tag, or a link to its own page
+(`/artists/movement/`). A heading over a wellness paragraph is not an act, nor is a
+stage name over its acts.
+
+A few acts are named after labels a page prints ("HEALTH", "Wednesday", "April",
+"Merchandise"). They count among other acts, in the same markup, or linked to an
+artist page; a day over its acts, a date or a Share button does not. When these rules change, raise
 `READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved
 between the two reads are still reported, but names the new rules no longer read
 are not reported as dropped.
@@ -38,7 +45,8 @@ are not reported as dropped.
 A one-word link in the site's own menu (inside `<nav>`, or a WordPress menu item)
 is not an act, nor is a copy of it in the footer (same words, same address): Day
 Zero's menu links its Brazil edition, "Milagres", and an act has that name. Only
-the link is dropped, so the same name on the bill still counts. A `<nav>` that is
+the link is dropped, so the same name on the bill still counts. A menu link to an act's
+own page stays, however few there are. A `<nav>` that is
 itself a list of acts is read as the bill.
 
 A page's music player is skipped: Insomniac's sites list a playlist's artists on the
