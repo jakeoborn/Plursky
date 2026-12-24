@@ -3306,6 +3306,21 @@ for (const [script, label] of [
   }
 }
 
+// ── Unlinked acts ─────────────────────────────────────────────────────────
+// An act no source ties to a profile is never looked up by name: no
+// namesake's face, songs or gigs. The photo function is stubbed.
+{
+  console.log("▸ Unlinked acts — no namesake's face, player or gigs; linked acts keep theirs");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-unlinked-acts.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`unlinked acts failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist photo reach ────────────────────────────────────────────────────
 // The batch 5 licensed portraits resolve by printed act name (the artist
 // screen's lookup), decode, are precached and show on their artist screen.

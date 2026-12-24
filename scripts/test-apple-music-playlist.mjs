@@ -95,6 +95,14 @@ try {
   check('saved: Apple receives exactly the credited songs',ids==='a1,a2,a3',ids);
   check('saved: the first (uncredited) search result is never used',!ids.includes('x'));
   check('saved: NOMATCH skipped and named, not guessed',r.ok&&r.missed===1&&r.skipped?.some(x=>x.name==='NOMATCH'&&x.reason==='no_match'),JSON.stringify(r.skipped));
+  // An unlinked act is never searched, so it is not reported as missing from Apple Music.
+  await page.evaluate(()=>{window.__held=window.nameLookupHeld;window.nameLookupHeld=n=>n==='NOMATCH';});
+  const u=await run('ok');
+  check('saved: an unlinked act is skipped without being counted as missing',u.ok&&u.missed===0&&u.skipped?.some(x=>x.name==='NOMATCH'&&x.reason==='unlinked'),JSON.stringify(u.skipped));
+  await page.evaluate(()=>{window.nameLookupHeld=()=>true;});
+  const w=await run('ok');
+  check('saved: only unlinked acts says so, not "no songs"',!w.ok&&w.reason==='unlinked',JSON.stringify(w));
+  await page.evaluate(()=>{window.nameLookupHeld=window.__held;});
   check('saved: playlist url returned',r.url==='https://music.apple.com/library/playlist/p.TEST123',r.url);
 
   // 2. Soundtrack: the credited exact title, never the tribute band's or the live cut.

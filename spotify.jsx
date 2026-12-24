@@ -9494,7 +9494,8 @@ function _computeRecap(state) {
     const cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
     const annotated = caughtArtists
       .map(a => {
-        const c = cache[a.name.toLowerCase()];
+        // The cache is keyed by name: a namesake's numbers are not this act's.
+        const c = nameLookupHeld(a.name) ? null : cache[a.name.toLowerCase()];
         return c?.popularity > 0 ? { ...a, _pop: c.popularity } : null;
       })
       .filter(Boolean);

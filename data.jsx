@@ -5658,6 +5658,7 @@ const _WAVE1_IDS = [
   "hard-summer-2026", "arc-2026", "escape-halloween-2026",
   "dreamstate-socal-2026",
   "decadence-colorado-2026",
+  "jackpot-2026",
   "countdown-nye-2026",
   "lights-all-night-2026",
   "decadence-arizona-2026",

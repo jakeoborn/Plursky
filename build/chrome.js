@@ -545,6 +545,7 @@ function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   var permanent = getPermanentArtistImage(name);
   if (permanent) return permanent;
+  if (nameLookupHeld(name)) return null;
   var rec = _artistImageRecord(_readArtistImageStore()[String(name).toLowerCase()]);
   return _artistImageShowable(rec, now) ? rec : null;
 }
@@ -737,12 +738,37 @@ function _photoProxyUsable() {
 function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
 }
+var _heldNames = null,
+  _heldNamesFor = null,
+  _heldNamesFest = null;
+function nameLookupHeld(name) {
+  var sets = window._DATA_SETS,
+    fest = window.FESTIVAL_CONFIG?.id;
+  if (!name || !sets) return false;
+  if (_heldNamesFor !== sets || _heldNamesFest !== fest) {
+    _heldNamesFor = sets;
+    _heldNamesFest = fest;
+    var here = new Set(),
+      only = new Set(),
+      linked = new Set();
+    for (var [id, d] of Object.entries(sets)) for (var a of d.artists || []) {
+      var billed = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(billed);else {
+        if (id === fest) here.add(billed);
+        if (a.unlinked !== "namesake") only.add(billed);
+      }
+    }
+    _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
+  }
+  return _heldNames.has(_spotifyNameKey(name));
+}
 function _spotifyExactArtist(items, name) {
+  if (nameLookupHeld(name)) return null;
   var k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
 function _fetchProxyPhoto(name) {
-  if (!_photoProxyUsable()) return Promise.resolve(null);
+  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) {
       _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60);
@@ -799,6 +825,7 @@ function _drainPhotoQueue() {
   }).catch(() => resolve(null)).finally(next);
 }
 function _queuePhoto(name) {
+  if (nameLookupHeld(name)) return Promise.resolve(null);
   return new Promise(resolve => {
     _photoQueue.push({
       name,
@@ -5580,6 +5607,7 @@ Object.assign(window, {
   SpotifyPhotoCredit,
   SPOTIFY_IMAGE_TTL_MS,
   _fetchProxyPhoto,
+  nameLookupHeld,
   _photoProxyUsable,
   _spotifyExactArtist,
   useInstallPrompt,

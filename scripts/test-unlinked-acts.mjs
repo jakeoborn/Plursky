@@ -1,0 +1,178 @@
+#!/usr/bin/env node
+// Acts a festival lists with `unlinked: true` have no source tying the name to
+// a profile. An exact-name match can still be a stranger, so the app must not
+// look them up by name: no face, no player, no gigs. Every other act keeps its
+// lookups. The photo function is stubbed to offer a face for EVERY name, so a
+// missing hold shows up as a photo.
+import { chromium } from "playwright";
+import { spawn } from "node:child_process";
+import { createServer } from "node:net";
+import { existsSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { serverReady } from "./lib/server-ready.mjs";
+import { wireVendor } from "./lib/vendor-cdn.mjs";
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+let checks = 0, failed = 0;
+const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
+const FID = "jackpot-2026", STUB_ID = "4tZwfgrHOc3mvqYlEYSvVi", FACE = "https://i.scdn.co/image/stub";
+const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==", "base64");
+const PORT = await new Promise((ok, no) => { const s = createServer(); s.once("error", no); s.listen(0, "127.0.0.1", () => { const p = s.address().port; s.close(() => ok(p)); }); });
+const server = spawn("python3", ["-m", "http.server", String(PORT), "--bind", "127.0.0.1"], { cwd: ROOT, stdio: "ignore" });
+try {
+  await serverReady(`http://127.0.0.1:${PORT}/index.html`);
+  const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
+  const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: 393, height: 844 } });
+  await wireVendor(ctx);
+  const asked = [];
+  // Any other site: record it, answer empty. Nothing leaves this machine.
+  await ctx.route(u => !["127.0.0.1", "localhost"].includes(u.hostname) && !/unpkg|jsdelivr|cdnjs|googleapis|gstatic/.test(u.hostname), r => { asked.push(decodeURIComponent(r.request().url())); r.fulfill({ status: 200, contentType: "application/json", body: "{}" }); });
+  await ctx.route("https://i.scdn.co/**", r => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
+  await ctx.route("**/spotify-artist-image*", r => {
+    asked.push(decodeURIComponent(r.request().url()));
+    r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ url: FACE, spotifyId: STUB_ID }) });
+  });
+  await ctx.addInitScript(fid => {
+    window.__plurskyPhotoProxyInTests = true;
+    for (const [k, v] of Object.entries({ onboarded: "v1", active_festival_id: fid, active_festival_explicit: "1", cloud_nudge_seen: "1" })) localStorage.setItem(k, v);
+  }, FID);
+  const page = await ctx.newPage();
+  await page.clock.setFixedTime(new Date("2026-12-24T18:00:00Z"));
+  const errors = []; page.on("pageerror", e => errors.push(e.message));
+  await page.goto(`http://127.0.0.1:${PORT}/index.html?f=${FID}`, { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(fid => window.FESTIVAL_CONFIG?.id === fid && window.ARTISTS?.length && typeof window._pushNav === "function", FID, { timeout: 60000 });
+
+  const acts = await page.evaluate(() => window.ARTISTS.map(a => ({ id: a.id, name: a.name, day: a.day, unlinked: !!a.unlinked, held: window.nameLookupHeld(a.name) })));
+  const held = acts.filter(a => a.unlinked), free = acts.filter(a => !a.unlinked);
+  check(acts.length === 34 && [1, 2].every(d => acts.filter(a => a.day === d).length === 17), `34 acts, 17 a day (got ${acts.length})`);
+  check(held.length > 0 && free.length > 0, "control: the festival has both unlinked and linked acts");
+  check(acts.every(a => a.held === a.unlinked), `the hold covers exactly the unlinked acts (${acts.filter(a => a.held !== a.unlinked).map(a => a.name).join(", ")})`);
+  check(await page.evaluate(n => window.nameLookupHeld(n.toLowerCase()) && !window.nameLookupHeld("") && !window.nameLookupHeld("Fisher"), held[0].name), "the hold ignores letter case and leaves other names alone");
+
+  // The listener's own top artists can cache a namesake's face.
+  await page.evaluate(([n, u]) => window.putArtistImage(n, u, "spotify", { spotifyId: "x" }), [held[0].name, FACE]);
+  check(await page.evaluate(n => window.getArtistImage(n) === null, held[0].name), "a namesake's cached face is not shown for an unlinked act");
+
+  const probe = await page.evaluate(async ([h, f]) => ({
+    h: await Promise.all(h.map(n => window._fetchProxyPhoto(n))), f: await window._fetchProxyPhoto(f),
+    match: window._spotifyExactArtist([{ name: h[0] }], h[0]), matchFree: !!window._spotifyExactArtist([{ name: f }], f),
+  }), [held.map(a => a.name), free[0].name]);
+  check(probe.h.every(x => x === null), "the photo function is never asked for an unlinked act");
+  check(probe.f?.url === FACE && probe.matchFree, "control: a linked act still gets its photo");
+  check(probe.match === null, "an exact-name Spotify result is refused for an unlinked act");
+
+  // A namesake in the listener's library is not a match.
+  const lib = await page.evaluate(([h, f]) => matchLineupArtists([{ name: h }, { name: f }]).map(a => a.name), [held[0].name, free[0].name]);
+  check(lib.includes(free[0].name) && !lib.includes(held[0].name), `library match keeps the linked act and skips the unlinked one (got ${lib.join(", ")})`);
+
+  // The hold belongs to the billing: at another festival, a name our records
+  // give to someone else is looked up again; a name only Jackpot bills is not.
+  const away = await page.evaluate(() => {
+    const was = window.FESTIVAL_CONFIG; window.FESTIVAL_CONFIG = window._DATA_SETS["acl-2026"].config;
+    const acts = window._DATA_SETS["jackpot-2026"].artists.filter(a => a.unlinked);
+    const out = acts.map(a => ({ name: a.name, namesake: a.unlinked === "namesake", held: window.nameLookupHeld(a.name) }));
+    window.FESTIVAL_CONFIG = was; return out;
+  });
+  check(away.some(a => a.namesake) && away.every(a => a.held === !a.namesake), `at another festival only names with no other artist stay held (${away.filter(a => a.held === a.namesake).map(a => a.name).join(", ")})`);
+
+  // The act sheet, with the player tapped.
+  const sheet = async act => {
+    asked.length = 0;
+    await page.evaluate(id => window._pushNav({ artist: id }), act.id);
+    await page.locator("[data-spotify-player]").first().waitFor({ timeout: 15000 });
+    const b = page.locator("[data-spotify-player] button").first();
+    if (await b.count()) { await b.scrollIntoViewIfNeeded(); await b.click(); }
+    await page.waitForFunction(() => /playing|missing|unlinked/.test(document.querySelector("[data-spotify-player]")?.dataset.spotifyPlayer || ""), null, { timeout: 10000 }).catch(() => {});
+    await page.waitForTimeout(400);
+    const out = await page.evaluate(() => ({ phase: document.querySelector("[data-spotify-player]")?.dataset.spotifyPlayer, text: document.body.innerText, mixes: !!document.querySelector("[data-mixcloud-search]") }));
+    const word = act.name.toLowerCase().split(/\W+/)[0];
+    const hits = asked.filter(u => u.toLowerCase().includes(word));
+    await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
+    return { ...out, hits };
+  };
+  const h = await sheet(held.find(a => /hollow/i.test(a.name)) || held[0]);
+  check(h.phase === "unlinked", `unlinked act: the player offers a search, not a namesake's songs (got ${h.phase})`);
+  check(/confirmed which Spotify profile/i.test(h.text) && !/couldn't find|no setlists documented|no upcoming shows/i.test(h.text), "unlinked act: the sheet never reports a search it did not make");
+  check(h.mixes, "unlinked act: the Mixcloud section offers its search, not a bare heading");
+  check(!/day tba|day, stage/i.test(h.text), "the act sheet shows the published day, not Day TBA");
+  check(h.hits.length === 0, `unlinked act: its sheet looks nothing up by name (${h.hits.slice(0, 3).join(" ")})`);
+  // The guide says "Save the acts you want to see": saving works with no set times.
+  await page.evaluate(id => window._pushNav({ artist: id }), free[0].id);
+  await page.getByRole("button", { name: /add to lineup/i }).first().click();
+  await page.waitForFunction(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id], { timeout: 5000 }).catch(() => {});
+  check(await page.evaluate(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id]), "an act with no set time can be saved");
+  await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
+  const f = await sheet(free.find(a => /whethan/i.test(a.name)) || free[0]);
+  check(f.phase === "playing" && f.hits.length > 0, `control: a linked act's sheet still looks up and plays (got ${f.phase}, ${f.hits.length} lookups)`);
+
+  // The sheet stays mounted between artists: a slow answer for a linked act
+  // must not fill the unlinked act opened after it.
+  await ctx.route("https://api.mixcloud.com/**", async r => { await new Promise(ok => setTimeout(ok, 1200)); await r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ data: [{ key: "/x/late/", name: "LATE MIX", user: { name: "x" }, play_count: 5, audio_length: 60, created_time: "2026-01-01T00:00:00Z", pictures: {} }] }) }).catch(() => {}); });
+  const late = async (first, then) => {
+    await page.evaluate(id => window._pushNav({ artist: id }), first.id);
+    await page.waitForTimeout(250);
+    if (then) await page.evaluate(id => window._pushNav({ artist: id }), then.id);
+    await page.waitForTimeout(2600);
+    const seen = await page.evaluate(() => document.body.innerText.includes("LATE MIX"));
+    await page.evaluate(n => { for (let i = 0; i < n; i++) window._popNav(); }, then ? 2 : 1); await page.waitForTimeout(300);
+    return seen;
+  };
+  const fresh = free.filter(a => a !== free[0] && !/whethan/i.test(a.name));
+  check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");
+  check(!(await late(fresh[1], held[1])), "an unlinked act never shows the previous act's late answer");
+
+  // Previews: one visit, one sound. Leaving stops it, and an answer from an
+  // earlier visit to the same act never starts by itself.
+  await page.evaluate(() => {
+    window.__sounds = [];
+    window.Audio = class { constructor(u) { this.on = false; this.volume = 1; window.__sounds.push(this); } play() { this.on = true; return Promise.resolve(); } pause() { this.on = false; } };
+    window.fetchPreviewUrl = n => new Promise(ok => setTimeout(() => ok({ url: "data:,", name: n }), 700));
+    localStorage.setItem("spotify_token", "test"); localStorage.setItem("spotify_expires", String(Date.now() + 3600000));
+  });
+  const go = a => page.evaluate(id => window._pushNav({ artist: id }), a.id);
+  const sounding = () => page.evaluate(() => window.__sounds.filter(s => s.on).length);
+  const play = page.getByRole("button", { name: "Play preview" });
+  await go(fresh[2]); await play.click(); await page.waitForTimeout(1000);
+  check(await sounding() === 1, "control: the preview plays on a linked act");
+  await go(held[1]); await page.waitForTimeout(700);
+  check(await sounding() === 0 && await page.getByRole("button", { name: "Pause preview" }).count() === 0, "moving to an unlinked act stops the preview and its Pause button");
+  await go(fresh[3]); await play.click(); await go(held[1]); await page.waitForTimeout(100); await go(fresh[3]); await page.waitForTimeout(1100);
+  check(await sounding() === 0, "an abandoned request does not start playing on the next visit");
+  await page.evaluate(() => { for (let i = 0; i < 5; i++) window._popNav(); localStorage.removeItem("spotify_token"); }); await page.waitForTimeout(300);
+
+  // Last.fm's similar artists: a namesake is not the unlinked act.
+  const similar = (a, names) => page.evaluate(([a, names]) => {
+    const key = `lfm_${a.name.toLowerCase().replace(/\W+/g, "_")}_v2`;
+    localStorage.setItem(key, JSON.stringify({ fetchedAt: Date.now(), data: { listeners: 5, playcount: 5, tags: [], bio: "", similar: names.map(name => ({ name })), topTrackNames: [], url: null } }));
+  }, [a, names]);
+  await similar(fresh[4], [held[0].name, "Hollow", free[0].name]);
+  await go(fresh[4]); await page.waitForTimeout(700);
+  const web = await page.evaluate(() => document.body.innerText.match(/(\d+) also at/i)?.[1]);
+  check(web === "1", `the similar-artists web links the linked act only (got ${web})`);
+  await page.evaluate(() => window._popNav()); await page.waitForTimeout(300);
+
+  // The recap reads cached Spotify numbers by name, and the playlist message
+  // speaks only for acts it searched.
+  const words = await page.evaluate(([h, f]) => {
+    localStorage.setItem("spotify_artist_data_v1", JSON.stringify({ [h.name.toLowerCase()]: { popularity: 9 }, [f.name.toLowerCase()]: { popularity: 50 } }));
+    window.markAttended(String(h.day), h.id); window.markAttended(String(f.day), f.id);
+    const r = _computeRecap({ saved: [] });
+    const msg = skipped => appleMusicFailureMessage({ ok: false, reason: "no_tracks", skipped });
+    return { caught: r.caughtArtists?.length, gem: r.hiddenGem?.name, top: r.topByPop?.name, msg: msg([{ name: "Held", reason: "unlinked" }, { name: "Asked", reason: "no_match" }]), none: appleMusicFailureMessage({ ok: false, reason: "unlinked" }) };
+  }, [held[0], free[0]]);
+  check(words.gem === free[0].name && words.top === free[0].name, `the recap ignores a namesake's popularity (got ${JSON.stringify(words)})`);
+  check(/credited to Asked\.$/.test(words.msg) && /haven't confirmed/.test(words.none), `the playlist message names only acts it searched (got ${words.msg})`);
+  check(errors.length === 0, `no page errors (got ${JSON.stringify(errors.slice(0, 3))})`);
+  if (process.argv[2]) {   // screenshots, by hand only
+    const shot = async n => { await page.waitForTimeout(700); await page.screenshot({ path: join(process.argv[2], n + ".png") }); };
+    await shot("today");
+    await page.evaluate(id => window._pushNav({ artist: id }), held.find(a => /hollow/i.test(a.name)).id); await shot("sheet");
+    await page.evaluate(() => window._popNav()); await page.waitForTimeout(300);
+    await page.getByText(/^lineup$/i).last().click().catch(() => {}); await shot("lineup");
+    await page.getByText(/^map$/i).last().click().catch(() => {}); await page.waitForTimeout(1500); await shot("map");
+  }
+  await browser.close();
+} finally { server.kill(); }
+console.log(`  ${failed ? "✗" : "✓"}  unlinked acts: ${checks - failed}/${checks} checks`);
+process.exit(failed ? 1 : 0);
