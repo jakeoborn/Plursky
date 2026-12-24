@@ -656,18 +656,6 @@ function _ArtistBillingsSheet({
 var _crYear = (x, fests) => (x[2] || "").slice(0, 4) || String(fests[x[1]].year || "");
 var _crTime = t => t && typeof fmt12 === "function" ? fmt12(t) : t;
 var _crWhen = x => x[4] ? _crTime(x[4]) : x[15] ? `on a bill from ${_crTime(x[15])}` : x[15] === 0 ? "published times differ" : "time TBA";
-function _crPublished(ymd) {
-  try {
-    return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", {
-      timeZone: "UTC",
-      month: "short",
-      day: "numeric",
-      year: "numeric"
-    });
-  } catch {
-    return ymd;
-  }
-}
 var _crIsPartnerRole = x => x[7] === "b2b" || x[7] === "cobilled";
 function useArtistCareer(festivalId, artistId, name) {
   var [res] = _useArtSlice(_ART_CAREER_URL);
@@ -722,13 +710,6 @@ function _careerModel(c, fests, today) {
   facts.push({
     ids: [bs[0][0]],
     text: `First on a lineup in our records: ${fests[bs[0][1]].name}`
-  });
-  if (years.length > 1) facts.push({
-    ids: bs.map(x => x[0]),
-    text: years.map(y => {
-      var n = new Set(bs.filter(x => year(x) === y).map(x => x[1])).size;
-      return `${y}: ${n} festival${n === 1 ? "" : "s"}`;
-    }).join(" → ")
   });
   var closed = new Map();
   for (var _x of bs) if (_x[8] === true && _x[3]) {
@@ -832,6 +813,9 @@ function _CareerLadder({
     cols = `repeat(${n}, minmax(0, 1fr))`;
   var side = n <= 8;
   var [showMoves, setShowMoves] = React.useState(false);
+  var [showAll, setShowAll] = React.useState(false);
+  var long = m.ladder.length > 8;
+  var lead = new Set(long ? m.ladder.map((r, i) => [r, i, r.cells.flat().length]).sort((p, q) => q[2] - p[2] || p[1] - q[1]).slice(0, 6).map(p => p[0]) : m.ladder);
   var moveCount = m.ladder.reduce((t, r) => t + r.moves.length, 0);
   var cellsOf = row => axis.map(y => {
     var i = m.years.indexOf(y);
@@ -894,7 +878,10 @@ function _CareerLadder({
   }, _crAxisLabel(y, i, n))))), m.ladder.map(row => React.createElement("div", {
     key: row.br,
     "data-ladder-row": row.br,
-    className: "cr-row"
+    className: "cr-row",
+    style: {
+      display: showAll || lead.has(row) ? undefined : "none"
+    }
   }, React.createElement("div", {
     className: "cr-name"
   }, row.label), track(row), row.moves.map(mv => React.createElement("div", {
@@ -905,7 +892,12 @@ function _CareerLadder({
     style: {
       display: showMoves ? "block" : "none"
     }
-  }, mv.text)))), n > 1 && React.createElement("div", {
+  }, mv.text)))), long && React.createElement("button", {
+    "data-career-all": true,
+    "aria-expanded": showAll,
+    onClick: () => setShowAll(v => !v),
+    className: "cr-toggle"
+  }, showAll ? "Show fewer festivals" : `Show all ${m.ladder.length} festivals`), n > 1 && React.createElement("div", {
     "aria-hidden": "true",
     className: "cr-row cr-bars-row"
   }, React.createElement("div", {
@@ -1107,7 +1099,7 @@ function ArtistCareer({
       live = x[13];
     var can = live && f.id === festivalId && live !== artistId || !live;
     var when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
-    var line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
+    var line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
     var with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     var body = React.createElement("span", {
       style: {

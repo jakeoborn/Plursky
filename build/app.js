@@ -148,8 +148,7 @@ function OnbCardPreview({
           setCards(prev => ({
             ...prev,
             [i]: {
-              url: u,
-              credit: c._photoCredit || null
+              url: u
             }
           }));
         },
@@ -195,14 +194,7 @@ function OnbCardPreview({
       height: "100%",
       display: "block"
     }
-  })), cards[i]?.credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    "data-onb-photo-credit": "1",
-    credit: cards[i].credit,
-    style: {
-      marginTop: 4,
-      overflowWrap: "anywhere"
-    }
-  }))));
+  })))));
 }
 function OnbEditorialPlan({
   heads

@@ -2538,8 +2538,9 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   );
 }
 // ── Photo credits (one path for every licensed photo) ──
-// A Commons, press-kit or official photo is shown with its credit: the author
-// linked to the source page, the licence linked to its deed (for an official
+// No picture carries a line of its own (Jake, 2026-12-24). The names live on
+// one page, photo-credits.html (Me > Photo credits), and in the festival
+// switcher's sheet below. A credit is the author linked to the source page, the licence linked to its deed (for an official
 // publication, the publishing page itself), and what was changed.
 // Artist heroes, onboarding portraits and festival art all call this, so the
 // credit reads the same everywhere. Share cards export plain (no credit line).
@@ -2548,34 +2549,8 @@ function photoLicenseLabel(id) {
   return String(id || "").replace(/^CC-/, "CC ").replace(/-(\d)/, " $1").replace(/-DE$/, " DE").replace(/^(Public|Press)-/, "$1 ");
 }
 const _photoCreditLink = { color: "inherit", textDecoration: "underline", textUnderlineOffset: 2 };
-// The credit for one reviewed artist photo, built in ONE place for every door
-// that shows it (artist hero, onboarding/recap card). An official publication
-// carries no licence: it names the photographer when the source does
-// ("Photo: Jane Doe · via Label"), else the publisher as the SOURCE
-// ("Source: Label"), never the publisher as photographer (Instinct, Dec 20).
-function artistPhotoCredit(rec, changes = "Cropped") {
-  if (!rec || !rec.author || !rec.sourceUrl) return null;
-  if (rec.source === "official") return rec.publisher ? { official: true, author: rec.author, sourceUrl: rec.sourceUrl, via: rec.photographer ? rec.publisher : null, changes } : null;
-  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
-  return { author: rec.author, sourceUrl: rec.sourceUrl, license: rec.license, licenseUrl: rec.licenseUrl, changes };
-}
-// credit: { author, sourceUrl, license (id), licenseUrl, changes } or, for an
-// official publication, { official, author, sourceUrl, via, changes }.
+// credit: { author, sourceUrl, license (id), licenseUrl, changes }.
 function PhotoCredit({ credit, style, ...rest }) {
-  if (credit && credit.official && credit.author && credit.sourceUrl) {
-    const changes = credit.changes || "";
-    const label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
-    return (
-      <div aria-label={label + (changes ? ", " + changes.toLowerCase() : "")} {...rest} style={{
-        fontSize: "var(--fs-label)", lineHeight: "16px", color: "var(--text-3)", ...style,
-      }}>
-        {credit.via ? null : "Source: "}
-        <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" style={_photoCreditLink}>{credit.author}</a>
-        {credit.via ? " · via " + credit.via : ""}
-        {changes ? " · " + changes : ""}
-      </div>
-    );
-  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   const lic = photoLicenseLabel(credit.license), changes = credit.changes || "";
   return (

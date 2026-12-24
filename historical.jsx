@@ -675,18 +675,8 @@ const _HIST_UNOFFICIAL = {
   festival_site: n => `the festival's own timetable on ${n}`,
 };
 
-// When a live_dataset edition's schedule was read ("Aug 28, 2026", or
-// "May 2026" where the app's data records only the month).
-function _histLiveRead(p) {
-  const at = p?.extractionMethod === "live_dataset" ? p.sources?.scheduleSource?.observedAt || "" : "";
-  if (/^\d{4}-\d{2}-\d{2}$/.test(at)) return _histDate(at, { month: "short", day: "numeric", year: "numeric" });
-  if (/^\d{4}-\d{2}$/.test(at)) return _histDate(`${at}-15`, { month: "short", year: "numeric" });
-  return "";
-}
-
 function _HistProvenance({ edition, onClose }) {
   const p = edition.provenance || {};
-  const stamp = ts => ts && /^\d{8}/.test(ts) ? _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" }) : "";
   const dayLabel = n => edition.days.find(d => d.day === n)?.label || `Day ${n}`;
   const link = { color: "var(--signal-ink)", overflowWrap: "anywhere" };
   if (p.extractionMethod === "live_dataset") {
@@ -696,7 +686,6 @@ function _HistProvenance({ edition, onClose }) {
     const s = p.sources?.scheduleSource || {};
     let site = "";
     try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
-    const read = _histLiveRead(p);
     const n = (p.unconfirmed || []).length;
     return (
       <FieldSheet title="About this schedule" onClose={onClose}>
@@ -707,7 +696,6 @@ function _HistProvenance({ edition, onClose }) {
           <div>
             <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
             {s.official && s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{site}</a> : <div>{site}</div>}
-            {read && <div style={{ fontSize: 13, color: "var(--text-2)" }}>read {read}</div>}
           </div>
         </div>
       </FieldSheet>
@@ -787,10 +775,10 @@ function _HistProvenance({ edition, onClose }) {
               return (
               <div key={i} style={{ padding: "8px 0", borderBottom: "1px solid var(--line)" }}>
                 <div style={{ fontWeight: 600 }}>{c.day ? dayLabel(c.day) : "All days"}</div>
-                {c.archivedUrl && <a href={c.archivedUrl} target="_blank" rel="noopener noreferrer" style={link}>{c.page === "lineup" ? "Lineup page" : "Set-times page"} · {stamp(c.captureTimestamp)}</a>}
-                {c.imageArchivedUrl && <div><a href={c.imageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule graphic · {stamp(c.imageCapture)}</a></div>}
-                {c.pageArchivedUrl && <div><a href={c.pageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule page · {stamp(c.pageCapture)}</a></div>}
-                {c.kind === "graphic" && <div><a href={c.foundAt} target="_blank" rel="noopener noreferrer" style={link}>Official graphic{nth} · {c.rehostedBy} · {c.published ? stamp(c.published.replace(/-/g, "")) : "no printed date"}</a></div>}
+                {c.archivedUrl && <a href={c.archivedUrl} target="_blank" rel="noopener noreferrer" style={link}>{c.page === "lineup" ? "Lineup page" : "Set-times page"}</a>}
+                {c.imageArchivedUrl && <div><a href={c.imageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule graphic</a></div>}
+                {c.pageArchivedUrl && <div><a href={c.pageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule page</a></div>}
+                {c.kind === "graphic" && <div><a href={c.foundAt} target="_blank" rel="noopener noreferrer" style={link}>Official graphic{nth} · {c.rehostedBy}</a></div>}
                 {c.stagesAs && <div style={{ fontSize: 13, color: "var(--text-2)", marginTop: 2 }}>This graphic styles its stage names {Object.keys(c.stagesAs).join(", ")}; they are shown as the festival's other days print them.</div>}
               </div>
               );
@@ -1140,11 +1128,6 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const e = res.status === "ready" ? res.data : null;
   const lineupOnly = meta.completeness === "lineup_only";
   const lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
-  const checked = React.useMemo(() => {
-    const ts = (e?.provenance?.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, "")).filter(t => /^\d{8}/.test(t || "")).sort().pop();
-    if (ts) return _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" });
-    return _histLiveRead(e?.provenance);
-  }, [e]);
   const frozen = meta.unofficialSource
     ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}`
     : meta.liveSource
@@ -1336,7 +1319,6 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
                   re-hosted graphic, published). */}
               <p data-edition-status style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
                 <span style={{ fontWeight: 600, color: "var(--ink)" }}>Past edition</span> · {_histDateRange(meta.days)}
-                {checked && <> · {e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived"} {checked}</>}
               </p>
               <_HistYourPhotos editionId={meta.id} artistName={id => view?.artist[id]?.name || null} />
             </div>

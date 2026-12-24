@@ -649,9 +649,6 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
   const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   const [failed, setFailed] = React.useState(false);
   const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
-  const credit = photo && rec.author && rec.licenseId && rec.licenseUrl
-    ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-    : null;
   // Top of the poster when it bills one; else these are just the last sets
   // on each stage, so the card says so rather than calling them headliners.
   const word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
@@ -681,9 +678,6 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
           })}
         </ol>
       </div>
-      {credit && typeof PhotoCredit === "function" && (
-        <PhotoCredit className="spot-credit" credit={credit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-      )}
     </section>
   );
 }
@@ -1238,7 +1232,8 @@ function LineupScreen({ state, setState }) {
       {[{ id: "saved", label: _untimed ? "Shortlist" : "My plan", n: _untimed ? totalSaved : dayStats.find(x => x.n === day)?.count }, { id: "now", label: "Live", n: NOW.night === day ? (NOW.liveIds || []).length : 0 }]
         // No set times yet means nothing can be live: a "Live" chip there is a
         // dead filter (walkthrough W13, DWP before its times were published).
-        .filter(o => !(o.id === "now" && _untimed)).map(o => {
+        // The same once the festival has ended.
+        .filter(o => !(o.id === "now" && (_untimed || Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)))).map(o => {
         const on = filter === o.id;
         return (
           <button key={o.id} aria-pressed={on} className="duo-chip" style={{ flex: "none" }}
@@ -1456,7 +1451,7 @@ function LineupScreen({ state, setState }) {
               <span className="duo-label" style={{ fontSize: 12 }}>{label}</span>
               {d.n != null && <span className="duo-data-s" style={{ color: on ? "var(--ink-2)" : "var(--ink-3)" }}>{dateText}</span>}
               {d.count > 0 && (
-                <span aria-hidden="true" className="duo-data-s" style={{ color: d.clashes ? "var(--clash)" : "var(--acc-ink)", whiteSpace: "nowrap" }}>
+                <span aria-hidden="true" className={`day-n${d.clashes ? " clash" : ""}`}>
                   {d.count}
                 </span>
               )}
@@ -1970,12 +1965,6 @@ function _schedSlotText(slot, cfg) {
   const wk = slot.weekend && slot.weekend !== "both" ? `${slot.weekend} · ` : "";
   return `${wk}${d ? d.short : `DAY ${slot.day}`} · ${slot.start ? fmt12(slot.start) : "time TBA"} · ${st ? st.name : "stage TBA"}`;
 }
-function _schedObserved(src) {
-  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec((src && src.observedAt) || "");
-  if (!m) return "";
-  const mon = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2] - 1];
-  return m[3] ? `${mon} ${+m[3]}` : `${mon} ${m[1]}`;
-}
 function ScheduleReviewSheet({ saved, onClose }) {
   const cfg = FESTIVAL_CONFIG, fid = cfg.id;
   const { perm } = useNotifications();
@@ -2033,10 +2022,10 @@ function ScheduleReviewSheet({ saved, onClose }) {
     if (rem) out.push(rem.to == null ? "Its reminder is cancelled." : rem.from == null ? `New reminder at ${clock(rem.to)}.` : `Reminder moves to ${clock(rem.to)}.`);
     return out;
   };
-  const src = r && r.source, observed = _schedObserved(src);
+  const src = r && r.source;
   let host = "";
   try { host = src && src.url ? new URL(src.url).hostname.replace(/^www\./, "") : ""; } catch {}
-  const basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`, observed && `observed ${observed}`].filter(Boolean).join(" · ") : "";
+  const basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`][0] : "";
   const others = r && !r.upToDate ? r.shown.changes.filter(c => !saved.includes(c.id)) : [];
   const counts = r && r.shown.counts;
   const moved = r ? r.shown.changes.filter(c => c.before && c.after).length : 0;

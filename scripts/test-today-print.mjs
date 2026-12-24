@@ -549,13 +549,8 @@ try {
           // The schedule range: one line at 28px (390) / 22px (320), Geologica, with both times.
           if (t.clock) check(Math.abs(t.clock.px - (width === 390 ? 28 : 22)) <= 0.6 && t.clock.lines === 1 && !t.clock.clipped && /^Geologica\b/.test(t.clock.family) && /\d.*→.*\d/.test(t.clock.text),
             `${tag}: the schedule range is ${t.clock.px}px, ${t.clock.lines} line(s)${t.clock.clipped ? ', clipped' : ''}, ${t.clock.family.split(',')[0]} "${t.clock.text}" (want one line at ${width === 390 ? 28 : 22}px, start → end)`);
-          // The credit: author and licence visible under the hero.
-          const row = await o.page.evaluate((n) => (window.PLURSKY_ARTIST_PHOTOS || {})[window.PlurskyArtistKey.artistKey(n)] || null, a.name);
-          // A photo from the act's own site has no licence: it names its source, or the photographer via that source.
-          const official = row?.source === 'official';
-          const want = official ? (row.photographer ? `${row.author} · via ${row.publisher} · Cropped` : `Source: ${row.author} · Cropped`) : null;
-          check(!!t.credit && !!row && (official ? !!row.publisher && t.credit.trim() === want : t.credit.includes(row.author) && /CC[0 ]|Public|Press/.test(t.credit)),
-            `${tag}: the credit reads "${t.credit}" (want ${want || `${row?.author} and the licence`})`);
+          // The photo stands alone: names are on photo-credits.html (test-photo-credits.mjs).
+          check(!t.credit, `${tag}: a credit line is on the photo ("${t.credit}")`);
           const hf = await fontEvidence(o.page, HERO_FONT_SAMPLES);
           const wrong = hf.samples.filter(s => !s.absent && !s.ok);
           check(!wrong.length, `${tag}: hero type rendered with the wrong face: ${wrong.map(s => `${s.sel} → ${s.rendered}`).join('; ')}`);

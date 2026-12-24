@@ -4824,13 +4824,6 @@ function NpPhoto() {
   var rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   var [failed, setFailed] = React.useState(false);
   if (!rec || !rec.card || !/^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) || failed) return null;
-  var credit = rec.author && rec.licenseId && rec.licenseUrl ? {
-    author: rec.author,
-    sourceUrl: rec.sourcePage,
-    license: rec.licenseId,
-    licenseUrl: rec.licenseUrl,
-    changes: rec.changes
-  } : null;
   return React.createElement("figure", {
     className: "np-photo",
     "data-np-photo": true
@@ -4839,14 +4832,7 @@ function NpPhoto() {
     alt: "",
     decoding: "async",
     onError: () => setFailed(true)
-  }), credit && typeof PhotoCredit === "function" && React.createElement("figcaption", {
-    className: "np-photo-credit"
-  }, React.createElement(PhotoCredit, {
-    credit: credit,
-    style: {
-      color: "#fff"
-    }
-  })));
+  }));
 }
 function NpStrip({
   status,
@@ -5108,19 +5094,7 @@ function NpGallery() {
     decoding: "async",
     alt: p.alt || `${name} photo ${i + 1} of ${pics.length}`,
     onError: () => setFailed(f => new Set(f).add(i))
-  }), typeof PhotoCredit === "function" && React.createElement("figcaption", null, React.createElement(PhotoCredit, {
-    credit: {
-      author: p.author,
-      sourceUrl: p.sourcePage,
-      license: p.license,
-      licenseUrl: p.licenseUrl,
-      changes: p.changes
-    },
-    style: {
-      overflowWrap: "anywhere",
-      color: "inherit"
-    }
-  })))))));
+  }))))));
 }
 function _officialTicketsUrl() {
   var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.officialEvent && FESTIVAL_CONFIG.officialEvent.tickets;

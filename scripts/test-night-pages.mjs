@@ -94,6 +94,19 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
   }
   await ctx.close();
 }
+// The welcome film has no pause button: it plays once, and coming back to it
+// never starts it again.
+{
+  const ctx = await browser.newContext({ viewport: { width: 393, height: 852 }, serviceWorkers: 'block' });
+  const page = await ctx.newPage();
+  await page.goto(BASE + '/welcome/', { waitUntil: 'load' });
+  await page.waitForFunction(() => document.getElementById('heroSky').ended, null, { timeout: 12000 }).catch(() => {});
+  await page.evaluate(() => scrollTo(0, 4000)); await page.waitForTimeout(300);
+  await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(400);
+  const v = await page.evaluate(() => { const v = document.getElementById('heroSky'); return { loop: v.loop, ended: v.ended, paused: v.paused, len: v.duration }; });
+  check(!v.loop && v.ended && v.paused && v.len <= 5, `the welcome film plays once and stays still (${JSON.stringify(v)})`);
+  await ctx.close();
+}
 await browser.close(); server.close();
 if (bad) { console.log(`✗ night pages: ${bad} problem(s)`); process.exit(1); }
 console.log(`  ✓ night pages: ${lines} lines of text read clearly on ${PAGES.length} pages at 4 sizes`);

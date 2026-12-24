@@ -12305,13 +12305,6 @@ function MeScreen({
   var _passRec = typeof festivalArtFor === "function" ? festivalArtFor(_cfg.id) : null;
   var [passFailed, setPassFailed] = React.useState(false);
   var passPhoto = _passRec && /^festival-art\/[a-z0-9-]+\.webp$/.test(_passRec.card || "") && !passFailed ? _passRec.card : null;
-  var passCredit = passPhoto && _passRec.author && _passRec.licenseId && _passRec.licenseUrl ? {
-    author: _passRec.author,
-    sourceUrl: _passRec.sourcePage,
-    license: _passRec.licenseId,
-    licenseUrl: _passRec.licenseUrl,
-    changes: _passRec.changes
-  } : null;
   return React.createElement(Screen, {
     bg: "var(--paper)"
   }, React.createElement("div", {
@@ -12383,15 +12376,7 @@ function MeScreen({
       display: "inline-block",
       flexShrink: 0
     }
-  }), React.createElement("span", null, "PING · ", pingCode, setsCaught > 0 ? ` · ${setsCaught} SET${setsCaught === 1 ? "" : "S"} CAUGHT` : ""))))), passCredit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    className: "spot-credit",
-    credit: passCredit,
-    style: {
-      padding: "0 2px",
-      lineHeight: 1.35,
-      overflowWrap: "anywhere"
-    }
-  })), plusActive ? React.createElement(PlusActiveRow, null) : React.createElement("button", {
+  }), React.createElement("span", null, "Friend code: ", pingCode, setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : "")))))), plusActive ? React.createElement(PlusActiveRow, null) : React.createElement("button", {
     onClick: () => setPlusOpen(true),
     "aria-label": "Plursky Plus — see what's included and subscribe",
     style: {
@@ -12630,7 +12615,7 @@ function MeScreen({
     style: {
       marginTop: 4
     }
-  }, "THE RECAP · ", getAttendedCount?.() || 0, " SETS CAUGHT · TAP TO SEE")), React.createElement("span", {
+  }, (n => n > 0 ? `See your recap · ${n} set${n === 1 ? "" : "s"} caught` : "See your recap")(getAttendedCount?.() || 0))), React.createElement("span", {
     style: {
       fontSize: 18,
       opacity: 0.75
@@ -12686,6 +12671,8 @@ function MeScreen({
     style: {
       overflow: "hidden"
     }
+  }, React.createElement("div", {
+    className: "me-group"
   }, typeof FestivalSaveRow === "function" && React.createElement(FestivalSaveRow, {
     festivalId: FESTIVAL_CONFIG?.id,
     name: FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name
@@ -12698,7 +12685,7 @@ function MeScreen({
     icon: "grid",
     title: "All festivals",
     sub: "Your plan is kept"
-  }), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null), React.createElement(HistoryRecordsSection, {
+  }), typeof ArtistsDirectoryRow === "function" && React.createElement(ArtistsDirectoryRow, null)), React.createElement(HistoryRecordsSection, {
     state: state,
     setState: setState
   }), React.createElement("div", {
@@ -13050,7 +13037,20 @@ function MeScreen({
       padding: "0 8px",
       textDecoration: "none"
     }
-  }, "Terms"), React.createElement("button", {
+  }, "Terms"), React.createElement("a", {
+    href: "https://plursky.com/photo-credits.html",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "data-photo-credits-link": true,
+    className: "duo-body-s duo-ink2",
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      minHeight: 44,
+      padding: "0 8px",
+      textDecoration: "none"
+    }
+  }, "Photo credits"), React.createElement("button", {
     onClick: () => window.open("mailto:hello@plursky.com"),
     className: "duo-body-s duo-ink2",
     style: {

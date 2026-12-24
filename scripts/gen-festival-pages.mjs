@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -28,7 +28,7 @@ import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTE
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 import { pastPageIds } from './lib/past-pages.mjs';
 import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
-import { loadGallery, galleryFor, licenseLabel } from './lib/festival-gallery.mjs';
+import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -245,7 +245,7 @@ function scheduleGrid(entry, dates, blocks) {
   }).filter(Boolean).join('\n');
   const src = cfg.scheduleSource;
   const srcNote = src && src.official === true
-    ? `Official set times${src.observedAt ? `, confirmed ${esc(src.observedAt)}` : ''}.`
+    ? 'Official set times.'
     // Bounded to OUR provenance and OUR behaviour. "the moment it drops" said the
     // official grid had not dropped — a publisher-state claim we cannot source.
     : 'Set times gathered from community sources. Plursky shows the official schedule once it has one.';
@@ -288,7 +288,7 @@ function stageProgrammingSection(entry) {
     <h2 id="stage-programming-h">Friday &amp; Saturday stage schedules</h2>
     <p class="note">Set times from III Points' official "Updated set times for the weekend" grids, published October 16 on the festival's Instagram. Both days, 13 stages and 231 intervals. The Saturday RC95 close reflects that update: Charlotte de Witte 1:30 – 2:45 AM, then 999999999 2:45 – 4:00 AM.</p>
     <p class="note">Times are local to Miami (EDT). Midnight belongs to the preceding festival night: Friday 12:00 AM is early Saturday; Saturday 12:00 AM is early Sunday. The venue map is still pending.</p>
-    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid · checked ${esc(data.source.observedAt)}</p>
+    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid</p>
 ${[1,2].map(day => `    <h3>${day === 1 ? 'Friday, October 16' : 'Saturday, October 17'}</h3>
 ` + data.stages.map(stage => {
     const block = stage.days.find(d => d.day === day);
@@ -336,8 +336,8 @@ ${placed.map(s => `        <li>${esc(s.name)}</li>`).join('\n')}
   if (src && src.url) {
     const label = src.mapYear === cfg.year ? `Official ${cfg.name} map` : `Official ${cfg.brand || cfg.name} festival map page`;
     const yearNote = src.mapYear == null
-      ? ` Plursky could not confirm which year's map it shows (checked ${esc(src.observedAt)}).`
-      : src.mapYear !== cfg.year ? ` When checked on ${esc(src.observedAt)} it showed the ${src.mapYear} map.` : '';
+      ? ` Plursky could not confirm which year's map it shows.`
+      : src.mapYear !== cfg.year ? ` It shows the ${src.mapYear} map.` : '';
     link = `
     <p><a href="${esc(src.url)}" rel="noopener">${esc(label)}</a>, on the festival's own site.${yearNote}</p>`;
   }
@@ -583,7 +583,7 @@ function planSection(entry, amenities) {
   return `
   <section aria-labelledby="plan-h">
     <h2 id="plan-h">Plan your day at ${esc(cfg.name)}</h2>
-${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>, checked ${esc(eh.observedAt)}.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
+${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
 }
 
 // ── Eat nearby (Dim Hour) ─────────────────────────────────────────────
@@ -776,9 +776,8 @@ function photosSection(entry) {
   <section class="photos" aria-labelledby="photos-h">
     <h2 id="photos-h">Photos from ${esc(name)}</h2>
     <ul class="strip">
-${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"><figcaption><a href="${esc(p.sourcePage)}" rel="noopener">${esc(p.author)}</a> · <a href="${esc(p.licenseUrl)}" rel="license noopener">${esc(licenseLabel(p.license))}</a>${p.changes ? ` · ${esc(p.changes)}` : ''}</figcaption></figure></li>`).join('\n')}
+${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"></figure></li>`).join('\n')}
     </ul>
-    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>`;
 }
 function lookBackSection(entry, editions) {
@@ -788,7 +787,7 @@ function lookBackSection(entry, editions) {
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: ${e.year}</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}${listedNote(e)}</p>
-    <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel} ${ymdLabel(e.archived)}.</span>` : ''}</p>
+    <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel}.</span>` : ''}</p>
     <p><a href="${editionHref(e)}">Open ${esc(e.name)} in Plursky</a></p>
     <p class="note">This is the ${e.year} edition. Nothing here is ${esc(entry.config.name)}'s lineup or schedule.</p>
   </section>`;
@@ -844,8 +843,8 @@ const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); retu
 // out, with the day and the page it was read on. Nothing when there is none.
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
-  ? ` <span class="sub">Sold out when <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`
-  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`;
+  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener">Sold out</a></span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">ticket page</a></span>`;
 // A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
@@ -874,7 +873,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
     <dl class="facts">
 ${cells.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
     </dl>${facts && (facts.age || facts.camping) ? `
-    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site, checked ${factDay(facts.checked)}. Each links the page that says so.</p>` : ''}
+    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site. Each links the page that says so.</p>` : ''}
   </section>`;
 }
 
@@ -978,7 +977,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
     items.push({
       q: `Have the ${cfg.name} set times been announced?`,
       a: src && src.official === true
-        ? `Yes. ${schedLead} on this page, day by day and stage by stage${src.observedAt ? `, from the official times confirmed ${src.observedAt}` : ''}.`
+        ? `Yes. ${schedLead} on this page, day by day and stage by stage, from the official times.`
         // Stops at where OUR times came from. "until the official grid is
         // published" asserted the publisher had not published one — the same
         // defect class as reporting our data absence as their silence.
@@ -1031,7 +1030,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
       q: `Is there a map for ${cfg.name}?`,
       a: src.mapYear === cfg.year
         ? `Yes. This page links the official ${cfg.name} map on the festival's own site.`
-        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which showed the ${src.mapYear} map when Plursky checked it on ${src.observedAt}`}.`,
+        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which shows the ${src.mapYear} map`}.`,
     });
   }
 
@@ -1246,21 +1245,20 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
 
   const src = cfg.scheduleSource;
   const site = cfg.officialEvent && cfg.officialEvent.website;
-  const checked = checkedOn(cfg);
   const officialTimes = officialScheduleLink(cfg.id);
   const sources = [
     // The site's read date is shown like every other row's, so the stamp's
     // date (the newest read) is always one a reader can find in this list.
-    site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a>${/^\d{4}-\d{2}-\d{2}$/.test(String(cfg.officialEvent.observedAt || '')) ? ` (read ${esc(cfg.officialEvent.observedAt)})` : ''}</li>`,
+    site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a></li>`,
     ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener">${esc(ticketsUrl)}</a> (official)</li>`,
     // The lineup's own source. Lineup-only festivals had NO source line at all
     // (III Points listed 218 acts citing nothing); a festival whose set times
     // came from the same page is already cited by the Set times row.
-    cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'}${cfg.lineupSource.observedAt ? `, read ${esc(cfg.lineupSource.observedAt)}` : ''})</li>`,
-    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'}${src.observedAt ? `, checked ${esc(src.observedAt)}` : ''})</li>`,
-    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official, checked ${esc(officialTimes.observedAt)})</li>`,
-    cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official, checked ${esc(cfg.mapSource.observedAt)})</li>`,
-    editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official, checked ${esc(cfg.hours.observedAt)})</li>`,
+    cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'})</li>`,
+    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'})</li>`,
+    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official)</li>`,
+    cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official)</li>`,
+    editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official)</li>`,
   ].filter(Boolean);
 
   // The festival's own accent tints the header rule and the hero glow. Only a
@@ -1614,7 +1612,7 @@ ${stayScript(isPast)}</head>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
-${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}${checked ? `  <p class="checked">Sources last checked on <time datetime="${checked}">${checked}</time>.</p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
+${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
    </div>
   </div>
  </div>
@@ -1648,10 +1646,10 @@ ${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class
 
   <section class="sources" aria-labelledby="sources-h">
     <h2 id="sources-h">Sources</h2>
-${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}${lastmod ? `    <p class="note">Last updated <time class="updated" datetime="${lastmod}">${lastmod}</time>.</p>\n` : ''}  </section>
+${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}  </section>
 
   <footer>
-    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
+    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>${galleryFor(GALLERY, id).length ? ` · <a href="/photo-credits.html#g-${seriesOf(id)}">Photo credits</a>` : ''}
   </footer>
 </div>
 </main>

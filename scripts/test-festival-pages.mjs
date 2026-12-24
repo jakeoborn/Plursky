@@ -49,6 +49,7 @@ if (!FEST_HUB.includes('<h1>Festival guides</h1>')) fail(`f/index.html is missin
 const decode = (s) => String(s)
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
   .replace(/&#39;/g, "'").replace(/&amp;/g, '&');
+const CHECK_DATE = /(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|published) (?:on )?(?:\d{4}-\d{2}|[A-Z][a-z]{2} \d))/i;
 const visibleText = (html) => decode(
   html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ')
 ).replace(/\s+/g, ' ').trim();
@@ -97,25 +98,9 @@ function checkPage(entry, html, { verified }) {
   const names = [...new Set((DS[id]?.artists || []).map(a => a.name).filter(Boolean))];
   const text = visibleText(html);
 
-  // "Checked on" (SPEC-206 C): derived here from the data, not from the
-  // generator's helper. The stamp must be the newest recorded read of a source
-  // the page links, so it can never be newer than a real check, and a page
-  // with such a read must carry it.
-  const reads = [cfg.officialEvent?.website && cfg.officialEvent, cfg.lineupSource, cfg.scheduleSource, cfg.mapSource, editionHours(cfg)]
-    .filter(s => s && (s.url || s.website) && /^\d{4}-\d{2}-\d{2}$/.test(String(s.observedAt || ''))).map(s => s.observedAt).sort();
-  const stamps = [...html.matchAll(/<p class="checked">Sources last checked on <time datetime="([^"]+)">([^<]+)<\/time>/g)];
-  if (stamps.length > 1) out.push(`${stamps.length} "Checked on" stamps`);
-  const stamp = stamps[0];
-  if (!reads.length && stamp) out.push(`"Checked on ${stamp[1]}" but the data records no read of a listed source`);
-  else if (reads.length && !stamp) out.push(`no "Checked on" stamp, but the data records a read on ${reads.at(-1)}`);
-  else if (stamp && (stamp[1] !== reads.at(-1) || stamp[2] !== stamp[1])) out.push(`"Checked on ${stamp[2]}" but the newest recorded read is ${reads.at(-1)}`);
-  // "last checked" is a claim a reader can check: the date must be printed on
-  // a Sources row, and the stamp may not say every source was checked that day.
-  if (stamp) {
-    const srcList = (html.match(/<section class="sources"[\s\S]*?<\/section>/) || [''])[0];
-    if (!new RegExp(`(read|checked) ${stamp[1]}\\b`).test(srcList)) out.push(`"Sources last checked on ${stamp[1]}" but no Sources row shows that read date`);
-  }
-  if (/against the sources listed below/.test(html)) out.push('stamp says every listed source was checked on its date');
+  // When Plursky read a source is ours to know, not the visitor's: no page prints it (Jake, 2026-12-24).
+  const checkDate = CHECK_DATE.exec(text);
+  if (checkDate) out.push(`prints a check date: "${checkDate[0]}"`);
 
   // f56: a billing line is an ACT (a B2B line holds 2 artists), so a count of
   // lines may not be printed as "artists", and its number is re-derived here.
@@ -313,9 +298,9 @@ function checkPage(entry, html, { verified }) {
         for (const k of ['price', 'priceCurrency']) if (ev.offers[k] !== want[k]) out.push(`offers ${k} ${ev.offers[k]} is not the recorded reading (${want[k] ?? 'none'})`);
         if (ev.offers.availability !== `https://schema.org/${rec.availability}`) out.push(`offers availability ${ev.offers.availability} is not the recorded ${rec.availability}`);
         const cell = (/<div><dt>Tickets<\/dt><dd>(.*?)<\/dd><\/div>/.exec(html) || [])[1] || '';
-        const words = rec.availability === 'SoldOut' ? 'Sold out when ' : `${esc(rec.pass)}: ${esc(offerPriceText(rec))}, `;
-        if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener">checked `)) out.push('offers claims a price or stock the Tickets cell does not show');
-      } else if (/<div><dt>Tickets<\/dt><dd>[^\n]*(checked [A-Z][a-z]{2} \d)/.test(html)) out.push('Tickets cell shows a price or stock the offers markup does not carry');
+        const words = rec.availability === 'SoldOut' ? `<a href="${esc(rec.url)}" rel="noopener">Sold out</a>` : `${esc(rec.pass)}: ${esc(offerPriceText(rec))}, `;
+        if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener">`)) out.push('offers claims a price or stock the Tickets cell does not show');
+      } else if (/<div><dt>Tickets<\/dt><dd>[^\n]*<span class="sub">(?:<a [^>]*>Sold out|[^<]*, <a [^>]*>ticket page)/.test(html)) out.push('Tickets cell shows a price or stock the offers markup does not carry');
       if (!html.includes(`<a href="${ev.offers.url}"`)) out.push('offers names a ticket link the page does not show');
       if (daysLeft < -1) out.push('offers on an edition that has ended');
     } else if (tix && /^https:/.test(tix) && daysLeft > 1) {
@@ -405,13 +390,12 @@ const withOffersNoReading = REG.find(e => eventOf(e.config.id)?.offers && !festi
 // expire after OFFER_DAYS, so when none is current the fixture is a page with
 // a recorded reading put back in, in the generator's own wording.
 const fixturePages = new Map();
-const fixtureDay = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 function showReading(html, rec) {
   const fields = rec.availability === 'SoldOut' ? '' : `,\n$2"price": ${JSON.stringify(rec.price)},\n$2"priceCurrency": ${JSON.stringify(rec.currency)}`;
   const line = rec.availability === 'SoldOut'
-    ? ` <span class="sub">Sold out when <a href="${esc(rec.url)}" rel="noopener">checked ${fixtureDay(rec.checked)}</a></span>`
-    : ` <span class="sub">${esc(rec.pass)}: ${esc(offerPriceText(rec))}, ${OFFER_FEES[rec.fees]}, <a href="${esc(rec.url)}" rel="noopener">checked ${fixtureDay(rec.checked)}</a></span>`;
+    ? ` <span class="sub"><a href="${esc(rec.url)}" rel="noopener">Sold out</a></span>`
+    : ` <span class="sub">${esc(rec.pass)}: ${esc(offerPriceText(rec))}, ${OFFER_FEES[rec.fees]}, <a href="${esc(rec.url)}" rel="noopener">ticket page</a></span>`;
   return html
     .replace(/("@type": "Offer",\n(\s*)"url": "[^"]+")/, `$1${fields},\n$2"availability": "https://schema.org/${rec.availability}"`)
     .replace(/(<div><dt>Tickets<\/dt><dd><a [^>]*>Official tickets<\/a>)(<\/dd>)/, `$1${line}$2`);
@@ -471,17 +455,14 @@ const mutants = [
   ['offers sold out where the reading says on sale', withReading, (h) => editEvent(h, e => { e.offers.availability = 'https://schema.org/SoldOut'; }), false],
   ['offers on sale where the reading says sold out', withSoldOut, (h) => editEvent(h, e => { e.offers.availability = 'https://schema.org/InStock'; }), false],
   ['offers with a sale date no data records', withReading, (h) => editEvent(h, e => { e.offers.validFrom = '2026-01-01'; }), false],
-  ['a price in the markup the Tickets cell does not show', withReading, (h) => h.replace(/ <span class="sub">[^<]*: [^<]*, <a [^>]*>checked [^<]*<\/a><\/span>/, ''), false],
+  ['a price in the markup the Tickets cell does not show', withReading, (h) => h.replace(/ <span class="sub">[^<]*: [^<]*, <a [^>]*>ticket page<\/a><\/span>/, ''), false],
   ['a price in the Tickets cell the markup does not carry', withReading, (h) => editEvent(h, e => { delete e.offers.price; delete e.offers.priceCurrency; delete e.offers.availability; }), false],
   // Control: a reading gone stale leaves the bare link in both places.
-  ['a stale reading dropped from markup and cell', withReading, (h) => h.replace(/ <span class="sub">[^<]*: [^<]*, <a [^>]*>checked [^<]*<\/a><\/span>/, '').replace(/("url": "[^"]+"),\n\s*"price": [^\n]*\n\s*"priceCurrency": [^\n]*\n\s*"availability": "[^"]+"/, '$1'), true],
+  ['a stale reading dropped from markup and cell', withReading, (h) => h.replace(/ <span class="sub">[^<]*: [^<]*, <a [^>]*>ticket page<\/a><\/span>/, '').replace(/("url": "[^"]+"),\n\s*"price": [^\n]*\n\s*"priceCurrency": [^\n]*\n\s*"availability": "[^"]+"/, '$1'), true],
   ['offers dropped on an upcoming edition with a ticket link', withOffers, (h) => editEvent(h, e => { delete e.offers; }), false],
   ['offers on an edition that has ended', endedWithTickets, (h) => editEvent(h, e => { e.offers = { '@type': 'Offer', url: endedWithTickets.config.officialEvent.tickets }; }), false],
-  // SPEC-206 C: a stamp newer than the last real check, and a dropped stamp.
-  ['"Checked on" moved past the last recorded read', withLineup, (h) => h.replace(/(<p class="checked">Sources last checked on <time datetime=")([^"]+)(">)([^<]+)/, (a, p, d, q) => `${p}2099-01-01${q}2099-01-01`), false],
-  ['"Checked on" stamp dropped', withLineup, (h) => h.replace(/  <p class="checked">[^\n]*\n/, ''), false],
-  ['"Checked on" date missing from every Sources row', withLineup, (h) => h.replace(/<section class="sources"[\s\S]*?<\/section>/, (sec) => sec.replace(/(read|checked) \d{4}-\d{2}-\d{2}/g, '$1 earlier')), false],
-  ['old "checked against the sources listed below" wording back', withLineup, (h) => h.replace(/(<\/time>)\.<\/p>/, '$1 against the sources listed below.</p>'), false],
+  ['the old "Sources last checked on" line back', withLineup, (h) => h.replace('<h1>', '<p>Sources last checked on 2026-12-04.</p><h1>'), false],
+  ['a check date back on a Sources row', withLineup, (h) => h.replace('(official)', '(official, checked 2026-12-04)'), false],
   // f56: the act count and the "full" claims.
   ['the act count printed as "artists"', withLineup, (h) => h.replace(/(\d+) acts announced/, '$1 artists announced'), false],
   ['the act count off by one', withLineup, (h) => h.replace(/(\d+) acts announced/, (a, n) => `${+n + 1} acts announced`), false],

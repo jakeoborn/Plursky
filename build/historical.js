@@ -992,29 +992,11 @@ var _HIST_UNOFFICIAL = {
   poster: n => `a lineup poster found on ${n}`,
   festival_site: n => `the festival's own timetable on ${n}`
 };
-function _histLiveRead(p) {
-  var at = p?.extractionMethod === "live_dataset" ? p.sources?.scheduleSource?.observedAt || "" : "";
-  if (/^\d{4}-\d{2}-\d{2}$/.test(at)) return _histDate(at, {
-    month: "short",
-    day: "numeric",
-    year: "numeric"
-  });
-  if (/^\d{4}-\d{2}$/.test(at)) return _histDate(`${at}-15`, {
-    month: "short",
-    year: "numeric"
-  });
-  return "";
-}
 function _HistProvenance({
   edition,
   onClose
 }) {
   var p = edition.provenance || {};
-  var stamp = ts => ts && /^\d{8}/.test(ts) ? _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, {
-    month: "short",
-    day: "numeric",
-    year: "numeric"
-  }) : "";
   var dayLabel = n => edition.days.find(d => d.day === n)?.label || `Day ${n}`;
   var link = {
     color: "var(--signal-ink)",
@@ -1026,7 +1008,6 @@ function _HistProvenance({
     try {
       site = new URL(s.url).hostname.replace(/^www\./, "");
     } catch {}
-    var read = _histLiveRead(p);
     var n = (p.unconfirmed || []).length;
     return React.createElement(FieldSheet, {
       title: "About this schedule",
@@ -1055,12 +1036,7 @@ function _HistProvenance({
       target: "_blank",
       rel: "noopener noreferrer",
       style: link
-    }, site) : React.createElement("div", null, site), read && React.createElement("div", {
-      style: {
-        fontSize: 13,
-        color: "var(--text-2)"
-      }
-    }, "read ", read))));
+    }, site) : React.createElement("div", null, site))));
   }
   if (p.unofficial) {
     var _s = p.source || {},
@@ -1205,22 +1181,22 @@ function _HistProvenance({
       target: "_blank",
       rel: "noopener noreferrer",
       style: link
-    }, c.page === "lineup" ? "Lineup page" : "Set-times page", " · ", stamp(c.captureTimestamp)), c.imageArchivedUrl && React.createElement("div", null, React.createElement("a", {
+    }, c.page === "lineup" ? "Lineup page" : "Set-times page"), c.imageArchivedUrl && React.createElement("div", null, React.createElement("a", {
       href: c.imageArchivedUrl,
       target: "_blank",
       rel: "noopener noreferrer",
       style: link
-    }, "Schedule graphic · ", stamp(c.imageCapture))), c.pageArchivedUrl && React.createElement("div", null, React.createElement("a", {
+    }, "Schedule graphic")), c.pageArchivedUrl && React.createElement("div", null, React.createElement("a", {
       href: c.pageArchivedUrl,
       target: "_blank",
       rel: "noopener noreferrer",
       style: link
-    }, "Schedule page · ", stamp(c.pageCapture))), c.kind === "graphic" && React.createElement("div", null, React.createElement("a", {
+    }, "Schedule page")), c.kind === "graphic" && React.createElement("div", null, React.createElement("a", {
       href: c.foundAt,
       target: "_blank",
       rel: "noopener noreferrer",
       style: link
-    }, "Official graphic", nth, " · ", c.rehostedBy, " · ", c.published ? stamp(c.published.replace(/-/g, "")) : "no printed date")), c.stagesAs && React.createElement("div", {
+    }, "Official graphic", nth, " · ", c.rehostedBy)), c.stagesAs && React.createElement("div", {
       style: {
         fontSize: 13,
         color: "var(--text-2)",
@@ -1737,15 +1713,6 @@ function _HistEdition({
   var e = res.status === "ready" ? res.data : null;
   var lineupOnly = meta.completeness === "lineup_only";
   var lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
-  var checked = React.useMemo(() => {
-    var ts = (e?.provenance?.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, "")).filter(t => /^\d{8}/.test(t || "")).sort().pop();
-    if (ts) return _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, {
-      month: "short",
-      day: "numeric",
-      year: "numeric"
-    });
-    return _histLiveRead(e?.provenance);
-  }, [e]);
   var frozen = meta.unofficialSource ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
   var view = React.useMemo(() => {
     if (!e) return null;
@@ -2124,7 +2091,7 @@ function _HistEdition({
       fontWeight: 600,
       color: "var(--ink)"
     }
-  }, "Past edition"), " · ", _histDateRange(meta.days), checked && React.createElement(React.Fragment, null, " · ", e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived", " ", checked)), React.createElement(_HistYourPhotos, {
+  }, "Past edition"), " · ", _histDateRange(meta.days)), React.createElement(_HistYourPhotos, {
     editionId: meta.id,
     artistName: id => view?.artist[id]?.name || null
   })), React.createElement("div", {

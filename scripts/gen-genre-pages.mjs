@@ -17,15 +17,13 @@
 //   2. A genre gets a page only with MIN_ACTS distinct acts or more; smaller
 //      genres are listed on the index without a page.
 //   3. Festivals on a genre page rank by that genre's act count.
-//   4. Every page carries "Festival sources last checked on <date>" from
-//      checkedOn(), the same predicate the /f/ pages use.
-//   6. The intro names exactly the lineups the page counts.
+//   4. No page prints the day a source was checked: that is ours to know.
 //   5. <lastmod> moves only when a page's content changes (genres/lastmod.json).
+//   6. The intro names exactly the lineups the page counts.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadRegistry } from './lib/load-registry.mjs';
-import { checkedOn } from './lib/festival-page-data.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const GENRE_FESTIVALS = ['edc-lv-2026'];
@@ -55,11 +53,6 @@ const acts = k => new Set([...tally.get(k).values()].flatMap(s => [...s])).size;
 const genres = [...tally.keys()].sort((x, y) => acts(y) - acts(x) || label.get(x).localeCompare(label.get(y)));
 const paged = genres.filter(k => acts(k) >= MIN_ACTS);
 const cfgOf = id => REG.find(e => e.config.id === id)?.config || {};
-const stampOf = ids => ids.map(id => checkedOn(cfgOf(id))).filter(Boolean).sort().pop() || null;
-// The date is the NEWEST read of a festival source (site, lineup, schedule,
-// map), not of the genre tags (Plursky's own), and older sources were read
-// earlier, so it says "last checked", never "checked against the sources".
-const stampHtml = d => d ? `  <p class="checked">Festival sources last checked on <time datetime="${d}">${d}</time>; each festival's page lists its sources.</p>\n` : '';
 // Name exactly the lineups a page counts, never a vaguer "festival lineups".
 const namesOf = ids => { const n = ids.map(id => cfgOf(id).name); return n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`; };
 const lineupOf = ids => `the ${namesOf(ids)} lineup${ids.length === 1 ? '' : 's'}`;
@@ -120,7 +113,7 @@ ${JSON.stringify(ld, null, 2)}
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref('web-genre')}">Get the app</a></nav></div></header>
 ${body}
-<footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/genres/">All genres</a> · <a href="/welcome/#festivals">All festivals</a></p></footer>
+<footer class="wrap"><p><a href="/genres/">All genres</a> · <a href="/welcome/#festivals">All festivals</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
@@ -137,7 +130,7 @@ function genrePage(k) {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/genres/">Genres</a> › <span aria-current="page">${esc(g)}</span></nav>
   <h1>${esc(g)}</h1>
   <p class="intro">${n} ${esc(g)} act${n === 1 ? '' : 's'} on ${esc(lineupOf(ranked.map(r => r[0])))}, by Plursky's own genre tags.</p>
-${stampHtml(stampOf(ranked.map(r => r[0])))}</div></div>
+</div></div>
 <div class="wrap">
   <section aria-labelledby="fest-h">
     <h2 id="fest-h">Where ${esc(g)} acts are billed</h2>
@@ -164,7 +157,7 @@ function indexPage() {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Genres</span></nav>
   <h1>Genres</h1>
   <p class="intro">${genres.length} genres on ${esc(lineupOf(GENRE_FESTIVALS))}, by Plursky's own genre tags.</p>
-${stampHtml(stampOf(GENRE_FESTIVALS))}</div></div>
+</div></div>
 <div class="wrap">
   <section aria-labelledby="g-h">
     <h2 id="g-h">All genres</h2>

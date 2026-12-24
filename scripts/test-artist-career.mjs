@@ -134,6 +134,10 @@ async function readPage(browser, port, fx, scheme, width, mutation) {
     // Years open newest first; open the rest so every billing row is read.
     for (const b of await page.$$('[data-career-year] > button[aria-expanded="false"]')) await b.click();
     await page.waitForTimeout(100);
+    // A long career opens on six festivals; read every row with the rest open.
+    const lead = await page.evaluate(() => { const b = document.querySelector('[data-career-all]'); const n = [...document.querySelectorAll('[data-ladder-row]')].filter(r => r.offsetParent).length; b?.click(); return { toggle: !!b, shown: n }; });
+    if (lead.toggle) await page.waitForTimeout(100);
+    if (lead.toggle ? lead.shown !== 6 : lead.shown > 8) throw new Error(`${fx.name}: ${lead.shown} festivals shown before "Show all"`);
     return await page.evaluate(() => {
       const r = el => el.getBoundingClientRect();
       const card = document.querySelector('[data-career-ladder]');

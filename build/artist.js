@@ -176,9 +176,14 @@ async function fetchYouTubeSet(artistName) {
   }
 }
 var _MC_TTL = 24 * 3600000;
+var _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+function _mixNames(item, artistName) {
+  var n = _mixWords(artistName);
+  return n.trim() !== "" && (_mixWords(item && item.name).includes(n) || _mixWords(item && item.user && item.user.name).includes(n));
+}
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
-  var cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v2`;
+  var cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
   try {
     var c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _MC_TTL) return c.data;
@@ -193,7 +198,8 @@ async function fetchMixcloud(artistName) {
     var _brand = (FESTIVAL_CONFIG.brand || "").toLowerCase();
     var _loc = (FESTIVAL_CONFIG.locationShort || "").toLowerCase();
     var items = await fetchItems(`${artistName} ${FESTIVAL_CONFIG.brand || "festival"}`);
-    if (!items.length) items = await fetchItems(artistName);
+    items = items.filter(it => _mixNames(it, artistName));
+    if (!items.length) items = (await fetchItems(artistName)).filter(it => _mixNames(it, artistName));
     if (!items.length) return [];
     var an = artistName.toLowerCase();
     var now = Date.now();
@@ -1832,14 +1838,7 @@ function ArtistScreen({
       right: 18,
       zIndex: 3
     }
-  }, heroNameInner(true))), heroCacheRec && artistPhotoCredit(heroCacheRec) && React.createElement(PhotoCredit, {
-    "data-artist-photo-credit": "1",
-    style: {
-      padding: "8px 18px 0",
-      whiteSpace: "nowrap"
-    },
-    credit: artistPhotoCredit(heroCacheRec)
-  }), isB2B && React.createElement("div", {
+  }, heroNameInner(true))), isB2B && React.createElement("div", {
     style: {
       display: "flex",
       background: "var(--paper-2)",
@@ -1866,13 +1865,7 @@ function ArtistScreen({
     style: {
       padding: "18px 20px 24px"
     }
-  }, typeof ArtistCareer === "function" && React.createElement(ArtistCareer, {
-    part: "arc",
-    festivalId: FESTIVAL_CONFIG.id,
-    artistId: a.id,
-    name: activeName,
-    setState: setState
-  }), (() => {
+  }, (() => {
     var live = typeof isSetLive === "function" && isSetLive(a);
     var dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || {
       label: `DAY ${a.day}`
@@ -2063,6 +2056,12 @@ function ArtistScreen({
       }, fmt12(x.start)));
     }));
   })(), typeof ArtistCareer === "function" && React.createElement(ArtistCareer, {
+    part: "arc",
+    festivalId: FESTIVAL_CONFIG.id,
+    artistId: a.id,
+    name: activeName,
+    setState: setState
+  }), typeof ArtistCareer === "function" && React.createElement(ArtistCareer, {
     part: "detail",
     festivalId: FESTIVAL_CONFIG.id,
     artistId: a.id,

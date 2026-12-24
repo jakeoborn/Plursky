@@ -295,7 +295,7 @@ try {
     await page.keyboard.press("Escape");
   }
 
-  // ── undated Instagram posts: the sheet renders and says so, no date shown ──
+  // ── undated Instagram posts: the sheet renders, no date shown ──
   for (const id of ["dreamstate-socal-2023", "dreamstate-socal-2025"]) {
     const ed = ED[id], undated = ed.provenance.captures.filter(c => c.kind === "graphic" && c.published == null);
     ok(undated.length > 0, `${id}: expected undated Instagram sources`);
@@ -307,9 +307,8 @@ try {
     const about = page.getByRole("dialog", { name: "About this schedule" });
     await about.waitFor({ timeout: 5000 });
     const rows = await about.getByRole("link").allTextContents();
-    ok(rows.length === ed.provenance.captures.length && rows.filter(t => / · no printed date$/.test(t)).length === undated.length,
-      `${id}: ${rows.filter(t => /no printed date/.test(t)).length} of ${rows.length} source rows say "no printed date", ledger has ${undated.length} undated`);
-    ok(!rows.some(t => /no printed date/.test(t) && /\b20\d\d\b/.test(t)), `${id}: an undated source row shows a year`);
+    ok(rows.length === ed.provenance.captures.length, `${id}: ${rows.length} source rows, ledger has ${ed.provenance.captures.length}`);
+    ok(!rows.some(t => /\b20\d\d\b|no printed date/.test(t)), `${id}: a source row shows the day it was read: ${rows.join(" | ")}`);
     await shot(`5c-${id}-undated-provenance`);
     await page.keyboard.press("Escape");
   }

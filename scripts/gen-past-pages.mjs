@@ -29,7 +29,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { artistPageKeys } from './lib/artist-pages.mjs';
-import { sourceDate } from './lib/festival-page-data.mjs';
 import { pastPageIds, MIN_ACTS } from './lib/past-pages.mjs';
 import { loadRegistry } from './lib/load-registry.mjs';
 
@@ -198,7 +197,7 @@ ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref(CT)}">Get the app</a></nav></div></header>
 ${body}
-<footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
@@ -303,12 +302,11 @@ ${festPage && festPageYear > year && !fam.some(e => e.id === festPage) ? `      
     </ul>
   </section>`;
 
-  const src = sourceDate(ed);
   const links = sourceLinks(ed);
   const sources = `
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">${sourceSentence(row, ed)}${src ? ` ${esc(src.label)} ${esc(src.date)}.` : ''}</p>
+    <p class="note">${sourceSentence(row, ed)}</p>
 ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a href="${esc(u)}" rel="nofollow noopener">${esc(l || u)}</a></li>`).join('\n')}\n    </ul>` : ''}
   </section>`;
 

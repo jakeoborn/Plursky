@@ -4315,6 +4315,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8e2. Photo credits page ──────────────────────────────────────────
+// Pictures carry no credit line, so photo-credits.html must name every
+// photographer, source and licence the three photo ledgers hold.
+{
+  console.log("▸ Photo credits gate — every shown photo has its row, no line on a picture");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-photo-credits.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    const out = execFileSync(process.execPath, ["scripts/test-photo-credits.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`photo credits failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b8f. Past festival year pages ──────────────────────────────────────
 // past/ is generated from the Past Festivals library: --check fails on a stale
 // page, an orphan or a stale sitemap-past.xml, and the test holds every set and

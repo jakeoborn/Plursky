@@ -223,9 +223,14 @@ async function fetchYouTubeSet(artistName) {
 // Free public API — no key required.
 const _MC_TTL = 24 * 3600000;
 
+const _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+function _mixNames(item, artistName) {
+  const n = _mixWords(artistName);
+  return n.trim() !== "" && (_mixWords(item && item.name).includes(n) || _mixWords(item && item.user && item.user.name).includes(n));
+}
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
-  const cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v2`;
+  const cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
   try {
     const c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _MC_TTL) return c.data;
@@ -240,7 +245,10 @@ async function fetchMixcloud(artistName) {
     const _brand = (FESTIVAL_CONFIG.brand || "").toLowerCase();
     const _loc = (FESTIVAL_CONFIG.locationShort || "").toLowerCase();
     let items = await fetchItems(`${artistName} ${FESTIVAL_CONFIG.brand || "festival"}`);
-    if (!items.length) items = await fetchItems(artistName);
+    // Mixcloud's search is loose: "Kofla" also returns "Dj Kofland". Keep only
+    // mixes whose title or uploader has the artist's whole name.
+    items = items.filter(it => _mixNames(it, artistName));
+    if (!items.length) items = (await fetchItems(artistName)).filter(it => _mixNames(it, artistName));
     if (!items.length) return [];
     const an = artistName.toLowerCase();
     const now = Date.now();
@@ -1526,16 +1534,6 @@ function ArtistScreen({ state, setState }) {
       </div>
       )}
 
-      {/* Licensed photo credit, a caption directly under the photo it
-          credits: label type (11px floor) in --text-3, links underlined in
-          the same colour. The author links to the source page, the license
-          name to its deed; "Cropped" is the change notice. One line at 320:
-          the ledger caps author length (scripts/lib/artist-photo-ledger.mjs). */}
-      {heroCacheRec && artistPhotoCredit(heroCacheRec) && (
-        <PhotoCredit data-artist-photo-credit="1" style={{ padding: "8px 18px 0", whiteSpace: "nowrap" }}
-          credit={artistPhotoCredit(heroCacheRec)} />
-      )}
-
       {/* B2B artist tabs — one per individual artist */}
       {isB2B && (
         <div style={{ display: "flex", background: "var(--paper-2)", borderBottom: "1px solid var(--line)" }}>
@@ -1555,9 +1553,6 @@ function ArtistScreen({ state, setState }) {
       )}
 
       <div style={{ padding: "18px 20px 24px" }}>
-        {/* The career arc opens the body (B6 spec §4): this act's history on
-            festival lineups, from the career slice (artists.jsx). */}
-        {typeof ArtistCareer === "function" && <ArtistCareer part="arc" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
         {/* Stage & time: the board's set card. Lifted while the set is on,
             with minutes left and progress (Today's math); otherwise the day
             and the clock. A billed act no official schedule has placed
@@ -1647,6 +1642,9 @@ function ArtistScreen({ state, setState }) {
           );
         })()}
 
+        {/* The career follows the set itself (when and where they play is what a
+            fan opens this page for): this act's history on festival lineups, from the career slice (artists.jsx). */}
+        {typeof ArtistCareer === "function" && <ArtistCareer part="arc" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
         {/* The rest of the career: coming up, year by year, partners, shared lineups. */}
         {typeof ArtistCareer === "function" && <ArtistCareer part="detail" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
 
