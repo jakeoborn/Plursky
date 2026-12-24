@@ -98,7 +98,7 @@ function checkPage(entry, html, { verified }) {
   const names = [...new Set((DS[id]?.artists || []).map(a => a.name).filter(Boolean))];
   const text = visibleText(html);
 
-  // When Plursky read a source is ours to know, not the visitor's: no page prints it (Jake, 2026-12-24).
+  // When Plursky read a source is ours to know, not the visitor's: no page prints it.
   const checkDate = CHECK_DATE.exec(text);
   if (checkDate) out.push(`prints a check date: "${checkDate[0]}"`);
 

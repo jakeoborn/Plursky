@@ -2508,7 +2508,7 @@ function LineupScreen({
       }));
     }
     return rows;
-  })(), React.createElement(PhotoCreditLink, null)), NOW.night === day && NOW.time && (viewMode === "grid" || nowOff && filter !== "now" && sortBy === "time") && React.createElement("button", {
+  })(), viewMode === "list" && React.createElement(PhotoCreditLink, null)), NOW.night === day && NOW.time && (viewMode === "grid" || nowOff && filter !== "now" && sortBy === "time") && React.createElement("button", {
     onClick: () => {
       if (viewMode === "grid") {
         var el = document.querySelector("[data-grid-scroll]");

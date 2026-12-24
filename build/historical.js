@@ -1064,7 +1064,7 @@ function _HistProvenance({
         margin: 0,
         color: "var(--text-2)"
       }
-    }, _s.kind === "festival_site" ? `From ${from}, read in ${(_s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.` : `Set times from ${from}.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
+    }, _s.kind === "festival_site" ? `From ${from}, read after the festival rather than archived at the time.` : `Set times from ${from}.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
       "data-unofficial-source": true,
       style: {
         margin: 0,
@@ -1109,7 +1109,7 @@ function _HistProvenance({
         fontSize: 13,
         color: "var(--text-2)"
       }
-    }, [_site, _s.published && `published ${day(_s.published)}`, _s.fetchedAt && `read ${day(_s.fetchedAt)}`].filter(Boolean).join(" · "))), timed && p.billedWithoutTime?.lineupSource?.url && (() => {
+    }, [_site, _s.published && `published ${day(_s.published)}`].filter(Boolean).join(" · "))), timed && p.billedWithoutTime?.lineupSource?.url && (() => {
       var ls = p.billedWithoutTime.lineupSource,
         lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
       return React.createElement("div", {
@@ -1130,7 +1130,7 @@ function _HistProvenance({
           fontSize: 13,
           color: "var(--text-2)"
         }
-      }, [lsite, ls.published && `published ${day(ls.published)}`, ls.fetchedAt && `read ${day(ls.fetchedAt)}`].filter(Boolean).join(" · ")));
+      }, [lsite, ls.published && `published ${day(ls.published)}`].filter(Boolean).join(" · ")));
     })()));
   }
   return React.createElement(FieldSheet, {
@@ -1750,12 +1750,10 @@ function _HistEdition({
   var notes = (e?.notes || []).filter(n => !n.days || query || n.days.includes(day));
   var missing = e?.coverage?.missing || [];
   if (missing.length) notes.unshift({
-    asOf: e.coverage.asOf,
     text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.`
   });
   if (e?.partial) notes.unshift(e.partial);
   if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({
-    asOf: e.provenance?.source?.fetchedAt,
     text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act."
   });
   var noteBlock = notes.length > 0 && React.createElement("div", {
@@ -1780,15 +1778,7 @@ function _HistEdition({
     style: {
       color: "var(--ink)"
     }
-  }, n.report.split("/")[2].replace(/^www\./, ""))), " ", React.createElement("span", {
-    style: {
-      color: "var(--text-3)"
-    }
-  }, "(noted ", _histDate(n.asOf, {
-    month: "short",
-    day: "numeric",
-    year: "numeric"
-  }), ")"))));
+  }, n.report.split("/")[2].replace(/^www\./, ""))))));
   var also = a => {
     var line = hist && _histAlsoLine(_histReach(hist, a).years, meta.year);
     return line ? React.createElement("div", {

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Pictures carry no credit line (Jake, 2026-12-24), so one page has to name
+// Pictures carry no credit line, so one page has to name
 // everybody: photo-credits.html. This holds it to the three ledgers, row by
 // row, and holds the app and the build to the link that reaches it.
 import { readFileSync, readdirSync } from 'node:fs';
@@ -35,7 +35,7 @@ const html = read('photo-credits.html'), bad = problems(html);
 const jsx = ['app', 'artist', 'home', 'landing', 'lineup', 'spotify', 'recap-engine', 'map'].map(n => [n, read(`${n}.jsx`)]);
 for (const [n, s] of jsx) if (/<PhotoCredit\b/.test(s)) bad.push(`${n}.jsx: a credit line on a picture`);
 // Every screen that shows ledger photos carries the text link at its foot.
-const LINKED = { artist: '<PhotoCreditLink artist={a.name} />', home: '<PhotoCreditLink', lineup: '<PhotoCreditLink', artists: '<PhotoCreditLink', app: '<PhotoCreditLink', landing: 'data-photo-credits-link' };
+const LINKED = { artist: '<PhotoCreditLink artist={activeName} />', home: '<PhotoCreditLink', lineup: '<PhotoCreditLink', artists: '<PhotoCreditLink', app: '<PhotoCreditLink', landing: 'data-photo-credits-link' };
 for (const [n, link] of Object.entries(LINKED)) if (!read(`${n}.jsx`).includes(link)) bad.push(`${n}.jsx shows ledger photos without the Photo credits link`);
 for (const f of Object.keys(WORDING)) if (!want.some(([, x]) => x.includes(`Credit: ${WORDING[f]}`))) bad.push(`data/photo-attribution.json: ${f} belongs to no photo`);
 // And every web page that shows one.

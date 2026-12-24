@@ -339,6 +339,25 @@ try {
     await page.keyboard.press("Escape");
   }
 
+  // ── a year read from a fan timetable or an article: the sheet names the
+  // source and never the day it was read ──
+  for (const id of ["arc-2022", "arc-2021"]) {
+    const src = ED[id]?.provenance?.source;
+    ok(!!src?.fetchedAt, `${id}: expected an edition with a read date to hide`);
+    if (!src) continue;
+    await page.getByRole("button", { name: "Back", exact: true }).click();
+    await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
+      .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
+    await page.getByRole("button", { name: /^About this (schedule|lineup)$/ }).click();
+    const about = page.getByRole("dialog", { name: /^About this (schedule|lineup)$/ });
+    await about.waitFor({ timeout: 5000 });
+    const text = (await about.textContent()) || "";
+    ok(await about.getByRole("link").count() > 0, `${id}: the About sheet links no source`);
+    ok(!/\bread (in )?([A-Z][a-z]+ \d|\d)/.test(text), `${id}: the About sheet says when we read the source: ${text.slice(0, 300)}`);
+    await page.keyboard.press("Escape");
+    ok(await page.getByText(/\(noted /).count() === 0, `${id}: a note says when we wrote it`);
+  }
+
   // ── lineup_only fixture: names, no times, no day tabs ──
   await page.getByRole("button", { name: "Back", exact: true }).click();
   await page.getByRole("button", { name: /^Fixture Fest/ }).click();

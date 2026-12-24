@@ -176,10 +176,13 @@ async function fetchYouTubeSet(artistName) {
   }
 }
 var _MC_TTL = 24 * 3600000;
-var _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+var _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ø/g, "o").replace(/\$/g, "s").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
 function _mixNames(item, artistName) {
-  var n = _mixWords(artistName);
-  return n.trim() !== "" && (_mixWords(item && item.name).includes(n) || _mixWords(item && item.user && item.user.name).includes(n));
+  var n = _mixWords(artistName),
+    user = item && item.user || {};
+  if (!n.trim()) return false;
+  var joined = t => _mixWords(t).replace(/ /g, "");
+  return _mixWords(item && item.name).includes(n) || _mixWords(user.name).includes(n) || joined(user.name) === joined(artistName) || joined(user.username) === joined(artistName);
 }
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
@@ -3699,7 +3702,7 @@ function ArtistScreen({
       transition: "height 0.12s ease, background 0.3s"
     }
   })))), React.createElement(PhotoCreditLink, {
-    artist: a.name
+    artist: activeName
   }))), React.createElement("div", {
     style: {
       flexShrink: 0,

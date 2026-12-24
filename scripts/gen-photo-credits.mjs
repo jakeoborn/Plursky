@@ -1,9 +1,8 @@
 #!/usr/bin/env node
 // photo-credits.html: every openly licensed or official photo Plursky shows,
 // with who took it, where it came from, its licence and what was changed.
-// Pictures in the app and on the site carry no line of their own (Jake,
-// 2026-12-24); the licences ask for the names, so each page with a photo links
-// to its row here. Built from the three photo ledgers, never typed by hand.
+// Pictures in the app and on the site carry no line of their own; the licences
+// ask for the names, so each page with a photo links to its row here. Built from the three photo ledgers, never typed by hand.
 //   node scripts/gen-photo-credits.mjs [--check]
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';

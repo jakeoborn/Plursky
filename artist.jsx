@@ -223,10 +223,14 @@ async function fetchYouTubeSet(artistName) {
 // Free public API — no key required.
 const _MC_TTL = 24 * 3600000;
 
-const _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+const _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ø/g, "o").replace(/\$/g, "s").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
 function _mixNames(item, artistName) {
-  const n = _mixWords(artistName);
-  return n.trim() !== "" && (_mixWords(item && item.name).includes(n) || _mixWords(item && item.user && item.user.name).includes(n));
+  const n = _mixWords(artistName), user = (item && item.user) || {};
+  if (!n.trim()) return false;
+  // An uploader may close the name up ("ChrisLake"); only the whole of it counts.
+  const joined = t => _mixWords(t).replace(/ /g, "");
+  return _mixWords(item && item.name).includes(n) || _mixWords(user.name).includes(n)
+    || joined(user.name) === joined(artistName) || joined(user.username) === joined(artistName);
 }
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
@@ -2569,7 +2573,7 @@ function ArtistScreen({ state, setState }) {
           </div>
         </div>}
 
-        <PhotoCreditLink artist={a.name} />
+        <PhotoCreditLink artist={activeName} />
       </div>
       </ScrollBody>
 

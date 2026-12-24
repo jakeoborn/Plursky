@@ -126,7 +126,9 @@ try {
   const own = await page.evaluate(() => [
     [{ name: "Summer set", user: { name: "Dj Kofland" } }, "Kofla", false], [{ name: "Kofla at EDC", user: { name: "x" } }, "Kofla", true],
     [{ name: "x", user: { name: "TIËSTO" } }, "Tiesto", true], [{ name: "Above and Beyond, Group Therapy", user: null }, "Above & Beyond", true],
-    [{ name: "Chris at Lake Como", user: { name: "x" } }, "Chris Lake", false], [{ name: "anything", user: { name: "x" } }, "", false],
+    [{ name: "Chris at Lake Como", user: { name: "x" } }, "Chris Lake", false],
+    [{ name: "Radio 12", user: { name: "ChrisLake" } }, "Chris Lake", true], [{ name: "Radio 12", user: { name: "BBR", username: "chrislake" } }, "Chris Lake", true],
+    [{ name: "ASAP Rocky live", user: { name: "x" } }, "A$AP Rocky", true], [{ name: "MO at Roskilde", user: { name: "x" } }, "MØ", true], [{ name: "x", user: { name: "ChrisLakeFans" } }, "Chris Lake", false], [{ name: "anything", user: { name: "x" } }, "", false],
   ].filter(([it, act, want]) => _mixNames(it, act) !== want).map(([it, act]) => `${act}: ${it.name} / ${it.user?.name}`));
   check(own.length === 0, `a mix belongs to the act it names (${own.join("; ")})`);
   check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");

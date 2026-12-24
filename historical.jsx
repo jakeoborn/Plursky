@@ -714,7 +714,7 @@ function _HistProvenance({ edition, onClose }) {
           {timed ? (
             <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
               {s.kind === "festival_site"
-                ? `From ${from}, read in ${(s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.`
+                ? `From ${from}, read after the festival rather than archived at the time.`
                 : `Set times from ${from}.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
             </p>
           ) : (
@@ -738,7 +738,7 @@ function _HistProvenance({ edition, onClose }) {
           <div>
             <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
             <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{s.title || site}</a>
-            <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`, s.fetchedAt && `read ${day(s.fetchedAt)}`].filter(Boolean).join(" · ")}</div>
+            <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`].filter(Boolean).join(" · ")}</div>
           </div>
           {timed && p.billedWithoutTime?.lineupSource?.url && (() => {
             const ls = p.billedWithoutTime.lineupSource, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
@@ -746,7 +746,7 @@ function _HistProvenance({ edition, onClose }) {
               <div data-lineup-source>
                 <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Lineup source</div>
                 <a href={ls.url} target="_blank" rel="noopener noreferrer" style={link}>{ls.title || lsite}</a>
-                <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[lsite, ls.published && `published ${day(ls.published)}`, ls.fetchedAt && `read ${day(ls.fetchedAt)}`].filter(Boolean).join(" · ")}</div>
+                <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[lsite, ls.published && `published ${day(ls.published)}`].filter(Boolean).join(" · ")}</div>
               </div>
             );
           })()}
@@ -1159,14 +1159,14 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   // selected_stages: name what the official schedule had that is not here,
   // on every day, so a missing stage never reads as "nothing played there".
   const missing = e?.coverage?.missing || [];
-  if (missing.length) notes.unshift({ asOf: e.coverage.asOf, text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.` });
+  if (missing.length) notes.unshift({ text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.` });
   if (e?.partial) notes.unshift(e.partial);
-  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ asOf: e.provenance?.source?.fetchedAt, text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act." });
+  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act." });
   const noteBlock = notes.length > 0 && (
     <div data-edition-notes style={{ margin: "8px 0 4px", display: "grid", gap: 6 }}>
       {notes.map((n, i) => (
         <p key={i} style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
-          {n.text}{n.report && <> <a href={n.report} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)" }}>{n.report.split("/")[2].replace(/^www\./, "")}</a></>} <span style={{ color: "var(--text-3)" }}>(noted {_histDate(n.asOf, { month: "short", day: "numeric", year: "numeric" })})</span>
+          {n.text}{n.report && <> <a href={n.report} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)" }}>{n.report.split("/")[2].replace(/^www\./, "")}</a></>}
         </p>
       ))}
     </div>

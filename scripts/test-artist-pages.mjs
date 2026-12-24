@@ -32,7 +32,7 @@ const fail = m => { checks++; failed++; console.log(`  ✗  ${m}`); };
 const ok = () => { checks++; };
 if (!existsSync(DIR) || Object.keys(careers.artists).length < 1000) { console.log('  ✗  HARNESS DEAD: artists/ missing or careers.json is short'); process.exit(1); }
 
-const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.";
+const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.";
 const NEVER = /\b(final|complete|confirmed|official final)\b|full schedule|every set|all sets/i;
 const decode = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const visible = h => decode(h.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
@@ -51,6 +51,8 @@ const want = k => {
 const unescape = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// No page says when we last looked at a source.
+const CHECK_DATE = /(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|as of)(?: on)? (?:\d{4}-\d{2}|[A-Z][a-z]{2,8} \d))/i;
 function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const out = [], a = careers.artists[k];
   if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-artist">')) out.push(`${k}: no Smart App Banner meta`);
@@ -66,6 +68,8 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const bad = visible(html.replace(/<p class="note">Also billed as [\s\S]*?<\/p>/, ' ')).replace(FOOT, '').match(NEVER);
   if (bad) out.push(`${k}: says "${bad[0]}"`);
   for (const r of a.b) { const f = careers.festivals[r[1]]; if (f && !text.includes(f.name)) { out.push(`${k}: ${f.name} billing not on the page`); break; } }
+  const checkDate = CHECK_DATE.exec(visible(html));
+  if (checkDate) out.push(`${k}: says when we checked ("${checkDate[0]}")`);
   const imgs = html.match(/<img [^>]*>/g) || [];
   const p = PHOTOS[k];
   if (imgs.length) {
@@ -164,6 +168,7 @@ const mutants = [
   ['an archived row without its "as published" label', archivedK, h => h.replace(/ · <span class="pub">as published<\/span>/, '')],
   ['the word "confirmed"', archivedK, h => h.replace('</h1>', '</h1><p>Set times confirmed.</p>')],
   ['an image on a letter-tile artist', tileK, h => h.replace('<div class="tile"', '<img src="/x.webp" alt=""><div class="tile"')],
+  ['a check date', photoK, h => h.replace('</h1>', '</h1><p>Set times from the official site, checked 2026-08-28.</p>')],
   ['a photo without its credits link', photoK, h => h.replace(/ · <a href="\/photo-credits[^\n]*?<\/a>/, '')],
   ['a credit line back on the photo', photoK, h => h.replace(/(<figure class="pic">.*?)<\/figure>/, '$1<figcaption>Photo: x</figcaption></figure>')],
   ['sameAs in JSON-LD', archivedK, h => h.replace('"@type": "MusicGroup",', '"@type": "MusicGroup", "sameAs": ["https://example.com"],')],

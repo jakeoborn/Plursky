@@ -2538,7 +2538,7 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   );
 }
 // ── Photo credits (one path for every licensed photo) ──
-// No picture carries a line of its own (Jake, 2026-12-24). The names live on
+// No picture carries a line of its own. The names live on
 // one page, photo-credits.html (Me > Photo credits), and in the festival
 // switcher's sheet below. A credit is the author linked to the source page, the licence linked to its deed (for an official
 // publication, the publishing page itself), and what was changed.
