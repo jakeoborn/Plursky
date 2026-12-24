@@ -428,15 +428,25 @@ function indexPage() {
     if (!groups.has(g)) groups.set(g, []); groups.get(g).push(k);
   }
   const order = [...groups.keys()].sort((x, y) => (x === '#') - (y === '#') || x.localeCompare(y));
+  // The faces billed at the most editions, from the openly licensed photos.
+  const wall = pages.map(k => [k, photoFor(k)]).filter(([, p]) => p?.face && p.source === 'commons')
+    .sort((x, y) => edCount.get(y[0]) - edCount.get(x[0]) || x[0].localeCompare(y[0])).slice(0, 12);
+  const wallHtml = `  <section aria-labelledby="wall-h">
+    <h2 id="wall-h">On the most lineups</h2>
+    <ul class="wall">
+${wall.map(([k, p]) => `      <li><a href="/artists/${esc(k)}/"><img src="/${esc(p.asset)}" alt="" width="240" height="240" loading="lazy" style="object-position:${Math.round((p.face[0] + p.face[2] / 2) * 100)}% ${Math.round((p.face[1] + p.face[3] / 2) * 100)}%"><strong>${esc(nameOf(k))}</strong><span>${edCount.get(k)} editions</span></a></li>`).join('\n')}
+    </ul>
+  </section>
+`;
   const body = `<main>
 <div class="hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Artists</span></nav>
   <h1>Artists</h1>
-  <p class="intro">${pages.length} artists with a 2026 set time or billings at two or more festival editions in Plursky's records.</p>
+  <p class="intro">${pages.length.toLocaleString('en-US')} artists with a 2026 set time or billings at two or more festival editions in Plursky's records.</p>
   <nav class="letters" aria-label="Jump to letter">${order.map(g => `<a href="#l-${g === '#' ? 'num' : g}">${g}</a>`).join('')}</nav>
 </div></div>
 <div class="wrap">
-${order.map(g => `  <section aria-labelledby="l-${g === '#' ? 'num' : g}">
+${wallHtml}${order.map(g => `  <section aria-labelledby="l-${g === '#' ? 'num' : g}">
     <h2 id="l-${g === '#' ? 'num' : g}">${g}</h2>
     <ul class="az">
 ${groups.get(g).sort((x, y) => nameOf(x).localeCompare(nameOf(y), 'en', { sensitivity: 'base' }) || x.localeCompare(y)).map(k => `      <li><a href="/artists/${esc(k)}/">${esc(nameOf(k))}</a></li>`).join('\n')}

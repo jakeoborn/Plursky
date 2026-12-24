@@ -202,3 +202,14 @@ ol.steps .yr { background:none; border:0; width:40px; justify-content:flex-start
 ol.steps li::before { display:none; }
 ol.steps li { padding:0 0 13px; }
 ol.steps .body { padding-top:0; }
+/* A set that closed the main stage keeps both colours. */
+.plot .dot.main.close { background:var(--signal); box-shadow:0 0 0 2.5px var(--flare), 0 0 12px 4px rgba(255,197,69,.5); }
+dl.facts div[data-fact="shift"] { border-color:var(--line); }
+/* The artist index opens on faces. */
+ul.wall { list-style:none; margin:20px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:20px 10px; }
+ul.wall a { display:block; color:var(--ink); text-decoration:none; }
+ul.wall img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:4px; background:var(--paper-2); margin-bottom:9px; }
+ul.wall strong { display:block; font:800 15px/1.15 var(--f-title); letter-spacing:-.01em; overflow-wrap:break-word; }
+ul.wall span { display:block; margin-top:3px; font-size:13px; color:var(--text-2); }
+ul.wall a:hover strong { text-decoration:underline; text-underline-offset:3px; }
+@media (min-width:760px) { ul.wall { grid-template-columns:repeat(6,1fr); gap:30px 16px; } ul.wall strong { font-size:18px; } }
