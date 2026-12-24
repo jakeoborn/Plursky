@@ -190,6 +190,8 @@ async function run(eds, index, state, nowMs, all) {
   for (let i = 0; i < thin.length; i += 4)
     await Promise.all(thin.slice(i, i + 4).map(async x => { x.r.renderedHtml = await rendered(x.r.url || x.url); }));
   await closeBrowser();
+  if (thin.length) console.log(`Rendered ${thin.length} thin page(s)${(await browserP) ? "" : " (no browser: plain reads kept)"}:\n` + thin.map(x =>
+    `  ${x.ed.id} ${x.url}: plain ${pageSignal(x.r.html, index, years).hits.length}, rendered ${x.r.renderedHtml ? pageSignal(x.r.renderedHtml, index, years).hits.length + ` (${x.r.renderedHtml.length} bytes)` : "failed"}`).join("\n"));
   const events = [], checked = new Set();
   state.editions ||= {}; state.pages ||= {};
   for (const { ed, url, r } of reads) {
