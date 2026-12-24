@@ -143,7 +143,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Tomorrowland Thailand 2026 | `tomorrowland-thailand-2026` | Dec 11–13, 2026 | 158 | 158 | 0 | 7 | live |
 | EDC Thailand 2026 | `edc-thailand-2026` | Dec 18–20, 2026 | 126 | 126 | 0 | 6 | live |
 | Jackpot Festival 2026 | `jackpot-2026` | Dec 26–27, 2026 | 34 | 0 | 34 | 0 | live |
-| Decadence Colorado 2026 | `decadence-colorado-2026` | Dec 30–31, 2026 | 23 | 0 | 23 | 0 | live |
+| Decadence Colorado 2026 | `decadence-colorado-2026` | Dec 30–31, 2026 | 30 | 0 | 30 | 0 | live |
 | Lights All Night 2026 | `lights-all-night-2026` | Dec 30–31, 2026 | 46 | 0 | 46 | 0 | live |
 | Decadence Arizona 2026 | `decadence-arizona-2026` | Dec 30–31, 2026 | 55 | 0 | 55 | 0 | live |
 | Countdown NYE 2026 | `countdown-nye-2026` | Dec 31, 2026 – Jan 1, 2027 | 72 | 0 | 72 | 0 | live |
