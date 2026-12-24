@@ -883,6 +883,50 @@
   .lp .spot-name.long{font-size:24px;line-height:1.02}
   .lp .spot-when{border-radius:2px;font:500 11px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
   .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
+  /* One night: the pinned field and the type that scrolls over it. The
+     picture is dark in both modes, so everything on it is chalk. */
+  .lp-night{position:relative;--peak:0;--dawn:0;background:#0B1420;--np-ink:#F5F3ED;--np-ink-2:rgba(245,243,237,.86);--np-paper:#10181C;color:#F5F3ED;margin-top:calc(-1 * (var(--top-pad,0px) + 4px))}
+  .lp-sky{position:sticky;top:0;height:100vh;height:100dvh;margin-bottom:-100vh;margin-bottom:-100dvh;overflow:hidden;pointer-events:none}
+  .lp-sky>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%}
+  .lp-sky>video{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:60% 100%;opacity:0;transition:opacity .6s ease}
+  .lp-sky>img:nth-last-of-type(2){z-index:2;opacity:var(--peak)}
+  .lp-sky>img:last-of-type{z-index:3;opacity:var(--dawn)}
+  .lp-sky::after{z-index:4}
+  .lp-sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,22,.34),rgba(8,14,22,.06) 38%,rgba(8,14,22,.5))}
+  .lp-over{position:relative;padding-top:calc(var(--top-pad,0px) + 4px)}
+  .lp-night .lp-head{border-bottom:0}
+  .lp-night .lp-mark{font:800 19px/1 var(--np-display);letter-spacing:-.02em}
+  .lp-night .lp-mark::after{font-size:.5em;vertical-align:.7em}
+  .lp-night .lp-count{font:500 14px/1.3 var(--f-ui);padding-right:10px}
+  .lp-night .lp-top{min-height:calc(100dvh - 76px);display:flex;flex-direction:column;justify-content:space-between}
+  .lp-night .lp-word{font-size:clamp(56px,19.4vw,132px);line-height:.9;letter-spacing:-.035em;margin-top:26px;text-transform:none}
+  .lp-night .lp-lede{font-size:17px;margin-top:20px}
+  .lp-night .lp-ticket{border:0;background:none;margin:0;padding:0 18px 20px;overflow:visible}
+  .lp-night .lp-ticket>.np-meta{display:none}
+  .lp-night .lp-tname{font-size:clamp(30px,9.4vw,46px);text-transform:none;margin:0 0 6px}
+  .lp-night .lp-tmeta{font:500 15px/1.4 var(--f-ui);letter-spacing:0;text-transform:none;margin-bottom:14px}
+  .lp-night .lp-go{width:100%;margin:0;border:0;border-radius:4px;background:#F5F3ED!important;color:#151C1D!important;font:700 17px/1.2 var(--f-ui);letter-spacing:0;text-transform:none}
+  .lp-night .lp-go>b{color:#151C1D!important}
+  .lp-night .lp-tphoto{display:none}
+  .lp-night .lp-cells{border-top:0;margin:0 0 16px}
+  .lp-night .lp-cells>div{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:8px;border:0}
+  .lp-night .lp-cells dt{font:500 17px/1 var(--f-ui);letter-spacing:0;text-transform:lowercase;color:#F5F3ED}
+  .lp-night .lp-cells dd{margin:0;font-size:clamp(44px,15vw,72px)}
+  .lp-night .lp-sect{border-top:0;padding-top:72px;display:block}
+  .lp-night .lp-sect>h2{font-size:17px;text-transform:none;letter-spacing:-.01em}
+  .lp-night .lp-sect>.np-mono{display:none}
+  .lp-night .np-j,.lp-night .np-j3>.np-j{display:block;border-bottom:0;padding:34px 0!important;min-height:36vh}
+  .lp-night .np-j3{margin:0;color:inherit}
+  .lp-night .np-j3-plate,.lp-night .np-idx{display:none}
+  .lp-night .np-j,.lp-night .np-j3>.np-j{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;box-sizing:border-box}
+  .lp-night .np-arrow{position:absolute;right:0;top:40px;font-size:30px}
+  /* The last step gets the sunrise to itself: a full screen, its words low on the field. */
+  .lp-night .np-journey>.np-j:last-child{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px!important}
+  .lp-night .np-journey>.np-j:last-child .np-arrow{top:auto;bottom:112px}
+  .lp-night .np-jt{font-size:clamp(46px,14.6vw,84px);line-height:.94;letter-spacing:-.035em}
+  .lp-night .np-j p{font-size:17px;line-height:1.45;margin-top:14px;color:#F5F3ED}
+  .lp-night+.lp-app{margin-top:24px}
+  @media (min-width:900px){.lp-night .lp-top{padding:0}.lp-night .lp-top>.lp-hero{padding:16px 18px 28px}.lp-night .lp-top>.lp-ticket{margin:0;max-width:420px}}
   .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
   .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}
   .lp-world{margin-top:12px;border:1px solid var(--np-line-2);border-radius:2px}

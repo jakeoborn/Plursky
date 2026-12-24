@@ -963,20 +963,16 @@ function GeneralLandingScreen({ state, setState }) {
     <Screen bg="var(--paper)">
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
         <div className="lp-sheet">
+        <LandingNight>
         <header className="np-head lp-head">
           <h1 className="np-mono-m lp-mark">Plursky</h1>
-          <span className="np-mono lp-count">{registry.length} festivals{upcomingCount ? ` · ${upcomingCount} coming up` : ""}</span>
+          <span className="lp-count">{upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`}</span>
         </header>
-        <GetTheAppCard />
 
         <div className="lp-top">
           <section className="lp-hero" aria-label="Plursky">
-            <div className="np-meta">
-              <span className="np-mono">The festival companion</span>
-              <span className="np-mono">Plan · Live · Keep</span>
-            </div>
             <h2 className="lp-word" data-fit-words data-fit-min="40">Pick a<br />festival.</h2>
-            <p className="np-body lp-lede">Plan it, live it, and keep it. Every festival gets the same four steps, from the first artist you pick to the last photo you keep.</p>
+            <p className="np-body lp-lede">Plan the night, live it, and keep it.</p>
             {showPrimary && (
               <button type="button" className="np-act" onClick={() => enterFestival(primary.config.id)}>
                 <span>{phaseOf(primary) === "live" ? `Open ${primary.config.name}` : `Plan ${primary.config.name}`}</span>
@@ -995,6 +991,9 @@ function GeneralLandingScreen({ state, setState }) {
           </div>
           {typeof NpJourney === "function" && <NpJourney steps={steps} />}
         </section>
+        </LandingNight>
+
+        <GetTheAppCard />
 
         {!term && <LandingSpotlight ordered={ordered} now={now} plus={plus} onEnter={enterFestival} />}
 
@@ -1080,6 +1079,58 @@ function GeneralLandingScreen({ state, setState }) {
 // language as every festival's Today poster (the accent is a thin rule, the
 // countdown sits in the archive's stat cells, the fold is the button). It
 // ticks once a minute, on the minute, like the poster it replaces.
+// One field over one night. The same view is shot at dusk, midnight and
+// sunrise; it stays put behind the landing's first screens while they scroll,
+// and the hour moves on with the page. The pictures are Plursky's own artwork
+// and show no real place or event.
+const LANDING_NIGHT = ["night-dusk.webp", "night-peak.webp", "night-dawn.webp"];
+function _landingNightMix(t) {
+  const x = Math.max(0, Math.min(1, t));
+  const ease = (a, b) => { const k = Math.max(0, Math.min(1, (x - a) / (b - a))); return k * k * (3 - 2 * k); };
+  return { peak: ease(0.06, 0.32), dawn: ease(0.8, 0.98) };
+}
+function LandingNight({ children }) {
+  const ref = React.useRef(null);
+  const film = React.useRef(null);
+  // The ribbons move only for people who have not asked for less motion or data.
+  const [moving] = React.useState(() => {
+    try { return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData); } catch { return false; }
+  });
+  React.useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    let sc = el.parentElement;
+    while (sc && !/(auto|scroll)/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+    const target = sc || window;
+    let raf = 0;
+    const paint = () => {
+      raf = 0;
+      const r = el.getBoundingClientRect();
+      const top = sc ? sc.getBoundingClientRect().top : 0;
+      const h = sc ? sc.clientHeight : window.innerHeight;
+      const m = _landingNightMix((top - r.top) / Math.max(1, r.height - h));
+      el.style.setProperty("--peak", m.peak.toFixed(3));
+      el.style.setProperty("--dawn", m.dawn.toFixed(3));
+      const v = film.current;
+      if (v) { if (m.peak >= 1) v.pause(); else if (v.paused) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }
+    };
+    const on = () => { if (!raf) raf = requestAnimationFrame(paint); };
+    paint();
+    target.addEventListener("scroll", on, { passive: true });
+    window.addEventListener("resize", on);
+    return () => { cancelAnimationFrame(raf); target.removeEventListener("scroll", on); window.removeEventListener("resize", on); };
+  }, []);
+  return (
+    <div className="lp-night" ref={ref} data-landing-night>
+      <div className="lp-sky" aria-hidden="true">
+        {moving && <video ref={film} src="./night-dusk.mp4" muted loop playsInline autoPlay preload="auto" disablePictureInPicture onPlaying={(e) => { e.currentTarget.style.opacity = 1; }} />}
+        {LANDING_NIGHT.map((f, i) => <img key={f} src={`./${f}`} alt="" decoding="async" loading={i ? "lazy" : "eager"} fetchpriority={i ? "low" : "high"} />)}
+      </div>
+      <div className="lp-over">{children}</div>
+    </div>
+  );
+}
+
 function LandingNextUp({ target, onEnter }) {
   const entry = target && target.entry;
   const c = entry && entry.config;
