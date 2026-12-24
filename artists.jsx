@@ -41,7 +41,9 @@ function _useArtSlice(url) {
 }
 const useArtistDirectory = () => _useArtSlice(_ART_DIR_URL);
 
-const _artFold = s => window.PlurskyArtistKey.foldKey(s);
+// The text of a name, folded for search and sorting. printedKey, not foldKey: a renamed
+// act's key is its first name, and folding by it would lose the name it goes by now.
+const _artFold = s => window.PlurskyArtistKey.printedKey(s);
 const _artFestShort = name => String(name).replace(/\s+20\d\d$/, "");
 function _artToday() {
   const d = new Date();
@@ -107,13 +109,17 @@ function ArtistsDirectoryScreen({ state, setState }) {
   const list = React.useMemo(() => {
     if (!data) return [];
     const fq = q.trim() ? _artFold(q.trim()) : "";
+    // Another spelling of a whole name ("BRUTALISMUS3000") finds the act it is filed under.
+    const fk = fq && window.PlurskyArtistKey.artistKey(q.trim());
     const fi = fest === "" ? -1 : +fest;
+    // A renamed act is also found by its old name, on the rows of its projects too.
+    const old = new Map(data.artists.filter(a => a.w).map(a => [a.n, a.w]));
     return data.artists.filter(a => {
       // Playing this year: a billing of its own, dated, still to come. A
       // name that only plays as a project (Bryan Kearney as Key4050) is not.
       if (playing && !a.b.some(b => { const d = _artUpcoming(b, today); return d && d.startsWith(year); })) return false;
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
-      if (fq && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq))) return false;
+      if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || (old.has(s) && _artFold(old.get(s)).includes(fq)))) return false;
       return true;
     }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
   }, [data, q, playing, fest, today, year]);

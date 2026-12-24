@@ -604,30 +604,8 @@ const FESTIVALS_REGISTRY = [
   },
   // untold-2027 is a festival module now: data/festivals/untold-2027.js
   // (lineup read 2026-12-22 from its official page, gated until a flip PR).
-  {
-    // ── Creamfields 2027 — Daresbury, Cheshire UK ──
-    // Added 2026-11-11 as a gated preview. Dates from creamfields.com, read
-    // 2026-11-11: "Thu 26 – Sun 29 August 2027, Daresbury Cheshire". No 2027
-    // lineup yet.
-    config: {
-      id:        "creamfields-2027",
-      officialEvent: { website: "https://www.creamfields.com/", observedAt: "2026-11-11" },
-      name:      "Creamfields 2027",
-      shortName: "Creamfields",
-      brand:     "Creamfields",
-      tagline:   "Bank holiday weekend in the Cheshire fields",
-      location:  "Daresbury · Cheshire, UK",
-      locationShort: "Daresbury",
-      dates:     "Aug 26–29, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.creamfields.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#a855f7",
-    emoji:     "🍦",
-    region:    "Europe",
-  },
+  // creamfields-2027 is a festival module now: data/festivals/creamfields-2027.js
+  // (lineup read 2026-12-23 from its official page, gated until a flip PR).
   {
     // ── Kappa FuturFestival 2027 — Parco Dora, Turin ──
     // Added 2026-11-11 as a gated preview. Dates and venue from
@@ -675,30 +653,8 @@ const FESTIVALS_REGISTRY = [
     emoji:     "⛵",
     region:    "Europe",
   },
-  {
-    // ── Awakenings 2027 — Hilvarenbeek, Netherlands ──
-    // Added 2026-11-11 as a gated preview. Dates from awakenings.com's 2027
-    // event page, read 2026-11-11: "Friday July 09 2027 - Sunday July 11
-    // 2027 … at Hilvarenbeek". No 2027 lineup yet.
-    config: {
-      id:        "awakenings-2027",
-      officialEvent: { website: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", observedAt: "2026-11-11" },
-      name:      "Awakenings Festival 2027",
-      shortName: "Awakenings",
-      brand:     "Awakenings",
-      tagline:   "Three days of techno in the Dutch countryside",
-      location:  "Hilvarenbeek, Netherlands",
-      locationShort: "Hilvarenbeek",
-      dates:     "Jul 9–11, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#e5e7eb",
-    emoji:     "🌘",
-    region:    "Europe",
-  },
+  // awakenings-2027 is a festival module now: data/festivals/awakenings-2027.js
+  // (lineup read 2026-12-23 from its official page, gated until a flip PR).
   {
     // ── Parookaville 2027 — Airport Weeze, Germany ──
     // Added 2026-11-11 as a gated preview. Dates and venue from
@@ -933,32 +889,8 @@ const FESTIVALS_REGISTRY = [
     region:    "Europe",
   },
   // time-warp-2027 is a festival module now: data/festivals/time-warp-2027.js
-  {
-    // ── Sónar Barcelona 2027 — Barcelona, Spain ──
-    // Added 2026-11-12 as a gated preview. Dates from sonar.es, read
-    // 2026-11-12: "Sónar - 17.18.19 June 2027"; "Sónar by Day on 17th, 18th
-    // and 19th June 2027 and ... Sónar by Night on 18th and 19th June 2027".
-    // The 2027 format and sites are changing, so no venue is loaded. Only
-    // first acts are announced, so no lineup yet.
-    config: {
-      id:        "sonar-2027",
-      officialEvent: { website: "https://sonar.es/en", observedAt: "2026-11-12" },
-      name:      "Sónar Barcelona 2027",
-      shortName: "Sónar",
-      brand:     "Sónar",
-      tagline:   "Music, creativity and technology in Barcelona",
-      location:  "Barcelona, Spain",
-      locationShort: "Barcelona",
-      dates:     "Jun 17–19, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://sonar.es/en", observedAt: "2026-11-12" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#facc15",
-    emoji:     "🔊",
-    region:    "Europe",
-  },
+  // sonar-2027 is a festival module now: data/festivals/sonar-2027.js
+  // (lineup read 2026-12-23 from its official page, gated until a flip PR).
   {
     // ── O.Z.O.R.A. Festival 2027 — Hungary ──
     // Added 2026-11-12 as a gated preview. Dates from the official ticket
@@ -5748,6 +5680,9 @@ const _WAVE1_IDS = [
   "untold-2027",
   "world-club-dome-2027",
   "bass-coast-2027",
+  "awakenings-2027",
+  "sonar-2027",
+  "creamfields-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
