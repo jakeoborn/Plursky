@@ -240,6 +240,11 @@ function blockHits(block, index, page = NO_PAGE) {
   const marked = /[^\v\f]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
   const listed = known === total || BILLED.test(block) || (known * 2 >= total && (known > 1 || !marked)) || (known > 2 && known * 3 >= total);
   for (const h of ones) (listed ? hits : page.unclear).add(h);
+  // One-word names with only spaces between them, or beside words the index lacks ("Diplo Kaskade
+  // Subtronics", "Joining us are Diplo"): no telling where one ends, so they are listed to check.
+  const caps = new Set((block.match(/(?<![\p{L}\p{N}])[\p{Lu}\d][\p{L}\p{N}'’]*/gu) || []).map(normWords));
+  const stray = new Set(words.filter(({ w, entry }, i) => entry % 2 === 0 && !covered[i] && caps.has(w) && index.has(w) && !index.labels?.has(w) && !DAYISH.test(w) && !LABEL.test(w)).map(x => index.get(x.w)));
+  if (new Set([...stray, ...hits]).size > 1) for (const h of stray) page.unclear.add(h);
   // A label ("HEALTH") counts only as one more name of a line of acts, set apart by the same
   // mark on both sides, or in a B2B. "Merchandise: Kaskade" and "Wednesday feat. Kaskade" do not.
   const seq = [...entries.keys()].filter(e => order.has(e)).sort((a, b) => a - b);
@@ -546,7 +551,7 @@ export function compareSignals(ed, url, prev, cur) {
   // Stages, cities and menu words are acts' names too, so news about a lineup needs one name
   // that is no ordinary word: one of several words, or one linked to its own artist page.
   const single = new Set(cur.single || []);
-  const sure = (list, sig) => list.some(n => sig.own.includes(n) || (!sig.single.includes(n) && !PHRASES.has(normWords(n))));
+  const sure = (list, sig) => list.some(n => (sig.own || []).includes(n) || (!(sig.single || []).includes(n) && !PHRASES.has(normWords(n))));
 
   // 1. A lineup for an edition Plursky has none for.
   const verdict = editionVerdict(ed, cur);
@@ -575,7 +580,9 @@ export function compareSignals(ed, url, prev, cur) {
     if (added.length >= T.addedMin && sure(added, cur)) ev.push({ type: "lineup-added", url, names: added });
     // An act still printed where it is no longer clear that it is billed was not dropped.
     const onBefore = actsOnPage(ed.acts, prev.hits), onNow = new Set(actsOnPage(ed.acts, [...cur.hits, ...(cur.unclear || [])]));
-    const dropped = onBefore.filter(a => !onNow.has(a));
+    // Nor is one that only a one-word name stood for: that may never have been the act, so it is listed to check.
+    const was = new Set(prev.hits.filter(h => sure([h], prev)).map(normWords));
+    const dropped = onBefore.filter(a => !onNow.has(a) && [a, ...performers(a), ...members(a)].some(n => was.has(normWords(n))));
     // A page that lost most of its names broke or moved; that is not a lineup change.
     if (sameRules && dropped.length && cur.hits.length >= prev.hits.length * 0.6) ev.push({ type: "lineup-dropped", url, names: dropped });
   }
@@ -585,7 +592,7 @@ export function compareSignals(ed, url, prev, cur) {
   // clearly does. After a change of rules only the names that count can be compared.
   if (prev) {
     const told = new Set(ev.flatMap(e => e.names || (e.count ? cur.hits : [])).map(normWords));
-    const word = new Set([...(prev.single || []), ...single, ...(prev.unclear || []), ...(cur.unclear || []), ...cur.hits.filter(n => PHRASES.has(normWords(n)))].filter(n => !told.has(normWords(n))));
+    const word = new Set([...(prev.single || []), ...single, ...(prev.unclear || []), ...(cur.unclear || []), ...[...prev.hits, ...cur.hits].filter(n => PHRASES.has(normWords(n)))].filter(n => !told.has(normWords(n))));
     const seen = new Set(prev.hits);
     const ours = n => !hitsNotInActs([n], ed.acts).length;
     const billed = new Set(cur.hits), unsure = new Set(cur.unclear || []), before = new Set(prev.unclear || []);

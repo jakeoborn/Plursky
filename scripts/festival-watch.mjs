@@ -560,7 +560,27 @@ async function selfTest() {
       ok("a page that lost most of its names broke, and lists nothing", lost === "", lost);
       const nav = `<nav><a href="/movement/">Movement</a></nav>`, mine = { ...ed, acts: [...ed.acts, "Movement"] }, off = said(at(nav + `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement"])}</ul>`), at(nav + bill), mine);
       ok("an act taken off the bill, its name still in the menu, is listed to check", off === "names-to-check: Movement", off);
-      ok("...and one the page no longer prints is", compareSignals(ed, "u", was, gone).map(e => e.type + e.names).join() === "lineup-droppedHEALTH");
+      { const g = compareSignals(ed, "u", was, gone).map(e => `${e.type}: ${e.names}`).join("; "); ok("...and a one-word act the page no longer prints is listed to check, not reported as dropped", g === "names-to-check: HEALTH", g); }
+      // Seventh review: no one-word name goes unseen, and none is reported as dropped.
+      {
+        const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Diplo", "Kaskade", "Subtronics", "Doors Open"].map(name => ({ name, kind: "performer" })));
+        const page = html => pageSignal(html, wide, [2027]), sureBill = "<p>Chris Lake, Dom Dolla, Sara Landry</p>", of = { ...ed, acts: ["Chris Lake", "Dom Dolla", "Sara Landry"] };
+        const tell = (a, b, e = of) => compareSignals(e, "u", page(a), page(b)).map(x => `${x.type}: ${x.names || x.newNames}`).join("; ");
+        for (const row of ["Diplo Kaskade Subtronics", "DIPLO KASKADE SUBTRONICS", "2027 Lineup Diplo Kaskade Subtronics", "Friday Diplo Kaskade Subtronics", "Diplo Zqunknown Kaskade Subtronics", "Diplo+Kaskade+Subtronics", "Joining us are Diplo, Kaskade and Subtronics"]) {
+          const got = tell(sureBill, sureBill + `<p>${row}</p>`); ok(`one-word names in a plain line: ${row}`, got === "names-to-check: Diplo,Kaskade,Subtronics", got);
+        }
+        const same = tell(sureBill, "<p>Chris Lake, Dom Dolla, Sara Landry, Diplo Kaskade Subtronics</p>");
+        ok("one-word names added to the end of a sure bill", same === "names-to-check: Diplo,Kaskade,Subtronics", same);
+        const list = names => `<ul>${items(names)}</ul>`, rest = ["Chris Lake", "Dom Dolla", "Sara Landry"], four = { ...of, acts: ["Alesso", ...rest] };
+        const lost = tell(list(["Alesso", ...rest]), list(rest), four);
+        ok("a one-word act gone from a sure bill is listed to check, and is no alert", lost === "names-to-check: Alesso", lost);
+        const phrase = tell(list(["Doors Open", ...rest]), list(rest), { ...of, acts: ["Doors Open", ...rest] });
+        ok("an everyday phrase gone from the bill is listed to check", phrase === "names-to-check: Doors Open", phrase);
+        const own = tell(list(rest) + '<a href="/artists/alesso/">Alesso</a>', list(rest), four);
+        ok("one that was linked to its own artist page is LINEUP-DROPPED", own === "lineup-dropped: Alesso", own);
+        const full = tell(list(["Alesso", ...rest]), list(["Alesso", "Chris Lake", "Dom Dolla"]), four);
+        ok("a full name gone from the bill is LINEUP-DROPPED", full === "lineup-dropped: Sara Landry", full);
+      }
       const check = compareSignals(ed, "u", gone, at("<p>Chris Lake, Kaskade, Alesso</p><h2>Movement</h2><p>Join us</p>"));
       ok("a new word that may be an act is listed to check, and is no alert", check.length === 1 && check[0].type === "names-to-check" && check[0].names.join() === "Movement" && !ALERT_TYPES.has("names-to-check"));
     }

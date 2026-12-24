@@ -49,6 +49,9 @@ guess never decides alone:
   name of several words, or an act linked to its own artist page. Stages, cities and
   footer words are not enough, nor is an everyday phrase an act is named
   after ("New York", "Doors Open"; the list is `PHRASES`).
+- `lineup-dropped` needs the same: an act that only an unlinked one-word name stood for
+  is listed to check instead. So are one-word names with only spaces between them
+  ("Diplo Kaskade Subtronics").
 - Any other change to a one-word name is listed in full in the report as
   names-to-check, for a person to look at, and is never an alert: a new one, one that
   counts now, and one of Plursky's acts that is no longer clearly billed or is gone.
