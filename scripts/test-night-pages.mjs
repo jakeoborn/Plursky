@@ -24,29 +24,42 @@ await new Promise(ok => server.listen(0, '127.0.0.1', ok));
 const BASE = `http://127.0.0.1:${server.address().port}`;
 const PAGES = [
   ['/welcome/', 'night-dusk'], ['/artists/', 'night-booth'], ['/artists/070-shake/', 'night-booth'], ['/genres/', 'night-speakers'], ['/genres/house/', 'night-speakers'],
-  ['/past/', 'night-morning'], ['/past/acl-2015/', 'night-morning'], ['/no-such-page/', 'night-fog'], ['/plan.html', 'night-peak'], ['/share.html', 'night-fog'],
-  ['/privacy.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null],
+  ['/past/', 'night-morning'], ['/past/acl-2015/', 'night-morning'], ['/past/tomorrowland-2015/', 'night-morning'], ['/no-such-page/', 'night-fog'], ['/plan.html', 'night-peak'], ['/share.html', 'night-fog'],
+  ['/privacy.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null], ['/f/tomorrowland-2027/', null],
+  ['/plan.html#long', 'night-peak'], ['/index.html?tab=memories', 'night-prints'],
 ];
 let bad = 0, lines = 0;
 const check = (c, m) => { if (!c) { bad++; console.log(`  ✗ ${m}`); } };
 const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(p => fs.existsSync(p));
 const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
 
-for (const [width, height] of [[320, 700], [393, 852], [1280, 800]]) {
+for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]]) {
   const ctx = await browser.newContext({ viewport: { width, height }, serviceWorkers: 'block', colorScheme: 'dark', reducedMotion: 'reduce' });
   await wireVendor(ctx);
+  await ctx.addInitScript(() => { if (location.protocol === 'http:') for (const [k, v] of Object.entries({ onboarded: 'v1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1', plursky_landing_migrated_v1: '1', battery_saver_mode: 'off', cloud_nudge_seen: '1', ft_guide_seen: '1', notif_nudge_dismissed: '1', plursky_recap_seen_v1: '1' })) localStorage.setItem(k, v); });
   const page = await ctx.newPage(), pix = await ctx.newPage();
   let loaded = new Set();
   page.on('response', r => { if (r.ok()) loaded.add(r.url()); });
   page.on('pageerror', e => check(false, `page error: ${e.message}`));
   for (const [url, scene] of PAGES) {
     loaded = new Set();
-    await page.goto(BASE + url, { waitUntil: 'load' });
+    const app = url.startsWith('/index.html');
+    if (app && width > 700) continue; // the app is a phone screen
+    await page.goto('about:blank');
+    await page.goto(BASE + url, { waitUntil: app ? 'domcontentloaded' : 'load' });
+    if (app) { await page.waitForSelector('.mem-first h2', { timeout: 60000 }); await page.evaluate(() => document.querySelector('.mem-first').scrollIntoView({ block: 'end' })); }
+    // A plan with forty sets: its lower rows stand on plain paper, not on the picture again.
+    if (url.endsWith('#long')) await page.evaluate(() => { document.getElementById('main').innerHTML = '<h1>My plan</h1>' + '<div class="set"><div class="t">11:30 PM</div><div><div class="a">An act</div><div class="s">A stage</div></div></div>'.repeat(40); scrollTo(0, 700); });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(350);
     const at = `${width} ${url}`;
     check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${at} fits its width`);
-    check(await page.evaluate(() => /Chivo/.test(getComputedStyle(document.querySelector('h1')).fontFamily) && /Geologica/.test(getComputedStyle(document.body).fontFamily)), `${at} uses Chivo for its title and Geologica for the rest`);
+    check(await page.evaluate(() => [...document.querySelectorAll('h1,.mem-first h2')].filter(h => h.checkVisibility()).every(h => { const r = document.createRange(); r.selectNodeContents(h); return [...r.getClientRects()].every(b => b.left >= 0 && b.right <= innerWidth + 1); })), `${at} shows its whole title`);
+    // A long word stays in one piece: "Tomorrowlan / d" fits its width and still reads as broken.
+    check(await page.evaluate(() => [...document.querySelectorAll('h1,.mem-first h2')].filter(h => h.checkVisibility()).every(h => { const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); while (w.nextNode()) for (const m of w.currentNode.data.matchAll(/\S+/g)) { const r = document.createRange(); r.setStart(w.currentNode, m.index); r.setEnd(w.currentNode, m.index + m[0].length); if (new Set([...r.getClientRects()].map(b => Math.round(b.top))).size > 1) return false; } return true; })), `${at} breaks no word of its title`);
+    check(await page.evaluate(() => [...document.querySelectorAll('.poster')].every(p => p.scrollWidth <= p.clientWidth + 1)), `${at} shows its whole poster`);
+    if (url.endsWith('#long')) check(await page.evaluate(() => getComputedStyle(document.body).backgroundImage === 'none' && getComputedStyle(document.body, '::before').height === '440px'), `${at} keeps the picture in one band`);
+    if (!app) check(await page.evaluate(() => /Chivo/.test(getComputedStyle(document.querySelector('h1')).fontFamily) && /Geologica/.test(getComputedStyle(document.body).fontFamily)), `${at} uses Chivo for its title and Geologica for the rest`);
     if (scene) check([...loaded].some(u => u.includes(scene)), `${at} loads its scene (${scene})`);
     // Words turn clear and keep their soft shadow; boxes and buttons stay.
     await page.addStyleTag({ content: 'html.measure body *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-decoration-color:transparent!important;transition:none!important}' });
@@ -83,4 +96,4 @@ for (const [width, height] of [[320, 700], [393, 852], [1280, 800]]) {
 }
 await browser.close(); server.close();
 if (bad) { console.log(`✗ night pages: ${bad} problem(s)`); process.exit(1); }
-console.log(`  ✓ night pages: ${lines} lines of text read clearly on ${PAGES.length} page types at 3 sizes`);
+console.log(`  ✓ night pages: ${lines} lines of text read clearly on ${PAGES.length} pages at 4 sizes`);

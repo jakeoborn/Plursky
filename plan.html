@@ -33,7 +33,9 @@
   html,body{background:var(--paper);color:var(--ink);font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif}
   #wrap{max-width:520px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column;padding:0 16px calc(24px + env(safe-area-inset-bottom))}
   header{display:flex;align-items:center;padding:14px 0;}
-  body{background:linear-gradient(180deg,rgba(11,20,32,.7),rgba(11,20,32,.05) 180px,rgba(21,28,29,.2) 300px,var(--paper) 440px),url(./night-peak.webp) 60% 92%/max(100vw,560px) auto no-repeat var(--paper)!important;background-size:100% 440px,cover!important;background-attachment:scroll}
+  /* The scene is a band of its own, so a long plan runs on plain paper below it. */
+  body{position:relative;z-index:0}
+  body::before{content:"";position:absolute;inset:0 0 auto;height:440px;z-index:-1;background:linear-gradient(180deg,rgba(11,20,32,.7),rgba(11,20,32,.05) 180px,rgba(21,28,29,.2) 300px,var(--paper)),url(./night-peak.webp) 60% 92%/cover no-repeat}
   main{padding-top:250px;text-shadow:0 0 14px rgba(8,14,22,.6)}
   header .logo{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:24px;color:var(--ink);text-decoration:none}
   .eyebrow{font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif;font-size:15px;font-weight:700;;color:var(--text-2)}

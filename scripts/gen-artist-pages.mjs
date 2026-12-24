@@ -53,6 +53,13 @@ const cfgOf = new Map(REG.map(e => [e.config.id, e]));
 const photoCtx = { window: {} };
 vm.runInNewContext(readFileSync(path.join(ROOT, 'data/artist-photos.js'), 'utf8'), photoCtx);
 const PHOTOS = photoCtx.window.PLURSKY_ARTIST_PHOTOS || {};
+// Links go only to pages that exist, so a half-written f/ (the festival generator empties it first)
+// would quietly drop thousands of them. Stop instead.
+{
+  const made = REG.filter(e => existsSync(path.join(ROOT, 'f', e.config.id, 'index.html'))).length;
+  const listed = (readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').match(/\/f\/[a-z0-9-]+\/<\/loc>/g) || []).length;
+  if (made < listed) { console.error(`[artists] f/ holds ${made} festival pages and the sitemap lists ${listed}: run gen-festival-pages.mjs first, not at the same time`); process.exit(1); }
+}
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));
 // A past edition's own page (/past/<id>/), once that generator has written it.
 const hasPastPage = id => existsSync(path.join(ROOT, 'past', id, 'index.html'));

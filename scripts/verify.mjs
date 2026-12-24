@@ -3245,7 +3245,7 @@ for (const [script, label] of [
 }
 // The web pages open on the same field. Same method: the pixels behind each line.
 {
-  console.log("▸ Night pages — text on the scenes, width and fonts on 13 page types");
+  console.log("▸ Night pages — text on the scenes, titles, posters and fonts on 16 pages");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-night-pages.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });

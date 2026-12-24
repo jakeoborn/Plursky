@@ -1392,7 +1392,8 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
-  .poster-copy { padding:20px 18px 22px; }
+  .poster-copy { padding:20px 18px 22px; min-width:0; }
+  .poster-copy h1 { font-size:clamp(34px,10.4vw,56px); overflow-wrap:anywhere; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
   .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
@@ -1412,7 +1413,8 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
     .poster-art .hills { bottom:96px; height:90px; }
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
-    .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; min-width:0; }
+    .poster-copy h1 { font-size:clamp(38px,4.6vw,56px); overflow-wrap:anywhere; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
@@ -1529,7 +1531,7 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
   .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
   .stats span { color:var(--text-2); font-size:13px; }
-  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars { position:relative; list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
   ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
   ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
   ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
