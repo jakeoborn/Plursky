@@ -69,8 +69,7 @@ const lineupOf = ids => `the ${namesOf(ids)} lineup${ids.length === 1 ? '' : 's'
 const NOTE = `Genres here are Plursky's own tags on the ${GENRE_FESTIVALS.map(id => esc(cfgOf(id).name)).join(', ')} lineup. Only ${GENRE_FESTIVALS.map(id => esc(cfgOf(id).name)).join(', ')} is included; genre tags for other festivals have not been source-verified for these pages.`;
 const CSS = `<style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -112,6 +111,8 @@ ${APP_BANNER}<title>${esc(title)}</title>
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 ${CSS}
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-speakers.webp); }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>

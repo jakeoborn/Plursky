@@ -13,7 +13,7 @@
      every URL here is root-absolute. It is noindex and never in a sitemap. -->
 <link rel="stylesheet" href="/artists/artists.css">
 <style>
-  .lost { padding:40px 0 8px; }
+  .hero { --scene:url(/night-fog.webp); }
   .lost .go { display:flex; flex-wrap:wrap; gap:12px; }
   ul.ways { list-style:none; padding:0; margin:8px 0 0; border-top:1px solid var(--line); }
   ul.ways li { border-bottom:1px solid var(--line); }
@@ -24,13 +24,16 @@
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-404&amp;mt=8">Get the app</a></nav></div></header>
-<main class="wrap">
+<main>
+<div class="hero"><div class="wrap">
   <section class="lost">
     <h1>That page isn't here.</h1>
     <p class="intro">The link may be old, or a festival page may have moved to its new year.</p>
     <p class="note" id="hint" hidden></p>
     <p class="go"><a class="btn primary" href="/welcome/#festivals">Browse festivals</a><a class="btn" href="/">Open Plursky</a></p>
   </section>
+</div></div>
+<div class="wrap">
   <h2>Where to go</h2>
   <ul class="ways">
     <li><a href="/welcome/#festivals">Festivals<span>Set times, lineups and maps for every festival in Plursky.</span></a></li>
@@ -39,6 +42,7 @@
     <li><a href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-404&amp;mt=8">Get the iPhone app<span>Build your schedule, find your crew and keep your sets.</span></a></li>
   </ul>
   <footer><p><a href="/welcome/">About Plursky</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></p></footer>
+</div>
 </main>
 <script>
   // Point a mistyped section URL at that section's index. Plain links above work without this.

@@ -118,6 +118,7 @@ const LOCAL = [
   './night-dusk.webp',
   './night-peak.webp',
   './night-dawn.webp',
+  './night-prints.webp',
   './edco-tinker-2026.webp',
   './dreamstate-socal-2026-map.webp',
   // Official map art fitted to each venue (scripts/build-geo-plate.py).

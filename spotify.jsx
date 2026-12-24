@@ -7818,15 +7818,15 @@ function MemoriesScreen({ state, setState }) {
                                             available it points at Scan
                                             instead (_memoriesImportCopy) */}
         {totalCount === 0 && attendedTotal === 0 && (
-          <div style={{ marginTop: 24 }}>
-            <div style={{ fontSize: 20, lineHeight: 1.25, fontWeight: 600 }}>Your weekend, remembered</div>
-            <p style={{ margin: "6px 0 16px", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
+          <div className="mem-first">
+            <h2>Your weekend, remembered</h2>
+            <p>
               {_memoriesImportCopy(pickerAvailable, scanAvailable).invite}
             </p>
             {pickerAvailable
               ? <FieldButton onClick={handlePickClick}>Import from camera roll</FieldButton>
               : (
-                <p style={{ margin: 0, fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>
+                <p>
                   Sets you mark as attended on the Lineup still build your library and your recap.
                 </p>
               )}

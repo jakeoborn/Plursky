@@ -1,0 +1,29 @@
+/* One night: the shared look of Plursky's web pages. Each page type opens on the
+   same field at a different hour (--scene); artists.css carries a copy, written by
+   scripts/gen-artist-pages.mjs. Chivo for titles, Geologica for everything else. */
+@font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root { --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; --f-title:Chivo,Geologica,'Helvetica Neue',system-ui,sans-serif; }
+body { font-family:var(--f-ui); }
+.top { background:#0B1420; border-bottom:0; }
+.wordmark { font:800 19px/1 var(--f-title); letter-spacing:-.02em; }
+.wordmark sup { font-size:.5em; vertical-align:.7em; }
+.btn, .btn.primary { background:#F5F3ED; border-color:#F5F3ED; color:#151C1D; font-weight:700; }
+.btn.ghost, .go .btn:not(.primary) { background:rgba(11,20,32,.55); border:1px solid rgba(245,243,237,.5); color:#F5F3ED; }
+/* The words stand on the night sky; the scene sits below them, always whole. */
+.hero { position:relative; border-bottom:0; padding:26px 0 330px; color:#F5F3ED;
+        background:linear-gradient(180deg,#0B1420,#0B1420 calc(100% - 470px),rgba(11,20,32,.35) calc(100% - 330px),rgba(11,20,32,0) calc(100% - 200px),rgba(21,28,29,.1) calc(100% - 90px),var(--paper)), var(--scene,url(/night-booth.webp)) 88% 100% / auto 480px no-repeat #0B1420;
+        text-shadow:0 0 14px rgba(8,14,22,.7),0 1px 3px rgba(8,14,22,.5); }
+.hero .btn { text-shadow:none; }
+.hero nav.crumbs, .hero nav.crumbs a, .hero .intro, .hero .meta, .hero .note, .hero .checked { color:#F5F3ED; }
+nav.crumbs { font-size:14px; }
+.hero h1 { font:800 clamp(46px,13.4vw,104px)/1 var(--f-title); letter-spacing:-.035em; max-width:11ch; margin:26px 0 18px; }
+.hero .intro { font-size:17px; line-height:1.5; max-width:34ch; }
+.hero .stamp { border:0; padding:0; margin:0; font:600 15px/1.4 var(--f-ui); letter-spacing:0; text-transform:none; color:#F5F3ED; }
+.hero .stamp + h1 { margin-top:8px; }
+h2 { font:800 clamp(28px,5.4vw,44px)/1.05 var(--f-title); letter-spacing:-.03em; }
+h2::before { content:none; }
+h3 { font-family:var(--f-title); font-weight:800; font-size:21px; letter-spacing:-.015em; }
+@media (min-width:760px) { .hero { min-height:640px; padding-bottom:110px; background:linear-gradient(180deg,rgba(11,20,32,.5),rgba(11,20,32,.16) 50%,rgba(21,28,29,.1) 80%,var(--paper)), var(--scene,url(/night-booth.webp)) 50% 62% / cover no-repeat #0B1420; } .wrap { max-width:1080px; } }

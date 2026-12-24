@@ -11546,32 +11546,10 @@ function MemoriesScreen({
     feature: "cloud backup",
     onClose: () => setShowPlus(false)
   }), totalCount === 0 && attendedTotal === 0 && React.createElement("div", {
-    style: {
-      marginTop: 24
-    }
-  }, React.createElement("div", {
-    style: {
-      fontSize: 20,
-      lineHeight: 1.25,
-      fontWeight: 600
-    }
-  }, "Your weekend, remembered"), React.createElement("p", {
-    style: {
-      margin: "6px 0 16px",
-      fontSize: 15,
-      lineHeight: 1.4,
-      color: "var(--text-2)"
-    }
-  }, _memoriesImportCopy(pickerAvailable, scanAvailable).invite), pickerAvailable ? React.createElement(FieldButton, {
+    className: "mem-first"
+  }, React.createElement("h2", null, "Your weekend, remembered"), React.createElement("p", null, _memoriesImportCopy(pickerAvailable, scanAvailable).invite), pickerAvailable ? React.createElement(FieldButton, {
     onClick: handlePickClick
-  }, "Import from camera roll") : React.createElement("p", {
-    style: {
-      margin: 0,
-      fontSize: 13,
-      lineHeight: 1.38,
-      color: "var(--text-2)"
-    }
-  }, "Sets you mark as attended on the Lineup still build your library and your recap.")), totalCount === 0 && attendedTotal > 0 && React.createElement("div", {
+  }, "Import from camera roll") : React.createElement("p", null, "Sets you mark as attended on the Lineup still build your library and your recap.")), totalCount === 0 && attendedTotal > 0 && React.createElement("div", {
     style: {
       marginTop: 16
     }
