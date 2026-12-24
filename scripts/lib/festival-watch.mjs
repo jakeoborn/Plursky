@@ -106,7 +106,7 @@ const taggedBlocks = html => {
 };
 export const blocksOf = html => taggedBlocks(html).map(b => b.text);
 // What stands between two entries of a block: a tag, a mark, or a word a bill uses there.
-const EDGE = /[\v,;:|/()[\]]|(?<=[\s\v]|^)[^\p{L}\p{N}\s$]+|[^\p{L}\p{N}\s$.!?'’"”]+(?=\s|$)|(?<=\s|^)(?:b2b|b3b|b4b|f2f|w|vs|feat|ft|with|presents|pres|aka|x|and)(?=[\s.:/]|$)/iu;
+const EDGE = /[\v,;:|/()[\]]|(?<=[\s\v]|^)[^\p{L}\p{N}\s$]+|[^\p{L}\p{N}\s$.!?'’"”]+(?=\s|$)|(?<=\s|^)(?:b2b|b3b|b4b|f2f|w|vs|feat|ft|with|presents?|pres|aka|x|and)(?=[\s.:/]|$)/iu;
 const BILLED = /(?<=[\s\v]|^)(?:b2b|b3b|b4b|f2f|w\/|feat|ft|presents)(?=[\s.:]|$)/i; // only a bill prints these
 // Beside a name, never an entry itself: a day, stage word, set label, hour, number or country.
 const LABEL = /^(?:\d+(?:am|pm|st|nd|rd|th|h\d*)?|am|pm|us|usa|uk|nl|be|de|fr|it|es|ca|au|br|mx|(?:mon|tues|wednes|thurs|fri|satur|sun)day|stages?|main|live|official)$/;
@@ -125,6 +125,9 @@ const TASTE = new RegExp("((?:\\b(?:he|she|they|who|has|have|had|also|recently|p
   "shared\\s+(?:the\\s+)?(?:stages?|decks|bills?)\\s+with|(?:has|have|he|she|they)\\s+remixed|remix(?:es|ed)?\\s+(?:for|of|by))\\b[\\s:]*" +
   // "...artists like:", "...house acts such as", "...the likes of"; not "...techno will love acts like"
   "(?:(?:(?!(?:will|can|should|love|with)\\b)[\\p{L}\\p{N}&'’-]+\\s+){0,4}(?:likes\\s+of|like|such\\s+as|including)\\b[\\s:]*)?)((?:[^:.!?]|[:.!?](?=\\S))*)", "giu");
+const THEME = /\bwith\b|^\s*(?:techno|house|trance|bass|dubstep|disco|drum|edm|electronic|dance|hip|music|raving)\b/i;
+// "...a waterfront experience featuring Alesso, Disco Lines, Alok": a sentence that ends in its bill, not in an album's guests.
+const BILLS = /\b(?:featuring|joined\s+by|with)\s+/gi, RECORD = /\b(?:albums?|eps?|singles?|tracks?|songs?|remix\w*|releases?d?|records?|collaborat\w+|toured|played|worked|studio)\b/i;
 // `page.linked`: the names the page links to their own pages. `page.full` collects the names
 // printed in more than one word, whatever the registry calls them ("BJARKI" is "Bjarki - Live"). `page.unclear` collects
 // the one-word names this block prints without clearly billing them.
@@ -132,9 +135,11 @@ function blockHits(block, index, page = NO_PAGE) {
   // Acts named for an act's taste or past are not billed: "For fans of: Kaskade", "He has remixed Cassius".
   // Only names straight after the phrase: "Fans of techno can look forward to Chris Lake" bills him.
   const starts = item => { const w = normWords(item).split(" "); return [1, 2, 3, 4, 5].some(n => n <= w.length && index.has(w.slice(0, n).join(" ")) && !index.labels?.has(w.slice(0, n).join(" "))); };
+  // The first name may be one the registry lacks; a theme is none: "inspired by nature with Chris Lake", "fans of techno, Chris Lake".
+  const tastes = ([first, second = ""]) => starts(first) || (/^\s*[\p{Lu}\d]/u.test(first) && !THEME.test(first) && starts(second));
   block = block.replace(TASTE, (whole, phrase, named) => {
     // Past work never bills, whoever is named first: "Collaborations with Rihanna, Drake and Chris Lake".
-    if (!/play|tour|work|collaborated|collaborations|perform|shared|remix|influences/i.test(phrase) && !named.split(",").slice(0, 2).some(starts)) return whole;
+    if (!/play|tour|work|collaborated|collaborations|perform|shared|remix|influences/i.test(phrase) && !tastes(named.split(","))) return whole;
     const bill = named.search(/\b(?:(?:will|you'?ll|you’ll|are\s+going\s+to)\s+love|(?:can|should)\s+look|look\s+out|(?:don'?t|don’t)\s+miss|check\s+out|catch|featuring|joined\s+by|(?:we|proudly)\s+(?:present|bring|welcome)|presents|brings|welcomes)\b/i);
     return " \v " + (bill < 0 ? "" : named.slice(bill));
   });
@@ -143,6 +148,11 @@ function blockHits(block, index, page = NO_PAGE) {
   const intro = /^([^:•|]+)(?::\s+|[•|]\s*)(?=\S)/.exec(block);
   if (intro && !/[.!?]\s/.test(intro[1]) && normWords(intro[1]).split(" ").length <= 15 && normWords(intro[1]).split(" ").some(w => SENTENCE.has(w)))
     return new Set([...blockHits(intro[1], index, page), ...blockHits(block.slice(intro[0].length), index, page)]);
+  for (const m of intro ? [] : block.matchAll(BILLS)) {
+    const named = block.slice(m.index + m[0].length);
+    if (!RECORD.test(block) && named.split(/,|&/).slice(0, 3).filter(x => index.has(normWords(x))).length === 3)
+      return new Set([...blockHits(block.slice(0, m.index), index, page), ...blockHits(named, index, page)]);
+  }
   const words = [];
   // What a bill prints beside a name is not an entry: "(K-Pop Set)", "(IE)", "21:00 - 22:00".
   block = block.replace(/\(\s*(?:[^()]*\bset|[A-Z]{2,3}|(?:very )?special guests?|day \d+)\s*\)/gi, (label, at, text) => {
@@ -170,7 +180,12 @@ function blockHits(block, index, page = NO_PAGE) {
   for (let i = 0; i < all.length; i++) for (let n = Math.min(index.longest || 6, 9, all.length - i); n > 1; n--) {
     const hit = index.get(all.slice(i, i + n).join(" "));
     // Over an edge, a name fills the entries it touches: 'the "change sector" button' is not The Change.
-    if (!hit || (words[i].entry !== words[i + n - 1].entry && !(edgeAt(i, -1) && edgeAt(i + n - 1, 1)))) continue;
+    if (!hit) continue;
+    // One side is enough for a name printed with its own "&": "Above & Beyond Acoustic".
+    if (words[i].entry !== words[i + n - 1].entry) {
+      const sides = +edgeAt(i, -1) + +edgeAt(i + n - 1, 1), own = /[&+]/.test(hit) && /[&+]/.test(parts.slice(words[i].entry, words[i + n - 1].entry).join(""));
+      if (sides < (own ? 1 : 2)) continue;
+    }
     hits.add(hit); if (severalWords(all.slice(i, i + n).join(" "))) full.push(hit); covered.fill(true, i, i + n);
     // One act, so its first word is not another: "future.666", "BONES (UK)", "Nikita, the Wicked".
     const several = joint(hit, i, i + n - 1);
@@ -184,7 +199,10 @@ function blockHits(block, index, page = NO_PAGE) {
   // A one-word act on a line or in a tag of its own is no part of a sentence; one between commas may be.
   const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || /^[\v•·|/]$/.test(d)) && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]) && !index.labels?.has(all[i]);
   const rest = all.filter((_, i) => !covered[i] && !alone(i));
-  if (rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
+  // Many short entries are a bill, whatever its acts are called: "Hijos de la Luna, Banda del Sol".
+  const lengths = parts.filter((_, i) => i % 2 === 0).map(p => normWords(p).split(" ").filter(Boolean).length).filter(Boolean);
+  const listing = lengths.length >= 8 && lengths.filter(n => n <= 5).length >= lengths.length * 0.9 && Math.max(...lengths) <= 8;
+  if (!listing && rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) return [];
   for (const h of full) page.full.add(h);
   const inName = new Set(all.filter((_, i) => covered[i]));
   const entries = new Map();

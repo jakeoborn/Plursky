@@ -516,6 +516,22 @@ async function selfTest() {
         for (const card of ["<li>Overmono (Live)</li>", "<h3>Overmono</h3><p>Live</p>"]) { const got = tell(page(bill), page(bill + card), ed); ok(`a set label is not a second word: ${card}`, got === "names-to-check: Overmono", got); }
         const alias = tell(page(bill), page(bill + `<ul><li><a href="/artists/2manydjs/">2MANYDJS</a></li>${items(["Movement", "Diplo"])}</ul>`), ed);
         ok("an artist page linked under another spelling of the name", alias.startsWith("lineup-added"), alias);
+        // Sixth review: real bills that were lost whole.
+        const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Disco Lines", "ACRAZE", "Alok", "Above & Beyond", "OceanLab", "Chase & Status", "Kaskade", "The Change"].map(name => ({ name, kind: "performer" })));
+        const read = html => pageSignal(html, wide, [2027]).hits.join();
+        const latin = ["Los Rivera de Chile", "Chris Lake", "Hijos de la Luna", "Banda del Sol", "Dom Dolla", "Los Primos por Vida", "Sara Landry", "Grupo de la Costa", "Voces del Rio"];
+        for (const mark of ["<br>", " • ", ", "]) ok(`a bill in one paragraph, most of its acts unknown (${mark})`, read(`<p>${latin.join(mark)}</p>`) === "Chris Lake,Dom Dolla,Sara Landry", read(`<p>${latin.join(mark)}</p>`));
+        const join = read("<p>Join us February 20-21, 2027 at Julian B. Lane Riverfront Park for an intimate, 21+ waterfront experience featuring Alesso, Disco Lines, ACRAZE, Alok, &amp; MORE!</p>");
+        ok("an announcement sentence that ends in its bill", join === "ACRAZE,Alesso,Disco Lines", join);
+        for (const bio of ["He has spent a decade on the road and in the studio, and his debut album featuring Alesso, Disco Lines, Chris Lake, and Dom Dolla was out in 2019.", "She was born in Leeds, raised by her aunt, and has been on tour for most of her life with the band that she and her brother founded, Chris Lake says."])
+          ok("a biography still bills nobody: " + bio.slice(0, 30), read(`<p>${bio}</p>`) === "", read(`<p>${bio}</p>`));
+        const songs = `<p>Zq Oaks makes energetic, celebratory music blending Euro-dance, electro-house, trance, garage, disco, funk, soul, techno, jazz, dub, rap, grime, folk, rock, ska, punk, metal, blues, and pop. The Austrian-born, Berlin-based producer emerged in 2021, but his career truly took off a few years later, when songs like 2023's "Spectrum (Chris Lake) " and 2024's "Tsunami" (with Alok) streamed in the millions. He scored success in the U.K. and Germany with his 2025 singles "Running" and<br>"Borderline" (with Lavinia), and continued issuing songs like "Oh's" (with Dom Dolla)</p>`;
+        ok("a biography of many short pieces is still a biography", read(songs) === "", read(songs));
+        for (const [text, want] of [["Above &amp; Beyond Acoustic", "Above & Beyond"], ["Above &amp; Beyond present OceanLab", "Above & Beyond,OceanLab"], ["Fri Chase &amp; Status", "Chase & Status"], ["Chase &amp; Status present RTRN II Jungle", "Chase & Status"], ['The "change sector" button', ""]])
+          ok(`a name with a mark in it, beside another word: ${text}`, read(`<li>${text}</li>`) === want, read(`<li>${text}</li>`));
+        for (const open of ["A weekend inspired by nature with", "A new stage inspired by Berlin with", "A weekend inspired by nature,", "For lovers of techno,", "FOR FANS OF TECHNO,"])
+          ok(`a theme before the bill: ${open}`, read(`<p>${open} Chris Lake, Dom Dolla, Sara Landry, Alesso</p>`) === "Alesso,Chris Lake,Dom Dolla,Sara Landry", read(`<p>${open} Chris Lake, Dom Dolla, Sara Landry, Alesso</p>`));
+        for (const taste of ["For fans of: Zqunknown, Chris Lake, Dom Dolla", "Inspired by Zqunknown, Chris Lake and Dom Dolla"]) ok(`acts named for taste: ${taste}`, read(`<p>${taste}</p>`) === "", read(`<p>${taste}</p>`));
         const row = renderReport({ events: [{ type: "names-to-check", name: "X", edition: "x", url: "u", names: Array.from({ length: 45 }, (_, i) => "N" + i) }], checked: [], failed: [], reads: 0 }, "now").md;
         ok("the report prints every name to check", row.includes("N44"));
       }
