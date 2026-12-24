@@ -1,9 +1,13 @@
-# Festival watch — 2026-12-24 08:31 UTC
+# Festival watch — 2026-12-24 09:28 UTC
 
-Checked 6 festival editions (7 page reads). Read-only: nothing in the app changed.
+Checked 41 festival editions (53 page reads, 2 failed). Read-only: nothing in the app changed.
 
-## New since the last check (1)
+## New since the last check (0)
 
-- **Decadence Arizona 2026** (`decadence-arizona-2026`) — Acts no longer on the lineup: 1: Girls Cry
-  https://decadencearizona.com/lineup
+Nothing new.
+
+## Pages that did not load
+
+- parookaville-2027 https://www.parookaville.com/de/line-up (404)
+- parookaville-2027 https://www.parookaville.com/en/line-up (404)
 
