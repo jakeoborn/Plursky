@@ -355,6 +355,9 @@ try {
     // first depends on which neighbours already hold a ledger portrait, so
     // the stub must not assume the hero's search is the first one.
     let served = 0, hit = false, expired = false;
+    const open = new Set(), isSearch = q => /api\.spotify\.com\/v1\/search/.test(q.url());
+    page.on('request', q => { if (isSearch(q)) open.add(q); });
+    for (const done of ['requestfinished', 'requestfailed']) page.on(done, q => open.delete(q));
     await ctx.route(/api\.spotify\.com\/v1\/search/, r => {
       served++;
       const q = (new URL(r.request().url()).searchParams.get('q') || '').toLowerCase();
@@ -375,6 +378,17 @@ try {
       before = await page.evaluate(() => !!document.querySelector('[data-hero="spotify"]'));
       if (!before) await new Promise(z => setTimeout(z, 100));
     }
+    // The strip's photo queue may still have its own search for this artist in
+    // flight. Its late answer would be stored after the day has passed, as a
+    // new picture. Let every search finish and be written: 2 s of page time in
+    // a row with no search open and no new one started.
+    for (let quiet = 0, seen = served, until = Date.now() + 20000; quiet < 4 && Date.now() < until;) {
+      await page.clock.runFor(500);
+      await new Promise(z => setTimeout(z, 100));
+      quiet = open.size === 0 && served === seen ? quiet + 1 : 0;
+      seen = served;
+    }
+    check(open.size === 0, `[expiry, fetched] control: ${open.size} artist search(es) still open after 20 s`);
     check(before && hit, `[expiry, fetched] control: the fetched Spotify image was not showing (searches served: ${served}, this artist's: ${hit})`);
     expired = true;
     await page.clock.fastForward(DAY + 60000);
