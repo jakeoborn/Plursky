@@ -1,0 +1,651 @@
+{
+ "note": "Written by `node scripts/festival-watch.mjs --discover`, then reviewed. Per edition: the official pages the hourly watch reads. Hand edits stay (pinned: true keeps an entry from being rewritten).",
+ "editions": {
+  "electric-forest-2027": {
+   "lineup": [
+    "https://www.electricforest.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.electricforest.com/": "0 known artists, 0 clock times, years 2026×2 2027×4",
+    "https://www.electricforest.com/lineup/": "0 known artists, 0 clock times, years 2026×2 2027×3"
+   }
+  },
+  "das-energi-2027": {
+   "lineup": [
+    "https://dasenergifestival.com/info-faq/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://dasenergifestival.com/info-faq/": "1 known artists, 6 clock times, years 2027×2"
+   }
+  },
+  "movement-2027": {
+   "lineup": [
+    "https://movementfestival.com/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://movementfestival.com/": "1 known artists, 0 clock times, years 2026×2 2027×5",
+    "https://movementfestival.com/lineup": "1 known artists, 0 clock times, years 2026×3 2027×2"
+   }
+  },
+  "shambhala-2027": {
+   "lineup": [
+    "https://www.shambhalamusicfestival.com/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.shambhalamusicfestival.com/": "0 known artists, 0 clock times, years 2025×3 2026×1 2027×10",
+    "https://www.shambhalamusicfestival.com/lineup": "0 known artists, 0 clock times, years 2025×2 2027×3"
+   }
+  },
+  "defqon1-2027": {
+   "lineup": [],
+   "setTimes": [],
+   "seen": {
+    "https://www.q-dance.com/l/defqon1-2027": "1 known artists, 0 clock times, years 2027×2"
+   }
+  },
+  "creamfields-2027": {
+   "lineup": [
+    "https://creamfields.com/lineup",
+    "https://creamfields.com/artists"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://creamfields.com/lineup": "0 known artists, 0 clock times, years 2025×1 2026×3 2027×2",
+    "https://creamfields.com/artists": "49 known artists, 0 clock times, years 2025×1 2026×3 2027×1",
+    "https://creamfields.com/index.php": "1 known artists, 0 clock times, years 2025×1 2026×9 2027×7"
+   }
+  },
+  "kappa-futurfestival-2027": {
+   "lineup": [
+    "https://www.kappafuturfestival.it/artists"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.kappafuturfestival.it/": "1 known artists, 0 clock times, years 2026×1 2027×2",
+    "https://www.kappafuturfestival.it/artists": "5 known artists, 0 clock times, years none"
+   }
+  },
+  "ultra-europe-2027": {
+   "lineup": [
+    "https://ultraeurope.com/lineup",
+    "https://ultraeurope.com/previous-lineups/",
+    "https://ultraeurope.com/lineup/set-times/"
+   ],
+   "setTimes": [
+    "https://ultraeurope.com/lineup/set-times/"
+   ],
+   "seen": {
+    "https://ultraeurope.com/": "1 known artists, 0 clock times, years 2026×5 2027×3",
+    "https://ultraeurope.com/lineup": "0 known artists, 0 clock times, years 2026×1 2027×3",
+    "https://ultraeurope.com/previous-lineups/": "0 known artists, 0 clock times, years 2025×1 2026×1 2027×3",
+    "https://ultraeurope.com/lineup/set-times/": "0 known artists, 0 clock times, years 2026×1 2027×3"
+   }
+  },
+  "awakenings-2027": {
+   "lineup": [
+    "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.awakenings.com/artists": "68 known artists, 0 clock times, years 2027×4",
+    "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/": "29 known artists, 2 clock times, years 2026×1 2027×8"
+   },
+   "pinned": true,
+   "why": "awakenings.com/artists lists every upcoming Awakenings event, not the festival"
+  },
+  "parookaville-2027": {
+   "lineup": [
+    "https://www.parookaville.com/de/line-up",
+    "https://www.parookaville.com/en/line-up"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.parookaville.com/de/line-up": "0 known artists, 0 clock times, years 2026×1",
+    "https://www.parookaville.com/en/line-up": "0 known artists, 0 clock times, years 2026×1"
+   }
+  },
+  "electric-love-2027": {
+   "lineup": [
+    "https://www.electriclove.at/en/line-up/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.electriclove.at/en/": "0 known artists, 0 clock times, years 2026×3 2027×1",
+    "https://www.electriclove.at/en/line-up/": "16 known artists, 0 clock times, years 2026×1",
+    "https://www.electriclove.at/en/electriclove2027/": "0 known artists, 1 clock times, years 2027×4"
+   }
+  },
+  "outside-lands-2027": {
+   "lineup": [
+    "https://sfoutsidelands.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://sfoutsidelands.com/": "1 known artists, 1 clock times, years 2026×1 2027×1"
+   }
+  },
+  "edc-orlando-2027": {
+   "lineup": [
+    "https://orlando.edc.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://orlando.edc.com/": "0 known artists, 0 clock times, years 2025×2 2027×1",
+    "https://orlando.edc.com/lineup/": "0 known artists, 0 clock times, years 2026×1 2027×1"
+   }
+  },
+  "edc-lv-2027": {
+   "lineup": [
+    "https://lasvegas.edc.com/lineup/",
+    "https://lasvegas.edc.com/lineup/set-times/"
+   ],
+   "setTimes": [
+    "https://lasvegas.edc.com/lineup/set-times/"
+   ],
+   "insomniac": true,
+   "seen": {
+    "https://lasvegas.edc.com/": "0 known artists, 0 clock times, years 2026×4 2027×1",
+    "https://lasvegas.edc.com/lineup/": "0 known artists, 0 clock times, years 2026×4 2027×2",
+    "https://lasvegas.edc.com/lineup/set-times/": "114 known artists, 315 clock times, years 2026×2 2027×1"
+   }
+  },
+  "tomorrowland-brasil-2027": {
+   "lineup": [
+    "https://brasil.tomorrowland.com/en/line-up/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://brasil.tomorrowland.com/": "0 known artists, 0 clock times, years none",
+    "https://brasil.tomorrowland.com/en/line-up/": "1 known artists, 0 clock times, years 2025×7 2026×1 2027×5"
+   }
+  },
+  "primavera-sound-2027": {
+   "lineup": [
+    "https://www.primaverasound.com/en/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.primaverasound.com/en/lineup": "0 known artists, 0 clock times, years none",
+    "https://www.primaverasound.com/en/barcelona": "0 known artists, 0 clock times, years none"
+   }
+  },
+  "boom-festival-2027": {
+   "lineup": [
+    "https://www.boomfestival.org/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.boomfestival.org/": "0 known artists, 0 clock times, years 2027×1"
+   }
+  },
+  "sziget-2027": {
+   "lineup": [
+    "https://szigetfestival.com/en/programs-lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://szigetfestival.com/en/festival-info": "12 known artists, 2 clock times, years 2026×2 2027×7",
+    "https://szigetfestival.com/en/programs-lineup": "0 known artists, 0 clock times, years 2027×1"
+   }
+  },
+  "sonar-2027": {
+   "lineup": [
+    "https://sonar.es/en"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://sonar.es/en": "21 known artists, 0 clock times, years 2026×3 2027×12"
+   }
+  },
+  "ozora-2027": {
+   "lineup": [],
+   "setTimes": [],
+   "seen": {},
+   "unread": "403, 404"
+  },
+  "lollapalooza-india-2027": {
+   "lineup": [
+    "https://lollaindia.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://lollaindia.com/": "0 known artists, 0 clock times, years none"
+   }
+  },
+  "lollapalooza-argentina-2027": {
+   "lineup": [
+    "https://www.lollapaloozaar.com/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.lollapaloozaar.com/": "0 known artists, 0 clock times, years 2027×2",
+    "https://www.lollapaloozaar.com/lineup": "0 known artists, 0 clock times, years 2027×1"
+   }
+  },
+  "ultra-south-africa-2027": {
+   "lineup": [
+    "https://ultrasouthafrica.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://ultrasouthafrica.com/": "1 known artists, 0 clock times, years 2026×5 2027×2"
+   }
+  },
+  "bottlerock-2027": {
+   "lineup": [
+    "https://www.bottlerocknapavalley.com/lineup/"
+   ],
+   "setTimes": [
+    "https://www.bottlerocknapavalley.com/schedule/"
+   ],
+   "seen": {
+    "https://www.bottlerocknapavalley.com/": "0 known artists, 0 clock times, years 2026×1 2027×7",
+    "https://www.bottlerocknapavalley.com/lineup/": "0 known artists, 0 clock times, years 2025×2 2026×3",
+    "https://www.bottlerocknapavalley.com/schedule/": "0 known artists, 0 clock times, years 2026×1"
+   }
+  },
+  "suenos-2027": {
+   "lineup": [
+    "https://suenosmusicfestival.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://suenosmusicfestival.com/": "0 known artists, 0 clock times, years 2026×1 2027×2",
+    "https://suenosmusicfestival.com/lineup/": "10 known artists, 0 clock times, years 2025×2 2026×2 2027×4"
+   }
+  },
+  "bumbershoot-2027": {
+   "lineup": [
+    "https://bumbershoot.com/"
+   ],
+   "setTimes": [
+    "https://bumbershoot.com/my-schedule"
+   ],
+   "seen": {
+    "https://bumbershoot.com/": "0 known artists, 0 clock times, years 2026×4 2027×2",
+    "https://bumbershoot.com/my-schedule": "48 known artists, 656 clock times, years 2026×3"
+   }
+  },
+  "bass-canyon-2027": {
+   "lineup": [
+    "https://www.basscanyon.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.basscanyon.com/": "0 known artists, 0 clock times, years 2026×1 2027×2",
+    "https://www.basscanyon.com/lineup/": "0 known artists, 0 clock times, years 2025×1 2026×3 2027×1"
+   }
+  },
+  "medusa-2027": {
+   "lineup": [
+    "https://www.medusasunbeach.com/line-up"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.medusasunbeach.com/": "2 known artists, 0 clock times, years 2026×1 2027×6",
+    "https://www.medusasunbeach.com/line-up": "0 known artists, 0 clock times, years 2026×2 2027×1"
+   }
+  },
+  "project-glow-2027": {
+   "lineup": [
+    "https://projectglowfest.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://projectglowfest.com/": "1 known artists, 0 clock times, years 2026×2 2027×1",
+    "https://projectglowfest.com/lineup/": "50 known artists, 0 clock times, years 2026×2 2027×1"
+   }
+  },
+  "beyond-wonderland-midwest-2027": {
+   "lineup": [
+    "https://midwest.beyondwonderland.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://midwest.beyondwonderland.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://midwest.beyondwonderland.com/lineup/": "0 known artists, 0 clock times, years 2026×1 2027×1"
+   }
+  },
+  "lost-in-dreams-2027": {
+   "lineup": [
+    "https://www.lostindreamsfestival.com/lineup/",
+    "https://www.lostindreamsfestival.com/lineup/set-times/"
+   ],
+   "setTimes": [
+    "https://www.lostindreamsfestival.com/lineup/set-times/"
+   ],
+   "insomniac": true,
+   "seen": {
+    "https://www.lostindreamsfestival.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://www.lostindreamsfestival.com/lineup/": "27 known artists, 0 clock times, years 2026×2 2027×1",
+    "https://www.lostindreamsfestival.com/lineup/set-times/": "16 known artists, 40 clock times, years 2027×1"
+   }
+  },
+  "wasteland-2027": {
+   "lineup": [
+    "https://www.wastelandfest.com/lineup/",
+    "https://www.wastelandfest.com/lineup/set-times/"
+   ],
+   "setTimes": [
+    "https://www.wastelandfest.com/lineup/set-times/"
+   ],
+   "insomniac": true,
+   "seen": {
+    "https://www.wastelandfest.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://www.wastelandfest.com/lineup/": "47 known artists, 0 clock times, years 2026×2 2027×1",
+    "https://www.wastelandfest.com/lineup/set-times/": "26 known artists, 56 clock times, years 2027×1"
+   }
+  },
+  "veld-2027": {
+   "lineup": [
+    "https://veld.frontgatetickets.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://veld.frontgatetickets.com/": "4 known artists, 0 clock times, years 2025×2 2026×1 2027×4"
+   }
+  },
+  "ilesoniq-2027": {
+   "lineup": [
+    "https://ilesoniq.com/lineup",
+    "https://ilesoniq.com/en/lineup",
+    "https://ilesoniq.com/en/en/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://ilesoniq.com/en": "0 known artists, 0 clock times, years 2027×2",
+    "https://ilesoniq.com/lineup": "0 known artists, 0 clock times, years 2027×2",
+    "https://ilesoniq.com/en/lineup": "0 known artists, 0 clock times, years 2027×2",
+    "https://ilesoniq.com/en/en/lineup": "0 known artists, 0 clock times, years none"
+   }
+  },
+  "wobbleland-2027": {
+   "lineup": [
+    "https://wobbleland.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://wobbleland.com/": "0 known artists, 0 clock times, years 2027×7"
+   }
+  },
+  "fvded-2027": {
+   "lineup": [],
+   "setTimes": [],
+   "pinned": true,
+   "why": "the registry website is Front Gate Tickets' event listing (other events' names read as artists); no official lineup page found"
+  },
+  "feq-2027": {
+   "lineup": [
+    "https://www.feq.ca/en/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.feq.ca/en": "0 known artists, 0 clock times, years 2026×3 2027×2",
+    "https://www.feq.ca/en/lineup": "5 known artists, 26 clock times, years 2026×1"
+   }
+  },
+  "mysteryland-2027": {
+   "lineup": [
+    "https://www.mysteryland.nl/lineup"
+   ],
+   "setTimes": [
+    "https://www.mysteryland.nl/timetable"
+   ],
+   "seen": {
+    "https://www.mysteryland.nl/": "0 known artists, 0 clock times, years 2026×1",
+    "https://www.mysteryland.nl/info": "0 known artists, 8 clock times, years 2026×1 2027×19",
+    "https://www.mysteryland.nl/lineup": "0 known artists, 0 clock times, years 2026×1",
+    "https://www.mysteryland.nl/timetable": "0 known artists, 0 clock times, years 2026×1"
+   }
+  },
+  "tomorrowland-2027": {
+   "lineup": [
+    "https://belgium.tomorrowland.com/en/line-up/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.tomorrowland.com/": "11 known artists, 1 clock times, years 2025×1 2026×9 2027×20",
+    "https://belgium.tomorrowland.com/en/line-up/": "4 known artists, 0 clock times, years 2026×9 2027×2"
+   }
+  },
+  "beyond-wonderland-socal-2027": {
+   "lineup": [
+    "https://socal.beyondwonderland.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://socal.beyondwonderland.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://socal.beyondwonderland.com/lineup/": "122 known artists, 0 clock times, years 2026×1 2027×1"
+   }
+  },
+  "beyond-wonderland-gorge-2027": {
+   "lineup": [
+    "https://pnw.beyondwonderland.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://pnw.beyondwonderland.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://pnw.beyondwonderland.com/lineup/": "50 known artists, 0 clock times, years 2026×1 2027×1"
+   }
+  },
+  "decadence-colorado-2026": {
+   "lineup": [
+    "https://decadencenye.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://decadencenye.com/": "0 known artists, 0 clock times, years 2026×2",
+    "https://decadencenye.com/lineup/": "29 known artists, 0 clock times, years 2026×2"
+   }
+  },
+  "countdown-nye-2026": {
+   "lineup": [
+    "https://countdownnye.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://countdownnye.com/": "1 known artists, 0 clock times, years 2026×1 2027×1",
+    "https://countdownnye.com/lineup/": "64 known artists, 0 clock times, years 2026×1"
+   }
+  },
+  "lights-all-night-2026": {
+   "lineup": [
+    "https://lightsallnight.com/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://lightsallnight.com/": "1 known artists, 0 clock times, years 2026×3",
+    "https://lightsallnight.com/lineup": "0 known artists, 0 clock times, years 2026×1"
+   }
+  },
+  "decadence-arizona-2026": {
+   "lineup": [
+    "https://decadencearizona.com/lineup"
+   ],
+   "setTimes": [
+    "https://decadencearizona.com/schedule"
+   ],
+   "seen": {
+    "https://decadencearizona.com/": "67 known artists, 2 clock times, years 2026×5 2027×3",
+    "https://decadencearizona.com/lineup": "60 known artists, 0 clock times, years 2026×4",
+    "https://decadencearizona.com/schedule": "0 known artists, 0 clock times, years 2026×5"
+   }
+  },
+  "sunset-on-the-river-2027": {
+   "lineup": [
+    "https://sunsetotr.com/lineup",
+    "https://www.rockatnight.com/2026/11/new-sunset-on-the-river-festival-in-tampa-features-alesso-and-disco-lines/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://sunsetotr.com/": "2 known artists, 1 clock times, years 2027×5",
+    "https://sunsetotr.com/lineup": "0 known artists, 0 clock times, years 2027×2",
+    "https://www.rockatnight.com/2026/11/new-sunset-on-the-river-festival-in-tampa-features-alesso-and-disco-lines/": "16 known artists, 0 clock times, years 2026×12 2027×9"
+   }
+  },
+  "groove-cruise-2027": {
+   "lineup": [
+    "https://www.groovecruise.com/lineup2027"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.groovecruise.com/": "0 known artists, 0 clock times, years 2025×17 2026×4 2027×2",
+    "https://www.groovecruise.com/lineup2027": "98 known artists, 0 clock times, years 2025×20 2026×9 2027×1"
+   }
+  },
+  "day-zero-tulum-2027": {
+   "lineup": [
+    "https://dayzerofestival.com/tulum/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://dayzerofestival.com/tulum/": "28 known artists, 4 clock times, years 2026×1 2027×2"
+   }
+  },
+  "coachella-2027": {
+   "lineup": [
+    "https://www.coachella.com/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.coachella.com/": "1 known artists, 0 clock times, years 2026×3 2027×3",
+    "https://www.coachella.com/lineup": "1 known artists, 0 clock times, years 2026×3 2027×2"
+   }
+  },
+  "time-warp-2027": {
+   "lineup": [
+    "https://www.time-warp.de/germany/mannheim/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.time-warp.de/artists": "509 known artists, 0 clock times, years 2026×1",
+    "https://www.time-warp.de/germany/mannheim/": "55 known artists, 2 clock times, years 2026×3 2027×4"
+   },
+   "pinned": true,
+   "note": "www.time-warp.de/artists lists everyone who has played since 1994, not this edition's lineup."
+  },
+  "tomorrowland-winter-2027": {
+   "lineup": [
+    "https://winter.tomorrowland.com/en/line-up/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://winter.tomorrowland.com/": "0 known artists, 0 clock times, years none",
+    "https://winter.tomorrowland.com/en/line-up/": "0 known artists, 0 clock times, years 2026×5 2027×1"
+   }
+  },
+  "lollapalooza-brasil-2027": {
+   "lineup": [
+    "https://www.lollapaloozabr.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.lollapaloozabr.com/": "0 known artists, 0 clock times, years 2027×3"
+   }
+  },
+  "lollapalooza-chile-2027": {
+   "lineup": [
+    "https://lollapaloozacl.com/lineup/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://lollapaloozacl.com/": "0 known artists, 0 clock times, years 2026×1 2027×3",
+    "https://lollapaloozacl.com/lineup/": "0 known artists, 0 clock times, years 2026×1 2027×1"
+   }
+  },
+  "forbidden-kingdom-2027": {
+   "lineup": [
+    "https://www.forbiddenkingdomfestival.com/lineup/",
+    "https://www.forbiddenkingdomfestival.com/lineup/set-times/"
+   ],
+   "setTimes": [
+    "https://www.forbiddenkingdomfestival.com/lineup/set-times/"
+   ],
+   "insomniac": true,
+   "seen": {
+    "https://www.forbiddenkingdomfestival.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://www.forbiddenkingdomfestival.com/lineup/": "120 known artists, 0 clock times, years 2025×1 2026×1 2027×2",
+    "https://www.forbiddenkingdomfestival.com/lineup/set-times/": "32 known artists, 74 clock times, years 2027×1"
+   }
+  },
+  "ubbi-dubbi-2027": {
+   "lineup": [
+    "https://ubbidubbifestival.com/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://ubbidubbifestival.com/": "0 known artists, 0 clock times, years 2027×3"
+   }
+  },
+  "lightning-in-a-bottle-2027": {
+   "lineup": [
+    "https://www.libfestival.org/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://www.libfestival.org/": "0 known artists, 0 clock times, years 2026×1 2027×3",
+    "https://www.libfestival.org/lineup": "0 known artists, 0 clock times, years 2026×1 2027×4"
+   }
+  },
+  "edc-mexico-2027": {
+   "lineup": [
+    "https://mexico.edc.com/lineup/",
+    "https://mexico.edc.com/en/lineup/",
+    "https://mexico.edc.com/lineup/set-times/"
+   ],
+   "setTimes": [
+    "https://mexico.edc.com/lineup/set-times/"
+   ],
+   "insomniac": true,
+   "seen": {
+    "https://mexico.edc.com/": "0 known artists, 0 clock times, years 2027×1",
+    "https://mexico.edc.com/lineup/": "183 known artists, 0 clock times, years 2026×1",
+    "https://mexico.edc.com/en/lineup/": "183 known artists, 0 clock times, years 2026×1",
+    "https://mexico.edc.com/lineup/set-times/": "78 known artists, 170 clock times, years 2026×1"
+   }
+  },
+  "ultra-miami-2027": {
+   "lineup": [
+    "https://ultramusicfestival.com/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://ultramusicfestival.com/": "11 known artists, 0 clock times, years 2025×9 2026×23 2027×8",
+    "https://ultramusicfestival.com/lineup": "101 known artists, 0 clock times, years 2025×1 2026×1 2027×4"
+   }
+  },
+  "untold-2027": {
+   "lineup": [
+    "https://untold.com/artists"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://untold.com/": "13 known artists, 0 clock times, years 2026×2 2027×3",
+    "https://untold.com/artists": "16 known artists, 0 clock times, years 2026×1 2027×1"
+   }
+  },
+  "world-club-dome-2027": {
+   "lineup": [
+    "https://worldclubdome.com/de/lineup"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://worldclubdome.com/de": "42 known artists, 0 clock times, years 2026×1 2027×5",
+    "https://worldclubdome.com/de/lineup": "42 known artists, 0 clock times, years 2026×1 2027×3"
+   }
+  },
+  "bass-coast-2027": {
+   "lineup": [
+    "https://basscoast.ca/"
+   ],
+   "setTimes": [],
+   "seen": {
+    "https://basscoast.ca/": "27 known artists, 0 clock times, years 2025×1 2026×4 2027×7"
+   }
+  }
+ }
+}
