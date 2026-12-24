@@ -17,6 +17,7 @@
 //   set-times-changed    the printed times moved on a timetable already in
 //   insomniac-set-times  the exact Insomniac-platform set-times pages went live
 //   old-lineup-on-page   (info) the page still shows the last edition's lineup
+//   names-to-check       (info) a one-word name that may be an act or only a word
 //
 // It never writes festival data. A person (or a Claude thread) imports with
 // fetch-insomniac-settimes.mjs / import-set-times.mjs, which validate every row,
@@ -194,7 +195,7 @@ async function run(eds, index, state, nowMs, all) {
 const LABEL = {
   "lineup-announced": "Lineup announced", "lineup-added": "New names on the lineup", "lineup-dropped": "Acts no longer on the lineup",
   "set-times-published": "Set times published", "set-times-changed": "Set times changed", "insomniac-set-times": "Official set times live (Insomniac pages)",
-  "old-lineup-on-page": "Page still shows last edition's lineup",
+  "old-lineup-on-page": "Page still shows last edition's lineup", "names-to-check": "May be an act or only a word, please look",
 };
 const EDITION = { this: "the page names this edition", other: "the page names another edition or says coming soon", unknown: "the page does not name the edition" };
 export const ALERT_TYPES = new Set(["lineup-announced", "lineup-added", "lineup-dropped", "set-times-published", "set-times-changed", "insomniac-set-times"]);
@@ -396,6 +397,8 @@ async function selfTest() {
     const li = buildNameIndex(acts.map(name => ({ name, kind: "performer" })));
     const read = html => pageSignal(html, li, [2027]).hits.join(" | ");
     const is = (label, html, want) => { const got = read(html); ok(`${label} (read: ${got || "nothing"})`, got === want); };
+    // Not counted, and not lost: listed for a person to look at.
+    const unsure = (label, html, names) => { const got = pageSignal(html, li, [2027]).unclear.join(" | "); ok(`${label} (to check: ${got || "nothing"})`, got === names); };
     const link = n => `<a href="/artists/${n.toLowerCase().replace(/ /g, "-")}/">${n}</a>`;
     const items = names => names.map(n => `<li>${n}</li>`).join("");
     const sorted = names => [...names].sort((a, b) => a.localeCompare(b)).join(" | ");
@@ -413,9 +416,12 @@ async function selfTest() {
       const want = sorted(["Chris Lake", "Kaskade", "Subtronics", n]);
       is(`${n} billed in a list`, items(["Chris Lake", n, "Kaskade", "Subtronics"]), want);
       is(`${n} billed between commas`, `<p>Chris Lake, ${n}, Kaskade, Subtronics</p>`, want);
-      is(`${n} billed first`, `<p>${n}, Chris Lake, Kaskade, Subtronics</p>`, want);
+      const first = `<p>${n}, Chris Lake, Kaskade, Subtronics</p>`;
+      if (/^(Wednesday|April)$/.test(n)) unsure(`${n} first on a line may be its day`, first, n);
+      else is(`${n} billed first`, first, want);
       is(`${n} billed last in a list`, items(["Chris Lake", "Kaskade", "Subtronics", n]), want);
-      is(`${n} linked to its own page`, `<div>${link(n)}</div>`, n);
+      if (n === "Share") unsure("a Share link", `<div>${link(n)}</div>`, n);
+      else is(`${n} linked to its own page`, `<div>${link(n)}</div>`, n);
     }
     is("the same words as labels", items(["Health", "Safety", "Wednesday", "April", "Merchandise", "Share"]) + "<p>Health, Safety, Merchandise</p><button>Share</button>", "");
     is("a day over its acts", "<h3>Wednesday</h3><ul>" + items(["Kaskade", "Alesso"]) + "</ul><h3>Thursday</h3><ul>" + items(["Diplo"]) + "</ul>", "Alesso | Diplo | Kaskade");
@@ -428,10 +434,46 @@ async function selfTest() {
     is("...with a remark, among other headings", "<h2>Movement (wellness)</h2><h2>Yoga</h2><h2>Movement</h2><h2>Food</h2>", "");
     is("...on a page with a bill", items(["Chris Lake", "Kaskade", "Alesso"]) + "<h2>Movement</h2><p>Join our wellness team.</p>", "Alesso | Chris Lake | Kaskade");
     is("...in a list of activities", items(["Yoga", "Movement", "Sauna"]), "");
+    unsure("...and it is listed to check", items(["Yoga", "Movement", "Sauna"]), "Movement");
+    unsure("a heading right over a bill: a headliner or a stage", `<h1>Movement</h1><ul>${items(["Chris Lake", "Kaskade"])}</ul>`, "Movement");
     is("acts as headings, each over its biography", ["Kaskade", "Movement", "Chris Lake"].map(n => `<h3>${n}</h3><p>Plays on the main stage.</p>`).join(""), "Chris Lake | Kaskade | Movement");
+    is("two stages named like acts, each over its own", `<h2>Movement</h2><ul>${items(["Alesso", "Diplo"])}</ul><h2>Subtronics</h2><ul>${items(["Kaskade"])}</ul>`, "Alesso | Diplo | Kaskade");
     is("REAL: the date of a set-times tab (Forbidden Kingdom)", `<div><a href="/lineup/set-times/day-1/">Saturday, April 25</a><a href="/lineup/set-times/day-2/">Sunday, April 26</a></div>`, "");
     is("REAL: a stage named like an act, over its acts (Countdown NYE's Nebula)", `<ul>${items(["Alesso", "Diplo"])}</ul><h2 class="lineup__stage_name">Movement</h2><ul>${items(["Kaskade"])}</ul>`, "Alesso | Diplo | Kaskade");
-    is("REAL: an act's card, linked as a whole to its page (bbno$)", `<div><a href="/en/lineup/movement"><img alt=""><div>Movement</div><div>Rap</div></a></div><div>Friday</div>`, "Movement");
+    const card = n => `<div><a href="/en/lineup/${n.toLowerCase()}"><img alt=""><div>${n}</div><div>Rap</div><div>USA</div><div>Friday</div><div>Main Stage</div></a></div>`;
+    is("REAL: one-word acts on cards, far apart among acts Plursky does not know (bbno$)", ["Movement", "Zqx One", "Kaskade", "Zqx Two", "Alesso"].map(card).join(""), "Alesso | Kaskade | Movement");
+    // Found by review of the first version of these rules, 2026-12-24.
+    const bill = `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "Diplo"])}</ul>`, four = "Alesso | Chris Lake | Diplo | Kaskade", plus = n => sorted(["Alesso", "Chris Lake", "Diplo", "Kaskade", n]);
+    is("a stage link in the menu", `<nav><a href="/lineup/movement/">Movement</a></nav>${bill}`, four);
+    is("...and menu links to acts under /lineup/", `<nav>${["alesso", "diplo", "movement"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>`, "Alesso | Diplo | Movement");
+    is("an application form and days under /artists/", `<nav>${link("Share")}${link("Wednesday")}<a href="/artists/thursday/">Thursday</a></nav>${bill}`, four);
+    for (const n of ["Merchandise", "Share"]) is(`${n} right after the last act`, `<div>Kaskade</div><div>Alesso</div><div>${n}</div><p>Kaskade<br>Alesso<br>Diplo<br>${n}</p>`, "Alesso | Diplo | Kaskade");
+    is("Wednesday on Friday's bill", `<h2>Friday</h2><ul>${items(["Chris Lake", "Wednesday", "Kaskade"])}</ul>`, "Chris Lake | Kaskade | Wednesday");
+    is("...between commas", "<h2>Friday</h2><p>Chris Lake, Wednesday, Kaskade, Alesso</p>", "Alesso | Chris Lake | Kaskade | Wednesday");
+    { const once = `<ul>${items(["Chris Lake", "HEALTH", "Kaskade"])}</ul>`, want = "Chris Lake | HEALTH | Kaskade";
+      is("a bill printed twice, for phones and computers", once + once, want);
+      is("the same word in the footer", once + "<footer><p>Health</p></footer>", want); }
+    is("a label in a B2B", `<ul>${items(["HEALTH b2b Kaskade", "Alesso"])}</ul>`, "Alesso | HEALTH | Kaskade");
+    is("a label among acts Plursky does not know", "<p>Kaskade, HEALTH, Alesso, Zqx Aa, Zqx Bb, Chris Lake</p>", "Alesso | Chris Lake | HEALTH | Kaskade");
+    is("...in a list", `<ul>${items(["Chris Lake", "Kaskade", "HEALTH", "Zqx Aa"])}</ul>`, "Chris Lake | HEALTH | Kaskade");
+    unsure("a label beside one act", "<p>Kaskade, HEALTH</p>", "HEALTH");
+    for (const [how, html] of [["marks", "<p>Wednesday | Kaskade | Alesso | Diplo</p>"], ["list items", `<ul>${items(["Wednesday", "Kaskade", "Alesso", "Diplo"])}</ul>`], ["blocks", ["Wednesday", "Kaskade", "Alesso", "Diplo"].map(n => `<div>${n}</div>`).join("")]])
+      is(`a day over its acts, in the same ${how}`, html, "Alesso | Diplo | Kaskade");
+    for (const [how, html] of [["after the name", items(["Chris Lake 20:00", "HEALTH 21:00", "Kaskade 22:00"])], ["before it", items(["9:00 PM Chris Lake", "10:00 PM HEALTH", "11:00 PM Kaskade"])],
+      ["in a tag of its own", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<li><span>21:00</span><span>${n}</span></li>`).join("")], ["in a table cell", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<tr><td>21:00</td><td>${n}</td></tr>`).join("")]])
+      is(`a label with its set time ${how}`, `<table>${html}</table>`, "Chris Lake | HEALTH | Kaskade");
+    is("a class of its own on each act", ["Kaskade", "HEALTH", "Alesso"].map(n => `<div class="artist artist-${n.toLowerCase()}">${n}</div>`).join(""), "Alesso | HEALTH | Kaskade");
+    for (const href of ["/artists/m%C3%B6vement/", "/artists/movement-2/", "/artists/movement.html"]) is(`an artist page at ${href}`, `<h2><a href="${href}">Movement</a></h2>`, "Movement");
+    is("...without quotes around the address", "<nav><a href=/artists/movement/>Movement</a></nav>", "Movement");
+    {
+      const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake", "HEALTH", "Kaskade", "Alesso"], timed: 0, prevLineup: [] };
+      const at = html => pageSignal(html, li, [2027]), was = at("<p>Chris Lake, HEALTH, Kaskade, Alesso</p>");
+      const now = at("<p>Chris Lake, Kaskade, Alesso</p><p>Health</p>"), gone = at("<p>Chris Lake, Kaskade, Alesso</p>");
+      ok("an act still printed, no longer clearly billed, is not LINEUP-DROPPED", was.hits.includes("HEALTH") && !now.hits.includes("HEALTH") && compareSignals(ed, "u", was, now).length === 0);
+      ok("...and one the page no longer prints is", compareSignals(ed, "u", was, gone).map(e => e.type + e.names).join() === "lineup-droppedHEALTH");
+      const check = compareSignals(ed, "u", gone, at("<p>Chris Lake, Kaskade, Alesso</p><h2>Movement</h2><p>Join us</p>"));
+      ok("a new word that may be an act is listed to check, and is no alert", check.length === 1 && check[0].type === "names-to-check" && check[0].names.join() === "Movement" && !ALERT_TYPES.has("names-to-check"));
+    }
     is("a set label beside a word that is also a label", "<li>HEALTH (LIVE)</li><li>Kaskade</li><li>Alesso</li>", "Alesso | HEALTH | Kaskade");
     is("a heading linked to the act's own page", `<h2>${link("Movement")}</h2><p>Plays on the main stage.</p>`, "Movement");
   }

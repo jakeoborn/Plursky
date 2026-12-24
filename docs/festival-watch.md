@@ -31,13 +31,19 @@ whatever separates it from the next one. Two exceptions. Prose names nobody: a
 biography or a news item mentions acts that are not on the bill. And many artists
 are named after ordinary words ("Movement"), so a one-word name counts only as an
 entry of its own, in a block that is mostly names. Where it is the whole block, the
-page must bill it: another act near it under the same tag, or a link to its own page
-(`/artists/movement/`). A heading over a wellness paragraph is not an act, nor is a
-stage name over its acts.
+page must bill it: another act under the same tag, or a link to its own page
+(`/artists/movement/`). A heading over a wellness paragraph is not an act, and a
+heading right over a list of acts may be a stage.
 
 A few acts are named after labels a page prints ("HEALTH", "Wednesday", "April",
-"Merchandise"). They count among other acts, in the same markup, or linked to an
-artist page; a day over its acts, a date or a Share button does not. When these rules change, raise
+"Merchandise"). They count among other acts of the same list or line, or linked to
+an artist page. A day first on its line, a date or a Share button does not.
+
+A one-word name the page prints without clearly billing it is kept as `unclear`. A
+new one is listed in the report as names-to-check, for a person to look at, and is
+never an alert. An act kept as `unclear` is not reported as dropped.
+
+When these rules change, raise
 `READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved
 between the two reads are still reported, but names the new rules no longer read
 are not reported as dropped.
@@ -63,6 +69,7 @@ for one edition's lineup. Leave it out of the sources file and pin the entry.
 | lineup-announced | An edition Plursky has no lineup for newly prints 12+ known artists, and the page is not last edition's bill (mentions the edition's year; on first sight, under half the names match the last edition in `data/historical`) |
 | lineup-added | 3+ known artists new since the last read that Plursky does not list |
 | lineup-dropped | Acts Plursky lists that the page printed last time and no longer does (ignored if the page lost 40%+ of its names: that is a broken page, not a change) |
+| names-to-check | Information only: a one-word name new on the page that may be an act or only a word |
 | set-times-published | An edition with no set times: a page with the lineup now prints 20+ clock times (it printed under 10) |
 | set-times-changed | Imported set times: the page's printed times changed |
 | insomniac-set-times | An Insomniac-platform set-times page went live with this edition's dates |

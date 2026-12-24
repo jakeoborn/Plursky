@@ -52,6 +52,7 @@ const PAGE_WORDS = new Set(("lineup line up tickets ticket camping faq info abou
 // Labels a page prints that are also acts (HEALTH, Wednesday, April): counted only
 // where the page bills them, among other acts or linked to an artist page.
 const CALENDAR = /^(?:(?:mon|tues|wednes|thurs|fri|satur|sun)day|january|february|march|april|may|june|july|august|september|october|november|december)$/;
+const BUTTONS = new Set(["share", "application", "cancel", "copyright"]);
 const LABEL_ACTS = new Set("tuesday wednesday january february march april june july august september october november december share health copyright merchandise application cancel".split(" "));
 
 // The registry names, ready for word-for-word lookup.
@@ -83,16 +84,15 @@ export function buildNameIndex(registry) {
 // of its own, in a block that is mostly names.
 const INLINE = /^(?:span|a|b|strong|em|i|small|sup|sub|time|mark|u|s|br|wbr|font|label|abbr|cite|data|img)$/i;
 // "\n" where a new block starts, "\v" at any other tag or a line break in the source.
-// Each block keeps the tag it follows, that tag's class, and which list it is in.
+// Each block keeps the tag it follows; a list item also keeps which list it is in.
 const taggedBlocks = html => {
-  const at = [{ tag: "", kind: "" }]; let list = 0;
+  const at = [{ tag: "", group: "" }]; let list = 0;
   const text = decode(markupOnly(html).replace(/\s*\n\s*/g, "\v")
-    .replace(/<(\/?)([a-z][a-z0-9-]*)\b([^>]*)>/gi, (_, end, tag, attrs) => {
+    .replace(/<(\/?)([a-z][a-z0-9-]*)\b[^>]*>/gi, (_, end, tag) => {
       if (INLINE.test(tag)) return "\v";
       if (/^[uo]l$/i.test(tag)) list++;
-      const cls = (/\bclass\s*=\s*["']([^"']*)/i.exec(attrs) || [])[1] || "";
       const name = end + tag.toLowerCase();
-      at.push({ tag: name, kind: `${name}.${cls.replace(/\d+/g, "").trim()}${name === "li" ? "#" + list : ""}` });
+      at.push({ tag: name, group: name === "li" ? "li#" + list : name });
       return "\n";
     }).replace(/<[^>]+>/g, " ").replace(/\n/g, "\u0001"))
     .replace(/&[a-z]+\d*;/gi, " · ")        // an entity decode does not know is a mark
@@ -110,7 +110,7 @@ const SET = /(?:^| )(?:(?:dj|live|hybrid|sunrise|sunset|extended|closing|opening
 const SENTENCE = new Set(("is are was were be been has have had his her their its our your you we they to of by for from that which who this these as at on in into it he she not will can " +
   "para los las que del con por una como und der die das mit pour les des dans avec").split(" "));
 
-const NO_PAGE = { linked: new Set(), calendar: new Set() };
+const NO_PAGE = { linked: new Set(), unclear: new Set() };
 
 // From the phrase to the end of its sentence, or to a colon that comes later.
 const TASTE = new RegExp("((?:\\b(?:he|she|they|who|has|have|had|also|recently|previously)\\s+){0,4}\\b(?:(?:for\\s+)?(?:fans|lovers)\\s+of|if\\s+you\\s+(?:like|love)|sounds\\s+like|similar\\s+to|" +
@@ -118,8 +118,8 @@ const TASTE = new RegExp("((?:\\b(?:he|she|they|who|has|have|had|also|recently|p
   "shared\\s+(?:the\\s+)?(?:stages?|decks|bills?)\\s+with|(?:has|have|he|she|they)\\s+remixed|remix(?:es|ed)?\\s+(?:for|of|by))\\b[\\s:]*" +
   // "...artists like:", "...house acts such as", "...the likes of"; not "...techno will love acts like"
   "(?:(?:(?!(?:will|can|should|love|with)\\b)[\\p{L}\\p{N}&'’-]+\\s+){0,4}(?:likes\\s+of|like|such\\s+as|including)\\b[\\s:]*)?)((?:[^:.!?]|[:.!?](?=\\S))*)", "giu");
-// `page` says what the rest of the page knows: `linked`, the names it links to their
-// own pages, and `calendar`, the days and months it prints as entries of their own.
+// `page.linked`: the names the page links to their own pages. `page.unclear` collects
+// the one-word names this block prints without clearly billing them.
 function blockHits(block, index, page = NO_PAGE) {
   // Acts named for an act's taste or past are not billed: "For fans of: Kaskade", "He has remixed Cassius".
   // Only names straight after the phrase: "Fans of techno can look forward to Chris Lake" bills him.
@@ -179,12 +179,13 @@ function blockHits(block, index, page = NO_PAGE) {
   const inName = new Set(all.filter((_, i) => covered[i]));
   const entries = new Map();
   for (const { w, entry } of words) if (entry % 2 === 0) { if (entries.has(entry)) entries.get(entry).push(w); else entries.set(entry, [w]); }
-  const ones = [], labels = []; let known = 0, total = 0;
+  const ones = [], labels = [], order = new Map(), days = new Set(); let known = 0, total = 0;
   for (const [entry, ws] of entries) {
+    if (ws.length === 1 && CALENDAR.test(ws[0])) days.add(ws[0]);
     const own = ws.join(" ").replace(SET, "").split(" ").filter(w => w && !LABEL.test(w));
     const word = own.length === 1 ? own[0] : ws.length === 1 ? ws[0] : ""; // LABEL takes a day out of `own`
     if (index.labels?.has(word) && !joined.has(entry)) {
-      if (!(CALENDAR.test(word) && ws.some(w => /\d/.test(w)))) labels.push({ entry, w: word }); // "April 25" is a date
+      if (!(CALENDAR.test(word) && ws.some(w => /\d/.test(w)))) { labels.push({ entry, w: word }); order.set(entry, "label"); } // "April 25" is a date
       continue;
     }
     if (!own.length) continue;
@@ -193,73 +194,97 @@ function blockHits(block, index, page = NO_PAGE) {
     const glued = own.length === 1 && ws.length > 1 && parts[entry].split(/\s+/).some(t => { const n = normWords(t).split(" "); return n.length > 1 && n.includes(own[0]); });
     const one = own.length === 1 && !glued && index.get(own[0]);
     if (one && !joined.has(entry)) ones.push(one);
-    if (one || own.every(w => inName.has(w))) known++;
+    const isKnown = one || own.every(w => inName.has(w));
+    if (isKnown) known++;
+    order.set(entry, isKnown ? "act" : "other");
   }
   const marked = /[^\v]/.test((block.match(new RegExp(EDGE.source, "giu")) || []).join("")); // set apart by more than tags
-  if (known === total || BILLED.test(block) || (known * 2 >= total && (known > 1 || !marked)) || (known > 2 && known * 3 >= total)) for (const h of ones) hits.add(h);
-  // A label counts beside two or more acts that fill most of the block. "Wednesday:
-  // Kaskade, Alesso" is a day over its acts: the mark after it is not the one between them.
-  const mark = entry => (parts[entry + 1] || "").replace(/ /g, "");
+  const listed = known === total || BILLED.test(block) || (known * 2 >= total && (known > 1 || !marked)) || (known > 2 && known * 3 >= total);
+  for (const h of ones) (listed ? hits : page.unclear).add(h);
+  // A label ("HEALTH") counts where the line is a bill around it.
+  const seq = [...entries.keys()].filter(e => order.has(e)).sort((a, b) => a - b);
+  const between = (a, b) => parts.slice(a + 1, b).join("").trim().toLowerCase();
   for (const { entry, w } of labels) {
-    const after = [...entries.keys()].filter(e => e > entry);
-    const heads = entry === Math.min(...entries.keys()) && (mark(entry) === "\v" || (after.length > 1 && mark(entry) !== mark(after[0])));
-    const day = CALENDAR.test(w) && (heads || [...page.calendar].some(c => c !== w));
-    if (page.linked.has(w) || (known > 1 && known * 3 >= total * 2 && !day && labels.filter(l => l.w === w).length === 1)) hits.add(index.get(w));
+    const at = seq.indexOf(entry), prev = seq[at - 1], next = seq[at + 1];
+    const act = e => e !== undefined && order.get(e) === "act";
+    const seps = [prev !== undefined && between(prev, entry), next !== undefined && between(entry, next)];
+    const shared = (act(prev) && BILLED.test(" " + seps[0] + " ")) || (act(next) && BILLED.test(" " + seps[1] + " ")); // "HEALTH b2b Kaskade"
+    const day = CALENDAR.test(w), shown = seps.filter(x => x !== false).every(x => /[^\s\v]/.test(x));
+    // At either end of the line the mark beside it must be the one between the acts:
+    // "Merchandise: Kaskade, Alesso" is a heading. A day that comes first always may be.
+    const inside = seq.slice(0, at).some(act) && seq.slice(at + 1).some(act);
+    const end = prev === undefined ? !day && seps[1] === between(next, seq[2] ?? next) : seps[0] === between(seq[at - 2] ?? prev, prev);
+    const ok = page.linked.has(w) || shared || (known > 1 && known * 2 >= total && labels.filter(l => l.w === w).length === 1
+      && !(day && labels.some(l => l.w !== w && CALENDAR.test(l.w))) && !(day && days.size > 1)
+      && (!BUTTONS.has(w) || shown) && (inside || (shown && end)));
+    (ok ? hits : page.unclear).add(index.get(w));
   }
   return hits;
 }
 
-// One-word acts the page links to their own page: <a href="/artists/health/">HEALTH</a>,
-// or a whole card linked to /lineup/bbno$. A label needs an artist address:
-// /lineup/wednesday/ is a day.
-const slugOf = href => {
-  const m = /\/(artists?|acts?|djs?|line-?up|performers?)\/([^/?#]+)\/?(?:[?#].*)?$/i.exec(href || "");
-  const name = m && normWords(m[2]).replace(/ /g, "");
-  return m && !(LABEL_ACTS.has(name) && /^line/i.test(m[1])) ? name : null;
-};
-const slugIs = (href, name) => slugOf(href) === name.replace(/ /g, "");
-const hrefOf = attrs => (/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(attrs) || []).slice(1).find(Boolean)?.trim();
+// One-word acts the page links to their own page: <a href="/artists/health/">HEALTH</a>.
+// /lineup/nebula/ can be a stage and /lineup/wednesday/ a day, so those addresses count
+// only where the page links three or more acts that way and little else.
+const hrefOf = attrs => (/\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i.exec(attrs) || []).slice(1).find(Boolean)?.trim();
 const LINK = /<a\b([^>]*)>([\s\S]*?)<\/a>/gi;
-function linkedActs(html, index) {
-  const out = new Set();
-  for (const [, attrs] of markupOnly(html).matchAll(LINK)) {
-    const n = slugOf(hrefOf(attrs));
-    if (n && index.has(n)) out.add(n);
-  }
-  return out;
+function slugOf(href, index) {
+  const m = /\/(artists?|acts?|djs?|line-?up|performers?)\/([^/?#]+)\/?(?:[?#].*)?$/i.exec(href || "");
+  if (!m) return null;
+  let slug = m[2];
+  try { slug = decodeURIComponent(slug); } catch { /* not encoded */ }
+  slug = slug.replace(/\.(?:html?|php)$/i, "");
+  const name = normWords(slug).replace(/ /g, "");
+  return { name: index.has(name) ? name : normWords(slug.replace(/-\d$/, "")).replace(/ /g, ""), lineup: /^line/i.test(m[1]) };
+}
+export function linkedActs(html, index) {
+  const slugs = [...markupOnly(html).matchAll(LINK)].map(l => slugOf(hrefOf(l[1]), index)).filter(Boolean);
+  const under = new Set(slugs.filter(s => s.lineup).map(s => s.name));
+  const acts = [...under].filter(n => index.has(n) && !index.labels?.has(n)).length;
+  const bill = acts >= 3 && acts * 2 >= under.size;
+  const days = new Set(slugs.map(s => s.name).filter(n => CALENDAR.test(n)));
+  return new Set(slugs.filter(s => index.has(s.name) && (s.lineup ? bill && !index.labels?.has(s.name) : !BUTTONS.has(s.name) && !(CALENDAR.test(s.name) && days.size > 1))).map(s => s.name));
 }
 
-// Every known name the page prints, by registry name, sorted.
-export function knownHits(html, index) {
-  const out = new Set();
+// Every known name the page bills, by registry name, sorted; and `unclear`, the
+// one-word names it prints where they may be an act or only a word.
+export const knownHits = (html, index) => readNames(html, index).hits;
+export function readNames(html, index, linked = linkedActs(html, index)) {
+  const out = new Set(), page = { linked, unclear: new Set() };
   const tagged = taggedBlocks(html).filter(b => normWords(b.text)), blocks = tagged.map(b => b.text);
-  const page = { linked: linkedActs(html, index), calendar: new Set(blocks.flatMap(b => b.split(EDGE)).map(normWords).filter(w => CALENDAR.test(w))) };
+  const label = w => !!index.labels?.has(w);
+  const untimed = b => normWords(b.replace(CLOCK, " "));
   // A block that is one word and nothing else is judged by the blocks around it.
-  // "HEALTH (LIVE)" is one such word, "April 25" is not.
+  // "HEALTH (LIVE)" and "21:00 HEALTH" are such words, "April 25" is not.
   const lone = blocks.map(b => {
-    const w = normWords(b), bare = /\d/.test(w) ? w : w.replace(SET, "").split(" ").filter(x => !LABEL.test(x)).join(" ");
-    return index.labels?.has(bare) ? bare : index.has(w) && !w.includes(" ") ? w : null;
+    const w = normWords(b), t = untimed(b), bare = /\d/.test(t) ? t : t.replace(SET, "").split(" ").filter(x => !LABEL.test(x)).join(" ");
+    return label(bare) ? bare : label(t) ? t : index.has(w) && !w.includes(" ") ? w : null;
   });
   const hits = blocks.map((b, i) => lone[i] ? new Set() : blockHits(b, index, page));
-  const isAct = i => hits[i].size > 0 || (lone[i] && !index.labels?.has(lone[i]));
-  const byTag = new Map(), byKind = new Map();
-  const place = (map, key, i) => { if (!map.has(key)) map.set(key, []); return map.get(key).push(i) - 1; };
-  tagged.forEach((b, i) => { b.t = place(byTag, b.tag, i); b.k = place(byKind, b.kind, i); });
-  const billed = i => {
-    const w = lone[i], b = tagged[i];
-    if (page.linked.has(w)) return true;
-    if (index.labels?.has(w)) { // a label: between acts in the same markup, once on the page
-      const peers = byKind.get(b.kind), near = [peers[b.k - 1], peers[b.k + 1]].filter(j => j !== undefined);
-      return near.length > 0 && near.every(isAct) && peers.filter(isAct).length > 1 && lone.filter(x => x === w).length === 1
-        && !(CALENDAR.test(w) && [...page.calendar].some(c => c !== w));
-    }
-    const peers = byTag.get(b.tag); // any other word: another act near it under the same tag
-    if (peers.length === 1) return !/^h\d$/.test(b.tag);
-    return peers.slice(Math.max(0, b.t - 8), b.t + 9).some(j => lone[j] !== w && isAct(j));
-  };
-  blocks.forEach((block, i) => {
-    if (lone[i] && billed(i)) hits[i].add(index.get(lone[i]));
+  const isAct = i => hits[i].size > 0 || (lone[i] && !label(lone[i]));
+  const groups = new Map(), tags = new Map();
+  const put = (map, key, i) => { if (!map.has(key)) map.set(key, []); map.get(key).push(i); };
+  tagged.forEach((b, i) => {
+    put(tags, b.tag, i);
+    if (untimed(b.text).split(" ").some(w => w && (!LABEL.test(w) || label(w)))) put(groups, b.group, i); // not a time or a stage alone
   });
+  const acts = new Map([...tags].map(([tag, at]) => [tag, new Set(at.filter(isAct).map(i => lone[i] || i))]));
+  const billed = i => {
+    const w = lone[i], { tag, group } = tagged[i];
+    if (page.linked.has(w)) return true;
+    if (label(w)) { // among the acts of its own list, or between acts under the same tag
+      const at = groups.get(group), k = at.indexOf(i), inList = tag === "li", day = CALENDAR.test(w);
+      const before = at.slice(Math.max(0, k - 3), k).some(isAct), after = at.slice(k + 1, k + 4).some(isAct);
+      return at.filter(j => lone[j] === w).length === 1 && at.filter(isAct).length > 1
+        && !(day && tagged.some((b, j) => b.group === group && j !== i && CALENDAR.test(normWords(b.text))))
+        && (inList ? before || (after && !day) : before && after && !BUTTONS.has(w));
+    }
+    // Any other word: another act under the same tag, or no other text under it. A
+    // heading right over a bill may be a stage ("Nebula"), and one over a text a topic.
+    const heading = /^h\d$/.test(tag), others = acts.get(tag).size > (acts.get(tag).has(w) ? 1 : 0);
+    if (heading) return others && !(i + 1 < blocks.length && tagged[i + 1].tag !== tag && isAct(i + 1));
+    return others || tags.get(tag).length === 1;
+  };
+  blocks.forEach((_, i) => { if (lone[i]) (billed(i) ? hits[i] : page.unclear).add(index.get(lone[i])); });
   blocks.forEach((block, i) => {
     for (const h of hits[i]) out.add(h);
     // A name printed over two elements: "Charlotte" above "de Witte".
@@ -269,7 +294,8 @@ export function knownHits(html, index) {
   });
   // "The Martinez Brothers" is also the act some bills print without the "The".
   for (const h of [...out]) { const n = normWords(h); if (/^the \S+ \S/.test(n) && index.has(n.slice(4))) out.add(index.get(n.slice(4))); }
-  return [...out].sort((a, b) => a.localeCompare(b));
+  const sorted = set => [...set].sort((a, b) => a.localeCompare(b));
+  return { hits: sorted(out), unclear: sorted(page.unclear).filter(n => !out.has(n)) };
 }
 
 // The page without the links of its own menus: the links inside <nav>, WordPress
@@ -277,10 +303,11 @@ export function knownHits(html, index) {
 // how a footer repeats the menu. Day Zero's menu links its Brazil edition,
 // "Milagres", and an act has that name. Only the link goes, never the name: a
 // Milagres on the bill of the same page is still read. A link to an artist's own
-// page (/artists/kaskade) stays, in the menu too: it says who it is. A full name is never dropped, nor is a
-// <nav> that is itself the bill: five or more links, at least half of them acts.
+// page (/artists/kaskade) stays, in the menu too: it says who it is. A full name is
+// never dropped, nor is a <nav> that is itself the bill: five or more links, at
+// least half of them acts.
 const ACT_PAGE = /\/(?:artists?|acts?|djs?|line-?up|performers?)\/[^/]+$/i;
-export function withoutMenuLinks(html, index) {
+export function withoutMenuLinks(html, index, linked = linkedActs(html, index)) {
   const key = (attrs, inner) => {
     const to = hrefOf(attrs)?.replace(/[?#].*$/, "").replace(/\/$/, "");
     return to && !ACT_PAGE.test(to) ? to + " " + normWords(visibleText(inner)) : null;
@@ -292,7 +319,8 @@ export function withoutMenuLinks(html, index) {
     if (acts >= 5 && acts * 2 >= links.length) return part;
     return part.replace(LINK, (whole, attrs, inner) => {
       if (/ /.test(normWords(act(inner) || ""))) return whole;
-      if (act(inner) && slugIs(hrefOf(attrs), normWords(visibleText(inner)))) return whole; // names its own artist page
+      const n = normWords(visibleText(inner));
+      if (linked.has(n) && slugOf(hrefOf(attrs), index)?.name === n) return whole; // names its own artist page
       menu.add(key(attrs, inner)); return "<br>";
     });
   };
@@ -384,14 +412,15 @@ export const READER = 2;
 // What one read of one page says.
 export function pageSignal(html, index, years) {
   const text = visibleText(html);
-  const hits = knownHits(withoutMenuLinks(withoutPlayers(html), index), index);
+  const body = withoutPlayers(html), linked = linkedActs(body, index);
+  const { hits, unclear } = readNames(withoutMenuLinks(body, index, linked), index, linked);
   const times = clockTimes(text);
   const words = normWords(text).split(" ").filter(Boolean).length;
   // Insomniac pages print the wall clock as a UTC epoch: its UTC date is the show date.
   const epochDays = [...new Set([...String(html).matchAll(/data-timestamp-start="(\d+)"/g)]
     .map(m => new Date(+m[1] * 1000).toISOString().slice(0, 10)))].sort().slice(0, 12);
   return {
-    reader: READER, hits, times: times.length,
+    reader: READER, hits, unclear, times: times.length,
     timesHash: times.length ? createHash("sha1").update(times.join(",")).digest("hex").slice(0, 12) : null,
     years: yearCounts(text, years),
     title: normWords(visibleText((/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html) || [])[1] || "")) || null,
@@ -472,10 +501,19 @@ export function compareSignals(ed, url, prev, cur) {
     // 2. Names added to / dropped from a lineup Plursky already has.
     const added = hitsNotInActs(fresh, ed.acts);
     if (added.length >= T.addedMin) ev.push({ type: "lineup-added", url, names: added });
-    const onBefore = actsOnPage(ed.acts, prev.hits), onNow = new Set(actsOnPage(ed.acts, cur.hits));
+    // An act still printed where it is no longer clear that it is billed was not dropped.
+    const onBefore = actsOnPage(ed.acts, prev.hits), onNow = new Set(actsOnPage(ed.acts, [...cur.hits, ...(cur.unclear || [])]));
     const dropped = onBefore.filter(a => !onNow.has(a));
     // A page that lost most of its names broke or moved; that is not a lineup change.
     if (sameRules && dropped.length && cur.hits.length >= prev.hits.length * 0.6) ev.push({ type: "lineup-dropped", url, names: dropped });
+  }
+
+  // A one-word name the page newly prints that may be an act or only a word: listed
+  // for a person to look at, never an alert.
+  if (sameRules && prev.unclear) {
+    const before = new Set([...prev.hits, ...prev.unclear]);
+    const unsure = hitsNotInActs((cur.unclear || []).filter(n => !before.has(n)), ed.acts);
+    if (unsure.length) ev.push({ type: "names-to-check", url, names: unsure });
   }
 
   // 3. Set times: a timetable appearing, or one already imported changing.
