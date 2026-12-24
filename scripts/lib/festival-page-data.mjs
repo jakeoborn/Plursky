@@ -6,6 +6,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { creditKeys } from '../historical/night-closers.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -288,6 +289,15 @@ export function stageProgrammingFor(id, root = ROOT) {
 // Past Festivals library (data/historical/editions) and the census
 // (data/historical/census), never written by hand, and only years BEFORE the
 // page's own, the same rule pastEditionsFor follows.
+// An act and every performer it credits; `solo` is the one performer the act's
+// own name stands for, when it is one act.
+function libraryActs(e) {
+  const credits = creditKeys(e);
+  return (e.artists || []).map(a => {
+    const own = a.performers?.length ? a.performers : a.key ? [a.key] : [];
+    return { name: a.name, performers: credits.get(a.id), solo: own.length === 1 ? own[0] : null };
+  });
+}
 const _editionsByFamily = new Map();
 function libraryEditions(root) {
   if (_editionsByFamily.has(root)) return _editionsByFamily.get(root);
@@ -297,7 +307,7 @@ function libraryEditions(root) {
     const e = JSON.parse(readFileSync(path.join(dir, f), 'utf8'));
     if (!e.festivalId || !Number.isInteger(e.year)) continue;
     if (!out.has(e.festivalId)) out.set(e.festivalId, []);
-    out.get(e.festivalId).push({ id: e.id, year: e.year, acts: (e.artists || []).map(a => ({ name: a.name, performers: a.performers?.length ? a.performers : a.key ? [a.key] : [] })) });
+    out.get(e.festivalId).push({ id: e.id, year: e.year, acts: libraryActs(e) });
   }
   _editionsByFamily.set(root, out);
   return out;
@@ -363,7 +373,7 @@ export function festivalStory(id, root = ROOT) {
   for (const e of eds) for (const a of e.acts) for (const k of a.performers) {
     if (!per.has(k)) per.set(k, { key: k, name: null, years: new Set() });
     const p = per.get(k);
-    if (a.performers.length === 1 && !p.name) p.name = a.name;
+    if (a.solo === k && !p.name) p.name = a.name;
     p.years.add(e.year);
   }
   const regulars = [...per.values()].filter(p => p.years.size >= 2)

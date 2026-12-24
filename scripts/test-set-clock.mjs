@@ -43,7 +43,9 @@ try {
     const startMs=_wallMs(cfg.dayDates[a.day],a.start,cfg.tz);
     const data=await _getTracklistForArtist(a.name,FEST);
     const at=ms=>_checkinTakenAt(cfg,ms);
-    const saved=cfg.setClocks;
+    // Read the shipped clocks before run() swaps in a fixture.
+    const shipped=Object.entries(window._DATA_SETS).flatMap(([f,d])=>Object.entries(d.config.setClocks||{}).map(([id,c])=>({id:f+'/'+id,ok:c.recordingMs>0})));
+    const saved=cfg.setClocks, lastMs=data.tracks[data.tracks.length-1].timeMs;
     const run=(clock,ms,td=data)=>{cfg.setClocks=clock?{[a.id]:clock}:undefined;const m=_matchSongAtTime(a,td,at(ms),FEST);return m&&{song:m.song,confidence:m.confidence};};
     // First documented cue at 0:45 (an undocumented intro before it).
     const lateFirst={...data,tracks:[{timeMs:45000,title:'FirstCue'},{timeMs:10*MIN,title:'Ten'}]};
@@ -64,6 +66,13 @@ try {
       // 0:20 into the recording, before the first documented cue (0:45): the
       // clock is right but no cue covers the photo, so never SYNCED.
       beforeFirstCue:run({...late,wallZeroMs:startMs},startMs+20000,lateFirst),
+      // The recording stops 3 min after its last cue. One second before the end
+      // is documented; at the end and after it nothing is, so never SYNCED.
+      insideEnd:run({...late,recordingMs:lastMs+3*MIN},startMs+7*MIN+lastMs+3*MIN-1000),
+      atEnd:run({...late,recordingMs:lastMs+3*MIN},startMs+7*MIN+lastMs+3*MIN),
+      pastEnd:run({...late,recordingMs:lastMs+3*MIN},startMs+7*MIN+lastMs+4*MIN),
+      noLength:run(late,startMs+7*MIN+lastMs+4*MIN),
+      shipped,
       label:_songConfidenceLabel('synced'),
       activeHasNoClock:!(window.FESTIVAL_CONFIG.setClocks&&window.FESTIVAL_CONFIG.setClocks[a.id]),
     };
@@ -78,9 +87,12 @@ try {
     if(!g||g.song!==song||g.confidence!==conf)problems.push(`${k}: got ${JSON.stringify(g)}, expected ${song} / ${conf}`);
   }
   if(r.beforeFirstCue&&r.beforeFirstCue.confidence==='synced')problems.push(`beforeFirstCue: a photo before the first documented cue was labelled SYNCED (${JSON.stringify(r.beforeFirstCue)})`);
+  for(const k of ['insideEnd','noLength'])if(!r[k]||r[k].confidence!=='synced')problems.push(`${k}: got ${JSON.stringify(r[k])}, expected SYNCED (still inside the documented recording)`);
+  for(const k of ['atEnd','pastEnd'])if(r[k]&&r[k].confidence==='synced')problems.push(`${k}: a photo after the recording ended was labelled SYNCED (${JSON.stringify(r[k])})`);
+  if(!r.shipped.length||r.shipped.some(c=>!c.ok))problems.push(`every shipped clock needs recordingMs: ${JSON.stringify(r.shipped)}`);
   if(r.earlyNoClock!==null)problems.push(`earlyNoClock: got ${JSON.stringify(r.earlyNoClock)}, expected null (no clock, before the scheduled start)`);
   if(r.label!=='SYNCED')problems.push(`label for "synced" reads ${r.label}, must read SYNCED`);
   if(!r.activeHasNoClock)problems.push('the clock leaked into the ACTIVE festival config');
   if(problems.length){console.error(`✗ set clock [${r.artist}]:\n  `+problems.join('\n  '));process.exit(1);}
-  console.log(`✓ set clock: a measured clock re-places cues (SYNCED), and it is ignored for another recording, near a cue, before 0:00 and when absent (8 cases, ${r.artist})`);
+  console.log(`✓ set clock: a measured clock re-places cues (SYNCED), and it is ignored for another recording, near a cue, before 0:00, after the recording ends and when absent (12 cases, ${r.artist})`);
 } finally {server.kill('SIGTERM');}

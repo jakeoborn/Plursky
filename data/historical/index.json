@@ -2783,7 +2783,12 @@
    "name": "Beyond Wonderland SoCal 2024",
    "year": 2024,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "tryhumble.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -2797,14 +2802,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 118,
-    "sets": 0
+    "stages": 6,
+    "artists": 120,
+    "sets": 108,
+    "billedOnly": 12
    },
    "top": [
-    "SLANDER",
-    "Subtronics",
-    "Alesso"
+    "Alesso",
+    "Zeds Dead",
+    "Coone"
    ]
   },
   {
@@ -4480,9 +4486,9 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 95,
+    "artists": 94,
     "sets": 90,
-    "billedOnly": 5
+    "billedOnly": 4
    },
    "top": [
     "ODESZA",
@@ -6163,7 +6169,12 @@
    "name": "Creamfields 2019",
    "year": 2019,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -6187,14 +6198,15 @@
     }
    ],
    "counts": {
-    "stages": 29,
-    "artists": 266,
-    "sets": 0
+    "stages": 17,
+    "artists": 260,
+    "sets": 263,
+    "billedOnly": 6
    },
    "top": [
-    "Above & Beyond",
-    "Dillon Francis",
-    "Tiësto"
+    "Tiesto",
+    "Afrojack",
+    "Martin Garrix"
    ]
   },
   {
@@ -6245,7 +6257,12 @@
    "name": "Creamfields 2017",
    "year": 2017,
    "timezone": "Europe/London",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -6269,14 +6286,15 @@
     }
    ],
    "counts": {
-    "stages": 27,
-    "artists": 250,
-    "sets": 0
+    "stages": 13,
+    "artists": 258,
+    "sets": 238,
+    "billedOnly": 27
    },
    "top": [
-    "Above & Beyond",
-    "Nicky Romero",
-    "Dillon Francis"
+    "Armin Van Buuren",
+    "Tiesto",
+    "Martin Garrix"
    ]
   },
   {
@@ -11134,9 +11152,8 @@
    ],
    "counts": {
     "stages": 6,
-    "artists": 117,
-    "sets": 114,
-    "billedOnly": 3
+    "artists": 114,
+    "sets": 114
    },
    "top": [
     "Alesso",
@@ -18823,9 +18840,9 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 56,
+    "artists": 55,
     "sets": 52,
-    "billedOnly": 4
+    "billedOnly": 3
    },
    "top": [
     "The Strokes",
@@ -19144,7 +19161,12 @@
    "name": "Lollapalooza Brasil 2019",
    "year": 2019,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19164,13 +19186,14 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 70,
-    "sets": 0
+    "artists": 72,
+    "sets": 70,
+    "billedOnly": 2
    },
    "top": [
-    "ZHU",
-    "RL Grime",
-    "ODESZA"
+    "Arctic Monkeys",
+    "Kings of Leon",
+    "Sam Smith"
    ]
   },
   {
@@ -24594,9 +24617,9 @@
    ],
    "counts": {
     "stages": 16,
-    "artists": 217,
+    "artists": 216,
     "sets": 240,
-    "billedOnly": 6
+    "billedOnly": 5
    },
    "top": [
     "Jamie XX",
@@ -26478,8 +26501,8 @@
    ],
    "counts": {
     "stages": 13,
-    "artists": 259,
-    "sets": 273
+    "artists": 257,
+    "sets": 271
    },
    "top": [
     "Gryffin",
@@ -28198,9 +28221,9 @@
    ],
    "counts": {
     "stages": 21,
-    "artists": 468,
+    "artists": 466,
     "sets": 606,
-    "billedOnly": 3
+    "billedOnly": 1
    },
    "top": [
     "Martin Garrix",
@@ -28215,10 +28238,10 @@
    "name": "Sziget 2018",
    "year": 2018,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "eFestivals",
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -28256,22 +28279,18 @@
      "day": 7,
      "date": "2018-08-14",
      "label": "Tuesday"
-    },
-    {
-     "day": 8,
-     "date": "2018-08-15",
-     "label": "Wednesday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 187,
-    "sets": 0
+    "stages": 23,
+    "artists": 611,
+    "sets": 739,
+    "billedOnly": 5
    },
    "top": [
-    "Kendrick Lamar",
-    "Mumford & Sons",
-    "Above & Beyond"
+    "Above & Beyond",
+    "The Martinez Brothers",
+    "Borgore"
    ]
   },
   {
@@ -28747,7 +28766,7 @@
    "top": [
     "Tsubi",
     "The Wailers",
-    "Sikztah"
+    "Hot X"
    ]
   },
   {
@@ -30057,9 +30076,9 @@
    ],
    "counts": {
     "stages": 14,
-    "artists": 139,
+    "artists": 138,
     "sets": 148,
-    "billedOnly": 5
+    "billedOnly": 4
    },
    "top": [
     "Armin van Buuren",
@@ -31739,9 +31758,9 @@
    ],
    "counts": {
     "stages": 10,
-    "artists": 169,
+    "artists": 168,
     "sets": 169,
-    "billedOnly": 9
+    "billedOnly": 8
    },
    "top": [
     "Armin van Buuren",
@@ -32225,7 +32244,12 @@
    "name": "Untold 2024",
    "year": 2024,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "fan_timetable",
+    "name": "Clashfinder (fan-made)",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -32250,13 +32274,14 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 225,
-    "sets": 0
+    "artists": 227,
+    "sets": 236,
+    "billedOnly": 1
    },
    "top": [
-    "FISHER",
-    "SWEDISH HOUSE MAFIA",
-    "SAM SMITH"
+    "Steve Aoki",
+    "Martin Garrix",
+    "Dimitri Vegas & Like Mike"
    ]
   },
   {

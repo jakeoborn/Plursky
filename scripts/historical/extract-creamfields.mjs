@@ -3,7 +3,7 @@
 // (creamfields-artists.mjs), read from the Wayback Machine, as a LINEUP: who
 // plays which day, and on which stage where the page pairs them. No times.
 //
-//   node scripts/historical/extract-creamfields.mjs creamfields-2017 …
+//   node scripts/historical/extract-creamfields.mjs creamfields-2018 …
 //
 // The page names each act's days as weekdays and prints no date. A capture
 // proves the edition by its title ("[cinch presents] Creamfields <year> |
@@ -30,7 +30,7 @@ import { parseCreamfieldsArtists, creamfieldsRows } from "./creamfields-artists.
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const CENSUS = "data/historical/census/coverage-2010-2026.tsv";
 export const CREAMFIELDS_URL = "http://www.creamfields.com/artists";
-export const CREAMFIELDS_EDITIONS = ["creamfields-2017", "creamfields-2018", "creamfields-2019", "creamfields-2021"];
+export const CREAMFIELDS_EDITIONS = ["creamfields-2018", "creamfields-2021"];
 export const WINDOW_DAYS = 7;
 
 // The census row for a family and year: { lifecycle, dates: [first, last], evidence_url }.

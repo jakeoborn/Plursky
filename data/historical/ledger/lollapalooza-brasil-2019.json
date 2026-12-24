@@ -1,60 +1,78 @@
 {
   "id": "lollapalooza-brasil-2019",
-  "method": "official_lineup_html",
-  "format": "lollabr-grid",
-  "official": "https://www.lollapaloozabr.com/lineup-2019/",
-  "window": [
-    "20190101",
-    "20190407"
-  ],
-  "chosen": "20190405144206",
-  "archivedUrl": "https://web.archive.org/web/20190405144206/https://www.lollapaloozabr.com/lineup-2019/",
-  "sha256": "50a42bc75f3f182ab88a7b909790bbec99ba2cce2b40b32a5a1044c40b0ab105",
-  "title": "LineUp-2019 – Lollapalooza Brasil",
-  "relayedVia": "firecrawl",
-  "stageOrder": [
-    "Palco Budweiser",
-    "Palco Onix",
-    "Palco Adidas",
-    "Perry’s by Doritos"
-  ],
-  "timesNotKept": "the grid prints each block's range; a lineup edition keeps no times",
-  "considered": [
-    {
-      "captureTimestamp": "20190111031217",
-      "notFiled": "relay: capture 20190111031217 of https://www.lollapaloozabr.com/lineup-2019/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20190322142821",
-      "notFiled": "relay: capture 20190322142821 of https://www.lollapaloozabr.com/lineup-2019/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20190405144206",
-      "archivedUrl": "https://web.archive.org/web/20190405144206/https://www.lollapaloozabr.com/lineup-2019/",
-      "sha256": "50a42bc75f3f182ab88a7b909790bbec99ba2cce2b40b32a5a1044c40b0ab105",
-      "bytes": 568275,
-      "via": "firecrawl",
-      "title": "LineUp-2019 – Lollapalooza Brasil",
-      "valid": true,
-      "days": [
-        "Friday 5 April 2019",
-        "Saturday 6 April 2019",
-        "Sunday 7 April 2019"
-      ],
-      "printed": {
-        "dates": "sexta-feira abr 5th | sábado abr 6th | domingo abr 7th",
-        "lists": [
-          "sexta-feira abr 5th",
-          "sábado abr 6th",
-          "domingo abr 7th"
-        ]
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/lollapaloozabrasil2019/",
+    "title": "Lollapalooza Brasil 2019 Line-Up",
+    "publisher": "Clashfinder (fan-made)",
+    "edited": "2019-03-18",
+    "fetchedAt": "2026-12-11",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "22c51836252064259c2744d47306f346059d25188ac1c2b7a17d108ef1cd1ad5",
+    "bytes": 4968
+  },
+  "printed": {
+    "title": "Lollapalooza Brasil 2019",
+    "days": [
+      "Friday 5th April",
+      "Saturday 6th April",
+      "Sunday 7th April"
+    ],
+    "clock": "24-hour"
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2019,
+    "lifecycle": "occurred",
+    "dates": "2019-04-05..2019-04-07",
+    "evidence": "https://www.tenhomaisdiscosqueamigos.com/2019/04/08/lollapalooza-brasil-2019-publico/",
+    "published": "2019-04-08"
+  },
+  "note": "70 sets on 4 stages.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "lollapaloozabr.com",
+        "url": "https://web.archive.org/web/20190405144206/https://www.lollapaloozabr.com/lineup-2019/",
+        "title": "LineUp-2019 – Lollapalooza Brasil",
+        "publisher": "lollapaloozabr.com",
+        "archivedAt": "2019-04-05",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "50a42bc75f3f182ab88a7b909790bbec99ba2cce2b40b32a5a1044c40b0ab105"
       },
-      "billings": 70
-    }
+      "dates": "2019-04-05..2019-04-07",
+      "sheetSha256": "64e8b629685e709edff3589f014de15c432b7b4c6e4e1c530b12aebfdf29baaa"
+    },
+    "acts": [
+      {
+        "billing": "E a terra nunca me pareceu tão distante",
+        "day": 3
+      },
+      {
+        "billing": "TWENTY ØNE PILØTS",
+        "day": 3
+      }
+    ]
+  },
+  "verified": {
+    "billings": 70,
+    "inSourceText": true,
+    "sets": 70
+  },
+  "stageOrder": [
+    "Budweiser",
+    "Onix",
+    "Adidas",
+    "Perry’s",
+    "No set time found"
   ],
   "dropped": []
 }

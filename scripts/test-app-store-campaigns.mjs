@@ -59,7 +59,7 @@ for (const [dir, ct] of [['artists', 'web-artist'], ['genres', 'web-genre']]) {
   check(subs.length >= (dir === 'artists' ? 1000 : 10), `found ${subs.length} ${dir} pages (the scan broke?)`);
   for (const s of subs) pages.push([`${dir}/${s}/index.html`, ct, 1]);
 }
-pages.push(['welcome/index.html', 'web-welcome', 3], ['404.html', 'web-404', 2], ['plan.html', 'plan-share', 1]);
+pages.push(['f/index.html', 'web-festivals', 2], ['welcome/index.html', 'web-welcome', 3], ['404.html', 'web-404', 2], ['plan.html', 'plan-share', 1]);
 
 let clean = 0;
 const bad = [];
@@ -94,4 +94,4 @@ let longCaught = false; try { appStoreHref(`web-fest-${'x'.repeat(32)}`); } catc
 check(longCaught, 'mutant "41-character campaign" must be caught'); if (longCaught) caught++;
 
 if (failed) { console.log(`✗ App Store campaigns: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, artists, genres, welcome, 404, plan; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);
+console.log(`  ✓ App Store campaigns: ${checks} checks (${pages.length} pages: ${fests.length} festivals by id, the /f/ hub, artists, genres, welcome, 404, plan; pt ${APP_STORE_PT}; ${caught}/${MUTANTS.length + 1} mutants caught)`);

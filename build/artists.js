@@ -652,6 +652,7 @@ function _ArtistBillingsSheet({
 }
 var _crYear = (x, fests) => (x[2] || "").slice(0, 4) || String(fests[x[1]].year || "");
 var _crTime = t => t && typeof fmt12 === "function" ? fmt12(t) : t;
+var _crWhen = x => x[4] ? _crTime(x[4]) : x[15] ? `on a bill from ${_crTime(x[15])}` : x[15] === 0 ? "published times differ" : "time TBA";
 function _crPublished(ymd) {
   try {
     return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", {
@@ -771,7 +772,7 @@ function _CareerNode({
     closing = x[8] === true,
     timed = !!x[4],
     split = timed && _crIsPartnerRole(x) && x[10].length > 0;
-  var label = [fests[x[1]].name, x[3] || "stage TBA", timed ? _crTime(x[4]) : "time TBA", main && "main stage", closing && "closed the stage", split && "B2B"].filter(Boolean).join(", ");
+  var label = [fests[x[1]].name, x[3] || "stage TBA", _crWhen(x), main && "main stage", closing && "closed the stage", split && "B2B"].filter(Boolean).join(", ");
   return React.createElement("svg", {
     "data-ladder-node": true,
     "data-billings": x[0],
@@ -940,7 +941,7 @@ function _CareerLadder({
     cy: "10",
     r: "4",
     fill: "var(--ink-3)"
-  })), "time TBA"), all.some(x => x[9] === true) && React.createElement("span", {
+  })), "no set time"), all.some(x => x[9] === true) && React.createElement("span", {
     style: {
       color: "var(--signal-ink)"
     }
@@ -1103,7 +1104,7 @@ function ArtistCareer({
       live = x[13];
     var can = live && f.id === festivalId && live !== artistId || !live;
     var when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
-    var line = [when, x[3] || "stage TBA", x[4] ? _crTime(x[4]) : "time TBA", x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
+    var line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
     var with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     var body = React.createElement("span", {
       style: {

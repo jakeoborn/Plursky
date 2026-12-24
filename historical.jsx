@@ -1156,7 +1156,9 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
     const artist = Object.fromEntries(e.artists.map(a => [a.id, a]));
     const stage = Object.fromEntries(e.stages.map(s => [s.id, s]));
     // Untimed sets keep the order the page printed them in, after any timed ones.
-    const byTime = (a, b) => a.start == null || b.start == null ? (a.start == null) - (b.start == null) : _histMinutes(a.start, e.rolloverHour) - _histMinutes(b.start, e.rolloverHour);
+    // An act on a shared bill sorts by when the bill starts.
+    const at = s => s.start ?? s.billStart ?? null;
+    const byTime = (a, b) => at(a) == null || at(b) == null ? (at(a) == null) - (at(b) == null) : _histMinutes(at(a), e.rolloverHour) - _histMinutes(at(b), e.rolloverHour);
     return { artist, stage, byTime };
   }, [e]);
 
@@ -1167,7 +1169,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   );
 
   const query = _histFold(q.trim());
-  const time = s => s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
+  const time = s => s.billStart ? `Bill from ${fmt12(s.billStart)}` : s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
   // The edition's dated notes that bear on what is on screen: edition-wide
   // ones always, a day's own only on that day (all of them while searching).
   const notes = (e?.notes || []).filter(n => !n.days || query || n.days.includes(day));
@@ -1175,11 +1177,13 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   // on every day, so a missing stage never reads as "nothing played there".
   const missing = e?.coverage?.missing || [];
   if (missing.length) notes.unshift({ asOf: e.coverage.asOf, text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.` });
+  if (e?.partial) notes.unshift(e.partial);
+  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ asOf: e.provenance?.source?.fetchedAt, text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act." });
   const noteBlock = notes.length > 0 && (
     <div data-edition-notes style={{ margin: "8px 0 4px", display: "grid", gap: 6 }}>
       {notes.map((n, i) => (
         <p key={i} style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
-          {n.text} <span style={{ color: "var(--text-3)" }}>(noted {_histDate(n.asOf, { month: "short", day: "numeric", year: "numeric" })})</span>
+          {n.text}{n.report && <> <a href={n.report} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)" }}>{n.report.split("/")[2].replace(/^www\./, "")}</a></>} <span style={{ color: "var(--text-3)" }}>(noted {_histDate(n.asOf, { month: "short", day: "numeric", year: "numeric" })})</span>
         </p>
       ))}
     </div>

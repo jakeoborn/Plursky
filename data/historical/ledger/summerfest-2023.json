@@ -74,5 +74,24 @@
     "Northwestern Mutual Community Park",
     "UScellular Connection Stage"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 7,
+      "stage": "American Family Insurance Amphitheater",
+      "start": "19:30",
+      "end": null,
+      "billing": "Jimmy Buffett",
+      "category": "did-not-play",
+      "reason": "Canceled before the show. Organizer statement of July 2, 2023 (tmj4.com, July 3) and Milwaukee Record's updated schedule: Yung Gravy played July 6 in place of Jimmy Buffett; Benson Boone and The Moss opened July 8 in place of AJR."
+    },
+    {
+      "day": 9,
+      "stage": "American Family Insurance Amphitheater",
+      "start": "19:00",
+      "end": null,
+      "billing": "AJR",
+      "category": "did-not-play",
+      "reason": "Canceled before the show. Organizer statement of July 2, 2023 (tmj4.com, July 3) and Milwaukee Record's updated schedule: Yung Gravy played July 6 in place of Jimmy Buffett; Benson Boone and The Moss opened July 8 in place of AJR."
+    }
+  ]
 }

@@ -33,6 +33,10 @@
     "published": "2017-04-03"
   },
   "note": "103 sets on 4 stages.",
+  "billingSpellings": {
+    "Criollo": "Criolo"
+  },
+  "billingSpellingsWhy": "The timetable prints \"Criollo\" for the act the lineup bills as Criolo.",
   "billedWithoutTime": {
     "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
     "lineup": {
@@ -60,10 +64,6 @@
       {
         "billing": "DJ Paul",
         "day": 1
-      },
-      {
-        "billing": "Criolo",
-        "day": 2
       },
       {
         "billing": "Oliver Heldens",

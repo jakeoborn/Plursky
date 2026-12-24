@@ -248,6 +248,12 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   for (const n of e.notes || []) {
     if (!DAY.test(n.asOf || "")) p.push(`${e.id}: a note has no asOf date`);
     if (!n.text) p.push(`${e.id}: a note has no text`);
+    // An unofficial edition's note may cite the published report it rests on.
+    if (n.report && !n.source && e.provenance?.extractionMethod === SCHEDULE_METHOD) {
+      if (!/^https:\/\/[^\s/]+\/\S+$/.test(n.report)) p.push(`${e.id}: a note's report is not a full https link`);
+      for (const d of n.days || []) if (!e.days.some(x => x.day === d)) p.push(`${e.id}: a note names day ${d}, which the edition does not have`);
+      continue;
+    }
     const ts = officialArchive(n.source, e.festivalId, e.year, p, `${e.id} note`);
     if (ts && !(ts.startsWith(String(e.year)) || ts.startsWith(String(e.year + 1)))) p.push(`${e.id}: note source ${ts} is not from ${e.year} or the year after`);
     for (const d of n.days || []) if (!e.days.some(x => x.day === d)) p.push(`${e.id}: a note names day ${d}, which the edition does not have`);
@@ -350,6 +356,8 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   // selected_stages: the official schedule had stages that are not imported.
   // The registry names each one and the days it ran; a stage named missing
   // must have no set on those days, so adding its data forces the label off.
+  if (JSON.stringify(e.partial || null) !== JSON.stringify(meta.partial || null)) p.push(`${e.id}: the partial note differs from the edition registry`);
+  if (e.partial && (!DAY.test(e.partial.asOf || "") || !e.partial.text)) p.push(`${e.id}: the partial note needs an asOf date and a text`);
   if (JSON.stringify(e.coverage || null) !== JSON.stringify(meta.coverage || null)) p.push(`${e.id}: coverage differs from the edition registry`);
   if ((e.completeness === "selected_stages") !== !!e.coverage?.missing?.length) p.push(`${e.id}: selected_stages needs a coverage.missing list, and only selected_stages may carry one`);
   if (e.coverage) {
@@ -412,6 +420,14 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     if (!Number.isInteger(s.day) || s.day < 1 || s.day > e.days.length) p.push(`${tag}: day ${s.day} is not an edition day`);
     if (!stageIds.has(s.stageId)) p.push(`${tag}: unknown stage ${s.stageId}`);
     if (!artistIds.has(s.artistId)) p.push(`${tag}: unknown artist ${s.artistId}`);
+    // A set's own credits: only where a fan timetable's ruling reads the
+    // billing differently from the act's name (build-editions.mjs settleCredits).
+    if ("performers" in s) {
+      const own = e.artists.find(a => a.id === s.artistId)?.performers || [];
+      if (e.provenance?.extractionMethod !== SCHEDULE_METHOD) p.push(`${tag}: a set carries its own credits outside an unofficial schedule`);
+      if (!Array.isArray(s.performers) || !s.performers.length || s.performers.some(k => typeof k !== "string" || !k)) p.push(`${tag}: a set's own credits must name at least one performer`);
+      else if (s.performers.join("+") === own.join("+")) p.push(`${tag}: a set repeats its act's credits`);
+    }
     // A billed act the timetable source never placed: kept from the official
     // lineup with no time and no real stage, never a guessed one.
     if (s.billedOnly) {
@@ -428,6 +444,30 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
       slots.add(k); used.add(s.artistId);
       continue;
     }
+    // An act on a bill the registry marks unconfirmed (published schedules
+    // disagree): no time and no bill start.
+    const unsure = (EDITIONS[e.id]?.sharedBills?.unconfirmed || []).some(u => u.day === s.day && s.id.includes(`:${u.start.replace(":", "")}:`)) && EDITIONS[e.id].sharedBills.stages.includes(stageName.get(s.stageId));
+    if (unsure || s.timeUnconfirmed) {
+      if (!unsure || !s.timeUnconfirmed) p.push(`${tag}: the unconfirmed time differs from the registry`);
+      if (s.start !== null || s.end !== null || s.openEnd || s.billStart !== undefined) p.push(`${tag}: an unconfirmed act carries a time`);
+      const k = `${s.day}|${s.stageId}|unconfirmed|${s.artistId}`;
+      if (slots.has(k)) p.push(`${tag}: duplicate artist on an unconfirmed bill`);
+      slots.add(k); used.add(s.artistId);
+      continue;
+    }
+    // An act on a bill the source printed one time for: the bill's start, no
+    // time of its own, and at least one other act on the same bill.
+    if (s.billStart !== undefined) {
+      if (!(EDITIONS[e.id]?.sharedBills?.stages || []).includes(stageName.get(s.stageId))) p.push(`${tag}: a bill start on a stage the registry lists no shared bills for`);
+      if (!HHMM.test(s.billStart || "")) p.push(`${tag}: bill start "${s.billStart}" is blank or unparseable`);
+      if (s.start !== null || s.end !== null || s.openEnd) p.push(`${tag}: an act on a shared bill carries its own time`);
+      if (!e.sets.some(o => o !== s && o.day === s.day && o.stageId === s.stageId && o.billStart === s.billStart)) p.push(`${tag}: a shared bill with one act`);
+      const k = `${s.day}|${s.stageId}|bill ${s.billStart}|${s.artistId}`;
+      if (slots.has(k)) p.push(`${tag}: duplicate artist on a shared bill`);
+      slots.add(k); used.add(s.artistId);
+      continue;
+    }
+    if ((EDITIONS[e.id]?.sharedBills?.stages || []).includes(stageName.get(s.stageId)) && s.start && e.sets.some(o => o !== s && o.day === s.day && o.stageId === s.stageId && (o.start === s.start || o.billStart === s.start))) p.push(`${tag}: a shared bill's start is given as the act's own`);
     if (!HHMM.test(s.start || "")) { p.push(`${tag}: start "${s.start}" is blank or unparseable`); continue; }
     if (s.end == null) { if (!s.openEnd) p.push(`${tag}: end is blank and the row is not marked as printed open-ended`); }
     else if (!HHMM.test(s.end)) p.push(`${tag}: end "${s.end}" unparseable`);

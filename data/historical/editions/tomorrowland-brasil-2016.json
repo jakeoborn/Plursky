@@ -1164,14 +1164,6 @@
    ]
   },
   {
-   "id": "tomorrowland-brasil-2016:sickddlliz",
-   "name": "Sickddlliz",
-   "key": "sickddlliz",
-   "performers": [
-    "sickddlliz"
-   ]
-  },
-  {
    "id": "tomorrowland-brasil-2016:mc-stretch",
    "name": "Mc Stretch",
    "key": "mc-stretch",
@@ -2390,15 +2382,6 @@
    "end": "01:00"
   },
   {
-   "id": "tomorrowland-brasil-2016:d1:no-set-time-found:billed:sickddlliz",
-   "artistId": "tomorrowland-brasil-2016:sickddlliz",
-   "day": 1,
-   "stageId": "tomorrowland-brasil-2016:no-set-time-found",
-   "start": null,
-   "end": null,
-   "billedOnly": true
-  },
-  {
    "id": "tomorrowland-brasil-2016:d1:no-set-time-found:billed:mc-stretch",
    "artistId": "tomorrowland-brasil-2016:mc-stretch",
    "day": 1,
@@ -2472,7 +2455,7 @@
     "sha256": "088cbf07a5d08b9d3a0d62bf1608c8fe0af4c7c3b51ad2214fd70467ce6b2e65",
     "bytes": 4984
    },
-   "acts": 5
+   "acts": 4
   }
  }
 }
