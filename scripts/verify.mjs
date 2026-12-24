@@ -3243,6 +3243,18 @@ for (const [script, label] of [
     fail(`landing night failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// The web pages open on the same field. Same method: the pixels behind each line.
+{
+  console.log("▸ Night pages — text on the scenes, width and fonts on 13 page types");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-night-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`night pages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Item 6: festival list rows carry official art from the festival-art ledger
 // (or a tile in the festival's own accent) and a right-aligned state chip.
 {
