@@ -30,7 +30,7 @@ async function open(width, height, scheme, { reduced = true } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height }, serviceWorkers: 'block', colorScheme: scheme, reducedMotion: reduced ? 'reduce' : 'no-preference' });
   await wireVendor(ctx);
   await ctx.clock.setFixedTime(new Date('2026-12-24T18:00:00Z')); // a festival two days out leads the scene
-  await ctx.addInitScript(() => { localStorage.setItem('onboarded', 'v1'); localStorage.setItem('plursky_landing_migrated_v1', '1'); });
+  await ctx.addInitScript(() => { localStorage.setItem('onboarded', 'v1'); localStorage.setItem('battery_saver_mode', 'off'); localStorage.setItem('plursky_landing_migrated_v1', '1'); });
   const page = await ctx.newPage();
   page.on('pageerror', e => check(false, `page error: ${e.message}`));
   await page.goto(BASE, { waitUntil: 'domcontentloaded' });
@@ -93,6 +93,23 @@ async function behaviour() {
   check(String(await mix(1)) === '1,1', 'it ends at sunrise');
   check(await page.evaluate(() => [...document.querySelectorAll('.lp-sky img')].every(i => i.naturalWidth > 0)), 'all three hours load');
   check(await page.evaluate(() => { const b = document.querySelector('[data-np-step="gallery"]').getBoundingClientRect(); return document.elementFromPoint(b.x + 40, b.bottom - 80)?.closest('[data-np-step]')?.dataset.npStep; }) === 'gallery', 'a step on the scene can be tapped');
+  // Battery saver stops the film while the page is open, and gives it back.
+  await page.evaluate(() => setBatterySaverMode('on')); await page.waitForTimeout(150);
+  check(await page.$('.lp-sky video') === null, 'battery saver leaves the still picture');
+  await page.evaluate(() => setBatterySaverMode('off')); await page.waitForTimeout(150);
+  check(await page.$('.lp-sky video') !== null, 'the film returns when battery saver goes off');
+  // Under a notch: the picture starts at the very top, stays there, and ends with the scene.
+  await page.evaluate(() => document.documentElement.style.setProperty('--top-pad', '59px'));
+  const box = async px => page.evaluate(px => {
+    const n = document.querySelector('[data-landing-night]'); let sc = n.parentElement;
+    while (sc && !/(auto|scroll)/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+    sc.scrollTop = px < 0 ? n.offsetHeight - sc.clientHeight - px : px;
+    const s = document.querySelector('.lp-sky').getBoundingClientRect(), b = n.getBoundingClientRect();
+    return { top: Math.round(s.top - sc.getBoundingClientRect().top), over: Math.round(s.bottom - b.bottom), end: Math.round(b.bottom) };
+  }, px);
+  for (const px of [0, 700]) { const b = await box(px); check(b.top === 0, `with a notch, scrolled ${px}: the picture starts ${b.top}px from the top`); }
+  const past = await box(-500);
+  check(past.end < 500 && past.over <= 0, `past the scene the picture runs ${past.over}px over what follows (scene ends at ${past.end})`);
   await ctx.close();
   const still = await open(393, 852, 'dark');
   check(await still.page.$('.lp-sky video') === null, 'no film under Reduce Motion');

@@ -1353,13 +1353,17 @@ function LandingNight({
 }) {
   var ref = React.useRef(null);
   var film = React.useRef(null);
-  var [moving] = React.useState(() => {
+  var {
+    active: saving
+  } = useBatterySaver();
+  var [allowed] = React.useState(() => {
     try {
       return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData);
     } catch {
       return false;
     }
   });
+  var moving = allowed && !saving;
   React.useEffect(() => {
     var el = ref.current;
     if (!el) return;
@@ -1402,8 +1406,10 @@ function LandingNight({
     ref: ref,
     "data-landing-night": true
   }, React.createElement("div", {
-    className: "lp-sky",
+    className: "lp-frame",
     "aria-hidden": "true"
+  }, React.createElement("div", {
+    className: "lp-sky"
   }, moving && React.createElement("video", {
     ref: film,
     src: "./night-dusk.mp4",
@@ -1423,7 +1429,7 @@ function LandingNight({
     decoding: "async",
     loading: i ? "lazy" : "eager",
     fetchpriority: i ? "low" : "high"
-  }))), React.createElement("div", {
+  })))), React.createElement("div", {
     className: "lp-over"
   }, children));
 }

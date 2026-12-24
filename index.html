@@ -886,7 +886,9 @@
   /* One night: the pinned field and the type that scrolls over it. The
      picture is dark in both modes, so everything on it is chalk. */
   .lp-night{position:relative;--peak:0;--dawn:0;background:#0B1420;--np-ink:#F5F3ED;--np-ink-2:rgba(245,243,237,.86);--np-paper:#10181C;color:#F5F3ED;margin-top:calc(-1 * (var(--top-pad,0px) + 4px))}
-  .lp-sky{position:sticky;top:0;height:100vh;height:100dvh;margin-bottom:-100vh;margin-bottom:-100dvh;overflow:hidden;pointer-events:none}
+  /* The frame ends the picture with the scene; the offset undoes the scroller's own top padding, so it reaches under the status bar. */
+  .lp-frame{position:absolute;inset:0;pointer-events:none}
+  .lp-sky{position:sticky;top:calc(-1 * (var(--top-pad,0px) + 4px));height:100vh;height:100dvh;overflow:hidden;pointer-events:none}
   .lp-sky>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%}
   .lp-sky>video{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:60% 100%;opacity:0;transition:opacity .6s ease}
   .lp-sky>img:nth-last-of-type(2){z-index:2;opacity:var(--peak)}

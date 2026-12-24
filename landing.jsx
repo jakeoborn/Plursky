@@ -1092,10 +1092,13 @@ function _landingNightMix(t) {
 function LandingNight({ children }) {
   const ref = React.useRef(null);
   const film = React.useRef(null);
-  // The ribbons move only for people who have not asked for less motion or data.
-  const [moving] = React.useState(() => {
+  // The ribbons move only for people who have not asked for less motion or data,
+  // and never while the battery saver is on.
+  const { active: saving } = useBatterySaver();
+  const [allowed] = React.useState(() => {
     try { return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData); } catch { return false; }
   });
+  const moving = allowed && !saving;
   React.useEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -1122,10 +1125,10 @@ function LandingNight({ children }) {
   }, []);
   return (
     <div className="lp-night" ref={ref} data-landing-night>
-      <div className="lp-sky" aria-hidden="true">
+      <div className="lp-frame" aria-hidden="true"><div className="lp-sky">
         {moving && <video ref={film} src="./night-dusk.mp4" muted loop playsInline autoPlay preload="auto" disablePictureInPicture onPlaying={(e) => { e.currentTarget.style.opacity = 1; }} />}
         {LANDING_NIGHT.map((f, i) => <img key={f} src={`./${f}`} alt="" decoding="async" loading={i ? "lazy" : "eager"} fetchpriority={i ? "low" : "high"} />)}
-      </div>
+      </div></div>
       <div className="lp-over">{children}</div>
     </div>
   );
