@@ -4650,7 +4650,7 @@ function _imgFromBlob(blob) {
     img.src = url;
   });
 }
-function _drawCover(ctx, src, dx, dy, dw, dh) {
+function _drawCover(ctx, src, dx, dy, dw, dh, face = null) {
   var sW = src.width || src.videoWidth,
     sH = src.height || src.videoHeight;
   if (!sW || !sH) return;
@@ -4667,6 +4667,10 @@ function _drawCover(ctx, src, dx, dy, dw, dh) {
     sh = sw / r;
     sx = 0;
     sy = (sH - sh) / 2;
+  }
+  if (face) {
+    sx = Math.min(sW - sw, Math.max(0, (face[0] + face[2] / 2) * sW - sw / 2));
+    sy = Math.min(sH - sh, Math.max(0, (face[1] + face[3] / 2) * sH - sh * 0.38));
   }
   ctx.drawImage(src, sx, sy, sw, sh, dx, dy, dw, dh);
 }

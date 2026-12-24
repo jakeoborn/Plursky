@@ -214,6 +214,49 @@ for (const [label, built, artist = 'Test Artist'] of builtForRuntime) {
 }
 sandbox.window.PLURSKY_ARTIST_PHOTOS = {'test-artist':permanent};
 console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
+// The face-aware crop (Dec 2026): every measured face stays inside its avatar, worked out
+// from the CSS the app really emits, never from the crop code's own numbers.
+{
+  const { pickFace } = await import('./focus-artist-photos.mjs');
+  const { validatePhoto } = await import('./lib/artist-photo-ledger.mjs');
+  const repo = new URL('..', import.meta.url).pathname;
+  const ledger = JSON.parse(readFileSync(join(repo, 'data/artist-photos/ledger.json'), 'utf8'));
+  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;', c);
+  const pct = s => s.split(' ').map(v => parseFloat(v) / 100);
+  // Where a point of the image lands in a unit square box, 0..1 each way.
+  const lands = (rec, px, py) => {
+    const s = c.face(rec), ar = rec.face[4], W = Math.max(ar, 1), H = Math.max(1 / ar, 1);
+    const [ox, oy] = pct(s.objectPosition), z = s.transform ? +/scale\(([\d.]+)\)/.exec(s.transform)[1] : 1, [u, v] = s.transformOrigin ? pct(s.transformOrigin) : [0, 0];
+    const x = px * W - ox * (W - 1), y = py * H - oy * (H - 1);
+    assert.ok(z >= 1 && z <= 2.01, 'zoom stays between 1x and 2x');
+    return [(x - u) * z + u, (y - v) * z + v];
+  };
+  let measured = 0, groups = 0;
+  for (const r of ledger.filter(r => r.face)) {
+    const [x, y, w, h] = r.face, [cx, cy] = lands(r, x + w / 2, y + h / 2);
+    // The avatar is a circle: both ends of the box keep to it, so the outer members of a group are not cut off.
+    if (w * r.face[4] > h * 1.5) for (const px of [x + h / r.face[4] * 0.2, x + w - h / r.face[4] * 0.2]) {
+      const [ex, ey] = lands(r, px, y + h / 2); assert.ok(Math.hypot(ex - 0.5, ey - 0.5) <= 0.5, `${r.artist}: a member at the edge of the group is outside the round avatar`);
+      groups++;
+    }
+    assert.ok(cx > 0.1 && cx < 0.9 && cy > 0.1 && cy < 0.9, `${r.artist}: the face is outside its avatar (${cx.toFixed(2)}, ${cy.toFixed(2)})`);
+    measured++;
+  }
+  assert.ok(groups > 100, `groups measured: ${groups}`);
+  assert.ok(measured > ledger.length * 0.7, `most portraits carry a measured face (${measured} of ${ledger.length})`);
+  assert.equal(c.face(null), null); assert.equal(c.face({ url: 'x' }), null, 'no measured face keeps the fixed crop');
+  // One face wins over a distant bystander; a group is framed together; specks are ignored.
+  assert.deepEqual(pickFace([[0.4, 0.1, 0.2, 0.2], [0.9, 0.5, 0.05, 0.05]], 500, 500), [0.4, 0.1, 0.2, 0.2, 1]);
+  assert.deepEqual(pickFace([[0.1, 0.2, 0.2, 0.2], [0.6, 0.2, 0.2, 0.2]], 500, 500), [0.1, 0.2, 0.7, 0.2, 1]);
+  // Three too far apart for any two to share the circle: the one in the middle, not the largest at the edge.
+  assert.deepEqual(pickFace([[0, 0.2, 0.09, 0.2], [0.46, 0.2, 0.08, 0.2], [0.92, 0.2, 0.08, 0.2]], 1600, 800).slice(0, 2), [0.46, 0.2]);
+  // Two faces as wide apart as the square still fit a square, but not the circle: frame one, whole.
+  assert.deepEqual(pickFace([[0, 0, 0.1, 0.1], [0.84, 0, 0.1, 0.1]], 500, 500).slice(2, 4), [0.1, 0.1]);
+  assert.equal(pickFace([[0.5, 0.5, 0.01, 0.01]], 500, 500), null);
+  const any = ledger.find(r => r.face);
+  for (const face of [[0, 0, 1], [0.9, 0, 0.2, 0.1, 1], [0, 0, 0, 0.1, 1], ['0', 0, 0.1, 0.1, 1]]) assert.throws(() => validatePhoto({ ...any, face }, repo), /face box/);
+  console.log(`Artist photo crop: ${measured} measured faces land inside the avatar`);
+}
 // The shipped ledger and the SW precache agree: every hand-reviewed portrait
 // is on disk and in the versioned precache (so it is there offline before a
 // first online load), and the precache lists no portrait the ledger does not
@@ -229,7 +272,7 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   const assets = new Set(ledger.map(r => r.asset));
   assert.ok(ledger.length > 0 && precached.size > 0, 'ledger and precache both read');
   const missingFile = ledger.filter(r => !existsSync(join(repo, r.asset))).map(r => r.asset);
-  const pipeline = r => /^Commons pipeline/.test(r.reviewedBy || '');
+  const pipeline = r => /^(Commons|Artist site) pipeline/.test(r.reviewedBy || '');
   const notPrecached = ledger.filter(r => !pipeline(r) && !precached.has(r.asset)).map(r => r.asset);
   const orphans = [...precached].filter(p => !assets.has(p));
   assert.deepEqual(missingFile, [], `ledger assets missing on disk: ${missingFile.join(', ')}`);

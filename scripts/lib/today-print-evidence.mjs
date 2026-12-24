@@ -63,6 +63,11 @@ export async function fontEvidence(page, samplesWanted = PRINT_FONT_SAMPLES) {
 }
 
 export const faceEvidence = (page) => page.evaluate(() => {
+  // Upright: no transform, or a plain enlargement (one positive scale; no rotation, skew, flip or squash).
+  // The outer box alone cannot tell: a turned photo can still cover its face.
+  const upright = img => { const cs = getComputedStyle(img); if ((cs.rotate || 'none') !== 'none' || (cs.scale || 'none') !== 'none') return false;
+    if (cs.transform === 'none') return true; const m = /^matrix\(([^)]+)\)$/.exec(cs.transform); if (!m) return false;
+    const [x, b, c, y] = m[1].split(',').map(Number); return b === 0 && c === 0 && x >= 1 && Math.abs(x - y) < 0.001; };
   const ledger = window.PLURSKY_ARTIST_PHOTOS || {};
   const np = document.querySelector('[data-night-print]') || document;
   const vis = el => el.getClientRects().length > 0;
@@ -71,9 +76,17 @@ export const faceEvidence = (page) => page.evaluate(() => {
     const r = el.getBoundingClientRect(); const ir = img && img.getBoundingClientRect();
     const box = q => [Math.round(q.left), Math.round(q.top), Math.round(q.width), Math.round(q.height)];
     return { name, source: el.dataset.photoSource || '', src: img ? img.getAttribute('src') : null, rect: box(r), imgRect: ir ? box(ir) : null,
-      // the portrait sits inside its face: same box within 1px (a face that loses its containing block lets the img spill over the pair)
-      imgFits: !ir || ['left', 'top', 'width', 'height'].every(k => Math.abs(ir[k] - r[k]) <= 1),
-      loaded: !!img && img.complete && img.naturalWidth > 0, ledger: row ? { asset: row.url, author: row.author, license: row.license, sourceUrl: row.sourceUrl } : null };
+      // the portrait sits inside its face (a face that loses its containing block lets the img spill over the pair).
+      // A photo aimed at a small face is zoomed by a transform, so its drawn box is bigger: then its layout box must
+      // still be the face, the face must clip it, and it must cover the whole face.
+      zoomed: !!img && getComputedStyle(img).transform !== 'none',
+      imgFits: !ir || (upright(img) && (['left', 'top', 'width', 'height'].every(k => Math.abs(ir[k] - r[k]) <= 1)
+        || (img.offsetParent === el
+          && Math.abs(img.offsetWidth - r.width) <= 1 && Math.abs(img.offsetHeight - r.height) <= 1
+          && Math.abs(img.offsetLeft + el.clientLeft) <= 1 && Math.abs(img.offsetTop + el.clientTop) <= 1
+          && /^(hidden|clip)$/.test(getComputedStyle(el).overflowX) && /^(hidden|clip)$/.test(getComputedStyle(el).overflowY)
+          && ir.left <= r.left + 1 && ir.top <= r.top + 1 && ir.right >= r.right - 1 && ir.bottom >= r.bottom - 1))),
+      loaded: !!img && img.complete && img.naturalWidth > 0, ledger: row ? { asset: row.url, author: row.author, license: row.license, source: row.source, sourceUrl: row.sourceUrl } : null };
   });
   const pairs = [...np.querySelectorAll('.duo-avp[data-pair]')].filter(vis).map(p => {
     const [a, b] = [...p.querySelectorAll('.duo-av')].map(el => el.getBoundingClientRect());
@@ -87,6 +100,25 @@ export const faceEvidence = (page) => page.evaluate(() => {
   });
   return { faces, pairs };
 });
+
+// Failing examples, on a real zoomed portrait of the page under test: each of these still covers its face,
+// so only the upright rule can catch it. Returns what faceEvidence said for each (null: no zoomed portrait here).
+export const BAD_ZOOMS = ['scale(1.6) rotate(12deg)', 'scale(1.6) skewX(12deg)', 'scale(-1.6, 1.6)', 'scale(1.9, 1.5)', 'rotate(180deg)'];
+export const badZoomEvidence = async (page) => {
+  const pick = (await faceEvidence(page)).faces.findIndex(f => f.zoomed && f.imgFits);
+  if (pick < 0) return null;
+  const set = t => page.evaluate(([i, t]) => {
+    const np = document.querySelector('[data-night-print]') || document;
+    const img = [...np.querySelectorAll('.duo-av[data-face]')].filter(el => el.getClientRects().length > 0)[i].querySelector('img');
+    if (t) { img.dataset.was = img.getAttribute('style') || ''; img.style.transition = 'none'; img.style.transformOrigin = '50% 50%'; img.style.transform = t; }
+    // Put it back with transitions still off and let that style land: the page gives everything a
+    // 0.01ms transition under reduced motion, and a read during it would still see the turned photo.
+    else { const was = img.dataset.was; delete img.dataset.was; img.setAttribute('style', `${was};transition:none`); void getComputedStyle(img).transform; img.setAttribute('style', was); void getComputedStyle(img).transform; }
+  }, [pick, t]);
+  const out = [];
+  for (const t of BAD_ZOOMS) { await set(t); out.push({ t, passed: (await faceEvidence(page)).faces[pick].imgFits }); await set(null); }
+  return { out, restored: (await faceEvidence(page)).faces[pick].imgFits };
+};
 
 // Every ledger portrait a reachable lineup can show: solo acts by name, and
 // each half of a b2b billing (the artist screen shows one half at a time).
@@ -112,7 +144,7 @@ export const ledgerActs = (page) => page.evaluate(() => {
   // (reviewedBy "Commons pipeline: ...") covers the whole artist catalog,
   // past editions included, so only the ones a reachable lineup shows are
   // drawn here; the rest are checked by test-artist-photo-ledger.
-  const handReviewed = (r) => !/^Commons pipeline/.test(r.reviewedBy || '');
+  const handReviewed = (r) => !/^(Commons|Artist site) pipeline/.test(r.reviewedBy || '');
   return { acts: out, ledgerNames: Object.values(led).filter(handReviewed).map(r => r.artist) };
 });
 
