@@ -66663,9 +66663,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "19:05",
+  "end": "20:05",
   "printed": "A Hundred Drums B2B Zen Selekta",
   "setTag": null,
   "performers": [
@@ -66679,8 +66679,8 @@
    }
   ],
   "act": "a-hundred-drums-b2b-zen-selekta",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -66691,9 +66691,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "19:05",
+  "end": "20:20",
   "printed": "Azzecca",
   "setTag": null,
   "performers": [
@@ -66703,8 +66703,8 @@
    }
   ],
   "act": "azzecca",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -66715,9 +66715,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "22:50",
+  "end": "00:05",
   "printed": "Chris Lake",
   "setTag": null,
   "performers": [
@@ -66727,8 +66727,8 @@
    }
   ],
   "act": "chris-lake",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -66739,9 +66739,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "20:25",
+  "end": "21:40",
   "printed": "Coone",
   "setTag": null,
   "performers": [
@@ -66751,8 +66751,8 @@
    }
   ],
   "act": "coone",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -66763,9 +66763,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "01:45",
+  "end": "03:00",
   "printed": "Eli Brown",
   "setTag": null,
   "performers": [
@@ -66775,8 +66775,8 @@
    }
   ],
   "act": "eli-brown",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -66787,9 +66787,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "20:10",
+  "end": "21:25",
   "printed": "Gorgon City",
   "setTag": null,
   "performers": [
@@ -66799,8 +66799,8 @@
    }
   ],
   "act": "gorgon-city",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -66811,9 +66811,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "00:10",
+  "end": "01:40",
   "printed": "I Hate Models",
   "setTag": null,
   "performers": [
@@ -66823,8 +66823,8 @@
    }
   ],
   "act": "i-hate-models",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -66835,9 +66835,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "21:45",
+  "end": "23:00",
   "printed": "Masquerade",
   "setTag": null,
   "performers": [
@@ -66847,8 +66847,8 @@
    }
   ],
   "act": "masquerade",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -66859,9 +66859,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "01:00",
+  "end": "03:00",
   "printed": "Max Dean B2B Luke Dean",
   "setTag": null,
   "performers": [
@@ -66875,8 +66875,8 @@
    }
   ],
   "act": "max-dean-b2b-luke-dean",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -66887,9 +66887,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "00:25",
+  "end": "01:40",
   "printed": "Polo & Pan",
   "setTag": null,
   "performers": [
@@ -66899,8 +66899,8 @@
    }
   ],
   "act": "polo-and-pan",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -66911,9 +66911,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "21:30",
+  "end": "22:45",
   "printed": "RØZ",
   "setTag": null,
   "performers": [
@@ -66923,8 +66923,8 @@
    }
   ],
   "act": "roz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -66935,9 +66935,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "19:00",
+  "end": "21:00",
   "printed": "Ruze",
   "setTag": null,
   "performers": [
@@ -66947,8 +66947,8 @@
    }
   ],
   "act": "ruze",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -66959,9 +66959,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "23:05",
+  "end": "00:20",
   "printed": "Slander",
   "setTag": null,
   "performers": [
@@ -66971,8 +66971,8 @@
    }
   ],
   "act": "slander",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -66983,9 +66983,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "23:00",
+  "end": "01:00",
   "printed": "SOSA",
   "setTag": null,
   "performers": [
@@ -66995,8 +66995,8 @@
    }
   ],
   "act": "sosa",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67007,9 +67007,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "21:00",
+  "end": "23:00",
   "printed": "Tommy Phillips",
   "setTag": null,
   "performers": [
@@ -67019,8 +67019,8 @@
    }
   ],
   "act": "tommy-phillips",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67031,21 +67031,22 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "01:45",
+  "end": "03:00",
   "printed": "Wankdat (Crankdat + Wooli)",
   "setTag": null,
   "performers": [
    {
-    "key": "wankdat",
-    "role": "project"
+    "key": "wankdat-crankdat-wooli",
+    "role": "act"
    }
   ],
   "act": "wankdat-crankdat-wooli",
-  "closing": null,
-  "stageLineage": null,
-  "mainStage": null
+  "closing": true,
+  "stageLineage": "decadence-arizona:grand-palace",
+  "mainStage": null,
+  "review": "parenthetical names people"
  },
  {
   "id": "decadence-arizona-2026:daz-cece",
@@ -67055,9 +67056,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "CECE",
   "setTag": null,
   "performers": [
@@ -67067,8 +67068,8 @@
    }
   ],
   "act": "cece",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67079,9 +67080,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "DONK",
   "setTag": null,
   "performers": [
@@ -67091,8 +67092,8 @@
    }
   ],
   "act": "donk",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67103,9 +67104,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "ZUZE",
   "setTag": null,
   "performers": [
@@ -67115,8 +67116,8 @@
    }
   ],
   "act": "zuze",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67127,9 +67128,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "00:30",
+  "end": "02:00",
   "printed": "Beauz",
   "setTag": null,
   "performers": [
@@ -67139,8 +67140,8 @@
    }
   ],
   "act": "beauz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67151,9 +67152,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "01:45",
+  "end": "03:00",
   "printed": "Beltran",
   "setTag": null,
   "performers": [
@@ -67163,32 +67164,8 @@
    }
   ],
   "act": "beltran",
-  "closing": null,
-  "stageLineage": null,
-  "mainStage": null
- },
- {
-  "id": "decadence-arizona-2026:daz-brayden-terzo",
-  "source": "live",
-  "festivalId": "decadence-arizona-2026",
-  "festivalBrand": "decadence-arizona",
-  "year": 2026,
-  "date": "2026-12-31",
-  "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
-  "printed": "Brayden Terzo",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "brayden-terzo",
-    "role": "performer"
-   }
-  ],
-  "act": "brayden-terzo",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67199,9 +67176,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "22:20",
+  "end": "23:35",
   "printed": "Bunt.",
   "setTag": null,
   "performers": [
@@ -67211,8 +67188,8 @@
    }
   ],
   "act": "bunt",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67223,9 +67200,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "21:45",
+  "end": "23:00",
   "printed": "daily bread",
   "setTag": null,
   "performers": [
@@ -67235,8 +67212,8 @@
    }
   ],
   "act": "daily-bread",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67247,9 +67224,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "23:40",
+  "end": "00:40",
   "printed": "Disclosure (DJ Set)",
   "setTag": "DJ Set",
   "performers": [
@@ -67259,8 +67236,8 @@
    }
   ],
   "act": "disclosure",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67271,9 +67248,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "18:50",
+  "end": "19:50",
   "printed": "Ero808",
   "setTag": null,
   "performers": [
@@ -67283,8 +67260,8 @@
    }
   ],
   "act": "ero808",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67295,9 +67272,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "00:45",
+  "end": "01:45",
   "printed": "ISOxo",
   "setTag": null,
   "performers": [
@@ -67307,8 +67284,8 @@
    }
   ],
   "act": "isoxo",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67319,9 +67296,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "19:05",
+  "end": "20:20",
   "printed": "Jkyl & Hyde",
   "setTag": null,
   "performers": [
@@ -67331,8 +67308,8 @@
    }
   ],
   "act": "jkyl-and-hyde",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67343,9 +67320,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "00:25",
+  "end": "01:40",
   "printed": "KETTAMA",
   "setTag": null,
   "performers": [
@@ -67355,8 +67332,8 @@
    }
   ],
   "act": "kettama",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67367,9 +67344,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "01:50",
+  "end": "03:00",
   "printed": "Levity",
   "setTag": null,
   "performers": [
@@ -67379,8 +67356,8 @@
    }
   ],
   "act": "levity",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67391,9 +67368,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "20:25",
+  "end": "21:40",
   "printed": "LYNY",
   "setTag": null,
   "performers": [
@@ -67403,8 +67380,8 @@
    }
   ],
   "act": "lyny",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67415,9 +67392,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "19:00",
+  "end": "21:00",
   "printed": "Mellizos",
   "setTag": null,
   "performers": [
@@ -67427,8 +67404,8 @@
    }
   ],
   "act": "mellizos",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67439,9 +67416,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Patrick Topping",
   "setTag": null,
   "performers": [
@@ -67451,8 +67428,8 @@
    }
   ],
   "act": "patrick-topping",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67463,9 +67440,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Conservatory",
+  "start": "21:00",
+  "end": "23:00",
   "printed": "Roddy Lima",
   "setTag": null,
   "performers": [
@@ -67475,8 +67452,8 @@
    }
   ],
   "act": "roddy-lima",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-conservatory",
   "mainStage": null
  },
  {
@@ -67487,9 +67464,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "19:55",
+  "end": "21:10",
   "printed": "Starjunk95",
   "setTag": null,
   "performers": [
@@ -67499,8 +67476,8 @@
    }
   ],
   "act": "starjunk95",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67511,9 +67488,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "21:15",
+  "end": "22:15",
   "printed": "Steve Aoki",
   "setTag": null,
   "performers": [
@@ -67523,8 +67500,8 @@
    }
   ],
   "act": "steve-aoki",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67535,9 +67512,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "23:05",
+  "end": "00:20",
   "printed": "Zomboy",
   "setTag": null,
   "performers": [
@@ -67547,8 +67524,8 @@
    }
   ],
   "act": "zomboy",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67559,9 +67536,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Royal Ballroom",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Felix Mün",
   "setTag": null,
   "performers": [
@@ -67571,8 +67548,8 @@
    }
   ],
   "act": "felix-mun",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:royal-ballroom",
   "mainStage": null
  },
  {
@@ -67583,9 +67560,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Grand Palace",
+  "start": "18:00",
+  "end": "18:45",
   "printed": "Randy Perez",
   "setTag": null,
   "performers": [
@@ -67595,8 +67572,8 @@
    }
   ],
   "act": "randy-perez",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:grand-palace",
   "mainStage": null
  },
  {
@@ -67607,9 +67584,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Playhouse",
+  "start": "01:00",
+  "end": "02:00",
   "printed": "POINT.ZERO",
   "setTag": null,
   "performers": [
@@ -67619,8 +67596,8 @@
    }
   ],
   "act": "point-zero",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
   "mainStage": null
  },
  {
@@ -67631,9 +67608,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Playhouse",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "SumLite",
   "setTag": null,
   "performers": [
@@ -67643,8 +67620,8 @@
    }
   ],
   "act": "sumlite",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
   "mainStage": null
  },
  {
@@ -67655,9 +67632,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "Lodezz",
   "setTag": null,
   "performers": [
@@ -67667,8 +67644,8 @@
    }
   ],
   "act": "lodezz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
   "mainStage": null
  },
  {
@@ -67679,9 +67656,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "23:00",
+  "end": "00:00",
   "printed": "DJ Freaky Friday",
   "setTag": null,
   "performers": [
@@ -67691,8 +67668,8 @@
    }
   ],
   "act": "dj-freaky-friday",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
   "mainStage": null
  },
  {
@@ -67703,9 +67680,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "19:00",
+  "end": "20:00",
   "printed": "CHINO SF",
   "setTag": null,
   "performers": [
@@ -67715,8 +67692,8 @@
    }
   ],
   "act": "chino-sf",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
   "mainStage": null
  },
  {
@@ -67727,9 +67704,9 @@
   "year": 2026,
   "date": "2026-12-30",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Bazaar",
+  "start": "01:30",
+  "end": "03:00",
   "printed": "McWhite",
   "setTag": null,
   "performers": [
@@ -67739,8 +67716,632 @@
    }
   ],
   "act": "mcwhite",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-finbeatz",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Finbeatz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "finbeatz",
+    "role": "performer"
+   }
+  ],
+  "act": "finbeatz",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-psytori",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "19:00",
+  "end": "20:00",
+  "printed": "Psytori",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "psytori",
+    "role": "performer"
+   }
+  ],
+  "act": "psytori",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-chili",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "CHILI",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "chili",
+    "role": "performer"
+   }
+  ],
+  "act": "chili",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-speckz",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "22:00",
+  "end": "23:00",
+  "printed": "Speckz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "speckz",
+    "role": "performer"
+   }
+  ],
+  "act": "speckz",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-southpaw",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "23:00",
+  "end": "00:00",
+  "printed": "Southpaw",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "southpaw",
+    "role": "performer"
+   }
+  ],
+  "act": "southpaw",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-spkn",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "00:00",
+  "end": "01:00",
+  "printed": "SPKN",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "spkn",
+    "role": "performer"
+   }
+  ],
+  "act": "spkn",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-avery-dahl",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Playhouse",
+  "start": "02:00",
+  "end": "03:00",
+  "printed": "Avery Dahl",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "avery-dahl",
+    "role": "performer"
+   }
+  ],
+  "act": "avery-dahl",
+  "closing": true,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-orchid",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Orchid",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "orchid",
+    "role": "performer"
+   }
+  ],
+  "act": "orchid",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-hvllow",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "19:00",
+  "end": "20:00",
+  "printed": "HVLLOW",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hvllow",
+    "role": "performer"
+   }
+  ],
+  "act": "hvllow",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-cosmix",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "Cosmix",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cosmix",
+    "role": "performer"
+   }
+  ],
+  "act": "cosmix",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-nyxzara",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "22:00",
+  "end": "23:00",
+  "printed": "Nyxzara",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nyxzara",
+    "role": "performer"
+   }
+  ],
+  "act": "nyxzara",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-dark-mark",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "23:00",
+  "end": "00:00",
+  "printed": "Dark Mark",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dark-mark",
+    "role": "performer"
+   }
+  ],
+  "act": "dark-mark",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-atlas",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "00:00",
+  "end": "01:00",
+  "printed": "Atlas",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "atlas",
+    "role": "performer"
+   }
+  ],
+  "act": "atlas",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-arseniic",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "01:00",
+  "end": "02:00",
+  "printed": "ARSENIIC",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "arseniic",
+    "role": "performer"
+   }
+  ],
+  "act": "arseniic",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-r3nd",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "02:00",
+  "end": "03:00",
+  "printed": "R3ND",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "r3nd",
+    "role": "performer"
+   }
+  ],
+  "act": "r3nd",
+  "closing": true,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-juan-moore",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Juan Moore",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "juan-moore",
+    "role": "performer"
+   }
+  ],
+  "act": "juan-moore",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-lujan",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "Lujan",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lujan",
+    "role": "performer"
+   }
+  ],
+  "act": "lujan",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-ethan-eisner",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "21:00",
+  "end": "22:00",
+  "printed": "Ethan Eisner",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ethan-eisner",
+    "role": "performer"
+   }
+  ],
+  "act": "ethan-eisner",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-danny-fathom",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "22:00",
+  "end": "23:00",
+  "printed": "Danny Fathom",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "danny-fathom",
+    "role": "performer"
+   }
+  ],
+  "act": "danny-fathom",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-silent-jay",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "00:00",
+  "end": "01:00",
+  "printed": "Silent Jay",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "silent-jay",
+    "role": "performer"
+   }
+  ],
+  "act": "silent-jay",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-c808s",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "01:00",
+  "end": "02:00",
+  "printed": "c808s",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "c808s",
+    "role": "performer"
+   }
+  ],
+  "act": "c808s",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-moose",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "02:00",
+  "end": "03:00",
+  "printed": "Moose",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "moose",
+    "role": "performer"
+   }
+  ],
+  "act": "moose",
+  "closing": true,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-posh",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Bazaar",
+  "start": "18:00",
+  "end": "19:30",
+  "printed": "Posh",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "posh",
+    "role": "performer"
+   }
+  ],
+  "act": "posh",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-avitas",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Bazaar",
+  "start": "19:30",
+  "end": "21:00",
+  "printed": "Avitas",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "avitas",
+    "role": "performer"
+   }
+  ],
+  "act": "avitas",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-siv",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Bazaar",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "SIV",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "siv",
+    "role": "performer"
+   }
+  ],
+  "act": "siv",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-karyme",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-30",
+  "day": 1,
+  "stage": "The Bazaar",
+  "start": "00:00",
+  "end": "01:30",
+  "printed": "Karyme",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "karyme",
+    "role": "performer"
+   }
+  ],
+  "act": "karyme",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
   "mainStage": null
  },
  {
@@ -67751,9 +68352,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Playhouse",
+  "start": "22:00",
+  "end": "23:30",
   "printed": "Dono Smith",
   "setTag": null,
   "performers": [
@@ -67763,8 +68364,8 @@
    }
   ],
   "act": "dono-smith",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
   "mainStage": null
  },
  {
@@ -67775,9 +68376,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Playhouse",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "Valencia’s Field Trip",
   "setTag": null,
   "performers": [
@@ -67787,8 +68388,8 @@
    }
   ],
   "act": "valencia-s-field-trip",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
   "mainStage": null
  },
  {
@@ -67799,9 +68400,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Playhouse",
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Nurse",
   "setTag": null,
   "performers": [
@@ -67811,8 +68412,8 @@
    }
   ],
   "act": "nurse",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
   "mainStage": null
  },
  {
@@ -67823,9 +68424,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "02:00",
+  "end": "03:00",
   "printed": "Vâni",
   "setTag": null,
   "performers": [
@@ -67835,8 +68436,8 @@
    }
   ],
   "act": "vani",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
   "mainStage": null
  },
  {
@@ -67847,9 +68448,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "Dirty Mind Tricks",
   "setTag": null,
   "performers": [
@@ -67859,8 +68460,8 @@
    }
   ],
   "act": "dirty-mind-tricks",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
   "mainStage": null
  },
  {
@@ -67871,9 +68472,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Symbreon",
   "setTag": null,
   "performers": [
@@ -67883,8 +68484,8 @@
    }
   ],
   "act": "symbreon",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
   "mainStage": null
  },
  {
@@ -67895,9 +68496,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Slabz",
   "setTag": null,
   "performers": [
@@ -67907,8 +68508,8 @@
    }
   ],
   "act": "slabz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
   "mainStage": null
  },
  {
@@ -67919,9 +68520,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "02:00",
+  "end": "03:00",
   "printed": "Bedroom Archives",
   "setTag": null,
   "performers": [
@@ -67931,8 +68532,8 @@
    }
   ],
   "act": "bedroom-archives",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
   "mainStage": null
  },
  {
@@ -67943,20 +68544,20 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
-  "printed": "Girls Cry",
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "22:00",
+  "end": "23:30",
+  "printed": "GRLS CRY",
   "setTag": null,
   "performers": [
    {
-    "key": "girls-cry",
+    "key": "grls-cry",
     "role": "performer"
    }
   ],
-  "act": "girls-cry",
-  "closing": null,
-  "stageLineage": null,
+  "act": "grls-cry",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
   "mainStage": null
  },
  {
@@ -67967,9 +68568,9 @@
   "year": 2026,
   "date": "2026-12-31",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Bazaar",
+  "start": "22:30",
+  "end": "23:30",
   "printed": "SECKTR",
   "setTag": null,
   "performers": [
@@ -67979,8 +68580,417 @@
    }
   ],
   "act": "secktr",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-mogul",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Playhouse",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Mogul",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mogul",
+    "role": "performer"
+   }
+  ],
+  "act": "mogul",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-no-strings",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Playhouse",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "No Strings",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "no-strings",
+    "role": "performer"
+   }
+  ],
+  "act": "no-strings",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-offlift",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Playhouse",
+  "start": "00:30",
+  "end": "02:00",
+  "printed": "OFFLIFT",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "offlift",
+    "role": "performer"
+   }
+  ],
+  "act": "offlift",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-kvolx",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Playhouse",
+  "start": "02:00",
+  "end": "03:00",
+  "printed": "KVOLX",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kvolx",
+    "role": "performer"
+   }
+  ],
+  "act": "kvolx",
+  "closing": true,
+  "stageLineage": "decadence-arizona:the-playhouse",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-gidorah",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "Gidorah",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "gidorah",
+    "role": "performer"
+   }
+  ],
+  "act": "gidorah",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-bmarz",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "22:00",
+  "end": "23:30",
+  "printed": "Bmarz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bmarz",
+    "role": "performer"
+   }
+  ],
+  "act": "bmarz",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-nprogress",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 1",
+  "start": "00:30",
+  "end": "02:00",
+  "printed": "Nprogress",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nprogress",
+    "role": "performer"
+   }
+  ],
+  "act": "nprogress",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-1",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-knuuklz",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Knuuklz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "knuuklz",
+    "role": "performer"
+   }
+  ],
+  "act": "knuuklz",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-bpm",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "19:00",
+  "end": "20:00",
+  "printed": "BPM",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bpm",
+    "role": "performer"
+   }
+  ],
+  "act": "bpm",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-james-v",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "20:00",
+  "end": "21:00",
+  "printed": "James V.",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "james-v",
+    "role": "performer"
+   }
+  ],
+  "act": "james-v",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-who",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "21:00",
+  "end": "22:00",
+  "printed": "WHO?",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "who",
+    "role": "performer"
+   }
+  ],
+  "act": "who",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-izzy-neutron",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "Quiet Quarters: Channel 2",
+  "start": "00:30",
+  "end": "02:00",
+  "printed": "IZZY NEUTRON",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "izzy-neutron",
+    "role": "performer"
+   }
+  ],
+  "act": "izzy-neutron",
+  "closing": false,
+  "stageLineage": "decadence-arizona:quiet-quarters-channel-2",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-lilian",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Bazaar",
+  "start": "18:00",
+  "end": "19:30",
+  "printed": "Lilian",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lilian",
+    "role": "performer"
+   }
+  ],
+  "act": "lilian",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-cafe-caderas",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Bazaar",
+  "start": "19:30",
+  "end": "21:00",
+  "printed": "Cafe Caderas",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cafe-caderas",
+    "role": "performer"
+   }
+  ],
+  "act": "cafe-caderas",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-nikita-rising",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Bazaar",
+  "start": "21:00",
+  "end": "22:30",
+  "printed": "Nikita Rising",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nikita-rising",
+    "role": "performer"
+   }
+  ],
+  "act": "nikita-rising",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null
+ },
+ {
+  "id": "decadence-arizona-2026:daz-diego-us",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Bazaar",
+  "start": "00:30",
+  "end": "01:30",
+  "printed": "DIEGO (US)",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "diego-us",
+    "role": "act"
+   }
+  ],
+  "act": "diego-us",
+  "closing": false,
+  "stageLineage": "decadence-arizona:the-bazaar",
+  "mainStage": null,
+  "review": "parenthetical is not a known set tag"
+ },
+ {
+  "id": "decadence-arizona-2026:daz-carmona",
+  "source": "live",
+  "festivalId": "decadence-arizona-2026",
+  "festivalBrand": "decadence-arizona",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 2,
+  "stage": "The Bazaar",
+  "start": "01:30",
+  "end": "03:00",
+  "printed": "Carmona",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carmona",
+    "role": "performer"
+   }
+  ],
+  "act": "carmona",
+  "closing": true,
+  "stageLineage": "decadence-arizona:the-bazaar",
   "mainStage": null
  },
  {
