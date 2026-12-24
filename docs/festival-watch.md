@@ -71,6 +71,10 @@ Las Vegas 2027" on 2026-12-22). Footer years ("© 2026") are never read.
 The first read of a page is "already there", never an alert, so turning the
 watch on does not flood anyone.
 
+## Pages built in JavaScript
+
+Some official lineup pages (Primavera Sound, Sziget, Lollapalooza Argentina and India, Kappa FuturFestival, Parookaville, Mysteryland, ILESONIQ) send an empty page and fill the lineup in with JavaScript, so a plain read finds no names; until 2026-12-24 the watch missed lineups those festivals had already announced. When a plain read finds fewer than 3 known artists, the watch now opens the page once in headless Chromium (Playwright, installed in the workflow outside the repo's dependencies) and reads the rendered page if it shows more names. The first rendered read of a page is a first read ("already there"), never an announcement. If the browser can't be installed or a page won't render, the plain read stands.
+
 ## Cadence
 
 Runs hourly; each edition is read only when due:

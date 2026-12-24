@@ -62,6 +62,16 @@ jobs:
       - name: Watch self-test (no network)
         run: node scripts/festival-watch.mjs --self-test
 
+      # Headless Chromium for official pages that fill their lineup in with
+      # JavaScript (a plain read of those finds no names). Installed outside the
+      # repo's own dependencies; if it fails, the watch reads plain as before.
+      - name: Browser for pages built in JavaScript
+        continue-on-error: true
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright@1.60.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          echo "WATCH_PLAYWRIGHT=$RUNNER_TEMP/pw/node_modules/playwright/index.mjs" >> "$GITHUB_ENV"
+
       - name: Load the last reads (watch-state branch)
         if: github.event_name != 'pull_request'
         run: |
