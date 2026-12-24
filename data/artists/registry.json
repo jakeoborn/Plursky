@@ -96204,7 +96204,8 @@
   "parents": [],
   "projects": [
    "dog-eat-dog",
-   "shakedat"
+   "shakedat",
+   "wankdat"
   ],
   "billings": [
    "lost-lands-2026:llu2",
@@ -490100,13 +490101,17 @@
   "name": "Wankdat",
   "aliases": [],
   "kind": "performer",
-  "parents": [],
+  "parents": [
+   "crankdat",
+   "wooli"
+  ],
   "projects": [],
   "billings": [
-   "ultra-miami-2026:ul131"
+   "ultra-miami-2026:ul131",
+   "decadence-arizona-2026:daz-wankdat"
   ],
   "firstSeen": "2026-03-29",
-  "lastSeen": "2026-03-29",
+  "lastSeen": "2026-12-30",
   "photo": null,
   "links": []
  },
@@ -490123,21 +490128,6 @@
   ],
   "firstSeen": "2026-08-15",
   "lastSeen": "2026-08-15",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "wankdat-crankdat-wooli",
-  "name": "Wankdat (Crankdat + Wooli)",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "decadence-arizona-2026:daz-wankdat"
-  ],
-  "firstSeen": "2026-12-30",
-  "lastSeen": "2026-12-30",
   "photo": null,
   "links": []
  },
@@ -497558,7 +497548,9 @@
   ],
   "kind": "performer",
   "parents": [],
-  "projects": [],
+  "projects": [
+   "wankdat"
+  ],
   "billings": [
    "edc-lv-2026:k23",
    "edc-lv-2026:cg6",
