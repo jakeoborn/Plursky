@@ -1797,6 +1797,7 @@ function HomeScreen({ state, setState }) {
       {/* This festival's past editions (historical.jsx), newest first.
           Read-only look-backs; nothing renders when there are none. */}
       {typeof PastEditionsSection === "function" && <div style={{ padding: "8px 0 32px" }} data-np-after><PastEditionsSection festivalId={FESTIVAL_CONFIG.id} /></div>}
+      <PhotoCreditLink style={{ paddingBottom: 24 }} />
       </div>
       </ScrollBody>
 

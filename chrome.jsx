@@ -2563,6 +2563,21 @@ function PhotoCredit({ credit, style, ...rest }) {
     </div>
   );
 }
+// The way from a screen that shows ledger photos to their names: a quiet text
+// link at the foot of the screen, never on a picture. `artist` opens that
+// act's own row when it has one (its page shows other acts' faces too).
+function PhotoCreditLink({ artist, style }) {
+  const rec = artist ? getPermanentArtistImage(artist) : null;
+  const hash = rec ? "#a-" + window.PlurskyArtistKey.artistKey(artist) : "";
+  return (
+    <div style={{ textAlign: "center", padding: "8px 0 4px", ...style }}>
+      <a href={"https://plursky.com/photo-credits.html" + hash} target="_blank" rel="noopener noreferrer" data-photo-credits-link
+        style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 12px", font: "400 13px/1.3 var(--f-ui)", color: "var(--ink-2)", textDecoration: "underline", textUnderlineOffset: 2 }}>
+        {rec ? "Photo credit" : "Photo credits"}
+      </a>
+    </div>
+  );
+}
 // Festival art that carries a licence (the ledger's Commons photos), as credits.
 function festivalPhotoCredits() {
   const art = window.PLURSKY_FESTIVAL_ART || {};
@@ -4087,7 +4102,7 @@ function plurskyHaptic(style = "LIGHT") {
 Object.assign(window, {
   Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
   useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
-  SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
+  PhotoCreditLink, SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
   getAllAttended, getAttendedStore, getAttendedForNight, getAttendedCount, markAttended, unmarkAttended,

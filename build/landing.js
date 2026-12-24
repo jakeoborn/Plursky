@@ -1310,6 +1310,11 @@ function GeneralLandingScreen({
     target: "_blank",
     rel: "noopener noreferrer"
   }, "Terms"), React.createElement("a", {
+    href: "https://plursky.com/photo-credits.html",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "data-photo-credits-link": true
+  }, "Photo credits"), React.createElement("a", {
     href: "mailto:hello@plursky.com"
   }, "Contact")), React.createElement("span", {
     className: "np-mono"

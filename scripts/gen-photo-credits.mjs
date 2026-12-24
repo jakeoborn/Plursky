@@ -23,7 +23,15 @@ const seriesName = s => nameOf(reg.map(e => e.config.id).filter(id => seriesOf(i
 const link = (u, t, rel = 'noopener') => `<a href="${esc(u)}" rel="${rel}">${esc(t)}</a>`;
 // "CC-BY-SA-3.0-DE" prints "CC BY-SA 3.0 DE".
 const licenseLabel = id => String(id || '').replace(/^CC0-/, 'CC0 ').replace(/^CC-/, 'CC ').replace(/-(\d)/, ' $1').replace(/-DE$/, ' DE').replace(/^(Public|Press)-/, '$1 ');
-const licensed = (author, src, lic, licUrl, changes) => `${link(src, author)}, ${link(licUrl, licenseLabel(lic), 'license noopener')}${changes ? `. ${esc(changes)}` : ''}`;
+// The photo's own title, read from its Commons address, and the words its author
+// asks to be credited with, where those differ from the name.
+const WORDING = JSON.parse(read('data/photo-attribution.json')).files;
+const fileOf = u => { const m = /commons\.wikimedia\.org\/wiki\/(File:[^?#]+)/.exec(u || ''); return m ? decodeURIComponent(m[1]).replace(/_/g, ' ') : ''; };
+const titleOf = u => fileOf(u).replace(/^File:/, '').replace(/\.[a-z0-9]{2,4}$/i, '');
+const licensed = (author, src, lic, licUrl, changes) => {
+  const title = titleOf(src), words = WORDING[fileOf(src)];
+  return `${title ? `<cite>${esc(title)}</cite> by ` : ''}${link(src, author)}, ${link(licUrl, licenseLabel(lic), 'license noopener')}${words ? `. Credit: ${esc(words)}` : ''}${changes ? `. ${esc(changes)}` : ''}`;
+};
 
 const artists = Object.entries(win('data/artist-photos.js').PLURSKY_ARTIST_PHOTOS)
   .filter(([, p]) => p.author && p.sourceUrl && p.asset)

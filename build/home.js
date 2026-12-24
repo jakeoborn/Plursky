@@ -2381,7 +2381,11 @@ function HomeScreen({
     "data-np-after": true
   }, React.createElement(PastEditionsSection, {
     festivalId: FESTIVAL_CONFIG.id
-  })))), React.createElement("div", {
+  })), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingBottom: 24
+    }
+  }))), React.createElement("div", {
     className: "np",
     style: {
       display: "contents"

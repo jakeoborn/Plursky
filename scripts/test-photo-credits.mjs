@@ -2,7 +2,7 @@
 // Pictures carry no credit line (Jake, 2026-12-24), so one page has to name
 // everybody: photo-credits.html. This holds it to the three ledgers, row by
 // row, and holds the app and the build to the link that reaches it.
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import vm from 'node:vm';
 import { loadGallery } from './lib/festival-gallery.mjs';
@@ -13,11 +13,14 @@ const win = f => { const w = {}; vm.runInNewContext(read(f), { window: w }); ret
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const PHOTOS = win('data/artist-photos.js').PLURSKY_ARTIST_PHOTOS, ART = win('data/festival-art.js').PLURSKY_FESTIVAL_ART, GALLERY = loadGallery(ROOT);
 
+const WORDING = JSON.parse(read('data/photo-attribution.json')).files;
+const file = u => /commons\.wikimedia\.org/.test(u || '') ? decodeURIComponent(u.split('/wiki/')[1]).replace(/_/g, ' ') : '';
+const extra = u => file(u) ? [file(u).replace(/^File:/, '').replace(/\.[a-z0-9]{2,4}$/i, ''), ...(WORDING[file(u)] ? [`Credit: ${WORDING[file(u)]}`] : [])] : [];
 const want = [];
 for (const [k, p] of Object.entries(PHOTOS)) want.push([`a-${k}`, p.source === 'official'
-  ? [p.publisher, p.sourceUrl, ...(p.photographer ? [p.author] : [])] : [p.author, p.sourceUrl, p.licenseUrl]]);
-for (const [k, ps] of Object.entries(GALLERY)) for (const p of ps) want.push([`g-${k}`, [p.author, p.sourcePage, p.licenseUrl, p.changes]]);
-for (const [k, r] of Object.entries(ART)) if (r.licenseId) want.push([`f-${k}`, [r.author, r.sourcePage, r.licenseUrl, r.changes]]);
+  ? [p.publisher, p.sourceUrl, ...(p.photographer ? [p.author] : [])] : [p.author, p.sourceUrl, p.licenseUrl, ...extra(p.sourceUrl)]]);
+for (const [k, ps] of Object.entries(GALLERY)) for (const p of ps) want.push([`g-${k}`, [p.author, p.sourcePage, p.licenseUrl, p.changes, ...extra(p.sourcePage)]]);
+for (const [k, r] of Object.entries(ART)) if (r.licenseId) want.push([`f-${k}`, [r.author, r.sourcePage, r.licenseUrl, r.changes, ...extra(r.sourcePage)]]);
 
 function problems(html) {
   const out = [], rows = new Map();
@@ -31,6 +34,16 @@ function problems(html) {
 const html = read('photo-credits.html'), bad = problems(html);
 const jsx = ['app', 'artist', 'home', 'landing', 'lineup', 'spotify', 'recap-engine', 'map'].map(n => [n, read(`${n}.jsx`)]);
 for (const [n, s] of jsx) if (/<PhotoCredit\b/.test(s)) bad.push(`${n}.jsx: a credit line on a picture`);
+// Every screen that shows ledger photos carries the text link at its foot.
+const LINKED = { artist: '<PhotoCreditLink artist={a.name} />', home: '<PhotoCreditLink', lineup: '<PhotoCreditLink', artists: '<PhotoCreditLink', app: '<PhotoCreditLink', landing: 'data-photo-credits-link' };
+for (const [n, link] of Object.entries(LINKED)) if (!read(`${n}.jsx`).includes(link)) bad.push(`${n}.jsx shows ledger photos without the Photo credits link`);
+for (const f of Object.keys(WORDING)) if (!want.some(([, x]) => x.includes(`Credit: ${WORDING[f]}`))) bad.push(`data/photo-attribution.json: ${f} belongs to no photo`);
+// And every web page that shows one.
+for (const dir of ['artists', 'f', 'genres', 'past', 'welcome']) for (const e of readdirSync(join(ROOT, dir), { recursive: true })) {
+  if (!String(e).endsWith('index.html')) continue;
+  const h = read(join(dir, String(e)));
+  if (/(?:artist-photos|festival-gallery|festival-art)\//.test(h) && !h.includes('/photo-credits.html#')) bad.push(`${dir}/${e}: a ledger photo without its Photo credits link`);
+}
 if (!read('spotify.jsx').includes('href="https://plursky.com/photo-credits.html"')) bad.push('Me: no Photo credits link');
 if (!read('scripts/build.mjs').includes("'photo-credits.html'")) bad.push('build.mjs does not copy the page');
 if (want.length < 1000) bad.push(`only ${want.length} photos read (the scan broke?)`);
@@ -39,6 +52,7 @@ const official = Object.entries(PHOTOS).find(([, p]) => p.source === 'official')
 const mutants = [
   ['a missing row', h => h.replace(new RegExp(`^  <li id="a-${cc}">.*\\n`, 'm'), '')],
   ['a dropped licence link', h => h.replace(new RegExp(`(id="a-${cc}">.*?)<a href="[^"]*" rel="license noopener">[^<]*</a>`), '$1')],
+  ['a photographer\'s own wording dropped', h => h.replace('. Credit: Foto: Stefan Brending', '')],
   ['a gallery photo dropped', h => h.replace(/<ol><li>.*?<\/li>/, '<ol>')],
   ...(official ? [['an official photo without its publisher', h => h.replace(new RegExp(`(id="a-${official}"><b>[^<]*</b>).*?</li>`), '$1</li>')]] : []),
 ];

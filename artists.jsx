@@ -158,7 +158,10 @@ function ArtistsDirectoryScreen({ state, setState }) {
             </select>
           </label>
         </div>
-        {data && <div className="duo-data-s duo-ink3" data-artists-count aria-live="polite">{list.length.toLocaleString("en-US")} {list.length === 1 ? "artist" : "artists"}</div>}
+        {data && <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44 }}>
+          <div className="duo-data-s duo-ink3" data-artists-count aria-live="polite">{list.length.toLocaleString("en-US")} {list.length === 1 ? "artist" : "artists"}</div>
+          <PhotoCreditLink style={{ padding: 0 }} />
+        </div>}
       </div>
       {res.status !== "ready"
         ? <_HistStatus res={res} retry={retry} what="artists" />

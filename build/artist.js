@@ -3698,7 +3698,9 @@ function ArtistScreen({
       borderRadius: 2,
       transition: "height 0.12s ease, background 0.3s"
     }
-  })))))), React.createElement("div", {
+  })))), React.createElement(PhotoCreditLink, {
+    artist: a.name
+  }))), React.createElement("div", {
     style: {
       flexShrink: 0,
       padding: "12px 20px calc(10px + env(safe-area-inset-bottom)) 20px",

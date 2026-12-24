@@ -108,8 +108,10 @@ try {
 
   // The sheet stays mounted between artists: a slow answer for a linked act
   // must not fill the unlinked act opened after it.
-  await ctx.route("https://api.mixcloud.com/**", async r => { await new Promise(ok => setTimeout(ok, 1200)); await r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ data: [{ key: "/x/late/", name: "LATE MIX", user: { name: "x" }, play_count: 5, audio_length: 60, created_time: "2026-01-01T00:00:00Z", pictures: {} }] }) }).catch(() => {}); });
+  await ctx.route("https://api.mixcloud.com/**", async r => { await new Promise(ok => setTimeout(ok, 1200)); await r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ data: [{ key: "/x/late/", name: "LATE MIX", user: { name: lateAct }, play_count: 5, audio_length: 60, created_time: "2026-01-01T00:00:00Z", pictures: {} }] }) }).catch(() => {}); });
+  let lateAct = ""; // the mix is by the act it was looked up for
   const late = async (first, then) => {
+    lateAct = first.name;
     await page.evaluate(id => window._pushNav({ artist: id }), first.id);
     await page.waitForTimeout(250);
     if (then) await page.evaluate(id => window._pushNav({ artist: id }), then.id);

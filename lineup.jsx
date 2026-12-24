@@ -1777,6 +1777,7 @@ function LineupScreen({ state, setState }) {
           }
           return rows;
         })()}
+        <PhotoCreditLink />
       </ScrollBody>
 
       {/* Jump to now: only on the running night. LIST shows it only while

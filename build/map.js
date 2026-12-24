@@ -3709,7 +3709,7 @@ function MapScreen({
     "aria-label": "Stop sharing your stage with your crew",
     style: {
       position: "absolute",
-      top: 98,
+      top: 108,
       left: 10,
       whiteSpace: "nowrap",
       zIndex: 6,
@@ -7449,7 +7449,7 @@ function RealMap({
             b.extend([lng, lat]);
           });else grounds.forEach(ll => b.extend(ll));
           var box = containerRef.current?.getBoundingClientRect();
-          var pad = stages.length >= 2 ? {
+          var pad = stages.length >= 2 || photoPinsRef.current.length ? {
             top: 150,
             bottom: 150,
             left: 95,

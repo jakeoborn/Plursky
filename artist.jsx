@@ -2569,6 +2569,7 @@ function ArtistScreen({ state, setState }) {
           </div>
         </div>}
 
+        <PhotoCreditLink artist={a.name} />
       </div>
       </ScrollBody>
 

@@ -1058,6 +1058,7 @@ function GeneralLandingScreen({ state, setState }) {
             )}
             <a href="https://plursky.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
             <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer">Terms</a>
+            <a href="https://plursky.com/photo-credits.html" target="_blank" rel="noopener noreferrer" data-photo-credits-link>Photo credits</a>
             <a href="mailto:hello@plursky.com">Contact</a>
           </nav>
           <span className="np-mono">Plursky · every festival, one look</span>

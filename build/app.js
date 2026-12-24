@@ -167,7 +167,7 @@ function OnbCardPreview({
       });
     };
   }, []);
-  return React.createElement("div", {
+  return React.createElement("div", null, React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "center",
@@ -194,7 +194,7 @@ function OnbCardPreview({
       height: "100%",
       display: "block"
     }
-  })))));
+  }))))), React.createElement(PhotoCreditLink, null));
 }
 function OnbEditorialPlan({
   heads

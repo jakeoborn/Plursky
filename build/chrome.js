@@ -3296,6 +3296,35 @@ function PhotoCredit({
     style: _photoCreditLink
   }, lic), changes ? " · " + changes : "");
 }
+function PhotoCreditLink({
+  artist,
+  style
+}) {
+  var rec = artist ? getPermanentArtistImage(artist) : null;
+  var hash = rec ? "#a-" + window.PlurskyArtistKey.artistKey(artist) : "";
+  return React.createElement("div", {
+    style: {
+      textAlign: "center",
+      padding: "8px 0 4px",
+      ...style
+    }
+  }, React.createElement("a", {
+    href: "https://plursky.com/photo-credits.html" + hash,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "data-photo-credits-link": true,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      minHeight: 44,
+      padding: "0 12px",
+      font: "400 13px/1.3 var(--f-ui)",
+      color: "var(--ink-2)",
+      textDecoration: "underline",
+      textUnderlineOffset: 2
+    }
+  }, rec ? "Photo credit" : "Photo credits"));
+}
 function festivalPhotoCredits() {
   var art = window.PLURSKY_FESTIVAL_ART || {};
   var sets = window._DATA_SETS || {};
@@ -5566,6 +5595,7 @@ Object.assign(window, {
   getShareableArtistImage,
   putArtistImage,
   putArtistImages,
+  PhotoCreditLink,
   SpotifyFullLogo,
   SpotifyPhotoCredit,
   SPOTIFY_IMAGE_TTL_MS,

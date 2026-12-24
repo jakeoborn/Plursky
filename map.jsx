@@ -2886,7 +2886,7 @@ function MapScreen({ state, setState }) {
             One line, and it names what is shared: the stage, never a position. */}
         {isSharing && (
           <button data-sharing-pill onClick={() => setShareState(null)} aria-label="Stop sharing your stage with your crew" style={{
-            position: "absolute", top: 98, left: 10, whiteSpace: "nowrap",
+            position: "absolute", top: 108, left: 10, whiteSpace: "nowrap",
             zIndex: 6, display: "flex", alignItems: "center", gap: 7,
             padding: "5px 12px", borderRadius: 999, cursor: "pointer", border: "none",
             background: "rgba(var(--signal-rgb),0.96)", color: "var(--ink)",
@@ -5723,8 +5723,10 @@ function RealMap({
           else grounds.forEach((ll) => b.extend(ll));
           const box = containerRef.current?.getBoundingClientRect();
           // Sides leave half a pill's width (~90 px) so an edge stage's name fits.
-          // With no pins there are no names to fit: fill the width with the grounds.
-          const pad = stages.length >= 2 ? { top: 150, bottom: 150, left: 95, right: 105 } : { top: 120, bottom: 140, left: 60, right: 56 };
+          // With nothing pinned there are no names to fit: fill the width with the
+          // grounds. Someone's own photo pins keep the wider view, or the closer
+          // one opens with a pin past the edge.
+          const pad = stages.length >= 2 || photoPinsRef.current.length ? { top: 150, bottom: 150, left: 95, right: 105 } : { top: 120, bottom: 140, left: 60, right: 56 };
           const cam = box && box.width > pad.left + pad.right + 40 && box.height > pad.top + pad.bottom + 40
             ? map.cameraForBounds(b, { padding: pad, bearing: 0 }) : null;
           if (cam) { home.center = cam.center; home.zoom = Math.min(cam.zoom, 17.5); home.pitch = OPENING_PITCH_PINNED; }

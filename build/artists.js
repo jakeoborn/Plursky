@@ -238,10 +238,21 @@ function ArtistsDirectoryScreen({
     key: f.id,
     value: String(i)
   }, f.name))))), data && React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "space-between",
+      minHeight: 44
+    }
+  }, React.createElement("div", {
     className: "duo-data-s duo-ink3",
     "data-artists-count": true,
     "aria-live": "polite"
-  }, list.length.toLocaleString("en-US"), " ", list.length === 1 ? "artist" : "artists")), res.status !== "ready" ? React.createElement(_HistStatus, {
+  }, list.length.toLocaleString("en-US"), " ", list.length === 1 ? "artist" : "artists"), React.createElement(PhotoCreditLink, {
+    style: {
+      padding: 0
+    }
+  }))), res.status !== "ready" ? React.createElement(_HistStatus, {
     res: res,
     retry: retry,
     what: "artists"

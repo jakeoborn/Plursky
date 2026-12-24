@@ -119,7 +119,8 @@ function OnbCardPreview({ artists, count = 1 }) {
     return () => { live = false; made.forEach(u => { try { URL.revokeObjectURL(u); } catch {} }); };
   }, []);
   return (
-    <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
+    <div>
+      <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
       {artists.slice(0, count).map((a, i) => (
         <div key={a.id} style={{ width: count === 1 ? "72%" : "31%", minWidth: 0 }}>
           <div style={{ aspectRatio: "4 / 5", borderRadius: 14, overflow: "hidden", background: "var(--paper-2)" }}>
@@ -127,6 +128,8 @@ function OnbCardPreview({ artists, count = 1 }) {
           </div>
         </div>
       ))}
+      </div>
+      <PhotoCreditLink />
     </div>
   );
 }
