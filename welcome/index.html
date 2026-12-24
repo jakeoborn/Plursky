@@ -440,7 +440,7 @@ h1 span.dim { color: #F5F3ED; opacity: .62; }
 
 <main id="top">
   <section class="hero">
-    <div class="hero-sky" aria-hidden="true"><video id="heroSky" poster="/night-dusk.webp" muted playsinline preload="none"></video></div>
+    <div class="hero-sky" aria-hidden="true"><video id="heroSky" poster="/night-dusk.webp" muted loop playsinline preload="none"></video></div>
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-head">
@@ -588,12 +588,11 @@ h1 span.dim { color: #F5F3ED; opacity: .62; }
 </main>
 <script>
   // The ribbons move only for people who have not asked for less motion or data.
-  // The film has no pause button, so it plays once and rests on its last frame.
   (function () {
     var v = document.getElementById('heroSky'), c = navigator.connection;
     if (!v || (c && c.saveData) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     v.src = '/night-dusk.mp4'; var p = v.play(); if (p && p.catch) p.catch(function () {});
-    if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (v.ended) return; var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause(); }).observe(v);
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (e[0].isIntersecting) { var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause(); }).observe(v);
   })();
 </script>
 
