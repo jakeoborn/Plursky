@@ -45,11 +45,13 @@ label anywhere else, a heading over several acts, a menu link that shares an act
 name. No rule can always tell the stage Nebula from the act Nebula, so the reader's
 guess never decides alone:
 
-- `lineup-added` needs three new names, and one of them a full name or an act linked
-  to its own artist page. Stages, cities and footer words are not enough.
-- Any other change to a one-word name is listed in the report as names-to-check, for
-  a person to look at, and is never an alert: a new one, one that counts now, and one
-  of Plursky's acts that is no longer clearly billed or no longer printed.
+- `lineup-added` (three new names) and `lineup-announced` (twelve) need at least one
+  name of several words, or an act linked to its own artist page. Stages, cities and
+  footer words are not enough, nor is a place or genre of two words ("New York").
+- Any other change to a one-word name is listed in full in the report as
+  names-to-check, for a person to look at, and is never an alert: a new one, one that
+  counts now, and one of Plursky's acts that is no longer clearly billed or is gone.
+  A page that lost most of its names broke, and lists none of Plursky's acts as gone.
 
 When these rules change, raise
 `READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved

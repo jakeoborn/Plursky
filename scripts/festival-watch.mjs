@@ -204,7 +204,7 @@ export function renderReport(res, nowIso) {
   const already = res.events.filter(e => ALERT_TYPES.has(e.type) && e.firstSight);
   const info = res.events.filter(e => !ALERT_TYPES.has(e.type));
   const line = e => {
-    const what = e.names ? `${e.names.length}: ${e.names.slice(0, 30).join(" · ")}`
+    const what = e.names ? `${e.names.length}: ${(e.type === "names-to-check" ? e.names : e.names.slice(0, 30)).join(" · ")}`
       : e.sample ? `${e.count} known artists on the page (${e.newNames} new)${e.overlapWithLastEdition ? `, ${Math.round(e.overlapWithLastEdition * 100)}% also on the last edition` : ""}; ${EDITION[e.edition] || ""}${e.heading ? ` ("${e.heading.slice(0, 60)}")` : ""}: ${e.sample.slice(0, 15).join(" · ")}`
       : e.sets ? `${e.sets} sets on day 1` : e.times ? `${e.times} printed times${e.before ? ` (was ${e.before})` : ""}` : "";
     return `- **${e.name}** (\`${e.edition}\`) — ${LABEL[e.type] || e.type}: ${what}\n  ${e.url}`;
@@ -485,6 +485,28 @@ async function selfTest() {
       ok("stage links under /lineup/ beside a linked bill are no alert", st === "names-to-check: Diplo,Movement,Subtronics", st);
       const heads = at(["Movement", "Diplo", "Subtronics"].map(n => `<h3>${n}</h3><ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH"])}</ul>`).join("")), full = at(`<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement", "Diplo", "Subtronics"])}</ul>`);
       ok("headliners over a support list, later billed in the list, are listed to check", said(heads, full) === "names-to-check: Diplo,Movement,Subtronics", said(heads, full));
+      // Fourth review.
+      const shared = { ...ed, acts: ["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement B2B Zedd"] }, solo = said(at(bill + "<ul><li>Movement B2B Zedd</li></ul>"), at(bill), shared);
+      ok("an act gone from a shared set whose partner the reader does not know", solo === "names-to-check: Movement", solo);
+      const none = { ...ed, acts: [] }, tease = said(at("<p>Soon</p>"), at(`<ul>${items(["Kaskade", "Subtronics", "Movement"])}</ul>`), none);
+      ok("a few one-word acts on a page Plursky has no lineup for", tease === "names-to-check: Kaskade,Movement,Subtronics", tease);
+      const { reader, unclear, own, single, ...old } = at(bill), turn = said({ ...old, reader: 1 }, at(bill + `<ul>${items(["Movement", "Diplo", "Subtronics"])}</ul>`));
+      ok("one-word acts added since a read by the older rules", turn === "names-to-check: Diplo,Movement,Subtronics", turn);
+      ok("...and nothing when none were", said({ ...old, reader: 1 }, at(bill)) === "", said({ ...old, reader: 1 }, at(bill)));
+      {
+        const many = [..."ABCDEFGHIJKLMN"].map(c => `Zqword${c}`), more = buildNameIndex([...acts, ...many, "New York"].map(name => ({ name, kind: "performer" })).concat({ name: "Bjarki - Live", aliases: ["BJARKI"], kind: "performer" }));
+        const see = (a, b, of) => compareSignals(of, "u", pageSignal(a, more, [2027]), pageSignal(b, more, [2027])).map(e => e.type + ":" + (e.names || []).length).join();
+        ok("an act printed as one word, whatever its registry name", see(bill, bill + "<ul><li>BJARKI</li></ul>", ed) === "names-to-check:1", see(bill, bill + "<ul><li>BJARKI</li></ul>", ed));
+        for (const n of ["BJARKI", "New York"]) { const got = see(bill, bill + `<ul>${items([n, "Movement", "Diplo"])}</ul>`, ed); ok(`${n} does not make two other words an alert`, got.startsWith("names-to-check:"), got); }
+        const words = see("<p>Soon</p>", `<ul>${items(many)}</ul>`, none), real = see("<p>Soon</p>", `<ul>${items([...many, "Chris Lake"])}</ul>`, none);
+        ok("one-word names alone never announce a lineup", words === "names-to-check:14", words);
+        ok("...and with a full name among them they do", real.startsWith("lineup-announced"), real);
+        const row = renderReport({ events: [{ type: "names-to-check", name: "X", edition: "x", url: "u", names: Array.from({ length: 45 }, (_, i) => "N" + i) }], checked: [], failed: [], reads: 0 }, "now").md;
+        ok("the report prints every name to check", row.includes("N44"));
+      }
+      const topic = "<h2>Movement</h2><p>Join us</p>", oursToo = { ...ed, acts: [...ed.acts, "Movement"] };
+      ok("one of our acts that stays unclear is listed once, not on every read", said(at(bill + topic), at(bill + topic + "<p>News</p>"), oursToo) === "");
+      ok("after a change of rules, an unclear word or act is not news", said({ ...old, reader: 1 }, at(bill + topic)) === "" && said({ ...old, reader: 1, hits: [...old.hits, "Movement"] }, at(bill + topic), oursToo) === "");
       const lost = said(at(bill + "<h1>Movement</h1><ul><li>La June</li><li>JUNE OF 44</li></ul>"), at("<p>Page not found</p>"), { ...ed, acts: [...ed.acts, "Movement", "La June", "JUNE OF 44"] });
       ok("a page that lost most of its names broke, and lists nothing", lost === "", lost);
       const nav = `<nav><a href="/movement/">Movement</a></nav>`, mine = { ...ed, acts: [...ed.acts, "Movement"] }, off = said(at(nav + `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement"])}</ul>`), at(nav + bill), mine);
@@ -520,7 +542,7 @@ async function selfTest() {
         ok("a line under a stage's name does not make it an act", at(stages(under)).unclear.length === 3, at(stages(under)).hits.join());
         ok("...and is no alert", compareSignals(ed, "u", at(stages("")), at(stages(under))).length === 0);
       }
-      const was = at("<h1>Movement</h1><ul>" + items(["Chris Lake", "Kaskade"]) + "</ul>"), sure = { ...was, hits: [...was.hits, "Movement", "Alesso", "Diplo"], unclear: [] };
+      const was = at("<h1>Movement</h1><ul>" + items(["Chris Lake", "Kaskade"]) + "</ul>"), sure = { ...was, hits: [...was.hits, "Movement", "Alesso", "Diplo"], single: ["Kaskade", "Movement", "Alesso", "Diplo"], unclear: [] };
       ok("names listed to check that now count are no alert", !compareSignals(ed, "u", { ...was, unclear: ["Movement", "Alesso", "Diplo"] }, sure).some(e => ALERT_TYPES.has(e.type)));
       ok("stage links in a menu are no alert", !compareSignals(ed, "u", at(bill), at(`<nav>${["movement", "subtronics", "diplo"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>${bill}`)).some(e => ALERT_TYPES.has(e.type)));
     }
