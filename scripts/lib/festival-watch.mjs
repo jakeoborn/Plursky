@@ -169,7 +169,7 @@ function blockHits(block, index, page = NO_PAGE) {
   const full = []; // kept only if the block turns out to be no sentence
   const parts = block.split(new RegExp(`(${EDGE.source})`, "iu"));
   parts.forEach((part, entry) => { for (const w of normWords(part).split(" ")) if (w) words.push({ w, entry }); });
-  const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false), joined = new Set(); // entries that are only part of a name: BONES in "BONES (UK)"
+  const all = words.map(x => x.w), hits = new Set(), covered = new Array(all.length).fill(false), loose = [...covered], joined = new Set(); // entries that are only part of a name: BONES in "BONES (UK)"
   // Full names first, over the whole block: a name may hold an edge itself
   // ("Tyler, The Creator", "Clips x Ahoy") or run over two tags.
   // A name of several acts: "Ben Nicky Presents Xtreme", "RPR SOUNDSYSTEM (RARESH, RHADOO)", not "BONES (UK)" or "Catalyst (Warface)".
@@ -185,10 +185,11 @@ function blockHits(block, index, page = NO_PAGE) {
     const hit = index.get(all.slice(i, i + n).join(" "));
     // Over an edge, a name fills the entries it touches: 'the "change sector" button' is not The Change.
     if (!hit) continue;
-    // One side is enough for a name printed with its own "&": "Above & Beyond Acoustic".
+    // One side is enough for a name printed with its own "&" or "present": "Above & Beyond Acoustic", "Fri The Wedding Present".
     if (words[i].entry !== words[i + n - 1].entry) {
-      const sides = +edgeAt(i, -1) + +edgeAt(i + n - 1, 1), own = /[&+]/.test(hit) && /[&+]/.test(parts.slice(words[i].entry, words[i + n - 1].entry).join(""));
+      const sides = +edgeAt(i, -1) + +edgeAt(i + n - 1, 1), own = /[&+]/.test(hit) && /[&+]/.test(parts.slice(words[i].entry, words[i + n - 1].entry).join("")) || / present$/i.test(hit);
       if (sides < (own ? 1 : 2)) continue;
+      if (sides < 2) loose.fill(true, i, i + n);
     }
     hits.add(hit); if (severalWords(all.slice(i, i + n).join(" "))) full.push(hit); covered.fill(true, i, i + n);
     // One act, so its first word is not another: "future.666", "BONES (UK)", "Nikita, the Wicked".
@@ -202,7 +203,8 @@ function blockHits(block, index, page = NO_PAGE) {
   }
   // A one-word act on a line or in a tag of its own is no part of a sentence; one between commas may be.
   const alone = i => [parts[words[i].entry - 1], parts[words[i].entry + 1]].every(d => d === undefined || /^[\v\f•·|/]$/.test(d)) && words[i - 1]?.entry !== words[i].entry && words[i + 1]?.entry !== words[i].entry && index.has(all[i]) && !index.labels?.has(all[i]);
-  const rest = all.filter((_, i) => !covered[i] && !alone(i));
+  // A name found on one side only is no evidence that the text is a bill.
+  const rest = all.filter((_, i) => (!covered[i] || loose[i]) && !alone(i));
   if (!isList(block) && rest.length > all.length * 2 / 3 && rest.filter(w => SENTENCE.has(w)).length > 1) {
     // Prose names nobody, except in the bill an announcement ends with.
     for (const m of INVITE.test(block) && !RECORD.test(block) ? block.matchAll(BILLS) : []) {

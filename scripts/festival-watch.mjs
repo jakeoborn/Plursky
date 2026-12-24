@@ -517,7 +517,7 @@ async function selfTest() {
         const alias = tell(page(bill), page(bill + `<ul><li><a href="/artists/2manydjs/">2MANYDJS</a></li>${items(["Movement", "Diplo"])}</ul>`), ed);
         ok("an artist page linked under another spelling of the name", alias.startsWith("lineup-added"), alias);
         // Sixth review: real bills that were lost whole.
-        const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Disco Lines", "ACRAZE", "Alok", "Above & Beyond", "OceanLab", "Chase & Status", "Kaskade", "The Change"].map(name => ({ name, kind: "performer" })));
+        const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Disco Lines", "ACRAZE", "Alok", "Above & Beyond", "OceanLab", "Chase & Status", "Kaskade", "The Change", "The Wedding Present", "Icona Pop & Zqa"].map(name => ({ name, kind: "performer" })));
         const read = html => pageSignal(html, wide, [2027]).hits.join();
         const latin = ["Los Rivera de Chile", "Chris Lake", "Hijos de la Luna", "Banda del Sol", "Dom Dolla", "Los Primos por Vida", "Sara Landry", "Grupo de la Costa", "Voces del Rio"];
         for (const mark of ["<br>", " • ", ", "]) ok(`a bill in one paragraph, most of its acts unknown (${mark})`, read(`<p>${latin.join(mark)}</p>`) === "Chris Lake,Dom Dolla,Sara Landry", read(`<p>${latin.join(mark)}</p>`));
@@ -539,11 +539,13 @@ async function selfTest() {
           ["a video series", "Part 2 of the Zq TV show, UNCUT MIAMI is out now featuring Chris Lake, Dom Dolla, Alesso, Zq James. They unveil their lives before they become the legendary DJs they are today."]])
           ok(`not a bill: ${what}`, read(`<p>${news}</p>`) === "", read(`<p>${news}</p>`));
         ok("an act named for its songs hides no bill", read(`<p>${latin.concat("Lemurian Folk Songs").join(", ")}</p>`) === "Chris Lake,Dom Dolla,Sara Landry");
+        const run = "Out for you – Chase &amp; Status Zq it is – Icona Pop &amp; Zqa Zq of it – Above &amp; Beyond Zq to the";
+        ok("a track list with no marks between its tracks bills nobody", read(`<p>${run}</p>`) === "", read(`<p>${run}</p>`));
         const long = "Join us June 5, she has been with you and for the " + "with them of the ".repeat(8000), began = Date.now(); read(`<p>${long}</p>`);
         ok("a long text is read in good time", Date.now() - began < 3000, `${Date.now() - began} ms`);
         const withs = "Chris Lake, Dom Dolla, Zq One, Sara Landry, Zq Two, with Alesso, Kaskade, ACRAZE, and Disco Lines";
         ok("a bill that says with before its last names keeps them all", read(`<p>${withs}</p>`) === read(`<p>${withs.replace("with ", "")}</p>`) && read(`<p>${withs}</p>`).split(",").length === 7, read(`<p>${withs}</p>`));
-        for (const [text, want] of [["Above &amp; Beyond Acoustic", "Above & Beyond"], ["Above &amp; Beyond present OceanLab", "Above & Beyond,OceanLab"], ["Fri Chase &amp; Status", "Chase & Status"], ["Chase &amp; Status present RTRN II Jungle", "Chase & Status"], ['The "change sector" button', ""]])
+        for (const [text, want] of [["Above &amp; Beyond Acoustic", "Above & Beyond"], ["Above &amp; Beyond present OceanLab", "Above & Beyond,OceanLab"], ["Fri Chase &amp; Status", "Chase & Status"], ["Fri The Wedding Present", "The Wedding Present"], ["Chase &amp; Status present RTRN II Jungle", "Chase & Status"], ['The "change sector" button', ""]])
           ok(`a name with a mark in it, beside another word: ${text}`, read(`<li>${text}</li>`) === want, read(`<li>${text}</li>`));
         for (const open of ["A weekend inspired by nature with", "A new stage inspired by Berlin with", "A weekend inspired by nature,", "For lovers of techno,", "FOR FANS OF TECHNO,"])
           ok(`a theme before the bill: ${open}`, read(`<p>${open} Chris Lake, Dom Dolla, Sara Landry, Alesso</p>`) === "Alesso,Chris Lake,Dom Dolla,Sara Landry", read(`<p>${open} Chris Lake, Dom Dolla, Sara Landry, Alesso</p>`));
