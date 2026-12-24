@@ -1093,7 +1093,8 @@ function LandingNight({ children }) {
   const ref = React.useRef(null);
   const film = React.useRef(null);
   // The ribbons move only for people who have not asked for less motion or data,
-  // and never while the battery saver is on.
+  // and never while the battery saver is on. The four-second film plays once
+  // and rests on its last frame: it has no pause button, so it may not loop.
   const { active: saving } = useBatterySaver();
   const [allowed] = React.useState(() => {
     try { return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData); } catch { return false; }
@@ -1115,7 +1116,7 @@ function LandingNight({ children }) {
       el.style.setProperty("--peak", m.peak.toFixed(3));
       el.style.setProperty("--dawn", m.dawn.toFixed(3));
       const v = film.current;
-      if (v) { if (m.peak >= 1) v.pause(); else if (v.paused) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }
+      if (v) { if (m.peak >= 1) v.pause(); else if (v.paused && !v.ended) { const p = v.play(); if (p && p.catch) p.catch(() => {}); } }
     };
     const on = () => { if (!raf) raf = requestAnimationFrame(paint); };
     paint();
@@ -1126,7 +1127,7 @@ function LandingNight({ children }) {
   return (
     <div className="lp-night" ref={ref} data-landing-night>
       <div className="lp-frame" aria-hidden="true"><div className="lp-sky">
-        {moving && <video ref={film} src="./night-dusk.mp4" muted loop playsInline autoPlay preload="auto" disablePictureInPicture onPlaying={(e) => { e.currentTarget.style.opacity = 1; }} />}
+        {moving && <video ref={film} src="./night-dusk.mp4" muted playsInline autoPlay preload="auto" disablePictureInPicture onPlaying={(e) => { e.currentTarget.style.opacity = 1; }} />}
         {LANDING_NIGHT.map((f, i) => <img key={f} src={`./${f}`} alt="" decoding="async" loading={i ? "lazy" : "eager"} fetchpriority={i ? "low" : "high"} />)}
       </div></div>
       <div className="lp-over">{children}</div>

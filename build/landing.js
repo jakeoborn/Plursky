@@ -1381,7 +1381,7 @@ function LandingNight({
       el.style.setProperty("--dawn", m.dawn.toFixed(3));
       var v = film.current;
       if (v) {
-        if (m.peak >= 1) v.pause();else if (v.paused) {
+        if (m.peak >= 1) v.pause();else if (v.paused && !v.ended) {
           var p = v.play();
           if (p && p.catch) p.catch(() => {});
         }
@@ -1414,7 +1414,6 @@ function LandingNight({
     ref: film,
     src: "./night-dusk.mp4",
     muted: true,
-    loop: true,
     playsInline: true,
     autoPlay: true,
     preload: "auto",
