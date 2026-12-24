@@ -366,8 +366,15 @@ try {
     await page.evaluate(() => localStorage.setItem('artist_images_v1', '{}'));
     await page.goto(`http://127.0.0.1:${PORT}/index.html?artist=${encodeURIComponent(artist.id)}`, { waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]'), null, { timeout: 60000 });
-    await page.clock.runFor(2000);
-    const before = await page.evaluate(() => !!document.querySelector('[data-hero="spotify"]'));
+    // The answer arrives in real time while the page's clock is held, so look
+    // until it lands (20 s at most). One look after 2 s of page time missed it
+    // on a loaded machine.
+    let before = false;
+    for (const until = Date.now() + 20000; !before && Date.now() < until;) {
+      await page.clock.runFor(200);
+      before = await page.evaluate(() => !!document.querySelector('[data-hero="spotify"]'));
+      if (!before) await new Promise(z => setTimeout(z, 100));
+    }
     check(before && hit, `[expiry, fetched] control: the fetched Spotify image was not showing (searches served: ${served}, this artist's: ${hit})`);
     expired = true;
     await page.clock.fastForward(DAY + 60000);
