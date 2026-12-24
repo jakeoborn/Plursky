@@ -285,6 +285,10 @@ function heroStats(L, bs) {
   return `  <dl class="stats">${cells.map(([v, k]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>\n`;
 }
 
+// Behind the chart, the sky at each hour: afternoon at the foot, night, then sunrise.
+const SKY = [[12, '#35566E'], [16, '#3A4F70'], [18.5, '#6E3F63'], [20, '#46284F'], [22, '#18193A'], [24, '#0B1226'], [28, '#0E1A33'], [30, '#55405C'], [32, '#8A5B50']];
+const sky = fr => `linear-gradient(0deg,${SKY.map(([h, c]) => `${c} ${((h * 60 - fr.lo) / (fr.hi - fr.lo) * 100).toFixed(0)}%`).join(',')})`;
+
 function chartHtml(name, L) {
   if (L.byYear.length < 2) return '';
   const fr = chartFrame(L.timed), y0 = L.byYear[0].year, y1 = L.byYear[L.byYear.length - 1].year, N = y1 - y0 + 1;
@@ -307,7 +311,7 @@ function chartHtml(name, L) {
   const a = L.byYear[0], z = L.byYear[L.byYear.length - 1];
   const aria = `${name}'s set start times by year, ${y0} to ${y1}. Median start ${clockOfNight(a.median)} in ${a.year}, ${clockOfNight(z.median)} in ${z.year}.`;
   return `    <figure class="chart" aria-label="${esc(aria)}">
-      <div class="plot">
+      <div class="plot" style="--sky:${sky(fr)}">
 ${hours.map((h, i) => `        <span class="grid" style="top:${top(h)}%"></span>${i % step === 0 ? `<span class="yl" style="top:${top(h)}%">${esc(clockOfNight(h).replace(':00', ''))}</span>` : ''}`).join('\n')}
         <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" vector-effect="non-scaling-stroke"/></svg>
         ${dots.join('')}
@@ -603,7 +607,7 @@ ${readFileSync(path.join(ROOT, 'night.css'), 'utf8')}
 }
 .hero nav.letters { margin-top:22px; }
 .hero nav.letters a { background:rgba(11,20,32,.72); border-color:rgba(245,243,237,.4); color:#F5F3ED; text-shadow:none; }
-`);
+${readFileSync(path.join(ROOT, 'scripts/templates/artist-look.css'), 'utf8')}`);
 files.set('lastmod.json', JSON.stringify(nextLedger, null, 0).replace(/},"/g, '},\n"') + '\n');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
