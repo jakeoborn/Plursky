@@ -215,7 +215,8 @@ try {
 console.log('▸ Unrendered fields move nothing');
 
 for (const [label, field, value] of [
-  ['cfg.venue', 'venue', 'MUTANT VENUE OBJECT'],
+  // cfg.venue left for the same reason as mapImage: the hours line and the
+  // PostalAddress print its street address. The declared-means-hashed guard below covers it.
   // cfg.mapImage USED to live here. It does not any more: the product note's
   // "find stages on a live map" clause is gated on map art, so the renderer
   // reads it and it now has a POSITIVE mutant above. Leaving it here would have
