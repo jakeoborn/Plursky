@@ -23,7 +23,7 @@ const server = http.createServer((q, r) => {
 await new Promise(ok => server.listen(0, '127.0.0.1', ok));
 const BASE = `http://127.0.0.1:${server.address().port}`;
 const PAGES = [
-  ['/welcome/', 'night-dusk'], ['/artists/', 'night-booth'], ['/artists/070-shake/', 'night-booth'], ['/genres/', 'night-speakers'], ['/genres/house/', 'night-speakers'],
+  ['/welcome/', 'night-dusk'], ['/artists/', 'night-booth'], ['/artists/lyny/', 'night-booth'], ['/artists/martin-garrix/', 'night-booth'], ['/artists/sara-landry/', 'night-booth'], ['/artists/above-and-beyond/', 'night-booth'], ['/genres/', 'night-speakers'], ['/genres/house/', 'night-speakers'],
   ['/past/', 'night-morning'], ['/past/acl-2015/', 'night-morning'], ['/past/tomorrowland-2015/', 'night-morning'], ['/no-such-page/', 'night-fog'], ['/plan.html', 'night-peak'], ['/share.html', 'night-fog'],
   ['/privacy.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null], ['/f/tomorrowland-2027/', null],
   ['/plan.html#long', 'night-peak'], ['/index.html?tab=memories', 'night-prints'],

@@ -1719,9 +1719,9 @@ function ArtistScreen({
     "data-artist-hero-name": true,
     "data-artist-hero-label": "name",
     style: {
-      fontSize: isB2B ? 32 : 40,
+      fontSize: isB2B ? 34 : 52,
       fontWeight: 600,
-      lineHeight: 1.05,
+      lineHeight: 1,
       letterSpacing: "-0.05em"
     }
   }, a.name));
@@ -1783,7 +1783,7 @@ function ArtistScreen({
     "data-artist-hero": heroPhoto ? "photo" : "gradient",
     "data-photo-status": heroPhotoMachine.status,
     style: {
-      height: 300,
+      height: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300,
       position: "relative",
       overflow: "hidden",
       color: "var(--ink)"
@@ -1794,9 +1794,9 @@ function ArtistScreen({
       inset: 0,
       top: -30,
       backgroundColor: "var(--media-ground)",
-      backgroundImage: heroPhoto ? `url(${heroPhoto})` : `linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
+      backgroundImage: heroPhoto ? `url(${heroPhoto})` : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
       backgroundSize: "cover",
-      backgroundPosition: "center 20%",
+      backgroundPosition: heroPhoto ? "center 20%" : "82% 60%",
       transform: `translateY(${heroParallax}px)`,
       willChange: "transform"
     }
@@ -1804,27 +1804,7 @@ function ArtistScreen({
     genre: a.genre,
     stageColor: "var(--signal)",
     tier: a.tier
-  }), !heroPhoto && React.createElement("div", {
-    style: {
-      position: "absolute",
-      inset: 0,
-      overflow: "hidden",
-      pointerEvents: "none",
-      zIndex: 1
-    }
-  }, React.createElement("div", {
-    style: {
-      position: "absolute",
-      top: "30%",
-      left: "50%",
-      transform: "translate(-50%, -50%)",
-      width: 180,
-      height: 180,
-      borderRadius: "50%",
-      background: `radial-gradient(circle, rgba(var(--signal-rgb),0.19), transparent 70%)`,
-      animation: "vfx-pulse 4s ease-in-out infinite"
-    }
-  })), a.tier === 3 && heroPhoto && React.createElement(PyroStarburst, {
+  }), a.tier === 3 && heroPhoto && React.createElement(PyroStarburst, {
     color: "var(--signal)"
   }), React.createElement("div", {
     style: {

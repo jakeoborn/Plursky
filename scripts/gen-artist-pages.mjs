@@ -239,6 +239,11 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const pic = photo
     ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"></figure>`
     : tile;
+  // The name is as large as its longest word allows, and the photo is held on the
+  // face the ledger measured.
+  const longest = Math.max(...name.split(/\s+/).map(w => [...w].length));
+  const [fx, fy, fw] = photo?.face || [];
+  const heroVars = `--w:${longest}` + (photo?.face ? `;--fp:${Math.round((fx + fw / 2) * 100)}% ${Math.round(Math.max(0, fy - .05) * 100)}%` : '');
   const open = now.find(b => b.liveId && cfgOf.get(b.fest.id)?.available);
   const openHref = open ? `/?f=${esc(open.fest.id)}&amp;artist=${esc(open.liveId)}` : '/';
 
@@ -252,7 +257,7 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
     { '@type': 'ListItem', position: 3, name, item: url }] };
 
   const body = `<main>
-<div class="hero"><div class="wrap">
+<div class="hero act${photo ? ' pix' : ''}" style="${heroVars}"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/artists/">Artists</a> › <span aria-current="page">${esc(name)}</span></nav>
   <div class="head">${pic}<div>
   <h1>${esc(name)}</h1>
@@ -566,11 +571,36 @@ files.set('artists.css', `${CSS}
 ${readFileSync(path.join(ROOT, 'night.css'), 'utf8')}
 .hero .tile { display:none; }
 .hero .head { display:block; }
-.hero figure.pic, .hero figure.pic img { width:min(200px,52vw); }
-.hero figure.pic img { height:auto; aspect-ratio:1; box-shadow:0 18px 50px rgba(8,14,22,.6); }
 .hero figure.pic figcaption, .hero dl.stats dt { color:#F5F3ED; }
 .hero dl.stats dt { font:500 14px/1.4 var(--f-ui); letter-spacing:0; text-transform:none; }
 .hero dl.stats dd { font:800 40px/1 var(--f-title); }
+/* An artist's page. The photo opens it and fades into the same night field; with
+   no photo, the name stands over the empty booth. */
+.hero.act { min-height:0; padding:0 0 34px; overflow:hidden; background:linear-gradient(180deg,rgba(11,20,32,.45),rgba(11,20,32,.12) 40%,rgba(21,28,29,.66) 78%,var(--paper)), var(--scene,url(/night-booth.webp)) 82% 70% / cover no-repeat #0B1420; }
+/* Behind a photo, only the empty side of the field: no decks under someone who never played them. */
+.hero.pix { background-position:0 0,0 82%; background-size:auto,auto 92%; }
+.hero.act .wrap { position:static; }
+.hero.act nav.crumbs { position:relative; z-index:2; padding-top:18px; }
+.hero.act .head > div { position:relative; z-index:1; padding-top:46px; }
+.hero.act h1 { font-size:clamp(26px,min(15.5vw,calc(138vw / var(--w))),124px); line-height:.94; max-width:none; margin:0 0 14px; text-wrap:balance; }
+.hero.act dl.stats { display:grid; grid-template-columns:repeat(4,auto); justify-content:space-between; gap:14px 12px; margin:22px 0 24px; }
+.hero.act dl.stats div { justify-content:flex-end; }
+.hero.act dl.stats dd { font-size:clamp(23px,6.6vw,44px); }
+.hero.act dl.stats dt { font-size:12.5px; line-height:1.25; margin-top:3px; }
+.hero.pix figure.pic { position:absolute; inset:0 0 auto; width:100%; margin:0; }
+.hero.pix figure.pic img { width:100%; height:auto; aspect-ratio:1/1.04; object-fit:cover; object-position:var(--fp,50% 20%); border-radius:0; background:none; filter:brightness(.86); -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 94%); mask-image:linear-gradient(180deg,#000 50%,transparent 94%); }
+.hero.pix figure.pic::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,20,32,.78),rgba(11,20,32,.5) 13%,transparent 30%,transparent 44%,rgba(14,22,26,.74) 78%,transparent); }
+.hero.pix .head > div { padding-top:calc(100vw - 118px); }
+@media (max-width:359px) { .hero.act dl.stats { grid-template-columns:auto auto; justify-content:start; gap:14px 36px; } }
+@media (min-width:760px) {
+  .hero.act .head > div { padding-top:150px; max-width:600px; }
+  .hero.pix { min-height:640px; background-size:auto,170% auto; background-position:0 0,0 72%; }
+  .hero.act h1 { font-size:clamp(56px,min(8.4vw,calc(900px / var(--w))),124px); }
+  .hero.act dl.stats { justify-content:start; gap:0 40px; }
+  .hero.pix figure.pic { left:auto; right:0; width:min(50vw,640px); }
+  .hero.pix figure.pic img { aspect-ratio:1; -webkit-mask-image:linear-gradient(90deg,transparent,#000 42%),linear-gradient(180deg,#000 60%,transparent 98%); -webkit-mask-composite:source-in; mask-composite:intersect; }
+  .hero.pix figure.pic::after { content:none; }
+}
 .hero nav.letters { margin-top:22px; }
 .hero nav.letters a { background:rgba(11,20,32,.72); border-color:rgba(245,243,237,.4); color:#F5F3ED; text-shadow:none; }
 `);

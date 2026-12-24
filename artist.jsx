@@ -1434,7 +1434,7 @@ function ArtistScreen({ state, setState }) {
           down (fitWords, chrome.jsx) instead of clipping; "UNDERWORLD" at 40px
           ran past the 320 hero. */}
       <div className="serif" data-fit-words data-fit-min="28" data-artist-hero-name data-artist-hero-label="name" style={{
-        fontSize: isB2B ? 32 : 40, fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.05em",
+        fontSize: isB2B ? 34 : 52, fontWeight: 600, lineHeight: 1, letterSpacing: "-0.05em",
       }}>{a.name}</div>
     </>
   );
@@ -1480,7 +1480,7 @@ function ArtistScreen({ state, setState }) {
         </div>
       ) : (
       <div className="media-scope" data-artist-hero={heroPhoto ? "photo" : "gradient"} data-photo-status={heroPhotoMachine.status} style={{
-        height: 300, position: "relative",
+        height: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300, position: "relative",
         overflow: "hidden",
         color: "var(--ink)",
       }}>
@@ -1493,25 +1493,13 @@ function ArtistScreen({ state, setState }) {
           backgroundColor: "var(--media-ground)",
           backgroundImage: heroPhoto
             ? `url(${heroPhoto})`
-            : `linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
+            : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
           backgroundSize: "cover",
-          backgroundPosition: "center 20%",
+          backgroundPosition: heroPhoto ? "center 20%" : "82% 60%",
           transform: `translateY(${heroParallax}px)`,
           willChange: "transform",
         }}/>
         {heroPhoto && <ArtistAtmosphere genre={a.genre} stageColor={"var(--signal)"} tier={a.tier} />}
-        {!heroPhoto && (
-          <div style={{
-            position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex: 1,
-          }}>
-            <div style={{
-              position: "absolute", top: "30%", left: "50%", transform: "translate(-50%, -50%)",
-              width: 180, height: 180, borderRadius: "50%",
-              background: `radial-gradient(circle, rgba(var(--signal-rgb),0.19), transparent 70%)`,
-              animation: "vfx-pulse 4s ease-in-out infinite",
-            }}/>
-          </div>
-        )}
         {a.tier === 3 && heroPhoto && <PyroStarburst color={"var(--signal)"} />}
         <div style={{
           position: "absolute", inset: 0, zIndex: 2,

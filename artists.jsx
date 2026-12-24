@@ -530,6 +530,24 @@ function _CareerYear({ y, rows, row, startOpen }) {
   );
 }
 
+// Firsts lead; a long run of closing slots waits behind a button.
+function _CareerFacts({ facts }) {
+  const [all, setAll] = React.useState(false);
+  const closing = f => f.text.startsWith("Closed ");
+  const list = [...facts.filter(f => !closing(f)), ...facts.filter(closing).reverse()];
+  const shown = all || list.length <= 5 ? list : list.slice(0, 4);
+  return (
+    <div className="cr-facts">
+      {shown.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
+      {list.length > 5 && (
+        <button data-career-facts-toggle aria-expanded={all} onClick={() => setAll(v => !v)} className="cr-toggle">
+          {all ? "Show fewer" : `Show all ${list.length} highlights`}
+        </button>
+      )}
+    </div>
+  );
+}
+
 function ArtistCareer({ part, festivalId, artistId, name, setState }) {
   const career = useArtistCareer(festivalId, artistId, name);
   const [sheet, setSheet] = React.useState(null);
@@ -557,9 +575,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
             </div>
           : <>
               <_CareerLadder m={m} fests={fests} />
-              <div className="cr-facts">
-                {m.facts.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
-              </div>
+              <_CareerFacts facts={m.facts} />
             </>}
       </section>
     );

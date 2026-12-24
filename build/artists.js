@@ -1026,6 +1026,27 @@ function _CareerYear({
     d: "M9 6 L15 12 L9 18"
   })), y, " · ", rows.length, " ", rows.length === 1 ? "billing" : "billings"), open && rows.slice().reverse().map(row));
 }
+function _CareerFacts({
+  facts
+}) {
+  var [all, setAll] = React.useState(false);
+  var closing = f => f.text.startsWith("Closed ");
+  var list = [...facts.filter(f => !closing(f)), ...facts.filter(closing).reverse()];
+  var shown = all || list.length <= 5 ? list : list.slice(0, 4);
+  return React.createElement("div", {
+    className: "cr-facts"
+  }, shown.map(f => React.createElement("p", {
+    key: f.text,
+    "data-claim": "fact",
+    "data-billings": f.ids.join(" "),
+    className: "cr-fact"
+  }, f.text)), list.length > 5 && React.createElement("button", {
+    "data-career-facts-toggle": true,
+    "aria-expanded": all,
+    onClick: () => setAll(v => !v),
+    className: "cr-toggle"
+  }, all ? "Show fewer" : `Show all ${list.length} highlights`));
+}
 function ArtistCareer({
   part,
   festivalId,
@@ -1096,14 +1117,9 @@ function ArtistCareer({
     }, m.facts[0].text)) : React.createElement(React.Fragment, null, React.createElement(_CareerLadder, {
       m: m,
       fests: fests
-    }), React.createElement("div", {
-      className: "cr-facts"
-    }, m.facts.map(f => React.createElement("p", {
-      key: f.text,
-      "data-claim": "fact",
-      "data-billings": f.ids.join(" "),
-      className: "cr-fact"
-    }, f.text)))));
+    }), React.createElement(_CareerFacts, {
+      facts: m.facts
+    })));
   }
   var row = (x, i) => {
     var f = fests[x[1]],
