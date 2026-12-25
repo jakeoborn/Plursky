@@ -815,30 +815,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🌼",
     region:    "North America",
   },
-  {
-    // ── Tomorrowland Brasil 2027 — Itu, São Paulo, Brazil ──
-    // Added 2026-11-11 as a gated preview. Dates from brasil.tomorrowland.com,
-    // read 2026-11-11: "April 30 - May 2, 2027 | Itu - São Paulo, Brazil".
-    // The site's text names no venue, so none is loaded here.
-    config: {
-      id:        "tomorrowland-brasil-2027",
-      officialEvent: { website: "https://brasil.tomorrowland.com/", observedAt: "2026-11-11" },
-      name:      "Tomorrowland Brasil 2027",
-      shortName: "Tomorrowland Brasil",
-      brand:     "Tomorrowland",
-      tagline:   "Three days of Tomorrowland in São Paulo state",
-      location:  "Itu, Brazil",
-      locationShort: "Itu",
-      dates:     "Apr 30 – May 2, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://brasil.tomorrowland.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#22c55e",
-    emoji:     "🦜",
-    region:    "Latin America",
-  },
+  // Tomorrowland Brasil 2027 lives in data/festivals/tomorrowland-brasil-2027.js.
   {
     // ── Primavera Sound Barcelona 2027 — Parc del Fòrum, Barcelona ──
     // Added 2026-11-11 as a gated preview. Dates from primaverasound.com's
@@ -5711,6 +5688,7 @@ const _WAVE1_IDS = [
   "awakenings-2027",
   "sonar-2027",
   "creamfields-2027",
+  "tomorrowland-brasil-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
