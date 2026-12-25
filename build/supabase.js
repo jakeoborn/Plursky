@@ -466,7 +466,7 @@ async function sbMergeCloud(user) {
   if (!error) _mergeCloudRow(user, row);
 }
 function _mergeCloudRow(user, row) {
-  var at = row ? Date.parse(row.updated_at) : 0;
+  var at = row && Date.parse(row.updated_at) || 0;
   if (!_cloudSetState || _cloudSeen?.user === user.id && _cloudSeen.at === at) return false;
   _cloudSeen = {
     user: user.id,

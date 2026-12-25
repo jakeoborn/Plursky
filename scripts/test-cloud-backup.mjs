@@ -65,6 +65,11 @@ async function run(src) {
   d.unsave("k2"); await d.push();                          // un-saving still propagates
   assert.deepEqual(cloud(t), ["k1"]);
 
+  t = { u1: { ...ROW(), updated_at: null } };              // a row with no date: merged once, then written
+  d = device(src, t);
+  assert.deepEqual(plain(await Promise.race([d.push(), new Promise(f => setTimeout(f, 400, "never finished"))])), { error: null }, "an undated row does not hold the push up");
+  assert.deepEqual(cloud(t), ["k1", "k2"]);
+
   t = { u1: ROW() }; const net = { read: false };          // one failed read
   d = device(src, t, { ls: { "fest-a_saved_v1": '["n1"]' }, net });
   assert.ok((await d.push()).error, "a failed read is reported");
@@ -176,6 +181,7 @@ async function run(src) {
 await run(SRC); console.log("ok: cloud backup keeps what it holds");
 if (process.argv.includes("--self-test")) {
   const mutants = {
+    "undated row merged for ever": ["(row && Date.parse(row.updated_at)) || 0;", "row ? Date.parse(row.updated_at) : 0;"],
     "push before merging": ["  if (_mergeCloudRow(user, read.row)) return _cloudPush;\n", ""],
     "failed read ignored in push": ['  if (read.error) return { error: "unread" };\n', ""],
     "failed write hidden": ['  if (error) return { error: "failed" };\n', ""],
@@ -206,3 +212,4 @@ if (process.argv.includes("--self-test")) {
     assert.ok(failed, "mutant survived: " + name); console.log(`ok: caught "${name}"`);
   }
 }
+process.exit(0); // the caught "for ever" mutant is still going round

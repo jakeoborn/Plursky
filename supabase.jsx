@@ -639,7 +639,7 @@ async function sbMergeCloud(user) {
 // True when the row had something to merge. An account with no row yet counts
 // too: what this device already holds goes up, once.
 function _mergeCloudRow(user, row) {
-  const at = row ? Date.parse(row.updated_at) : 0;
+  const at = (row && Date.parse(row.updated_at)) || 0; // never NaN: that equals nothing, and the push would wait forever
   if (!_cloudSetState || (_cloudSeen?.user === user.id && _cloudSeen.at === at)) return false;
   _cloudSeen = { user: user.id, at };
   if (row) _applyCloudRow(row, _cloudSetState);
