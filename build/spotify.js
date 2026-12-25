@@ -2764,7 +2764,7 @@ async function _backupMyWeekend(onProgress) {
   if (!user) return {
     error: "signin"
   };
-  var all = _readMoments();
+  var all = _accountMoments(_readMoments());
   var usedBytes = _backedUpBytes(all);
   var pending = [];
   for (var n of Object.keys(all)) for (var m of all[n] || []) {
@@ -2776,6 +2776,9 @@ async function _backupMyWeekend(onProgress) {
   var succeeded = {};
   var gpsHeld = 0;
   for (var _m of pending) {
+    if (!_stillTheirs(user.id)) return {
+      error: "signin"
+    };
     var blob = await _getPhoto(_m.photoId).catch(() => null);
     if (!blob) {
       failed++;
@@ -10736,7 +10739,7 @@ function MemoriesScreen({
   }, [all]);
   var [autoOn, setAutoOn] = React.useState(() => _autoBackupOn());
   var _autoBusy = React.useRef(false);
-  var everyMoment = React.useMemo(() => Object.values(rawAll || {}).flatMap(a => Array.isArray(a) ? a : []), [rawAll]);
+  var everyMoment = React.useMemo(() => Object.values(_accountMoments(rawAll) || {}).flatMap(a => Array.isArray(a) ? a : []), [rawAll]);
   var backupStat = React.useMemo(() => {
     var total = 0,
       done = 0,

@@ -79,7 +79,7 @@ async function newCtx(browser) {
   });
   await ctx.addInitScript(fid => {
     localStorage.setItem("onboarded", "v1"); localStorage.setItem("active_festival_id", fid);
-    localStorage.setItem("active_festival_explicit", "1"); localStorage.setItem("cloud_nudge_seen", "1");
+    localStorage.setItem("active_festival_explicit", "1"); localStorage.setItem("cloud_nudge_seen", "1"); localStorage.setItem("plursky_cloud_user_v1", '"u-test"');
   }, FID);
   await ctx.addInitScript(WIRE_TAP);
   return ctx;

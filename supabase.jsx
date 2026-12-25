@@ -261,6 +261,7 @@ async function sbSignInWithApple() {
   // Capacitor WebView (origin is capacitor://localhost, Apple can't
   // redirect back) — which was the App Review rejection in v1.0(3).
   if (isNative) {
+    let named = () => {};
     if (!native) {
       return { error: "Sign in with Apple is unavailable on this build." };
     }
@@ -283,20 +284,13 @@ async function sbSignInWithApple() {
       const identityToken = res?.response?.identityToken;
       if (!identityToken) return { error: "Apple did not return an identity token." };
 
-      // Cache the display name Apple sends on first sign-in only.
-      try {
-        const given  = res?.response?.givenName  || "";
-        const family = res?.response?.familyName || "";
-        const full   = `${given} ${family}`.trim();
-        if (full) localStorage.setItem("plursky_apple_name", full);
-      } catch {}
-
       // First attempt: nonce-verified. Supabase GoTrue has an open bug
       // (issue #2378) around hex vs base64url nonce encoding that can
       // produce "Nonces mismatch" on otherwise-valid native tokens. We
       // try the verified path first and transparently retry without the
       // nonce on mismatch — the token is still verified by Apple's RSA
       // signature + aud/iss/exp claims either way.
+      _signingIn = new Promise(r => { named = r; });
       let out = await _sb.auth.signInWithIdToken({
         provider: "apple",
         token:    identityToken,
@@ -317,6 +311,9 @@ async function sbSignInWithApple() {
       // authorize. Patch them into Supabase user_metadata so the profile
       // carries the user's actual name forever after.
       const who = res?.response || {};
+      // Kept only now that this device holds this account's data, not the last one's.
+      const full = `${who.givenName || ""} ${who.familyName || ""}`.trim();
+      if (full) try { localStorage.setItem("plursky_apple_name", full); } catch {}
       if (who.givenName || who.familyName || who.email) {
         try {
           await _sb.auth.updateUser({
@@ -339,7 +336,7 @@ async function sbSignInWithApple() {
       // Surface error code / type when available so App Review can quote
       // back what specifically failed on their device.
       return { error: msg, code: e?.code, type: e?.errorMessage || e?.name };
-    }
+    } finally { named(); _signingIn = null; }
   }
 
   // Web fallback (plursky.com PWA / desktop). Opens Apple's web sheet.
@@ -385,7 +382,7 @@ async function sbDeleteAccount() {
     // Sign out locally so the cached session can't hit RLS on the now-missing row.
     try { await _sb.auth.signOut(); } catch {}
     // Wipe local app state tied to the deleted identity.
-    try {
+    if (_stillTheirs(session.user?.id)) try {
       localStorage.removeItem("plursky_apple_name");
       localStorage.removeItem("spotify_profile");
       localStorage.removeItem("spotify_token");
@@ -394,12 +391,16 @@ async function sbDeleteAccount() {
       // "Removes your saved sets, notes, and sign-in" covers this phone too, for
       // every festival. Left here, they would go up to the next account.
       for (const fid of Object.keys(_readLocalSaved())) localStorage.removeItem(`${fid}_saved_v1`);
-      for (const k of ["artist_notes_v1", "plursky_saved_at_v1", "plursky_removed_at_v1", "plursky_cloud_user_v1"]) localStorage.removeItem(k);
+      for (const k of ["artist_notes_v1", "plursky_saved_at_v1", "plursky_removed_at_v1", "plursky_cloud_user_v1",
+        // and who they were: the crew they were in, their name and id there, messages, other sign-ins
+        "plursky_pid", "plursky_display_name", "user_name", "plursky_meetups_v1", "status_me", "plursky_outbox_v1"]) localStorage.removeItem(k);
+      for (const k of _storedKeys()) if (["secret", "others"].includes(_storageKeyClass(k))) localStorage.removeItem(k);
       // Memories stay on the phone. They are not the next account's to back up.
       const ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
       if (ids.length) localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])]));
     } catch {}
     _pageUser = null; _cloudSeen = null;
+    window.location.reload(); // the crew connection and open screens still have the old name
     return { error: null };
   } catch (e) {
     return { error: e?.message || "network error" };
@@ -407,13 +408,14 @@ async function sbDeleteAccount() {
 }
 
 async function sbSignOut() {
-  if (!_sb) return;
-  // What is on this device stays, marked as this account's (_claimDevice).
-  try {
-    const { data } = await _sb.auth.getSession();
-    if (data?.session?.user) _claimDevice(data.session.user.id);
-  } catch {}
-  await _sb.auth.signOut();
+  if (!_sb) return { error: null };
+  const { data } = await _sb.auth.getSession();
+  const user = data?.session?.user;
+  const { error } = await _sb.auth.signOut();
+  if (error) return { error: "failed" }; // no connection: still signed in, nothing moved
+  // What is saved from here on is the next person's, whoever that is.
+  if (user && _stillTheirs(user.id) && _setAside(user.id)) { localStorage.removeItem(_OWNER_KEY); window.location.reload(); }
+  return { error: null };
 }
 
 async function sbGetUser() {
@@ -457,7 +459,7 @@ function sbOnAuthChange(cb) {
   if (!_sb) return () => {};
   const { data } = _sb.auth.onAuthStateChange((event, session) => {
     // Before anything below writes this account's sign-in over the last one's.
-    if (session?.user) _claimDevice(session.user.id);
+    if (session?.user && !_claimDevice(session.user.id) && !_stillTheirs(session.user.id)) return;
     cb(event, session?.user || null, session);
     if (event === "SIGNED_IN" && session?.provider_token) {
       try {
@@ -618,64 +620,127 @@ async function sbPush(artistIds, tries = 0) {
 
 // ── Whose data this device holds ──────────────────────────────
 // One account's at a time. The first account to sign in takes what was saved
-// here signed out. When a different one signs in, the last one's things are set
-// aside under its id, that account's own come back if it was here before, and
-// the page starts again, so no screen still shows (or saves) the last person's.
+// here signed out. Signing out, or a different account signing in, sets that
+// account's things aside under its id; they come back when it signs in. The
+// page then starts again, so no screen still shows (or saves) the last person's.
 const _OWNER_KEY = "plursky_cloud_user_v1";
 // The last ~ keeps it from matching "*_saved_v1".
 function _asideKey(userId, key) { return `plursky_aside_v1~${userId}~${key}~`; }
 let _pageUser = (() => { try { return JSON.parse(localStorage.getItem(_OWNER_KEY)); } catch { return null; } })();
-// Everything a person made, chose to connect or received. Not the store
-// purchase, which belongs to the phone's Apple account.
+// Everything a person made, chose to connect, agreed to or received. Not the
+// store purchase, which belongs to the phone's Apple account.
 function _isPersonal(key) {
   if (key.startsWith("plursky_plus_")) return false;
   return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key))
-    || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1"].includes(key);
+    || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1",
+      "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1"].includes(key);
 }
+function _storedKeys() { const out = []; for (let i = 0; i < localStorage.length; i++) out.push(localStorage.key(i)); return out; }
 // True when this page may read and write for that account. When it may not, the
 // page is already restarting, or the phone had no room and nothing changed.
 function _claimDevice(userId) {
   const owner = _readMarks(_OWNER_KEY);
-  if (owner && owner !== userId && !_setAside(owner, userId)) return false;
-  if (owner !== userId) try { localStorage.setItem(_OWNER_KEY, JSON.stringify(userId)); } catch {}
-  if ((_pageUser || userId) !== userId) { window.location.reload(); return false; }
+  if (owner && owner !== userId && !_setAside(owner)) { _noRoom(); return false; }
+  if (owner !== userId && !_withRoom(() => _putKey(_OWNER_KEY, JSON.stringify(userId)))) return false;
+  // Every time, not only on a switch: an earlier one may have been cut short.
+  if (_bringBack(userId) || (_pageUser || userId) !== userId) { _restart(); return false; }
   _pageUser = userId;
   return true;
 }
 // After a wait: another tab may have changed accounts meanwhile.
-function _stillTheirs(userId) { return (_readMarks(_OWNER_KEY) || userId) === userId; }
+function _stillTheirs(userId) { return _readMarks(_OWNER_KEY) === userId; }
 try {
-  window.addEventListener("storage", e => { if (e.key === _OWNER_KEY && e.newValue && _pageUser && !_stillTheirs(_pageUser)) window.location.reload(); });
+  window.addEventListener("storage", e => { if (e.key === _OWNER_KEY && _pageUser && !_stillTheirs(_pageUser)) window.location.reload(); });
 } catch {}
-function _setAside(owner, userId) {
-  const keys = []; for (let i = 0; i < localStorage.length; i++) keys.push(localStorage.key(i));
-  const prefix = _asideKey(userId, "").slice(0, -1);
-  const done = [];
-  try {
-    for (const k of keys.filter(k => !k.startsWith("plursky_aside_v1~") && _isPersonal(k))) {
-      _moveKey(_asideKey(owner, k), k); done.push([k, _asideKey(owner, k)]);
-    }
-    for (const k of keys.filter(k => k.startsWith(prefix))) {
-      const own = k.slice(prefix.length, -1);
-      _moveKey(own, k); done.push([k, own]);
-    }
-    return true;
-  } catch {
-    for (const [from, to] of done.reverse()) try { _moveKey(from, to); } catch {}
-    return false;
-  }
+// Sign in with Apple hands over the person's name once, just after the account
+// changes; the page waits for it to be stored before it starts again.
+let _signingIn = null;
+function _restart() {
+  const go = () => window.location.reload();
+  if (_signingIn) Promise.race([_signingIn, new Promise(r => setTimeout(r, 8000))]).then(go); else go();
 }
-// Removed first, then written, so a nearly full phone can still do it.
-function _moveKey(to, from) {
+// Someone else's data cannot be put away, so nobody new may sign in on top of it.
+let _noRoomSaid = false;
+function _noRoom() {
+  if (_noRoomSaid) return;
+  _noRoomSaid = true;
+  setTimeout(() => { // not from inside the sign-in callback, which holds a lock
+    _sb.auth.signOut({ scope: "local" }).catch(() => {}).then(() => {
+      _noRoomSaid = false;
+      window.plurskyToast?.("Not signed in: this device's storage is full, and it still holds another account's data");
+    });
+  }, 0);
+}
+function _setAside(owner) {
+  _cancelAlerts();
+  const done = [];
+  for (const k of _storedKeys()) {
+    if (k.startsWith("plursky_aside_v1~") || !_isPersonal(k)) continue;
+    const to = _asideKey(owner, k), had = _readKey(_asideKey(owner, k));
+    if (_moveKey(to, k, had === null ? null : _mergeStored(k, had, _readKey(k), false))) done.push([k, to, had]);
+    else {
+      for (const [from, was, old] of done.reverse()) { _moveKey(from, was, null); if (old !== null) try { _putKey(was, old); } catch {} }
+      return false;
+    }
+  }
+  return true;
+}
+// What this account left here, joined with anything saved since. True when
+// something came back.
+function _bringBack(userId) {
+  const prefix = _asideKey(userId, "").slice(0, -1);
+  let any = false;
+  for (const k of _storedKeys().filter(k => k.startsWith(prefix))) {
+    const own = k.slice(prefix.length, -1), here = _readKey(own);
+    if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;
+  }
+  return any;
+}
+// Two stored values of one key. Lists and records are joined, the newer value
+// of an entry winning; a single value (a name, an id) is one or the other.
+function _mergeStored(key, old, now, keepOld) {
+  let a, b; try { a = JSON.parse(old); b = JSON.parse(now); } catch { return keepOld ? old : now; }
+  const rec = (v) => v && typeof v === "object" && !Array.isArray(v);
+  const list = (x, y) => { const seen = new Set(); return [...x, ...y].filter(v => { const s = JSON.stringify(v); return !seen.has(s) && seen.add(s); }); };
+  if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify(list(a, b));
+  if (!rec(a) || !rec(b)) return keepOld ? old : now;
+  if (key === "plursky_moments_v1") return JSON.stringify(_mergeCloudMoments(b, a).local);
+  if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
+  const out = { ...a, ...b };
+  for (const k of Object.keys(a)) if (Array.isArray(a[k]) && Array.isArray(b[k])) out[k] = list(a[k], b[k]);
+  return JSON.stringify(out);
+}
+// iOS keeps a set alert whoever is signed in, so the last person's go now.
+function _cancelAlerts() {
+  try {
+    const ids = (_readMarks("reminders_v1") || []).map(p => p && p.notifId).filter(n => typeof n === "number");
+    if (ids.length) _capLocalNotifications()?.cancel({ notifications: ids.map(id => ({ id })) })?.catch?.(() => {});
+  } catch {}
+}
+// `value` replaces what is moved. The old key goes first, so a nearly full
+// phone can still do it. False when there was no room, and nothing changed.
+function _moveKey(to, from, value) {
   const v = _takeKey(from);
-  try { localStorage.setItem(to, v); } catch (e) { _putKey(from, v); throw e; }
+  if (_withRoom(() => localStorage.setItem(to, value === null ? v : value))) return true;
+  try { _putKey(from, v); } catch {}
+  return false;
 }
 function _takeKey(key) {
   const v = localStorage.getItem(key); localStorage.removeItem(key);
   return v;
 }
+function _readKey(key) {
+  return localStorage.getItem(key);
+}
 function _putKey(key, v) {
   localStorage.setItem(key, v);
+}
+// Runs a write; when storage is full, once more without what the app can fetch
+// again (artist pictures, weather). Not the offline maps' own list.
+function _withRoom(write) {
+  try { write(); return true; } catch {}
+  for (const k of _storedKeys()) if (_storageKeyClass(k) === "cache" && !/^(plursky_packs|spotify_)/.test(k)) localStorage.removeItem(k);
+  try { write(); return true; } catch { return false; }
 }
 // Moments left on the phone by a deleted account are not backed up to another.
 function _accountMoments(all) {
@@ -692,6 +757,19 @@ async function _readCloudRow(userId) {
     return error ? { error: "failed" } : { row: data || null };
   } catch { return { error: "failed" }; }
 }
+function _unlinkedCount() {
+  const ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  return ids.size ? Object.values(_readMarks("plursky_moments_v1") || {}).flat().filter(m => ids.has(m?.id)).length : 0;
+}
+// The person says they are theirs. Their photos went with the old account, so
+// they count as not backed up yet.
+function sbKeepUnlinked() {
+  const ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []), all = _readMarks("plursky_moments_v1") || {};
+  for (const n of Object.keys(all)) if (Array.isArray(all[n])) all[n] = all[n].map(m => { if (!ids.has(m?.id)) return m; const { backedUp, backedUpBytes, ...rest } = m; return rest; });
+  try { localStorage.setItem("plursky_moments_v1", JSON.stringify(all)); localStorage.removeItem("plursky_moments_unlinked_v1"); } catch { return; }
+  window.dispatchEvent(new Event("plursky-moments-change"));
+}
+
 // Writes the row only if it is still the one that was read, so two devices
 // saving at once cannot overwrite each other. "ok", "raced" or "failed".
 async function _writeCloudRow(row, was) {
@@ -1223,7 +1301,8 @@ function AccountCard({ state, setState }) {
   };
 
   const handleSignOut = async () => {
-    await sbSignOut();
+    const { error } = await sbSignOut();
+    if (error) { window.plurskyToast?.("Not signed out. Check your connection and try again."); return; }
     setSbUser(null);
   };
 
@@ -1350,6 +1429,18 @@ function AccountCard({ state, setState }) {
                 fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, color: "var(--ink-2)",
               }}>SIGN OUT</button>
             </div>
+            <div style={{ fontSize: 12, color: "var(--ink-2)", lineHeight: 1.45, marginTop: 8 }}>
+              Signing out puts your saves and Memories on this device away until you sign in again.
+            </div>
+            {_unlinkedCount() > 0 && (
+              <div style={{ fontSize: 12, color: "var(--ink)", lineHeight: 1.45, marginTop: 10 }}>
+                {_unlinkedCount() === 1 ? "1 Memory" : `${_unlinkedCount()} Memories`} on this device came from a deleted account, so this account does not back {_unlinkedCount() === 1 ? "it" : "them"} up.
+                <button onClick={async () => { sbKeepUnlinked(); setSyncMsg(""); await sbPushMoments(); setSyncMsg("Added ✓"); setTimeout(() => setSyncMsg(""), 2500); }} style={{
+                  display: "block", marginTop: 6, minHeight: 44, padding: "0 14px", borderRadius: "var(--rad-sm)", cursor: "pointer",
+                  background: "transparent", border: "1px solid var(--line-2)", color: "var(--ink)", fontSize: 12,
+                }}>Add to this account</button>
+              </div>
+            )}
 
             {/* Delete account — required by Apple App Store Guideline 5.1.1(v)
                 for any app that supports account creation. Two-step inline
@@ -3910,7 +4001,7 @@ async function sbDownloadMomentMedia(photoId) {
 Object.assign(window, {
   sbUploadMomentMedia, sbDownloadMomentMedia,
   AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbUseCloudState, sbMergeCloud, sbOnAuthChange,
-  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved,
+  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,
   sbGetMyPresId, sbGetPresSnap, sbFindByPingCode,

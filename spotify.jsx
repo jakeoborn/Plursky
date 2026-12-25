@@ -1980,7 +1980,7 @@ async function _backupMyWeekend(onProgress) {
   if (typeof window.sbUploadMomentMedia !== "function") return { error: "offline" };
   const user = window.sbGetUser ? await window.sbGetUser() : null;
   if (!user) return { error: "signin" };
-  const all = _readMoments();
+  const all = _accountMoments(_readMoments());
   let usedBytes = _backedUpBytes(all);
   const pending = [];
   for (const n of Object.keys(all)) for (const m of (all[n] || [])) {
@@ -1990,6 +1990,7 @@ async function _backupMyWeekend(onProgress) {
   const succeeded = {}; // id -> bytes
   let gpsHeld = 0;
   for (const m of pending) {
+    if (!_stillTheirs(user.id)) return { error: "signin" }; // another account's photos now
     let blob = await _getPhoto(m.photoId).catch(() => null);
     if (!blob) { failed++; onProgress?.({ done, failed, total: pending.length }); continue; }
     if (usedBytes + blob.size > _BACKUP_HARD_CAP) { capped = true; break; }
@@ -7431,7 +7432,7 @@ function MemoriesScreen({ state, setState }) {
   // auto-backup gate below stopped catching up the rest for good once the
   // active festival was clean.
   const everyMoment = React.useMemo(
-    () => Object.values(rawAll || {}).flatMap(a => Array.isArray(a) ? a : []),
+    () => Object.values(_accountMoments(rawAll) || {}).flatMap(a => Array.isArray(a) ? a : []),
     [rawAll]);
   const backupStat = React.useMemo(() => {
     let total = 0, done = 0, bytes = 0;
