@@ -7917,7 +7917,8 @@
    "portola-2026:pt2-adela",
    "coachella-2027:coa27-adela",
    "lollapalooza-brasil-2027:lbr27-adela",
-   "lollapalooza-chile-2027:lcl27-adela"
+   "lollapalooza-chile-2027:lcl27-adela",
+   "lollapalooza-argentina-2027:lar27-adela"
   ],
   "firstSeen": "2026-08-02",
   "lastSeen": "2027-04-10",
@@ -19445,12 +19446,13 @@
   "projects": [],
   "billings": [
    "lollapalooza-chile-2027:lcl27-amaia",
+   "lollapalooza-argentina-2027:lar27-amaia",
    "primavera-sound-2018:d2:heineken-hidden-stage:2035:amaia",
    "primavera-sound-2022:d2:binance-fka-primavera:2050:amaia",
    "primavera-sound-2025:d3:cupra:2040:amaia"
   ],
   "firstSeen": "2018-05-31",
-  "lastSeen": "2027-03-12",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -25574,9 +25576,10 @@
   "billings": [
    "coachella-2027:coa27-angine-de-poitrine",
    "lollapalooza-brasil-2027:lbr27-angine-de-poitrine",
-   "lollapalooza-chile-2027:lcl27-angine-de-poitrine"
+   "lollapalooza-chile-2027:lcl27-angine-de-poitrine",
+   "lollapalooza-argentina-2027:lar27-angine-de-poitrine"
   ],
-  "firstSeen": "2027-03-14",
+  "firstSeen": "2027-03-13",
   "lastSeen": "2027-04-09",
   "photo": null,
   "links": []
@@ -29051,6 +29054,21 @@
   ],
   "firstSeen": "2022-10-21",
   "lastSeen": "2022-10-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ara",
+  "name": "ARA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-ara"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -37785,6 +37803,7 @@
    "edc-orlando-2026:ecs8",
    "lollapalooza-2026:lo115",
    "crssd-fall-2026:crssd-ayybo",
+   "lollapalooza-argentina-2027:lar27-ayybo",
    "arc-2025:d3:elrow:1600:ayybo",
    "beyond-wonderland-gorge-2026:d2:caterpillar-s-garden:2200:ayybo",
    "edc-las-vegas-2025:d2:cosmic-meadow:0200:ayybo",
@@ -37803,7 +37822,7 @@
    "tomorrowland-2026:d5:crystal-garden:1800:ayybo-b2b-odd-mob"
   ],
   "firstSeen": "2023-12-31",
-  "lastSeen": "2026-11-07",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -62442,6 +62461,7 @@
    "coachella-2027:coa27-boy-harsher",
    "lollapalooza-brasil-2027:lbr27-boy-harsher",
    "lollapalooza-chile-2027:lcl27-boy-harsher",
+   "lollapalooza-argentina-2027:lar27-boy-harsher",
    "coachella-2024:d3:sonora:2120:boy-harsher",
    "coachella-2024:d6:sonora:2120:boy-harsher",
    "iii-points-2021:d1:sector-3:0110:boy-harsher",
@@ -62654,6 +62674,7 @@
    "lollapalooza-brasil-2027:lbr27-boys-noize",
    "lollapalooza-chile-2027:lcl27-boys-noize",
    "ultra-miami-2027:ultra27-boys-noize",
+   "lollapalooza-argentina-2027:lar27-boys-noize",
    "arc-2023:d1:expansions:1900:boys-noize",
    "arc-2025:d2:area-909:1900:boys-noize-b2b-vtss",
    "beyond-wonderland-socal-2025:d1:the-looking-glass:2300:boys-noize",
@@ -66288,6 +66309,21 @@
   ],
   "firstSeen": "2015-07-24",
   "lastSeen": "2015-07-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "broke-carrey",
+  "name": "BROKE CARREY",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-broke-carrey"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -70954,6 +70990,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-cage-the-elephant",
    "lollapalooza-chile-2027:lcl27-cage-the-elephant",
+   "lollapalooza-argentina-2027:lar27-cage-the-elephant",
    "acl-2016:d2:honda:1830:cage-the-elephant",
    "acl-2016:d5:honda:1830:cage-the-elephant",
    "acl-2025:d1:american-express:1830:cage-the-elephant",
@@ -74946,6 +74983,7 @@
    "lollapalooza-chile-2027:lcl27-carlita",
    "lightning-in-a-bottle-2027:lib27-carlita",
    "edc-mexico-2027:edcmx27-carlita",
+   "lollapalooza-argentina-2027:lar27-carlita",
    "arc-2023:d3:expansions:1600:carlita-b2b-chloe-caillet",
    "awakenings-2025:d3:area-b:1530:carlita",
    "coachella-2024:d2:quasar:1700:carlita",
@@ -80537,6 +80575,7 @@
    "outside-lands-2026:os7",
    "lollapalooza-brasil-2027:lbr27-charli-xcx",
    "lollapalooza-chile-2027:lcl27-charli-xcx",
+   "lollapalooza-argentina-2027:lar27-charli-xcx",
    "coachella-2023:d2:coachella:1735:charli-xcx",
    "coachella-2023:d5:coachella:1725:charli-xcx",
    "coachella-2025:d2:coachella:1915:charli-xcx",
@@ -104222,6 +104261,21 @@
   "links": []
  },
  {
+  "key": "dandara",
+  "name": "DANDÁRA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-dandara"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dane",
   "name": "Dane",
   "aliases": [],
@@ -105150,6 +105204,21 @@
   ],
   "firstSeen": "2024-03-15",
   "lastSeen": "2024-03-15",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "daniela-spalla",
+  "name": "DANIELA SPALLA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-daniela-spalla"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -108851,6 +108920,7 @@
    "lollapalooza-brasil-2027:lbr27-david-guetta",
    "lollapalooza-chile-2027:lcl27-david-guetta",
    "creamfields-2027:cream27-david-guetta",
+   "lollapalooza-argentina-2027:lar27-david-guetta",
    "beyond-wonderland-socal-2013:d1:queen-s-domain:2330:david-guetta",
    "coachella-2010:d2:sahara:2100:david-guetta",
    "coachella-2012:d2:sahara:2115:david-guetta",
@@ -119153,6 +119223,7 @@
    "outside-lands-2026:os15",
    "lollapalooza-brasil-2027:lbr27-die-spitz",
    "lollapalooza-chile-2027:lcl27-die-spitz",
+   "lollapalooza-argentina-2027:lar27-die-spitz",
    "acl-2023:d2:tito-s-handmade-vodka:1145:die-spitz",
    "bumbershoot-2026:d1:fisher:1615:die-spitz",
    "coachella-2026:d2:sonora:1400:die-spitz",
@@ -120252,13 +120323,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-argentina-2027:lar27-dillom",
    "lollapalooza-argentina-2022:d1:perry-s:2000:dillom",
    "lollapalooza-chile-2023:d1:perry-s-stage-by-costanera-center:1445:dillom",
    "lollapalooza-chile-2025:d3:perry-s:1815:dillom",
    "primavera-sound-2024:d1:amazon-music:1940:dillom"
   ],
   "firstSeen": "2022-03-18",
-  "lastSeen": "2025-03-23",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -137463,6 +137535,7 @@
    "governors-ball-2026:go43",
    "lollapalooza-brasil-2027:lbr27-dominic-fike",
    "lollapalooza-chile-2027:lcl27-dominic-fike",
+   "lollapalooza-argentina-2027:lar27-dominic-fike",
    "bottlerock-2024:d3:jam-cellars-stage:1830:dominic-fike",
    "coachella-2023:d3:outdoor:1850:dominic-fike",
    "coachella-2023:d6:outdoor:1905:dominic-fike",
@@ -149650,9 +149723,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lollapalooza-chile-2027:lcl27-ela-taubert"
+   "lollapalooza-chile-2027:lcl27-ela-taubert",
+   "lollapalooza-argentina-2027:lar27-ela-taubert"
   ],
-  "firstSeen": "2027-03-13",
+  "firstSeen": "2027-03-12",
   "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
@@ -155000,6 +155074,21 @@
   ],
   "firstSeen": "2018-09-30",
   "lastSeen": "2027-04-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "enzocerobulto",
+  "name": "ENZOCEROBULTO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-enzocerobulto"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -160480,6 +160569,21 @@
   ],
   "firstSeen": "2017-07-23",
   "lastSeen": "2018-07-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "fabrizio",
+  "name": "FABRIZIO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-fabrizio"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -169760,6 +169864,21 @@
   "links": []
  },
  {
+  "key": "folgar",
+  "name": "FOLGAR",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-folgar"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "folie-douce",
   "name": "Folie Douce",
   "aliases": [],
@@ -169949,10 +170068,10 @@
  },
  {
   "key": "fontaines-d-c",
-  "name": "Fontaines d.c.",
+  "name": "Fontaines D.C.",
   "aliases": [
    "FONTAINES D.C.",
-   "Fontaines D.C."
+   "Fontaines d.c."
   ],
   "kind": "performer",
   "parents": [],
@@ -169960,6 +170079,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-fontaines-d-c",
    "lollapalooza-chile-2027:lcl27-fontaines-d-c",
+   "lollapalooza-argentina-2027:lar27-fontaines-d-c",
    "lollapalooza-argentina-2025:d3:escenario-alternative:1745:fontaines-d-c",
    "primavera-sound-2025:d3:revolut:2035:fontaines-d-c"
   ],
@@ -170803,6 +170923,7 @@
    "lollapalooza-brasil-2027:lbr27-four-tet",
    "lollapalooza-chile-2027:lcl27-four-tet",
    "edc-mexico-2027:edcmx27-ben-ufo-b2b-four-tet",
+   "lollapalooza-argentina-2027:lar27-four-tet",
    "coachella-2019:d2:mojave:1935:four-tet",
    "coachella-2019:d5:mojave:1935:four-tet",
    "coachella-2019:d5:do-lab:0000:four-tet",
@@ -171698,6 +171819,7 @@
   "projects": [],
   "billings": [
    "lollapalooza-chile-2027:lcl27-francisca-valenzuela",
+   "lollapalooza-argentina-2027:lar27-francisca-valenzuela",
    "acl-2011:d1:vista-equity:1500:francisca-valenzuela",
    "lollapalooza-2014:d1:samsung-galaxy:1305:francisca-valenzuela",
    "lollapalooza-brasil-2014:d2:skol:1150:francisca-valenzuela",
@@ -179913,6 +180035,7 @@
    "outside-lands-2026:os18",
    "lollapalooza-brasil-2027:lbr27-geese",
    "lollapalooza-chile-2027:lcl27-geese",
+   "lollapalooza-argentina-2027:lar27-geese",
    "acl-2024:d2:t-mobile:1335:geese",
    "acl-2024:d5:t-mobile:1335:geese",
    "coachella-2026:d2:gobi:1815:geese",
@@ -194469,6 +194592,21 @@
   "links": []
  },
  {
+  "key": "hana-fox",
+  "name": "HANA FOX",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-hana-fox"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "hanabie",
   "name": "Hanabie.",
   "aliases": [
@@ -198497,6 +198635,21 @@
   ],
   "firstSeen": "2022-05-28",
   "lastSeen": "2023-05-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "hellolola",
+  "name": "HELLOLOLA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-hellolola"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -226806,6 +226959,21 @@
   "links": []
  },
  {
+  "key": "joaco-burgos",
+  "name": "JOACO BURGOS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-joaco-burgos"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "joan-catala-pelat",
   "name": "Joan Catalá: Pelat",
   "aliases": [],
@@ -234272,6 +234440,21 @@
   "links": []
  },
  {
+  "key": "juan-hansen-live",
+  "name": "JUAN HANSEN LIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-juan-hansen-live"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "juan-ingaramo",
   "name": "Juan Ingaramo",
   "aliases": [],
@@ -234477,10 +234660,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-argentina-2027:lar27-juana-rozas",
    "lollapalooza-argentina-2024:d1:escenario-perry-s:1215:juana-rozas"
   ],
   "firstSeen": "2024-03-15",
-  "lastSeen": "2024-03-15",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -235438,6 +235622,7 @@
    "coachella-2027:coa27-julia-wolf",
    "lollapalooza-brasil-2027:lbr27-julia-wolf",
    "lollapalooza-chile-2027:lcl27-julia-wolf",
+   "lollapalooza-argentina-2027:lar27-julia-wolf",
    "acl-2023:d1:tito-s-handmade-vodka:1315:julia-wolf",
    "governors-ball-2022:d1:gov-ball-stage:1250:julia-wolf",
    "governors-ball-2022:d1:budlight-seltzer-sessions:1635:julia-wolf"
@@ -238936,6 +239121,21 @@
   ],
   "firstSeen": "2012-08-11",
   "lastSeen": "2012-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "k4os",
+  "name": "K4OS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-k4os"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -243725,10 +243925,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-argentina-2027:lar27-kchiporros",
    "lollapalooza-argentina-2023:d2:escenario-alternative:1415:kchiporros"
   ],
   "firstSeen": "2023-03-18",
-  "lastSeen": "2023-03-18",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -258589,10 +258790,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lollapalooza-chile-2027:lcl27-la-ramona"
+   "lollapalooza-chile-2027:lcl27-la-ramona",
+   "lollapalooza-argentina-2027:lar27-la-ramona"
   ],
   "firstSeen": "2027-03-12",
-  "lastSeen": "2027-03-12",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -261450,6 +261652,21 @@
   ],
   "firstSeen": "2015-05-27",
   "lastSeen": "2015-05-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "las-sombras",
+  "name": "LAS SOMBRAS",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-las-sombras"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -266148,6 +266365,7 @@
    "coachella-2027:coa27-leon-bridges",
    "lollapalooza-brasil-2027:lbr27-leon-bridges",
    "lollapalooza-chile-2027:lcl27-leon-bridges",
+   "lollapalooza-argentina-2027:lar27-leon-bridges",
    "acl-2015:d1:honda:1600:leon-bridges",
    "acl-2015:d4:honda:1600:leon-bridges",
    "acl-2024:d1:american-express:1830:leon-bridges",
@@ -273532,6 +273750,7 @@
    "acl-2026:as42",
    "lollapalooza-brasil-2027:lbr27-lola-young",
    "lollapalooza-chile-2027:lcl27-lola-young",
+   "lollapalooza-argentina-2027:lar27-lola-young",
    "acl-2024:d2:american-express:1420:lola-young",
    "acl-2024:d5:american-express:1420:lola-young",
    "coachella-2025:d1:mojave:1650:lola-young",
@@ -273711,6 +273930,21 @@
   ],
   "firstSeen": "2019-06-27",
   "lastSeen": "2019-06-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lolu-menayed",
+  "name": "LOLU MENAYED",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-lolu-menayed"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -286195,6 +286429,21 @@
   "links": []
  },
  {
+  "key": "mai-lawson",
+  "name": "MAI LAWSON",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-mai-lawson"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "maiah-manser",
   "name": "Maiah Manser",
   "aliases": [],
@@ -287328,6 +287577,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-malcolm-todd",
    "lollapalooza-chile-2027:lcl27-malcolm-todd",
+   "lollapalooza-argentina-2027:lar27-malcolm-todd",
    "acl-2024:d3:t-mobile:1400:malcolm-todd",
    "acl-2024:d6:t-mobile:1400:malcolm-todd",
    "governors-ball-2024:d3:govballnyc:1520:malcolm-todd",
@@ -294003,6 +294253,7 @@
    "portola-2026:pt2-marlon-hoffstadt",
    "lollapalooza-brasil-2027:lbr27-marlon-hoffstadt",
    "lollapalooza-chile-2027:lcl27-marlon-hoffstadt",
+   "lollapalooza-argentina-2027:lar27-marlon-hoffstadt",
    "coachella-2026:d1:sahara:1815:marlon-hoffstadt",
    "coachella-2026:d4:sahara:1815:marlon-hoffstadt",
    "edc-las-vegas-2025:d3:kinetic-field:0300:marlon-hoffstadt",
@@ -296917,6 +297168,21 @@
   ],
   "firstSeen": "2017-08-14",
   "lastSeen": "2025-08-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mateo-dufour-live",
+  "name": "MATEO DUFOUR LIVE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-mateo-dufour-live"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -307021,6 +307287,7 @@
    "governors-ball-2026:go34",
    "lollapalooza-brasil-2027:lbr27-midnight-generation",
    "lollapalooza-chile-2027:lcl27-midnight-generation",
+   "lollapalooza-argentina-2027:lar27-midnight-generation",
    "acl-2025:d3:tito-s-handmade-vodka:1630:midnight-generation",
    "acl-2025:d6:tito-s-handmade-vodka:1630:midnight-generation",
    "bottlerock-2026:d2:hellofresh-stage:1615:midnight-generation",
@@ -310600,6 +310867,7 @@
    "portola-2026:pt2-mind-enterprises",
    "lollapalooza-brasil-2027:lbr27-mind-enterprises",
    "lollapalooza-chile-2027:lcl27-mind-enterprises",
+   "lollapalooza-argentina-2027:lar27-mind-enterprises",
    "coachella-2026:d2:sonora:2145:mind-enterprises",
    "coachella-2026:d5:sonora:2145:mind-enterprises"
   ],
@@ -314660,6 +314928,21 @@
   ],
   "firstSeen": "2019-04-05",
   "lastSeen": "2019-04-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "molle",
+  "name": "MOLLE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-molle"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -326498,6 +326781,7 @@
   "projects": [],
   "billings": [
    "lollapalooza-chile-2027:lcl27-natalia-lacunza",
+   "lollapalooza-argentina-2027:lar27-natalia-lacunza",
    "primavera-sound-2026:d3:the-levi-s-plaza:1945:natalia-lacunza"
   ],
   "firstSeen": "2026-06-06",
@@ -334812,6 +335096,7 @@
    "lights-all-night-2026:lan-ninajirachi",
    "lollapalooza-brasil-2027:lbr27-ninajirachi",
    "lollapalooza-chile-2027:lcl27-ninajirachi",
+   "lollapalooza-argentina-2027:lar27-ninajirachi",
    "coachella-2026:d1:sonora:1910:ninajirachi",
    "coachella-2026:d4:sonora:1910:ninajirachi",
    "edc-las-vegas-2024:d1:kinetic-field:1900:ninajirachi",
@@ -350457,6 +350742,21 @@
   "links": []
  },
  {
+  "key": "palo",
+  "name": "PALO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-palo"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "palo-canto",
   "name": "Palo Canto",
   "aliases": [],
@@ -353747,6 +354047,21 @@
   ],
   "firstSeen": "2018-08-13",
   "lastSeen": "2018-08-13",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "pato-mallet",
+  "name": "PATO MALLET",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-pato-mallet"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -366609,6 +366924,7 @@
   "projects": [],
   "billings": [
    "lollapalooza-chile-2027:lcl27-princesa-alba",
+   "lollapalooza-argentina-2027:lar27-princesa-alba",
    "lollapalooza-chile-2022:d3:perry-s:1530:princesa-alba"
   ],
   "firstSeen": "2022-03-20",
@@ -370271,6 +370587,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-queens-of-the-stone-age",
    "lollapalooza-chile-2027:lcl27-queens-of-the-stone-age",
+   "lollapalooza-argentina-2027:lar27-queens-of-the-stone-age",
    "acl-2013:d1:bud-light:1930:queens-of-the-stone-age",
    "acl-2013:d4:bud-light:1930:queens-of-the-stone-age",
    "bottlerock-2024:d3:verizon-stage:2000:queens-of-the-stone-age",
@@ -375435,6 +375752,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-rawayana",
    "lollapalooza-chile-2027:lcl27-rawayana",
+   "lollapalooza-argentina-2027:lar27-rawayana",
    "coachella-2025:d2:gobi:2300:rawayana",
    "coachella-2025:d5:gobi:2300:rawayana",
    "electric-forest-2024:d2:sherwood-court:1815:rawayana",
@@ -375807,6 +376125,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-raye",
    "lollapalooza-chile-2027:lcl27-raye",
+   "lollapalooza-argentina-2027:lar27-raye",
    "acl-2023:d4:honda:1610:raye",
    "coachella-2024:d2:mojave:1610:raye",
    "coachella-2024:d5:mojave:1610:raye",
@@ -383880,13 +384199,14 @@
   "projects": [],
   "billings": [
    "ultra-miami-2026:ul79",
+   "lollapalooza-argentina-2027:lar27-rivo",
    "parookaville-2025:d1:desert-valley-stage:0230:rivo",
    "tomorrowland-2024:d4:melodia-by-casa-corona:1800:sasson-b2b-rivo",
    "tomorrowland-2025:d1:freedom-by-bud:1530:rivo",
    "tomorrowland-winter-2025:d2:frozen-lotus:1330:rivo"
   ],
   "firstSeen": "2024-07-26",
-  "lastSeen": "2026-03-28",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -396156,6 +396476,7 @@
    "lollapalooza-brasil-2027:lbr27-sammy-virji",
    "lollapalooza-chile-2027:lcl27-sammy-virji",
    "creamfields-2027:cream27-sammy-virji",
+   "lollapalooza-argentina-2027:lar27-sammy-virji",
    "acl-2025:d2:miller-lite:1915:sammy-virji",
    "arc-2024:d2:the-grid:1600:sammy-virji",
    "coachella-2025:d3:sahara:1800:sammy-virji",
@@ -397971,9 +398292,10 @@
   "projects": [],
   "billings": [
    "lollapalooza-brasil-2027:lbr27-santos-bravos",
-   "lollapalooza-chile-2027:lcl27-santos-bravos"
+   "lollapalooza-chile-2027:lcl27-santos-bravos",
+   "lollapalooza-argentina-2027:lar27-santos-bravos"
   ],
-  "firstSeen": "2027-03-13",
+  "firstSeen": "2027-03-12",
   "lastSeen": "2027-03-20",
   "photo": null,
   "links": []
@@ -415951,6 +416273,7 @@
    "lollapalooza-2026:lo58",
    "lollapalooza-brasil-2027:lbr27-slayyyter",
    "lollapalooza-chile-2027:lcl27-slayyyter",
+   "lollapalooza-argentina-2027:lar27-slayyyter",
    "acl-2022:d2:miller-lite:1330:slayyyter",
    "coachella-2026:d1:mojave:1500:slayyyter",
    "coachella-2026:d4:mojave:1500:slayyyter",
@@ -418389,6 +418712,7 @@
    "coachella-2027:coa27-snow-strippers",
    "lollapalooza-brasil-2027:lbr27-snow-strippers",
    "lollapalooza-chile-2027:lcl27-snow-strippers",
+   "lollapalooza-argentina-2027:lar27-snow-strippers",
    "coachella-2025:d3:sonora:2105:snow-strippers",
    "coachella-2025:d6:sonora:2105:snow-strippers",
    "iii-points-2024:d2:sector-3:0300:snow-strippers",
@@ -419302,6 +419626,21 @@
   "links": []
  },
  {
+  "key": "sofia-mora",
+  "name": "SOFIA MORA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-sofia-mora"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sofia-valdes",
   "name": "Sofía Valdés",
   "aliases": [
@@ -419798,6 +420137,21 @@
   ],
   "firstSeen": "2019-08-08",
   "lastSeen": "2019-08-10",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "sol-porro",
+  "name": "SOL PORRO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-sol-porro"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -420647,6 +421001,7 @@
    "lollapalooza-2026:lo4",
    "lollapalooza-brasil-2027:lbr27-sombr",
    "lollapalooza-chile-2027:lcl27-sombr",
+   "lollapalooza-argentina-2027:lar27-sombr",
    "bottlerock-2026:d3:prudential-stage:1815:sombr",
    "coachella-2026:d2:outdoor:1905:sombr",
    "coachella-2026:d5:outdoor:1905:sombr",
@@ -446343,6 +446698,7 @@
   "billings": [
    "coachella-2027:coa27-the-avalanches",
    "lollapalooza-brasil-2027:lbr27-the-avalanches",
+   "lollapalooza-argentina-2027:lar27-the-avalanches",
    "coachella-2017:d1:mojave:1845:the-avalanches",
    "coachella-2017:d4:mojave:1835:the-avalanches",
    "coachella-2022:d1:gobi:2125:the-avalanches",
@@ -453001,6 +453357,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-the-killers",
    "lollapalooza-chile-2027:lcl27-the-killers",
+   "lollapalooza-argentina-2027:lar27-the-killers",
    "acl-2017:d3:american-express:2015:the-killers",
    "acl-2017:d6:american-express:untimed:the-killers",
    "acl-2025:d3:american-express:2030:the-killers",
@@ -455183,6 +455540,7 @@
    "coachella-2027:coa27-the-neighbourhood",
    "lollapalooza-brasil-2027:lbr27-the-neighbourhood",
    "lollapalooza-chile-2027:lcl27-the-neighbourhood",
+   "lollapalooza-argentina-2027:lar27-the-neighbourhood",
    "coachella-2018:d1:coachella-stage:1750:the-neighbourhood",
    "coachella-2018:d4:coachella-stage:1750:the-neighbourhood",
    "lollapalooza-2013:d1:petrillo:1200:the-neighbourhood",
@@ -456682,6 +457040,7 @@
    "lollapalooza-brasil-2027:lbr27-the-prodigy",
    "lollapalooza-chile-2027:lcl27-the-prodigy",
    "creamfields-2027:cream27-the-prodigy",
+   "lollapalooza-argentina-2027:lar27-the-prodigy",
    "coachella-2025:d1:mojave:2205:the-prodigy",
    "coachella-2025:d4:mojave:2205:the-prodigy",
    "portola-2025:d2:crane-stage:2145:the-prodigy",
@@ -464160,6 +464519,7 @@
    "arc-2026:arc-tiga-b2b-brunello-expansions-d1",
    "day-zero-tulum-2027:dzt-tiga",
    "lollapalooza-chile-2027:lcl27-tiga",
+   "lollapalooza-argentina-2027:lar27-tiga",
    "coachella-2014:d2:yuma:2230:tiga",
    "coachella-2014:d5:yuma:2230:tiga",
    "coachella-2026:d1:quasar:1700:tiga",
@@ -465465,6 +465825,21 @@
   ],
   "firstSeen": "2026-12-18",
   "lastSeen": "2026-12-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tini-stoessel",
+  "name": "Tini Stoessel",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-tini-stoessel"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -469109,6 +469484,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-tomora",
    "lollapalooza-chile-2027:lcl27-tomora",
+   "lollapalooza-argentina-2027:lar27-tomora",
    "coachella-2026:d3:gobi:1945:tomora",
    "coachella-2026:d6:gobi:1945:tomora",
    "sziget-2026:d2:revolut-stage:0130:tomora"
@@ -472057,6 +472433,7 @@
   "billings": [
    "lollapalooza-brasil-2027:lbr27-travis-scott",
    "lollapalooza-chile-2027:lcl27-travis-scott",
+   "lollapalooza-argentina-2027:lar27-travis-scott",
    "acl-2018:d3:american-express:2045:travis-scott",
    "acl-2018:d6:american-express:2045:travis-scott",
    "coachella-2017:d1:outdoor:2135:travis-scott",
@@ -478778,6 +479155,21 @@
   "links": []
  },
  {
+  "key": "un-poco-de-ruido",
+  "name": "UN POCO DE RUIDO",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-un-poco-de-ruido"
+  ],
+  "firstSeen": "2027-03-13",
+  "lastSeen": "2027-03-13",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "un-verano",
   "name": "Un Verano",
   "aliases": [],
@@ -480764,6 +481156,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "lollapalooza-argentina-2027:lar27-usted-senalemelo",
    "lollapalooza-2023:d3:bacardi:1250:usted-senalemelo",
    "lollapalooza-2023:d3:toyota-music-den:1500:usted-senalemelo",
    "lollapalooza-argentina-2017:d2:main-stage-2:1230:usted-senalemelo",
@@ -480771,7 +481164,7 @@
    "lollapalooza-chile-2023:d1:costanera-center-stage:1545:usted-senalemelo"
   ],
   "firstSeen": "2017-04-01",
-  "lastSeen": "2023-08-05",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },
@@ -482485,6 +482878,21 @@
   ],
   "firstSeen": "2026-03-21",
   "lastSeen": "2026-03-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "varese",
+  "name": "VARESE",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-varese"
+  ],
+  "firstSeen": "2027-03-12",
+  "lastSeen": "2027-03-12",
   "photo": null,
   "links": []
  },
@@ -486317,7 +486725,8 @@
   "billings": [
    "coachella-2027:coa27-violet-grohl",
    "lollapalooza-brasil-2027:lbr27-violet-grohl",
-   "lollapalooza-chile-2027:lcl27-violet-grohl"
+   "lollapalooza-chile-2027:lcl27-violet-grohl",
+   "lollapalooza-argentina-2027:lar27-violet-grohl"
   ],
   "firstSeen": "2027-03-12",
   "lastSeen": "2027-04-09",
@@ -502382,10 +502791,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "lollapalooza-chile-2027:lcl27-yorghaki"
+   "lollapalooza-chile-2027:lcl27-yorghaki",
+   "lollapalooza-argentina-2027:lar27-yorghaki"
   ],
   "firstSeen": "2027-03-12",
-  "lastSeen": "2027-03-12",
+  "lastSeen": "2027-03-13",
   "photo": null,
   "links": []
  },
@@ -505379,6 +505789,21 @@
   ],
   "firstSeen": "2012-04-07",
   "lastSeen": "2012-04-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ze-pequena",
+  "name": "ZÉ PEQUEÑA",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-argentina-2027:lar27-ze-pequena"
+  ],
+  "firstSeen": "2027-03-14",
+  "lastSeen": "2027-03-14",
   "photo": null,
   "links": []
  },

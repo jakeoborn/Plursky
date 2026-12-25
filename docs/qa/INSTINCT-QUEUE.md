@@ -72,6 +72,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 
 | Festival | Id | Dates | Acts | Timed | No stage | Stages | Needs |
 |---|---|---|---|---|---|---|---|
+| Lollapalooza Argentina 2027 | `lollapalooza-argentina-2027` | Mar 12–14, 2027 | 75 | 0 | 75 | 0 | stage and time |
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
 | World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 43 | 0 | 43 | 0 | stage and time |
 | Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 29 | 0 | 29 | 0 | stage and time |
@@ -97,7 +98,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | FVDED in the Park 2027 | `fvded-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | îLESONIQ 2027 | `ilesoniq-2027` | Aug 7–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Kappa FuturFestival 2027 | `kappa-futurfestival-2027` | Jul 2–4, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Lollapalooza Argentina 2027 | `lollapalooza-argentina-2027` | Mar 12–14, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Lollapalooza India 2027 | `lollapalooza-india-2027` | Jan 23–24, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Lost In Dreams 2027 | `lost-in-dreams-2027` | Jul 10–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Medusa Festival 2027 | `medusa-2027` | Aug 13–16, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
