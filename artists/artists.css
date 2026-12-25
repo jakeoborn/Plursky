@@ -221,6 +221,5 @@ ul.az li { padding:7px 0; line-height:1.3; overflow-wrap:anywhere; }
 ul.sets li { padding:12px 0; gap:16px; }
 ul.sets li time, ul.sets li .tba { min-width:92px; }
 ul.sets li strong { font:800 17px/1.25 var(--f-title); letter-spacing:-.01em; }
-ul.sets li strong a { color:var(--ink); text-decoration:none; } ul.sets li strong a:hover { text-decoration:underline; }
+ul.sets li strong a, h3 a { color:var(--ink); text-decoration-color:rgba(136,215,200,.55); text-decoration-thickness:1px; } ul.sets li strong a:hover, h3 a:hover { text-decoration-color:currentColor; }
 ul.sets .pub, ul.sets .via { color:var(--text-3); font-size:12.5px; font-style:normal; }
-h3 a { color:var(--ink); text-decoration:none; } h3 a:hover { text-decoration:underline; }
