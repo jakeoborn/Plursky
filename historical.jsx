@@ -673,6 +673,7 @@ const _HIST_UNOFFICIAL = {
   fan_timetable: n => `a fan-made timetable on ${n}`, press: n => `an article on ${n}`, wikipedia: () => "Wikipedia",
   social: n => `a post on ${n}`, poster: n => `a lineup poster found on ${n}`,
   festival_site: n => `the festival's own timetable on ${n}`,
+  schedule_graphic: n => `the festival's printed set times, as posted on ${n}`,
 };
 
 // When a live_dataset edition's schedule was read ("Aug 28, 2026", or
@@ -727,7 +728,9 @@ function _HistProvenance({ edition, onClose }) {
             <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
               {s.kind === "festival_site"
                 ? `From ${from}, read in ${(s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.`
-                : `Set times from ${from}.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
+                : s.kind === "schedule_graphic"
+                  ? `Set times from ${from}, read twice and checked against each other.${s.heldOut ? ` ${s.heldOut}` : ""}`
+                  : `Set times from ${from}.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
             </p>
           ) : (
             <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>

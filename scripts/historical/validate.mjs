@@ -17,7 +17,7 @@ import { printedDate as tmlCmsDate } from "./tml-cms-schedule.mjs";
 import { readRun as hardRun } from "./hard-wp-schedule.mjs";
 import { datesFromPost as shambhalaRun } from "./shambhala-webflow-schedule.mjs";
 import { embedPageOk, EMBED_PAGES } from "./dostuff-embed-schedule.mjs";
-import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, sourceProblems } from "./unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, SCHEDULE_ONLY_KINDS, sourceProblems } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD, ROLLOVER_HOUR as LIVE_ROLLOVER } from "./live-dataset.mjs";
 import { citeToken, datedLabel, dayMinutes, graphicPrints, receiptGaps, sameGraphic, undatedOwnPost, weekdayOf } from "./lib.mjs";
 
@@ -302,7 +302,7 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     const src = e.provenance.source, c = e.provenance.captures || [];
     const timed = e.provenance.extractionMethod === SCHEDULE_METHOD;
     if (timed && !SCHEDULE_KINDS.includes(src?.kind)) p.push(`${e.id}: a ${src?.kind} source is not trusted for set times`);
-    if (!timed && src?.kind === "festival_site") p.push(`${e.id}: a festival_site source is set times only`);
+    if (!timed && SCHEDULE_ONLY_KINDS.includes(src?.kind)) p.push(`${e.id}: a ${src?.kind} source is set times only`);
     if (c[0]?.page !== (timed ? "schedule" : "lineup")) p.push(`${e.id}: its capture is not named ${timed ? "schedule" : "lineup"}`);
     p.push(...sourceProblems(src, `${e.id} source`));
     if (e.provenance.unofficial !== true) p.push(`${e.id}: an unofficial source not marked unofficial`);

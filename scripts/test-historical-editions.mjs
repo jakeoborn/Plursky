@@ -56,7 +56,7 @@ import { parseAwakeningsLineup, awakeningsRows, printedDate as awPrintedDate } f
 import { parseCreamfieldsArtists, creamfieldsRows } from "./historical/creamfields-artists.mjs";
 import { parseEfLineup, printedRun as efPrintedRun } from "./historical/ef-lineup.mjs";
 import { censusRow, runDates, CENSUS as CREAMFIELDS_CENSUS } from "./historical/extract-creamfields.mjs";
-import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems, graphicReadRows, graphicReadsAgree } from "./historical/unofficial.mjs";
 import { parseCreamfieldsLineup, creamfieldsLineupRows, printedDate } from "./historical/creamfields-lineup.mjs";
 import { RESPELLED as CREAMFIELDS_RESPELLED } from "./historical/extract-creamfields-lineup.mjs";
 import { parseUltraEuropeArtists, countdownDate as ueCountdownDate } from "./historical/ultra-europe-artists.mjs";
@@ -2637,6 +2637,35 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     ["no fetch date", x => { delete x.fetchedAt; }, /no fetch date/], ["unknown scope", x => { x.scope = "most"; }, /neither full nor partial/], ["no hash", x => { x.sha256 = "x"; }, /hash missing/], ["no title", x => { x.title = ""; }, /no title/]]) {
     const x = { ...good }; mut(x);
     ok(sourceProblems(x, "t").some(m => by.test(m)), `an unofficial source with ${label} is caught`);
+  }
+  // A schedule graphic (the festival's printed set times, republished in a
+  // news post) is a set-time source only when read twice, zoomed, and kept to
+  // the rows both readings give; a lineup poster never is.
+  ok(SCHEDULE_KINDS.includes("schedule_graphic") && !SCHEDULE_KINDS.includes("poster"), "a schedule graphic may give set times; a poster may not");
+  const graphic = { kind: "schedule_graphic", site: "edmidentity.com", url: "https://edmidentity.com/2016/12/30/example-essentials/", title: "Example 2016 essentials", fetchedAt: "2026-12-25", fetchedVia: "browser",
+    scope: "full", sha256: "a".repeat(64), read2Sha256: "b".repeat(64), image: { url: "https://edmidentity.com/wp-content/uploads/2016/12/settimes.jpg", width: 1024, height: 1024 },
+    reads: [{ at: "2026-12-25T19:47Z", zoom: 2 }, { at: "2026-12-25T19:48Z", zoom: 3 }] };
+  ok(!sourceProblems(graphic, "t").length, "a complete schedule graphic source has no problems");
+  for (const [label, mut, by] of [["one reading", x => { x.reads = x.reads.slice(0, 1); }, /read exactly twice/], ["an unzoomed reading", x => { x.reads = [x.reads[0], { ...x.reads[1], zoom: 1 }]; }, /zoomed in at least 2x/],
+    ["the same reading twice", x => { x.reads = [x.reads[0], { ...x.reads[0] }]; }, /are one reading/], ["a copied second reading", x => { x.read2Sha256 = x.sha256; }, /copied/],
+    ["no second reading", x => { delete x.read2Sha256; }, /second reading's hash/], ["no picture", x => { delete x.image; }, /no https picture/], ["a small picture", x => { x.image = { ...x.image, width: 300 }; }, /under 500 pixels/],
+    ["a downloaded fetch", x => { x.fetchedVia = "curl"; }, /read in a browser/], ["a one-word heldOut", x => { x.heldOut = "some"; }, /not a sentence/]]) {
+    const x = JSON.parse(JSON.stringify(graphic)); mut(x);
+    ok(sourceProblems(x, "t").some(m => by.test(m)), `a schedule graphic with ${label} is caught`);
+  }
+  ok(sourceProblems({ ...good, heldOut: "The silent disco is not included." }, "t").some(m => /only a schedule graphic/.test(m)), "only a schedule graphic names held-out slots");
+  {
+    const H_ = "artist\tday\tstage\tstart\tend";
+    const r1 = graphicReadRows(`Headings: Friday\n${H_}\nAct One\t1\tMain\t20:00\t21:00\nAct Two\t1\tMain\t21:00\t22:30\nAct Three\t1\tTent\t20:00\t21:00\n`);
+    const r2 = graphicReadRows(`${H_}\nAct One\t1\tMain\t20:00\t21:00\nAct Two\t1\tMain\t21:00\t22:00\nAct Three\t1\tTent\t20:00\t21:00\n`);
+    const both = r1.filter(r => r.artist !== "Act Two");
+    const a = graphicReadsAgree(r1, r2, both);
+    ok(!a.problems.length && a.agreed.length === 2 && a.heldOut.length === 2 && a.heldOut.every(r => r.artist === "Act Two"), "graphic readings: a slot the two readings disagree on is held out, from both readings");
+    ok(graphicReadsAgree(r1, r2, r1).problems.some(m => /do not both give/.test(m)), "graphic readings: a row only one reading gives may not be kept");
+    ok(graphicReadsAgree(r1, r2, both.slice(0, 1)).problems.some(m => /leaves out/.test(m)), "graphic readings: a row both readings give may not be dropped silently");
+    ok(graphicReadsAgree([...r1, r1[0]], r2, both).problems.some(m => /twice/.test(m)), "graphic readings: a reading may not give one row twice");
+    let bad = false; try { graphicReadRows("Act One\t1\tMain\t20:00\t21:00\n"); } catch { bad = true; }
+    ok(bad, "graphic readings: a reading without its column header is refused");
   }
   for (const id of UNOFFICIAL_IDS) ok(UNOFFICIAL_METHODS.includes(EDITIONS[id]?.method), `${id}: an unofficial entry is also registered as ${EDITIONS[id]?.method}`);
   const INDEX_ROW = id => JSON.parse(readFileSync(H("index.json"), "utf8")).editions.find(x => x.id === id);
