@@ -277,6 +277,16 @@ export const EDITIONS = {
     timezone: "Europe/Amsterdam", rolloverHour: 6, method: "official_sources",
     dates: [["2015-06-19", "Friday"], ["2015-06-20", "Saturday"], ["2015-06-21", "Sunday"]],
     coverage: { asOf: "2026-11-19", missing: [{ stage: "Closing", days: [3], when: "Sunday 20:00 till 23:00 at the Red; the page lists its acts without their own times" }] } },
+  // Defqon.1 2016: the festival's own timetable (defqon1.nl/en/timetable/,
+  // format "defqon-2016", defqon-2016-schedule.mjs), one page for the whole
+  // weekend, one area per article with a box per day, captured eight weeks
+  // after it. Friday is The Gathering, whose boxes name the area they play
+  // in (Blue, Black); Saturday night's night-party (Blue, White, after
+  // midnight) is Saturday's. The Power Hour, the Endshow and the Closing
+  // Ceremony print a range but no act, so they are not sets.
+  "defqon1-2016": { festivalId: "defqon1", name: "Defqon.1 2016", year: 2016,
+    timezone: "Europe/Amsterdam", rolloverHour: 6, method: "official_sources",
+    dates: [["2016-06-24", "Friday"], ["2016-06-25", "Saturday"], ["2016-06-26", "Sunday"]] },
   // Governors Ball 2017-2019: the official governorsballmusicfestival.com
   // schedule grid, the same C3 page as ACL's and Lolla's (format "acl-grid"),
   // one archived page per year, each captured after the festival.

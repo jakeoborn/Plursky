@@ -9060,12 +9060,7 @@
    "name": "Defqon.1 2016",
    "year": 2016,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -9085,8 +9080,8 @@
    ],
    "counts": {
     "stages": 11,
-    "artists": 211,
-    "sets": 0
+    "artists": 213,
+    "sets": 215
    },
    "top": [
     "Da Tweekaz",

@@ -59,6 +59,7 @@ import { parseSonarSchedule } from "./sonar-schedule.mjs";
 import { parseSzigetDays } from "./sziget-days-schedule.mjs";
 import { parseDefqonAreas } from "./defqon-schedule.mjs";
 import { parseDefqonLogos } from "./defqon-logos-schedule.mjs";
+import { parseDefqon2016 } from "./defqon-2016-schedule.mjs";
 
 const WEEKDAY_OF = date => ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"][new Date(date + "T12:00:00Z").getUTCDay()];
 
@@ -896,6 +897,29 @@ export async function importGather(id, dir) {
             ...(of(page.endsDropped).length && { endsDropped: of(page.endsDropped).map(x => `${x.stage}: ${x.artist} printed ${x.printed}, ${x.next} starts ${x.nextStart}`) }),
             ...(of(page.untranslated).length && { untranslated: of(page.untranslated).map(x => `${x.stage}: "${x.printed}"`) }),
             ...(of(page.bills).length && { blocks: of(page.bills).map(b => `${b.stage}: "${b.heading}" ${b.start} ${b.end}: ${b.acts.join(", ")}`) }) });
+        }
+      } else if (s.format === "defqon-2016") {
+        // One page prints the whole weekend: Defqon.1's own 2016 timetable
+        // (defqon1.nl/en/timetable/, defqon-2016-schedule.mjs), one article
+        // per area with a box per day. Its title must name the edition's
+        // year, its dated boxes must be exactly the edition's days, and it
+        // must be captured after the festival ended. A part of the show with
+        // a range but no act, and an area's host, are not sets.
+        const page = parseDefqon2016(cap.text, { year: ed.year, rolloverHour: ed.rolloverHour });
+        if (page.days.map(d => d.date).join() !== ed.dates.map(([d]) => d).join()) throw new Error(`${s.url} @${s.captureTimestamp}: its boxes print ${page.days.map(d => d.date).join(", ")}, not the edition's days`);
+        if (s.captureTimestamp.slice(0, 8) <= ed.dates.at(-1)[0].replace(/-/g, "")) throw new Error(`${s.url} @${s.captureTimestamp}: captured before the festival ended`);
+        for (const [i, d] of page.days.entries()) {
+          const day = i + 1;
+          if (d.label !== s.printed[day]) throw new Error(`${s.url} @${s.captureTimestamp}: day ${day} is headed "${d.label}", the receipt says "${s.printed[day]}"`);
+          if (!days.includes(day)) throw new Error(`${s.url} @${s.captureTimestamp}: prints day ${day}, which the sheet does not cite it for`);
+          agree(day, d.sets.map(x => ({ stage: x.stage, start: x.start, end: x.end, artist: x.artist })));
+          const of = list => list.filter(x => x.date === d.date);
+          Object.assign(ledgerDays[day - 1].sources.at(-1), { named: page.title, stages: [...new Set(d.sets.map(x => x.stage))].length,
+            areas: of(page.areas).map(a => `${a.stage}: ${a.heading}${a.section === "Weekend" ? "" : ` (${a.section})`}`),
+            times: "each set prints its range on the 24-hour clock under its area's day; an area's host prints no time and is not a set",
+            ...(of(page.hosts).length && { hosts: of(page.hosts).map(h => `${h.stage}: ${h.host}`) }),
+            ...(of(page.segments).length && { segments: of(page.segments).map(x => `${x.stage}: "${x.printed}" ${x.start}-${x.end}`) }),
+            ...(of(page.respelled).length && { respelled: of(page.respelled).map(x => `${x.stage}: ${x.artist} printed "${x.printed}"`) }) });
         }
       } else if (s.format === "day-tabs") {
         // Every day is on the page; each day's rows must equal its own pane.

@@ -9,6 +9,7 @@ import { tabRun as primaveraRun } from "./primavera-completos-schedule.mjs";
 import { tabDate as szigetDate } from "./sziget-days-schedule.mjs";
 import { headerDate as defqonDate } from "./defqon-schedule.mjs";
 import { subtitleDate as defqonLogosDate } from "./defqon-logos-schedule.mjs";
+import { boxDate as defqon2016Date } from "./defqon-2016-schedule.mjs";
 import { cardDate as lollaCardDate } from "./lolla-lineup.mjs";
 import { printedDate as insomniacDate } from "./insomniac-music-schedule.mjs";
 import { titleDate as tmlTitleDate } from "./tml-drupal-schedule.mjs";
@@ -712,6 +713,12 @@ function officialSources(e, meta, p) {
         // the edition's festival.
         if (defqonLogosDate(c.printed, e.year) !== date || c.named !== `Timetable | Defqon.1 Festival ${e.year}`)
           p.push(`${tag}: the page's subtitle "${c.printed}" (titled "${c.named}") does not print ${date}`);
+      } else if (c.format === "defqon-2016") {
+        // Defqon.1's 2016 timetable heads each area's day with its weekday
+        // and date, no year ("Saturday 25 June"); the page's own title names
+        // the edition's timetable.
+        if (defqon2016Date(c.printed, e.year) !== date || c.named !== `Timetable | Defqon.1 ${e.year}`)
+          p.push(`${tag}: the page's day "${c.printed}" (titled "${c.named}") does not print ${date}`);
       } else if (c.format === "sonar-calendar") {
         // Sónar's timetable heads each of a day's sessions with the weekday
         // and the day of the month ("Friday 19 | Sónar by Day"), no year; the
