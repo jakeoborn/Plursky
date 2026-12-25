@@ -3560,8 +3560,8 @@ for (const [label, file] of [
 
 // ── Friends with no signal, clips of one concert, the Android app ──────────
 {
-  console.log("▸ Nearby notes, clip sync, Android shell");
-  for (const f of ["test-nearby", "test-clips-sync", "test-android-shell"]) {
+  console.log("▸ Nearby notes, clip sync, concert film, Android shell");
+  for (const f of ["test-nearby", "test-clips-sync", "test-concert", "test-android-shell"]) {
     try { process.stdout.write(execFileSync(process.execPath, [`scripts/${f}.mjs`], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] })); }
     catch (e) { const detail = gateDetail(e); fail(`scripts/${f}.mjs failed${detail ? ` — ${detail}` : ""}`); }
   }
