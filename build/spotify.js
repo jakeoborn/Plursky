@@ -8447,7 +8447,7 @@ function MemoriesMapLens({
         var a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
         if (!stageId && a) stageId = a.stage;
         var stage = stageId ? STAGES.find(s => s.id === stageId) : null;
-        if (!stage) {
+        if (!stage || !Number.isFinite(stage.x) || !Number.isFinite(stage.y)) {
           unplaced++;
           return 0;
         }
@@ -8607,7 +8607,7 @@ function MemoriesMapLens({
       marginTop: 8,
       opacity: 0.8
     }
-  }, "+", unplaced, " UNTAGGED MOMENT", unplaced === 1 ? "" : "S", " NOT ON THE MAP"));
+  }, "+", unplaced, " MOMENT", unplaced === 1 ? "" : "S", " NOT ON THE MAP"));
 }
 function _idHash(id) {
   var h = 0;
