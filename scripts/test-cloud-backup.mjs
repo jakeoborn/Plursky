@@ -11,7 +11,7 @@ import vm from "node:vm";
 
 const SRC = readFileSync(new URL("../supabase.jsx", import.meta.url), "utf8");
 const part = (src, sig) => { const i = src.indexOf(sig); assert.ok(i >= 0, `missing: ${sig}`); return src.slice(i, src.indexOf("\n}\n", i) + 3); };
-const FNS = ["async function sbPush(", "async function _readCloudRow(", "async function _writeCloudRow(", "function _claimDevice(", "function _setAside(", "function _bringBack(", "function _claim(", "function _staleWrite(", "function _guardStorage(", "function _moveThings(", "function _claimTotem(", "function _mergeStored(", "function _restart(", "function _noRoom(", "function _cancelAlerts(", "function _alertIds(", "function _finishAppleName(", "function _dropSession(", "async function _keepTracking(", "function _stopTracking(", "function _withRoom(", "async function sbSignOut(", "async function sbDeleteAccount(", "function _unlinkedCount(", "function sbKeepUnlinked(", "function _moveKey(", "function _takeKey(", "function _readKey(", "function _putKey(", "function _isPersonal(", "function _accountMoments(", "function _openFestivalId(", "function _savedByFestival(",
+const FNS = ["async function sbPush(", "async function _readCloudRow(", "async function _writeCloudRow(", "function _claimDevice(", "function _setAside(", "function _bringBack(", "function _claim(", "function _staleWrite(", "function _guardStorage(", "function _moveThings(", "function _claimTotem(", "function _dropTwicePhotos(", "function _mergeStored(", "function _restart(", "function _noRoom(", "function _cancelAlerts(", "function _alertIds(", "function _finishAppleName(", "function _dropSession(", "async function _keepTracking(", "function _stopTracking(", "function _withRoom(", "async function sbSignOut(", "async function sbDeleteAccount(", "function _unlinkedCount(", "function sbKeepUnlinked(", "function _moveKey(", "function _takeKey(", "function _readKey(", "function _putKey(", "function _isPersonal(", "function _accountMoments(", "function _openFestivalId(", "function _savedByFestival(",
   "function _readLocalSaved(", "async function sbMergeCloud(", "function _mergeCloudRow(", "function _localMarks(", "function _mark(",
   "function sbNoteSavedChange(", "function _savedMarks(", "function _fromOlderApp(", "function mergeCloudSaved(", "function _mergeFestival(", "function _mergeNotes(",
   "function _applyCloudRow(", "async function sbPushMoments(", "function _mergeCloudMoments(", "function _mergeMomentTombstones("];
@@ -35,7 +35,7 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
   if (lineup) c.savedInLineup = (ids) => ids.filter(id => lineup.includes(id));
   const page = { reloads: 0, cancelled: [], out: 0, said: [], named: [], tracking: null, disarmed: 0 };
   c.window = { FESTIVAL_CONFIG: c.FESTIVAL_CONFIG, dispatchEvent() {}, plurskyToast: (t) => page.said.push(t), location: { reload() { page.reloads++; } } };
-  c.indexedDB = {}; c._totem = async (run) => { const o = { get result() { return photos.has("crew_totem") ? { id: "crew_totem" } : undefined; }, set onsuccess(f) { f(); } }; run({ get: () => o, put: (x) => photos.add(x.id), delete: (k) => photos.delete(k) }); };
+  c.indexedDB = {}; c._totem = async (run) => { const o = (k) => ({ get result() { return photos.has(k) ? { id: k } : undefined; }, set onsuccess(f) { f(); } }); run({ get: o, put: (x) => photos.add(x.id), delete: (k) => photos.delete(k) }); };
   c._capLocalNotifications = () => ({ cancel: async ({ notifications }) => { page.cancelled.push(...notifications.map(n => n.id)); } });
   Object.assign(c._sb, { auth: { getUser: async () => ({ error: net.gone ? { code: net.gone } : null }), getSession: async () => ({ data: { session: user ? { user: { id: user }, access_token: "t" } : null } }),
     signOut: async () => { if (net.out === false) return { error: { message: "offline" } }; page.out++; return { error: null }; },
@@ -46,8 +46,8 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
   Object.assign(c, { SUPABASE_URL: "https://x.test", SUPABASE_ANON: "k", fetch: async () => { const was = user in table || !net.gone; delete table[user]; return was && !net.gone ? { ok: true, json: async () => ({}) } : { ok: false, status: 401, json: async () => ({ error: "invalid_token" }) }; } });
   vm.createContext(c);
   vm.runInContext(src.slice(src.indexOf("const _STORAGE_KEY_CLASSES = {"), src.indexOf("// A data: or blob: URL is a picture's bytes")), c);
-  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|const _unstored = .*|const _OWNER_KEY = .*|let _pageUser = .*|let _leaving = .*|let _namingApple = .*|const _APPLE_KEY = .*|let _noRoomSaid = .*|function (_storedKeys|_stillTheirs|_totemId|_asideKey|_rowTime|_freshList|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
-  assert.ok(vars && vars.length === 23, "cloud state variables");
+  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|const _unstored = .*|const _OWNER_KEY = .*|let _pageUser = .*|let _leaving = .*|let _namingApple = .*|let _twicePhotos = .*|const _APPLE_KEY = .*|let _noRoomSaid = .*|function (_storedKeys|_stillTheirs|_totemId|_asideKey|_rowTime|_freshList|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
+  assert.ok(vars && vars.length === 24, "cloud state variables");
   vm.runInContext(vars.join("\n"), c);
   for (const f of FNS) vm.runInContext(part(src, f), c);
   assert.match(src, /\ntry \{ _guardStorage\(Storage\.prototype\); \} catch \{\}\n/); vm.runInContext("_guardStorage(Storage.prototype)", c);
@@ -251,13 +251,17 @@ async function run(src) {
 
   // Third review.
   const shot = (id, h) => ({ id, _contentSha256: h });
-  d = device(src, t = {}, { ls: { plursky_moments_v1: JSON.stringify({ 1: [shot("m1", "h1")] }), spotify_profile: '{"id":"S1","name":"One"}', spotify_token: "T1" }, photos: new Set(["crew_totem"]) });
-  await d.push(); assert.deepEqual([...d.photos], ["crew_totem~u1"], "a crew photo picked signed out becomes theirs"); d.save("s1");
+  d = device(src, t = {}, { ls: { plursky_moments_v1: JSON.stringify({ 1: [{ ...shot("m1", "h1"), photoId: "p_m1", artistId: "hand" }, { ...shot("m2", "h7"), photoId: "p_m2", artistId: "old", needsRetag: true }] }), spotify_profile: '{"id":"S1","name":"One"}', spotify_token: "T1" }, photos: new Set(["crew_totem", "p_m1", "p_m2", "p_m7", "p_m9"]) });
+  await d.push(); assert.ok(d.photos.has("crew_totem~u1") && !d.photos.has("crew_totem"), "a crew photo picked signed out becomes theirs"); d.save("s1");
   await d.c.sbSignOut(); assert.equal(d.page.disarmed, 1, "signing out stops the tracking session");
   for (const [k, v] of [["plursky_moments_v1", { 1: [shot("m1", "h1")] }], ["plursky_attended_v2", { x: {} }], ["artist_notes_v1", { a: "n" }], ["plursky_set_intervals_v1", {}]]) { d.set(k, v); assert.equal(d.get(k), null, "a running import or a late read writes nothing: " + k); }
   d.set("plursky_lineup_view", "grid"); assert.equal(d.get("plursky_lineup_view"), "grid", "other settings still save");
-  d = d.reopen({ user: null }); d.set("plursky_moments_v1", { 1: [shot("m9", "h1"), shot("m10", "h2")] }); d.set("spotify_profile", { id: "S2", email: "two" }); d.store.set("spotify_token", "T2");
-  d = d.reopen({ user: "u1" }); await d.push(); assert.deepEqual(d.get("plursky_moments_v1")[1].map(m => m.id).sort(), ["m1", "m10"], "a photo scanned twice is there once");
+  d = d.reopen({ user: null }); d.set("plursky_moments_v1", { 1: [{ ...shot("m9", "h1"), photoId: "p_m9", artistId: "guess", autoTagged: true, tagSource: "exif", note: "wow" }, { ...shot("m7", "h7"), photoId: "p_m7", artistId: "mine", autoTagged: false, tagSource: "manual" }, shot("m10", "h2")] }); d.set("spotify_profile", { id: "S2", email: "two" }); d.store.set("spotify_token", "T2");
+  d.photos.add("crew_totem");
+  d = d.reopen({ user: "u1" }); await d.push(); const joined = Object.fromEntries(d.get("plursky_moments_v1")[1].map(m => [m.id, m])); assert.deepEqual(Object.keys(joined).sort(), ["m1", "m10", "m2"], "a photo scanned twice is there once");
+  assert.deepEqual([joined.m1.artistId, joined.m1.note, joined.m1.photoId], ["hand", "wow", "p_m1"], "with what was added since, and no guess over an earlier tag"); assert.deepEqual([joined.m2.artistId, joined.m2.tagSource], ["mine", "manual"], "a tag made by hand is kept");
+  assert.deepEqual([...d.photos].filter(k => k.startsWith("p_")).sort(), ["p_m1", "p_m2"], "the spare files go");
+  const puts = []; d = d.reopen({ user: "u1" }); d.photos.add("crew_totem"); const add = d.photos.add.bind(d.photos); d.photos.add = (k) => { puts.push(k); return add(k); }; vm.runInContext("_pageUser", d.c); await d.c._claimTotem(); assert.deepEqual([puts, d.photos.has("crew_totem")], [[], false], "their own crew photo is not replaced");
   assert.deepEqual([d.get("spotify_profile"), d.store.get("spotify_token")], [{ id: "S1", name: "One" }, "T1"], "one Spotify account, not half of each");
   d = device(src, {}, { ls: { "fest-a_saved_v1": '["a1"]', plursky_cloud_user_v1: '"u1"', "plursky_aside_v1~u1~fest-a_saved_v1~": '["old"]' } }); await d.push(); d.save("tap"); // left over from a move cut short
   assert.deepEqual(d.get("fest-a_saved_v1").sort(), ["a1", "old"], "what just came back is not written over before the restart");
@@ -330,7 +334,11 @@ if (process.argv.includes("--self-test")) {
     "attendance joined one level deep": ["out[k] = join(x[k], y[k]);", "if (Array.isArray(x[k])) out[k] = join(x[k], y[k]);"],
     "old screens still write": ["  if (_leaving) return true;\n", ""],
     "a stale tab writes": ["  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;\n  _restart();\n  return true;", "  return false;"],
-    "scanned photos doubled": ["!had.has(print(m))", "true"],
+    "scanned photos doubled": ["      if (!kept) return true;\n", "      return true;\n"],
+    "guess over a tag": ["(v && !kept[k])", "v"],
+    "crew photo replaced": ["if (!mine.result) s.put", "s.put"],
+    "hand tag lost": ["const byHand = m.tagSource && m.autoTagged === false", "const byHand = false"],
+    "spare files kept": ["_restart(_dropTwicePhotos())", "_restart()"],
     "Spotify accounts mixed": ["if (key.startsWith(\"spotify_\")) return", "if (false) return"],
     "no owner, nothing put away": ["_readMarks(_OWNER_KEY) || user?.id;", "_readMarks(_OWNER_KEY);"],
     "no owner, nothing deleted": ["if (!owner || owner === session.user?.id) {", "if (owner === session.user?.id) {"],

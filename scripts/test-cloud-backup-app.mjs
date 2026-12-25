@@ -86,6 +86,17 @@ try {
   assert.deepEqual(await row(), first, "the first account's backup is untouched");
   await as("u1"); await until(([fid, n]) => JSON.parse(localStorage.getItem(`${fid}_saved_v1`) || "[]").length === n, [FID, 3]);
   assert.deepEqual((await mine()).sort(), [...ids].sort(), "and its saves are back when it signs in again");
+
+  // Back from Spotify: kept only for the account that set out to connect it.
+  let asked = 0; await ctx.route(/accounts\.spotify\.com/, r => { asked++; return r.fulfill({ json: { access_token: "T", refresh_token: "R", expires_in: 3600 } }); });
+  await ctx.route(/api\.spotify\.com/, r => r.fulfill({ json: { id: "S" } }));
+  const back = async (starter) => {
+    await page.evaluate(o => { sessionStorage.setItem("spotify_pkce_owner", o); sessionStorage.setItem("spotify_pkce_verifier", "v"); localStorage.removeItem("spotify_token"); }, starter);
+    await page.goto(`http://127.0.0.1:${port}/callback.html?code=c`); await page.waitForFunction(() => /CONNECTED/.test(document.getElementById("label").textContent));
+    return [asked, await page.evaluate(() => localStorage.getItem("spotify_token"))];
+  };
+  assert.deepEqual(await back('"u2"'), [0, null], "Spotify connected by the last account is not given to this one");
+  assert.deepEqual(await back('"u1"'), [1, "T"], "and the person who asked for it gets it");
   assert.deepEqual(errors, [], "no page errors");
   console.log("ok: cloud backup in the app");
 } finally { await browser?.close(); server.kill(); }

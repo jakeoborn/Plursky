@@ -506,7 +506,7 @@ function _claim(userId) {
     return false;
   }
   if (_bringBack(userId) || owner && owner !== userId) {
-    _restart();
+    _restart(_dropTwicePhotos());
     return false;
   }
   if (_pageUser !== userId) {
@@ -531,9 +531,10 @@ try {
 } catch {}
 var _leaving = false,
   _moving = false;
-function _restart() {
+function _restart(first) {
   _leaving = true;
-  window.location.reload();
+  var go = () => window.location.reload();
+  if (first) Promise.race([first, new Promise(r => setTimeout(r, 2000))]).then(go, go);else go();
 }
 function _staleWrite(key) {
   if (_moving || !_isPersonal(key)) return false;
@@ -636,9 +637,18 @@ function _bringBack(userId) {
   for (var k of _storedKeys().filter(k => k.startsWith(prefix))) {
     var own = k.slice(prefix.length, -1),
       here = _readKey(own);
-    if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;
+    if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;else _twicePhotos.length = 0;
   }
   return any;
+}
+var _twicePhotos = [];
+function _dropTwicePhotos() {
+  var ids = _twicePhotos.splice(0);
+  return ids.length ? _totem(s => {
+    for (var id of ids) {
+      s.delete(id);
+    }
+  }).catch(() => {}) : null;
 }
 function _mergeStored(key, old, now, keepOld) {
   if (key.startsWith("spotify_")) return keepOld ? old : now;
@@ -661,8 +671,16 @@ function _mergeStored(key, old, now, keepOld) {
   if (!rec(a) || !rec(b)) return keepOld ? old : now;
   if (key === "plursky_moments_v1") {
     var print = m => m?._contentSha256 || m?._fingerprint,
-      had = new Set(Object.values(a).flat().map(print).filter(Boolean));
-    for (var n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => !had.has(print(m)));
+      had = new Map(Object.values(a).flat().filter(print).map(m => [print(m), m]));
+    for (var n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => {
+      var kept = had.get(print(m));
+      if (!kept) return true;
+      var byHand = m.tagSource && m.autoTagged === false,
+        own = ["id", "photoId", "posterId", "createdAt", "backedUp", "backedUpBytes"];
+      for (var [k, v] of Object.entries(m)) if (!own.includes(k) && (byHand && /^(artistId|stageId|night|festivalId|autoTagged|needsRetag|tag[A-Z].*)$/.test(k) || v && !kept[k])) kept[k] = v;
+      if (keepOld && m.photoId && m.photoId !== kept.photoId) _twicePhotos.push(m.photoId);
+      return false;
+    });
     return JSON.stringify(_mergeCloudMoments(b, a).local);
   }
   if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
@@ -778,10 +796,11 @@ function _claimTotem() {
   var id = _totemId();
   if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
   return _totem(s => {
-    var r = s.get("crew_totem");
-    r.onsuccess = () => {
+    var r = s.get("crew_totem"),
+      mine = s.get(id);
+    mine.onsuccess = () => {
       if (r.result) {
-        s.put({
+        if (!mine.result) s.put({
           ...r.result,
           id
         });
@@ -5258,6 +5277,7 @@ Object.assign(window, {
   sbMarkMomentsRemoved,
   _accountMoments,
   _stillTheirs,
+  sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin,
   sbPresenceUpdate,

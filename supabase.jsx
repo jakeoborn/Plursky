@@ -659,7 +659,7 @@ function _claim(userId) {
     return false;
   }
   // Every time, not only on a switch: an earlier one may have been cut short.
-  if (_bringBack(userId) || (owner && owner !== userId)) { _restart(); return false; }
+  if (_bringBack(userId) || (owner && owner !== userId)) { _restart(_dropTwicePhotos()); return false; }
   if (_pageUser !== userId) { _pageUser = userId; _claimTotem(); }
   return true;
 }
@@ -672,9 +672,10 @@ try {
 } catch {}
 // Set while the page is on its way out, and while this file itself moves things.
 let _leaving = false, _moving = false;
-function _restart() {
+function _restart(first) { // `first`: a clean-up to finish, for at most 2 seconds
   _leaving = true;
-  window.location.reload();
+  const go = () => window.location.reload();
+  if (first) Promise.race([first, new Promise(r => setTimeout(r, 2000))]).then(go, go); else go();
 }
 // A page can go on writing after its account has changed: until it unloads, in
 // a second tab, or brought back by the back button. Every screen writes what it
@@ -751,8 +752,14 @@ function _bringBack(userId) {
   for (const k of _storedKeys().filter(k => k.startsWith(prefix))) {
     const own = k.slice(prefix.length, -1), here = _readKey(own);
     if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;
+    else _twicePhotos.length = 0; // nothing was joined, so nothing is spare
   }
   return any;
+}
+let _twicePhotos = [];
+function _dropTwicePhotos() {
+  const ids = _twicePhotos.splice(0);
+  return ids.length ? _totem(s => { for (const id of ids) { s.delete(id); } }).catch(() => {}) : null;
 }
 // Two stored values of one key. Lists and records are joined, the newer value
 // of an entry winning; a single value (a name, an id) is one or the other.
@@ -765,8 +772,17 @@ function _mergeStored(key, old, now, keepOld) {
   if (!rec(a) || !rec(b)) return keepOld ? old : now;
   if (key === "plursky_moments_v1") {
     // A photo scanned again while signed out is the same photo under a new id.
-    const print = (m) => m?._contentSha256 || m?._fingerprint, had = new Set(Object.values(a).flat().map(print).filter(Boolean));
-    for (const n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => !had.has(print(m)));
+    // It stays once, under the id the backup knows, with what was added since.
+    const print = (m) => m?._contentSha256 || m?._fingerprint, had = new Map(Object.values(a).flat().filter(print).map(m => [print(m), m]));
+    for (const n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => {
+      const kept = had.get(print(m));
+      if (!kept) return true;
+      // A tag made by hand beats any earlier one; the app's own guess only fills a gap.
+      const byHand = m.tagSource && m.autoTagged === false, own = ["id", "photoId", "posterId", "createdAt", "backedUp", "backedUpBytes"];
+      for (const [k, v] of Object.entries(m)) if (!own.includes(k) && (byHand && /^(artistId|stageId|night|festivalId|autoTagged|needsRetag|tag[A-Z].*)$/.test(k) || (v && !kept[k]))) kept[k] = v;
+      if (keepOld && m.photoId && m.photoId !== kept.photoId) _twicePhotos.push(m.photoId);
+      return false;
+    });
     return JSON.stringify(_mergeCloudMoments(b, a).local);
   }
   if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
@@ -830,7 +846,7 @@ async function _readCloudRow(userId) {
   } catch { return { error: "failed" }; }
 }
 // The crew photo, one per account; "crew_totem" is the one picked signed out,
-// which goes to whoever signs in next, like everything else.
+// which goes to whoever signs in next, unless they have their own.
 function _totemId() { return _pageUser ? "crew_totem~" + _pageUser : "crew_totem"; }
 function _totem(run) {
   return new Promise((done, fail) => {
@@ -847,7 +863,8 @@ function _totem(run) {
 function _claimTotem() {
   const id = _totemId();
   if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
-  return _totem(s => { const r = s.get("crew_totem"); r.onsuccess = () => { if (r.result) { s.put({ ...r.result, id }); s.delete("crew_totem"); } }; }).catch(() => {});
+  return _totem(s => { const r = s.get("crew_totem"), mine = s.get(id);
+    mine.onsuccess = () => { if (r.result) { if (!mine.result) s.put({ ...r.result, id }); s.delete("crew_totem"); } }; }).catch(() => {});
 }
 function _unlinkedCount() {
   const ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
@@ -4093,7 +4110,7 @@ async function sbDownloadMomentMedia(photoId) {
 Object.assign(window, {
   sbUploadMomentMedia, sbDownloadMomentMedia,
   AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbUseCloudState, sbMergeCloud, sbOnAuthChange,
-  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs,
+  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs, sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,
   sbGetMyPresId, sbGetPresSnap, sbFindByPingCode,
