@@ -2,7 +2,8 @@
 // ELECTRIC FOREST 2027 — Double JJ Ranch, Rothbury, MI
 // Thu Jun 24 – Sun Jun 27, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx
+// LINEUP ONLY, OPEN (available + scheduleTBA) on Jake's word, 2026-12-24:
+// add each announced 2027 lineup "and show it in the app". Was gated: Was a gated preview in data.jsx
 // (rolled forward from electric-forest-2026 on 2026-08-27). The billings are
 // official; days, stages, set times, hours and a 2027 map are NOT published
 // and none are invented below. Switching it on in the app is a flip: its own
@@ -179,7 +180,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["electric-forest-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#34d399", emoji: "🌲", region: "North America" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#34d399", emoji: "🌲", region: "North America" },
   };
 })();
