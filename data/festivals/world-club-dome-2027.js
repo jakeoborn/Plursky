@@ -87,7 +87,7 @@
   const CONFIG = {
     id: "world-club-dome-2027",
     lineupSource: { url: "https://worldclubdome.com/de/lineup", observedAt: "2026-12-22", official: true },
-    officialEvent: { website: "https://www.worldclubdome.com/", observedAt: "2026-11-17" },
+    officialEvent: { website: "https://www.worldclubdome.com/", tickets: "https://www.worldclubdome.com/en/tickets", observedAt: "2026-11-17" },
     name: "World Club Dome 2027",
     shortName: "World Club Dome",
     brand: "World Club Dome",
