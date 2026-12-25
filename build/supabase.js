@@ -1,6 +1,10 @@
 var SUPABASE_URL = "https://pzoijbqsbbwyuyjinjtj.supabase.co";
 var SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6b2lqYnFzYmJ3eXV5amluanRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzczNTY4OTYsImV4cCI6MjA5MjkzMjg5Nn0.193dyHNHbc_zsm6l6UfQnpz4jXqRoPFBC4TWylyFPfA";
-var _sb = SUPABASE_URL && SUPABASE_ANON ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON) : null;
+var _sb = SUPABASE_URL && SUPABASE_ANON ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, {
+  auth: {
+    flowType: "pkce"
+  }
+}) : null;
 var PAYWALL_EVENTS_ON = false;
 var PAYWALL_EVENT_NAMES = ["offer_shown", "offer_accept", "offer_decline", "cancel_save"];
 function _paywallSlug(s) {
@@ -438,7 +442,7 @@ function _readLocalSaved() {
     var m = /^(.+)_saved_v1$/.exec(localStorage.key(i) || "");
     if (!m) continue;
     try {
-      var v = JSON.parse(localStorage.getItem(m[0]));
+      var v = JSON.parse(localStorage.getItem(`${m[1]}_saved_v1`));
       if (Array.isArray(v)) out[m[1]] = v;
     } catch {}
   }
@@ -747,8 +751,8 @@ async function sbGetArtistSaveCounts(artistIds) {
 }
 var _STORAGE_KEY_CLASSES = {
   mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
-  setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_crew_autojoin", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
-  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state"],
+  setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
+  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state"],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
@@ -4004,18 +4008,26 @@ function CrewCard({
       artistIds: savedInLineup(state.saved)
     });
   }, [state.saved.join(","), joined]);
-  React.useEffect(() => {
-    var pending = null;
+  var [invite, setInvite] = React.useState(() => {
     try {
-      pending = localStorage.getItem("plursky_crew_autojoin");
-    } catch {}
-    if (pending && configured) {
-      try {
-        localStorage.removeItem("plursky_crew_autojoin");
-      } catch {}
-      joinCrew(code);
+      return configured && localStorage.getItem("plursky_crew_invite_v1") || null;
+    } catch {
+      return null;
     }
+  });
+  var inviteRef = React.useRef(null);
+  React.useEffect(() => {
+    if (invite) inviteRef.current?.scrollIntoView?.({
+      block: "center"
+    });
   }, []);
+  var answerInvite = yes => {
+    try {
+      localStorage.removeItem("plursky_crew_invite_v1");
+    } catch {}
+    setInvite(null);
+    if (yes) joinCrew(invite);
+  };
   React.useEffect(() => () => {
     if (leaveRef.current) leaveRef.current();
   }, []);
@@ -4136,7 +4148,66 @@ function CrewCard({
     }
   }, React.createElement("path", {
     d: "M9 18 L15 12 L9 6"
-  })))), !expanded ? null : !joined ? React.createElement("div", {
+  })))), invite && React.createElement("div", {
+    ref: inviteRef,
+    role: "group",
+    "aria-label": "Crew invitation",
+    style: {
+      marginTop: 10,
+      marginBottom: 10,
+      padding: "15px 14px",
+      borderRadius: "var(--rad-md)",
+      background: "var(--paper)",
+      border: "1px solid var(--line-2)"
+    }
+  }, React.createElement("div", {
+    className: "serif",
+    style: {
+      fontSize: 18,
+      color: "var(--ink)"
+    }
+  }, "Join crew ", invite.slice(0, 6), "?"), React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--ink-2)",
+      lineHeight: 1.43,
+      margin: "4px 0 12px"
+    }
+  }, "Everyone in it will see your name and saved sets, and your spot on the map when you share it. Join only if you know who sent the link."), React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 8
+    }
+  }, React.createElement("button", {
+    onClick: () => answerInvite(true),
+    style: {
+      flex: 1,
+      minHeight: 44,
+      background: "var(--ink)",
+      color: "var(--paper)",
+      border: "none",
+      borderRadius: "var(--rad-sm)",
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 11,
+      letterSpacing: 1.2,
+      fontWeight: 700
+    }
+  }, "JOIN CREW"), React.createElement("button", {
+    onClick: () => answerInvite(false),
+    style: {
+      flex: 1,
+      minHeight: 44,
+      background: "transparent",
+      color: "var(--ink-2)",
+      border: "1px solid var(--line-2)",
+      borderRadius: "var(--rad-sm)",
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 11,
+      letterSpacing: 1.2
+    }
+  }, "NOT NOW"))), !expanded ? null : !joined ? React.createElement("div", {
     style: {
       padding: "15px 14px",
       borderRadius: "var(--rad-md)",

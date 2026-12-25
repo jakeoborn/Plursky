@@ -1600,17 +1600,9 @@ function App() {
     var validFriendIds = dlLineup ? dlLineup.split(",").map(s => s.trim()).filter(id => ARTISTS.find(a => a.id === id)) : [];
     var validFrom = (dlFrom || "").slice(0, 24).replace(/[^a-zA-Z0-9 _.-]/g, "") || null;
     var validCrew = (dlCrew || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || null;
-    if (validCrew) {
-      try {
-        localStorage.setItem("plursky_group_code", validCrew);
-      } catch {}
-      try {
-        localStorage.setItem("plursky_crew_autojoin", "1");
-      } catch {}
-      try {
-        window.sbPresenceRefresh?.();
-      } catch {}
-    }
+    if (validCrew) try {
+      localStorage.setItem("plursky_crew_invite_v1", validCrew);
+    } catch {}
     if (dlArtist || dlTab || dlStage || dlDay || dlLineup || dlFrom || dlCrew) {
       try {
         history.replaceState(history.state, "", window.location.pathname);

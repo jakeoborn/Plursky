@@ -1064,20 +1064,11 @@ function App() {
       ? dlLineup.split(",").map(s => s.trim()).filter(id => ARTISTS.find(a => a.id === id))
       : [];
     const validFrom = (dlFrom || "").slice(0, 24).replace(/[^a-zA-Z0-9 _.-]/g, "") || null;
-    // Crew codes are short alphanumerics — sanitise hard so a malformed link
-    // can't poison the localStorage key that scopes our presence channel.
+    // Crew codes are short alphanumerics — sanitise hard. A link only asks: the
+    // CrewCard shows the invitation, and nothing about this person is shared
+    // with that crew until they press Join.
     const validCrew = (dlCrew || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || null;
-    if (validCrew) {
-      try { localStorage.setItem("plursky_group_code", validCrew); } catch {}
-      // Flag for CrewCard mount to auto-join the broadcast channel — otherwise
-      // a friend who opens the share link sets the code locally but never
-      // subscribes, so neither side sees the other in the crew.
-      try { localStorage.setItem("plursky_crew_autojoin", "1"); } catch {}
-      // Migrate any active presence to the crew-scoped channel. Safe no-op if
-      // the user hasn't joined presence yet — sbPresenceJoin will pick the
-      // crew channel automatically the next time it's called.
-      try { window.sbPresenceRefresh?.(); } catch {}
-    }
+    if (validCrew) try { localStorage.setItem("plursky_crew_invite_v1", validCrew); } catch {}
 
     // Clean the URL without reloading (so back button / sharing still works)
     if (dlArtist || dlTab || dlStage || dlDay || dlLineup || dlFrom || dlCrew) {
@@ -1125,7 +1116,7 @@ function App() {
     const bootTab = (validStage ? "lineup" : validTab) || (validCrew ? "me" : null);
     return {
       // Crew deep-link without an explicit tab routes to Me so CrewCard mounts
-      // and auto-joins (otherwise the friend never subscribes to broadcasts).
+      // and shows the invitation.
       tab:             bootTab || (deepLinked || enteredFromLanding ? "home" : "landing"),
       saved:           saved ?? [],
       spotifyConnected: spotifyTokenValid(),

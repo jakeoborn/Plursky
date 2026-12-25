@@ -2773,6 +2773,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Cloud backup gate — a device merges the account's row before it writes over it");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-cloud-backup.mjs", "--self-test"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Cloud backup failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Share mark — plursky.com on exported cards reads at feed size (board M24)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-share-mark.mjs"],
@@ -4969,6 +4980,31 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`crew radar failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── What other people can send ───────────────────────────────────────────
+{
+  console.log("▸ Crew chat gate — a room loads by its code and hears only its own channel");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-crew-chat.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`crew chat failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
+  console.log("▸ Outside input gate — an invitation link asks first, a crewmate name stays text, sign-in uses pkce");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-outside-input.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`outside input failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

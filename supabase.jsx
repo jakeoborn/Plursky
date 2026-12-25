@@ -156,7 +156,9 @@ const SUPABASE_URL  = "https://pzoijbqsbbwyuyjinjtj.supabase.co";
 const SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6b2lqYnFzYmJ3eXV5amluanRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzczNTY4OTYsImV4cCI6MjA5MjkzMjg5Nn0.193dyHNHbc_zsm6l6UfQnpz4jXqRoPFBC4TWylyFPfA";
 
 const _sb = (SUPABASE_URL && SUPABASE_ANON)
-  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON)
+  // pkce: a sign-in finishes only in the browser that started it, so a link
+  // carrying someone else's session cannot sign this one in.
+  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, { auth: { flowType: "pkce" } })
   : null;
 
 // ── Paywall funnel events (SPEC-183 E1) ───────────────────────
@@ -621,7 +623,7 @@ function _readLocalSaved() {
   for (let i = 0; i < localStorage.length; i++) {
     const m = /^(.+)_saved_v1$/.exec(localStorage.key(i) || "");
     if (!m) continue;
-    try { const v = JSON.parse(localStorage.getItem(m[0])); if (Array.isArray(v)) out[m[1]] = v; } catch {}
+    try { const v = JSON.parse(localStorage.getItem(`${m[1]}_saved_v1`)); if (Array.isArray(v)) out[m[1]] = v; } catch {}
   }
   return out;
 }
@@ -936,12 +938,12 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap",
     "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1",
     "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1",
-    "plursky_autobackup", "plursky_crew_autojoin", "plursky_lb_muted_v1", "active_festival_id",
+    "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id",
     "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled",
   ],
   secret: [
     "spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes",
-    "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state",
+    "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state",
   ],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
   // Set tracking's evidence stores (GPS runs, taps, corrections, kept receipts, stage anchors
@@ -3376,16 +3378,18 @@ function CrewCard({ state }) {
     if (joined) sbGroupUpdate(code, { pid: myPid, name: myName, artistIds: savedInLineup(state.saved) });
   }, [state.saved.join(","), joined]);
 
-  // Auto-join when arriving via a `?crew=CODE` share link. App.jsx flags it,
-  // CrewCard consumes the flag once on mount.
-  React.useEffect(() => {
-    let pending = null;
-    try { pending = localStorage.getItem("plursky_crew_autojoin"); } catch {}
-    if (pending && configured) {
-      try { localStorage.removeItem("plursky_crew_autojoin"); } catch {}
-      joinCrew(code);
-    }
-  }, []);
+  // A `?crew=CODE` link leaves its code here (app.jsx). Joining shows this
+  // person's name and picks to that crew, so the link asks and they decide.
+  const [invite, setInvite] = React.useState(() => {
+    try { return (configured && localStorage.getItem("plursky_crew_invite_v1")) || null; } catch { return null; }
+  });
+  const inviteRef = React.useRef(null);
+  React.useEffect(() => { if (invite) inviteRef.current?.scrollIntoView?.({ block: "center" }); }, []);
+  const answerInvite = (yes) => {
+    try { localStorage.removeItem("plursky_crew_invite_v1"); } catch {}
+    setInvite(null);
+    if (yes) joinCrew(invite);
+  };
 
   React.useEffect(() => () => { if (leaveRef.current) leaveRef.current(); }, []);
 
@@ -3441,6 +3445,25 @@ function CrewCard({ state }) {
           <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0, transform: expanded ? "rotate(90deg)" : "none", transition: "transform .15s" }}><path d="M9 18 L15 12 L9 6"/></svg>
         </div>
       </button>
+
+      {invite && (
+        <div ref={inviteRef} role="group" aria-label="Crew invitation" style={{ marginTop: 10, marginBottom: 10, padding: "15px 14px", borderRadius: "var(--rad-md)", background: "var(--paper)", border: "1px solid var(--line-2)" }}>
+          <div className="serif" style={{ fontSize: 18, color: "var(--ink)" }}>Join crew {invite.slice(0, 6)}?</div>
+          <div style={{ fontSize: 14, color: "var(--ink-2)", lineHeight: 1.43, margin: "4px 0 12px" }}>
+            Everyone in it will see your name and saved sets, and your spot on the map when you share it. Join only if you know who sent the link.
+          </div>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button onClick={() => answerInvite(true)} style={{
+              flex: 1, minHeight: 44, background: "var(--ink)", color: "var(--paper)", border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
+              fontFamily: "Geist Mono, monospace", fontSize: 11, letterSpacing: 1.2, fontWeight: 700,
+            }}>JOIN CREW</button>
+            <button onClick={() => answerInvite(false)} style={{
+              flex: 1, minHeight: 44, background: "transparent", color: "var(--ink-2)", border: "1px solid var(--line-2)", borderRadius: "var(--rad-sm)", cursor: "pointer",
+              fontFamily: "Geist Mono, monospace", fontSize: 11, letterSpacing: 1.2,
+            }}>NOT NOW</button>
+          </div>
+        </div>
+      )}
 
       {!expanded ? null : !joined ? (
         <div style={{ padding: "15px 14px", borderRadius: "var(--rad-md)", background: "var(--paper)", border: "1px solid var(--line)" }}>
