@@ -24,6 +24,9 @@
 //     Dec 31        10
 //     13 + 10 = 23, zero acts on both days, and the day union is exactly
 //     the alphabetical set. A clean partition, verified by set difference.
+//   Re-read 2026-12-24 after the festival's additions: 30 acts, 16 + 14,
+//   still a clean partition. New: Daily Bread, Faybl, Mport (Dec 30) and
+//   AC Slater, Brondo, Ecotek, Krewella (Dec 31). None of the 23 left.
 //
 //   ⚠ THE "+" HERE IS DECORATION, NOT A CO-BILLING — the exact inverse of
 //   the Dreamstate SoCal trap in the module next door. Between every two
@@ -167,29 +170,36 @@
   // because the site's own slug URL-encodes to `¥ouuke-¥uk1matu` and is not
   // usable as one.
   const ARTISTS = [
-    // ── Dec 30 (day 1) ── 13 acts
+    // ── Dec 30 (day 1) ── 16 acts
     mk("dec-alesso",                    "Alesso", 1),
     mk("dec-black-tiger-sex-machine",   "Black Tiger Sex Machine", 1),
+    mk("dec-daily-bread",               "Daily Bread", 1),
     mk("dec-daniel-allan",              "Daniel Allan", 1),
     mk("dec-deathpact",                 "Deathpact", 1),
     mk("dec-dj-snake",                  "DJ Snake", 1),
     mk("dec-excision",                  "Excision", 1),
+    mk("dec-faybl",                     "Faybl", 1),
     mk("dec-green-velvet",              "Green Velvet", 1),
     mk("dec-lane-8",                    "Lane 8", 1),
+    mk("dec-mport",                     "Mport", 1),
     mk("dec-seven-lions",               "Seven Lions", 1),
     mk("dec-sullivan-king",             "Sullivan King", 1),
     mk("dec-yousuke-yukimatsu",         "YØU$UK€ ¥UK1MAT$U", 1),
     mk("dec-zeds-dead",                 "Zeds Dead", 1),
     mk("dec-zingara",                   "Zingara", 1),
 
-    // ── Dec 31 (day 2) ── 10 acts
+    // ── Dec 31 (day 2) ── 14 acts
+    mk("dec-ac-slater",                 "AC Slater", 2),
     mk("dec-alleycvt",                  "ALLEYCVT", 2),
+    mk("dec-brondo",                    "Brondo", 2),
     mk("dec-crankdat",                  "Crankdat", 2),
+    mk("dec-ecotek",                    "Ecotek", 2),
     mk("dec-gorillat",                  "GorillaT", 2),
     mk("dec-griz",                      "GRiZ", 2),
     mk("dec-isoxo",                     "ISOxo", 2),
     mk("dec-its-murph",                 "it’s murph", 2),
     mk("dec-kasbo",                     "Kasbo", 2),
+    mk("dec-krewella",                  "Krewella", 2),
     mk("dec-levity",                    "Levity", 2),
     mk("dec-marshmello",                "Marshmello", 2),
     mk("dec-the-resistance",            "The Resistance", 2),
@@ -200,7 +210,7 @@
     officialEvent: { website: "https://decadencenye.com/", tickets: "https://decadencenye.com/tickets/ga-tickets/", observedAt: "2026-11-22" },
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
-    lineupSource: { url: "https://decadencenye.com/lineup/", observedAt: "2026-09-10", official: true },
+    lineupSource: { url: "https://decadencenye.com/lineup/", observedAt: "2026-12-24", official: true },
     // Where the venue was read. The home and ticket pages say only "Denver,
     // CO"; /venue-info/ names the building and address (re-read 2026-11-17,
     // SPEC-212 W2, matching `venue` below). The truth audit reads this page

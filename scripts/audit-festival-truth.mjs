@@ -405,7 +405,8 @@ async function photoLedger() {
     const sha = createHash("sha256").update(readFileSync(p)).digest("hex");
     hashed++;
     if (r.sha256 && sha !== r.sha256) findings.push({ sev: "S2", what: "photo file differs from its ledger hash", detail: `${r.artist}: ${r.asset}`, url: r.sourceUrl });
-    for (const k of ["license", "sourceUrl", "author"]) if (!r[k]) findings.push({ sev: "S2", what: `ledger row missing ${k}`, detail: r.artist, url: r.sourceUrl || null });
+    // A photo from the act's own site carries its publisher; the page is not a licence.
+    for (const k of [r.source === "official" ? "publisher" : "license", "sourceUrl", "author"]) if (!r[k]) findings.push({ sev: "S2", what: `ledger row missing ${k}`, detail: r.artist, url: r.sourceUrl || null });
   }
   // Commons: 50 file pages per request (templates, categories, licence),
   // following the API's continuation; ~25 requests for 1,200 rows.

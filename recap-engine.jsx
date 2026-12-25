@@ -318,7 +318,7 @@ function _heroWrap(ctx, text, maxW) {
   });
 }
 
-function _drawHeroCard(artist, source) {
+function _drawHeroCard(artist, source, face = null) {
   const W = HERO_CARD_W, H = HERO_CARD_H, PAD = 72;
   const CFG = window.FESTIVAL_CONFIG || {};
   const stage = (window.STAGES || []).find(s => s.id === artist.stage);
@@ -328,7 +328,7 @@ function _drawHeroCard(artist, source) {
   ctx.fillStyle = "#141414";
   ctx.fillRect(0, 0, W, H);
   if (source) {
-    _drawCover(ctx, source, 0, 0, W, H);
+    _drawCover(ctx, source, 0, 0, W, H, face);
     const g = ctx.createLinearGradient(0, H * 0.4, 0, H);
     g.addColorStop(0, "rgba(8,8,8,0)");
     g.addColorStop(1, "rgba(8,8,8,0.88)");
@@ -387,7 +387,7 @@ async function _renderHeroPreview(artist) {
         const im = new Image(); im.crossOrigin = "anonymous";
         im.onload = () => res(im); im.onerror = rej; im.src = rec.url;
       });
-      const c = _drawHeroCard(artist, img);
+      const c = _drawHeroCard(artist, img, rec.face);
       c.getContext("2d").getImageData(0, 0, 1, 1);
       // A licensed ledger photo carries its credit to whoever shows the canvas.
       c._photoCredit = artistPhotoCredit(rec);
@@ -695,7 +695,10 @@ async function _recapSources(moments, cap, opts = {}) {
           el.onerror = () => r(null);
           el.src = URL.createObjectURL(blob);
         });
-        if (!v) continue;
+        if (!v || !v.videoWidth) { opts.onUnplayable?.(m); continue; }
+        // A <video> reports width 0 until the attribute is set, and the frame
+        // painter sizes every source from .width / .height.
+        v.width = v.videoWidth; v.height = v.videoHeight;
         clip = _clipWindow(v.duration || m.duration, beats);
         try { v.currentTime = clip.start; } catch {}
         img = v;
@@ -965,7 +968,7 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
   ctx.beginPath(); ctx.arc(W - 50, progressY + progressR, progressR, -Math.PI / 2, -Math.PI / 2 + (t / (timeline[timeline.length - 1]?.end || 15)) * Math.PI * 2); ctx.stroke();
 }
 
-async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle, kicker, accent, avatars, totemUrl, recap, onProgress, format }) {
+async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle, kicker, accent, avatars, totemUrl, recap, onProgress, onUnplayable, onLoaded, format }) {
   const story = format === "story";
   const W = 1080, H = story ? 1920 : 1350, FPS = 30;
   const CFG = window.FESTIVAL_CONFIG || {};
@@ -979,7 +982,8 @@ async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle,
   let beats = audioUrl ? await _detectBeats(audioUrl) : [];
   // Videos included, and playable. Same cap of 12 as photos — a clip costs far
   // more to decode than a still, so the cap is the performance guard.
-  const imgs = await _recapSources(moments, 12, { playable: true, beats });
+  const imgs = await _recapSources(moments, 12, { playable: true, beats, onUnplayable });
+  onLoaded?.(imgs.length);
   if (!imgs.length) return null;
   const DURATION = audioUrl ? 30 : 15;
   const tmpl = _VIDEO_TEMPLATES[template || "highlight"] || _VIDEO_TEMPLATES.highlight;
@@ -1143,16 +1147,32 @@ async function _shareScopedRecap({ scope, artist, night, moments, audioUrl, temp
 async function _shareRecapVideo({ moments, audioUrl, template, title, subtitle, accent, recap, format }) {
   const gate = _canShare(); if (!gate.allowed) { _showShareLimitToast(); return false; }
   _videoProgress(true, 0);
-  let blob;
+  let blob, unplayable = 0, loaded = null;   // null: it broke before counting
   try {
     blob = await _renderRecapVideo({
       moments, audioUrl, template, title, subtitle, accent, recap, format,
       onProgress: (p) => _videoProgress(true, p),
+      onUnplayable: () => { unplayable++; },
+      onLoaded: (n) => { loaded = n; },
     });
   } catch (e) { console.error("[plursky-video]", e); }
   _videoProgress(false);
-  if (!blob) return false;
+  const clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
+  if (!blob) {
+    // Name the clips only when nothing else loaded: otherwise something else broke.
+    const why = loaded === 0 && unplayable ? `Couldn't make the video: ${clips} can't be played here`
+      : loaded === 0 && !moments?.length ? "Nothing to make a video from yet"
+      : "Couldn't make the video. Try again";
+    try { window.plurskyToast?.(why, { error: true }); } catch {}
+    return false;
+  }
+  const sent = await _deliverRecapVideo(blob, format);
+  // After the share sheet, which would cover it.
+  if (unplayable) { try { window.plurskyToast?.(`${clips} can't be played here, so the video leaves ${unplayable === 1 ? "it" : "them"} out`, { duration: 4000 }); } catch {} }
+  return sent;
+}
 
+async function _deliverRecapVideo(blob, format) {
   try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   const ext = /mp4/.test(blob.type || "") ? "mp4" : "webm";
   const filename = `plursky-recap${format === "story" ? "-story" : ""}.${ext}`;

@@ -333,7 +333,7 @@ function _heroWrap(ctx, text, maxW) {
     return out;
   });
 }
-function _drawHeroCard(artist, source) {
+function _drawHeroCard(artist, source, face = null) {
   var W = HERO_CARD_W,
     H = HERO_CARD_H,
     PAD = 72;
@@ -346,7 +346,7 @@ function _drawHeroCard(artist, source) {
   ctx.fillStyle = "#141414";
   ctx.fillRect(0, 0, W, H);
   if (source) {
-    _drawCover(ctx, source, 0, 0, W, H);
+    _drawCover(ctx, source, 0, 0, W, H, face);
     var g = ctx.createLinearGradient(0, H * 0.4, 0, H);
     g.addColorStop(0, "rgba(8,8,8,0)");
     g.addColorStop(1, "rgba(8,8,8,0.88)");
@@ -404,7 +404,7 @@ async function _renderHeroPreview(artist) {
         im.onerror = rej;
         im.src = rec.url;
       });
-      var _c = _drawHeroCard(artist, img);
+      var _c = _drawHeroCard(artist, img, rec.face);
       _c.getContext("2d").getImageData(0, 0, 1, 1);
       _c._photoCredit = artistPhotoCredit(rec);
       return _c;
@@ -723,7 +723,12 @@ async function _recapSources(moments, cap, opts = {}) {
             el.onerror = () => r(null);
             el.src = URL.createObjectURL(blob);
           });
-          if (!v) return 0;
+          if (!v || !v.videoWidth) {
+            opts.onUnplayable?.(m);
+            return 0;
+          }
+          v.width = v.videoWidth;
+          v.height = v.videoHeight;
           clip = _clipWindow(v.duration || m.duration, beats);
           try {
             v.currentTime = clip.start;
@@ -1037,6 +1042,8 @@ async function _renderRecapVideo({
   totemUrl,
   recap,
   onProgress,
+  onUnplayable,
+  onLoaded,
   format
 }) {
   var story = format === "story";
@@ -1051,8 +1058,10 @@ async function _renderRecapVideo({
   var beats = audioUrl ? await _detectBeats(audioUrl) : [];
   var imgs = await _recapSources(moments, 12, {
     playable: true,
-    beats
+    beats,
+    onUnplayable
   });
+  onLoaded?.(imgs.length);
   if (!imgs.length) return null;
   var DURATION = audioUrl ? 30 : 15;
   var tmpl = _VIDEO_TEMPLATES[template || "highlight"] || _VIDEO_TEMPLATES.highlight;
@@ -1279,7 +1288,9 @@ async function _shareRecapVideo({
     return false;
   }
   _videoProgress(true, 0);
-  var blob;
+  var blob,
+    unplayable = 0,
+    loaded = null;
   try {
     blob = await _renderRecapVideo({
       moments,
@@ -1290,13 +1301,39 @@ async function _shareRecapVideo({
       accent,
       recap,
       format,
-      onProgress: p => _videoProgress(true, p)
+      onProgress: p => _videoProgress(true, p),
+      onUnplayable: () => {
+        unplayable++;
+      },
+      onLoaded: n => {
+        loaded = n;
+      }
     });
   } catch (e) {
     console.error("[plursky-video]", e);
   }
   _videoProgress(false);
-  if (!blob) return false;
+  var clips = unplayable === 1 ? "1 clip" : `${unplayable} clips`;
+  if (!blob) {
+    var why = loaded === 0 && unplayable ? `Couldn't make the video: ${clips} can't be played here` : loaded === 0 && !moments?.length ? "Nothing to make a video from yet" : "Couldn't make the video. Try again";
+    try {
+      window.plurskyToast?.(why, {
+        error: true
+      });
+    } catch {}
+    return false;
+  }
+  var sent = await _deliverRecapVideo(blob, format);
+  if (unplayable) {
+    try {
+      window.plurskyToast?.(`${clips} can't be played here, so the video leaves ${unplayable === 1 ? "it" : "them"} out`, {
+        duration: 4000
+      });
+    } catch {}
+  }
+  return sent;
+}
+async function _deliverRecapVideo(blob, format) {
   try {
     window.plurskyHaptic?.("MEDIUM");
   } catch {}

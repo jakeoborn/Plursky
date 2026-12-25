@@ -519,10 +519,33 @@ function getPermanentArtistImage(name) {
   if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   return rec;
 }
+var _clamp01 = v => Math.min(1, Math.max(0, v));
+var _pct = v => Math.round(_clamp01(v) * 1000) / 10 + "%";
+function artistFaceStyle(rec) {
+  var f = rec && rec.face;
+  if (!f) return null;
+  var [x, y, w, h, ar] = f;
+  var W = Math.max(ar, 1),
+    H = Math.max(1 / ar, 1);
+  var side = Math.min(1, Math.max(0.5, Math.max(w * W, h * H) * 2.4));
+  var X = Math.min(W - side, Math.max(0, (x + w / 2) * W - side / 2));
+  var Y = Math.min(H - side, Math.max(0, (y + h / 2) * H - side * 0.46));
+  var ox = Math.min(W - 1, Math.max(0, X + side / 2 - 0.5)),
+    oy = Math.min(H - 1, Math.max(0, Y + side / 2 - 0.5));
+  var out = {
+    objectPosition: `${W > 1 ? _pct(ox / (W - 1)) : "50%"} ${H > 1 ? _pct(oy / (H - 1)) : "50%"}`
+  };
+  if (side < 0.98) {
+    out.transform = `scale(${Math.round(100 / side) / 100})`;
+    out.transformOrigin = `${_pct((X - ox) / (1 - side))} ${_pct((Y - oy) / (1 - side))}`;
+  }
+  return out;
+}
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   var permanent = getPermanentArtistImage(name);
   if (permanent) return permanent;
+  if (nameLookupHeld(name)) return null;
   var rec = _artistImageRecord(_readArtistImageStore()[String(name).toLowerCase()]);
   return _artistImageShowable(rec, now) ? rec : null;
 }
@@ -715,12 +738,37 @@ function _photoProxyUsable() {
 function _spotifyNameKey(s) {
   return String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "");
 }
+var _heldNames = null,
+  _heldNamesFor = null,
+  _heldNamesFest = null;
+function nameLookupHeld(name) {
+  var sets = window._DATA_SETS,
+    fest = window.FESTIVAL_CONFIG?.id;
+  if (!name || !sets) return false;
+  if (_heldNamesFor !== sets || _heldNamesFest !== fest) {
+    _heldNamesFor = sets;
+    _heldNamesFest = fest;
+    var here = new Set(),
+      only = new Set(),
+      linked = new Set();
+    for (var [id, d] of Object.entries(sets)) for (var a of d.artists || []) {
+      var billed = _spotifyNameKey(a.name);
+      if (!a.unlinked) linked.add(billed);else {
+        if (id === fest) here.add(billed);
+        if (a.unlinked !== "namesake") only.add(billed);
+      }
+    }
+    _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
+  }
+  return _heldNames.has(_spotifyNameKey(name));
+}
 function _spotifyExactArtist(items, name) {
+  if (nameLookupHeld(name)) return null;
   var k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
 function _fetchProxyPhoto(name) {
-  if (!_photoProxyUsable()) return Promise.resolve(null);
+  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) {
       _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60);
@@ -777,6 +825,7 @@ function _drainPhotoQueue() {
   }).catch(() => resolve(null)).finally(next);
 }
 function _queuePhoto(name) {
+  if (nameLookupHeld(name)) return Promise.resolve(null);
   return new Promise(resolve => {
     _photoQueue.push({
       name,
@@ -1049,6 +1098,7 @@ function ArtistSwatch({
   size = 44
 }) {
   var photo = useArtistPhoto(artist.name);
+  var rec = getArtistImage(artist.name);
   var initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return React.createElement("div", {
     style: {
@@ -1076,7 +1126,8 @@ function ArtistSwatch({
       width: "100%",
       height: "100%",
       objectFit: "cover",
-      objectPosition: "center 15%"
+      objectPosition: "center 15%",
+      ...(rec && rec.url === photo ? artistFaceStyle(rec) : null)
     }
   }) : initials);
 }
@@ -1365,6 +1416,7 @@ function DuoFace({
   }, photo ? React.createElement("img", {
     src: photo,
     alt: "",
+    style: rec && rec.url === photo ? artistFaceStyle(rec) : null,
     onError: () => setFailed(photo)
   }) : _duoInitials(name));
 }
@@ -5546,6 +5598,7 @@ Object.assign(window, {
   useArtistPhoto,
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
+  artistFaceStyle,
   getArtistImage,
   getShareableArtistImage,
   putArtistImage,
@@ -5554,6 +5607,7 @@ Object.assign(window, {
   SpotifyPhotoCredit,
   SPOTIFY_IMAGE_TTL_MS,
   _fetchProxyPhoto,
+  nameLookupHeld,
   _photoProxyUsable,
   _spotifyExactArtist,
   useInstallPrompt,

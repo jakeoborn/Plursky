@@ -51,6 +51,7 @@ const LOCAL = [
   `./data/festivals/escape-halloween-2026.js?v=${APP_VER}`,
   `./data/festivals/dreamstate-socal-2026.js?v=${APP_VER}`,
   `./data/festivals/decadence-colorado-2026.js?v=${APP_VER}`,
+  `./data/festivals/jackpot-2026.js?v=${APP_VER}`,
   `./data/festivals/countdown-nye-2026.js?v=${APP_VER}`,
   `./data/festivals/lights-all-night-2026.js?v=${APP_VER}`,
   `./data/festivals/decadence-arizona-2026.js?v=${APP_VER}`,
@@ -73,6 +74,9 @@ const LOCAL = [
   `./data/festivals/untold-2027.js?v=${APP_VER}`,
   `./data/festivals/world-club-dome-2027.js?v=${APP_VER}`,
   `./data/festivals/bass-coast-2027.js?v=${APP_VER}`,
+  `./data/festivals/awakenings-2027.js?v=${APP_VER}`,
+  `./data/festivals/sonar-2027.js?v=${APP_VER}`,
+  `./data/festivals/creamfields-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).
@@ -111,6 +115,9 @@ const LOCAL = [
   './iiip-map-2026.webp',
   './edc-map-2026.jpg',
   './onboarding-crowd-unsplash.jpg',
+  './night-dusk.webp',
+  './night-peak.webp',
+  './night-dawn.webp',
   './edco-tinker-2026.webp',
   './dreamstate-socal-2026-map.webp',
   // Official map art fitted to each venue (scripts/build-geo-plate.py).
@@ -455,6 +462,9 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   if (isPassThrough(req.url)) return;
+  // Film: the browser asks for it in byte ranges, which a cached whole file
+  // cannot answer. It goes straight to the network; offline, the still shows.
+  if (/\.mp4(\?|$)/.test(req.url)) return;
 
   // Map tiles + style + glyphs + sprites: cache-first into the dedicated
   // tile cache. Tiles for a given (z, x, y) are immutable so we never need

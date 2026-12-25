@@ -45,6 +45,12 @@ const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const INDEX = readJson(path.join(HIST, 'index.json')).editions;
 const CAL = new Map((existsSync(path.join(HIST, 'scan-calendar.json')) ? readJson(path.join(HIST, 'scan-calendar.json')).editions : []).map(e => [e.id, e]));
+// Street addresses, each with its sources. A row must name an edition's venue exactly.
+const ADDRESSES = readJson(path.join(HIST, 'venue-addresses.json')).editions;
+for (const [id, a] of Object.entries(ADDRESSES)) {
+  if (CAL.get(id)?.venue !== a.venue) throw new Error(`venue-addresses.json: ${id} is at "${CAL.get(id)?.venue || 'no recorded venue'}", not "${a.venue}"`);
+  if (!a.editionSource || !a.addressSources?.length) throw new Error(`venue-addresses.json: ${id} has no source`);
+}
 // Every registry festival has a /f/<id>/ page (gen-festival-pages.mjs).
 const FEST_PAGES = new Set(loadRegistry(ROOT).REG.map(e => e.config.id));
 const PAGED = pastPageIds(ROOT, FEST_PAGES);
@@ -203,6 +209,9 @@ function editionPage(row) {
   const fest = row.festivalName, year = row.year, fid = row.festivalId;
   const cal = CAL.get(row.id) || {};
   const venue = cal.venue || null;
+  const address = ADDRESSES[row.id]?.address;
+  const street = address ? (address.addressRegion ? [address.streetAddress, address.addressLocality, [address.addressRegion, address.postalCode].filter(Boolean).join(' ')]
+    : [address.streetAddress, [address.postalCode, address.addressLocality].filter(Boolean).join(' ')]).join(', ') : '';
   const first = ed.days[0]?.date, last = ed.days[ed.days.length - 1]?.date;
   const when = datesLabel(ed.days);
   const timed = row.completeness !== 'lineup_only' && ed.sets.length > 0;
@@ -311,7 +320,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/past/">Past festivals</a> › <a href="/past/#${esc(fid)}">${esc(fest)}</a> › <span aria-current="page">${year}</span></nav>
   <span class="stamp">Past edition</span>
   <h1>${esc(fest)} ${year}</h1>
-  <p class="meta">${esc(when)}${venue ? ` · ${esc(venue)}` : ''}</p>
+  <p class="meta">${esc(when)}${venue ? ` · ${esc(venue)}` : ''}${street ? ` · ${esc(street)}` : ''}</p>
   <p class="intro">${anyTime ? `${esc(fest)} ${year} set times and lineup: ` : timed ? `${esc(fest)} ${year} lineup by day and stage: ` : `${esc(fest)} ${year} lineup: `}${lead} ${sourceSentence(row, ed)}</p>
   <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}</div>
 </div></div>
@@ -333,7 +342,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
     // Google asks every Event for a description: the page's own summary line.
     { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url, description: desc,
       startDate: first, endDate: last, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-      ...(venue && { location: { '@type': 'Place', name: venue } }),
+      ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },
   ];
   return { title, desc, url, ld, body };

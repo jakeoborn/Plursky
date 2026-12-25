@@ -408,6 +408,7 @@ function SpiderWeb({
     var sn = s.name.toLowerCase().trim();
     var edcArtist = ARTISTS.find(ar => {
       var an = ar.name.toLowerCase().trim();
+      if (nameLookupHeld(ar.name)) return false;
       return an === sn || an.includes(sn) || sn.includes(an);
     });
     var edcStage = edcArtist ? STAGES.find(st => st.id === edcArtist.stage) : null;
@@ -1167,8 +1168,9 @@ function SpotifyArtistPlayer({
       } else setPhase("missing");
     }).catch(() => setPhase("missing"));
   };
+  var held = !known && nameLookupHeld(name);
   return React.createElement("div", {
-    "data-spotify-player": phase,
+    "data-spotify-player": held ? "unlinked" : phase,
     style: {
       marginBottom: 18
     }
@@ -1189,7 +1191,7 @@ function SpotifyArtistPlayer({
       border: "none",
       borderRadius: 12
     }
-  }) : phase === "missing" ? React.createElement("div", {
+  }) : held || phase === "missing" ? React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",
@@ -1205,7 +1207,7 @@ function SpotifyArtistPlayer({
       fontSize: 13,
       color: "var(--ink-2)"
     }
-  }, "Couldn't find ", name, " on Spotify."), React.createElement("a", {
+  }, held ? "We haven't confirmed which Spotify profile is " + name + "'s." : "Couldn't find " + name + " on Spotify."), React.createElement("a", {
     href: searchUrl,
     target: "_blank",
     rel: "noopener noreferrer",
@@ -1343,21 +1345,37 @@ function ArtistScreen({
     setSlError(false);
     setYtError(false);
     setTmError(false);
-    fetchLastfm(lookupName, a.genre).then(setLfm);
-    fetchSetlists(lookupName).then(setSetlists).catch(() => {
+    if (nameLookupHeld(lookupName)) {
+      setLfm(null);
+      setSetlists(null);
+      setYtVideo(null);
+      setTmEvents([]);
+      setMcTracks([]);
+      setEdcTracklist(null);
+      return;
+    }
+    var live = true;
+    var on = fn => v => {
+      if (live) fn(v);
+    };
+    fetchLastfm(lookupName, a.genre).then(on(setLfm));
+    fetchSetlists(lookupName).then(on(setSetlists)).catch(on(() => {
       setSetlists([]);
       setSlError(true);
-    });
-    fetchYouTubeSet(lookupName).then(setYtVideo).catch(() => {
+    }));
+    fetchYouTubeSet(lookupName).then(on(setYtVideo)).catch(on(() => {
       setYtVideo(null);
       setYtError(true);
-    });
-    fetchTicketmaster(lookupName).then(setTmEvents).catch(() => {
+    }));
+    fetchTicketmaster(lookupName).then(on(setTmEvents)).catch(on(() => {
       setTmEvents([]);
       setTmError(true);
-    });
-    fetchMixcloud(lookupName).then(setMcTracks);
-    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(setEdcTracklist);
+    }));
+    fetchMixcloud(lookupName).then(on(setMcTracks));
+    if (window._getTracklistForArtist) window._getTracklistForArtist(a.name).then(on(setEdcTracklist));
+    return () => {
+      live = false;
+    };
   }, [a.id, activeB2B]);
   var [spotifyStats, setSpotifyStats] = React.useState(null);
   var [saveCount, setSaveCount] = React.useState(null);
@@ -1368,6 +1386,11 @@ function ArtistScreen({
     }
   }, [a.id]);
   React.useEffect(() => {
+    if (nameLookupHeld(lookupName)) {
+      setSpotifyStats(null);
+      heroPhotoMachine.report(null);
+      return;
+    }
     var hasCachedStats = false;
     try {
       var cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
@@ -1462,8 +1485,13 @@ function ArtistScreen({
     var expires = localStorage.getItem("spotify_expires");
     return !!(token && expires && Date.now() < parseInt(expires));
   };
+  var previewVisit = React.useRef(null);
   React.useEffect(() => {
+    previewVisit.current = {};
+    setPreview(null);
+    setPlaying(false);
     return () => {
+      previewVisit.current = null;
       var audio = audioRef.current;
       if (audio) {
         var vol = audio.volume;
@@ -1478,7 +1506,7 @@ function ArtistScreen({
         audioRef.current = null;
       }
     };
-  }, []);
+  }, [a.id, activeB2B]);
   React.useEffect(() => {
     if (!playing) {
       setWaveHeights([5, 9, 14, 10, 18, 13, 8, 15, 18, 11, 6]);
@@ -1492,9 +1520,15 @@ function ArtistScreen({
   var handlePreview = async () => {
     if (!isSpotifyConnected()) return;
     if (preview === "loading" || preview === "none") return;
+    if (nameLookupHeld(lookupName)) {
+      setPreview("none");
+      return;
+    }
     if (!preview) {
       setPreview("loading");
+      var visit = previewVisit.current;
       var result = await fetchPreviewUrl(lookupName);
+      if (!visit || previewVisit.current !== visit) return;
       if (!result) {
         setPreview("none");
         return;
@@ -2096,7 +2130,7 @@ function ArtistScreen({
     }, {
       id: "artist-section-upcoming",
       label: "Upcoming"
-    }].filter(s => s.id !== "artist-section-upcoming" || TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0));
+    }].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName)).filter(s => s.id !== "artist-section-upcoming" || TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0));
     var [activeChip, setActiveChip] = React.useState(sections[0].id);
     React.useEffect(() => {
       if (!window.IntersectionObserver) return;
@@ -3290,7 +3324,7 @@ function ArtistScreen({
     }
   }, "Plursky may earn a commission on tickets, at no extra cost to you.")), React.createElement("div", {
     id: "artist-section-setlists"
-  }), SETLISTS_PROXY_URL && React.createElement("div", {
+  }), SETLISTS_PROXY_URL && !nameLookupHeld(lookupName) && React.createElement("div", {
     style: {
       marginBottom: 18
     }

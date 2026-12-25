@@ -116,6 +116,11 @@ export function validatePhoto(rec, root) {
   if (rec.source === 'official') validateOfficial(rec, fail);
   else if (['publisher', 'publisherRole', 'roleEvidence', 'photographer', 'assetUrl', 'displayUse'].some(k => rec[k] !== undefined)) fail('only an official source carries official-publication fields');
   if (rec.source === 'press-kit' && /instagram\.com|spotify\.com/.test(new URL(rec.sourceUrl).hostname)) fail('platform content is not a press grant');
+  // The measured face box: [x, y, w, h] as fractions of the image, then the image's aspect.
+  if (rec.face !== undefined) {
+    const f = rec.face;
+    if (!Array.isArray(f) || f.length !== 5 || !f.every(Number.isFinite) || f[0] < 0 || f[1] < 0 || !(f[2] > 0) || !(f[3] > 0) || f[0] + f[2] > 1.001 || f[1] + f[3] > 1.001 || !(f[4] > 0.2 && f[4] < 5)) fail('face box must be [x, y, w, h, aspect] inside the image');
+  }
   if (rec.allowExport !== false) fail('exports remain separately gated');
   if (!/^artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.asset || '')) fail('local asset required');
   const base = resolve(root, 'artist-photos') + sep, file = resolve(root, rec.asset);

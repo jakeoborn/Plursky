@@ -424,7 +424,11 @@ export function build(root = ROOT, overrides = null) {
     const mixed = printings.find(([s]) => isMixed(s));
     const name = displayOv.get(rec.key) || (mixed ? mixed[0] : printings[0][0]);
     const dates = rec.dates.sort();
-    return { key: rec.key, name, aliases: printings.map(([s]) => s).filter(s => s !== name), kind: rec.kind, parents: [...rec.parents].sort(), projects: [...rec.projects].sort(),
+    // Renamed act: the record keeps the key of the old name (Chris Stussy, now
+    // Chris Stassy), so pages and search can still say and find it.
+    const asPrinted = globalThis.PlurskyArtistKey.printedKey;
+    const was = displayOv.has(rec.key) && asPrinted(name) !== rec.key ? (printings.find(([s]) => isMixed(s) && asPrinted(s) === rec.key) || [])[0] : null;
+    return { key: rec.key, name, ...(was ? { was } : {}), aliases: printings.map(([s]) => s).filter(s => s !== name), kind: rec.kind, parents: [...rec.parents].sort(), projects: [...rec.projects].sort(),
       billings: rec.billings, firstSeen: dates[0] || null, lastSeen: dates[dates.length - 1] || null, photo: null, links: [] };
   });
   // The in-app Artists directory slice (M5), loaded on demand, never
@@ -447,7 +451,7 @@ export function build(root = ROOT, overrides = null) {
         // An optional ninth field is the same set's second date (ACL's "both" weekends).
         return [festOf(row), b.date, b.stage, b.start, b.setTag, role, b.printed, row.source === 'live' ? id.slice(row.festivalId.length + 1) : null, ...(row.date2 ? [row.date2] : [])]; })
         .sort((a, b) => String(a[1]).localeCompare(String(b[1])) || String(a[3]).localeCompare(String(b[3])));
-      return { k: r.key, n: r.name, ...(r.parents.length ? { m: r.parents.map(k => nameOf.get(k) || k) } : {}), ...(r.projects.length ? { p: r.projects.map(k => nameOf.get(k) || k) } : {}), ...(pendingKeys.has(r.key) ? { pending: 1 } : {}), b: bs };
+      return { k: r.key, n: r.name, ...(r.was ? { w: r.was } : {}), ...(r.parents.length ? { m: r.parents.map(k => nameOf.get(k) || k) } : {}), ...(r.projects.length ? { p: r.projects.map(k => nameOf.get(k) || k) } : {}), ...(pendingKeys.has(r.key) ? { pending: 1 } : {}), b: bs };
     }),
   };
   directory.festivals = festIx;
