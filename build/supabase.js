@@ -2135,9 +2135,10 @@ async function sbCrewFetchMessages(code, limit = 50) {
   var {
     data,
     error
-  } = await _sb.from("crew_messages").select("id, sender_pid, sender_name, body, created_at").eq("crew_code", code).order("created_at", {
-    ascending: false
-  }).limit(limit);
+  } = await _sb.rpc("crew_thread", {
+    p_code: code,
+    p_limit: limit
+  });
   if (error) return [];
   return (data || []).slice().reverse();
 }
@@ -2281,14 +2282,14 @@ async function sbCrewSendMessage(code, pid, name, body) {
 }
 function sbCrewSubscribeMessages(code, onMessage) {
   if (!_sb || !code) return () => {};
-  var ch = _sb.channel(`crew-msgs-${code}`).on("postgres_changes", {
-    event: "INSERT",
-    schema: "public",
-    table: "crew_messages",
-    filter: `crew_code=eq.${code}`
-  }, payload => {
+  var ch = _sb.channel(`crew-msgs-${code}`).on("broadcast", {
+    event: "msg"
+  }, ({
+    payload
+  }) => {
+    if (!payload || payload.id == null) return;
     try {
-      onMessage?.(payload.new);
+      onMessage?.(payload);
     } catch {}
   }).subscribe();
   return () => {

@@ -60,11 +60,35 @@ create table if not exists crew_messages (
 create index if not exists crew_messages_code_ts_idx
   on crew_messages (crew_code, created_at desc);
 alter table crew_messages enable row level security;
-create policy "anon read crew msgs"   on crew_messages for select using (true);
 create policy "anon insert crew msgs" on crew_messages for insert
   with check (length(body) between 1 and 500 and length(crew_code) between 4 and 40);
--- Enable Realtime INSERT stream so subscribers get new messages without polling.
-alter publication supabase_realtime add table crew_messages;
+-- Clients add rows but never read the table. A room's thread comes from
+-- crew_thread(code), and new rows are broadcast on that room's own channel.
+revoke select on crew_messages from anon, authenticated;
+create or replace function public.crew_thread(p_code text, p_limit int default 50)
+returns table (id bigint, sender_pid text, sender_name text, body text, created_at timestamptz)
+language sql stable security definer set search_path = '' as $$
+  select m.id, m.sender_pid, m.sender_name, m.body, m.created_at
+    from public.crew_messages m
+   where m.crew_code = p_code
+   order by m.created_at desc, m.id desc
+   limit least(greatest(coalesce(p_limit, 50), 1), 200);
+$$;
+revoke all on function public.crew_thread(text, int) from public;
+grant execute on function public.crew_thread(text, int) to anon, authenticated;
+create or replace function public.crew_message_announce()
+returns trigger language plpgsql security definer set search_path = '' as $$
+begin
+  perform realtime.send(
+    jsonb_build_object('id', new.id, 'sender_pid', new.sender_pid, 'sender_name', new.sender_name,
+                       'body', new.body, 'created_at', new.created_at),
+    'msg', 'crew-msgs-' || new.crew_code, false);
+  return null;
+end; $$;
+revoke all on function public.crew_message_announce() from public;
+drop trigger if exists crew_message_announce on crew_messages;
+create trigger crew_message_announce after insert on crew_messages
+  for each row execute function public.crew_message_announce();
 
 -- v132 ONE-TIME MIGRATION — if the original policy was created with the
 -- old `length(crew_code) between 4 and 12` bound, run the following to
@@ -1942,17 +1966,12 @@ function sbGetCrewCount(artistId) {
 // ── Crew chat (v98) ──────────────────────────────────────────────
 // Postgres-backed group thread keyed by crew_code. Persistent so late joiners
 // and reconnects see history (broadcast channel is fire-and-forget). Same
-// trust model: anyone with the code can read/write — RLS is permissive
-// because the code itself is the secret. See SQL block at top of file.
+// trust model: anyone with the code can read/write. The thread is read through
+// crew_thread(code), never from the table. See SQL block at top of file.
 
 async function sbCrewFetchMessages(code, limit = 50) {
   if (!_sb || !code) return [];
-  const { data, error } = await _sb
-    .from("crew_messages")
-    .select("id, sender_pid, sender_name, body, created_at")
-    .eq("crew_code", code)
-    .order("created_at", { ascending: false })
-    .limit(limit);
+  const { data, error } = await _sb.rpc("crew_thread", { p_code: code, p_limit: limit });
   if (error) return [];
   return (data || []).slice().reverse(); // ascending for render
 }
@@ -2061,18 +2080,14 @@ async function sbCrewSendMessage(code, pid, name, body) {
   return { error: null, queued: false };
 }
 
-// Subscribe to INSERTs scoped to a crew_code. Calls onMessage(row) for each
+// Hear new messages in one room. Calls onMessage(row) for each
 // new message (including those originated by self — caller can de-dupe by id).
 function sbCrewSubscribeMessages(code, onMessage) {
   if (!_sb || !code) return () => {};
   const ch = _sb.channel(`crew-msgs-${code}`)
-    .on("postgres_changes", {
-      event: "INSERT",
-      schema: "public",
-      table: "crew_messages",
-      filter: `crew_code=eq.${code}`,
-    }, (payload) => {
-      try { onMessage?.(payload.new); } catch {}
+    .on("broadcast", { event: "msg" }, ({ payload }) => {
+      if (!payload || payload.id == null) return;
+      try { onMessage?.(payload); } catch {}
     })
     .subscribe();
   return () => { try { _sb.removeChannel(ch); } catch {} };
