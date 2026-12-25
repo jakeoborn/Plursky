@@ -207,12 +207,12 @@ if (base && edc) {
   }
   // Lollapalooza Brasil: each lineup is a capture of the festival's own site
   // from the edition's year; another year or another site may not pass.
-  const lb19 = editions["lollapalooza-brasil-2017"];
+  const lb19 = editions["lollapalooza-brasil-2015"];
   if (lb19) {
     const lbCap = m => m.provenance.captures[0];
-    mustFail("a Lollapalooza Brasil 2017 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2017", "/web/2016"); c.captureTimestamp = c.captureTimestamp.replace(/^2017/, "2016"); }, lb19, () => {}, /is not from 2017/);
+    mustFail("a Lollapalooza Brasil 2015 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2015", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2015/, "2014"); }, lb19, () => {}, /is not from 2015/);
     mustFail("a Lollapalooza Brasil lineup read off Lollapalooza's US site", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("www.lollapaloozabr.com", "www.lollapalooza.com"); }, lb19, () => {}, /not an official lollapalooza-brasil property/);
-    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2017-03-24"; }, lb19);
+    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2015-03-27"; }, lb19);
     mustFail("a Lollapalooza Brasil act dropped", m => { m.artists.pop(); }, lb19, undefined, /artists, locked/);
   }
   // Lollapalooza Chile and Argentina: the same, on their own sites.

@@ -11811,6 +11811,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-argentina:perry-s-2",
+     "names": [
+      {
+       "printed": "Perry’s",
+       "editions": [
+        "lollapalooza-argentina-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -12135,6 +12148,45 @@
        "printed": "Perry’s",
        "editions": [
         "lollapalooza-brasil-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:palco-skol",
+     "names": [
+      {
+       "printed": "Palco Skol",
+       "editions": [
+        "lollapalooza-brasil-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:palco-onix",
+     "names": [
+      {
+       "printed": "Palco Onix",
+       "editions": [
+        "lollapalooza-brasil-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:palco-axe",
+     "names": [
+      {
+       "printed": "Palco AXE",
+       "editions": [
+        "lollapalooza-brasil-2017"
        ]
       }
      ],
@@ -12608,6 +12660,109 @@
        "printed": "d-Box",
        "editions": [
         "lollapalooza-chile-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:vtr-stage",
+     "names": [
+      {
+       "printed": "VTR STAGE",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      },
+      {
+       "printed": "VTR Stage",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:itau-stage",
+     "names": [
+      {
+       "printed": "ITAÚ STAGE",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:acer-windows-10-stage",
+     "names": [
+      {
+       "printed": "ACER WINDOWS 10 STAGE",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:perry-s-stage-by-vtr",
+     "names": [
+      {
+       "printed": "PERRY’S STAGE BY VTR",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      },
+      {
+       "printed": "Perry’s Stage by VTR",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:acer-stage",
+     "names": [
+      {
+       "printed": "ACER Stage",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:aldea-verde-stage-by-engie",
+     "names": [
+      {
+       "printed": "ALDEA VERDE Stage by ENGIE",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:heineken-lounge-stage",
+     "names": [
+      {
+       "printed": "HEINEKEN Lounge Stage",
+       "editions": [
+        "lollapalooza-chile-2019"
        ]
       }
      ],

@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -38,59 +38,11 @@
  ],
  "artists": [
   {
-   "id": "lollapalooza-brasil-2017:cage-the-elephant",
-   "name": "Cage the Elephant",
-   "key": "cage-the-elephant",
-   "performers": [
-    "cage-the-elephant"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:metallica",
-   "name": "Metallica",
-   "key": "metallica",
-   "performers": [
-    "metallica"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
-   ]
-  },
-  {
    "id": "lollapalooza-brasil-2017:doctor-pheabes",
    "name": "Doctor Pheabes",
    "key": "doctor-pheabes",
    "performers": [
     "doctor-pheabes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:rancid",
-   "name": "Rancid",
-   "key": "rancid",
-   "performers": [
-    "rancid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
    ]
   },
   {
@@ -99,26 +51,30 @@
    "key": "suricato",
    "performers": [
     "suricato"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:the-1975",
-   "name": "The 1975",
-   "key": "the-1975",
+   "id": "lollapalooza-brasil-2017:cage-the-elephant",
+   "name": "Cage the Elephant",
+   "key": "cage-the-elephant",
    "performers": [
-    "the-1975"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
+    "cage-the-elephant"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:rancid",
+   "name": "Rancid",
+   "key": "rancid",
+   "performers": [
+    "rancid"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:metallica",
+   "name": "Metallica",
+   "key": "metallica",
+   "performers": [
+    "metallica"
    ]
   },
   {
@@ -127,26 +83,6 @@
    "key": "the-outs",
    "performers": [
     "the-outs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:the-xx",
-   "name": "The xx",
-   "key": "the-xx",
-   "performers": [
-    "the-xx"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
    ]
   },
   {
@@ -155,54 +91,22 @@
    "key": "glass-animals",
    "performers": [
     "glass-animals"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:bob-moses",
-   "name": "Bob Moses",
-   "key": "bob-moses",
+   "id": "lollapalooza-brasil-2017:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
    "performers": [
-    "bob-moses"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
+    "the-1975"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:criolo",
-   "name": "Criolo",
-   "key": "criolo",
+   "id": "lollapalooza-brasil-2017:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
    "performers": [
-    "criolo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:baianasystem",
-   "name": "BaianaSystem",
-   "key": "baianasystem",
-   "performers": [
-    "baianasystem"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
+    "the-xx"
    ]
   },
   {
@@ -211,40 +115,22 @@
    "key": "jaloo",
    "performers": [
     "jaloo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:tove-lo",
-   "name": "Tove Lo",
-   "key": "tove-lo",
+   "id": "lollapalooza-brasil-2017:baianasystem",
+   "name": "BaianaSystem",
+   "key": "baianasystem",
    "performers": [
-    "tove-lo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
+    "baianasystem"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:the-chainsmokers",
-   "name": "The Chainsmokers",
-   "key": "the-chainsmokers",
+   "id": "lollapalooza-brasil-2017:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
    "performers": [
-    "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
+    "bob-moses"
    ]
   },
   {
@@ -253,54 +139,30 @@
    "key": "tegan-and-sara",
    "performers": [
     "tegan-and-sara"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:victor-ruiz",
-   "name": "Victor Ruiz",
-   "key": "victor-ruiz",
+   "id": "lollapalooza-brasil-2017:criolo",
+   "name": "Criolo",
+   "key": "criolo",
    "performers": [
-    "victor-ruiz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+    "criolo"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
+   "id": "lollapalooza-brasil-2017:tove-lo",
+   "name": "Tove Lo",
+   "key": "tove-lo",
    "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+    "tove-lo"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:tchami",
-   "name": "Tchami",
-   "key": "tchami",
+   "id": "lollapalooza-brasil-2017:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
    "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+    "the-chainsmokers"
    ]
   },
   {
@@ -309,40 +171,6 @@
    "key": "ricci",
    "performers": [
     "ricci"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:don-diablo",
-   "name": "Don Diablo",
-   "key": "don-diablo",
-   "performers": [
-    "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:g-eazy",
-   "name": "G-Eazy",
-   "key": "g-eazy",
-   "performers": [
-    "g-eazy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
    ]
   },
   {
@@ -351,12 +179,38 @@
    "key": "haikaiss",
    "performers": [
     "haikaiss"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:victor-ruiz",
+   "name": "Victor Ruiz",
+   "key": "victor-ruiz",
+   "performers": [
+    "victor-ruiz"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
+   "performers": [
+    "don-diablo"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:tchami",
+   "name": "Tchami",
+   "key": "tchami",
+   "performers": [
+    "tchami"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
    ]
   },
   {
@@ -365,40 +219,14 @@
    "key": "marshmello",
    "performers": [
     "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:jimmy-eat-world",
-   "name": "Jimmy Eat World",
-   "key": "jimmy-eat-world",
+   "id": "lollapalooza-brasil-2017:g-eazy",
+   "name": "G-Eazy",
+   "key": "g-eazy",
    "performers": [
-    "jimmy-eat-world"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:two-door-cinema-club",
-   "name": "Two Door Cinema Club",
-   "key": "two-door-cinema-club",
-   "performers": [
-    "two-door-cinema-club"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
+    "g-eazy"
    ]
   },
   {
@@ -407,12 +235,22 @@
    "key": "ceu",
    "performers": [
     "ceu"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:jimmy-eat-world",
+   "name": "Jimmy Eat World",
+   "key": "jimmy-eat-world",
+   "performers": [
+    "jimmy-eat-world"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
    ]
   },
   {
@@ -421,40 +259,6 @@
    "key": "the-strokes",
    "performers": [
     "the-strokes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-skol"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:the-weeknd",
-   "name": "The Weeknd",
-   "key": "the-weeknd",
-   "performers": [
-    "the-weeknd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:duran-duran",
-   "name": "Duran Duran",
-   "key": "duran-duran",
-   "performers": [
-    "duran-duran"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
    ]
   },
   {
@@ -463,12 +267,6 @@
    "key": "bratislava",
    "performers": [
     "bratislava"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
    ]
   },
   {
@@ -477,54 +275,22 @@
    "key": "catfish-and-the-bottlemen",
    "performers": [
     "catfish-and-the-bottlemen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-onix"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:flume",
-   "name": "Flume",
-   "key": "flume",
+   "id": "lollapalooza-brasil-2017:duran-duran",
+   "name": "Duran Duran",
+   "key": "duran-duran",
    "performers": [
-    "flume"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
+    "duran-duran"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:m",
-   "name": "MØ",
-   "key": "m",
+   "id": "lollapalooza-brasil-2017:the-weeknd",
+   "name": "The Weeknd",
+   "key": "the-weeknd",
    "performers": [
-    "m"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:melanie-martinez",
-   "name": "Melanie Martinez",
-   "key": "melanie-martinez",
-   "performers": [
-    "melanie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
+    "the-weeknd"
    ]
   },
   {
@@ -533,12 +299,6 @@
    "key": "89-fm",
    "performers": [
     "89-fm"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
    ]
   },
   {
@@ -547,12 +307,6 @@
    "key": "daniel-groove",
    "performers": [
     "daniel-groove"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
    ]
   },
   {
@@ -561,12 +315,6 @@
    "key": "vance-joy",
    "performers": [
     "vance-joy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
    ]
   },
   {
@@ -575,26 +323,30 @@
    "key": "silversun-pickups",
    "performers": [
     "silversun-pickups"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:palco-axe"
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2017:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
+   "id": "lollapalooza-brasil-2017:m",
+   "name": "MØ",
+   "key": "m",
    "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+    "m"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:melanie-martinez",
+   "name": "Melanie Martinez",
+   "key": "melanie-martinez",
+   "performers": [
+    "melanie-martinez"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
    ]
   },
   {
@@ -603,26 +355,6 @@
    "key": "gabriel-boni",
    "performers": [
     "gabriel-boni"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:griz",
-   "name": "GRiZ",
-   "key": "griz",
-   "performers": [
-    "griz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
    ]
   },
   {
@@ -631,40 +363,6 @@
    "key": "illusionize",
    "performers": [
     "illusionize"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2017:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
    ]
   },
   {
@@ -673,12 +371,30 @@
    "key": "chemical-surf",
    "performers": [
     "chemical-surf"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
    ]
   },
   {
@@ -687,25 +403,416 @@
    "key": "nervo",
    "performers": [
     "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-brasil-2017:perry-s"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2017:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-skol:1205:doctor-pheabes",
+   "artistId": "lollapalooza-brasil-2017:doctor-pheabes",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "12:05",
+   "end": "13:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-skol:1415:suricato",
+   "artistId": "lollapalooza-brasil-2017:suricato",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-skol:1625:cage-the-elephant",
+   "artistId": "lollapalooza-brasil-2017:cage-the-elephant",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "16:25",
+   "end": "17:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-skol:1835:rancid",
+   "artistId": "lollapalooza-brasil-2017:rancid",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-skol:2100:metallica",
+   "artistId": "lollapalooza-brasil-2017:metallica",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-onix:1310:the-outs",
+   "artistId": "lollapalooza-brasil-2017:the-outs",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "13:10",
+   "end": "14:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-onix:1520:glass-animals",
+   "artistId": "lollapalooza-brasil-2017:glass-animals",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "15:20",
+   "end": "16:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-onix:1730:the-1975",
+   "artistId": "lollapalooza-brasil-2017:the-1975",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-onix:1940:the-xx",
+   "artistId": "lollapalooza-brasil-2017:the-xx",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "19:40",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:1245:jaloo",
+   "artistId": "lollapalooza-brasil-2017:jaloo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:1415:baianasystem",
+   "artistId": "lollapalooza-brasil-2017:baianasystem",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:1545:bob-moses",
+   "artistId": "lollapalooza-brasil-2017:bob-moses",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:1715:tegan-and-sara",
+   "artistId": "lollapalooza-brasil-2017:tegan-and-sara",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:1845:criolo",
+   "artistId": "lollapalooza-brasil-2017:criolo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:2015:tove-lo",
+   "artistId": "lollapalooza-brasil-2017:tove-lo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:palco-axe:2145:the-chainsmokers",
+   "artistId": "lollapalooza-brasil-2017:the-chainsmokers",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:1245:ricci",
+   "artistId": "lollapalooza-brasil-2017:ricci",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:1345:haikaiss",
+   "artistId": "lollapalooza-brasil-2017:haikaiss",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:1500:victor-ruiz",
+   "artistId": "lollapalooza-brasil-2017:victor-ruiz",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:1615:don-diablo",
+   "artistId": "lollapalooza-brasil-2017:don-diablo",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:1730:tchami",
+   "artistId": "lollapalooza-brasil-2017:tchami",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:1845:vintage-culture",
+   "artistId": "lollapalooza-brasil-2017:vintage-culture",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:2000:marshmello",
+   "artistId": "lollapalooza-brasil-2017:marshmello",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d1:perry-s:2130:g-eazy",
+   "artistId": "lollapalooza-brasil-2017:g-eazy",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-skol:1315:ceu",
+   "artistId": "lollapalooza-brasil-2017:ceu",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-skol:1525:jimmy-eat-world",
+   "artistId": "lollapalooza-brasil-2017:jimmy-eat-world",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-skol:1735:two-door-cinema-club",
+   "artistId": "lollapalooza-brasil-2017:two-door-cinema-club",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "17:35",
+   "end": "18:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-skol:2030:the-strokes",
+   "artistId": "lollapalooza-brasil-2017:the-strokes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-skol",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-onix:1225:bratislava",
+   "artistId": "lollapalooza-brasil-2017:bratislava",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "12:25",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-onix:1420:catfish-and-the-bottlemen",
+   "artistId": "lollapalooza-brasil-2017:catfish-and-the-bottlemen",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "14:20",
+   "end": "15:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-onix:1630:duran-duran",
+   "artistId": "lollapalooza-brasil-2017:duran-duran",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-onix:1855:the-weeknd",
+   "artistId": "lollapalooza-brasil-2017:the-weeknd",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-onix",
+   "start": "18:55",
+   "end": "20:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:1200:89-fm",
+   "artistId": "lollapalooza-brasil-2017:89-fm",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:1300:daniel-groove",
+   "artistId": "lollapalooza-brasil-2017:daniel-groove",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:1430:vance-joy",
+   "artistId": "lollapalooza-brasil-2017:vance-joy",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:1600:silversun-pickups",
+   "artistId": "lollapalooza-brasil-2017:silversun-pickups",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:1730:m",
+   "artistId": "lollapalooza-brasil-2017:m",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:1900:melanie-martinez",
+   "artistId": "lollapalooza-brasil-2017:melanie-martinez",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:palco-axe:2045:flume",
+   "artistId": "lollapalooza-brasil-2017:flume",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:palco-axe",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1230:gabriel-boni",
+   "artistId": "lollapalooza-brasil-2017:gabriel-boni",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1330:illusionize",
+   "artistId": "lollapalooza-brasil-2017:illusionize",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1430:chemical-surf",
+   "artistId": "lollapalooza-brasil-2017:chemical-surf",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1545:borgore",
+   "artistId": "lollapalooza-brasil-2017:borgore",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1700:griz",
+   "artistId": "lollapalooza-brasil-2017:griz",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1815:oliver-heldens",
+   "artistId": "lollapalooza-brasil-2017:oliver-heldens",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:1930:nervo",
+   "artistId": "lollapalooza-brasil-2017:nervo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2017:d2:perry-s:2045:martin-garrix",
+   "artistId": "lollapalooza-brasil-2017:martin-garrix",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2017:perry-s",
+   "start": "20:45",
+   "end": "22:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.lollapaloozabr.com/lineup-horarios/",
+  "extractionMethod": "official_sources",
+  "official": "https://www.lollapaloozabr.com/",
   "captures": [
    {
-    "page": "lineup",
+    "day": 1,
+    "kind": "page",
     "archivedUrl": "https://web.archive.org/web/20170319014412/https://www.lollapaloozabr.com/lineup-horarios/",
     "captureTimestamp": "20170319014412",
-    "sha256": "487da7c1f0dcbb55940b1317be0285b5a82d20fe3e906d86bb1febf2bcf756b4"
+    "printed": "sábado mar 25th",
+    "sha256": "487da7c1f0dcbb55940b1317be0285b5a82d20fe3e906d86bb1febf2bcf756b4",
+    "rows": 24
+   },
+   {
+    "day": 2,
+    "kind": "page",
+    "archivedUrl": "https://web.archive.org/web/20170319014412/https://www.lollapaloozabr.com/lineup-horarios/",
+    "captureTimestamp": "20170319014412",
+    "printed": "domingo mar 26th",
+    "sha256": "487da7c1f0dcbb55940b1317be0285b5a82d20fe3e906d86bb1febf2bcf756b4",
+    "rows": 23
    }
   ]
  }

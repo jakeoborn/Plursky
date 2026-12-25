@@ -30,6 +30,21 @@ export function datedLabel(label, year) {
   // it must be the edition's.
   const us = /^(\w+,\s+\w+\s+\d{1,2}),\s+(\d{4})$/.exec(String(label).trim());
   if (us) return +us[2] === +year ? datedLabel(us[1], year) : null;
+  // Lollapalooza Chile's and Argentina's C3 grids print a Spanish weekday over
+  // an abbreviated month, English or Spanish, and an English ordinal
+  // ("Viernes Mar 29th", "Sábado Abr 1st"); the weekday must fall on that date.
+  const es = /^(lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+([a-z]{3})\s+(\d{1,2})(st|nd|rd|th)?$/i.exec(String(label).trim());
+  if (es) {
+    if (es[4] && es[4].toLowerCase() !== ordinal(+es[3])) return null;
+    const ES_MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+    const mo = es[2].toLowerCase(), en = MONTHS.findIndex(n => n.slice(0, 3) === mo), sp = ES_MONTHS.indexOf(mo);
+    if (en >= 0 && sp >= 0 && en !== sp) return null;
+    const mi = en >= 0 ? en : sp;
+    if (mi < 0) return null;
+    const iso = `${year}-${String(mi + 1).padStart(2, "0")}-${String(+es[3]).padStart(2, "0")}`;
+    const ES_WEEKDAYS = { domingo: "sunday", lunes: "monday", martes: "tuesday", "miércoles": "wednesday", jueves: "thursday", viernes: "friday", "sábado": "saturday" };
+    return weekdayOf(iso) === ES_WEEKDAYS[es[1].toLowerCase()] ? iso : null;
+  }
   // Electric Forest prints "Thursday - June 28th".
   const m = /^(\w+)(?:,|\s+-)?\s+(\w+)\s+(\d{1,2})(st|nd|rd|th)?$/i.exec(String(label).trim());
   if (!m) return null;

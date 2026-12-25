@@ -59,24 +59,6 @@
       }
     }
   },
-  "lollapalooza-chile-2017": {
-    "festivalId": "lollapalooza-chile",
-    "name": "Lollapalooza Chile 2017",
-    "year": 2017,
-    "timezone": "America/Santiago",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "dates": [
-      [
-        "2017-04-01",
-        "Saturday"
-      ],
-      [
-        "2017-04-02",
-        "Sunday"
-      ]
-    ]
-  },
   "lollapalooza-chile-2018": {
     "festivalId": "lollapalooza-chile",
     "name": "Lollapalooza Chile 2018",
@@ -102,28 +84,6 @@
       "Shoot de Radio": "Shoot The Radio"
     },
     "billingSpellingsWhy": "The timetable misspells Shoot The Radio, as the lineup bills the act."
-  },
-  "lollapalooza-chile-2019": {
-    "festivalId": "lollapalooza-chile",
-    "name": "Lollapalooza Chile 2019",
-    "year": 2019,
-    "timezone": "America/Santiago",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "dates": [
-      [
-        "2019-03-29",
-        "Friday"
-      ],
-      [
-        "2019-03-30",
-        "Saturday"
-      ],
-      [
-        "2019-03-31",
-        "Sunday"
-      ]
-    ]
   },
   "lollapalooza-chile-2022": {
     "festivalId": "lollapalooza-chile",

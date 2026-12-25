@@ -773,8 +773,11 @@ export const EDITIONS = {
   "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
+  // Lollapalooza Brasil 2017: its /lineup-horarios/ page is the C3 schedule
+  // grid (format "acl-grid"), captured the week before the festival; each
+  // start is read off the page's own hour axis.
   "lollapalooza-brasil-2017": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2017", year: 2017,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
+    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_sources",
     dates: [["2017-03-25", "Saturday"], ["2017-03-26", "Sunday"]] },
   "lollapalooza-brasil-2018": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2018", year: 2018,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
@@ -798,6 +801,27 @@ export const EDITIONS = {
   "lollapalooza-argentina-2016": { festivalId: "lollapalooza-argentina", name: "Lollapalooza Argentina 2016", year: 2016,
     timezone: "America/Argentina/Buenos_Aires", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },
+  // Lollapalooza Chile 2017 and 2019 and Argentina 2019: the festivals' own
+  // schedule grids (lollapaloozacl.com/horario/, /horarios/,
+  // lollapaloozaar.com/horarios/), the same C3 page as ACL's and Lolla's
+  // (format "acl-grid"), each start read off the page's own hour axis
+  // (Argentina's runs past midnight). Chile 2017 is the capture taken the
+  // day before the festival; its Sunday prints one block as "12:00-12:00"
+  // (Rootz HiFi & Macky Banton), which the axis cannot place, so Sunday's
+  // lineup ships as printed, without times. Argentina 2019 is the capture
+  // taken during the festival, after its second day.
+  "lollapalooza-chile-2017": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2017", year: 2017,
+    timezone: "America/Santiago", rolloverHour: 6, method: "official_sources",
+    dates: [["2017-04-01", "Saturday"], ["2017-04-02", "Sunday"]],
+    untimedDays: [2],
+    notes: [{ asOf: "2026-12-25", days: [2], text: "The official schedule prints one Sunday set as \"12:00-12:00\" (Rootz HiFi & Macky Banton), so Sunday's set times cannot be confirmed from the page. The lineup is as that page printed it.",
+      source: "https://web.archive.org/web/20170331131922/https://www.lollapaloozacl.com/horario/" }] },
+  "lollapalooza-chile-2019": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2019", year: 2019,
+    timezone: "America/Santiago", rolloverHour: 6, method: "official_sources",
+    dates: [["2019-03-29", "Friday"], ["2019-03-30", "Saturday"], ["2019-03-31", "Sunday"]] },
+  "lollapalooza-argentina-2019": { festivalId: "lollapalooza-argentina", name: "Lollapalooza Argentina 2019", year: 2019,
+    timezone: "America/Argentina/Buenos_Aires", rolloverHour: 6, method: "official_sources",
+    dates: [["2019-03-29", "Friday"], ["2019-03-30", "Saturday"], ["2019-03-31", "Sunday"]] },
   // Ultra Europe 2013 (Poljud Stadium, Split): the festival's own /artists/
   // page (ultra-europe-artists.mjs, extract-ultra-europe.mjs) lists each act
   // with its numbered day and stage. The page's countdown opens on the first
