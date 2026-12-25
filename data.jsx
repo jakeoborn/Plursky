@@ -946,30 +946,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🍄",
     region:    "Europe",
   },
-  {
-    // ── Lollapalooza India 2027 — Mahalaxmi Race Course, Mumbai ──
-    // Added 2026-11-15 as a gated preview. Dates and venue from lollaindia.com, read 2026-11-15: "Lollapalooza
-    // India 2027 — 23 & 24 January 2027, Mahalaxmi Race Course, Mumbai". No
-    // 2027 lineup in text yet.
-    config: {
-      id:        "lollapalooza-india-2027",
-      officialEvent: { website: "https://lollaindia.com/", tickets: "https://in.bookmyshow.com/events/lollapalooza-india-2027/ET00513740", observedAt: "2026-11-22" },
-      name:      "Lollapalooza India 2027",
-      shortName: "Lolla India",
-      brand:     "Lollapalooza",
-      tagline:   "Two days of Lollapalooza in Mumbai",
-      location:  "Mahalaxmi Race Course · Mumbai, India",
-      locationShort: "Mahalaxmi Race Course",
-      dates:     "Jan 23–24, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://lollaindia.com/", observedAt: "2026-11-15" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#f97316",
-    emoji:     "🎪",
-    region:    "Asia",
-  },
+  // Lollapalooza India 2027 lives in data/festivals/lollapalooza-india-2027.js.
   {
     // ── Lollapalooza Argentina 2027 — Hipódromo de San Isidro ──
     // Added 2026-11-15 as a gated preview. Dates and venue from lollapaloozaar.com, read 2026-11-15: "Hipódromo de
@@ -5711,6 +5688,7 @@ const _WAVE1_IDS = [
   "awakenings-2027",
   "sonar-2027",
   "creamfields-2027",
+  "lollapalooza-india-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
