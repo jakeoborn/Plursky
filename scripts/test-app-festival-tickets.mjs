@@ -47,5 +47,27 @@ for (const f of files) for (const m of readFileSync(f, "utf8").matchAll(/officia
 }
 ok(seen >= 10, `${seen} festival ticket URLs checked (floor 10, so a broken scan cannot pass empty)`);
 
+// Eventim's white-label pages (wl.eventim.us) answer 200 with "This white label
+// event URL does not exist" unless the link carries the organizer's afflky key,
+// so a status check cannot catch it. Lights All Night and Ubbi Dubbi shipped
+// without one until 2026-12-24.
+const facts = JSON.parse(readFileSync(join(ROOT, "data/festival-facts.json"), "utf8")).festivals;
+const keyless = u => /^https:\/\/wl\.eventim\./.test(u) && !/[?&]afflky=[^&]+/.test(u);
+ok(keyless("https://wl.eventim.us/event/X/1") && !keyless("https://wl.eventim.us/event/X/1?afflky=Y") && !keyless("https://example.com/"), "the Eventim key check tells the two links apart");
+const eventim = [...files, join(ROOT, "data/festival-facts.json")].flatMap(f => [...readFileSync(f, "utf8").matchAll(/"(https:\/\/wl\.eventim\.[^"]*)"/g)].map(m => [f.replace(ROOT + "/", ""), m[1]]));
+for (const [f, u] of eventim) if (keyless(u)) ok(false, `${f}: ${u} needs the organizer's afflky key`);
+ok(eventim.length >= 4, `${eventim.length} Eventim links checked (floor 4)`);
+
+// The /f/ page falls back to data/festival-facts.json for its ticket link; the
+// app reads only officialEvent.tickets. An open festival needs it in both.
+let open = 0;
+for (const f of files.slice(1)) {
+  const id = f.split("/").pop().replace(".js", ""), s = readFileSync(f, "utf8");
+  if (!facts[id]?.tickets || !/\bavailable:\s*true/.test(s)) continue;
+  open++;
+  if (!/officialEvent:\s*\{[^}]*?\btickets:\s*"https:/.test(s)) ok(false, `${id}: its /f/ page links tickets, but the app has no officialEvent.tickets`);
+}
+ok(open >= 5, `${open} open festivals with a web ticket link have one in the app too (floor 5)`);
+
 if (failed) { console.error(`✗ app festival tickets: ${failed} failed`); process.exit(1); }
 console.log(`✓ app festival tickets: Today links the official ticket page; ${seen} data URLs pass`);
