@@ -1243,33 +1243,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "☢️",
     region:    "North America",
   },
-  {
-    // ── VELD Music Festival 2027 — Downsview Park, Toronto ──
-    // Added 2026-11-27 as a gated preview. Dates and venue from VELD's official
-    // ticket site (veld.frontgatetickets.com, read 2026-11-25): "July 30 – August
-    // 1, we return to Downsview Park"; page title "VELD MUSIC FESTIVAL | July 30 -
-    // Aug 1, 2027 | DOWNSVIEW PARK". First lineup names posted there (Alesso,
-    // Chris Lake, deadmau5 RETRO5PECTIVE, Loud Luxury, Martin Garrix, Zedd, "many
-    // more to come"); not entered until the full lineup is out.
-    config: {
-      id:        "veld-2027",
-      officialEvent: { website: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" },
-      name:      "VELD Music Festival 2027",
-      shortName: "VELD",
-      brand:     "VELD",
-      tagline:   "Three days of electronic music at Downsview Park",
-      location:  "Downsview Park · Toronto, ON",
-      locationShort: "Downsview Park",
-      dates:     "Jul 30 – Aug 1, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#22d3ee",
-    emoji:     "🍁",
-    region:    "North America",
-  },
+  // VELD Music Festival 2027 lives in data/festivals/veld-2027.js.
   {
     // ── îLESONIQ 2027 — Parc Jean-Drapeau, Montreal ──
     // Added 2026-11-27 as a gated preview. Dates and venue from ilesoniq.com/en
@@ -5711,6 +5685,7 @@ const _WAVE1_IDS = [
   "awakenings-2027",
   "sonar-2027",
   "creamfields-2027",
+  "veld-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
