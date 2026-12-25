@@ -64,7 +64,7 @@
   const CONFIG = {
     id: "untold-2027",
     lineupSource: { url: "https://untold.com/artists", observedAt: "2026-12-22", official: true },
-    officialEvent: { website: "https://untold.com/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://untold.com/", tickets: "https://tickets.untold.com/", observedAt: "2026-11-11" },
     name: "Untold 2027",
     shortName: "Untold",
     brand: "Untold",
