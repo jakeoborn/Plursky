@@ -328,20 +328,25 @@ function _slimMomentsForSync(all) {
 }
 var _MOMENTS_SYNC_BUDGET = 2000000;
 async function sbPush(artistIds, notes) {
-  if (!_sb) return;
+  if (!_sb) return {
+    error: "offline"
+  };
   var user = await sbGetUser();
-  if (!user) return;
+  if (!user) return {
+    error: "signin"
+  };
+  if (_cloudMergedFor !== user.id) return (await sbMergeCloud(user)) ? _cloudFirstPush : {
+    error: "unread"
+  };
   var row = {
     user_id: user.id,
     updated_at: new Date().toISOString()
   };
-  var server = {};
-  try {
-    var {
-      data
-    } = await _sb.from("user_data").select("artist_ids, notes, meta").eq("user_id", user.id).single();
-    if (data && typeof data === "object") server = data;
-  } catch {}
+  var read = await _readCloudRow(user.id);
+  if (read.error) return {
+    error: "unread"
+  };
+  var server = read.row || {};
   row.artist_ids = Array.isArray(artistIds) ? artistIds : Array.isArray(server.artist_ids) ? server.artist_ids : [];
   row.notes = notes && typeof notes === "object" ? notes : server.notes && typeof server.notes === "object" ? server.notes : {};
   var serverMeta = server.meta && typeof server.meta === "object" ? server.meta : {};
@@ -349,6 +354,12 @@ async function sbPush(artistIds, notes) {
     ...serverMeta
   };
   delete row.meta.momentsSyncWarning;
+  row.meta.saved_by_festival = {
+    ..._savedByFestival(serverMeta),
+    ..._readLocalSaved()
+  };
+  if (_openFestivalId() && Array.isArray(artistIds)) row.meta.saved_by_festival[_openFestivalId()] = artistIds;
+  if (Array.isArray(artistIds)) row.meta.artist_ids_festival = _openFestivalId();
   try {
     var raw = localStorage.getItem("spotify_profile");
     if (raw) row.meta.spotify = JSON.parse(raw);
@@ -378,7 +389,76 @@ async function sbPush(artistIds, notes) {
       }
     }
   } catch {}
-  await _sb.from("user_data").upsert(row);
+  var {
+    error
+  } = await _sb.from("user_data").upsert(row);
+  return {
+    error: error ? "failed" : null
+  };
+}
+async function _readCloudRow(userId) {
+  try {
+    var {
+      data,
+      error
+    } = await _sb.from("user_data").select("artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
+    return error ? {
+      error: "failed"
+    } : {
+      row: data || null
+    };
+  } catch {
+    return {
+      error: "failed"
+    };
+  }
+}
+function _openFestivalId() {
+  return typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id || null;
+}
+function _savedByFestival(meta) {
+  var m = meta && meta.saved_by_festival;
+  return m && typeof m === "object" && !Array.isArray(m) ? m : {};
+}
+function _readLocalSaved() {
+  var out = {};
+  for (var i = 0; i < localStorage.length; i++) {
+    var m = /^(.+)_saved_v1$/.exec(localStorage.key(i) || "");
+    if (!m) continue;
+    try {
+      var v = JSON.parse(localStorage.getItem(m[0]));
+      if (Array.isArray(v)) out[m[1]] = v;
+    } catch {}
+  }
+  return out;
+}
+var _cloudMergedFor = null;
+var _cloudSetState = null;
+var _cloudMerging = null;
+var _cloudFirstPush = null;
+function sbUseCloudState(setState) {
+  _cloudSetState = setState;
+}
+function sbMergeCloud(user) {
+  if (!_sb || !user || !_cloudSetState) return Promise.resolve(false);
+  if (_cloudMergedFor === user.id) return Promise.resolve(true);
+  if (!_cloudMerging) _cloudMerging = _mergeCloudOnce(user).finally(() => {
+    _cloudMerging = null;
+  });
+  return _cloudMerging;
+}
+async function _mergeCloudOnce(user) {
+  var {
+    row: cloud,
+    error
+  } = await _readCloudRow(user.id);
+  if (error) return false;
+  if (cloud) _applyCloudRow(cloud, _cloudSetState);
+  _cloudMergedFor = user.id;
+  _cloudFirstPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({
+    error: "failed"
+  }));
+  return true;
 }
 function mergeCloudSaved(localSaved, cloud, removedAt) {
   var cloudUpdated = cloud && cloud.updated_at || new Date(0).toISOString();
@@ -388,8 +468,92 @@ function mergeCloudSaved(localSaved, cloud, removedAt) {
   }
   return [...union];
 }
+function _cloudSavedFor(cloud, fid) {
+  var own = _savedByFestival(cloud.meta)[fid];
+  var whose = cloud.meta && cloud.meta.artist_ids_festival;
+  var flat = !whose || whose === fid ? cloud.artist_ids || [] : [];
+  return {
+    ...cloud,
+    artist_ids: [...(Array.isArray(own) ? own : []), ...flat]
+  };
+}
+function _applyCloudRow(cloud, setState) {
+  setState(st => {
+    var cloudRemoved = cloud.meta?.removed_at || {};
+    var localRemoved = {};
+    try {
+      localRemoved = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
+    } catch {}
+    var mergedRemoved = {
+      ...cloudRemoved
+    };
+    Object.entries(localRemoved).forEach(([id, ts]) => {
+      if (!mergedRemoved[id] || ts > mergedRemoved[id]) mergedRemoved[id] = ts;
+    });
+    try {
+      localStorage.setItem("plursky_removed_at_v1", JSON.stringify(mergedRemoved));
+    } catch {}
+    var merged = mergeCloudSaved(st.saved, _cloudSavedFor(cloud, _openFestivalId()), mergedRemoved);
+    var localNotes = {};
+    try {
+      localNotes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
+    } catch {}
+    var mergedNotes = {
+      ...cloud.notes,
+      ...localNotes
+    };
+    try {
+      localStorage.setItem("artist_notes_v1", JSON.stringify(mergedNotes));
+    } catch {}
+    return {
+      ...st,
+      saved: merged
+    };
+  });
+  var _loop = function () {
+    if (fid === _openFestivalId() || !Array.isArray(ids)) return 1;
+    try {
+      var key = `${fid}_saved_v1`;
+      var here = JSON.parse(localStorage.getItem(key) || "[]");
+      var gone = id => (cloud.meta?.removed_at || {})[id] > (cloud.updated_at || "");
+      var all = [...new Set([...here, ...ids.filter(id => !gone(id))])];
+      if (all.length > here.length) localStorage.setItem(key, JSON.stringify(all));
+    } catch {}
+  };
+  for (var [fid, ids] of Object.entries(_savedByFestival(cloud.meta))) {
+    if (_loop()) continue;
+  }
+  try {
+    var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
+    if (Object.keys(removed).length) {
+      try {
+        localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed));
+      } catch {}
+    }
+    var pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
+    var cloudMoments = cloud.meta?.moments;
+    var {
+      local,
+      added
+    } = cloudMoments && typeof cloudMoments === "object" ? _mergeCloudMoments(pruned.moments, cloudMoments, removed) : {
+      local: pruned.moments,
+      added: 0
+    };
+    if (added || pruned.dropped) {
+      localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
+      try {
+        if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local);
+      } catch {}
+      try {
+        window.dispatchEvent(new Event("plursky-moments-change"));
+      } catch {}
+    }
+  } catch {}
+}
 async function sbPushMoments() {
-  if (!_sb) return;
+  if (!_sb) return {
+    error: "offline"
+  };
   var saved = null,
     notes = null;
   try {
@@ -407,7 +571,7 @@ async function sbPushMoments() {
       if (_p && typeof _p === "object") notes = _p;
     }
   } catch {}
-  await sbPush(saved, notes);
+  return sbPush(saved, notes);
 }
 function sbMarkRemoved(artistId) {
   try {
@@ -489,10 +653,7 @@ async function sbPull() {
   if (!_sb) return null;
   var user = await sbGetUser();
   if (!user) return null;
-  var {
-    data
-  } = await _sb.from("user_data").select("artist_ids, notes, meta, updated_at").eq("user_id", user.id).single();
-  return data || null;
+  return (await _readCloudRow(user.id)).row || null;
 }
 async function sbGetArtistSaveCounts(artistIds) {
   if (!_sb || !artistIds?.length) return {};
@@ -687,79 +848,7 @@ function AccountCard({
           spotifyConnected: true
         }));
       }
-      if (event === "SIGNED_IN" && user) {
-        sbPull().then(cloud => {
-          if (!cloud) return;
-          setState(st => {
-            var cloudRemoved = cloud.meta?.removed_at || {};
-            var localRemoved = {};
-            try {
-              localRemoved = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-            } catch {}
-            var mergedRemoved = {
-              ...cloudRemoved
-            };
-            Object.entries(localRemoved).forEach(([id, ts]) => {
-              if (!mergedRemoved[id] || ts > mergedRemoved[id]) mergedRemoved[id] = ts;
-            });
-            try {
-              localStorage.setItem("plursky_removed_at_v1", JSON.stringify(mergedRemoved));
-            } catch {}
-            var merged = mergeCloudSaved(st.saved, cloud, mergedRemoved);
-            var localNotes = {};
-            try {
-              localNotes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-            } catch {}
-            var mergedNotes = {
-              ...localNotes,
-              ...cloud.notes
-            };
-            try {
-              localStorage.setItem("artist_notes_v1", JSON.stringify(mergedNotes));
-            } catch {}
-            return {
-              ...st,
-              saved: merged
-            };
-          });
-          try {
-            var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
-            if (Object.keys(removed).length) {
-              try {
-                localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed));
-              } catch {}
-            }
-            var pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
-            var cloudMoments = cloud.meta?.moments;
-            var {
-              local,
-              added
-            } = cloudMoments && typeof cloudMoments === "object" ? _mergeCloudMoments(pruned.moments, cloudMoments, removed) : {
-              local: pruned.moments,
-              added: 0
-            };
-            if (added || pruned.dropped) {
-              localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
-              try {
-                if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local);
-              } catch {}
-              try {
-                window.dispatchEvent(new Event("plursky-moments-change"));
-              } catch {}
-            }
-          } catch {}
-          try {
-            var localRaw = localStorage.getItem("plursky_moments_v1");
-            if (localRaw && localRaw.length > 2 && window.sbPushMoments) {
-              setTimeout(() => {
-                try {
-                  window.sbPushMoments()?.catch?.(() => {});
-                } catch {}
-              }, 1500);
-            }
-          } catch {}
-        });
-      }
+      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user), 0);
     });
   }, [configured]);
   var handleApple = async () => {
@@ -815,9 +904,11 @@ function AccountCard({
     try {
       notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
     } catch {}
-    await sbPush(state.saved, notes);
+    var {
+      error
+    } = await sbPush(state.saved, notes);
     setSyncing(false);
-    setSyncMsg("Saved to cloud ✓");
+    setSyncMsg(error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
     setTimeout(() => setSyncMsg(""), 2500);
   };
   var summary = !configured ? "NOT CONFIGURED" : sbUser ? React.createElement("span", {
@@ -4595,6 +4686,8 @@ Object.assign(window, {
   sbGetUser,
   sbPush,
   sbPull,
+  sbUseCloudState,
+  sbMergeCloud,
   sbOnAuthChange,
   sbMarkRemoved,
   sbClearRemoved,

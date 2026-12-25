@@ -33,7 +33,8 @@ function decl(src, name) {
 }
 const NAMES = ["MOMENT_REMOVED_KEY", "_MOMENT_TOMBSTONE_CAP", "_MOMENT_LOCAL_FIELDS", "_MOMENTS_SYNC_BUDGET",
   "_readMomentTombstones", "_mergeMomentTombstones", "sbMarkMomentsRemoved", "_dropRemovedMoments",
-  "_mergeCloudMoments", "_slimMomentsForSync", "sbPush"];
+  "_mergeCloudMoments", "_slimMomentsForSync", "_readCloudRow", "_openFestivalId", "_savedByFestival", "_readLocalSaved",
+  "_cloudMergedFor", "sbPush"];
 
 function harness(sbSrc) {
   const store = new Map();
@@ -41,17 +42,20 @@ function harness(sbSrc) {
     getItem: k => (store.has(k) ? store.get(k) : null),
     setItem: (k, v) => store.set(k, String(v)),
     removeItem: k => store.delete(k),
+    key: i => [...store.keys()][i] ?? null,
+    get length() { return store.size; },
   };
   const fake = { row: null, upserts: [] };
   const _sb = {
     from: () => ({
-      select: () => ({ eq: () => ({ single: async () => ({ data: fake.row }) }) }),
+      select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: fake.row, error: null }) }) }),
       upsert: async r => { fake.upserts.push(JSON.parse(JSON.stringify(r))); fake.row = r; return {}; },
     }),
   };
   const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map };
   vm.createContext(ctx);
   vm.runInContext(NAMES.map(n => decl(sbSrc, n)).join("\n"), ctx);
+  ctx._cloudMergedFor = "u1"; // these cases start after the first merge (test-cloud-backup.mjs covers it)
   return { ctx, store, fake };
 }
 

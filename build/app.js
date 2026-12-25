@@ -1842,6 +1842,14 @@ function App() {
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
   React.useEffect(() => {
+    if (!window.sbUseCloudState) return;
+    window.sbUseCloudState(setState);
+    var merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
+    merge();
+    window.addEventListener("online", merge);
+    return () => window.removeEventListener("online", merge);
+  }, []);
+  React.useEffect(() => {
     var cancelled = false;
     var t = setTimeout(async () => {
       if (cancelled) return;

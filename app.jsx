@@ -1310,6 +1310,17 @@ function App() {
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
 
+  // Read this account's cloud row once per open, before anything is pushed, so a
+  // new phone or browser gets the backup instead of overwriting it.
+  React.useEffect(() => {
+    if (!window.sbUseCloudState) return;
+    window.sbUseCloudState(setState);
+    const merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
+    merge();
+    window.addEventListener("online", merge);
+    return () => window.removeEventListener("online", merge);
+  }, []);
+
   // Cloud-backup auto-push: when the user is signed in to Supabase, push their
   // saved lineup + notes 1s after the most recent change. Silent — the cloud
   // card already shows sync status. When NOT signed in, fire a one-time toast
