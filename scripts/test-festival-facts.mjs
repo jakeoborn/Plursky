@@ -21,6 +21,11 @@ const pages = readdirSync(join(ROOT, 'f')).filter(d => /-\d{4}$/.test(d) && exis
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
 const cleanUrl = u => typeof u === 'string' && /^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(\/[^\s?#"<>]*)?$/i.test(u);
+// The one allowed query: Eventim's white-label pages do not open without the
+// organizer's afflky key (test-app-festival-tickets requires it on them).
+const EVENTIM_WL = /^https:\/\/wl\.eventim\.us\/event\/[A-Za-z0-9-]+\/\d+\?afflky=[A-Za-z0-9]+$/;
+for (const u of ['https://wl.eventim.us/event/X/1?utm_source=a', 'https://wl.eventim.us/event/X/1?afflky=A&b=c', 'https://example.com/event/X/1?afflky=A'])
+  if (EVENTIM_WL.test(u)) { console.error(`✗ festival facts: ${u} must not pass as an Eventim link`); process.exit(1); }
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 check(/^\d{4}-\d{2}-\d{2}$/.test(data.checked || ''), 'checked is not a YYYY-MM-DD date');
@@ -36,7 +41,7 @@ for (const [id, f] of Object.entries(facts)) {
   }
   if (f.age) check(typeof f.age.min === 'string' && f.age.min.length > 0 && f.age.min.length <= 12, `${id}: age "${f.age.min}" is missing or too long for the cell`);
   if (f.camping) check(typeof f.camping.onsite === 'boolean', `${id}: camping onsite is not true or false`);
-  if (f.tickets) check(cleanUrl(f.tickets), `${id}: tickets ${f.tickets} is not a clean https link`);
+  if (f.tickets) check(cleanUrl(f.tickets) || EVENTIM_WL.test(f.tickets), `${id}: tickets ${f.tickets} is not a clean https link`);
   // A ticket reading: what the festival's own ticket page showed on one day.
   if (f.offer) {
     const o = f.offer;
