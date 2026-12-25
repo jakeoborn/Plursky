@@ -2,7 +2,8 @@
 // SZIGET 2027 — Óbuda Island, Budapest
 // Tue Aug 10 – Sat Aug 14, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx
+// LINEUP ONLY, OPEN (available + scheduleTBA) on Jake's word, 2026-12-24:
+// add each announced 2027 lineup "and show it in the app". Was gated: Was a gated preview in data.jsx
 // (added 2026-11-11). Names and days are official; stages, set times, hours
 // and a 2027 map are NOT published and none are invented below. Switching it
 // on in the app is a flip: its own PR, on Jake's word (AGENTS.md
@@ -122,7 +123,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["sziget-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#ef4444", emoji: "🏝️", region: "Europe" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#ef4444", emoji: "🏝️", region: "Europe" },
   };
 })();
