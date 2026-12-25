@@ -2008,6 +2008,43 @@ function clearAllSetTrack() {
 function _setTrackHasAny() {
   return Object.keys(_readSetTrackStore()).length > 0 || Object.keys(_readJsonStore(SET_TAP_STORE_KEY)).length > 0 || Object.keys(_readJsonStore(SET_SUMMARY_STORE_KEY)).length > 0;
 }
+function _isAndroidApp() {
+  return !!window.Capacitor?.isNativePlatform?.() && window.Capacitor?.getPlatform?.() === "android";
+}
+function _androidBack(canGoBack) {
+  var open = () => [...document.querySelectorAll('[role="dialog"],[aria-modal="true"]')].filter(e => e.getClientRects().length).length;
+  var leave = () => {
+    try {
+      window.Capacitor.Plugins.App.minimizeApp();
+    } catch {}
+  };
+  var before = open();
+  if (before) {
+    (document.activeElement || document.body).dispatchEvent(new KeyboardEvent("keydown", {
+      key: "Escape",
+      code: "Escape",
+      bubbles: true,
+      cancelable: true
+    }));
+    setTimeout(() => {
+      if (open() >= before) {
+        if (canGoBack) window.history.back();else leave();
+      }
+    }, 60);
+    return "dialog";
+  }
+  if (canGoBack) {
+    window.history.back();
+    return "back";
+  }
+  leave();
+  return "leave";
+}
+if (typeof window !== "undefined" && _isAndroidApp()) {
+  try {
+    Promise.resolve(window.Capacitor.Plugins.App?.addListener?.("backButton", e => _androidBack(!!e?.canGoBack))).catch(() => {});
+  } catch {}
+}
 function _setTrackNative() {
   var P = window.Capacitor?.isNativePlatform?.() && window.Capacitor?.Plugins?.SetTrack;
   return P && typeof P.drain === "function" ? P : null;
@@ -2826,7 +2863,7 @@ function NotificationsCard({
       lineHeight: 1.43,
       marginBottom: perm === "denied" ? 8 : 12
     }
-  }, perm === "granted" ? scheduled > 0 ? `${scheduled} reminder${scheduled === 1 ? "" : "s"} set · alerts fire even when Plursky is in the background.` : "No sets starting in the next 24 hours — reminders will activate automatically during the festival." : perm === "denied" ? window.Capacitor?.isNativePlatform?.() ? "Notifications are blocked in iOS Settings." : "Notifications are blocked for this site." : `Get a notification ${leadMin} minutes before each saved set so you don't miss a thing.`), React.createElement("div", {
+  }, perm === "granted" ? scheduled > 0 ? `${scheduled} reminder${scheduled === 1 ? "" : "s"} set · alerts fire even when Plursky is in the background.` : "No sets starting in the next 24 hours — reminders will activate automatically during the festival." : perm === "denied" ? window.Capacitor?.isNativePlatform?.() ? _isAndroidApp() ? "Notifications are blocked in Android Settings." : "Notifications are blocked in iOS Settings." : "Notifications are blocked for this site." : `Get a notification ${leadMin} minutes before each saved set so you don't miss a thing.`), React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",

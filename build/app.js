@@ -419,7 +419,7 @@ function OnbScanStep({
       lineHeight: "18px",
       color: "var(--text-2)"
     }
-  }, scanning ? st.years ? `Checked ${st.checked} of ${st.years} festival years…` : "Looking through your library…" : native ? "Your iPhone will ask once for photo access. Only shots taken at a festival while it was on are added." : "Scanning needs the app. The web keeps your plan and lineup."), React.createElement("div", {
+  }, scanning ? st.years ? `Checked ${st.checked} of ${st.years} festival years…` : "Looking through your library…" : native ? `Your ${_isAndroidApp() ? "phone" : "iPhone"} will ask once for photo access. Only shots taken at a festival while it was on are added.` : "Scanning needs the app. The web keeps your plan and lineup."), React.createElement("div", {
     style: {
       display: "flex",
       flexDirection: "column",

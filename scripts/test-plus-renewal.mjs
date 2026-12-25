@@ -188,7 +188,7 @@ try {
     ["if (ent.willRenew === false) return {", "if (false) return {"],                                              // a cancel reads as renewing
     ["if (!plan || !Number.isFinite(until)) return {", "if (!Number.isFinite(until)) return {"],                    // the pass gets renewal words
     ["if (ent.billingIssueDetectedAt) return {", "if (false) return {"],                                           // billing issue hidden
-    ['var PLUS_MANAGE_URL = "https://apps.apple.com/account/subscriptions";', 'var PLUS_MANAGE_URL = "#plus";'],    // a button that stays in the app
+    [': "https://apps.apple.com/account/subscriptions";', ': "#plus";'],    // a button that stays in the app
     ["_setPlusRenewal(plusRenewalState(info));", "_setPlusRenewal(info?.entitlements?.active?.plus || null);"],    // the whole entitlement stored
     ['if (ent.willRenew === true) return {', 'if (ent.willRenew !== false) return {'],                              // a missing willRenew read as renewing
     ['window.addEventListener("plursky-plus-change", plusBump);', ""],                                               // Me keeps a lapsed row up

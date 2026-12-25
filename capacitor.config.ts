@@ -17,6 +17,8 @@ const config: CapacitorConfig = {
     // canvas token (--paper) and the launch screen, so there is no white flash.
     backgroundColor: '#0A0A0C',
   },
+  // Bars and keyboard are padded in MainActivity.java.
+  android: { backgroundColor: '#0A0A0C' },
 };
 
 export default config;

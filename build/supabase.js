@@ -22,7 +22,7 @@ function _paywallEventRow(event, {
     surface: s,
     product_id: id(productId),
     offer_id: offer && offer.length <= 40 ? offer : null,
-    platform: window.Capacitor?.isNativePlatform?.() ? "ios" : "web",
+    platform: window.Capacitor?.isNativePlatform?.() ? _isAndroidApp() ? "android" : "ios" : "web",
     app_version: ver
   };
 }
@@ -66,6 +66,7 @@ async function sbSignInWithApple() {
   var cap = window.Capacitor;
   var isNative = !!cap?.isNativePlatform?.();
   var native = cap?.Plugins?.SignInWithApple;
+  if (_isAndroidApp()) return _sbAndroidAppleSignIn();
   if (isNative) {
     if (!native) {
       return {
@@ -158,6 +159,71 @@ async function sbSignInWithApple() {
   return {
     error: error?.message || null
   };
+}
+async function _sbAndroidAppleSignIn() {
+  var P = window.Capacitor?.Plugins || {};
+  if (!P.App?.addListener || !P.Browser?.open) return {
+    error: "Sign in with Apple is unavailable on this build."
+  };
+  var {
+    data,
+    error
+  } = await _sb.auth.signInWithOAuth({
+    provider: "apple",
+    options: {
+      redirectTo: "plursky://auth",
+      skipBrowserRedirect: true
+    }
+  });
+  if (error || !data?.url) return {
+    error: error?.message || "Sign in failed"
+  };
+  return new Promise(async resolve => {
+    var subs = [];
+    var done = false;
+    var end = r => {
+      if (done) return;
+      done = true;
+      subs.forEach(s => {
+        try {
+          s?.remove?.();
+        } catch {}
+      });
+      resolve(r);
+    };
+    subs.push(await P.App.addListener("appUrlOpen", async ({
+      url
+    }) => {
+      if (!/^plursky:\/\/auth/i.test(url || "")) return;
+      try {
+        P.Browser.close?.()?.catch?.(() => {});
+      } catch {}
+      var q = new URLSearchParams(String(url).replace(/^[^#?]*[#?]/, ""));
+      if (q.get("error")) return end({
+        error: q.get("error_description") || q.get("error")
+      });
+      var r = q.get("code") ? await _sb.auth.exchangeCodeForSession(q.get("code")) : await _sb.auth.setSession({
+        access_token: q.get("access_token") || "",
+        refresh_token: q.get("refresh_token") || ""
+      });
+      end({
+        error: r?.error?.message || null
+      });
+    }));
+    subs.push(await P.Browser.addListener?.("browserFinished", () => setTimeout(() => end({
+      error: null,
+      cancelled: true
+    }), 1500)));
+    try {
+      await P.Browser.open({
+        url: data.url
+      });
+    } catch (e) {
+      end({
+        error: e?.message || "Sign in failed"
+      });
+    }
+  });
 }
 function _randNonce() {
   var a = new Uint8Array(16);

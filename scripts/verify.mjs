@@ -3558,6 +3558,15 @@ for (const [label, file] of [
   }
 }
 
+// ── Friends with no signal, clips of one concert, the Android app ──────────
+{
+  console.log("▸ Nearby notes, clip sync, Android shell");
+  for (const f of ["test-nearby", "test-clips-sync", "test-android-shell"]) {
+    try { process.stdout.write(execFileSync(process.execPath, [`scripts/${f}.mjs`], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] })); }
+    catch (e) { const detail = gateDetail(e); fail(`scripts/${f}.mjs failed${detail ? ` — ${detail}` : ""}`); }
+  }
+}
+
 // ── III Points 2026: each act's day is the official day graphic's ─────────
 // The lineup-by-day graphic is transcribed in docs/qa/reports/iii-points-2026-
 // day-split/graphic.tsv; the list page is the lineup. Both directions of the

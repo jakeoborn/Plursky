@@ -1632,6 +1632,25 @@ function _setTrackHasAny() {
 // (attendQualifyFixes, measured stages only) against the festival it was
 // armed for, becomes a run, and the coordinates are gone (the plugin deletes
 // its copy on drain; nothing here keeps one).
+// The Android app. Its Back button closes what is open, then goes back a
+// screen, then leaves the app the way Android users expect.
+function _isAndroidApp() { return !!window.Capacitor?.isNativePlatform?.() && window.Capacitor?.getPlatform?.() === "android"; }
+function _androidBack(canGoBack) {
+  const open = () => [...document.querySelectorAll('[role="dialog"],[aria-modal="true"]')].filter(e => e.getClientRects().length).length;
+  const leave = () => { try { window.Capacitor.Plugins.App.minimizeApp(); } catch {} };
+  const before = open();
+  if (before) {
+    (document.activeElement || document.body).dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", code: "Escape", bubbles: true, cancelable: true }));
+    setTimeout(() => { if (open() >= before) { if (canGoBack) window.history.back(); else leave(); } }, 60);
+    return "dialog";
+  }
+  if (canGoBack) { window.history.back(); return "back"; }
+  leave();
+  return "leave";
+}
+if (typeof window !== "undefined" && _isAndroidApp()) {
+  try { Promise.resolve(window.Capacitor.Plugins.App?.addListener?.("backButton", (e) => _androidBack(!!e?.canGoBack))).catch(() => {}); } catch {}
+}
 function _setTrackNative() {
   const P = window.Capacitor?.isNativePlatform?.() && window.Capacitor?.Plugins?.SetTrack;
   return P && typeof P.drain === "function" ? P : null;
@@ -2308,7 +2327,7 @@ function NotificationsCard({ state }) {
             : "No sets starting in the next 24 hours — reminders will activate automatically during the festival."
           : perm === "denied"
             ? (window.Capacitor?.isNativePlatform?.()
-                ? "Notifications are blocked in iOS Settings."
+                ? (_isAndroidApp() ? "Notifications are blocked in Android Settings." : "Notifications are blocked in iOS Settings.")
                 : "Notifications are blocked for this site.")
             : `Get a notification ${leadMin} minutes before each saved set so you don't miss a thing.`}
       </div>

@@ -9895,6 +9895,9 @@ const APP_STORE_ID = 6768888507;
 // RevenueCat dashboard, paste your API key below.
 const PLUS_KEY = "plursky_plus_active";
 const RC_API_KEY = "appl_xXQYsWOMgIpVPdCTxiXmPeyxFId";
+// Google Play's own public key, from RevenueCat once the Play app exists. Until
+// then Android has no store: _initRevenueCat stops before the Apple key is used.
+const RC_API_KEY_ANDROID = "";
 const RC_PRODUCT_IDS = {
   festival: "plursky_plus_festival",     // $2.99 non-consumable (deferred — needs festival-scoped entitlement)
   annual:   "plursky_plus_annual",       // $7.99/yr auto-renewable (LEGACY: kept in ASC, pulled from the offering)
@@ -9957,11 +9960,12 @@ function _iapMsg(e) {
 let _rcInitialized = false;
 let _rcAppUserId = null;
 async function _initRevenueCat() {
-  if (_rcInitialized || !RC_API_KEY) return;
+  const apiKey = _isAndroidApp() ? RC_API_KEY_ANDROID : RC_API_KEY;
+  if (_rcInitialized || !apiKey) return;
   if (!window.Capacitor?.isNativePlatform?.()) return;
   try {
     const Purchases = _rcPlugin();
-    await _withTimeout(Purchases.configure({ apiKey: RC_API_KEY }), 12000, "RevenueCat configure");
+    await _withTimeout(Purchases.configure({ apiKey }), 12000, "RevenueCat configure");
     _rcInitialized = true;
     try { _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null; } catch {}
     const { customerInfo } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
@@ -9994,7 +9998,8 @@ function _syncEntitlements(info) {
 // Nothing here can cancel, delay or hide cancelling: every button opens
 // Apple's own subscription page. Pure; the clock is a parameter.
 const PLUS_RENEWAL_KEY = "plursky_plus_renewal_v1";   // { state, untilMs, plan } only: no receipt, no ids
-const PLUS_MANAGE_URL = "https://apps.apple.com/account/subscriptions";
+const PLUS_MANAGE_URL = _isAndroidApp() ? "https://play.google.com/store/account/subscriptions" : "https://apps.apple.com/account/subscriptions";
+function _storeName(what) { const g = _isAndroidApp(); return what === "account" ? (g ? "Google Play account" : "Apple ID") : g ? "Google Play" : "App Store"; }
 const _PLUS_RENEWING_PLANS = { [RC_PRODUCT_IDS.monthly]: "Monthly", [RC_PRODUCT_IDS.annual]: "Annual" };
 function plusRenewalState(info) {
   const ent = info?.entitlements?.active?.[RC_ENTITLEMENT];
@@ -10876,7 +10881,7 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
     try {
       const result = await _restorePurchases();
       if (result.restored) { window.location.reload(); return; }
-      if (result.success) alert("No previous Plursky+ purchase found for this Apple ID.");
+      if (result.success) alert(`No previous Plursky+ purchase found for this ${_storeName("account")}.`);
       else setBuyError(result.error || "Restore could not be completed.");
     } catch (e) {
       setBuyError(e?.message || "Restore could not be completed.");
@@ -10919,7 +10924,7 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
     { id: RC_PRODUCT_IDS.season, name: "Season Pass", sub: "One time · no subscription", unit: "",
       legal: (p) => `Season Pass · ${p ? p + " " : ""}one-time purchase. No subscription, nothing auto-renews.`, cta: "Get the Season Pass" },
     { id: RC_PRODUCT_IDS.monthly, name: "Monthly", sub: "Renews monthly", unit: " / month",
-      legal: (p) => `Plursky+ · ${p ? p + "/month" : "monthly"}, auto-renews until cancelled. Payment is charged to your Apple ID; manage or cancel anytime in Settings.`, cta: "Start Monthly" },
+      legal: (p) => `Plursky+ · ${p ? p + "/month" : "monthly"}, auto-renews until cancelled. Payment is charged to your ${_storeName("account")}; manage or cancel anytime in Settings.`, cta: "Start Monthly" },
   ];
   const selected = PLANS.find(p => p.id === plan) || PLANS[0];
   // On the phone, purchase waits for the App Store's price so nobody is ever
@@ -11038,14 +11043,14 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
                   <span style={{ display: "block", fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{p.sub}</span>
                 </span>
                 <span data-plan-price style={{ marginLeft: "auto", maxWidth: "100%", textAlign: "right", overflowWrap: "anywhere", fontSize: 17, lineHeight: "22px", fontWeight: 600, fontVariantNumeric: "tabular-nums" }}>
-                  {price ? `${price}${p.unit}` : <span style={{ fontSize: 13, fontWeight: 500, color: "var(--text-2)" }}>{isNative ? "Loading…" : "App Store price"}</span>}
+                  {price ? `${price}${p.unit}` : <span style={{ fontSize: 13, fontWeight: 500, color: "var(--text-2)" }}>{isNative ? "Loading…" : `${_storeName()} price`}</span>}
                 </span>
               </button>
             );
           })}
         </div>
         <FieldButton onClick={() => handlePurchase(selected.id)} disabled={busy || waitingForPrice} style={{ marginTop: 16 }}>
-          {pending && pending !== RESCUE_PRODUCT_ID && pending !== "winback" ? "Processing…" : waitingForPrice ? "Loading App Store price…" : selected.cta}
+          {pending && pending !== RESCUE_PRODUCT_ID && pending !== "winback" ? "Processing…" : waitingForPrice ? `Loading ${_storeName()} price…` : selected.cta}
         </FieldButton>
         {PLANS.map(p => (
           <p key={p.id} style={{ margin: "10px 0 0", fontSize: 12, lineHeight: "17px", color: "var(--text-2)" }}>{p.legal(priceOf(p.id))}</p>

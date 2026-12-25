@@ -14214,6 +14214,7 @@ function RecapCard({
 var APP_STORE_ID = 6768888507;
 var PLUS_KEY = "plursky_plus_active";
 var RC_API_KEY = "appl_xXQYsWOMgIpVPdCTxiXmPeyxFId";
+var RC_API_KEY_ANDROID = "";
 var RC_PRODUCT_IDS = {
   festival: "plursky_plus_festival",
   annual: "plursky_plus_annual",
@@ -14243,12 +14244,13 @@ function _iapMsg(e) {
 var _rcInitialized = false;
 var _rcAppUserId = null;
 async function _initRevenueCat() {
-  if (_rcInitialized || !RC_API_KEY) return;
+  var apiKey = _isAndroidApp() ? RC_API_KEY_ANDROID : RC_API_KEY;
+  if (_rcInitialized || !apiKey) return;
   if (!window.Capacitor?.isNativePlatform?.()) return;
   try {
     var Purchases = _rcPlugin();
     await _withTimeout(Purchases.configure({
-      apiKey: RC_API_KEY
+      apiKey
     }), 12000, "RevenueCat configure");
     _rcInitialized = true;
     try {
@@ -14270,7 +14272,11 @@ function _syncEntitlements(info) {
   _setPlusSub(!!active);
 }
 var PLUS_RENEWAL_KEY = "plursky_plus_renewal_v1";
-var PLUS_MANAGE_URL = "https://apps.apple.com/account/subscriptions";
+var PLUS_MANAGE_URL = _isAndroidApp() ? "https://play.google.com/store/account/subscriptions" : "https://apps.apple.com/account/subscriptions";
+function _storeName(what) {
+  var g = _isAndroidApp();
+  return what === "account" ? g ? "Google Play account" : "Apple ID" : g ? "Google Play" : "App Store";
+}
 var _PLUS_RENEWING_PLANS = {
   [RC_PRODUCT_IDS.monthly]: "Monthly",
   [RC_PRODUCT_IDS.annual]: "Annual"
@@ -15519,7 +15525,7 @@ function PlusGate({
         window.location.reload();
         return;
       }
-      if (result.success) alert("No previous Plursky+ purchase found for this Apple ID.");else setBuyError(result.error || "Restore could not be completed.");
+      if (result.success) alert(`No previous Plursky+ purchase found for this ${_storeName("account")}.`);else setBuyError(result.error || "Restore could not be completed.");
     } catch (e) {
       setBuyError(e?.message || "Restore could not be completed.");
     } finally {
@@ -15541,7 +15547,7 @@ function PlusGate({
     name: "Monthly",
     sub: "Renews monthly",
     unit: " / month",
-    legal: p => `Plursky+ · ${p ? p + "/month" : "monthly"}, auto-renews until cancelled. Payment is charged to your Apple ID; manage or cancel anytime in Settings.`,
+    legal: p => `Plursky+ · ${p ? p + "/month" : "monthly"}, auto-renews until cancelled. Payment is charged to your ${_storeName("account")}; manage or cancel anytime in Settings.`,
     cta: "Start Monthly"
   }];
   var selected = PLANS.find(p => p.id === plan) || PLANS[0];
@@ -15828,14 +15834,14 @@ function PlusGate({
         fontWeight: 500,
         color: "var(--text-2)"
       }
-    }, isNative ? "Loading…" : "App Store price")));
+    }, isNative ? "Loading…" : `${_storeName()} price`)));
   })), React.createElement(FieldButton, {
     onClick: () => handlePurchase(selected.id),
     disabled: busy || waitingForPrice,
     style: {
       marginTop: 16
     }
-  }, pending && pending !== RESCUE_PRODUCT_ID && pending !== "winback" ? "Processing…" : waitingForPrice ? "Loading App Store price…" : selected.cta), PLANS.map(p => React.createElement("p", {
+  }, pending && pending !== RESCUE_PRODUCT_ID && pending !== "winback" ? "Processing…" : waitingForPrice ? `Loading ${_storeName()} price…` : selected.cta), PLANS.map(p => React.createElement("p", {
     key: p.id,
     style: {
       margin: "10px 0 0",

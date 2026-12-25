@@ -165,7 +165,7 @@ function _paywallEventRow(event, { surface, productId, offerId } = {}) {
     event, surface: s,
     product_id: id(productId),
     offer_id: offer && offer.length <= 40 ? offer : null,
-    platform: window.Capacitor?.isNativePlatform?.() ? "ios" : "web",
+    platform: window.Capacitor?.isNativePlatform?.() ? (_isAndroidApp() ? "android" : "ios") : "web",
     app_version: ver,
   };
 }
@@ -229,6 +229,7 @@ async function sbSignInWithApple() {
   const cap = window.Capacitor;
   const isNative = !!cap?.isNativePlatform?.();
   const native = cap?.Plugins?.SignInWithApple;
+  if (_isAndroidApp()) return _sbAndroidAppleSignIn();
 
   // On a native build, the native plugin MUST be available. Falling
   // through to the web-OAuth path here would silently fail inside the
@@ -322,6 +323,31 @@ async function sbSignInWithApple() {
     options: { redirectTo: window.location.origin },
   });
   return { error: error?.message || null };
+}
+
+// Android has no Apple sheet: Apple's web page opens over the app and comes
+// back through plursky://auth, where the session is read from the address.
+async function _sbAndroidAppleSignIn() {
+  const P = window.Capacitor?.Plugins || {};
+  if (!P.App?.addListener || !P.Browser?.open) return { error: "Sign in with Apple is unavailable on this build." };
+  const { data, error } = await _sb.auth.signInWithOAuth({ provider: "apple", options: { redirectTo: "plursky://auth", skipBrowserRedirect: true } });
+  if (error || !data?.url) return { error: error?.message || "Sign in failed" };
+  return new Promise(async (resolve) => {
+    const subs = []; let done = false;
+    const end = (r) => { if (done) return; done = true; subs.forEach(s => { try { s?.remove?.(); } catch {} }); resolve(r); };
+    subs.push(await P.App.addListener("appUrlOpen", async ({ url }) => {
+      if (!/^plursky:\/\/auth/i.test(url || "")) return;
+      try { P.Browser.close?.()?.catch?.(() => {}); } catch {}
+      const q = new URLSearchParams(String(url).replace(/^[^#?]*[#?]/, ""));
+      if (q.get("error")) return end({ error: q.get("error_description") || q.get("error") });
+      const r = q.get("code") ? await _sb.auth.exchangeCodeForSession(q.get("code"))
+        : await _sb.auth.setSession({ access_token: q.get("access_token") || "", refresh_token: q.get("refresh_token") || "" });
+      end({ error: r?.error?.message || null });
+    }));
+    // The page closed with no answer: a moment's grace for the address to arrive.
+    subs.push(await P.Browser.addListener?.("browserFinished", () => setTimeout(() => end({ error: null, cancelled: true }), 1500)));
+    try { await P.Browser.open({ url: data.url }); } catch (e) { end({ error: e?.message || "Sign in failed" }); }
+  });
 }
 
 function _randNonce() {

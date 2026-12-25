@@ -286,7 +286,7 @@ function OnbScanStep({ native, onFound, onNext }) {
               {scanning
                 ? (st.years ? `Checked ${st.checked} of ${st.years} festival years…` : "Looking through your library…")
                 : native
-                  ? "Your iPhone will ask once for photo access. Only shots taken at a festival while it was on are added."
+                  ? `Your ${_isAndroidApp() ? "phone" : "iPhone"} will ask once for photo access. Only shots taken at a festival while it was on are added.`
                   : "Scanning needs the app. The web keeps your plan and lineup."}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
