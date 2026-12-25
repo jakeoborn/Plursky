@@ -14249,6 +14249,7 @@ async function _initRevenueCat() {
       apiKey: RC_API_KEY
     }), 12000, "RevenueCat configure");
     _rcInitialized = true;
+    Purchases.addCustomerInfoUpdateListener(info => _syncEntitlements(info));
     try {
       _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null;
     } catch {}
@@ -14256,7 +14257,6 @@ async function _initRevenueCat() {
       customerInfo
     } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
     _syncEntitlements(customerInfo);
-    Purchases.addCustomerInfoUpdateListener(info => _syncEntitlements(info));
     if (typeof DEV !== "undefined") console.log("[plursky-iap] RevenueCat initialized");
   } catch (e) {
     console.warn("[plursky-iap] init failed:", _iapMsg(e));
