@@ -75,6 +75,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
 | World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 43 | 0 | 43 | 0 | stage and time |
 | Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 29 | 0 | 29 | 0 | stage and time |
+| Electric Forest 2027 | `electric-forest-2027` | Jun 24–27, 2027 | 100 | 0 | 100 | 0 | stage and time |
 | Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 24 | 0 | 24 | 0 | stage and time |
 | Bass Coast 2027 | `bass-coast-2027` | Jul 9–12, 2027 | 28 | 0 | 28 | 0 | stage and time |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 18 | 0 | 18 | 0 | stage and time |
@@ -91,7 +92,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | EDC Las Vegas 2027 | `edc-lv-2027` | May 14–16 & 21–23, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | EDC Orlando 2027 | `edc-orlando-2027` | Nov 5–7, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | EDC Thailand 2027 | `edc-thailand-2027` | Dec 17–19, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Electric Forest 2027 | `electric-forest-2027` | Jun 24–27, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Electric Love 2027 | `electric-love-2027` | Jul 8–10, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Festival d'été de Québec 2027 | `feq-2027` | Jul 8–18, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | FVDED in the Park 2027 | `fvded-2027` | Jul 9–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |

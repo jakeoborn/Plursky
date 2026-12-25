@@ -381,41 +381,6 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
-    id: "electric-forest-2027",
-    officialEvent: {
-      website: "https://www.electricforest.com/",
-      observedAt: "2026-12-04"
-    },
-    mapSource: {
-      url: "https://www.electricforestfestival.com/maps",
-      observedAt: "2026-09-24",
-      mapYear: 2026
-    },
-    name: "Electric Forest 2027",
-    shortName: "Forest 2027",
-    brand: "Electric Forest",
-    tagline: "Four days under the electric canopy",
-    location: "Double JJ Ranch · Rothbury, MI",
-    locationShort: "Double JJ Ranch",
-    dates: "Jun 24–27, 2027",
-    year: 2027,
-    print: {
-      accent: "#6244BB",
-      source: {
-        url: "https://www.electricforestfestival.com/",
-        observedAt: "2026-10-09",
-        seenAs: "Inline <style> in the homepage HTML: `.c-button.primary { background-color:#6244BB; border:3px solid #6244BB }`, `a:hover { color:#6244BB }`, `.c-primaryButton:hover` text/border (21 uses); the AEG template sheet style.v3.css carries no site colour.",
-        confidence: "high"
-      },
-      note: "No <meta theme-color> and no custom properties; the site-specific inline CSS makes purple #6244BB the primary button and link-hover colour (dark green #2d4031 is used for borders/pass headers, teal #02A1A9 for info bars)."
-    }
-  },
-  available: false,
-  accent: "#34d399",
-  emoji: "🌲",
-  region: "North America"
-}, {
-  config: {
     id: "das-energi-2027",
     officialEvent: {
       website: "https://dasenergifestival.com/info-faq/",
@@ -5005,7 +4970,7 @@ var UNPLACED_STAGE = {
   color: "#8a8580",
   size: 1
 };
-var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "jackpot-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027"];
+var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "jackpot-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027", "electric-forest-2027"];
 var _WAVE1 = typeof window !== "undefined" && window.PLURSKY_FESTIVALS || {};
 for (var _id of _WAVE1_IDS) {
   var _f = _WAVE1[_id];
