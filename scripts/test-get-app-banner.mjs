@@ -57,7 +57,7 @@ ok(vis("", false, null, NOW) === true, "no user agent: shown");
 ok(GET_APP_HIDE_DAYS === 30, "hide window is 30 days");
 
 console.log("Wiring");
-ok(/<\/header>\s*\n\s*<GetTheAppCard \/>/.test(src), "GeneralLandingScreen renders the card right under its header");
+ok(/<\/LandingNight>\s*\n\s*<GetTheAppCard \/>/.test(src), "GeneralLandingScreen renders the card right under the opening night scene");
 ok(/_appStoreUrl\(\)/.test(src.slice(src.indexOf("function GetTheAppCard"))), "the link uses _appStoreUrl()");
 ok(/const APP_STORE_ID = \d{9,12};/.test(spotify), "APP_STORE_ID is set, so the link is the listing, not a search");
 ok(/<meta name="apple-itunes-app" content="app-id=\d+">/.test(index), "index.html keeps the Smart App Banner the Safari case relies on");
