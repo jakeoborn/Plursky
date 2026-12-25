@@ -207,12 +207,12 @@ if (base && edc) {
   }
   // Lollapalooza Brasil: each lineup is a capture of the festival's own site
   // from the edition's year; another year or another site may not pass.
-  const lb19 = editions["lollapalooza-brasil-2017"];
+  const lb19 = editions["lollapalooza-brasil-2015"];
   if (lb19) {
     const lbCap = m => m.provenance.captures[0];
-    mustFail("a Lollapalooza Brasil 2017 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2017", "/web/2016"); c.captureTimestamp = c.captureTimestamp.replace(/^2017/, "2016"); }, lb19, () => {}, /is not from 2017/);
+    mustFail("a Lollapalooza Brasil 2015 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2015", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2015/, "2014"); }, lb19, () => {}, /is not from 2015/);
     mustFail("a Lollapalooza Brasil lineup read off Lollapalooza's US site", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("www.lollapaloozabr.com", "www.lollapalooza.com"); }, lb19, () => {}, /not an official lollapalooza-brasil property/);
-    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2017-03-24"; }, lb19);
+    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2015-03-27"; }, lb19);
     mustFail("a Lollapalooza Brasil act dropped", m => { m.artists.pop(); }, lb19, undefined, /artists, locked/);
   }
   // Lollapalooza Chile and Argentina: the same, on their own sites.
@@ -2870,6 +2870,11 @@ for (const [printed, date, year, dates, want] of [
     "axis labels: noon and midnight read right, a label with no meridiem or a skipped hour is no axis");
   ok(datedLabel("Friday Oct 4th", 2013) === "2013-10-04" && datedLabel("Friday Sep 30th", 2016) === "2016-09-30" && datedLabel("Friday Oct 4rd", 2013) === null && datedLabel("Saturday Oct 4th", 2013) === null,
     "ACL day tabs: a 3-letter month and the right ordinal read; a wrong ordinal or weekday does not");
+  ok(readAxis(["10:00pm", "11:00pm", "12:00am", "1:00am"])?.wraps === true && readAxis(["11:00am", "12:00pm"])?.wraps === undefined && readAxis(["11:00pm", "12:00am", "2:00am"]) === null,
+    "an hour axis may run past midnight (and then wraps); a skipped hour after midnight is still no axis");
+  ok(datedLabel("Viernes Mar 29th", 2019) === "2019-03-29" && datedLabel("Sábado Abr 1st", 2017) === "2017-04-01" && datedLabel("sábado mar 25th", 2017) === "2017-03-25"
+    && datedLabel("Sábado Mar 29th", 2019) === null && datedLabel("Viernes Mar 29nd", 2019) === null,
+    "Spanish day tabs: the weekday must fall on the printed month and day, with the right ordinal");
   ok(dropReason("Silent Disco powered by Quiet Events", "Tito’s Handmade Vodka") && !dropReason("Silent Discovery", ""), "a sponsored Silent Disco is dropped; another billing starting with the words is not");
   const untimed = (label, html, test = d => !d.timed && d.sets.every(x => x.start === "" && x.end === "" && x.meridiem === null)) => {
     mutations++; ok(test(day(html)), `mutation not caught: ${label}`);
@@ -2887,6 +2892,9 @@ for (const [printed, date, year, dates, want] of [
   // without it, the misprint is named, and the day ships untimed.
   untimed("a misprinted range is named and makes its day untimed", grid({ honda: [...HONDA, block("Misprint", "5:30-4:15", 78, 9)], kids: KIDS }),
     d => !d.timed && d.sets.some(x => x.artist === "Misprint" && x.rangeMismatch) && d.sets.every(x => x.start === ""));
+  // Lollapalooza Chile 2017 prints one Sunday block as "12:00-12:00".
+  untimed("a range that ends where it starts is a misprint that makes its day untimed", grid({ honda: [...HONDA, block("Zero", "12:00-12:00", 0, 9)], kids: KIDS }),
+    d => !d.timed && d.sets.some(x => x.artist === "Zero" && x.rangeMismatch));
   ok(day(grid({ honda: HONDA.map(b => b.replace('class="o-session__inner"', 'class="o-session__inner "')), kids: KIDS })).timed,
     "a block class with a trailing space (Lollapalooza 2017's markup) must still be read");
   untimed("a block printed twice in the same place is one set", grid({ honda: [...HONDA, HONDA[1]], kids: KIDS }),

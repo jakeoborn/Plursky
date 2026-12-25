@@ -33,7 +33,6 @@ export const LOLLABR_LINEUP_EDITIONS = {
   "lollapalooza-brasil-2014": { url: "http://www.lollapaloozabr.com/2014-line-up-por-dia", format: "por-dia" },
   "lollapalooza-brasil-2015": { url: "http://www.lollapaloozabr.com/line-up-por-dia-2015", format: "por-dia" },
   "lollapalooza-brasil-2016": { url: "http://www.lollapaloozabr.com/lineup-por-dia/", format: "por-dia" },
-  "lollapalooza-brasil-2017": { url: "https://www.lollapaloozabr.com/lineup-horarios/", format: "grid" },
   "lollapalooza-brasil-2018": { url: "https://www.lollapaloozabr.com/lineup/2018-interativo/", format: "cards" },
   "lollapalooza-brasil-2019": { url: "https://www.lollapaloozabr.com/lineup-2019/", format: "grid" },
   "lollapalooza-chile-2014": { site: "chile", url: "http://www.lollapaloozacl.com/lineup-diario", format: "por-dia" },

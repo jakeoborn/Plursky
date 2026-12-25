@@ -3424,9 +3424,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Astrix",
-    "Ace Ventura",
-    "Avalon"
+    "Ace Ventura"
    ]
   },
   {
@@ -7660,9 +7660,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Black Coffee",
-    "Damian Lazarus",
-    "DJ Tennis"
+    "Damian Lazarus"
    ]
   },
   {
@@ -7691,9 +7691,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Dixon",
-    "Damian Lazarus",
-    "Âme"
+    "Damian Lazarus"
    ]
   },
   {
@@ -9558,8 +9558,8 @@
     "sets": 0
    },
    "top": [
-    "Porter Robinson",
     "The Weeknd",
+    "Porter Robinson",
     "Armin van Buuren"
    ]
   },
@@ -18743,12 +18743,7 @@
    "name": "Lollapalooza Argentina 2019",
    "year": 2019,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "clarin.com",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -18767,14 +18762,14 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 91,
-    "sets": 0
+    "stages": 5,
+    "artists": 107,
+    "sets": 107
    },
    "top": [
-    "Zhu",
-    "RL Grime",
-    "Odesza"
+    "Arctic Monkeys",
+    "TWENTY ØNE PILØTS",
+    "Steve Aoki"
    ]
   },
   {
@@ -19239,7 +19234,7 @@
    "name": "Lollapalooza Brasil 2017",
    "year": 2017,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19255,11 +19250,11 @@
    "counts": {
     "stages": 4,
     "artists": 47,
-    "sets": 0
+    "sets": 47
    },
    "top": [
-    "Metallica",
     "The Strokes",
+    "Metallica",
     "The Weeknd"
    ]
   },
@@ -19655,12 +19650,7 @@
    "name": "Lollapalooza Chile 2019",
    "year": 2019,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19679,14 +19669,14 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 121,
-    "sets": 0
+    "stages": 8,
+    "artists": 132,
+    "sets": 136
    },
    "top": [
-    "Zhu",
-    "RL Grime",
-    "Odesza"
+    "Satori",
+    "Valesuchi",
+    "Arctic Monkeys"
    ]
   },
   {
@@ -19737,12 +19727,7 @@
    "name": "Lollapalooza Chile 2017",
    "year": 2017,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19756,14 +19741,14 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 61,
-    "sets": 0
+    "stages": 7,
+    "artists": 76,
+    "sets": 78
    },
    "top": [
     "Metallica",
-    "The Strokes",
-    "The Weeknd"
+    "Martin Garrix",
+    "Oliver Heldens"
    ]
   },
   {
@@ -26819,9 +26804,9 @@
     "sets": 0
    },
    "top": [
+    "The Weeknd",
     "J. Cole",
-    "Marshmello",
-    "Chromeo"
+    "Marshmello"
    ]
   },
   {

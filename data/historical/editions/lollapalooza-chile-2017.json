@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Santiago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -15,72 +15,47 @@
   {
    "day": 2,
    "date": "2017-04-02",
-   "label": "Sunday"
+   "label": "Sunday",
+   "untimed": true
   }
  ],
  "stages": [
   {
    "id": "lollapalooza-chile-2017:vtr-stage",
-   "name": "VTR Stage"
+   "name": "VTR STAGE"
   },
   {
    "id": "lollapalooza-chile-2017:itau-stage",
-   "name": "Itaú Stage"
+   "name": "ITAÚ STAGE"
   },
   {
    "id": "lollapalooza-chile-2017:acer-windows-10-stage",
-   "name": "Acer Windows 10 Stage"
+   "name": "ACER WINDOWS 10 STAGE"
   },
   {
    "id": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
-   "name": "Perry's Stage by VTR"
+   "name": "PERRY’S STAGE BY VTR"
   },
   {
    "id": "lollapalooza-chile-2017:lotus-stage",
-   "name": "Lotus Stage"
+   "name": "LOTUS STAGE"
+  },
+  {
+   "id": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "name": "KIDZAPALOOZA STAGE"
+  },
+  {
+   "id": "lollapalooza-chile-2017:aldea-verde-stage",
+   "name": "ALDEA VERDE STAGE"
   }
  ],
  "artists": [
   {
-   "id": "lollapalooza-chile-2017:metallica",
-   "name": "Metallica",
-   "key": "metallica",
+   "id": "lollapalooza-chile-2017:la-pozze-latina",
+   "name": "La Pozze Latina",
+   "key": "la-pozze-latina",
    "performers": [
-    "metallica"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:rancid",
-   "name": "Rancid",
-   "key": "rancid",
-   "performers": [
-    "rancid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:cage-the-elephant",
-   "name": "Cage the Elephant",
-   "key": "cage-the-elephant",
-   "performers": [
-    "cage-the-elephant"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "la-pozze-latina"
    ]
   },
   {
@@ -89,82 +64,30 @@
    "key": "lucybell",
    "performers": [
     "lucybell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:la-pozze-latina",
-   "name": "La Pozze Latina",
-   "key": "la-pozze-latina",
+   "id": "lollapalooza-chile-2017:cage-the-elephant",
+   "name": "Cage the Elephant",
+   "key": "cage-the-elephant",
    "performers": [
-    "la-pozze-latina"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "cage-the-elephant"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:the-xx",
-   "name": "The xx",
-   "key": "the-xx",
+   "id": "lollapalooza-chile-2017:rancid",
+   "name": "Rancid",
+   "key": "rancid",
    "performers": [
-    "the-xx"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
+    "rancid"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:the-1975",
-   "name": "The 1975",
-   "key": "the-1975",
+   "id": "lollapalooza-chile-2017:metallica",
+   "name": "Metallica",
+   "key": "metallica",
    "performers": [
-    "the-1975"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:glass-animals",
-   "name": "Glass Animals",
-   "key": "glass-animals",
-   "performers": [
-    "glass-animals"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:weichafe",
-   "name": "Weichafe",
-   "key": "weichafe",
-   "performers": [
-    "weichafe"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
+    "metallica"
    ]
   },
   {
@@ -173,82 +96,38 @@
    "key": "villa-carino",
    "performers": [
     "villa-carino"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:g-eazy",
-   "name": "G-Eazy",
-   "key": "g-eazy",
+   "id": "lollapalooza-chile-2017:weichafe",
+   "name": "Weichafe",
+   "key": "weichafe",
    "performers": [
-    "g-eazy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
+    "weichafe"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:tove-lo",
-   "name": "Tove Lo",
-   "key": "tove-lo",
+   "id": "lollapalooza-chile-2017:glass-animals",
+   "name": "Glass Animals",
+   "key": "glass-animals",
    "performers": [
-    "tove-lo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
+    "glass-animals"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:bomba-estereo",
-   "name": "Bomba Estéreo",
-   "key": "bomba-estereo",
+   "id": "lollapalooza-chile-2017:the-1975",
+   "name": "The 1975",
+   "key": "the-1975",
    "performers": [
-    "bomba-estereo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
+    "the-1975"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:silversun-pickups",
-   "name": "Silversun Pickups",
-   "key": "silversun-pickups",
+   "id": "lollapalooza-chile-2017:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
    "performers": [
-    "silversun-pickups"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:newen-afrobeat",
-   "name": "Newen Afrobeat",
-   "key": "newen-afrobeat",
-   "performers": [
-    "newen-afrobeat"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
+    "the-xx"
    ]
   },
   {
@@ -257,96 +136,46 @@
    "key": "prehistoricos",
    "performers": [
     "prehistoricos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:diplo",
-   "name": "Diplo",
-   "key": "diplo",
+   "id": "lollapalooza-chile-2017:newen-afrobeat",
+   "name": "Newen Afrobeat",
+   "key": "newen-afrobeat",
    "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
+    "newen-afrobeat"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:marshmello",
-   "name": "Marshmello",
-   "key": "marshmello",
+   "id": "lollapalooza-chile-2017:silversun-pickups",
+   "name": "Silversun Pickups",
+   "key": "silversun-pickups",
    "performers": [
-    "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
+    "silversun-pickups"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:tchami",
-   "name": "Tchami",
-   "key": "tchami",
+   "id": "lollapalooza-chile-2017:bomba-estereo",
+   "name": "Bomba Estéreo",
+   "key": "bomba-estereo",
    "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
+    "bomba-estereo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:don-diablo",
-   "name": "Don Diablo",
-   "key": "don-diablo",
+   "id": "lollapalooza-chile-2017:tove-lo",
+   "name": "Tove Lo",
+   "key": "tove-lo",
    "performers": [
-    "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
+    "tove-lo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:dj-who",
-   "name": "DJ Who",
-   "key": "dj-who",
+   "id": "lollapalooza-chile-2017:g-eazy",
+   "name": "G-Eazy",
+   "key": "g-eazy",
    "performers": [
-    "dj-who"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:alok",
-   "name": "Alok",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
+    "g-eazy"
    ]
   },
   {
@@ -355,82 +184,62 @@
    "key": "roman-and-castro",
    "performers": [
     "roman-and-castro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:lopez",
-   "name": "López",
-   "key": "lopez",
+   "id": "lollapalooza-chile-2017:alok",
+   "name": "Alok",
+   "key": "alok",
    "performers": [
-    "lopez"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "alok"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:crisalida",
-   "name": "Crisálida",
-   "key": "crisalida",
+   "id": "lollapalooza-chile-2017:dj-who",
+   "name": "Dj Who",
+   "key": "dj-who",
    "performers": [
-    "crisalida"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "dj-who"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:dr-vena",
-   "name": "Dr. Vena",
-   "key": "dr-vena",
+   "id": "lollapalooza-chile-2017:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
    "performers": [
-    "dr-vena"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "don-diablo"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:paz-court-y-la-orquesta-florida",
-   "name": "Paz Court y la Orquesta Florida",
-   "key": "paz-court-y-la-orquesta-florida",
+   "id": "lollapalooza-chile-2017:tchami",
+   "name": "Tchami",
+   "key": "tchami",
    "performers": [
-    "paz-court-y-la-orquesta-florida"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "tchami"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:8-monkys",
-   "name": "8 Monkys",
-   "key": "8-monkys",
+   "id": "lollapalooza-chile-2017:marshmello",
+   "name": "MARSHMELLO",
+   "key": "marshmello",
    "performers": [
-    "8-monkys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "marshmello"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:me-llamo-sebastian",
+   "name": "(me llamo) Sebastián",
+   "key": "me-llamo-sebastian",
+   "performers": [
+    "me-llamo-sebastian"
    ]
   },
   {
@@ -439,404 +248,86 @@
    "key": "rey-puesto",
    "performers": [
     "rey-puesto"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:me-llamo-sebastian",
-   "name": "(Me Llamo) Sebastián",
-   "key": "me-llamo-sebastian",
+   "id": "lollapalooza-chile-2017:8-monkys",
+   "name": "8 Monkys",
+   "key": "8-monkys",
    "performers": [
-    "me-llamo-sebastian"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "8-monkys"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:the-strokes",
-   "name": "The Strokes",
-   "key": "the-strokes",
+   "id": "lollapalooza-chile-2017:paz-court-y-la-orquesta-florida",
+   "name": "Paz Court y la Orquesta Florida",
+   "key": "paz-court-y-la-orquesta-florida",
    "performers": [
-    "the-strokes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "paz-court-y-la-orquesta-florida"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:two-door-cinema-club",
-   "name": "Two Door Cinema Club",
-   "key": "two-door-cinema-club",
+   "id": "lollapalooza-chile-2017:dr-vena",
+   "name": "Dr Vena",
+   "key": "dr-vena",
    "performers": [
-    "two-door-cinema-club"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "dr-vena"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:jimmy-eat-world",
-   "name": "Jimmy Eat World",
-   "key": "jimmy-eat-world",
+   "id": "lollapalooza-chile-2017:crisalida",
+   "name": "Crisálida",
+   "key": "crisalida",
    "performers": [
-    "jimmy-eat-world"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "crisalida"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:alex-anwandter",
-   "name": "Álex Anwandter",
-   "key": "alex-anwandter",
+   "id": "lollapalooza-chile-2017:lopez",
+   "name": "López",
+   "key": "lopez",
    "performers": [
-    "alex-anwandter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "lopez"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:we-are-the-grand",
-   "name": "We Are the Grand",
-   "key": "we-are-the-grand",
+   "id": "lollapalooza-chile-2017:de-tu-cuna-a-tu-tumba",
+   "name": "DE TU CUNA A TU TUMBA",
+   "key": "de-tu-cuna-a-tu-tumba",
    "performers": [
-    "we-are-the-grand"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:vtr-stage"
-    }
+    "de-tu-cuna-a-tu-tumba"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:the-weeknd",
-   "name": "The Weeknd",
-   "key": "the-weeknd",
+   "id": "lollapalooza-chile-2017:secret-show",
+   "name": "Secret Show",
+   "key": "secret-show",
    "performers": [
-    "the-weeknd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
+    "secret-show"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:duran-duran",
-   "name": "Duran Duran",
-   "key": "duran-duran",
+   "id": "lollapalooza-chile-2017:sophi-lira",
+   "name": "SOPHI LIRA",
+   "key": "sophi-lira",
    "performers": [
-    "duran-duran"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
+    "sophi-lira"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:catfish-and-the-bottlemen",
-   "name": "Catfish and the Bottlemen",
-   "key": "catfish-and-the-bottlemen",
+   "id": "lollapalooza-chile-2017:the-helmets",
+   "name": "THE HELMETS",
+   "key": "the-helmets",
    "performers": [
-    "catfish-and-the-bottlemen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
+    "the-helmets"
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:gondwana",
-   "name": "Gondwana",
-   "key": "gondwana",
+   "id": "lollapalooza-chile-2017:meli-moyu",
+   "name": "Meli Moyu",
+   "key": "meli-moyu",
    "performers": [
-    "gondwana"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:liricistas",
-   "name": "Liricistas",
-   "key": "liricistas",
-   "performers": [
-    "liricistas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:itau-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:flume",
-   "name": "Flume",
-   "key": "flume",
-   "performers": [
-    "flume"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:melanie-martinez",
-   "name": "Melanie Martinez",
-   "key": "melanie-martinez",
-   "performers": [
-    "melanie-martinez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:m",
-   "name": "MØ",
-   "key": "m",
-   "performers": [
-    "m"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:vance-joy",
-   "name": "Vance Joy",
-   "key": "vance-joy",
-   "performers": [
-    "vance-joy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:tegan-and-sara",
-   "name": "Tegan and Sara",
-   "key": "tegan-and-sara",
-   "performers": [
-    "tegan-and-sara"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:chicago-toys",
-   "name": "Chicago Toys",
-   "key": "chicago-toys",
-   "performers": [
-    "chicago-toys"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:acer-windows-10-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
-   "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:nervo",
-   "name": "Nervo",
-   "key": "nervo",
-   "performers": [
-    "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:griz",
-   "name": "GRiZ",
-   "key": "griz",
-   "performers": [
-    "griz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:vives-and-forero",
-   "name": "Vives&Forero",
-   "key": "vives-and-forero",
-   "performers": [
-    "vives-and-forero"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:rod-valdes",
-   "name": "Rod Valdés",
-   "key": "rod-valdes",
-   "performers": [
-    "rod-valdes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:mad-professor",
-   "name": "Mad Professor",
-   "key": "mad-professor",
-   "performers": [
-    "mad-professor"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:zaturno-ft-mc-piri",
-   "name": "Zaturno ft. MC Piri",
-   "key": "zaturno-ft-mc-piri",
-   "performers": [
-    "zaturno-ft-mc-piri"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:boraj",
-   "name": "Boraj",
-   "key": "boraj",
-   "performers": [
-    "boraj"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2017:temple-agents",
-   "name": "Temple Agents",
-   "key": "temple-agents",
-   "performers": [
-    "temple-agents"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "meli-moyu"
    ]
   },
   {
@@ -845,12 +336,222 @@
    "key": "amahiro",
    "performers": [
     "amahiro"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:javiera-y-angel-parra",
+   "name": "Javiera y Ángel Parra",
+   "key": "javiera-y-angel-parra",
+   "performers": [
+    "javiera-y-angel-parra"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:beatriz-pichi-malen",
+   "name": "Beatriz Pichi Malen",
+   "key": "beatriz-pichi-malen",
+   "performers": [
+    "beatriz-pichi-malen"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:alex-anwandter",
+   "name": "Álex Anwandter",
+   "key": "alex-anwandter",
+   "performers": [
+    "alex-anwandter"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:two-door-cinema-club",
+   "name": "Two Door Cinema Club",
+   "key": "two-door-cinema-club",
+   "performers": [
+    "two-door-cinema-club"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
+   "performers": [
+    "the-strokes"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:we-are-the-grand",
+   "name": "We Are the Grand",
+   "key": "we-are-the-grand",
+   "performers": [
+    "we-are-the-grand"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:rootz-hifi-and-macky-banton",
+   "name": "Rootz HiFi & Macky Banton",
+   "key": "rootz-hifi-and-macky-banton",
+   "performers": [
+    "rootz-hifi-and-macky-banton"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:jimmy-eat-world",
+   "name": "Jimmy Eat World",
+   "key": "jimmy-eat-world",
+   "performers": [
+    "jimmy-eat-world"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:catfish-and-the-bottlemen",
+   "name": "Catfish and the Bottlemen",
+   "key": "catfish-and-the-bottlemen",
+   "performers": [
+    "catfish-and-the-bottlemen"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:duran-duran",
+   "name": "Duran Duran",
+   "key": "duran-duran",
+   "performers": [
+    "duran-duran"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:liricistas",
+   "name": "Liricistas",
+   "key": "liricistas",
+   "performers": [
+    "liricistas"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:gondwana",
+   "name": "Gondwana",
+   "key": "gondwana",
+   "performers": [
+    "gondwana"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:the-weeknd",
+   "name": "The Weeknd",
+   "key": "the-weeknd",
+   "performers": [
+    "the-weeknd"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:m",
+   "name": "MØ",
+   "key": "m",
+   "performers": [
+    "m"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:melanie-martinez",
+   "name": "Melanie Martinez",
+   "key": "melanie-martinez",
+   "performers": [
+    "melanie-martinez"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:vance-joy",
+   "name": "Vance Joy",
+   "key": "vance-joy",
+   "performers": [
+    "vance-joy"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:tegan-and-sara",
+   "name": "Tegan and Sara",
+   "key": "tegan-and-sara",
+   "performers": [
+    "tegan-and-sara"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:chicago-toys",
+   "name": "Chicago Toys",
+   "key": "chicago-toys",
+   "performers": [
+    "chicago-toys"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:flume",
+   "name": "Flume",
+   "key": "flume",
+   "performers": [
+    "flume"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
+   "performers": [
+    "oliver-heldens"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:griz",
+   "name": "GRiZ",
+   "key": "griz",
+   "performers": [
+    "griz"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:vives-and-forero",
+   "name": "Vives&Forero",
+   "key": "vives-and-forero",
+   "performers": [
+    "vives-and-forero"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:rod-valdes",
+   "name": "Rod Valdés",
+   "key": "rod-valdes",
+   "performers": [
+    "rod-valdes"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:boraj",
+   "name": "BORAJ",
+   "key": "boraj",
+   "performers": [
+    "boraj"
    ]
   },
   {
@@ -859,26 +560,30 @@
    "key": "enrique-icka",
    "performers": [
     "enrique-icka"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2017:mariel-mariel",
-   "name": "Mariel Mariel",
-   "key": "mariel-mariel",
+   "id": "lollapalooza-chile-2017:mad-professor",
+   "name": "Mad Professor",
+   "key": "mad-professor",
    "performers": [
-    "mariel-mariel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+    "mad-professor"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:zaturno-feat-mc-piri",
+   "name": "Zaturno feat. MC Piri",
+   "key": "zaturno-feat-mc-piri",
+   "performers": [
+    "zaturno-feat-mc-piri"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:temple-agents",
+   "name": "Temple Agents",
+   "key": "temple-agents",
+   "performers": [
+    "temple-agents"
    ]
   },
   {
@@ -887,39 +592,731 @@
    "key": "tus-amigos-nuevos",
    "performers": [
     "tus-amigos-nuevos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2017:lotus-stage"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:mariel-mariel",
+   "name": "Mariel Mariel",
+   "key": "mariel-mariel",
+   "performers": [
+    "mariel-mariel"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:el-barco-volador",
+   "name": "EL BARCO VOLADOR",
+   "key": "el-barco-volador",
+   "performers": [
+    "el-barco-volador"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:mazapan-y-nerven-and-zellen",
+   "name": "MAZAPÁN Y NERVEN&ZELLEN",
+   "key": "mazapan-y-nerven-and-zellen",
+   "performers": [
+    "mazapan-y-nerven-and-zellen"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:piececitos-en-concierto",
+   "name": "PIECECITOS EN CONCIERTO",
+   "key": "piececitos-en-concierto",
+   "performers": [
+    "piececitos-en-concierto"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:subhira",
+   "name": "Subhira",
+   "key": "subhira",
+   "performers": [
+    "subhira"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:voces-del-desierto",
+   "name": "Voces del Desierto",
+   "key": "voces-del-desierto",
+   "performers": [
+    "voces-del-desierto"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:shaiva-tabdar",
+   "name": "Shaiva Tabdar",
+   "key": "shaiva-tabdar",
+   "performers": [
+    "shaiva-tabdar"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2017:natalia-contesse",
+   "name": "Natalia Contesse",
+   "key": "natalia-contesse",
+   "performers": [
+    "natalia-contesse"
    ]
   }
  ],
- "sets": [],
- "provenance": {
-  "extractionMethod": "unofficial_lineup",
-  "unofficial": true,
-  "source": {
-   "kind": "wikipedia",
-   "site": "es.wikipedia.org",
-   "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2017",
-   "title": "Lollapalooza Chile 2017",
-   "publisher": "Wikipedia (Spanish)",
-   "published": "2026-07-28",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "full",
-   "sha256": "f8561eca95fb1c3e0f378e19a4a410aa0e0f19ea0cba59f6b5fea78ceace446f",
-   "bytes": 2804
+ "sets": [
+  {
+   "id": "lollapalooza-chile-2017:d1:vtr-stage:1330:la-pozze-latina",
+   "artistId": "lollapalooza-chile-2017:la-pozze-latina",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": "13:30",
+   "end": "14:15"
   },
+  {
+   "id": "lollapalooza-chile-2017:d1:vtr-stage:1515:lucybell",
+   "artistId": "lollapalooza-chile-2017:lucybell",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:vtr-stage:1715:cage-the-elephant",
+   "artistId": "lollapalooza-chile-2017:cage-the-elephant",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:vtr-stage:1915:rancid",
+   "artistId": "lollapalooza-chile-2017:rancid",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:vtr-stage:2130:metallica",
+   "artistId": "lollapalooza-chile-2017:metallica",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:itau-stage:1245:villa-carino",
+   "artistId": "lollapalooza-chile-2017:villa-carino",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:itau-stage:1415:weichafe",
+   "artistId": "lollapalooza-chile-2017:weichafe",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:itau-stage:1615:glass-animals",
+   "artistId": "lollapalooza-chile-2017:glass-animals",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:itau-stage:1815:the-1975",
+   "artistId": "lollapalooza-chile-2017:the-1975",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:itau-stage:2015:the-xx",
+   "artistId": "lollapalooza-chile-2017:the-xx",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:acer-windows-10-stage:1230:prehistoricos",
+   "artistId": "lollapalooza-chile-2017:prehistoricos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:acer-windows-10-stage:1400:newen-afrobeat",
+   "artistId": "lollapalooza-chile-2017:newen-afrobeat",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:acer-windows-10-stage:1530:silversun-pickups",
+   "artistId": "lollapalooza-chile-2017:silversun-pickups",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:acer-windows-10-stage:1715:bomba-estereo",
+   "artistId": "lollapalooza-chile-2017:bomba-estereo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:acer-windows-10-stage:1900:tove-lo",
+   "artistId": "lollapalooza-chile-2017:tove-lo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:acer-windows-10-stage:2100:g-eazy",
+   "artistId": "lollapalooza-chile-2017:g-eazy",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:1415:roman-and-castro",
+   "artistId": "lollapalooza-chile-2017:roman-and-castro",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:1530:alok",
+   "artistId": "lollapalooza-chile-2017:alok",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:1645:dj-who",
+   "artistId": "lollapalooza-chile-2017:dj-who",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:1800:don-diablo",
+   "artistId": "lollapalooza-chile-2017:don-diablo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:1915:tchami",
+   "artistId": "lollapalooza-chile-2017:tchami",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:2030:marshmello",
+   "artistId": "lollapalooza-chile-2017:marshmello",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:2200:diplo",
+   "artistId": "lollapalooza-chile-2017:diplo",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:1300:me-llamo-sebastian",
+   "artistId": "lollapalooza-chile-2017:me-llamo-sebastian",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:1415:rey-puesto",
+   "artistId": "lollapalooza-chile-2017:rey-puesto",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:1530:8-monkys",
+   "artistId": "lollapalooza-chile-2017:8-monkys",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:1645:paz-court-y-la-orquesta-florida",
+   "artistId": "lollapalooza-chile-2017:paz-court-y-la-orquesta-florida",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:1800:dr-vena",
+   "artistId": "lollapalooza-chile-2017:dr-vena",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:1915:crisalida",
+   "artistId": "lollapalooza-chile-2017:crisalida",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:lotus-stage:2030:lopez",
+   "artistId": "lollapalooza-chile-2017:lopez",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:kidzapalooza-stage:1300:de-tu-cuna-a-tu-tumba",
+   "artistId": "lollapalooza-chile-2017:de-tu-cuna-a-tu-tumba",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:kidzapalooza-stage:1430:secret-show",
+   "artistId": "lollapalooza-chile-2017:secret-show",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:kidzapalooza-stage:1600:sophi-lira",
+   "artistId": "lollapalooza-chile-2017:sophi-lira",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:kidzapalooza-stage:1730:the-helmets",
+   "artistId": "lollapalooza-chile-2017:the-helmets",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:aldea-verde-stage:1300:meli-moyu",
+   "artistId": "lollapalooza-chile-2017:meli-moyu",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:aldea-verde-stage:1445:amahiro",
+   "artistId": "lollapalooza-chile-2017:amahiro",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:aldea-verde-stage:1615:javiera-y-angel-parra",
+   "artistId": "lollapalooza-chile-2017:javiera-y-angel-parra",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d1:aldea-verde-stage:1730:beatriz-pichi-malen",
+   "artistId": "lollapalooza-chile-2017:beatriz-pichi-malen",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:vtr-stage:untimed:alex-anwandter",
+   "artistId": "lollapalooza-chile-2017:alex-anwandter",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:vtr-stage:untimed:two-door-cinema-club",
+   "artistId": "lollapalooza-chile-2017:two-door-cinema-club",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:vtr-stage:untimed:the-strokes",
+   "artistId": "lollapalooza-chile-2017:the-strokes",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:vtr-stage:untimed:we-are-the-grand",
+   "artistId": "lollapalooza-chile-2017:we-are-the-grand",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:vtr-stage:untimed:rootz-hifi-and-macky-banton",
+   "artistId": "lollapalooza-chile-2017:rootz-hifi-and-macky-banton",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:vtr-stage:untimed:jimmy-eat-world",
+   "artistId": "lollapalooza-chile-2017:jimmy-eat-world",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:vtr-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:itau-stage:untimed:catfish-and-the-bottlemen",
+   "artistId": "lollapalooza-chile-2017:catfish-and-the-bottlemen",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:itau-stage:untimed:duran-duran",
+   "artistId": "lollapalooza-chile-2017:duran-duran",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:itau-stage:untimed:liricistas",
+   "artistId": "lollapalooza-chile-2017:liricistas",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:itau-stage:untimed:gondwana",
+   "artistId": "lollapalooza-chile-2017:gondwana",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:itau-stage:untimed:the-weeknd",
+   "artistId": "lollapalooza-chile-2017:the-weeknd",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:itau-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:acer-windows-10-stage:untimed:m",
+   "artistId": "lollapalooza-chile-2017:m",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:acer-windows-10-stage:untimed:melanie-martinez",
+   "artistId": "lollapalooza-chile-2017:melanie-martinez",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:acer-windows-10-stage:untimed:vance-joy",
+   "artistId": "lollapalooza-chile-2017:vance-joy",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:acer-windows-10-stage:untimed:tegan-and-sara",
+   "artistId": "lollapalooza-chile-2017:tegan-and-sara",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:acer-windows-10-stage:untimed:chicago-toys",
+   "artistId": "lollapalooza-chile-2017:chicago-toys",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:acer-windows-10-stage:untimed:flume",
+   "artistId": "lollapalooza-chile-2017:flume",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:acer-windows-10-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:nervo",
+   "artistId": "lollapalooza-chile-2017:nervo",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:oliver-heldens",
+   "artistId": "lollapalooza-chile-2017:oliver-heldens",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:borgore",
+   "artistId": "lollapalooza-chile-2017:borgore",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:martin-garrix",
+   "artistId": "lollapalooza-chile-2017:martin-garrix",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:griz",
+   "artistId": "lollapalooza-chile-2017:griz",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:vives-and-forero",
+   "artistId": "lollapalooza-chile-2017:vives-and-forero",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:rod-valdes",
+   "artistId": "lollapalooza-chile-2017:rod-valdes",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:perry-s-stage-by-vtr",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:amahiro",
+   "artistId": "lollapalooza-chile-2017:amahiro",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:boraj",
+   "artistId": "lollapalooza-chile-2017:boraj",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:enrique-icka",
+   "artistId": "lollapalooza-chile-2017:enrique-icka",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:mad-professor",
+   "artistId": "lollapalooza-chile-2017:mad-professor",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:zaturno-feat-mc-piri",
+   "artistId": "lollapalooza-chile-2017:zaturno-feat-mc-piri",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:temple-agents",
+   "artistId": "lollapalooza-chile-2017:temple-agents",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:tus-amigos-nuevos",
+   "artistId": "lollapalooza-chile-2017:tus-amigos-nuevos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:mariel-mariel",
+   "artistId": "lollapalooza-chile-2017:mariel-mariel",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:lotus-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:kidzapalooza-stage:untimed:el-barco-volador",
+   "artistId": "lollapalooza-chile-2017:el-barco-volador",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:kidzapalooza-stage:untimed:mazapan-y-nerven-and-zellen",
+   "artistId": "lollapalooza-chile-2017:mazapan-y-nerven-and-zellen",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:kidzapalooza-stage:untimed:piececitos-en-concierto",
+   "artistId": "lollapalooza-chile-2017:piececitos-en-concierto",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:kidzapalooza-stage:untimed:secret-show",
+   "artistId": "lollapalooza-chile-2017:secret-show",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:kidzapalooza-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:aldea-verde-stage:untimed:subhira",
+   "artistId": "lollapalooza-chile-2017:subhira",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:aldea-verde-stage:untimed:voces-del-desierto",
+   "artistId": "lollapalooza-chile-2017:voces-del-desierto",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:aldea-verde-stage:untimed:shaiva-tabdar",
+   "artistId": "lollapalooza-chile-2017:shaiva-tabdar",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": null,
+   "end": null
+  },
+  {
+   "id": "lollapalooza-chile-2017:d2:aldea-verde-stage:untimed:natalia-contesse",
+   "artistId": "lollapalooza-chile-2017:natalia-contesse",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2017:aldea-verde-stage",
+   "start": null,
+   "end": null
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "official_sources",
+  "official": "https://www.lollapaloozacl.com/",
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://es.wikipedia.org/wiki/Lollapalooza_Chile_2017",
-    "fetchedAt": "2026-12-02",
-    "sha256": "f8561eca95fb1c3e0f378e19a4a410aa0e0f19ea0cba59f6b5fea78ceace446f"
+    "day": 1,
+    "kind": "page",
+    "archivedUrl": "https://web.archive.org/web/20170331131922/https://www.lollapaloozacl.com/horario/",
+    "captureTimestamp": "20170331131922",
+    "printed": "Sábado Abr 1st",
+    "sha256": "5277663da6326acc533e558e9b41a81dc5d91775ef0204ff92ec87d6b586d77c",
+    "rows": 38
+   },
+   {
+    "day": 2,
+    "kind": "page",
+    "archivedUrl": "https://web.archive.org/web/20170331131922/https://www.lollapaloozacl.com/horario/",
+    "captureTimestamp": "20170331131922",
+    "printed": "Domingo Abr 2nd",
+    "sha256": "5277663da6326acc533e558e9b41a81dc5d91775ef0204ff92ec87d6b586d77c",
+    "rows": 40
    }
   ]
- }
+ },
+ "notes": [
+  {
+   "asOf": "2026-12-25",
+   "days": [
+    2
+   ],
+   "text": "The official schedule prints one Sunday set as \"12:00-12:00\" (Rootz HiFi & Macky Banton), so Sunday's set times cannot be confirmed from the page. The lineup is as that page printed it.",
+   "source": "https://web.archive.org/web/20170331131922/https://www.lollapaloozacl.com/horario/"
+  }
+ ]
 }
