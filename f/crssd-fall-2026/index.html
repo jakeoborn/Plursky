@@ -67,6 +67,10 @@
             background-image:linear-gradient(rgba(26,24,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(26,24,20,.07) 1px, transparent 1px);
             background-size:24px 24px; box-shadow:6px 6px 0 var(--fest); margin-right:6px; }
   .poster-art { position:relative; min-height:220px; overflow:hidden; border-bottom:2px solid var(--cream-ink); }
+  /* A post waiting to be loaded is one line, not a box. */
+  .embed-tap { display:grid; grid-template-columns:1fr auto; align-items:center; gap:4px 14px; padding:0; background:none; border:0; border-radius:0; min-height:0; }
+  .embed-tap .embed-what { margin:0; font:800 18px/1.2 var(--f-title); letter-spacing:-.015em; } .embed-tap .embed-load { margin:0; } .embed-tap .embed-tap-note { grid-column:1/-1; margin:2px 0 0; font-size:12.5px; }
+  .embed-x, .embed-ig { padding:16px 0 14px; border-top:1px solid var(--line); }
   .poster-art .sun { position:absolute; width:190px; height:190px; right:18%; top:18px; border-radius:50%;
                      background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 50%, var(--coral)));
                      -webkit-mask:linear-gradient(#000 52%, transparent 52% 57%, #000 57% 65%, transparent 65% 71%, #000 71% 80%, transparent 80% 87%, #000 87%);
