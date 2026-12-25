@@ -2,7 +2,8 @@
 // VELD MUSIC FESTIVAL 2027 — Downsview Park, Toronto
 // Fri Jul 30 – Sun Aug 1, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx
+// LINEUP ONLY, OPEN (available + scheduleTBA) on Jake's word, 2026-12-24:
+// add each announced 2027 lineup "and show it in the app". Was a gated preview in data.jsx
 // (added 2026-11-27). The billings are official; days, stages, set times,
 // hours and a 2027 map are NOT published and none are invented below.
 // Switching it on in the app is a flip: its own PR, on Jake's word
@@ -130,7 +131,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["veld-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#22d3ee", emoji: "🍁", region: "North America" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#22d3ee", emoji: "🍁", region: "North America" },
   };
 })();
