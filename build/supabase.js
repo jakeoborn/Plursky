@@ -204,6 +204,8 @@ async function sbDeleteAccount() {
       localStorage.removeItem("spotify_token");
       localStorage.removeItem("spotify_refresh_token");
       localStorage.removeItem("spotify_expires");
+      for (var fid of Object.keys(_readLocalSaved())) localStorage.removeItem(`${fid}_saved_v1`);
+      for (var k of ["artist_notes_v1", "plursky_saved_at_v1", "plursky_removed_at_v1", "plursky_cloud_user_v1"]) localStorage.removeItem(k);
     } catch {}
     return {
       error: null
@@ -2345,7 +2347,8 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
       body
     });
     return {
-      error: error?.message || null
+      error: error?.message || null,
+      refused: /^(22|23|42)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -2362,10 +2365,14 @@ async function sbOutboxDrain() {
     for (var e of list) {
       if (e.type !== "crew_msg") continue;
       var {
-        error
+        error,
+        refused
       } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
       if (!error) {
         sbOutboxRemove(e.id);
+      } else if (refused) {
+        sbOutboxRemove(e.id);
+        window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
       } else {
         sbOutboxBumpAttempts(e.id);
         break;
@@ -2411,8 +2418,13 @@ async function sbCrewSendMessage(code, pid, name, body) {
     };
   }
   var {
-    error
+    error,
+    refused
   } = await _sbCrewInsertRaw(code, pid, name, trimmed);
+  if (refused) return {
+    error,
+    queued: false
+  };
   if (error) {
     sbOutboxAdd({
       type: "crew_msg",

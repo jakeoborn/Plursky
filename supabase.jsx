@@ -391,6 +391,10 @@ async function sbDeleteAccount() {
       localStorage.removeItem("spotify_token");
       localStorage.removeItem("spotify_refresh_token");
       localStorage.removeItem("spotify_expires");
+      // "Removes your saved sets, notes, and sign-in" covers this phone too, for
+      // every festival. Left here, they would go up to the next account.
+      for (const fid of Object.keys(_readLocalSaved())) localStorage.removeItem(`${fid}_saved_v1`);
+      for (const k of ["artist_notes_v1", "plursky_saved_at_v1", "plursky_removed_at_v1", "plursky_cloud_user_v1"]) localStorage.removeItem(k);
     } catch {}
     return { error: null };
   } catch (e) {
@@ -2119,7 +2123,9 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     const { error } = await _sb.from("crew_messages").insert({
       crew_code: code, sender_pid: pid, sender_name: name || "Friend", body,
     });
-    return { error: error?.message || null };
+    // A database rule said no (bad value, no permission). Sending it again
+    // cannot help, unlike a lost connection, which has no such code.
+    return { error: error?.message || null, refused: /^(22|23|42)/.test(error?.code || "") };
   } catch (e) {
     return { error: e?.message || "network" };
   }
@@ -2133,9 +2139,12 @@ async function sbOutboxDrain() {
     const list = sbOutboxList();
     for (const e of list) {
       if (e.type !== "crew_msg") continue;
-      const { error } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+      const { error, refused } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
       if (!error) {
         sbOutboxRemove(e.id);
+      } else if (refused) {
+        sbOutboxRemove(e.id); // or it would hold up every message behind it
+        window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
       } else {
         sbOutboxBumpAttempts(e.id);
         // Stop on first failure — likely still offline. Try again later.
@@ -2168,7 +2177,8 @@ async function sbCrewSendMessage(code, pid, name, body) {
     sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
     return { error: null, queued: true };
   }
-  const { error } = await _sbCrewInsertRaw(code, pid, name, trimmed);
+  const { error, refused } = await _sbCrewInsertRaw(code, pid, name, trimmed);
+  if (refused) return { error, queued: false };
   if (error) {
     // Network blip / offline / Supabase outage — persist for retry. Tell
     // the caller this was queued (not a true permanent failure) so the
