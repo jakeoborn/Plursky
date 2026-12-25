@@ -58,6 +58,16 @@
       const verifier =
         localStorage.getItem("spotify_pkce_verifier") ||
         sessionStorage.getItem("spotify_pkce_verifier");
+      // Started by one account, back after another signed in on this device in
+      // a second tab: this Spotify is not theirs, so nothing is kept.
+      const starter = sessionStorage.getItem("spotify_pkce_owner");
+      if (starter !== null && starter !== (localStorage.getItem("plursky_cloud_user_v1") || "")) {
+        sessionStorage.removeItem("spotify_pkce_verifier"); sessionStorage.removeItem("spotify_pkce_owner");
+        label.innerHTML = '<span class="error">NOT CONNECTED</span>';
+        msg.textContent = "The account on this device changed. Connect Spotify again from the app.";
+        setTimeout(() => window.location.href = "/", 4500);
+        return;
+      }
       if (!verifier) {
         label.innerHTML = '<span class="error">SESSION LOST</span>';
         msg.innerHTML = "If you connected from the installed app, " +
