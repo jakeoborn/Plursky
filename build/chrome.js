@@ -1377,11 +1377,14 @@ function _duoInitials(name) {
   var pick = kept.slice(0, 2);
   return pick.map(w => w.match(/[A-Za-z0-9]/)[0].toUpperCase()).join("") || "?";
 }
-var _NIGHT_TINTS = ["#E0559B", "#9A7BF0", "#F08A4B", "#3FC2AC", "#5B9BEE", "#EBB840"];
-function _nightTint(name) {
-  var h = 0;
-  for (var c of String(name || "")) h = h * 31 + c.codePointAt(0) >>> 0;
-  return _NIGHT_TINTS[h % _NIGHT_TINTS.length];
+function _duoFaceAccent() {
+  try {
+    var id = typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id;
+    var e = id && (typeof FESTIVALS_REGISTRY !== "undefined" ? FESTIVALS_REGISTRY : []).find(f => f && f.config && f.config.id === id);
+    return e && /^#[0-9a-f]{6}$/i.test(e.accent || "") ? e.accent : null;
+  } catch {
+    return null;
+  }
 }
 function DuoFace({
   name,
@@ -1400,8 +1403,8 @@ function DuoFace({
     "data-face": name,
     "data-photo-source": photo ? rec?.source || "" : "initials",
     style: {
-      ...(!photo ? {
-        "--face-acc": _nightTint(name)
+      ...(!photo && _duoFaceAccent() ? {
+        "--face-acc": _duoFaceAccent()
       } : {}),
       ...(size ? {
         width: size,

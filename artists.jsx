@@ -90,7 +90,7 @@ function _artSecond(a) {
 function _ArtFace({ name, size = 40 }) {
   const rec = typeof getPermanentArtistImage === "function" ? getPermanentArtistImage(name) : null;
   return (
-    <span className="duo-av" aria-hidden="true" data-photo-source={rec ? rec.source : "initials"} style={{ ...(rec ? {} : { "--face-acc": _nightTint(name) }), width: size, height: size, fontSize: Math.round(size * 0.32) }}>
+    <span className="duo-av" aria-hidden="true" style={{ width: size, height: size, fontSize: Math.round(size * 0.32) }}>
       {rec ? <img src={rec.url} alt="" style={artistFaceStyle(rec)} /> : _duoInitials(name)}
     </span>
   );
