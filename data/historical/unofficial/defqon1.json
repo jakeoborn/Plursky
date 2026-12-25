@@ -262,28 +262,6 @@
       "why": "Not a set on these stages: \"DEFQON.1 LEGENDS\" is printed across eight side stages for the Sunday hours they close while the Legends show runs on Red (the show itself is not printed), and \"Contest Winner\" names no performer."
     }
   },
-  "defqon1-2016": {
-    "festivalId": "defqon1",
-    "name": "Defqon.1 2016",
-    "year": 2016,
-    "timezone": "Europe/Amsterdam",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "dates": [
-      [
-        "2016-06-24",
-        "Friday"
-      ],
-      [
-        "2016-06-25",
-        "Saturday"
-      ],
-      [
-        "2016-06-26",
-        "Sunday"
-      ]
-    ]
-  },
   "defqon1-2012": {
     "festivalId": "defqon1",
     "name": "Defqon.1 2012",

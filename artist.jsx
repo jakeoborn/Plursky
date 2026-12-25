@@ -1092,7 +1092,8 @@ function ArtistScreen({ state, setState }) {
   const handleNote = (text) => {
     setNote(text);
     const notes = _getArtistNotes();
-    if (text.trim()) notes[a.id] = text; else delete notes[a.id];
+    if (text.trim()) { notes[a.id] = text; window.sbMarkSaved?.("note:" + a.id); }
+    else { delete notes[a.id]; window.sbMarkRemoved?.("note:" + a.id); }
     try { localStorage.setItem(ARTIST_NOTES_KEY, JSON.stringify(notes)); } catch {}
     // Notes are the other hand-written store, and they had no sync trigger of
     // their own: app.jsx's auto-push only re-runs when the SAVED LIST changes,

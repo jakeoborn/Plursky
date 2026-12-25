@@ -5909,11 +5909,15 @@ function RealMap({
       seenIds.add(f.id);
       const { lat, lng } = ll;
       const seen = formatLastSeen(f.ts);
-      const initial = (f.name?.[0] || "?").toUpperCase();
+      // Name and colour arrive from the friend's own device, so neither may
+      // reach the marker as markup.
+      const text = (v) => String(v).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+      const color = /^#[0-9a-f]{3,8}$/i.test(f.color) ? f.color : _presColor(f.id);
+      const initial = text((f.name?.[0] || "?").toUpperCase());
       // Signature changes when display-affecting fields change — avoid
       // re-rendering DOM when only position changes (positions update via
       // setLngLat on the same element).
-      const sig = `${initial}|${f.color}|${seen.color}|${seen.freshness}|${seen.label}|${f.name}`;
+      const sig = `${initial}|${color}|${seen.color}|${seen.freshness}|${seen.label}|${f.name}`;
 
       let entry = live[f.id];
       if (!entry) {
@@ -5924,8 +5928,8 @@ function RealMap({
       }
       if (entry.sig !== sig) {
         entry.wrap.innerHTML =
-          `<div style="width:30px;height:30px;border-radius:999px;background:${f.color};` +
-          `border:2px solid rgba(255,255,255,0.95);box-shadow:0 3px 12px ${f.color}aa,0 0 0 1px rgba(0,0,0,0.4);` +
+          `<div style="width:30px;height:30px;border-radius:999px;background:${color};` +
+          `border:2px solid rgba(255,255,255,0.95);box-shadow:0 3px 12px ${color}aa,0 0 0 1px rgba(0,0,0,0.4);` +
           `display:flex;align-items:center;justify-content:center;color:#fff;` +
           `font-family:'Instrument Serif',serif;font-size:17px;line-height:1;` +
           `opacity:${seen.freshness === "cold" ? 0.78 : 1};">${initial}</div>` +
@@ -5937,7 +5941,7 @@ function RealMap({
           `font-weight:700;white-space:nowrap;">` +
           `<span style="width:5px;height:5px;border-radius:5px;background:${seen.color};` +
           `${seen.freshness === "fresh" ? "animation:pulse 1.6s infinite;" : ""}"></span>` +
-          `${f.name.toUpperCase()}${seen.label && seen.freshness !== "fresh" ? ` · ${seen.label}` : ""}` +
+          `${text(String(f.name || "Friend").toUpperCase())}${seen.label && seen.freshness !== "fresh" ? ` · ${seen.label}` : ""}` +
           `</div>`;
         entry.sig = sig;
       }
@@ -7748,10 +7752,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           const toggleSaveSet = (e) => {
             e.stopPropagation();
             if (!state || !setState) return;
-            const next = isSaved
-              ? state.saved.filter(id => id !== s.id)
-              : [...state.saved, s.id];
-            setState({ ...state, saved: next });
+            setState(st => ({ ...st, saved: isSaved ? st.saved.filter(id => id !== s.id) : [...new Set([...st.saved, s.id])] }));
           };
           return (
             <div key={s.id} onClick={() => onOpenArtist(s.id)}

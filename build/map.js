@@ -7645,8 +7645,10 @@ function RealMap({
         lng
       } = ll;
       var seen = formatLastSeen(f.ts);
-      var initial = (f.name?.[0] || "?").toUpperCase();
-      var sig = `${initial}|${f.color}|${seen.color}|${seen.freshness}|${seen.label}|${f.name}`;
+      var text = v => String(v).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+      var color = /^#[0-9a-f]{3,8}$/i.test(f.color) ? f.color : _presColor(f.id);
+      var initial = text((f.name?.[0] || "?").toUpperCase());
+      var sig = `${initial}|${color}|${seen.color}|${seen.freshness}|${seen.label}|${f.name}`;
       var entry = live[f.id];
       if (!entry) {
         var wrap = document.createElement("div");
@@ -7662,7 +7664,7 @@ function RealMap({
         live[f.id] = entry;
       }
       if (entry.sig !== sig) {
-        entry.wrap.innerHTML = `<div style="width:30px;height:30px;border-radius:999px;background:${f.color};` + `border:2px solid rgba(255,255,255,0.95);box-shadow:0 3px 12px ${f.color}aa,0 0 0 1px rgba(0,0,0,0.4);` + `display:flex;align-items:center;justify-content:center;color:#fff;` + `font-family:'Instrument Serif',serif;font-size:17px;line-height:1;` + `opacity:${seen.freshness === "cold" ? 0.78 : 1};">${initial}</div>` + `<div style="display:flex;align-items:center;gap:4px;` + `background:rgba(6,4,18,0.86);color:#fff;` + `border:1px solid rgba(255,255,255,0.18);` + `padding:2px 7px;border-radius:999px;` + `font-family:'Geist Mono',monospace;font-size:8px;letter-spacing:1.1px;` + `font-weight:700;white-space:nowrap;">` + `<span style="width:5px;height:5px;border-radius:5px;background:${seen.color};` + `${seen.freshness === "fresh" ? "animation:pulse 1.6s infinite;" : ""}"></span>` + `${f.name.toUpperCase()}${seen.label && seen.freshness !== "fresh" ? ` · ${seen.label}` : ""}` + `</div>`;
+        entry.wrap.innerHTML = `<div style="width:30px;height:30px;border-radius:999px;background:${color};` + `border:2px solid rgba(255,255,255,0.95);box-shadow:0 3px 12px ${color}aa,0 0 0 1px rgba(0,0,0,0.4);` + `display:flex;align-items:center;justify-content:center;color:#fff;` + `font-family:'Instrument Serif',serif;font-size:17px;line-height:1;` + `opacity:${seen.freshness === "cold" ? 0.78 : 1};">${initial}</div>` + `<div style="display:flex;align-items:center;gap:4px;` + `background:rgba(6,4,18,0.86);color:#fff;` + `border:1px solid rgba(255,255,255,0.18);` + `padding:2px 7px;border-radius:999px;` + `font-family:'Geist Mono',monospace;font-size:8px;letter-spacing:1.1px;` + `font-weight:700;white-space:nowrap;">` + `<span style="width:5px;height:5px;border-radius:5px;background:${seen.color};` + `${seen.freshness === "fresh" ? "animation:pulse 1.6s infinite;" : ""}"></span>` + `${text(String(f.name || "Friend").toUpperCase())}${seen.label && seen.freshness !== "fresh" ? ` · ${seen.label}` : ""}` + `</div>`;
         entry.sig = sig;
       }
       entry.marker.setLngLat([lng, lat]);
@@ -10628,11 +10630,10 @@ function StageLineupSheet({
     var toggleSaveSet = e => {
       e.stopPropagation();
       if (!state || !setState) return;
-      var next = isSaved ? state.saved.filter(id => id !== s.id) : [...state.saved, s.id];
-      setState({
-        ...state,
-        saved: next
-      });
+      setState(st => ({
+        ...st,
+        saved: isSaved ? st.saved.filter(id => id !== s.id) : [...new Set([...st.saved, s.id])]
+      }));
     };
     return React.createElement("div", {
       key: s.id,

@@ -98,7 +98,9 @@
   const CONFIG = {
     id: "ubbi-dubbi-2027",
     lineupSource: { url: "https://ubbidubbifestival.com/lineup/", observedAt: "2026-11-23", official: true },
-    officialEvent: { website: "https://ubbidubbifestival.com/", observedAt: "2026-11-11" },
+    // Eventim's wl. pages open only with the organizer's own afflky key, as its
+    // site links them; without it the page says the event does not exist.
+    officialEvent: { website: "https://ubbidubbifestival.com/", tickets: "https://wl.eventim.us/event/Ubbi-Dubbi-2027/708224?afflky=DiscoDonniePresents", observedAt: "2026-12-24" },
     name: "Ubbi Dubbi 2027",
     shortName: "Ubbi Dubbi",
     brand: "Ubbi Dubbi",

@@ -760,6 +760,33 @@ const FESTIVALS_REGISTRY = [
     region:    "North America",
   },
   {
+    // ── EDC Thailand 2027 — Rhythm Park, Phuket ──
+    // Added 2026-12-24 as a gated preview. SOURCE thailand.edc.com/en/, read
+    // 2026-12-24: the page title is "EDC Thailand | December 17+18+19, 2027 |
+    // Rhythm Park" and the page says "EDC Thailand returns in 2027", with an
+    // info sign-up. LINEUP NOT ANNOUNCED: the site's lineup and set-times
+    // pages still answer for 2026, and that lineup is never reused here.
+    // Tickets, stages, map and hours are not loaded either.
+    config: {
+      id:        "edc-thailand-2027",
+      officialEvent: { website: "https://thailand.edc.com/en/", observedAt: "2026-12-24" },
+      name:      "EDC Thailand 2027",
+      shortName: "EDC Thailand",
+      brand:     "EDC",
+      tagline:   "Under the Electric Sky in Phuket",
+      location:  "Rhythm Park · Phuket, Thailand",
+      locationShort: "Rhythm Park",
+      dates:     "Dec 17–19, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://thailand.edc.com/en/", observedAt: "2026-12-24" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#2dd4bf",
+    emoji:     "🏝️",
+    region:    "Asia",
+  },
+  {
     // ── EDC Las Vegas 2027 — Las Vegas Motor Speedway, Las Vegas NV ──
     // Added 2026-11-16 as a gated preview (Jake's field-test target).
     // SOURCE lasvegas.edc.com, read 2026-11-16: two weekends, "Dusk" May

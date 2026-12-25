@@ -23,7 +23,7 @@ export function pageEligible(a, festivals) {
 // <meta name="robots" content="noindex, follow"> and stays out of
 // sitemap-artists.xml. This one number is the whole rule: 1 lists every page
 // again. It never changes which pages exist or what links to them.
-export const INDEX_MIN_EDITIONS = 5;
+export const INDEX_MIN_EDITIONS = 2;
 export function pageListed(a, festivals, min = INDEX_MIN_EDITIONS) {
   return pageEligible(a, festivals).ok && new Set(a.b.map(r => festivals[r[1]]?.id)).size >= min;
 }

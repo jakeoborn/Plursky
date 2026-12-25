@@ -14,6 +14,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "decadence-arizona-2026:daz-diego-us",
+  "printed": "DIEGO (US)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere, so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "edc-thailand-2026:edcth-siren-th",
   "printed": "Siren (TH)",
   "reason": "parenthetical is not a known set tag",
@@ -1216,6 +1223,20 @@
   "reason": "feat / with billing",
   "pending": true,
   "why": "Left as printed, one act: the \"&\" may join one act or two, and who is behind the \"ft\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "defqon1-2016:d1:black:2200:team-westside-the-darkraver-the-viper-luna-and-nosferatu",
+  "printed": "Team Westside (The Darkraver, The Viper, Luna & Nosferatu)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "defqon1-2016:d2:purple:1315:d-attack-dj-contest-winner",
+  "printed": "D-Attack (DJ Contest Winner)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
  },
  {
   "id": "defqon1-2017:d3:white:1645:mark-with-ak",
@@ -3540,6 +3561,13 @@
   "reason": "parenthetical is not a known set tag",
   "pending": true,
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "lollapalooza-chile-2017:d2:lotus-stage:untimed:zaturno-feat-mc-piri",
+  "printed": "Zaturno feat. MC Piri",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
   "id": "lollapalooza-chile-2022:d2:vtr:1845:cami-cl",
