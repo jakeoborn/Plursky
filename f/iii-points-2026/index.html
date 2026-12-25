@@ -314,9 +314,10 @@
      date, one button and the notice; nothing from Instagram or X is requested.
      The blockquote stays empty and hidden until the tap fills it. */
   section.watch blockquote.tap-embed { display:none; }
-  section.watch .embed-tap { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:6px 16px; align-items:center; border-top:1px solid var(--line-2,var(--line)); padding:16px 0 0; max-width:540px; box-sizing:border-box; }
+  section.watch .embed-tap { display:grid; gap:10px 16px; align-items:center; justify-items:start; border-top:1px solid var(--line-2,var(--line)); padding:16px 0 0; max-width:540px; box-sizing:border-box; }
   section.watch .embed-what { color:var(--ink); font-size:16px; line-height:1.35; font-weight:600; margin:0; text-wrap:balance; }
   section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; white-space:nowrap; cursor:pointer; }
+  @media (min-width:560px) { section.watch .embed-tap { grid-template-columns:minmax(0,1fr) auto; } }
   section.watch .embed-tap-note { grid-column:1/-1; color:var(--text-2); font-size:13px; margin:0; }
   section.watch figure.tapped .embed-tap { display:none; }
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }

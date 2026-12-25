@@ -1434,7 +1434,7 @@ function ArtistScreen({ state, setState }) {
           down (fitWords, chrome.jsx) instead of clipping; "UNDERWORLD" at 40px
           ran past the 320 hero. */}
       <div className="serif" data-fit-words data-fit-min="28" data-artist-hero-name data-artist-hero-label="name" style={{
-        fontSize: isB2B ? 34 : 52, fontWeight: 600, lineHeight: 1, letterSpacing: "-0.05em",
+        fontSize: a.name.length > 40 ? 30 : isB2B ? 34 : a.name.length > 24 ? 40 : 52, fontWeight: 600, lineHeight: 1, letterSpacing: "-0.05em",
       }}>{a.name}</div>
     </>
   );
@@ -1480,7 +1480,11 @@ function ArtistScreen({ state, setState }) {
         </div>
       ) : (
       <div className="media-scope" data-artist-hero={heroPhoto ? "photo" : "gradient"} data-photo-status={heroPhotoMachine.status} style={{
-        height: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300, position: "relative",
+        // The name is in flow, below the 76px the controls take: a very long
+        // billing makes the hero taller instead of running under them.
+        minHeight: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300, position: "relative",
+        boxSizing: "border-box", paddingTop: 84,
+        display: "flex", flexDirection: "column", justifyContent: "flex-end",
         overflow: "hidden",
         color: "var(--ink)",
       }}>
@@ -1520,7 +1524,7 @@ function ArtistScreen({ state, setState }) {
             improve legibility by darkening the scrim dimmed the text by the
             same amount — proven by painting the scrim solid green and
             watching the name go green with it. */}
-        <div style={{ position: "absolute", bottom: 16, left: 18, right: 18, zIndex: 3 }}>
+        <div style={{ position: "relative", padding: "0 18px 16px", minWidth: 0, zIndex: 3 }}>
           {heroNameInner(true)}
         </div>
       </div>

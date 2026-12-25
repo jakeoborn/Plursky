@@ -107,6 +107,44 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
   check(!v.loop && v.ended && v.paused && v.len <= 5, `the welcome film plays once and stays still (${JSON.stringify(v)})`);
   await ctx.close();
 }
+// On a phone, words never run under a button: the waiting posts on a festival
+// page, and the longest billings under the artist screen's top controls.
+for (const width of [320, 390]) {
+  const ctx = await browser.newContext({ viewport: { width, height: 800 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  await wireVendor(ctx);
+  await ctx.addInitScript(() => { if (location.protocol === 'http:') for (const [k, v] of Object.entries({ onboarded: 'v1', active_festival_id: 'summerfest-2026', active_festival_explicit: '1', plursky_landing_migrated_v1: '1', battery_saver_mode: 'off', cloud_nudge_seen: '1', ft_guide_seen: '1', notif_nudge_dismissed: '1', plursky_recap_seen_v1: '1', plursky_display_name: 'Sam' })) localStorage.setItem(k, v); });
+  const page = await ctx.newPage();
+  let posts = 0;
+  for (const id of fs.readdirSync(path.join(ROOT, 'f'))) {
+    const f = path.join(ROOT, 'f', id, 'index.html');
+    if (!fs.existsSync(f) || !fs.readFileSync(f, 'utf8').includes('class="embed-tap')) continue;
+    await page.goto(`${BASE}/f/${id}/`, { waitUntil: 'domcontentloaded' });
+    await page.evaluate(() => document.fonts.ready);
+    const r = await page.evaluate(() => {
+      let n = 0, hit = 0;
+      for (const x of document.querySelectorAll('.embed-tap')) {
+        const b = x.querySelector('button')?.getBoundingClientRect(); if (!b || !b.height) continue;
+        n++; const w = document.createTreeWalker(x, NodeFilter.SHOW_TEXT); let over = false;
+        while (w.nextNode()) { const t = w.currentNode; if (!t.data.trim() || t.parentElement.closest('button')) continue; const g = document.createRange(); g.selectNodeContents(t); for (const q of g.getClientRects()) if (Math.min(q.right, b.right) - Math.max(q.left, b.left) > 1 && Math.min(q.bottom, b.bottom) - Math.max(q.top, b.top) > 1) over = true; }
+        if (over) hit++;
+      }
+      return { n, hit };
+    });
+    posts += r.n; check(r.hit === 0, `${width} /f/${id}/ keeps its post text clear of the button (${r.hit} of ${r.n} run under it)`);
+  }
+  check(posts >= 10, `${width} finds waiting posts to check (${posts})`);
+  await page.goto(`${BASE}/index.html?tab=lineup`, { waitUntil: 'domcontentloaded' });
+  await page.waitForFunction(() => window.ARTISTS && ARTISTS.length > 50, null, { timeout: 60000 });
+  const ids = await page.evaluate(() => [...ARTISTS].sort((a, b) => b.name.length - a.name.length).slice(0, 4).map(a => a.id));
+  for (const id of ids) {
+    await page.goto(`${BASE}/index.html?tab=lineup&artist=${encodeURIComponent(id)}`, { waitUntil: 'domcontentloaded' });
+    await page.waitForSelector('[data-artist-hero-name]', { timeout: 60000 }); await page.waitForTimeout(500);
+    const h = await page.evaluate(() => { const n = document.querySelector('[data-artist-hero-name]'), e = document.querySelector('[data-artist-hero-eyebrow]'), k = document.querySelector('[data-artist-hero-label="back"]'); return { name: n.textContent, top: Math.min(n.getBoundingClientRect().top, e ? e.getBoundingClientRect().top : 1e9), back: k.getBoundingClientRect().bottom }; });
+    check(h.top >= h.back, `${width} "${h.name}" stays below the Back button (${Math.round(h.top)} vs ${Math.round(h.back)})`);
+  }
+  await ctx.close();
+}
+
 await browser.close(); server.close();
 if (bad) { console.log(`✗ night pages: ${bad} problem(s)`); process.exit(1); }
 console.log(`  ✓ night pages: ${lines} lines of text read clearly on ${PAGES.length} pages at 4 sizes`);

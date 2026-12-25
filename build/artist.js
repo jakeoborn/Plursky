@@ -1719,7 +1719,7 @@ function ArtistScreen({
     "data-artist-hero-name": true,
     "data-artist-hero-label": "name",
     style: {
-      fontSize: isB2B ? 34 : 52,
+      fontSize: a.name.length > 40 ? 30 : isB2B ? 34 : a.name.length > 24 ? 40 : 52,
       fontWeight: 600,
       lineHeight: 1,
       letterSpacing: "-0.05em"
@@ -1783,8 +1783,13 @@ function ArtistScreen({
     "data-artist-hero": heroPhoto ? "photo" : "gradient",
     "data-photo-status": heroPhotoMachine.status,
     style: {
-      height: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300,
+      minHeight: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300,
       position: "relative",
+      boxSizing: "border-box",
+      paddingTop: 84,
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "flex-end",
       overflow: "hidden",
       color: "var(--ink)"
     }
@@ -1815,10 +1820,9 @@ function ArtistScreen({
     }
   }), heroControls(true), React.createElement("div", {
     style: {
-      position: "absolute",
-      bottom: 16,
-      left: 18,
-      right: 18,
+      position: "relative",
+      padding: "0 18px 16px",
+      minWidth: 0,
       zIndex: 3
     }
   }, heroNameInner(true))), isB2B && React.createElement("div", {
