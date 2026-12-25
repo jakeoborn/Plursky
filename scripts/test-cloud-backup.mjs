@@ -11,7 +11,7 @@ import vm from "node:vm";
 
 const SRC = readFileSync(new URL("../supabase.jsx", import.meta.url), "utf8");
 const part = (src, sig) => { const i = src.indexOf(sig); assert.ok(i >= 0, `missing: ${sig}`); return src.slice(i, src.indexOf("\n}\n", i) + 3); };
-const FNS = ["async function sbPush(", "async function _readCloudRow(", "function _openFestivalId(", "function _savedByFestival(",
+const FNS = ["async function sbPush(", "async function _readCloudRow(", "async function _writeCloudRow(", "function _claimDevice(", "function _setAside(", "function _moveKey(", "function _takeKey(", "function _putKey(", "function _isPersonal(", "function _accountMoments(", "function _openFestivalId(", "function _savedByFestival(",
   "function _readLocalSaved(", "async function sbMergeCloud(", "function _mergeCloudRow(", "function _localMarks(", "function _mark(",
   "function sbNoteSavedChange(", "function _savedMarks(", "function _fromOlderApp(", "function mergeCloudSaved(", "function _mergeFestival(", "function _mergeNotes(",
   "function _applyCloudRow(", "async function sbPushMoments(", "function _mergeCloudMoments(", "function _mergeMomentTombstones("];
@@ -22,15 +22,22 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
     key: (i) => [...store.keys()][i] ?? null, get length() { return store.size; } };
   const q = { select() { return q; }, eq(_, id) { q.id = id; return q; },
     async maybeSingle() { return net.read === false ? { data: null, error: { message: "timeout" } } : { data: structuredClone(table[q.id] || null), error: null }; },
-    async upsert(row) { await net.race?.(); if (net.write === false) return { error: { message: "offline" } }; table[row.user_id] = structuredClone(row); return { error: null }; } };
+    async insert(row) { await net.race?.(); if (net.write === false) return { error: { message: "offline" } }; if (table[row.user_id]) return { error: { code: "23505" } }; table[row.user_id] = structuredClone(row); return { error: null }; },
+    // Like Postgres: only a row that still matches every condition is changed, and the changed rows come back.
+    update(row) { const want = {}, u = { eq(k, v) { want[k] = v; return u; }, is(k, v) { want[k] = v; return u; }, async select() { await net.race?.();
+      if (net.write === false) return { data: null, error: { message: "offline" } };
+      const was = table[want.user_id]; if (!was || Object.entries(want).some(([k, v]) => was[k] !== v)) return { data: [], error: null };
+      table[want.user_id] = { ...was, ...structuredClone(row) }; return { data: [{ user_id: want.user_id }], error: null }; } }; return u; } };
   const c = { console, structuredClone, localStorage, FESTIVAL_CONFIG: { id: fid }, setTimeout: (f) => setTimeout(f, 0), Event: class {},
     _sb: { from: () => q }, sbGetUser: async () => (user ? { id: user } : null), _MOMENTS_SYNC_BUDGET: 2000000, MOMENT_REMOVED_KEY: "plursky_moment_removed_v1",
     _slimMomentsForSync: (m) => m, _readMomentTombstones: () => ({}), _dropRemovedMoments: (m) => ({ moments: m, dropped: 0 }) };
   if (lineup) c.savedInLineup = (ids) => ids.filter(id => lineup.includes(id));
-  c.window = { FESTIVAL_CONFIG: c.FESTIVAL_CONFIG, dispatchEvent() {} };
+  const page = { reloads: 0 };
+  c.window = { FESTIVAL_CONFIG: c.FESTIVAL_CONFIG, dispatchEvent() {}, location: { reload() { page.reloads++; } } };
   vm.createContext(c);
-  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|const _unstored = .*|function (_rowTime|_freshList|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
-  assert.ok(vars && vars.length === 13, "cloud state variables");
+  vm.runInContext(src.slice(src.indexOf("const _STORAGE_KEY_CLASSES = {"), src.indexOf("// A data: or blob: URL is a picture's bytes")), c);
+  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|const _unstored = .*|const _OWNER_KEY = .*|let _pageUser = .*|function (_stillTheirs|_asideKey|_rowTime|_freshList|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
+  assert.ok(vars && vars.length === 17, "cloud state variables");
   vm.runInContext(vars.join("\n"), c);
   for (const f of FNS) vm.runInContext(part(src, f), c);
   const get = (k) => JSON.parse(localStorage.getItem(k) || "null"), set = (k, v) => localStorage.setItem(k, JSON.stringify(v));
@@ -38,7 +45,7 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
   // app.jsx's effect: note the change, then store the list.
   const setSaved = (saved) => { c.sbNoteSavedChange(app.state.saved, saved); app.state = { ...app.state, saved }; if (!net.full) set(`${fid}_saved_v1`, saved); };
   c.sbUseCloudState((f) => Promise.resolve().then(() => setSaved(f(app.state).saved))); // React applies it after the caller is done
-  return { c, app, get,
+  return { c, app, get, page, store,
     save: (id) => setSaved([...app.state.saved, id]),
     unsave: (id) => setSaved(app.state.saved.filter(x => x !== id)),
     note: (id, text) => { const { [id]: _, ...rest } = get("artist_notes_v1") || {}; set("artist_notes_v1", text ? { ...rest, [id]: text } : rest); c[text ? "sbMarkSaved" : "sbMarkRemoved"]("note:" + id); },
@@ -72,7 +79,7 @@ async function run(src) {
 
   t = { u1: ROW() }; const net = { read: false };          // one failed read
   d = device(src, t, { ls: { "fest-a_saved_v1": '["n1"]' }, net });
-  assert.ok((await d.push()).error, "a failed read is reported");
+  assert.equal((await d.push()).error, "unread", "a failed read is reported");
   assert.deepEqual(plain(t.u1), ROW(), "and changes nothing in the cloud");
   net.read = true; await d.push();
   assert.deepEqual(cloud(t), ["k1", "k2", "n1"], "the next push merges");
@@ -160,9 +167,48 @@ async function run(src) {
 
   t = { u1: { ...ROW(), meta: { saved_at: { k1: "2026-11-01T00:00:00.000Z" } } }, u2: { ...ROW(), user_id: "u2", artist_ids: ["q"], notes: {} } }; // another account on this device
   d = device(src, t, { user: "u2" }); await d.push(); d.unsave("k1"); d.save("k1"); await wait(); d.unsave("k1"); d.note("k1", "theirs"); await d.push();
-  await d.reopen({ user: "u1" }).push();
+  d = d.reopen({ user: "u1" }); assert.equal((await d.push()).error, "switched"); assert.equal(d.page.reloads, 1, "a new account starts the page again");
+  d = d.reopen(); await d.push();
   assert.ok(cloud(t).includes("k1"), "one account's un-save does not reach another's");
   assert.equal(t.u1.notes.k1, "front left", "nor its note");
+
+  assert.deepEqual(shown(d), ["k1", "k2"], "the second account sees its own saves only");
+  assert.deepEqual(plain(t.u1.meta.saved_by_festival), { "fest-a": ["k1", "k2"] }, "and backs up its own only");
+
+  t = {}; d = device(src, t, { ls: { plursky_moments_v1: '{"1":[{"id":"hers"}]}', "fest-b_saved_v1": '["b1"]', plursky_pid: "p_1", plursky_plus_active: "1", onboarded: "v1" } });
+  d.save("a1"); d.note("a1", "private"); await d.push(); const hers = plain(t.u1); // shared browser: u1 signs out with something unsent, u2 signs in
+  d.save("a2"); d = d.reopen({ user: "u2" }); await d.push();
+  assert.equal(t.u2, undefined, "nothing goes up while the page still holds the last account's data");
+  d = d.reopen(); d.save("z1"); await d.push();
+  assert.deepEqual(plain(t.u2.meta.saved_by_festival), { "fest-a": ["z1"] }, "the next account gets none of the last one's saves");
+  assert.deepEqual([plain(t.u2.notes), t.u2.meta.moments, d.get("artist_notes_v1"), d.c.localStorage.getItem("plursky_pid")], [{}, undefined, null, null], "nor notes, Memories or name");
+  assert.equal(d.c.localStorage.getItem("plursky_plus_active"), "1", "the phone's own purchase stays"); assert.equal(d.c.localStorage.getItem("onboarded"), "v1");
+  assert.deepEqual(plain(t.u1), hers, "and the first account's backup is untouched");
+  d = d.reopen({ user: "u1" }); await d.push(); d = d.reopen(); await d.push();
+  assert.deepEqual(plain(t.u1.meta.saved_by_festival), { "fest-a": ["a1", "a2"], "fest-b": ["b1"] }, "the first account comes back to everything, unsent saves too");
+  assert.equal(t.u1.meta.moments[1][0].id, "hers"); assert.equal(d.c.localStorage.getItem("plursky_pid"), "p_1");
+  assert.ok([...d.store.keys()].some(k => k.startsWith("plursky_aside_v1~u2~")) && ![...d.store.keys()].some(k => k.startsWith("plursky_aside_v1~u1~")));
+
+  d = d.reopen({ user: "u2" }); const before = JSON.stringify([...d.store].sort()), roomy = d.c.localStorage.setItem; let left = 3; // the phone fills up half way through
+  d.c.localStorage.setItem = (k, v) => { if (k.startsWith("plursky_aside_v1~") && left-- === 0) throw new Error("quota"); roomy(k, v); };
+  assert.equal((await d.push()).error, "switched"); assert.equal(JSON.stringify([...d.store].sort()), before, "no room to set things aside: nothing moves, nothing syncs");
+  const tab = d.reopen({ user: "u1" }); tab.c.sbGetUser = async () => ({ id: "u2" }); tab.set("plursky_cloud_user_v1", "u2"); // changed in another tab
+  assert.equal((await tab.push()).error, "switched", "a page still showing the last account sends nothing"); assert.equal(tab.page.reloads, 1);
+
+  t = {}; d = device(src, t, { ls: { plursky_moments_v1: '{"1":[{"id":"left"},{"id":"new"}]}', plursky_moments_unlinked_v1: '["left"]' } }); await d.push();
+  assert.deepEqual(plain(t.u1.meta.moments[1]).map(m => m.id), ["new"], "a deleted account's Memories are not backed up to the next one");
+
+  for (const gone of ["2026-11-20T00:00:00.000Z", "2026-12-01T00:00:00.000Z", "2026-12-10T00:00:00.000Z"]) { // before, at and after the row's own time
+  t = { u1: { ...ROW(), artist_ids: [], meta: { removed_at: { k1: gone }, saved_by_festival: { "fest-a": [] }, sorted_at: "2026-12-01T00:00:00Z" } } };
+  d = device(src, t, { ls: { "fest-a_saved_v1": '["k1"]' } }); await d.push(); await d.push(); // saved before saves had times; removed elsewhere, once
+  assert.deepEqual([cloud(t), shown(d)], [["k1"], ["k1"]], "a save with no time beats a removal in the cloud"); }
+
+  t = {}; const q1 = device(src, t); await q1.push(); const slow = {}, q2 = device(src, t, { net: slow }); await q2.push(); // both have read the same row
+  q1.save("one"); q2.save("two"); slow.race = async () => { slow.race = null; await q1.push(); };
+  assert.deepEqual(plain(await q2.push()), { error: null }); assert.deepEqual(cloud(t), ["one", "two"], "the later writer keeps the earlier one's save, with no help from that device");
+  t = {}; const f2 = {}, n1 = device(src, t), n2 = device(src, t, { net: f2 }); n1.save("one"); n2.save("two"); // the same, on an account's first two writes
+  f2.race = async () => { f2.race = null; await n1.push(); };
+  assert.deepEqual(plain(await n2.push()), { error: null }); assert.deepEqual(cloud(t), ["one", "two"]);
 
   t = { u1: { ...ROW(), artist_ids: ["o1"] } }; d = device(src, t, { ls: { "fest-b_saved_v1": '["s1"]', plursky_removed_at_v1: '{"s1":"2026-10-01T00:00:00.000Z"}' } });
   await d.push(); assert.deepEqual(plain(t.u1.meta.saved_by_festival["fest-b"]), ["s1"], "a save an old removal mark was left on stays");
@@ -184,7 +230,7 @@ if (process.argv.includes("--self-test")) {
     "undated row merged for ever": ["(row && Date.parse(row.updated_at)) || 0;", "row ? Date.parse(row.updated_at) : 0;"],
     "push before merging": ["  if (_mergeCloudRow(user, read.row)) return _cloudPush;\n", ""],
     "failed read ignored in push": ['  if (read.error) return { error: "unread" };\n', ""],
-    "failed write hidden": ['  if (error) return { error: "failed" };\n', ""],
+    "failed write hidden": ['  if (wrote !== "ok") return { error: "failed" };\n', ""],
     "newer row not noticed": [" && _cloudSeen.at === at)", ")"],
     "other festivals not restored": ["if (fid !== open) try", "if (false) try"],
     "write drops what the cloud adds": ["_mergeFestival(lists[fid], server, fid, marks);", "lists[fid] || _mergeFestival([], server, fid, marks);"],
@@ -198,10 +244,17 @@ if (process.argv.includes("--self-test")) {
     "cleared note returns": ["    if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;\n", ""],
     "missing note read as cleared": ["new Set([...Object.keys(there), ...Object.keys(here)])", "Object.keys(there)"],
     "moments replaced": ["_mergeCloudMoments(here, serverMeta.moments, momentRemoved).local", "here"],
-    "another account's marks used": ["other && other !== userId ? { removed: {}, saved: {} } : _localMarks()", "_localMarks()"],
-    "old removal mark trusted": ["if (removed[id]) saved[id] = removed[id];", ""],
+    "another account's data kept": ["if (owner && owner !== userId && !_setAside(owner, userId)) return false;", ""],
+    "set aside, never given back": ["keys.filter(k => k.startsWith(prefix))", "[]"],
+    "full phone loses half": ["for (const [from, to] of done.reverse()) try { _moveKey(from, to); } catch {}", ""],
+    "page keeps the last account": ["if ((_pageUser || userId) !== userId)", "if (false)"],
+    "deleted account's Memories go up": ["arr.filter(m => !skip.has(m?.id))", "arr"],
+    "save with no time loses": ["saved[id] = removed[id] > now ? removed[id] : now;", "if (removed[id]) saved[id] = removed[id];"],
+    "row overwritten whatever it holds": ['same.eq("updated_at", was.updated_at)', "same"],
+    "first write not retried": ['error.code === "23505" ? "raced" : "failed"', '"failed"'],
+    "lost race not retried": ["return tries < 4 ? sbPush(artistIds, tries + 1) : { error: \"failed\" };", "return { error: null };"],
     "old list claimed by any festival": ['typeof savedInLineup === "function" ? savedInLineup(ids) : ids', "ids"],
-    "note read before the wait": ["async function sbPush(artistIds) {\n", 'async function sbPush(artistIds) {\n  const early = _readMarks("artist_notes_v1");\n', '_mergeNotes(_readMarks("artist_notes_v1"), server', "_mergeNotes(early, server"],
+    "note read before the wait": ["async function sbPush(artistIds, tries = 0) {\n", 'async function sbPush(artistIds, tries = 0) {\n  const early = _readMarks("artist_notes_v1");\n', '_mergeNotes(_readMarks("artist_notes_v1"), server', "_mergeNotes(early, server"],
     "old list dropped": ["  if (unsorted.length) row.meta.unsorted_saved = unsorted;\n", ""],
     "old app's list trusted": ["return !(at && Date.parse(at) === Date.parse(cloud.updated_at));", "return !at;"],
   };

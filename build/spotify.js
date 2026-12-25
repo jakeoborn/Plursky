@@ -2240,6 +2240,7 @@ async function _sweepOrphanPosters() {
   try {
     var keys = (await _allPhotoKeys()).filter(k => typeof k === "string" && k.startsWith(_POSTER_PREFIX));
     if (!keys.length) return 0;
+    for (var i = 0; i < localStorage.length; i++) if (/^plursky_aside_v1~.*~plursky_moments_v1~$/.test(localStorage.key(i))) return 0;
     var live = new Set();
     var all = _readMoments();
     for (var night of Object.keys(all)) {

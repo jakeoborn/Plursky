@@ -29,15 +29,16 @@ try {
     let real;
     Object.defineProperty(window, "supabase", { configurable: true, set(v) { real = v; }, get() {
       return real && { ...real, createClient: (...a) => {
-        const c = real.createClient(...a), user = { id: "u1", email: "bo@example.com" };
+        const c = real.createClient(...a), user = { get id() { return localStorage.getItem("__uid") || "u1"; }, email: "bo@example.com" }, at = () => user.id === "u1" ? "__row" : "__row_" + user.id;
         c.auth.getUser = async () => ({ data: { user }, error: null });
         c.auth.getSession = async () => ({ data: { session: { user, access_token: "t" } }, error: null });
         const from = c.from.bind(c);
         c.from = (t) => {
           if (t !== "user_data") return from(t);
           const q = { select: () => q, eq: () => q,
-            maybeSingle: async () => { await window.__hold; return { data: JSON.parse(localStorage.getItem("__row")), error: null }; },
-            upsert: async (row) => { localStorage.setItem("__row", JSON.stringify(row)); window.__writes = (window.__writes || 0) + 1; return { error: null }; } };
+            maybeSingle: async () => { await window.__hold; return { data: JSON.parse(localStorage.getItem(at())), error: null }; },
+            insert: async (row) => { localStorage.setItem(at(), JSON.stringify(row)); return { error: null }; },
+            update: (row) => { const u = { eq: () => u, is: () => u, select: async () => { localStorage.setItem(at(), JSON.stringify(row)); window.__writes = (window.__writes || 0) + 1; return { data: [{}], error: null }; } }; return u; } };
           return q;
         };
         return c;
@@ -69,6 +70,22 @@ try {
   assert.deepEqual((await mine()).sort(), [...ids].sort(), "an un-save sticks after a reload");
   const quiet = await page.evaluate(() => window.__writes || 0); await page.waitForTimeout(4000);
   assert.ok(await page.evaluate(() => window.__writes || 0) <= quiet, "and the app goes quiet, with no push loop");
+
+  // Someone else signs in on the same browser, with no reload of their own.
+  const as = async (uid) => {
+    const shown = page.waitForEvent("load"); // the app starts the page again itself
+    await page.evaluate(u => { localStorage.setItem("__uid", u); window.sbMergeCloud({ id: u }); }, uid);
+    await shown; await until(() => window.ARTISTS?.length > 5); await page.evaluate(() => window.__release());
+  };
+  const first = await row(); await as("u2");
+  await until(() => localStorage.getItem("__row_u2"));
+  assert.deepEqual(await mine(), [], "the second account starts with no saves");
+  const theirs = await page.evaluate(() => JSON.parse(localStorage.getItem("__row_u2")));
+  assert.deepEqual([theirs.artist_ids, theirs.notes, Object.values(theirs.meta.saved_by_festival).flat()], [[], {}, []], "and backs up none of the first one's");
+  assert.equal(await page.locator('button[aria-label^="Unsave "]').count(), 0, "nor sees them on screen");
+  assert.deepEqual(await row(), first, "the first account's backup is untouched");
+  await as("u1"); await until(([fid, n]) => JSON.parse(localStorage.getItem(`${fid}_saved_v1`) || "[]").length === n, [FID, 3]);
+  assert.deepEqual((await mine()).sort(), [...ids].sort(), "and its saves are back when it signs in again");
   assert.deepEqual(errors, [], "no page errors");
   console.log("ok: cloud backup in the app");
 } finally { await browser?.close(); server.kill(); }

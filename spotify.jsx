@@ -1565,6 +1565,8 @@ async function _sweepOrphanPosters() {
   try {
     const keys = (await _allPhotoKeys()).filter(k => typeof k === "string" && k.startsWith(_POSTER_PREFIX));
     if (!keys.length) return 0;
+    // Another account's moments, set aside on this device, still use theirs.
+    for (let i = 0; i < localStorage.length; i++) if (/^plursky_aside_v1~.*~plursky_moments_v1~$/.test(localStorage.key(i))) return 0;
     const live = new Set();
     const all = _readMoments();
     for (const night of Object.keys(all)) {
