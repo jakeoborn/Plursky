@@ -29,6 +29,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { artistPageKeys } from './lib/artist-pages.mjs';
+import { yearRange } from './lib/career-lookback.mjs';
 import { pastPageIds, MIN_ACTS } from './lib/past-pages.mjs';
 import { loadRegistry } from './lib/load-registry.mjs';
 
@@ -236,7 +237,7 @@ function editionPage(row) {
     if (a.performers?.length !== 1) return [];
     return (hist[a.performers[0]]?.y || []).filter(y => y !== year).sort((x, y) => x - y);
   };
-  const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${ys.join(', ')}</span>` : ''; };
+  const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${yearRange(ys)}</span>` : ''; };
 
   // Schedule: day, then stage in the edition's stage order, then start time
   // (a set after midnight belongs to the night before, by rolloverHour).
