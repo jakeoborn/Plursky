@@ -125,7 +125,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["tomorrowland-brasil-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#22c55e", emoji: "🦜", region: "Latin America" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#22c55e", emoji: "🦜", region: "Latin America" },
   };
 })();
