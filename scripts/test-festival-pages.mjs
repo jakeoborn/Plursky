@@ -170,7 +170,10 @@ function checkPage(entry, html, { verified }) {
   // "lineup coming", never a count, and never the look-back.
   const pageYear = +id.slice(-4);
   const calYears = CAL.filter(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year < pageYear && !HIST.some(h => h.festivalId === e.festivalId && h.year === e.year));
-  if (!!(past.length || calYears.length) !== shown) out.push(`past-editions section present=${shown}, library has ${past.length}, calendar ${calYears.length} more`);
+  // A first edition the library already holds (its own year, kept from its
+  // live schedule) still shows the section, for its own tile.
+  const ownYear = HIST.some(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year === pageYear);
+  if (!!(past.length || calYears.length || ownYear) !== shown) out.push(`past-editions section present=${shown}, library has ${past.length}, calendar ${calYears.length} more, own year ${ownYear}`);
   for (const e of calYears) {
     const line = pastLines.find(l => l.includes(`${e.name} —`));
     if (!line) { out.push(`past editions do not list the dates-only year "${e.name}"`); continue; }

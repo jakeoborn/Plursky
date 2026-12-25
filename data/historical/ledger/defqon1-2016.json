@@ -1,53 +1,148 @@
 {
   "id": "defqon1-2016",
-  "method": "unofficial_lineup",
-  "format": "rows",
-  "source": {
-    "kind": "wikipedia",
-    "site": "de.wikipedia.org",
-    "url": "https://de.wikipedia.org/wiki/Defqon.1",
-    "title": "Defqon.1",
-    "publisher": "Wikipedia (German)",
-    "published": "2026-08-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "full",
-    "sha256": "e9b36099dd4b99039248deb5fa57efa4b37b732f8d653c81f6f0b1ac39f16691",
-    "bytes": 3806
-  },
-  "printed": {
-    "days": {
-      "1": "Friday",
-      "2": "Saturday",
-      "3": "Sunday"
+  "method": "official_sources",
+  "official": "https://www.defqon1.nl/en/timetable/",
+  "days": [
+    {
+      "day": 1,
+      "date": "2016-06-24",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "http://www.defqon1.nl/en/timetable/",
+          "archivedUrl": "https://web.archive.org/web/20160819111232/http://www.defqon1.nl/en/timetable/",
+          "captureTimestamp": "20160819111232",
+          "printed": "Friday 24 June",
+          "sha256": "fa1ca06710592e355c89b5adb8f1194513832d51e8387eb4d1a0addbcca03754",
+          "bytes": 151315,
+          "rows": 12,
+          "format": "defqon-2016",
+          "relayedVia": "firecrawl",
+          "named": "Timetable | Defqon.1 2016",
+          "stages": 2,
+          "areas": [
+            "Blue: Hardstyle at Blue (The Gathering)",
+            "Black: Hardcore at Black (The Gathering)"
+          ],
+          "times": "each set prints its range on the 24-hour clock under its area's day; an area's host prints no time and is not a set",
+          "hosts": [
+            "Blue: Villain",
+            "Black: Ruffian"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2016-06-25",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "http://www.defqon1.nl/en/timetable/",
+          "archivedUrl": "https://web.archive.org/web/20160819111232/http://www.defqon1.nl/en/timetable/",
+          "captureTimestamp": "20160819111232",
+          "printed": "Saturday 25 June",
+          "sha256": "fa1ca06710592e355c89b5adb8f1194513832d51e8387eb4d1a0addbcca03754",
+          "bytes": 151315,
+          "rows": 128,
+          "format": "defqon-2016",
+          "relayedVia": "firecrawl",
+          "named": "Timetable | Defqon.1 2016",
+          "stages": 11,
+          "areas": [
+            "Red: All harder styles",
+            "Black: Hardcore",
+            "Blue: Raw Hardstyle",
+            "Ultraviolet: Hardstyle",
+            "Gold: Early Rave",
+            "Magenta: Early Hardstyle 2001 – 2005",
+            "White: Freestyle",
+            "Indigo: Xtra Raw",
+            "Yellow: Terror & Frenchcore",
+            "Silver: Industrial Hardcore",
+            "Purple: Talents",
+            "Blue: All harder styles (Night-Party)",
+            "White: Freestyle (Night-Party)"
+          ],
+          "times": "each set prints its range on the 24-hour clock under its area's day; an area's host prints no time and is not a set",
+          "hosts": [
+            "Red: Villain",
+            "Black: Jeff",
+            "Blue: DV8",
+            "Ultraviolet: Tellem",
+            "Gold: Da Mouth of Madness",
+            "Magenta: Ruffian",
+            "White: Don De Baron",
+            "Indigo: Livid",
+            "Yellow: No-iD",
+            "Silver: Dart",
+            "Purple: Dash",
+            "Blue: Jeff"
+          ],
+          "segments": [
+            "Red: \"Power Hour - Flavoured by Desperados\" 16:00-17:00",
+            "Red: \"The Endshow\" 22:35-23:00"
+          ],
+          "respelled": [
+            "Black: Noize Suppressor printed \"16.30-17.30\"",
+            "Black: Angerfist [LIVE] printed \"17.30-18.00\""
+          ]
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2016-06-26",
+      "sources": [
+        {
+          "kind": "page",
+          "url": "http://www.defqon1.nl/en/timetable/",
+          "archivedUrl": "https://web.archive.org/web/20160819111232/http://www.defqon1.nl/en/timetable/",
+          "captureTimestamp": "20160819111232",
+          "printed": "Sunday 26 June",
+          "sha256": "fa1ca06710592e355c89b5adb8f1194513832d51e8387eb4d1a0addbcca03754",
+          "bytes": 151315,
+          "rows": 75,
+          "format": "defqon-2016",
+          "relayedVia": "firecrawl",
+          "named": "Timetable | Defqon.1 2016",
+          "stages": 10,
+          "areas": [
+            "Red: All harder styles",
+            "Black: Hardcore",
+            "Blue: Raw Hardstyle",
+            "Ultraviolet: Hardstyle",
+            "Gold: Millennium Hardcore",
+            "Magenta: Early Hardstyle 2005 – 2011",
+            "White: Freestyle",
+            "Indigo: Xtra Raw",
+            "Yellow: Terror & Frenchcore",
+            "Silver: Industrial Hardcore"
+          ],
+          "times": "each set prints its range on the 24-hour clock under its area's day; an area's host prints no time and is not a set",
+          "hosts": [
+            "Red: Villain",
+            "Black: Nolz",
+            "Blue: DV8",
+            "Ultraviolet: DL",
+            "Gold: Da Mouth of Madness",
+            "Magenta: Da Syndrome",
+            "White: Ruffian",
+            "Indigo: Livid",
+            "Yellow: No-iD",
+            "Silver: Dart"
+          ],
+          "segments": [
+            "Red: \"The Closing Ceremony\" 22:50-23:00"
+          ],
+          "respelled": [
+            "Ultraviolet: Zatox printed \"19:00-19.45\"",
+            "Magenta: WARRIOR WORKOUT printed \"11:30 - 12:00\""
+          ]
+        }
+      ]
     }
-  },
-  "datesFrom": {
-    "census": "data/historical/census/coverage-2010-2026.tsv",
-    "family": "defqon1",
-    "year": 2016,
-    "lifecycle": "occurred",
-    "dates": "2016-06-24..2016-06-26",
-    "evidence": "https://www.omroepflevoland.nl/nieuws/136913/ruim-honderd-aanhoudingen-tijdens-defqon-1",
-    "published": "2016-06-27"
-  },
-  "note": "The German Wikipedia article's lineup for 24 to 26 June 2016, per day and stage, printed with acts run together and split here at each act; the Saturday afterparty is counted on Saturday at Blue, hosts and an unnamed contest-winner slot are left out, and the date is the page date Exa gave.",
-  "verified": {
-    "billings": 211,
-    "inSourceText": true
-  },
-  "stageOrder": [
-    "Blue",
-    "Black",
-    "Red",
-    "UV",
-    "Gold",
-    "Magenta",
-    "White",
-    "Indigo",
-    "Yellow",
-    "Silver",
-    "Purple"
   ],
+  "excluded": [],
   "dropped": []
 }

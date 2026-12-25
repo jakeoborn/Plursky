@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "Europe/Amsterdam",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -37,8 +37,8 @@
    "name": "Red"
   },
   {
-   "id": "defqon1-2016:uv",
-   "name": "UV"
+   "id": "defqon1-2016:ultraviolet",
+   "name": "Ultraviolet"
   },
   {
    "id": "defqon1-2016:gold",
@@ -76,44 +76,6 @@
    "key": "bass-modulators",
    "performers": [
     "bass-modulators"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    },
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:frontliner-and-max-enforcer",
-   "name": "Frontliner & Max Enforcer",
-   "key": "frontliner-and-max-enforcer",
-   "performers": [
-    "frontliner-and-max-enforcer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:da-tweekaz",
-   "name": "Da Tweekaz",
-   "key": "da-tweekaz",
-   "performers": [
-    "da-tweekaz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    }
    ]
   },
   {
@@ -122,26 +84,22 @@
    "key": "ncbm",
    "performers": [
     "ncbm"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:ran-d",
-   "name": "Ran-D",
-   "key": "ran-d",
+   "id": "defqon1-2016:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
    "performers": [
-    "ran-d"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    }
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:frontliner-and-max-enforcer",
+   "name": "Frontliner & Max Enforcer",
+   "key": "frontliner-and-max-enforcer",
+   "performers": [
+    "frontliner-and-max-enforcer"
    ]
   },
   {
@@ -150,12 +108,14 @@
    "key": "allstvrs",
    "performers": [
     "allstvrs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:ran-d",
+   "name": "Ran-D",
+   "key": "ran-d",
+   "performers": [
+    "ran-d"
    ]
   },
   {
@@ -164,54 +124,6 @@
    "key": "crypsis-live",
    "performers": [
     "crypsis-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:angerfist-and-partyraiser",
-   "name": "Angerfist & Partyraiser",
-   "key": "angerfist-and-partyraiser",
-   "performers": [
-    "angerfist-and-partyraiser"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:team-westside-the-darkraver-the-viper-luna-and-nosferatu",
-   "name": "Team Westside (The Darkraver, The Viper, Luna & Nosferatu)",
-   "key": "team-westside-the-darkraver-the-viper-luna-and-nosferatu",
-   "performers": [
-    "team-westside-the-darkraver-the-viper-luna-and-nosferatu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:traxtorm-gangstaz-allied",
-   "name": "Traxtorm Gangstaz Allied",
-   "key": "traxtorm-gangstaz-allied",
-   "performers": [
-    "traxtorm-gangstaz-allied"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:black"
-    }
    ]
   },
   {
@@ -220,12 +132,22 @@
    "key": "base-alert-and-promo",
    "performers": [
     "base-alert-and-promo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:black"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:traxtorm-gangstaz-allied",
+   "name": "Traxtorm Gangstaz Allied",
+   "key": "traxtorm-gangstaz-allied",
+   "performers": [
+    "traxtorm-gangstaz-allied"
+   ]
+  },
+  {
+   "id": "defqon1-2016:team-westside-the-darkraver-the-viper-luna-and-nosferatu",
+   "name": "Team Westside (The Darkraver, The Viper, Luna & Nosferatu)",
+   "key": "team-westside-the-darkraver-the-viper-luna-and-nosferatu",
+   "performers": [
+    "team-westside-the-darkraver-the-viper-luna-and-nosferatu"
    ]
   },
   {
@@ -234,460 +156,14 @@
    "key": "neophyte",
    "performers": [
     "neophyte"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "defqon1-2016:black"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:brennan-heart",
-   "name": "Brennan Heart",
-   "key": "brennan-heart",
+   "id": "defqon1-2016:angerfist-and-partyraiser",
+   "name": "Angerfist & Partyraiser",
+   "key": "angerfist-and-partyraiser",
    "performers": [
-    "brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:coone",
-   "name": "Coone",
-   "key": "coone",
-   "performers": [
-    "coone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:radical-redemption-live",
-   "name": "Radical Redemption [LIVE]",
-   "key": "radical-redemption-live",
-   "performers": [
-    "radical-redemption-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:wildstylez",
-   "name": "Wildstylez",
-   "key": "wildstylez",
-   "performers": [
-    "wildstylez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:power-hour",
-   "name": "Power Hour",
-   "key": "power-hour",
-   "performers": [
-    "power-hour"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:b-front",
-   "name": "B-Front",
-   "key": "b-front",
-   "performers": [
-    "b-front"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:code-black",
-   "name": "Code Black",
-   "key": "code-black",
-   "performers": [
-    "code-black"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:audiotricz",
-   "name": "Audiotricz",
-   "key": "audiotricz",
-   "performers": [
-    "audiotricz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:sound-rush",
-   "name": "Sound Rush",
-   "key": "sound-rush",
-   "performers": [
-    "sound-rush"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dj-isaac-and-luna",
-   "name": "DJ Isaac & Luna",
-   "key": "dj-isaac-and-luna",
-   "performers": [
-    "dj-isaac-and-luna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dr-rude",
-   "name": "Dr. Rude",
-   "key": "dr-rude",
-   "performers": [
-    "dr-rude"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-endshow",
-   "name": "The Endshow",
-   "key": "the-endshow",
-   "performers": [
-    "the-endshow"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:red"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:angerfist-live",
-   "name": "Angerfist [LIVE]",
-   "key": "angerfist-live",
-   "performers": [
-    "angerfist-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:partyraiser-and-dr-peacock",
-   "name": "Partyraiser & Dr. Peacock",
-   "key": "partyraiser-and-dr-peacock",
-   "performers": [
-    "partyraiser-and-dr-peacock"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:tha-playah",
-   "name": "Tha Playah",
-   "key": "tha-playah",
-   "performers": [
-    "tha-playah"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:nosferatu",
-   "name": "Nosferatu",
-   "key": "nosferatu",
-   "performers": [
-    "nosferatu"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:anime",
-   "name": "Anime",
-   "key": "anime",
-   "performers": [
-    "anime"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:n-vitral-live",
-   "name": "N-Vitral [LIVE]",
-   "key": "n-vitral-live",
-   "performers": [
-    "n-vitral-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:noize-suppressor",
-   "name": "Noize Suppressor",
-   "key": "noize-suppressor",
-   "performers": [
-    "noize-suppressor"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:bodyshock-and-furyan",
-   "name": "Bodyshock & Furyan",
-   "key": "bodyshock-and-furyan",
-   "performers": [
-    "bodyshock-and-furyan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:rude-awakening",
-   "name": "Rude Awakening",
-   "key": "rude-awakening",
-   "performers": [
-    "rude-awakening"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:synthax",
-   "name": "Synthax",
-   "key": "synthax",
-   "performers": [
-    "synthax"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:negative-a-and-drokz",
-   "name": "Negative A & Drokz",
-   "key": "negative-a-and-drokz",
-   "performers": [
-    "negative-a-and-drokz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:broken-minds",
-   "name": "Broken Minds",
-   "key": "broken-minds",
-   "performers": [
-    "broken-minds"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:black"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:gunz-for-hire",
-   "name": "Gunz For Hire",
-   "key": "gunz-for-hire",
-   "performers": [
-    "gunz-for-hire"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:e-force",
-   "name": "E-Force",
-   "key": "e-force",
-   "performers": [
-    "e-force"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:warface",
-   "name": "Warface",
-   "key": "warface",
-   "performers": [
-    "warface"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:digital-punk",
-   "name": "Digital Punk",
-   "key": "digital-punk",
-   "performers": [
-    "digital-punk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:delete-vip",
-   "name": "Delete VIP",
-   "key": "delete-vip",
-   "performers": [
-    "delete-vip"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:bass-chaserz",
-   "name": "Bass Chaserz",
-   "key": "bass-chaserz",
-   "performers": [
-    "bass-chaserz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:regain",
-   "name": "Regain",
-   "key": "regain",
-   "performers": [
-    "regain"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:jack-lonky",
-   "name": "Jack Lonky",
-   "key": "jack-lonky",
-   "performers": [
-    "jack-lonky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
+    "angerfist-and-partyraiser"
    ]
   },
   {
@@ -696,30 +172,6 @@
    "key": "requiem",
    "performers": [
     "requiem"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:alpha2",
-   "name": "Alpha²",
-   "key": "alpha2",
-   "performers": [
-    "alpha2"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    },
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
    ]
   },
   {
@@ -728,1262 +180,86 @@
    "key": "degos-and-re-done",
    "performers": [
     "degos-and-re-done"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:wasted-penguinz",
-   "name": "Wasted Penguinz",
-   "key": "wasted-penguinz",
+   "id": "defqon1-2016:alpha2-recharged-showcase",
+   "name": "Alpha² [Recharged Showcase]",
+   "key": "alpha2-recharged-showcase",
    "performers": [
-    "wasted-penguinz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "alpha2-recharged-showcase"
    ]
   },
   {
-   "id": "defqon1-2016:technoboy",
-   "name": "Technoboy",
-   "key": "technoboy",
+   "id": "defqon1-2016:bass-chaserz",
+   "name": "Bass Chaserz",
+   "key": "bass-chaserz",
    "performers": [
-    "technoboy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "bass-chaserz"
    ]
   },
   {
-   "id": "defqon1-2016:audiofreq",
-   "name": "Audiofreq",
-   "key": "audiofreq",
+   "id": "defqon1-2016:regain",
+   "name": "Regain",
+   "key": "regain",
    "performers": [
-    "audiofreq"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "regain"
    ]
   },
   {
-   "id": "defqon1-2016:festuca-and-adrenalize",
-   "name": "Festuca & Adrenalize",
-   "key": "festuca-and-adrenalize",
+   "id": "defqon1-2016:warface",
+   "name": "Warface",
+   "key": "warface",
    "performers": [
-    "festuca-and-adrenalize"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "warface"
    ]
   },
   {
-   "id": "defqon1-2016:rebourne",
-   "name": "Rebourne",
-   "key": "rebourne",
+   "id": "defqon1-2016:digital-punk",
+   "name": "Digital Punk",
+   "key": "digital-punk",
    "performers": [
-    "rebourne"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "digital-punk"
    ]
   },
   {
-   "id": "defqon1-2016:mvtate",
-   "name": "MVTATE",
-   "key": "mvtate",
+   "id": "defqon1-2016:unresolved",
+   "name": "Unresolved",
+   "key": "unresolved",
    "performers": [
-    "mvtate"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "unresolved"
    ]
   },
   {
-   "id": "defqon1-2016:sickddellz",
-   "name": "Sickddellz",
-   "key": "sickddellz",
+   "id": "defqon1-2016:gunz-for-hire",
+   "name": "Gunz For Hire",
+   "key": "gunz-for-hire",
    "performers": [
-    "sickddellz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "gunz-for-hire"
    ]
   },
   {
-   "id": "defqon1-2016:noiseshock",
-   "name": "Noiseshock",
-   "key": "noiseshock",
+   "id": "defqon1-2016:delete-vip",
+   "name": "Delete VIP",
+   "key": "delete-vip",
    "performers": [
-    "noiseshock"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "delete-vip"
    ]
   },
   {
-   "id": "defqon1-2016:dillytek",
-   "name": "Dillytek",
-   "key": "dillytek",
+   "id": "defqon1-2016:e-force",
+   "name": "E-Force",
+   "key": "e-force",
    "performers": [
-    "dillytek"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
+    "e-force"
    ]
   },
   {
-   "id": "defqon1-2016:energyzed",
-   "name": "Energyzed",
-   "key": "energyzed",
+   "id": "defqon1-2016:psyko-punkz-a-k-a-the-after-mother-fuckerz",
+   "name": "Psyko Punkz a.k.a The After Mother Fuckerz",
+   "key": "psyko-punkz-a-k-a-the-after-mother-fuckerz",
    "performers": [
-    "energyzed"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:crisis-era",
-   "name": "Crisis Era",
-   "key": "crisis-era",
-   "performers": [
-    "crisis-era"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:danidemente",
-   "name": "Danidemente",
-   "key": "danidemente",
-   "performers": [
-    "danidemente"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:uv"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:shadowlands-terrorists",
-   "name": "Shadowlands Terrorists",
-   "key": "shadowlands-terrorists",
-   "performers": [
-    "shadowlands-terrorists"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:marc-acardipane-a-k-a-pcp",
-   "name": "Marc Acardipane a.k.a PCP",
-   "key": "marc-acardipane-a-k-a-pcp",
-   "performers": [
-    "marc-acardipane-a-k-a-pcp"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:lenny-dee-and-rob-gee",
-   "name": "Lenny Dee & Rob Gee",
-   "key": "lenny-dee-and-rob-gee",
-   "performers": [
-    "lenny-dee-and-rob-gee"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dune",
-   "name": "Dune",
-   "key": "dune",
-   "performers": [
-    "dune"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:frantic-freak",
-   "name": "Frantic Freak",
-   "key": "frantic-freak",
-   "performers": [
-    "frantic-freak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:danger-hardcore-team",
-   "name": "Danger Hardcore Team",
-   "key": "danger-hardcore-team",
-   "performers": [
-    "danger-hardcore-team"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:leviathan-live-and-md-and-a-live",
-   "name": "Leviathan [LIVE] & MD&A [LIVE]",
-   "key": "leviathan-live-and-md-and-a-live",
-   "performers": [
-    "leviathan-live-and-md-and-a-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dr-z-vago",
-   "name": "Dr. Z-Vago",
-   "key": "dr-z-vago",
-   "performers": [
-    "dr-z-vago"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:buzz-fuzz",
-   "name": "Buzz Fuzz",
-   "key": "buzz-fuzz",
-   "performers": [
-    "buzz-fuzz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:stanton",
-   "name": "Stanton",
-   "key": "stanton",
-   "performers": [
-    "stanton"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:gold"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dana",
-   "name": "Dana",
-   "key": "dana",
-   "performers": [
-    "dana"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:luna",
-   "name": "Luna",
-   "key": "luna",
-   "performers": [
-    "luna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:deepack",
-   "name": "Deepack",
-   "key": "deepack",
-   "performers": [
-    "deepack"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:daniele-mondello",
-   "name": "Daniele Mondello",
-   "key": "daniele-mondello",
-   "performers": [
-    "daniele-mondello"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:pavo",
-   "name": "Pavo",
-   "key": "pavo",
-   "performers": [
-    "pavo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:a-s-y-s",
-   "name": "A*S*Y*S",
-   "key": "a-s-y-s",
-   "performers": [
-    "a-s-y-s"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dhhd",
-   "name": "DHHD",
-   "key": "dhhd",
-   "performers": [
-    "dhhd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:alex-kidd",
-   "name": "Alex Kidd",
-   "key": "alex-kidd",
-   "performers": [
-    "alex-kidd"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:lip-dj",
-   "name": "Lip DJ",
-   "key": "lip-dj",
-   "performers": [
-    "lip-dj"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:magenta"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:korsakoff",
-   "name": "Korsakoff",
-   "key": "korsakoff",
-   "performers": [
-    "korsakoff"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    },
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:ruthless",
-   "name": "Ruthless",
-   "key": "ruthless",
-   "performers": [
-    "ruthless"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dirtcaps",
-   "name": "Dirtcaps",
-   "key": "dirtcaps",
-   "performers": [
-    "dirtcaps"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:zany",
-   "name": "Zany",
-   "key": "zany",
-   "performers": [
-    "zany"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:vince",
-   "name": "Vince",
-   "key": "vince",
-   "performers": [
-    "vince"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:kutski",
-   "name": "Kutski",
-   "key": "kutski",
-   "performers": [
-    "kutski"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dr-phunk",
-   "name": "Dr Phunk",
-   "key": "dr-phunk",
-   "performers": [
-    "dr-phunk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:ransom",
-   "name": "Ransom",
-   "key": "ransom",
-   "performers": [
-    "ransom"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:pat-b",
-   "name": "Pat B",
-   "key": "pat-b",
-   "performers": [
-    "pat-b"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dutch-movement",
-   "name": "Dutch Movement",
-   "key": "dutch-movement",
-   "performers": [
-    "dutch-movement"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:geck-o",
-   "name": "Geck-o",
-   "key": "geck-o",
-   "performers": [
-    "geck-o"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-boy-next-door",
-   "name": "The Boy Next Door",
-   "key": "the-boy-next-door",
-   "performers": [
-    "the-boy-next-door"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:vazard",
-   "name": "Vazard",
-   "key": "vazard",
-   "performers": [
-    "vazard"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:sub-sonik",
-   "name": "Sub Sonik",
-   "key": "sub-sonik",
-   "performers": [
-    "sub-sonik"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:main-concern",
-   "name": "Main Concern",
-   "key": "main-concern",
-   "performers": [
-    "main-concern"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:kronos",
-   "name": "Kronos",
-   "key": "kronos",
-   "performers": [
-    "kronos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:rebelion",
-   "name": "Rebelion",
-   "key": "rebelion",
-   "performers": [
-    "rebelion"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:hardstyle-mafia",
-   "name": "Hardstyle Mafia",
-   "key": "hardstyle-mafia",
-   "performers": [
-    "hardstyle-mafia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:tartaros",
-   "name": "Tartaros",
-   "key": "tartaros",
-   "performers": [
-    "tartaros"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:caine",
-   "name": "Caine",
-   "key": "caine",
-   "performers": [
-    "caine"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:break-zero",
-   "name": "Break Zero",
-   "key": "break-zero",
-   "performers": [
-    "break-zero"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:prefix-and-density",
-   "name": "Prefix & Density",
-   "key": "prefix-and-density",
-   "performers": [
-    "prefix-and-density"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dailucia",
-   "name": "Dailucia",
-   "key": "dailucia",
-   "performers": [
-    "dailucia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:typhoon",
-   "name": "Typhoon",
-   "key": "typhoon",
-   "performers": [
-    "typhoon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:nightfall",
-   "name": "Nightfall",
-   "key": "nightfall",
-   "performers": [
-    "nightfall"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:noisekick-and-friends",
-   "name": "Noisekick & Friends",
-   "key": "noisekick-and-friends",
-   "performers": [
-    "noisekick-and-friends"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:f-n-ize-and-andy-the-core",
-   "name": "F. NøIzE & Andy The Core",
-   "key": "f-n-ize-and-andy-the-core",
-   "performers": [
-    "f-n-ize-and-andy-the-core"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-speed-freak",
-   "name": "The Speed Freak",
-   "key": "the-speed-freak",
-   "performers": [
-    "the-speed-freak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:le-bask",
-   "name": "Le Bask",
-   "key": "le-bask",
-   "performers": [
-    "le-bask"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-braindrillerz",
-   "name": "The Braindrillerz",
-   "key": "the-braindrillerz",
-   "performers": [
-    "the-braindrillerz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:paranoizer",
-   "name": "Paranoizer",
-   "key": "paranoizer",
-   "performers": [
-    "paranoizer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:tripped",
-   "name": "Tripped",
-   "key": "tripped",
-   "performers": [
-    "tripped"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:gabba-front-berlin",
-   "name": "Gabba Front Berlin",
-   "key": "gabba-front-berlin",
-   "performers": [
-    "gabba-front-berlin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:johnny-napalm",
-   "name": "Johnny Napalm",
-   "key": "johnny-napalm",
-   "performers": [
-    "johnny-napalm"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:miss-offender",
-   "name": "Miss Offender",
-   "key": "miss-offender",
-   "performers": [
-    "miss-offender"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:yellow"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-outside-agency",
-   "name": "The Outside Agency",
-   "key": "the-outside-agency",
-   "performers": [
-    "the-outside-agency"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dolphin",
-   "name": "Dolphin",
-   "key": "dolphin",
-   "performers": [
-    "dolphin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:sa-an",
-   "name": "Sa†an",
-   "key": "sa-an",
-   "performers": [
-    "sa-an"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:dither",
-   "name": "Dither",
-   "key": "dither",
-   "performers": [
-    "dither"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:c-netik",
-   "name": "C-Netik",
-   "key": "c-netik",
-   "performers": [
-    "c-netik"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:innominate",
-   "name": "Innominate",
-   "key": "innominate",
-   "performers": [
-    "innominate"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:mindustries",
-   "name": "Mindustries",
-   "key": "mindustries",
-   "performers": [
-    "mindustries"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:wavolizer",
-   "name": "Wavolizer",
-   "key": "wavolizer",
-   "performers": [
-    "wavolizer"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:sacerdos-vigilia",
-   "name": "Sacerdos Vigilia",
-   "key": "sacerdos-vigilia",
-   "performers": [
-    "sacerdos-vigilia"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:penta",
-   "name": "Penta",
-   "key": "penta",
-   "performers": [
-    "penta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:jinxed",
-   "name": "Jinxed",
-   "key": "jinxed",
-   "performers": [
-    "jinxed"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:ignition",
-   "name": "Ignition",
-   "key": "ignition",
-   "performers": [
-    "ignition"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:meltdown",
-   "name": "Meltdown",
-   "key": "meltdown",
-   "performers": [
-    "meltdown"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:clockartz",
-   "name": "Clockartz",
-   "key": "clockartz",
-   "performers": [
-    "clockartz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:ecstatic",
-   "name": "Ecstatic",
-   "key": "ecstatic",
-   "performers": [
-    "ecstatic"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:blackburn",
-   "name": "Blackburn",
-   "key": "blackburn",
-   "performers": [
-    "blackburn"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:envine",
-   "name": "Envine",
-   "key": "envine",
-   "performers": [
-    "envine"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-disciple",
-   "name": "The Disciple",
-   "key": "the-disciple",
-   "performers": [
-    "the-disciple"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:sephyx",
-   "name": "Sephyx",
-   "key": "sephyx",
-   "performers": [
-    "sephyx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:refuzion",
-   "name": "Refuzion",
-   "key": "refuzion",
-   "performers": [
-    "refuzion"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:galactixx",
-   "name": "Galactixx",
-   "key": "galactixx",
-   "performers": [
-    "galactixx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:purple"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:the-after-mother-fuckerz",
-   "name": "The After Mother Fuckerz",
-   "key": "the-after-mother-fuckerz",
-   "performers": [
-    "the-after-mother-fuckerz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:hard-driver",
-   "name": "Hard Driver",
-   "key": "hard-driver",
-   "performers": [
-    "hard-driver"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
+    "psyko-punkz-a-k-a-the-after-mother-fuckerz"
    ]
   },
   {
@@ -1992,12 +268,14 @@
    "key": "triple-t-from-italy",
    "performers": [
     "triple-t-from-italy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:hard-driver",
+   "name": "Hard Driver",
+   "key": "hard-driver",
+   "performers": [
+    "hard-driver"
    ]
   },
   {
@@ -2006,12 +284,526 @@
    "key": "high-voltage",
    "performers": [
     "high-voltage"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:korsakoff",
+   "name": "Korsakoff",
+   "key": "korsakoff",
+   "performers": [
+    "korsakoff"
+   ]
+  },
+  {
+   "id": "defqon1-2016:rude-awakening",
+   "name": "Rude Awakening",
+   "key": "rude-awakening",
+   "performers": [
+    "rude-awakening"
+   ]
+  },
+  {
+   "id": "defqon1-2016:synthax",
+   "name": "Synthax",
+   "key": "synthax",
+   "performers": [
+    "synthax"
+   ]
+  },
+  {
+   "id": "defqon1-2016:broken-minds",
+   "name": "Broken Minds",
+   "key": "broken-minds",
+   "performers": [
+    "broken-minds"
+   ]
+  },
+  {
+   "id": "defqon1-2016:n-vitral-live",
+   "name": "N-Vitral [LIVE]",
+   "key": "n-vitral-live",
+   "performers": [
+    "n-vitral-live"
+   ]
+  },
+  {
+   "id": "defqon1-2016:bodyshock-and-furyan",
+   "name": "Bodyshock & Furyan",
+   "key": "bodyshock-and-furyan",
+   "performers": [
+    "bodyshock-and-furyan"
+   ]
+  },
+  {
+   "id": "defqon1-2016:noize-suppressor",
+   "name": "Noize Suppressor",
+   "key": "noize-suppressor",
+   "performers": [
+    "noize-suppressor"
+   ]
+  },
+  {
+   "id": "defqon1-2016:angerfist-live",
+   "name": "Angerfist [LIVE]",
+   "key": "angerfist-live",
+   "performers": [
+    "angerfist-live"
+   ]
+  },
+  {
+   "id": "defqon1-2016:tha-playah",
+   "name": "Tha Playah",
+   "key": "tha-playah",
+   "performers": [
+    "tha-playah"
+   ]
+  },
+  {
+   "id": "defqon1-2016:anime",
+   "name": "Anime",
+   "key": "anime",
+   "performers": [
+    "anime"
+   ]
+  },
+  {
+   "id": "defqon1-2016:nosferatu",
+   "name": "Nosferatu",
+   "key": "nosferatu",
+   "performers": [
+    "nosferatu"
+   ]
+  },
+  {
+   "id": "defqon1-2016:negative-a-and-drokz",
+   "name": "Negative A & Drokz",
+   "key": "negative-a-and-drokz",
+   "performers": [
+    "negative-a-and-drokz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:partyraiser-and-dr-peacock",
+   "name": "Partyraiser & Dr. Peacock",
+   "key": "partyraiser-and-dr-peacock",
+   "performers": [
+    "partyraiser-and-dr-peacock"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dj-isaac-and-luna",
+   "name": "DJ Isaac & Luna",
+   "key": "dj-isaac-and-luna",
+   "performers": [
+    "dj-isaac-and-luna"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dr-rude",
+   "name": "Dr. Rude",
+   "key": "dr-rude",
+   "performers": [
+    "dr-rude"
+   ]
+  },
+  {
+   "id": "defqon1-2016:sound-rush",
+   "name": "Sound Rush",
+   "key": "sound-rush",
+   "performers": [
+    "sound-rush"
+   ]
+  },
+  {
+   "id": "defqon1-2016:code-black",
+   "name": "Code Black",
+   "key": "code-black",
+   "performers": [
+    "code-black"
+   ]
+  },
+  {
+   "id": "defqon1-2016:wildstylez",
+   "name": "Wildstylez",
+   "key": "wildstylez",
+   "performers": [
+    "wildstylez"
+   ]
+  },
+  {
+   "id": "defqon1-2016:coone",
+   "name": "Coone",
+   "key": "coone",
+   "performers": [
+    "coone"
+   ]
+  },
+  {
+   "id": "defqon1-2016:audiotricz",
+   "name": "Audiotricz",
+   "key": "audiotricz",
+   "performers": [
+    "audiotricz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ]
+  },
+  {
+   "id": "defqon1-2016:b-front",
+   "name": "B-Front",
+   "key": "b-front",
+   "performers": [
+    "b-front"
+   ]
+  },
+  {
+   "id": "defqon1-2016:radical-redemption-live",
+   "name": "Radical Redemption [LIVE]",
+   "key": "radical-redemption-live",
+   "performers": [
+    "radical-redemption-live"
+   ]
+  },
+  {
+   "id": "defqon1-2016:danidemente",
+   "name": "Danidemente",
+   "key": "danidemente",
+   "performers": [
+    "danidemente"
+   ]
+  },
+  {
+   "id": "defqon1-2016:noiseshock",
+   "name": "Noiseshock",
+   "key": "noiseshock",
+   "performers": [
+    "noiseshock"
+   ]
+  },
+  {
+   "id": "defqon1-2016:energyzed",
+   "name": "Energyzed",
+   "key": "energyzed",
+   "performers": [
+    "energyzed"
+   ]
+  },
+  {
+   "id": "defqon1-2016:mvtate",
+   "name": "MVTATE",
+   "key": "mvtate",
+   "performers": [
+    "mvtate"
+   ]
+  },
+  {
+   "id": "defqon1-2016:sickddellz",
+   "name": "Sickddellz",
+   "key": "sickddellz",
+   "performers": [
+    "sickddellz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:festuca-and-adrenalize",
+   "name": "Festuca & Adrenalize",
+   "key": "festuca-and-adrenalize",
+   "performers": [
+    "festuca-and-adrenalize"
+   ]
+  },
+  {
+   "id": "defqon1-2016:crisis-era",
+   "name": "Crisis Era",
+   "key": "crisis-era",
+   "performers": [
+    "crisis-era"
+   ]
+  },
+  {
+   "id": "defqon1-2016:audiofreq",
+   "name": "Audiofreq",
+   "key": "audiofreq",
+   "performers": [
+    "audiofreq"
+   ]
+  },
+  {
+   "id": "defqon1-2016:wasted-penguinz",
+   "name": "Wasted Penguinz",
+   "key": "wasted-penguinz",
+   "performers": [
+    "wasted-penguinz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:technoboy",
+   "name": "Technoboy",
+   "key": "technoboy",
+   "performers": [
+    "technoboy"
+   ]
+  },
+  {
+   "id": "defqon1-2016:rebourne",
+   "name": "Rebourne",
+   "key": "rebourne",
+   "performers": [
+    "rebourne"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dillytek",
+   "name": "Dillytek",
+   "key": "dillytek",
+   "performers": [
+    "dillytek"
+   ]
+  },
+  {
+   "id": "defqon1-2016:stanton",
+   "name": "Stanton",
+   "key": "stanton",
+   "performers": [
+    "stanton"
+   ]
+  },
+  {
+   "id": "defqon1-2016:buzz-fuzz",
+   "name": "Buzz Fuzz",
+   "key": "buzz-fuzz",
+   "performers": [
+    "buzz-fuzz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:marc-acardipane-a-k-a-pcp",
+   "name": "Marc Acardipane a.k.a PCP",
+   "key": "marc-acardipane-a-k-a-pcp",
+   "performers": [
+    "marc-acardipane-a-k-a-pcp"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dr-z-vago",
+   "name": "Dr. Z-Vago",
+   "key": "dr-z-vago",
+   "performers": [
+    "dr-z-vago"
+   ]
+  },
+  {
+   "id": "defqon1-2016:leviathan-live-and-md-and-a-live",
+   "name": "Leviathan [LIVE] & MD&A [LIVE]",
+   "key": "leviathan-live-and-md-and-a-live",
+   "performers": [
+    "leviathan-live-and-md-and-a-live"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dune",
+   "name": "Dune",
+   "key": "dune",
+   "performers": [
+    "dune"
+   ]
+  },
+  {
+   "id": "defqon1-2016:shadowlands-terrorists",
+   "name": "Shadowlands Terrorists",
+   "key": "shadowlands-terrorists",
+   "performers": [
+    "shadowlands-terrorists"
+   ]
+  },
+  {
+   "id": "defqon1-2016:danger-hardcore-team",
+   "name": "Danger Hardcore Team",
+   "key": "danger-hardcore-team",
+   "performers": [
+    "danger-hardcore-team"
+   ]
+  },
+  {
+   "id": "defqon1-2016:lenny-dee-and-rob-gee",
+   "name": "Lenny Dee & Rob Gee",
+   "key": "lenny-dee-and-rob-gee",
+   "performers": [
+    "lenny-dee-and-rob-gee"
+   ]
+  },
+  {
+   "id": "defqon1-2016:frantic-freak",
+   "name": "Frantic Freak",
+   "key": "frantic-freak",
+   "performers": [
+    "frantic-freak"
+   ]
+  },
+  {
+   "id": "defqon1-2016:lip-dj",
+   "name": "Lip DJ",
+   "key": "lip-dj",
+   "performers": [
+    "lip-dj"
+   ]
+  },
+  {
+   "id": "defqon1-2016:alex-kidd",
+   "name": "Alex Kidd",
+   "key": "alex-kidd",
+   "performers": [
+    "alex-kidd"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dhhd",
+   "name": "DHHD",
+   "key": "dhhd",
+   "performers": [
+    "dhhd"
+   ]
+  },
+  {
+   "id": "defqon1-2016:a-s-y-s",
+   "name": "A*S*Y*S",
+   "key": "a-s-y-s",
+   "performers": [
+    "a-s-y-s"
+   ]
+  },
+  {
+   "id": "defqon1-2016:daniele-mondello",
+   "name": "Daniele Mondello",
+   "key": "daniele-mondello",
+   "performers": [
+    "daniele-mondello"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dana",
+   "name": "Dana",
+   "key": "dana",
+   "performers": [
+    "dana"
+   ]
+  },
+  {
+   "id": "defqon1-2016:pavo",
+   "name": "Pavo",
+   "key": "pavo",
+   "performers": [
+    "pavo"
+   ]
+  },
+  {
+   "id": "defqon1-2016:luna",
+   "name": "Luna",
+   "key": "luna",
+   "performers": [
+    "luna"
+   ]
+  },
+  {
+   "id": "defqon1-2016:deepack",
+   "name": "Deepack",
+   "key": "deepack",
+   "performers": [
+    "deepack"
+   ]
+  },
+  {
+   "id": "defqon1-2016:geck-o",
+   "name": "Geck-o",
+   "key": "geck-o",
+   "performers": [
+    "geck-o"
+   ]
+  },
+  {
+   "id": "defqon1-2016:pat-b",
+   "name": "Pat B",
+   "key": "pat-b",
+   "performers": [
+    "pat-b"
+   ]
+  },
+  {
+   "id": "defqon1-2016:the-boy-next-door",
+   "name": "The Boy Next Door",
+   "key": "the-boy-next-door",
+   "performers": [
+    "the-boy-next-door"
+   ]
+  },
+  {
+   "id": "defqon1-2016:ransom",
+   "name": "Ransom",
+   "key": "ransom",
+   "performers": [
+    "ransom"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dr-phunk",
+   "name": "Dr Phunk",
+   "key": "dr-phunk",
+   "performers": [
+    "dr-phunk"
+   ]
+  },
+  {
+   "id": "defqon1-2016:kutski",
+   "name": "Kutski",
+   "key": "kutski",
+   "performers": [
+    "kutski"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dutch-movement",
+   "name": "Dutch Movement",
+   "key": "dutch-movement",
+   "performers": [
+    "dutch-movement"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dirtcaps",
+   "name": "Dirtcaps",
+   "key": "dirtcaps",
+   "performers": [
+    "dirtcaps"
+   ]
+  },
+  {
+   "id": "defqon1-2016:ruthless",
+   "name": "Ruthless",
+   "key": "ruthless",
+   "performers": [
+    "ruthless"
+   ]
+  },
+  {
+   "id": "defqon1-2016:zany",
+   "name": "Zany",
+   "key": "zany",
+   "performers": [
+    "zany"
+   ]
+  },
+  {
+   "id": "defqon1-2016:vince",
+   "name": "Vince",
+   "key": "vince",
+   "performers": [
+    "vince"
    ]
   },
   {
@@ -2020,236 +812,366 @@
    "key": "the-vision-and-neilio",
    "performers": [
     "the-vision-and-neilio"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "defqon1-2016:blue"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:defqon-1-legends",
-   "name": "Defqon.1 Legends",
-   "key": "defqon-1-legends",
+   "id": "defqon1-2016:nightfall",
+   "name": "Nightfall",
+   "key": "nightfall",
    "performers": [
-    "defqon-1-legends"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:red"
-    }
+    "nightfall"
    ]
   },
   {
-   "id": "defqon1-2016:atmozfears",
-   "name": "Atmozfears",
-   "key": "atmozfears",
+   "id": "defqon1-2016:prefix-and-density",
+   "name": "Prefix & Density",
+   "key": "prefix-and-density",
    "performers": [
-    "atmozfears"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:red"
-    }
+    "prefix-and-density"
    ]
   },
   {
-   "id": "defqon1-2016:frequencerz",
-   "name": "Frequencerz",
-   "key": "frequencerz",
+   "id": "defqon1-2016:typhoon",
+   "name": "Typhoon",
+   "key": "typhoon",
    "performers": [
-    "frequencerz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:red"
-    }
+    "typhoon"
    ]
   },
   {
-   "id": "defqon1-2016:the-closing-ceremony",
-   "name": "The Closing Ceremony",
-   "key": "the-closing-ceremony",
+   "id": "defqon1-2016:dailucia",
+   "name": "Dailucia",
+   "key": "dailucia",
    "performers": [
-    "the-closing-ceremony"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:red"
-    }
+    "dailucia"
    ]
   },
   {
-   "id": "defqon1-2016:miss-k8",
-   "name": "Miss K8",
-   "key": "miss-k8",
+   "id": "defqon1-2016:break-zero",
+   "name": "Break Zero",
+   "key": "break-zero",
    "performers": [
-    "miss-k8"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "break-zero"
    ]
   },
   {
-   "id": "defqon1-2016:destructive-tendencies",
-   "name": "Destructive Tendencies",
-   "key": "destructive-tendencies",
+   "id": "defqon1-2016:tartaros",
+   "name": "Tartaros",
+   "key": "tartaros",
    "performers": [
-    "destructive-tendencies"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "tartaros"
    ]
   },
   {
-   "id": "defqon1-2016:mad-dog-and-unexist",
-   "name": "Mad Dog & Unexist",
-   "key": "mad-dog-and-unexist",
+   "id": "defqon1-2016:kronos",
+   "name": "Kronos",
+   "key": "kronos",
    "performers": [
-    "mad-dog-and-unexist"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "kronos"
    ]
   },
   {
-   "id": "defqon1-2016:evil-activities",
-   "name": "Evil Activities",
-   "key": "evil-activities",
+   "id": "defqon1-2016:sub-sonik",
+   "name": "Sub Sonik",
+   "key": "sub-sonik",
    "performers": [
-    "evil-activities"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "sub-sonik"
    ]
   },
   {
-   "id": "defqon1-2016:ophidian-and-d-passion",
-   "name": "Ophidian & D-Passion",
-   "key": "ophidian-and-d-passion",
+   "id": "defqon1-2016:main-concern",
+   "name": "Main Concern",
+   "key": "main-concern",
    "performers": [
-    "ophidian-and-d-passion"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "main-concern"
    ]
   },
   {
-   "id": "defqon1-2016:kasmada-a-k-a-kasparov-and-amada",
-   "name": "Kasmada a.k.a Kasparov & Amada",
-   "key": "kasmada-a-k-a-kasparov-and-amada",
+   "id": "defqon1-2016:caine",
+   "name": "Caine",
+   "key": "caine",
    "performers": [
-    "kasmada-a-k-a-kasparov-and-amada"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "caine"
    ]
   },
   {
-   "id": "defqon1-2016:pandorum",
-   "name": "Pandorum",
-   "key": "pandorum",
+   "id": "defqon1-2016:rebelion",
+   "name": "Rebelion",
+   "key": "rebelion",
    "performers": [
-    "pandorum"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:black"
-    }
+    "rebelion"
    ]
   },
   {
-   "id": "defqon1-2016:b-freqz",
-   "name": "B-Freqz",
-   "key": "b-freqz",
+   "id": "defqon1-2016:hardstyle-mafia",
+   "name": "Hardstyle Mafia",
+   "key": "hardstyle-mafia",
    "performers": [
-    "b-freqz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
+    "hardstyle-mafia"
    ]
   },
   {
-   "id": "defqon1-2016:adaro",
-   "name": "Adaro",
-   "key": "adaro",
+   "id": "defqon1-2016:vazard",
+   "name": "Vazard",
+   "key": "vazard",
    "performers": [
-    "adaro"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
+    "vazard"
    ]
   },
   {
-   "id": "defqon1-2016:deetox",
-   "name": "Deetox",
-   "key": "deetox",
+   "id": "defqon1-2016:miss-offender",
+   "name": "Miss Offender",
+   "key": "miss-offender",
    "performers": [
-    "deetox"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
+    "miss-offender"
    ]
   },
   {
-   "id": "defqon1-2016:thera-and-jason-payne",
-   "name": "Thera & Jason Payne",
-   "key": "thera-and-jason-payne",
+   "id": "defqon1-2016:johnny-napalm",
+   "name": "Johnny Napalm",
+   "key": "johnny-napalm",
    "performers": [
-    "thera-and-jason-payne"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
+    "johnny-napalm"
    ]
   },
   {
-   "id": "defqon1-2016:notorious-two",
-   "name": "Notorious Two",
-   "key": "notorious-two",
+   "id": "defqon1-2016:the-braindrillerz",
+   "name": "The Braindrillerz",
+   "key": "the-braindrillerz",
    "performers": [
-    "notorious-two"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
+    "the-braindrillerz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:the-speed-freak",
+   "name": "The Speed Freak",
+   "key": "the-speed-freak",
+   "performers": [
+    "the-speed-freak"
+   ]
+  },
+  {
+   "id": "defqon1-2016:le-bask",
+   "name": "Le Bask",
+   "key": "le-bask",
+   "performers": [
+    "le-bask"
+   ]
+  },
+  {
+   "id": "defqon1-2016:f-n-ize-and-andy-the-core",
+   "name": "F. NøIzE & Andy The Core",
+   "key": "f-n-ize-and-andy-the-core",
+   "performers": [
+    "f-n-ize-and-andy-the-core"
+   ]
+  },
+  {
+   "id": "defqon1-2016:tripped",
+   "name": "Tripped",
+   "key": "tripped",
+   "performers": [
+    "tripped"
+   ]
+  },
+  {
+   "id": "defqon1-2016:paranoizer",
+   "name": "Paranoizer",
+   "key": "paranoizer",
+   "performers": [
+    "paranoizer"
+   ]
+  },
+  {
+   "id": "defqon1-2016:gabba-front-berlin",
+   "name": "Gabba Front Berlin",
+   "key": "gabba-front-berlin",
+   "performers": [
+    "gabba-front-berlin"
+   ]
+  },
+  {
+   "id": "defqon1-2016:noisekick-and-friends",
+   "name": "Noisekick & Friends",
+   "key": "noisekick-and-friends",
+   "performers": [
+    "noisekick-and-friends"
+   ]
+  },
+  {
+   "id": "defqon1-2016:penta",
+   "name": "Penta",
+   "key": "penta",
+   "performers": [
+    "penta"
+   ]
+  },
+  {
+   "id": "defqon1-2016:sacerdos-vigilia",
+   "name": "Sacerdos Vigilia",
+   "key": "sacerdos-vigilia",
+   "performers": [
+    "sacerdos-vigilia"
+   ]
+  },
+  {
+   "id": "defqon1-2016:mindustries",
+   "name": "Mindustries",
+   "key": "mindustries",
+   "performers": [
+    "mindustries"
+   ]
+  },
+  {
+   "id": "defqon1-2016:wavolizer",
+   "name": "Wavolizer",
+   "key": "wavolizer",
+   "performers": [
+    "wavolizer"
+   ]
+  },
+  {
+   "id": "defqon1-2016:c-netik",
+   "name": "C-Netik",
+   "key": "c-netik",
+   "performers": [
+    "c-netik"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dither",
+   "name": "Dither",
+   "key": "dither",
+   "performers": [
+    "dither"
+   ]
+  },
+  {
+   "id": "defqon1-2016:the-outside-agency",
+   "name": "The Outside Agency",
+   "key": "the-outside-agency",
+   "performers": [
+    "the-outside-agency"
+   ]
+  },
+  {
+   "id": "defqon1-2016:innominate",
+   "name": "Innominate",
+   "key": "innominate",
+   "performers": [
+    "innominate"
+   ]
+  },
+  {
+   "id": "defqon1-2016:sa-an",
+   "name": "Sa†an",
+   "key": "sa-an",
+   "performers": [
+    "sa-an"
+   ]
+  },
+  {
+   "id": "defqon1-2016:dolphin",
+   "name": "Dolphin",
+   "key": "dolphin",
+   "performers": [
+    "dolphin"
+   ]
+  },
+  {
+   "id": "defqon1-2016:galactixx",
+   "name": "Galactixx",
+   "key": "galactixx",
+   "performers": [
+    "galactixx"
+   ]
+  },
+  {
+   "id": "defqon1-2016:sephyx",
+   "name": "Sephyx",
+   "key": "sephyx",
+   "performers": [
+    "sephyx"
+   ]
+  },
+  {
+   "id": "defqon1-2016:blackburn",
+   "name": "Blackburn",
+   "key": "blackburn",
+   "performers": [
+    "blackburn"
+   ]
+  },
+  {
+   "id": "defqon1-2016:d-attack-dj-contest-winner",
+   "name": "D-Attack (DJ Contest Winner)",
+   "key": "d-attack-dj-contest-winner",
+   "performers": [
+    "d-attack-dj-contest-winner"
+   ]
+  },
+  {
+   "id": "defqon1-2016:clockartz",
+   "name": "Clockartz",
+   "key": "clockartz",
+   "performers": [
+    "clockartz"
+   ]
+  },
+  {
+   "id": "defqon1-2016:ecstatic",
+   "name": "Ecstatic",
+   "key": "ecstatic",
+   "performers": [
+    "ecstatic"
+   ]
+  },
+  {
+   "id": "defqon1-2016:jnxd",
+   "name": "JNXD",
+   "key": "jnxd",
+   "performers": [
+    "jnxd"
+   ]
+  },
+  {
+   "id": "defqon1-2016:ignition",
+   "name": "Ignition",
+   "key": "ignition",
+   "performers": [
+    "ignition"
+   ]
+  },
+  {
+   "id": "defqon1-2016:envine",
+   "name": "Envine",
+   "key": "envine",
+   "performers": [
+    "envine"
+   ]
+  },
+  {
+   "id": "defqon1-2016:the-disciple",
+   "name": "The Disciple",
+   "key": "the-disciple",
+   "performers": [
+    "the-disciple"
+   ]
+  },
+  {
+   "id": "defqon1-2016:refuzion",
+   "name": "Refuzion",
+   "key": "refuzion",
+   "performers": [
+    "refuzion"
+   ]
+  },
+  {
+   "id": "defqon1-2016:meltdown",
+   "name": "Meltdown",
+   "key": "meltdown",
+   "performers": [
+    "meltdown"
    ]
   },
   {
@@ -2258,26 +1180,6 @@
    "key": "dark-pact",
    "performers": [
     "dark-pact"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:endymion",
-   "name": "Endymion",
-   "key": "endymion",
-   "performers": [
-    "endymion"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
    ]
   },
   {
@@ -2286,12 +1188,14 @@
    "key": "act-of-rage-and-artifact",
    "performers": [
     "act-of-rage-and-artifact"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:notorious-two",
+   "name": "Notorious Two",
+   "key": "notorious-two",
+   "performers": [
+    "notorious-two"
    ]
   },
   {
@@ -2300,110 +1204,126 @@
    "key": "outbreak",
    "performers": [
     "outbreak"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:blue"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:blademasterz-a-k-a-brennan-heart",
-   "name": "Blademasterz a.k.a Brennan Heart",
-   "key": "blademasterz-a-k-a-brennan-heart",
+   "id": "defqon1-2016:endymion",
+   "name": "Endymion",
+   "key": "endymion",
    "performers": [
-    "blademasterz-a-k-a-brennan-heart"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "endymion"
    ]
   },
   {
-   "id": "defqon1-2016:frontliner",
-   "name": "Frontliner",
-   "key": "frontliner",
+   "id": "defqon1-2016:deetox",
+   "name": "Deetox",
+   "key": "deetox",
    "performers": [
-    "frontliner"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "deetox"
    ]
   },
   {
-   "id": "defqon1-2016:noisecontrollers",
-   "name": "Noisecontrollers",
-   "key": "noisecontrollers",
+   "id": "defqon1-2016:adaro",
+   "name": "Adaro",
+   "key": "adaro",
    "performers": [
-    "noisecontrollers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "adaro"
    ]
   },
   {
-   "id": "defqon1-2016:d-block-and-s-te-fan",
-   "name": "D-Block & S-te-Fan",
-   "key": "d-block-and-s-te-fan",
+   "id": "defqon1-2016:b-freqz",
+   "name": "B-Freqz",
+   "key": "b-freqz",
    "performers": [
-    "d-block-and-s-te-fan"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "b-freqz"
    ]
   },
   {
-   "id": "defqon1-2016:zatox",
-   "name": "Zatox",
-   "key": "zatox",
+   "id": "defqon1-2016:thera-and-jason-payne",
+   "name": "Thera & Jason Payne",
+   "key": "thera-and-jason-payne",
    "performers": [
-    "zatox"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "thera-and-jason-payne"
    ]
   },
   {
-   "id": "defqon1-2016:psyko-punkz",
-   "name": "Psyko Punkz",
-   "key": "psyko-punkz",
+   "id": "defqon1-2016:pandorum",
+   "name": "Pandorum",
+   "key": "pandorum",
    "performers": [
-    "psyko-punkz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "pandorum"
    ]
   },
   {
-   "id": "defqon1-2016:cyber",
-   "name": "Cyber",
-   "key": "cyber",
+   "id": "defqon1-2016:ophidian-and-d-passion",
+   "name": "Ophidian & D-Passion",
+   "key": "ophidian-and-d-passion",
    "performers": [
-    "cyber"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
+    "ophidian-and-d-passion"
+   ]
+  },
+  {
+   "id": "defqon1-2016:evil-activities",
+   "name": "Evil Activities",
+   "key": "evil-activities",
+   "performers": [
+    "evil-activities"
+   ]
+  },
+  {
+   "id": "defqon1-2016:kasmada-a-k-a-kasparov-and-amada",
+   "name": "Kasmada a.k.a Kasparov & Amada",
+   "key": "kasmada-a-k-a-kasparov-and-amada",
+   "performers": [
+    "kasmada-a-k-a-kasparov-and-amada"
+   ]
+  },
+  {
+   "id": "defqon1-2016:miss-k8",
+   "name": "Miss K8",
+   "key": "miss-k8",
+   "performers": [
+    "miss-k8"
+   ]
+  },
+  {
+   "id": "defqon1-2016:mad-dog-and-unexist",
+   "name": "Mad Dog & Unexist",
+   "key": "mad-dog-and-unexist",
+   "performers": [
+    "mad-dog-and-unexist"
+   ]
+  },
+  {
+   "id": "defqon1-2016:destructive-tendencies",
+   "name": "Destructive Tendencies",
+   "key": "destructive-tendencies",
+   "performers": [
+    "destructive-tendencies"
+   ]
+  },
+  {
+   "id": "defqon1-2016:defqon-1-legends",
+   "name": "Defqon.1 Legends",
+   "key": "defqon-1-legends",
+   "performers": [
+    "defqon-1-legends"
+   ]
+  },
+  {
+   "id": "defqon1-2016:atmozfears",
+   "name": "Atmozfears",
+   "key": "atmozfears",
+   "performers": [
+    "atmozfears"
+   ]
+  },
+  {
+   "id": "defqon1-2016:frequencerz",
+   "name": "Frequencerz",
+   "key": "frequencerz",
+   "performers": [
+    "frequencerz"
    ]
   },
   {
@@ -2412,82 +1332,62 @@
    "key": "nsclt",
    "performers": [
     "nsclt"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:uv"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:menace-society",
-   "name": "Menace || Society",
-   "key": "menace-society",
+   "id": "defqon1-2016:cyber",
+   "name": "Cyber",
+   "key": "cyber",
    "performers": [
-    "menace-society"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
+    "cyber"
    ]
   },
   {
-   "id": "defqon1-2016:art-of-fighters",
-   "name": "Art of Fighters",
-   "key": "art-of-fighters",
+   "id": "defqon1-2016:psyko-punkz",
+   "name": "Psyko Punkz",
+   "key": "psyko-punkz",
    "performers": [
-    "art-of-fighters"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
+    "psyko-punkz"
    ]
   },
   {
-   "id": "defqon1-2016:promo",
-   "name": "Promo",
-   "key": "promo",
+   "id": "defqon1-2016:frontliner",
+   "name": "Frontliner",
+   "key": "frontliner",
    "performers": [
-    "promo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
+    "frontliner"
    ]
   },
   {
-   "id": "defqon1-2016:j-d-a",
-   "name": "J.D.A.",
-   "key": "j-d-a",
+   "id": "defqon1-2016:d-block-and-s-te-fan",
+   "name": "D-Block & S-te-Fan",
+   "key": "d-block-and-s-te-fan",
    "performers": [
-    "j-d-a"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
+    "d-block-and-s-te-fan"
    ]
   },
   {
-   "id": "defqon1-2016:predator",
-   "name": "Predator",
-   "key": "predator",
+   "id": "defqon1-2016:blademasterz-a-k-a-brennan-heart",
+   "name": "Blademasterz a.k.a Brennan Heart",
+   "key": "blademasterz-a-k-a-brennan-heart",
    "performers": [
-    "predator"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
+    "blademasterz-a-k-a-brennan-heart"
+   ]
+  },
+  {
+   "id": "defqon1-2016:noisecontrollers",
+   "name": "Noisecontrollers",
+   "key": "noisecontrollers",
+   "performers": [
+    "noisecontrollers"
+   ]
+  },
+  {
+   "id": "defqon1-2016:zatox",
+   "name": "Zatox",
+   "key": "zatox",
+   "performers": [
+    "zatox"
    ]
   },
   {
@@ -2496,12 +1396,14 @@
    "key": "the-stunned-guys",
    "performers": [
     "the-stunned-guys"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:predator",
+   "name": "Predator",
+   "key": "predator",
+   "performers": [
+    "predator"
    ]
   },
   {
@@ -2510,82 +1412,46 @@
    "key": "panic",
    "performers": [
     "panic"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:gold"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:hardheadz",
-   "name": "Hardheadz",
-   "key": "hardheadz",
+   "id": "defqon1-2016:promo",
+   "name": "Promo",
+   "key": "promo",
    "performers": [
-    "hardheadz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
+    "promo"
    ]
   },
   {
-   "id": "defqon1-2016:tuneboy",
-   "name": "Tuneboy",
-   "key": "tuneboy",
+   "id": "defqon1-2016:art-of-fighters",
+   "name": "Art of Fighters",
+   "key": "art-of-fighters",
    "performers": [
-    "tuneboy"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
+    "art-of-fighters"
    ]
   },
   {
-   "id": "defqon1-2016:josh-and-wesz",
-   "name": "Josh & Wesz",
-   "key": "josh-and-wesz",
+   "id": "defqon1-2016:j-d-a",
+   "name": "J.D.A.",
+   "key": "j-d-a",
    "performers": [
-    "josh-and-wesz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
+    "j-d-a"
    ]
   },
   {
-   "id": "defqon1-2016:activator",
-   "name": "Activator",
-   "key": "activator",
+   "id": "defqon1-2016:menace-society",
+   "name": "Menace || Society",
+   "key": "menace-society",
    "performers": [
-    "activator"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
+    "menace-society"
    ]
   },
   {
-   "id": "defqon1-2016:a-lusion-and-scope-dj",
-   "name": "A-lusion & Scope DJ",
-   "key": "a-lusion-and-scope-dj",
+   "id": "defqon1-2016:warrior-workout",
+   "name": "WARRIOR WORKOUT",
+   "key": "warrior-workout",
    "performers": [
-    "a-lusion-and-scope-dj"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
+    "warrior-workout"
    ]
   },
   {
@@ -2594,110 +1460,54 @@
    "key": "jones",
    "performers": [
     "jones"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:magenta"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:feestdjruthless",
-   "name": "FeestDJRuthless",
-   "key": "feestdjruthless",
+   "id": "defqon1-2016:tuneboy",
+   "name": "Tuneboy",
+   "key": "tuneboy",
    "performers": [
-    "feestdjruthless"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
+    "tuneboy"
    ]
   },
   {
-   "id": "defqon1-2016:mark-with-a-k",
-   "name": "Mark With a K",
-   "key": "mark-with-a-k",
+   "id": "defqon1-2016:a-lusion-and-scope-dj",
+   "name": "A-lusion & Scope DJ",
+   "key": "a-lusion-and-scope-dj",
    "performers": [
-    "mark-with-a-k"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
+    "a-lusion-and-scope-dj"
    ]
   },
   {
-   "id": "defqon1-2016:the-darkraver",
-   "name": "The Darkraver",
-   "key": "the-darkraver",
+   "id": "defqon1-2016:hardheadz",
+   "name": "Hardheadz",
+   "key": "hardheadz",
    "performers": [
-    "the-darkraver"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
+    "hardheadz"
    ]
   },
   {
-   "id": "defqon1-2016:boaz-van-de-beatz",
-   "name": "Boaz van de Beatz",
-   "key": "boaz-van-de-beatz",
+   "id": "defqon1-2016:josh-and-wesz",
+   "name": "Josh & Wesz",
+   "key": "josh-and-wesz",
    "performers": [
-    "boaz-van-de-beatz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
+    "josh-and-wesz"
    ]
   },
   {
-   "id": "defqon1-2016:the-viper",
-   "name": "The Viper",
-   "key": "the-viper",
+   "id": "defqon1-2016:activator",
+   "name": "Activator",
+   "key": "activator",
    "performers": [
-    "the-viper"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
+    "activator"
    ]
   },
   {
-   "id": "defqon1-2016:bass-d",
-   "name": "Bass-D",
-   "key": "bass-d",
+   "id": "defqon1-2016:alpha-twins",
+   "name": "Alpha Twins",
+   "key": "alpha-twins",
    "performers": [
-    "bass-d"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:lowriderz",
-   "name": "Lowriderz",
-   "key": "lowriderz",
-   "performers": [
-    "lowriderz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
+    "alpha-twins"
    ]
   },
   {
@@ -2706,124 +1516,62 @@
    "key": "playboyz",
    "performers": [
     "playboyz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:white"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:phuture-noize-live",
-   "name": "Phuture Noize [LIVE]",
-   "key": "phuture-noize-live",
+   "id": "defqon1-2016:lowriderz",
+   "name": "Lowriderz",
+   "key": "lowriderz",
    "performers": [
-    "phuture-noize-live"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "lowriderz"
    ]
   },
   {
-   "id": "defqon1-2016:sub-zero-project",
-   "name": "Sub Zero Project",
-   "key": "sub-zero-project",
+   "id": "defqon1-2016:boaz-van-de-beatz",
+   "name": "Boaz van de Beatz",
+   "key": "boaz-van-de-beatz",
    "performers": [
-    "sub-zero-project"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "boaz-van-de-beatz"
    ]
   },
   {
-   "id": "defqon1-2016:the-machine",
-   "name": "The Machine",
-   "key": "the-machine",
+   "id": "defqon1-2016:the-darkraver",
+   "name": "The Darkraver",
+   "key": "the-darkraver",
    "performers": [
-    "the-machine"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "the-darkraver"
    ]
   },
   {
-   "id": "defqon1-2016:freakshow",
-   "name": "Freakshow",
-   "key": "freakshow",
+   "id": "defqon1-2016:mark-with-a-k",
+   "name": "Mark With a K",
+   "key": "mark-with-a-k",
    "performers": [
-    "freakshow"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "mark-with-a-k"
    ]
   },
   {
-   "id": "defqon1-2016:the-shade-and-luminite",
-   "name": "The Shade & Luminite",
-   "key": "the-shade-and-luminite",
+   "id": "defqon1-2016:feestdjruthless",
+   "name": "FeestDJRuthless",
+   "key": "feestdjruthless",
    "performers": [
-    "the-shade-and-luminite"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "feestdjruthless"
    ]
   },
   {
-   "id": "defqon1-2016:bouncing-ball",
-   "name": "Bouncing Ball",
-   "key": "bouncing-ball",
+   "id": "defqon1-2016:bass-d",
+   "name": "Bass-D",
+   "key": "bass-d",
    "performers": [
-    "bouncing-ball"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "bass-d"
    ]
   },
   {
-   "id": "defqon1-2016:myst",
-   "name": "MYST",
-   "key": "myst",
+   "id": "defqon1-2016:the-viper",
+   "name": "The Viper",
+   "key": "the-viper",
    "performers": [
-    "myst"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:riiho-and-digital-mindz",
-   "name": "Riiho & Digital Mindz",
-   "key": "riiho-and-digital-mindz",
-   "performers": [
-    "riiho-and-digital-mindz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
+    "the-viper"
    ]
   },
   {
@@ -2832,96 +1580,94 @@
    "key": "desnar",
    "performers": [
     "desnar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:indigo"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:the-sickest-squad",
-   "name": "The Sickest Squad",
-   "key": "the-sickest-squad",
+   "id": "defqon1-2016:riiho-and-digital-mindz",
+   "name": "Riiho & Digital Mindz",
+   "key": "riiho-and-digital-mindz",
    "performers": [
-    "the-sickest-squad"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
+    "riiho-and-digital-mindz"
    ]
   },
   {
-   "id": "defqon1-2016:bryan-fury",
-   "name": "Bryan Fury",
-   "key": "bryan-fury",
+   "id": "defqon1-2016:myst",
+   "name": "MYST",
+   "key": "myst",
    "performers": [
-    "bryan-fury"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
+    "myst"
    ]
   },
   {
-   "id": "defqon1-2016:akira",
-   "name": "Akira",
-   "key": "akira",
+   "id": "defqon1-2016:raw-alliance",
+   "name": "Raw Alliance",
+   "key": "raw-alliance",
    "performers": [
-    "akira"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
+    "raw-alliance"
    ]
   },
   {
-   "id": "defqon1-2016:radium",
-   "name": "Radium",
-   "key": "radium",
+   "id": "defqon1-2016:the-machine",
+   "name": "The Machine",
+   "key": "the-machine",
    "performers": [
-    "radium"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
+    "the-machine"
    ]
   },
   {
-   "id": "defqon1-2016:hungry-beats",
-   "name": "Hungry Beats",
-   "key": "hungry-beats",
+   "id": "defqon1-2016:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
    "performers": [
-    "hungry-beats"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
+    "sub-zero-project"
    ]
   },
   {
-   "id": "defqon1-2016:zyklon",
-   "name": "Zyklon",
-   "key": "zyklon",
+   "id": "defqon1-2016:phuture-noize-live",
+   "name": "Phuture Noize [LIVE]",
+   "key": "phuture-noize-live",
    "performers": [
-    "zyklon"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
+    "phuture-noize-live"
+   ]
+  },
+  {
+   "id": "defqon1-2016:bouncing-ball",
+   "name": "Bouncing Ball",
+   "key": "bouncing-ball",
+   "performers": [
+    "bouncing-ball"
+   ]
+  },
+  {
+   "id": "defqon1-2016:the-shade-and-luminite",
+   "name": "The Shade & Luminite",
+   "key": "the-shade-and-luminite",
+   "performers": [
+    "the-shade-and-luminite"
+   ]
+  },
+  {
+   "id": "defqon1-2016:freakshow",
+   "name": "Freakshow",
+   "key": "freakshow",
+   "performers": [
+    "freakshow"
+   ]
+  },
+  {
+   "id": "defqon1-2016:the-holy-terror-sitdown",
+   "name": "The Holy Terror Sitdown",
+   "key": "the-holy-terror-sitdown",
+   "performers": [
+    "the-holy-terror-sitdown"
+   ]
+  },
+  {
+   "id": "defqon1-2016:cyclon",
+   "name": "Cyclon",
+   "key": "cyclon",
+   "performers": [
+    "cyclon"
    ]
   },
   {
@@ -2930,96 +1676,46 @@
    "key": "repix",
    "performers": [
     "repix"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:yellow"
-    }
    ]
   },
   {
-   "id": "defqon1-2016:hellfish",
-   "name": "Hellfish",
-   "key": "hellfish",
+   "id": "defqon1-2016:hungry-beats",
+   "name": "Hungry Beats",
+   "key": "hungry-beats",
    "performers": [
-    "hellfish"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
+    "hungry-beats"
    ]
   },
   {
-   "id": "defqon1-2016:ruffneck-and-synapse",
-   "name": "Ruffneck & Synapse",
-   "key": "ruffneck-and-synapse",
+   "id": "defqon1-2016:radium",
+   "name": "Radium",
+   "key": "radium",
    "performers": [
-    "ruffneck-and-synapse"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
+    "radium"
    ]
   },
   {
-   "id": "defqon1-2016:limewax",
-   "name": "Limewax",
-   "key": "limewax",
+   "id": "defqon1-2016:the-sickest-squad",
+   "name": "The Sickest Squad",
+   "key": "the-sickest-squad",
    "performers": [
-    "limewax"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
+    "the-sickest-squad"
    ]
   },
   {
-   "id": "defqon1-2016:stormtrooper",
-   "name": "Stormtrooper",
-   "key": "stormtrooper",
+   "id": "defqon1-2016:bryan-fury",
+   "name": "Bryan Fury",
+   "key": "bryan-fury",
    "performers": [
-    "stormtrooper"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
+    "bryan-fury"
    ]
   },
   {
-   "id": "defqon1-2016:xaturate",
-   "name": "Xaturate",
-   "key": "xaturate",
+   "id": "defqon1-2016:akira",
+   "name": "Akira",
+   "key": "akira",
    "performers": [
-    "xaturate"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
-   ]
-  },
-  {
-   "id": "defqon1-2016:densha-crisis",
-   "name": "Densha Crisis",
-   "key": "densha-crisis",
-   "performers": [
-    "densha-crisis"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
+    "akira"
    ]
   },
   {
@@ -3028,38 +1724,1830 @@
    "key": "the-relic",
    "performers": [
     "the-relic"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "defqon1-2016:silver"
-    }
+   ]
+  },
+  {
+   "id": "defqon1-2016:densha-crisis",
+   "name": "Densha Crisis",
+   "key": "densha-crisis",
+   "performers": [
+    "densha-crisis"
+   ]
+  },
+  {
+   "id": "defqon1-2016:stormtrooper",
+   "name": "Stormtrooper",
+   "key": "stormtrooper",
+   "performers": [
+    "stormtrooper"
+   ]
+  },
+  {
+   "id": "defqon1-2016:limewax",
+   "name": "Limewax",
+   "key": "limewax",
+   "performers": [
+    "limewax"
+   ]
+  },
+  {
+   "id": "defqon1-2016:ruffneck-and-synapse",
+   "name": "Ruffneck & Synapse",
+   "key": "ruffneck-and-synapse",
+   "performers": [
+    "ruffneck-and-synapse"
+   ]
+  },
+  {
+   "id": "defqon1-2016:xaturate",
+   "name": "Xaturate",
+   "key": "xaturate",
+   "performers": [
+    "xaturate"
+   ]
+  },
+  {
+   "id": "defqon1-2016:hellfish",
+   "name": "Hellfish",
+   "key": "hellfish",
+   "performers": [
+    "hellfish"
    ]
   }
  ],
- "sets": [],
- "provenance": {
-  "extractionMethod": "unofficial_lineup",
-  "unofficial": true,
-  "source": {
-   "kind": "wikipedia",
-   "site": "de.wikipedia.org",
-   "url": "https://de.wikipedia.org/wiki/Defqon.1",
-   "title": "Defqon.1",
-   "publisher": "Wikipedia (German)",
-   "published": "2026-08-28",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "full",
-   "sha256": "e9b36099dd4b99039248deb5fa57efa4b37b732f8d653c81f6f0b1ac39f16691",
-   "bytes": 3806
+ "sets": [
+  {
+   "id": "defqon1-2016:d1:blue:2000:bass-modulators",
+   "artistId": "defqon1-2016:bass-modulators",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "20:00",
+   "end": "20:30"
   },
+  {
+   "id": "defqon1-2016:d1:blue:2030:ncbm",
+   "artistId": "defqon1-2016:ncbm",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "20:30",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d1:blue:2100:da-tweekaz",
+   "artistId": "defqon1-2016:da-tweekaz",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d1:blue:2200:frontliner-and-max-enforcer",
+   "artistId": "defqon1-2016:frontliner-and-max-enforcer",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d1:blue:2300:allstvrs",
+   "artistId": "defqon1-2016:allstvrs",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "23:00",
+   "end": "23:30"
+  },
+  {
+   "id": "defqon1-2016:d1:blue:2330:ran-d",
+   "artistId": "defqon1-2016:ran-d",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "defqon1-2016:d1:blue:0030:crypsis-live",
+   "artistId": "defqon1-2016:crypsis-live",
+   "day": 1,
+   "stageId": "defqon1-2016:blue",
+   "start": "00:30",
+   "end": "01:00"
+  },
+  {
+   "id": "defqon1-2016:d1:black:2000:base-alert-and-promo",
+   "artistId": "defqon1-2016:base-alert-and-promo",
+   "day": 1,
+   "stageId": "defqon1-2016:black",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d1:black:2100:traxtorm-gangstaz-allied",
+   "artistId": "defqon1-2016:traxtorm-gangstaz-allied",
+   "day": 1,
+   "stageId": "defqon1-2016:black",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d1:black:2200:team-westside-the-darkraver-the-viper-luna-and-nosferatu",
+   "artistId": "defqon1-2016:team-westside-the-darkraver-the-viper-luna-and-nosferatu",
+   "day": 1,
+   "stageId": "defqon1-2016:black",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d1:black:2300:neophyte",
+   "artistId": "defqon1-2016:neophyte",
+   "day": 1,
+   "stageId": "defqon1-2016:black",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "defqon1-2016:d1:black:0000:angerfist-and-partyraiser",
+   "artistId": "defqon1-2016:angerfist-and-partyraiser",
+   "day": 1,
+   "stageId": "defqon1-2016:black",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1100:requiem",
+   "artistId": "defqon1-2016:requiem",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1200:degos-and-re-done",
+   "artistId": "defqon1-2016:degos-and-re-done",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1300:alpha2-recharged-showcase",
+   "artistId": "defqon1-2016:alpha2-recharged-showcase",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1400:bass-chaserz",
+   "artistId": "defqon1-2016:bass-chaserz",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1500:regain",
+   "artistId": "defqon1-2016:regain",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1600:warface",
+   "artistId": "defqon1-2016:warface",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1700:digital-punk",
+   "artistId": "defqon1-2016:digital-punk",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1830:unresolved",
+   "artistId": "defqon1-2016:unresolved",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "18:30",
+   "end": "19:35"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:1935:gunz-for-hire",
+   "artistId": "defqon1-2016:gunz-for-hire",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "19:35",
+   "end": "20:10"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:2010:delete-vip",
+   "artistId": "defqon1-2016:delete-vip",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "20:10",
+   "end": "20:45"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:2045:e-force",
+   "artistId": "defqon1-2016:e-force",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:0000:psyko-punkz-a-k-a-the-after-mother-fuckerz",
+   "artistId": "defqon1-2016:psyko-punkz-a-k-a-the-after-mother-fuckerz",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "00:00",
+   "end": "00:45"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:0045:triple-t-from-italy",
+   "artistId": "defqon1-2016:triple-t-from-italy",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "00:45",
+   "end": "01:45"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:0145:hard-driver",
+   "artistId": "defqon1-2016:hard-driver",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "01:45",
+   "end": "02:30"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:0230:high-voltage",
+   "artistId": "defqon1-2016:high-voltage",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "02:30",
+   "end": "03:15"
+  },
+  {
+   "id": "defqon1-2016:d2:blue:0315:korsakoff",
+   "artistId": "defqon1-2016:korsakoff",
+   "day": 2,
+   "stageId": "defqon1-2016:blue",
+   "start": "03:15",
+   "end": "04:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1100:rude-awakening",
+   "artistId": "defqon1-2016:rude-awakening",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "11:00",
+   "end": "12:30"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1230:synthax",
+   "artistId": "defqon1-2016:synthax",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "12:30",
+   "end": "13:30"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1330:broken-minds",
+   "artistId": "defqon1-2016:broken-minds",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1430:n-vitral-live",
+   "artistId": "defqon1-2016:n-vitral-live",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "14:30",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1500:bodyshock-and-furyan",
+   "artistId": "defqon1-2016:bodyshock-and-furyan",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1630:noize-suppressor",
+   "artistId": "defqon1-2016:noize-suppressor",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1730:angerfist-live",
+   "artistId": "defqon1-2016:angerfist-live",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "17:30",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1800:tha-playah",
+   "artistId": "defqon1-2016:tha-playah",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:1900:anime",
+   "artistId": "defqon1-2016:anime",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:2000:nosferatu",
+   "artistId": "defqon1-2016:nosferatu",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:2100:negative-a-and-drokz",
+   "artistId": "defqon1-2016:negative-a-and-drokz",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:black:2200:partyraiser-and-dr-peacock",
+   "artistId": "defqon1-2016:partyraiser-and-dr-peacock",
+   "day": 2,
+   "stageId": "defqon1-2016:black",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1100:dj-isaac-and-luna",
+   "artistId": "defqon1-2016:dj-isaac-and-luna",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1200:dr-rude",
+   "artistId": "defqon1-2016:dr-rude",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1300:sound-rush",
+   "artistId": "defqon1-2016:sound-rush",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1400:code-black",
+   "artistId": "defqon1-2016:code-black",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1500:wildstylez",
+   "artistId": "defqon1-2016:wildstylez",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1700:coone",
+   "artistId": "defqon1-2016:coone",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1800:audiotricz",
+   "artistId": "defqon1-2016:audiotricz",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:1900:bass-modulators",
+   "artistId": "defqon1-2016:bass-modulators",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:2000:brennan-heart",
+   "artistId": "defqon1-2016:brennan-heart",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:2100:b-front",
+   "artistId": "defqon1-2016:b-front",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:red:2200:radical-redemption-live",
+   "artistId": "defqon1-2016:radical-redemption-live",
+   "day": 2,
+   "stageId": "defqon1-2016:red",
+   "start": "22:00",
+   "end": "22:35"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1100:danidemente",
+   "artistId": "defqon1-2016:danidemente",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1200:noiseshock",
+   "artistId": "defqon1-2016:noiseshock",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1300:energyzed",
+   "artistId": "defqon1-2016:energyzed",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1400:mvtate",
+   "artistId": "defqon1-2016:mvtate",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1500:sickddellz",
+   "artistId": "defqon1-2016:sickddellz",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1600:festuca-and-adrenalize",
+   "artistId": "defqon1-2016:festuca-and-adrenalize",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1700:crisis-era",
+   "artistId": "defqon1-2016:crisis-era",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1800:audiofreq",
+   "artistId": "defqon1-2016:audiofreq",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:1900:wasted-penguinz",
+   "artistId": "defqon1-2016:wasted-penguinz",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:2000:technoboy",
+   "artistId": "defqon1-2016:technoboy",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:2100:rebourne",
+   "artistId": "defqon1-2016:rebourne",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "defqon1-2016:d2:ultraviolet:2145:dillytek",
+   "artistId": "defqon1-2016:dillytek",
+   "day": 2,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "21:45",
+   "end": "22:30"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1200:stanton",
+   "artistId": "defqon1-2016:stanton",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1330:buzz-fuzz",
+   "artistId": "defqon1-2016:buzz-fuzz",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1500:marc-acardipane-a-k-a-pcp",
+   "artistId": "defqon1-2016:marc-acardipane-a-k-a-pcp",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1600:dr-z-vago",
+   "artistId": "defqon1-2016:dr-z-vago",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1700:leviathan-live-and-md-and-a-live",
+   "artistId": "defqon1-2016:leviathan-live-and-md-and-a-live",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "17:00",
+   "end": "17:30"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1730:dune",
+   "artistId": "defqon1-2016:dune",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:1830:shadowlands-terrorists",
+   "artistId": "defqon1-2016:shadowlands-terrorists",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:2000:danger-hardcore-team",
+   "artistId": "defqon1-2016:danger-hardcore-team",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "20:00",
+   "end": "20:30"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:2030:lenny-dee-and-rob-gee",
+   "artistId": "defqon1-2016:lenny-dee-and-rob-gee",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "defqon1-2016:d2:gold:2130:frantic-freak",
+   "artistId": "defqon1-2016:frantic-freak",
+   "day": 2,
+   "stageId": "defqon1-2016:gold",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1200:lip-dj",
+   "artistId": "defqon1-2016:lip-dj",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1300:alex-kidd",
+   "artistId": "defqon1-2016:alex-kidd",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1400:dhhd",
+   "artistId": "defqon1-2016:dhhd",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1500:a-s-y-s",
+   "artistId": "defqon1-2016:a-s-y-s",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1600:daniele-mondello",
+   "artistId": "defqon1-2016:daniele-mondello",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1700:dana",
+   "artistId": "defqon1-2016:dana",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1745:pavo",
+   "artistId": "defqon1-2016:pavo",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "17:45",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:1900:luna",
+   "artistId": "defqon1-2016:luna",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "defqon1-2016:d2:magenta:2030:deepack",
+   "artistId": "defqon1-2016:deepack",
+   "day": 2,
+   "stageId": "defqon1-2016:magenta",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1100:geck-o",
+   "artistId": "defqon1-2016:geck-o",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1200:pat-b",
+   "artistId": "defqon1-2016:pat-b",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1300:the-boy-next-door",
+   "artistId": "defqon1-2016:the-boy-next-door",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1400:ransom",
+   "artistId": "defqon1-2016:ransom",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1500:dr-phunk",
+   "artistId": "defqon1-2016:dr-phunk",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1600:kutski",
+   "artistId": "defqon1-2016:kutski",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1700:dutch-movement",
+   "artistId": "defqon1-2016:dutch-movement",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1800:dirtcaps",
+   "artistId": "defqon1-2016:dirtcaps",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:1900:ruthless",
+   "artistId": "defqon1-2016:ruthless",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:2000:zany",
+   "artistId": "defqon1-2016:zany",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:2100:vince",
+   "artistId": "defqon1-2016:vince",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:2200:korsakoff",
+   "artistId": "defqon1-2016:korsakoff",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d2:white:0000:the-vision-and-neilio",
+   "artistId": "defqon1-2016:the-vision-and-neilio",
+   "day": 2,
+   "stageId": "defqon1-2016:white",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1100:nightfall",
+   "artistId": "defqon1-2016:nightfall",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "11:00",
+   "end": "11:45"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1145:prefix-and-density",
+   "artistId": "defqon1-2016:prefix-and-density",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "11:45",
+   "end": "12:45"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1245:typhoon",
+   "artistId": "defqon1-2016:typhoon",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1330:dailucia",
+   "artistId": "defqon1-2016:dailucia",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1430:break-zero",
+   "artistId": "defqon1-2016:break-zero",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1530:tartaros",
+   "artistId": "defqon1-2016:tartaros",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1630:kronos",
+   "artistId": "defqon1-2016:kronos",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1730:sub-sonik",
+   "artistId": "defqon1-2016:sub-sonik",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1830:main-concern",
+   "artistId": "defqon1-2016:main-concern",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:1930:caine",
+   "artistId": "defqon1-2016:caine",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:2030:rebelion",
+   "artistId": "defqon1-2016:rebelion",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:2115:hardstyle-mafia",
+   "artistId": "defqon1-2016:hardstyle-mafia",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "21:15",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:indigo:2200:vazard",
+   "artistId": "defqon1-2016:vazard",
+   "day": 2,
+   "stageId": "defqon1-2016:indigo",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1200:miss-offender",
+   "artistId": "defqon1-2016:miss-offender",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "12:00",
+   "end": "13:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1300:johnny-napalm",
+   "artistId": "defqon1-2016:johnny-napalm",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1400:the-braindrillerz",
+   "artistId": "defqon1-2016:the-braindrillerz",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1500:the-speed-freak",
+   "artistId": "defqon1-2016:the-speed-freak",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1600:le-bask",
+   "artistId": "defqon1-2016:le-bask",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1700:f-n-ize-and-andy-the-core",
+   "artistId": "defqon1-2016:f-n-ize-and-andy-the-core",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1800:tripped",
+   "artistId": "defqon1-2016:tripped",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:1900:paranoizer",
+   "artistId": "defqon1-2016:paranoizer",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:2000:gabba-front-berlin",
+   "artistId": "defqon1-2016:gabba-front-berlin",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:yellow:2100:noisekick-and-friends",
+   "artistId": "defqon1-2016:noisekick-and-friends",
+   "day": 2,
+   "stageId": "defqon1-2016:yellow",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1200:penta",
+   "artistId": "defqon1-2016:penta",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1330:sacerdos-vigilia",
+   "artistId": "defqon1-2016:sacerdos-vigilia",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1500:mindustries",
+   "artistId": "defqon1-2016:mindustries",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1600:wavolizer",
+   "artistId": "defqon1-2016:wavolizer",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1700:c-netik",
+   "artistId": "defqon1-2016:c-netik",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1800:dither",
+   "artistId": "defqon1-2016:dither",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:1900:the-outside-agency",
+   "artistId": "defqon1-2016:the-outside-agency",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:2000:innominate",
+   "artistId": "defqon1-2016:innominate",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:2100:sa-an",
+   "artistId": "defqon1-2016:sa-an",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d2:silver:2200:dolphin",
+   "artistId": "defqon1-2016:dolphin",
+   "day": 2,
+   "stageId": "defqon1-2016:silver",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1100:galactixx",
+   "artistId": "defqon1-2016:galactixx",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "11:00",
+   "end": "11:45"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1145:sephyx",
+   "artistId": "defqon1-2016:sephyx",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "11:45",
+   "end": "12:30"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1230:blackburn",
+   "artistId": "defqon1-2016:blackburn",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1315:d-attack-dj-contest-winner",
+   "artistId": "defqon1-2016:d-attack-dj-contest-winner",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1400:clockartz",
+   "artistId": "defqon1-2016:clockartz",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1500:ecstatic",
+   "artistId": "defqon1-2016:ecstatic",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1600:jnxd",
+   "artistId": "defqon1-2016:jnxd",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1700:ignition",
+   "artistId": "defqon1-2016:ignition",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1800:envine",
+   "artistId": "defqon1-2016:envine",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:1900:the-disciple",
+   "artistId": "defqon1-2016:the-disciple",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:2000:refuzion",
+   "artistId": "defqon1-2016:refuzion",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d2:purple:2100:meltdown",
+   "artistId": "defqon1-2016:meltdown",
+   "day": 2,
+   "stageId": "defqon1-2016:purple",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1300:dark-pact",
+   "artistId": "defqon1-2016:dark-pact",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1345:act-of-rage-and-artifact",
+   "artistId": "defqon1-2016:act-of-rage-and-artifact",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1445:notorious-two",
+   "artistId": "defqon1-2016:notorious-two",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "14:45",
+   "end": "15:15"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1515:outbreak",
+   "artistId": "defqon1-2016:outbreak",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1600:endymion",
+   "artistId": "defqon1-2016:endymion",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1645:deetox",
+   "artistId": "defqon1-2016:deetox",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1730:adaro",
+   "artistId": "defqon1-2016:adaro",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1830:b-freqz",
+   "artistId": "defqon1-2016:b-freqz",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d3:blue:1900:thera-and-jason-payne",
+   "artistId": "defqon1-2016:thera-and-jason-payne",
+   "day": 3,
+   "stageId": "defqon1-2016:blue",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1230:pandorum",
+   "artistId": "defqon1-2016:pandorum",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "12:30",
+   "end": "13:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1345:ophidian-and-d-passion",
+   "artistId": "defqon1-2016:ophidian-and-d-passion",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1445:evil-activities",
+   "artistId": "defqon1-2016:evil-activities",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1545:kasmada-a-k-a-kasparov-and-amada",
+   "artistId": "defqon1-2016:kasmada-a-k-a-kasparov-and-amada",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1645:miss-k8",
+   "artistId": "defqon1-2016:miss-k8",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1745:mad-dog-and-unexist",
+   "artistId": "defqon1-2016:mad-dog-and-unexist",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "defqon1-2016:d3:black:1845:destructive-tendencies",
+   "artistId": "defqon1-2016:destructive-tendencies",
+   "day": 3,
+   "stageId": "defqon1-2016:black",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:red:2000:defqon-1-legends",
+   "artistId": "defqon1-2016:defqon-1-legends",
+   "day": 3,
+   "stageId": "defqon1-2016:red",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "defqon1-2016:d3:red:2100:atmozfears",
+   "artistId": "defqon1-2016:atmozfears",
+   "day": 3,
+   "stageId": "defqon1-2016:red",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "defqon1-2016:d3:red:2200:frequencerz",
+   "artistId": "defqon1-2016:frequencerz",
+   "day": 3,
+   "stageId": "defqon1-2016:red",
+   "start": "22:00",
+   "end": "22:50"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1300:nsclt",
+   "artistId": "defqon1-2016:nsclt",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1345:cyber",
+   "artistId": "defqon1-2016:cyber",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1430:psyko-punkz",
+   "artistId": "defqon1-2016:psyko-punkz",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1515:frontliner",
+   "artistId": "defqon1-2016:frontliner",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1600:d-block-and-s-te-fan",
+   "artistId": "defqon1-2016:d-block-and-s-te-fan",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1700:blademasterz-a-k-a-brennan-heart",
+   "artistId": "defqon1-2016:blademasterz-a-k-a-brennan-heart",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1800:noisecontrollers",
+   "artistId": "defqon1-2016:noisecontrollers",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d3:ultraviolet:1900:zatox",
+   "artistId": "defqon1-2016:zatox",
+   "day": 3,
+   "stageId": "defqon1-2016:ultraviolet",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1400:the-stunned-guys",
+   "artistId": "defqon1-2016:the-stunned-guys",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1500:predator",
+   "artistId": "defqon1-2016:predator",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1545:panic",
+   "artistId": "defqon1-2016:panic",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1630:promo",
+   "artistId": "defqon1-2016:promo",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1715:art-of-fighters",
+   "artistId": "defqon1-2016:art-of-fighters",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1800:j-d-a",
+   "artistId": "defqon1-2016:j-d-a",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "defqon1-2016:d3:gold:1845:menace-society",
+   "artistId": "defqon1-2016:menace-society",
+   "day": 3,
+   "stageId": "defqon1-2016:gold",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1130:warrior-workout",
+   "artistId": "defqon1-2016:warrior-workout",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "11:30",
+   "end": "12:00"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1300:jones",
+   "artistId": "defqon1-2016:jones",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1430:tuneboy",
+   "artistId": "defqon1-2016:tuneboy",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1530:a-lusion-and-scope-dj",
+   "artistId": "defqon1-2016:a-lusion-and-scope-dj",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1630:hardheadz",
+   "artistId": "defqon1-2016:hardheadz",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1700:josh-and-wesz",
+   "artistId": "defqon1-2016:josh-and-wesz",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1800:activator",
+   "artistId": "defqon1-2016:activator",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d3:magenta:1900:alpha-twins",
+   "artistId": "defqon1-2016:alpha-twins",
+   "day": 3,
+   "stageId": "defqon1-2016:magenta",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1330:playboyz",
+   "artistId": "defqon1-2016:playboyz",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1415:lowriderz",
+   "artistId": "defqon1-2016:lowriderz",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1500:boaz-van-de-beatz",
+   "artistId": "defqon1-2016:boaz-van-de-beatz",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1545:the-darkraver",
+   "artistId": "defqon1-2016:the-darkraver",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1630:mark-with-a-k",
+   "artistId": "defqon1-2016:mark-with-a-k",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1715:feestdjruthless",
+   "artistId": "defqon1-2016:feestdjruthless",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1815:bass-d",
+   "artistId": "defqon1-2016:bass-d",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d3:white:1900:the-viper",
+   "artistId": "defqon1-2016:the-viper",
+   "day": 3,
+   "stageId": "defqon1-2016:white",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1230:desnar",
+   "artistId": "defqon1-2016:desnar",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1315:riiho-and-digital-mindz",
+   "artistId": "defqon1-2016:riiho-and-digital-mindz",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1400:myst",
+   "artistId": "defqon1-2016:myst",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1445:raw-alliance",
+   "artistId": "defqon1-2016:raw-alliance",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "14:45",
+   "end": "15:15"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1515:the-machine",
+   "artistId": "defqon1-2016:the-machine",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1600:sub-zero-project",
+   "artistId": "defqon1-2016:sub-zero-project",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1700:phuture-noize-live",
+   "artistId": "defqon1-2016:phuture-noize-live",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "17:00",
+   "end": "17:30"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1730:bouncing-ball",
+   "artistId": "defqon1-2016:bouncing-ball",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1815:the-shade-and-luminite",
+   "artistId": "defqon1-2016:the-shade-and-luminite",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d3:indigo:1900:freakshow",
+   "artistId": "defqon1-2016:freakshow",
+   "day": 3,
+   "stageId": "defqon1-2016:indigo",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1100:the-holy-terror-sitdown",
+   "artistId": "defqon1-2016:the-holy-terror-sitdown",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "11:00",
+   "end": "11:30"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1300:cyclon",
+   "artistId": "defqon1-2016:cyclon",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1400:repix",
+   "artistId": "defqon1-2016:repix",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1500:hungry-beats",
+   "artistId": "defqon1-2016:hungry-beats",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1600:radium",
+   "artistId": "defqon1-2016:radium",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1700:the-sickest-squad",
+   "artistId": "defqon1-2016:the-sickest-squad",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1800:bryan-fury",
+   "artistId": "defqon1-2016:bryan-fury",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "defqon1-2016:d3:yellow:1900:akira",
+   "artistId": "defqon1-2016:akira",
+   "day": 3,
+   "stageId": "defqon1-2016:yellow",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1400:the-relic",
+   "artistId": "defqon1-2016:the-relic",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1445:densha-crisis",
+   "artistId": "defqon1-2016:densha-crisis",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1530:stormtrooper",
+   "artistId": "defqon1-2016:stormtrooper",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1615:limewax",
+   "artistId": "defqon1-2016:limewax",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1700:ruffneck-and-synapse",
+   "artistId": "defqon1-2016:ruffneck-and-synapse",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1800:xaturate",
+   "artistId": "defqon1-2016:xaturate",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "18:00",
+   "end": "18:45"
+  },
+  {
+   "id": "defqon1-2016:d3:silver:1845:hellfish",
+   "artistId": "defqon1-2016:hellfish",
+   "day": 3,
+   "stageId": "defqon1-2016:silver",
+   "start": "18:45",
+   "end": "19:45"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "official_sources",
+  "official": "https://www.defqon1.nl/en/timetable/",
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://de.wikipedia.org/wiki/Defqon.1",
-    "fetchedAt": "2026-11-27",
-    "sha256": "e9b36099dd4b99039248deb5fa57efa4b37b732f8d653c81f6f0b1ac39f16691"
+    "day": 1,
+    "kind": "page",
+    "archivedUrl": "https://web.archive.org/web/20160819111232/http://www.defqon1.nl/en/timetable/",
+    "captureTimestamp": "20160819111232",
+    "printed": "Friday 24 June",
+    "sha256": "fa1ca06710592e355c89b5adb8f1194513832d51e8387eb4d1a0addbcca03754",
+    "rows": 12,
+    "format": "defqon-2016",
+    "named": "Timetable | Defqon.1 2016"
+   },
+   {
+    "day": 2,
+    "kind": "page",
+    "archivedUrl": "https://web.archive.org/web/20160819111232/http://www.defqon1.nl/en/timetable/",
+    "captureTimestamp": "20160819111232",
+    "printed": "Saturday 25 June",
+    "sha256": "fa1ca06710592e355c89b5adb8f1194513832d51e8387eb4d1a0addbcca03754",
+    "rows": 128,
+    "format": "defqon-2016",
+    "named": "Timetable | Defqon.1 2016",
+    "segments": [
+     "Red: \"Power Hour - Flavoured by Desperados\" 16:00-17:00",
+     "Red: \"The Endshow\" 22:35-23:00"
+    ],
+    "respelled": [
+     "Black: Noize Suppressor printed \"16.30-17.30\"",
+     "Black: Angerfist [LIVE] printed \"17.30-18.00\""
+    ]
+   },
+   {
+    "day": 3,
+    "kind": "page",
+    "archivedUrl": "https://web.archive.org/web/20160819111232/http://www.defqon1.nl/en/timetable/",
+    "captureTimestamp": "20160819111232",
+    "printed": "Sunday 26 June",
+    "sha256": "fa1ca06710592e355c89b5adb8f1194513832d51e8387eb4d1a0addbcca03754",
+    "rows": 75,
+    "format": "defqon-2016",
+    "named": "Timetable | Defqon.1 2016",
+    "segments": [
+     "Red: \"The Closing Ceremony\" 22:50-23:00"
+    ],
+    "respelled": [
+     "Ultraviolet: Zatox printed \"19:00-19.45\"",
+     "Magenta: WARRIOR WORKOUT printed \"11:30 - 12:00\""
+    ]
    }
   ]
  }

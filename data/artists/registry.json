@@ -3911,6 +3911,21 @@
   "links": []
  },
  {
+  "key": "a-lusion-and-scope-dj",
+  "name": "A-lusion & Scope DJ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:magenta:1530:a-lusion-and-scope-dj"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "a-m-c",
   "name": "A.M.C",
   "aliases": [
@@ -4129,6 +4144,7 @@
   "billings": [
    "defqon1-2014:d2:white:1800:a-s-y-s",
    "defqon1-2015:d3:white:1430:a-s-y-s",
+   "defqon1-2016:d2:magenta:1500:a-s-y-s",
    "defqon1-2019:d2:magenta:1530:a-s-y-s",
    "defqon1-2025:d2:orange:2100:a-s-y-s",
    "edc-las-vegas-2012:d3:q-dancestage:1900:a-s-y-s",
@@ -6631,6 +6647,21 @@
   "links": []
  },
  {
+  "key": "act-of-rage-and-artifact",
+  "name": "Act of Rage & Artifact",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:blue:1345:act-of-rage-and-artifact"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "act-of-rage-and-wasted-penguinz",
   "name": "Act of Rage & Wasted Penguinz",
   "aliases": [],
@@ -6733,6 +6764,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d3:blue:1645:activator",
+   "defqon1-2016:d3:magenta:1800:activator",
    "defqon1-2017:d2:magenta:1900:activator",
    "defqon1-2019:d2:magenta:1800:activator"
   ],
@@ -7760,6 +7792,7 @@
   "projects": [],
   "billings": [
    "creamfields-2025:d3:pepsi-presents-rong-and-goodgreef-xtra-hard:0200:adaro",
+   "defqon1-2016:d3:blue:1730:adaro",
    "defqon1-2017:d2:blue:1730:adaro",
    "defqon1-2018:d2:blue:1830:adaro",
    "defqon1-2019:d3:blue:1630:adaro",
@@ -11924,6 +11957,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:yellow:1900:akira",
+   "defqon1-2016:d3:yellow:1900:akira",
    "defqon1-2019:d3:silver:1900:akira",
    "defqon1-2024:d3:yellow-extreme-hardcore-hosted-by-rg-and-robs:2115:akira",
    "dwp-2023:d3:monstercat:2115:akira",
@@ -14644,6 +14678,7 @@
    "creamfields-2026:d3:pepsi-max-presents-rong-and-goodgreef-xtra-hard:0000:alex-kidd",
    "defqon1-2014:d2:white:2100:alex-kidd",
    "defqon1-2015:d2:white:2000:alex-kidd",
+   "defqon1-2016:d2:magenta:1300:alex-kidd",
    "defqon1-2025:d4:white:1600:alex-kidd",
    "edc-las-vegas-2013:d1:basscon:2200:alex-kidd",
    "edc-las-vegas-2014:d3:basscon:2245:alex-kidd",
@@ -17680,15 +17715,18 @@
  },
  {
   "key": "allstvrs",
-  "name": "ALLSTVRS [LIVE]",
-  "aliases": [],
+  "name": "ALLSTVRS",
+  "aliases": [
+   "ALLSTVRS [LIVE]"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d1:blue:2300:allstvrs",
    "defqon1-2018:d2:uv:1900:allstvrs-live"
   ],
-  "firstSeen": "2018-06-23",
+  "firstSeen": "2016-06-24",
   "lastSeen": "2018-06-23",
   "photo": null,
   "links": []
@@ -18161,6 +18199,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:magenta:1900:alpha-twins",
    "defqon1-2017:d3:magenta:1600:alpha-twins",
    "defqon1-2018:d2:magenta:2100:alpha-twins",
    "defqon1-2022:d2:magenta:1530:alpha-twins",
@@ -18168,7 +18207,7 @@
    "defqon1-2024:d3:magenta-early-hardstyle-hosted-by-ruffian:2115:alpha-twins",
    "defqon1-2025:d2:magenta:1230:alpha-twins"
   ],
-  "firstSeen": "2017-06-25",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2025-06-27",
   "photo": null,
   "links": []
@@ -18207,6 +18246,21 @@
   ],
   "firstSeen": "2011-07-23",
   "lastSeen": "2011-07-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "alpha2-recharged-showcase",
+  "name": "Alpha² [Recharged Showcase]",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:blue:1300:alpha2-recharged-showcase"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -25525,7 +25579,8 @@
   "key": "angerfist",
   "name": "Angerfist",
   "aliases": [
-   "ANGERFIST"
+   "ANGERFIST",
+   "Angerfist [LIVE]"
   ],
   "kind": "performer",
   "parents": [],
@@ -25535,6 +25590,7 @@
    "creamfields-2023:d4:goodgreef-xtra-hard:2145:angerfist",
    "defqon1-2014:d3:black:1830:angerfist",
    "defqon1-2015:d3:black:1845:angerfist",
+   "defqon1-2016:d2:black:1730:angerfist-live",
    "defqon1-2017:d2:black:2200:angerfist",
    "defqon1-2018:d2:black:1830:angerfist",
    "defqon1-2019:d1:black:2230:angerfist",
@@ -25585,6 +25641,21 @@
   ],
   "firstSeen": "2019-06-29",
   "lastSeen": "2019-06-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "angerfist-and-partyraiser",
+  "name": "Angerfist & Partyraiser",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d1:black:0000:angerfist-and-partyraiser"
+  ],
+  "firstSeen": "2016-06-24",
+  "lastSeen": "2016-06-24",
   "photo": null,
   "links": []
  },
@@ -26136,6 +26207,7 @@
    "world-club-dome-2027:wcd27-anime",
    "creamfields-2023:d2:full-on:2200:anime",
    "defqon1-2015:d2:black:1530:anime",
+   "defqon1-2016:d2:black:1900:anime",
    "defqon1-2017:d2:black:1600:anime",
    "defqon1-2018:d3:black:1500:anime",
    "defqon1-2019:d1:black:2130:anime",
@@ -31584,6 +31656,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:black:2100:art-of-fighters",
+   "defqon1-2016:d3:gold:1715:art-of-fighters",
    "defqon1-2017:d2:black:1700:art-of-fighters",
    "defqon1-2018:d2:black:1600:art-of-fighters",
    "defqon1-2019:d3:gold:1500:art-of-fighters",
@@ -34421,6 +34494,7 @@
    "beyond-wonderland-socal-2024:d1:cheshire-woods:2200:atmozfears-b2b-sound-rush",
    "defqon1-2014:d2:red:1500:atmozfears",
    "defqon1-2015:d2:red:1800:atmozfears",
+   "defqon1-2016:d3:red:2100:atmozfears",
    "defqon1-2017:d2:red:2030:atmozfears",
    "defqon1-2018:d1:blue:2200:atmozfears",
    "defqon1-2022:d2:red:1730:atmozfears",
@@ -35224,6 +35298,7 @@
    "beyond-wonderland-socal-2019:d2:caterpillar-s-garden:2200:audiofreq",
    "defqon1-2014:d3:uv:1800:audiofreq",
    "defqon1-2015:d2:uv:1830:audiofreq",
+   "defqon1-2016:d2:ultraviolet:1800:audiofreq",
    "defqon1-2017:d2:u-v:2130:audiofreq",
    "defqon1-2019:d2:u-v:1400:audiofreq",
    "defqon1-2022:d4:black:1200:audiofreq",
@@ -35373,6 +35448,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:red:1800:audiotricz",
    "defqon1-2017:d2:red:1500:audiotricz",
    "defqon1-2018:d3:uv:1400:audiotricz",
    "defqon1-2022:d2:uv:1530:audiotricz-live",
@@ -38476,6 +38552,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:red:2200:b-front-and-frequencerz-presents-b-freqz-live",
+   "defqon1-2016:d3:blue:1830:b-freqz",
    "defqon1-2018:d2:blue:1800:b-freqz-live",
    "defqon1-2024:d4:magenta-hardstyle-classics-hosted-by-dv8:1900:b-freqz"
   ],
@@ -38496,6 +38573,7 @@
   "billings": [
    "defqon1-2014:d2:blue:1730:b-front",
    "defqon1-2015:d1:blue:2330:b-front",
+   "defqon1-2016:d2:red:2100:b-front",
    "defqon1-2017:d3:blue:1715:b-front",
    "defqon1-2019:d2:red:2145:b-front",
    "defqon1-2022:d3:blue:1800:b-front",
@@ -43558,6 +43636,21 @@
   "links": []
  },
  {
+  "key": "base-alert-and-promo",
+  "name": "Base Alert & Promo",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d1:black:2000:base-alert-and-promo"
+  ],
+  "firstSeen": "2016-06-24",
+  "lastSeen": "2016-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "baseball",
   "name": "Baseball",
   "aliases": [
@@ -43829,6 +43922,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:indigo:1445:bass-chaserz",
+   "defqon1-2016:d2:blue:1400:bass-chaserz",
    "defqon1-2017:d2:blue:1430:bass-chaserz",
    "defqon1-2018:d2:blue:0200:bass-chaserz",
    "defqon1-2019:d2:blue:1200:bass-chaserz",
@@ -43951,6 +44045,7 @@
   "billings": [
    "defqon1-2014:d2:gold:1500:bass-d",
    "defqon1-2015:d2:gold:1915:bass-d",
+   "defqon1-2016:d3:white:1815:bass-d",
    "defqon1-2017:d2:gold:1900:bass-d",
    "defqon1-2022:d3:magenta:2100:bass-d",
    "defqon1-2023:d4:gold:1600:bass-d",
@@ -44034,6 +44129,8 @@
   "billings": [
    "defqon1-2014:d2:red:1200:bass-modulators",
    "defqon1-2015:d2:afterparty:2300:bass-modulators",
+   "defqon1-2016:d1:blue:2000:bass-modulators",
+   "defqon1-2016:d2:red:1900:bass-modulators",
    "defqon1-2017:d1:blue:2115:bass-modulators",
    "defqon1-2018:d1:blue:2100:bass-modulators",
    "defqon1-2019:d1:blue:2030:bass-modulators",
@@ -55614,6 +55711,21 @@
   "links": []
  },
  {
+  "key": "blackburn",
+  "name": "Blackburn",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:purple:1230:blackburn"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "blackchild",
   "name": "Blackchild",
   "aliases": [],
@@ -55935,6 +56047,21 @@
   ],
   "firstSeen": "2024-10-19",
   "lastSeen": "2024-10-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "blademasterz-a-k-a-brennan-heart",
+  "name": "Blademasterz a.k.a Brennan Heart",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:ultraviolet:1700:blademasterz-a-k-a-brennan-heart"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -58854,6 +58981,21 @@
   "links": []
  },
  {
+  "key": "boaz-van-de-beatz",
+  "name": "Boaz van de Beatz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:white:1500:boaz-van-de-beatz"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bob-b",
   "name": "BOB B",
   "aliases": [],
@@ -59562,6 +59704,21 @@
   ],
   "firstSeen": "2015-06-21",
   "lastSeen": "2015-06-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bodyshock-and-furyan",
+  "name": "Bodyshock & Furyan",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:black:1500:bodyshock-and-furyan"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -62372,6 +62529,21 @@
   "links": []
  },
  {
+  "key": "bouncing-ball",
+  "name": "Bouncing Ball",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1730:bouncing-ball"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "bouncing-rhytms",
   "name": "Bouncing Rhytms",
   "aliases": [],
@@ -64289,10 +64461,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2015:d2:purple:2000:break-zero"
+   "defqon1-2015:d2:purple:2000:break-zero",
+   "defqon1-2016:d2:indigo:1430:break-zero"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2015-06-20",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -64776,6 +64949,7 @@
    "creamfields-2025:d4:pepsi-presents-full-on-and-full-on-trance:2200:brennan-heart",
    "defqon1-2014:d3:closing:2000:brennan-heart",
    "defqon1-2015:d1:blue:2200:brennan-heart",
+   "defqon1-2016:d2:red:2000:brennan-heart",
    "defqon1-2017:d3:u-v:1900:brennan-heart",
    "defqon1-2018:d3:red:2000:brennan-heart",
    "defqon1-2019:d1:blue:1900:brennan-heart",
@@ -66699,6 +66873,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:black:1330:broken-minds",
    "defqon1-2022:d3:black:1200:broken-minds",
    "defqon1-2023:d2:black:1300:broken-minds",
    "defqon1-2024:d3:black-hardcore-hosted-by-alee-and-tha-watcher:1300:broken-minds",
@@ -66706,7 +66881,7 @@
    "medusa-2024:d3:dragon:0000:broken-minds",
    "tomorrowland-2023:d4:cage:1600:broken-minds"
   ],
-  "firstSeen": "2022-06-25",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2024-08-11",
   "photo": null,
   "links": []
@@ -68088,9 +68263,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:yellow:1800:bryan-fury",
    "defqon1-2019:d2:silver:1930:bryan-fury"
   ],
-  "firstSeen": "2019-06-29",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
@@ -70196,6 +70372,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:gold:1330:buzz-fuzz",
    "defqon1-2017:d2:gold:1600:buzz-fuzz",
    "defqon1-2018:d3:gold:1400:buzz-fuzz",
    "defqon1-2019:d2:gold:2000:buzz-fuzz",
@@ -70203,7 +70380,7 @@
    "defqon1-2025:d4:gold:1200:buzz-fuzz",
    "tomorrowland-2018:d3:tulip:1400:buzz-fuzz"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2025-06-29",
   "photo": null,
   "links": []
@@ -70581,6 +70758,21 @@
   ],
   "firstSeen": "2010-08-12",
   "lastSeen": "2010-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "c-netik",
+  "name": "C-Netik",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:silver:1700:c-netik"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -71425,11 +71617,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:indigo:1930:caine",
    "defqon1-2017:d3:indigo:1800:caine",
    "defqon1-2018:d2:indigo:2000:caine",
    "defqon1-2019:d3:indigo:2200:caine"
   ],
-  "firstSeen": "2017-06-25",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
@@ -89805,6 +89998,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:purple:1400:clockartz",
    "defqon1-2017:d2:indigo:1600:clockartz",
    "defqon1-2018:d3:blue:1530:clockartz",
    "defqon1-2019:d3:blue:1400:clockartz",
@@ -89813,7 +90007,7 @@
    "electric-love-2023:d2:shutdown-stage:1900:clockartz",
    "tomorrowland-2018:d3:cage:1400:clockartz"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2023-07-07",
   "photo": null,
   "links": []
@@ -91233,6 +91427,7 @@
    "edc-lv-2026:w16",
    "defqon1-2014:d2:uv:1800:code-black",
    "defqon1-2015:d2:uv:1730:code-black",
+   "defqon1-2016:d2:red:1400:code-black",
    "defqon1-2017:d2:blue:0000:code-black",
    "defqon1-2018:d2:red:1700:code-black",
    "defqon1-2023:d2:blue:1430:code-black",
@@ -94494,6 +94689,7 @@
    "defqon1-2014:d1:the-gathering:2000:coone",
    "defqon1-2014:d2:red:1800:coone",
    "defqon1-2015:d2:red:1400:coone",
+   "defqon1-2016:d2:red:1700:coone",
    "defqon1-2017:d1:blue:2215:coone",
    "defqon1-2018:d3:red:2100:coone",
    "defqon1-2019:d2:red:1300:coone",
@@ -97516,6 +97712,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:ultraviolet:1700:crisis-era",
    "defqon1-2018:d3:uv:1900:crisis-era",
    "edc-las-vegas-2013:d1:basscon:0400:crisis-era",
    "edc-las-vegas-2015:d3:wasteland:2000:crisis-era",
@@ -98469,7 +98666,9 @@
  {
   "key": "crypsis",
   "name": "Crypsis",
-  "aliases": [],
+  "aliases": [
+   "Crypsis [LIVE]"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [
@@ -98478,6 +98677,7 @@
   "billings": [
    "defqon1-2014:d2:red:2100:crypsis",
    "defqon1-2015:d3:blue:1630:crypsis",
+   "defqon1-2016:d1:blue:0030:crypsis-live",
    "defqon1-2022:d2:magenta:1900:crypsis",
    "defqon1-2024:d4:blue-raw-hardstyle-hosted-by-livid-and-nolz:1315:crypsis",
    "tomorrowland-2016:d2:q-dance:2300:crypsis"
@@ -100234,6 +100434,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:purple:1700:cyber",
+   "defqon1-2016:d3:ultraviolet:1345:cyber",
    "defqon1-2017:d2:red:1415:cyber",
    "defqon1-2018:d3:uv:1300:cyber",
    "defqon1-2024:d3:u-v-hardstyle-hosted-by-dl-and-synergy:1500:cyber",
@@ -100382,6 +100583,21 @@
   ],
   "firstSeen": "2016-06-18",
   "lastSeen": "2016-06-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cyclon",
+  "name": "Cyclon",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:yellow:1300:cyclon"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -100896,6 +101112,21 @@
   "links": []
  },
  {
+  "key": "d-attack-dj-contest-winner",
+  "name": "D-Attack (DJ Contest Winner)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:purple:1315:d-attack-dj-contest-winner"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "d-block-and-s-te-fan",
   "name": "D-Block & S-te-Fan",
   "aliases": [
@@ -100912,6 +101143,7 @@
    "creamfields-2024:d4:full-on:2000:d-block-and-s-te-fan",
    "defqon1-2014:d2:red:1700:d-block-and-s-te-fan",
    "defqon1-2015:d1:blue:2100:d-block-and-s-te-fan",
+   "defqon1-2016:d3:ultraviolet:1600:d-block-and-s-te-fan",
    "defqon1-2017:d3:u-v:1800:d-block-and-s-te-fan",
    "defqon1-2018:d2:red:1800:d-block-and-s-te-fan",
    "defqon1-2019:d1:blue:2130:d-block-and-s-te-fan",
@@ -102071,6 +102303,7 @@
    "creamfields-2024:d3:goodgreef-xtra-hard:2300:da-tweekaz",
    "defqon1-2014:d3:uv:1400:da-tweekaz",
    "defqon1-2015:d2:red:1200:da-tweekaz",
+   "defqon1-2016:d1:blue:2100:da-tweekaz",
    "defqon1-2017:d2:red:1900:da-tweekaz",
    "defqon1-2017:d3:u-v:1500:da-tweekaz",
    "defqon1-2018:d2:uv:2030:da-tweekaz",
@@ -102852,9 +103085,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:indigo:1330:dailucia",
    "defqon1-2017:d2:indigo:1400:dailucia"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2017-06-24",
   "photo": null,
   "links": []
@@ -104398,6 +104632,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:magenta:1715:dana",
+   "defqon1-2016:d2:magenta:1700:dana",
    "defqon1-2019:d2:magenta:1700:dana"
   ],
   "firstSeen": "2015-06-20",
@@ -104717,9 +104952,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:gold:2000:danger-hardcore-team",
    "defqon1-2022:d4:gold:1200:danger-hardcore-team"
   ],
-  "firstSeen": "2022-06-26",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2022-06-26",
   "photo": null,
   "links": []
@@ -104988,10 +105224,11 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:purple:1315:danidemente",
+   "defqon1-2016:d2:ultraviolet:1100:danidemente",
    "tomorrowland-brasil-2015:d1:q-dance:1400:danidemente"
   ],
   "firstSeen": "2015-05-01",
-  "lastSeen": "2015-06-20",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -105633,10 +105870,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:magenta:1600:daniele-mondello",
    "defqon1-2018:d3:magenta:1730:daniele-mondello",
    "defqon1-2022:d3:magenta:1700:daniele-mondello"
   ],
-  "firstSeen": "2018-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2022-06-25",
   "photo": null,
   "links": []
@@ -107401,6 +107639,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:indigo:2000:dark-pact",
+   "defqon1-2016:d3:blue:1300:dark-pact",
    "defqon1-2019:d3:indigo:1100:dark-pact"
   ],
   "firstSeen": "2014-06-28",
@@ -113762,6 +114001,7 @@
   "billings": [
    "defqon1-2014:d2:blue:1330:deepack",
    "defqon1-2014:d2:magenta:1700:deepack",
+   "defqon1-2016:d2:magenta:2030:deepack",
    "defqon1-2017:d2:magenta:2100:deepack",
    "defqon1-2018:d3:blue:1130:deepack",
    "defqon1-2019:d3:magenta:1900:deepack",
@@ -114089,6 +114329,7 @@
   ],
   "billings": [
    "defqon1-2015:d3:blue:1730:deetox",
+   "defqon1-2016:d3:blue:1645:deetox",
    "defqon1-2017:d2:blue:1930:deetox",
    "defqon1-2022:d2:magenta:1730:deetox",
    "defqon1-2022:d4:blue:1700:deetox",
@@ -114342,12 +114583,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:red:2000:defqon-1-legends",
    "defqon1-2019:d3:red:2000:defqon-1-legends",
    "defqon1-2022:d4:red:2000:defqon-1-legends",
    "defqon1-2023:d4:red:2000:defqon-1-legends",
    "defqon1-2024:d4:red-hosted-by-villain:1800:defqon-1-legends"
   ],
-  "firstSeen": "2019-06-30",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2024-06-30",
   "photo": null,
   "links": []
@@ -114454,6 +114696,7 @@
   "billings": [
    "defqon1-2014:d2:indigo:1600:degos-and-re-done",
    "defqon1-2015:d3:blue:1200:degos-and-re-done",
+   "defqon1-2016:d2:blue:1200:degos-and-re-done",
    "defqon1-2018:d2:blue:1200:degos-and-re-done",
    "defqon1-2019:d3:blue:1200:degos-and-re-done",
    "defqon1-2022:d3:blue:1700:degos-and-re-done",
@@ -115046,10 +115289,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:blue:2010:delete-vip",
    "defqon1-2018:d3:blue:2100:delete-vip",
    "defqon1-2019:d3:blue:2230:delete-vip"
   ],
-  "firstSeen": "2018-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
@@ -116280,6 +116524,21 @@
   "links": []
  },
  {
+  "key": "densha-crisis",
+  "name": "Densha Crisis",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:silver:1445:densha-crisis"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "denso",
   "name": "Denso",
   "aliases": [],
@@ -117412,6 +117671,21 @@
   "links": []
  },
  {
+  "key": "desnar",
+  "name": "Desnar",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1230:desnar"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "despacio",
   "name": "Despacio",
   "aliases": [
@@ -117655,6 +117929,7 @@
   ],
   "billings": [
    "defqon1-2015:d2:orange:0230:destructive-tendencies",
+   "defqon1-2016:d3:black:1845:destructive-tendencies",
    "defqon1-2017:d2:black:2100:destructive-tendencies",
    "defqon1-2018:d1:black:0000:destructive-tendencies",
    "defqon1-2019:d2:black:2200:destructive-tendencies",
@@ -118994,6 +119269,21 @@
   ],
   "firstSeen": "2026-06-05",
   "lastSeen": "2026-06-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dhhd",
+  "name": "DHHD",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:magenta:1400:dhhd"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -120358,6 +120648,7 @@
   "billings": [
    "defqon1-2014:d2:blue:1830:digital-punk",
    "defqon1-2015:d2:red:2030:digital-punk",
+   "defqon1-2016:d2:blue:1700:digital-punk",
    "defqon1-2018:d2:blue:1400:digital-punk",
    "defqon1-2019:d2:blue:1700:digital-punk",
    "defqon1-2022:d4:blue:1500:digital-punk",
@@ -120874,6 +121165,21 @@
   ],
   "firstSeen": "2018-09-29",
   "lastSeen": "2025-03-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dillytek",
+  "name": "Dillytek",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:ultraviolet:2145:dillytek"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -122151,6 +122457,7 @@
    "defqon1-2014:d2:brown:1500:dirtcaps",
    "defqon1-2014:d3:white:1600:dirtcaps",
    "defqon1-2015:d2:brown:1600:dirtcaps",
+   "defqon1-2016:d2:white:1800:dirtcaps",
    "defqon1-2017:d3:white:1545:dirtcaps",
    "defqon1-2018:d3:white:1530:dirtcaps",
    "parookaville-2018:d3:cloud-factory:1800:dirtcaps",
@@ -123819,6 +124126,7 @@
    "defqon1-2014:d1:orange:0030:dither",
    "defqon1-2014:d2:silver:1500:dither",
    "defqon1-2015:d3:silver:1630:dither",
+   "defqon1-2016:d2:silver:1800:dither",
    "defqon1-2018:d3:silver:1300:dither",
    "defqon1-2022:d2:black:1700:dither",
    "defqon1-2023:d2:black:2145:dither",
@@ -128776,6 +129084,21 @@
   ],
   "firstSeen": "2014-06-21",
   "lastSeen": "2026-10-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-isaac-and-luna",
+  "name": "DJ Isaac & Luna",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:red:1100:dj-isaac-and-luna"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -137653,6 +137976,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:silver:1800:dolphin",
+   "defqon1-2016:d2:silver:2200:dolphin",
    "defqon1-2018:d2:silver:2100:dolphin",
    "defqon1-2022:d4:silver:1900:dolphin"
   ],
@@ -140788,6 +141112,7 @@
    "creamfields-2019:d2:freakshow:1500:dr-phunk",
    "defqon1-2014:d1:orange:2000:dr-phunk",
    "defqon1-2015:d3:brown:1200:dr-phunk",
+   "defqon1-2016:d2:white:1500:dr-phunk",
    "defqon1-2017:d2:white:1600:dr-phunk",
    "defqon1-2018:d3:white:1630:dr-phunk",
    "defqon1-2022:d3:uv:1415:dr-phunk",
@@ -140878,6 +141203,7 @@
   "billings": [
    "world-club-dome-2027:wcd27-dr-rude",
    "defqon1-2015:d2:uv:1500:dr-rude",
+   "defqon1-2016:d2:red:1200:dr-rude",
    "defqon1-2017:d2:white:1430:dr-rude",
    "defqon1-2018:d2:white:1400:dr-rude",
    "defqon1-2023:d4:uv:2030:dr-rude",
@@ -141026,6 +141352,21 @@
   ],
   "firstSeen": "2014-03-29",
   "lastSeen": "2017-04-01",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dr-z-vago",
+  "name": "Dr. Z-Vago",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:gold:1600:dr-z-vago"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -144560,6 +144901,7 @@
   "billings": [
    "defqon1-2014:d3:gold:1500:dune-live",
    "defqon1-2015:d2:gold:1600:dune",
+   "defqon1-2016:d2:gold:1730:dune",
    "defqon1-2018:d2:gold:1500:dune",
    "defqon1-2022:d4:gold:1800:dune",
    "defqon1-2024:d2:gold-hardcore-classics-hosted-by-ruffian:1700:dune",
@@ -145161,10 +145503,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:white:1700:dutch-movement",
    "defqon1-2017:d2:white:1530:dutch-movement",
    "defqon1-2018:d2:white:1300:dutch-movement"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2018-06-23",
   "photo": null,
   "links": []
@@ -146175,6 +146518,7 @@
   "billings": [
    "defqon1-2014:d3:blue:1745:e-force",
    "defqon1-2015:d3:blue:1530:e-force",
+   "defqon1-2016:d2:blue:2045:e-force",
    "defqon1-2018:d2:blue:1500:e-force",
    "defqon1-2022:d3:blue:2000:e-force",
    "defqon1-2023:d2:magenta:1945:e-force",
@@ -147357,13 +147701,14 @@
    "the-essense"
   ],
   "billings": [
+   "defqon1-2016:d2:purple:1500:ecstatic",
    "defqon1-2017:d2:purple:1800:ecstatic",
    "defqon1-2018:d2:uv:1600:ecstatic",
    "defqon1-2022:d2:uv:1200:ecstatic",
    "defqon1-2023:d1:magenta:2130:ecstatic",
    "defqon1-2024:d1:magenta-silent:2200:ecstatic"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2024-06-27",
   "photo": null,
   "links": []
@@ -154876,6 +155221,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:blue:1400:endymion",
+   "defqon1-2016:d3:blue:1600:endymion",
    "defqon1-2017:d3:blue:1445:endymion",
    "defqon1-2017:d3:gold:1700:endymion",
    "defqon1-2019:d3:blue:1300:endymion",
@@ -155064,6 +155410,21 @@
   ],
   "firstSeen": "2022-08-12",
   "lastSeen": "2024-08-09",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "energyzed",
+  "name": "Energyzed",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:ultraviolet:1300:energyzed"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -155544,10 +155905,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:purple:1800:envine",
    "defqon1-2019:d3:purple:1545:envine",
    "defqon1-2023:d2:uv:1100:envine"
   ],
-  "firstSeen": "2019-06-30",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2023-06-23",
   "photo": null,
   "links": []
@@ -159421,6 +159783,7 @@
   "billings": [
    "defqon1-2014:d3:black:1400:evil-activities",
    "defqon1-2015:d2:black:1630:evil-activities",
+   "defqon1-2016:d3:black:1445:evil-activities",
    "defqon1-2017:d1:black:2200:evil-activities",
    "defqon1-2018:d3:black:1700:evil-activities",
    "defqon1-2019:d1:black:2030:evil-activities",
@@ -160713,6 +161076,21 @@
   ],
   "firstSeen": "2017-06-24",
   "lastSeen": "2025-07-25",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "f-noize-and-andy-the-core",
+  "name": "F. NøIzE & Andy The Core",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:1700:f-n-ize-and-andy-the-core"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -164297,10 +164675,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:white:1715:feestdjruthless",
    "defqon1-2023:d4:uv:1630:feestdjruthless",
    "defqon1-2025:d2:stampkroeg:2030:feestdjruthless"
   ],
-  "firstSeen": "2023-06-25",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2025-06-27",
   "photo": null,
   "links": []
@@ -165761,6 +166140,21 @@
   ],
   "firstSeen": "2014-06-28",
   "lastSeen": "2015-06-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "festuca-and-adrenalize",
+  "name": "Festuca & Adrenalize",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:ultraviolet:1600:festuca-and-adrenalize"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -173342,11 +173736,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:gold:2130:frantic-freak",
    "defqon1-2017:d2:gold:2100:frantic-freak",
    "defqon1-2018:d2:gold:2100:frantic-freak",
    "defqon1-2019:d2:gold:2130:frantic-freak"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
@@ -173561,6 +173956,21 @@
   ],
   "firstSeen": "2023-04-23",
   "lastSeen": "2023-04-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "freakshow",
+  "name": "Freakshow",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1900:freakshow"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -174425,6 +174835,7 @@
    "defqon1-2014:d2:blue:1630:frequencerz",
    "defqon1-2015:d2:blue:1700:frequencerz",
    "defqon1-2015:d2:afterparty:0300:frequencerz",
+   "defqon1-2016:d3:red:2200:frequencerz",
    "defqon1-2017:d2:red:2130:frequencerz",
    "defqon1-2018:d1:blue:0000:frequencerz",
    "defqon1-2023:d3:uv:2130:frequencerz",
@@ -175210,6 +175621,7 @@
    "escape-halloween-2026:esc-frontliner-journey-set-d1",
    "defqon1-2014:d3:closing:2100:frontliner",
    "defqon1-2015:d2:red:1700:frontliner",
+   "defqon1-2016:d3:ultraviolet:1515:frontliner",
    "defqon1-2019:d2:u-v:1930:frontliner",
    "defqon1-2022:d2:uv:1730:frontliner",
    "defqon1-2022:d4:magenta:1600:frontliner",
@@ -175228,6 +175640,21 @@
   ],
   "firstSeen": "2010-07-25",
   "lastSeen": "2026-10-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "frontliner-and-max-enforcer",
+  "name": "Frontliner & Max Enforcer",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d1:blue:2200:frontliner-and-max-enforcer"
+  ],
+  "firstSeen": "2016-06-24",
+  "lastSeen": "2016-06-24",
   "photo": null,
   "links": []
  },
@@ -177818,6 +178245,21 @@
   "links": []
  },
  {
+  "key": "gabba-front-berlin",
+  "name": "Gabba Front Berlin",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:2000:gabba-front-berlin"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "gabba-gabba-heys",
   "name": "Gabba Gabba Heys",
   "aliases": [],
@@ -178656,6 +179098,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:purple:1100:galactixx",
    "defqon1-2017:d2:u-v:1400:galactixx",
    "defqon1-2018:d2:uv:1400:galactixx",
    "defqon1-2022:d2:silver:0045:galactixx",
@@ -178666,7 +179109,7 @@
    "sziget-2025:d2:the-club-by-don-julio:2200:galactixx",
    "tomorrowland-2025:d6:the-rose-garden:1300:galactixx"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2025-08-07",
   "photo": null,
   "links": []
@@ -180418,6 +180861,7 @@
   "billings": [
    "defqon1-2015:d2:uv:1400:geck-o",
    "defqon1-2015:d3:white:1700:geck-o",
+   "defqon1-2016:d2:white:1100:geck-o",
    "defqon1-2019:d3:magenta:1500:geck-o",
    "defqon1-2022:d2:uv:1900:geck-o",
    "defqon1-2022:d2:uv:2030:geck-o",
@@ -193117,6 +193561,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d1:blue:0030:gunz-for-hire",
+   "defqon1-2016:d2:blue:1935:gunz-for-hire",
    "defqon1-2017:d3:blue:1900:gunz-for-hire",
    "defqon1-2019:d3:red:1900:gunz-for-hire",
    "defqon1-2024:d2:blue-raw-hardstyle-hosted-by-livid:1745:gunz-for-hire",
@@ -196165,6 +196610,7 @@
   "billings": [
    "defqon1-2014:d3:blue:1100:hard-driver",
    "defqon1-2015:d2:blue:1800:hard-driver",
+   "defqon1-2016:d2:blue:0145:hard-driver",
    "defqon1-2018:d2:uv:2130:hard-driver",
    "defqon1-2022:d2:red:1500:hard-driver",
    "defqon1-2023:d2:red:1730:hard-driver",
@@ -196404,6 +196850,21 @@
   "links": []
  },
  {
+  "key": "hardheadz",
+  "name": "Hardheadz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:magenta:1630:hardheadz"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "hardkar-reinier-zonneveld",
   "name": "Hardkar (Reinier Zonneveld)",
   "aliases": [],
@@ -196494,6 +196955,21 @@
   ],
   "firstSeen": "2024-08-08",
   "lastSeen": "2024-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "hardstyle-mafia",
+  "name": "Hardstyle Mafia",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:indigo:2115:hardstyle-mafia"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -199251,9 +199727,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:silver:1845:hellfish",
    "defqon1-2019:d2:silver:2030:hellfish"
   ],
-  "firstSeen": "2019-06-29",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
@@ -201125,6 +201602,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:blue:1230:high-voltage",
+   "defqon1-2016:d2:blue:0230:high-voltage",
    "defqon1-2022:d3:indigo:2030:high-voltage",
    "defqon1-2024:d2:magenta-raw-classics-hosted-by-da-syndrome:2030:high-voltage"
   ],
@@ -205848,6 +206326,21 @@
   "links": []
  },
  {
+  "key": "hungry-beats",
+  "name": "Hungry Beats",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:yellow:1500:hungry-beats"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "hungry-williams-the",
   "name": "Hungry Williams. The",
   "aliases": [],
@@ -208644,6 +209137,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:purple:1900:ignition",
+   "defqon1-2016:d2:purple:1700:ignition",
    "defqon1-2017:d2:u-v:1200:ignition"
   ],
   "firstSeen": "2015-06-20",
@@ -211549,6 +212043,21 @@
   ],
   "firstSeen": "2025-05-25",
   "lastSeen": "2025-07-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "innominate",
+  "name": "Innominate",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:silver:2000:innominate"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -214634,6 +215143,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:gold:1845:j-d-a",
+   "defqon1-2016:d3:gold:1800:j-d-a",
    "defqon1-2022:d2:gold:1930:j-d-a",
    "defqon1-2023:d3:gold:1700:j-d-a"
   ],
@@ -227509,11 +228019,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:purple:1600:jnxd",
    "defqon1-2017:d2:u-v:1530:jnxd",
    "defqon1-2018:d2:uv:1100:jnxd",
    "defqon1-2022:d3:indigo:1500:jnxd"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2022-06-25",
   "photo": null,
   "links": []
@@ -230868,6 +231379,21 @@
   "links": []
  },
  {
+  "key": "johnny-napalm",
+  "name": "Johnny Napalm",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:1300:johnny-napalm"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "johnny-stimson",
   "name": "Johnny Stimson",
   "aliases": [
@@ -231869,6 +232395,7 @@
   "billings": [
    "defqon1-2014:d3:magenta:1300:jones",
    "defqon1-2015:d3:magenta:1315:jones",
+   "defqon1-2016:d3:magenta:1300:jones",
    "defqon1-2022:d4:magenta:1200:jones",
    "defqon1-2022:d1:wasted-land-1:1700:jones",
    "defqon1-2023:d2:magenta:1400:jones",
@@ -233486,6 +234013,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:magenta:1430:josh-and-wesz",
+   "defqon1-2016:d3:magenta:1700:josh-and-wesz",
    "defqon1-2017:d3:magenta:1200:josh-and-wesz",
    "defqon1-2022:d4:magenta:1100:josh-and-wesz"
   ],
@@ -243093,6 +243621,21 @@
   ],
   "firstSeen": "2025-04-19",
   "lastSeen": "2025-04-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kasmada-a-k-a-kasparov-and-amada",
+  "name": "Kasmada a.k.a Kasparov & Amada",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:black:1545:kasmada-a-k-a-kasparov-and-amada"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -254578,6 +255121,8 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d1:black:2200:korsakoff",
+   "defqon1-2016:d2:blue:0315:korsakoff",
+   "defqon1-2016:d2:white:2200:korsakoff",
    "defqon1-2017:d1:black:2000:korsakoff",
    "defqon1-2017:d3:white:1845:korsakoff",
    "defqon1-2018:d1:black:2200:korsakoff",
@@ -256081,6 +256626,7 @@
   ],
   "billings": [
    "defqon1-2015:d3:indigo:1715:kronos",
+   "defqon1-2016:d2:indigo:1630:kronos",
    "defqon1-2022:d2:blue:1100:kronos"
   ],
   "firstSeen": "2015-06-21",
@@ -257490,6 +258036,7 @@
    "creamfields-2024:d4:full-on:1730:kutski",
    "defqon1-2014:d2:brown:2100:kutski",
    "defqon1-2015:d2:brown:1900:kutski",
+   "defqon1-2016:d2:white:1600:kutski",
    "defqon1-2018:d2:white:2100:kutski",
    "edc-las-vegas-2016:d1:wasteland:2000:kutski",
    "edc-mexico-2020:d1:wasteland:2015:kutski",
@@ -264776,10 +265323,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:yellow:1600:le-bask",
    "defqon1-2022:d4:yellow:1200:le-bask",
    "defqon1-2023:d2:yellow:1400:le-bask"
   ],
-  "firstSeen": "2022-06-26",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2023-06-23",
   "photo": null,
   "links": []
@@ -267002,6 +267550,21 @@
   "links": []
  },
  {
+  "key": "lenny-dee-and-rob-gee",
+  "name": "Lenny Dee & Rob Gee",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:gold:2030:lenny-dee-and-rob-gee"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "lenny-foret",
   "name": "Lenny Foret",
   "aliases": [],
@@ -268535,6 +269098,21 @@
   ],
   "firstSeen": "2023-07-06",
   "lastSeen": "2023-07-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "leviathan-live-and-md-and-a",
+  "name": "Leviathan [LIVE] & MD&A [LIVE]",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:gold:1700:leviathan-live-and-md-and-a-live"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -271006,6 +271584,21 @@
   "links": []
  },
  {
+  "key": "limewax",
+  "name": "Limewax",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:silver:1615:limewax"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "liminal-soundbath",
   "name": "LIMINAL SOUNDBATH",
   "aliases": [],
@@ -271677,6 +272270,7 @@
   ],
   "billings": [
    "defqon1-2015:d3:magenta:1200:lip-dj",
+   "defqon1-2016:d2:magenta:1200:lip-dj",
    "defqon1-2018:d3:magenta:1100:lip-dj",
    "defqon1-2019:d3:magenta:1100:lip-dj",
    "defqon1-2022:d2:magenta:1100:lip-dj"
@@ -278897,6 +279491,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:brown:1400:lowriderz",
+   "defqon1-2016:d3:white:1415:lowriderz",
    "electric-forest-2013:d4:forest-stage:1945:lowriderz",
    "parookaville-2018:d1:wacky-shack:2200:lowriderz",
    "parookaville-2019:d1:wacky-shack:0200:lowriderz",
@@ -282152,6 +282747,7 @@
   "billings": [
    "defqon1-2014:d3:blue:1545:luna",
    "defqon1-2015:d2:magenta:1800:luna",
+   "defqon1-2016:d2:magenta:1900:luna",
    "defqon1-2017:d2:magenta:1700:luna",
    "defqon1-2018:d2:blue:1100:luna",
    "defqon1-2019:d2:magenta:2000:luna",
@@ -284965,6 +285561,21 @@
   "links": []
  },
  {
+  "key": "mad-dog-and-unexist",
+  "name": "Mad Dog & Unexist",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:black:1745:mad-dog-and-unexist"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mad-dog-downtempo-set",
   "name": "Mad Dog Downtempo Set",
   "aliases": [],
@@ -287468,6 +288079,7 @@
   ],
   "billings": [
    "defqon1-2015:d2:indigo:2130:main-concern",
+   "defqon1-2016:d2:indigo:1830:main-concern",
    "defqon1-2018:d2:blue:2100:main-concern",
    "defqon1-2022:d2:magenta:2000:main-concern",
    "defqon1-2023:d2:magenta:2115:main-concern"
@@ -291199,6 +291811,21 @@
   "links": []
  },
  {
+  "key": "marc-acardipane-a-k-a-pcp",
+  "name": "Marc Acardipane a.k.a PCP",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:gold:1500:marc-acardipane-a-k-a-pcp"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "marc-acardipane-and-rob-gee-are-the-gabberanos",
   "name": "Marc Acardipane & Rob Gee are The Gabberanos",
   "aliases": [],
@@ -294559,6 +295186,7 @@
   "billings": [
    "defqon1-2014:d2:brown:1830:mark-with-a-k",
    "defqon1-2015:d2:brown:1800:mark-with-a-k",
+   "defqon1-2016:d3:white:1630:mark-with-a-k",
    "defqon1-2018:d2:white:1500:mark-with-a-k",
    "tomorrowland-2011:d1:q-dance:1530:mark-with-a-k-live",
    "tomorrowland-2012:d1:q-dance:2015:mark-with-a-k",
@@ -304589,6 +305217,21 @@
   "links": []
  },
  {
+  "key": "meltdown",
+  "name": "Meltdown",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:purple:2100:meltdown"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "meltmode",
   "name": "Meltmode",
   "aliases": [],
@@ -304846,6 +305489,21 @@
   ],
   "firstSeen": "2024-10-25",
   "lastSeen": "2025-10-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "menace-society",
+  "name": "Menace || Society",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:gold:1845:menace-society"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -312045,12 +312703,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:silver:1500:mindustries",
    "defqon1-2017:d2:silver:1430:mindustries",
    "defqon1-2018:d2:silver:1530:mindustries",
    "defqon1-2019:d2:silver:1200:mindustries",
    "defqon1-2024:d3:silver-industrial-hardcore:1500:mindustries-b2b-fracture-4"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2024-06-29",
   "photo": null,
   "links": []
@@ -313172,6 +313831,7 @@
    "creamfields-2025:d3:pepsi-presents-rong-and-goodgreef-xtra-hard:0300:miss-k8",
    "defqon1-2014:d2:black:1500:miss-k8",
    "defqon1-2015:d2:black:1830:miss-k8",
+   "defqon1-2016:d3:black:1645:miss-k8",
    "defqon1-2017:d2:black:1730:miss-k8",
    "defqon1-2018:d2:black:1700:miss-k8",
    "defqon1-2022:d1:black:2000:miss-k8",
@@ -313394,6 +314054,21 @@
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2012-03-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "miss-offender",
+  "name": "Miss Offender",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:1200:miss-offender"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -324185,9 +324860,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:ultraviolet:1400:mvtate",
    "defqon1-2024:d1:magenta-silent:2100:mvtate"
   ],
-  "firstSeen": "2024-06-27",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2024-06-27",
   "photo": null,
   "links": []
@@ -325042,11 +325718,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:indigo:1400:myst",
    "defqon1-2018:d3:blue:1300:myst",
    "defqon1-2019:d3:blue:1730:myst",
    "tomorrowland-2018:d3:cage:1300:myst"
   ],
-  "firstSeen": "2018-06-24",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2019-06-30",
   "photo": null,
   "links": []
@@ -325583,7 +326260,8 @@
   "key": "n-vitral",
   "name": "N-Vitral",
   "aliases": [
-   "N-VITRAL"
+   "N-VITRAL",
+   "N-Vitral [LIVE]"
   ],
   "kind": "performer",
   "parents": [],
@@ -325592,6 +326270,7 @@
    "dr-donk-x-n-vitral"
   ],
   "billings": [
+   "defqon1-2016:d2:black:1430:n-vitral-live",
    "defqon1-2017:d3:black:1730:n-vitral",
    "defqon1-2019:d2:black:1700:n-vitral",
    "defqon1-2024:d3:black-hardcore-hosted-by-alee-and-tha-watcher:1730:n-vitral",
@@ -325602,7 +326281,7 @@
    "tomorrowland-2018:d3:tulip:2000:n-vitral",
    "tomorrowland-2019:d3:cage:2000:n-vitral"
   ],
-  "firstSeen": "2017-06-25",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2025-06-26",
   "photo": null,
   "links": []
@@ -329026,10 +329705,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d1:blue:2030:ncbm",
    "defqon1-2017:d2:red:2000:ncbm",
    "tomorrowland-2017:d2:q-dance:1700:ncbm"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-24",
   "lastSeen": "2017-07-22",
   "photo": null,
   "links": []
@@ -329437,6 +330117,21 @@
   ],
   "firstSeen": "2018-06-24",
   "lastSeen": "2018-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "negative-a-and-drokz",
+  "name": "Negative A & Drokz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:black:2100:negative-a-and-drokz"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -330471,6 +331166,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d1:black:2300:neophyte",
    "defqon1-2017:d2:black:1500:neophyte",
    "defqon1-2017:d3:gold:1800:neophyte",
    "defqon1-2018:d2:black:1300:neophyte",
@@ -330478,7 +331174,7 @@
    "medusa-2023:d3:dragon:0500:neophyte",
    "tomorrowland-2018:d3:tulip:1900:neophyte"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-24",
   "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
@@ -334568,6 +335264,21 @@
   "links": []
  },
  {
+  "key": "nightfall",
+  "name": "Nightfall",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:indigo:1100:nightfall"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nightfunk",
   "name": "Nightfunk",
   "aliases": [
@@ -338063,6 +338774,7 @@
    "creamfields-2019:d3:silo:0200:noisecontrollers",
    "defqon1-2014:d2:red:2030:noisecontrollers-live",
    "defqon1-2015:d2:red:1500:noisecontrollers",
+   "defqon1-2016:d3:ultraviolet:1800:noisecontrollers",
    "defqon1-2017:d1:blue:2315:noisecontrollers",
    "defqon1-2018:d2:red:1500:noisecontrollers",
    "defqon1-2019:d2:red:1345:noisecontrollers",
@@ -338172,6 +338884,21 @@
   "links": []
  },
  {
+  "key": "noisekick-and-friends",
+  "name": "Noisekick & Friends",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:2100:noisekick-and-friends"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "noisemaker-dub-x-cam-steen",
   "name": "NOISEMAKER DUB X CAM STEEN",
   "aliases": [],
@@ -338183,6 +338910,21 @@
   ],
   "firstSeen": "2025-06-19",
   "lastSeen": "2025-06-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "noiseshock",
+  "name": "Noiseshock",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:ultraviolet:1200:noiseshock"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -338258,6 +339000,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:black:1700:noize-suppressor",
+   "defqon1-2016:d2:black:1630:noize-suppressor",
    "defqon1-2017:d3:black:1530:noize-suppressor",
    "defqon1-2018:d2:black:1500:noize-suppressor",
    "defqon1-2019:d3:gold:1700:noize-suppressor",
@@ -339448,6 +340191,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:black:2000:nosferatu",
    "defqon1-2018:d3:black:1600:nosferatu",
    "defqon1-2019:d2:black:1800:nosferatu",
    "defqon1-2022:d2:gold:1800:nosferatu",
@@ -340015,9 +340759,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:blue:1445:notorious-two",
    "edc-las-vegas-2018:d2:wasteland:0430:notorious-two"
   ],
-  "firstSeen": "2018-05-19",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2018-05-19",
   "photo": null,
   "links": []
@@ -340609,10 +341354,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:ultraviolet:1300:nsclt",
    "defqon1-2017:d2:u-v:1600:nsclt",
    "tomorrowland-2016:d1:dirty-workz:1330:nsclt"
   ],
-  "firstSeen": "2016-07-22",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2017-06-24",
   "photo": null,
   "links": []
@@ -347214,6 +347960,21 @@
   "links": []
  },
  {
+  "key": "ophidian-and-d-passion",
+  "name": "Ophidian & D-Passion",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:black:1345:ophidian-and-d-passion"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ophidian-and-furyan",
   "name": "Ophidian & Furyan",
   "aliases": [],
@@ -349592,6 +350353,7 @@
   "billings": [
    "defqon1-2014:d3:blue:1415:outbreak",
    "defqon1-2015:d3:blue:1330:outbreak",
+   "defqon1-2016:d3:blue:1515:outbreak",
    "defqon1-2022:d2:magenta:0000:outbreak",
    "tomorrowland-2013:d2:q-dance:2000:outbreak"
   ],
@@ -352234,10 +352996,11 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d1:orange:2300:pandorum",
-   "defqon1-2015:d2:black:1430:pandorum"
+   "defqon1-2015:d2:black:1430:pandorum",
+   "defqon1-2016:d3:black:1230:pandorum"
   ],
   "firstSeen": "2014-06-27",
-  "lastSeen": "2015-06-20",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -352315,6 +353078,7 @@
   "billings": [
    "defqon1-2014:d3:gold:1400:panic",
    "defqon1-2015:d2:gold:2130:panic",
+   "defqon1-2016:d3:gold:1545:panic",
    "defqon1-2017:d2:gold:1700:panic",
    "defqon1-2018:d2:gold:1400:panic",
    "defqon1-2019:d2:gold:1400:panic",
@@ -353300,6 +354064,21 @@
   ],
   "firstSeen": "2022-06-16",
   "lastSeen": "2022-06-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "paranoizer",
+  "name": "Paranoizer",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:1900:paranoizer"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -354441,6 +355220,21 @@
   "links": []
  },
  {
+  "key": "partyraiser-and-dr-peacock",
+  "name": "Partyraiser & Dr. Peacock",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:black:2200:partyraiser-and-dr-peacock"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "partyraiser-and-drokz",
   "name": "Partyraiser & Drokz",
   "aliases": [],
@@ -354874,6 +355668,7 @@
    "tomorrowland-winter-2027:tmlw27-miss-puss-b2b-pat-b",
    "tomorrowland-winter-2027:tmlw27-pat-b",
    "defqon1-2015:d2:brown:1500:pat-b",
+   "defqon1-2016:d2:white:1200:pat-b",
    "defqon1-2018:d2:white:1700:pat-b-live",
    "defqon1-2025:d3:magenta:1230:pat-b",
    "tomorrowland-2015:d2:q-dance:1300:pat-b",
@@ -356951,6 +357746,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:magenta:1745:pavo",
    "defqon1-2017:d2:magenta:2000:pavo",
    "defqon1-2018:d2:magenta:1700:pavo",
    "defqon1-2019:d2:magenta:2130:pavo",
@@ -358363,10 +359159,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:silver:1200:penta",
    "defqon1-2019:d2:silver:1530:penta",
    "tomorrowland-2022:d3:cage:1400:penta"
   ],
-  "firstSeen": "2019-06-29",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2022-07-17",
   "photo": null,
   "links": []
@@ -362028,7 +362825,9 @@
  {
   "key": "phuture-noize",
   "name": "Phuture Noize",
-  "aliases": [],
+  "aliases": [
+   "Phuture Noize [LIVE]"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [
@@ -362036,6 +362835,7 @@
   ],
   "billings": [
    "defqon1-2015:d2:blue:1100:phuture-noize",
+   "defqon1-2016:d3:indigo:1700:phuture-noize-live",
    "defqon1-2017:d2:blue:1200:phuture-noize",
    "defqon1-2017:d2:blue:0100:phuture-noize",
    "defqon1-2022:d3:red:1915:phuture-noize",
@@ -364605,6 +365405,21 @@
   ],
   "firstSeen": "2021-12-31",
   "lastSeen": "2021-12-31",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "playboyz",
+  "name": "Playboyz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:white:1330:playboyz"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -367383,6 +368198,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:gold:1330:predator",
+   "defqon1-2016:d3:gold:1500:predator",
    "defqon1-2018:d3:gold:1100:predator",
    "defqon1-2022:d4:gold:1900:predator"
   ],
@@ -367445,6 +368261,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:indigo:1400:prefix-and-density",
+   "defqon1-2016:d2:indigo:1145:prefix-and-density",
    "defqon1-2017:d2:indigo:1900:prefix-and-density",
    "defqon1-2018:d2:indigo:1800:prefix-and-density",
    "defqon1-2019:d3:indigo:1600:prefix-and-density",
@@ -368886,6 +369703,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d2:gold:2000:promo",
+   "defqon1-2016:d3:gold:1630:promo",
    "defqon1-2017:d2:black:1400:promo",
    "defqon1-2018:d3:gold:1800:promo",
    "defqon1-2019:d1:black:1900:promo",
@@ -369656,6 +370474,7 @@
   "billings": [
    "defqon1-2014:d2:red:1400:psyko-punkz",
    "defqon1-2015:d3:uv:1745:psyko-punkz",
+   "defqon1-2016:d3:ultraviolet:1430:psyko-punkz",
    "defqon1-2017:d2:red:1700:psyko-punkz",
    "defqon1-2018:d3:red:1645:psyko-punkz",
    "defqon1-2019:d2:blue:0000:psyko-punkz",
@@ -369681,6 +370500,21 @@
   ],
   "firstSeen": "2010-07-25",
   "lastSeen": "2025-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "psyko-punkz-a-k-a-the-after-mother-fuckerz",
+  "name": "Psyko Punkz a.k.a The After Mother Fuckerz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:blue:0000:psyko-punkz-a-k-a-the-after-mother-fuckerz"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -373448,6 +374282,7 @@
    "creamfields-2019:d2:the-courtyard:2200:radical-redemption",
    "defqon1-2014:d3:blue:1845:radical-redemption",
    "defqon1-2015:d2:blue:2030:radical-redemption-live",
+   "defqon1-2016:d2:red:2200:radical-redemption-live",
    "defqon1-2017:d2:blue:2100:radical-redemption",
    "defqon1-2018:d2:blue:1930:radical-redemption-live",
    "defqon1-2019:d2:red:2100:radical-redemption",
@@ -373704,9 +374539,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:yellow:1600:radium",
    "defqon1-2022:d4:yellow:1600:radium"
   ],
-  "firstSeen": "2022-06-26",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2022-06-26",
   "photo": null,
   "links": []
@@ -375361,6 +376197,7 @@
   "billings": [
    "defqon1-2014:d1:the-gathering:2300:ran-d",
    "defqon1-2015:d2:red:2130:ran-d",
+   "defqon1-2016:d1:blue:2330:ran-d",
    "defqon1-2017:d2:blue:1630:ran-d",
    "defqon1-2017:d2:blue:1700:ran-d",
    "defqon1-2018:d2:red:2000:ran-d-live",
@@ -375787,6 +376624,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:white:1400:ransom",
    "defqon1-2017:d2:white:1800:ransom",
    "defqon1-2018:d2:white:1730:ransom",
    "defqon1-2019:d3:u-v:1500:ransom",
@@ -375798,7 +376636,7 @@
    "tomorrowland-2019:d3:q-dance:1300:ransom",
    "tomorrowland-2022:d1:youphoria:1645:ransom"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2026-06-25",
   "photo": null,
   "links": []
@@ -376882,6 +377720,21 @@
   ],
   "firstSeen": "2017-09-01",
   "lastSeen": "2026-06-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "raw-alliance",
+  "name": "Raw Alliance",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1445:raw-alliance"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -378312,6 +379165,7 @@
   "billings": [
    "edc-mexico-2027:edcmx27-rebelion",
    "beyond-wonderland-socal-2023:d1:cheshire-woods:2000:rebelion",
+   "defqon1-2016:d2:indigo:2030:rebelion",
    "defqon1-2018:d2:blue:2000:rebelion",
    "defqon1-2019:d2:blue:2100:rebelion",
    "defqon1-2022:d3:red:2000:rebelion",
@@ -378329,7 +379183,7 @@
    "tomorrowland-winter-2026:d6:cage:0030:rebelion",
    "ultra-miami-2023:d3:umf-radio:1500:rebelion"
   ],
-  "firstSeen": "2018-06-23",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2027-02-20",
   "photo": null,
   "links": []
@@ -378579,6 +379433,7 @@
   "billings": [
    "defqon1-2014:d2:uv:1300:rebourne",
    "defqon1-2015:d3:uv:1245:rebourne",
+   "defqon1-2016:d2:ultraviolet:2100:rebourne",
    "defqon1-2017:d2:u-v:1930:rebourne",
    "defqon1-2018:d2:uv:1300:rebourne",
    "parookaville-2019:d1:cloud-factory:1615:rebourne",
@@ -379582,6 +380437,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:purple:2000:refuzion",
    "defqon1-2022:d3:uv:1145:refuzion",
    "defqon1-2024:d3:u-v-hardstyle-hosted-by-dl-and-synergy:1100:refuzion",
    "defqon1-2025:d2:uv:1300:refuzion",
@@ -379599,7 +380455,7 @@
    "tomorrowland-winter-2023:d5:youphoria:2100:refuzion",
    "world-club-dome-2022:d3:zombie-stage:1300:refuzion"
   ],
-  "firstSeen": "2018-07-20",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2025-07-20",
   "photo": null,
   "links": []
@@ -379614,13 +380470,14 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:blue:1500:regain",
    "defqon1-2018:d2:blue:1600:regain-live",
    "defqon1-2019:d2:blue:2000:regain",
    "defqon1-2023:d2:magenta:1900:regain",
    "defqon1-2023:d3:blue:1500:regain",
    "tomorrowland-2017:d6:loudness:2100:regain"
   ],
-  "firstSeen": "2017-07-30",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2023-06-24",
   "photo": null,
   "links": []
@@ -381059,6 +381916,21 @@
   "links": []
  },
  {
+  "key": "repix",
+  "name": "Repix",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:yellow:1400:repix"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "replay-music-contest",
   "name": "Replay Music Contest",
   "aliases": [],
@@ -381196,10 +382068,11 @@
    "the-reckoning"
   ],
   "billings": [
+   "defqon1-2016:d2:blue:1100:requiem",
    "defqon1-2018:d2:blue:1300:requiem",
    "tomorrowland-2018:d3:cage:1530:requiem"
   ],
-  "firstSeen": "2018-06-23",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2018-07-22",
   "photo": null,
   "links": []
@@ -384360,6 +385233,21 @@
   ],
   "firstSeen": "2024-02-24",
   "lastSeen": "2026-02-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "riiho-and-digital-mindz",
+  "name": "Riiho & Digital Mindz",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1315:riiho-and-digital-mindz"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -391798,11 +392686,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:black:1100:rude-awakening",
    "defqon1-2018:d3:silver:1200:rude-awakening",
    "defqon1-2022:d2:silver:1900:rude-awakening",
    "defqon1-2023:d3:green-silver:1200:rude-awakening"
   ],
-  "firstSeen": "2018-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2023-06-24",
   "photo": null,
   "links": []
@@ -392079,6 +392968,21 @@
   ],
   "firstSeen": "2024-06-28",
   "lastSeen": "2024-06-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ruffneck-and-synapse",
+  "name": "Ruffneck & Synapse",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:silver:1700:ruffneck-and-synapse"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -393219,6 +394123,7 @@
   "billings": [
    "defqon1-2014:d2:brown:2000:ruthless",
    "defqon1-2015:d2:brown:2000:ruthless",
+   "defqon1-2016:d2:white:1900:ruthless",
    "defqon1-2017:d2:white:1900:ruthless",
    "defqon1-2018:d2:white:1900:ruthless",
    "edc-las-vegas-2017:d1:wasteland:2030:ruthless",
@@ -394439,6 +395344,21 @@
   "links": []
  },
  {
+  "key": "sa-an",
+  "name": "Sa†an",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:silver:2100:sa-an"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sa-roc",
   "name": "Sa-Roc",
   "aliases": [
@@ -394823,9 +395743,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:silver:1330:sacerdos-vigilia",
    "defqon1-2023:d3:green-silver:1330:sacerdos-vigilia"
   ],
-  "firstSeen": "2023-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2023-06-24",
   "photo": null,
   "links": []
@@ -405986,6 +406907,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:purple:1145:sephyx",
    "defqon1-2017:d3:u-v:1200:sephyx",
    "defqon1-2018:d2:uv:1500:sephyx",
    "defqon1-2019:d2:u-v:1100:sephyx",
@@ -405998,7 +406920,7 @@
    "tomorrowland-2019:d4:q-dance:1400:sephyx",
    "tomorrowland-2022:d2:freedom:1200:sephyx"
   ],
-  "firstSeen": "2016-07-22",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2025-06-27",
   "photo": null,
   "links": []
@@ -407540,9 +408462,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:gold:1830:shadowlands-terrorists",
    "defqon1-2024:d4:gold-hardcore-classics-hosted-by-da-mouth-of-madness:1630:shadowlands-terrorists"
   ],
-  "firstSeen": "2024-06-30",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2024-06-30",
   "photo": null,
   "links": []
@@ -412162,10 +413085,11 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:purple:1100:sickddellz",
+   "defqon1-2016:d2:ultraviolet:1500:sickddellz",
    "tomorrowland-brasil-2016:d1:q-dance:1500:sickddellz"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2016-04-21",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -424883,6 +425807,7 @@
    "beyond-wonderland-socal-2024:d1:cheshire-woods:2200:atmozfears-b2b-sound-rush",
    "defqon1-2014:d2:uv:1600:sound-rush",
    "defqon1-2015:d3:uv:1430:sound-rush",
+   "defqon1-2016:d2:red:1300:sound-rush",
    "defqon1-2017:d2:red:1230:sound-rush",
    "defqon1-2018:d2:red:1400:sound-rush",
    "defqon1-2019:d2:red:1430:sound-rush",
@@ -428836,6 +429761,21 @@
   "links": []
  },
  {
+  "key": "stanton",
+  "name": "Stanton",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:gold:1200:stanton"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "stanton-warriors",
   "name": "Stanton Warriors",
   "aliases": [],
@@ -432628,10 +433568,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2014:d3:silver:1530:stormtrooper"
+   "defqon1-2014:d3:silver:1530:stormtrooper",
+   "defqon1-2016:d3:silver:1530:stormtrooper"
   ],
   "firstSeen": "2014-06-29",
-  "lastSeen": "2014-06-29",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -434031,6 +434972,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:indigo:1430:sub-sonik",
+   "defqon1-2016:d2:indigo:1730:sub-sonik",
    "defqon1-2018:d3:blue:1745:sub-sonik",
    "defqon1-2019:d2:blue:1300:sub-sonik",
    "defqon1-2023:d2:magenta:1700:sub-sonik",
@@ -434112,6 +435054,7 @@
    "beyond-wonderland-socal-2026:d1:cheshire-woods:2300:sub-zero-project",
    "creamfields-2019:d2:freakshow:2200:sub-zero-project",
    "creamfields-2024:d2:misfit:2215:sub-zero-project",
+   "defqon1-2016:d3:indigo:1600:sub-zero-project",
    "defqon1-2017:d3:blue:1345:sub-zero-project",
    "defqon1-2018:d2:red:2145:sub-zero-project",
    "defqon1-2019:d3:red:2115:sub-zero-project",
@@ -434163,7 +435106,7 @@
    "ultra-miami-2025:d3:umf-radio:1600:sub-zero-project",
    "world-club-dome-2022:d2:zombie-stage:2000:sub-zero-project"
   ],
-  "firstSeen": "2016-07-22",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2027-06-04",
   "photo": null,
   "links": []
@@ -440310,10 +441253,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2015:d2:black:1230:synthax"
+   "defqon1-2015:d2:black:1230:synthax",
+   "defqon1-2016:d2:black:1230:synthax"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2015-06-20",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -443463,12 +444407,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:indigo:1530:tartaros",
    "defqon1-2017:d2:blue:1100:tartaros",
    "defqon1-2019:d3:indigo:1200:tartaros",
    "defqon1-2022:d2:magenta:1230:tartaros",
    "tomorrowland-2017:d6:loudness:1230:tartaros"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2022-06-24",
   "photo": null,
   "links": []
@@ -444631,6 +445576,21 @@
   "links": []
  },
  {
+  "key": "team-westside-the-darkraver-the-viper-luna-and-nosferatu",
+  "name": "Team Westside (The Darkraver, The Viper, Luna & Nosferatu)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d1:black:2200:team-westside-the-darkraver-the-viper-luna-and-nosferatu"
+  ],
+  "firstSeen": "2016-06-24",
+  "lastSeen": "2016-06-24",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "teamarrr",
   "name": "TEAMARRR",
   "aliases": [],
@@ -444848,6 +445808,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:ultraviolet:2000:technoboy",
    "edc-las-vegas-2012:d2:q-dancestage:0100:technoboy",
    "edc-las-vegas-2013:d2:basscon:0030:technoboy",
    "edc-las-vegas-2015:d1:wasteland:0230:technoboy",
@@ -447168,6 +448129,7 @@
   "billings": [
    "defqon1-2014:d3:black:1600:tha-playah",
    "defqon1-2015:d2:black:2030:tha-playah",
+   "defqon1-2016:d2:black:1800:tha-playah",
    "defqon1-2018:d1:black:2300:tha-playah",
    "defqon1-2022:d4:black:1330:tha-playah",
    "defqon1-2023:d4:gold:1800:tha-playah",
@@ -449442,6 +450404,21 @@
   "links": []
  },
  {
+  "key": "the-boy-next-door",
+  "name": "The Boy Next Door",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:white:1300:the-boy-next-door"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "the-boy-who-wore-jade",
   "name": "THE BOY WHO WORE JADE",
   "aliases": [],
@@ -449464,9 +450441,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:yellow:1400:the-braindrillerz",
    "defqon1-2017:d3:yellow:1500:the-braindrillerz"
   ],
-  "firstSeen": "2017-06-25",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2017-06-25",
   "photo": null,
   "links": []
@@ -450919,6 +451897,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d3:brown:1700:the-darkraver",
+   "defqon1-2016:d3:white:1545:the-darkraver",
    "defqon1-2022:d4:uv:2200:the-darkraver",
    "defqon1-2023:d3:gold:1500:the-darkraver",
    "defqon1-2024:d4:u-v-partystyle-hosted-by-da-syndrome-and-boogshe:2130:the-darkraver",
@@ -451268,6 +452247,21 @@
   ],
   "firstSeen": "2017-09-03",
   "lastSeen": "2023-09-02",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "the-disciple",
+  "name": "The Disciple",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:purple:1900:the-disciple"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -453929,6 +454923,21 @@
   "links": []
  },
  {
+  "key": "the-holy-terror-sitdown",
+  "name": "The Holy Terror Sitdown",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:yellow:1100:the-holy-terror-sitdown"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "the-honest-heart-collective",
   "name": "The Honest Heart Collective",
   "aliases": [],
@@ -455828,6 +456837,21 @@
   "links": []
  },
  {
+  "key": "the-machine",
+  "name": "The Machine",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1515:the-machine"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "the-mackenzie",
   "name": "The Mackenzie",
   "aliases": [],
@@ -457714,6 +458738,7 @@
   "billings": [
    "defqon1-2014:d2:green:1800:the-outside-agency-crossbreed-set",
    "defqon1-2015:d2:silver:2130:the-outside-agency",
+   "defqon1-2016:d2:silver:1900:the-outside-agency",
    "defqon1-2017:d2:silver:1830:the-outside-agency",
    "defqon1-2018:d2:silver:1730:the-outside-agency",
    "defqon1-2019:d3:silver:1600:the-outside-agency",
@@ -459183,6 +460208,21 @@
   "links": []
  },
  {
+  "key": "the-relic",
+  "name": "The Relic",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:silver:1400:the-relic"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "the-replacements",
   "name": "The Replacements",
   "aliases": [],
@@ -459965,6 +461005,21 @@
   "links": []
  },
  {
+  "key": "the-shade-and-luminite",
+  "name": "The Shade & Luminite",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:indigo:1815:the-shade-and-luminite"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "the-shadowboxers",
   "name": "The Shadowboxers",
   "aliases": [],
@@ -460170,6 +461225,7 @@
   "projects": [],
   "billings": [
    "defqon1-2015:d2:yellow:1630:the-sickest-squad",
+   "defqon1-2016:d3:yellow:1700:the-sickest-squad",
    "defqon1-2017:d2:yellow:1700:the-sickest-squad",
    "defqon1-2018:d2:black:2030:the-sickest-squad",
    "defqon1-2018:d3:yellow:1445:the-sickest-squad-sickcore-set",
@@ -460649,6 +461705,21 @@
   ],
   "firstSeen": "2010-04-16",
   "lastSeen": "2015-03-15",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "the-speed-freak",
+  "name": "The Speed Freak",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:yellow:1500:the-speed-freak"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -461299,10 +462370,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:gold:1400:the-stunned-guys",
    "defqon1-2017:d2:gold:2000:the-stunned-guys",
    "defqon1-2019:d2:gold:1500:the-stunned-guys"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2019-06-29",
   "photo": null,
   "links": []
@@ -462214,6 +463286,7 @@
   "billings": [
    "defqon1-2014:d2:gold:1400:the-viper",
    "defqon1-2015:d2:brown:2100:the-viper",
+   "defqon1-2016:d3:white:1900:the-viper",
    "defqon1-2017:d2:white:2100:the-viper",
    "defqon1-2018:d2:white:2000:the-viper-freestyle-set",
    "defqon1-2018:d3:gold:1500:the-viper-millenium-set",
@@ -462264,6 +463337,21 @@
   ],
   "firstSeen": "2024-06-28",
   "lastSeen": "2024-06-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "the-vision-and-neilio",
+  "name": "The Vision & Neilio",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:white:0000:the-vision-and-neilio"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -463788,6 +464876,21 @@
   ],
   "firstSeen": "2015-06-21",
   "lastSeen": "2015-06-21",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "thera-and-jason-payne",
+  "name": "Thera & Jason Payne",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:blue:1900:thera-and-jason-payne"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -474022,16 +475125,19 @@
  },
  {
   "key": "traxtorm-gangstaz-allied",
-  "name": "Traxtorm Gangstaz Allied *LIVE*",
-  "aliases": [],
+  "name": "Traxtorm Gangstaz Allied",
+  "aliases": [
+   "Traxtorm Gangstaz Allied *LIVE*"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2015:d2:black:1930:traxtorm-gangstaz-allied-live"
+   "defqon1-2015:d2:black:1930:traxtorm-gangstaz-allied-live",
+   "defqon1-2016:d1:black:2100:traxtorm-gangstaz-allied"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2015-06-20",
+  "lastSeen": "2016-06-24",
   "photo": null,
   "links": []
  },
@@ -475133,6 +476239,21 @@
   "links": []
  },
  {
+  "key": "triple-t-from-italy",
+  "name": "Triple T From Italy",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:blue:0045:triple-t-from-italy"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "triple-xl",
   "name": "Triple XL",
   "aliases": [],
@@ -475264,6 +476385,7 @@
   "projects": [],
   "billings": [
    "defqon1-2014:d3:silver:1830:tripped",
+   "defqon1-2016:d2:yellow:1800:tripped",
    "defqon1-2017:d2:yellow:2000:tripped",
    "defqon1-2018:d3:silver:1700:tripped",
    "tomorrowland-2022:d9:the-rave-cave:2200:tripped"
@@ -477252,6 +478374,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:magenta:1430:tuneboy",
    "defqon1-2017:d3:magenta:1400:tuneboy",
    "edc-las-vegas-2013:d1:basscon:0000:tuneboy",
    "edc-las-vegas-2015:d1:wasteland:0030:tuneboy",
@@ -479596,6 +480719,7 @@
   "billings": [
    "acl-2013:d3:honda:1245:typhoon",
    "defqon1-2015:d3:indigo:1815:typhoon",
+   "defqon1-2016:d2:indigo:1245:typhoon",
    "defqon1-2019:d3:indigo:1700:typhoon",
    "lollapalooza-2011:d2:bmi:1315:typhoon",
    "lollapalooza-2014:d2:the-grove:1830:typhoon",
@@ -481992,6 +483116,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d2:blue:1830:unresolved",
    "defqon1-2017:d2:indigo:2100:unresolved",
    "defqon1-2018:d2:indigo:1900:unresolved",
    "defqon1-2019:d3:indigo:2100:unresolved",
@@ -482000,7 +483125,7 @@
    "defqon1-2023:d4:indigo:1800:unresolved",
    "defqon1-2025:d2:blue:1945:unresolved"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-06-25",
   "lastSeen": "2025-06-27",
   "photo": null,
   "links": []
@@ -484834,6 +485959,21 @@
   "links": []
  },
  {
+  "key": "vazard",
+  "name": "Vazard",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d2:indigo:2200:vazard"
+  ],
+  "firstSeen": "2016-06-25",
+  "lastSeen": "2016-06-25",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "vco-rox",
   "name": "VCO Rox",
   "aliases": [],
@@ -487615,6 +488755,7 @@
   "billings": [
    "defqon1-2014:d2:gold:1900:vince",
    "defqon1-2015:d2:gold:1500:vince",
+   "defqon1-2016:d2:white:2100:vince",
    "defqon1-2018:d2:gold:2000:vince",
    "defqon1-2022:d3:gold:2000:vince",
    "defqon1-2023:d4:gold:1500:vince",
@@ -492464,6 +493605,7 @@
    "creamfields-2026:d3:pepsi-max-presents-rong-and-goodgreef-xtra-hard:0200:warface",
    "defqon1-2014:d2:indigo:2100:warface",
    "defqon1-2015:d2:blue:2100:warface",
+   "defqon1-2016:d2:blue:1600:warface",
    "defqon1-2018:d2:red:2045:warface",
    "defqon1-2019:d2:blue:1900:warface",
    "defqon1-2022:d3:red:2045:warface",
@@ -492671,17 +493813,20 @@
  {
   "key": "warrior-workout",
   "name": "Warrior Workout",
-  "aliases": [],
+  "aliases": [
+   "WARRIOR WORKOUT"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "defqon1-2016:d3:magenta:1130:warrior-workout",
    "defqon1-2022:d3:uv:1100:warrior-workout",
    "defqon1-2023:d3:uv:1100:warrior-workout",
    "defqon1-2024:d3:red-hosted-by-villain-and-dv8:1200:warrior-workout",
    "defqon1-2025:d3:red:1200:warrior-workout"
   ],
-  "firstSeen": "2022-06-25",
+  "firstSeen": "2016-06-26",
   "lastSeen": "2025-06-28",
   "photo": null,
   "links": []
@@ -492895,6 +494040,7 @@
   "billings": [
    "defqon1-2015:d2:afterparty:0030:wasted-penguinz-live",
    "defqon1-2015:d3:uv:1645:wasted-penguinz",
+   "defqon1-2016:d2:ultraviolet:1900:wasted-penguinz",
    "defqon1-2017:d3:u-v:1700:wasted-penguinz",
    "defqon1-2019:d2:u-v:2130:wasted-penguinz",
    "defqon1-2022:d3:uv:1500:wasted-penguinz",
@@ -493450,10 +494596,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "defqon1-2015:d3:silver:1430:wavolizer"
+   "defqon1-2015:d3:silver:1430:wavolizer",
+   "defqon1-2016:d2:silver:1600:wavolizer"
   ],
   "firstSeen": "2015-06-21",
-  "lastSeen": "2015-06-21",
+  "lastSeen": "2016-06-25",
   "photo": null,
   "links": []
  },
@@ -496890,6 +498037,7 @@
   "billings": [
    "defqon1-2014:d1:the-gathering:2200:wildstylez",
    "defqon1-2015:d2:red:1300:wildstylez",
+   "defqon1-2016:d2:red:1500:wildstylez",
    "defqon1-2017:d1:blue:2000:wildstylez",
    "defqon1-2018:d2:red:1900:wildstylez",
    "defqon1-2019:d3:red:1800:wildstylez",
@@ -501058,6 +502206,21 @@
   ],
   "firstSeen": "2025-07-13",
   "lastSeen": "2025-07-13",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "xaturate",
+  "name": "Xaturate",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "defqon1-2016:d3:silver:1800:xaturate"
+  ],
+  "firstSeen": "2016-06-26",
+  "lastSeen": "2016-06-26",
   "photo": null,
   "links": []
  },
@@ -507194,6 +508357,7 @@
   ],
   "billings": [
    "defqon1-2015:d2:uv:2130:zany",
+   "defqon1-2016:d2:white:2000:zany",
    "defqon1-2017:d2:magenta:1800:zany",
    "defqon1-2018:d2:magenta:1900:zany",
    "defqon1-2022:d4:uv:2100:zany",
@@ -507325,6 +508489,7 @@
   "billings": [
    "defqon1-2014:d2:red:1930:zatox",
    "defqon1-2015:d2:red:1930:zatox",
+   "defqon1-2016:d3:ultraviolet:1900:zatox",
    "defqon1-2018:d3:red:1815:zatox-live",
    "defqon1-2019:d2:blue:0100:zatox",
    "defqon1-2022:d1:blue:2030:zatox",

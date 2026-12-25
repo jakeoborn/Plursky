@@ -48,6 +48,7 @@ import { parseSonarSchedule } from "./historical/sonar-schedule.mjs";
 import { parseSzigetDays, tabDate as szigetDate } from "./historical/sziget-days-schedule.mjs";
 import { parseDefqonAreas, headerDate as defqonDate } from "./historical/defqon-schedule.mjs";
 import { parseDefqonLogos, subtitleDate as defqonLogosDate } from "./historical/defqon-logos-schedule.mjs";
+import { parseDefqon2016, boxDate as defqon2016Date } from "./historical/defqon-2016-schedule.mjs";
 import { parseTomorrowlandLineup } from "./historical/tomorrowland-lineup.mjs";
 import { parseTimeWarpLineup, parseTimeWarpClassic, parseTimeWarpMannheim, headerDates as twHeaderDates, menuDate as twMenuDate } from "./historical/timewarp-lineup.mjs";
 import { parsePorDia as lbPorDia, parseGrid as lbGrid, parseCards as lbCards, printedRun as lbRun, dayHeading as lbHeading, tabPrints as lbTab } from "./historical/lollabr-lineup.mjs";
@@ -1105,6 +1106,41 @@ if (base && edc) {
     dlMust("a Defqon.1 block that lists one act", dlPage({ sat: [dlBox("black", "Black", "SATURDAY • 28 JUNE", ["Neophyte Records Hostile take over: 16:00 20:00 Neophyte"])] }));
     dlMust("a Defqon.1 host line that prints a time", dlPage({ fri: [dlBox("red", "Red", "FRIDAY • 27 JUNE", ["Coone (BEL) 20:00 21:00", "Hosted by Villain 21:00 22:00"])] }));
     dlMust("a Defqon.1 subtitle that prints no weekday", dlPage({ fri: [dlBox("red", "Red", "27 JUNE", ["Coone (BEL) 20:00 21:00"])] }));
+    // Defqon.1's 2016 timetable: an article per area, a box per day, a host
+    // with no time, show segments marked by their class, The Gathering's
+    // boxes naming their area, and the night-party after a heading.
+    const d6Line = (name, time, cls = "") => `<dd class="${cls}"> <div class="lineup__area__artist__holder"> <span>${name}</span> <span class="lineup__area__artist__holder__time">${time}</span> </div> </dd>`;
+    const d6Box = (day, heading, lines) => `<div class="lineup__area__artist lineup__area__artist--half"> <div class="inner"> <header> <span class="lineup__area__artist__day"> ${day} </span> <h3>${heading}</h3> </header> <dl> ${lines.join(" ")} </dl> </div> </div>`;
+    const d6Area = (key, alt, boxes) => `<article class="lineup__area lineup__area--${key} content__detail__content"> <div class="lineup__area__icon"> <figure> <img src="x.svg" alt="${alt}" title="${alt}"> </figure> </div> ${boxes.join(" ")} </article>`;
+    const d6Gathering = d6Area("the-gathering", "The Gathering", [d6Box("Friday 24 June", "Hardstyle at Blue", [d6Line("Bass Modulators", "20:00-20:30"), d6Line("Hosted by Villain", "")])]);
+    const d6Red = d6Area("red", "Red", [d6Box("Saturday 25 June", "All harder styles", [d6Line("Wildstylez", "15:00-16:00"), d6Line("Power Hour - Flavoured by Desperados", "16:00-17:00", "power-hour"), d6Line("Noize Suppressor", "17.00-17.30"), d6Line("WARRIOR WORKOUT", "17:30 - 18:00")])]);
+    const d6White = d6Area("white", "White", [d6Box("Saturday 25 June", "Freestyle", [d6Line("Ruffian", "20:00-21:00")])]);
+    const d6Night = `<h2><span>Night-Party</span></h2>` + d6Area("white", "white", [d6Box("Saturday 25 June", "Freestyle", [d6Line("Late Act", "00:00-01:00")])]);
+    const d6Page = ({ title = "Timetable | Defqon.1 2016", areas = [d6Gathering, d6Red, d6White], night = d6Night } = {}) => `<title>${title}</title>` + areas.join(" ") + night;
+    const d6 = parseDefqon2016(d6Page(), { year: 2016 });
+    ok(JSON.stringify([d6.stages, d6.days.map(d => [d.date, d.label, d.sets.map(x => [x.stage, x.start, x.end, x.artist])]), d6.hosts.map(h => [h.stage, h.host]), d6.segments.map(x => [x.stage, x.printed, x.mark]), d6.respelled.map(x => x.printed), d6.areas.map(a => [a.stage, a.section])])
+      === JSON.stringify([["Blue", "Red", "White"], [
+        ["2016-06-24", "Friday 24 June", [["Blue", "20:00", "20:30", "Bass Modulators"]]],
+        ["2016-06-25", "Saturday 25 June", [["Red", "15:00", "16:00", "Wildstylez"], ["Red", "17:00", "17:30", "Noize Suppressor"], ["Red", "17:30", "18:00", "WARRIOR WORKOUT"], ["White", "20:00", "21:00", "Ruffian"], ["White", "00:00", "01:00", "Late Act"]]]],
+        [["Blue", "Villain"]], [["Red", "Power Hour - Flavoured by Desperados", "power-hour"]], ["17.00-17.30", "17:30 - 18:00"],
+        [["Blue", "The Gathering"], ["Red", "Weekend"], ["White", "Weekend"], ["White", "Night-Party"]]]),
+      `a Defqon.1 2016 page must come back as its dated days, The Gathering on the area it names, the night-party on its day's area, the host and segment apart and respelled ranges read: ${JSON.stringify(d6)}`);
+    ok(defqon2016Date("Friday 24 June", 2016) === "2016-06-24" && defqon2016Date("Saturday 24 June", 2016) === null, "a Defqon.1 2016 day must be dated by its weekday in the year");
+    const d6Must = (what, html, year = 2016) => { let bad = false; try { parseDefqon2016(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    d6Must("a Defqon.1 2016 page read as another year's", d6Page(), 2017);
+    d6Must("a page that is not Defqon.1's 2016 timetable", d6Page({ title: "Line-up | Defqon.1 2016" }));
+    d6Must("a Defqon.1 2016 day whose weekday is not its date's", d6Page({ areas: [d6Area("red", "Red", [d6Box("Sunday 25 June", "x", [d6Line("Coone", "20:00-21:00")])])] }));
+    d6Must("a Defqon.1 2016 area with no logo name", d6Page({ areas: [d6Red.replace(/ alt="Red"/, "")] }));
+    d6Must("a Gathering box that names no area", d6Page({ areas: [d6Gathering.replace("Hardstyle at Blue", "Hardstyle")] }));
+    d6Must("a night-party area that is no area of the day", d6Page({ night: `<h2><span>Night-Party</span></h2>` + d6Area("pink", "Pink", [d6Box("Saturday 25 June", "x", [d6Line("Late Act", "00:00-01:00")])]) }));
+    d6Must("a Defqon.1 2016 line with no time that is not a host", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "")])])] }));
+    d6Must("a Defqon.1 2016 host that prints a time", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00"), d6Line("Hosted by Villain", "21:00-22:00")])])] }));
+    d6Must("a Defqon.1 2016 range that is not HH:MM-HH:MM", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-25:00")])])] }));
+    d6Must("a Defqon.1 2016 line marked with a class this reader does not know", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00", "headliner")])])] }));
+    d6Must("a Defqon.1 2016 set ending before it starts", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "21:00-20:00")])])] }));
+    d6Must("two Defqon.1 2016 sets overlapping on one area", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00"), d6Line("Isaac", "20:30-21:30")])])] }));
+    d6Must("a night-party set overlapping the day's last set", d6Page({ areas: [d6Area("white", "White", [d6Box("Saturday 25 June", "x", [d6Line("Ruffian", "23:00-00:30")])])] }));
+    d6Must("a Defqon.1 2016 line this reader cannot read", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00"), "<dd class=\"\"><b>Surprise</b></dd>"])])] }));
     // Tomorrowland's lineup page: a Stages tab (a day per eventday, a stage per
     // block, an optional host) checked against its A-Z Artists tab.
     const tlA = (slug, name) => `<li><a class="noTracking" data-artist="${slug}"> ${name} </a></li>`;
@@ -2303,6 +2339,14 @@ for (const [id, e] of Object.entries(editions)) {
         // date, no year, on the festival's own site, titled as that year's.
         if (s.format === "defqon-logos") {
           ok(defqonLogosDate(s.printed, e.year) === d.date && s.named === `Timetable | Defqon.1 Festival ${e.year}`
+            && /^https:\/\/web\.archive\.org\/web\/\d{14}\/https?:\/\/(www\.)?defqon1\.nl(:80)?\//.test(s.archivedUrl || ""),
+            `${id} day ${d.day}: page ${s.captureTimestamp} prints "${s.printed}" at ${s.archivedUrl}, not ${wd} ${MONTH[m - 1]} ${dd}`);
+          continue;
+        }
+        // Defqon.1's 2016 timetable heads each area's day with its weekday
+        // and date, no year, on the festival's own site, titled as that year's.
+        if (s.format === "defqon-2016") {
+          ok(defqon2016Date(s.printed, e.year) === d.date && s.named === `Timetable | Defqon.1 ${e.year}`
             && /^https:\/\/web\.archive\.org\/web\/\d{14}\/https?:\/\/(www\.)?defqon1\.nl(:80)?\//.test(s.archivedUrl || ""),
             `${id} day ${d.day}: page ${s.captureTimestamp} prints "${s.printed}" at ${s.archivedUrl}, not ${wd} ${MONTH[m - 1]} ${dd}`);
           continue;

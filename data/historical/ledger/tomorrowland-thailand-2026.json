@@ -1,0 +1,34 @@
+{
+  "method": "live_dataset",
+  "registryId": "tomorrowland-thailand-2026",
+  "file": "data/festivals/tomorrowland-thailand-2026.js",
+  "rowsSha256": "a60eed46bdd5834be9925513a24d8dbedc6ab0f5575f1c886d2c2810e658b640",
+  "sources": {
+    "scheduleSource": {
+      "url": "https://thailand.tomorrowland.com/en/line-up/?page=timetable",
+      "observedAt": "2026-11-16",
+      "official": true
+    },
+    "lineupSource": {
+      "url": "https://thailand.tomorrowland.com/en/line-up/",
+      "observedAt": "2026-11-11",
+      "official": true
+    }
+  },
+  "sourceComments": [
+    "// SOURCE set times: the official timetable,",
+    "// SOURCE lineup + day + stage: thailand.tomorrowland.com/en/line-up/,",
+    "// SOURCE dates, hours, venue, age: thailand.tomorrowland.com/en/sales-info/",
+    "// SOURCE gps: NOT OFFICIAL. tmlunite.com's fan guide map"
+  ],
+  "stageOrder": [
+    "Mainstage",
+    "Freedom by Budweiser",
+    "Crystal Garden by Anker",
+    "Codex",
+    "CORE",
+    "Papillon",
+    "Moose Bar"
+  ],
+  "dropped": []
+}

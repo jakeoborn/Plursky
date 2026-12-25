@@ -319,7 +319,7 @@
  "defqon1-2019": { "stages": 10, "setsPerDay": [10, 113, 93], "droppedPerDay": [0, 0, 0] },
  "defqon1-2018": { "stages": 11, "setsPerDay": [10, 129, 92], "droppedPerDay": [0, 0, 0] },
  "defqon1-2017": { "stages": 12, "setsPerDay": [16, 132, 74], "droppedPerDay": [0, 0, 0] },
- "defqon1-2016": { "artists": 211, "stages": 11, "appearancesPerDay": [12, 129, 73], "dropped": 0 },
+ "defqon1-2016": { "stages": 11, "setsPerDay": [12, 128, 75], "droppedPerDay": [0, 0, 0] },
  "defqon1-2012": { "artists": 174, "stages": 13, "appearancesPerDay": [5, 58, 123], "dropped": 0 },
  "defqon1-2011": { "artists": 115, "stages": 12, "appearancesPerDay": [116], "dropped": 0 },
  "defqon1-2010": { "artists": 99, "stages": 11, "appearancesPerDay": [100], "dropped": 0 },
@@ -809,5 +809,6 @@
  "medusa-2026": { "artists": 43, "stages": 0, "appearancesPerDay": [7, 10, 13, 14], "dropped": 0 },
  "electric-love-2026": { "stages": 8, "setsPerDay": [67, 55, 54], "droppedPerDay": [0, 0, 0] },
  "ozora-2026": { "artists": 69, "stages": 0, "appearancesPerDay": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "dropped": 0 },
- "forbidden-kingdom-2026": { "artists": 64, "stages": 0, "appearancesPerDay": [0,0], "dropped": 0 }
+ "forbidden-kingdom-2026": { "artists": 64, "stages": 0, "appearancesPerDay": [0,0], "dropped": 0 },
+ "tomorrowland-thailand-2026": { "stages": 7, "setsPerDay": [53, 54, 51], "droppedPerDay": [0, 0, 0] }
 }
