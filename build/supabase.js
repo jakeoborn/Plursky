@@ -331,7 +331,7 @@ function _slimMomentsForSync(all) {
   return out;
 }
 var _MOMENTS_SYNC_BUDGET = 2000000;
-async function sbPush(artistIds, notes) {
+async function sbPush(artistIds) {
   if (!_sb) return {
     error: "offline"
   };
@@ -358,7 +358,7 @@ async function sbPush(artistIds, notes) {
   };
   delete row.meta.momentsSyncWarning;
   var marks = _savedMarks(server, user.id);
-  row.notes = _mergeNotes(notes, server, marks);
+  row.notes = _mergeNotes(_readMarks("artist_notes_v1"), server, marks);
   var lists = _readLocalSaved(),
     open = _openFestivalId();
   if (open && Array.isArray(artistIds)) lists[open] = artistIds;
@@ -496,21 +496,28 @@ function _localMarks() {
     } catch {}
   }
   return {
-    removed,
-    saved
+    removed: _mergeMomentTombstones(removed, _unstored.removed),
+    saved: _mergeMomentTombstones(saved, _unstored.saved)
   };
 }
-function _mark(key, id, map) {
-  map[id] = new Date().toISOString();
+var _unstored = {
+  removed: {},
+  saved: {}
+};
+function _mark(kind, id) {
+  var marks = _localMarks();
+  var last = Math.max(Date.parse(marks.saved[id]) || 0, Date.parse(marks.removed[id]) || 0);
+  marks[kind][id] = _unstored[kind][id] = new Date(Math.max(Date.now(), last + 1)).toISOString();
   try {
-    localStorage.setItem(key, JSON.stringify(map));
+    localStorage.setItem(`plursky_${kind}_at_v1`, JSON.stringify(marks[kind]));
+    _unstored[kind] = {};
   } catch {}
 }
 function sbMarkSaved(id) {
-  _mark("plursky_saved_at_v1", id, _localMarks().saved);
+  _mark("saved", id);
 }
 function sbMarkRemoved(id) {
-  _mark("plursky_removed_at_v1", id, _localMarks().removed);
+  _mark("removed", id);
 }
 var _notTheirChange = new WeakSet();
 function sbNoteSavedChange(before, after) {
@@ -542,9 +549,12 @@ function _savedMarks(cloud, userId) {
 function _rowTime(cloud) {
   return cloud?.updated_at ? new Date(cloud.updated_at).toISOString() : "";
 }
-function _freshList(cloud) {
+function _fromOlderApp(cloud) {
   var at = cloud.meta?.sorted_at;
-  return at && Date.parse(at) === Date.parse(cloud.updated_at) ? [] : cloud.artist_ids || [];
+  return !(at && Date.parse(at) === Date.parse(cloud.updated_at));
+}
+function _freshList(cloud) {
+  return _fromOlderApp(cloud) ? cloud.artist_ids || [] : [];
 }
 function mergeCloudSaved(localSaved, cloud, removedAt, savedAt = {}, sorted = []) {
   var fresh = new Set(cloud?.artist_ids || []);
@@ -570,7 +580,9 @@ function _mergeNotes(local, cloud, marks) {
       mine = marks.localSaved[k] || "",
       theirs = marks.cloudSaved[k] || "";
     if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;
-    out[id] = !(id in there) || id in here && mine && mine >= theirs ? here[id] : there[id];
+    var a = here[id],
+      b = there[id];
+    if (a === undefined || b === undefined) out[id] = a ?? b;else if (mine && _fromOlderApp(cloud)) out[id] = a.includes(b) ? a : b.includes(a) ? b : `${a}\n${b}`;else out[id] = mine > theirs || mine && mine === theirs && a > b ? a : b;
   }
   return out;
 }
@@ -632,8 +644,7 @@ async function sbPushMoments() {
   if (!_sb) return {
     error: "offline"
   };
-  var saved = null,
-    notes = null;
+  var saved = null;
   try {
     var fid = window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id;
     var raw = fid ? localStorage.getItem(`${fid}_saved_v1`) : null;
@@ -642,14 +653,7 @@ async function sbPushMoments() {
       if (Array.isArray(p)) saved = p;
     }
   } catch {}
-  try {
-    var _raw = localStorage.getItem("artist_notes_v1");
-    if (_raw) {
-      var _p = JSON.parse(_raw);
-      if (_p && typeof _p === "object") notes = _p;
-    }
-  } catch {}
-  return sbPush(saved, notes);
+  return sbPush(saved);
 }
 var MOMENT_REMOVED_KEY = "plursky_moment_removed_v1";
 var _MOMENT_TOMBSTONE_CAP = 5000;
@@ -962,13 +966,9 @@ function AccountCard({
   var handleSync = async () => {
     setSyncing(true);
     setSyncMsg("");
-    var notes = {};
-    try {
-      notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-    } catch {}
     var {
       error
-    } = await sbPush(state.saved, notes);
+    } = await sbPush(state.saved);
     setSyncing(false);
     setSyncMsg(error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
     setTimeout(() => setSyncMsg(""), 2500);

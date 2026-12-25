@@ -7752,10 +7752,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           const toggleSaveSet = (e) => {
             e.stopPropagation();
             if (!state || !setState) return;
-            const next = isSaved
-              ? state.saved.filter(id => id !== s.id)
-              : [...state.saved, s.id];
-            setState({ ...state, saved: next });
+            setState(st => ({ ...st, saved: isSaved ? st.saved.filter(id => id !== s.id) : [...new Set([...st.saved, s.id])] }));
           };
           return (
             <div key={s.id} onClick={() => onOpenArtist(s.id)}

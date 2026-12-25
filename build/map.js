@@ -10630,11 +10630,10 @@ function StageLineupSheet({
     var toggleSaveSet = e => {
       e.stopPropagation();
       if (!state || !setState) return;
-      var next = isSaved ? state.saved.filter(id => id !== s.id) : [...state.saved, s.id];
-      setState({
-        ...state,
-        saved: next
-      });
+      setState(st => ({
+        ...st,
+        saved: isSaved ? st.saved.filter(id => id !== s.id) : [...new Set([...st.saved, s.id])]
+      }));
     };
     return React.createElement("div", {
       key: s.id,

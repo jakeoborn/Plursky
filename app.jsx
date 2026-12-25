@@ -979,7 +979,7 @@ function App() {
     return () => window.removeEventListener("plursky-spotify-connect", onConnect);
   }, []);
   const { perm: notifPerm, showLocal } = useNotifications();
-  const [state, setState] = React.useState(() => {
+  const [state, setStateRaw] = React.useState(() => {
     let saved;
     try {
       const raw = localStorage.getItem(_SAVED_KEY);
@@ -1129,6 +1129,16 @@ function App() {
       _navStack:       [],
     };
   });
+
+  // Screens spread `state` from the render they were drawn in, and some write it
+  // back after a wait. The saved list they carry along may be older than a cloud
+  // merge, and is never what they meant to change: keep today's.
+  const pastSaved = React.useRef(new WeakSet()).current;
+  const setState = React.useCallback((next) => setStateRaw(cur => {
+    const out = typeof next === "function" ? next(cur) : next;
+    pastSaved.add(cur.saved);
+    return out.saved !== cur.saved && pastSaved.has(out.saved) ? { ...out, saved: cur.saved } : out;
+  }), []);
 
   // Every screen's save and un-save passes through here, so the cloud merge
   // knows when each one happened.
@@ -1302,8 +1312,10 @@ function App() {
     window.sbUseCloudState(setState);
     const merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
     merge();
-    window.addEventListener("online", merge);
-    return () => window.removeEventListener("online", merge);
+    // Back online: merge, and send what was saved while offline.
+    const send = () => window.sbPushMoments?.()?.catch?.(() => {});
+    window.addEventListener("online", send);
+    return () => window.removeEventListener("online", send);
   }, []);
 
   // Cloud-backup auto-push: when the user is signed in to Supabase, push their
@@ -1323,9 +1335,7 @@ function App() {
         // never propagated — the server kept the stale artist_ids forever. The
         // nudge toast still waits for a real save; the push no longer does.
         if (user && window.sbPush) {
-          let notes = {};
-          try { notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-          await window.sbPush(state.saved, notes);
+          await window.sbPush(state.saved);
         } else if (state.saved.length) {
           const seen = (() => { try { return localStorage.getItem("cloud_nudge_seen") === "1"; } catch { return false; } })();
           if (!seen && typeof window.plurskyToast === "function") {

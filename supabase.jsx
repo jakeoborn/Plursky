@@ -513,7 +513,7 @@ const _MOMENTS_SYNC_BUDGET = 2000000;
 
 // Returns { error }: null when the cloud row was written, a short code when it
 // was not. A caller that tells the person "saved" must read it.
-async function sbPush(artistIds, notes) {
+async function sbPush(artistIds) {
   if (!_sb) return { error: "offline" };
   // App registers before it pushes. Without it nothing can be merged first.
   if (!_cloudSetState) return { error: "unread" };
@@ -523,14 +523,9 @@ async function sbPush(artistIds, notes) {
     user_id:    user.id,
     updated_at: new Date().toISOString(),
   };
-  // EVERY column here is upserted WHOLESALE, so anything we fail to rebuild on
-  // this pass is deleted server-side. Read the row first and treat it as the
-  // floor: a local read that throws leaves the cloud copy STALE instead of
-  // WIPING it. `null`/undefined from a caller means "I could not read this —
-  // keep what is up there"; an empty array or object means "genuinely empty,
-  // write it". That distinction matters because sbPushMoments pushes on behalf
-  // of the moment store and has no App state to source a saved list from —
-  // without it, one moment write would clear the user's whole saved lineup.
+  // Every column here is upserted whole, so anything not rebuilt on this pass is
+  // deleted server-side. Read the row first and treat it as the floor: a local
+  // read that throws leaves the cloud copy stale instead of wiping it.
   // A read that FAILED is not an empty row: stop, and leave the cloud copy be.
   const read = await _readCloudRow(user.id);
   if (read.error) return { error: "unread" };
@@ -546,7 +541,7 @@ async function sbPush(artistIds, notes) {
   // stays, unless its removal is on record. So a stale list from a second tab,
   // or a write that lost a race, cannot delete anything.
   const marks = _savedMarks(server, user.id);
-  row.notes = _mergeNotes(notes, server, marks);
+  row.notes = _mergeNotes(_readMarks("artist_notes_v1"), server, marks); // read with its marks, after the wait
   // artist_ids holds one festival, the open one. Every festival's saves on this
   // device go in saved_by_festival; the ones only the cloud knows stay.
   const lists = _readLocalSaved(), open = _openFestivalId();
@@ -670,14 +665,18 @@ function _localMarks() {
     for (const id of Object.values(_readLocalSaved()).flat()) if (removed[id]) saved[id] = removed[id];
     try { localStorage.setItem("plursky_saved_at_v1", JSON.stringify(saved)); } catch {}
   }
-  return { removed, saved };
+  return { removed: _mergeMomentTombstones(removed, _unstored.removed), saved: _mergeMomentTombstones(saved, _unstored.saved) };
 }
-function _mark(key, id, map) {
-  map[id] = new Date().toISOString();
-  try { localStorage.setItem(key, JSON.stringify(map)); } catch {}
+const _unstored = { removed: {}, saved: {} }; // marks a full phone could not store
+function _mark(kind, id) {
+  const marks = _localMarks();
+  // Always after the last mark, so a clock that was ahead cannot outrank it.
+  const last = Math.max(Date.parse(marks.saved[id]) || 0, Date.parse(marks.removed[id]) || 0);
+  marks[kind][id] = _unstored[kind][id] = new Date(Math.max(Date.now(), last + 1)).toISOString();
+  try { localStorage.setItem(`plursky_${kind}_at_v1`, JSON.stringify(marks[kind])); _unstored[kind] = {}; } catch {}
 }
-function sbMarkSaved(id)   { _mark("plursky_saved_at_v1", id, _localMarks().saved); }
-function sbMarkRemoved(id) { _mark("plursky_removed_at_v1", id, _localMarks().removed); }
+function sbMarkSaved(id)   { _mark("saved", id); }
+function sbMarkRemoved(id) { _mark("removed", id); }
 // App reports every change of the open festival's list here, whichever screen
 // made it. Lists a merge produced are not the person's own changes.
 const _notTheirChange = new WeakSet();
@@ -701,10 +700,11 @@ function _savedMarks(cloud, userId) {
 function _rowTime(cloud) { return cloud?.updated_at ? new Date(cloud.updated_at).toISOString() : ""; }
 // A row last written by a version that sorts saves by festival carries its own
 // date in sorted_at. Any other row's artist_ids came from an older app.
-function _freshList(cloud) {
+function _fromOlderApp(cloud) {
   const at = cloud.meta?.sorted_at;
-  return at && Date.parse(at) === Date.parse(cloud.updated_at) ? [] : (cloud.artist_ids || []);
+  return !(at && Date.parse(at) === Date.parse(cloud.updated_at));
 }
+function _freshList(cloud) { return _fromOlderApp(cloud) ? cloud.artist_ids || [] : []; }
 // The union of this device's list, the cloud's sorted list and an older app's
 // fresh one, minus what was removed after it was last saved. An id the active
 // lineup no longer carries is NOT a removal (savedInLineup hides it).
@@ -723,13 +723,17 @@ function _mergeFestival(here, cloud, fid, marks) {
   return mergeCloudSaved(here, { updated_at: cloud.updated_at, artist_ids: ours(_freshList(cloud)) }, marks.removed, marks.saved,
     [...(Array.isArray(own) ? own : []), ...ours(cloud.meta?.unsorted_saved || [])]);
 }
-// The later edit wins; with no stamp on either side, the cloud's text does.
+// The later edit wins; with no stamp on either side, the cloud's text does. An
+// older app stamps nothing, so its text may be newer or stale: keep both.
 function _mergeNotes(local, cloud, marks) {
   const here = local || {}, there = cloud.notes || {}, out = {};
   for (const id of new Set([...Object.keys(there), ...Object.keys(here)])) {
     const k = "note:" + id, mine = marks.localSaved[k] || "", theirs = marks.cloudSaved[k] || "";
     if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;
-    out[id] = !(id in there) || (id in here && mine && mine >= theirs) ? here[id] : there[id];
+    const a = here[id], b = there[id];
+    if (a === undefined || b === undefined) out[id] = a ?? b;
+    else if (mine && _fromOlderApp(cloud)) out[id] = a.includes(b) ? a : b.includes(a) ? b : `${a}\n${b}`;
+    else out[id] = mine > theirs || (mine && mine === theirs && a > b) ? a : b;
   }
   return out;
 }
@@ -785,17 +789,13 @@ async function sbPushMoments() {
   if (!_sb) return { error: "offline" };
   // null, NOT [] — see the merge comment in sbPush. A missing key or a parse
   // failure must not be reported as "the user saved nothing".
-  let saved = null, notes = null;
+  let saved = null;
   try {
     const fid = window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id;
     const raw = fid ? localStorage.getItem(`${fid}_saved_v1`) : null;
     if (raw) { const p = JSON.parse(raw); if (Array.isArray(p)) saved = p; }
   } catch {}
-  try {
-    const raw = localStorage.getItem("artist_notes_v1");
-    if (raw) { const p = JSON.parse(raw); if (p && typeof p === "object") notes = p; }
-  } catch {}
-  return sbPush(saved, notes);
+  return sbPush(saved);
 }
 
 // Moment deletions sync as tombstones: { [momentId]: ISO time }. Without them
@@ -1138,9 +1138,7 @@ function AccountCard({ state, setState }) {
   const handleSync = async () => {
     setSyncing(true);
     setSyncMsg("");
-    let notes = {};
-    try { notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-    const { error } = await sbPush(state.saved, notes);
+    const { error } = await sbPush(state.saved);
     setSyncing(false);
     setSyncMsg(error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
     setTimeout(() => setSyncMsg(""), 2500);

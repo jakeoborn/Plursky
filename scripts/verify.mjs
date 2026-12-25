@@ -2784,6 +2784,17 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Cloud backup in the app — the account's saves arrive, a tap and an un-save reach it, then it goes quiet");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-cloud-backup-app.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Cloud backup in the app failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Share mark — plursky.com on exported cards reads at feed size (board M24)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-share-mark.mjs"],

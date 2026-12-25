@@ -13,7 +13,7 @@ const SRC = readFileSync(new URL("../supabase.jsx", import.meta.url), "utf8");
 const part = (src, sig) => { const i = src.indexOf(sig); assert.ok(i >= 0, `missing: ${sig}`); return src.slice(i, src.indexOf("\n}\n", i) + 3); };
 const FNS = ["async function sbPush(", "async function _readCloudRow(", "function _openFestivalId(", "function _savedByFestival(",
   "function _readLocalSaved(", "async function sbMergeCloud(", "function _mergeCloudRow(", "function _localMarks(", "function _mark(",
-  "function sbNoteSavedChange(", "function _savedMarks(", "function _freshList(", "function mergeCloudSaved(", "function _mergeFestival(", "function _mergeNotes(",
+  "function sbNoteSavedChange(", "function _savedMarks(", "function _fromOlderApp(", "function mergeCloudSaved(", "function _mergeFestival(", "function _mergeNotes(",
   "function _applyCloudRow(", "async function sbPushMoments(", "function _mergeCloudMoments(", "function _mergeMomentTombstones("];
 
 function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, lineup = null } = {}) {
@@ -29,8 +29,8 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
   if (lineup) c.savedInLineup = (ids) => ids.filter(id => lineup.includes(id));
   c.window = { FESTIVAL_CONFIG: c.FESTIVAL_CONFIG, dispatchEvent() {} };
   vm.createContext(c);
-  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|function (_rowTime|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
-  assert.ok(vars && vars.length === 11, "cloud state variables");
+  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|const _unstored = .*|function (_rowTime|_freshList|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
+  assert.ok(vars && vars.length === 13, "cloud state variables");
   vm.runInContext(vars.join("\n"), c);
   for (const f of FNS) vm.runInContext(part(src, f), c);
   const get = (k) => JSON.parse(localStorage.getItem(k) || "null"), set = (k, v) => localStorage.setItem(k, JSON.stringify(v));
@@ -44,7 +44,7 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
     note: (id, text) => { const { [id]: _, ...rest } = get("artist_notes_v1") || {}; set("artist_notes_v1", text ? { ...rest, [id]: text } : rest); c[text ? "sbMarkSaved" : "sbMarkRemoved"]("note:" + id); },
     set,
     reopen: (o = {}) => device(src, table, { fid, user, net, lineup, ls: Object.fromEntries(store), ...o }),
-    push: async () => { await wait(); const r = await c.sbPush(app.state.saved, get("artist_notes_v1") || {}); await wait(); return r; } };
+    push: async () => { await wait(); const r = await c.sbPush(app.state.saved); await wait(); return r; } };
 }
 const wait = () => new Promise(f => setTimeout(f, 5));
 // The app before this: writes its own copy whole, no stamps.
@@ -115,12 +115,30 @@ async function run(src) {
   assert.equal(t.u1.notes.y, "from the web", "an older app's copy does not delete a note");
   assert.deepEqual(cloud(t), ["w", "y", "z"], "nor a save");
 
+  web.note("y", "stage left"); await web.push();           // an older app edits a note it got from here
+  oldApp(t, ["z"], { y: "stage left, by the tree" }); await web.push();
+  assert.equal(t.u1.notes.y, "stage left, by the tree", "an older app's edit is kept");
+  oldApp(t, ["z"], { y: "row 3" }); await web.push();
+  assert.equal(t.u1.notes.y, "stage left, by the tree\nrow 3", "and when it is unclear which is newer, both are");
+
   t = {}; const one = device(src, t); one.save("a"); await one.push(); // two tabs share one storage
   const two = one.reopen(); await two.push(); one.save("x"); await one.push();
   two.set("plursky_saved_at_v1", one.get("plursky_saved_at_v1")); await two.c.sbMergeCloud({ id: "u1" }); await two.push();
   assert.deepEqual(cloud(t), ["a", "x"], "an idle tab does not remove another tab's save");
-  await two.c.sbPush(["a"], {});
+  await two.c.sbPush(["a"]);
   assert.deepEqual(cloud(t), ["a", "x"], "nor does a stale list");
+
+  t = {}; const fast = device(src, t); fast.save("n"); await fast.push(); fast.note("n", "me"); // a note typed while a push is on its way
+  const ask = fast.c.sbGetUser; let go; fast.c.sbGetUser = () => new Promise(f => { go = () => f({ id: "u1" }); });
+  const sent = fast.c.sbPush(["n"]); await wait(); fast.c.sbGetUser = ask;
+  fast.note("n", "meet at the rail"); go(); await sent; await wait();
+  assert.equal(t.u1.notes.n, "meet at the rail", "text and stamp are read together");
+
+  t = {}; d = device(src, t); d.save("f"); await d.push(); // no room to store the un-save, and a clock that was ahead
+  const put = d.c.localStorage.setItem; d.c.localStorage.setItem = (k, v) => { if (/_at_v1$/.test(k)) throw new Error("quota"); put(k, v); };
+  d.unsave("f"); await d.push(); assert.deepEqual(cloud(t), [], "an un-save sticks on a full phone");
+  d = device(src, t, { ls: { "fest-a_saved_v1": '["c"]', plursky_saved_at_v1: '{"c":"2099-01-01T00:00:00.000Z"}' } });
+  await d.push(); d.unsave("c"); await d.push(); assert.deepEqual(cloud(t), [], "and after a clock that was ahead");
 
   t = {}; const p = device(src, t); await p.push();        // two devices write at once
   const raceNet = {}, w = device(src, t, { net: raceNet }); await w.push();
@@ -167,19 +185,24 @@ if (process.argv.includes("--self-test")) {
     "un-save marks ignored": ["return !gone || savedAt[id] >= gone", "return true || savedAt[id] >= gone"],
     "saving again ignored": ["return !gone || savedAt[id] >= gone", "return !gone"],
     "merged lists marked as their own": ["_notTheirChange.has(after)", "false"],
-    "older note wins": ["mine && mine >= theirs", "true"],
+    "older note wins": ["mine > theirs || (mine && mine === theirs && a > b)", "true"],
+    "older app's note edit lost": ["mine && _fromOlderApp(cloud)", "false"],
+    "mark lost on a full phone": ["_unstored[kind][id] = new Date", "new Date"],
+    "clock not caught up": ["Math.max(Date.now(), last + 1)", "Date.now()"],
     "cleared note returns": ["    if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;\n", ""],
-    "missing note read as cleared": ["  for (const id of new Set([...Object.keys(there), ...Object.keys(here)])) {\n    const k", "  for (const id of Object.keys(there)) {\n    const k"],
+    "missing note read as cleared": ["new Set([...Object.keys(there), ...Object.keys(here)])", "Object.keys(there)"],
     "moments replaced": ["_mergeCloudMoments(here, serverMeta.moments, momentRemoved).local", "here"],
     "another account's marks used": ["other && other !== userId ? { removed: {}, saved: {} } : _localMarks()", "_localMarks()"],
     "old removal mark trusted": ["if (removed[id]) saved[id] = removed[id];", ""],
     "old list claimed by any festival": ['typeof savedInLineup === "function" ? savedInLineup(ids) : ids', "ids"],
+    "note read before the wait": ["async function sbPush(artistIds) {\n", 'async function sbPush(artistIds) {\n  const early = _readMarks("artist_notes_v1");\n', '_mergeNotes(_readMarks("artist_notes_v1"), server', "_mergeNotes(early, server"],
     "old list dropped": ["  if (unsorted.length) row.meta.unsorted_saved = unsorted;\n", ""],
-    "old app's list trusted": ["return at && Date.parse(at) === Date.parse(cloud.updated_at) ? []", "return at ? []"],
+    "old app's list trusted": ["return !(at && Date.parse(at) === Date.parse(cloud.updated_at));", "return !at;"],
   };
-  for (const [name, [x, y]] of Object.entries(mutants)) {
-    assert.equal(SRC.split(x).length, 2, "mutant does not apply once: " + name);
-    let failed = false; try { await run(SRC.replace(x, () => y)); } catch { failed = true; }
+  for (const [name, pairs] of Object.entries(mutants)) {
+    let m = SRC;
+    for (let i = 0; i < pairs.length; i += 2) { assert.equal(m.split(pairs[i]).length, 2, "mutant does not apply once: " + name); m = m.replace(pairs[i], () => pairs[i + 1]); }
+    let failed = false; try { await run(m); } catch { failed = true; }
     assert.ok(failed, "mutant survived: " + name); console.log(`ok: caught "${name}"`);
   }
 }

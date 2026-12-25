@@ -34,7 +34,7 @@ function decl(src, name) {
 const NAMES = ["MOMENT_REMOVED_KEY", "_MOMENT_TOMBSTONE_CAP", "_MOMENT_LOCAL_FIELDS", "_MOMENTS_SYNC_BUDGET",
   "_readMomentTombstones", "_mergeMomentTombstones", "sbMarkMomentsRemoved", "_dropRemovedMoments",
   "_mergeCloudMoments", "_slimMomentsForSync", "_readCloudRow", "_openFestivalId", "_savedByFestival", "_readLocalSaved",
-  "_readMarks", "_localMarks", "_savedMarks", "_rowTime", "_freshList", "mergeCloudSaved", "_mergeFestival", "_mergeNotes", "sbPush"];
+  "_readMarks", "_unstored", "_localMarks", "_savedMarks", "_rowTime", "_fromOlderApp", "_freshList", "mergeCloudSaved", "_mergeFestival", "_mergeNotes", "sbPush"];
 
 function harness(sbSrc) {
   const store = new Map();
@@ -105,7 +105,7 @@ async function suite(sbSrc, spSrc) {
     fake.row = { artist_ids: ["a1"], notes: {}, meta: { moment_removed: { other: "2026-11-01T00:00:00.000Z" } } };
     store.set("plursky_moments_v1", JSON.stringify({ 1: [{ id: "keep", parsedGps: { lat: 1 } }, { id: "other" }, { id: "mine" }] }));
     store.set("plursky_moment_removed_v1", JSON.stringify({ mine: "2026-12-01T00:00:00.000Z" }));
-    await ctx.sbPush(null, null);
+    await ctx.sbPush(null);
     const up = fake.upserts.at(-1) || {};
     const tomb = up.meta?.moment_removed || {};
     check(tomb.other && tomb.mine, "C. push carries the server's and the device's tombstones");

@@ -40,7 +40,7 @@ try {
   await wireVendor(ctx);
   await ctx.route(/supabase\.co/, r => r.abort());
   await ctx.addInitScript(() => {
-    for (const [k, v] of Object.entries({ onboarded: "v1", active_festival_id: "edclv-2027", active_festival_explicit: "1", cloud_nudge_seen: "1",
+    for (const [k, v] of Object.entries({ onboarded: "v1", active_festival_id: "edc-lv-2026", active_festival_explicit: "1", cloud_nudge_seen: "1",
       plursky_display_name: "Bo", user_name: "Bo", plursky_group_code: "MINE12",
       plursky_share_state: JSON.stringify({ active: true, includeGps: false, includeStage: true, stageOnly: 2, expiresAt: Date.now() + 3600e3 }) })) if (!localStorage.getItem(k)) localStorage.setItem(k, v);
     window.__chans = [];

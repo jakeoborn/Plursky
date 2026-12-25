@@ -1760,10 +1760,10 @@ function LineupScreen({
     conflicts: conflicts,
     onKeep: (keepId, dropId) => {
       noteClashLoser(dropId);
-      setState({
-        ...state,
-        saved: state.saved.filter(id => id !== dropId)
-      });
+      setState(s => ({
+        ...s,
+        saved: s.saved.filter(id => id !== dropId)
+      }));
     },
     onKeepBoth: pair => ackPair(pair[0].id, pair[1].id),
     onSplit: pair => setSplitPair(pair)
@@ -5671,7 +5671,7 @@ function toggleSave(state, setState, id) {
   }
   setState(s => ({
     ...s,
-    saved: next
+    saved: has ? s.saved.filter(x => x !== id) : [...new Set([...s.saved, id])]
   }));
   try {
     var label = a?.name ? a.name.toUpperCase() : "SET";

@@ -1547,7 +1547,7 @@ function App() {
     perm: notifPerm,
     showLocal
   } = useNotifications();
-  var [state, setState] = React.useState(() => {
+  var [state, setStateRaw] = React.useState(() => {
     var saved;
     try {
       var raw = localStorage.getItem(_SAVED_KEY);
@@ -1639,6 +1639,15 @@ function App() {
       _navStack: []
     };
   });
+  var pastSaved = React.useRef(new WeakSet()).current;
+  var setState = React.useCallback(next => setStateRaw(cur => {
+    var out = typeof next === "function" ? next(cur) : next;
+    pastSaved.add(cur.saved);
+    return out.saved !== cur.saved && pastSaved.has(out.saved) ? {
+      ...out,
+      saved: cur.saved
+    } : out;
+  }), []);
   var savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
     try {
@@ -1833,8 +1842,9 @@ function App() {
     window.sbUseCloudState(setState);
     var merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
     merge();
-    window.addEventListener("online", merge);
-    return () => window.removeEventListener("online", merge);
+    var send = () => window.sbPushMoments?.()?.catch?.(() => {});
+    window.addEventListener("online", send);
+    return () => window.removeEventListener("online", send);
   }, []);
   React.useEffect(() => {
     var cancelled = false;
@@ -1844,11 +1854,7 @@ function App() {
         var user = window.sbGetUser ? await window.sbGetUser() : null;
         if (cancelled) return;
         if (user && window.sbPush) {
-          var notes = {};
-          try {
-            notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-          } catch {}
-          await window.sbPush(state.saved, notes);
+          await window.sbPush(state.saved);
         } else if (state.saved.length) {
           var seen = (() => {
             try {
