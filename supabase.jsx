@@ -290,9 +290,10 @@ async function sbSignInWithApple() {
       // nonce on mismatch — the token is still verified by Apple's RSA
       // signature + aud/iss/exp claims either way.
       const who = res.response;
-      if (who.user && (who.givenName || who.familyName)) try {
-        localStorage.setItem(_APPLE_KEY, JSON.stringify({ user: who.user, given: who.givenName, family: who.familyName, email: who.email }));
-      } catch {}
+      if (who.user && (who.givenName || who.familyName)) {
+        _appleWho = { user: who.user, given: who.givenName, family: who.familyName, email: who.email };
+        _withRoom(() => localStorage.setItem(_APPLE_KEY, JSON.stringify(_appleWho)));
+      }
       let out = await _sb.auth.signInWithIdToken({
         provider: "apple",
         token:    identityToken,
@@ -360,22 +361,26 @@ async function sbDeleteAccount() {
       },
     });
     const body = await res.json().catch(() => ({}));
-    if (!res.ok) return { error: body?.error || `delete failed (${res.status})` };
-    // Sign out locally so the cached session can't hit RLS on the now-missing row.
-    // signOut reports a lost connection and keeps the session, so drop it here too.
-    try { await _sb.auth.signOut(); } catch {}
+    // A try whose answer was lost may have worked: then the account is gone.
+    if (!res.ok && !(res.status === 401 && (await _sb.auth.getUser(accessToken)).error?.code === "user_not_found")) return { error: body?.error || `delete failed (${res.status})` };
+    // Straight away, with nothing to wait for: the account is gone, so its
+    // session only needs dropping here. Everything of theirs on this phone goes,
+    // for every festival, so none of it becomes the next account's. Memories
+    // stay, and are not backed up to it.
     _dropSession();
-    // Everything of theirs on this phone goes, for every festival, so none of it
-    // becomes the next account's. Memories stay, and are not backed up to it.
-    if (_stillTheirs(session.user?.id)) try {
+    const owner = _readMarks(_OWNER_KEY), photo = _totemId();
+    if (!owner || owner === session.user?.id) {
       _stopTracking(); _cancelAlerts(_alertIds());
-      if (typeof _deletePhoto === "function") _deletePhoto(_totemId()).catch(() => {});
-      for (const k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || (_isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k))) localStorage.removeItem(k);
-      const ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
-      if (ids.length) localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])]));
-    } catch {}
-    _pageUser = null; _cloudSeen = null;
-    window.location.reload(); // the crew connection and open screens still have the old name
+      _moveThings(() => {
+        for (const k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || (_isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k))) localStorage.removeItem(k);
+        const ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
+        if (ids.length) try { localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])])); } catch {}
+      });
+      _leaving = true;
+      if (typeof indexedDB !== "undefined") await Promise.race([_totem(s => s.delete(photo)), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+    }
+    _cloudSeen = null;
+    _restart(); // the crew connection and open screens still have the old name
     return { error: null };
   } catch (e) {
     return { error: e?.message || "network error" };
@@ -391,9 +396,11 @@ async function sbSignOut() {
   if (error) return { error: "failed" }; // no connection: still signed in, nothing moved
   // What is saved from here on is the next person's, whoever that is. A session
   // that had run out names nobody, but the device knows whose data it holds.
-  const owner = _readMarks(_OWNER_KEY);
+  // With no room to record that, it is the person signed in.
+  const owner = _readMarks(_OWNER_KEY) || user?.id;
   if (!owner || (user && user.id !== owner)) return { error: null };
-  if (!_setAside(owner)) return { error: "full" };
+  if (!_moveThings(() => _setAside(owner))) return { error: "full" };
+  _stopTracking();
   localStorage.removeItem(_OWNER_KEY);
   _restart();
   return { error: null };
@@ -636,7 +643,9 @@ function _storedKeys() { const out = []; for (let i = 0; i < localStorage.length
 // True when this page may read and write for that account. When it may not, the
 // page is already restarting, or the phone had no room and nothing changed.
 function _claimDevice(userId) {
-  if (_leaving) return false;
+  return !_leaving && _moveThings(() => _claim(userId));
+}
+function _claim(userId) {
   const owner = _readMarks(_OWNER_KEY) || null;
   // Another tab changed accounts after this page read its data.
   if (owner !== _pageUser) { _restart(); return false; }
@@ -651,27 +660,51 @@ function _claimDevice(userId) {
   }
   // Every time, not only on a switch: an earlier one may have been cut short.
   if (_bringBack(userId) || (owner && owner !== userId)) { _restart(); return false; }
-  _pageUser = userId;
+  if (_pageUser !== userId) { _pageUser = userId; _claimTotem(); }
   return true;
 }
 // After a wait: another tab may have changed accounts meanwhile.
 function _stillTheirs(userId) { return _readMarks(_OWNER_KEY) === userId; }
 try {
-  window.addEventListener("storage", e => { if (e.key === _OWNER_KEY && (_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart(); });
+  const check = () => { if ((_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart(); };
+  window.addEventListener("storage", e => { if (e.key === _OWNER_KEY) check(); });
+  window.addEventListener("pageshow", e => { if (e.persisted) check(); });
 } catch {}
-// From here until the page has gone, its screens still show the last person's
-// things, so nothing they do is written (App's save effect asks).
-let _leaving = false;
+// Set while the page is on its way out, and while this file itself moves things.
+let _leaving = false, _moving = false;
 function _restart() {
   _leaving = true;
   window.location.reload();
 }
+// A page can go on writing after its account has changed: until it unloads, in
+// a second tab, or brought back by the back button. Every screen writes what it
+// loaded, so this one gate stops them all from putting it in the next account.
+function _staleWrite(key) {
+  if (_moving || !_isPersonal(key)) return false;
+  if (_leaving) return true;
+  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;
+  _restart();
+  return true;
+}
+function _guardStorage(proto) {
+  for (const name of ["setItem", "removeItem"]) {
+    const real = proto[name];
+    proto[name] = function (key, value) {
+      let stale = false; try { stale = this === localStorage && _staleWrite(String(key)); } catch {}
+      if (!stale) return real.call(this, key, value);
+    };
+  }
+}
+function _moveThings(fn) {
+  _moving = true;
+  try { return fn(); } finally { _moving = false; }
+}
 // Apple gives the person's name once, on the first approval. It is kept until
 // that Apple account is signed in here, however many tries or restarts it takes.
 const _APPLE_KEY = "plursky_apple_pending_v1";
-let _namingApple = false;
+let _namingApple = false, _appleWho = null; // _appleWho: when storage has no room
 function _finishAppleName(user) {
-  const who = _readMarks(_APPLE_KEY);
+  const who = _appleWho || _readMarks(_APPLE_KEY);
   if (!who?.user || _namingApple || !_stillTheirs(user?.id)) return;
   if (![...(user.identities || []).map(i => i?.identity_data?.sub || i?.id), user.user_metadata?.sub].includes(who.user)) return;
   const full = [who.given, who.family].filter(Boolean).join(" ");
@@ -680,7 +713,7 @@ function _finishAppleName(user) {
   _namingApple = true;
   setTimeout(() => { // not from inside the sign-in callback, which holds a lock
     _sb.auth.updateUser({ data: { full_name: full || undefined, email: who.email || undefined } })
-      .then(r => { if (!r?.error) localStorage.removeItem(_APPLE_KEY); }).catch(() => {}).then(() => { _namingApple = false; });
+      .then(r => { if (!r?.error) { _appleWho = null; localStorage.removeItem(_APPLE_KEY); } }).catch(() => {}).then(() => { _namingApple = false; });
   }, 0);
 }
 // Someone else's data cannot be put away, so nobody new may sign in on top of it.
@@ -724,12 +757,18 @@ function _bringBack(userId) {
 // Two stored values of one key. Lists and records are joined, the newer value
 // of an entry winning; a single value (a name, an id) is one or the other.
 function _mergeStored(key, old, now, keepOld) {
+  if (key.startsWith("spotify_")) return keepOld ? old : now; // one Spotify account's, never half of each
   let a, b; try { a = JSON.parse(old); b = JSON.parse(now); } catch { return keepOld ? old : now; }
   const rec = (v) => v && typeof v === "object" && !Array.isArray(v);
   const list = (x, y) => { const seen = new Set(); return [...x, ...y].filter(v => { const s = JSON.stringify(v); return !seen.has(s) && seen.add(s); }); };
   if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify(list(a, b));
   if (!rec(a) || !rec(b)) return keepOld ? old : now;
-  if (key === "plursky_moments_v1") return JSON.stringify(_mergeCloudMoments(b, a).local);
+  if (key === "plursky_moments_v1") {
+    // A photo scanned again while signed out is the same photo under a new id.
+    const print = (m) => m?._contentSha256 || m?._fingerprint, had = new Set(Object.values(a).flat().map(print).filter(Boolean));
+    for (const n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => !had.has(print(m)));
+    return JSON.stringify(_mergeCloudMoments(b, a).local);
+  }
   if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
   // At every depth: attendance is festival, then night, then the list.
   const join = (x, y) => {
@@ -790,7 +829,26 @@ async function _readCloudRow(userId) {
     return error ? { error: "failed" } : { row: data || null };
   } catch { return { error: "failed" }; }
 }
-function _totemId() { return "crew_totem~" + _myPresId(); }
+// The crew photo, one per account; "crew_totem" is the one picked signed out,
+// which goes to whoever signs in next, like everything else.
+function _totemId() { return _pageUser ? "crew_totem~" + _pageUser : "crew_totem"; }
+function _totem(run) {
+  return new Promise((done, fail) => {
+    const open = indexedDB.open("plursky_memories", 1);
+    open.onupgradeneeded = () => { if (!open.result.objectStoreNames.contains("photos")) open.result.createObjectStore("photos", { keyPath: "id" }); };
+    open.onerror = () => fail(open.error);
+    open.onsuccess = () => {
+      const tx = open.result.transaction("photos", "readwrite"), out = run(tx.objectStore("photos"));
+      tx.oncomplete = () => { open.result.close(); done(out?.result); };
+      tx.onerror = tx.onabort = () => { open.result.close(); fail(tx.error); };
+    };
+  });
+}
+function _claimTotem() {
+  const id = _totemId();
+  if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
+  return _totem(s => { const r = s.get("crew_totem"); r.onsuccess = () => { if (r.result) { s.put({ ...r.result, id }); s.delete("crew_totem"); } }; }).catch(() => {});
+}
 function _unlinkedCount() {
   const ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
   return ids.size ? Object.values(_readMarks("plursky_moments_v1") || {}).flat().filter(m => ids.has(m?.id)).length : 0;
@@ -1187,6 +1245,7 @@ function _storageKeyClass(k) {
   const hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
   return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
 }
+try { _guardStorage(Storage.prototype); } catch {}
 // A data: or blob: URL is a picture's bytes or a pointer to them on this
 // device; neither belongs in the file (photos stay local), so it is replaced.
 // A field named like a credential (a crew join code, a token) is dropped
@@ -3623,15 +3682,9 @@ function CrewCard({ state }) {
   React.useEffect(() => {
     (async () => {
       try {
-        const db = await new Promise((res, rej) => { const r = indexedDB.open("plursky_memories", 1); r.onsuccess = e => res(e.target.result); r.onerror = e => rej(e.target.error); r.onupgradeneeded = e => { if (!e.target.result.objectStoreNames.contains("photos")) e.target.result.createObjectStore("photos", { keyPath: "id" }); }; });
-        const s = db.transaction("photos", "readwrite").objectStore("photos");
-        // Kept once under one id for everybody: it becomes this person's.
-        const old = s.get("crew_totem");
-        old.onsuccess = () => {
-          if (old.result) { s.put({ ...old.result, id: _totemId() }); s.delete("crew_totem"); }
-          const r = s.get(_totemId());
-          r.onsuccess = () => { if (r.result?.blob) setTotemUrl(URL.createObjectURL(r.result.blob)); };
-        };
+        await _claimTotem();
+        const kept = await _totem(s => s.get(_totemId()));
+        if (kept?.blob) setTotemUrl(URL.createObjectURL(kept.blob));
       } catch {}
     })();
   }, []);
@@ -3648,9 +3701,7 @@ function CrewCard({ state }) {
     ctx.drawImage(img, (256 - dw) / 2, (256 - dh) / 2, dw, dh);
     const blob = await new Promise(r => canvas.toBlob(r, "image/jpeg", 0.85));
     try {
-      const db = await new Promise((res, rej) => { const r = indexedDB.open("plursky_memories", 1); r.onsuccess = e => res(e.target.result); r.onerror = e => rej(e.target.error); });
-      const tx = db.transaction("photos", "readwrite");
-      tx.objectStore("photos").put({ id: _totemId(), blob, createdAt: Date.now() });
+      await _totem(s => s.put({ id: _totemId(), blob, createdAt: Date.now() }));
     } catch {}
     setTotemUrl(URL.createObjectURL(blob));
   };
@@ -4042,7 +4093,7 @@ async function sbDownloadMomentMedia(photoId) {
 Object.assign(window, {
   sbUploadMomentMedia, sbDownloadMomentMedia,
   AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbUseCloudState, sbMergeCloud, sbOnAuthChange,
-  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs, sbPageLeaving: () => _leaving,
+  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,
   sbGetMyPresId, sbGetPresSnap, sbFindByPingCode,

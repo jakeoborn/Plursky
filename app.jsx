@@ -1144,7 +1144,6 @@ function App() {
   // knows when each one happened.
   const savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
-    if (window.sbPageLeaving?.()) return; // another account's list by now
     try { window.sbNoteSavedChange?.(savedBefore.current, state.saved); } catch {}
     savedBefore.current = state.saved;
     try { localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved)); } catch {}

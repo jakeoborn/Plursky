@@ -1650,7 +1650,6 @@ function App() {
   }), []);
   var savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
-    if (window.sbPageLeaving?.()) return;
     try {
       window.sbNoteSavedChange?.(savedBefore.current, state.saved);
     } catch {}

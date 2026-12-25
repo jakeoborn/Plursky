@@ -96,14 +96,15 @@ async function sbSignInWithApple() {
         error: "Apple did not return an identity token."
       };
       var who = res.response;
-      if (who.user && (who.givenName || who.familyName)) try {
-        localStorage.setItem(_APPLE_KEY, JSON.stringify({
+      if (who.user && (who.givenName || who.familyName)) {
+        _appleWho = {
           user: who.user,
           given: who.givenName,
           family: who.familyName,
           email: who.email
-        }));
-      } catch {}
+        };
+        _withRoom(() => localStorage.setItem(_APPLE_KEY, JSON.stringify(_appleWho)));
+      }
       var out = await _sb.auth.signInWithIdToken({
         provider: "apple",
         token: identityToken,
@@ -183,24 +184,27 @@ async function sbDeleteAccount() {
       }
     });
     var body = await res.json().catch(() => ({}));
-    if (!res.ok) return {
+    if (!res.ok && !(res.status === 401 && (await _sb.auth.getUser(accessToken)).error?.code === "user_not_found")) return {
       error: body?.error || `delete failed (${res.status})`
     };
-    try {
-      await _sb.auth.signOut();
-    } catch {}
     _dropSession();
-    if (_stillTheirs(session.user?.id)) try {
+    var owner = _readMarks(_OWNER_KEY),
+      photo = _totemId();
+    if (!owner || owner === session.user?.id) {
       _stopTracking();
       _cancelAlerts(_alertIds());
-      if (typeof _deletePhoto === "function") _deletePhoto(_totemId()).catch(() => {});
-      for (var k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || _isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k)) localStorage.removeItem(k);
-      var ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
-      if (ids.length) localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])]));
-    } catch {}
-    _pageUser = null;
+      _moveThings(() => {
+        for (var k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || _isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k)) localStorage.removeItem(k);
+        var ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
+        if (ids.length) try {
+          localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])]));
+        } catch {}
+      });
+      _leaving = true;
+      if (typeof indexedDB !== "undefined") await Promise.race([_totem(s => s.delete(photo)), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+    }
     _cloudSeen = null;
-    window.location.reload();
+    _restart();
     return {
       error: null
     };
@@ -225,13 +229,14 @@ async function sbSignOut() {
   if (error) return {
     error: "failed"
   };
-  var owner = _readMarks(_OWNER_KEY);
+  var owner = _readMarks(_OWNER_KEY) || user?.id;
   if (!owner || user && user.id !== owner) return {
     error: null
   };
-  if (!_setAside(owner)) return {
+  if (!_moveThings(() => _setAside(owner))) return {
     error: "full"
   };
+  _stopTracking();
   localStorage.removeItem(_OWNER_KEY);
   _restart();
   return {
@@ -477,7 +482,9 @@ function _storedKeys() {
   return out;
 }
 function _claimDevice(userId) {
-  if (_leaving) return false;
+  return !_leaving && _moveThings(() => _claim(userId));
+}
+function _claim(userId) {
   var owner = _readMarks(_OWNER_KEY) || null;
   if (owner !== _pageUser) {
     _restart();
@@ -502,26 +509,67 @@ function _claimDevice(userId) {
     _restart();
     return false;
   }
-  _pageUser = userId;
+  if (_pageUser !== userId) {
+    _pageUser = userId;
+    _claimTotem();
+  }
   return true;
 }
 function _stillTheirs(userId) {
   return _readMarks(_OWNER_KEY) === userId;
 }
 try {
+  var check = () => {
+    if ((_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart();
+  };
   window.addEventListener("storage", e => {
-    if (e.key === _OWNER_KEY && (_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart();
+    if (e.key === _OWNER_KEY) check();
+  });
+  window.addEventListener("pageshow", e => {
+    if (e.persisted) check();
   });
 } catch {}
-var _leaving = false;
+var _leaving = false,
+  _moving = false;
 function _restart() {
   _leaving = true;
   window.location.reload();
 }
+function _staleWrite(key) {
+  if (_moving || !_isPersonal(key)) return false;
+  if (_leaving) return true;
+  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;
+  _restart();
+  return true;
+}
+function _guardStorage(proto) {
+  var _loop = function () {
+    var real = proto[name];
+    proto[name] = function (key, value) {
+      var stale = false;
+      try {
+        stale = this === localStorage && _staleWrite(String(key));
+      } catch {}
+      if (!stale) return real.call(this, key, value);
+    };
+  };
+  for (var name of ["setItem", "removeItem"]) {
+    _loop();
+  }
+}
+function _moveThings(fn) {
+  _moving = true;
+  try {
+    return fn();
+  } finally {
+    _moving = false;
+  }
+}
 var _APPLE_KEY = "plursky_apple_pending_v1";
-var _namingApple = false;
+var _namingApple = false,
+  _appleWho = null;
 function _finishAppleName(user) {
-  var who = _readMarks(_APPLE_KEY);
+  var who = _appleWho || _readMarks(_APPLE_KEY);
   if (!who?.user || _namingApple || !_stillTheirs(user?.id)) return;
   if (![...(user.identities || []).map(i => i?.identity_data?.sub || i?.id), user.user_metadata?.sub].includes(who.user)) return;
   var full = [who.given, who.family].filter(Boolean).join(" ");
@@ -537,7 +585,10 @@ function _finishAppleName(user) {
         email: who.email || undefined
       }
     }).then(r => {
-      if (!r?.error) localStorage.removeItem(_APPLE_KEY);
+      if (!r?.error) {
+        _appleWho = null;
+        localStorage.removeItem(_APPLE_KEY);
+      }
     }).catch(() => {}).then(() => {
       _namingApple = false;
     });
@@ -590,6 +641,7 @@ function _bringBack(userId) {
   return any;
 }
 function _mergeStored(key, old, now, keepOld) {
+  if (key.startsWith("spotify_")) return keepOld ? old : now;
   var a, b;
   try {
     a = JSON.parse(old);
@@ -607,7 +659,12 @@ function _mergeStored(key, old, now, keepOld) {
   };
   if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify(list(a, b));
   if (!rec(a) || !rec(b)) return keepOld ? old : now;
-  if (key === "plursky_moments_v1") return JSON.stringify(_mergeCloudMoments(b, a).local);
+  if (key === "plursky_moments_v1") {
+    var print = m => m?._contentSha256 || m?._fingerprint,
+      had = new Set(Object.values(a).flat().map(print).filter(Boolean));
+    for (var n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => !had.has(print(m)));
+    return JSON.stringify(_mergeCloudMoments(b, a).local);
+  }
   if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
   var join = (x, y) => {
     if (Array.isArray(x) && Array.isArray(y)) return list(x, y);
@@ -692,7 +749,46 @@ async function _readCloudRow(userId) {
   }
 }
 function _totemId() {
-  return "crew_totem~" + _myPresId();
+  return _pageUser ? "crew_totem~" + _pageUser : "crew_totem";
+}
+function _totem(run) {
+  return new Promise((done, fail) => {
+    var open = indexedDB.open("plursky_memories", 1);
+    open.onupgradeneeded = () => {
+      if (!open.result.objectStoreNames.contains("photos")) open.result.createObjectStore("photos", {
+        keyPath: "id"
+      });
+    };
+    open.onerror = () => fail(open.error);
+    open.onsuccess = () => {
+      var tx = open.result.transaction("photos", "readwrite"),
+        out = run(tx.objectStore("photos"));
+      tx.oncomplete = () => {
+        open.result.close();
+        done(out?.result);
+      };
+      tx.onerror = tx.onabort = () => {
+        open.result.close();
+        fail(tx.error);
+      };
+    };
+  });
+}
+function _claimTotem() {
+  var id = _totemId();
+  if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
+  return _totem(s => {
+    var r = s.get("crew_totem");
+    r.onsuccess = () => {
+      if (r.result) {
+        s.put({
+          ...r.result,
+          id
+        });
+        s.delete("crew_totem");
+      }
+    };
+  }).catch(() => {});
 }
 function _unlinkedCount() {
   var ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
@@ -1083,6 +1179,9 @@ function _storageKeyClass(k) {
   var hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
   return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
 }
+try {
+  _guardStorage(Storage.prototype);
+} catch {}
 var _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|api[_-]?key|session|authorization|cookie|(^|_)code$/i;
 function _exportScrub(v) {
   if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
@@ -4392,31 +4491,9 @@ function CrewCard({
   React.useEffect(() => {
     (async () => {
       try {
-        var db = await new Promise((res, rej) => {
-          var r = indexedDB.open("plursky_memories", 1);
-          r.onsuccess = e => res(e.target.result);
-          r.onerror = e => rej(e.target.error);
-          r.onupgradeneeded = e => {
-            if (!e.target.result.objectStoreNames.contains("photos")) e.target.result.createObjectStore("photos", {
-              keyPath: "id"
-            });
-          };
-        });
-        var s = db.transaction("photos", "readwrite").objectStore("photos");
-        var old = s.get("crew_totem");
-        old.onsuccess = () => {
-          if (old.result) {
-            s.put({
-              ...old.result,
-              id: _totemId()
-            });
-            s.delete("crew_totem");
-          }
-          var r = s.get(_totemId());
-          r.onsuccess = () => {
-            if (r.result?.blob) setTotemUrl(URL.createObjectURL(r.result.blob));
-          };
-        };
+        await _claimTotem();
+        var kept = await _totem(s => s.get(_totemId()));
+        if (kept?.blob) setTotemUrl(URL.createObjectURL(kept.blob));
       } catch {}
     })();
   }, []);
@@ -4439,17 +4516,11 @@ function CrewCard({
     ctx.drawImage(img, (256 - dw) / 2, (256 - dh) / 2, dw, dh);
     var blob = await new Promise(r => canvas.toBlob(r, "image/jpeg", 0.85));
     try {
-      var db = await new Promise((res, rej) => {
-        var r = indexedDB.open("plursky_memories", 1);
-        r.onsuccess = e => res(e.target.result);
-        r.onerror = e => rej(e.target.error);
-      });
-      var tx = db.transaction("photos", "readwrite");
-      tx.objectStore("photos").put({
+      await _totem(s => s.put({
         id: _totemId(),
         blob,
         createdAt: Date.now()
-      });
+      }));
     } catch {}
     setTotemUrl(URL.createObjectURL(blob));
   };
@@ -5187,7 +5258,6 @@ Object.assign(window, {
   sbMarkMomentsRemoved,
   _accountMoments,
   _stillTheirs,
-  sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin,
   sbPresenceUpdate,

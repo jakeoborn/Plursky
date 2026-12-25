@@ -11,15 +11,16 @@ import vm from "node:vm";
 
 const SRC = readFileSync(new URL("../supabase.jsx", import.meta.url), "utf8");
 const part = (src, sig) => { const i = src.indexOf(sig); assert.ok(i >= 0, `missing: ${sig}`); return src.slice(i, src.indexOf("\n}\n", i) + 3); };
-const FNS = ["async function sbPush(", "async function _readCloudRow(", "async function _writeCloudRow(", "function _claimDevice(", "function _setAside(", "function _bringBack(", "function _mergeStored(", "function _restart(", "function _noRoom(", "function _cancelAlerts(", "function _alertIds(", "function _finishAppleName(", "function _dropSession(", "async function _keepTracking(", "function _stopTracking(", "function _withRoom(", "async function sbSignOut(", "async function sbDeleteAccount(", "function _unlinkedCount(", "function sbKeepUnlinked(", "function _moveKey(", "function _takeKey(", "function _readKey(", "function _putKey(", "function _isPersonal(", "function _accountMoments(", "function _openFestivalId(", "function _savedByFestival(",
+const FNS = ["async function sbPush(", "async function _readCloudRow(", "async function _writeCloudRow(", "function _claimDevice(", "function _setAside(", "function _bringBack(", "function _claim(", "function _staleWrite(", "function _guardStorage(", "function _moveThings(", "function _claimTotem(", "function _mergeStored(", "function _restart(", "function _noRoom(", "function _cancelAlerts(", "function _alertIds(", "function _finishAppleName(", "function _dropSession(", "async function _keepTracking(", "function _stopTracking(", "function _withRoom(", "async function sbSignOut(", "async function sbDeleteAccount(", "function _unlinkedCount(", "function sbKeepUnlinked(", "function _moveKey(", "function _takeKey(", "function _readKey(", "function _putKey(", "function _isPersonal(", "function _accountMoments(", "function _openFestivalId(", "function _savedByFestival(",
   "function _readLocalSaved(", "async function sbMergeCloud(", "function _mergeCloudRow(", "function _localMarks(", "function _mark(",
   "function sbNoteSavedChange(", "function _savedMarks(", "function _fromOlderApp(", "function mergeCloudSaved(", "function _mergeFestival(", "function _mergeNotes(",
   "function _applyCloudRow(", "async function sbPushMoments(", "function _mergeCloudMoments(", "function _mergeMomentTombstones("];
 
-function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, lineup = null, sub = null, shared = null } = {}) {
+function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, lineup = null, sub = null, shared = null, photos = new Set() } = {}) {
   const store = shared || new Map(Object.entries(ls));
-  const localStorage = { getItem: (k) => (store.has(k) ? store.get(k) : null), setItem: (k, v) => store.set(k, String(v)), removeItem: (k) => store.delete(k),
-    key: (i) => [...store.keys()][i] ?? null, get length() { return store.size; } };
+  class Storage { getItem(k) { return store.has(k) ? store.get(k) : null; } setItem(k, v) { store.set(k, String(v)); } removeItem(k) { store.delete(k); }
+    key(i) { return [...store.keys()][i] ?? null; } get length() { return store.size; } }
+  const localStorage = new Storage();
   const q = { select() { return q; }, eq(_, id) { q.id = id; return q; },
     async maybeSingle() { return net.read === false ? { data: null, error: { message: "timeout" } } : { data: structuredClone(table[q.id] || null), error: null }; },
     async insert(row) { await net.race?.(); if (net.write === false) return { error: { message: "offline" } }; if (table[row.user_id]) return { error: { code: "23505" } }; table[row.user_id] = structuredClone(row); return { error: null }; },
@@ -28,37 +29,39 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
       if (net.write === false) return { data: null, error: { message: "offline" } };
       const was = table[want.user_id]; if (!was || Object.entries(want).some(([k, v]) => was[k] !== v)) return { data: [], error: null };
       table[want.user_id] = { ...was, ...structuredClone(row) }; return { data: [{ user_id: want.user_id }], error: null }; } }; return u; } };
-  const c = { console, structuredClone, localStorage, FESTIVAL_CONFIG: { id: fid }, setTimeout: (f) => setTimeout(f, 0), Event: class {},
+  const c = { console, structuredClone, localStorage, Storage, FESTIVAL_CONFIG: { id: fid }, setTimeout: (f) => setTimeout(f, 0), Event: class {},
     _sb: { from: () => q }, sbGetUser: async () => (user ? { id: user, identities: sub ? [{ identity_data: { sub } }] : [] } : null), _MOMENTS_SYNC_BUDGET: 2000000, MOMENT_REMOVED_KEY: "plursky_moment_removed_v1",
     _slimMomentsForSync: (m) => m, _readMomentTombstones: () => ({}), _dropRemovedMoments: (m) => ({ moments: m, dropped: 0 }) };
   if (lineup) c.savedInLineup = (ids) => ids.filter(id => lineup.includes(id));
   const page = { reloads: 0, cancelled: [], out: 0, said: [], named: [], tracking: null, disarmed: 0 };
   c.window = { FESTIVAL_CONFIG: c.FESTIVAL_CONFIG, dispatchEvent() {}, plurskyToast: (t) => page.said.push(t), location: { reload() { page.reloads++; } } };
+  c.indexedDB = {}; c._totem = async (run) => { const o = { get result() { return photos.has("crew_totem") ? { id: "crew_totem" } : undefined; }, set onsuccess(f) { f(); } }; run({ get: () => o, put: (x) => photos.add(x.id), delete: (k) => photos.delete(k) }); };
   c._capLocalNotifications = () => ({ cancel: async ({ notifications }) => { page.cancelled.push(...notifications.map(n => n.id)); } });
-  Object.assign(c._sb, { auth: { getSession: async () => ({ data: { session: user ? { user: { id: user }, access_token: "t" } : null } }),
+  Object.assign(c._sb, { auth: { getUser: async () => ({ error: net.gone ? { code: net.gone } : null }), getSession: async () => ({ data: { session: user ? { user: { id: user }, access_token: "t" } : null } }),
     signOut: async () => { if (net.out === false) return { error: { message: "offline" } }; page.out++; return { error: null }; },
     updateUser: async ({ data }) => { if (net.out === false) return { error: {} }; page.named.push(data.full_name); return { error: null }; } } });
-  Object.assign(c, { _myPresId: () => "p", plurskyClaimProviderName: (n) => page.named.push("first:" + n),
+  Object.assign(c, { plurskyClaimProviderName: (n) => page.named.push("first:" + n),
     setTrackDrainNative: async () => { if (page.tracking) store.set("plursky_set_intervals_v1", page.tracking); page.tracking = null; },
     _setTrackNative: () => ({ disarm: async () => { page.disarmed++; page.tracking = null; } }) });
-  Object.assign(c, { SUPABASE_URL: "https://x.test", SUPABASE_ANON: "k", fetch: async () => { delete table[user]; return { ok: true, json: async () => ({}) }; } });
+  Object.assign(c, { SUPABASE_URL: "https://x.test", SUPABASE_ANON: "k", fetch: async () => { const was = user in table || !net.gone; delete table[user]; return was && !net.gone ? { ok: true, json: async () => ({}) } : { ok: false, status: 401, json: async () => ({ error: "invalid_token" }) }; } });
   vm.createContext(c);
   vm.runInContext(src.slice(src.indexOf("const _STORAGE_KEY_CLASSES = {"), src.indexOf("// A data: or blob: URL is a picture's bytes")), c);
   const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|const _unstored = .*|const _OWNER_KEY = .*|let _pageUser = .*|let _leaving = .*|let _namingApple = .*|const _APPLE_KEY = .*|let _noRoomSaid = .*|function (_storedKeys|_stillTheirs|_totemId|_asideKey|_rowTime|_freshList|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
   assert.ok(vars && vars.length === 23, "cloud state variables");
   vm.runInContext(vars.join("\n"), c);
   for (const f of FNS) vm.runInContext(part(src, f), c);
+  assert.match(src, /\ntry \{ _guardStorage\(Storage\.prototype\); \} catch \{\}\n/); vm.runInContext("_guardStorage(Storage.prototype)", c);
   const get = (k) => JSON.parse(localStorage.getItem(k) || "null"), set = (k, v) => localStorage.setItem(k, JSON.stringify(v));
   const app = { state: { saved: get(`${fid}_saved_v1`) || [] } };
   // app.jsx's effect: note the change, then store the list.
-  const setSaved = (saved) => { if (vm.runInContext("_leaving", c)) return; c.sbNoteSavedChange(app.state.saved, saved); app.state = { ...app.state, saved }; if (!net.full) set(`${fid}_saved_v1`, saved); };
+  const setSaved = (saved) => { c.sbNoteSavedChange(app.state.saved, saved); app.state = { ...app.state, saved }; if (!net.full) set(`${fid}_saved_v1`, saved); };
   c.sbUseCloudState((f) => Promise.resolve().then(() => setSaved(f(app.state).saved))); // React applies it after the caller is done
-  return { c, app, get, page, store,
+  return { c, app, get, page, store, photos,
     save: (id) => setSaved([...app.state.saved, id]),
     unsave: (id) => setSaved(app.state.saved.filter(x => x !== id)),
     note: (id, text) => { const { [id]: _, ...rest } = get("artist_notes_v1") || {}; set("artist_notes_v1", text ? { ...rest, [id]: text } : rest); c[text ? "sbMarkSaved" : "sbMarkRemoved"]("note:" + id); },
     set,
-    reopen: (o = {}) => device(src, table, { fid, user, net, lineup, ls: Object.fromEntries(store), ...o }),
+    reopen: (o = {}) => device(src, table, { fid, user, net, lineup, photos, ls: Object.fromEntries(store), ...o }),
     push: async () => { await wait(); const r = await c.sbPush(app.state.saved); await wait(); return r; } };
 }
 const wait = () => new Promise(f => setTimeout(f, 5));
@@ -240,9 +243,31 @@ async function run(src) {
   d = device(src, t, { ls: A, user: null }); await d.c.sbSignOut(); assert.equal(d.get("fest-a_saved_v1"), null, "signing out works when the session had already run out");
   d = device(src, t, { ls: A }); const store1 = d.c.localStorage.setItem; d.c.localStorage.setItem = (k, v) => { if (k.startsWith("plursky_aside")) throw new Error("quota"); store1(k, v); };
   assert.equal((await d.c.sbSignOut()).error, "full", "and says so when things could not be put away"); assert.deepEqual(d.get("fest-a_saved_v1"), ["a1"]);
-  t = {}; const tabs = new Map([["fest-a_saved_v1", '["a1"]']]), tabA = device(src, t, { shared: tabs }), tabB = device(src, t, { shared: tabs, user: "u2" }); // two tabs, opened signed out
+  t = {}; const tabs = new Map([["fest-a_saved_v1", '["a1"]']]), tabA = device(src, t, { shared: tabs }), tabB = device(src, t, { shared: tabs, user: "u2" }), tabE = device(src, t, { shared: tabs, user: "u2" }); // two tabs, opened signed out
   await tabA.push(); await tabA.c.sbSignOut(); const tabC = device(src, t, { shared: tabs, user: "u2" }); await tabC.push();
+  assert.equal((await tabE.push()).error, "switched"); assert.deepEqual(cloudOf(t, "u2"), [], "an old tab backs up nothing, even with no tap");
   tabB.save("b1"); assert.equal((await tabB.push()).error, "switched", "a tab opened before anyone signed in does not send what it still shows"); assert.deepEqual(cloudOf(t, "u2"), []);
+  assert.equal(tabs.get("fest-a_saved_v1") ?? "[]", "[]", "nor leave it where the next page reads"); const tabD = device(src, t, { shared: tabs, user: "u2" }); await tabD.push(); assert.deepEqual(cloudOf(t, "u2"), []);
+
+  // Third review.
+  const shot = (id, h) => ({ id, _contentSha256: h });
+  d = device(src, t = {}, { ls: { plursky_moments_v1: JSON.stringify({ 1: [shot("m1", "h1")] }), spotify_profile: '{"id":"S1","name":"One"}', spotify_token: "T1" }, photos: new Set(["crew_totem"]) });
+  await d.push(); assert.deepEqual([...d.photos], ["crew_totem~u1"], "a crew photo picked signed out becomes theirs"); d.save("s1");
+  await d.c.sbSignOut(); assert.equal(d.page.disarmed, 1, "signing out stops the tracking session");
+  for (const [k, v] of [["plursky_moments_v1", { 1: [shot("m1", "h1")] }], ["plursky_attended_v2", { x: {} }], ["artist_notes_v1", { a: "n" }], ["plursky_set_intervals_v1", {}]]) { d.set(k, v); assert.equal(d.get(k), null, "a running import or a late read writes nothing: " + k); }
+  d.set("plursky_lineup_view", "grid"); assert.equal(d.get("plursky_lineup_view"), "grid", "other settings still save");
+  d = d.reopen({ user: null }); d.set("plursky_moments_v1", { 1: [shot("m9", "h1"), shot("m10", "h2")] }); d.set("spotify_profile", { id: "S2", email: "two" }); d.store.set("spotify_token", "T2");
+  d = d.reopen({ user: "u1" }); await d.push(); assert.deepEqual(d.get("plursky_moments_v1")[1].map(m => m.id).sort(), ["m1", "m10"], "a photo scanned twice is there once");
+  assert.deepEqual([d.get("spotify_profile"), d.store.get("spotify_token")], [{ id: "S1", name: "One" }, "T1"], "one Spotify account, not half of each");
+  d = device(src, {}, { ls: { "fest-a_saved_v1": '["a1"]', plursky_cloud_user_v1: '"u1"', "plursky_aside_v1~u1~fest-a_saved_v1~": '["old"]' } }); await d.push(); d.save("tap"); // left over from a move cut short
+  assert.deepEqual(d.get("fest-a_saved_v1").sort(), ["a1", "old"], "what just came back is not written over before the restart");
+  const noOwner = (o) => { const x = device(src, {}, o), real = x.c.localStorage.setItem.bind(x.c.localStorage); x.c.localStorage.setItem = (k, v) => { if (k === "plursky_cloud_user_v1") throw new Error("quota"); real(k, v); }; return x; };
+  d = noOwner({ ls: { "fest-a_saved_v1": '["a1"]' } }); await d.push(); await d.c.sbSignOut(); assert.equal(d.get("fest-a_saved_v1"), null, "signing out still puts things away when the phone was too full to say whose they are");
+  d = noOwner({ ls: { "fest-a_saved_v1": '["a1"]' } }); await d.push(); await d.c.sbDeleteAccount(); assert.equal(d.store.size, 0, "and deleting still clears them");
+  d = device(src, {}, { ls: A, net: { gone: "user_not_found" } }); assert.equal((await d.c.sbDeleteAccount()).error, null, "a delete whose answer was lost finishes on the next try"); assert.equal(d.get("fest-a_saved_v1"), null);
+  d = device(src, {}, { ls: A, net: { gone: "bad_jwt" } }); assert.ok((await d.c.sbDeleteAccount()).error); assert.deepEqual(d.get("fest-a_saved_v1"), ["a1"], "any other refusal deletes nothing");
+  d = device(src, {}, { sub: "apple1" }); vm.runInContext('_appleWho = { user: "apple1", given: "Ann" }', d.c); await d.push(); assert.deepEqual(d.page.named, ["first:Ann", "Ann"], "Apple's name is used even when it could not be stored");
+
   d = device(src, t, { ls: { ...A, "sb-x-auth-token": "s", plursky_moments_v1: '{"1":[{"id":"m1"}]}' }, net: { out: false } }); await d.c.sbDeleteAccount(); // the connection drops as the account goes
   assert.deepEqual([...d.store.keys()].sort(), ["plursky_moments_unlinked_v1", "plursky_moments_v1", "plursky_scan_seen_v1"], "a deleted account leaves Memories and nothing else, sign-in included");
   const named = { plursky_apple_pending_v1: '{"user":"apple1","given":"Ann","family":"Lee"}' };
@@ -279,7 +304,6 @@ async function run(src) {
   d = d.reopen({ fid: "fest-a", lineup: ["a1", "a2"] }); await d.push();
   assert.deepEqual(shown(d), ["a1", "a2"], "and is still there for its own");
 }
-assert.match(readFileSync(new URL("../app.jsx", import.meta.url), "utf8"), /if \(window\.sbPageLeaving\?\.\(\)\) return;[^\n]*\n\s*try \{ window\.sbNoteSavedChange/, "the app's save effect stops once the page is leaving");
 await run(SRC); console.log("ok: cloud backup keeps what it holds");
 if (process.argv.includes("--self-test")) {
   const mutants = {
@@ -304,14 +328,24 @@ if (process.argv.includes("--self-test")) {
     "set aside, never given back": ["_storedKeys().filter(k => k.startsWith(prefix))", "[]"],
     "come back only on a switch": ["if (_bringBack(userId) || ", "if ((owner && owner !== userId && _bringBack(userId)) || "],
     "attendance joined one level deep": ["out[k] = join(x[k], y[k]);", "if (Array.isArray(x[k])) out[k] = join(x[k], y[k]);"],
-    "old screens still write": ["  _leaving = true;\n", ""],
+    "old screens still write": ["  if (_leaving) return true;\n", ""],
+    "a stale tab writes": ["  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;\n  _restart();\n  return true;", "  return false;"],
+    "scanned photos doubled": ["!had.has(print(m))", "true"],
+    "Spotify accounts mixed": ["if (key.startsWith(\"spotify_\")) return", "if (false) return"],
+    "no owner, nothing put away": ["_readMarks(_OWNER_KEY) || user?.id;", "_readMarks(_OWNER_KEY);"],
+    "no owner, nothing deleted": ["if (!owner || owner === session.user?.id) {", "if (owner === session.user?.id) {"],
+    "lost answer never finishes": ['.error?.code === "user_not_found"', ".error?.code === 1"],
+    "any refusal counts as deleted": ['.error?.code === "user_not_found"', ".error"],
+    "tracking goes on after sign-out": ["return { error: \"full\" };\n  _stopTracking();\n", "return { error: \"full\" };\n"],
+    "unstored Apple name lost": ["_appleWho || _readMarks(_APPLE_KEY)", "_readMarks(_APPLE_KEY)"],
+    "crew photo left for the next person": ["_pageUser = userId; _claimTotem();", "_pageUser = userId;"],
     "tab from before anyone signed in": ["  if (owner !== _pageUser) { _restart(); return false; }\n", ""],
-    "session kept when offline": ["    _dropSession();\n    // Everything", "    // Everything"],
+    "session kept when offline": ["    _dropSession();\n    const owner", "    const owner"],
     "places left for the next person": ["    _stopTracking();\n  }", "  }"],
     "places lost at sign-out": ["  await _keepTracking();\n", ""],
     "scanned photos stay scanned": [', "plursky_scan_seen_v1", "am_native', ', "am_native'],
     "expired session signs out nothing": ["if (!owner || (user && user.id !== owner))", "if (!owner || !user || user.id !== owner)"],
-    "full sign-out not said": ['if (!_setAside(owner)) return { error: "full" };', "if (!_setAside(owner)) return { error: null };"],
+    "full sign-out not said": ['if (!_moveThings(() => _setAside(owner))) return { error: "full" };', "if (!_moveThings(() => _setAside(owner))) return { error: null };"],
     "attendance outlives the account": ["|| (_isPersonal(k) && ![", "|| (_isPersonal(k) && k !== \"plursky_attended_v2\" && !["],
     "anyone gets the Apple name": [".includes(who.user)) return;", ".includes(who.user)) {}"],
     "signed-out saves lost on return": ["here === null ? null : _mergeStored(own, _readKey(k), here, true)", "null"],
