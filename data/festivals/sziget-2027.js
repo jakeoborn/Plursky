@@ -87,7 +87,7 @@
   const CONFIG = {
     id: "sziget-2027",
     lineupSource: { url: "https://szigetfestival.com/en/programs-lineup", observedAt: "2026-12-24", official: true },
-    officialEvent: { website: "https://szigetfestival.com/en/festival-info", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://szigetfestival.com/en/festival-info", tickets: "https://szigetfestival.com/en/tickets", observedAt: "2026-11-11" },
     name: "Sziget 2027",
     shortName: "Sziget",
     brand: "Sziget Festival",
