@@ -7439,6 +7439,10 @@ function MemoriesScreen({ state, setState }) {
     for (const m of everyMoment) { if (!m.photoId) continue; total++; if (m.backedUp) { done++; bytes += (m.backedUpBytes || 0); } }
     return { total, done, bytes };
   }, [everyMoment]);
+  // Still here from a deleted account, so not in this one's backup.
+  const unlinkedPhotos = React.useMemo(
+    () => Object.values(rawAll || {}).flat().filter(m => m?.photoId).length - backupStat.total,
+    [rawAll, backupStat.total]);
   // The header above this row reads "3 MOMENTS · ACL 2026" and this row now
   // reads 42, because 42 is genuinely what the button uploads. Say which,
   // rather than leaving the reader to reconcile two numbers on one screen.
@@ -7771,11 +7775,12 @@ function MemoriesScreen({ state, setState }) {
               <span style={{ fontSize: 16 }}>☁️</span>
               <div style={{ textAlign: "left", minWidth: 0 }}>
                 <div className="serif" style={{ fontSize: 15, lineHeight: 1.1 }}>
-                  {backupBusy ? "Backing up…" : (backupStat.done >= backupStat.total ? "Memories backed up" : "Back up my weekend")}
+                  {backupBusy ? "Backing up…" : (backupStat.done < backupStat.total ? "Back up my weekend" : unlinkedPhotos > 0 ? `${unlinkedPhotos} not backed up` : "Memories backed up")}
                 </div>
                 <div style={{ fontSize: 13, lineHeight: 1.38, marginTop: 2, fontVariantNumeric: "tabular-nums",
                   color: backupStat.bytes >= _BACKUP_SOFT_CAP ? "var(--warn)" : "var(--text-2)" }}>
                   {backupBusy && backupProg ? `BACKING UP… ${backupProg.done}/${backupProg.total}`
+                    : backupStat.done >= backupStat.total && unlinkedPhotos > 0 ? "From a deleted account. Add them on the Me tab."
                     : backupStat.done >= backupStat.total ? `ALL SAFE${backupScopeHint} · ${_fmtSize(backupStat.bytes)}`
                     : `${backupStat.done}/${backupStat.total}${backupScopeHint} · ${_fmtSize(backupStat.bytes)} · WI-FI`}
                   {backupStat.bytes >= _BACKUP_SOFT_CAP ? ` · NEAR ${_fmtSize(_BACKUP_HARD_CAP)} LIMIT` : ""}
@@ -7783,7 +7788,7 @@ function MemoriesScreen({ state, setState }) {
               </div>
             </div>
             <span style={{ flexShrink: 0, fontSize: 15, lineHeight: 1.33, fontWeight: 600, color: _isPlusSub() ? "var(--ink)" : "var(--text-2)" }}>
-              {_isPlusSub() ? (backupStat.done >= backupStat.total ? "✓" : "Back up") : "Plursky+"}
+              {_isPlusSub() ? (backupStat.done < backupStat.total ? "Back up" : unlinkedPhotos > 0 ? "" : "✓") : "Plursky+"}
             </span>
           </button>
         )}

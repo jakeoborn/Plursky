@@ -10758,6 +10758,7 @@ function MemoriesScreen({
       bytes
     };
   }, [everyMoment]);
+  var unlinkedPhotos = React.useMemo(() => Object.values(rawAll || {}).flat().filter(m => m?.photoId).length - backupStat.total, [rawAll, backupStat.total]);
   var backupScopeHint = React.useMemo(() => {
     var here = allMoments.filter(m => m.photoId).length;
     return backupStat.total > here ? " · ALL FESTIVALS" : "";
@@ -11498,7 +11499,7 @@ function MemoriesScreen({
       fontSize: 15,
       lineHeight: 1.1
     }
-  }, backupBusy ? "Backing up…" : backupStat.done >= backupStat.total ? "Memories backed up" : "Back up my weekend"), React.createElement("div", {
+  }, backupBusy ? "Backing up…" : backupStat.done < backupStat.total ? "Back up my weekend" : unlinkedPhotos > 0 ? `${unlinkedPhotos} not backed up` : "Memories backed up"), React.createElement("div", {
     style: {
       fontSize: 13,
       lineHeight: 1.38,
@@ -11506,7 +11507,7 @@ function MemoriesScreen({
       fontVariantNumeric: "tabular-nums",
       color: backupStat.bytes >= _BACKUP_SOFT_CAP ? "var(--warn)" : "var(--text-2)"
     }
-  }, backupBusy && backupProg ? `BACKING UP… ${backupProg.done}/${backupProg.total}` : backupStat.done >= backupStat.total ? `ALL SAFE${backupScopeHint} · ${_fmtSize(backupStat.bytes)}` : `${backupStat.done}/${backupStat.total}${backupScopeHint} · ${_fmtSize(backupStat.bytes)} · WI-FI`, backupStat.bytes >= _BACKUP_SOFT_CAP ? ` · NEAR ${_fmtSize(_BACKUP_HARD_CAP)} LIMIT` : ""))), React.createElement("span", {
+  }, backupBusy && backupProg ? `BACKING UP… ${backupProg.done}/${backupProg.total}` : backupStat.done >= backupStat.total && unlinkedPhotos > 0 ? "From a deleted account. Add them on the Me tab." : backupStat.done >= backupStat.total ? `ALL SAFE${backupScopeHint} · ${_fmtSize(backupStat.bytes)}` : `${backupStat.done}/${backupStat.total}${backupScopeHint} · ${_fmtSize(backupStat.bytes)} · WI-FI`, backupStat.bytes >= _BACKUP_SOFT_CAP ? ` · NEAR ${_fmtSize(_BACKUP_HARD_CAP)} LIMIT` : ""))), React.createElement("span", {
     style: {
       flexShrink: 0,
       fontSize: 15,
@@ -11514,7 +11515,7 @@ function MemoriesScreen({
       fontWeight: 600,
       color: _isPlusSub() ? "var(--ink)" : "var(--text-2)"
     }
-  }, _isPlusSub() ? backupStat.done >= backupStat.total ? "✓" : "Back up" : "Plursky+")), manage && backupStat.total > 0 && _isPlusSub() && React.createElement("button", {
+  }, _isPlusSub() ? backupStat.done < backupStat.total ? "Back up" : unlinkedPhotos > 0 ? "" : "✓" : "Plursky+")), manage && backupStat.total > 0 && _isPlusSub() && React.createElement("button", {
     onClick: () => {
       var v = !autoOn;
       _setAutoBackup(v);

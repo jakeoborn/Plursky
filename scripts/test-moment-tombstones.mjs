@@ -55,7 +55,7 @@ function harness(sbSrc) {
   };
   const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map,
     // Merging before a push is test-cloud-backup.mjs's subject; here it has happened.
-    _cloudSetState: () => {}, _cloudPush: null, _unstored: { removed: {}, saved: {} }, _cloudSeen: null, _mergeCloudRow: () => false, _claimDevice: () => true, _stillTheirs: () => true };
+    _cloudSetState: () => {}, _cloudPush: null, _unstored: { removed: {}, saved: {} }, _cloudSeen: null, _mergeCloudRow: () => false, _claimDevice: () => true, _stillTheirs: () => true, _finishAppleName: () => {}, _leaving: false };
   vm.createContext(ctx);
   vm.runInContext(NAMES.map(n => decl(sbSrc, n)).join("\n"), ctx);
   return { ctx, store, fake };
