@@ -1050,6 +1050,28 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
 
 - The source's `scope` must be `full`: a timetable that misses stages or days
   the festival had keeps its lineup instead.
+- **Schedule graphics** (`schedule_graphic`, 2026-12-25). Many years' set times
+  survive only as the festival's own day-by-day schedule graphic, republished
+  in a news post (EDM Identity's "essentials" guides, JamBase). Jake asked on
+  2026-12-25 for other ways to get set times. Such a picture is a set-time
+  source; a lineup poster, which prints no times, still never is. The picture
+  is read in a browser, not downloaded (several news hosts refuse downloads
+  from this machine, and a refused download is not worked around), so there
+  is no file to hash. Instead it is read twice, separately, each reading
+  zoomed in at least 2x, into rows `artist, day, stage, start, end`:
+  `source.txt` is the first reading (with a `Headings:` line giving the day
+  words the graphic prints), `read2.txt` the second, and `rows.tsv` exactly
+  the rows both give. A row only one reading gives is held out; a row both
+  give cannot be dropped. `source.json` names the picture (`image`: https
+  address, width and height, at least 500 pixels a side), both readings
+  (`reads`: UTC time and zoom) and `fetchedVia: "browser"`. When any slot is
+  missing, whether the readings disagreed or a part of the graphic (a silent
+  disco's channels) was not read, `heldOut` says so in a sentence, and that
+  sentence is shown on the year's page and in the app's About sheet, so a
+  missing slot never reads as if it never happened. The ledger keeps the
+  second reading's hash and every held-out row. A graphic is read for set
+  times only; the year's lineup stays with its lineup source, and an act only
+  the graphic prints is credited to the graphic.
 - A full timetable may still leave out a few acts the lineup billed (a late
   booking, a name the editor never added). On 2026-12-18 Jake asked for set
   times and artists for the remaining years from any source, so the registry's

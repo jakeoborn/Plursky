@@ -40,9 +40,74 @@ export const KINDS = {
   // The festival's own timetable page, read as it is now rather than from an
   // archived capture (set times only).
   festival_site: { label: (site, src) => `the festival's own timetable on ${site}, read in ${String(src?.fetchedAt || "").slice(0, 4)}`, short: (site, src) => `${site}, read in ${String(src?.fetchedAt || "").slice(0, 4)}` },
+  // The festival's own printed set times (the day-by-day schedule graphic it
+  // released), as a news post republished the picture, read by eye twice
+  // (set times only; see SCHEDULE_GRAPHIC below).
+  schedule_graphic: { label: site => `the festival's printed set times, as posted on ${site}`, short: site => `${site} (printed set times)` },
 };
 // Kinds a set-time source may be: never a poster, Wikipedia or a social post.
-export const SCHEDULE_KINDS = ["fan_timetable", "press", "festival_site"];
+// A lineup poster names acts; a schedule graphic prints each set's stage and
+// time, so it is a set-time source when it is read as SCHEDULE_GRAPHIC says.
+export const SCHEDULE_KINDS = ["fan_timetable", "press", "festival_site", "schedule_graphic"];
+// Kinds read for set times only, never for a lineup.
+export const SCHEDULE_ONLY_KINDS = ["festival_site", "schedule_graphic"];
+
+// ── A schedule graphic (kind schedule_graphic, format rows) ──
+// On 2026-12-25 Jake asked to find other ways to get set times; many years'
+// set times survive only as the festival's schedule graphic, republished in
+// a news post. The picture is read in a browser, not downloaded, so there is
+// no file to hash. Instead it is read twice, separately, each time zoomed in,
+// and written out as rows (artist, day, stage, start, end):
+//   source.txt  the first reading, with a "Headings:" line giving the day
+//               words the graphic prints;
+//   read2.txt   the second reading, in the same columns;
+//   rows.tsv    exactly the rows the two readings agree on, nothing else.
+// A slot the readings disagree on is held out; source.json's `heldOut` says
+// in a sentence which slots are missing, and that sentence is shown wherever
+// the year's source is named, so a missing slot never reads as if it never
+// happened. source.json also names the picture (`image`: https address,
+// width, height) and both readings (`reads`: when, and how far zoomed).
+const ISO_AT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$/;
+export const GRAPHIC_COLUMNS = ["artist", "day", "stage", "start", "end"];
+export function graphicReadRows(text) {
+  const lines = text.split("\n").map(l => l.replace(/\r$/, "")).filter(l => l.trim() && !/^(#|Headings:)/.test(l));
+  if (!lines.length || lines[0] !== GRAPHIC_COLUMNS.join("\t")) throw new Error(`a reading must start with the header ${GRAPHIC_COLUMNS.join(" ")}`);
+  return lines.slice(1).map(l => { const c = l.split("\t"); return Object.fromEntries(GRAPHIC_COLUMNS.map((k, i) => [k, (c[i] || "").trim()])); });
+}
+const rowKey = r => GRAPHIC_COLUMNS.map(k => String(r[k] ?? "").trim()).join("\t");
+// The rows both readings give, in the first reading's order, and every row
+// only one of them gives (held out). `kept` (rows.tsv) must be exactly the
+// agreed rows: a row both readings give may not be dropped silently, and a
+// row only one gives may not be kept.
+export function graphicReadsAgree(read1, read2, kept) {
+  const p = [], k2 = new Set(read2.map(rowKey)), k1 = new Set(read1.map(rowKey));
+  for (const [i, rs] of [read1, read2].entries()) {
+    const seen = new Set();
+    for (const r of rs) { const k = rowKey(r); if (seen.has(k)) p.push(`reading ${i + 1} gives the row "${k}" twice`); seen.add(k); }
+  }
+  const agreed = read1.filter(r => k2.has(rowKey(r)));
+  const heldOut = [...read1.filter(r => !k2.has(rowKey(r))).map(r => ({ reading: 1, ...r })), ...read2.filter(r => !k1.has(rowKey(r))).map(r => ({ reading: 2, ...r }))];
+  const want = agreed.map(rowKey), got = kept.map(rowKey);
+  for (const k of got) if (!want.includes(k)) p.push(`rows.tsv keeps "${k}", which the two readings do not both give`);
+  for (const k of want) if (!got.includes(k)) p.push(`rows.tsv leaves out "${k}", which both readings give`);
+  return { agreed, heldOut, problems: p };
+}
+function graphicProblems(src, tag) {
+  const p = [], img = src.image || {};
+  if (!/^https:\/\/[^/\s]+\/\S+$/.test(img.url || "")) p.push(`${tag}: a schedule graphic names no https picture address`);
+  if (/[?&](user|token|session|sid|auth|day)[^=]*=/i.test(img.url || "")) p.push(`${tag}: the picture address carries a user, session or day parameter`);
+  if (!(Number.isInteger(img.width) && Number.isInteger(img.height) && img.width >= 500 && img.height >= 500)) p.push(`${tag}: the picture's size is missing or under 500 pixels a side`);
+  const reads = Array.isArray(src.reads) ? src.reads : [];
+  if (reads.length !== 2) p.push(`${tag}: a schedule graphic is read exactly twice`);
+  if (reads.some(r => !ISO_AT.test(r?.at || ""))) p.push(`${tag}: a reading has no time (UTC, ISO)`);
+  if (reads.some(r => !(typeof r?.zoom === "number" && r.zoom >= 2))) p.push(`${tag}: each reading is zoomed in at least 2x`);
+  if (reads.length === 2 && reads[0].at === reads[1].at) p.push(`${tag}: the two readings are one reading`);
+  if (!/^[0-9a-f]{64}$/.test(src.read2Sha256 || "")) p.push(`${tag}: the second reading's hash is missing`);
+  if (src.read2Sha256 && src.read2Sha256 === src.sha256) p.push(`${tag}: the second reading is the first, copied`);
+  if (src.fetchedVia !== "browser") p.push(`${tag}: a schedule graphic is read in a browser`);
+  if (src.heldOut != null && !(typeof src.heldOut === "string" && src.heldOut.trim().length > 10)) p.push(`${tag}: heldOut is not a sentence`);
+  return p;
+}
 // Display names for the hosts a source can sit on; anything else is shown as
 // its bare host name.
 export const SITE_NAMES = {
@@ -74,6 +139,8 @@ export function sourceProblems(src, tag) {
   if (src.published != null && !DAY.test(src.published)) p.push(`${tag}: source published "${src.published}" is not a date`);
   if (!["full", "partial"].includes(src.scope)) p.push(`${tag}: source scope "${src.scope}" is neither full nor partial`);
   if (!/^[0-9a-f]{64}$/.test(src.sha256 || "")) p.push(`${tag}: source text hash missing`);
+  if (src.kind === "schedule_graphic") p.push(...graphicProblems(src, tag));
+  else if (["image", "reads", "read2Sha256", "heldOut"].some(k => k in src)) p.push(`${tag}: only a schedule graphic names a picture, readings or held-out slots`);
   return p;
 }
 
