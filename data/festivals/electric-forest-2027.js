@@ -145,7 +145,7 @@
   const CONFIG = {
     id: "electric-forest-2027",
     lineupSource: { url: "https://www.electricforest.com/lineup/", observedAt: "2026-12-24", official: true },
-    officialEvent: { website: "https://www.electricforest.com/", observedAt: "2026-12-04" },
+    officialEvent: { website: "https://www.electricforest.com/", tickets: "https://www.electricforest.com/know-before-you-buy/", observedAt: "2026-12-04" },
     // The festival's OWN map page (2026 map; no 2027 map yet), linked never embedded.
     mapSource: { url: "https://www.electricforestfestival.com/maps", observedAt: "2026-09-24", mapYear: 2026 },
     name: "Electric Forest 2027",
