@@ -2870,6 +2870,11 @@ for (const [printed, date, year, dates, want] of [
     "axis labels: noon and midnight read right, a label with no meridiem or a skipped hour is no axis");
   ok(datedLabel("Friday Oct 4th", 2013) === "2013-10-04" && datedLabel("Friday Sep 30th", 2016) === "2016-09-30" && datedLabel("Friday Oct 4rd", 2013) === null && datedLabel("Saturday Oct 4th", 2013) === null,
     "ACL day tabs: a 3-letter month and the right ordinal read; a wrong ordinal or weekday does not");
+  ok(readAxis(["10:00pm", "11:00pm", "12:00am", "1:00am"])?.wraps === true && readAxis(["11:00am", "12:00pm"])?.wraps === undefined && readAxis(["11:00pm", "12:00am", "2:00am"]) === null,
+    "an hour axis may run past midnight (and then wraps); a skipped hour after midnight is still no axis");
+  ok(datedLabel("Viernes Mar 29th", 2019) === "2019-03-29" && datedLabel("Sábado Abr 1st", 2017) === "2017-04-01" && datedLabel("sábado mar 25th", 2017) === "2017-03-25"
+    && datedLabel("Sábado Mar 29th", 2019) === null && datedLabel("Viernes Mar 29nd", 2019) === null,
+    "Spanish day tabs: the weekday must fall on the printed month and day, with the right ordinal");
   ok(dropReason("Silent Disco powered by Quiet Events", "Tito’s Handmade Vodka") && !dropReason("Silent Discovery", ""), "a sponsored Silent Disco is dropped; another billing starting with the words is not");
   const untimed = (label, html, test = d => !d.timed && d.sets.every(x => x.start === "" && x.end === "" && x.meridiem === null)) => {
     mutations++; ok(test(day(html)), `mutation not caught: ${label}`);
@@ -2887,6 +2892,9 @@ for (const [printed, date, year, dates, want] of [
   // without it, the misprint is named, and the day ships untimed.
   untimed("a misprinted range is named and makes its day untimed", grid({ honda: [...HONDA, block("Misprint", "5:30-4:15", 78, 9)], kids: KIDS }),
     d => !d.timed && d.sets.some(x => x.artist === "Misprint" && x.rangeMismatch) && d.sets.every(x => x.start === ""));
+  // Lollapalooza Chile 2017 prints one Sunday block as "12:00-12:00".
+  untimed("a range that ends where it starts is a misprint that makes its day untimed", grid({ honda: [...HONDA, block("Zero", "12:00-12:00", 0, 9)], kids: KIDS }),
+    d => !d.timed && d.sets.some(x => x.artist === "Zero" && x.rangeMismatch));
   ok(day(grid({ honda: HONDA.map(b => b.replace('class="o-session__inner"', 'class="o-session__inner "')), kids: KIDS })).timed,
     "a block class with a trailing space (Lollapalooza 2017's markup) must still be read");
   untimed("a block printed twice in the same place is one set", grid({ honda: [...HONDA, HONDA[1]], kids: KIDS }),
