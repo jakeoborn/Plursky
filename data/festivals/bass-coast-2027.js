@@ -74,7 +74,7 @@
   const CONFIG = {
     id: "bass-coast-2027",
     lineupSource: { url: "https://basscoast.ca/", observedAt: "2026-12-22", official: true },
-    officialEvent: { website: "https://basscoast.ca/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://basscoast.ca/", tickets: "https://basscoast.ca/pages/buy-tickets-2027", observedAt: "2026-11-11" },
     name: "Bass Coast 2027",
     shortName: "Bass Coast",
     brand: "Bass Coast",
