@@ -81,11 +81,10 @@ function SpotifyScreen({
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   var recs = matched.length ? matched : fallback;
   var handleSaveAll = () => {
-    var newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
-    setState({
-      ...state,
-      saved: newSaved
-    });
+    setState(s => ({
+      ...s,
+      saved: [...new Set([...s.saved, ...matched.map(a => a._realId || a.id)])]
+    }));
     setSaveFlash(true);
     setTimeout(() => setSaveFlash(false), 2200);
   };
@@ -322,11 +321,10 @@ function SpotifyScreen({
     }
   }, amMatched.length > 0 && React.createElement("button", {
     onClick: () => {
-      var newSaved = [...new Set([...state.saved, ...amMatched.map(a => a.id)])];
-      setState({
-        ...state,
-        saved: newSaved
-      });
+      setState(s => ({
+        ...s,
+        saved: [...new Set([...s.saved, ...amMatched.map(a => a.id)])]
+      }));
     },
     style: {
       background: "var(--apple-music)",
@@ -8449,7 +8447,7 @@ function MemoriesMapLens({
         var a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
         if (!stageId && a) stageId = a.stage;
         var stage = stageId ? STAGES.find(s => s.id === stageId) : null;
-        if (!stage) {
+        if (!stage || !Number.isFinite(stage.x) || !Number.isFinite(stage.y)) {
           unplaced++;
           return 0;
         }
@@ -8609,7 +8607,7 @@ function MemoriesMapLens({
       marginTop: 8,
       opacity: 0.8
     }
-  }, "+", unplaced, " UNTAGGED MOMENT", unplaced === 1 ? "" : "S", " NOT ON THE MAP"));
+  }, "+", unplaced, " MOMENT", unplaced === 1 ? "" : "S", " NOT ON THE MAP"));
 }
 function _idHash(id) {
   var h = 0;
@@ -14251,6 +14249,7 @@ async function _initRevenueCat() {
       apiKey: RC_API_KEY
     }), 12000, "RevenueCat configure");
     _rcInitialized = true;
+    Purchases.addCustomerInfoUpdateListener(info => _syncEntitlements(info));
     try {
       _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null;
     } catch {}
@@ -14258,7 +14257,6 @@ async function _initRevenueCat() {
       customerInfo
     } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
     _syncEntitlements(customerInfo);
-    Purchases.addCustomerInfoUpdateListener(info => _syncEntitlements(info));
     if (typeof DEV !== "undefined") console.log("[plursky-iap] RevenueCat initialized");
   } catch (e) {
     console.warn("[plursky-iap] init failed:", _iapMsg(e));

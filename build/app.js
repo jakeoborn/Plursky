@@ -1547,7 +1547,7 @@ function App() {
     perm: notifPerm,
     showLocal
   } = useNotifications();
-  var [state, setState] = React.useState(() => {
+  var [state, setStateRaw] = React.useState(() => {
     var saved;
     try {
       var raw = localStorage.getItem(_SAVED_KEY);
@@ -1600,17 +1600,9 @@ function App() {
     var validFriendIds = dlLineup ? dlLineup.split(",").map(s => s.trim()).filter(id => ARTISTS.find(a => a.id === id)) : [];
     var validFrom = (dlFrom || "").slice(0, 24).replace(/[^a-zA-Z0-9 _.-]/g, "") || null;
     var validCrew = (dlCrew || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || null;
-    if (validCrew) {
-      try {
-        localStorage.setItem("plursky_group_code", validCrew);
-      } catch {}
-      try {
-        localStorage.setItem("plursky_crew_autojoin", "1");
-      } catch {}
-      try {
-        window.sbPresenceRefresh?.();
-      } catch {}
-    }
+    if (validCrew) try {
+      localStorage.setItem("plursky_crew_invite_v1", validCrew);
+    } catch {}
     if (dlArtist || dlTab || dlStage || dlDay || dlLineup || dlFrom || dlCrew) {
       try {
         history.replaceState(history.state, "", window.location.pathname);
@@ -1647,7 +1639,21 @@ function App() {
       _navStack: []
     };
   });
+  var pastSaved = React.useRef(new WeakSet()).current;
+  var setState = React.useCallback(next => setStateRaw(cur => {
+    var out = typeof next === "function" ? next(cur) : next;
+    pastSaved.add(cur.saved);
+    return out.saved !== cur.saved && pastSaved.has(out.saved) ? {
+      ...out,
+      saved: cur.saved
+    } : out;
+  }), []);
+  var savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
+    try {
+      window.sbNoteSavedChange?.(savedBefore.current, state.saved);
+    } catch {}
+    savedBefore.current = state.saved;
     try {
       localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved));
     } catch {}
@@ -1701,16 +1707,6 @@ function App() {
       delete window.plurskyApplyUrlParams;
     };
   }, []);
-  React.useEffect(() => {
-    if (!state.saved.length) return;
-    var id = setTimeout(async () => {
-      try {
-        var user = await window.sbGetUser?.();
-        if (user) await window.sbPush?.(state.saved);
-      } catch {}
-    }, 3000);
-    return () => clearTimeout(id);
-  }, [state.saved.join(",")]);
   var _pushNav = React.useCallback(next => {
     setState(prev => ({
       ...prev,
@@ -1842,17 +1838,23 @@ function App() {
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
   React.useEffect(() => {
+    if (!window.sbUseCloudState) return;
+    window.sbUseCloudState(setState);
+    var merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
+    merge();
+    var send = () => window.sbPushMoments?.()?.catch?.(() => {});
+    window.addEventListener("online", send);
+    return () => window.removeEventListener("online", send);
+  }, []);
+  React.useEffect(() => {
     var cancelled = false;
     var t = setTimeout(async () => {
       if (cancelled) return;
       try {
         var user = window.sbGetUser ? await window.sbGetUser() : null;
+        if (cancelled) return;
         if (user && window.sbPush) {
-          var notes = {};
-          try {
-            notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-          } catch {}
-          await window.sbPush(state.saved, notes);
+          await window.sbPush(state.saved);
         } else if (state.saved.length) {
           var seen = (() => {
             try {

@@ -8,6 +8,7 @@
 //
 //   node scripts/verify.mjs              # parse gate + mount probe
 //   node scripts/verify.mjs --parse-only # skip the browser (no network needed)
+//   VERIFY_SHARD=3/10 node scripts/verify.mjs  # one of ten parallel parts (CI)
 //
 // Exits non-zero on the first failure.
 
@@ -16,12 +17,19 @@ import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { execFileSync } from "node:child_process";
+import { execFileSync as execFileSyncRaw } from "node:child_process";
 import { transformAsync, parseSync, traverse } from "@babel/core";
+import { shardedExec } from "./lib/verify-shards.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FESTIVAL_MODULES = readdirSync(join(ROOT, "data", "festivals"))
   .filter(f => f.endsWith(".js")).sort();
+// Every gate below starts through this, which is what lets CI run them in
+// parallel parts and prove that none was skipped (scripts/lib/verify-shards.mjs).
+const execFileSync = shardedExec(execFileSyncRaw, {
+  shard: process.env.VERIFY_SHARD,
+  weights: JSON.parse(readFileSync(join(ROOT, "scripts/verify-weights.json"), "utf8")),
+});
 const fail = m => { console.error(`\n✗ ${m}`); process.exit(1); };
 // Why a gate's child process failed, ahead of its output. A gate that printed
 // every check green and then hit its timeout or was killed must not read like
@@ -2765,6 +2773,28 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Cloud backup gate — a device merges the account's row before it writes over it");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-cloud-backup.mjs", "--self-test"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Cloud backup failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
+  console.log("▸ Cloud backup in the app — the account's saves arrive, a tap and an un-save reach it, then it goes quiet");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-cloud-backup-app.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Cloud backup in the app failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Share mark — plursky.com on exported cards reads at feed size (board M24)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-share-mark.mjs"],
@@ -3810,13 +3840,18 @@ for (const [label, file] of [
 // stamp upright, every control 44px, the four steps routed, every ledger hero.
 {
   console.log("▸ Today print gate — chalk/charcoal, Chivo + Geologica, every state, both modes, 390 and 320");
-  try {
-    const out = execFileSync(process.execPath, ["scripts/test-today-print.mjs"],
-      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
-    process.stdout.write(out);
-  } catch (e) {
-    const detail = gateDetail(e);
-    fail(`today print failed${detail ? ` — ${detail}` : ""}`);
+  // The longest gate by far, so it runs as sections that CI can spread out: the
+  // Today states, then the artist heroes in parts. Together they are the whole test.
+  const HERO_PARTS = 4;
+  for (const section of ["states", ...Array.from({ length: HERO_PARTS }, (_, i) => `heroes:${i + 1}/${HERO_PARTS}`)]) {
+    try {
+      const out = execFileSync(process.execPath, ["scripts/test-today-print.mjs", section],
+        { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+      process.stdout.write(out);
+    } catch (e) {
+      const detail = gateDetail(e);
+      fail(`today print (${section}) failed${detail ? ` — ${detail}` : ""}`);
+    }
   }
 }
 
@@ -4959,6 +4994,31 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── What other people can send ───────────────────────────────────────────
+{
+  console.log("▸ Crew chat gate — a room loads by its code and hears only its own channel");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-crew-chat.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`crew chat failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
+  console.log("▸ Outside input gate — an invitation link asks first, a crewmate name stays text, sign-in uses pkce");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-outside-input.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`outside input failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-qn. Quick name before sign-in ─────────────────────────────────────
 // Opening Me on a fresh install asks "What should Plursky call you?" once
 // (skippable, a skip is remembered). The answer is plursky_display_name, and
@@ -4988,6 +5048,18 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// The parallel split itself: every gate lands in exactly one part, and a gap,
+// a repeat or a missing part is caught by the last CI job.
+{
+  console.log("▸ Verify parts — every gate runs in exactly one part, gaps are caught");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-verify-shards.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`verify parts failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 2. Mount probe ─────────────────────────────────────────────────────────
 // scripts/test-mount-probe.mjs: the real index.html in headless Chrome, with
 // the pinned CDN scripts served from scripts/vendor/ (no network). Output is
@@ -4996,4 +5068,5 @@ try {
   execFileSync(process.execPath, ["scripts/test-mount-probe.mjs"], { cwd: ROOT, stdio: "inherit" });
 } catch { fail("mount probe failed (its ✗ line is above)"); }
 
-console.log("\n✓ verify gate passed");
+if (process.env.VERIFY_RECEIPT) fs.writeFileSync(process.env.VERIFY_RECEIPT, JSON.stringify(execFileSync.receipt()));
+console.log(process.env.VERIFY_SHARD ? `\n✓ verify part ${process.env.VERIFY_SHARD} passed` : "\n✓ verify gate passed");

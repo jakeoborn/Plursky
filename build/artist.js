@@ -1304,7 +1304,13 @@ function ArtistScreen({
   var handleNote = text => {
     setNote(text);
     var notes = _getArtistNotes();
-    if (text.trim()) notes[a.id] = text;else delete notes[a.id];
+    if (text.trim()) {
+      notes[a.id] = text;
+      window.sbMarkSaved?.("note:" + a.id);
+    } else {
+      delete notes[a.id];
+      window.sbMarkRemoved?.("note:" + a.id);
+    }
     try {
       localStorage.setItem(ARTIST_NOTES_KEY, JSON.stringify(notes));
     } catch {}

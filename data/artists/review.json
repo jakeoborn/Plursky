@@ -14,6 +14,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "decadence-arizona-2026:daz-diego-us",
+  "printed": "DIEGO (US)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere, so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
   "id": "edc-thailand-2026:edcth-siren-th",
   "printed": "Siren (TH)",
   "reason": "parenthetical is not a known set tag",

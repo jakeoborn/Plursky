@@ -122,7 +122,7 @@
   const CONFIG = {
     id: "lightning-in-a-bottle-2027",
     lineupSource: { url: "https://www.libfestival.org/lineup", observedAt: "2026-11-23", official: true },
-    officialEvent: { website: "https://www.libfestival.org/", observedAt: "2026-11-17" },
+    officialEvent: { website: "https://www.libfestival.org/", tickets: "https://www.libfestival.org/passes", observedAt: "2026-11-17" },
     name: "Lightning in a Bottle 2027",
     shortName: "LiB",
     brand: "Lightning in a Bottle",

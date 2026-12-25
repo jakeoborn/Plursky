@@ -119,6 +119,7 @@ function NightWizard({
     return best.n;
   });
   var [local, setLocal] = React.useState(() => new Set(state.saved));
+  var opened = React.useRef(state.saved).current;
   var localIds = Array.from(local);
   var liveLocalIds = savedInLineup(localIds);
   var dayStats = DAYS.map(d => {
@@ -173,7 +174,7 @@ function NightWizard({
   var handleSave = () => {
     setState(st => ({
       ...st,
-      saved: Array.from(local)
+      saved: [...new Set([...st.saved.filter(id => local.has(id) || !opened.includes(id)), ...[...local].filter(id => !opened.includes(id))])]
     }));
     onClose();
   };
@@ -1759,10 +1760,10 @@ function LineupScreen({
     conflicts: conflicts,
     onKeep: (keepId, dropId) => {
       noteClashLoser(dropId);
-      setState({
-        ...state,
-        saved: state.saved.filter(id => id !== dropId)
-      });
+      setState(s => ({
+        ...s,
+        saved: s.saved.filter(id => id !== dropId)
+      }));
     },
     onKeepBoth: pair => ackPair(pair[0].id, pair[1].id),
     onSplit: pair => setSplitPair(pair)
@@ -5646,17 +5647,7 @@ function ShareMenuItem({
 }
 function toggleSave(state, setState, id) {
   var has = state.saved.includes(id);
-  var prevSaved = state.saved;
   var next = has ? state.saved.filter(x => x !== id) : [...state.saved, id];
-  if (has) {
-    try {
-      window.sbMarkRemoved?.(id);
-    } catch {}
-  } else {
-    try {
-      window.sbClearRemoved?.(id);
-    } catch {}
-  }
   var a = ARTISTS.find(x => x.id === id);
   var hasConflict = !has && a && next.some(sid => {
     if (sid === id) return false;
@@ -5680,7 +5671,7 @@ function toggleSave(state, setState, id) {
   }
   setState(s => ({
     ...s,
-    saved: next
+    saved: has ? s.saved.filter(x => x !== id) : [...new Set([...s.saved, id])]
   }));
   try {
     var label = a?.name ? a.name.toUpperCase() : "SET";
@@ -5690,18 +5681,9 @@ function toggleSave(state, setState, id) {
     var unit = shortlistMode() ? "ARTIST" : "SET";
     var msg = has ? `REMOVED · ${label}` : isFirstSave ? `✦ FIRST ${unit} SAVED · ${label} · LET'S GO` : isMilestone ? `✦ ${liveNext} ${unit}S · ${label} · LINEUP GROWING` : hasConflict ? `SAVED · ${label} · ⚠ CLASH` : `SAVED · ${liveNext} ${unit}S`;
     var undo = () => {
-      if (has) {
-        try {
-          window.sbClearRemoved?.(id);
-        } catch {}
-      } else {
-        try {
-          window.sbMarkRemoved?.(id);
-        } catch {}
-      }
       setState(s => ({
         ...s,
-        saved: prevSaved
+        saved: has ? [...new Set([...s.saved, id])] : s.saved.filter(x => x !== id)
       }));
       try {
         window.plurskyHaptic?.("LIGHT");
