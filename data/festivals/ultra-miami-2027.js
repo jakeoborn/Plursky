@@ -2,7 +2,8 @@
 // ULTRA MIAMI 2027 — Bayfront Park, Miami FL
 // Fri Mar 26 – Sun Mar 28, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
+// LINEUP ONLY, OPEN (available + scheduleTBA, Jake 2026-12-23: "Show all four").
+// Was a gated preview in data.jsx; added gated in #798.
 // The billings are official; days, stages, set times, hours, a 2027 map and
 // sun times are NOT published and none are invented below. Switching it on
 // in the app is a flip: its own PR, on Jake's word (AGENTS.md "Festival flips").
@@ -169,7 +170,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["ultra-miami-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#2CD0D6", emoji: "🌊", region: "North America" },
+    // Open as lineup-only: available + scheduleTBA, no set times (flip on Jake's word, 2026-12-23).
+    registry: { available: true, scheduleTBA: true, accent: "#2CD0D6", emoji: "🌊", region: "North America" },
   };
 })();
