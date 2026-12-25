@@ -77,8 +77,53 @@ jobs:
       - name: JSX parse gate (syntax only, no typecheck)
         run: npx --yes --package=typescript@6.0.3 tsc --noEmit --allowJs --checkJs false --jsx preserve --skipLibCheck $(git ls-files '*.jsx' ':!ios/**')
 
-  verify:
+  # The account can run 40 jobs at once, shared with the plursky.com deploy. A
+  # few pull requests at ten parts each filled all 40, and a deploy then sat in
+  # the queue behind them (2026-12-25). So the parts run in 3 lanes of 10: at
+  # most 30 at once, however many pull requests are open, and 10 stay free.
+  # This picks the emptiest lane. It never fails: without an answer from GitHub
+  # it takes turns. A busy lane only means waiting; no part is dropped.
+  lane:
     if: github.event.action != 'edited' || github.event.changes.base
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      lane: ${{ steps.pick.outputs.lane }}
+    steps:
+      - id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TURN: ${{ github.run_number }}
+        run: |
+          set +e
+          LANES=3
+          runs="repos/$GITHUB_REPOSITORY/actions"
+          load=$(for s in in_progress queued pending; do
+              timeout 15 gh api "$runs/workflows/sanity.yml/runs?status=$s&per_page=50" --jq '.workflow_runs[].id'
+            done | sort -u | while read -r id; do
+              timeout 15 gh api "$runs/runs/$id/jobs?per_page=50" \
+                --jq '.jobs[] | select(.status != "completed") | .name | capture("\\(lane (?<l>[0-9]+)\\)").l'
+            done)
+          best=; least=
+          for i in $(seq 0 $((LANES - 1))); do
+            lane=$(( (TURN + i) % LANES + 1 ))
+            n=$(grep -cx "$lane" <<< "$load")
+            echo "lane $lane: $n part(s) running or waiting"
+            if [ -z "$least" ] || [ "$n" -lt "$least" ]; then best=$lane; least=$n; fi
+          done
+          echo "taking lane $best"
+          echo "lane=$best" >> "$GITHUB_OUTPUT"
+
+  verify:
+    name: verify ${{ matrix.part }} (lane ${{ needs.lane.outputs.lane }})
+    needs: lane
+    if: github.event.action != 'edited' || github.event.changes.base
+    # One part per lane at a time. `queue: max` keeps every waiting part in
+    # line; the default would cancel all but the newest.
+    concurrency:
+      group: verify-lane-${{ needs.lane.outputs.lane }}-part-${{ matrix.part }}
+      queue: max
     runs-on: ubuntu-latest
     strategy:
       # Let the other parts finish, so one run shows every failing part.
