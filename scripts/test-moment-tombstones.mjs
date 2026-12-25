@@ -34,7 +34,7 @@ function decl(src, name) {
 const NAMES = ["MOMENT_REMOVED_KEY", "_MOMENT_TOMBSTONE_CAP", "_MOMENT_LOCAL_FIELDS", "_MOMENTS_SYNC_BUDGET",
   "_readMomentTombstones", "_mergeMomentTombstones", "sbMarkMomentsRemoved", "_dropRemovedMoments",
   "_mergeCloudMoments", "_slimMomentsForSync", "_readCloudRow", "_openFestivalId", "_savedByFestival", "_readLocalSaved",
-  "_cloudMergedFor", "sbPush"];
+  "_unsortedSaved", "CLOUD_BASE_KEY", "_setCloudBase", "sbPush"];
 
 function harness(sbSrc) {
   const store = new Map();
@@ -52,10 +52,11 @@ function harness(sbSrc) {
       upsert: async r => { fake.upserts.push(JSON.parse(JSON.stringify(r))); fake.row = r; return {}; },
     }),
   };
-  const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map };
+  const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map,
+    // Merging before a push is test-cloud-backup.mjs's subject; here it has happened.
+    _cloudSetState: () => {}, _cloudMerges: 0, _cloudPush: null, _cloudSeen: null, _mergeCloudRow: () => false };
   vm.createContext(ctx);
   vm.runInContext(NAMES.map(n => decl(sbSrc, n)).join("\n"), ctx);
-  ctx._cloudMergedFor = "u1"; // these cases start after the first merge (test-cloud-backup.mjs covers it)
   return { ctx, store, fake };
 }
 

@@ -331,12 +331,13 @@ async function sbPush(artistIds, notes) {
   if (!_sb) return {
     error: "offline"
   };
+  if (!_cloudSetState) return {
+    error: "unread"
+  };
+  var merges = _cloudMerges;
   var user = await sbGetUser();
   if (!user) return {
     error: "signin"
-  };
-  if (_cloudMergedFor !== user.id) return (await sbMergeCloud(user)) ? _cloudFirstPush : {
-    error: "unread"
   };
   var row = {
     user_id: user.id,
@@ -347,6 +348,7 @@ async function sbPush(artistIds, notes) {
     error: "unread"
   };
   var server = read.row || {};
+  if (_mergeCloudRow(user, read.row) || merges !== _cloudMerges) return _cloudPush;
   row.artist_ids = Array.isArray(artistIds) ? artistIds : Array.isArray(server.artist_ids) ? server.artist_ids : [];
   row.notes = notes && typeof notes === "object" ? notes : server.notes && typeof server.notes === "object" ? server.notes : {};
   var serverMeta = server.meta && typeof server.meta === "object" ? server.meta : {};
@@ -359,7 +361,9 @@ async function sbPush(artistIds, notes) {
     ..._readLocalSaved()
   };
   if (_openFestivalId() && Array.isArray(artistIds)) row.meta.saved_by_festival[_openFestivalId()] = artistIds;
-  if (Array.isArray(artistIds)) row.meta.artist_ids_festival = _openFestivalId();
+  var unsorted = _unsortedSaved(server);
+  if (unsorted.length) row.meta.unsorted_saved = unsorted;
+  row.meta.sorted_at = row.updated_at;
   try {
     var raw = localStorage.getItem("spotify_profile");
     if (raw) row.meta.spotify = JSON.parse(raw);
@@ -392,8 +396,16 @@ async function sbPush(artistIds, notes) {
   var {
     error
   } = await _sb.from("user_data").upsert(row);
+  if (error) return {
+    error: "failed"
+  };
+  _cloudSeen = {
+    user: user.id,
+    at: Date.parse(row.updated_at)
+  };
+  _setCloudBase(row);
   return {
-    error: error ? "failed" : null
+    error: null
   };
 }
 async function _readCloudRow(userId) {
@@ -401,7 +413,7 @@ async function _readCloudRow(userId) {
     var {
       data,
       error
-    } = await _sb.from("user_data").select("artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
+    } = await _sb.from("user_data").select("user_id, artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
     return error ? {
       error: "failed"
     } : {
@@ -432,30 +444,31 @@ function _readLocalSaved() {
   }
   return out;
 }
-var _cloudMergedFor = null;
+var _cloudSeen = null;
 var _cloudSetState = null;
-var _cloudMerging = null;
-var _cloudFirstPush = null;
+var _cloudMerges = 0;
+var _cloudPush = null;
 function sbUseCloudState(setState) {
   _cloudSetState = setState;
 }
-function sbMergeCloud(user) {
-  if (!_sb || !user || !_cloudSetState) return Promise.resolve(false);
-  if (_cloudMergedFor === user.id) return Promise.resolve(true);
-  if (!_cloudMerging) _cloudMerging = _mergeCloudOnce(user).finally(() => {
-    _cloudMerging = null;
-  });
-  return _cloudMerging;
-}
-async function _mergeCloudOnce(user) {
+async function sbMergeCloud(user) {
+  if (!_sb || !user) return;
   var {
-    row: cloud,
+    row,
     error
   } = await _readCloudRow(user.id);
-  if (error) return false;
-  if (cloud) _applyCloudRow(cloud, _cloudSetState);
-  _cloudMergedFor = user.id;
-  _cloudFirstPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({
+  if (!error) _mergeCloudRow(user, row);
+}
+function _mergeCloudRow(user, row) {
+  var at = row ? Date.parse(row.updated_at) : 0;
+  if (!_cloudSetState || _cloudSeen?.user === user.id && _cloudSeen.at === at) return false;
+  _cloudSeen = {
+    user: user.id,
+    at
+  };
+  _cloudMerges++;
+  if (row) _applyCloudRow(row, _cloudSetState);
+  _cloudPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({
     error: "failed"
   }));
   return true;
@@ -468,60 +481,98 @@ function mergeCloudSaved(localSaved, cloud, removedAt) {
   }
   return [...union];
 }
-function _cloudSavedFor(cloud, fid) {
-  var own = _savedByFestival(cloud.meta)[fid];
-  var whose = cloud.meta && cloud.meta.artist_ids_festival;
-  var flat = !whose || whose === fid ? cloud.artist_ids || [] : [];
+function _unsortedSaved(row) {
+  var meta = row.meta || {};
+  var sorted = meta.sorted_at && Date.parse(meta.sorted_at) === Date.parse(row.updated_at);
+  return [...new Set([...(meta.unsorted_saved || []), ...(sorted ? [] : row.artist_ids || [])])];
+}
+function _cloudSavedFor(cloud, removed) {
+  var own = _savedByFestival(cloud.meta)[_openFestivalId()];
+  var loose = _unsortedSaved(cloud).filter(id => !removed[id]);
+  var known = typeof savedInLineup === "function" ? savedInLineup(loose) : loose;
   return {
     ...cloud,
-    artist_ids: [...(Array.isArray(own) ? own : []), ...flat]
+    artist_ids: [...(Array.isArray(own) ? own : []), ...known]
   };
 }
+var CLOUD_BASE_KEY = "plursky_cloud_base_v1";
+function _cloudBase(userId) {
+  try {
+    var b = JSON.parse(localStorage.getItem(CLOUD_BASE_KEY));
+    if (b && b.user === userId) return b;
+  } catch {}
+  return {
+    notes: {},
+    saved: {}
+  };
+}
+function _setCloudBase(row) {
+  try {
+    localStorage.setItem(CLOUD_BASE_KEY, JSON.stringify({
+      user: row.user_id,
+      notes: row.notes || {},
+      saved: _savedByFestival(row.meta)
+    }));
+  } catch {}
+}
+function _mergeNotes(base, local, cloud) {
+  var out = {};
+  for (var id of new Set([...Object.keys(local), ...Object.keys(cloud)])) {
+    var note = local[id] === base[id] ? cloud[id] : local[id];
+    if (note !== undefined) out[id] = note;
+  }
+  return out;
+}
+function _notRemoved(list, base, other) {
+  if (!Array.isArray(base) || !Array.isArray(other)) return list;
+  return list.filter(id => !base.includes(id) || other.includes(id));
+}
 function _applyCloudRow(cloud, setState) {
-  setState(st => {
-    var cloudRemoved = cloud.meta?.removed_at || {};
-    var localRemoved = {};
+  var read = key => {
     try {
-      localRemoved = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-    } catch {}
-    var mergedRemoved = {
-      ...cloudRemoved
-    };
-    Object.entries(localRemoved).forEach(([id, ts]) => {
-      if (!mergedRemoved[id] || ts > mergedRemoved[id]) mergedRemoved[id] = ts;
-    });
-    try {
-      localStorage.setItem("plursky_removed_at_v1", JSON.stringify(mergedRemoved));
-    } catch {}
-    var merged = mergeCloudSaved(st.saved, _cloudSavedFor(cloud, _openFestivalId()), mergedRemoved);
-    var localNotes = {};
-    try {
-      localNotes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-    } catch {}
-    var mergedNotes = {
-      ...cloud.notes,
-      ...localNotes
-    };
-    try {
-      localStorage.setItem("artist_notes_v1", JSON.stringify(mergedNotes));
-    } catch {}
-    return {
-      ...st,
-      saved: merged
-    };
-  });
-  var _loop = function () {
-    if (fid === _openFestivalId() || !Array.isArray(ids)) return 1;
+      return JSON.parse(localStorage.getItem(key) || "{}") || {};
+    } catch {
+      return {};
+    }
+  };
+  var removedAt = {
+    ...(cloud.meta?.removed_at || {})
+  };
+  for (var [id, ts] of Object.entries(read("plursky_removed_at_v1"))) {
+    if (!removedAt[id] || ts > removedAt[id]) removedAt[id] = ts;
+  }
+  var base = _cloudBase(cloud.user_id);
+  var cloudSaved = _savedByFestival(cloud.meta);
+  var notes = _mergeNotes(base.notes, read("artist_notes_v1"), cloud.notes || {});
+  try {
+    localStorage.setItem("plursky_removed_at_v1", JSON.stringify(removedAt));
+    localStorage.setItem("artist_notes_v1", JSON.stringify(notes));
+  } catch {}
+  _setCloudBase(cloud);
+  var mergeSaved = (fid, here, there) => mergeCloudSaved(_notRemoved(here, base.saved[fid], cloudSaved[fid]), {
+    ...there,
+    artist_ids: _notRemoved(there.artist_ids, base.saved[fid], here)
+  }, removedAt);
+  var open = _openFestivalId(),
+    openCloud = _cloudSavedFor(cloud, removedAt);
+  setState(st => ({
+    ...st,
+    saved: mergeSaved(open, st.saved || [], openCloud)
+  }));
+  for (var [fid, ids] of Object.entries(cloudSaved)) {
+    if (fid === open || !Array.isArray(ids)) continue;
     try {
       var key = `${fid}_saved_v1`;
-      var here = JSON.parse(localStorage.getItem(key) || "[]");
-      var gone = id => (cloud.meta?.removed_at || {})[id] > (cloud.updated_at || "");
-      var all = [...new Set([...here, ...ids.filter(id => !gone(id))])];
-      if (all.length > here.length) localStorage.setItem(key, JSON.stringify(all));
+      var here = localStorage.getItem(key);
+      var all = here === null ? mergeCloudSaved([], {
+        ...cloud,
+        artist_ids: ids
+      }, removedAt) : mergeSaved(fid, JSON.parse(here) || [], {
+        ...cloud,
+        artist_ids: ids
+      });
+      if (all.length || here !== null) localStorage.setItem(key, JSON.stringify(all));
     } catch {}
-  };
-  for (var [fid, ids] of Object.entries(_savedByFestival(cloud.meta))) {
-    if (_loop()) continue;
   }
   try {
     var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
@@ -701,7 +752,7 @@ var _STORAGE_KEY_CLASSES = {
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
-  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1"]
+  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_base_v1"]
 };
 var _EXPORTED_CLASSES = ["mine", "setting"];
 var _storageKeyRules = Object.entries(_STORAGE_KEY_CLASSES).flatMap(([cls, globs]) => globs.map(g => ({
@@ -848,7 +899,7 @@ function AccountCard({
           spotifyConnected: true
         }));
       }
-      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user), 0);
+      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user).catch(() => {}), 0);
     });
   }, [configured]);
   var handleApple = async () => {

@@ -1177,17 +1177,6 @@ function App() {
     return () => { try { sub?.remove?.(); } catch {}; delete window.plurskyApplyUrlParams; };
   }, []);
 
-  React.useEffect(() => {
-    if (!state.saved.length) return;
-    const id = setTimeout(async () => {
-      try {
-        const user = await window.sbGetUser?.();
-        if (user) await window.sbPush?.(state.saved);
-      } catch {}
-    }, 3000);
-    return () => clearTimeout(id);
-  }, [state.saved.join(",")]);
-
   const _pushNav = React.useCallback((next) => {
     setState(prev => ({
       ...prev,
@@ -1331,6 +1320,7 @@ function App() {
       if (cancelled) return;
       try {
         const user = window.sbGetUser ? await window.sbGetUser() : null;
+        if (cancelled) return; // the list changed while we waited; its own timer pushes it
         // The `!state.saved.length` early-return that used to sit here blocked
         // the PUSH as well as the nudge. Two things broke: a note-only or
         // moment-only user never synced at all, and un-saving your LAST artist

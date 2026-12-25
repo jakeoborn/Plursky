@@ -1701,16 +1701,6 @@ function App() {
       delete window.plurskyApplyUrlParams;
     };
   }, []);
-  React.useEffect(() => {
-    if (!state.saved.length) return;
-    var id = setTimeout(async () => {
-      try {
-        var user = await window.sbGetUser?.();
-        if (user) await window.sbPush?.(state.saved);
-      } catch {}
-    }, 3000);
-    return () => clearTimeout(id);
-  }, [state.saved.join(",")]);
   var _pushNav = React.useCallback(next => {
     setState(prev => ({
       ...prev,
@@ -1855,6 +1845,7 @@ function App() {
       if (cancelled) return;
       try {
         var user = window.sbGetUser ? await window.sbGetUser() : null;
+        if (cancelled) return;
         if (user && window.sbPush) {
           var notes = {};
           try {

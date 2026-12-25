@@ -513,12 +513,11 @@ const _MOMENTS_SYNC_BUDGET = 2000000;
 // was not. A caller that tells the person "saved" must read it.
 async function sbPush(artistIds, notes) {
   if (!_sb) return { error: "offline" };
+  // App registers before it pushes. Without it nothing can be merged first.
+  if (!_cloudSetState) return { error: "unread" };
+  const merges = _cloudMerges;
   const user = await sbGetUser();
   if (!user) return { error: "signin" };
-  // The row is written whole, so a device that has not read this account's row
-  // yet would replace it with its own, often empty, copy. Merge first; the
-  // merge then pushes the combined result itself.
-  if (_cloudMergedFor !== user.id) return (await sbMergeCloud(user)) ? _cloudFirstPush : { error: "unread" };
   const row = {
     user_id:    user.id,
     updated_at: new Date().toISOString(),
@@ -535,6 +534,11 @@ async function sbPush(artistIds, notes) {
   const read = await _readCloudRow(user.id);
   if (read.error) return { error: "unread" };
   const server = read.row || {};
+  // The row is written whole. If this device has not merged it as it stands now
+  // (first time, or another device wrote since), pushing would undo what is in
+  // it. Merge, and let the push that follows the merge send the result. The same
+  // when a merge landed while this call was waiting: its arguments are older.
+  if (_mergeCloudRow(user, read.row) || merges !== _cloudMerges) return _cloudPush;
   row.artist_ids = Array.isArray(artistIds) ? artistIds : (Array.isArray(server.artist_ids) ? server.artist_ids : []);
   row.notes      = (notes && typeof notes === "object") ? notes : (server.notes && typeof server.notes === "object" ? server.notes : {});
   const serverMeta = (server.meta && typeof server.meta === "object") ? server.meta : {};
@@ -544,7 +548,11 @@ async function sbPush(artistIds, notes) {
   // device go in saved_by_festival; the ones only the cloud knows stay.
   row.meta.saved_by_festival = { ..._savedByFestival(serverMeta), ..._readLocalSaved() };
   if (_openFestivalId() && Array.isArray(artistIds)) row.meta.saved_by_festival[_openFestivalId()] = artistIds;
-  if (Array.isArray(artistIds)) row.meta.artist_ids_festival = _openFestivalId();
+  // Saves from before that map existed, or from an older app: one list that does
+  // not say which festival it is for. Kept, and offered to each (_cloudSavedFor).
+  const unsorted = _unsortedSaved(server);
+  if (unsorted.length) row.meta.unsorted_saved = unsorted;
+  row.meta.sorted_at = row.updated_at;
   // Attach Spotify profile + removed_at tombstones so deletions
   // propagate across devices. Without this, union-merge would resurrect
   // unsaved artists on every sync. Separate try blocks: one bad key must not
@@ -586,14 +594,17 @@ async function sbPush(artistIds, notes) {
     }
   } catch {}
   const { error } = await _sb.from("user_data").upsert(row);
-  return { error: error ? "failed" : null };
+  if (error) return { error: "failed" };
+  _cloudSeen = { user: user.id, at: Date.parse(row.updated_at) };
+  _setCloudBase(row);
+  return { error: null };
 }
 
 // ── Reading the cloud row, and the first merge ──
 async function _readCloudRow(userId) {
   try {
     const { data, error } = await _sb.from("user_data")
-      .select("artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
+      .select("user_id, artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
     return error ? { error: "failed" } : { row: data || null };
   } catch { return { error: "failed" }; }
 }
@@ -615,27 +626,29 @@ function _readLocalSaved() {
   return out;
 }
 
-// The account whose cloud row this device has merged since the app opened.
-// Nothing is pushed for an account until its row has been read once.
-let _cloudMergedFor = null;
+// Which version of whose cloud row this device last merged or wrote. A row with
+// any other date holds something this device has not seen.
+let _cloudSeen = null;
 let _cloudSetState = null;
-let _cloudMerging = null;
-let _cloudFirstPush = null; // the push that follows the merge
+let _cloudMerges = 0;
+let _cloudPush = null; // the push that follows the latest merge
 function sbUseCloudState(setState) { _cloudSetState = setState; }
-function sbMergeCloud(user) {
-  if (!_sb || !user || !_cloudSetState) return Promise.resolve(false);
-  if (_cloudMergedFor === user.id) return Promise.resolve(true);
-  if (!_cloudMerging) _cloudMerging = _mergeCloudOnce(user).finally(() => { _cloudMerging = null; });
-  return _cloudMerging;
+// Read the account's row and merge it, without waiting for a change to push.
+async function sbMergeCloud(user) {
+  if (!_sb || !user) return;
+  const { row, error } = await _readCloudRow(user.id);
+  if (!error) _mergeCloudRow(user, row);
 }
-async function _mergeCloudOnce(user) {
-  const { row: cloud, error } = await _readCloudRow(user.id);
-  if (error) return false;
-  if (cloud) _applyCloudRow(cloud, _cloudSetState);
-  _cloudMergedFor = user.id;
-  // Send the combined result up once App has stored it. This also uploads a
-  // library made on this device before the person signed in.
-  _cloudFirstPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({ error: "failed" }));
+// True when the row had something to merge. An account with no row yet counts
+// too: what this device already holds goes up, once.
+function _mergeCloudRow(user, row) {
+  const at = row ? Date.parse(row.updated_at) : 0;
+  if (!_cloudSetState || (_cloudSeen?.user === user.id && _cloudSeen.at === at)) return false;
+  _cloudSeen = { user: user.id, at };
+  _cloudMerges++;
+  if (row) _applyCloudRow(row, _cloudSetState);
+  // App stores the merged list first; sbPushMoments reads it from there.
+  _cloudPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({ error: "failed" }));
   return true;
 }
 
@@ -653,47 +666,79 @@ function mergeCloudSaved(localSaved, cloud, removedAt) {
   return [...union];
 }
 
-// The cloud's saves for one festival, in the shape mergeCloudSaved reads. Rows
-// written before saved_by_festival existed hold one list and do not say whose.
-function _cloudSavedFor(cloud, fid) {
-  const own = _savedByFestival(cloud.meta)[fid];
-  const whose = cloud.meta && cloud.meta.artist_ids_festival;
-  const flat = !whose || whose === fid ? cloud.artist_ids || [] : [];
-  return { ...cloud, artist_ids: [...(Array.isArray(own) ? own : []), ...flat] };
+// artist_ids belongs to no known festival unless the row was last written by a
+// version that also fills saved_by_festival, which stamps sorted_at to match.
+function _unsortedSaved(row) {
+  const meta = row.meta || {};
+  const sorted = meta.sorted_at && Date.parse(meta.sorted_at) === Date.parse(row.updated_at);
+  return [...new Set([...(meta.unsorted_saved || []), ...(sorted ? [] : row.artist_ids || [])])];
+}
+// The cloud's saves for the open festival, in the shape mergeCloudSaved reads.
+// From the unsorted list, only what this lineup has and nobody un-saved.
+function _cloudSavedFor(cloud, removed) {
+  const own = _savedByFestival(cloud.meta)[_openFestivalId()];
+  const loose = _unsortedSaved(cloud).filter(id => !removed[id]);
+  const known = typeof savedInLineup === "function" ? savedInLineup(loose) : loose;
+  return { ...cloud, artist_ids: [...(Array.isArray(own) ? own : []), ...known] };
+}
+// What the cloud held when this device last merged or pushed, per account. With
+// it, "missing here" and "never seen here" differ: a thing in the base and gone
+// from one side was removed there, and must not come back from the other.
+const CLOUD_BASE_KEY = "plursky_cloud_base_v1";
+function _cloudBase(userId) {
+  try { const b = JSON.parse(localStorage.getItem(CLOUD_BASE_KEY)); if (b && b.user === userId) return b; } catch {}
+  return { notes: {}, saved: {} };
+}
+function _setCloudBase(row) {
+  try { localStorage.setItem(CLOUD_BASE_KEY, JSON.stringify({ user: row.user_id, notes: row.notes || {}, saved: _savedByFestival(row.meta) })); } catch {}
+}
+function _mergeNotes(base, local, cloud) {
+  const out = {};
+  for (const id of new Set([...Object.keys(local), ...Object.keys(cloud)])) {
+    const note = local[id] === base[id] ? cloud[id] : local[id];
+    if (note !== undefined) out[id] = note;
+  }
+  return out;
+}
+// The ids of `list` that the other side has not removed since the base.
+function _notRemoved(list, base, other) {
+  if (!Array.isArray(base) || !Array.isArray(other)) return list;
+  return list.filter(id => !base.includes(id) || other.includes(id));
 }
 
 // Merge a cloud row into this device. Saved sets are a union, minus any artist
 // removed more recently than the row was written; notes and moments are added.
 function _applyCloudRow(cloud, setState) {
-  setState(st => {
-    // Merge tombstones: cloud + local, taking the latest timestamp per artist
-    const cloudRemoved = cloud.meta?.removed_at || {};
-    let localRemoved = {};
-    try { localRemoved = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}"); } catch {}
-    const mergedRemoved = { ...cloudRemoved };
-    Object.entries(localRemoved).forEach(([id, ts]) => {
-      if (!mergedRemoved[id] || ts > mergedRemoved[id]) mergedRemoved[id] = ts;
-    });
-    try { localStorage.setItem("plursky_removed_at_v1", JSON.stringify(mergedRemoved)); } catch {}
-
-    const merged = mergeCloudSaved(st.saved, _cloudSavedFor(cloud, _openFestivalId()), mergedRemoved);
-    let localNotes = {};
-    try { localNotes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-    // This device's own note wins: it may hold an edit that never got sent.
-    const mergedNotes = { ...cloud.notes, ...localNotes };
-    try { localStorage.setItem("artist_notes_v1", JSON.stringify(mergedNotes)); } catch {}
-    return { ...st, saved: merged };
-  });
+  const read = (key) => { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch { return {}; } };
+  // Merge tombstones: cloud + local, taking the latest timestamp per artist
+  const removedAt = { ...(cloud.meta?.removed_at || {}) };
+  for (const [id, ts] of Object.entries(read("plursky_removed_at_v1"))) {
+    if (!removedAt[id] || ts > removedAt[id]) removedAt[id] = ts;
+  }
+  const base = _cloudBase(cloud.user_id);
+  const cloudSaved = _savedByFestival(cloud.meta);
+  const notes = _mergeNotes(base.notes, read("artist_notes_v1"), cloud.notes || {});
+  try {
+    localStorage.setItem("plursky_removed_at_v1", JSON.stringify(removedAt));
+    localStorage.setItem("artist_notes_v1", JSON.stringify(notes));
+  } catch {}
+  _setCloudBase(cloud);
+  const mergeSaved = (fid, here, there) => mergeCloudSaved(_notRemoved(here, base.saved[fid], cloudSaved[fid]),
+    { ...there, artist_ids: _notRemoved(there.artist_ids, base.saved[fid], here) }, removedAt);
+  const open = _openFestivalId(), openCloud = _cloudSavedFor(cloud, removedAt);
+  setState(st => ({ ...st, saved: mergeSaved(open, st.saved || [], openCloud) }));
   // The other festivals' saves go straight to storage; App reads a festival's
-  // list from there when it opens. Add only: nothing on this device is dropped.
-  for (const [fid, ids] of Object.entries(_savedByFestival(cloud.meta))) {
-    if (fid === _openFestivalId() || !Array.isArray(ids)) continue;
+  // list from there when it opens.
+  for (const [fid, ids] of Object.entries(cloudSaved)) {
+    if (fid === open || !Array.isArray(ids)) continue;
     try {
       const key = `${fid}_saved_v1`;
-      const here = JSON.parse(localStorage.getItem(key) || "[]");
-      const gone = (id) => (cloud.meta?.removed_at || {})[id] > (cloud.updated_at || "");
-      const all = [...new Set([...here, ...ids.filter(id => !gone(id))])];
-      if (all.length > here.length) localStorage.setItem(key, JSON.stringify(all));
+      const here = localStorage.getItem(key);
+      // No list here is a device that never opened this festival, not one that
+      // un-saved everything in it.
+      const all = here === null ? mergeCloudSaved([], { ...cloud, artist_ids: ids }, removedAt)
+        : mergeSaved(fid, JSON.parse(here) || [], { ...cloud, artist_ids: ids });
+      if (all.length || here !== null) localStorage.setItem(key, JSON.stringify(all));
     } catch {}
   }
   // Restore Memories metadata from the cloud — add any moment not
@@ -914,7 +959,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1",
     "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1",
     "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
-    "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1",
+    "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_base_v1",
   ],
 };
 const _EXPORTED_CLASSES = ["mine", "setting"];
@@ -1050,7 +1095,7 @@ function AccountCard({ state, setState }) {
       }
       // Signing in here (Apple in the app) never reloads, so App's boot merge
       // has already passed. Not awaited inside the auth callback.
-      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user), 0);
+      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user).catch(() => {}), 0);
     });
   }, [configured]);
 
