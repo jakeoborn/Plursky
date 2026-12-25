@@ -3230,6 +3230,19 @@ for (const [script, label] of [
     fail(`festival gallery failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// The landing opens on a picture that runs from dusk to sunrise as you scroll.
+// Its text has no CSS background to check, so the gate reads the pixels behind it.
+{
+  console.log("▸ Landing night — text on the picture at 320, 393 and 1280, motion, taps");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-landing-night.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`landing night failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Item 6: festival list rows carry official art from the festival-art ledger
 // (or a tile in the festival's own accent) and a right-aligned state chip.
 {

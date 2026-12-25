@@ -56,7 +56,7 @@ const entries = await readdir(root, { withFileTypes: true });
 // Image assets (map artwork, etc.) so the iOS bundle has them too — without
 // this, image-overlay maps (EDC aerial, ACL park) are blank in the native app.
 const imgFiles = entries
-  .filter(e => e.isFile() && /\.(webp|jpe?g|png|gif|svg)$/i.test(e.name))
+  .filter(e => e.isFile() && /\.(webp|jpe?g|png|gif|svg|mp4)$/i.test(e.name))
   .map(e => e.name);
 
 // Per-festival data modules (data/festivals/*.js). These are loaded by
