@@ -198,7 +198,7 @@
   const CONFIG = {
     id: "primavera-sound-2027",
     lineupSource: { url: "https://www.primaverasound.com/en/lineup", observedAt: "2026-12-24", official: true },
-    officialEvent: { website: "https://www.primaverasound.com/en/barcelona", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://www.primaverasound.com/en/barcelona", tickets: "https://www.primaverasound.com/en/barcelona/tickets-barcelona", observedAt: "2026-11-11" },
     name: "Primavera Sound Barcelona 2027",
     shortName: "Primavera Sound",
     brand: "Primavera Sound",
