@@ -73,6 +73,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Festival | Id | Dates | Acts | Timed | No stage | Stages | Needs |
 |---|---|---|---|---|---|---|---|
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
+| Movement 2027 | `movement-2027` | May 29–31, 2027 | 18 | 0 | 18 | 0 | stage and time |
 | World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 43 | 0 | 43 | 0 | stage and time |
 | Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 29 | 0 | 29 | 0 | stage and time |
 | Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 24 | 0 | 24 | 0 | stage and time |
@@ -101,7 +102,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Lollapalooza India 2027 | `lollapalooza-india-2027` | Jan 23–24, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Lost In Dreams 2027 | `lost-in-dreams-2027` | Jul 10–11, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Medusa Festival 2027 | `medusa-2027` | Aug 13–16, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Movement 2027 | `movement-2027` | May 29–31, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Mysteryland 2027 | `mysteryland-2027` | Aug 27–29, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | O.Z.O.R.A. Festival 2027 | `ozora-2027` | Jul 23 – Aug 3, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Outside Lands 2027 | `outside-lands-2027` | Aug 6–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
