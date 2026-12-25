@@ -112,7 +112,7 @@ function sourceSentence(row, ed) {
     : `The lineup is from the festival's official lineup. Set times were not verified for this edition.`;
   // A schedule graphic is read twice; a slot the readings disagreed on is
   // named as missing, never left to read as if it never happened.
-  if (un && un.kind === 'schedule_graphic') return `The day, stage and time of each set are from the festival's printed set times, as posted on ${esc(un.name.replace(/ \(printed set times\)$/, ''))}, read twice and checked against each other.${pv.source?.heldOut ? ` ${esc(pv.source.heldOut)}` : ''}`;
+  if (un && un.kind === 'schedule_graphic') return `The day, stage and time of each set are from the festival's printed set times, as posted on ${esc(un.name)}, read twice and checked against each other.${pv.source?.heldOut ? ` ${esc(pv.source.heldOut)}` : ''}`;
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
   if (un) {
     const b = pv.billedWithoutTime, ls = b?.lineupSource || {};

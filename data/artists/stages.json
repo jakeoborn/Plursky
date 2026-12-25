@@ -4173,6 +4173,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:diamond-arena",
+     "names": [
+      {
+       "printed": "Diamond Arena",
+       "editions": [
+        "decadence-arizona-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:sapphire-hall",
+     "names": [
+      {
+       "printed": "Sapphire Hall",
+       "editions": [
+        "decadence-arizona-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:emerald-carnival",
+     "names": [
+      {
+       "printed": "Emerald Carnival",
+       "editions": [
+        "decadence-arizona-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -4250,6 +4289,32 @@
        "printed": "Evolutionary Arena",
        "editions": [
         "decadence-colorado-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-colorado:time-vault-stage",
+     "names": [
+      {
+       "printed": "Time Vault Stage",
+       "editions": [
+        "decadence-colorado-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-colorado:the-grid-stage",
+     "names": [
+      {
+       "printed": "The Grid Stage",
+       "editions": [
+        "decadence-colorado-2017"
        ]
       }
      ],
@@ -14211,6 +14276,45 @@
        "printed": "Upside-Down Room",
        "editions": [
         "nocturnal-wonderland-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:upside-down-house",
+     "names": [
+      {
+       "printed": "Upside Down House",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:smirnoff-house",
+     "names": [
+      {
+       "printed": "Smirnoff House",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "nocturnal-wonderland-2016"
        ]
       }
      ],

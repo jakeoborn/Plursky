@@ -2190,6 +2190,7 @@
    "edc-orlando-2019:d1:kineticfield:1624:3lau",
    "electric-forest-2013:d3:sherwood-court:2130:3lau",
    "lollapalooza-2017:d2:perry-s:1800:3lau",
+   "nocturnal-wonderland-2016:d1:wolves-den:2045:3lau",
    "nocturnal-wonderland-2021:d2:wolves-den:2100:3lau",
    "ultra-europe-2015:d3:main-stage:1910:3lau",
    "ultra-miami-2014:d1:worldwide-stage:1600:3lau",
@@ -2419,6 +2420,7 @@
    "countdown-nye-2016:d2:infinity:2030:4b",
    "countdown-nye-2017:d2:infinity-stage:2130:4b",
    "countdown-nye-2021:d1:the-mothership:2145:4b",
+   "decadence-arizona-2016:d1:sapphire-hall:2200:4b",
    "decadence-arizona-2018:d2:diamond-atrium:1840:4b",
    "edc-las-vegas-2015:d2:stage-7:2200:4b",
    "edc-las-vegas-2016:d2:cosmicmeadow:2115:4b",
@@ -5597,6 +5599,7 @@
    "lollapalooza-chile-2012:d2:perry-s:2130:above-and-beyond",
    "lollapalooza-chile-2024:d3:perry-s:2200:above-and-beyond",
    "nocturnal-wonderland-2012:d1:alice-s-house:0000:above-and-beyond",
+   "nocturnal-wonderland-2016:d1:wolves-den:0030:above-and-beyond",
    "outside-lands-2017:d3:twin-peaks:2025:above-and-beyond",
    "parookaville-2019:d3:cloud-factory:2000:above-and-beyond",
    "sziget-2018:d4:bacardi-arena:0100:above-and-beyond",
@@ -14330,10 +14333,11 @@
    "edc-las-vegas-2016:d2:smirnoff-house:1900:alex-ayers",
    "edc-las-vegas-2016:d2:smirnoff-house:0400:alex-ayers-b2b-fritz-carlton",
    "edc-las-vegas-2016:d3:smirnoff-house:0100:alex-ayers",
-   "edc-las-vegas-2016:d3:smirnoff-house:0400:alex-ayers-b2b-fritz-carlton"
+   "edc-las-vegas-2016:d3:smirnoff-house:0400:alex-ayers-b2b-fritz-carlton",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:1730:alex-ayers"
   ],
   "firstSeen": "2016-06-17",
-  "lastSeen": "2016-06-19",
+  "lastSeen": "2016-09-02",
   "photo": null,
   "links": []
  },
@@ -16743,6 +16747,7 @@
    "lollapalooza-brasil-2023:d3:perry-s:2015:alison-wonderland",
    "lollapalooza-chile-2018:d2:perry-s:1915:alison-wonderland",
    "lollapalooza-chile-2023:d2:perry-s-stage-by-costanera-center:2030:alison-wonderland",
+   "nocturnal-wonderland-2016:d3:wolves-den:2045:alison-wonderland",
    "parookaville-2018:d3:cloud-factory:2200:alison-wonderland",
    "parookaville-2019:d1:mainstage:1700:alison-wonderland",
    "summerfest-2024:d4:miller-lite-oasis-stage:2245:alison-wonderland",
@@ -20297,6 +20302,7 @@
    "iii-points-2023:d1:isotropic:0200:ame-b2b-dixon",
    "lightning-in-a-bottle-2015:d2:the-woogie:2345:ame",
    "movement-2016:d2:beatport:2045:ame-dj-set",
+   "nocturnal-wonderland-2016:d2:sunken-garden:0045:ame-live",
    "sonar-2023:d2:sonarcar:0100:ame-b2b-marcel-dettmann",
    "time-warp-2024:d1:floor-1:2230:ame",
    "tomorrowland-2012:d1:we-play-house-recordings:2030:ame-live",
@@ -25074,10 +25080,11 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2016:d2:stage7:2330:anevo",
+   "nocturnal-wonderland-2016:d3:wolves-den:1745:anevo",
    "ultra-miami-2016:d3:worldwide-stage:1200:anevo"
   ],
   "firstSeen": "2016-03-20",
-  "lastSeen": "2016-06-18",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -25520,9 +25527,11 @@
    "beyond-wonderland-socal-2017:d1:the-aquarium:1945:angelz",
    "edc-las-vegas-2017:d2:upside-downhouse:2345:angelz",
    "edc-orlando-2017:d1:boombox-art-car:1830:angelz",
-   "edc-orlando-2017:d1:boombox-art-car:1930:angelz-b2b-bijou-b2b-ciszak"
+   "edc-orlando-2017:d1:boombox-art-car:1930:angelz-b2b-bijou-b2b-ciszak",
+   "nocturnal-wonderland-2016:d3:labyrinth:1715:angelz",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:2000:angelz"
   ],
-  "firstSeen": "2017-03-24",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2017-11-10",
   "photo": null,
   "links": []
@@ -26383,6 +26392,21 @@
   "links": []
  },
  {
+  "key": "anjunadeep",
+  "name": "Anjunadeep",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:no-set-time-found:billed:anjunadeep"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ank",
   "name": "ANK",
   "aliases": [],
@@ -26501,6 +26525,8 @@
    "movement-2019:d2:pyramid:1600:anna",
    "movement-2022:d2:movement-stage:2030:anna",
    "movement-2026:d2:pyramid-stage:2000:anna",
+   "nocturnal-wonderland-2016:d1:sunken-garden:1730:anna",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:2300:anna",
    "outside-lands-2022:d1:soma-tent:2015:anna",
    "sziget-2017:d6:colosseum:0000:anna",
    "sziget-2019:d5:colosseum:0330:anna",
@@ -28734,6 +28760,7 @@
    "lollapalooza-india-2023:d2:perry-s-x-budweiser-beats-stage:1645:apashe",
    "lost-lands-2022:d2:prehistoric-evolution:1800:apashe",
    "lost-lands-2024:d2:wompy-woods:2050:apashe",
+   "nocturnal-wonderland-2016:d2:labyrinth:1800:apashe",
    "nocturnal-wonderland-2025:d2:dawn-mountain:2100:apashe",
    "parookaville-2023:d1:cloud-factory:2300:apashe",
    "shambhala-2022:d1:amp:0030:apashe",
@@ -28746,7 +28773,7 @@
    "ultra-south-africa-2026:d1:ultra-mainstage:1835:apashe",
    "untold-2023:d3:alchemy:0105:apashe"
   ],
-  "firstSeen": "2017-07-22",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2027-02-20",
   "photo": null,
   "links": []
@@ -30416,9 +30443,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d2:emerald-carnival:2230:arietta",
    "decadence-arizona-2023:d1:the-playground:0030:arietta"
   ],
-  "firstSeen": "2023-12-30",
+  "firstSeen": "2016-12-31",
   "lastSeen": "2023-12-30",
   "photo": null,
   "links": []
@@ -30971,6 +30999,7 @@
    "creamfields-2024:d3:zenless-stage:1600:armin-van-buuren",
    "creamfields-2026:d3:apex:1840:armin-van-buuren",
    "decadence-arizona-2017:d2:diamond-atrium:2000:armin-van-buuren",
+   "decadence-colorado-2017:d2:the-grid-stage:0045:armin-van-buuren",
    "dreamstate-socal-2017:d2:the-dream:2330:armin-van-buuren",
    "dreamstate-socal-2022:d2:the-dream:2330:armin-van-buuren",
    "dreamstate-socal-2023:d2:the-dream:2340:armin-van-buuren",
@@ -32232,6 +32261,7 @@
    "beyond-wonderland-socal-2012:d1:queen-s-domain:2130:arty",
    "beyond-wonderland-socal-2013:d1:madhatter-s-castle:2130:arty",
    "beyond-wonderland-socal-2015:d2:queen-s-domain:2300:arty",
+   "decadence-arizona-2016:d2:diamond-arena:0030:arty",
    "decadence-colorado-2019:d2:evolutionary-arena:2030:arty",
    "edc-las-vegas-2012:d3:kineticfield:1930:arty",
    "edc-las-vegas-2013:d1:circuitgrounds:0300:arty",
@@ -33212,9 +33242,10 @@
    "edc-orlando-2018:d2:boombox-art-car:1300:assembly",
    "escape-halloween-2016:d1:ghouls-graveyard:1600:assembly",
    "hard-summer-2018:d2:corona-electric-beach:1300:assembly",
+   "nocturnal-wonderland-2016:d2:upside-down-house:1600:assembly",
    "nocturnal-wonderland-2017:d2:temple-noctem:1700:assembly"
   ],
-  "firstSeen": "2016-10-28",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2025-05-18",
   "photo": null,
   "links": []
@@ -33654,6 +33685,8 @@
    "edc-las-vegas-2017:d1:upside-downhouse:2000:astronomar",
    "edc-las-vegas-2018:d1:wide-awake-art-car:0115:astronomar",
    "nocturnal-wonderland-2012:d1:wide-awake-art-car:2200:astronomar",
+   "nocturnal-wonderland-2016:d2:upside-down-house:2215:astronomar",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:2100:astronomar",
    "shambhala-2014:d1:amphitheatre:0200:astronomar"
   ],
   "firstSeen": "2012-09-21",
@@ -34506,6 +34539,7 @@
    "edc-las-vegas-2021:d1:wasteland:2130:atmozfears",
    "edc-las-vegas-2024:d2:wasteland:2230:atmozfears",
    "edc-mexico-2017:d1:wasteland:0030:atmozfears",
+   "nocturnal-wonderland-2016:d3:temple-noctem:0000:atmozfears",
    "parookaville-2018:d2:center-shelter:2330:atmozfears",
    "parookaville-2023:d3:power-plant:1925:atmozfears",
    "tomorrowland-2013:d2:q-dance:2130:atmozfears",
@@ -34835,6 +34869,8 @@
    "beyond-wonderland-socal-2019:d1:cheshire-woods:1900:attlas",
    "creamfields-2019:d3:generator:2100:attlas",
    "electric-forest-2018:d7:tripolee:1600:attlas",
+   "nocturnal-wonderland-2016:d3:upside-down-house:0045:attlas",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:2200:attlas",
    "tomorrowland-2016:d1:mau5trap:1500:attlas"
   ],
   "firstSeen": "2016-07-22",
@@ -35092,6 +35128,7 @@
    "escape-halloween-2025:d2:the-big-top:2000:audien",
    "lights-all-night-2024:d1:disco-rodeo:2330:audien",
    "lollapalooza-2016:d2:perry-s:1530:audien",
+   "nocturnal-wonderland-2016:d1:wolves-den:2045:audien",
    "nocturnal-wonderland-2018:d2:wolves-den:2100:audien",
    "nocturnal-wonderland-2021:d1:wolves-den:2100:audien",
    "sunset-on-the-river-2015:d2:sunset-stage:1800:audien",
@@ -35317,6 +35354,7 @@
    "escape-halloween-2017:d1:chopping-block:2000:audiofreq",
    "lost-lands-2023:d2:artifact-stage:0100:audiofreq",
    "lost-lands-2025:d3:raptor-alley:0000:audiofreq",
+   "nocturnal-wonderland-2016:d3:temple-noctem:2200:audiofreq",
    "tomorrowland-2013:d1:q-dance:1630:audiofreq",
    "tomorrowland-2014:d1:qult:2330:audiofreq",
    "tomorrowland-2014:d4:qult:2330:audiofreq",
@@ -36319,6 +36357,7 @@
    "coachella-2017:d2:sahara:1440:autograf",
    "coachella-2017:d5:sahara:1440:autograf",
    "crssd-fall-2018:d1:ocean-view:1400:autograf",
+   "decadence-colorado-2017:d2:time-vault-stage:2000:autograf",
    "edc-las-vegas-2017:d2:cosmicmeadow:2015:autograf",
    "edc-las-vegas-2017:d2:parliamentartcar:0200:autograf",
    "edc-las-vegas-2018:d3:kalliope-art-car:0230:autograf-dj-set",
@@ -36329,6 +36368,7 @@
    "electric-forest-2017:d7:sherwood-court:1715:autograf",
    "lightning-in-a-bottle-2016:d3:thunder-stage:1615:autograf",
    "lollapalooza-2018:d3:american-eagle:untimed:autograf",
+   "nocturnal-wonderland-2016:d3:labyrinth:1845:autograf",
    "nocturnal-wonderland-2017:d1:labyrinth:2340:autograf",
    "shambhala-2016:d3:pagoda:2200:autograf"
   ],
@@ -40945,7 +40985,8 @@
    "edc-orlando-2025:d3:kineticfield:1330:baggi",
    "edc-thailand-2025:d2:stereo-bloom:1500:baggi",
    "electric-forest-2024:d2:the-observatory:1915:baggi",
-   "escape-halloween-2017:d2:slaughterhouse:1600:baggi"
+   "escape-halloween-2017:d2:slaughterhouse:1600:baggi",
+   "nocturnal-wonderland-2016:d3:wolves-den:1645:baggi"
   ],
   "firstSeen": "2014-06-22",
   "lastSeen": "2026-07-12",
@@ -43158,10 +43199,11 @@
   "billings": [
    "beyond-wonderland-socal-2016:d2:boombox-art-car:2045:barrels",
    "edc-las-vegas-2015:d2:funkhouse:1900:barrels",
-   "edc-las-vegas-2016:d2:wideawakeartcar:1900:barrels"
+   "edc-las-vegas-2016:d2:wideawakeartcar:1900:barrels",
+   "nocturnal-wonderland-2016:d3:boombox-art-car:1830:barrels"
   ],
   "firstSeen": "2015-06-20",
-  "lastSeen": "2016-06-18",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -44189,9 +44231,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-colorado-2017:d2:time-vault-stage:1855:bass-physics",
    "decadence-colorado-2023:d1:mainframe-stage:1830:bass-physics"
   ],
-  "firstSeen": "2023-12-30",
+  "firstSeen": "2017-12-31",
   "lastSeen": "2023-12-30",
   "photo": null,
   "links": []
@@ -44292,6 +44335,21 @@
   ],
   "firstSeen": "2022-07-22",
   "lastSeen": "2026-07-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "basscon",
+  "name": "Basscon",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:no-set-time-found:billed:basscon"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -44572,6 +44630,7 @@
    "coachella-2010:d2:sahara:1840:bassnectar",
    "coachella-2019:d2:outdoor-theatre:0005:bassnectar",
    "coachella-2019:d5:outdoor-theatre:0005:bassnectar",
+   "decadence-colorado-2017:d1:time-vault-stage:2300:bassnectar",
    "decadence-colorado-2019:d1:cybernetic-arena:2255:bassnectar",
    "edc-las-vegas-2011:d2:cosmicmeadow:2300:bassnectar",
    "edc-las-vegas-2012:d2:kineticfield:2250:bassnectar",
@@ -44596,6 +44655,7 @@
    "lollapalooza-2015:d3:bud-light:2100:bassnectar",
    "lollapalooza-brasil-2012:d1:perry-s:1845:bassnectar",
    "lollapalooza-chile-2012:d1:perry-s:1915:bassnectar",
+   "nocturnal-wonderland-2016:d3:wolves-den:2355:bassnectar",
    "outside-lands-2010:d1:sutro:1605:bassnectar",
    "shambhala-2011:d4:village:0030:bassnectar",
    "shambhala-2014:d3:pagoda:2300:bassnectar",
@@ -44744,6 +44804,21 @@
   ],
   "firstSeen": "2015-06-26",
   "lastSeen": "2015-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bassrush-experience",
+  "name": "Bassrush Experience",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:no-set-time-found:billed:bassrush-experience"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -52150,6 +52225,7 @@
    "coachella-2014:d6:sahara:1955:big-gigantic",
    "coachella-2017:d1:sahara:1635:big-gigantic",
    "coachella-2017:d4:sahara:1635:big-gigantic",
+   "decadence-colorado-2017:d2:time-vault-stage:0040:big-gigantic",
    "edc-mexico-2024:d2:circuitgrounds:1700:big-gigantic-dj-set",
    "electric-forest-2012:d4:sherwood-court:0030:big-gigantic",
    "electric-forest-2015:d4:sherwood-court:0030:big-gigantic-feat-the-motet",
@@ -52164,6 +52240,7 @@
    "lollapalooza-2012:d3:perry-s:1745:big-gigantic",
    "lollapalooza-2016:d3:perry-s:1900:big-gigantic",
    "movement-2013:d3:electric-forest:2300:big-gigantic-live",
+   "nocturnal-wonderland-2016:d1:labyrinth:0100:big-gigantic",
    "outside-lands-2012:d3:twin-peaks-hellman-hollow:1405:big-gigantic",
    "outside-lands-2018:d2:sutro:1645:big-gigantic",
    "shambhala-2013:d3:pagoda:0000:big-gigantic",
@@ -52895,6 +52972,7 @@
    "das-energi-2016:d1:energi-field-temple-of-boom:1700:bijou",
    "das-energi-2017:d1:energi-field-temple-of-boom:2000:bijou",
    "das-energi-2024:d1:synergy-station:2145:bijou",
+   "decadence-arizona-2016:d1:diamond-arena:1700:bijou",
    "decadence-arizona-2017:d1:diamond-atrium:1625:bijou",
    "decadence-arizona-2021:d1:grand-palace:1850:bijou",
    "decadence-arizona-2024:d2:grand-palace:2240:dr-fresch-b2b-bijou",
@@ -53611,6 +53689,8 @@
    "edc-mexico-2014:d1:kineticfield:2115:bingo-players",
    "nocturnal-wonderland-2010:d1:alice-s-house:2000:bingo-players",
    "nocturnal-wonderland-2013:d1:labyrinth:2300:bingo-players",
+   "nocturnal-wonderland-2016:d3:wolves-den:2145:bingo-players",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:0000:bingo-players-throwback-set",
    "parookaville-2019:d1:time-lab:1730:bingo-players",
    "parookaville-2023:d2:time-lab:1800:bingo-players",
    "tomorrowland-2011:d1:versuz:2100:bingo-players",
@@ -55574,6 +55654,7 @@
    "lost-lands-2018:d1:wompy-woods:1855:black-tiger-sex-machine",
    "lost-lands-2019:d1:prehistoric-stage:2000:black-tiger-sex-machine",
    "lost-lands-2022:d2:wompy-woods:2135:black-tiger-sex-machine",
+   "nocturnal-wonderland-2016:d3:labyrinth:2105:black-tiger-sex-machine",
    "nocturnal-wonderland-2019:d2:labyrinth:2155:black-tiger-sex-machine",
    "shambhala-2023:d4:village:0230:black-tiger-sex-machine",
    "shambhala-2026:d3:pagoda:0130:black-tiger-sex-machine",
@@ -58040,6 +58121,7 @@
    "beyond-wonderland-socal-2024:d2:queen-s-domain:1750:blossom",
    "countdown-nye-2023:d1:galactik-gate:2030:blossom",
    "das-energi-2025:d2:synergy-station:0025:blossom",
+   "decadence-arizona-2016:d2:emerald-carnival:2100:blossom",
    "decadence-arizona-2018:d1:diamond-atrium:1600:blossom",
    "decadence-arizona-2019:d1:grand-pavilion:1800:blossom",
    "edc-las-vegas-2021:d2:sterobloom:2030:blossom",
@@ -58054,7 +58136,7 @@
    "shambhala-2022:d3:fractal-forest:0400:blossom",
    "ubbi-dubbi-2023:d1:zoom-room:1830:blossom"
   ],
-  "firstSeen": "2018-12-30",
+  "firstSeen": "2016-12-31",
   "lastSeen": "2026-09-19",
   "photo": null,
   "links": []
@@ -60536,6 +60618,8 @@
    "hard-summer-2013:d2:hard-stage:1230:bones",
    "hard-summer-2014:d2:green-stage:1200:bones",
    "nocturnal-wonderland-2012:d1:wide-awake-art-car:1815:bones",
+   "nocturnal-wonderland-2016:d1:upside-down-house:1945:bones",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:1600:bones",
    "nocturnal-wonderland-2017:d1:sunken-garden:1700:bones"
   ],
   "firstSeen": "2012-06-10",
@@ -60793,11 +60877,12 @@
    "edc-orlando-2017:d2:corona-electric-beach:2130:bonnie-x-clyde",
    "edc-orlando-2023:d3:kinetic-field:1532:bonnie-x-clyde",
    "lollapalooza-2023:d3:perry-s:1330:bonnie-x-clyde",
+   "nocturnal-wonderland-2016:d1:upside-down-house:1830:bonnie-x-clyde",
    "sunset-on-the-river-2022:d3:sunset-stage:1640:bonnie-x-clyde",
    "ubbi-dubbi-2023:d2:dubbi-s-stage:2245:bonnie-x-clyde",
    "ultra-miami-2019:d2:live-arena:1400:bonnie-x-clyde"
   ],
-  "firstSeen": "2016-11-05",
+  "firstSeen": "2016-09-02",
   "lastSeen": "2024-08-09",
   "photo": null,
   "links": []
@@ -61742,6 +61827,7 @@
    "countdown-nye-2021:d2:area-51:0000:borgore",
    "countdown-nye-2023:d2:area-51:0100:borgore",
    "decadence-arizona-2017:d1:diamond-atrium:0040:borgore",
+   "decadence-colorado-2017:d2:the-grid-stage:1930:borgore",
    "edc-las-vegas-2011:d1:basspod:2330:borgore",
    "edc-las-vegas-2012:d1:neongarden:0025:borgore",
    "edc-las-vegas-2012:d2:basspod:2030:borgore",
@@ -62271,6 +62357,8 @@
    "electric-forest-2017:d2:forest-stage:1600:bot",
    "hard-summer-2015:d1:pink-stage:1300:bot",
    "lights-all-night-2017:d1:satellite:1900:sage-armstrong-b2b-bot",
+   "nocturnal-wonderland-2016:d2:upside-down-house:2100:bot",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:1850:bot",
    "nocturnal-wonderland-2017:d2:temple-noctem:2330:sage-armstrong-b2b-bot"
   ],
   "firstSeen": "2015-08-01",
@@ -63818,7 +63906,8 @@
    "edc-las-vegas-2017:d3:boomboxartcar:0100:brandon-elliot",
    "edc-las-vegas-2018:d1:boombox-art-car:0215:brandon-elliot",
    "edc-las-vegas-2022:d2:boombox-art-car:2330:brandon-elliot",
-   "escape-halloween-2025:d2:danse-macabre:1700:brandon-elliot"
+   "escape-halloween-2025:d2:danse-macabre:1700:brandon-elliot",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:0100:brandon-elliot"
   ],
   "firstSeen": "2016-03-18",
   "lastSeen": "2025-11-01",
@@ -66572,6 +66661,7 @@
   "billings": [
    "beyond-wonderland-socal-2016:d2:outer-realm:2200:bro-safari",
    "beyond-wonderland-socal-2017:d2:outer-realm:0000:bro-safari",
+   "decadence-colorado-2017:d2:time-vault-stage:0200:bro-safari",
    "edc-las-vegas-2013:d1:basspod:2320:bro-safari",
    "edc-las-vegas-2014:d2:basspod:0000:bro-safari",
    "edc-las-vegas-2016:d1:basspod:0030:bro-safari",
@@ -66583,6 +66673,7 @@
    "lollapalooza-2016:d2:perry-s:1645:bro-safari",
    "lost-lands-2018:d3:wompy-woods:2015:bro-safari",
    "nocturnal-wonderland-2013:d1:queen-s-grounds:2000:bro-safari",
+   "nocturnal-wonderland-2016:d2:wolves-den:1945:bro-safari",
    "ultra-miami-2014:d2:worldwide-stage:1800:bro-safari",
    "ultra-miami-2017:d1:worldwide-stage:1800:bro-safari",
    "ultra-miami-2019:d1:worldwide-stage:1730:bro-safari"
@@ -69812,6 +69903,21 @@
   ],
   "firstSeen": "2018-08-14",
   "lastSeen": "2018-08-14",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "burman",
+  "name": "Burman",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "decadence-arizona-2016:d2:sapphire-hall:1700:burman"
+  ],
+  "firstSeen": "2016-12-31",
+  "lastSeen": "2016-12-31",
   "photo": null,
   "links": []
  },
@@ -73246,10 +73352,11 @@
   "projects": [],
   "billings": [
    "beyond-wonderland-socal-2016:d2:boombox-art-car:1930:cammakid",
-   "edc-las-vegas-2016:d3:kalliopeartcar:1900:cammakid"
+   "edc-las-vegas-2016:d3:kalliopeartcar:1900:cammakid",
+   "nocturnal-wonderland-2016:d3:boombox-art-car:1945:cammakid"
   ],
   "firstSeen": "2016-03-19",
-  "lastSeen": "2016-06-19",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -77167,6 +77274,21 @@
   "links": []
  },
  {
+  "key": "caspa-rusko",
+  "name": "Caspa, Rusko",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:labyrinth:0100:caspa-rusko"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "caspar",
   "name": "Caspar",
   "aliases": [],
@@ -77450,9 +77572,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2018:d2:wench-art-car:2000:cassio"
+   "edc-las-vegas-2018:d2:wench-art-car:2000:cassio",
+   "nocturnal-wonderland-2016:d3:boombox-art-car:2330:cassio"
   ],
-  "firstSeen": "2018-05-19",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2018-05-19",
   "photo": null,
   "links": []
@@ -82958,9 +83081,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2017:d2:wideawakeartcar:0430:mike-power-b2b-skrause-b2b-chevvy-chase"
+   "edc-las-vegas-2017:d2:wideawakeartcar:0430:mike-power-b2b-skrause-b2b-chevvy-chase",
+   "nocturnal-wonderland-2016:d3:upside-down-house:1600:chevvy-chase"
   ],
-  "firstSeen": "2017-06-17",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2017-06-17",
   "photo": null,
   "links": []
@@ -84039,6 +84163,21 @@
   "links": []
  },
  {
+  "key": "chips-x-ahoy-hype-turner",
+  "name": "Chips X Ahoy, Hype Turner",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d1:upside-down-house:1715:chips-x-ahoy-hype-turner"
+  ],
+  "firstSeen": "2016-09-02",
+  "lastSeen": "2016-09-02",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "chiq",
   "name": "Chiq",
   "aliases": [],
@@ -84905,7 +85044,8 @@
    "edc-las-vegas-2016:d1:boomboxartcar:1900:chris-jay",
    "edc-las-vegas-2017:d2:boomboxartcar:1900:chris-jay",
    "edc-las-vegas-2018:d1:boombox-art-car:2000:chris-jay",
-   "edc-las-vegas-2022:d3:boombox-art-car:2015:chris-jay"
+   "edc-las-vegas-2022:d3:boombox-art-car:2015:chris-jay",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:1700:chris-jay"
   ],
   "firstSeen": "2016-06-17",
   "lastSeen": "2022-05-22",
@@ -85112,6 +85252,7 @@
    "lights-all-night-2023:d1:disco-rodeo:2230:chris-lorenzo",
    "lights-all-night-2025:d2:disco-rodeo:0030:chris-lorenzo-b2b-matroda",
    "lollapalooza-2022:d1:solana-x-perry-s:1630:chris-lorenzo",
+   "nocturnal-wonderland-2016:d1:wolves-den:1815:chris-lorenzo",
    "nocturnal-wonderland-2019:d2:wolves-den:1830:chris-lorenzo",
    "shambhala-2014:d4:pagoda:0300:chris-lorenzo",
    "shambhala-2016:d2:pagoda:0400:chris-lorenzo",
@@ -85982,6 +86123,21 @@
   "links": []
  },
  {
+  "key": "christina-leorosa",
+  "name": "Christina Leorosa",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d1:smirnoff-house:1830:christina-leorosa"
+  ],
+  "firstSeen": "2016-09-02",
+  "lastSeen": "2016-09-02",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "christina-novelli",
   "name": "Christina Novelli",
   "aliases": [],
@@ -86580,6 +86736,7 @@
    "hard-summer-2015:d2:harder-stage:1930:chromeo",
    "lollapalooza-2014:d3:bud-light:1645:chromeo",
    "lollapalooza-2018:d4:lake-shore:untimed:chromeo",
+   "nocturnal-wonderland-2016:d3:labyrinth:0100:chromeo-live",
    "outside-lands-2010:d2:twin-peaks:1715:chromeo",
    "outside-lands-2014:d1:lands-end:1705:chromeo",
    "outside-lands-2018:d3:twin-peaks:1840:chromeo",
@@ -89955,6 +90112,21 @@
   ],
   "firstSeen": "2024-05-31",
   "lastSeen": "2026-08-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cln",
+  "name": "cln",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:upside-down-house:1715:cln"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -94494,6 +94666,7 @@
    "countdown-nye-2016:d1:infinity:1700:convex",
    "edc-las-vegas-2014:d2:discoveryproject:2300:convex",
    "edc-las-vegas-2017:d1:wideawakeartcar:0130:convex",
+   "nocturnal-wonderland-2016:d1:wolves-den:1600:convex",
    "nocturnal-wonderland-2017:d2:wolves-den:1700:convex",
    "nocturnal-wonderland-2018:d2:wolves-den:1700:convex"
   ],
@@ -94713,6 +94886,7 @@
    "electric-love-2026:d2:hard-dance-valley:2000:coone-b2b-gravedgr",
    "escape-halloween-2017:d1:chopping-block:2200:coone",
    "escape-halloween-2019:d1:sanitarium:2200:coone",
+   "nocturnal-wonderland-2016:d3:temple-noctem:2300:coone",
    "parookaville-2018:d1:center-shelter:2300:coone",
    "parookaville-2019:d1:cloud-factory:2030:coone",
    "parookaville-2022:d2:bill-s-factory:1900:coone",
@@ -95216,10 +95390,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:emerald-carnival:1930:cormac",
    "sonar-2026:d2:sonarvillage-by-estrella-damm:2125:cormac",
    "tomorrowland-brasil-2024:d1:core:1730:cormac"
   ],
-  "firstSeen": "2024-10-11",
+  "firstSeen": "2016-12-30",
   "lastSeen": "2026-06-19",
   "photo": null,
   "links": []
@@ -95327,12 +95502,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:sapphire-hall:1745:corporate-slackrs",
    "edc-las-vegas-2017:d1:upside-downhouse:0445:corporate-slackrs",
    "edc-las-vegas-2018:d3:wide-awake-art-car:2100:corporate-slackrs",
    "edc-orlando-2017:d1:kineticfield:1300:corporate-slackrs",
    "edc-orlando-2017:d1:corona-electric-beach:1930:corporate-slackrs"
   ],
-  "firstSeen": "2017-06-16",
+  "firstSeen": "2016-12-30",
   "lastSeen": "2018-05-20",
   "photo": null,
   "links": []
@@ -96364,10 +96540,11 @@
   "billings": [
    "coachella-2015:d3:do-lab:1645:coyote-kisses",
    "edc-las-vegas-2016:d2:stage7:2130:coyote-kisses",
+   "nocturnal-wonderland-2016:d1:labyrinth:1920:coyote-kisses",
    "shambhala-2015:d4:living-room:2130:coyote-kisses"
   ],
   "firstSeen": "2015-04-12",
-  "lastSeen": "2016-06-18",
+  "lastSeen": "2016-09-02",
   "photo": null,
   "links": []
  },
@@ -97719,6 +97896,7 @@
    "edc-las-vegas-2016:d3:wasteland:1900:darksiderz-b2b-crisis-era",
    "edc-las-vegas-2017:d2:wasteland:2030:crisis-era",
    "escape-halloween-2017:d1:chopping-block:1800:crisis-era",
+   "nocturnal-wonderland-2016:d2:temple-noctem:1900:crisis-era",
    "parookaville-2018:d1:center-shelter:1800:crisis-era",
    "tomorrowland-2018:d5:youphoria:1610:crisis-era",
    "tomorrowland-2018:d6:freedom-stage-by-budweiser:1400:crisis-era"
@@ -97931,6 +98109,8 @@
    "groove-cruise-2026:d2:the-attic:0400:cristoph",
    "groove-cruise-2026:d4:royal-theater:2300:cristoph",
    "iii-points-2021:d1:rc-cola:2030:cristoph",
+   "nocturnal-wonderland-2016:d3:sunken-garden:1600:cristoph",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:1700:cristoph",
    "nocturnal-wonderland-2018:d1:sunken-garden:2215:cristoph",
    "tomorrowland-2017:d6:pryda:1300:cristoph",
    "tomorrowland-2018:d4:atmosphere:1530:cristoph",
@@ -97942,7 +98122,7 @@
    "ultra-miami-2017:d3:arcadia-the-spider:1330:cristoph",
    "ultra-miami-2019:d2:arrival:0030:cristoph"
   ],
-  "firstSeen": "2017-03-26",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2026-09-04",
   "photo": null,
   "links": []
@@ -99276,6 +99456,21 @@
   ],
   "firstSeen": "2027-03-14",
   "lastSeen": "2027-03-14",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cubicolor",
+  "name": "Cubicolor",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:sunken-garden:1830:cubicolor"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -102613,6 +102808,7 @@
    "escape-halloween-2021:d2:psycho-circus:2045:dabin",
    "lollapalooza-2021:d2:solana-x-perry-s:1400:dabin",
    "lost-lands-2019:d3:prehistoric-stage:1700:said-the-sky-b2b-dabin",
+   "nocturnal-wonderland-2016:d3:wolves-den:1845:dabin",
    "sunset-on-the-river-2022:d3:eclipse-stage:2045:dabin",
    "ubbi-dubbi-2024:d1:ubbi-s-stage:2027:dabin",
    "ultra-miami-2023:d3:live-stage:1745:dabin"
@@ -107844,6 +108040,7 @@
    "edc-orlando-2019:d1:stereobloom:1600:darksiderz",
    "lost-lands-2022:d2:raptor-valley:0100:darksiderz",
    "lost-lands-2024:d2:raptor-stage:0100:darksiderz",
+   "nocturnal-wonderland-2016:d2:temple-noctem:1730:darksiderz",
    "ultra-miami-2022:d3:umf-radio:1300:darksiderz",
    "ultra-miami-2025:d3:umf-radio:1200:darksiderz"
   ],
@@ -108049,6 +108246,7 @@
    "edc-mexico-2025:d2:wasteland:2200:darren-styles",
    "escape-halloween-2017:d1:chopping-block:2100:darren-styles",
    "escape-halloween-2023:d1:sanitarium:0000:darren-styles",
+   "nocturnal-wonderland-2016:d2:temple-noctem:0000:darren-styles",
    "parookaville-2019:d1:wacky-shack:0000:darren-styles",
    "tomorrowland-2018:d6:freedom-stage-by-budweiser:1930:darren-styles",
    "tomorrowland-2022:d9:youphoria:2130:darren-styles",
@@ -112505,6 +112703,7 @@
    "creamfields-2019:d2:arc:2130:deadmau5",
    "das-energi-2018:d2:energi-field:0030:deadmau5",
    "das-energi-2022:d1:energi-field:0040:deadmau5",
+   "decadence-arizona-2016:d1:diamond-arena:0035:deadmau5",
    "decadence-arizona-2024:d1:grand-palace:2235:deadmau5",
    "edc-las-vegas-2019:d1:cosmicmeadow:0030:deadmau5",
    "edc-las-vegas-2021:d2:circuitgrounds:0130:deadmau5",
@@ -116771,6 +116970,7 @@
    "lollapalooza-brasil-2022:d2:perry-s:2015:deorro",
    "lollapalooza-chile-2018:d3:perry-s:1915:deorro",
    "lollapalooza-chile-2022:d2:perry-s:2015:deorro",
+   "nocturnal-wonderland-2016:d3:wolves-den:0100:deorro",
    "nocturnal-wonderland-2018:d2:wolves-den:0045:deorro",
    "nocturnal-wonderland-2019:d1:wolves-den:2100:deorro",
    "parookaville-2019:d1:time-lab:0115:deorro",
@@ -117271,7 +117471,8 @@
    "beyond-wonderland-socal-2017:d1:upside-down-room:1700:des-mcmahon",
    "edc-las-vegas-2016:d3:wideawakeartcar:2000:des-mcmahon",
    "edc-las-vegas-2017:d1:upside-downhouse:1900:des-mcmahon",
-   "edc-las-vegas-2017:d1:wideawakeartcar:0415:des-mcmahon"
+   "edc-las-vegas-2017:d1:wideawakeartcar:0415:des-mcmahon",
+   "nocturnal-wonderland-2016:d1:upside-down-house:1600:des-mcmahon"
   ],
   "firstSeen": "2016-06-19",
   "lastSeen": "2017-06-16",
@@ -121839,6 +122040,7 @@
    "lightning-in-a-bottle-2019:d3:thunder:2320:dimond-saints",
    "lightning-in-a-bottle-2023:d3:lightning:1740:dimond-saints",
    "lightning-in-a-bottle-2025:d3:thunder:1510:dimond-saints",
+   "nocturnal-wonderland-2016:d2:labyrinth:1600:dimond-saints",
    "shambhala-2014:d4:village:0430:dimond-saints",
    "shambhala-2015:d2:grove:0100:dimond-saints",
    "shambhala-2024:d2:grove:0100:dimond-saints",
@@ -122279,6 +122481,7 @@
    "creamfields-2017:d3:other-red-arena:0130:diplo",
    "das-energi-2017:d2:energi-field-temple-of-boom:0030:diplo",
    "decadence-arizona-2019:d2:grand-pavilion:1930:diplo",
+   "decadence-colorado-2017:d1:the-grid-stage:2100:diplo",
    "edc-las-vegas-2014:d1:cosmicmeadow:0045:diplo",
    "edc-las-vegas-2017:d3:kineticfield:0128:alison-wonderland-b2b-diplo-b2b-jauz",
    "edc-las-vegas-2018:d1:kineticfield:0135:diplo",
@@ -123150,6 +123353,7 @@
    "creamfields-2024:d2:zenless-stage:1900:steve-angello-b2b-disclosure",
    "creamfields-2026:d2:arc:2130:disclosure-live",
    "crssd-fall-2024:d1:ocean-view:2130:disclosure",
+   "decadence-arizona-2016:d1:diamond-arena:2035:disclosure",
    "edc-las-vegas-2015:d2:neongarden:2230:disclosure-dj-set",
    "electric-forest-2022:d1:ranch-arena:2345:disclosure",
    "electric-forest-2025:d3:tripolee:0100:disclosure-b2b-daphni",
@@ -133971,6 +134175,7 @@
    "countdown-nye-2015:d1:resolution-stage:0000:dj-snake",
    "creamfields-2023:d4:horizon:1940:dj-snake",
    "das-energi-2023:d2:galactic-flats:0040:dj-snake",
+   "decadence-arizona-2016:d2:diamond-arena:2035:dj-snake",
    "decadence-arizona-2021:d1:grand-palace:0145:dj-snake",
    "dwp-2023:d2:garuda-land:0140:dj-snake",
    "edc-las-vegas-2014:d2:kineticfield:2150:dj-snake",
@@ -135343,7 +135548,8 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2016:d3:wideawakeartcar:0130:dj-trance",
-   "edc-las-vegas-2023:d2:parliament-2-0-30th-anniversary-art-car:0300:dj-trance"
+   "edc-las-vegas-2023:d2:parliament-2-0-30th-anniversary-art-car:0300:dj-trance",
+   "nocturnal-wonderland-2016:d2:boombox-art-car:2300:dj-trance"
   ],
   "firstSeen": "2016-06-19",
   "lastSeen": "2023-05-20",
@@ -139496,9 +139702,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2016:d3:upside-down-house:2100:doorly",
    "tomorrowland-2019:d3:leaf-by-jbl:2000:doorly"
   ],
-  "firstSeen": "2019-07-21",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2019-07-21",
   "photo": null,
   "links": []
@@ -145885,6 +146092,21 @@
   "links": []
  },
  {
+  "key": "dxxxy",
+  "name": "DXXXY",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d1:no-set-time-found:billed:dxxxy"
+  ],
+  "firstSeen": "2016-09-02",
+  "lastSeen": "2016-09-02",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "dyce",
   "name": "Dyce",
   "aliases": [],
@@ -147234,6 +147456,21 @@
   "links": []
  },
  {
+  "key": "eats-everything-skream",
+  "name": "Eats Everything, Skream",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d3:sunken-garden:2300:eats-everything-skream"
+  ],
+  "firstSeen": "2016-09-04",
+  "lastSeen": "2016-09-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "eats-everything-vs-cassy",
   "name": "Eats Everything vs Cassy",
   "aliases": [],
@@ -147663,13 +147900,14 @@
   "projects": [],
   "billings": [
    "decadence-colorado-2026:dec-ecotek",
+   "decadence-colorado-2017:d2:the-grid-stage:1830:ecotek",
    "decadence-colorado-2019:d2:evolutionary-arena:1830:ecotek",
    "decadence-colorado-2022:d2:motherboard:1930:ecotek",
    "decadence-colorado-2023:d2:motherboard-stage:1830:ecotek",
    "decadence-colorado-2024:d2:motherboard-stage:1830:ecotek",
    "decadence-colorado-2025:d2:motherboard:1830:ecotek"
   ],
-  "firstSeen": "2019-12-31",
+  "firstSeen": "2017-12-31",
   "lastSeen": "2026-12-31",
   "photo": null,
   "links": []
@@ -151425,6 +151663,7 @@
    "beyond-wonderland-socal-2023:d1:caterpillar-s-garden:2350:elephante",
    "countdown-nye-2019:d1:mothership:1900:elephante",
    "das-energi-2016:d1:energi-field-temple-of-boom:1800:elephante",
+   "decadence-colorado-2017:d2:the-grid-stage:2245:elephante",
    "edc-las-vegas-2018:d3:circuitgrounds:1900:elephante",
    "edc-las-vegas-2018:d3:kalliope-art-car:2230:elephante",
    "edc-las-vegas-2019:d1:circuitgrounds:0415:elephante",
@@ -156091,10 +156330,26 @@
    "edc-orlando-2016:d1:kineticfield:1655:ephwurd",
    "lollapalooza-2017:d3:perry-s:1530:ephwurd",
    "lost-lands-2017:d1:cave-of-souls:2145:ephwurd",
+   "nocturnal-wonderland-2016:d3:wolves-den:1945:ephwurd",
    "shambhala-2016:d2:village:2200:ephwurd"
   ],
   "firstSeen": "2016-06-18",
   "lastSeen": "2017-09-29",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "ephwurd-and-friends",
+  "name": "Ephwurd & Friends",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d3:smirnoff-house:2300:ephwurd-and-friends"
+  ],
+  "firstSeen": "2016-09-04",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -159794,6 +160049,7 @@
    "defqon1-2025:d3:black:1830:evil-activities",
    "edc-las-vegas-2012:d1:q-dancestage:0430:evil-activities",
    "medusa-2024:d3:dragon:2000:evil-activities",
+   "nocturnal-wonderland-2016:d2:temple-noctem:0100:evil-activities",
    "tomorrowland-2014:d3:pussylounge:2230:evil-activities",
    "tomorrowland-2014:d6:pussylounge:2230:evil-activities",
    "tomorrowland-2015:d2:q-dance:2300:evil-activities",
@@ -162206,10 +162462,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2016:d2:wideawakeartcar:0100:fake-shoes"
+   "edc-las-vegas-2016:d2:wideawakeartcar:0100:fake-shoes",
+   "nocturnal-wonderland-2016:d3:boombox-art-car:2100:fake-shoes"
   ],
   "firstSeen": "2016-06-18",
-  "lastSeen": "2016-06-18",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -163985,6 +164242,21 @@
   "links": []
  },
  {
+  "key": "fawks",
+  "name": "Fawks",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d3:boombox-art-car:0045:fawks"
+  ],
+  "firstSeen": "2016-09-04",
+  "lastSeen": "2016-09-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "faybl",
   "name": "Faybl",
   "aliases": [
@@ -165156,6 +165428,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2016:d2:wolves-den:1830:felix-jaehn",
    "parookaville-2018:d1:bill-s-factory:2130:felix-jaehn",
    "parookaville-2019:d2:mainstage:1730:felix-jaehn",
    "parookaville-2022:d3:mainstage:1815:felix-jaehn",
@@ -166088,6 +166361,7 @@
    "edc-las-vegas-2022:d1:rynobus:0000:fester",
    "edc-las-vegas-2023:d3:parliamentartcar:0300:fester",
    "edc-las-vegas-2024:d3:meta-phoenix:0300:fester",
+   "nocturnal-wonderland-2016:d2:boombox-art-car:0000:fester",
    "nocturnal-wonderland-2018:d1:boombox-art-car:0000:fester",
    "nocturnal-wonderland-2025:d1:boombox-art-car:1800:fester"
   ],
@@ -170305,6 +170579,7 @@
    "lollapalooza-chile-2014:d2:lg-g2:1700:flux-pavilion",
    "lost-lands-2018:d3:prehistoric-paradox:2245:flux-pavilion-b2b-doctor-p",
    "lost-lands-2023:d1:prehistoric-stage:1850:flux-pavilion-sunset-set",
+   "nocturnal-wonderland-2016:d3:wolves-den:2245:flux-pavilion",
    "nocturnal-wonderland-2018:d1:labyrinth:0100:flux-pavilion",
    "nocturnal-wonderland-2021:d2:wolves-den:2200:flux-pavilion",
    "shambhala-2011:d4:village:0200:flux-pavilion",
@@ -175416,6 +175691,7 @@
    "edc-las-vegas-2016:d2:smirnoff-house:0400:alex-ayers-b2b-fritz-carlton",
    "edc-las-vegas-2016:d3:smirnoff-house:1900:fritz-carlton",
    "edc-las-vegas-2016:d3:smirnoff-house:0400:alex-ayers-b2b-fritz-carlton",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:1745:fritz-carlton",
    "nocturnal-wonderland-2017:d2:sunken-garden:1700:fritz-carlton"
   ],
   "firstSeen": "2016-06-17",
@@ -178005,6 +178281,7 @@
    "lost-lands-2018:d2:prehistoric-paradox:1945:g-jones",
    "lost-lands-2021:d2:wompy-woods:2030:g-jones",
    "lost-lands-2022:d1:wompy-woods:2030:g-jones",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:0000:g-jones",
    "nocturnal-wonderland-2019:d2:labyrinth:2050:g-jones",
    "shambhala-2014:d4:amphitheatre:0000:g-jones",
    "shambhala-2015:d1:amphitheatre:0000:g-jones",
@@ -178237,9 +178514,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2016:d2:sunken-garden:1600:gab-rhome",
    "tomorrowland-2018:d4:leaf-by-jbl:1230:gab-rhome"
   ],
-  "firstSeen": "2018-07-27",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2018-07-27",
   "photo": null,
   "links": []
@@ -179185,6 +179463,7 @@
    "das-energi-2019:d2:energi-field:2315:galantis",
    "decadence-arizona-2017:d2:diamond-atrium:0200:galantis",
    "decadence-arizona-2019:d2:grand-pavilion:2230:galantis",
+   "decadence-colorado-2017:d2:the-grid-stage:2140:galantis",
    "decadence-colorado-2023:d2:motherboard-stage:2310:galantis",
    "edc-las-vegas-2015:d3:kineticfield:0432:galantis",
    "edc-las-vegas-2016:d3:kineticfield:0418:galantis",
@@ -179567,6 +179846,7 @@
    "edc-las-vegas-2023:d3:wasteland:0230:gammer-b2b-tweekacore",
    "edc-mexico-2018:d2:wasteland:2100:gammer",
    "hard-summer-2019:d2:green-tent:1900:gammer",
+   "nocturnal-wonderland-2016:d3:temple-noctem:0100:gammer",
    "parookaville-2019:d3:time-lab:1900:gammer",
    "tomorrowland-2019:d1:rose-garden:1700:gammer",
    "tomorrowland-2022:d3:youphoria:1730:gammer",
@@ -181862,6 +182142,21 @@
   "links": []
  },
  {
+  "key": "gentlemen-s-club",
+  "name": "Gentlemen's Club",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:labyrinth:1900:gentlemen-s-club"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "gentlemens-club",
   "name": "Gentlemens Club",
   "aliases": [
@@ -182121,6 +182416,7 @@
    "crssd-fall-2018:d1:the-palms:2200:george-fitzgerald-dj-set",
    "edc-las-vegas-2014:d3:neongarden:1930:george-fitzgerald",
    "movement-2013:d3:beatport:1600:george-fitzgerald",
+   "nocturnal-wonderland-2016:d2:sunken-garden:1715:george-fitzgerald",
    "portola-2022:d1:crane-tent:1450:george-fitzgerald",
    "tomorrowland-2014:d1:we-play-house-recordings:1630:george-fitzgerald",
    "tomorrowland-2014:d4:we-play-house-recordings:2300:george-fitzgerald"
@@ -182590,6 +182886,7 @@
   "projects": [],
   "billings": [
    "arc-2022:d2:elrow:2030:get-real",
+   "decadence-colorado-2017:d1:the-grid-stage:2000:get-real",
    "edc-las-vegas-2015:d3:neongarden:0330:get-real",
    "edc-las-vegas-2019:d2:kineticfield:2010:get-real",
    "edc-orlando-2015:d2:neongarden:2210:get-real",
@@ -182711,6 +183008,7 @@
    "beyond-wonderland-socal-2015:d2:mad-hatter-s-castle:1600:getter",
    "das-energi-2017:d1:synergy-station:2330:getter",
    "decadence-arizona-2023:d2:royal-ballroom:0145:getter",
+   "decadence-colorado-2017:d1:the-grid-stage:0200:getter",
    "edc-las-vegas-2015:d1:basspod:2100:trollphace-b2b-getter",
    "edc-las-vegas-2017:d3:cosmicmeadow:2155:getter",
    "edc-las-vegas-2018:d1:cosmicmeadow:0415:getter",
@@ -183164,11 +183462,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d2:emerald-carnival:1800:ghost-effect",
    "decadence-arizona-2017:d2:ruby-courtyard:1615:ghost-effect",
    "decadence-arizona-2018:d2:ruby-courtyard:1500:ghost-effect",
    "decadence-arizona-2019:d2:rbdeep:1800:ghost-effect"
   ],
-  "firstSeen": "2017-12-31",
+  "firstSeen": "2016-12-31",
   "lastSeen": "2019-12-31",
   "photo": null,
   "links": []
@@ -184579,6 +184878,7 @@
    "hard-summer-2015:d1:purple-stage:1740:giraffage",
    "hard-summer-2017:d2:hard-stage:1430:giraffage",
    "lightning-in-a-bottle-2018:d2:thunder:1915:giraffage",
+   "nocturnal-wonderland-2016:d1:labyrinth:2020:giraffage",
    "outside-lands-2015:d2:panhandle:1805:giraffage"
   ],
   "firstSeen": "2015-08-01",
@@ -185133,6 +185433,21 @@
   ],
   "firstSeen": "2018-08-11",
   "lastSeen": "2018-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "gitchii",
+  "name": "Gitchii",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d1:upside-down-house:2215:gitchii"
+  ],
+  "firstSeen": "2016-09-02",
+  "lastSeen": "2016-09-02",
   "photo": null,
   "links": []
  },
@@ -189537,6 +189852,7 @@
    "acl-2014:d6:miller-lite:1500:gramatik",
    "coachella-2015:d2:sahara:1535:gramatik",
    "coachella-2015:d5:sahara:1635:gramatik",
+   "decadence-colorado-2017:d1:time-vault-stage:0045:gramatik",
    "edc-las-vegas-2017:d3:cosmicmeadow:2305:gramatik",
    "electric-forest-2012:d4:tripolee:1830:gramatik",
    "electric-forest-2015:d4:sherwood-court:2245:gramatik",
@@ -189546,6 +189862,7 @@
    "lollapalooza-2017:d2:perry-s:1915:gramatik",
    "lollapalooza-brasil-2016:d2:perry-s:1530:gramatik",
    "movement-2013:d3:electric-forest:2030:gramatik",
+   "nocturnal-wonderland-2016:d1:labyrinth:2230:gramatik",
    "shambhala-2013:d2:village:0000:gramatik",
    "ultra-miami-2014:d2:live-stage:1710:gramatik",
    "untold-2026:d1:alchemy:2310:gramatik"
@@ -189707,6 +190024,7 @@
    "edc-las-vegas-2015:d2:cosmicmeadow:1945:grandtheft",
    "escape-halloween-2017:d1:slaughterhouse:1700:grandtheft",
    "lollapalooza-2016:d1:perry-s:1530:grandtheft",
+   "nocturnal-wonderland-2016:d1:upside-down-house:0045:grandtheft",
    "shambhala-2014:d4:amphitheatre:2230:grandtheft",
    "shambhala-2016:d3:village:0000:grandtheft",
    "shambhala-2022:d3:pagoda:0230:grandtheft",
@@ -190389,6 +190707,7 @@
    "creamfields-2019:d2:warehouse:1930:green-velvet",
    "creamfields-2019:d2:warehouse:2200:jamie-jones-b2b-green-velvet-b2b-patrick-topping",
    "crssd-fall-2019:d1:city-steps:1800:green-velvet",
+   "decadence-arizona-2016:d1:sapphire-hall:0055:green-velvet",
    "decadence-arizona-2018:d2:sapphire-ballroom:2220:green-velvet",
    "decadence-arizona-2023:d2:royal-ballroom:2130:green-velvet",
    "decadence-arizona-2025:d2:royal-ballroom:2320:green-velvet",
@@ -192580,6 +192899,7 @@
    "lollapalooza-argentina-2019:d3:perry-s:1730:gryffin",
    "lollapalooza-brasil-2019:d2:perry-s:1630:gryffin",
    "lollapalooza-chile-2019:d1:perry-s-stage-by-vtr:1630:gryffin",
+   "nocturnal-wonderland-2016:d3:labyrinth:1955:gryffin",
    "outside-lands-2018:d3:twin-peaks:1530:gryffin",
    "outside-lands-2024:d1:twin-peaks:2035:gryffin",
    "summerfest-2023:d1:miller-lite-oasis-stage:2215:gryffin",
@@ -193949,6 +194269,7 @@
    "edc-mexico-2017:d2:neongarden:2030:guy-gerber",
    "lightning-in-a-bottle-2016:d4:the-woogie:0000:guy-gerber",
    "movement-2016:d3:thump:2100:guy-gerber",
+   "nocturnal-wonderland-2016:d3:sunken-garden:2130:guy-gerber",
    "sziget-2017:d7:colosseum:0100:guy-gerber",
    "tomorrowland-2011:d2:cafe-d-anvers-invites-cocoon:2030:guy-gerber",
    "tomorrowland-2012:d1:cafe-d-anvers:1930:guy-gerber",
@@ -200119,6 +200440,7 @@
    "awakenings-2018:d1:area-v:1530:henrik-schwarz-b2b-kink-live",
    "awakenings-2018:d2:area-a:1830:henrik-schwarz-live",
    "movement-2015:d1:pyramid-stage:2100:henrik-schwarz-live",
+   "nocturnal-wonderland-2016:d2:sunken-garden:2100:henrik-schwarz-live",
    "primavera-sound-2017:d2:bacardi-live:0245:henrik-schwarz",
    "tomorrowland-2011:d1:we-play-house-recordings:2200:henrik-schwarz-live"
   ],
@@ -200666,6 +200988,7 @@
    "hard-summer-2015:d2:purple-stage:1255:hermitude",
    "lightning-in-a-bottle-2015:d4:thunder-stage:2130:hermitude",
    "lollapalooza-2015:d2:pepsi:1600:hermitude",
+   "nocturnal-wonderland-2016:d3:labyrinth:2215:hermitude-live",
    "shambhala-2016:d2:grove:0000:hermitude",
    "shambhala-2023:d3:grove:2300:hermitude-dj-set"
   ],
@@ -201637,10 +201960,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:emerald-carnival:0000:highline",
    "decadence-arizona-2017:d1:diamond-atrium:1500:highline",
    "decadence-arizona-2018:d2:ruby-courtyard:1945:highline"
   ],
-  "firstSeen": "2017-12-30",
+  "firstSeen": "2016-12-30",
   "lastSeen": "2018-12-31",
   "photo": null,
   "links": []
@@ -204682,6 +205006,7 @@
    "movement-2015:d2:pyramid-stage:2030:hot-since-82",
    "movement-2019:d3:stargate:2130:hot-since-82",
    "movement-2026:d3:stargate-stage:2130:hot-since-82",
+   "nocturnal-wonderland-2016:d3:sunken-garden:0030:hot-since-82",
    "outside-lands-2021:d2:soma-tent:2015:hot-since-82",
    "portola-2022:d1:ship-tent:1915:hot-since-82",
    "sziget-2025:d3:yettel-colosseum:0300:hot-since-82",
@@ -206159,10 +206484,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "coachella-2016:d3:do-lab:1515:humans"
+   "coachella-2016:d3:do-lab:1515:humans",
+   "nocturnal-wonderland-2016:d3:upside-down-house:2215:humans"
   ],
   "firstSeen": "2016-04-17",
-  "lastSeen": "2016-04-17",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -209853,6 +210179,7 @@
    "lost-lands-2019:d3:prehistoric-stage:2145:excision-b2b-illenium",
    "lost-lands-2022:d3:wompy-woods:2030:illenium",
    "lost-lands-2025:d2:wompy-woods:1930:illenium-sunset-set",
+   "nocturnal-wonderland-2016:d2:wolves-den:1715:illenium",
    "nocturnal-wonderland-2018:d1:wolves-den:0030:illenium",
    "nocturnal-wonderland-2022:d1:wolves-den:2300:illenium",
    "outside-lands-2018:d2:twin-peaks:1850:illenium",
@@ -215660,15 +215987,18 @@
  },
  {
   "key": "j-splat",
-  "name": "J. SPLAT",
-  "aliases": [],
+  "name": "J. Splat",
+  "aliases": [
+   "J. SPLAT"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2016:d2:boombox-art-car:1800:j-splat",
    "nocturnal-wonderland-2018:d1:boombox-art-car:1930:j-splat-b2b-daemia"
   ],
-  "firstSeen": "2018-09-14",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2018-09-14",
   "photo": null,
   "links": []
@@ -216420,6 +216750,7 @@
   "projects": [],
   "billings": [
    "coachella-2015:d1:do-lab:2230:jackal",
+   "decadence-arizona-2016:d2:sapphire-hall:2000:jackal",
    "edc-las-vegas-2015:d2:stage-7:0430:jackal",
    "edc-orlando-2015:d2:circuitgrounds:1805:jackal",
    "lollapalooza-2016:d4:petrillo-bandshell:1945:jackal",
@@ -216427,7 +216758,7 @@
    "ultra-miami-2016:d1:stage-7:2100:jackal"
   ],
   "firstSeen": "2015-04-10",
-  "lastSeen": "2016-07-31",
+  "lastSeen": "2016-12-31",
   "photo": null,
   "links": []
  },
@@ -221531,6 +221862,7 @@
    "creamfields-2017:d3:other-red-arena:2300:jauz",
    "creamfields-2019:d2:generator:2130:jauz",
    "das-energi-2023:d2:energi-field:2315:jauz",
+   "decadence-arizona-2016:d2:diamond-arena:2315:jauz",
    "decadence-arizona-2017:d1:diamond-atrium:2200:zeds-dead-b2b-jauz",
    "edc-las-vegas-2016:d1:kineticfield:2244:jauz",
    "edc-las-vegas-2017:d1:cosmicmeadow:0000:jauz",
@@ -225658,9 +225990,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "nocturnal-wonderland-2016:d2:boombox-art-car:2000:jesse-brooks",
    "nocturnal-wonderland-2025:d1:boombox-art-car:1630:jesse-brooks"
   ],
-  "firstSeen": "2025-09-13",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2025-09-13",
   "photo": null,
   "links": []
@@ -230412,6 +230745,7 @@
    "movement-2014:d2:red-bull:2030:john-digweed",
    "movement-2016:d3:movement-main-stage:1830:john-digweed",
    "nocturnal-wonderland-2012:d2:upside-down-room:2300:john-digweed",
+   "nocturnal-wonderland-2016:d1:sunken-garden:0000:john-digweed",
    "sziget-2019:d3:colosseum:2300:john-digweed",
    "tomorrowland-2012:d1:carl-cox-and-friends:1700:john-digweed",
    "tomorrowland-2013:d1:carl-cox-and-friends:1700:john-digweed",
@@ -231292,7 +231626,8 @@
    "beyond-wonderland-socal-2019:d2:the-looking-glass:1700:johnny-darko",
    "edc-las-vegas-2016:d2:boomboxartcar:1900:johnny-darko",
    "edc-las-vegas-2017:d2:boomboxartcar:0000:johnny-darko",
-   "edc-las-vegas-2018:d2:boombox-art-car:2000:johnny-darko"
+   "edc-las-vegas-2018:d2:boombox-art-car:2000:johnny-darko",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:1830:johnny-darko"
   ],
   "firstSeen": "2016-03-18",
   "lastSeen": "2019-03-23",
@@ -235625,6 +235960,7 @@
    "hard-summer-2023:d1:harder-stage:2045:4b-b2b-jstjr",
    "hard-summer-2025:d1:harder-stage:1700:habstrakt-b2b-jstjr",
    "lost-lands-2025:d3:forest:0200:jstjr",
+   "nocturnal-wonderland-2016:d1:upside-down-house:2330:jstjr",
    "nocturnal-wonderland-2019:d1:parliament-art-car:2200:jstjr",
    "nocturnal-wonderland-2022:d2:wolves-den:1845:jstjr",
    "ubbi-dubbi-2025:d2:zoom-room:1845:jstjr"
@@ -238821,6 +239157,7 @@
    "coachella-2024:d1:outdoor:2215:justice",
    "coachella-2024:d4:outdoor:2215:justice",
    "decadence-arizona-2017:d2:sapphire-ballroom:0145:justice",
+   "decadence-colorado-2017:d1:the-grid-stage:2200:justice",
    "electric-forest-2025:d1:ranch-arena:2345:justice",
    "hard-summer-2013:d2:summer-stage:2230:justice-dj-set",
    "hard-summer-2017:d1:harder-stage:2045:justice-dj-set",
@@ -239110,6 +239447,7 @@
    "coachella-2015:d2:do-lab:1345:justin-jay",
    "coachella-2019:d5:do-lab:1715:justin-jay",
    "das-energi-2021:d2:galactic-flats:2100:justin-jay",
+   "decadence-arizona-2016:d2:sapphire-hall:2330:justin-jay",
    "decadence-colorado-2023:d1:motherboard-stage:1905:justin-jay",
    "edc-las-vegas-2024:d1:bionic-jungle:0400:justin-jay",
    "electric-forest-2018:d6:the-observatory:2230:justin-jay",
@@ -246486,6 +246824,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d2:sapphire-hall:1900:kennedy-jones",
    "edc-las-vegas-2014:d2:basspod:2200:ookay-b2b-kennedy-jones",
    "edc-las-vegas-2015:d1:cosmicmeadow:2035:kennedy-jones",
    "shambhala-2016:d2:village:2000:kennedy-jones",
@@ -246493,7 +246832,7 @@
    "ultra-miami-2016:d2:stage-7:2000:kennedy-jones"
   ],
   "firstSeen": "2014-06-21",
-  "lastSeen": "2016-08-05",
+  "lastSeen": "2016-12-31",
   "photo": null,
   "links": []
  },
@@ -247565,6 +247904,21 @@
   "links": []
  },
  {
+  "key": "kevin-federline",
+  "name": "Kevin Federline",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "decadence-arizona-2016:d2:diamond-arena:1700:kevin-federline"
+  ],
+  "firstSeen": "2016-12-31",
+  "lastSeen": "2016-12-31",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kevin-focus",
   "name": "Kevin Focus",
   "aliases": [],
@@ -247953,6 +248307,8 @@
    "hard-summer-2013:d1:summer-stage:1625:keys-n-krates",
    "lollapalooza-2013:d1:perry-s:1300:keys-n-krates",
    "lost-lands-2022:d3:the-forest-stage:2000:keys-n-krates",
+   "nocturnal-wonderland-2016:d3:labyrinth:2330:keys-n-krates",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:2100:keys-n-krates",
    "nocturnal-wonderland-2017:d2:labyrinth:0100:keys-n-krates",
    "shambhala-2012:d2:rock-pit:2300:keys-n-krates",
    "shambhala-2016:d4:village:2300:keys-n-krates",
@@ -249668,12 +250024,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d2:diamond-arena:1800:kill-paris",
    "shambhala-2013:d2:pagoda:2330:kill-paris",
    "shambhala-2014:d3:fractal-forest:0100:kill-paris",
    "sunset-on-the-river-2014:d2:sunrise-stage:1930:kill-paris"
   ],
   "firstSeen": "2013-08-09",
-  "lastSeen": "2014-08-09",
+  "lastSeen": "2016-12-31",
   "photo": null,
   "links": []
  },
@@ -253094,6 +253451,7 @@
    "lollapalooza-2013:d3:perry-s:2025:knife-party",
    "lollapalooza-brasil-2013:d1:perry-s:2130:knife-party",
    "lost-lands-2022:d2:prehistoric-evolution:2145:knife-party",
+   "nocturnal-wonderland-2016:d2:wolves-den:2330:knife-party",
    "tomorrowland-2013:d2:mainstage:1915:knife-party",
    "tomorrowland-2014:d2:super-you-and-me:2215:knife-party",
    "tomorrowland-2014:d4:mainstage:2330:knife-party",
@@ -255282,6 +255640,21 @@
   ],
   "firstSeen": "2017-08-13",
   "lastSeen": "2017-08-13",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kotch",
+  "name": "Kotch",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d3:smirnoff-house:1600:kotch"
+  ],
+  "firstSeen": "2016-09-04",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -258763,6 +259136,7 @@
    "edc-las-vegas-2016:d2:upsidedownhouse:1900:kyle-walker",
    "edc-las-vegas-2017:d3:kalliopeartcar:2000:kyle-walker",
    "edc-las-vegas-2024:d2:circuit-grounds:2000:kyle-walker",
+   "nocturnal-wonderland-2016:d3:labyrinth:1600:kyle-walker",
    "nocturnal-wonderland-2019:d2:wolves-den:1630:kyle-walker",
    "outside-lands-2021:d2:soma-tent:1545:kyle-walker"
   ],
@@ -260955,7 +261329,8 @@
    "escape-halloween-2023:d1:sanitarium:2300:lady-faith",
    "escape-halloween-2024:d1:feeding-grounds:2000:lady-faith",
    "forbidden-kingdom-2021:d1:village-stage:2100:lady-faith",
-   "lost-lands-2024:d2:raptor-stage:0000:lady-faith"
+   "lost-lands-2024:d2:raptor-stage:0000:lady-faith",
+   "nocturnal-wonderland-2016:d3:temple-noctem:2030:lady-faith"
   ],
   "firstSeen": "2012-06-09",
   "lastSeen": "2026-10-30",
@@ -261505,6 +261880,8 @@
    "edc-las-vegas-2017:d2:kineticfield:2121:laidback-luke",
    "edc-mexico-2015:d1:kineticfield:2129:laidback-luke",
    "edc-orlando-2015:d1:kineticfield:1730:laidback-luke",
+   "nocturnal-wonderland-2016:d1:wolves-den:2315:laidback-luke",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:2000:laidback-luke",
    "parookaville-2022:d1:mainstage:1605:laidback-luke",
    "parookaville-2025:d2:power-plant:2230:laidback-luke",
    "tomorrowland-2010:d2:mainstage:1730:laidback-luke",
@@ -262310,6 +262687,7 @@
    "lightning-in-a-bottle-2019:d4:woogie:0000:lane-8",
    "lightning-in-a-bottle-2024:d3:lightning:0030:lane-8",
    "lollapalooza-2019:d4:american-eagle:untimed:lane-8",
+   "nocturnal-wonderland-2016:d2:sunken-garden:2330:lane-8",
    "portola-2022:d2:warehouse:2140:lane-8",
    "tomorrowland-2018:d4:tulip:2200:lane-8"
   ],
@@ -266842,7 +267220,8 @@
    "edc-las-vegas-2015:d3:wasteland:1900:leiel",
    "edc-las-vegas-2016:d1:wasteland:1900:leiel",
    "edc-las-vegas-2017:d3:quantumvalley:1900:leiel",
-   "edc-las-vegas-2019:d3:quantumvalley:1900:leiel"
+   "edc-las-vegas-2019:d3:quantumvalley:1900:leiel",
+   "nocturnal-wonderland-2016:d3:temple-noctem:1600:leiel"
   ],
   "firstSeen": "2015-06-21",
   "lastSeen": "2019-05-19",
@@ -272341,6 +272720,21 @@
   "links": []
  },
  {
+  "key": "liquid-fish",
+  "name": "Liquid Fish",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:boombox-art-car:1600:liquid-fish"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "liquid-hook",
   "name": "Liquid Hook",
   "aliases": [],
@@ -272520,6 +272914,7 @@
    "lost-lands-2019:d2:prehistoric-stage:2050:liquid-stranger",
    "lost-lands-2021:d2:prehistoric-evolution:2145:liquid-stranger",
    "lost-lands-2023:d3:prehistoric-stage:2140:excision-detox-b2b-liquid-stranger",
+   "nocturnal-wonderland-2016:d2:labyrinth:2100:liquid-stranger",
    "nocturnal-wonderland-2018:d1:labyrinth:0000:liquid-stranger",
    "nocturnal-wonderland-2022:d1:labyrinth:2300:liquid-stranger",
    "nocturnal-wonderland-2025:d1:dawn-mountain:2200:liquid-stranger",
@@ -274224,6 +274619,7 @@
    "edc-mexico-2018:d2:wasteland:2200:lny-tnz",
    "edc-mexico-2019:d2:wasteland:2045:lny-tnz",
    "escape-halloween-2023:d1:sanitarium:2200:lny-tnz",
+   "nocturnal-wonderland-2016:d2:temple-noctem:2200:lny-tnz",
    "parookaville-2018:d3:cloud-factory:1600:lny-tnz",
    "parookaville-2019:d2:wacky-shack:0300:lny-tnz",
    "parookaville-2022:d3:power-plant:2300:lny-tnz",
@@ -278510,6 +278906,7 @@
    "crssd-fall-2018:d1:ocean-view:2030:louis-the-child",
    "das-energi-2022:d2:galactic-flats:0045:louis-the-child",
    "decadence-arizona-2017:d2:diamond-atrium:1845:louis-the-child",
+   "decadence-colorado-2017:d1:time-vault-stage:2045:louis-the-child",
    "decadence-colorado-2019:d2:cybernetic-arena:2335:louis-the-child",
    "decadence-colorado-2025:d2:motherboard:2220:louis-the-child",
    "edc-las-vegas-2017:d2:cosmicmeadow:2130:louis-the-child",
@@ -288980,6 +289377,7 @@
    "creamfields-2017:d3:mega-arena:0100:malaa",
    "creamfields-2019:d2:generator:1630:malaa",
    "crssd-fall-2016:d2:the-palms:1530:malaa",
+   "decadence-arizona-2016:d1:sapphire-hall:2320:malaa",
    "decadence-colorado-2023:d2:mainframe-stage:2230:malaa",
    "edc-las-vegas-2019:d1:cosmicmeadow:1730:malaa",
    "edc-las-vegas-2021:d3:circuitgrounds:0230:malaa",
@@ -294670,6 +295068,7 @@
    "arc-2022:d2:expansions:1900:derrick-carter-b2b-mark-farina",
    "arc-2024:d3:expansions:1730:derrick-carter-b2b-mark-farina",
    "crssd-fall-2019:d1:the-palms:1800:derrick-carter-b2b-mark-farina",
+   "decadence-colorado-2017:d1:the-grid-stage:1900:mark-farina",
    "edc-las-vegas-2016:d3:upsidedownhouse:0400:mark-farina",
    "edc-las-vegas-2022:d2:bionic-jungle:0330:mark-farina",
    "movement-2023:d1:pyramid:1930:derrick-carter-b2b-mark-farina",
@@ -296149,6 +296548,7 @@
    "countdown-nye-2024:d1:the-mothership:0045:marshmello",
    "creamfields-2017:d3:horizon-stage:1615:marshmello",
    "das-energi-2016:d2:energi-field-temple-of-boom:2315:marshmello",
+   "decadence-arizona-2016:d1:diamond-arena:0155:marshmello",
    "decadence-arizona-2018:d2:diamond-atrium:2050:marshmello",
    "decadence-arizona-2021:d2:grand-palace:0020:marshmello",
    "edc-las-vegas-2016:d3:cosmicmeadow:0215:marshmello",
@@ -297690,7 +298090,8 @@
    "coachella-2016:d1:yuma:1100:masha",
    "coachella-2016:d4:yuma:1100:masha",
    "hard-summer-2017:d1:corona-electric-beach-stage:1410:masha",
-   "lightning-in-a-bottle-2017:d4:woogie:1200:masha"
+   "lightning-in-a-bottle-2017:d4:woogie:1200:masha",
+   "nocturnal-wonderland-2016:d3:upside-down-house:1830:masha"
   ],
   "firstSeen": "2016-04-15",
   "lastSeen": "2017-08-05",
@@ -298613,6 +299014,8 @@
    "edc-las-vegas-2022:d3:quantum-valley:2200:mat-zo",
    "edc-mexico-2014:d2:kineticfield:1945:mat-zo",
    "nocturnal-wonderland-2012:d1:alice-s-house:2230:mat-zo",
+   "nocturnal-wonderland-2016:d1:labyrinth:2335:mat-zo",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:2100:mat-zo",
    "nocturnal-wonderland-2019:d2:parliament-art-car:2155:mat-zo-dnb-set",
    "tomorrowland-2011:d2:above-and-beyond-s-group-therapy-stage:2330:mat-zo",
    "tomorrowland-2012:d1:above-and-beyond-group-therapy-stage:1600:mat-zo",
@@ -298641,6 +299044,8 @@
    "movement-2013:d1:beatport:2000:matador-live",
    "movement-2015:d3:underground-stage:1900:matador-live",
    "movement-2016:d2:movement-main-stage:1730:matador-live",
+   "nocturnal-wonderland-2016:d1:sunken-garden:2030:matador-live",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:0000:matador",
    "sziget-2017:d6:colosseum:0130:matador",
    "tomorrowland-2013:d3:minus:1600:matador-live",
    "tomorrowland-2015:d3:richie-hawtin-pr-minus:1930:matador",
@@ -299601,10 +300006,12 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2012:d1:circuitgrounds:1900:matt-lange"
+   "edc-las-vegas-2012:d1:circuitgrounds:1900:matt-lange",
+   "nocturnal-wonderland-2016:d1:sunken-garden:1600:matt-lange",
+   "nocturnal-wonderland-2016:d1:smirnoff-house:2200:matt-lange"
   ],
   "firstSeen": "2012-06-08",
-  "lastSeen": "2012-06-08",
+  "lastSeen": "2016-09-02",
   "photo": null,
   "links": []
  },
@@ -300892,6 +301299,7 @@
    "defqon1-2025:d4:magenta:1600:max-enforcer",
    "edc-las-vegas-2012:d2:q-dancestage:2030:max-enforcer",
    "edc-las-vegas-2016:d2:wasteland:2030:max-enforcer",
+   "nocturnal-wonderland-2016:d2:temple-noctem:2030:max-enforcer",
    "tomorrowland-2013:d3:q-dance:1500:max-enforcer",
    "tomorrowland-brasil-2016:d1:q-dance:1700:max-enforcer"
   ],
@@ -304679,7 +305087,8 @@
   "billings": [
    "edc-las-vegas-2016:d2:wasteland:1900:mekanikal",
    "edc-las-vegas-2018:d2:wasteland:2030:darksiderz-b2b-mekanikal",
-   "edc-mexico-2018:d2:wasteland:1730:mekanikal"
+   "edc-mexico-2018:d2:wasteland:1730:mekanikal",
+   "nocturnal-wonderland-2016:d2:temple-noctem:1600:mekanikal"
   ],
   "firstSeen": "2016-06-18",
   "lastSeen": "2018-05-19",
@@ -308051,6 +308460,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:sapphire-hall:1700:michael-james",
    "decadence-arizona-2017:d2:ruby-courtyard:1915:michael-james",
    "decadence-arizona-2018:d2:ruby-courtyard:1650:michael-james",
    "decadence-arizona-2024:d2:playhouse:2045:michael-james",
@@ -310250,10 +310660,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d2:emerald-carnival:0000:mike-dao",
    "decadence-arizona-2018:d2:ruby-courtyard:0130:mike-dao-b2b-darkmark",
    "decadence-arizona-2019:d1:bass-face:2230:mike-dao"
   ],
-  "firstSeen": "2018-12-31",
+  "firstSeen": "2016-12-31",
   "lastSeen": "2019-12-30",
   "photo": null,
   "links": []
@@ -312459,6 +312870,7 @@
    "edc-mexico-2024:d1:circuitgrounds:2000:mind-against",
    "edc-mexico-2026:d1:stereobloom-hosted-by-interstellar:2330:mind-against",
    "movement-2017:d3:pyramid-stage:1800:mind-against",
+   "nocturnal-wonderland-2016:d3:sunken-garden:2000:mind-against",
    "sonar-2016:d2:sonarclub:0215:mind-against",
    "sziget-2018:d3:colosseum-sponsored-by-telekom:0200:mind-against",
    "tomorrowland-2018:d3:atmosphere:1630:mind-against",
@@ -312878,10 +313290,26 @@
    "lightning-in-a-bottle-2026:d4:the-stacks:0300:minnesota",
    "lost-lands-2021:d1:forest-stage:2200:minnesota",
    "lost-lands-2023:d1:forest-stage:2100:minnesota",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:0045:minnesota",
    "shambhala-2013:d2:village:2300:minnesota"
   ],
   "firstSeen": "2012-06-29",
   "lastSeen": "2026-05-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "minnesota-g-jones",
+  "name": "Minnesota, G Jones",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:labyrinth:2200:minnesota-g-jones"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -316146,10 +316574,12 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2013:d1:discovery-project:2000:modus",
-   "edc-las-vegas-2014:d1:discoveryproject:2100:modus"
+   "edc-las-vegas-2014:d1:discoveryproject:2100:modus",
+   "nocturnal-wonderland-2016:d3:wolves-den:1600:modus",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:1830:modus"
   ],
   "firstSeen": "2013-06-21",
-  "lastSeen": "2014-06-20",
+  "lastSeen": "2016-09-04",
   "photo": null,
   "links": []
  },
@@ -317203,7 +317633,8 @@
    "edc-las-vegas-2017:d2:boomboxartcar:2130:moni",
    "edc-las-vegas-2018:d3:boombox-art-car:0400:moni",
    "edc-las-vegas-2022:d1:pariah-express-art-car:2130:moni",
-   "edc-las-vegas-2022:d2:boombox-art-car:0415:moni"
+   "edc-las-vegas-2022:d2:boombox-art-car:0415:moni",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:2200:moni"
   ],
   "firstSeen": "2016-03-18",
   "lastSeen": "2022-05-21",
@@ -319229,6 +319660,7 @@
    "countdown-nye-2016:d2:resolution:2000:morgan-page",
    "das-energi-2018:d1:synergy-station:2130:morgan-page",
    "decadence-arizona-2018:d1:sapphire-ballroom:2230:morgan-page",
+   "decadence-colorado-2017:d2:the-grid-stage:2345:morgan-page",
    "edc-las-vegas-2012:d3:kineticfield:1900:morgan-page",
    "edc-las-vegas-2013:d2:circuitgrounds:2230:morgan-page",
    "edc-orlando-2011:d2:kineticfield:1800:morgan-page",
@@ -321454,6 +321886,21 @@
   ],
   "firstSeen": "2014-10-10",
   "lastSeen": "2025-10-18",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "mr-bubble",
+  "name": "Mr. Bubble",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:boombox-art-car:1900:mr-bubble"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -330949,6 +331396,7 @@
    "edc-las-vegas-2018:d3:boombox-art-car:2000:neon-black",
    "edc-las-vegas-2023:d3:parliamentartcar:0415:neon-black",
    "edc-las-vegas-2024:d3:blacklight-bar:2345:neon-black",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:1945:neon-black",
    "nocturnal-wonderland-2025:d1:rave-cave:1600:neon-black"
   ],
   "firstSeen": "2016-03-18",
@@ -334726,6 +335174,7 @@
    "movement-2019:d2:movement:2200:dubfire-b3b-nicole-moudaber-b3b-paco-osuna",
    "movement-2024:d2:movement:1900:nicole-moudaber",
    "nocturnal-wonderland-2012:d2:upside-down-room:1700:nicole-moudaber",
+   "nocturnal-wonderland-2016:d1:sunken-garden:2200:nicole-moudaber",
    "shambhala-2023:d3:pagoda:2200:nicole-moudaber",
    "sziget-2025:d5:bolt-party-arena:2330:nicole-moudaber",
    "tomorrowland-2012:d1:carl-cox-and-friends:1400:nicole-moudaber",
@@ -341782,9 +342231,10 @@
    "edc-las-vegas-2018:d3:corona-electric-beach:0200:nukid",
    "escape-halloween-2019:d1:crazy-town:2200:nukid",
    "escape-halloween-2019:d2:the-grimm:1600:nukid",
-   "hard-summer-2017:d1:green-stage:1430:nukid"
+   "hard-summer-2017:d1:green-stage:1430:nukid",
+   "nocturnal-wonderland-2016:d1:labyrinth:1600:nukid"
   ],
-  "firstSeen": "2017-08-05",
+  "firstSeen": "2016-09-02",
   "lastSeen": "2019-10-26",
   "photo": null,
   "links": []
@@ -343884,6 +344334,7 @@
    "coachella-2015:d6:gobi:2135:odesza",
    "coachella-2018:d3:coachella-stage:2040:odesza",
    "coachella-2018:d6:coachella-stage:2025:odesza",
+   "decadence-colorado-2017:d2:time-vault-stage:2300:odesza",
    "electric-forest-2015:d1:ranch-arena:2215:odesza",
    "electric-forest-2017:d2:ranch-arena:0030:odesza",
    "electric-forest-2019:d1:ranch-arena:2345:odesza",
@@ -343899,6 +344350,7 @@
    "lollapalooza-brasil-2016:d2:axe:1730:odesza",
    "lollapalooza-brasil-2019:d2:adidas:2100:odesza",
    "lollapalooza-chile-2019:d2:acer-stage:2200:odesza",
+   "nocturnal-wonderland-2016:d2:wolves-den:0100:odesza",
    "outside-lands-2015:d3:twin-peaks:1705:odesza",
    "outside-lands-2018:d1:lands-end:1825:odesza",
    "outside-lands-2023:d3:lands-end:2005:odesza",
@@ -345390,6 +345842,7 @@
    "lollapalooza-brasil-2017:d2:perry-s:1815:oliver-heldens",
    "lollapalooza-chile-2017:d2:perry-s-stage-by-vtr:untimed:oliver-heldens",
    "medusa-2023:d1:main:2000:oliver-heldens",
+   "nocturnal-wonderland-2016:d1:wolves-den:2200:oliver-heldens",
    "nocturnal-wonderland-2025:d2:mystic-wild:1945:oliver-heldens",
    "parookaville-2019:d3:mainstage:1930:oliver-heldens",
    "parookaville-2022:d3:mainstage:2130:oliver-heldens",
@@ -347589,6 +348042,7 @@
    "coachella-2019:d4:heineken-house:1700:ookay",
    "coachella-2019:d5:sahara:1445:ookay",
    "das-energi-2016:d2:energi-field-temple-of-boom:2100:ookay",
+   "decadence-arizona-2016:d1:sapphire-hall:2045:ookay",
    "dwp-2023:d3:monstercat:0030:ookay",
    "edc-las-vegas-2014:d2:basspod:2200:ookay-b2b-kennedy-jones",
    "edc-las-vegas-2015:d3:basspod:2330:ookay",
@@ -348450,11 +348904,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:emerald-carnival:2230:orenda",
    "decadence-arizona-2017:d2:ruby-courtyard:0015:orenda",
    "decadence-arizona-2019:d2:rbdeep:2100:orenda",
    "shambhala-2026:d3:amp:1830:orenda"
   ],
-  "firstSeen": "2017-12-31",
+  "firstSeen": "2016-12-30",
   "lastSeen": "2026-07-26",
   "photo": null,
   "links": []
@@ -349285,9 +349740,10 @@
   "projects": [],
   "billings": [
    "nocturnal-wonderland-2026:nw-oscar-da-grouch",
+   "nocturnal-wonderland-2016:d2:boombox-art-car:2100:oscar-da-grouch",
    "nocturnal-wonderland-2018:d1:boombox-art-car:2230:oscar-da-grouch"
   ],
-  "firstSeen": "2018-09-14",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2026-09-19",
   "photo": null,
   "links": []
@@ -349478,6 +349934,7 @@
    "edc-las-vegas-2023:d3:parliamentartcar:2030:oscure",
    "lightning-in-a-bottle-2016:d4:pagoda-bar:2345:oscure",
    "lightning-in-a-bottle-2019:d3:the-stacks:1545:oscure",
+   "nocturnal-wonderland-2016:d2:boombox-art-car:0100:oscure",
    "nocturnal-wonderland-2018:d2:boombox-art-car:0030:oscure"
   ],
   "firstSeen": "2016-05-29",
@@ -353348,19 +353805,21 @@
  },
  {
   "key": "pantyraid",
-  "name": "PANTyRAiD",
+  "name": "Pantyraid",
   "aliases": [
-   "pantyraid"
+   "pantyraid",
+   "PANTyRAiD"
   ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "coachella-2016:d2:do-lab:2230:pantyraid",
-   "lightning-in-a-bottle-2016:d4:thunder-stage:0030:pantyraid"
+   "lightning-in-a-bottle-2016:d4:thunder-stage:0030:pantyraid",
+   "nocturnal-wonderland-2016:d1:labyrinth:2120:pantyraid"
   ],
   "firstSeen": "2016-04-16",
-  "lastSeen": "2016-05-29",
+  "lastSeen": "2016-09-02",
   "photo": null,
   "links": []
  },
@@ -363471,6 +363930,7 @@
   "billings": [
    "crssd-fall-2018:d2:city-steps:1400:pig-and-dan",
    "edc-mexico-2014:d2:neongarden:1700:pig-and-dan",
+   "nocturnal-wonderland-2016:d1:sunken-garden:1900:pig-and-dan",
    "tomorrowland-2016:d1:mau5trap:1700:pig-and-dan"
   ],
   "firstSeen": "2014-03-16",
@@ -367485,7 +367945,9 @@
    "countdown-nye-2019:d1:nebula:2315:porter-robinson-dj-set",
    "countdown-nye-2023:d2:mothership:2330:porter-robinson",
    "das-energi-2023:d1:energi-field:0035:porter-robinson",
+   "decadence-arizona-2016:d1:diamond-arena:2315:porter-robinson",
    "decadence-arizona-2018:d1:diamond-atrium:0005:porter-robinson",
+   "decadence-colorado-2017:d2:the-grid-stage:2030:porter-robinson",
    "edc-las-vegas-2011:d2:neongarden:2100:porter-robinson",
    "edc-las-vegas-2012:d3:kineticfield:0300:porter-robinson",
    "edc-las-vegas-2013:d1:kineticfield:2330:porter-robinson",
@@ -369668,7 +370130,8 @@
    "edc-las-vegas-2017:d2:basspod:2015:phace-b2b-rockwell-b2b-prolix",
    "edc-las-vegas-2021:d1:basspod:2115:mob-tactics-b2b-prolix",
    "escape-halloween-2019:d1:psycho-circus:1900:prolix-b2b-mob-tactics",
-   "lost-lands-2023:d2:forest-stage:0300:prolix"
+   "lost-lands-2023:d2:forest-stage:0300:prolix",
+   "nocturnal-wonderland-2016:d2:labyrinth:1700:prolix"
   ],
   "firstSeen": "2014-06-21",
   "lastSeen": "2023-09-23",
@@ -370923,6 +371386,7 @@
    "edc-las-vegas-2015:d2:wasteland:1900:pulsatorz",
    "edc-las-vegas-2018:d1:wasteland:2030:pulsatorz",
    "escape-halloween-2017:d1:chopping-block:1700:pulsatorz",
+   "nocturnal-wonderland-2016:d3:temple-noctem:1730:pulsatorz",
    "ultra-miami-2022:d3:umf-radio:1200:pulsatorz"
   ],
   "firstSeen": "2015-06-20",
@@ -371664,6 +372128,21 @@
   "links": []
  },
  {
+  "key": "pusher",
+  "name": "Pusher",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "decadence-arizona-2016:d1:sapphire-hall:1845:pusher"
+  ],
+  "firstSeen": "2016-12-30",
+  "lastSeen": "2016-12-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "pushing-daizies",
   "name": "Pushing Daizies",
   "aliases": [],
@@ -371835,7 +372314,8 @@
   "billings": [
    "beyond-wonderland-socal-2016:d1:boombox-art-car:1600:pw-jones",
    "beyond-wonderland-socal-2016:d2:boombox-art-car:1800:pw-jones",
-   "beyond-wonderland-socal-2018:d1:beyond-wench:1700:pw-jones"
+   "beyond-wonderland-socal-2018:d1:beyond-wench:1700:pw-jones",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:1600:pw-jones"
   ],
   "firstSeen": "2016-03-18",
   "lastSeen": "2018-03-16",
@@ -381979,6 +382459,21 @@
   "links": []
  },
  {
+  "key": "repose",
+  "name": "Repose",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "decadence-arizona-2016:d1:emerald-carnival:1800:repose"
+  ],
+  "firstSeen": "2016-12-30",
+  "lastSeen": "2016-12-30",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "repow",
   "name": "Repow",
   "aliases": [],
@@ -385660,10 +386155,11 @@
    "edc-las-vegas-2024:d3:beatbox-boombox-art-car:0100:riot",
    "electric-forest-2026:d3:tripolee:1715:riot",
    "lost-lands-2025:d2:forest:0300:riot",
+   "nocturnal-wonderland-2016:d2:wolves-den:1600:riot",
    "shambhala-2025:d2:the-village:2300:riot",
    "ultra-miami-2022:d2:umf-radio:1400:riot"
   ],
-  "firstSeen": "2022-03-26",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2026-09-20",
   "photo": null,
   "links": []
@@ -391733,6 +392229,7 @@
    "edc-las-vegas-2017:d2:boomboxartcar:0100:roy-wilkins",
    "edc-las-vegas-2018:d2:boombox-art-car:0100:roy-wilkins",
    "edc-las-vegas-2022:d2:boombox-art-car:2215:ruff-hauser-b2b-roy-wilkins",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:2300:roy-wilkins",
    "nocturnal-wonderland-2025:d2:rave-cave:1815:roy-wilkins-b2b-el-monk"
   ],
   "firstSeen": "2016-03-18",
@@ -392912,6 +393409,7 @@
    "edc-las-vegas-2018:d2:boombox-art-car:2200:ruff-hauser",
    "edc-las-vegas-2022:d2:boombox-art-car:2215:ruff-hauser-b2b-roy-wilkins",
    "lightning-in-a-bottle-2017:d3:pagoda:0100:ruff-hauser",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:0000:ruff-hauser",
    "nocturnal-wonderland-2025:d1:rave-cave:2000:ruff-hauser"
   ],
   "firstSeen": "2012-03-17",
@@ -393029,6 +393527,7 @@
    "coachella-2019:d4:outdoor-theatre:2050:rufus-du-sol",
    "coachella-2024:d4:quasar:1915:rufus-du-sol-dj-set",
    "decadence-arizona-2017:d1:sapphire-ballroom:2235:rufus-du-sol",
+   "decadence-colorado-2017:d2:time-vault-stage:2130:rufus-du-sol",
    "edc-las-vegas-2017:d2:cosmicmeadow:2300:rufus-du-sol",
    "electric-forest-2018:d4:ranch-arena:2300:rufus-du-sol",
    "electric-forest-2018:d5:ranch-arena:2345:rufus-du-sol",
@@ -395804,6 +396303,8 @@
    "hard-summer-2018:d2:pink-stage:1810:sacha-robotti",
    "lightning-in-a-bottle-2016:d2:the-woogie:1400:sacha-robotti",
    "lightning-in-a-bottle-2024:d4:the-junkyard:0230:sacha-robotti",
+   "nocturnal-wonderland-2016:d3:upside-down-house:2330:sacha-robotti",
+   "nocturnal-wonderland-2016:d3:smirnoff-house:0100:sacha-robotti",
    "nocturnal-wonderland-2017:d2:sunken-garden:1840:sacha-robotti",
    "nocturnal-wonderland-2019:d2:sunken-garden:2100:sacha-robotti",
    "nocturnal-wonderland-2021:d1:sunken-garden:2000:sacha-robotti"
@@ -396597,9 +397098,10 @@
   "projects": [],
   "billings": [
    "iii-points-2023:d2:players-club:1630:nadhi-b2b-saint",
-   "iii-points-2024:d1:isotropic:1500:saint-b2b-zeta-bosio"
+   "iii-points-2024:d1:isotropic:1500:saint-b2b-zeta-bosio",
+   "nocturnal-wonderland-2016:d1:upside-down-house:2100:saint"
   ],
-  "firstSeen": "2023-10-21",
+  "firstSeen": "2016-09-02",
   "lastSeen": "2024-10-18",
   "photo": null,
   "links": []
@@ -397833,6 +398335,7 @@
    "coachella-2019:d2:sahara:1335:beartraxx-b2b-sam-feldt",
    "creamfields-2017:d1:sexy-by-nature:1930:sam-feldt",
    "crssd-fall-2016:d2:ocean-view:1500:sam-feldt",
+   "decadence-arizona-2016:d1:diamond-arena:1915:sam-feldt",
    "edc-mexico-2026:d2:kineticfield-hosted-by-dos-equis:1822:sam-feldt",
    "parookaville-2018:d3:bill-s-factory:1855:sam-feldt-live",
    "parookaville-2019:d3:bill-s-factory:2035:sam-feldt",
@@ -400289,6 +400792,21 @@
   "links": []
  },
  {
+  "key": "sante-sidney-charles",
+  "name": "Santé, Sidney Charles",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d3:sunken-garden:1700:sante-sidney-charles"
+  ],
+  "firstSeen": "2016-09-04",
+  "lastSeen": "2016-09-04",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "santi",
   "name": "Santi",
   "aliases": [],
@@ -402642,6 +403160,7 @@
    "hard-summer-2018:d1:harder-stage:1650:saymyname",
    "hard-summer-2021:d2:harder:1945:saymyname",
    "lollapalooza-2021:d1:solana-x-perry-s:1630:saymyname",
+   "nocturnal-wonderland-2016:d3:temple-noctem:1900:saymyname",
    "nocturnal-wonderland-2019:d2:wolves-den:1930:saymyname",
    "nocturnal-wonderland-2022:d1:labyrinth:2100:saymyname",
    "parookaville-2018:d3:cloud-factory:2300:saymyname",
@@ -404880,10 +405399,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:emerald-carnival:2100:sean-watson",
    "decadence-arizona-2017:d1:ruby-courtyard:0015:sean-watson",
    "decadence-arizona-2018:d1:ruby-courtyard:0100:sean-watson"
   ],
-  "firstSeen": "2017-12-30",
+  "firstSeen": "2016-12-30",
   "lastSeen": "2018-12-30",
   "photo": null,
   "links": []
@@ -410859,6 +411379,7 @@
    "crssd-fall-2016:d1:the-palms:2030:shiba-san",
    "crssd-fall-2019:d2:the-palms:1800:shiba-san-b2b-walker-and-royce",
    "das-energi-2022:d2:synergy-station:2315:shiba-san",
+   "decadence-arizona-2016:d2:sapphire-hall:0100:shiba-san",
    "decadence-arizona-2023:d1:royal-ballroom:2025:shiba-san-b2b-cid",
    "edc-las-vegas-2016:d2:cosmicmeadow:0315:shiba-san",
    "edc-las-vegas-2018:d3:cosmicmeadow:2100:shiba-san",
@@ -412214,6 +412735,7 @@
    "medusa-2024:d2:hathor:2000:showtek",
    "nocturnal-wonderland-2011:d2:labyrinth:0100:showtek",
    "nocturnal-wonderland-2012:d2:alice-s-house:2130:showtek",
+   "nocturnal-wonderland-2016:d2:wolves-den:2215:showtek",
    "parookaville-2018:d3:mainstage:1800:showtek",
    "parookaville-2019:d1:mainstage:1800:showtek",
    "parookaville-2023:d3:mainstage:1815:showtek",
@@ -414597,6 +415119,7 @@
   "projects": [],
   "billings": [
    "movement-2014:d1:beatport:1800:simian-mobile-disco-dj-set",
+   "nocturnal-wonderland-2016:d2:sunken-garden:2215:simian-mobile-disco-dj-set",
    "primavera-sound-2013:d1:ray-ban:0140:simian-mobile-disco",
    "primavera-sound-2015:d2:pitchfork:0040:simian-mobile-disco",
    "sonar-2012:d2:sonarlab:0300:simian-mobile-disco",
@@ -414604,7 +415127,7 @@
    "ultra-miami-2011:d2:live-stage:1745:simian-mobile-disco-live"
   ],
   "firstSeen": "2010-08-12",
-  "lastSeen": "2015-05-28",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -415195,6 +415718,8 @@
    "edc-mexico-2018:d2:dos-equis-stage:2200:sinden",
    "electric-forest-2017:d2:forest-stage:1730:sinden",
    "hard-summer-2015:d2:green-stage:1330:sinden-b2b-pilo",
+   "nocturnal-wonderland-2016:d2:upside-down-house:1830:sinden",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:2200:sinden",
    "ultra-miami-2012:d2:worldwide-stage:1900:sinden"
   ],
   "firstSeen": "2012-03-24",
@@ -418379,6 +418904,8 @@
    "countdown-nye-2025:d1:nebula:2055:slander",
    "creamfields-2017:d3:other-red-arena:2000:slander",
    "das-energi-2016:d2:energi-field-temple-of-boom:2200:slander",
+   "decadence-arizona-2016:d2:sapphire-hall:2215:slander",
+   "decadence-colorado-2017:d1:the-grid-stage:0100:slander",
    "decadence-colorado-2019:d2:cybernetic-arena:2210:slander",
    "edc-las-vegas-2015:d2:basspod:2200:slander",
    "edc-las-vegas-2016:d2:cosmicmeadow:0045:slander",
@@ -419608,6 +420135,7 @@
    "edc-las-vegas-2014:d1:stage-7:2300:sluggers",
    "edc-las-vegas-2016:d1:stage7:0230:sluggers",
    "edc-mexico-2017:d2:neongarden:1600:sluggers",
+   "nocturnal-wonderland-2016:d2:upside-down-house:2330:sluggers",
    "ultra-miami-2014:d1:umf-radio-stage:1600:sluggers"
   ],
   "firstSeen": "2014-03-28",
@@ -419694,6 +420222,7 @@
    "bumbershoot-2017:d1:key-arena:1920:slushii",
    "countdown-nye-2023:d2:nebula:2055:slushii",
    "das-energi-2017:d2:energi-field-temple-of-boom:2200:slushii",
+   "decadence-arizona-2016:d1:sapphire-hall:1945:slushii",
    "edc-las-vegas-2017:d1:cosmicmeadow:0315:slushii",
    "edc-las-vegas-2018:d1:kineticfield:0304:slushii",
    "edc-mexico-2018:d1:circuitgrounds:2055:slushii",
@@ -426381,6 +426910,7 @@
   "billings": [
    "coachella-2017:d3:do-lab:1830:space-jesus",
    "decadence-arizona-2019:d1:royal-circus:2010:space-jesus",
+   "decadence-colorado-2017:d1:time-vault-stage:1845:space-jesus",
    "edc-las-vegas-2017:d1:basspod:2230:liquid-stranger-b2b-space-jesus-b2b-bleep-bloop",
    "edc-las-vegas-2018:d2:basspod:2130:space-jesus",
    "edc-orlando-2018:d1:circuitgrounds:1940:space-jesus",
@@ -428615,9 +429145,10 @@
   "projects": [],
   "billings": [
    "bass-canyon-2022:d2:hilltop-stage:2025:spor",
+   "nocturnal-wonderland-2016:d2:labyrinth:2000:spor",
    "ultra-miami-2019:d2:umf-radio:2230:spor"
   ],
-  "firstSeen": "2019-03-30",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2022-08-20",
   "photo": null,
   "links": []
@@ -430065,6 +430596,21 @@
   ],
   "firstSeen": "2023-08-06",
   "lastSeen": "2023-08-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "starro",
+  "name": "Starro",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d1:labyrinth:1820:starro"
+  ],
+  "firstSeen": "2016-09-02",
+  "lastSeen": "2016-09-02",
   "photo": null,
   "links": []
  },
@@ -433787,9 +434333,10 @@
    "awakenings-2019:d2:z-area:1330:stranger",
    "beyond-wonderland-socal-2018:d1:beyond-wench:1900:stranger",
    "defqon1-2022:d2:silver:1730:stranger",
+   "nocturnal-wonderland-2016:d2:upside-down-house:1945:stranger",
    "tomorrowland-2018:d6:rave-cave:2100:stranger"
   ],
-  "firstSeen": "2018-03-16",
+  "firstSeen": "2016-09-03",
   "lastSeen": "2022-06-24",
   "photo": null,
   "links": []
@@ -434870,6 +435417,7 @@
    "hard-summer-2024:d1:green-stage:2100:sub-focus",
    "iii-points-2025:d1:r-c-9-5:0145:sub-focus",
    "lost-lands-2023:d2:forest-stage:2300:sub-focus",
+   "nocturnal-wonderland-2016:d2:labyrinth:2300:sub-focus",
    "nocturnal-wonderland-2017:d2:sunken-garden:2330:sub-focus",
    "nocturnal-wonderland-2021:d2:sunken-garden:2300:sub-focus",
    "shambhala-2016:d3:village:0130:sub-focus",
@@ -439714,9 +440262,10 @@
    "edc-las-vegas-2017:d3:kalliopeartcar:0100:swage",
    "edc-las-vegas-2018:d1:kalliope-art-car:2300:swage",
    "edc-las-vegas-2022:d1:allegiant-rave-hangar:2100:swage",
+   "nocturnal-wonderland-2016:d3:boombox-art-car:2215:swage",
    "nocturnal-wonderland-2018:d2:labyrinth:1700:swage"
   ],
-  "firstSeen": "2016-12-31",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2022-05-20",
   "photo": null,
   "links": []
@@ -442701,6 +443250,8 @@
    "forbidden-kingdom-2025:d1:mystic-stage:1800:taiki-nulight",
    "lightning-in-a-bottle-2025:d3:thunder:2010:taiki-nulight",
    "lost-lands-2022:d3:the-forest-stage:2200:taiki-nulight",
+   "nocturnal-wonderland-2016:d2:upside-down-house:0045:taiki-nulight",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:2300:taiki-nulight",
    "nocturnal-wonderland-2019:d1:sunken-garden:2000:taiki-nulight",
    "shambhala-2014:d2:pagoda:0230:taiki-nulight",
    "shambhala-2024:d2:amp:2230:taiki-nulight",
@@ -445204,6 +445755,7 @@
    "das-energi-2019:d1:synergy-station:0045:tchami",
    "das-energi-2023:d2:galactic-flats:2315:tchami",
    "decadence-arizona-2017:d1:sapphire-ballroom:0145:tchami",
+   "decadence-colorado-2017:d1:time-vault-stage:1945:tchami",
    "edc-las-vegas-2014:d1:cosmicmeadow:2215:tchami",
    "edc-las-vegas-2021:d1:circuitgrounds:2330:tchami",
    "edc-las-vegas-2022:d3:cosmic-meadow:0010:tchami",
@@ -445815,6 +446367,7 @@
    "edc-las-vegas-2016:d1:wasteland:0000:technoboy",
    "edc-las-vegas-2019:d2:wasteland:0145:technoboy",
    "edc-mexico-2016:d1:circuitgrounds:0030:technoboy",
+   "nocturnal-wonderland-2016:d2:temple-noctem:2300:technoboy",
    "tomorrowland-2011:d3:q-dance:1500:technoboy",
    "tomorrowland-2018:d1:amicorum-spectaculum-presents-theatre-formidable:1830:technoboy"
   ],
@@ -446911,6 +447464,21 @@
   ],
   "firstSeen": "2022-02-26",
   "lastSeen": "2022-11-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "tempus",
+  "name": "Tempus",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "decadence-arizona-2016:d2:emerald-carnival:1930:tempus"
+  ],
+  "firstSeen": "2016-12-31",
+  "lastSeen": "2016-12-31",
   "photo": null,
   "links": []
  },
@@ -450996,6 +451564,7 @@
    "countdown-nye-2019:d1:mothership:2000:the-chainsmokers",
    "countdown-nye-2023:d2:mothership:1840:the-chainsmokers",
    "creamfields-2017:d2:arc-stage:2200:the-chainsmokers",
+   "decadence-arizona-2016:d2:diamond-arena:0200:the-chainsmokers",
    "edc-las-vegas-2016:d2:kineticfield:0008:the-chainsmokers",
    "edc-las-vegas-2021:d1:kineticfield:0028:the-chainsmokers",
    "edc-mexico-2015:d1:kineticfield:1857:the-chainsmokers",
@@ -453431,6 +454000,7 @@
   "billings": [
    "bumbershoot-2015:d3:fisher:1630:the-floozies",
    "coachella-2019:d4:do-lab:1945:the-floozies",
+   "decadence-colorado-2017:d1:time-vault-stage:0200:the-floozies",
    "electric-forest-2013:d4:tripolee:1430:the-floozies",
    "electric-forest-2014:d3:sherwood-court:1615:the-floozies",
    "electric-forest-2017:d3:ranch-arena:1845:the-floozies",
@@ -454847,12 +455417,13 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-arizona-2016:d1:diamond-arena:1815:the-him",
    "lollapalooza-2018:d4:perry-s:untimed:the-him",
    "sziget-2018:d3:bacardi-arena:0000:the-him",
    "tomorrowland-2017:d3:the-sound-of-tomorrow:2030:the-him",
    "tomorrowland-2018:d2:youphoria:1600:the-him"
   ],
-  "firstSeen": "2017-07-23",
+  "firstSeen": "2016-12-30",
   "lastSeen": "2018-08-10",
   "photo": null,
   "links": []
@@ -469315,12 +469886,13 @@
    "edc-las-vegas-2016:d1:circuitgrounds:2130:tjr",
    "edc-mexico-2014:d2:kineticfield:1715:tjr",
    "hard-summer-2013:d1:summer-stage:1845:tjr",
+   "nocturnal-wonderland-2016:d2:wolves-den:2100:tjr",
    "shambhala-2014:d2:pagoda:0130:tjr",
    "sunset-on-the-river-2015:d1:sunset-stage:1800:tjr",
    "ultra-miami-2014:d3:worldwide-stage:1500:tjr"
   ],
   "firstSeen": "2013-08-03",
-  "lastSeen": "2016-08-12",
+  "lastSeen": "2016-09-03",
   "photo": null,
   "links": []
  },
@@ -474495,9 +475067,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "decadence-colorado-2017:d1:the-grid-stage:1830:trajikk",
    "decadence-colorado-2019:d2:cybernetic-arena:1830:trajikk"
   ],
-  "firstSeen": "2019-12-31",
+  "firstSeen": "2017-12-30",
   "lastSeen": "2019-12-31",
   "photo": null,
   "links": []
@@ -476709,6 +477282,8 @@
    "beyond-wonderland-socal-2018:d2:queen-s-domain:2145:tritonal",
    "bumbershoot-2018:d2:exhibition-hall:2145:tritonal",
    "das-energi-2018:d1:synergy-station:2230:tritonal",
+   "decadence-arizona-2016:d1:diamond-arena:2155:tritonal",
+   "decadence-colorado-2017:d1:the-grid-stage:0000:tritonal",
    "edc-las-vegas-2011:d3:circuitgrounds:2100:tritonal",
    "edc-las-vegas-2012:d3:circuitgrounds:2130:tritonal",
    "edc-las-vegas-2013:d2:kineticfield:2000:tritonal",
@@ -477109,7 +477684,8 @@
    "edc-las-vegas-2024:d2:meta-phoenix:1900:trouble",
    "edc-las-vegas-2025:d2:blacklight-bar:0415:trouble",
    "edc-mexico-2022:d2:rainbowroadexpress:0000:trouble",
-   "nocturnal-wonderland-2011:d1:sunken-garden:1500:trouble"
+   "nocturnal-wonderland-2011:d1:sunken-garden:1500:trouble",
+   "nocturnal-wonderland-2016:d1:boombox-art-car:2100:trouble"
   ],
   "firstSeen": "2011-09-23",
   "lastSeen": "2025-05-17",
@@ -477265,6 +477841,7 @@
    "das-energi-2019:d2:synergy-station:2320:troyboi",
    "das-energi-2021:d1:energi-field:2200:troyboi",
    "decadence-arizona-2024:d1:grand-palace:2010:troyboi",
+   "decadence-colorado-2017:d1:time-vault-stage:2145:troyboi",
    "decadence-colorado-2025:d1:mainframe:2035:troyboi",
    "edc-las-vegas-2016:d3:basspod:2230:troyboi",
    "edc-las-vegas-2021:d3:cosmicmeadow:0245:troyboi",
@@ -477284,6 +477861,8 @@
    "lollapalooza-2018:d4:perry-s:untimed:troyboi",
    "lost-lands-2022:d3:prehistoric-evolution:1835:troyboi",
    "lost-lands-2024:d3:prehistoric-stage:1930:troyboi",
+   "nocturnal-wonderland-2016:d2:labyrinth:0000:troyboi",
+   "nocturnal-wonderland-2016:d2:smirnoff-house:2000:troyboi",
    "outside-lands-2021:d3:twin-peaks:1710:troyboi",
    "shambhala-2016:d2:grove:0130:troyboi",
    "shambhala-2016:d4:amphitheatre:0000:troyboi",
@@ -484590,6 +485169,7 @@
    "lollapalooza-argentina-2019:d1:perry-s:2000:valentino-khan",
    "lollapalooza-brasil-2019:d2:perry-s:1745:valentino-khan",
    "lollapalooza-chile-2019:d2:perry-s-stage-by-vtr:1830:valentino-khan",
+   "nocturnal-wonderland-2016:d1:wolves-den:1930:valentino-khan",
    "nocturnal-wonderland-2017:d2:wolves-den:2245:valentino-khan",
    "shambhala-2023:d4:fractal-forest:0100:valentino-khan",
    "sunset-on-the-river-2022:d3:sunset-stage:1730:valentino-khan",
@@ -485405,7 +485985,8 @@
    "beyond-wonderland-gorge-2021:d2:cheshire-woods:2100:vanic",
    "coachella-2016:d2:sahara:1400:vanic",
    "coachella-2016:d5:sahara:1400:vanic",
-   "das-energi-2018:d2:galactic-flats:0100:vanic"
+   "das-energi-2018:d2:galactic-flats:0100:vanic",
+   "decadence-arizona-2016:d2:diamond-arena:1915:vanic"
   ],
   "firstSeen": "2016-04-16",
   "lastSeen": "2021-10-02",
@@ -492082,6 +492663,7 @@
    "countdown-nye-2017:d2:infinity-stage:0045:w-and-w",
    "countdown-nye-2024:d1:the-mothership:1840:w-and-w",
    "creamfields-2023:d2:mega-arena:1800:w-and-w",
+   "decadence-colorado-2017:d1:the-grid-stage:2300:w-and-w",
    "edc-las-vegas-2012:d2:circuitgrounds:0415:w-and-w",
    "edc-las-vegas-2014:d3:kineticfield:0234:w-and-w",
    "edc-las-vegas-2016:d1:kineticfield:0419:w-and-w",
@@ -499193,9 +499775,10 @@
   "billings": [
    "electric-forest-2017:d3:forest-stage:1815:wingtip",
    "lollapalooza-2017:d3:tito-s-handmade-vodka:2000:wingtip",
+   "nocturnal-wonderland-2016:d3:upside-down-house:1945:wingtip",
    "nocturnal-wonderland-2017:d1:labyrinth:1900:wingtip"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-09-04",
   "lastSeen": "2017-09-15",
   "photo": null,
   "links": []
@@ -500428,6 +501011,21 @@
   "links": []
  },
  {
+  "key": "wonsik",
+  "name": "Wonsik",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:smirnoff-house:1600:wonsik"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "wontime",
   "name": "Wontime",
   "aliases": [],
@@ -501549,6 +502147,7 @@
    "hard-summer-2019:d1:green-tent:1530:wuki",
    "hard-summer-2021:d2:harder:1645:nitti-gritti-b2b-wuki",
    "hard-summer-2023:d2:harder-stage:1730:wuki",
+   "nocturnal-wonderland-2016:d1:wolves-den:1700:wuki",
    "nocturnal-wonderland-2017:d2:temple-noctem:0045:wuki",
    "nocturnal-wonderland-2021:d2:labyrinth:2000:wuki",
    "shambhala-2023:d2:pagoda:0230:wuki",
@@ -505620,6 +506219,7 @@
    "bass-canyon-2021:d1:main-stage:1600:yookie",
    "bass-canyon-2023:d1:canyon-stage:1635:yookie",
    "bass-canyon-2024:d2:hilltop-stage:1920:yookie",
+   "decadence-arizona-2016:d2:sapphire-hall:1800:yookie",
    "edc-las-vegas-2018:d3:stereobloom:0100:yookie",
    "edc-las-vegas-2018:d3:corona-electric-beach:2200:yookie-special-set",
    "electric-forest-2017:d3:tripolee:1615:yookie",
@@ -505632,7 +506232,7 @@
    "lost-lands-2024:d2:prehistoric-stage:1700:yookie",
    "ultra-miami-2023:d3:worldwide-stage:1530:yookie"
   ],
-  "firstSeen": "2017-06-24",
+  "firstSeen": "2016-12-31",
   "lastSeen": "2026-09-18",
   "photo": null,
   "links": []
@@ -505852,6 +506452,7 @@
    "groove-cruise-2025:d4:aquatheater-deck-6:2300:yotto-b2b-cristoph",
    "lightning-in-a-bottle-2018:d3:woogie:1800:yotto",
    "lightning-in-a-bottle-2022:d5:woogie:2200:yotto",
+   "nocturnal-wonderland-2016:d2:sunken-garden:1945:yotto",
    "tomorrowland-2016:d1:mau5trap:1230:yotto",
    "tomorrowland-2018:d4:core:1530:yotto",
    "tomorrowland-2018:d4:tulip:2030:yotto",
@@ -506526,6 +507127,7 @@
    "edc-mexico-2018:d2:neongarden:2015:yousef",
    "edc-mexico-2019:d2:neongarden:2030:yousef",
    "edc-mexico-2020:d1:neon-garden:1930:yousef",
+   "nocturnal-wonderland-2016:d3:sunken-garden:1830:yousef",
    "tomorrowland-2011:d1:carl-cox-and-friends:1530:yousef",
    "tomorrowland-2012:d1:carl-cox-and-friends:1530:yousef",
    "tomorrowland-2013:d1:carl-cox-and-friends:1530:yousef",
@@ -508049,6 +508651,21 @@
   "links": []
  },
  {
+  "key": "zack-hill",
+  "name": "Zack Hill",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "nocturnal-wonderland-2016:d2:boombox-art-car:2200:zack-hill"
+  ],
+  "firstSeen": "2016-09-03",
+  "lastSeen": "2016-09-03",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "zack-martino",
   "name": "Zack Martino",
   "aliases": [],
@@ -508839,8 +509456,10 @@
    "countdown-nye-2024:d1:the-mothership:2330:zedd",
    "das-energi-2017:d1:energi-field-temple-of-boom:0030:zedd",
    "das-energi-2026:d1:galactic-awakening:0045:zedd",
+   "decadence-arizona-2016:d2:diamond-arena:2155:zedd",
    "decadence-arizona-2017:d2:diamond-atrium:2125:zedd",
    "decadence-arizona-2025:d1:grand-palace:0145:zedd",
+   "decadence-colorado-2017:d2:the-grid-stage:0200:zedd",
    "decadence-colorado-2025:d2:motherboard:2325:zedd",
    "edc-las-vegas-2011:d2:neongarden:2000:zedd",
    "edc-las-vegas-2016:d2:cosmicmeadow:2230:zedd",
@@ -510506,6 +511125,7 @@
    "countdown-nye-2018:d1:area-51:0100:zomboy",
    "countdown-nye-2024:d1:area-51:0100:zomboy",
    "das-energi-2017:d1:synergy-station:0045:zomboy",
+   "decadence-arizona-2016:d2:sapphire-hall:2100:zomboy",
    "decadence-colorado-2022:d2:mainframe:0100:zomboy",
    "edc-las-vegas-2012:d1:basspod:0230:zomboy",
    "edc-las-vegas-2015:d1:basspod:0230:zomboy",
