@@ -28,7 +28,9 @@
 //     white, on a neutral shade (no violet cast); the schedule range is one
 //     line at 28px (390) / 22px (320); the credit is visible with the licence or source
 //   · the print accent ledger covers the whole roster, each row sourced and dated
-// Usage: NP_ROOT=dist node scripts/test-today-print.mjs [fixtureKey ... | heroes]
+// Usage: NP_ROOT=dist node scripts/test-today-print.mjs [fixtureKey ... | states | heroes | heroes:2/4]
+// `states` is every fixture; `heroes:k/n` is one of n parts of the heroes. verify.mjs runs
+// states and every heroes part, which together are the run with no arguments.
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
@@ -37,6 +39,7 @@ import { wireVendor } from './lib/vendor-cdn.mjs';
 import { fontEvidence, faceEvidence, badZoomEvidence, heroEvidence, ledgerActs, HERO_FONT_SAMPLES } from './lib/today-print-evidence.mjs';
 import { existsSync } from 'node:fs';
 import { runOnce, ownedContext } from './lib/retry-once.mjs';
+import { partition, parsePart } from './lib/verify-shards.mjs';
 
 const ONLY = process.argv.slice(2);
 const problems = []; let checks = 0;
@@ -49,7 +52,7 @@ const TOKENS = { light: { paper: 'rgb(245, 243, 237)', ink: 'rgb(32, 35, 35)' },
 
 // key, festival, clock, saved ids, extra storage, widths, expected essentials, phase
 // 'tickets' appears only where the festival has officialEvent.tickets and has not ended (Nocturnal here).
-const FIXTURES = [
+const ALL_FIXTURES = [
   ['pre-empty', 'edc-lv-2026', '2026-05-01T18:00:00Z', [], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
   ['pre-saved', 'edc-lv-2026', '2026-05-01T18:00:00Z', ['k15', 'k16', 'q17', 'bp8', 'n4', 'k1', 'k9'], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
   ['day-empty', 'edc-lv-2026', '2026-05-17T07:50:00Z', [], {}, [390], ['map', 'tonight', 'dontmiss', 'lastnight', 'upcoming', 'basics', 'alerts'], 'live'],
@@ -60,8 +63,15 @@ const FIXTURES = [
   ['neutral', 'summerfest-2026', '2026-06-01T18:00:00Z', [], {}, [390], ['map', 'tonight', 'dontmiss', 'headliners', 'basics', 'alerts'], 'pre'],
   // ACL on Weekend 2's last night (Sun Oct 11, 8:30pm CDT): the stamp carries that date, not Weekend 1's.
   ['acl-w2', 'acl-2026', '2026-10-12T01:30:00Z', [], {}, [390, 320], ['map', 'tonight', 'dontmiss', 'lastnight', 'basics', 'alerts'], 'live'],
-].filter(([k]) => !ONLY.length || ONLY.includes(k));
-const HEROES = !ONLY.length || ONLY.includes('heroes');
+];
+const HERO_ARG = ONLY.find(a => /^heroes(:|$)/.test(a));
+const HERO_PART = HERO_ARG?.includes(':') ? parsePart(HERO_ARG.slice('heroes:'.length)) : null;
+// A misspelled section must fail, not run nothing and pass.
+const unknown = ONLY.filter(a => a !== 'states' && a !== HERO_ARG && !ALL_FIXTURES.some(([k]) => k === a));
+if (unknown.length) { console.error(`✗ today print: unknown section(s): ${unknown.join(', ')}`); process.exit(2); }
+const ALL_STATES = !ONLY.length || ONLY.includes('states');
+const FIXTURES = ALL_FIXTURES.filter(([k]) => ALL_STATES || ONLY.includes(k));
+const HEROES = !ONLY.length || !!HERO_ARG;
 
 const PORT = await reservePort();
 // NP_ROOT=dist audits the production app target (webDir=dist) instead of the source page.
@@ -477,12 +487,16 @@ try {
       if (!groups.has(k)) groups.set(k, []);
       groups.get(k).push({ a, pick, width });
     }
+    // One part of the heroes: whole groups, so each part still boots once per group.
+    const mine = HERO_PART ? partition([...groups.values()], HERO_PART.n, g => g.length)[HERO_PART.k - 1] : [...groups.values()];
+    const wantRuns = HERO_PART ? mine.reduce((s, g) => s + g.length, 0) : acts.length * 4;
+    check(mine.length > 0, `heroes: part ${HERO_ARG} has no heroes`);
     let heroRuns = 0, boots = 0;
     const heroRetries = [];
     // Test seam (manual proof of f4 only, unset in verify/CI): TP_HERO_FAULT="1,2" makes the
     // 1st hero time out once and the 2nd twice, so one run shows a recovered retry and a failure.
     const heroFaults = String(process.env.TP_HERO_FAULT || '').split(',').filter(Boolean).map(Number);
-    for (const runs of groups.values()) {
+    for (const runs of mine) {
       let booted = null;
       for (const { a, pick, width } of runs) {
       heroRuns++;
@@ -573,8 +587,8 @@ try {
       await booted?.ctx.close();
     }
     // The floor: every hero ran, each in both modes at both widths, with one boot per group.
-    check(heroRuns === acts.length * 4 && heroesSeen === heroRuns && boots >= groups.size, `heroes: ${heroesSeen} measured of ${heroRuns} runs (want ${acts.length * 4}, all of them), ${boots} boot(s) for ${groups.size} group(s)`);
-    console.log(`  heroes: ${heroRuns} runs in ${groups.size} group(s), ${boots} boot(s), ${heroRetries.length} timeout retr${heroRetries.length === 1 ? 'y' : 'ies'}${heroRetries.length ? ` (${heroRetries.join('; ')})` : ''}`);
+    check(heroRuns === wantRuns && heroesSeen === heroRuns && boots >= mine.length, `heroes: ${heroesSeen} measured of ${heroRuns} runs (want ${wantRuns}, all of them), ${boots} boot(s) for ${mine.length} group(s)`);
+    console.log(`  heroes: ${heroRuns} runs in ${mine.length} group(s)${HERO_PART ? ` (part ${HERO_PART.k} of ${HERO_PART.n}, ${acts.length * 4} runs in all)` : ''}, ${boots} boot(s), ${heroRetries.length} timeout retr${heroRetries.length === 1 ? 'y' : 'ies'}${heroRetries.length ? ` (${heroRetries.join('; ')})` : ''}`);
     await cmp.close();
   }
 
@@ -599,7 +613,7 @@ try {
     check(!bad.length, `ledger: ${bad.length} edition(s) without a sourced, dated print row: ${bad.map(b => b.id).join(', ')}`);
     check(!led.missingFromSets.length, `ledger: data sets not in the registry: ${led.missingFromSets.join(', ')}`);
     const gaps = led.rows.filter(r => r.ok && r.hex === null).map(r => r.id);
-    if (!ONLY.length) check(!!badZooms, 'no zoomed portrait was found, so the turned-portrait examples never ran');
+    if (ALL_STATES) check(!!badZooms, 'no zoomed portrait was found, so the turned-portrait examples never ran');
     console.log(`  evidence: ${badZooms ? badZooms.out.length : 0} bad zooms caught; ${fontSamples} font samples rendered with Chivo or Geologica; ${portraits} portrait prints from the ledger; ${pairsSeen} b2b pairs whole; initials on ${initialsFaces.size} act(s): ${[...initialsFaces].join(', ') || 'none'}`);
     console.log(`  ledger: ${led.rows.length} editions, ${led.rows.filter(r => r.hex).length} with a first-party accent, ${gaps.length} neutral (${gaps.join(', ') || 'none'})`);
     await ctx.close();

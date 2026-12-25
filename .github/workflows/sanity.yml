@@ -15,17 +15,124 @@ on:
     # is a routine step, not an edge case.
     #
     # Naming `types` REPLACES the default list, so the three defaults have to
-    # be spelled out again alongside it. Cost: title and body edits also
-    # trigger a run. Accepted deliberately — a few wasted minutes beats a PR
-    # that silently cannot be verified.
+    # be spelled out again alongside it. An `edited` event that only changes the
+    # title or the text has nothing to check, so every job below skips it.
     types: [opened, synchronize, reopened, edited]
+
+# A new push makes the run on the previous push pointless, so it is cancelled.
+# A title or text edit gets a group of its own: it must not cancel the real run.
+concurrency:
+  group: sanity-${{ github.event.pull_request.number }}-${{ (github.event.action != 'edited' || github.event.changes.base) && 'code' || github.run_id }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
 
+# verify.mjs used to run as one 73 to 100 minute job. It now runs as parallel
+# parts, and `sanity` at the bottom is still the one check to wait for: it is
+# green only when every part passed AND their receipts show that every gate in
+# verify.mjs ran exactly once (scripts/lib/verify-shards.mjs).
 jobs:
-  sanity:
+  quick:
+    if: github.event.action != 'edited' || github.event.changes.base
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Node 22, not 20. @babel/core@8 declares engines
+      # `^22.18.0 || >=24.11.0`; on Node 20 npm ci emits EBADENGINE for every
+      # Babel package and the gate then passes by luck rather than by contract.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # `npm ci` is back, and it is the point of this step rather than a
+      # formality. The lockfile used to be peer-inconsistent as committed:
+      # @revenuecat/purchases-capacitor@13.1.2 declares peer
+      # @capacitor/core >=8.0.0 while the app is pinned to Capacitor 6, so
+      # `npm ci` exited ERESOLVE and no native build could be produced at
+      # all. RevenueCat is now pinned to an EXACT 9.2.2 — the last release
+      # whose peer range is ^6.0.0 (10.0.0 moved to >=7.0.0, 12.x/13.x to
+      # >=8.0.0), so the tree resolves without --legacy-peer-deps.
+      #
+      # Keep the pin EXACT (no caret). A caret would let npm walk forward
+      # into 10.x and silently reintroduce the ERESOLVE this step exists to
+      # catch. Moving to RC 13 requires the Capacitor 8 upgrade, which is a
+      # separate scheduled project.
+      - name: Install (npm ci — guards the Capacitor 6 peer range)
+        run: npm ci
+
+      # Cheapest gate first: three files, one regex, fails in milliseconds.
+      # The v230 -> v231 -> v232 cascade happened because three PRs each
+      # hand-sed'd the version and nothing checked they agreed.
+      - name: Cache-bust drift check (index.html + sw.js + app.jsx)
+        run: node scripts/bump.mjs --check
+
+      # A `//` inside JSX renders as text (ToastHost printed three of them on
+      # every toast from v393 to v435). Valid JSX, so the parse gate misses it.
+      - name: No stray JSX comments
+        run: node scripts/test-no-stray-jsx-comments.mjs
+
+      # Syntax only — no typecheck. Pinned to the repo's devDependency so
+      # CI and local agree on what "parses" means.
+      - name: JSX parse gate (syntax only, no typecheck)
+        run: npx --yes --package=typescript@6.0.3 tsc --noEmit --allowJs --checkJs false --jsx preserve --skipLibCheck $(git ls-files '*.jsx' ':!ios/**')
+
+  # The account can run 40 jobs at once, shared with the plursky.com deploy. A
+  # few pull requests at ten parts each filled all 40, and a deploy then sat in
+  # the queue behind them (2026-12-25). So the parts run in 3 lanes of 10: at
+  # most 30 at once, however many pull requests are open, and 10 stay free.
+  # This picks the emptiest lane. It never fails: without an answer from GitHub
+  # it takes turns. A busy lane only means waiting; no part is dropped.
+  lane:
+    if: github.event.action != 'edited' || github.event.changes.base
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      lane: ${{ steps.pick.outputs.lane }}
+    steps:
+      - id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TURN: ${{ github.run_number }}
+        run: |
+          set +e
+          LANES=3
+          runs="repos/$GITHUB_REPOSITORY/actions"
+          load=$(for s in in_progress queued pending; do
+              timeout 15 gh api "$runs/workflows/sanity.yml/runs?status=$s&per_page=50" --jq '.workflow_runs[].id'
+            done | sort -u | while read -r id; do
+              timeout 15 gh api "$runs/runs/$id/jobs?per_page=50" \
+                --jq '.jobs[] | select(.status != "completed") | .name | capture("\\(lane (?<l>[0-9]+)\\)").l'
+            done)
+          best=; least=
+          for i in $(seq 0 $((LANES - 1))); do
+            lane=$(( (TURN + i) % LANES + 1 ))
+            n=$(grep -cx "$lane" <<< "$load")
+            echo "lane $lane: $n part(s) running or waiting"
+            if [ -z "$least" ] || [ "$n" -lt "$least" ]; then best=$lane; least=$n; fi
+          done
+          echo "taking lane $best"
+          echo "lane=$best" >> "$GITHUB_OUTPUT"
+
+  verify:
+    name: verify ${{ matrix.part }} (lane ${{ needs.lane.outputs.lane }})
+    needs: lane
+    if: github.event.action != 'edited' || github.event.changes.base
+    # One part per lane at a time. `queue: max` keeps every waiting part in
+    # line; the default would cancel all but the newest.
+    concurrency:
+      group: verify-lane-${{ needs.lane.outputs.lane }}-part-${{ matrix.part }}
+      queue: max
+    runs-on: ubuntu-latest
+    strategy:
+      # Let the other parts finish, so one run shows every failing part.
+      fail-fast: false
+      matrix:
+        # To add or drop a part, change this list and nothing else.
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    outputs:
+      parts: ${{ strategy.job-total }}
     steps:
       - uses: actions/checkout@v4
       # Node 22, not 20. @babel/core@8 declares engines
@@ -64,22 +171,6 @@ jobs:
       - name: Build (scripts/build.mjs copy step)
         run: node scripts/build.mjs
 
-      # Cheapest gate first: three files, one regex, fails in milliseconds.
-      # The v230 -> v231 -> v232 cascade happened because three PRs each
-      # hand-sed'd the version and nothing checked they agreed.
-      - name: Cache-bust drift check (index.html + sw.js + app.jsx)
-        run: node scripts/bump.mjs --check
-
-      # A `//` inside JSX renders as text (ToastHost printed three of them on
-      # every toast from v393 to v435). Valid JSX, so the parse gate misses it.
-      - name: No stray JSX comments
-        run: node scripts/test-no-stray-jsx-comments.mjs
-
-      # Syntax only — no typecheck. Pinned to the repo's devDependency so
-      # CI and local agree on what "parses" means.
-      - name: JSX parse gate (syntax only, no typecheck)
-        run: npx --yes --package=typescript@6.0.3 tsc --noEmit --allowJs --checkJs false --jsx preserve --skipLibCheck $(git ls-files '*.jsx' ':!ios/**')
-
       # The real gate. AGENTS.md §2 rule 2 has always required a Babel
       # react-preset transform AND a headless mount probe per change; both were
       # manual, which means skippable, and it let the local check and CI drift.
@@ -90,9 +181,19 @@ jobs:
       - name: Verify gate (babel react-preset + headless mount probe)
         run: node scripts/verify.mjs
         env:
+          VERIFY_SHARD: ${{ matrix.part }}/${{ strategy.job-total }}
+          VERIFY_RECEIPT: ${{ runner.temp }}/verify-receipt-${{ matrix.part }}.json
           APPEARANCE_EVIDENCE: ${{ runner.temp }}/appearance-evidence
           WIDE_SHOTS: ${{ runner.temp }}/wide-layout-shots
           WIDE_SHOTS_LOG: "1"
+
+      - name: Leave the receipt of what ran
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-receipt-${{ matrix.part }}
+          path: ${{ runner.temp }}/verify-receipt-${{ matrix.part }}.json
+          if-no-files-found: error
+          retention-days: 7
 
       # A failed appearance leak check saves the fresh and toggled shots of
       # the screenful that differed (fixture data only), so a runner-only
@@ -101,7 +202,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: appearance-evidence
+          name: appearance-evidence-${{ matrix.part }}
           path: ${{ runner.temp }}/appearance-evidence
           if-no-files-found: ignore
           retention-days: 7
@@ -124,7 +225,32 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: wide-layout-shots
+          name: wide-layout-shots-${{ matrix.part }}
           path: ${{ runner.temp }}/wide-layout-shots
           if-no-files-found: ignore
           retention-days: 7
+
+  # Keeps the name `sanity`: it is the check people and agents wait for.
+  # A title or text edit is skipped under another name on purpose: a skipped
+  # check counts as a pass, so one named `sanity` would hide the real result.
+  # (GitHub shows a skipped job's name unevaluated, so there it reads as code.)
+  sanity:
+    name: ${{ (github.event.action != 'edited' || github.event.changes.base) && 'sanity' || 'title edit, nothing to check' }}
+    needs: [quick, verify]
+    if: ${{ !cancelled() && (github.event.action != 'edited' || github.event.changes.base) }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Every job passed
+        run: |
+          echo "quick: ${{ needs.quick.result }}, verify: ${{ needs.verify.result }}"
+          [ "${{ needs.quick.result }}" = success ] && [ "${{ needs.verify.result }}" = success ]
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: verify-receipt-*
+          path: ${{ runner.temp }}/receipts
+      - name: Every gate ran exactly once
+        run: node scripts/check-verify-receipts.mjs "${{ runner.temp }}/receipts" "${{ needs.verify.outputs.parts }}"
