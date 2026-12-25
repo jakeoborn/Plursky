@@ -509,7 +509,7 @@ function _mark(kind, id) {
   var last = Math.max(Date.parse(marks.saved[id]) || 0, Date.parse(marks.removed[id]) || 0);
   marks[kind][id] = _unstored[kind][id] = new Date(Math.max(Date.now(), last + 1)).toISOString();
   try {
-    localStorage.setItem(`plursky_${kind}_at_v1`, JSON.stringify(marks[kind]));
+    if (kind === "saved") localStorage.setItem("plursky_saved_at_v1", JSON.stringify(marks.saved));else localStorage.setItem("plursky_removed_at_v1", JSON.stringify(marks.removed));
     _unstored[kind] = {};
   } catch {}
 }
