@@ -97,6 +97,14 @@ function checkPage(entry, html, { verified }) {
   const names = [...new Set((DS[id]?.artists || []).map(a => a.name).filter(Boolean))];
   const text = visibleText(html);
 
+  // Each stage's sets run in the order of the night: a set before 08:00 comes
+  // after the evening's, dated the next day.
+  for (const [, list] of html.matchAll(/<ul class="sets">([\s\S]*?)<\/ul>/g)) {
+    const at = [...list.matchAll(/<time datetime="([^"]+)">/g)].map(m => m[1]);
+    const wrong = at.findIndex((t, i) => i && t < at[i - 1]);
+    if (wrong > 0) { out.push(`a stage lists ${at[wrong]} after ${at[wrong - 1]}`); break; }
+  }
+
   // "Checked on" (SPEC-206 C): derived here from the data, not from the
   // generator's helper. The stamp must be the newest recorded read of a source
   // the page links, so it can never be newer than a real check, and a page
