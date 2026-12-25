@@ -5646,7 +5646,8 @@ function MemoriesMapLens({ moments, onPinTap }) {
       const a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
       if (!stageId && a) stageId = a.stage;
       const stage = stageId ? STAGES.find(s => s.id === stageId) : null;
-      if (!stage) { unplaced++; continue; }
+      // A stage with no position on record cannot be drawn: it would land in the corner.
+      if (!stage || !Number.isFinite(stage.x) || !Number.isFinite(stage.y)) { unplaced++; continue; }
       if (!byStage.has(stageId)) byStage.set(stageId, []);
       byStage.get(stageId).push(m);
     }
@@ -5710,7 +5711,7 @@ function MemoriesMapLens({ moments, onPinTap }) {
       </div>
       {unplaced > 0 && (
         <div className="mono" style={{ fontSize: 8.5, letterSpacing: 1, color: "var(--muted)", fontWeight: 600, marginTop: 8, opacity: 0.8 }}>
-          +{unplaced} UNTAGGED MOMENT{unplaced === 1 ? "" : "S"} NOT ON THE MAP
+          +{unplaced} MOMENT{unplaced === 1 ? "" : "S"} NOT ON THE MAP
         </div>
       )}
     </div>
