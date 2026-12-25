@@ -186,6 +186,9 @@ jobs:
           retention-days: 7
 
   # Keeps the name `sanity`: it is the check people and agents wait for.
+  # A title or text edit is skipped under another name on purpose: a skipped
+  # check counts as a pass, so one named `sanity` would hide the real result.
+  # (GitHub shows a skipped job's name unevaluated, so there it reads as code.)
   sanity:
     name: ${{ (github.event.action != 'edited' || github.event.changes.base) && 'sanity' || 'title edit, nothing to check' }}
     needs: [quick, verify]
