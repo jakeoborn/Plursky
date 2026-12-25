@@ -285,17 +285,14 @@ async function audit() {
 
     await pageB.screenshot({ path: '/tmp/audit-11-user-b-after-join.png', fullPage: true });
 
-    // Verify B has the crew code stored.
+    // The link only asks. Join, then B has the crew code stored.
+    await pageB.getByRole('button', { name: 'JOIN CREW' }).click().catch(() => add('crew', 'error', 'User B saw no crew invitation'));
+    await pageB.waitForTimeout(3500);
     const bCode = await pageB.evaluate(() => localStorage.getItem('plursky_group_code'));
     if (bCode !== crewCode) {
-      add('crew', 'error', `User B did NOT pick up crew code from URL (got ${bCode}, expected ${crewCode})`);
+      add('crew', 'error', `User B did NOT join the crew from the link (got ${bCode}, expected ${crewCode})`);
     } else {
-      add('crew', 'info', 'User B picked up crew code from URL ✓');
-    }
-    // Verify autojoin flag was cleared (it should be consumed once on mount).
-    const autojoinLeftovers = await pageB.evaluate(() => localStorage.getItem('plursky_crew_autojoin'));
-    if (autojoinLeftovers) {
-      add('crew', 'warn', `User B's autojoin flag was NOT cleared after consume (=${autojoinLeftovers})`);
+      add('crew', 'info', 'User B joined the crew from the link ✓');
     }
     // Open the Me tab + expand Crew Mode and see if A's count went up to 2.
     const meTabB = pageB.locator('button').filter({ hasText: /^Me$/i }).first();
@@ -330,7 +327,7 @@ async function audit() {
     if (inCrewTextB >= 1) {
       add('crew', 'info', 'User B sees "2 IN CREW" — bidirectional presence ✓');
     } else {
-      add('crew', 'warn', 'User B did not show "2 IN CREW" (autojoin may have silently failed)');
+      add('crew', 'warn', 'User B did not show "2 IN CREW" (the join may have silently failed)');
     }
 
     await ctxB.close();

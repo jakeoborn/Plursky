@@ -33,7 +33,8 @@ function decl(src, name) {
 }
 const NAMES = ["MOMENT_REMOVED_KEY", "_MOMENT_TOMBSTONE_CAP", "_MOMENT_LOCAL_FIELDS", "_MOMENTS_SYNC_BUDGET",
   "_readMomentTombstones", "_mergeMomentTombstones", "sbMarkMomentsRemoved", "_dropRemovedMoments",
-  "_mergeCloudMoments", "_slimMomentsForSync", "sbPush"];
+  "_mergeCloudMoments", "_slimMomentsForSync", "_readCloudRow", "_openFestivalId", "_savedByFestival", "_readLocalSaved",
+  "_readMarks", "_localMarks", "_savedMarks", "_rowTime", "_fromOlderApp", "_freshList", "mergeCloudSaved", "_mergeFestival", "_mergeNotes", "sbPush"];
 
 function harness(sbSrc) {
   const store = new Map();
@@ -41,15 +42,19 @@ function harness(sbSrc) {
     getItem: k => (store.has(k) ? store.get(k) : null),
     setItem: (k, v) => store.set(k, String(v)),
     removeItem: k => store.delete(k),
+    key: i => [...store.keys()][i] ?? null,
+    get length() { return store.size; },
   };
   const fake = { row: null, upserts: [] };
   const _sb = {
     from: () => ({
-      select: () => ({ eq: () => ({ single: async () => ({ data: fake.row }) }) }),
+      select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: fake.row, error: null }) }) }),
       upsert: async r => { fake.upserts.push(JSON.parse(JSON.stringify(r))); fake.row = r; return {}; },
     }),
   };
-  const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map };
+  const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map,
+    // Merging before a push is test-cloud-backup.mjs's subject; here it has happened.
+    _cloudSetState: () => {}, _cloudPush: null, _unstored: { removed: {}, saved: {} }, _cloudSeen: null, _mergeCloudRow: () => false };
   vm.createContext(ctx);
   vm.runInContext(NAMES.map(n => decl(sbSrc, n)).join("\n"), ctx);
   return { ctx, store, fake };
@@ -100,7 +105,7 @@ async function suite(sbSrc, spSrc) {
     fake.row = { artist_ids: ["a1"], notes: {}, meta: { moment_removed: { other: "2026-11-01T00:00:00.000Z" } } };
     store.set("plursky_moments_v1", JSON.stringify({ 1: [{ id: "keep", parsedGps: { lat: 1 } }, { id: "other" }, { id: "mine" }] }));
     store.set("plursky_moment_removed_v1", JSON.stringify({ mine: "2026-12-01T00:00:00.000Z" }));
-    await ctx.sbPush(null, null);
+    await ctx.sbPush(null);
     const up = fake.upserts.at(-1) || {};
     const tomb = up.meta?.moment_removed || {};
     check(tomb.other && tomb.mine, "C. push carries the server's and the device's tombstones");

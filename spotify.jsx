@@ -79,8 +79,7 @@ function SpotifyScreen({ state, setState }) {
   const recs        = matched.length ? matched : fallback;
 
   const handleSaveAll = () => {
-    const newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
-    setState({ ...state, saved: newSaved });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...matched.map(a => a._realId || a.id)])] }));
     setSaveFlash(true);
     setTimeout(() => setSaveFlash(false), 2200);
   };
@@ -217,8 +216,7 @@ function SpotifyScreen({ state, setState }) {
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               {amMatched.length > 0 && (
                 <button onClick={() => {
-                  const newSaved = [...new Set([...state.saved, ...amMatched.map(a => a.id)])];
-                  setState({ ...state, saved: newSaved });
+                  setState(s => ({ ...s, saved: [...new Set([...s.saved, ...amMatched.map(a => a.id)])] }));
                 }} style={{
                   background: "var(--apple-music)", color: "var(--on-apple-music)", border: "none",
                   borderRadius: 999, padding: "10px 16px", cursor: "pointer",
@@ -9964,15 +9962,17 @@ async function _initRevenueCat() {
     const Purchases = _rcPlugin();
     await _withTimeout(Purchases.configure({ apiKey: RC_API_KEY }), 12000, "RevenueCat configure");
     _rcInitialized = true;
-    try { _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null; } catch {}
-    const { customerInfo } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
-    _syncEntitlements(customerInfo);
+    // First, so a purchase that finishes late unlocks Plus even when one of the
+    // reads below times out.
     // CustomerInfoUpdateListener = (customerInfo: CustomerInfo) => void — the
     // listener receives CustomerInfo DIRECTLY. Destructuring `.customerInfo`
     // off it gave undefined, and _syncEntitlements(undefined) calls
     // _setPlusSub(false) — so every push update REVOKED Plus instead of
     // syncing it. Also identical in v9 and v13.
     Purchases.addCustomerInfoUpdateListener((info) => _syncEntitlements(info));
+    try { _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null; } catch {}
+    const { customerInfo } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
+    _syncEntitlements(customerInfo);
     if (typeof DEV !== "undefined") console.log("[plursky-iap] RevenueCat initialized");
   } catch (e) { console.warn("[plursky-iap] init failed:", _iapMsg(e)); }
 }
