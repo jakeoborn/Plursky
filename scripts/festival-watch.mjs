@@ -85,6 +85,35 @@ async function get(url) {
     return { status: r.status, url: r.url, html };
   } catch (e) { return { status: 0, url, html: "", error: String(e.message || e).slice(0, 120) }; }
 }
+// ---------- render: pages that build their lineup in the browser ----------
+// Some official pages (Primavera Sound, Sziget, Lollapalooza Argentina/India,
+// Kappa...) send an empty shell and fill the lineup in with JavaScript, so a
+// plain read finds no names. When a plain read finds fewer than RENDER_BELOW
+// known artists, the page is opened once in headless Chromium (Playwright)
+// and the rendered page is read instead, if it shows more names. Without
+// Playwright installed (a laptop, the self-test) the plain read stands.
+const RENDER_BELOW = 3;
+let browserP = null;
+async function browser() {
+  if (browserP === null) browserP = import(process.env.WATCH_PLAYWRIGHT || "playwright").then(m => {
+    // GitHub's runner image carries Google Chrome; Playwright's own browser download does not support every runner OS.
+    const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
+    return m.chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  }).catch(e => { console.log(`No browser for rendering: ${String(e.message || e).split("\n")[0].slice(0, 160)}`); return false; });
+  return browserP;
+}
+export async function closeBrowser() { const b = await browserP; if (b) await b.close(); }
+async function rendered(url) {
+  const b = await browser();
+  if (!b) return null;
+  const page = await b.newPage({ userAgent: UA });
+  try {
+    await page.goto(url, { waitUntil: "networkidle", timeout: 25000 }).catch(() => {});
+    await page.waitForTimeout(2000);
+    return await page.content();
+  } catch { return null; } finally { await page.close().catch(() => {}); }
+}
+
 // Hosts run in parallel, pages on one host in order.
 async function byHost(jobs, fn) {
   const groups = new Map();
@@ -148,6 +177,7 @@ async function discover(eds, index) {
 }
 
 // ---------- one watch run ----------
+export function comparable(prev, cur) { return prev?.hits && !!prev.rendered === !!cur.rendered ? prev : null; }
 async function run(eds, index, state, nowMs, all) {
   const sources = JSON.parse(readFileSync(SOURCES, "utf8")).editions || {};
   const years = [...new Set(eds.flatMap(e => [e.year - 1, e.year]))];
@@ -160,6 +190,13 @@ async function run(eds, index, state, nowMs, all) {
     for (const url of new Set([...(s.lineup || []), ...(s.setTimes || [])])) jobs.push({ ed, url });
   }
   const reads = await byHost(jobs, async j => ({ ...j, r: await get(j.url) }));
+  // Thin plain reads are rendered, four at a time.
+  const thin = reads.filter(x => x.r.status === 200 && pageSignal(x.r.html, index, years).hits.length < RENDER_BELOW);
+  for (let i = 0; i < thin.length; i += 4)
+    await Promise.all(thin.slice(i, i + 4).map(async x => { x.r.renderedHtml = await rendered(x.r.url || x.url); }));
+  await closeBrowser();
+  if (thin.length) console.log(`Rendered ${thin.length} thin page(s)${(await browserP) ? "" : " (no browser: plain reads kept)"}:\n` + thin.map(x =>
+    `  ${x.ed.id} ${x.url}: plain ${pageSignal(x.r.html, index, years).hits.length}, rendered ${x.r.renderedHtml ? pageSignal(x.r.renderedHtml, index, years).hits.length + ` (${x.r.renderedHtml.length} bytes)` : "failed"}`).join("\n"));
   const events = [], checked = new Set();
   state.editions ||= {}; state.pages ||= {};
   for (const { ed, url, r } of reads) {
@@ -170,10 +207,16 @@ async function run(eds, index, state, nowMs, all) {
       state.pages[key] = { ...(prev || {}), lastStatus: r.status || r.error, failedAt: new Date(nowMs).toISOString(), fails: (prev?.fails || 0) + 1 };
       continue;
     }
-    const cur = pageSignal(r.html, index, years);
+    let cur = pageSignal(r.html, index, years);
+    if (r.renderedHtml) {
+      const r2 = pageSignal(r.renderedHtml, index, years);
+      if (r2.hits.length > cur.hits.length) { cur = { ...r2, rendered: true }; r.html = r.renderedHtml; }
+    }
     // A failed read in between does not count as the "before": compare with the last good read.
     // compareSignals sets its names aside if older reading rules made it.
-    const before = prev?.hits ? prev : null;
+    // The first rendered read of a page that was read plain before is a first read
+    // ("already there"), not an announcement: the names were there, unseen.
+    const before = comparable(prev, cur);
     for (const e of compareSignals(ed, url, before, cur)) events.push({ edition: ed.id, name: ed.name, ...e });
     if (/data-timestamp-start=/.test(r.html) && !ed.timed) {
       const { parseDay } = await import("./fetch-insomniac-settimes.mjs");
@@ -705,6 +748,12 @@ async function selfTest() {
   ok("isDue: never checked is due; checked 30 min ago at 2 h is not", isDue(ed([], 0, 100), null, now) && !isDue(ed([], 0, 100), now - 18e5, now));
   const rep = renderReport({ events: [...ann, ...ly].map(e => ({ edition: "x-2027", name: "X", ...e })), checked: ["x-2027"], reads: 2, failed: [] }, "2027-01-01T00:00Z");
   ok("the report alerts only on news, not on what was already there or info", rep.alerts.length === 1 && rep.already.length === 0 && /Lineup announced/.test(rep.md) && /last edition's lineup/.test(rep.md));
+  {
+    const plain = { hits: [] }, plain2 = { hits: ["A"] }, shown = { hits: ["A", "B"], rendered: true }, shown2 = { hits: ["A", "B", "C"], rendered: true };
+    ok("render: the first rendered read of a page read plain before is a first read, not news", comparable(plain, shown) === null);
+    ok("render: plain after plain and rendered after rendered compare as before", comparable(plain, plain2) === plain && comparable(shown, shown2) === shown);
+    ok("render: a rendered page that falls back to a plain read is a first read again", comparable(shown, plain2) === null);
+  }
   console.log(`festival-watch self-test: ${pass}/${pass + fail} (thresholds: announce ${T.announceMin}, added ${T.addedMin}, timetable ${T.timesOn})`);
   process.exit(fail ? 1 : 0);
 }
