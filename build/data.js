@@ -696,6 +696,34 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "edc-thailand-2027",
+    officialEvent: {
+      website: "https://thailand.edc.com/en/",
+      observedAt: "2026-12-24"
+    },
+    name: "EDC Thailand 2027",
+    shortName: "EDC Thailand",
+    brand: "EDC",
+    tagline: "Under the Electric Sky in Phuket",
+    location: "Rhythm Park · Phuket, Thailand",
+    locationShort: "Rhythm Park",
+    dates: "Dec 17–19, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://thailand.edc.com/en/",
+        observedAt: "2026-12-24"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#2dd4bf",
+  emoji: "🏝️",
+  region: "Asia"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",

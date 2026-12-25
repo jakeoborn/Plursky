@@ -9,13 +9,13 @@
 //   · skipping is remembered: no ask on reload, none on a crew join
 //   · a name already set means no ask at all
 //   · a first crew join asks when the ask is still due
-//   · Apple sign-in (native path, stubbed plugin + stubbed Supabase) keeps a
+//   · Apple sign-in (native path, stubbed plugin and sign-in server) keeps a
 //     typed name and fills Apple's first name only when no name is set; the
 //     account row says "name stays yours" when they differ
 //   · a Spotify profile without a display name never shows its raw id
 //   · the existing name edit on Me (Add your name) still writes the name
-// Supabase is stubbed at the function boundary and every outside request is
-// refused: nothing here reaches the network.
+// The rest of Supabase is stubbed at the function boundary and every outside
+// request is answered here or refused: nothing reaches the network.
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
@@ -116,19 +116,27 @@ try {
     check(sent.collage[0]?.[0] === 'Makayla', `crew recap (Share our weekend) names Makayla (got ${JSON.stringify(sent.collage[0])})`);
     check(sent.showdown[0] === 'Makayla', `crew recap (Showdown) names Makayla (got ${JSON.stringify(sent.showdown[0])})`);
 
-    // Apple sign-in, native path, both stubbed: a typed name stays.
-    const claim = await page.evaluate(async () => {
-      window.Capacitor = { isNativePlatform: () => true, Plugins: { SignInWithApple: { authorize: async () => ({ response: { identityToken: 'stub', givenName: 'Avery', familyName: 'Stone' } }) } } };
-      _sb.auth.signInWithIdToken = async () => ({ data: {}, error: null });
-      _sb.auth.updateUser = async () => ({ data: {}, error: null });
-      const kept = await sbSignInWithApple();
-      const afterKept = localStorage.getItem('plursky_display_name');
-      const stays = plurskyNameStaysYours('Avery Stone');
-      const same = plurskyNameStaysYours('Makayla Stone');
-      localStorage.removeItem('plursky_display_name');
-      const filled = await sbSignInWithApple();
-      return { kept: kept.error, afterKept, stays, same, filled: filled.error, afterFilled: localStorage.getItem('plursky_display_name') };
+    // Apple sign-in, native path: a stubbed plugin and sign-in server, and the
+    // real Supabase client between them, so the name takes its real route. Apple
+    // gives a name; it is used once that Apple account is signed in here.
+    let account = 'apple-1';
+    await ctx.route(/\/auth\/v1\//, r => {
+      const user = { id: '00000000-0000-4000-8000-000000000001', aud: 'authenticated', email: 'a@example.com', app_metadata: { provider: 'apple' }, user_metadata: { sub: account }, identities: [{ id: account, identity_data: { sub: account } }] };
+      return r.fulfill({ headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' }, json: /\/token/.test(r.request().url()) ? { access_token: 'e30.e30.e30', token_type: 'bearer', expires_in: 3600, refresh_token: 'r', user } : user });
     });
+    const apple = () => page.evaluate(async () => {
+      window.Capacitor = { isNativePlatform: () => true, Plugins: { SignInWithApple: { authorize: async () => ({ response: { user: 'apple-1', identityToken: 'stub', givenName: 'Avery', familyName: 'Stone' } }) } } };
+      const { error } = await sbSignInWithApple(); return error;
+    });
+    const localName = () => page.evaluate(() => localStorage.getItem('plursky_display_name'));
+    const claim = { kept: await apple(), afterKept: await localName() };
+    Object.assign(claim, await page.evaluate(() => ({ stays: plurskyNameStaysYours('Avery Stone'), same: plurskyNameStaysYours('Makayla Stone') })));
+    await page.waitForFunction(() => !localStorage.getItem('plursky_apple_pending_v1')); // the first sign-in is finished
+    await page.waitForTimeout(100);
+    await page.evaluate(() => localStorage.removeItem('plursky_display_name'));
+    account = 'someone-else'; await apple(); await page.waitForTimeout(300);
+    check(await localName() === null, `a name from another Apple account is not used (got ${JSON.stringify(await localName())})`);
+    account = 'apple-1'; claim.filled = await apple(); await page.waitForTimeout(300); claim.afterFilled = await localName();
     check(claim.kept === null && claim.afterKept === 'Makayla', `Apple sign-in keeps the local name (got ${JSON.stringify(claim.afterKept)}, error ${JSON.stringify(claim.kept)})`);
     check(claim.stays === true && claim.same === false, `"name stays yours" shows only when the names differ (differ=${claim.stays}, same=${claim.same})`);
     check(claim.filled === null && claim.afterFilled === 'Avery', `with no local name, Apple's first name fills it (got ${JSON.stringify(claim.afterFilled)})`);

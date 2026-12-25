@@ -194,12 +194,17 @@ export function notPortrait(page) {
   if (d && (NOT_PORTRAIT_DESC.test(d) || terminalLabel(d, 5))) return { reason: 'commons-not-a-portrait', detail: d.slice(0, 80), heuristic: true };
   return null;
 }
+// Nobody on Commons has checked the uploader's licence claim yet. Most hold (Dec
+// 2026: 20 of 23, read off each source video), so it stops a new pick but only
+// asks for a look at a photo already in use: open the source, read its licence.
+const UNREVIEWED = /^Category:(License review needed|YouTube review needed|Flickr (images|review) needed)$/i;
 export function commonsFlag(page) {
   if (!page) return null;
   if (page.missing !== undefined) return { reason: 'commons-file-missing', detail: page.title || '' };
   for (const t of page.templates || []) for (const [re, reason] of FLAG_TEMPLATES) if (re.test(t.title)) return { reason, detail: t.title };
   for (const c of page.categories || []) for (const [re, reason] of FLAG_CATEGORIES) if (re.test(c.title)) return { reason, detail: c.title };
-  return notPortrait(page);
+  const odd = notPortrait(page), unreviewed = (page.categories || []).find(c => UNREVIEWED.test(c.title));
+  return odd || (unreviewed ? { reason: 'commons-licence-unreviewed', detail: unreviewed.title, heuristic: true } : null);
 }
 // What --recheck may do with an existing row's flag. Commons' own status (a
 // deletion request, a missing file or permission, its own Logos category) is a

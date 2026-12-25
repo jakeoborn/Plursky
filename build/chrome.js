@@ -2068,7 +2068,7 @@ function setTrackIngestDrain(r) {
 var _setTrackDraining = null;
 function setTrackDrainNative() {
   var P = _setTrackNative();
-  if (!P) return Promise.resolve(0);
+  if (!P || window.sbPageLeaving?.()) return Promise.resolve(0);
   if (_setTrackDraining) return _setTrackDraining;
   _setTrackDraining = P.drain().then(r => setTrackIngestDrain(r)).catch(() => 0).finally(() => {
     _setTrackDraining = null;

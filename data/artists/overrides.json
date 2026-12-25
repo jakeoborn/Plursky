@@ -699,8 +699,8 @@
      ]
     }
    ],
-   "why": "The parenthetical names the people behind the billed name: the billed name is a project with them as parents, and it never counts as either person billed alone.",
-   "source": "https://decadencearizona.com/lineup"
+   "why": "The parenthetical names the people behind the billed name: the billed name is a project with them as parents, and it never counts as either person billed alone. The organizer's lineup page prints the names; its schedule bills the same set as Wankdat.",
+   "source": "https://decadencearizona.com/schedule"
   },
   {
    "printed": "Leveltronics (Subtronics B2B Level Up)",
@@ -11433,6 +11433,10 @@
   {
    "printed": "Zaturno feat. MC Piri",
    "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "DIEGO (US)",
+   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere, so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
   }
  ],
  "hold": [
@@ -11447,6 +11451,18 @@
    "printed": "stellar",
    "why": "The registry's Stellar is billed once, at Das Energi 2026. A common name with no first-party link between the two; kept apart until a source shows it is the same act.",
    "source": "https://jackpotfestlv.com/lineup/"
+  },
+  {
+   "id": "decadence-arizona-2026:daz-migz",
+   "printed": "MIGZ",
+   "why": "The registry's Migz is the act billed at Shambhala 2023 and 2026. Nothing first-party ties the Decadence Arizona 2026 act to it, so the billing joins neither until a source does.",
+   "source": "https://decadencearizona.com/schedule"
+  },
+  {
+   "id": "decadence-arizona-2026:daz-brayden-terzo",
+   "printed": "Braydon Terzo",
+   "why": "The registry's Braydon Terzo is billed once, at Nocturnal Wonderland 2026. No first-party link between the two; kept apart until a source shows it is the same act.",
+   "source": "https://decadencearizona.com/schedule"
   }
  ]
 }

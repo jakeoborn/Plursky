@@ -1683,7 +1683,7 @@ function setTrackIngestDrain(r) {
 let _setTrackDraining = null;
 function setTrackDrainNative() {
   const P = _setTrackNative();
-  if (!P) return Promise.resolve(0);
+  if (!P || window.sbPageLeaving?.()) return Promise.resolve(0); // reading empties it, and this page can no longer store it
   if (_setTrackDraining) return _setTrackDraining;
   _setTrackDraining = P.drain()
     .then(r => setTrackIngestDrain(r))

@@ -156,6 +156,13 @@ eq(recheckAction(commonsFlag(pg('Plain name.jpg', [], ['Logos of musical groups'
 eq(recheckAction(commonsFlag(pg('Binary Finary Logo 2013-11-13 09-10.png'))), 'review', 'recheck only reviews a file-name match');
 eq(recheckAction(commonsFlag(pg('TopRadio.png', [], [], { description: 'App icon from TopRadio' }))), 'review', 'recheck only reviews a caption match');
 eq(recheckAction(null), 'keep', 'recheck keeps a clean row');
+// An unchecked licence claim: no new pick, and a look, not a removal, for a photo in use.
+for (const c of ['License review needed', 'YouTube review needed']) {
+  const page = pg('Still.png', [], [c]);
+  eq(commonsFlag(page)?.reason, 'commons-licence-unreviewed', `refused: ${c}`);
+  eq(recheckAction(commonsFlag(page)), 'review', `recheck asks for a look: ${c}`);
+}
+eq(recheckAction(commonsFlag(pg('Still.png', [], ['License review needed', 'Logos of musical groups']))), 'drop', 'an unchecked licence does not hide a logo');
 // Mixed signals: Commons' own Logos category wins over either heuristic, so the
 // row drops (the exact case Instinct ran live, and the live Binary Finary page).
 for (const page of [
