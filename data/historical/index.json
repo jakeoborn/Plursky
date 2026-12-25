@@ -8125,10 +8125,10 @@
    "name": "Decadence Arizona 2016",
    "year": 2016,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Dancing Astronaut",
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
     "scope": "full"
    },
    "days": [
@@ -8144,14 +8144,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 29,
-    "sets": 0
+    "stages": 3,
+    "artists": 42,
+    "sets": 42
    },
    "top": [
-    "Zedd",
-    "Disclosure",
-    "DJ Snake"
+    "ZEDD",
+    "DJ Snake",
+    "Green Velvet"
    ]
   },
   {
@@ -8480,10 +8480,10 @@
    "name": "Decadence Colorado 2017",
    "year": 2017,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
     "scope": "full"
    },
    "days": [
@@ -8499,14 +8499,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 2,
+    "artists": 30,
+    "sets": 30
    },
    "top": [
+    "Armin van Buuren",
     "Zedd",
-    "Bassnectar",
-    "Porter Robinson"
+    "W&W"
    ]
   },
   {
@@ -21796,7 +21796,12 @@
    "name": "Nocturnal Wonderland 2016",
    "year": 2016,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -21815,14 +21820,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 140,
-    "sets": 0
+    "stages": 7,
+    "artists": 151,
+    "sets": 163,
+    "billedOnly": 4
    },
    "top": [
+    "Oliver Heldens",
     "Above & Beyond",
-    "Deorro",
-    "Bassnectar"
+    "Coone"
    ]
   },
   {

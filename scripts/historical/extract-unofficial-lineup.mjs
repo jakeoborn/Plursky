@@ -466,7 +466,9 @@ export function extract(id) {
       else if (l.method === "official_lineup_html" && /^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(l.archivedUrl || "") && l.official) {
         const site = hostOf(l.official).replace(/^www\./, ""), at = String(l.chosen || "");
         lineup = { source: { kind: "festival_site", site, url: l.archivedUrl, title: l.title || site, publisher: site, archivedAt: `${at.slice(0, 4)}-${at.slice(4, 6)}-${at.slice(6, 8)}`, fetchedVia: "wayback", scope: "full", sha256: l.sha256 },
-          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [] };
+          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [],
+          // A row the lineup's own extraction dropped (an unnamed contest slot) stays dropped.
+          dropped: (l.dropped || []).map(d => ({ billing: d.billing, day: d.day, category: d.category })) };
       } else throw new Error(`${id}: ${snap} is not a lineup ledger`);
     }
     else if (existsSync(prior)) lineup = JSON.parse(readFileSync(prior, "utf8")).billedWithoutTime?.lineup || null;
@@ -516,6 +518,8 @@ export function extract(id) {
     for (const r of lineRows) {
       if (isTimed(r.artist) || seenAct.has(`${fold(r.artist)}|${r.day}`)) continue;
       if (exBillings.has(r.artist)) { notPlaced.push({ billing: r.artist, why: "the registry excludes it" }); continue; }
+      const lineupDropped = (lineup.dropped || []).find(d => d.billing === r.artist && String(d.day ?? "") === String(r.day ?? ""));
+      if (lineupDropped) { notPlaced.push({ billing: r.artist, why: `not an act (${lineupDropped.category}, dropped from the lineup too)` }); continue; }
       // A lineup row the edition's drop rules never keep as an act (an
       // unnamed slot, an opening ceremony) is not a billed act either.
       const notAct = setDropReason(id, { day: +r.day || 0, stage: r.stage || "", start: "", artist: r.artist });

@@ -43,7 +43,7 @@ export const KINDS = {
   // The festival's own printed set times (the day-by-day schedule graphic it
   // released), as a news post republished the picture, read by eye twice
   // (set times only; see SCHEDULE_GRAPHIC below).
-  schedule_graphic: { label: site => `the festival's printed set times, as posted on ${site}`, short: site => `${site} (printed set times)` },
+  schedule_graphic: { label: site => `the festival's printed set times, as posted on ${site}`, short: site => site },
 };
 // Kinds a set-time source may be: never a poster, Wikipedia or a social post.
 // A lineup poster names acts; a schedule graphic prints each set's stage and
