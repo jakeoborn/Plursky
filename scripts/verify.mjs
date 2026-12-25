@@ -3547,6 +3547,17 @@ for (const [label, file] of [
   }
 }
 
+// ── /crossed/ and /film/ ───────────────────────────────────────────────────
+// Two people's festival sets compared on their own phones, and a career film
+// for any artist. Every number is worked out twice, by two programs.
+{
+  console.log("▸ Cross paths + career films — matching, links, pages, every film's numbers");
+  for (const [bin, args] of [[process.execPath, ["scripts/test-crossed.mjs"]], ["python3", ["scripts/test-career-films.py"]], [process.execPath, ["scripts/test-film-page.mjs"]]]) {
+    try { process.stdout.write(execFileSync(bin, args, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] })); }
+    catch (e) { const detail = gateDetail(e); fail(`${args[0]} failed${detail ? ` — ${detail}` : ""}`); }
+  }
+}
+
 // ── III Points 2026: each act's day is the official day graphic's ─────────
 // The lineup-by-day graphic is transcribed in docs/qa/reports/iii-points-2026-
 // day-split/graphic.tsv; the list page is the lineup. Both directions of the

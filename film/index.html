@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Festival career films · Plursky</title>
+<meta name="description" content="Twenty seconds: every festival year of an artist's career, under the sky of the hour they played.">
+<link rel="canonical" href="https://plursky.com/film/">
+<meta property="og:title" content="Festival career films"><meta property="og:description" content="Twenty seconds: an artist's festival career, under the sky of the hour they played.">
+<link rel="icon" type="image/png" href="/apple-touch-icon.png"><meta name="theme-color" content="#0E1536"><meta name="color-scheme" content="dark">
+<style>
+  @font-face { font-family:Sora; font-weight:400 600; font-display:swap; src:url(../fonts/sora-latin.woff2) format("woff2"); }
+  @font-face { font-family:Sora; font-weight:400 600; font-display:swap; src:url(../fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20AB; }
+  :root { color-scheme:dark; --paper:#0B1026; --paper-2:#161C3A; --ink:#F7F6EE; --text-2:#BFC5DA; --line:rgba(247,246,238,.2); --signal:#FFC545; --on-signal:#1C1405; }
+  * { box-sizing:border-box; } body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.5 Sora,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  main { max-width:940px; margin:0 auto; padding:max(16px,env(safe-area-inset-top)) 18px 60px; display:grid; gap:18px; }
+  .wm { min-height:44px; display:inline-flex; align-items:center; color:var(--ink); font-weight:600; font-size:14px; letter-spacing:.14em; text-decoration:none; }
+  h1 { font-size:clamp(34px,9vw,56px); line-height:1.02; letter-spacing:-.035em; margin:0; font-weight:600; text-wrap:balance; } p { margin:0; color:var(--text-2); }
+  canvas { display:block; height:min(74vh,150vw); aspect-ratio:9/16; max-width:100%; border-radius:12px; margin:0 auto; background:#0E1536; }
+  input { width:100%; min-height:54px; border-radius:8px; border:1px solid var(--line); background:var(--paper-2); color:var(--ink); font:500 17px Sora,system-ui,sans-serif; padding:12px 14px; }
+  button { font:600 16px/1.2 Sora,system-ui,sans-serif; color:var(--ink); background:transparent; border:1px solid var(--line); border-radius:8px; min-height:52px; padding:12px 16px; cursor:pointer; } button:disabled { opacity:.5; } :focus-visible { outline:2px solid var(--signal); outline-offset:3px; }
+  .primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); width:100%; } .two { display:grid; grid-template-columns:1fr 1fr; gap:10px; } .side { display:grid; gap:12px; align-content:start; }
+  #hits { display:grid; } #hits button { border:0; border-bottom:1px solid var(--line); border-radius:0; text-align:left; font-weight:500; }
+  @media (min-width:760px) { main { grid-template-columns:auto 1fr; column-gap:44px; } .wm { grid-column:1/-1; } }
+</style>
+<script src="../analytics.js" defer></script>
+</head>
+<body><main>
+<a class="wm" href="https://plursky.com/">PLURSKY</a>
+<canvas id="cv" width="540" height="960" role="img" aria-label="Career film"></canvas>
+<div class="side"><h1 id="h">Any artist. Twenty seconds.</h1><p id="sub">The sky is the hour they really played.</p>
+<label for="q" style="position:absolute;clip-path:inset(50%)">Search an artist</label><input id="q" type="search" placeholder="Search 29,000 artists" autocomplete="off"><div id="hits"></div>
+<button class="primary" id="save" disabled>Save the film</button><div class="two"><button id="snd" disabled>Play with sound</button><button id="img" disabled>Save the picture</button></div><button id="link" disabled>Copy the link</button></div>
+</main>
+<script src="film.js"></script>
+<script>
+(function () {
+  "use strict"; var F = window.PlurskyFilm, $ = function (i) { return document.getElementById(i); }, cv = $("cv"), c = cv.getContext("2d"), d = null, t0 = 0, raf = 0, names = null, ax = null, src = null, asOf = new Date().toISOString().slice(0, 10), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  var shard = function (s) { var h = 2166136261; for (var i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return ((h >>> 0) & 255).toString(16).padStart(2, "0"); };
+  var slug = function (s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }, fold = function (s) { return s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(); };
+  var get = function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }, whole = null;
+  var all = function () { return whole || (whole = get("../data/artists/careers.json")); };   // a site without the cut-down files
+  function loop() { cancelAnimationFrame(raf); if (!d) return; if (calm && !src) return F.still(c, d); t0 = performance.now(); (function tick() { var t = (performance.now() - t0) / 1000; F.draw(c, Math.min(t, F.DUR - 0.01), d); if (t < F.DUR + 2) raf = requestAnimationFrame(tick); else loop(); })(); }
+  async function open(key) {
+    var x; try { x = await get("d/" + shard(key) + ".json").catch(all); } catch (e) { $("sub").textContent = "That didn't load. Check your connection and try again."; return; }
+    var a = x.artists[key]; d = a && F.facts(key, a.n, a.b, x.festivals, asOf); if (!d) { $("sub").textContent = a ? a.n + " has no festival set played yet." : "We don't have that artist yet."; return; }
+    try { await document.fonts.load("600 40px Sora"); } catch (e) {} stop(); $("h").textContent = d.name; document.title = d.name + ", the festival film · Plursky"; $("sub").textContent = d.sets + (d.sets === 1 ? " set" : " sets") + " at " + d.fests + (d.fests === 1 ? " festival" : " festivals") + " in Plursky's archive."; $("hits").innerHTML = ""; $("q").value = "";
+    ["save", "snd", "img", "link"].forEach(function (i) { $(i).disabled = false; }); $("save").textContent = "Save the film"; history.replaceState(null, "", "?a=" + encodeURIComponent(key)); loop(); try { window.plurskyTrack && window.plurskyTrack("festival_opened", { source: "career-film" }); } catch (e) {}
+  }
+  function stop() { if (src) { try { src.stop(); } catch (e) {} src = null; } $("snd").textContent = "Play with sound"; }
+  function out(b, n) { var f = new File([b], n, { type: b.type }); if (navigator.canShare && navigator.canShare({ files: [f] }) && /iphone|ipad|android/i.test(navigator.userAgent)) return navigator.share({ files: [f] }).catch(function () {}); var l = document.createElement("a"); l.href = URL.createObjectURL(b); l.download = n; l.click(); }
+  $("snd").onclick = async function () { if (src) return stop(), loop(); ax = ax || new (window.AudioContext || window.webkitAudioContext)(); await ax.resume(); var p = F.sound(d, ax.sampleRate), b = ax.createBuffer(1, p.length, ax.sampleRate); b.copyToChannel(p, 0); src = ax.createBufferSource(); src.buffer = b; src.connect(ax.destination); src.onended = stop; src.start(); $("snd").textContent = "Stop"; loop(); };
+  var made = null; $("save").onclick = async function () { var b = this, k = d.key; if (made && made.key === k) return out(made.blob, k + (made.blob.type === "video/mp4" ? ".mp4" : ".webm")); stop(); b.disabled = true; var v = null; try { v = await F.record(d, function (p) { b.textContent = "Making the film, " + Math.round(p * 100) + "%"; }); } catch (e) {} b.disabled = false; if (!v) { b.textContent = "This phone can't record. Save the picture."; return; } made = { key: k, blob: v }; b.textContent = "Share the film"; if (!/iphone|ipad|android/i.test(navigator.userAgent)) out(v, k + (v.type === "video/mp4" ? ".mp4" : ".webm")); };
+  $("img").onclick = function () { var x = document.createElement("canvas"); x.width = 1080; x.height = 1920; F.still(x.getContext("2d"), d); x.toBlob(function (b) { out(b, d.key + ".png"); }); };
+  $("link").onclick = async function () { var b = this; try { await navigator.clipboard.writeText(location.href); b.textContent = "Copied"; } catch (e) { window.prompt("Copy this link", location.href); } setTimeout(function () { b.textContent = "Copy the link"; }, 1500); };
+  $("q").oninput = async function () { var w = fold(this.value.trim()); if (w.length < 2) { $("hits").innerHTML = ""; return; } if (!names) names = get("d/names.json").catch(function () { return all().then(function (x) { return Object.keys(x.artists).map(function (k) { return [x.artists[k].n, k]; }); }); }).then(function (a) { return a.map(function (n) { return typeof n === "string" ? { n: n, k: slug(n), f: fold(n) } : { n: n[0], k: n[1], f: fold(n[0]) }; }); }); var L = await names; if (fold($("q").value.trim()) !== w) return; var a = L.filter(function (x) { return x.f.indexOf(w) === 0; }), b = L.filter(function (x) { return x.f.indexOf(w) > 0; }); $("hits").innerHTML = ""; a.concat(b).slice(0, 6).forEach(function (x) { var e = document.createElement("button"); e.textContent = x.n; e.onclick = function () { open(x.k); }; $("hits").appendChild(e); }); };
+  open(new URLSearchParams(location.search).get("a") || "john-summit");
+})();
+</script></body></html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Did we cross paths? · Plursky</title>
+<meta name="description" content="Before you met, you may have stood in the same crowd. Two people, every festival set since 2010, one answer.">
+<link rel="canonical" href="https://plursky.com/crossed/">
+<meta property="og:title" content="Did we cross paths?">
+<meta property="og:description" content="Before you met, you may have stood in the same crowd. Find the set you both saw.">
+<meta property="og:image" content="https://plursky.com/crossed/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#151C1D">
+<meta name="color-scheme" content="dark">
+<style>
+  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(../fonts/sora-latin.woff2) format("woff2"); }
+  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(../fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+1E00-1E9F,U+2020,U+20A0-20AB; }
+  :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --line:rgba(242,243,235,.16); --line-2:rgba(242,243,235,.3); --signal:#88D7C8; --on-signal:#152624; --flare:#FFC545; --coral:#FF6B4A; }
+  * { box-sizing:border-box; }
+  html { background:var(--paper); -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.5 Sora,-apple-system,BlinkMacSystemFont,system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+  :focus-visible { outline:2px solid var(--signal); outline-offset:3px; }
+  main { max-width:560px; margin:0 auto; padding:max(18px,env(safe-area-inset-top)) 18px 150px; }
+  .wm { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); font-weight:600; font-size:14px; letter-spacing:.14em; text-decoration:none; }
+  h1 { font-size:clamp(42px,13.4vw,68px); line-height:.98; letter-spacing:-.045em; font-weight:600; margin:14px 0 16px; text-wrap:balance; }
+  h2 { font-size:clamp(27px,7.6vw,36px); line-height:1.08; letter-spacing:-.03em; font-weight:600; margin:14px 0 10px; text-wrap:balance; }
+  p { margin:0 0 14px; } .dim { color:var(--text-2); } .small { font-size:14px; }
+  button, .btn { font:600 16px/1.2 inherit; font-family:inherit; color:var(--ink); background:transparent; border:1px solid var(--line-2); border-radius:6px; min-height:54px; padding:12px 18px; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; text-align:center; }
+  .btn.full, button.full { width:100%; margin-top:12px; }
+  .primary { background:var(--signal) !important; border-color:var(--signal) !important; color:var(--on-signal) !important; }
+  button:disabled { opacity:.45; cursor:default; }
+  input[type=text], input[type=search] { width:100%; font:500 17px/1.2 Sora,system-ui,sans-serif; color:var(--ink); background:var(--paper-2); border:1px solid var(--line-2); border-radius:6px; min-height:54px; padding:12px 14px; }
+  .list { list-style:none; margin:14px 0 0; padding:0; border-top:1px solid var(--line); }
+  .list li { border-bottom:1px solid var(--line); }
+  .row { width:100%; border:0; border-radius:0; padding:12px 2px; min-height:60px; justify-content:space-between; text-align:left; gap:12px; font-weight:500; }
+  .row b { display:block; font-weight:600; } .row small { color:var(--text-2); font-size:13.5px; font-weight:400; }
+  .tick { flex:none; width:28px; height:28px; border-radius:50%; border:2px solid var(--line-2); display:grid; place-items:center; }
+  .row[aria-pressed=true] .tick, .row[aria-checked=true] .tick { background:var(--signal); border-color:var(--signal); }
+  .tick::after { content:""; width:11px; height:6px; border:solid transparent; border-width:0 0 2.5px 2.5px; transform:rotate(-45deg) translate(1px,-1px); }
+  .row[aria-pressed=true] .tick::after, .row[aria-checked=true] .tick::after { border-color:var(--on-signal); }
+  .row .t { flex:none; width:78px; color:var(--flare); font-variant-numeric:tabular-nums; font-size:14px; font-weight:600; }
+  .row .g { flex:1; min-width:0; overflow-wrap:anywhere; }
+  .tabs { display:flex; gap:8px; overflow-x:auto; margin:14px -18px 0; padding:2px 18px 6px; scrollbar-width:none; } .tabs::-webkit-scrollbar { display:none; }
+  .tabs button { flex:none; min-height:44px; padding:8px 14px; font-size:14px; border-radius:22px; } .tabs button[aria-selected=true] { background:var(--ink); color:var(--paper); border-color:var(--ink); }
+  .bar { position:fixed; left:0; right:0; bottom:0; background:linear-gradient(transparent,var(--paper) 26%); padding:34px 18px max(16px,env(safe-area-inset-bottom)); z-index:5; }
+  .bar > div { max-width:524px; margin:0 auto; } .bar button { width:100%; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; } .chips button { min-height:44px; padding:8px 12px; font-size:14px; font-weight:500; background:var(--paper-2); }
+  canvas.film { display:block; width:100%; max-width:min(100%,46vh); aspect-ratio:9/16; margin:0 auto; border-radius:10px; background:#0c1213; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px; } .two button { padding:12px 8px; }
+  .hero { display:block; width:100%; aspect-ratio:1/.8; margin:6px 0 4px; border-radius:10px; }
+  .note { border-left:3px solid var(--flare); padding:2px 0 2px 12px; margin:16px 0; }
+  details { margin-top:16px; } summary { cursor:pointer; min-height:44px; display:flex; align-items:center; color:var(--text-2); text-decoration:underline; text-underline-offset:3px; }
+  .top { display:flex; justify-content:space-between; align-items:center; }
+  .back { border:0; padding:0 0 0 16px; min-height:44px; color:var(--text-2); font-weight:500; font-size:15px; }
+  .prog { height:4px; background:var(--paper-3); border-radius:2px; overflow:hidden; margin-top:12px; } .prog i { display:block; height:100%; width:0; background:var(--signal); }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; animation:none !important; } }
+</style>
+<script src="../analytics.js" defer></script>
+</head>
+<body>
+<main id="app" aria-live="off"><a class="wm" href="https://plursky.com/">PLURSKY</a><h1>Did you two cross paths?</h1><noscript>This page needs JavaScript to read your festivals.</noscript></main>
+<div id="say" class="sr" role="status" aria-live="polite"></div>
+<script src="match.js"></script><script src="photos.js"></script><script src="film.js"></script><script src="app.js"></script>
+</body>
+</html>
