@@ -452,7 +452,7 @@ ${wallHtml}${order.map(g => `  <section aria-labelledby="l-${g === '#' ? 'num' :
 ${groups.get(g).sort((x, y) => nameOf(x).localeCompare(nameOf(y), 'en', { sensitivity: 'base' }) || x.localeCompare(y)).map(k => `      <li><a href="/artists/${esc(k)}/">${esc(nameOf(k))}</a></li>`).join('\n')}
     </ul>
   </section>`).join('\n')}
-  <footer><p><a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+  <footer><p><a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a> · <a href="/photo-credits.html#a-${esc(wall[0][0])}">Photo credits</a></p></footer>
 </div>
 </main>`;
   return { title: 'Festival artists · Plursky', desc: `${pages.length} festival artists with their billings, set times where published, and festival history in Plursky's records.`,
