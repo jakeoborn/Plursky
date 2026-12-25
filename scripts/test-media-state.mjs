@@ -45,7 +45,7 @@ const SEED = {
 
 async function run(browser, label, cloudScript, expectLabel, expectWord) {
   const ctx = await browser.newContext({ timezoneId: 'America/Los_Angeles' });
-  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await ctx.addInitScript((seed) => {
     localStorage.setItem('onboarded', 'v1');
     localStorage.setItem('user_name', 'Test');
@@ -130,7 +130,7 @@ async function run(browser, label, cloudScript, expectLabel, expectWord) {
 
 async function runCloudClassification(browser) {
   const ctx = await browser.newContext({ timezoneId: 'America/Los_Angeles' });
-  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await ctx.addInitScript(() => {
     localStorage.setItem('onboarded', 'v1');
     localStorage.setItem('user_name', 'Test');

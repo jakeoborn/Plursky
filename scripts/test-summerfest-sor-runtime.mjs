@@ -52,7 +52,7 @@ try {
 
   const open = async ({ saved = [], query = "tab=lineup&day=4", view = "list", at = "2026-10-13T15:00:00Z", legacy = false, moments = null, width = 390 } = {}) => {
     const bctx = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: "block" });
-    await wireVendor(bctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(bctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     // Artist enrichment is unrelated to festival set times. Live upcoming
     // shows can contain legitimate 12:00 times, so never read those APIs here.
     await bctx.route(url =>

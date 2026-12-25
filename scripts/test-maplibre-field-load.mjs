@@ -2,15 +2,15 @@
 // M1 (Oct 16 spec): at III Points Jake's Map tab drew its header and venue
 // cards and NO map. Two causes, one gate each:
 //   1. The service worker precached React, ReactDOM, supabase-js and the fonts
-//      but not MapLibre, which map.jsx loads from unpkg on first Map open — on
-//      festival 5G. Static check: every PACK_LIB URL is in sw.js's CDN list.
+//      but not MapLibre, which map.jsx then loaded from unpkg on first Map open — on
+//      festival 5G. Static check: every PACK_LIB file is in sw.js's LOCAL list.
 //   2. On a mapMode:"real" festival (no festival map to fall back to) a load
 //      failure showed a 7-second note and then nothing. Offline-at-mount and
 //      the boot timeout set no error card at all, and the card's RETRY cleared
-//      the card without re-running the map setup. Browser check on CRSSD Fall
-//      2026 (mapMode "real"): the library failing AND offline-at-mount each
-//      leave a persistent card past the old 7 s, and RETRY brings the map up.
-// MapLibre and React come from scripts/vendor/ (wireVendor), never the live CDN.
+//      the card without re-running the map setup. Browser check on two
+//      mapMode "real" festivals: the library failing AND offline-at-mount with
+//      nothing to draw each leave a persistent card past the old 7 s, and RETRY brings the map up.
+// MapLibre and React come from vendor/ (wireVendor), never the live CDN.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -26,9 +26,9 @@ function check(ok, msg) { checks++; if (!ok) { failed++; console.log(`  ✗  ${m
 
 // ── 1. precache covers PACK_LIB ─────────────────────────────────────────────
 const sw = readFileSync(join(ROOT, "sw.js"), "utf8");
-const cdnBlock = sw.match(/const CDN = \[([\s\S]*?)\];/);
-check(!!cdnBlock, "sw.js: the CDN precache list is found");
-const precached = new Set(cdnBlock ? [...cdnBlock[1].matchAll(/'(https:\/\/[^']+)'/g)].map(m => m[1]) : []);
+const localBlock = sw.match(/const LOCAL = \[([\s\S]*?)\n\];/);
+check(!!localBlock, "sw.js: the LOCAL precache list is found");
+const precached = new Set(localBlock ? [...localBlock[1].matchAll(/'(\.\/vendor\/[^']+)'/g)].map(m => m[1]) : []);
 const lib = runtimeAssets(join(ROOT, "map.jsx"));
 check(lib.length === 2, `map.jsx: PACK_LIB names a script and a stylesheet (found ${lib.length})`);
 for (const a of lib) check(precached.has(a.url), `sw.js precaches ${a.url} (PACK_LIB)`);
@@ -40,18 +40,20 @@ const server = spawn("python3", ["-m", "http.server", String(PORT), "--bind", "1
 const TILE = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPo6OgAAAM0AZnBrMCxAAAAAElFTkSuQmCC", "base64");
 const BLANK_STYLE = JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#888" } }] });
 const FID = "crssd-fall-2026", AT = "2026-09-27T01:00:00Z";
-const JS_URL = lib.find(a => /\.js$/.test(a.url))?.url;
+const JS_URL = lib.find(a => /\.js$/.test(a.url))?.route;
 
 const CASES = [
   { name: "library fails to load", block: true },
-  { name: "offline at mount", offline: true },
+  // Coachella 2027 has no fitted art and no surveyed outline yet, so offline it
+  // has nothing to draw. (Festivals that do draw it: test-map-no-signal.mjs.)
+  { name: "offline at mount", offline: true, fid: "coachella-2027", at: "2027-04-10T01:00:00Z" },
 ];
 try {
   await serverReady(`http://127.0.0.1:${PORT}/index.html`);
   const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
   const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
   for (const C of CASES) {
-    const tag = `${FID} (${C.name})`;
+    const fid = C.fid || FID, tag = `${fid} (${C.name})`;
     const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: 393, height: 852 } });
     await ctx.route(/server\.arcgisonline\.com|tiles\.openfreemap\.org\/planet/, r => r.fulfill({ status: 200, contentType: "image/png", body: TILE }));
     await ctx.route(/tiles\.openfreemap\.org\/styles\//, r => r.fulfill({ status: 200, contentType: "application/json", body: BLANK_STYLE }));
@@ -59,15 +61,15 @@ try {
     // Registered last, so it wins over wireVendor's MapLibre route until removed.
     const refuse = r => r.abort("internetdisconnected");
     if (C.block) await ctx.route(JS_URL, refuse);
-    await ctx.clock.install({ time: new Date(AT) });
+    await ctx.clock.install({ time: new Date(C.at || AT) });
     await ctx.addInitScript(fid => {
       localStorage.setItem("onboarded", "v1"); localStorage.setItem("active_festival_id", fid);
       localStorage.setItem("active_festival_explicit", "1"); localStorage.setItem("cloud_nudge_seen", "1");
-    }, FID);
+    }, fid);
     const page = await ctx.newPage();
     const errors = []; page.on("pageerror", e => errors.push(e.message));
-    await page.goto(`http://127.0.0.1:${PORT}/index.html?f=${FID}&tab=lineup`, { waitUntil: "domcontentloaded" });
-    await page.waitForFunction(fid => window.FESTIVAL_CONFIG?.id === fid, FID, { timeout: 60000 });
+    await page.goto(`http://127.0.0.1:${PORT}/index.html?f=${fid}&tab=lineup`, { waitUntil: "domcontentloaded" });
+    await page.waitForFunction(fid => window.FESTIVAL_CONFIG?.id === fid, fid, { timeout: 60000 });
     check(await page.evaluate(() => window.FESTIVAL_CONFIG.mapMode === "real"), `${tag}: the fixture festival is mapMode "real"`);
     if (C.offline) await ctx.setOffline(true);
     await page.evaluate(() => [...document.querySelectorAll("button")].find(b => b.innerText.trim() === "Map")?.click());

@@ -37,7 +37,7 @@ const SLOW_BPS = 400_000;   // slow3g link: 400 kbit/s, shared by every request 
 const SLOW_WAIT = 180_000;  // how long a slow3g cell may take before it is called a timeout
 const sleep = ms => new Promise(r => setTimeout(r, Math.max(0, ms)));
 // The vendored CDN bodies (React etc.), so the slow link can time them by size too.
-const VENDOR = new Map(vendoredScripts().map(v => [v.url, v]));
+const VENDOR = new Map(vendoredScripts().map(v => [v.name, v]));
 mkdirSync(SHOTS, { recursive: true });
 
 // Console noise a gate causes ON PURPOSE (every outside host is aborted, so
@@ -181,7 +181,7 @@ async function cell(f, [w, h], net) {
             const url = r.request().url();
             let status = 200, headers = {}, body;
             if (url.startsWith(BASE)) { const resp = await r.fetch(); status = resp.status(); headers = resp.headers(); body = await resp.body(); }
-            else if (VENDOR.has(url.split("#")[0])) { const v = VENDOR.get(url.split("#")[0]); headers = { "content-type": v.type, "access-control-allow-origin": "*" }; body = v.body; }
+            else if (VENDOR.has(url.split(/[?#]/)[0].split("/").pop())) { const v = VENDOR.get(url.split(/[?#]/)[0].split("/").pop()); headers = { "content-type": v.type, "access-control-allow-origin": "*" }; body = v.body; }
             else return r.abort();
             const start = Math.max(Date.now(), link.freeAt);
             link.freeAt = start + body.length * 8 / SLOW_BPS * 1000; link.bytes += body.length;

@@ -95,7 +95,7 @@ try {
 
   const newCtx = async (width, seed) => {
     const ctx = await browser.newContext({ viewport: { width, height: 800 }, deviceScaleFactor: 2, serviceWorkers: 'block' });
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await ctx.addInitScript(({ FEST, seed }) => {
       localStorage.setItem('onboarded', 'v1');
       localStorage.setItem('active_festival_id', FEST);

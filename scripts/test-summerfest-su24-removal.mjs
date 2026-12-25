@@ -50,7 +50,7 @@ try {
   // rebill: serve the module with su24's recorded re-add line put back.
   const open = async (saved, tab, { rebill = false } = {}) => {
     const bctx = await browser.newContext({ viewport: { width: 393, height: 844 }, serviceWorkers: "block" });
-    await wireVendor(bctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(bctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await bctx.clock.install({ time: new Date("2026-10-12T18:00:00Z") });
     if (rebill) {
       await bctx.route(new RegExp(`/data/festivals/${FID}\\.js`), async route => {

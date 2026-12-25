@@ -41,7 +41,7 @@ const seed = (festivalId, artistId) => JSON.stringify({
 const AT = '2026-10-10T23:00:00Z';
 async function open(browser, { url = BASE, init = {}, width = 393, at = AT } = {}) {
   const ctx = await browser.newContext({ timezoneId: 'America/Los_Angeles', viewport: { width, height: 800 } });
-  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await ctx.clock.install({ time: new Date(at) });
   await ctx.addInitScript((kv) => {
     // Seed ONCE. addInitScript runs on EVERY navigation, including the reload

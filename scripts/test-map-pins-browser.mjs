@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // SPEC-178 map pins, in the real app on the real map (MapLibre from
-// scripts/vendor/, tiles and style stubbed, nothing from the live network).
+// vendor/, tiles and style stubbed, nothing from the live network).
 //
 //   D1 every tagged item with GPS is one pin; no-GPS and untagged items are
 //      absent (no placeholder, no estimate).

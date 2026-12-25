@@ -152,7 +152,7 @@ try {
   browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
   const newCtx = async (active = "edc-lv-2026") => {
     const c = await browser.newContext({ viewport: { width: 393, height: 852 }, deviceScaleFactor: 2, timezoneId: "America/Chicago", serviceWorkers: "block" });
-    await wireVendor(c);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(c);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await c.addInitScript(a => {
       if (sessionStorage.getItem("__seeded")) return;
       sessionStorage.setItem("__seeded", "1");

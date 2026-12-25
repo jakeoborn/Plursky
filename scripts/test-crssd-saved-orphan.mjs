@@ -67,7 +67,7 @@ try {
   // with Skepta's recorded reAdd row put back.
   const open = async (saved, tab, { rebill = false } = {}) => {
     const bctx = await browser.newContext({ viewport: { width: 393, height: 844 }, serviceWorkers: "block" });
-    await wireVendor(bctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(bctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await bctx.clock.install({ time: new Date("2026-09-28T18:00:00Z") });
     if (rebill) {
       await bctx.route(new RegExp(`/data/festivals/${FID}\\.js`), async route => {

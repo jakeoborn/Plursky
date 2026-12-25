@@ -7,7 +7,7 @@
 //   node scripts/test-mount-probe.mjs                # this repo
 //   node scripts/test-mount-probe.mjs --root <dir>   # a copy with a planted break
 // The three pinned CDN scripts in index.html (React, ReactDOM, supabase-js)
-// are served from scripts/vendor/ after their sha384 check, never the live
+// are served from vendor/ after their sha384 check, never the live
 // CDN: the gate has no network dependency. That proves the APP mounts, not
 // that the production CDN is reachable — that stays a separate live check.
 import { readFileSync, writeFileSync, unlinkSync, existsSync, readdirSync } from "node:fs";

@@ -5415,6 +5415,56 @@ var REAL_MAP_STYLES = {
     }
   }
 };
+function _groundStyle() {
+  var pts = _groundsLngLats(FESTIVAL_CONFIG);
+  var ring = pts.length < 2 ? null : pts.length === 2 ? [pts[0], [pts[1][0], pts[0][1]], pts[1], [pts[0][0], pts[1][1]], pts[0]] : [...pts, pts[0]];
+  if (!ART_GEOREF && !ring) return null;
+  var css = (name, or) => {
+    try {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || or;
+    } catch {
+      return or;
+    }
+  };
+  return {
+    version: 8,
+    sources: ring ? {
+      ground: {
+        type: "geojson",
+        data: {
+          type: "Feature",
+          properties: {},
+          geometry: {
+            type: "Polygon",
+            coordinates: [ring]
+          }
+        }
+      }
+    } : {},
+    layers: [{
+      id: "ground-bg",
+      type: "background",
+      paint: {
+        "background-color": css("--s2", "#17161c")
+      }
+    }, ...(ring ? [{
+      id: "ground-fill",
+      type: "fill",
+      source: "ground",
+      paint: {
+        "fill-color": css("--s3", "#24222b")
+      }
+    }, {
+      id: "ground-edge",
+      type: "line",
+      source: "ground",
+      paint: {
+        "line-color": css("--ink-3", "#8a8693"),
+        "line-width": 2
+      }
+    }] : [])]
+  };
+}
 function _ensureRealMapStyles() {
   if (typeof document === "undefined") return;
   if (document.getElementById("plursky-realmap-styles")) return;
@@ -5462,8 +5512,8 @@ var PACK_Z_MIN = 10,
 var PACK_GLYPH_RANGES = ["0-255", "256-511", "8192-8447"];
 var PACK_STALE_MS = 30 * 86400000;
 var PACK_LIB = {
-  js: "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js",
-  css: "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"
+  js: "./vendor/maplibre-gl-4.7.1.js",
+  css: "./vendor/maplibre-gl-4.7.1.css"
 };
 function _packMirror() {
   try {
@@ -5478,7 +5528,8 @@ function _packMirrorWrite(all) {
   } catch {}
 }
 function _mapPlateFor(cfg) {
-  return cfg && cfg.mapMode !== "real" && typeof cfg.mapImage === "string" && cfg.mapImage ? cfg.mapImage : null;
+  if (cfg && cfg.mapMode === "real") return (artGeorefFor(cfg) || {}).image || null;
+  return cfg && typeof cfg.mapImage === "string" && cfg.mapImage ? cfg.mapImage : null;
 }
 async function _mapCachedOffline(cfg) {
   if (!cfg || !cfg.id) return false;
@@ -6647,8 +6698,34 @@ function RealMap({
       }, () => _fatalNow(why));
       return;
     }
+    var ground = mapRef.current && !packModeRef.current && FESTIVAL_CONFIG.mapMode === "real" ? _groundStyle() : null;
+    if (ground) {
+      packModeRef.current = "ground";
+      setPackMode("ground");
+      tileErrRef.current = 0;
+      setErr(null);
+      mapRef.current.setStyle(ground);
+      setTimeout(() => {
+        if (!loadedRef.current) _fatalNow(why);
+      }, 8000);
+      return;
+    }
     _fatalNow(why);
   }, [_fatalNow]);
+  React.useEffect(() => {
+    if (packMode !== "ground") return;
+    var back = () => {
+      packModeRef.current = false;
+      setPackMode(false);
+      setErr(null);
+      fatalRef.current = false;
+      loadedRef.current = false;
+      tileErrRef.current = 0;
+      setAttempt(a => a + 1);
+    };
+    window.addEventListener("online", back);
+    return () => window.removeEventListener("online", back);
+  }, [packMode]);
   var [styleKey, setStyleKey] = React.useState(() => {
     try {
       return localStorage.getItem("plursky_real_map_style") || "satellite";
@@ -6727,14 +6804,16 @@ function RealMap({
     _ensureRealMapStyles();
     var cancelled = false;
     var offline = typeof navigator !== "undefined" && navigator.onLine === false;
-    if (offline && !_packMirror()[FESTIVAL_CONFIG.id]) {
+    var saved = !!_packMirror()[FESTIVAL_CONFIG.id];
+    var ground = offline && !saved && FESTIVAL_CONFIG.mapMode === "real" ? _groundStyle() : null;
+    if (offline && !saved && !ground) {
       console.warn("[plursky-map] offline at mount — skipping RealMap");
       _fatal("No network connection");
       return () => {};
     }
     if (offline) {
-      packModeRef.current = true;
-      setPackMode(true);
+      packModeRef.current = ground ? "ground" : true;
+      setPackMode(packModeRef.current);
     }
     var bootTimer = setTimeout(() => {
       if (!loadedRef.current && !fatalRef.current) _fatal("Real map timed out");
@@ -6752,7 +6831,7 @@ function RealMap({
     _loadMapLibre().then(async maplibregl => {
       _mapLog("[plursky-map] _loadMapLibre resolved — MapLibre loaded");
       _ensurePackProtocol(maplibregl);
-      var packStyle = packModeRef.current ? await _packStyleFor(FESTIVAL_CONFIG.id).catch(() => null) : null;
+      var packStyle = packModeRef.current === "ground" ? _groundStyle() : packModeRef.current ? await _packStyleFor(FESTIVAL_CONFIG.id).catch(() => null) : null;
       if (cancelled || !containerRef.current) {
         console.warn("[plursky-map] aborted post-load: cancelled=" + cancelled + " hasContainer=" + !!containerRef.current);
         return;
@@ -7909,7 +7988,7 @@ function RealMap({
       backdropFilter: "blur(8px)",
       WebkitBackdropFilter: "blur(8px)"
     }
-  }, "OFFLINE — SHOWING CACHED MAP") : React.createElement("div", {
+  }, packMode === "ground" ? ART_GEOREF ? "OFFLINE — FESTIVAL MAP" : "OFFLINE — VENUE OUTLINE" : "OFFLINE — SHOWING CACHED MAP") : React.createElement("div", {
     ref: styleSwitchRef,
     "data-realmap-style-switch": true,
     style: {

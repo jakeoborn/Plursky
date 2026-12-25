@@ -11,7 +11,7 @@
 //      one set served untimed, read back claim by claim against the slice
 //      the page was served;
 //   3. --mutate: four code mutations, each must be caught.
-// No network beyond the local server (the script CDNs come from scripts/vendor/).
+// No network beyond the local server (the script CDNs come from vendor/).
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';

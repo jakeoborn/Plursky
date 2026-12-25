@@ -40,7 +40,7 @@ try {
     const tag = `[${kind} ${mode} ${width}]`;
     const ctx = await browser.newContext({ viewport: { width, height: 852 }, serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: mode });
     // Refuse everything outside first: a route added later runs first, so
-    // the vendored React/ReactDOM still load from scripts/vendor/.
+    // the vendored React/ReactDOM still load from vendor/.
     await ctx.route(u => new URL(u.toString()).hostname !== '127.0.0.1', r => r.abort());
     await wireVendor(ctx);
     await ctx.clock.install({ time: new Date(AT) });

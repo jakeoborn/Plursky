@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Every browser gate that boots the real app serves React, ReactDOM and
-// supabase from scripts/vendor/ (wireVendor), never the live CDN.
+// supabase from vendor/ (wireVendor), never the live CDN.
 //
 // Why: index.html pins those scripts to unpkg/jsdelivr. A gate that lets them
 // load live depends on the network and the CDN's latency, so under load it
@@ -127,4 +127,4 @@ if (bad.length) {
   for (const b of bad) console.log(`  ✗ ${b}`);
   process.exit(1);
 }
-console.log(`  ✓ vendor wired: ${wired.length} app-booting browser gates wire every context to scripts/vendor/ (${CONTROLS.length} detector controls passed)`);
+console.log(`  ✓ vendor wired: ${wired.length} app-booting browser gates wire every context to vendor/ (${CONTROLS.length} detector controls passed)`);

@@ -3532,6 +3532,21 @@ for (const [label, file] of [
   }
 }
 
+// Opens with no internet: the app as the phone ships it (dist/), nothing
+// cached, no service worker, every outside server refused. The lineup and the
+// map must both be on screen; the libraries are pinned in vendor/.
+{
+  console.log("▸ Offline cold start — lineup and map with no internet, from dist/");
+  try {
+    execFileSync(process.execPath, ["scripts/vendor-cdn.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    execFileSync(process.execPath, ["scripts/build.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-offline-cold-start.mjs", "4"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`offline cold start failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── III Points 2026: each act's day is the official day graphic's ─────────
 // The lineup-by-day graphic is transcribed in docs/qa/reports/iii-points-2026-
 // day-split/graphic.tsv; the list page is the lineup. Both directions of the
@@ -4977,9 +4992,9 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
 }
 
 // Browser gates that boot the app serve React/ReactDOM/supabase from
-// scripts/vendor/, never the live CDN (f16: a CDN stall failed Season Pass rescue).
+// vendor/, never the live CDN (f16: a CDN stall failed Season Pass rescue).
 {
-  console.log("▸ Vendor wired — app-booting browser gates use scripts/vendor/");
+  console.log("▸ Vendor wired — app-booting browser gates use vendor/");
   try {
     process.stdout.write(execFileSync(process.execPath, ["scripts/test-vendor-wired.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
@@ -4990,7 +5005,7 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
 
 // ── 2. Mount probe ─────────────────────────────────────────────────────────
 // scripts/test-mount-probe.mjs: the real index.html in headless Chrome, with
-// the pinned CDN scripts served from scripts/vendor/ (no network). Output is
+// the pinned CDN scripts served from vendor/ (no network). Output is
 // inherited so its readings and its ✗ line print here unchanged.
 try {
   execFileSync(process.execPath, ["scripts/test-mount-probe.mjs"], { cwd: ROOT, stdio: "inherit" });

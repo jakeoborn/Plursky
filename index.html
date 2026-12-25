@@ -1184,9 +1184,12 @@
   @keyframes vfx-scan{0%{left:10%}50%{left:80%}100%{left:10%}}
   @keyframes vfx-flicker{0%,18%,22%,68%,72%,100%{opacity:.15}20%,70%{opacity:.45}}
 </style>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" integrity="sha384-GFr3yTh5lJznCbZfpTtXnwboFsxqtTQoeTZCRHhE0579KrRmlCzen5AA8ohaB5ug" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"></script>
+<!-- Libraries ship with the app (vendor/, pinned in vendor/manifest.json), so it
+     opens with no internet at all: the iPhone app has no service worker, and a
+     library left on an outside server is a blank screen on a festival field. -->
+<script src="./vendor/supabase-js-2.45.4.min.js"></script>
+<script src="./vendor/react-18.3.1.min.js"></script>
+<script src="./vendor/react-dom-18.3.1.min.js"></script>
 </head>
 <body>
   <!-- Static shell. React replaces this on mount (createRoot().render() in

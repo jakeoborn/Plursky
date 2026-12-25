@@ -14,6 +14,12 @@ const LOCAL = [
   './callback.html',
   './share.html',
   './og.svg',
+  // The libraries, shipped with the app (index.html; map.jsx PACK_LIB).
+  './vendor/supabase-js-2.45.4.min.js',
+  './vendor/react-18.3.1.min.js',
+  './vendor/react-dom-18.3.1.min.js',
+  './vendor/maplibre-gl-4.7.1.js',
+  './vendor/maplibre-gl-4.7.1.css',
   './icon-192.png',
   './icon-512.png',
   './apple-touch-icon.png',
@@ -384,15 +390,6 @@ const LOCAL = [
 // Precached so the app boots with zero connectivity at the EDC venue.
 // Each is caught individually so a CDN hiccup doesn't abort SW install.
 const CDN = [
-  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js',
-  'https://unpkg.com/react@18.3.1/umd/react.production.min.js',
-  'https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js',
-  // The real map's library (map.jsx PACK_LIB, same pinned URLs). It used to
-  // load on first Map open only, which failed on festival 5G and left
-  // III Points with no map surface (M1, Oct 16). test-maplibre-field-load.mjs
-  // fails if PACK_LIB names a URL that is not in this list.
-  'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js',
-  'https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css',
   'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap',
 ];
 

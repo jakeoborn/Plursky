@@ -81,7 +81,7 @@ try {
     const resp = await r.fetch(); await r.fulfill({ response: resp, json: nocVariant(await resp.json()) });
   });
   await ctx.route("**/data/historical/editions/*.json", r => failEdition && r.request().url().includes(failEdition) ? r.abort() : r.fallback());
-  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
 
   const page = await ctx.newPage();
   const errors = [];

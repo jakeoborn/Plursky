@@ -10,7 +10,7 @@
 // scopes and widens it, Me carries the one entry (an "Artists" row that opens
 // the directory with Me lit, and back returns to Me) while Lineup carries none,
 // and the slice is never precached. No network beyond
-// the local server (the script CDNs come from scripts/vendor/).
+// the local server (the script CDNs come from vendor/).
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
@@ -43,7 +43,7 @@ try {
     try {
       if (WIDE) await ctx.addInitScript((f) => { document.addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = `*{font-family:${f} !important}`; document.head.appendChild(st); }); }, WIDE);
       await ctx.route(u => !u.toString().startsWith(`http://127.0.0.1:${PORT}/`), r => r.abort());
-      await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN (newest route wins)
+      await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN (newest route wins)
       await ctx.clock.install({ time: new Date(AT) });
       await ctx.addInitScript(({ scheme }) => {
         localStorage.setItem('onboarded', 'v1'); localStorage.setItem('active_festival_id', 'acl-2026'); localStorage.setItem('active_festival_explicit', '1');

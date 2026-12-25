@@ -45,7 +45,7 @@ try {
   const measure = async (width, height, { pills = false, geo = null } = {}) => {
     const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width, height },
       ...(geo ? { geolocation: { latitude: geo[0], longitude: geo[1], accuracy: 8 }, permissions: ["geolocation"] } : {}) });
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await ctx.clock.install({ time: new Date(AT) });
     // Pin the battery full: the Mac's real level reaches headless pages, and under 25%
     // battery saver dims the frame so the dot reads 0 px (failed on main at 13%, 2026-12-16).
@@ -143,7 +143,7 @@ try {
   // positions come from the image, not from the layout.
   {
     const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: 393, height: 852 }, hasTouch: true, reducedMotion: "reduce" });
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await ctx.clock.install({ time: new Date(AT) });
     // Pin the battery full: the Mac's real level reaches headless pages, and under 25%
     // battery saver dims the frame so the dot reads 0 px (failed on main at 13%, 2026-12-16).

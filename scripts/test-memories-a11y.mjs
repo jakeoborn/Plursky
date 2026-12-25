@@ -73,7 +73,7 @@ async function open(browser, { url, width, big, reduced, themePref, font, liveAt
     viewport: { width, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block',
     reducedMotion: reduced ? 'reduce' : 'no-preference', timezoneId: 'America/Los_Angeles',
   });
-  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await ctx.addInitScript(([rich, pref]) => {
     localStorage.setItem('onboarded', 'v1'); localStorage.setItem('user_name', 'Jake');
     for (const k of ['cloud_nudge_seen', 'ft_guide_seen', 'notif_nudge_dismissed', 'plursky_recap_seen_v1']) localStorage.setItem(k, '1');

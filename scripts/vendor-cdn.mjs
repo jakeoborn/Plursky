@@ -1,39 +1,33 @@
-// Refreshes scripts/vendor/ from the app's pinned CDN assets and verifies each
-// download against its pin: index.html's integrity attribute for the three
-// scripts, scripts/vendor/manifest.json for the MapLibre script and stylesheet
-// map.jsx injects at runtime (the manifest entry is written the first time a
-// URL is vendored; delete it on purpose to re-pin a URL whose body changed).
-// Run it after bumping a pin; the gates refuse a stale, unpinned or missing
-// copy. `--check` only verifies what is on disk.
-import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
-import { allAssets, sha384, VENDOR_DIR, MANIFEST, readManifest } from './lib/vendor-cdn.mjs';
+// Refreshes vendor/ (the libraries the app ships) from where each came from,
+// checking every download against its pin in vendor/manifest.json. To move to a
+// new version: add the file name, its `from` URL and its sha384 to the
+// manifest, point index.html or map.jsx and sw.js at the new name, run this.
+// `--check` only verifies what is on disk.
+import { writeFileSync, existsSync, readFileSync, readdirSync } from 'node:fs';
+import { allAssets, sha384, VENDOR_DIR, readManifest } from './lib/vendor-cdn.mjs';
 
 const check = process.argv.includes('--check');
-mkdirSync(VENDOR_DIR, { recursive: true });
-const manifest = readManifest();
-let bad = 0, pinned = 0;
+let bad = 0;
+const used = new Set();
 for (const s of allAssets()) {
+  used.add(s.name);
+  if (!s.integrity) { console.log(`  ✗ ${s.name} is not pinned in vendor/manifest.json`); bad++; continue; }
   let body;
   if (check) {
-    if (!s.integrity) { console.log(`  ✗ ${s.url} is not pinned in ${s.pin}`); bad++; continue; }
     if (!existsSync(s.file)) { console.log(`  ✗ missing ${s.file}`); bad++; continue; }
     body = readFileSync(s.file);
   } else {
-    const res = await fetch(s.url);
-    if (!res.ok) { console.log(`  ✗ ${res.status} ${s.url}`); bad++; continue; }
+    const res = await fetch(s.from);
+    if (!res.ok) { console.log(`  ✗ ${res.status} ${s.from}`); bad++; continue; }
     body = Buffer.from(await res.arrayBuffer());
   }
   const got = sha384(body);
-  if (!s.integrity) {
-    manifest[s.url] = got; pinned++;
-    writeFileSync(s.file, body);
-    console.log(`  ✓ vendored and pinned ${s.url} (${body.length} bytes, ${got})`);
-    continue;
-  }
-  if (got !== s.integrity) { console.log(`  ✗ ${s.url}: ${got} does not match ${s.pin}'s ${s.integrity}`); bad++; continue; }
+  if (got !== s.integrity) { console.log(`  ✗ ${s.name}: ${got} does not match the pin ${s.integrity}`); bad++; continue; }
   if (!check) writeFileSync(s.file, body);
-  console.log(`  ✓ ${check ? 'verified' : 'vendored'} ${s.url} (${body.length} bytes, ${s.pin} pin ok)`);
+  console.log(`  ✓ ${check ? 'verified' : 'vendored'} ${s.name} (${body.length} bytes)`);
 }
-if (pinned) writeFileSync(MANIFEST, JSON.stringify(Object.fromEntries(Object.entries(manifest).sort()), null, 2) + '\n');
-if (bad) { console.log(`✗ vendor-cdn: ${bad} asset(s) not vendored`); process.exit(1); }
-console.log(`✓ vendor-cdn: ${allAssets().length} pinned assets ${check ? 'verified' : 'vendored'} in scripts/vendor/`);
+// A library nobody loads is dead weight in the iPhone app.
+const listed = [...Object.keys(readManifest()), ...readdirSync(VENDOR_DIR).filter(f => /\.(js|css)$/.test(f))];
+for (const f of new Set(listed)) if (!used.has(f)) { console.log(`  ✗ ${f} is in vendor/ but nothing loads it`); bad++; }
+if (bad) { console.log(`✗ vendor-cdn: ${bad} problem(s)`); process.exit(1); }
+console.log(`✓ vendor-cdn: ${allAssets().length} pinned libraries ${check ? 'verified' : 'vendored'} in vendor/`);

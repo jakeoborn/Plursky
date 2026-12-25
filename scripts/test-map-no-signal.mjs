@@ -9,10 +9,11 @@
 //      festival's plate is in Cache Storage (the real worker's install, not a
 //      seeded cache) or a pack is saved.
 //   2. Offline, a plate festival's fallback note says OFFLINE — FESTIVAL MAP
-//      SHOWN and the plate still resolves; a mapMode:"real" festival with
-//      nothing cached says so on its card and carries no "no signal" line.
-// Plate festivals: III Points 2026 and Escape Halloween 2026. Negative: CRSSD
-// Fall 2026 (mapMode "real", no plate, no pack). Offline is context.setOffline.
+//      SHOWN and the plate still resolves; a mapMode:"real" festival draws its
+//      fitted art or its grounds' outline and says which; one with nothing to
+//      draw says so on its card and carries no "no signal" line.
+// Plate festivals: III Points 2026 and Escape Halloween 2026. Ground: CRSSD
+// Fall 2026, ARC 2026. Negative: Coachella 2027 (no plate, art, outline or pack). Offline is context.setOffline.
 // L7_SHOTS=<dir> also captures 390/320 × Dark/Light, online and offline.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -39,7 +40,13 @@ const PLATES = [
   { fid: "iii-points-2026",       at: "2026-10-17T02:00:00Z" },
   { fid: "escape-halloween-2026", at: "2026-10-31T05:00:00Z" },
 ];
-const REAL = { fid: "crssd-fall-2026", at: "2026-09-27T01:00:00Z" };
+const REAL = { fid: "coachella-2027", at: "2027-04-10T01:00:00Z" };
+// Street-map festivals that still have ground to draw: CRSSD's own map art is
+// fitted (mapGeoref) and ships; ARC has its surveyed outline only.
+const GROUND = [
+  { fid: "crssd-fall-2026", at: "2026-09-27T01:00:00Z", label: "OFFLINE — FESTIVAL MAP", promise: true },
+  { fid: "arc-2026", at: "2026-09-05T01:00:00Z", label: "OFFLINE — VENUE OUTLINE", promise: false },
+];
 
 async function newCtx(browser, { fid, at, sw, width = 390, mode = "dark" }) {
   const ctx = await browser.newContext({ serviceWorkers: sw ? "allow" : "block", viewport: { width, height: 844 }, colorScheme: mode, reducedMotion: "reduce" });
@@ -186,6 +193,34 @@ try {
     await openMapGpsOff(page);
     check(!(await noSignalLine(page, 3000)), `${REAL.fid}: offline, still no "Works with no signal"`);
     check(!page.__errors.length, `${REAL.fid}: no page errors (${page.__errors.slice(0, 2).join(" | ")})`);
+    await ctx.close();
+  }
+
+  // ── A mapMode:"real" festival with ground to draw: drawn, and named ───────
+  for (const G of GROUND) {
+    const { ctx, page } = await newCtx(browser, { ...G, sw: true });
+    await boot(page, G.fid);
+    await page.evaluate(() => navigator.serviceWorker.ready);
+    const art = await page.evaluate(() => window.FESTIVAL_CONFIG.mapGeoref?.image || null);
+    if (art) await page.waitForFunction(p => caches.match(new URL(p, location.href).href).then(r => !!r), art, { timeout: 60000, polling: 500 }).catch(() => {});
+    await page.waitForFunction(() => caches.match(new URL("vendor/maplibre-gl-4.7.1.js", location.href).href).then(r => !!r), null, { timeout: 60000, polling: 500 }).catch(() => {});
+    await boot(page, G.fid, true);
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 30000 }).catch(() => {});
+    await ctx.setOffline(true);
+    await boot(page, G.fid, true);
+    await clickMap(page);
+    const drawn = await page.waitForFunction(want => {
+      const m = window.__plurskyRealMap;
+      return document.body.innerText.toUpperCase().includes(want) && !/MAP UNAVAILABLE/.test(document.body.innerText) && !!m && !!m.getLayer("ground-fill");
+    }, G.label, { timeout: 30000, polling: 250 }).then(() => true, () => false);
+    check(drawn, `${G.fid}: offline, the grounds are drawn and labelled "${G.label}"`);
+    if (art) check(await page.waitForFunction(() => !!window.__plurskyRealMap?.getLayer("official-map"), null, { timeout: 15000, polling: 250 }).then(() => true, () => false), `${G.fid}: offline, the festival's own map is on the ground`);
+    await openMapGpsOff(page);
+    check((await noSignalLine(page, G.promise ? 15000 : 3000)) === G.promise, `${G.fid}: "Works with no signal" ${G.promise ? "shows (its map is on the device)" : "does not show (an outline is not a map)"}`);
+    await ctx.setOffline(false);
+    const streets = await page.waitForFunction(() => !/OFFLINE — /.test(document.body.innerText) && !!document.querySelector("[data-realmap-style-switch]"), null, { timeout: 15000, polling: 250 }).then(() => true, () => false);
+    check(streets, `${G.fid}: signal back, the streets come back`);
+    check(!page.__errors.length, `${G.fid}: no page errors (${page.__errors.slice(0, 2).join(" | ")})`);
     await ctx.close();
   }
   await browser.close();

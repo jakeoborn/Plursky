@@ -103,6 +103,12 @@ const fontFiles = existsSync(path.join(root, 'fonts'))
       .filter(f => /\.(woff2|txt)$/i.test(f)).map(f => path.join('fonts', f))
   : [];
 
+// The libraries index.html and map.jsx load (React, supabase-js, MapLibre).
+// The native app has no service worker, so anything missing here is a blank
+// app or a blank map with no signal.
+const vendorFiles = (await readdir(path.join(root, 'vendor')))
+  .filter(f => /\.(js|css|txt)$/i.test(f)).map(f => path.join('vendor', f));
+
 const buildFiles = existsSync(path.join(root, 'build'))
   ? (await readdir(path.join(root, 'build')))
       .filter(f => f.endsWith('.js')).map(f => path.join('build', f))
@@ -119,7 +125,7 @@ const geoPlateFiles = existsSync(path.join(root, 'geo-maps'))
 
 const artistPhotoFiles = existsSync(path.join(root, 'artist-photos'))
   ? (await readdir(path.join(root, 'artist-photos'))).filter(f => /\.(webp|png|jpg)$/.test(f)).map(f => path.join('artist-photos', f)) : [];
-const allFiles = [...new Set([...COPY, ...buildFiles, ...imgFiles, ...dataFiles, ...festivalArtFiles, ...historicalFiles, ...fontFiles, ...geoPlateFiles, ...artistPhotoFiles])];
+const allFiles = [...new Set([...COPY, ...vendorFiles, ...buildFiles, ...imgFiles, ...dataFiles, ...festivalArtFiles, ...historicalFiles, ...fontFiles, ...geoPlateFiles, ...artistPhotoFiles])];
 for (const file of allFiles) {
   const src = path.join(root, file);
   if (!existsSync(src)) {

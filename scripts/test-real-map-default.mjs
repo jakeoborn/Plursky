@@ -25,8 +25,8 @@
 //      old centre put both outside the 644 m radius: OFF-SITE, no dot).
 //   f73 ruling: with GPS off, the demo "you" dot shows only where checked
 //      geometry places it; on unchecked festivals it is hidden.
-// MapLibre 4.7.1 is served from scripts/vendor/ by wireVendor (sha384 pin in
-// scripts/vendor/manifest.json; never the live unpkg CDN); basemap tiles are
+// MapLibre 4.7.1 is served from vendor/ by wireVendor (sha384 pin in
+// vendor/manifest.json; never the live unpkg CDN); basemap tiles are
 // stubbed with a blank tile so the gate never depends on Esri or OpenFreeMap.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -77,7 +77,7 @@ try {
   for (const C of CASES.filter(c => !process.env.ONLY || c.fid === process.env.ONLY)) {
     const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: C.w || 393, height: 852 },
       ...(C.fix ? { geolocation: { latitude: C.fix.latitude, longitude: C.fix.longitude, accuracy: 8 }, permissions: ["geolocation"] } : {}) });
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await ctx.clock.install({ time: new Date(C.at) });
     // Nothing pins the map mode: this is the default a new user gets.
     await ctx.addInitScript(fid => {

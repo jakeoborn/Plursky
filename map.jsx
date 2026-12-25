@@ -3788,6 +3788,31 @@ const REAL_MAP_STYLES = {
   },
 };
 
+// No signal and no saved street pack: the ground this festival can still draw
+// from what ships with the app. The fitted festival art goes on top as it does
+// on any basemap (ART_GEOREF), over the festival grounds' outline, and the
+// user's own dot and crew work as normal. Null when there is neither, and the
+// error card says so.
+function _groundStyle() {
+  const pts = _groundsLngLats(FESTIVAL_CONFIG);
+  const ring = pts.length < 2 ? null : pts.length === 2   // a venue box: its two corners
+    ? [pts[0], [pts[1][0], pts[0][1]], pts[1], [pts[0][0], pts[1][1]], pts[0]]
+    : [...pts, pts[0]];
+  if (!ART_GEOREF && !ring) return null;
+  const css = (name, or) => { try { return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || or; } catch { return or; } };
+  return {
+    version: 8,
+    sources: ring ? { ground: { type: "geojson", data: { type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: [ring] } } } } : {},
+    layers: [
+      { id: "ground-bg", type: "background", paint: { "background-color": css("--s2", "#17161c") } },
+      ...(ring ? [
+        { id: "ground-fill", type: "fill", source: "ground", paint: { "fill-color": css("--s3", "#24222b") } },
+        { id: "ground-edge", type: "line", source: "ground", paint: { "line-color": css("--ink-3", "#8a8693"), "line-width": 2 } },
+      ] : []),
+    ],
+  };
+}
+
 // Inject the keyframes/classes we use on map markers exactly once.
 // Lives in the document head so swapping the map style doesn't drop it.
 function _ensureRealMapStyles() {
@@ -3818,9 +3843,9 @@ function _ensureRealMapStyles() {
 
 // ─── MapLibre lazy loader ───────────────────────────────────────
 // Loaded only when the real map mounts. Adds ~330KB of JS to the page, so we
-// keep it off the initial bundle. When unpkg is unreachable (a festival field,
-// or the native app, which has no service worker to have cached it) it falls
-// back to the copy an offline pack saved. A failure is not memoised, so the
+// keep it off the initial bundle. It ships in vendor/, so the native app has it
+// with no signal; if a web visitor's copy is unreachable it falls back to the
+// one an offline pack saved. A failure is not memoised, so the
 // next mount retries instead of inheriting a dead promise.
 let _mapLibrePromise = null;
 function _injectMapLibre(jsSrc, cssHref) {
@@ -3874,8 +3899,8 @@ const PACK_Z_MIN = 10, PACK_Z_MAX = 14;
 const PACK_GLYPH_RANGES = ["0-255", "256-511", "8192-8447"];
 const PACK_STALE_MS = 30 * 86400000;
 const PACK_LIB = {
-  js: "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js",
-  css: "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css",
+  js: "./vendor/maplibre-gl-4.7.1.js",
+  css: "./vendor/maplibre-gl-4.7.1.css",
 };
 
 // Render-time copy of the manifests ("is there a pack?" without awaiting).
@@ -3896,10 +3921,12 @@ function _packMirrorWrite(all) { try { localStorage.setItem(PACK_MIRROR_KEY, JSO
 //     because an install that failed (addAll is atomic) or has not finished
 //     caches nothing. The native app has no service worker; build.mjs bundles
 //     the plate into dist/, so there it is on the device.
-// A mapMode:"real" festival has no plate, and its basemap tiles are cached
-// only as they are viewed, which is no promise: without a pack it is false.
+// A mapMode:"real" festival counts only when its own map is fitted to the
+// ground (mapGeoref): that art ships and is precached like a plate. Basemap
+// tiles are cached only as they are viewed, which is no promise.
 function _mapPlateFor(cfg) {
-  return cfg && cfg.mapMode !== "real" && typeof cfg.mapImage === "string" && cfg.mapImage ? cfg.mapImage : null;
+  if (cfg && cfg.mapMode === "real") return (artGeorefFor(cfg) || {}).image || null;
+  return cfg && typeof cfg.mapImage === "string" && cfg.mapImage ? cfg.mapImage : null;
 }
 async function _mapCachedOffline(cfg) {
   if (!cfg || !cfg.id) return false;
@@ -4821,8 +4848,28 @@ function RealMap({
       }, () => _fatalNow(why));
       return;
     }
+    // One bar of signal that never delivers a tile: draw the grounds instead.
+    const ground = mapRef.current && !packModeRef.current && FESTIVAL_CONFIG.mapMode === "real" ? _groundStyle() : null;
+    if (ground) {
+      packModeRef.current = "ground"; setPackMode("ground");
+      tileErrRef.current = 0; setErr(null);
+      mapRef.current.setStyle(ground);
+      setTimeout(() => { if (!loadedRef.current) _fatalNow(why); }, 8000);
+      return;
+    }
     _fatalNow(why);
   }, [_fatalNow]);
+  // Signal is back: swap the bare grounds for the streets.
+  React.useEffect(() => {
+    if (packMode !== "ground") return;
+    const back = () => {
+      packModeRef.current = false; setPackMode(false);
+      setErr(null); fatalRef.current = false; loadedRef.current = false; tileErrRef.current = 0;
+      setAttempt(a => a + 1);
+    };
+    window.addEventListener("online", back);
+    return () => window.removeEventListener("online", back);
+  }, [packMode]);
   const [styleKey, setStyleKey] = React.useState(() => {
     try { return localStorage.getItem("plursky_real_map_style") || "satellite"; } catch { return "satellite"; }
   });
@@ -4886,12 +4933,16 @@ function RealMap({
     // the user on a map that needs remote tiles. Bail to the SVG map fast.
     // A saved offline pack for this festival is the exception: open on it.
     const offline = typeof navigator !== "undefined" && navigator.onLine === false;
-    if (offline && !_packMirror()[FESTIVAL_CONFIG.id]) {
+    const saved = !!_packMirror()[FESTIVAL_CONFIG.id];
+    // A mapMode:"real" festival has no drawn map to fall back to, so offline
+    // it draws its grounds (and its own art, where that is fitted) instead.
+    const ground = offline && !saved && FESTIVAL_CONFIG.mapMode === "real" ? _groundStyle() : null;
+    if (offline && !saved && !ground) {
       console.warn("[plursky-map] offline at mount — skipping RealMap");
       _fatal("No network connection");
       return () => {};
     }
-    if (offline) { packModeRef.current = true; setPackMode(true); }
+    if (offline) { packModeRef.current = ground ? "ground" : true; setPackMode(packModeRef.current); }
     const bootTimer = setTimeout(() => {
       if (!loadedRef.current && !fatalRef.current) _fatal("Real map timed out");
     }, 12000);
@@ -4912,7 +4963,8 @@ function RealMap({
     _loadMapLibre().then(async (maplibregl) => {
       _mapLog("[plursky-map] _loadMapLibre resolved — MapLibre loaded");
       _ensurePackProtocol(maplibregl);
-      const packStyle = packModeRef.current ? await _packStyleFor(FESTIVAL_CONFIG.id).catch(() => null) : null;
+      const packStyle = packModeRef.current === "ground" ? _groundStyle()
+        : packModeRef.current ? await _packStyleFor(FESTIVAL_CONFIG.id).catch(() => null) : null;
       if (cancelled || !containerRef.current) {
         console.warn("[plursky-map] aborted post-load: cancelled=" + cancelled + " hasContainer=" + !!containerRef.current);
         return;
@@ -6165,7 +6217,7 @@ function RealMap({
           background: "var(--offline-badge-bg, rgba(var(--shade-rgb),0.78))", color: "var(--ink)",
           borderColor: "rgba(var(--ink-rgb),0.18)", padding: "8px 10px 7px",
           backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)",
-        }}>OFFLINE — SHOWING CACHED MAP</div>
+        }}>{packMode === "ground" ? (ART_GEOREF ? "OFFLINE — FESTIVAL MAP" : "OFFLINE — VENUE OUTLINE") : "OFFLINE — SHOWING CACHED MAP"}</div>
       ) : (
       <div ref={styleSwitchRef} data-realmap-style-switch style={{
         position: "absolute", top: 58, left: 10, zIndex: 4,

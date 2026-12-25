@@ -111,7 +111,7 @@ try {
   const open = async (cfg, { plus = false, next = {}, owned = false } = {}) => {
     const ctx = await browser.newContext({ viewport: { width: 393, height: 852 }, deviceScaleFactor: SHOTS ? 3 : 1,
       timezoneId: "America/Chicago", serviceWorkers: "block" });
-    // React, ReactDOM and supabase come from scripts/vendor/ (SRI-checked), not a live CDN:
+    // React, ReactDOM and supabase come from vendor/ (SRI-checked), not a live CDN:
     // an unpkg stall left React undefined and failed the rescue scenarios (f16).
     await wireVendor(ctx);
     const src = installBridge.toString().replace(/SEASON_ID/g, JSON.stringify(SEASON)).replace(/MONTHLY_ID/g, JSON.stringify(MONTHLY)).replace(/PROMO_ID/g, JSON.stringify(PROMO));

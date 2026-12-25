@@ -92,7 +92,7 @@ const closeSheet = page => page.getByRole("dialog", { name: "Offline map" }).get
 try {
   // ── A–E: service workers blocked (the native app) ─────────────────────────
   const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: 390, height: 844 } });
-  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await atPackTime(ctx);
   await ctx.addInitScript(seed({ plus: true }), [FID, true]);
   let page = await newPage(ctx, "map");
@@ -179,7 +179,7 @@ try {
   // wireVendor's routes answer unpkg even "offline" (a route fulfils before
   // the network), which would hand MapLibre over without touching the pack.
   // A phone with no signal gets nothing from unpkg: abort it here.
-  await ctx.route(/unpkg\.com\/maplibre-gl/, r => r.abort("internetdisconnected"));
+  await ctx.route(/\/vendor\/maplibre-gl/, r => r.abort("internetdisconnected"));
   await ctx.setOffline(true);
   await page.getByRole("button", { name: /^Map$/ }).first().click();
   await page.getByText("OFFLINE — SHOWING CACHED MAP").waitFor({ timeout: 20000 });
@@ -237,7 +237,7 @@ try {
 
   console.log("F. not Plus");
   const free = await browser.newContext({ serviceWorkers: "block", viewport: { width: 390, height: 844 } });
-  await wireVendor(free);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(free);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await atPackTime(free);
   await free.addInitScript(seed({ plus: false }), [FID, false]);
   page = await newPage(free, "map");
@@ -253,7 +253,7 @@ try {
 
   console.log("G. service workers on: every Cache API cache untouched");
   const sw = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  await wireVendor(sw);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await wireVendor(sw);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
   await atPackTime(sw);
   await sw.addInitScript(seed({ plus: true }), [FID, true]);
   page = await newPage(sw, "home");

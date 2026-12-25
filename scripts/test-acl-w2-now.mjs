@@ -61,7 +61,7 @@ let bad = 0;
 try {
   for (const [tl, iso] of Object.entries(TIMES)) for (const [sl, saved] of Object.entries(SAVES)) {
     const ctx = await browser.newContext();
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/, never the live CDN
     await ctx.clock.install({ time: new Date(iso) });
     await ctx.addInitScript(({ saved }) => {
       localStorage.setItem("onboarded", "v1"); localStorage.setItem("active_festival_id", "acl-2026");

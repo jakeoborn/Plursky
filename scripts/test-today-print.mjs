@@ -81,10 +81,10 @@ try {
       const ctx = await browser.newContext({ viewport: { width, height: 852 }, serviceWorkers: 'block', reducedMotion: motion, colorScheme: pick });
       return ctx;
     }, async ctx => {
-    // Nothing leaves the box: the app's CDN scripts come from scripts/vendor/ and every other
+    // Nothing leaves the box: the app's CDN scripts come from vendor/ and every other
     // outside call is refused, so the print is measured on fixture data alone.
     await ctx.route(u => !u.toString().startsWith(`http://127.0.0.1:${PORT}/`), r => r.abort());
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/; nothing else leaves the box
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/; nothing else leaves the box
     await ctx.clock.install({ time: new Date(at) });
     // A forecast in the app's own cache, dated at the pinned clock, so the Sun & weather
     // sheet prints real values (the live fetch is refused) and their inks can be measured.
@@ -582,7 +582,7 @@ try {
   {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 852 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
     await ctx.route(u => !u.toString().startsWith(`http://127.0.0.1:${PORT}/`), r => r.abort());
-    await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/; nothing else leaves the box
+    await wireVendor(ctx);   // React, ReactDOM, supabase-js from vendor/; nothing else leaves the box
     await ctx.addInitScript(() => { localStorage.setItem('onboarded', 'v1'); localStorage.setItem('active_festival_id', 'edc-lv-2026'); localStorage.setItem('active_festival_explicit', '1'); localStorage.setItem('cloud_nudge_seen', '1'); });
     const page = await ctx.newPage();
     await page.goto(`http://127.0.0.1:${PORT}/index.html?tab=home`, { waitUntil: 'domcontentloaded' });
