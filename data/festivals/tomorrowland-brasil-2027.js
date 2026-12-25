@@ -92,7 +92,7 @@
   const CONFIG = {
     id: "tomorrowland-brasil-2027",
     lineupSource: { url: "https://brasil.tomorrowland.com/en/line-up/", observedAt: "2026-12-24", official: true },
-    officialEvent: { website: "https://brasil.tomorrowland.com/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://brasil.tomorrowland.com/", tickets: "https://brasil.tomorrowland.com/en/tickets/", observedAt: "2026-11-11" },
     name: "Tomorrowland Brasil 2027",
     shortName: "Tomorrowland Brasil",
     brand: "Tomorrowland",
