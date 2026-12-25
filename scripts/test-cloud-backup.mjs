@@ -12,9 +12,9 @@ import vm from "node:vm";
 const SRC = readFileSync(new URL("../supabase.jsx", import.meta.url), "utf8");
 const part = (src, sig) => { const i = src.indexOf(sig); assert.ok(i >= 0, `missing: ${sig}`); return src.slice(i, src.indexOf("\n}\n", i) + 3); };
 const FNS = ["async function sbPush(", "async function _readCloudRow(", "function _openFestivalId(", "function _savedByFestival(",
-  "function _readLocalSaved(", "async function sbMergeCloud(", "function _mergeCloudRow(", "function _unsortedSaved(", "function _cloudBase(",
-  "function _setCloudBase(", "function _mergeNotes(", "function _notRemoved(", "function mergeCloudSaved(", "function _cloudSavedFor(",
-  "function _applyCloudRow(", "async function sbPushMoments(", "function _mergeCloudMoments("];
+  "function _readLocalSaved(", "async function sbMergeCloud(", "function _mergeCloudRow(", "function _localMarks(", "function _mark(",
+  "function sbNoteSavedChange(", "function _savedMarks(", "function _freshList(", "function mergeCloudSaved(", "function _mergeFestival(", "function _mergeNotes(",
+  "function _applyCloudRow(", "async function sbPushMoments(", "function _mergeCloudMoments(", "function _mergeMomentTombstones("];
 
 function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, lineup = null } = {}) {
   const store = new Map(Object.entries(ls));
@@ -22,29 +22,33 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
     key: (i) => [...store.keys()][i] ?? null, get length() { return store.size; } };
   const q = { select() { return q; }, eq(_, id) { q.id = id; return q; },
     async maybeSingle() { return net.read === false ? { data: null, error: { message: "timeout" } } : { data: structuredClone(table[q.id] || null), error: null }; },
-    async upsert(row) { if (net.write === false) return { error: { message: "offline" } }; table[row.user_id] = structuredClone(row); return { error: null }; } };
+    async upsert(row) { await net.race?.(); if (net.write === false) return { error: { message: "offline" } }; table[row.user_id] = structuredClone(row); return { error: null }; } };
   const c = { console, structuredClone, localStorage, FESTIVAL_CONFIG: { id: fid }, setTimeout: (f) => setTimeout(f, 0), Event: class {},
     _sb: { from: () => q }, sbGetUser: async () => (user ? { id: user } : null), _MOMENTS_SYNC_BUDGET: 2000000, MOMENT_REMOVED_KEY: "plursky_moment_removed_v1",
-    _slimMomentsForSync: (m) => m, _readMomentTombstones: () => ({}), _mergeMomentTombstones: (a) => ({ ...(a || {}) }), _dropRemovedMoments: (m) => ({ moments: m, dropped: 0 }) };
+    _slimMomentsForSync: (m) => m, _readMomentTombstones: () => ({}), _dropRemovedMoments: (m) => ({ moments: m, dropped: 0 }) };
   if (lineup) c.savedInLineup = (ids) => ids.filter(id => lineup.includes(id));
   c.window = { FESTIVAL_CONFIG: c.FESTIVAL_CONFIG, dispatchEvent() {} };
   vm.createContext(c);
-  const vars = src.match(/^(let _cloud\w+ = (null|0);.*|const CLOUD_BASE_KEY = .*)$/gm);
-  assert.ok(vars && vars.length === 5, "cloud state variables");
+  const vars = src.match(/^(let _cloud\w+ = null;.*|const _notTheirChange = .*|const _MOMENT_TOMBSTONE_CAP = .*|function (_rowTime|_readMarks|sbQuietSaved|sbUseCloudState|sbMarkSaved|sbMarkRemoved)\(.*)$/gm);
+  assert.ok(vars && vars.length === 11, "cloud state variables");
   vm.runInContext(vars.join("\n"), c);
   for (const f of FNS) vm.runInContext(part(src, f), c);
-  vm.runInContext("function sbUseCloudState(f){_cloudSetState=f}", c);
   const get = (k) => JSON.parse(localStorage.getItem(k) || "null"), set = (k, v) => localStorage.setItem(k, JSON.stringify(v));
   const app = { state: { saved: get(`${fid}_saved_v1`) || [] } };
-  const setSaved = (saved) => { app.state = { ...app.state, saved }; set(`${fid}_saved_v1`, saved); };
-  c.sbUseCloudState((f) => setSaved(f(app.state).saved));
+  // app.jsx's effect: note the change, then store the list.
+  const setSaved = (saved) => { c.sbNoteSavedChange(app.state.saved, saved); app.state = { ...app.state, saved }; if (!net.full) set(`${fid}_saved_v1`, saved); };
+  c.sbUseCloudState((f) => Promise.resolve().then(() => setSaved(f(app.state).saved))); // React applies it after the caller is done
   return { c, app, get,
     save: (id) => setSaved([...app.state.saved, id]),
-    unsave: (id) => { setSaved(app.state.saved.filter(x => x !== id)); set("plursky_removed_at_v1", { ...get("plursky_removed_at_v1"), [id]: new Date().toISOString() }); },
-    note: (id, text) => set("artist_notes_v1", { ...get("artist_notes_v1"), [id]: text }),
+    unsave: (id) => setSaved(app.state.saved.filter(x => x !== id)),
+    note: (id, text) => { const { [id]: _, ...rest } = get("artist_notes_v1") || {}; set("artist_notes_v1", text ? { ...rest, [id]: text } : rest); c[text ? "sbMarkSaved" : "sbMarkRemoved"]("note:" + id); },
+    set,
     reopen: (o = {}) => device(src, table, { fid, user, net, lineup, ls: Object.fromEntries(store), ...o }),
-    push: async () => { const r = await c.sbPush(app.state.saved, get("artist_notes_v1") || {}); await new Promise(f => setTimeout(f, 5)); return r; } };
+    push: async () => { await wait(); const r = await c.sbPush(app.state.saved, get("artist_notes_v1") || {}); await wait(); return r; } };
 }
+const wait = () => new Promise(f => setTimeout(f, 5));
+// The app before this: writes its own copy whole, no stamps.
+const oldApp = (t, saved, notes = {}, removed = {}) => { const m = plain(t.u1.meta); t.u1 = { ...plain(t.u1), artist_ids: saved, notes, meta: { ...m, removed_at: removed }, updated_at: new Date().toISOString() }; };
 const plain = (x) => JSON.parse(JSON.stringify(x));
 const ROW = () => ({ user_id: "u1", artist_ids: ["k1", "k2"], notes: { k1: "front left" }, meta: { moments: { 1: [{ id: "m1" }] } }, updated_at: "2026-12-01T00:00:00Z" });
 const cloud = (t) => plain(t.u1.artist_ids).sort();
@@ -92,16 +96,53 @@ async function run(src) {
   assert.deepEqual(cloud(t), ["x", "y", "z"], "a device open since before does not overwrite newer saves");
   assert.equal(t.u1.notes.x, "new", "nor a newer note");
   assert.deepEqual(shown(web), ["x", "y", "z"], "and shows them");
-  await phone.push(); phone.unsave("x"); await new Promise(f => setTimeout(f, 5)); web.save("w"); await web.push();
+  await phone.push(); phone.unsave("x"); await wait(); web.save("w"); await web.push();
   await phone.push(); await web.push();
   assert.deepEqual(cloud(t), ["w", "y", "z"], "an un-save survives a newer row from elsewhere");
   assert.deepEqual(shown(web), ["w", "y", "z"], "and reaches the other device");
 
-  t = { u1: ROW() }; d = device(src, t);                   // a push that waited while the merge landed
-  const user = d.c.sbGetUser; let go; d.c.sbGetUser = () => new Promise(r => { go = () => r({ id: "u1" }); });
-  const early = d.c.sbPush([], {}); d.c.sbGetUser = user;
-  await d.c.sbMergeCloud({ id: "u1" }); go(); await early;
-  assert.deepEqual(cloud(t), ["k1", "k2"], "an older push does not blank a merge");
+  phone.unsave("w"); await phone.push(); await web.push(); web.save("w"); await web.push(); await phone.push();
+  assert.deepEqual(shown(phone), ["w", "y", "z"], "saving it again wins over the older un-save");
+  phone.note("x", ""); await phone.push(); await web.push();
+  assert.equal(web.get("artist_notes_v1").x, undefined, "a cleared note is cleared elsewhere");
+
+  phone.unsave("z"); await wait(); const late = device(src, t); await late.push(); // un-saved before a new device copied the row
+  await phone.push(); await late.push();
+  assert.ok(!cloud(t).includes("z"), "copying a save from the cloud is not saving it again"); phone.save("z"); await phone.push();
+
+  web.note("y", "from the web"); await web.push();         // an older app opens and writes its own copy
+  oldApp(t, ["z"]); await web.push();
+  assert.equal(t.u1.notes.y, "from the web", "an older app's copy does not delete a note");
+  assert.deepEqual(cloud(t), ["w", "y", "z"], "nor a save");
+
+  t = {}; const one = device(src, t); one.save("a"); await one.push(); // two tabs share one storage
+  const two = one.reopen(); await two.push(); one.save("x"); await one.push();
+  two.set("plursky_saved_at_v1", one.get("plursky_saved_at_v1")); await two.c.sbMergeCloud({ id: "u1" }); await two.push();
+  assert.deepEqual(cloud(t), ["a", "x"], "an idle tab does not remove another tab's save");
+  await two.c.sbPush(["a"], {});
+  assert.deepEqual(cloud(t), ["a", "x"], "nor does a stale list");
+
+  t = {}; const p = device(src, t); await p.push();        // two devices write at once
+  const raceNet = {}, w = device(src, t, { net: raceNet }); await w.push();
+  p.save("p1"); p.note("p1", "phone"); w.save("w1");
+  raceNet.race = async () => { raceNet.race = null; await p.push(); };
+  await w.push(); await p.reopen().push();
+  assert.deepEqual(cloud(t), ["p1", "w1"], "the one that lost the race puts its saves back");
+  assert.equal(t.u1.notes.p1, "phone");
+
+  t = { u1: { ...ROW(), meta: { moments: { 1: [{ id: "m1" }, { id: "m2" }] } } } }; // storage full: the merge cannot be stored
+  d = device(src, t, { ls: { plursky_moments_v1: '{"1":[{"id":"mine"}]}' } });
+  const setItem = d.c.localStorage.setItem; d.c.localStorage.setItem = (k, v) => { if (k === "plursky_moments_v1") throw new Error("quota"); setItem(k, v); };
+  await d.push(); assert.deepEqual(plain(t.u1.meta.moments[1]).map(m => m.id).sort(), ["m1", "m2", "mine"], "moments that did not fit here stay in the cloud");
+
+  t = { u1: { ...ROW(), meta: { saved_at: { k1: "2026-11-01T00:00:00.000Z" } } }, u2: { ...ROW(), user_id: "u2", artist_ids: ["q"], notes: {} } }; // another account on this device
+  d = device(src, t, { user: "u2" }); await d.push(); d.unsave("k1"); d.save("k1"); await wait(); d.unsave("k1"); d.note("k1", "theirs"); await d.push();
+  await d.reopen({ user: "u1" }).push();
+  assert.ok(cloud(t).includes("k1"), "one account's un-save does not reach another's");
+  assert.equal(t.u1.notes.k1, "front left", "nor its note");
+
+  t = { u1: { ...ROW(), artist_ids: ["o1"] } }; d = device(src, t, { ls: { "fest-b_saved_v1": '["s1"]', plursky_removed_at_v1: '{"s1":"2026-10-01T00:00:00.000Z"}' } });
+  await d.push(); assert.deepEqual(plain(t.u1.meta.saved_by_festival["fest-b"]), ["s1"], "a save an old removal mark was left on stays");
 
   t = { u1: { ...ROW(), artist_ids: ["a1", "b1"] } };      // a list from before the festival was recorded
   d = device(src, t, { fid: "fest-a", lineup: ["a1", "a2"] }); await d.push();
@@ -117,17 +158,24 @@ async function run(src) {
 await run(SRC); console.log("ok: cloud backup keeps what it holds");
 if (process.argv.includes("--self-test")) {
   const mutants = {
-    "push before merging": ["if (_mergeCloudRow(user, read.row) || ", "if ("],
-    "older push after a merge": [" || merges !== _cloudMerges)", ")"],
+    "push before merging": ["  if (_mergeCloudRow(user, read.row)) return _cloudPush;\n", ""],
     "failed read ignored in push": ['  if (read.error) return { error: "unread" };\n', ""],
     "failed write hidden": ['  if (error) return { error: "failed" };\n', ""],
     "newer row not noticed": [" && _cloudSeen.at === at)", ")"],
-    "other festivals not restored": ["if (all.length || here !== null)", "if (false)"],
-    "un-saves elsewhere ignored": ["return list.filter(id => !base.includes(id) || other.includes(id));", "return list;"],
-    "older note wins": ["local[id] === base[id] ? cloud[id] : local[id]", "local[id] ?? cloud[id]"],
-    "old list claimed by any festival": ['typeof savedInLineup === "function" ? savedInLineup(loose) : loose', "loose"],
+    "other festivals not restored": ["if (fid !== open) try", "if (false) try"],
+    "write drops what the cloud adds": ["_mergeFestival(lists[fid], server, fid, marks);", "lists[fid] || _mergeFestival([], server, fid, marks);"],
+    "un-save marks ignored": ["return !gone || savedAt[id] >= gone", "return true || savedAt[id] >= gone"],
+    "saving again ignored": ["return !gone || savedAt[id] >= gone", "return !gone"],
+    "merged lists marked as their own": ["_notTheirChange.has(after)", "false"],
+    "older note wins": ["mine && mine >= theirs", "true"],
+    "cleared note returns": ["    if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;\n", ""],
+    "missing note read as cleared": ["  for (const id of new Set([...Object.keys(there), ...Object.keys(here)])) {\n    const k", "  for (const id of Object.keys(there)) {\n    const k"],
+    "moments replaced": ["_mergeCloudMoments(here, serverMeta.moments, momentRemoved).local", "here"],
+    "another account's marks used": ["other && other !== userId ? { removed: {}, saved: {} } : _localMarks()", "_localMarks()"],
+    "old removal mark trusted": ["if (removed[id]) saved[id] = removed[id];", ""],
+    "old list claimed by any festival": ['typeof savedInLineup === "function" ? savedInLineup(ids) : ids', "ids"],
     "old list dropped": ["  if (unsorted.length) row.meta.unsorted_saved = unsorted;\n", ""],
-    "old app's list trusted": [" && Date.parse(meta.sorted_at) === Date.parse(row.updated_at)", ""],
+    "old app's list trusted": ["return at && Date.parse(at) === Date.parse(cloud.updated_at) ? []", "return at ? []"],
   };
   for (const [name, [x, y]] of Object.entries(mutants)) {
     assert.equal(SRC.split(x).length, 2, "mutant does not apply once: " + name);

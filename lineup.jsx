@@ -132,6 +132,7 @@ function NightWizard({ state, setState, onClose }) {
   });
 
   const [local, setLocal] = React.useState(() => new Set(state.saved));
+  const opened = React.useRef(state.saved).current;
   // Every read below acts on `local`, the in-progress selection, so the
   // weekend is resolved from `local` too, and so are clashes: a split whose
   // partner is deselected here previews as the whole set Save will leave. The ICS export already did; the
@@ -184,7 +185,8 @@ function NightWizard({ state, setState, onClose }) {
   const add  = id => setLocal(p => new Set([...p, id]));
 
   const handleSave = () => {
-    setState(st => ({ ...st, saved: Array.from(local) }));
+    // Only what was picked or dropped in here: the list may have grown since.
+    setState(st => ({ ...st, saved: [...new Set([...st.saved.filter(id => local.has(id) || !opened.includes(id)), ...[...local].filter(id => !opened.includes(id))])] }));
     onClose();
   };
 
@@ -3684,12 +3686,7 @@ function ShareMenuItem({ icon, label, sub, onClick, disabled }) {
 
 function toggleSave(state, setState, id) {
   const has = state.saved.includes(id);
-  const prevSaved = state.saved;
   const next = has ? state.saved.filter(x => x !== id) : [...state.saved, id];
-  // Tombstone tracking for cloud sync conflict resolution — unsaves get a
-  // timestamp so deletion propagates instead of being undone by union merge
-  if (has) { try { window.sbMarkRemoved?.(id); } catch {} }
-  else     { try { window.sbClearRemoved?.(id); } catch {} }
   const a = ARTISTS.find(x => x.id === id);
   const hasConflict = !has && a && next.some(sid => {
     if (sid === id) return false;
@@ -3716,13 +3713,10 @@ function toggleSave(state, setState, id) {
       : isMilestone ? `✦ ${liveNext} ${unit}S · ${label} · LINEUP GROWING`
       : hasConflict ? `SAVED · ${label} · ⚠ CLASH`
       : `SAVED · ${liveNext} ${unit}S`;
-    // 3s UNDO toast — restores the exact prior saved set and reverses the
-    // cloud-sync tombstone so an accidental tap (or long-press) is one tap to
-    // revert. Re-saving clears the removal tombstone; un-saving re-adds it.
+    // 3s UNDO toast: takes back this one change, and leaves anything that
+    // arrived meanwhile (a merge from another device) in place.
     const undo = () => {
-      if (has) { try { window.sbClearRemoved?.(id); } catch {} }
-      else     { try { window.sbMarkRemoved?.(id); } catch {} }
-      setState(s => ({ ...s, saved: prevSaved }));
+      setState(s => ({ ...s, saved: has ? [...new Set([...s.saved, id])] : s.saved.filter(x => x !== id) }));
       try { window.plurskyHaptic?.("LIGHT"); } catch {}
       window.plurskyToast?.(has ? `RE-SAVED · ${label}` : `REMOVED · ${label}`);
     };

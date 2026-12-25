@@ -1639,7 +1639,12 @@ function App() {
       _navStack: []
     };
   });
+  var savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
+    try {
+      window.sbNoteSavedChange?.(savedBefore.current, state.saved);
+    } catch {}
+    savedBefore.current = state.saved;
     try {
       localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved));
     } catch {}

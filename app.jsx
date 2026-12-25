@@ -1130,7 +1130,12 @@ function App() {
     };
   });
 
+  // Every screen's save and un-save passes through here, so the cloud merge
+  // knows when each one happened.
+  const savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
+    try { window.sbNoteSavedChange?.(savedBefore.current, state.saved); } catch {}
+    savedBefore.current = state.saved;
     try { localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved)); } catch {}
   }, [state.saved]);
 
