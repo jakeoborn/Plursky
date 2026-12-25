@@ -9960,7 +9960,7 @@ function _iapMsg(e) {
 let _rcInitialized = false;
 let _rcAppUserId = null;
 async function _initRevenueCat() {
-  const apiKey = _isAndroidApp() ? RC_API_KEY_ANDROID : RC_API_KEY;
+  const apiKey = _onAndroid ? RC_API_KEY_ANDROID : RC_API_KEY;
   if (_rcInitialized || !apiKey) return;
   if (!window.Capacitor?.isNativePlatform?.()) return;
   try {
@@ -9998,8 +9998,9 @@ function _syncEntitlements(info) {
 // Nothing here can cancel, delay or hide cancelling: every button opens
 // Apple's own subscription page. Pure; the clock is a parameter.
 const PLUS_RENEWAL_KEY = "plursky_plus_renewal_v1";   // { state, untilMs, plan } only: no receipt, no ids
-const PLUS_MANAGE_URL = _isAndroidApp() ? "https://play.google.com/store/account/subscriptions" : "https://apps.apple.com/account/subscriptions";
-function _storeName(what) { const g = _isAndroidApp(); return what === "account" ? (g ? "Google Play account" : "Apple ID") : g ? "Google Play" : "App Store"; }
+const _onAndroid = typeof _isAndroidApp === "function" && _isAndroidApp();
+const PLUS_MANAGE_URL = _onAndroid ? "https://play.google.com/store/account/subscriptions" : "https://apps.apple.com/account/subscriptions";
+function _storeName(what) { const g = _onAndroid; return what === "account" ? (g ? "Google Play account" : "Apple ID") : g ? "Google Play" : "App Store"; }
 const _PLUS_RENEWING_PLANS = { [RC_PRODUCT_IDS.monthly]: "Monthly", [RC_PRODUCT_IDS.annual]: "Annual" };
 function plusRenewalState(info) {
   const ent = info?.entitlements?.active?.[RC_ENTITLEMENT];

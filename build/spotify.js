@@ -14244,7 +14244,7 @@ function _iapMsg(e) {
 var _rcInitialized = false;
 var _rcAppUserId = null;
 async function _initRevenueCat() {
-  var apiKey = _isAndroidApp() ? RC_API_KEY_ANDROID : RC_API_KEY;
+  var apiKey = _onAndroid ? RC_API_KEY_ANDROID : RC_API_KEY;
   if (_rcInitialized || !apiKey) return;
   if (!window.Capacitor?.isNativePlatform?.()) return;
   try {
@@ -14272,9 +14272,10 @@ function _syncEntitlements(info) {
   _setPlusSub(!!active);
 }
 var PLUS_RENEWAL_KEY = "plursky_plus_renewal_v1";
-var PLUS_MANAGE_URL = _isAndroidApp() ? "https://play.google.com/store/account/subscriptions" : "https://apps.apple.com/account/subscriptions";
+var _onAndroid = typeof _isAndroidApp === "function" && _isAndroidApp();
+var PLUS_MANAGE_URL = _onAndroid ? "https://play.google.com/store/account/subscriptions" : "https://apps.apple.com/account/subscriptions";
 function _storeName(what) {
-  var g = _isAndroidApp();
+  var g = _onAndroid;
   return what === "account" ? g ? "Google Play account" : "Apple ID" : g ? "Google Play" : "App Store";
 }
 var _PLUS_RENEWING_PLANS = {

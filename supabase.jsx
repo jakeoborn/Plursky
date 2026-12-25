@@ -189,7 +189,7 @@ function _paywallEventRow(event, { surface, productId, offerId } = {}) {
     event, surface: s,
     product_id: id(productId),
     offer_id: offer && offer.length <= 40 ? offer : null,
-    platform: window.Capacitor?.isNativePlatform?.() ? (_isAndroidApp() ? "android" : "ios") : "web",
+    platform: window.Capacitor?.isNativePlatform?.() ? (window.Capacitor?.getPlatform?.() === "android" ? "android" : "ios") : "web",
     app_version: ver,
   };
 }
@@ -253,7 +253,7 @@ async function sbSignInWithApple() {
   const cap = window.Capacitor;
   const isNative = !!cap?.isNativePlatform?.();
   const native = cap?.Plugins?.SignInWithApple;
-  if (_isAndroidApp()) return _sbAndroidAppleSignIn();
+  if (window.Capacitor?.isNativePlatform?.() && window.Capacitor?.getPlatform?.() === "android") return _sbAndroidAppleSignIn();
 
   // On a native build, the native plugin MUST be available. Falling
   // through to the web-OAuth path here would silently fail inside the

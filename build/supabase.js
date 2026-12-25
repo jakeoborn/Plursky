@@ -22,7 +22,7 @@ function _paywallEventRow(event, {
     surface: s,
     product_id: id(productId),
     offer_id: offer && offer.length <= 40 ? offer : null,
-    platform: window.Capacitor?.isNativePlatform?.() ? _isAndroidApp() ? "android" : "ios" : "web",
+    platform: window.Capacitor?.isNativePlatform?.() ? window.Capacitor?.getPlatform?.() === "android" ? "android" : "ios" : "web",
     app_version: ver
   };
 }
@@ -66,7 +66,7 @@ async function sbSignInWithApple() {
   var cap = window.Capacitor;
   var isNative = !!cap?.isNativePlatform?.();
   var native = cap?.Plugins?.SignInWithApple;
-  if (_isAndroidApp()) return _sbAndroidAppleSignIn();
+  if (window.Capacitor?.isNativePlatform?.() && window.Capacitor?.getPlatform?.() === "android") return _sbAndroidAppleSignIn();
   if (isNative) {
     if (!native) {
       return {
